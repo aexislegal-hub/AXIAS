@@ -1,114 +1,121 @@
 # Mapa — Axia NOMs
 
-Lo escribe solo el Cerebro de Axia NOMs. Creado el 15/11/2026. Las decisiones viven en `registro-de-decisiones.md`; aquí solo alcance, avance, dependencias, contradicciones, encargos y orden de trabajo.
+Lo escribe solo el Cerebro de Axia NOMs. Creado el 15/11/2026; actualizado el 30/11/2026 con los cortes de la NOM-030, la NOM-035 y el autodiagnóstico, y con los cambios de la base común del 17 al 22/11/2026. Las decisiones viven en `registro-de-decisiones.md`; aquí solo alcance, avance, dependencias, contradicciones, encargos y orden de trabajo.
 
 ---
 
-## 1. Alcance de la línea
+## 1. Alcance de la línea (aprobado el 15/11/2026)
 
-**Entra:** las NOMs de seguridad y salud en el trabajo expedidas por la STPS que imponen obligaciones al centro de trabajo, traducidas a la matriz de obligaciones (responsable, plazo, periodicidad, evidencia, alerta) y, donde la NOM exige documentos, a modelos maestros. Incluye el Reglamento Federal de Seguridad y Salud en el Trabajo y la LFT en lo que esas NOMs desarrollan.
+**Entra:** las NOMs de seguridad y salud en el trabajo de la STPS que obligan al centro de trabajo, traducidas a la matriz de obligaciones y, donde la NOM exige documentos, a modelos maestros; el RFSST y la LFT en lo que esas NOMs desarrollan; el autodiagnóstico como puerta de entrada comercial y primera captura del perfil del centro.
 
-**No entra (aprobado el 15/11/2026):**
-- NOMs de producto (calzado, cascos, respiradores, etc.): no obligan al centro de trabajo a generar documentos; la NOM-017 las usa como referencia para elegir EPP certificado.
-- NOMs por sector (agrícola NOM-003-STPS-2023, forestal, ferrocarril, minas, construcción, minas de carbón): contradicen la regla de modelos sin giros; se tratarían después como módulos, igual que los giros de Axia RH.
-- Estudios técnicos de laboratorio o unidad de verificación: el sistema los registra y alerta su renovación, no los elabora.
-- Capacitación (DNC, planes, cursos, DC-3): Axia CYA. Esta línea solo dice qué capacitación exige cada NOM.
-- Políticas legales y organizacionales (teletrabajo, violencia y acoso, exámenes médicos, fatiga, ergonomía): Axia Compliance. Esta línea le entrega el contenido mínimo que exige cada NOM.
+**No entra por ahora:** NOMs de producto; NOMs por sector (agrícola NOM-003-STPS-2023, forestal, ferrocarril, minas, construcción, minas de carbón); la elaboración de estudios técnicos de terceros (solo se registran y se alertan); la capacitación (Axia CYA: esta línea dice qué exige cada NOM); las políticas (Axia Compliance: esta línea entrega el contenido mínimo que exige cada NOM).
 
 ---
 
-## 2. Catálogo y prioridad (propuesto y aprobado el 15/11/2026)
+## 2. Catálogo y prioridad (aprobado el 15/11/2026)
 
-**Criterio de prioridad:** (1) peso en la inspección: obligaciones documentales que la autoridad revisa en toda inspección ordinaria de seguridad y salud; (2) alcance: aplica a todo centro, o depende de una condición frecuente, o de una actividad o riesgo específico; (3) dependencia de Axia RH: cuánto se apoya en datos de empresa, organigrama y alta que ya existen o que hay que pedir; (4) estabilidad: si la NOM está en modificación, se diseña con la matriz para actualizar numerales sin rehacer el módulo.
-
-Nota sobre la fuente del criterio (1): no encontré una estadística oficial de la STPS que ordene las NOMs por frecuencia de revisión. El Programa de Inspección 2026 prioriza por análisis de riesgo e incluye entre sus factores la falta de documentación de seguridad y salud y de comisiones obligatorias (según la nota de prensa consultada). El orden que sigue es criterio profesional, no un dato oficial.
+Criterio: peso en la inspección (criterio profesional; no hay estadística oficial), alcance, dependencia de Axia RH y estabilidad normativa.
 
 ### A. Aplican a todo centro de trabajo
 
-| Prioridad | NOM | Tema | Campo de aplicación | Dependencia de Axia RH | Situación normativa |
-|---|---|---|---|---|---|
-| A1 | NOM-035-STPS-2018 | Factores de riesgo psicosocial | Todo centro; obligaciones por tramo (≤15, 16-50, >50) | Alta: centros, plantilla, puestos, alta | Vigente. **En curso** |
-| A2 | NOM-030-STPS-2009 | Servicios preventivos: responsable, diagnóstico y programa de seguridad y salud | Todo centro (verificado) | Alta: centros, plantilla, puestos, atributos de riesgo (embarazo y lactancia, menores, puestos críticos) | Vigente |
-| A3 | NOM-019-STPS-2011 | Comisión de seguridad e higiene | Todo centro (verificado); obligaciones distintas por plantilla (por confirmar) | Alta: centros, turnos, clasificación base o confianza, criterio común de comisiones, sindicato | Vigente |
-| A4 | NOM-002-STPS-2010 | Prevención y protección contra incendios (brigadas, simulacros, plan de emergencia) | Todo centro (verificado) | Media: centros, plantilla, turnos | Vigente; **en modificación** (Suplemento PNIC 2026, ago-dic 2026). Se diseña ya, con numerales en la matriz |
-| A5 | NOM-001-STPS-2008 | Edificios, locales e instalaciones | Todo centro (verificado) | Baja: centros | Vigente |
-| A6 | NOM-026-STPS-2008 | Colores y señales de seguridad | Todo centro (por confirmar en su texto) | Baja | Vigente según fuentes secundarias; confirmar |
-| A7 | NOM-025-STPS-2008 | Iluminación (reconocimiento, evaluación, informe) | Todo centro (por confirmar en su texto) | Baja; estudio de tercero | Vigente según fuentes secundarias; confirmar |
+| Prioridad | NOM | Tema | Situación normativa |
+|---|---|---|---|
+| A1 | NOM-035-STPS-2018 | Factores de riesgo psicosocial | Vigente |
+| A2 | NOM-030-STPS-2009 | Servicios preventivos: responsable, diagnóstico, programa | Vigente; cotejada |
+| A3 | NOM-019-STPS-2011 | Comisión de seguridad e higiene | Vigente; cotejada (autodiagnóstico) |
+| A4 | NOM-002-STPS-2010 | Incendios | Vigente; en modificación (Suplemento PNIC 2026). Se diseña ya |
+| A5 | NOM-001-STPS-2008 | Edificios, locales e instalaciones | Vigente; cotejada |
+| A6 | NOM-026-STPS-2008 | Colores y señales de seguridad | Vigente; cotejada (autodiagnóstico) |
+| A7 | NOM-025-STPS-2008 | Iluminación | Vigente; cotejada (autodiagnóstico) |
 
-### B. Dependen de una condición frecuente (no de un giro)
+### B. Dependen de una condición frecuente
 
-| Prioridad | NOM | Se activa cuando | Dependencia de Axia RH | Situación normativa |
-|---|---|---|---|---|
-| B1 | NOM-017-STPS-2024 | Se requiere EPP por los riesgos de la actividad (verificado) | Media: puestos (EPP por puesto), alta (entrega y reposición) | Vigente desde 28/09/2025; sustituyó a la de 2008 |
-| B2 | NOM-037-STPS-2023 | Hay teletrabajo (más del 40%, por confirmar en el texto) | Alta: TELETRABAJO_ACTIVO, días en casa, módulo T, carta responsiva | Vigente |
-| B3 | NOM-036-1-STPS-2018 | Manejo manual de cargas | Media: puestos | Vigente según fuentes; el PNIC 2026 inscribe un tema nuevo de factores de riesgo ergonómico |
-| B4 | NOM-034-STPS-2016 | Laboran personas con discapacidad | Alta: dato del alta (no existe; sería encargo) | Vigente según fuentes; confirmar |
-| B5 | NOM-006-STPS-2023 | Almacenamiento y manejo de materiales con maquinaria (verificado) | Baja | Vigente desde 03/09/2024 |
-| B6 | NOM-029-STPS-2011, NOM-004-STPS-1999 | Mantenimiento eléctrico; maquinaria y equipo | Baja | Vigentes según fuentes; PROY-NOM-004-STPS-2020 reprogramado en el PNIC 2026 |
-| B7 | NOM-018-STPS-2015, NOM-005-STPS-1998 | Sustancias químicas peligrosas | Baja | NOM-005 con proyecto de sustitución (NOM-005-STPS-2025) publicado en la Plataforma de Gobernanza Regulatoria el 29/09/2026; entraría en vigor 3 años después de su publicación en el DOF |
+| Prioridad | NOM | Se activa cuando |
+|---|---|---|
+| B1 | NOM-017-STPS-2024 | Se requiere EPP |
+| B2 | NOM-037-STPS-2023 | Hay teletrabajo (umbral en UMBRALES_NOM; medición por confirmar en la LFT 330-A) |
+| B3 | NOM-036-1-STPS-2018 | Manejo manual de cargas |
+| B4 | NOM-034-STPS-2016 | Laboran personas con discapacidad (campo por cotejar) |
+| B5 | NOM-006-STPS-2023 | Manejo y almacenamiento de materiales con maquinaria |
+| B6 | NOM-029-STPS-2011, NOM-004-STPS-1999 | Mantenimiento eléctrico; maquinaria y equipo |
+| B7 | NOM-018-STPS-2015, NOM-005-STPS-1998 | Sustancias químicas peligrosas |
 
-### C. Dependen de agentes o actividades de riesgo (estudio de tercero + registro y alerta)
+### C. Agentes o actividades de riesgo (estudio de tercero + registro y alerta)
 
-NOM-010 (agentes químicos), NOM-011 (ruido; modificación en el PNIC 2026), NOM-015 (condiciones térmicas), NOM-024 (vibraciones), NOM-012 y NOM-013 (radiaciones), NOM-014 (presiones ambientales anormales), NOM-020 (recipientes sujetos a presión y calderas), NOM-022 (electricidad estática), NOM-009 (trabajos en altura), NOM-027 (soldadura y corte), NOM-028 (procesos con sustancias químicas), NOM-033 (espacios confinados). Se cargan como filas de la matriz con el patrón «estudio de tercero»; claves y años por confirmar en cada conversación.
+NOM-009 y NOM-020 (cotejadas); NOM-010, NOM-011, NOM-012, NOM-013, NOM-014, NOM-015, NOM-022, NOM-024, NOM-027, NOM-028 y NOM-033 (campo de aplicación por cotejar antes de escribir sus filas o preguntas).
 
 ### D. Fuera de alcance por ahora
 
-NOMs de producto y NOMs por sector (apartado 1).
+NOMs de producto y NOMs por sector.
 
 ---
 
-## 3. Avance por NOM
+## 3. Avance
 
-| NOM | Estado | Último corte | Siguiente paso |
+| Módulo | Estado | Último corte | Siguiente paso |
 |---|---|---|---|
-| NOM-035 | Arquitectura cerrada (provisional); aviso en borrador | 10/11/2026, act. 6 | Especificación funcional; revisión del aviso |
-| NOM-030 | Sin iniciar | — | **Siguiente conversación** |
-| NOM-019 | Sin iniciar | — | Abrir conversación |
-| Resto | Sin iniciar | — | Según orden del apartado 7 |
-| Motor de aplicabilidad y matriz de obligaciones (transversal) | Propuesta | — | Se diseña dentro de la conversación de la NOM-030 |
+| NOM-035 | Arquitectura cerrada; catálogo de ítems terminado; carga, Guía V y calificación en borrador | 27/11/2026, act. 3 | Flujo de la evaluación, textos, salidas, permisos, especificación funcional. Aplicar el encargo del apartado 6 |
+| NOM-030 | Todos los modelos en borrador (D-1, D-2, D-3, DX, PR, RI, IA, CO-2); matriz y motor propuestos | 27/11/2026 | **Revisión del usuario** de los modelos; después, especificación para programación |
+| Autodiagnóstico NOMs | Diseño aprobado; banco v1 armado | 27/11/2026, act. 1 | Aprobar reglas; pantallas, informe y aviso del prospecto |
+| NOM-019 | Sin iniciar | — | **Siguiente conversación** |
+| NOM-002 | Sin iniciar | — | Después de la NOM-019 |
+| Contrato AEXIS–cliente | Sin iniciar | — | Abrir cuando cierre la NOM-030 (apartado 6) |
+| Resto | Sin iniciar | — | Apartado 7 |
 
 ---
 
 ## 4. Dependencias
 
 **Con Axia RH**
-- Centros de trabajo, catálogo de clientes REPSE, turnos, sindicato y número de personas trabajadoras (nivel 1).
-- Atributos de puesto ya existentes que esta línea usa: puesto crítico para la seguridad, área con riesgo para embarazo o lactancia, área vedada a menores, teletrabajo permitido, clasificación base o confianza.
-- RIT: arts. 11 (pausas y fatiga), 54 (bipedestación), 55, 58 (primeros auxilios), 59 a 61 (exámenes médicos y expediente clínico), 62 (comisión de seguridad e higiene), 65 (embarazo y lactancia), 67 (menores) y 72 (riesgos psicosociales).
-- Criterio común de comisiones (registro de Axia RH, 4.6, 02/11/2026) para la NOM-019.
-- Módulo T de teletrabajo y carta responsiva para la NOM-037.
-- INC-1, aviso de accidente de trabajo (módulo de permisos): alimenta la investigación de accidentes de la comisión (NOM-019) y las estadísticas del diagnóstico (NOM-030).
-- Firma electrónica (especificación v1.2) para actas, constancias y acuses.
+- Catálogo único de centros (CENTRO_NOMBRE, CENTRO_DOMICILIO, CENTRO_REGISTRO_PATRONAL), catálogo de clientes REPSE, turnos, sindicato y plantilla (PLANTILLA_NUM); conteo por centro desde el alta.
+- Eventos de baja y de cambio de centro (NOM-030 y NOM-035).
+- Atributos de puesto: PUESTO_CRITICO_SEGURIDAD, PUESTO_RIESGO_EMBARAZO_LACTANCIA, PUESTO_VEDADO_MENORES, PUESTO_TIPO_NOM035, clasificación base o confianza.
+- Teletrabajo: TELETRABAJO, TELE_DIAS, TELETRABAJO_ACTIVO y PORC_TIEMPO_DOMICILIO (el atributo de puesto «teletrabajo permitido» se eliminó el 13/11/2026), módulo T y carta responsiva para la NOM-037.
+- RIT: arts. 11, 54, 55, 58 a 62, 65, 67 y 72.
+- Variables comunes de comisiones (DESIGNACION_OBRERA, NUM_REPRESENTANTES_POR_PARTE, REPRESENTANTES_SUPLENTES) para la NOM-019.
+- AUTORIDAD_INSPECCION y COMPETENCIA para documentos dirigidos a la autoridad.
+- INC-1 (aviso de accidente de trabajo): alimenta la investigación de accidentes de la comisión (NOM-019). Usarlo en el diagnóstico de la NOM-030 es buena práctica, no obligación (el 6.1 no exige estadísticas).
+- Firma electrónica (especificación v1.5) para D-1, D-2, D-3 y demás documentos firmados.
+- Tabla de cifras con vigencia (UMA y multas de la LFT) para el autodiagnóstico.
 
 **Con Axia Compliance**
-- Política de prevención de riesgos psicosociales (NOM-035, 5.1), mecanismo de quejas (8.1 b) y protocolo de violencia laboral (8.2 g).
-- Política de trabajo híbrido y teletrabajo (debe cubrir el contenido que exija la NOM-037).
-- Políticas de exámenes médicos, fatiga y ergonomía (NOM-030, NOM-036-1).
+- Política de prevención de riesgos psicosociales (NOM-035, 5.1), mecanismo de quejas (8.1 b) y protocolo de violencia laboral (8.2 g); señal S-5 del autodiagnóstico.
+- Política de trabajo híbrido y teletrabajo (contenido que exige la NOM-037).
+- Políticas de exámenes médicos y de alcohol y drogas (NOM-030, 5.4): debe exponer COMPLIANCE_POLITICA_ADICCIONES.
 
 **Con Axia CYA**
-- Capacitación que exige cada NOM (brigadas, EPP, comisión, teletrabajo, riesgos psicosociales) y su DC-3.
+- Capacitación que exige cada NOM (NOM-030, 4.7; brigadas; EPP; comisión) y DC-3 y DC-4 (autodiagnóstico I-T-2).
 - DNC al menos cada dos años (NOM-035, 8.2 i) 3).
 
 **Internas**
-- NOM-035 → NOM-030 (integración al diagnóstico).
-- NOM-019 → NOM-030 (la comisión verifica; el responsable de seguridad y salud diagnostica y programa).
-- NOM-017, NOM-002, NOM-037 → matriz y motor de aplicabilidad.
-- Contrato AEXIS–cliente (encargo de datos) → NOM-035 y cualquier módulo en que AEXIS actúe como servicio externo.
-- Tabla de conservación de documentos (transversal).
+- NOM-035 → NOM-030: agregados por centro al diagnóstico; programa de intervención referenciado.
+- NOM-019 → NOM-030: integrantes de la comisión (CSH_*), recorridos e investigaciones; recepción del diagnóstico y el programa.
+- NOM-002 → NOM-030: plan de atención a emergencias y directorio que cita RI; acciones de emergencia del programa.
+- NOM-017 → NOM-030: EPP desde las acciones del programa.
+- Autodiagnóstico → motor de aplicabilidad y matriz (PERFIL_SST_CENTRO); enlace con el autodiagnóstico REPSE (contratistas).
+- Carga de plantilla (NOM-035) → todas las NOMs en modalidad 2.
+- Contrato AEXIS–cliente → NOM-030, NOM-035 y carga de plantilla.
 
 ---
 
-## 5. Contradicciones y propuesta de solución
+## 5. Contradicciones
 
-| # | Contradicción | Propuesta |
+| # | Contradicción | Estado y solución |
 |---|---|---|
-| C1 | **Resuelta (15/11/2026).** El corte de la NOM-035 crea variables de nivel empresa (NOM035_RESPONSABLE, NOM035_CANALIZACION_DESTINO, NOM035_CONTACTO_CANALIZACION, NOM035_DIAS_CANALIZACION, NOM035_GRUPO_MIN, NOM035_PERIODO_MESES, NOM035_CONSERVACION_ANOS) sin encargo, y la base común dice que las variables de empresa pertenecen a Axia RH. El motor de aplicabilidad necesitará muchas más por centro | Crear una **configuración propia de Axia NOMs** (por empresa y por centro), ligada a los centros de Axia RH, para los datos que solo usa esta línea. Solo se piden como encargo los datos que también use otra línea o que se capturen en el alta o el organigrama. **Aprobada por el usuario**; registro, sección 2; aviso a Axia RH por encargo |
-| C2 | La comisión de seguridad e higiene salió de Axia RH, pero el RIT remite a ella (arts. 11, 54, 55, 62) y el mapa de Axia RH (punto 12) aún pregunta si en el PMV «solo se alerta» | El módulo NOM-019 es dueño de la comisión, sus actas, recorridos y alertas. Axia RH conserva solo la remisión del RIT. Cuando el módulo exista se pedirá a Axia RH, por encargo, ajustar la redacción del RIT si hace falta |
-| C3 | El criterio común de comisiones de Axia RH (designación por las personas trabajadoras, sin votación) podría no coincidir con lo que la NOM-019 exige para designar a la representación de los trabajadores | Verificar los numerales en la conversación de la NOM-019. Si la NOM exige otra cosa, rige la NOM para esta comisión y se informa a Axia RH |
-| C4 | La política de prevención del usuario atribuye la investigación de quejas a las «Comisiones Mixtas»; el RIT la asigna al Comité de Integridad y Disciplina | La política se ajusta al RIT: investiga el Comité de Integridad (Axia Compliance). La comisión de seguridad e higiene no investiga quejas de violencia. Resolver en la conversación de la política |
-| C5 | RIT, art. 61: expediente clínico durante la relación y 2 años después. Axia RH tiene pendiente contrastarlo con las normas sanitarias | Verificar en la conversación de la NOM-030 el plazo de conservación del expediente clínico en la norma sanitaria aplicable. Si es mayor, pedir por encargo el ajuste del art. 61 |
-| C6 | El corte de la NOM-035 llama «Axia Capacitación» a la línea que hoy es Axia CYA | Se usa «Axia CYA» en esta línea |
-| C7 | `base-comun/contexto.md` dice que Axia RH conserva la Comisión Mixta de capacitación, el SIRCE y el DC-1; el README de `axia-cya/` (15/11/2026) los pasa a Axia CYA | No es materia de esta línea. Se avisa al usuario para que lo resuelva el Cerebro de Axia RH (dueño de la base común) |
+| C1 | Variables de empresa propias de la línea | **Resuelta** (15/11/2026): configuración propia de Axia NOMs, anotada en la base común el 17/11/2026 |
+| C2 | La comisión de seguridad e higiene salió de Axia RH, pero el RIT remite a ella (arts. 11, 54, 55, 62) | El módulo NOM-019 es dueño de la comisión. Axia RH conserva la remisión del RIT; si el módulo exige otro texto, se pedirá por encargo |
+| C3 | Criterio común de comisiones de Axia RH (DESIGNACION_OBRERA: designación o elección; sin votación con sindicato) frente a lo que exija la NOM-019 para designar a la representación de los trabajadores | Verificar en la conversación de la NOM-019. Si la NOM exige otra cosa, rige para esta comisión y se informa a Axia RH |
+| C4 | La política de prevención del usuario atribuye la investigación de quejas a las «Comisiones Mixtas»; el RIT la asigna al Comité de Integridad y Disciplina | Abierta. Propuesta: la política se ajusta al RIT (investiga el Comité de Integridad, de Axia Compliance); la comisión de seguridad e higiene no investiga quejas de violencia |
+| C5 | RIT, art. 61: expediente clínico durante la relación y 2 años después (decisión del usuario del 12/11/2026) frente a la NOM-004-SSA3-2012, 5.4: mínimo 5 años desde el último acto médico, a cargo del prestador que genera el expediente | **Verificada** (26/11/2026). Propuesta: art. 61 sin cifra, con remisión a la norma sanitaria; aclarar que RH solo recibe el resultado de aptitud; fila en la tabla de conservación; ajustar el aviso de privacidad de personas trabajadoras. **Decisión del usuario** antes de enviar el encargo |
+| C6 | «Axia Capacitación» frente a «Axia CYA» | **Resuelta:** se usa Axia CYA |
+| C7 | Comisión mixta de capacitación, SIRCE y DC-1 entre Axia RH y Axia CYA | **Resuelta** por Axia RH el 15/11/2026: pasan a Axia CYA |
+| C8 | **Clientes sin Axia RH (modalidad 2).** El corte de la NOM-035 propone una «configuración mínima de empresa en Axia NOMs con el mismo modelo de datos de Axia RH» (incluidas AVISO_CORREO_DATOS, CLIENTE_AVISO_PROPIO y AVISO_URL), y la regla de carga ya aplica a todas las NOMs. Choca con la regla de que las variables de empresa, organigrama y alta pertenecen a Axia RH | Propuesta: Axia NOMs no crea un modelo paralelo. Los datos de empresa, centro y persona de un cliente sin Axia RH se guardan en las **mismas tablas y con los mismos nombres del diccionario único**, llenadas por la carga de plantilla en lugar de la captura de Axia RH; solo se llenan los campos que la carga trae o que las NOMs necesitan. Se pide a Axia RH, por encargo, anotar en la base común que una empresa puede existir con esos niveles parcialmente llenados por carga, y dar de alta CLIENTE_AVISO_PROPIO. CARGA_MAPEO_NOMINA y CARGA_CLAVE_UBICACION van a la configuración NOMs (empresa) mientras solo las use esta línea. **Decisión del usuario** |
+| C9 | El corte de la NOM-035 aún lista NOM035_RESPONSABLE, NOM035_CANALIZACION_DESTINO, NOM035_CONTACTO_CANALIZACION, NOM035_DIAS_CANALIZACION, NOM035_GRUPO_MIN y NOM035_PERIODO_MESES como encargos a Axia RH | Son de la configuración NOMs (empresa) desde el 15/11/2026; NOM035_RESPONSABLE referencia RESPONSABLES_NOMS. Encargo a la conversación de la NOM-035 |
+| C10 | El corte de la NOM-035 usa CENTRO_TRABAJO_NOMBRE y CENTRO_TRABAJO_DOMICILIO | El diccionario único usa CENTRO_NOMBRE y CENTRO_DOMICILIO. Encargo a la conversación de la NOM-035 |
+| C11 | RFSST 48, fr. II («Programa» sin umbral) frente a NOM-030, 4.4.1 («relación» en centros con menos de 100) | **Resuelta** por el formato único de programa (16/11/2026) |
+| C12 | Documentos anteriores del usuario: la comisión emitía el diagnóstico y designaba al responsable | **Resuelta** en D-1 a D-3 y DX: designa el patrón, elabora el responsable, la comisión recibe |
+| C13 | Las instrucciones del proyecto Axia NOMs dicen «PDF generado en el servidor»; la base común cambió el 22/11/2026 a la impresión del navegador, sin encabezado ni pie | Rige la base común. Sugerencia al usuario: actualizar ese renglón de las instrucciones del proyecto |
+| C14 | El mapa atribuía a la NOM-030 «estadísticas del diagnóstico» que el 6.1 no exige | **Resuelta:** pasa a buena práctica (apartado 4) |
 
 ---
 
@@ -116,37 +123,40 @@ NOMs de producto y NOMs por sector (apartado 1).
 
 | Conversación | Encargo |
 |---|---|
-| NOM-035 | Redactar la especificación funcional. Usar «Axia CYA». Las variables NOM035_* de nivel empresa pasan a la configuración NOMs (empresa): actualizar el nivel en el corte. Remitir la investigación de quejas al mecanismo de Axia Compliance (C4) |
-| NOM-030 (por abrir) | Diagnóstico completo de la NOM y del Reglamento (responsable, diagnóstico, programa, servicios internos o externos, quién puede ser responsable). Diseñar la matriz de obligaciones y el motor de aplicabilidad (registro, sección 2) en la configuración NOMs. Diseñar el rol de AEXIS como responsable externo de los servicios preventivos: requisitos, funciones que no puede asumir, evidencia de su designación y qué debe decir el contrato AEXIS–cliente. Decidir si el responsable de la NOM-035 y el de la NOM-030 son la misma variable. Verificar C5 y la vigencia del Reglamento Federal de Seguridad y Salud en el Trabajo |
-| NOM-002 (por abrir, después de la NOM-035) | Diseñar con los numerales vigentes en la matriz y dejar señaladas las obligaciones que podría tocar la modificación (clasificación del riesgo de incendio del Apéndice A) |
-| NOM-019 (por abrir) | Diagnóstico por numeral: tramos de plantilla, integración, designación (C3), recorridos, actas, investigación de accidentes y su relación con INC-1. Resolver 6.4 y 6.5 de la NOM-035 |
-| Encargos para Axia RH | Tres encargos pendientes de la NOM-035 (10/11/2026) y el aviso de la configuración propia de Axia NOMs (15/11/2026), en `encargos-para-axia-rh.md` |
+| NOM-035 | (1) C9: mover las seis variables a la configuración NOMs (empresa); NOM035_RESPONSABLE referencia RESPONSABLES_NOMS. (2) C10: usar CENTRO_NOMBRE y CENTRO_DOMICILIO. (3) Revisar contra el diccionario único los nombres de la carga (NSS, registro patronal, clave de ubicación) antes de cerrarlos. (4) Esperar la decisión C8 para la configuración mínima de la modalidad 2. (5) C4 al revisar la política. (6) Siguientes piezas de su lista |
+| NOM-030 | Esperar la revisión del usuario. Después, la especificación para programación. Usar CENTRO_NOMBRE y los nombres del diccionario; TRAMO504 puede derivarse de PLANTILLA_NUM |
+| Autodiagnóstico NOMs | Aprobación de R03, R04, R05, R09, R10, R11 y R15; cotejos de su sección 7; pantallas, informe y aviso de privacidad del prospecto |
+| NOM-019 (por abrir) | Diagnóstico por numeral: tramos de plantilla, integración, designación (C3, con las variables comunes de comisiones), recorridos, actas, investigación de accidentes (INC-1). Ser la fuente de CSH_* y de la recepción del diagnóstico y el programa de la NOM-030 (bloque de acuses, sin acta aparte). Resolver 6.4 y 6.5 de la NOM-035. Confirmar en fuente oficial si su revisión sistemática de 2026 la confirmó |
+| NOM-002 (por abrir) | Numerales vigentes en la matriz; señalar lo que podría tocar la modificación (Apéndice A y mecanismo que cita RI, 5.3 de la NOM-030); aportar el plan de atención a emergencias y el directorio que cita RI |
+| Contrato AEXIS–cliente (por abrir) | Contenido acumulado: encargo de datos, respaldo, confidencialidad y devolución (NOM-035); entrega de plantilla y descarte de columnas (modalidad 2); designación de AEXIS como responsable externo con el 6.5 de «NOM-030 - Diagnóstico y diseño» (4.1 y 4.2, titular y suplente, límites, visita de confirmación por diagnóstico, obligación de la Empresa de dar acceso); revisar si AEXIS requiere registro REPSE según cómo preste el servicio |
+| Encargos para Axia RH | Tres encargos nuevos de la NOM-030 (30/11/2026) en `encargos-para-axia-rh.md`. C5 y C8 se enviarán cuando el usuario decida |
 
 ---
 
-## 7. Orden de trabajo (aprobado el 15/11/2026)
+## 7. Orden de trabajo (aprobado el 15/11/2026; avance al 30/11/2026)
 
-1. **NOM-030 con la matriz de obligaciones y el motor de aplicabilidad.** Es el eje: su diagnóstico revisa el cumplimiento de todas las NOMs aplicables y su programa recoge las acciones. Diseñarla primero fija la estructura que usan las demás.
-2. **NOM-019.** Todo centro, documental, el RIT ya remite a ella y Axia RH la dejó pendiente.
-3. **NOM-035, especificación funcional** (en paralelo, en su conversación).
-4. **NOM-002**, con la matriz preparada para la modificación en curso.
-5. **NOM-017** y **NOM-037** (condicionales frecuentes; la 037 con Axia RH y Axia Compliance).
-6. **NOM-001, NOM-026 y NOM-025.**
+1. ~~NOM-030 con la matriz y el motor~~ — modelos en borrador; falta la revisión del usuario.
+2. **NOM-019** — siguiente.
+3. NOM-035, especificación funcional (en paralelo).
+4. NOM-002.
+5. NOM-017 y NOM-037.
+6. NOM-001, NOM-026 y NOM-025.
 7. Grupo B restante y grupo C como filas de la matriz.
 
+El autodiagnóstico (no previsto en el orden original) avanza en paralelo; depende del motor y de la matriz de la NOM-030.
+
 ---
 
-## 8. Vigilancia normativa (al 15/11/2026)
+## 8. Vigilancia normativa (al 30/11/2026)
 
-| Tema | Situación | Efecto en la línea |
+| Tema | Situación | Efecto |
 |---|---|---|
-| NOM-002-STPS-2010 | Inscrita para modificación en el Suplemento del PNIC 2026 (DOF 26/08/2026), ago-dic 2026 | Diseñar con numerales en la matriz para actualizar sin rehacer |
-| NOM-005-STPS-1998 | Proyecto NOM-005-STPS-2025 en la Plataforma de Gobernanza Regulatoria (29/09/2026); vigor 3 años después de su publicación | Sin efecto inmediato |
-| NOM-011-STPS-2001 | Modificación en el PNIC 2026 | Grupo C |
-| Ergonomía | Tema nuevo de factores de riesgo ergonómico en el PNIC 2026 | Puede afectar a la NOM-036-1 |
-| PROY-NOM-004-STPS-2020 | Reprogramado en el PNIC 2026 | Grupo B6 |
-| NOM-032-STPS-2008 | Proyecto de modificación (PROY-NOM-032-STPS-2026) | Fuera de alcance (sector) |
-| NOM de riesgos por cambio climático | El comité acordó elaborarla (26/05/2026); propuesta para el PNIC 2027 | Vigilar |
-| Reforma de igualdad sustantiva (DOF 15/01/2026; vigor 16/01/2026) | Según las fuentes consultadas, obliga a capacitar al personal en prevención de la discriminación y la violencia contra las mujeres | Toca a Axia CYA y Axia Compliance; la NOM-035 (entorno organizacional) debe remitir a esa capacitación |
-| Reglamento de la Ley de Infraestructura de la Calidad | DOF 04/09/2026; vigor 07/09/2026 | Rige la expedición y la revisión de las NOMs |
-| NOM-019-STPS-2011 | Una fuente no oficial afirma que su revisión sistemática del 13/05/2026 la confirmó sin cambios. No pude confirmarlo en fuente oficial | Confirmar en la conversación de la NOM-019 |
+| NOM-002-STPS-2010 | Modificación inscrita en el Suplemento del PNIC 2026 (DOF 26/08/2026), ago-dic 2026; toca el mecanismo que cita el 5.3 de la NOM-030 | Numerales en la matriz |
+| PNIC 2026 (STPS) | Modificación de las NOM-005-STPS-1998, NOM-011-STPS-2001, NOM-014-STPS-2000 y NOM-032-STPS-2008; tema «Factores de riesgo ergonómico - Identificación, prevención y seguimiento»; PROY-NOM-004-STPS-2020 (avance 80%). La NOM-030 no está inscrita | Filas del motor de aplicabilidad |
+| PROY-NOM-005-STPS-2025 | Publicado el 29/09/2026; sustituirá a la NOM-005-STPS-1998 | Grupo B7 |
+| PROY-NOM-032-STPS-2026 | En proyecto | Fuera de alcance |
+| NOM de riesgos por cambio climático | Acordada por el comité (26/05/2026); propuesta para el PNIC 2027 | Vigilar |
+| NOM-017-STPS-2008 | Sustituida por la 2024, pero NOM-006-STPS-2023 y NOM-029-STPS-2011 aún la citan | Los módulos citan la 2024 |
+| Reforma de igualdad sustantiva (DOF 15/01/2026) | Capacitación en prevención de la discriminación y la violencia contra las mujeres | Axia CYA y Axia Compliance; la NOM-035 remite |
+| LFT | Última reforma DOF 14/05/2026 (incluye la de jornada, DOF 01/05/2026) | Cotejada por la NOM-030 |
+| NOM-019-STPS-2011 | Una fuente no oficial afirma que su revisión sistemática del 13/05/2026 la confirmó sin cambios | Confirmar en su conversación |

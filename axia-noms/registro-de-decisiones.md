@@ -1,10 +1,10 @@
 # Registro de decisiones — Axia NOMs
 
-Lo escribe solo el Cerebro de Axia NOMs. Creado el 15/11/2026.
+Lo escribe solo el Cerebro de Axia NOMs. Creado el 15/11/2026. Última integración de cortes: 30/11/2026 (Corte - Módulo NOM-030, 27/11/2026; Corte - Módulo NOM-035, 27/11/2026, act. 3; Corte - Autodiagnóstico NOMs, 27/11/2026, act. 1).
 
-La arquitectura general (niveles de captura, atributos de puesto) y las convenciones de redacción **no se repiten aquí**: rigen las de `base-comun/arquitectura-y-convenciones.md`. Este registro solo contiene lo propio de la línea.
+La arquitectura general (niveles de captura, atributos de puesto), las convenciones de redacción y los nombres canónicos de las variables compartidas **no se repiten aquí**: rigen `base-comun/arquitectura-y-convenciones.md` y `base-comun/diccionario-variables.md`. Este registro solo contiene lo propio de la línea. El detalle de cada módulo vive en su corte y en sus documentos de trabajo (documentos del proyecto Axia NOMs).
 
-Estados: **provisional** (decisión tomada en conversación, sujeta a revisión final), **aprobada** (el usuario la aprobó expresamente; sigue siendo revisable en la revisión final), **propuesta** (planteada por Cerebro, sin decisión del usuario).
+Estados: **provisional** (decisión tomada en una conversación, sujeta a revisión final), **aprobada** (el usuario la aprobó expresamente; sigue siendo revisable en la revisión final), **propuesta** (planteada en una conversación o por Cerebro, sin decisión del usuario), **borrador** (texto redactado, sin revisión del usuario).
 
 ---
 
@@ -12,142 +12,190 @@ Estados: **provisional** (decisión tomada en conversación, sujeta a revisión 
 
 | Módulo / documento | NOM | Se activa cuando | Estado |
 |---|---|---|---|
-| Módulo NOM-035: aplicación en línea de las Guías I, II o III y V, calificación, análisis individual y por centro, borrador del programa de intervención, informe y difusión | NOM-035-STPS-2018 | Todo centro de trabajo; la guía depende del tramo del centro (NOM035_TRAMO) | Arquitectura cerrada (provisional). Falta la especificación funcional |
-| Aviso de privacidad para la evaluación de factores de riesgo psicosocial | NOM-035-STPS-2018 / LFPDPPP | Cada evaluación | Borrador, pendiente de revisión del usuario |
-| Política de prevención de riesgos psicosociales | NOM-035 (5.1) | Todo centro | La desarrolla Axia Compliance en coordinación con esta línea |
-| Contrato de prestación de servicios AEXIS–cliente (encargo de datos, respaldo, confidencialidad, devolución) | — | Servicio de acompañamiento | Otra conversación; sin iniciar |
-| Módulo NOM-019: comisión de seguridad e higiene | NOM-019-STPS-2011 | Todo centro (la NOM distingue por número de personas trabajadoras; tramos por confirmar en su conversación) | Por diseñar. Salió de Axia RH el 26/10/2026 |
-| Módulo NOM-030: responsable de seguridad y salud, diagnóstico y programa | NOM-030-STPS-2009 | Todo centro | Por diseñar. La NOM-035 se integra a su diagnóstico |
-| Módulo NOM-002: prevención y protección contra incendios | NOM-002-STPS-2010 | Todo centro | Por diseñar (aprobado diseñarla sin esperar la modificación en curso) |
+| **Autodiagnóstico NOMs** (banco de preguntas: perfil del centro, prueba del inspector, señales de riesgo, reglas del resultado). Versión pública (gancho comercial, con marca AEXIS) e interna (primera versión de PERFIL_SST_CENTRO) | Todas las del catálogo | Prospecto o centro nuevo | Diseño aprobado (provisional); banco v1 armado; reglas R03, R04, R05, R09, R10, R11 y R15 por aprobar; faltan pantallas, informe y aviso de privacidad del prospecto |
+| **Carga de plantilla** (nómina en Excel, cédula del SUA o formato propio; control contra el «Total de Cotizantes»; asignación de centros; constancia de plantilla) | Todas | Cliente sin Axia RH (modalidad 2) | Reglas aprobadas el 26/11/2026; formato, asignación y constancia en borrador (documento de la NOM-035) |
+| Módulo NOM-035: Guías I, II o III y V, calificación, análisis individual y por centro, borrador del programa de intervención, informe y difusión | NOM-035-STPS-2018 | Todo centro; guía según NOM035_TRAMO | Arquitectura cerrada (provisional). Catálogo de ítems y cortes terminado y cotejado. Ficha de la Guía V, reglas de calificación, formulario de actualización de datos y su aviso breve en borrador. Faltan flujo, textos, salidas y especificación funcional |
+| Aviso de privacidad de la evaluación de factores de riesgo psicosocial | NOM-035 / LFPDPPP | Cada evaluación | Borrador |
+| Política de prevención de riesgos psicosociales | NOM-035 (5.1) | Todo centro | Axia Compliance, en coordinación con esta línea |
+| Módulo NOM-030: designación (D-1 patrón, D-2 interno, D-3 externo y mixto), diagnóstico (DX), programa (PR), respuesta inmediata (RI), informe anual (IA), comunicado y acuse de las personas trabajadoras (CO-2) | NOM-030-STPS-2009; RFSST | Todo centro | Todos los modelos en borrador (27/11/2026); falta la revisión del usuario. CO-1 (acta de recepción) eliminado |
+| Matriz de obligaciones, motor de aplicabilidad y catálogo ACCIONES_AUTORIDAD_SALUD (transversales) | Todas | Todo centro | Diseño propuesto en la conversación de la NOM-030 |
+| Módulo NOM-019: comisión de seguridad e higiene | NOM-019-STPS-2011 | Todo centro | Por diseñar. **Siguiente conversación** |
+| Módulo NOM-002: prevención y protección contra incendios | NOM-002-STPS-2010 | Todo centro | Por diseñar; se diseña sin esperar la modificación |
+| Contrato de prestación de servicios AEXIS–cliente | — | Todo servicio | Otra conversación, sin iniciar. Contenido mínimo acumulado en el mapa, apartado 6 |
 | Resto del catálogo | Ver `mapa.md`, apartado 2 | — | Catálogo y orden aprobados el 15/11/2026 |
 
 ---
 
 ## 2. Arquitectura propia de la línea
 
-Remite a la base común para los niveles 1 a 3 y los eventos. Aquí solo lo que agrega Axia NOMs.
-
-- (15/11/2026, aprobada) **Configuración propia de Axia NOMs.** Los datos que solo usa esta línea se capturan en una configuración de Axia NOMs, por empresa y por centro, ligada a la empresa y a los centros de trabajo de Axia RH (nunca los duplica). Solo se piden como encargo a Axia RH los datos que también use otra línea o que se capturen en el alta o en el organigrama. Las variables NOM035_* de nivel empresa pasan a esta configuración. Se informa a Axia RH por encargo, porque toca la arquitectura de la base común.
-- (15/11/2026, aprobada) **Unidad de cumplimiento: el centro de trabajo.** Toda obligación se evalúa por centro (los de la configuración de la empresa de Axia RH, incluidas las instalaciones del catálogo de clientes REPSE cuando ahí se prestan servicios). El sistema solo exige a cada centro lo que su perfil activa.
-- (15/11/2026, aprobada) **Matriz de obligaciones.** Cada NOM se carga como filas de una tabla del sistema: NOM y numeral; fuente (NOM, Reglamento Federal de Seguridad y Salud en el Trabajo o LFT); tipo (obligación, buena práctica o medida estratégica); condición de activación; responsable; plazo o periodicidad; evidencia que acredita el cumplimiento; quién puede elaborarla o validarla; alerta. Los plazos y periodicidades viven en la tabla con fecha de vigencia, no en los textos (misma regla que las cifras de la base común).
-- (15/11/2026, aprobada) **Motor de aplicabilidad.** Un cuestionario por centro (actividades, procesos, maquinaria, sustancias, agentes físicos, teletrabajo, personas con discapacidad, etc.) determina qué NOMs y qué filas de la matriz aplican. Equivale funcionalmente al ASINOM de la STPS, pero alimenta la matriz. Se diseña junto con el diagnóstico de la NOM-030. Se captura en la configuración propia de Axia NOMs, por centro.
-- (15/11/2026, aprobada) **Estudios técnicos de terceros.** Donde la NOM exige reconocimiento, evaluación o estudios por laboratorio o unidad de verificación (ruido, iluminación, químicos, condiciones térmicas, vibraciones, etc.), el sistema no genera el estudio: registra el estudio, su fecha, vigencia, quién lo hizo y su acreditación, y alerta su renovación.
-- (15/11/2026, aprobada) **AEXIS como responsable de seguridad y salud.** AEXIS puede fungir como responsable de los servicios preventivos de seguridad y salud del cliente (servicio externo de la NOM-030) además de acompañar la NOM-035. El responsable es una variable de la configuración NOMs (interno del cliente o externo); como los documentos del cliente no llevan marca, AEXIS se imprime solo con los datos que exija la NOM. Requisitos, alcance y límites (funciones que la NOM o el Reglamento reserven a perfiles específicos) se verifican en la conversación de la NOM-030; el contrato AEXIS–cliente debe cubrir este encargo.
-- (15/11/2026, aprobada) **Alcance de la línea.** Entran las NOMs que obligan a todo centro o por condición frecuente (mapa, grupos A y B) y, como filas de la matriz con el patrón de estudio de tercero, las del grupo C. Quedan fuera por ahora las NOMs de producto y las de un sector (agrícola, forestal, ferrocarril, minas, construcción); se tratarían después como módulos.
-- (15/11/2026, regla del proyecto) Cada obligación se clasifica como obligación de la NOM (con numeral), del Reglamento o de la LFT, buena práctica o medida estratégica. Ninguna recomendación se presenta como obligación.
+- (15/11/2026, aprobada; anotada en la base común el 17/11/2026) **Configuración propia de Axia NOMs.** Por empresa y por centro, ligada a la empresa y a los centros de Axia RH, para los datos que solo usa esta línea. No duplica datos de Axia RH; lo que use otra línea o se capture en el organigrama o el alta se pide por encargo.
+- (15/11/2026, aprobada) **Unidad de cumplimiento: el centro de trabajo** (catálogo único de centros de Axia RH, CENTRO_NOMBRE, incluidas las instalaciones del catálogo de clientes REPSE donde se prestan servicios).
+- (15/11/2026, aprobada; estructura del 16/11/2026, propuesta) **Matriz de obligaciones en dos capas.** (1) Catálogo de filas de plataforma (MATRIZ_OBLIGACIONES), con versión y vigencia por fila: NOM y numeral, fuente (NOM, RFSST o LFT), tipo (obligación, buena práctica o medida estratégica), condición de activación, responsable, plazo o periodicidad, evidencia, quién puede elaborarla o validarla, alerta. (2) Una instancia por centro con estado y evidencia. Una fila solo pasa a «Cumple» con evidencia vigente; sin evidencia queda «Declarada sin evidencia».
+- (15/11/2026, aprobada; reglas del 16/11/2026, propuestas) **Motor de aplicabilidad.** Cuestionario por centro (CUESTIONARIO_APLICABILIDAD, plataforma) con respuestas Sí / No / No sé; «No sé» nunca equivale a «No aplica». Se revalida con cada diagnóstico anual y por evento. Sus respuestas forman PERFIL_SST_CENTRO. Genera el inciso d) del diagnóstico de la NOM-030 (6.1 y 6.2). (27/11/2026) El bloque 1 del autodiagnóstico y CUESTIONARIO_APLICABILIDAD son el mismo catálogo; el autodiagnóstico agrega P01 a P03 y P20.
+- (27/11/2026, propuesta) **Ingreso desde el autodiagnóstico.** Al contratar, las respuestas del autodiagnóstico pasan a PERFIL_SST_CENTRO y a la instancia de la matriz; nada entra como «Cumple»: queda «Declarada sin evidencia» o «Por determinar» hasta la visita de confirmación (R13).
+- (15/11/2026, aprobada) **Estudios técnicos de terceros.** El sistema registra el estudio, su fecha, vigencia, autor y acreditación, y alerta la renovación; no lo elabora.
+- (15/11/2026, aprobada; precisada el 16/11/2026) **AEXIS como responsable de seguridad y salud.** AEXIS puede ser el responsable externo de la NOM-030. Cuando interviene AEXIS, la modalidad por omisión es **mixta**: AEXIS más un enlace interno por centro (NOM-030, 3.15 y 9.2); el cliente puede cambiarla a externa. Requiere contrato o anexo por centro con el contenido de 4.1 y 4.2, personas físicas titular y suplente, y evidencia de la capacitación de su personal. **AEXIS no asume:** las obligaciones patronales, la ejecución de las acciones, la medicina del trabajo, los estudios de terceros, el dictamen de unidad de verificación ni la integración de la comisión.
+- (16/11/2026, usuario) **Método de captura con visita de confirmación.** La Empresa contesta en la plataforma (cuestionario, fotografías, documentos, estudios) y AEXIS confirma con una visita al centro antes de firmar cada diagnóstico (inicial y anual). Sin visita registrada, el diagnóstico queda «Preliminar». Los cambios entre visitas se actualizan con evidencia de la Empresa y se confirman en la siguiente. La Empresa da acceso y responde de lo que declara; el diagnóstico declara su método. En los textos: «visita de confirmación».
+- (16/11/2026, usuario) **Catálogo de responsables.** RESPONSABLES_NOMS (configuración NOMs, empresa) es el catálogo común; cada NOM tiene su propia variable de responsable que lo referencia. Los responsables de la NOM-030 y de la NOM-035 no se unifican.
+- (27/11/2026, usuario) **Clientes sin Axia RH (modalidad 2).** Un cliente puede contratar solo NOMs: entrega siempre su plantilla (nómina, cédula del SUA o formato propio) y el sistema la carga con las reglas de la NOM-035. Se descarta el registro abierto sin plantilla. **Regla común a todas las NOMs.** Dónde viven esos datos de empresa, centro y persona: ver mapa, contradicción C8 (decisión pendiente).
+- (16/11/2026, propuesta) **Conteo por centro.** Personas trabajadoras de la Empresa con alta activa asignadas al centro; no cuentan las de contratistas. Al bajar de tramo no se retira nada de lo ya implantado.
+- (27/11/2026) **Claves vigentes en los textos.** Los módulos citan la NOM-017-STPS-2024 aunque otras NOMs vigentes (NOM-006-STPS-2023, NOM-029-STPS-2011) remitan todavía a la NOM-017-STPS-2008.
+- (27/11/2026, propuesta) **Umbrales.** Los umbrales de activación (kilogramos, alturas, porcentaje de teletrabajo, tramos de plantilla) viven en la tabla de plataforma UMBRALES_NOM con vigencia, no en los textos ni en las preguntas.
+- (15/11/2026, aprobada) **Alcance de la línea.** Entran los grupos A y B del mapa y, como filas de la matriz, el grupo C. Quedan fuera por ahora las NOMs de producto y las de un sector.
+- (15/11/2026, regla del proyecto) Cada obligación se clasifica como obligación de la NOM (con numeral), del RFSST o de la LFT, buena práctica o medida estratégica.
+- (22/11/2026, base común) **PDF.** Rige la regla vigente de la base común: el PDF se genera con la impresión del navegador, sin encabezado ni pie. Sustituye la regla anterior de generarlo en el servidor, que aún aparece en las instrucciones del proyecto (mapa, C13).
 
 ---
 
-## 3. Decisiones por NOM
+## 3. Decisiones por módulo
 
 ### 3.1 NOM-035-STPS-2018 (factores de riesgo psicosocial)
 
-Fuente del corte: «Corte - Módulo NOM-035», 10/11/2026, actualización 6 (copia en `cortes/`). Fuentes verificadas en el corte: NOM-035, edición impresa del DOF del 23/10/2018; LFPDPPP, última reforma DOF 14-11-2025.
+Fuente: «Corte - Módulo NOM-035» (27/11/2026, act. 3; sustituye la act. 6 del 10/11/2026 del proyecto de Axia RH, que queda como historial en `cortes/`).
 
 | Fecha | Decisión | Estado |
 |---|---|---|
-| 10/11/2026 | Tres niveles de acceso: responsable de la evaluación (ficha individual completa); RH (solo lo necesario para actuar); jefaturas y dirección (solo agregados con el mínimo de respuestas) | Provisional |
-| 10/11/2026 | Respuestas identificadas por persona, sin modo anónimo. AEXIS acompaña el servicio: recibe todos los resultados, conserva respaldo y decide a qué personas del cliente se envían | Provisional |
-| 10/11/2026 | Censo por omisión; muestra como opción solo en centros de más de 50 personas (7.1 a) | Provisional |
-| 10/11/2026 | Tamaño mínimo de grupo para reportes agregados: 5 respuestas (NOM035_GRUPO_MIN) | Provisional |
-| 10/11/2026 | El programa lo valida AEXIS o un profesional de la salud del cliente, si lo hay. Sin profesional, las acciones de tercer nivel se redactan como canalización (8.5 c y 5.6) | Provisional |
-| 10/11/2026 | Bitácora de envíos con destinatarios de nombre y correo abiertos; envíos externos con medio «Externo» y evidencia opcional | Provisional |
-| 10/11/2026 | Guía I positiva: aviso «requiere valoración clínica» (sin respuestas) al contacto de canalización del cliente y al correo de alertas de AEXIS; el cliente marca «canalizado» con fecha y destino; recordatorio a los NOM035_DIAS_CANALIZACION días | Provisional |
-| 10/11/2026 | Programa de intervención obligatorio si al menos un cuestionario del centro resulta medio, alto o muy alto (lectura literal de II.4 y III.4); su alcance puede limitarse a las áreas o personas afectadas (8.4 a) | Provisional |
-| 10/11/2026 | Resultado del centro con dos indicadores: distribución por nivel (principal) y promedio calificado con los mismos puntos de corte (complementario); el informe declara el método (7.7 d) | Provisional |
-| 10/11/2026 | Preguntas condicionadas: con «No» en la pregunta filtro se saltan y valen 0; se declara en el método | Provisional |
+| 10/11/2026 | Tramos por centro: ≤15, Guía I, política y difusión; 16-50, Guía II a todo el personal; >50, Guía III, censo o muestra | Provisional |
+| 10/11/2026 | Tres niveles de acceso: responsable de la evaluación (ficha completa); RH (lo necesario para actuar); jefaturas y dirección (agregados con mínimo de 5 respuestas) | Provisional |
+| 10/11/2026 | Respuestas identificadas por persona, sin modo anónimo. AEXIS recibe todos los resultados, conserva respaldo y decide a quién del cliente se envían | Provisional |
+| 10/11/2026 | Censo por omisión; muestra solo en centros >50 | Provisional |
+| 10/11/2026 | El programa lo valida AEXIS o un profesional de la salud del cliente; sin profesional, el tercer nivel se redacta como canalización (8.5 c y 5.6) | Provisional |
+| 10/11/2026 | Guía I positiva: aviso «requiere valoración clínica», sin respuestas, al contacto de canalización y a AEXIS; el cliente marca «canalizado»; recordatorio | Provisional |
+| 10/11/2026 | Programa de intervención obligatorio si al menos un cuestionario resulta medio, alto o muy alto (II.4 y III.4); alcance limitable a áreas o personas (8.4 a) | Provisional |
+| 10/11/2026 | Resultado del centro: distribución por nivel (principal) y promedio calificado (complementario); el informe declara el método (7.7 d) | Provisional |
+| 10/11/2026 | Uso exclusivo de los resultados para mejorar el ambiente de trabajo; se dice en la pantalla de instrucciones | Provisional |
+| 10/11/2026 | Aviso de privacidad propio de la evaluación, emitido por el cliente; AEXIS como persona encargada, sin nombrarla; casilla de consentimiento expreso; negativa con constancia y alerta; «no contestó» si nunca abre el acceso | **Aprobada** |
+| 10/11/2026 | Bitácora de envíos con destinatarios abiertos; medio Sistema / Externo | Provisional |
 | 10/11/2026 | Se retira la alerta de incongruencia entre la pregunta filtro y el organigrama | Provisional |
-| 10/11/2026 | Uso exclusivo de los resultados individuales para la mejora del ambiente de trabajo; nunca para selección, desempeño, disciplina ni terminación | Provisional |
-| 10/11/2026 | Datos de la Guía V que no tiene el sistema: los llena la persona trabajadora, se guardan en su expediente y se precargan en la siguiente evaluación (encargo a Axia RH) | Provisional |
-| 10/11/2026 | Aviso de privacidad específico de la evaluación, separado del aviso de personas trabajadoras (que no se modifica). Lo emite el cliente como responsable; AEXIS es persona encargada y no se nombra. Consentimiento expreso con casilla al inicio (art. 8 LFPDPPP); funda además el tratamiento en la NOM-035 y la relación de trabajo (art. 9, fr. I y IV). Negativa: no avanza, constancia de negativa y alerta a AEXIS; la aceptación posterior, con acceso vigente, deja sin efecto la negativa. Sin abrir el acceso: registro «no contestó», sin constancia | **Aprobada** |
-| 10/11/2026 | El contrato de prestación de servicios AEXIS–cliente se trabaja en otra conversación | Provisional |
-| 10/11/2026 | Resuelta la contradicción sobre el acceso del psicólogo del cliente | Provisional |
+| 16/11/2026 | Conservación fija de 5 años desde la conclusión de cada evaluación (criterio de AEXIS, no plazo legal). Se elimina NOM035_CONSERVACION_ANOS | Provisional |
+| 16/11/2026 | La casilla de consentimiento se mantiene; el apartado 5 del aviso distingue las finalidades que la requieren | Provisional |
+| 16/11/2026 | El responsable de la NOM-035 no se unifica con el de la NOM-030 (ambos referencian RESPONSABLES_NOMS); si la NOM-030 es AEXIS, el sistema propone AEXIS, editable | Provisional |
+| 26/11/2026 | Dos modalidades, un solo flujo; cada dato lleva su origen (sistema, carga del cliente o captura de la persona) | Provisional |
+| 26/11/2026 | Reglas de carga de la modalidad 2: fuentes, datos mínimos, código impreso, sexo de la CURP, constancia de plantilla sin la cual no se abren los accesos; lectura de la cédula del SUA con control contra el «Total de Cotizantes»; mapeo de columnas de nómina por AEXIS, guardado por cliente | **Aprobadas** |
+| 26/11/2026 | Formulario opcional de actualización de datos antes de la evaluación; alimenta la precarga de la Guía V | Provisional |
+| 27/11/2026 | La regla de carga por nómina y cédula del SUA aplica a todas las NOMs | **Aprobada** |
+| 27/11/2026 | Universo: plantilla confirmada a la fecha de corte; bajas antes de contestar salen del denominador; altas posteriores van a la siguiente evaluación; rige el tramo a la fecha de corte; la Guía I puede aplicarse fuera de la ventana | **Aprobada** |
+| 27/11/2026 | Aviso breve para la actualización de datos, solo en modalidad 2 sin aviso propio del cliente; sin casilla; registro de fecha y hora | **Aprobada** (texto en borrador) |
+| 27/11/2026 | Ficha de la Guía V al final del cuestionario, precargada, con las opciones textuales de la NOM; contrato de temporada como tiempo indeterminado; «Honorarios» se conserva, con aviso a AEXIS si aparece | Borrador |
+| 27/11/2026 | Calificación: límite inferior inclusivo y superior exclusivo; muy alto ≥; preguntas condicionadas con «No» al filtro valen 0; regla GR.I tal como la NOM; sin nivel por dimensión (la NOM no fija cortes) | Borrador |
+| 27/11/2026 | Acciones por nivel (Tablas 4 y 7); rige el nivel más alto de Cfinal del centro | Borrador |
+| 27/11/2026 | Si ningún Cfinal llega a medio, pero una categoría o dominio sí, el borrador del programa incluye acciones recomendadas, registradas como recomendación y no como programa obligatorio | **Aprobada** |
+| 27/11/2026 | Cortes por grupo: no se muestran grupos menores al mínimo, ni por diferencia ni por cruce; la Guía I no entra al reporte del centro | Borrador |
 
 ### 3.2 NOM-019-STPS-2011 (comisiones de seguridad e higiene)
 
 | Fecha | Decisión | Estado |
 |---|---|---|
-| 26/10/2026 | La comisión de seguridad e higiene y su alerta salen de Axia RH (registro de Axia RH, sección 2) y pasan a esta línea | Aprobada (en Axia RH) |
-| 15/11/2026 | La NOM-035 menciona la comisión en 6.4 y 6.5; se resuelve en el módulo NOM-019, no en el de la NOM-035 | Provisional |
+| 26/10/2026 | La comisión y su alerta salen de Axia RH y pasan a esta línea | Aprobada (en Axia RH) |
+| 15/11/2026 | La NOM-035 (6.4 y 6.5) se resuelve en el módulo NOM-019 | Provisional |
+| 27/11/2026 | La comisión **recibe y conoce** el diagnóstico y el programa de la NOM-030, no los aprueba; no designa al responsable ni emite el diagnóstico (contradecía la NOM-030, 4.1, 4.3 y 5.1) | Provisional (decisión del módulo NOM-030) |
+| 27/11/2026 | Mientras no exista el módulo, los integrantes de la comisión (CSH_*) se capturan en la configuración NOMs del centro; el módulo NOM-019 será su fuente | Provisional |
 
 ### 3.3 NOM-030-STPS-2009 (servicios preventivos)
 
+Fuente: «Corte - Módulo NOM-030» (16/11/2026, act. 27/11/2026) y «NOM-030 - Diagnóstico y diseño».
+
 | Fecha | Decisión | Estado |
 |---|---|---|
-| 10/11/2026 | La NOM-035 se integra al diagnóstico de la NOM-030 (7.6 del corte de la NOM-035) | Provisional |
-| 15/11/2026 | Es la primera NOM por diseñar; su conversación diseña también la matriz de obligaciones y el motor de aplicabilidad | Aprobada |
-| 15/11/2026 | AEXIS puede ser el responsable externo de los servicios preventivos (sección 2) | Aprobada |
+| 10/11/2026 | La NOM-035 se integra al diagnóstico de la NOM-030 | Provisional |
+| 16/11/2026 | El sistema genera siempre el formato de programa (7.1), también en centros con menos de 100 (responsable por acción opcional ahí). Cubre 4.4.1 y RFSST 48, fr. II | Provisional |
+| 16/11/2026 | P1: el motor de aplicabilidad genera el inciso d) del diagnóstico; en centros con menos de 100, motor y matriz bastan para el diagnóstico mínimo | Provisional |
+| 16/11/2026 | P2: los tres modelos de designación incluyen siempre accesos, información de procesos, puestos y actividades, y medios y facilidades (4.2) | Provisional |
+| 16/11/2026 | P6: seguimiento de cada acción con estado y evidencia; los reportes (4.6), el registro de resultados (5.8) y el informe anual (5.7) salen de ese registro | Provisional |
+| 17/11/2026 | P4: catálogo de plataforma ACCIONES_AUTORIDAD_SALUD, administrado por AEXIS con fuente y vigencia, que precarga promoción de la salud, prevención de adicciones y contingencias sanitarias (5.4, 5.5, 7.1 b y c; RFSST 48, fr. III). Ninguna campaña ni cifra en los textos | Provisional |
+| 17/11/2026 | P5: diagnóstico y programa se comunican a las personas trabajadoras con acuse en la plataforma y a la comisión (4.5; RFSST 48, fr. VI y 45). La evidencia documental sustituye la dependencia de la entrevista del 90% | Provisional |
+| 17/11/2026 | LFT 504, fr. II y III (enfermería con más de 100; hospital con más de 300; alternativa de la fr. IV): el umbral se cuenta **por empresa**, no por centro (TRAMO504) | Provisional |
+| 26/11/2026 | Cotejo del RFSST: medicina del trabajo externa solo a través de instituciones públicas de seguridad social (art. 3, fr. XXIX; 49, fr. I); art. 49, fr. IV y V aplican siempre; fr. II, III y VI solo con servicio interno; art. 7, fr. XX dice «supervisar» a los contratistas | Verificado |
+| 27/11/2026 | El proveedor privado de medicina del trabajo es modalidad **interna** (subtipo «proveedor privado contratado»); se le aplican RFSST 49, fr. II, III y VI; su contrato debe prever que presta el servicio en el centro | Provisional |
+| 27/11/2026 | P8: en centros con menos de 100, el diagnóstico incluye también condiciones físicas, agentes y peligros circundantes (NOM030_DIAG_COMPLETO, Sí por omisión) | Provisional |
+| 27/11/2026 | Sin acta de recepción aparte: el diagnóstico y el programa se envían a cada integrante de la comisión y el acuse se imprime en un bloque final del propio documento, sin alterar lo firmado; las observaciones de la comisión entran como propuesta de ajuste (5.9). CO-2: resumen con acuse individual; el porcentaje de acuses es indicador de preparación para la entrevista del 9.2; se envía también en cada alta del centro junto con RI | Provisional |
+| 27/11/2026 | Programa: cobertura obligatoria (al menos una acción por aspecto del diagnóstico, por requisito no cumplido y por «Por determinar»; sin cobertura no se emite); responsable de ejecución por acción (nunca el externo, salvo que el contrato incluya la ejecución); lo firman el responsable (elabora) y la Empresa (aprueba) | Propuesta |
+| 27/11/2026 | RI nombra puestos, no personas; en modalidad externa o mixta, quien detiene y quien autoriza la reanudación son puestos del centro; incluye la garantía de no sanción por reportar de buena fe (buena práctica), sin crear un derecho general a negarse a trabajar | Propuesta |
+| 27/11/2026 | IA se genera del registro de seguimiento; la valoración de eficacia (5.9) es obligatoria para firmar; los ajustes aceptados pasan como tareas al siguiente diagnóstico o programa | Propuesta |
 
 ### 3.4 NOM-002-STPS-2010 (incendios)
 
 | Fecha | Decisión | Estado |
 |---|---|---|
-| 15/11/2026 | Se diseña sin esperar la modificación inscrita en el Suplemento del PNIC 2026; los numerales y obligaciones viven en la matriz para actualizarlos cuando se publique la norma modificada | Aprobada |
+| 15/11/2026 | Se diseña sin esperar la modificación; numerales y obligaciones en la matriz | Aprobada |
+| 27/11/2026 | Debe aportar el plan de atención a emergencias y el directorio de emergencia del centro que cita RI, y las acciones de emergencia que precarga el programa de la NOM-030 (7.1 c) | Dependencia registrada |
+
+### 3.5 Autodiagnóstico NOMs
+
+Fuente: «Corte - Autodiagnóstico NOMs» (27/11/2026, act. 1) y la hoja «Autodiagnóstico NOMs – Banco de preguntas».
+
+| Fecha | Decisión | Estado |
+|---|---|---|
+| 27/11/2026 | Pregunta que responde: «si hoy llega un inspector a este centro, ¿qué no podrías acreditar?». No compite con el ASINOM: pregunta por evidencia | Provisional |
+| 27/11/2026 | Un solo banco con dos usos: público (10 a 12 minutos, sin cuenta) e interno (primera versión de PERFIL_SST_CENTRO; AEXIS lo confirma en la visita) | Provisional |
+| 27/11/2026 | Tres bloques: perfil del centro (sin números de NOM), prueba del inspector (formulada como evidencia) y señales de riesgo grave. Sí / No / No sé; «No sé» cuenta como riesgo | Provisional |
+| 27/11/2026 | Resultado: semáforo por NOM (Acreditable / Declarado sin evidencia / No sabe o no tiene), 3 a 5 hallazgos, NOMs aplicables con su detonante y apartado de lo que no se ve sin visita | Provisional |
+| 27/11/2026 | Semáforo general gratis y sin datos; informe con hallazgos por correo a cambio de los datos de contacto | Provisional |
+| 27/11/2026 | Multas solo en el informe, como «rango de ley por infracción», desde la tabla de cifras con vigencia, sin multiplicar por persona | Provisional |
+| 27/11/2026 | Un centro por diagnóstico; con varios centros, el informe advierte que cada uno se evalúa aparte | Provisional |
+| 27/11/2026 | La versión pública y el informe llevan la marca AEXIS (no son documentos del cliente) | Provisional |
+| 27/11/2026 | R01 (opciones de la prueba), R03 (pesos 1 a 3; rojo si falla una pregunta de peso 3), R04, R05, R09, R10 (NOMs sin prueba como «te aplica, requiere revisión»), R11 (tope de duración), R13 y R15 | Propuestas en la hoja; R03, R04, R05, R09, R10, R11 y R15 por aprobar |
 
 ---
 
 ## 4. Reglas del sistema
 
-- (10/11/2026, provisional) NOM035_TRAMO se calcula por centro: ≤15 / 16-50 / >50. Determina la guía aplicable y si se permite muestra.
-- (10/11/2026, provisional) Muestra (solo TRAMO >50): n = 0.9604·N / (0.0025·(N−1) + 0.9604), redondeo hacia arriba; selección aleatoria proporcional por sexo.
-- (10/11/2026, provisional) NOM035_PERIODO_MESES no puede ser mayor de 24. NOM035_GRUPO_MIN no puede ser menor de 5.
-- (10/11/2026, provisional) Sin aceptación del aviso (NOM035_AVISO_ACEPTADO = Sí) no se habilita el cuestionario.
-- (10/11/2026, provisional) NOM035_CONSERVACION_ANOS es obligatoria y no tiene valor por omisión hasta que exista la tabla de conservación de documentos.
+- (10/11/2026, provisional) NOM035_TRAMO se calcula por centro con la plantilla a la fecha de corte: ≤15 / 16-50 / >50.
+- (10/11/2026, provisional) Muestra (solo >50): n = 0.9604·N / (0.0025·(N−1) + 0.9604), redondeo hacia arriba; selección aleatoria proporcional por sexo.
+- (10/11/2026, provisional) NOM035_PERIODO_MESES ≤ 24; NOM035_GRUPO_MIN ≥ 5. Sin aceptación del aviso no se habilita el cuestionario.
+- (26/11/2026, aprobada) Sin constancia de plantilla no se abren los accesos (modalidad 2).
+- (16/11/2026, propuesta) TRAMO030 por centro (<100 / ≥100) y TRAMO504 por empresa (≤100 / 101-300 / >300), calculados desde el alta.
+- (16/11/2026, usuario) Diagnóstico sin visita de confirmación registrada: estado «Preliminar»; con visita: «Confirmado». Cada diferencia con lo declarado genera un aspecto identificado.
+- (16/11/2026, propuesta) Fila de la matriz: «Cumple» solo con evidencia vigente; sin evidencia, «Declarada sin evidencia».
+- (27/11/2026, propuesta) El programa de la NOM-030 no se emite sin cobertura completa; el informe anual no se firma sin valoración de eficacia.
+- (27/11/2026, propuesta) Autodiagnóstico: cada respuesta se guarda con la versión del banco (R15).
 
 ---
 
 ## 5. Variables de la línea
 
-Nivel según la base común. Las marcadas «encargo» pertenecen a Axia RH y están pedidas en `encargos-para-axia-rh.md`. «Configuración NOMs» es la configuración propia de la línea (sección 2), por empresa o por centro.
+Detalle de tipo, validación y uso: en el corte de cada módulo. Nombres compartidos: diccionario único.
 
-| Variable | Nivel | Tipo y validación | Uso | Situación |
-|---|---|---|---|---|
-| NOM035_RESPONSABLE | Configuración NOMs (empresa) | Tabla: nombre, cédula profesional (opcional), tipo (AEXIS / Profesional de la salud del cliente); obligatoria | Validación del programa | Reasignada 15/11/2026 |
-| NOM035_CANALIZACION_DESTINO | Configuración NOMs (empresa) | Lista: institución de seguridad social / institución privada / médico o psicólogo del centro o de la empresa; obligatoria | Canalización | Reasignada 15/11/2026 |
-| NOM035_CONTACTO_CANALIZACION | Configuración NOMs (empresa) | Tabla: nombre y correo, mínimo 1; obligatoria | Aviso de Guía I positiva | Reasignada 15/11/2026 |
-| NOM035_DIAS_CANALIZACION | Configuración NOMs (empresa) | Entero | Recordatorio | Reasignada 15/11/2026 |
-| NOM035_GRUPO_MIN | Configuración NOMs (empresa) | Entero; 5 por omisión, mínimo 5 | Reportes agregados | Reasignada 15/11/2026 |
-| NOM035_PERIODO_MESES | Configuración NOMs (empresa) | Entero, máximo 24 | Periodicidad | Reasignada 15/11/2026 |
-| NOM035_CONSERVACION_ANOS | Configuración NOMs (empresa) | Entero, obligatoria, sin valor por omisión | Apartado 8 del aviso | Reasignada 15/11/2026 |
-| AEXIS_CORREO_ALERTAS | Plataforma | Correo, obligatoria | Alertas | — |
-| NOM035_AVISO_VERSION | Plataforma | Texto | Apartado 11 del aviso, casilla, constancias | — |
-| NOM035_TRAMO | Sistema, por centro | ≤15 / 16-50 / >50 | Guía y muestra | — |
-| NOM035_AVISO_FECHA_HORA | Sistema, por persona | Fecha y hora | Constancias | — |
-| NOM035_INVITACION_FECHAS | Sistema, por persona | Fechas de invitación y recordatorios | Constancia de negativa y «no contestó» | — |
-| NOM035_FECHA_CORTE, NOM035_VENTANA_INICIO, NOM035_VENTANA_FIN | Evento | Fechas | Evaluación | — |
-| NOM035_MODALIDAD | Evento | Censo / Muestra (solo TRAMO >50) | Evaluación | — |
-| NOM035_ACCESO_DIAS | Evento | Entero | Vigencia del acceso | — |
-| NOM035_CANALIZADO | Evento, por persona con Guía I positiva | Sí/No, fecha, destino, evidencia opcional | Seguimiento | — |
-| NOM035_ENVIOS | Evento | Tabla por envío: fecha, contenido, persona evaluada, medio (Sistema / Externo, obligatorio), evidencia opcional | Bitácora | — |
-| NOM035_ENVIO_DESTINATARIOS | Evento, filas por envío (mínimo 1) | Nombre y correo obligatorios; cargo opcional | Bitácora | — |
-| NOM035_AVISO_ACEPTADO | Evento, por persona | Sí/No; la aceptación posterior deja sin efecto la negativa | Habilita el cuestionario | — |
-| PUESTO_TIPO_NOM035 | Organigrama | Operativo / Supervisor / Profesional o técnico / Gerente | Guía y análisis por tipo de puesto | Encargo pendiente (10/11/2026) |
-| TRAB_ESTADO_CIVIL, TRAB_ESCOLARIDAD, TRAB_EXPERIENCIA_LABORAL | Alta (nivel 3), capturados por la persona trabajadora | — | Guía V | Encargo pendiente (10/11/2026) |
-| CENTRO_TRABAJO_NOMBRE | Empresa | Nombre por confirmar en el diccionario único | Constancias | Encargo pendiente (10/11/2026) |
-| Reutilizadas de Axia RH: PATRON_RAZON_SOCIAL, PATRON_DOMICILIO, AVISO_CORREO_DATOS, TRAB_NOMBRE | — | — | Aviso de la NOM-035 | Existentes |
+**Configuración NOMs (empresa):** RESPONSABLES_NOMS; NOM035_RESPONSABLE (referencia a RESPONSABLES_NOMS), NOM035_CANALIZACION_DESTINO, NOM035_CONTACTO_CANALIZACION, NOM035_DIAS_CANALIZACION, NOM035_GRUPO_MIN, NOM035_PERIODO_MESES; NOM030_ALERTA_DIAS (30), NOM030_DIAS_AJUSTE_TRAMO, NOM030_DIAS_COMUNICACION. Propuestas para la carga: CARGA_MAPEO_NOMINA y CARGA_CLAVE_UBICACION (mapa, C8). Eliminada: NOM035_CONSERVACION_ANOS (16/11/2026).
+
+**Configuración NOMs (centro):** PERFIL_SST_CENTRO; NOM030_MODALIDAD (Patrón, solo <100 / Interno / Externo / Mixto; Mixto por omisión con AEXIS); NOM030_RESPONSABLE; NOM030_DIAGNOSTICO_ALCANCE; NOM030_DIAG_COMPLETO; NOM030_CONTRATO_FECHA; NOM030_APOYO_EXTERNO; NOM030_RI_PUESTOS_AUTORIZADOS; NOM030_RI_PUESTOS_AVISO; CO2_CONSULTA; CENTRO_PASST_SAST; CENTRO_RECIBE_CONTRATISTAS; CENTRO_MEDICINA_MODALIDAD; CSH_* (provisional, hasta el módulo NOM-019).
+
+**Sistema:** NOM035_TRAMO, NOM035_GUIA1_RESULTADO, NOM035_CDOM, NOM035_CCAT, NOM035_CFINAL, NOM035_NIVEL_MAX_CENTRO, NOM035_DOMINIOS_ALERTA, NOM035_HONORARIOS_ALERTA, NOM035_AVISO_FECHA_HORA, NOM035_INVITACION_FECHAS, ACTUALIZACION_AVISO_FECHA_HORA; TRAMO030; TRAMO504; AUTODIAG_SEMAFORO.
+
+**Evento:** de la NOM-035 (fecha de corte, ventana, modalidad, origen de datos, fuente y control de la carga, constancia de plantilla, acceso, aviso aceptado, canalizado, envíos); de la NOM-030 (NOM030_DESIGNACION, NOM030_VISITA, NOM030_DIAGNOSTICO, NOM030_PROGRAMA, NOM030_SEGUIMIENTO, NOM030_INFORME, NOM030_COMUNICACION, NOM030_RIESGO_GRAVE, NOM030_OPINION_MEDICA_FECHA, NOM030_FECHA_INICIO, acuses CSH_ACUSE_* y CO2_FECHA_ACUSE); del autodiagnóstico (AUTODIAG_RESPUESTAS, AUTODIAG_PROSPECTO).
+
+**Plataforma:** AEXIS_CORREO_ALERTAS, NOM035_AVISO_VERSION, catálogo de ítems y cortes de la NOM-035, MATRIZ_OBLIGACIONES, CUESTIONARIO_APLICABILIDAD, ACCIONES_AUTORIDAD_SALUD, CATALOGO_PELIGROS_EXTERNOS, BANCO_AUTODIAGNOSTICO, AUTODIAG_BANCO_VERSION, UMBRALES_NOM.
+
+**De Axia RH (existentes, nombre canónico):** PATRON_RAZON_SOCIAL, PATRON_DOMICILIO, AVISO_CORREO_DATOS, AVISO_URL, CENTRO_NOMBRE (sustituye a CENTRO_TRABAJO_NOMBRE), CENTRO_DOMICILIO, CENTRO_REGISTRO_PATRONAL, TRAB_NOMBRE, TRAB_SEXO y TRAB_EDAD (de la CURP), SINDICATO, PUESTO_TIPO_NOM035, TRAB_ESTADO_CIVIL, TRAB_ESCOLARIDAD, TRAB_EXPERIENCIA_LABORAL, PUESTO_CRITICO_SEGURIDAD, PUESTO_RIESGO_EMBARAZO_LACTANCIA, PUESTO_VEDADO_MENORES, TELETRABAJO, TELE_DIAS, PORC_TIEMPO_DOMICILIO, PLANTILLA_NUM, AUTORIDAD_INSPECCION; para la NOM-019, las comunes de comisiones (DESIGNACION_OBRERA, NUM_REPRESENTANTES_POR_PARTE, REPRESENTANTES_SUPLENTES).
+
+**Derivadas para otras líneas:** NOM035_PROGRAMA_VIGENTE y NOM035_PROGRAMA_FECHA (al programa de la NOM-030); COMPLIANCE_POLITICA_ADICCIONES (la expone Axia Compliance).
 
 ---
 
 ## 6. Fuentes verificadas
 
-| Instrumento | Estado | Dato verificado | Fuente | Verificado |
-|---|---|---|---|---|
-| NOM-035-STPS-2018 | Vigente | DOF 23/10/2018 | Catálogo de la Secretaría de Economía (PLATIICA); edición impresa del DOF (corte) | 10 y 15/11/2026 |
-| NOM-019-STPS-2011 | Vigente | Aplica en todos los centros de trabajo (num. 2) | PLATIICA; texto en el DOF | 15/11/2026 |
-| NOM-030-STPS-2009 | Vigente | DOF 22/12/2009; vigor 22/03/2010 | PLATIICA | 15/11/2026 |
-| NOM-001-STPS-2008 | Vigente | Aplica en todos los centros de trabajo | Texto publicado en PLATIICA | 15/11/2026 |
-| NOM-002-STPS-2010 | Vigente; **en modificación** | Inscrita como NOM vigente a ser modificada en el Suplemento del PNIC 2026 (DOF 26/08/2026), con desarrollo estimado de agosto a diciembre de 2026 | Suplemento del PNIC 2026 (PLATIICA) | 15/11/2026 |
-| NOM-017-STPS-2024 | Vigente | DOF 28/03/2025; vigor 28/09/2025; sustituyó a la NOM-017-STPS-2008; aplica donde se requiera EPP | PLATIICA; DOF | 15/11/2026 |
-| NOM-006-STPS-2023 | Vigente | DOF 07/03/2024; vigor 03/09/2024; solo manejo con maquinaria | PLATIICA | 15/11/2026 |
-| NOM-037-STPS-2023 | Vigente | DOF 08/06/2023 | PLATIICA y fuentes secundarias | 15/11/2026. El umbral del 40% y cómo se mide quedan por confirmar en el texto del DOF |
-| Reglamento Federal de Seguridad y Salud en el Trabajo | Vigente según las fuentes consultadas | DOF 13/11/2014 | DOF | 15/11/2026. No encontré reglamento nuevo; confirmar en la conversación de la NOM-030 |
+| Instrumento | Estado | Dato | Verificado |
+|---|---|---|---|
+| NOM-035-STPS-2018 | Vigente | DOF 23/10/2018 (edición impresa); catálogo de ítems cotejado | 10, 15 y 16/11/2026 |
+| NOM-030-STPS-2009 | Vigente | DOF 22/12/2009; cotejo literal; no está en el PNIC 2026 ni en su Suplemento | 26/11/2026 |
+| RFSST | Vigente, sin reformas (confirmado por el usuario) | DOF 13/11/2014; artículos citados cotejados | 26/11/2026 |
+| LFT | Vigente | Última reforma DOF 14/05/2026 | 26 y 27/11/2026 |
+| NOM-004-SSA3-2012 | Vigente | DOF 15/10/2012; 5.4: conservación mínima de 5 años desde el último acto médico, a cargo del prestador | 26/11/2026 |
+| NOM-001, NOM-002, NOM-004 (5.2 y 5.3), NOM-006-STPS-2023, NOM-009, NOM-017-STPS-2024, NOM-018, NOM-019, NOM-020 (y acuerdo de simplificación del trámite STPS-08-003), NOM-025, NOM-026, NOM-029, NOM-036-1, NOM-037 | Vigentes | Cotejo de las NOMs con prueba en el autodiagnóstico | 27/11/2026 |
+| NOM-002-STPS-2010 | Vigente; en modificación | Suplemento del PNIC 2026 (DOF 26/08/2026), ago-dic 2026 | 15/11/2026 |
+| NOM-017-STPS-2024 | Vigente | DOF 28/03/2025; vigor 28/09/2025 | 15/11/2026 |
+| LFPDPPP | Vigente | Última reforma DOF 14/11/2025 | 10/11/2026 |
 
 ---
 
 ## 7. Pendientes
 
-- [x] (15/11/2026) Nivel de captura de la configuración propia: aprobado (sección 2).
-- [x] (15/11/2026) Catálogo, alcance y orden de trabajo: aprobados.
-- [ ] Definir si NOM035_RESPONSABLE se unifica con el responsable de seguridad y salud de la NOM-030 o se mantiene separado (conversación de la NOM-030).
-- [ ] NOM-035: especificación funcional; revisión del usuario al aviso; verificar en la LFPDPPP las excepciones para comunicar datos a la institución de canalización y a la autoridad; confirmar si la excepción del art. 9 alcanza a los datos sensibles del art. 8 (el reglamento de la ley nueva no se ha publicado); decidir si la persona encargada se nombra en el aviso; revisar la política de prevención del usuario.
-- [ ] Tabla de conservación de documentos (transversal): fija NOM035_CONSERVACION_ANOS y las de las demás NOMs.
+- [x] (15/11/2026) Nivel de la configuración propia; catálogo, alcance y orden.
+- [x] (16/11/2026) Unificar los responsables de la NOM-030 y la NOM-035: no se unifican.
+- [x] (26/11/2026) C5 verificada (NOM-004-SSA3-2012, 5.4). Falta la decisión del usuario sobre el encargo (mapa, C5).
+- [ ] Decisión del usuario: dónde viven los datos de los clientes sin Axia RH (mapa, C8).
+- [ ] Revisión del usuario de los modelos de la NOM-030 (D-1, D-2, D-3, DX, PR, RI, IA, CO-2); después, su especificación para programación.
+- [ ] Aprobar R03, R04, R05, R09, R10, R11 y R15 del autodiagnóstico; pantallas, informe y aviso de privacidad del prospecto.
+- [ ] NOM-035: flujo de la evaluación, textos, salidas, matriz de permisos, alerta de nueva evaluación y registros del 5.8; verificaciones de la LFPDPPP (comunicación a la institución de canalización y a la autoridad; alcance del art. 9 frente al art. 8).
+- [ ] Cotejos del autodiagnóstico: NOM-035 (5.2, 5.3, 5.5 y 7.9), LFT 330-A, 992 y 994, fr. V, y el artículo del DC-3; NOM-004, num. 2; fecha del acuerdo del trámite STPS-08-003; Reglamento General de Inspección; Lineamientos Operativos y Programa de Inspección 2026 en fuente oficial; campo de aplicación de las NOMs sin prueba.
+- [ ] Tabla de conservación de documentos (transversal).
