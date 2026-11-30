@@ -37,13 +37,13 @@ Estados: **provisional** (decisión tomada en una conversación, sujeta a revisi
 - (15/11/2026, aprobada; precisada el 16/11/2026) **AEXIS como responsable de seguridad y salud.** AEXIS puede ser el responsable externo de la NOM-030. Cuando interviene AEXIS, la modalidad por omisión es **mixta**: AEXIS más un enlace interno por centro (NOM-030, 3.15 y 9.2); el cliente puede cambiarla a externa. Requiere contrato o anexo por centro con el contenido de 4.1 y 4.2, personas físicas titular y suplente, y evidencia de la capacitación de su personal. **AEXIS no asume:** las obligaciones patronales, la ejecución de las acciones, la medicina del trabajo, los estudios de terceros, el dictamen de unidad de verificación ni la integración de la comisión.
 - (16/11/2026, usuario) **Método de captura con visita de confirmación.** La Empresa contesta en la plataforma (cuestionario, fotografías, documentos, estudios) y AEXIS confirma con una visita al centro antes de firmar cada diagnóstico (inicial y anual). Sin visita registrada, el diagnóstico queda «Preliminar». Los cambios entre visitas se actualizan con evidencia de la Empresa y se confirman en la siguiente. La Empresa da acceso y responde de lo que declara; el diagnóstico declara su método. En los textos: «visita de confirmación».
 - (16/11/2026, usuario) **Catálogo de responsables.** RESPONSABLES_NOMS (configuración NOMs, empresa) es el catálogo común; cada NOM tiene su propia variable de responsable que lo referencia. Los responsables de la NOM-030 y de la NOM-035 no se unifican.
-- (27/11/2026, usuario) **Clientes sin Axia RH (modalidad 2).** Un cliente puede contratar solo NOMs: entrega siempre su plantilla (nómina, cédula del SUA o formato propio) y el sistema la carga con las reglas de la NOM-035. Se descarta el registro abierto sin plantilla. **Regla común a todas las NOMs.** Dónde viven esos datos de empresa, centro y persona: ver mapa, contradicción C8 (decisión pendiente).
+- (27/11/2026, usuario) **Clientes sin Axia RH (modalidad 2).** Un cliente puede contratar solo NOMs: entrega siempre su plantilla (nómina, cédula del SUA o formato propio) y el sistema la carga con las reglas de la NOM-035. Se descarta el registro abierto sin plantilla. **Regla común a todas las NOMs.** Dónde viven esos datos: ver mapa, C8 (propuesta precisada el 30/11/2026: solo la capa de datos compartida, sin habilitar funciones de Axia RH; pendiente de confirmación).
 - (16/11/2026, propuesta) **Conteo por centro.** Personas trabajadoras de la Empresa con alta activa asignadas al centro; no cuentan las de contratistas. Al bajar de tramo no se retira nada de lo ya implantado.
 - (27/11/2026) **Claves vigentes en los textos.** Los módulos citan la NOM-017-STPS-2024 aunque otras NOMs vigentes (NOM-006-STPS-2023, NOM-029-STPS-2011) remitan todavía a la NOM-017-STPS-2008.
 - (27/11/2026, propuesta) **Umbrales.** Los umbrales de activación (kilogramos, alturas, porcentaje de teletrabajo, tramos de plantilla) viven en la tabla de plataforma UMBRALES_NOM con vigencia, no en los textos ni en las preguntas.
 - (15/11/2026, aprobada) **Alcance de la línea.** Entran los grupos A y B del mapa y, como filas de la matriz, el grupo C. Quedan fuera por ahora las NOMs de producto y las de un sector.
 - (15/11/2026, regla del proyecto) Cada obligación se clasifica como obligación de la NOM (con numeral), del RFSST o de la LFT, buena práctica o medida estratégica.
-- (22/11/2026, base común) **PDF.** Rige la regla vigente de la base común: el PDF se genera con la impresión del navegador, sin encabezado ni pie. Sustituye la regla anterior de generarlo en el servidor, que aún aparece en las instrucciones del proyecto (mapa, C13).
+- (22/11/2026, base común) **PDF.** Rige la regla vigente de la base común: el PDF se genera con la impresión del navegador, sin encabezado ni pie. Sustituye la regla anterior de generarlo en el servidor; el usuario actualiza las instrucciones del proyecto (30/11/2026).
 
 ---
 
@@ -180,7 +180,7 @@ Detalle de tipo, validación y uso: en el corte de cada módulo. Nombres compart
 | NOM-030-STPS-2009 | Vigente | DOF 22/12/2009; cotejo literal; no está en el PNIC 2026 ni en su Suplemento | 26/11/2026 |
 | RFSST | Vigente, sin reformas (confirmado por el usuario) | DOF 13/11/2014; artículos citados cotejados | 26/11/2026 |
 | LFT | Vigente | Última reforma DOF 14/05/2026 | 26 y 27/11/2026 |
-| NOM-004-SSA3-2012 | Vigente | DOF 15/10/2012; 5.4: conservación mínima de 5 años desde el último acto médico, a cargo del prestador | 26/11/2026 |
+| NOM-004-SSA3-2012 | Vigente | DOF 15/10/2012; 5.4: conservación mínima de 5 años desde el último acto médico, a cargo del prestador. Rige sobre el art. 61 del RIT (decisión del 30/11/2026) | 26/11/2026 |
 | NOM-001, NOM-002, NOM-004 (5.2 y 5.3), NOM-006-STPS-2023, NOM-009, NOM-017-STPS-2024, NOM-018, NOM-019, NOM-020 (y acuerdo de simplificación del trámite STPS-08-003), NOM-025, NOM-026, NOM-029, NOM-036-1, NOM-037 | Vigentes | Cotejo de las NOMs con prueba en el autodiagnóstico | 27/11/2026 |
 | NOM-002-STPS-2010 | Vigente; en modificación | Suplemento del PNIC 2026 (DOF 26/08/2026), ago-dic 2026 | 15/11/2026 |
 | NOM-017-STPS-2024 | Vigente | DOF 28/03/2025; vigor 28/09/2025 | 15/11/2026 |
@@ -192,8 +192,8 @@ Detalle de tipo, validación y uso: en el corte de cada módulo. Nombres compart
 
 - [x] (15/11/2026) Nivel de la configuración propia; catálogo, alcance y orden.
 - [x] (16/11/2026) Unificar los responsables de la NOM-030 y la NOM-035: no se unifican.
-- [x] (26/11/2026) C5 verificada (NOM-004-SSA3-2012, 5.4). Falta la decisión del usuario sobre el encargo (mapa, C5).
-- [ ] Decisión del usuario: dónde viven los datos de los clientes sin Axia RH (mapa, C8).
+- [x] (30/11/2026) C5: el usuario aprueba remitir el art. 61 del RIT a la norma sanitaria; encargo enviado a Axia RH.
+- [ ] Confirmación del usuario de C8 precisada: solo la capa de datos, sin funciones de Axia RH (mapa, C8).
 - [ ] Revisión del usuario de los modelos de la NOM-030 (D-1, D-2, D-3, DX, PR, RI, IA, CO-2); después, su especificación para programación.
 - [ ] Aprobar R03, R04, R05, R09, R10, R11 y R15 del autodiagnóstico; pantallas, informe y aviso de privacidad del prospecto.
 - [ ] NOM-035: flujo de la evaluación, textos, salidas, matriz de permisos, alerta de nueva evaluación y registros del 5.8; verificaciones de la LFPDPPP (comunicación a la institución de canalización y a la autoridad; alcance del art. 9 frente al art. 8).
