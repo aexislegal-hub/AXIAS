@@ -5,6 +5,8 @@ Fuente: «Modelo maestro — Reglamento Interior de Trabajo» (pestaña principa
 
 > **Nota de Cerebro (21/11/2026, decisiones P1 a P10 del diccionario único, aplicadas por Cerebro con autorización del usuario).** `MOD_PRUEBA` es una pregunta de la configuración de la empresa, no un dato del paquete (decisión P6). `REGISTRO_PATRONAL` es el `CENTRO_REGISTRO_PATRONAL` del catálogo de centros (decisión P1). Los textos del RIT no cambian.
 
+> **Nota de Cerebro (30/11/2026, decisión del usuario; encargo de Axia NOMs).** El art. 61 ya no fija plazo de conservación del expediente clínico: lo conserva el servicio médico que lo genera por el plazo de la norma sanitaria aplicable, y Recursos Humanos solo recibe y conserva el dictamen de aptitud y el resultado confirmado de las pruebas de alcohol y drogas. Texto nuevo abajo; se cierran el punto 61 de 11.2 y la verificación de 11.3. La conversación del RIT lo incorpora en su siguiente versión del maestro y no lo revierte.
+
 ## Cambios respecto de la versión 1.6 (encargo 18 del mapa, 18/11/2026)
 
 Si la 1.6 ya se cargó, aplicar solo estos cambios.
@@ -716,7 +718,7 @@ Artículo 60. Pruebas de detección de alcohol y drogas.
 3. Confirmación: un resultado preliminar positivo se confirma en laboratorio. Mientras tanto, si hay signos de intoxicación, la persona no labora ese día y se le retira con seguridad. Si la confirmación es negativa, ese día se paga. Recursos Humanos recibe solo el resultado confirmado, positivo o negativo; el detalle clínico lo conserva el servicio médico.
 4. Consecuencias: un positivo confirmado sin prescripción médica implica el retiro de funciones críticas hasta una valoración médica de aptitud, y se ofrecerá canalización a atención especializada. La medida disciplinaria se determina por los hechos conforme al Anexo C.
 
-Artículo 61. Datos de salud. Los datos de salud son confidenciales y se tratan conforme a la legislación de protección de datos personales y al aviso de privacidad para personas trabajadoras y serán conservados durante la relación laboral y hasta 2 años terminada esta.
+Artículo 61. Datos de salud. Los datos de salud son confidenciales y se tratan conforme a la legislación de protección de datos personales y al aviso de privacidad para personas trabajadoras. El expediente clínico lo integra y conserva el servicio médico que lo genera, durante el plazo que fije la norma sanitaria aplicable. Recursos Humanos solo recibe el dictamen de aptitud y el resultado confirmado de las pruebas de alcohol y drogas, y los conserva en el expediente laboral.
 
 Artículo 62. Riesgos de trabajo. Ante un accidente, incluido el de trayecto:
 
@@ -1574,7 +1576,7 @@ Son ajustes de impresión, no de contenido. El maestro conserva su redacción.
 | CMRIT_INTEGRACION_MODO, CMRIT_SUPLENTES | Sustituidas por DESIGNACION_OBRERA y REPRESENTANTES_SUPLENTES (criterio común, 02/11/2026) |
 | FD2_VERSION, FD2_MANIFESTACIONES_FINALES, FD4_VERSION, FD5_VERSION | Las declaraciones son manuscritas (`[RECUADRO_MANUSCRITO]`) |
 | PERIODICIDAD_EXAMEN_MEDICO, DIAS_INCAPACIDAD_EXAMEN_RETORNO, DIAS_AVISO_EXAMEN_MEDICO | El art. 59 vigente ya no las usa |
-| ANIOS_CONSERVACION_EXPEDIENTE_CLINICO | El art. 61 vigente fija el plazo en el texto |
+| ANIOS_CONSERVACION_EXPEDIENTE_CLINICO | El art. 61 remite a la norma sanitaria; el plazo vive en la tabla de conservación (registro 5.6) |
 
 ---
 
@@ -1644,7 +1646,7 @@ Detectados al preparar esta especificación. No se cambiaron en el maestro porqu
 | Artículo | Situación | Riesgo o efecto |
 | --- | --- | --- |
 | 59 | Se quitaron los tipos de examen y la regla de que RH solo recibe el dictamen de aptitud | Tres variables quedan sin uso (8.4). El registro (4.4) y el aviso de privacidad del kit siguen diciendo que RH solo recibe el dictamen |
-| 61 | Fija «2 años» después de la terminación | Sustituye a ANIOS_CONSERVACION_EXPEDIENTE_CLINICO (5) y sigue pendiente verificar el plazo de las normas sanitarias |
+| 61 | ~~Fija «2 años» después de la terminación~~ Resuelto (Nota de Cerebro, 30/11/2026): sin plazo propio; remite a la norma sanitaria | — |
 | Catálogo de conductas, conductas 20, 21 y 25 | Nivel variable dentro del texto («grave si…», «muy grave en…») | Se programó con casillas (4.2); confirmar |
 
 ### 11.3 Verificaciones legales que no bloquean la programación
@@ -1652,7 +1654,7 @@ Detectados al preparar esta especificación. No se cambiaron en el maestro porqu
 - Fracciones del art. 47 de la tabla de la sección 9 contra el texto oficial vigente de la LFT.
 - Disposiciones de la STPS del registro electrónico de jornada (vigencia 1/01/2027): pueden cambiar el art. 13, el medio alterno y el plazo de aclaración.
 - Frecuencia de descansos por bipedestación (art. 54).
-- Plazo de conservación del expediente clínico (art. 61).
+- ~~Plazo de conservación del expediente clínico (art. 61).~~ Resuelto el 30/11/2026 (Nota de Cerebro).
 - Requisitos vigentes del depósito ante el CFCRL.
 - Límites legales de descuento por deudas para la tabla del sistema (4.5).
 

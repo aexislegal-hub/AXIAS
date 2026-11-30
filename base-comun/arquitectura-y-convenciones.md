@@ -1,6 +1,6 @@
 # Base común de la familia Axia
 
-Generado automáticamente a partir de `axia-rh/registro-de-decisiones.md` (versión del 22 de noviembre de 2026 (impresión del navegador; texto completo del paquete en GitHub con P5 aplicado). Antes, 21 de noviembre de 2026 (cortes del kit de PTU, módulo 4, permisos y licencias, vacaciones y aguinaldo, módulo 9, módulos 6 y 8, paquete de contratación y firma electrónica; decisiones P1 a P10 del diccionario único)). **No se edita a mano**: cualquier cambio se hace en el registro de Axia RH y Cerebro vuelve a generar este archivo.
+Generado automáticamente a partir de `axia-rh/registro-de-decisiones.md` (versión del 30 de noviembre de 2026 (encargos de Axia NOMs: historial de centro y plantilla por centro, firma de las designaciones de la NOM-030, conservación del expediente clínico y empresas sin Axia RH). Antes, 22 de noviembre de 2026 (impresión del navegador; texto completo del paquete en GitHub con P5 aplicado)). **No se edita a mano**: cualquier cambio se hace en el registro de Axia RH y Cerebro vuelve a generar este archivo.
 
 Contiene la arquitectura del sistema (niveles de captura y atributos de puesto) y las convenciones de redacción que comparten todos los productos Axia. Un proyecto distinto de Axia RH que necesite una variable nueva de empresa, organigrama o alta la pide como encargo a Cerebro.
 
@@ -53,6 +53,16 @@ Regla general: las condiciones de trabajo vienen preestablecidas por la empresa 
 (17/11/2026, encargos de Axia NOMs) Atributo de puesto PUESTO_TIPO_NOM035 (Operativo / Supervisor / Profesional o técnico / Gerente) en el organigrama. Datos del nivel 3 capturados por la persona trabajadora y guardados en su expediente: TRAB_ESTADO_CIVIL, TRAB_ESCOLARIDAD y TRAB_EXPERIENCIA_LABORAL (precarga en la siguiente captura). El nombre del centro es CENTRO_NOMBRE, del catálogo único de centros (sustituye a CENTRO_TRABAJO_NOMBRE; CENTRO_TRABAJO y PERSONA_CENTRO se unifican en el diccionario).
 
 (17/11/2026, encargo de Axia NOMs) **Configuración propia por línea.** Cada línea Axia puede tener una configuración propia, por empresa y por centro, ligada a la empresa y a los centros de Axia RH, para los datos que solo usa esa línea (en Axia NOMs: responsables, perfil de seguridad y salud del centro y parámetros de cada NOM). No duplica datos de Axia RH: lo que use otra línea o se capture en el organigrama o el alta se sigue pidiendo por encargo.
+
+(30/11/2026, encargos de Axia NOMs) **Historial de centro y plantilla por centro.**
+- PERSONA_CENTRO_HISTORIAL (calculada): por persona, cada alta, cambio de centro, reasignación REPSE, reasignación temporal y baja, con fecha de efectos, centro de origen y de destino (centro del catálogo o instalación del cliente REPSE), tipo (Alta · Cambio · Reasignación temporal · Baja) y documento de origen (alta, MOD-1, MOD-2, MOD-4, MOD-5 o baja del módulo 4). La alimentan el alta, el módulo 5 (en la fecha en que el evento queda Vigente) y el módulo 4 (BAJA_FECHA). La leen todas las líneas; Axia NOMs, para recalcular sus tramos y avisar al responsable cuando un centro cambia de tramo.
+- PLANTILLA_NUM (empresa) y CENTRO_PLANTILLA_NUM (nueva; por centro del catálogo y por instalación del cliente REPSE) se calculan del alta y no se capturan. Son funciones por fecha de corte: cuentan a las personas con relación de trabajo vigente a esa fecha (FECHA_INICIO igual o anterior y sin BAJA_FECHA anterior), incluidas las suspendidas, en su centro titular según PERSONA_CENTRO_HISTORIAL (la reasignación temporal no cambia el centro del conteo). Si una NOM exige otro criterio de conteo, Axia NOMs lo pide por encargo.
+
+(30/11/2026, decisión del usuario; encargo de Axia NOMs, C8 de su mapa) **Empresas sin Axia RH y acceso por producto contratado.**
+- Una empresa puede existir en la plataforma sin haber contratado Axia RH. Sus niveles de empresa, centros y personas pueden llenarse en parte con la carga de plantilla de Axia NOMs (nómina, cédula del SUA o formato propio), en las mismas tablas y con los nombres del diccionario único. Solo se llenan los campos que trae la carga o que exigen las NOMs contratadas; la obligatoriedad de los demás campos del diccionario aplica cuando se genera un documento de Axia RH.
+- Cada pantalla, módulo y documento pertenece a una línea y solo se muestra si el cliente la contrató. Un cliente sin Axia RH no ve ni genera nada de Axia RH.
+- Si después contrata Axia RH, sus datos se completan sin recaptura: el alta pide solo lo que falta.
+- Variable nueva de empresa: CLIENTE_AVISO_PROPIO (Sí/No, sin valor por omisión): si el cliente tiene aviso de privacidad propio para personas trabajadoras. Por ahora la usa solo Axia NOMs; no cambia la generación del aviso de privacidad del paquete de contratación.
 
 (26/10/2026) La comisión de seguridad e higiene y su alerta salen de Axia RH por ahora.
 

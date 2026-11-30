@@ -1,6 +1,6 @@
 # Axia RH — Mapa del PMV
 
-Actualizado: 21 de noviembre de 2026, después de las decisiones P1 a P10 del diccionario único (aplicadas directamente por Cerebro), de los cortes del kit de PTU, del módulo 4, de permisos y licencias, de vacaciones y aguinaldo, del módulo 9, de los módulos 6 y 8, del paquete de contratación y de firma electrónica (21/11), de los cortes del paquete de contratación, del módulo 5 y del módulo 9 (20/11), de los cortes de firma electrónica y del RIT (18/11) y de permisos y licencias, vacaciones y aguinaldo, RIT y paquete de contratación (17/11) · Coordinación: «Cerebro»
+Actualizado: 30 de noviembre de 2026, después de los encargos de Axia NOMs del 30/11 (aplicados directamente por Cerebro); antes, 21 de noviembre de 2026, después de las decisiones P1 a P10 del diccionario único (aplicadas directamente por Cerebro), de los cortes del kit de PTU, del módulo 4, de permisos y licencias, de vacaciones y aguinaldo, del módulo 9, de los módulos 6 y 8, del paquete de contratación y de firma electrónica (21/11), de los cortes del paquete de contratación, del módulo 5 y del módulo 9 (20/11), de los cortes de firma electrónica y del RIT (18/11) y de permisos y licencias, vacaciones y aguinaldo, RIT y paquete de contratación (17/11) · Coordinación: «Cerebro»
 
 Este documento muestra qué necesita cada módulo del PMV, qué ya existe, qué falta, qué choca entre conversaciones y qué debe hacer cada una. Complementa al «AXIARH - Registro de decisiones», que guarda las decisiones.
 
@@ -441,6 +441,14 @@ Cada conversación lee aquí lo que le toca cuando el usuario le dice «revisa e
 1. (17/11, del módulo 5) La jornada esperada se toma de la versión de condiciones de cada persona y de las constancias MOD-5 vigentes.
 2. (18/11, del paquete) El catálogo de jornadas ya no indica si la persona puede salir durante el descanso (PUEDE_SALIR eliminada); con descanso rotativo, DIAS_TRABAJO_SEMANA sin tabla de días y el art. 69 solo se valida con descanso fijo.
 
+**Encargos recibidos de Axia NOMs (30/11/2026; `axia-noms/encargos-para-axia-rh.md`), aplicados por Cerebro**
+- **Módulo 5:** PERSONA_CENTRO_HISTORIAL al quedar Vigente cada cambio de centro, reasignación REPSE o reasignación temporal (nota de Cerebro en GitHub, secciones 5 y 9). Incorporarlo en la siguiente versión.
+- **Módulo 4:** la baja cierra PERSONA_CENTRO_HISTORIAL con BAJA_FECHA; no requiere cambio de texto (registro, sección 2).
+- **Firma electrónica:** designaciones NOM030-D1, D2 y D3 y regla del firmante externo (nota de Cerebro en GitHub, sección 11). Incorporarlas en la siguiente versión junto con el encargo 8.
+- **RIT:** art. 61 sin plazo propio; remite a la norma sanitaria y RH solo conserva el dictamen de aptitud y el resultado confirmado de las pruebas (nota de Cerebro en GitHub). Incorporarlo en el maestro en la siguiente versión; cierra el punto 61 de 11.2.
+- **Paquete de contratación:** aviso de privacidad, apartado 7, con el mismo criterio del art. 61 (nota de Cerebro en el texto completo, proyecto y GitHub). No revertirlo.
+- **Base común y diccionario v1.2:** empresas sin Axia RH, acceso por producto contratado, CLIENTE_AVISO_PROPIO, CENTRO_PLANTILLA_NUM y criterio de conteo de PLANTILLA_NUM.
+
 **Axia Compliance (fuera de Axia RH; se anota para no perderlo)**
 - (20/11, del módulo 9) Política de registro de jornada: limitar las entradas anticipadas y regular el uso del checador, porque la jornada cuenta desde la marca de entrada (art. 9 del RIT).
 
@@ -496,7 +504,7 @@ Pegar en cada conversación después de que el usuario resuelva las decisiones a
 ## Pendientes transversales
 
 - **Resuelto (12/11/2026) — Firma electrónica:** ver registro 4.11 y la especificación v1.2. Texto anterior: definir el tipo de firma y cómo se conserva la prueba de integridad y fecha (por ejemplo, constancia de conservación conforme a la NOM-151). Hoy se cotiza aparte. (12/11/2026) Ya existe «Corte - Firma electrónica» y el módulo 10 ya lo usa (registros SP-1 y SUS-3 y acuse de LIC-2): bitácora, hoja de evidencias, SHA-256, copia al correo personal, NOM-151 opcional y firma autógrafa si falla la Plataforma.
-- **A — Tabla de conservación de documentos:** unificar plazos; el RIT ya fija variables para expedientes disciplinarios y clínicos y la comisión de capacitación tiene la suya.
+- **A — Tabla de conservación de documentos:** (30/11/2026) iniciada en el registro, 5.6, con el expediente clínico y el dictamen de aptitud. Antes: unificar plazos; el RIT ya fija variables para expedientes disciplinarios y clínicos y la comisión de capacitación tiene la suya.
 - **B — Parámetros legales globales** (UMA, ISR, subsidio, salarios mínimos, cuotas, exenciones, duraciones legales): una sola tabla versionada con monitor y aprobación (módulo 4, 5.3), compartida por PTU, vacaciones y aguinaldo, permisos y jornada.
 - **B — Registro electrónico de jornada:** el contrato obliga a usar el sistema que designe la Empresa, pero la app del colaborador es fase 2.
 - **B — Diccionario de variables único: v1.1 (21/11/2026)** («AXIARH - Diccionario único de variables»; en GitHub, `base-comun/diccionario-variables.md`), con las decisiones P1 a P10 aplicadas. Historial: hay variables duplicadas con distinto nombre (SINDICATO en capacitación y PTU, CENTROS y TURNOS, N_REP y NUM_REP_TRAB, TIPO_PATRON y EMPRESA_TIPO_PERSONA), resueltas con la tabla de equivalencias.

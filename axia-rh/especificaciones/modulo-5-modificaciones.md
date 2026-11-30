@@ -16,6 +16,8 @@ La 1.0 no se ha corrido en el software; esta versión la sustituye completa. Si 
 | 5 | 13 | Estado de los encargos actualizado con el registro del 20/11/2026 (versionado, SALARIO_PERSONA, ACTUALIZACION_ANUAL_MES, TELE_AVISO_DIAS, cláusula 1.4, INCAPACIDAD_PARCIAL, firma electrónica v1.4) |
 | 6 | 15 | Caso de prueba 14: reubicación en D4 |
 
+> **Nota de Cerebro (30/11/2026, encargo de Axia NOMs).** Cada evento que cambia el centro de la persona (MOD-1 o MOD-2 de centro, MOD-4 de reasignación REPSE y MOD-5 de reasignación temporal a otro centro) escribe un registro en PERSONA_CENTRO_HISTORIAL cuando queda Vigente, con fecha de efectos, centro de origen y de destino, tipo y documento de origen (secciones 5 y 9). La conversación del módulo 5 lo incorpora en su siguiente versión.
+
 **Alcance:** la pantalla de eventos «Modificar condiciones» y el proceso de cambios del catálogo. Determina el instrumento de cada cambio, genera los documentos, controla su firma y sus efectos, mantiene la versión de condiciones de cada persona y alerta a nómina, IMSS, consultoría y los demás módulos. No genera el aviso de sustitución patronal (MOD-6, prioridad C) ni la nueva versión del perfil de puesto (documento del kit; este módulo solo la dispara).
 
 ---
@@ -146,6 +148,7 @@ Pendiente → Confirmado sin cambios · Confirmado con cambios (con sus document
 - Nómina, vacaciones y aguinaldo, PTU, finiquito, el RIT (Anexo B, solo como resumen de turnos), el módulo 9 y los documentos posteriores leen la versión de cada persona, nunca la del catálogo.
 - Ascenso: durante el periodo, la persona tiene la versión del puesto nuevo y conserva como «puesto titular» la anterior; al regresar, recupera la versión vigente del puesto titular a esa fecha.
 - MOD-5 no cambia la versión: registra una reasignación temporal con su propio horario para el módulo 9.
+- (Nota de Cerebro, 30/11/2026) **Historial de centro.** Al quedar Vigente un cambio de centro (MOD-1 con módulo de centro, MOD-2 de centro), una reasignación REPSE (MOD-4) o una reasignación temporal a otro centro (MOD-5), el sistema agrega a PERSONA_CENTRO_HISTORIAL: fecha de efectos, centro de origen, centro de destino (centro del catálogo o instalación del cliente REPSE), tipo (Cambio o Reasignación temporal; al terminar la temporal, otro registro de regreso) y documento de origen. El alta crea el primer registro y la baja del módulo 4 el último. La reasignación temporal no cambia el centro titular que usan PLANTILLA_NUM y CENTRO_PLANTILLA_NUM.
 
 ---
 
@@ -225,6 +228,7 @@ Destinatarios: **P** Persona Trabajadora · **RH** · **C** consultoría · **Ct
 | Permisos | `D4_REUBICACION` y `D4_REUBICACION_FIN` (MOD-5 por falta de documentos); de permisos recibe `INCAPACIDAD_PARCIAL` (al cerrar C2), `SUSP_DOCUMENTO`, `SUSP_LIMITE` y la alerta de regreso tras el parto |
 | Módulo 9 | Jornada esperada por la versión de la persona y por la reasignación temporal |
 | Firma electrónica | Firmantes y estados (10) |
+| Axia NOMs (y demás líneas) | PERSONA_CENTRO_HISTORIAL, para recalcular la plantilla por centro (CENTRO_PLANTILLA_NUM) y los tramos de cada NOM (Nota de Cerebro, 30/11/2026) |
 
 ---
 

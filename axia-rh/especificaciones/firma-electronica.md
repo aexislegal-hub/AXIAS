@@ -15,6 +15,8 @@ Cambios de la v1.5 (encargos 6 y 7 del mapa y armonización con el registro del 
 
 > **Nota de Cerebro (21/11/2026, decisiones P1 a P10 del diccionario único, aplicadas por Cerebro con autorización del usuario).** PORTAL_DESCARGA pasa de la tabla del alta (3.2) a la configuración de la empresa (3.1), decisión P8. Nada más cambia.
 
+> **Nota de Cerebro (30/11/2026, encargo de Axia NOMs).** Se agregan a la sección 11 las designaciones de la NOM-030 (NOM030-D1, D2 y D3) y la regla del firmante externo. La conversación de firma electrónica las incorpora en su siguiente versión, junto con el encargo 8 (varios firmantes por documento).
+
 Este documento dice **qué** debe hacer el sistema: pantallas, estados, validaciones y bloqueos. **Cómo** se implementa (librerías, proveedores de correo, SMS y verificación de identidad, conexión con el SAT y con el INE, almacenamiento) lo decide el programador; sus decisiones están listadas en la sección 10.
 
 ---
@@ -332,11 +334,15 @@ Por documento, un archivo comprimido con: el PDF final; la bitácora completa en
 | Acta de devolución y entrega de herramientas | Con DEV_FIRMA_FORMA = Electrónica: RH designado y, sin él, el representante. Con Autógrafa: quien recibe (DEV_RECIBE) | Decidido (18 y 20/11/2026) |
 | D-14 Recibo individual de PTU | Sin firma de la Empresa: solo firma la Persona Trabajadora, según FIRMA_D14 | Decidido (20/11/2026, kit de PTU) |
 | ACT-1 Registro de actualización anual (módulo 5) | Sin firma: registro digital | Decidido (17/11/2026) |
+| NOM030-D1 Designación del responsable de seguridad y salud por la Empresa (Axia NOMs) | Representante | Nota de Cerebro (30/11/2026) |
+| NOM030-D2 Designación de responsable interno (Axia NOMs) | Representante; firma además la persona designada, con sus medios de firma de Persona Trabajadora | Nota de Cerebro (30/11/2026) |
+| NOM030-D3 Designación de responsable externo o mixto (Axia NOMs) | Representante; firma además el representante del externo, con e.firma o de forma autógrafa (no es usuario verificado de la Plataforma) | Nota de Cerebro (30/11/2026) |
 
 Reglas:
 - La empresa puede subir un documento posterior de «RH designado» a «Representante», nunca al revés. Los documentos del alta no se pueden bajar a «RH designado».
 - Si no hay firmante de RH vigente, el documento de tipo «RH designado» pasa al representante, con alerta; no se manda a papel.
 - Los documentos de firma autógrafa obligatoria (sección 1) quedan fuera de esta tabla.
+- (Nota de Cerebro, 30/11/2026) **Firmante externo** (por ahora, solo el representante del responsable externo de NOM030-D3): no tiene usuario verificado en la Plataforma, así que solo firma con e.firma (la Plataforma valida el certificado y el RFC del externo) o de forma autógrafa; si firma de forma autógrafa, el documento completo se firma así. Los códigos NOM030 se distinguen de D-01 a D-14 del kit de PTU.
 - Los documentos colectivos (por ejemplo, los del kit de PTU firmados por la comisión mixta) no están cubiertos por esta especificación: sus firmantes son varios y su modalidad está por confirmar (registro 4.7).
 
 ## 12. Pendientes

@@ -1,6 +1,8 @@
 # AXIA RH — Diccionario único de variables
 
-Versión 1.1 · 21/11/2026 · Responsable: Cerebro de Axia RH (dueño de las variables de empresa, organigrama y alta). Aprobaciones provisionales hasta la revisión final del usuario.
+Versión 1.2 · 30/11/2026 · Responsable: Cerebro de Axia RH (dueño de las variables de empresa, organigrama y alta). Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.2 (30/11/2026, encargos de Axia NOMs):** CLIENTE_AVISO_PROPIO (1.4); PERSONA_CENTRO_HISTORIAL y CENTRO_PLANTILLA_NUM (6), y criterio de conteo de PLANTILLA_NUM; regla de empresas sin Axia RH (0). Registro de Axia RH, sección 2.
 
 **Cambios de la v1.1:** el usuario aprobó las diez propuestas P1 a P10 (sección 8). Cerebro las aplicó directamente en este diccionario, en el archivo de variables del paquete de contratación y en las especificaciones de firma electrónica, kit de PTU, permisos y licencias y RIT (notas de Cerebro en cada una). Variables nuevas: CLIENTE_INSTALACION_REG_PATRONAL y CLIENTE_INSTALACION_ZONA_SM (sección 10).
 
@@ -11,6 +13,7 @@ Versión 1.1 · 21/11/2026 · Responsable: Cerebro de Axia RH (dueño de las var
 ## 0. Cómo se usa
 
 - **Alcance.** Este diccionario fija el nombre, el nivel, el tipo y la validación de cada dato que se captura en la **configuración de la empresa** (con sus catálogos), en el **organigrama** (con el catálogo de jornadas) y en el **alta** (con el expediente de la persona), y de las **tablas globales**. Las variables de evento y las calculadas de un solo módulo viven en la especificación de ese módulo; aquí solo se listan las que leen varios módulos (sección 6).
+- **Empresas sin Axia RH (30/11/2026).** Una empresa puede existir en la plataforma sin Axia RH, con empresa, centros y personas llenados en parte por la carga de plantilla de Axia NOMs, en los mismos campos y con estos nombres. La columna «Validación u omisión» (obligatoria, sin valor por omisión, etc.) se exige cuando se genera un documento de la línea que la usa, no al cargar datos de otra línea. Cada pantalla, módulo y documento solo se muestra si el cliente contrató su línea.
 - **Un dato, un campo.** El sistema guarda un solo campo por dato, con el **nombre canónico** de este diccionario. Si una especificación o una plantilla usa otro nombre, la sección 7 da la equivalencia y el motor de plantillas lo resuelve al canónico. No hace falta renombrar las especificaciones ya entregadas.
 - **Texto que activa.** El detalle de en qué cláusula o documento se imprime cada variable del paquete de contratación está en su archivo de variables (columnas «Documento y apartado» y «Activa»). Aquí solo se indica qué módulos la usan.
 - **Marcas.** ⚑ nivel inferido de una regla, por confirmar. «P1» a «P10» remiten a las decisiones del usuario de la sección 8. Las variables nuevas de este diccionario se listan en la sección 10, «Impacto en el sistema».
@@ -82,6 +85,7 @@ Versión 1.1 · 21/11/2026 · Responsable: Cerebro de Axia RH (dueño de las var
 | CAND_PLAZO_CONSERVACION, CAND_PLAZO_BOLSA | Texto (plazo) | Obligatorias | PAQ |
 | CORREO_AUDITORIA | Sí/No | Por omisión No | PAQ |
 | CORREO_RETENCION_MESES ⚑ | Entero | 24; obligatoria con CORREO_AUDITORIA = Sí | PAQ |
+| CLIENTE_AVISO_PROPIO | Sí/No | Sin valor por omisión; si el cliente tiene aviso de privacidad propio para personas trabajadoras. No cambia el aviso del paquete de contratación | NOM |
 
 ### 1.5 Contratación, confidencialidad y perfiles
 
@@ -389,7 +393,9 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | DIA_PAGO | Texto por persona, de PERIODICIDAD y DIA_PAGO_SEMANAL o DIAS_PAGO_QUINCENAL | PAQ | PAQ |
 | PERIODICIDADES_PAGO_EMPRESA / DIAS_PAGO_RESUMEN | Periodicidades usadas por los puestos | RIT | RIT, PER |
 | TELETRABAJO_ACTIVO / HIBRIDO_ACTIVO / DIAS_EN_CASA_ACTIVO / PORC_TIEMPO_DOMICILIO | Modalidad calculada | PAQ | PAQ, M5, M9, RIT |
-| PLANTILLA_NUM | Personas activas | Sistema | RIT, CYA |
+| PLANTILLA_NUM | Función por fecha de corte: personas con relación de trabajo vigente (FECHA_INICIO igual o anterior y sin BAJA_FECHA anterior), incluidas las suspendidas | Sistema | RIT, CYA, NOM (TRAMO504) |
+| CENTRO_PLANTILLA_NUM | El mismo conteo por centro del catálogo y por instalación del cliente REPSE, según el centro titular de PERSONA_CENTRO_HISTORIAL a la fecha de corte | Sistema | NOM (TRAMO030 y plantilla de la NOM-035) |
+| PERSONA_CENTRO_HISTORIAL | Por persona: fecha de efectos, centro de origen y de destino, tipo (Alta · Cambio · Reasignación temporal · Baja) y documento de origen | Alta, M5 y M4 | NOM, M9, todos |
 | RIT_ESTADO / RIT_DEPOSITADO / RIT_FECHA_DEPOSITO | Estado del RIT | RIT | PAQ, PER |
 | Versión de condiciones de la persona | PUESTO, PERFIL, JORNADA y PRESTACIONES vigentes de la persona | M5 | Todos |
 | BAJA_FECHA / BAJA_MOTIVO | Baja | M4 | Todos |
@@ -497,3 +503,6 @@ SALARIO, SALARIO_LETRA, CENTAVOS y SALARIO_DIARIO como base de cálculo (sustitu
 | PUESTO_CRITICO_SEGURIDAD, PUESTO_RIESGO_EMBARAZO_LACTANCIA, PUESTO_VEDADO_MENORES (nombres) | Organigrama | Sí/No | — | Arts. 60, 65 y 67 del RIT; INC-2 |
 | PENSION_ALIMENTICIA, PENSION_AUTORIDAD, PENSION_EXPEDIENTE, PENSION_PORCENTAJE, PENSION_INCLUYE_PTU, PENSION_BASE_PTU (alta formal; las pedían M4 y PTU) | Alta | Sección 4.4 | Sección 4.4 | Deducción en el finiquito, la PTU y la prenómina |
 | CENTRO_MUNICIPIO_ESTADO | Derivada | Texto | Del catálogo de centros | Documentos de PTU |
+| CLIENTE_AVISO_PROPIO (30/11/2026; nueva) | Empresa | Sí/No | Sin valor por omisión | Axia NOMs |
+| PERSONA_CENTRO_HISTORIAL (30/11/2026; nueva) | Calculada (alta, M5, M4) | Tabla por persona | Un registro por alta, cambio, reasignación y baja, con fecha de efectos | Plantilla por centro y tramos de Axia NOMs |
+| CENTRO_PLANTILLA_NUM (30/11/2026; nueva) y PLANTILLA_NUM (criterio precisado) | Calculadas | Entero por fecha de corte | Relación vigente, incluidas las suspendidas; centro titular | TRAMO030 y TRAMO504 de Axia NOMs; comisión de capacitación (CYA) |
