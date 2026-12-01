@@ -16,6 +16,8 @@ La 1.0 no se ha corrido en el software; esta versión la sustituye completa. Si 
 | 5 | 13 | Estado de los encargos actualizado con el registro del 20/11/2026 (versionado, SALARIO_PERSONA, ACTUALIZACION_ANUAL_MES, TELE_AVISO_DIAS, cláusula 1.4, INCAPACIDAD_PARCIAL, firma electrónica v1.4) |
 | 6 | 15 | Caso de prueba 14: reubicación en D4 |
 
+> **Nota de Cerebro (01/12/2026, decisiones del usuario).** (1) Se elimina el campo «Origen» (`MOD_ORIGEN`): el cambio simplemente se pacta. El antecedente II de MOD-1 tiene texto neutro; solo conserva variantes automáticas para el lote del catálogo y para la readaptación, que se marca con una casilla que solo aparece si la persona tiene `INCAPACIDAD_PARCIAL` = Sí. Se eliminan `MOD_SOLICITUD_FECHA` y `MOD_MOTIVO`. (2) Con REPSE, el módulo de centro de MOD-1 imprime el centro de adscripción y el lugar de prestación en el cliente. La conversación del módulo 5 lo incorpora en su siguiente versión.
+
 > **Nota de Cerebro (30/11/2026, encargo de Axia NOMs).** Cada evento que cambia el centro de la persona (MOD-1 o MOD-2 de centro, MOD-4 de reasignación REPSE y MOD-5 de reasignación temporal a otro centro) escribe un registro en PERSONA_CENTRO_HISTORIAL cuando queda Vigente, con fecha de efectos, centro de origen y de destino, tipo y documento de origen (secciones 5 y 9). La conversación del módulo 5 lo incorpora en su siguiente versión.
 
 **Alcance:** la pantalla de eventos «Modificar condiciones» y el proceso de cambios del catálogo. Determina el instrumento de cada cambio, genera los documentos, controla su firma y sus efectos, mantiene la versión de condiciones de cada persona y alerta a nómina, IMSS, consultoría y los demás módulos. No genera el aviso de sustitución patronal (MOD-6, prioridad C) ni la nueva versión del perfil de puesto (documento del kit; este módulo solo la dispara).
@@ -70,7 +72,7 @@ La 1.0 no se ha corrido en el software; esta versión la sustituye completa. Si 
 | Reducción legal de la jornada (art. 8 del RIT) | MOD-2 (lote) | Generado por el RIT (su especificación, 2.6) |
 | Reducción de salario, prestaciones, categoría o duración con salario proporcional | Solo MOD-1 | Nunca comunicado; sin firma no hay reducción; alerta interna de un mes (8) |
 | Reasignación por embarazo, lactancia, falta de documentos (D4) o incapacidad temporal para el puesto | MOD-5 | No cambia la versión de condiciones |
-| Readaptación por riesgo de trabajo | MOD-1 con `MOD_ORIGEN` = Readaptación | Situación protegida (7) |
+| Readaptación por riesgo de trabajo | MOD-1 con `MOD_READAPTACION` = Sí | Situación protegida (7) |
 | Lactancia y licencia sin goce | No son modificaciones | Módulo de permisos (LIC-1, LIC-3) |
 | Actualización anual de datos y beneficiarios | ACT-1 | — |
 | Sustitución patronal | MOD-6 | Fuera de esta versión |
@@ -86,7 +88,7 @@ Si un evento combina cambios de MOD-1 y de MOD-2 con la misma fecha de efectos, 
 1. **Persona.** Carga la ficha de condiciones vigentes (3.3) y las situaciones protegidas.
 2. **Cambios** (`MOD_CAMBIOS`, selección múltiple): Puesto · Jornada · Salario · Prestaciones · Centro de trabajo · Asignación REPSE · Días en casa (híbrido) · Teletrabajo · Regreso a presencial · Reasignación temporal · Perfil de puesto.
 3. **Datos de cada cambio.** Solo los campos del cambio elegido. Los valores nuevos se eligen del catálogo (puesto, jornada, centro, cliente) o se capturan (salario, días en casa). Junto a cada dato se muestra el valor vigente.
-4. **Origen** (`MOD_ORIGEN`): Solicitud de la Persona Trabajadora · Propuesta de la Empresa · Readaptación (sin valor por omisión; en lotes, Cambio del catálogo, automático).
+4. **Readaptación** (`MOD_READAPTACION`, casilla; solo aparece si la persona tiene `INCAPACIDAD_PARCIAL` = Sí). No se pregunta quién propuso el cambio: se pacta (Nota de Cerebro, 01/12/2026). En lotes del catálogo el sistema usa el antecedente del lote.
 5. **Fecha de efectos** (`MOD_FECHA_EFECTOS`).
 6. **Resultado.** El sistema muestra el instrumento, las validaciones (6), las alertas (7 y 8) y los documentos que dispara el cambio (`MOD_DOCUMENTOS_LISTA`).
 7. **Generar y enviar.** Borrador con marca de agua mientras haya validaciones pendientes; versión definitiva y envío a firma o entrega.
@@ -263,7 +265,7 @@ Que celebran, por una parte, {{PATRON_RAZON_SOCIAL}}, representada por {{REP_NOM
 
 I. Las partes celebraron un contrato individual de trabajo {{TIPO_RELACION_TEXTO}} el {{CONTRATO_FECHA}}. La relación inició el {{FECHA_INICIO}}.[SI MOD_CONVENIOS_PREVIOS no vacía] El contrato fue modificado por los convenios de fechas {{MOD_CONVENIOS_PREVIOS}}.[FIN SI]
 
-II. [SI MOD_ORIGEN = Solicitud de la Persona Trabajadora] La Persona Trabajadora solicitó por escrito el {{MOD_SOLICITUD_FECHA}} los cambios que este convenio formaliza.[FIN SI][SI MOD_ORIGEN = Propuesta de la Empresa] La Empresa propuso a la Persona Trabajadora los cambios que este convenio formaliza[SI MOD_MOTIVO no vacía], por lo siguiente: {{MOD_MOTIVO}}[FIN SI].[FIN SI][SI MOD_ORIGEN = Cambio del catálogo] La Empresa actualizó las condiciones del puesto de {{PUESTO_ANTERIOR}} con efectos para las personas que ingresen a partir del {{CATALOGO_CAMBIO_FECHA}}. Conforme al contrato, ese cambio no modifica por sí solo las condiciones pactadas con la Persona Trabajadora, por lo que la Empresa le propuso adoptarlas mediante este convenio.[FIN SI][SI MOD_ORIGEN = Readaptación] Con motivo del riesgo de trabajo que sufrió la Persona Trabajadora, la institución de seguridad social determinó el {{INCAPACIDAD_PARCIAL_FECHA}} que no puede desempeñar su puesto, pero sí otro, por lo que la Empresa le proporciona el que se describe en este convenio.[FIN SI]
+II. [SI MOD_LOTE_CATALOGO = No Y MOD_READAPTACION ≠ Sí] Las partes acordaron los cambios que este convenio formaliza.[FIN SI][SI MOD_LOTE_CATALOGO = Sí] La Empresa actualizó las condiciones del puesto de {{PUESTO_ANTERIOR}} con efectos para las personas que ingresen a partir del {{CATALOGO_CAMBIO_FECHA}}. Conforme al contrato, ese cambio no modifica por sí solo las condiciones pactadas con la Persona Trabajadora, por lo que las partes acuerdan adoptarlas mediante este convenio.[FIN SI][SI MOD_READAPTACION = Sí] Con motivo del riesgo de trabajo que sufrió la Persona Trabajadora, la institución de seguridad social determinó el {{INCAPACIDAD_PARCIAL_FECHA}} que no puede desempeñar su puesto, pero sí otro, por lo que la Empresa le proporciona el que se describe en este convenio.[FIN SI]
 
 III. La Persona Trabajadora declara que la Empresa le explicó los cambios, que leyó este convenio y sus anexos, que tuvo la oportunidad de consultarlo con la persona que eligió y que lo firma libremente.
 
@@ -308,7 +310,7 @@ La duración semanal no excederá el máximo legal vigente, y las reglas de jorn
 
 [SI MOD_MODULO_CENTRO = Sí]
 
-**[ORDINAL]. Centro de trabajo y ámbito geográfico.** A partir de la fecha de efectos, el centro de trabajo de la Persona Trabajadora es [SI REPSE_LUGAR_TIPO = Cliente]las instalaciones del cliente {{CLIENTE_RAZON_SOCIAL}} ubicadas en {{CLIENTE_INSTALACION_DOMICILIO}}, conforme al oficio de asignación que se le entrega con este convenio[FIN SI][SI REPSE_LUGAR_TIPO ≠ Cliente]el ubicado en {{CT_DOMICILIO}}[FIN SI], y su ámbito geográfico comprende {{CT_AMBITO}}, en lugar de {{CT_ANTERIOR}} y {{CT_AMBITO_ANTERIOR}}.[SI MOD_CAMBIO_RESIDENCIA = Sí] El cambio implica el cambio de residencia de la Persona Trabajadora, por lo que la Empresa le otorgará el apoyo siguiente: {{MOD_APOYO_TRASLADO}}.[FIN SI]
+**[ORDINAL]. Centro de trabajo y ámbito geográfico.** A partir de la fecha de efectos, el centro de trabajo de la Persona Trabajadora es el ubicado en {{CT_DOMICILIO}}[SI REPSE_LUGAR_TIPO = Cliente], y presta sus servicios en las instalaciones del cliente {{CLIENTE_RAZON_SOCIAL}} ubicadas en {{CLIENTE_INSTALACION_DOMICILIO}}, conforme al oficio de asignación que se le entrega con este convenio[FIN SI], y su ámbito geográfico comprende {{CT_AMBITO}}, en lugar de {{CT_ANTERIOR}} y {{CT_AMBITO_ANTERIOR}}.[SI MOD_CAMBIO_RESIDENCIA = Sí] El cambio implica el cambio de residencia de la Persona Trabajadora, por lo que la Empresa le otorgará el apoyo siguiente: {{MOD_APOYO_TRASLADO}}.[FIN SI]
 
 [FIN SI]
 
@@ -486,8 +488,8 @@ La Persona Trabajadora hace constar, en la fecha de este registro, lo siguiente:
 | MOD_REDUCCION / MOD_REDUCCION_CONCEPTOS | S | Sí/No / texto | Sí si algún valor nuevo es menor que el vigente | Instrumento MOD-1; alertas internas; no se imprime |
 | MOD_REDUCCION_ALERTA_FIN | S | Fecha | Firma de MOD-1 + 1 mes (mismo día del mes siguiente; si no existe, el último día del mes) | Alerta interna (8) |
 | MOD_FIRMA_FECHA | B | Fecha | De la bitácora de firma | Alerta interna |
-| MOD_ORIGEN | V | Solicitud de la Persona Trabajadora · Propuesta de la Empresa · Cambio del catálogo (S en lotes) · Readaptación | Sin valor por omisión | MOD-1 antecedente II |
-| MOD_SOLICITUD_FECHA / MOD_MOTIVO | V | Fecha / texto | Fecha obligatoria con Solicitud; motivo opcional | MOD-1 antecedente II |
+| MOD_READAPTACION | V | Casilla Sí/No | Solo aparece con `INCAPACIDAD_PARCIAL` = Sí | MOD-1 antecedente II; situación protegida |
+| MOD_LOTE_CATALOGO | S | Sí/No | Sí cuando MOD-1 sale de un lote del catálogo | MOD-1 antecedente II |
 | MOD_FECHA_EFECTOS | V | Fecha | Reglas de 6 | Todos |
 | MOD_CONVENIOS_PREVIOS | S | Lista de fechas | Del expediente | MOD-1 antecedente I |
 | PUESTO_NUEVO, AREA_NUEVA, CLASIFICACION_NUEVA / PUESTO_ANTERIOR | V (del catálogo) / S | Texto | Del organigrama | MOD-1 cláusulas segunda y de ascenso |

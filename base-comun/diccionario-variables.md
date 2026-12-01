@@ -1,6 +1,8 @@
 # AXIA RH — Diccionario único de variables
 
-Versión 1.2 · 30/11/2026 · Responsable: Cerebro de Axia RH (dueño de las variables de empresa, organigrama y alta). Aprobaciones provisionales hasta la revisión final del usuario.
+Versión 1.3 · 01/12/2026 · Responsable: Cerebro de Axia RH (dueño de las variables de empresa, organigrama y alta). Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.3 (01/12/2026, decisión del usuario):** con REPSE_LUGAR_TIPO = Cliente, CT_DOMICILIO (centro de adscripción) es obligatorio y el registro patronal sale siempre de él; CLIENTE_INSTALACION_REG_PATRONAL se sustituye por CLIENTE_INSTALACION_CENTRO (2.3); PERSONA_CENTRO_HISTORIAL guarda centro de adscripción y lugar de prestación (6).
 
 **Cambios de la v1.2 (30/11/2026, encargos de Axia NOMs):** CLIENTE_AVISO_PROPIO (1.4); PERSONA_CENTRO_HISTORIAL y CENTRO_PLANTILLA_NUM (6), y criterio de conteo de PLANTILLA_NUM; regla de empresas sin Axia RH (0). Registro de Axia RH, sección 2.
 
@@ -33,7 +35,7 @@ Versión 1.2 · 30/11/2026 · Responsable: Cerebro de Axia RH (dueño de las var
 | PATRON_RFC | Texto | 12 caracteres (moral) o 13 (física) | PAQ, RIT, PTU, M4, M6 |
 | PATRON_DOMICILIO | Texto por campos | Obligatoria; domicilio fiscal | PAQ, RIT, PER, M4 |
 | PATRON_ACTIVIDAD | Texto | Obligatoria | PAQ, RIT |
-| PATRON_REG_PATRONAL | Derivada (no se captura) | P1: CENTRO_REGISTRO_PATRONAL del centro de la persona (CT_DOMICILIO); con REPSE_LUGAR_TIPO = Cliente, CLIENTE_INSTALACION_REG_PATRONAL de la instalación | PAQ |
+| PATRON_REG_PATRONAL | Derivada (no se captura) | P1 (ajustada el 01/12/2026): CENTRO_REGISTRO_PATRONAL del centro de adscripción de la persona (CT_DOMICILIO), también con REPSE_LUGAR_TIPO = Cliente | PAQ |
 | PATRON_NACIONALIDAD, PATRON_EDAD, PATRON_SEXO, PATRON_ESTADO_CIVIL, PATRON_CURP | Texto / número | Solo persona física; mayor de edad; formato CURP | PAQ |
 | REP_NOMBRE | Texto | Obligatoria; puede haber más de un representante | Todos |
 | REP_CARACTER | Texto | Obligatoria | PAQ, PER, M4, M5 |
@@ -249,7 +251,7 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | CLIENTE_RFC | Texto | Formato RFC | PAQ |
 | CLIENTE_INSTALACION_DOMICILIO | Texto | Por instalación | PAQ, M4, M5 |
 | CLIENTE_INSTALACION_ZONA_SM | General · Zona Libre de la Frontera Norte | P3: por instalación; obligatoria, sin valor por omisión. Rige el salario mínimo de quien trabaja en esa instalación | PAQ, M5, M4 |
-| CLIENTE_INSTALACION_REG_PATRONAL | Selección de los CENTRO_REGISTRO_PATRONAL de la Empresa | P1: por instalación; obligatoria. Es el registro patronal de quien trabaja en esa instalación; la Empresa lo elige con su asesoría de seguridad social | PAQ |
+| CLIENTE_INSTALACION_CENTRO | Selección del catálogo de centros de la Empresa | Por instalación; obligatoria. Centro de adscripción que el sistema propone para quien trabaja en esa instalación (RH puede cambiarlo en el alta); sustituye a CLIENTE_INSTALACION_REG_PATRONAL (01/12/2026) | PAQ, RIT |
 | SERVICIO_CONTRATO_FECHA | Texto | Fecha y número del contrato de servicios | PAQ |
 | CLIENTE_ACTIVIDAD_REPSE | Texto | Actividad registrada que se presta | PAQ |
 | CLIENTE_DECLARACION_FECHA | Fecha | — | PAQ |
@@ -321,7 +323,7 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | PRUEBA_OPCION | No aplica · Periodo de prueba · Capacitación inicial | No se repite con la misma persona | PAQ, M4 |
 | PERFIL_MODALIDAD | Perfil de puesto · Lista de actividades | Precarga de la empresa | PAQ |
 | ACTIVIDADES_PRINCIPALES | Lista | 5 a 10; obligatoria con Lista de actividades | PAQ |
-| CT_DOMICILIO ⚑ | Selección del catálogo de centros | El centro de la persona; con REPSE_LUGAR_TIPO = Cliente no aplica | PAQ, todos (centro de la persona) |
+| CT_DOMICILIO ⚑ | Selección del catálogo de centros | Centro de adscripción de la persona; obligatorio siempre, también con REPSE_LUGAR_TIPO = Cliente (se propone CLIENTE_INSTALACION_CENTRO). Lo usan el RIT, sus constancias y el registro patronal | PAQ, RIT, todos (centro de la persona) |
 | CT_AMBITO, CT_OTROS ⚑ | Selección de centros | — | PAQ, M5 |
 | REPSE_APLICA | Sí/No | P7: «¿Es trabajador REPSE?»; visible solo con REPSE_EMPRESA = Sí. Activa el módulo R, el oficio de asignación (con Cliente) y la fila REPSE del Anexo 3 | PAQ, M5 |
 | REPSE_LUGAR_TIPO | Empresa · Cliente | Empresa; Cliente solo con instalaciones en el catálogo | PAQ, M5 |
@@ -394,8 +396,8 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | PERIODICIDADES_PAGO_EMPRESA / DIAS_PAGO_RESUMEN | Periodicidades usadas por los puestos | RIT | RIT, PER |
 | TELETRABAJO_ACTIVO / HIBRIDO_ACTIVO / DIAS_EN_CASA_ACTIVO / PORC_TIEMPO_DOMICILIO | Modalidad calculada | PAQ | PAQ, M5, M9, RIT |
 | PLANTILLA_NUM | Función por fecha de corte: personas con relación de trabajo vigente (FECHA_INICIO igual o anterior y sin BAJA_FECHA anterior), incluidas las suspendidas | Sistema | RIT, CYA, NOM (TRAMO504) |
-| CENTRO_PLANTILLA_NUM | El mismo conteo por centro del catálogo y por instalación del cliente REPSE, según el centro titular de PERSONA_CENTRO_HISTORIAL a la fecha de corte | Sistema | NOM (TRAMO030 y plantilla de la NOM-035) |
-| PERSONA_CENTRO_HISTORIAL | Por persona: fecha de efectos, centro de origen y de destino, tipo (Alta · Cambio · Reasignación temporal · Baja) y documento de origen | Alta, M5 y M4 | NOM, M9, todos |
+| CENTRO_PLANTILLA_NUM | El mismo conteo por centro del catálogo y por instalación del cliente REPSE, según el lugar de prestación titular de PERSONA_CENTRO_HISTORIAL a la fecha de corte (el RIT cuenta por centro de adscripción) | Sistema | NOM (TRAMO030 y plantilla de la NOM-035) |
+| PERSONA_CENTRO_HISTORIAL | Por persona: fecha de efectos, centro de adscripción y lugar de prestación (instalación del cliente, si aplica) de origen y de destino, tipo (Alta · Cambio · Reasignación temporal · Baja) y documento de origen | Alta, M5 y M4 | NOM, M9, RIT, todos |
 | RIT_ESTADO / RIT_DEPOSITADO / RIT_FECHA_DEPOSITO | Estado del RIT | RIT | PAQ, PER |
 | Versión de condiciones de la persona | PUESTO, PERFIL, JORNADA y PRESTACIONES vigentes de la persona | M5 | Todos |
 | BAJA_FECHA / BAJA_MOTIVO | Baja | M4 | Todos |
@@ -462,7 +464,7 @@ El usuario aprobó las diez propuestas. Cerebro las aplicó directamente; las co
 
 | # | Decisión | Dónde quedó aplicada |
 |---|---|---|
-| P1 | Registro patronal por centro: CENTRO_REGISTRO_PATRONAL es la fuente única. PATRON_REG_PATRONAL (carátula del contrato) es derivada: el registro del centro de la persona; con REPSE_LUGAR_TIPO = Cliente, el que la Empresa asignó a la instalación (CLIENTE_INSTALACION_REG_PATRONAL) | Diccionario 1.1, 2.1 y 2.3; variables del paquete; notas en PTU y RIT |
+| P1 | Registro patronal por centro: CENTRO_REGISTRO_PATRONAL es la fuente única. PATRON_REG_PATRONAL (carátula del contrato) es derivada: el registro del centro de la persona; (01/12/2026) también con REPSE_LUGAR_TIPO = Cliente, porque esa persona conserva su centro de adscripción; CLIENTE_INSTALACION_REG_PATRONAL se sustituye por CLIENTE_INSTALACION_CENTRO | Diccionario 1.1, 2.1 y 2.3; variables del paquete; notas en PTU y RIT |
 | P2 | COMPETENCIA es la única fuente del ámbito federal o local; AUTORIDAD_INSPECCION guarda solo el nombre de la autoridad | Diccionario 1.1; PTU (D-03); permisos (INC-1) |
 | P3 | Zona de salario mínimo por centro (CENTRO_ZONA_SM) y por instalación del cliente (CLIENTE_INSTALACION_ZONA_SM), sin valor por omisión | Diccionario 2.1, 2.3 y 4.2; variables del paquete (SALARIO_PERSONA) |
 | P4 | El salario base del puesto se llama PUESTO_SALARIO_BASE | Diccionario 3; variables del paquete (SALARIO_PERSONA) |
@@ -479,7 +481,7 @@ Además, INC-1 (permisos) usa SALARIO_PERSONA en lugar de SALARIO_DIARIO.
 
 ## 9. Variables eliminadas (no programar)
 
-SALARIO, SALARIO_LETRA, CENTAVOS y SALARIO_DIARIO como base de cálculo (sustituidas por SALARIO_PERSONA y SALARIO_PERSONA_LETRA) · PUEDE_SALIR · TELE_APTO · PRESTACIONES_SUPERIORES como variable de empresa · TIPO_PATRON · JEFE_INMEDIATO · TRIBUNAL_COMPETENTE · DIA_PAGO como dato de empresa (sigue como texto derivado por persona) · PERIODICIDAD_PAGO · MODULO_TELETRABAJO · MODULO_PAGO_DIAS_ESPERA · TRATAMIENTO_EXCEDENTE · ANEXO5 · ANEXO_COMITE, INTEGRANTES_COMITE, COMITE_PUESTO, COMITE_CARACTER · RIT_REVISION_FIJACION_MESES · ALERTA_PATRON_VENTANAS · BIOMETRICO_CONSENTIMIENTO · FALTAS_VENTANA_30 · RENUNCIA_*, RATIFICACION*, RECIBE_NOMBRE, RECIBE_CARGO, CONV_PENA_DIARIA · VAC_PROGRAMACION_EMPRESA_DIAS, VAC_VENTANA_PROGRAMACION_DIAS, VAC_AVISO_REPROGRAMACION_DIAS. El detalle de cada eliminación está en la sección de variables eliminadas de cada especificación.
+SALARIO, SALARIO_LETRA, CENTAVOS y SALARIO_DIARIO como base de cálculo (sustituidas por SALARIO_PERSONA y SALARIO_PERSONA_LETRA) · PUEDE_SALIR · TELE_APTO · PRESTACIONES_SUPERIORES como variable de empresa · TIPO_PATRON · JEFE_INMEDIATO · TRIBUNAL_COMPETENTE · DIA_PAGO como dato de empresa (sigue como texto derivado por persona) · PERIODICIDAD_PAGO · MODULO_TELETRABAJO · MODULO_PAGO_DIAS_ESPERA · TRATAMIENTO_EXCEDENTE · ANEXO5 · ANEXO_COMITE, INTEGRANTES_COMITE, COMITE_PUESTO, COMITE_CARACTER · RIT_REVISION_FIJACION_MESES · ALERTA_PATRON_VENTANAS · BIOMETRICO_CONSENTIMIENTO · CLIENTE_INSTALACION_REG_PATRONAL (sustituida por CLIENTE_INSTALACION_CENTRO) · MOD_ORIGEN, MOD_SOLICITUD_FECHA, MOD_MOTIVO (módulo 5; 01/12/2026) · FALTAS_VENTANA_30 · RENUNCIA_*, RATIFICACION*, RECIBE_NOMBRE, RECIBE_CARGO, CONV_PENA_DIARIA · VAC_PROGRAMACION_EMPRESA_DIAS, VAC_VENTANA_PROGRAMACION_DIAS, VAC_AVISO_REPROGRAMACION_DIAS. El detalle de cada eliminación está en la sección de variables eliminadas de cada especificación.
 
 ---
 
@@ -488,8 +490,9 @@ SALARIO, SALARIO_LETRA, CENTAVOS y SALARIO_DIARIO como base de cálculo (sustitu
 | Variable | Nivel | Tipo | Validación | Qué activa |
 |---|---|---|---|---|
 | PATRON_NOMBRE_COMERCIAL (nombre canónico del NOMBRE_COMERCIAL del RIT) | Empresa | Texto | Opcional | Dictamen y art. 1 del RIT |
-| PATRON_REG_PATRONAL (P1; cambia de capturada a derivada) | Derivada | Texto | Del centro de la persona o de la instalación del cliente | Carátula del contrato |
-| CLIENTE_INSTALACION_REG_PATRONAL (P1; nueva) | Catálogo de clientes REPSE, por instalación | Selección de los registros patronales de los centros de la Empresa | Obligatoria | PATRON_REG_PATRONAL de quien trabaja en la instalación |
+| PATRON_REG_PATRONAL (P1; derivada; ajustada el 01/12/2026) | Derivada | Texto | Del centro de adscripción | Carátula del contrato |
+| CLIENTE_INSTALACION_CENTRO (01/12/2026; sustituye a CLIENTE_INSTALACION_REG_PATRONAL) | Catálogo de clientes REPSE, por instalación | Selección del catálogo de centros | Obligatoria | Centro de adscripción propuesto en el alta; con él, registro patronal y RIT |
+| CT_DOMICILIO (01/12/2026; obligatorio también con REPSE) | Alta | Selección del catálogo de centros | Obligatoria siempre | Carátula (centro de trabajo), RIT, FR-1, FR-2 |
 | AUTORIDAD_INSPECCION (P2; cambia el contenido) | Empresa | Texto | Solo el nombre; sin valor por omisión | D-03 (PTU) e INC-1 (permisos) |
 | CENTRO_ZONA_SM (P3; nueva) | Catálogo de centros | General · Zona Libre de la Frontera Norte | Obligatoria, sin valor por omisión | Validación del salario mínimo; SALARIO_TOPADO |
 | CLIENTE_INSTALACION_ZONA_SM (P3; nueva) | Catálogo de clientes REPSE, por instalación | General · Zona Libre de la Frontera Norte | Obligatoria, sin valor por omisión | Validación del salario mínimo de quien trabaja en la instalación |

@@ -7,6 +7,8 @@ Fuente: «Modelo maestro — Reglamento Interior de Trabajo» (pestaña principa
 
 > **Nota de Cerebro (30/11/2026, decisión del usuario; encargo de Axia NOMs).** El art. 61 ya no fija plazo de conservación del expediente clínico: lo conserva el servicio médico que lo genera por el plazo de la norma sanitaria aplicable, y Recursos Humanos solo recibe y conserva el dictamen de aptitud y el resultado confirmado de las pruebas de alcohol y drogas. Texto nuevo abajo; se cierran el punto 61 de 11.2 y la verificación de 11.3. La conversación del RIT lo incorpora en su siguiente versión del maestro y no lo revierte.
 
+> **Nota de Cerebro (01/12/2026, decisiones del usuario; retroalimentación de la prueba del software).** (1) Las personas REPSE que prestan servicios en instalaciones de un cliente pertenecen a su centro de adscripción de la Empresa (`CT_DOMICILIO`, obligatorio): con él cuentan para el anexo de centros, FR-1, FR-2 y la validación 2.5; el art. 9 se ajustó. (2) El acta de integración de la CMRIT tiene vista previa como los demás documentos, y toda pantalla con varios documentos tiene el botón «Descargar todos» (0.1, reglas 9 y 10). La conversación del RIT lo incorpora en el maestro en su siguiente versión.
+
 ## Cambios respecto de la versión 1.6 (encargo 18 del mapa, 18/11/2026)
 
 Si la 1.6 ya se cargó, aplicar solo estos cambios.
@@ -140,6 +142,8 @@ Ni la 1.0 ni la 1.1 se cargaron al software; esta versión las sustituye complet
 6. **Sin candados por fecha:** ningún documento se bloquea porque su fecha (sesión, emisión, conformidad, firma) sea futura. El usuario puede capturar, guardar, generar, imprimir y marcar como firmado un documento fechado después de hoy; los documentos se preparan antes del acto. Guardar nunca se bloquea por validaciones: estas solo impiden emitir la versión definitiva (sin marca de agua). Se conservan las validaciones de orden entre fechas (por ejemplo, `CMRIT_FECHA` ≤ `FECHA_EMISION`).
 7. **Campos que dependen de una opción:** la pregunta de opción va primero y, si la ley no fija un valor, no tiene valor por omisión («Selecciona…»). Los campos que dependen de ella solo aparecen cuando aplican; si no aplican, no se piden ni se listan como faltantes. Ejemplos: `LACTARIO` = No oculta ubicación y equipamiento; `VAC_PROGRAMACION_MODO` = A solicitud oculta el mes del calendario.
 8. **Concordancia de número:** cuando un número vale 1, la palabra que lo acompaña se imprime en singular («1 año», «1 representante propietario»); con 2 o más, en plural. Las plantillas nunca imprimen «(s)» ni «(a)».
+9. **Vista previa** (Nota de Cerebro, 01/12/2026): todo documento que genera el sistema, incluido el acta de integración de la CMRIT, tiene vista previa en pantalla antes de generarse, con marca de agua «BORRADOR» mientras falten datos o validaciones.
+10. **Descargar todos** (Nota de Cerebro, 01/12/2026): toda pantalla que lista varios documentos (alta, baja, RIT, expediente, eventos) tiene, además del botón por documento, un botón «Descargar todos», que entrega un archivo ZIP con un PDF por documento, nombrado con el documento, la persona y la fecha.
 
 ---
 
@@ -253,7 +257,7 @@ Orden de impresión: dictamen, Reglamento, firmas, Anexo A (centros de trabajo, 
 | Filas de la tabla I (permisos legales) | No editables ni eliminables por el cliente |
 | Turnos del anexo de horarios: horas semanales ≤ jornada máxima legal vigente (tabla del sistema) | Bloqueo |
 | Con más de un centro: cada centro con nombre, domicilio, estado y registro patronal IMSS | Bloqueo (resaltar el centro incompleto, 0.1) |
-| Toda persona activa y todo turno pertenecen a un centro del catálogo de centros | Bloqueo |
+| Toda persona activa y todo turno pertenecen a un centro del catálogo de centros. Las personas REPSE que prestan servicios en un cliente pertenecen a su centro de adscripción (`CT_DOMICILIO`), no a la instalación del cliente (Nota de Cerebro, 01/12/2026) | Bloqueo |
 | CURP repetida entre los integrantes de la CMRIT o entre las personas del Anexo 1 del acta | Bloqueo |
 | Representante de las personas trabajadoras con clasificación Confianza en el organigrama | Bloqueo |
 | `RIT_ANTERIOR` = Sí sin `FECHA_DEPOSITO_RIT_ANTERIOR` | Bloqueo |
@@ -471,7 +475,7 @@ Artículo 9. Inicio y término de la jornada. La jornada inicia con el registro 
 Para las personas trabajadoras que prestan servicios especializados a clientes de la Empresa:
 
 1. Si su centro de trabajo es el de la Empresa, la jornada inicia y termina en el lugar que indique la orden de servicio del día, sea la Empresa o la instalación de un cliente.
-2. Si su centro de trabajo es la instalación de un cliente conforme al oficio de asignación, la jornada inicia y termina en ella.
+2. Si presta sus servicios en la instalación de un cliente conforme al oficio de asignación, la jornada inicia y termina en ella.
 3. El tiempo de traslado entre la Empresa y un cliente, o entre clientes, durante la jornada es tiempo de trabajo. Cada llegada a una instalación y cada salida de ella se registran en el sistema de registro de jornada.
 4. Si un traslado ordenado obliga a prolongar la jornada, el tiempo excedente se rige por los artículos 17 y 18 de este Reglamento.
 5. La Empresa cubre o reembolsa los gastos de los traslados que ordene durante la jornada, conforme a la política de viáticos y traslados.

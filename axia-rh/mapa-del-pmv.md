@@ -1,6 +1,6 @@
 # Axia RH — Mapa del PMV
 
-Actualizado: 30 de noviembre de 2026, después de los encargos de Axia NOMs del 30/11 (aplicados directamente por Cerebro); antes, 21 de noviembre de 2026, después de las decisiones P1 a P10 del diccionario único (aplicadas directamente por Cerebro), de los cortes del kit de PTU, del módulo 4, de permisos y licencias, de vacaciones y aguinaldo, del módulo 9, de los módulos 6 y 8, del paquete de contratación y de firma electrónica (21/11), de los cortes del paquete de contratación, del módulo 5 y del módulo 9 (20/11), de los cortes de firma electrónica y del RIT (18/11) y de permisos y licencias, vacaciones y aguinaldo, RIT y paquete de contratación (17/11) · Coordinación: «Cerebro»
+Actualizado: 1 de diciembre de 2026, después de la retroalimentación de la prueba del software (aplicada por Cerebro); antes, 30 de noviembre de 2026, después de los encargos de Axia NOMs del 30/11 (aplicados directamente por Cerebro); antes, 21 de noviembre de 2026, después de las decisiones P1 a P10 del diccionario único (aplicadas directamente por Cerebro), de los cortes del kit de PTU, del módulo 4, de permisos y licencias, de vacaciones y aguinaldo, del módulo 9, de los módulos 6 y 8, del paquete de contratación y de firma electrónica (21/11), de los cortes del paquete de contratación, del módulo 5 y del módulo 9 (20/11), de los cortes de firma electrónica y del RIT (18/11) y de permisos y licencias, vacaciones y aguinaldo, RIT y paquete de contratación (17/11) · Coordinación: «Cerebro»
 
 Este documento muestra qué necesita cada módulo del PMV, qué ya existe, qué falta, qué choca entre conversaciones y qué debe hacer cada una. Complementa al «AXIARH - Registro de decisiones», que guarda las decisiones.
 
@@ -440,6 +440,12 @@ Cada conversación lee aquí lo que le toca cuando el usuario le dice «revisa e
 5. **Cumplido (v1.1, 8.4).** (21/11, del módulo 4; aprobado por el usuario el 21/11, registro 4.14) Sin aviso del módulo 4: los conceptos pendientes que el finiquito precarga en «Otros devengados» siguen como pendientes en el módulo 9. Para evitar el doble pago dentro de este mismo módulo, una persona con baja no se exporta en periodos posteriores a BAJA_FECHA y sus pendientes quedan con la etiqueta «Revisar en el finiquito», sin entrar a la salida a nómina. Si la conversación lo ve inviable, proponer otra solución sin pedir datos al módulo 4.
 1. (17/11, del módulo 5) La jornada esperada se toma de la versión de condiciones de cada persona y de las constancias MOD-5 vigentes.
 2. (18/11, del paquete) El catálogo de jornadas ya no indica si la persona puede salir durante el descanso (PUEDE_SALIR eliminada); con descanso rotativo, DIAS_TRABAJO_SEMANA sin tabla de días y el art. 69 solo se valida con descanso fijo.
+
+**Retroalimentación de la prueba del software (01/12/2026), aplicada por Cerebro**
+- **Paquete de contratación (texto completo y variables, proyecto y GitHub):** trabajadores REPSE en el cliente con centro de adscripción y lugar de prestación; carátula, M-R.3, reglas y validaciones ajustadas. No revertirlo.
+- **RIT (GitHub y proyecto):** art. 9, validación 2.5, vista previa del acta de la CMRIT y «Descargar todos» (0.1, reglas 9 y 10). Pasarlo al maestro en la siguiente versión.
+- **Módulo 5 (GitHub):** sin MOD_ORIGEN; casilla MOD_READAPTACION; módulo de centro de MOD-1 con adscripción y lugar de prestación. Incorporarlo en la siguiente versión.
+- **Todas las especificaciones:** vista previa y «Descargar todos» son reglas de pantalla de todo el sistema (registro 5.0; PROGRAMACION.md).
 
 **Encargos recibidos de Axia NOMs (30/11/2026; `axia-noms/encargos-para-axia-rh.md`), aplicados por Cerebro**
 - **Módulo 5:** PERSONA_CENTRO_HISTORIAL al quedar Vigente cada cambio de centro, reasignación REPSE o reasignación temporal (nota de Cerebro en GitHub, secciones 5 y 9). Incorporarlo en la siguiente versión.
