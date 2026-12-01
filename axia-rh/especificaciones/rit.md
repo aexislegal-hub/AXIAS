@@ -1,13 +1,21 @@
 # AXIA RH — MÓDULO 2: REGLAMENTO INTERIOR DE TRABAJO Y FORMATOS DISCIPLINARIOS
 
-Especificación para programación · Versión 1.7 · 18/11/2026
+Especificación para programación · Versión 1.8 · 01/12/2026 (segunda corrida; la 1.7 es del 18/11/2026)
 Fuente: «Modelo maestro — Reglamento Interior de Trabajo» (pestaña principal, rev. 1388, y pestaña «Formatos», rev. 39), «Modelo maestro — Acta de integración de la CMRIT» (rev. 36), «AXIARH - Registro de decisiones» (actualizado al 02/11/2026), «Corte - RIT» y «Corte - Módulo de permisos y licencias» y «Corte - Firma electrónica» (12/11/2026), y encargos del mapa del 13/11/2026.
 
 > **Nota de Cerebro (21/11/2026, decisiones P1 a P10 del diccionario único, aplicadas por Cerebro con autorización del usuario).** `MOD_PRUEBA` es una pregunta de la configuración de la empresa, no un dato del paquete (decisión P6). `REGISTRO_PATRONAL` es el `CENTRO_REGISTRO_PATRONAL` del catálogo de centros (decisión P1). Los textos del RIT no cambian.
 
-> **Nota de Cerebro (30/11/2026, decisión del usuario; encargo de Axia NOMs).** El art. 61 ya no fija plazo de conservación del expediente clínico: lo conserva el servicio médico que lo genera por el plazo de la norma sanitaria aplicable, y Recursos Humanos solo recibe y conserva el dictamen de aptitud y el resultado confirmado de las pruebas de alcohol y drogas. Texto nuevo abajo; se cierran el punto 61 de 11.2 y la verificación de 11.3. La conversación del RIT lo incorpora en su siguiente versión del maestro y no lo revierte.
+## Cambios respecto de la versión 1.7 (segunda corrida, 01/12/2026)
 
-> **Nota de Cerebro (01/12/2026, decisiones del usuario; retroalimentación de la prueba del software).** (1) Las personas REPSE que prestan servicios en instalaciones de un cliente pertenecen a su centro de adscripción de la Empresa (`CT_DOMICILIO`, obligatorio): con él cuentan para el anexo de centros, FR-1, FR-2 y la validación 2.5; el art. 9 se ajustó. (2) El acta de integración de la CMRIT tiene vista previa como los demás documentos, y toda pantalla con varios documentos tiene el botón «Descargar todos» (0.1, reglas 9 y 10). La conversación del RIT lo incorpora en el maestro en su siguiente versión.
+La 1.7 ya se corrió en el software (primera corrida de los módulos 1 a 5). Aplicar solo estos cambios.
+
+| # | Sección | Cambio |
+| --- | --- | --- |
+| 1 | 0.1, reglas 9 y 10 (nuevas) | **Vista previa** de todo documento antes de generarse, con marca de agua «BORRADOR» mientras falten datos; en la primera corrida faltaba en el acta de integración de la CMRIT (6.9). **«Descargar todos»**: toda pantalla con varios documentos tiene, además del botón por documento, uno que entrega un ZIP con un PDF por documento |
+| 2 | 2.5; 6.1, art. 9 | **Trabajadores REPSE en instalaciones del cliente:** pertenecen a su centro de adscripción de la Empresa (`CT_DOMICILIO`, obligatorio desde el 01/12/2026), con el que cuentan para el anexo de centros, FR-1, FR-2 y la validación «toda persona activa pertenece a un centro». En la primera corrida el RIT no los reconocía. Art. 9, punto 2: «Si presta sus servicios en la instalación de un cliente…» |
+| 3 | 6.1, art. 61; 8.4; 11.2; 11.3 | Art. 61 sin plazo propio: el expediente clínico lo conserva el servicio médico que lo genera por el plazo de la norma sanitaria; Recursos Humanos solo recibe y conserva el dictamen de aptitud y el resultado confirmado de las pruebas de alcohol y drogas (decisión del usuario del 30/11/2026) |
+| 4 | 0, «Impresión» | El PDF se genera con la impresión del navegador, como ya está programado (decisión del 22/11/2026). Solo cambia el texto de la especificación |
+| 5 | 8.1, PLANTILLA_NUM | Se calcula como dice el diccionario único v1.3: relación de trabajo vigente a la fecha, incluidas las personas suspendidas; en el RIT, por centro de adscripción |
 
 ## Cambios respecto de la versión 1.6 (encargo 18 del mapa, 18/11/2026)
 

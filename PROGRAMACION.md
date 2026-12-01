@@ -14,6 +14,7 @@ Este repositorio contiene el diseño de Axia RH: las decisiones, el estado de ca
 ## Reglas de lectura
 
 - **La especificación manda** sobre el registro y el mapa en el detalle de programación. Si hay contradicción entre documentos, no se elige uno: se reporta a AEXIS.
+- **Corridas.** Cuando un grupo de módulos ya se corrió y hay observaciones, Cerebro prepara un archivo `corrida-N-…` en `axia-rh/especificaciones/` con lo que hay que cargar en la siguiente corrida. Si existe, se empieza por él.
 - **Versiones.** Cada especificación trae una tabla de cambios respecto de la versión anterior. Si una versión anterior ya está cargada en el software, basta aplicar esa tabla. Ante cualquier duda, rige el texto completo.
 - **Índice.** Si el índice indica que la versión vigente todavía no está copiada en el repositorio, hay que pedirla a AEXIS antes de programar ese módulo.
 - **Textos de los documentos.** Se programan tal como están: las marcas `{{…}}` y `[SI …]` nunca se imprimen, y no se corrige la redacción jurídica.

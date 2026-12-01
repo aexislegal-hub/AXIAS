@@ -1,7 +1,19 @@
 # AXIA RH — MÓDULO 5: MODIFICACIÓN DE CONDICIONES DE TRABAJO
 
-Especificación para programación · Versión 1.1 · 20/11/2026
+Especificación para programación · Versión 1.2 · 01/12/2026 (segunda corrida; la 1.1 es del 20/11/2026)
 Fuente: «AXIARH - Módulo 5 - Textos y reglas (borrador)», tercera versión, «Corte - Módulo 5» y encargos del mapa del PMV del 18/11/2026. El usuario dio por terminado el modelo maestro el 15/11/2026; sus aprobaciones siguen siendo provisionales hasta la revisión final.
+
+## Cambios respecto de la versión 1.1 (segunda corrida, 01/12/2026)
+
+La 1.1 ya se corrió en el software (primera corrida de los módulos 1 a 5). Aplicar solo estos cambios.
+
+| # | Sección | Cambio |
+| --- | --- | --- |
+| 1 | 2; 3.1, paso 4; 11.1, antecedente II; 12.2; 12.3 | **Sin «Origen»** (decisión del usuario): se elimina `MOD_ORIGEN` con `MOD_SOLICITUD_FECHA` y `MOD_MOTIVO`; el cambio simplemente se pacta y el antecedente II dice «Las partes acordaron los cambios que este convenio formaliza». Quedan dos variantes automáticas: lote del catálogo (`MOD_LOTE_CATALOGO`, calculada) y readaptación por riesgo de trabajo (`MOD_READAPTACION`, casilla que solo aparece con `INCAPACIDAD_PARCIAL` = Sí) |
+| 2 | 11.1, módulo de centro | Trabajadores REPSE: el convenio imprime el centro de adscripción (`CT_DOMICILIO`) y el lugar de prestación en la instalación del cliente, con el oficio de asignación |
+| 3 | 5; 9 | Historial de centro: cada cambio de centro, reasignación REPSE o reasignación temporal que queda Vigente escribe en `PERSONA_CENTRO_HISTORIAL` (fecha de efectos, centro de adscripción y lugar de prestación de origen y de destino, tipo y documento). La reasignación temporal no cambia el centro titular. Lo leen Axia NOMs y las demás líneas |
+| 4 | 3 (todas las pantallas) | Vista previa de cada documento antes de generarlo y botón «Descargar todos» (ZIP con un PDF por documento) |
+| 5 | 0 | El PDF se genera con la impresión del navegador, como ya está programado. Solo cambia el texto |
 
 ## Cambios respecto de la versión 1.0
 
@@ -15,10 +27,6 @@ La 1.0 no se ha corrido en el software; esta versión la sustituye completa. Si 
 | 4 | 11.1, cláusula de ascenso | Corrección de redacción: «regresará a su puesto de {{PUESTO_ANTERIOR}} al día siguiente de esa comunicación» |
 | 5 | 13 | Estado de los encargos actualizado con el registro del 20/11/2026 (versionado, SALARIO_PERSONA, ACTUALIZACION_ANUAL_MES, TELE_AVISO_DIAS, cláusula 1.4, INCAPACIDAD_PARCIAL, firma electrónica v1.4) |
 | 6 | 15 | Caso de prueba 14: reubicación en D4 |
-
-> **Nota de Cerebro (01/12/2026, decisiones del usuario).** (1) Se elimina el campo «Origen» (`MOD_ORIGEN`): el cambio simplemente se pacta. El antecedente II de MOD-1 tiene texto neutro; solo conserva variantes automáticas para el lote del catálogo y para la readaptación, que se marca con una casilla que solo aparece si la persona tiene `INCAPACIDAD_PARCIAL` = Sí. Se eliminan `MOD_SOLICITUD_FECHA` y `MOD_MOTIVO`. (2) Con REPSE, el módulo de centro de MOD-1 imprime el centro de adscripción y el lugar de prestación en el cliente. La conversación del módulo 5 lo incorpora en su siguiente versión.
-
-> **Nota de Cerebro (30/11/2026, encargo de Axia NOMs).** Cada evento que cambia el centro de la persona (MOD-1 o MOD-2 de centro, MOD-4 de reasignación REPSE y MOD-5 de reasignación temporal a otro centro) escribe un registro en PERSONA_CENTRO_HISTORIAL cuando queda Vigente, con fecha de efectos, centro de origen y de destino, tipo y documento de origen (secciones 5 y 9). La conversación del módulo 5 lo incorpora en su siguiente versión.
 
 **Alcance:** la pantalla de eventos «Modificar condiciones» y el proceso de cambios del catálogo. Determina el instrumento de cada cambio, genera los documentos, controla su firma y sus efectos, mantiene la versión de condiciones de cada persona y alerta a nómina, IMSS, consultoría y los demás módulos. No genera el aviso de sustitución patronal (MOD-6, prioridad C) ni la nueva versión del perfil de puesto (documento del kit; este módulo solo la dispara).
 
@@ -523,7 +531,7 @@ La Persona Trabajadora hace constar, en la fecha de este registro, lo siguiente:
 
 ### 12.3 Eliminadas (no programar)
 
-`MOD3_DESCRIPCION`, `MOD_INCONFORMIDAD_LIMITE`, `MOD_INCONFORMIDAD_FECHA`, `MOD_INCONFORMIDAD_TEXTO`, `MOD_INCONFORMIDAD_DECISION`, `MOD_INCONFORMIDAD_RESPUESTA`, `MOD_REDUCCION_CONTRAPRESTACION` y los documentos MOD-3 y MOD-1R. No existe el botón «Manifestar inconformidad».
+`MOD3_DESCRIPCION`, `MOD_INCONFORMIDAD_LIMITE`, `MOD_INCONFORMIDAD_FECHA`, `MOD_INCONFORMIDAD_TEXTO`, `MOD_INCONFORMIDAD_DECISION`, `MOD_INCONFORMIDAD_RESPUESTA`, `MOD_REDUCCION_CONTRAPRESTACION` y los documentos MOD-3 y MOD-1R. No existe el botón «Manifestar inconformidad». Desde la v1.2: `MOD_ORIGEN`, `MOD_SOLICITUD_FECHA` y `MOD_MOTIVO`.
 
 ---
 

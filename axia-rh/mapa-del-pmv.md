@@ -441,6 +441,8 @@ Cada conversación lee aquí lo que le toca cuando el usuario le dice «revisa e
 1. (17/11, del módulo 5) La jornada esperada se toma de la versión de condiciones de cada persona y de las constancias MOD-5 vigentes.
 2. (18/11, del paquete) El catálogo de jornadas ya no indica si la persona puede salir durante el descanso (PUEDE_SALIR eliminada); con descanso rotativo, DIAS_TRABAJO_SEMANA sin tabla de días y el art. 69 solo se valida con descanso fijo.
 
+**Primera corrida de los módulos 1 a 5: hecha (observaciones del usuario del 01/12/2026). Segunda corrida: lista para cargar** con `axia-rh/especificaciones/corrida-2-modulos-1-a-5.md` (paquete corte del 01/12, RIT v1.8, módulo 5 v1.2, PTU v1.2 y módulo 4 v1.5 sin cambios de texto).
+
 **Retroalimentación de la prueba del software (01/12/2026), aplicada por Cerebro**
 - **Paquete de contratación (texto completo y variables, proyecto y GitHub):** trabajadores REPSE en el cliente con centro de adscripción y lugar de prestación; carátula, M-R.3, reglas y validaciones ajustadas. No revertirlo.
 - **RIT (GitHub y proyecto):** art. 9, validación 2.5, vista previa del acta de la CMRIT y «Descargar todos» (0.1, reglas 9 y 10). Pasarlo al maestro en la siguiente versión.
