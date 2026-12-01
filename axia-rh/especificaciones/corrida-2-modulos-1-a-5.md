@@ -30,7 +30,7 @@ Preparado por Cerebro el 01/12/2026. Los módulos 1 a 5 ya se corrieron una vez 
 | `PLANTILLA_NUM` y `CENTRO_PLANTILLA_NUM` (calculadas) | Conteo a una fecha: relación vigente, incluidas las suspendidas. El RIT cuenta por centro de adscripción; Axia NOMs, por lugar de prestación |
 | `MOD_ORIGEN`, `MOD_SOLICITUD_FECHA`, `MOD_MOTIVO` (módulo 5) | Eliminadas. Nuevas: `MOD_READAPTACION` (casilla) y `MOD_LOTE_CATALOGO` (calculada) |
 | `SINDICATO_REPRESENTANTE` (empresa) | Nueva, solo con `SINDICATO` = Sí; junto con `SINDICATO_NOMBRE`, se captura una vez en la empresa (el evento de PTU ya no los pide) |
-| `AUTORIDAD_INSPECCION` (empresa) | Sin cambio en pantalla; el kit de PTU ya no la usa (D-03 dice «Inspector del Trabajo competente»); queda para INC-1 |
+| `AUTORIDAD_INSPECCION` (empresa) | **Se elimina de la pantalla de la empresa** (decisión del usuario, 01/12/2026): el kit de PTU (D-03) dice «Inspector del Trabajo competente» y el aviso de accidente INC-1 (módulo de permisos) dice «la Inspección del Trabajo competente», con texto fijo |
 | `PORCENTAJE_PTU` (parámetros) | Se carga aprobado en 10 % (kit de PTU, Anexo B) |
 
 No son de esta corrida, pero ya están decididas (registro, sección 2): empresas que existen en la plataforma sin Axia RH, acceso por producto contratado y `CLIENTE_AVISO_PROPIO` (Axia NOMs). Las designaciones NOM030-D1 a D3 de la especificación de firma electrónica tampoco son de esta corrida.

@@ -20,6 +20,7 @@ Fuente: «AXIARH — Módulo de permisos y licencias (diseño)» (https://claude
 | 1.8 | 17/11/2026 | D4 con reubicación aceptada (MOD-5) sustituye a la suspensión mientras dure (decisión del usuario) |
 | 1.9 | 21/11/2026 | Encargos 7 y 8 del mapa del 20/11: faltas «por confirmar» y «confirmadas» del módulo 9; D1 y D5 como datos sensibles (decisión 32) |
 | 1.9 (nota de Cerebro) | 21/11/2026 | INC-1 toma el salario de `SALARIO_PERSONA` (se elimina `SALARIO_DIARIO`) y `AUTORIDAD_INSPECCION` guarda solo el nombre de la autoridad (decisión P2 del diccionario único). Aplicado por Cerebro con autorización del usuario |
+| 1.9 (nota de Cerebro) | 01/12/2026 | INC-1 se dirige a «la Inspección del Trabajo competente», con texto fijo; se elimina `AUTORIDAD_INSPECCION` de la configuración de la empresa (decisión del usuario, con el mismo criterio del kit de PTU: la autoridad varía por rama y por estado del centro). Aplicado por Cerebro; pasarlo al maestro en la siguiente versión |
 
 ---
 
@@ -345,7 +346,6 @@ Del RIT: `PERSONA_JEFATURA` (jefatura inmediata, tomada del organigrama; el regi
 | ALERTA_PATRON_FALTAS | E | Entero | Por omisión 6 | Sección 9 |
 | ALERTA_PATRON_RECURRENCIA | E | Entero | ≤ periodos de 30 días en la ventana; por omisión 4 | Sección 9 |
 | ALERTA_PATRON_ADYACENCIA_PCT | E | Porcentaje | 1 a 100; por omisión 50 | Sección 9 |
-| AUTORIDAD_INSPECCION | E | Texto (solo el nombre de la autoridad; el ámbito sale de `COMPETENCIA`) | Diccionario único, 1.1 (decisión P2); sin valor por omisión | INC-1 |
 | AGUINALDO_COMPUTA | E (global; la administra el módulo de vacaciones y aguinaldo) | Tabla: tipo de evento, Sí/No | Valores de la sección 10.1; B3 por omisión No | Aguinaldo |
 | PARAMETROS_LEGALES_PERMISOS | E (global) | Tabla con vigencia: días de paternidad, semanas de maternidad y adopción, meses de lactancia, plazo de suspensión por falta de documentos, plazo de comisión permanente | Solo se activan aprobados | Validaciones y alertas |
 | EVENTO_FOLIO | S | Texto | Único por empresa | Todos |
@@ -417,7 +417,7 @@ Del RIT: `PERSONA_JEFATURA` (jefatura inmediata, tomada del organigrama; el regi
 
 ### 14.3 Eliminadas (no programar)
 
-`ALERTA_PATRON_VENTANAS` (sustituida por los tres indicadores de la sección 9). `TRIBUNAL_COMPETENTE` (decisión del 12/11/2026: INC-1 menciona al Tribunal laboral competente con texto fijo). `JEFE_INMEDIATO` (se usa `PERSONA_JEFATURA`).
+`ALERTA_PATRON_VENTANAS` (sustituida por los tres indicadores de la sección 9). `TRIBUNAL_COMPETENTE` (decisión del 12/11/2026: INC-1 menciona al Tribunal laboral competente con texto fijo). `JEFE_INMEDIATO` (se usa `PERSONA_JEFATURA`). `AUTORIDAD_INSPECCION` (01/12/2026: INC-1 menciona a la Inspección del Trabajo competente con texto fijo).
 
 ---
 
@@ -610,7 +610,7 @@ II. La Empresa accede a la solicitud de forma voluntaria. La licencia no deriva 
 
 Se genera en el evento C2 cuando el riesgo es un accidente, y de inmediato si la persona fallece. Lo firma el representante de la Empresa; la Persona Trabajadora no firma. No lleva el bloque de datos de la persona de las reglas comunes: sus datos van en el cuerpo.
 
-**Destinatarios:** la Secretaría del Trabajo y Previsión Social, {{AUTORIDAD_INSPECCION}} y el Tribunal laboral competente.
+**Destinatarios:** la Secretaría del Trabajo y Previsión Social, la Inspección del Trabajo competente y el Tribunal laboral competente.
 
 {{PATRON_RAZON_SOCIAL}}, por conducto de {{REP_NOMBRE}}, en su carácter de {{REP_CARACTER}}, da aviso del accidente de trabajo siguiente:
 
@@ -628,7 +628,7 @@ Este aviso se presenta para cumplir la obligación legal de informar. No implica
 
 {{LUGAR_FIRMA}}, a {{FECHA_FIRMA}}. — {{REP_NOMBRE}}, {{REP_CARACTER}}.
 
-**Notas para programación.** Plazo: 72 horas desde el accidente; alerta inmediata y crítica a las 48 horas. Con fallecimiento, el aviso se da en cuanto se conoce. RT_HECHOS debe ser sucinto y sin juicios sobre la culpa. RT_POSIBLES_BENEFICIARIOS se precarga de la designación de beneficiarios, editable, con la leyenda de que no prejuzga quién tiene derecho. AUTORIDAD_INSPECCION es solo el nombre de la autoridad; el ámbito sale de COMPETENCIA (diccionario único, decisión P2); el Tribunal laboral competente va con texto fijo, sin variable (art. 504, fr. V LFT). El sistema guarda el acuse de cada autoridad.
+**Notas para programación.** Plazo: 72 horas desde el accidente; alerta inmediata y crítica a las 48 horas. Con fallecimiento, el aviso se da en cuanto se conoce. RT_HECHOS debe ser sucinto y sin juicios sobre la culpa. RT_POSIBLES_BENEFICIARIOS se precarga de la designación de beneficiarios, editable, con la leyenda de que no prejuzga quién tiene derecho. La Inspección del Trabajo y el Tribunal laboral competentes van con texto fijo, sin variable (art. 504, fr. V LFT); el sistema no pregunta cuál es la autoridad (decisión del usuario, 01/12/2026). El sistema guarda el acuse de cada autoridad.
 
 ### 17.7 INC-2. Solicitud de transferencia de semanas prenatales
 

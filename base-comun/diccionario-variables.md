@@ -2,7 +2,7 @@
 
 Versión 1.4 · 01/12/2026 · Responsable: Cerebro de Axia RH (dueño de las variables de empresa, organigrama y alta). Aprobaciones provisionales hasta la revisión final del usuario.
 
-**Cambios de la v1.4 (01/12/2026, corte del kit de PTU, actualización 6):** SINDICATO_REPRESENTANTE nueva en la empresa (1.8, junto a SINDICATO_NOMBRE); SINDICATO_NOMBRE ya no se precarga en el evento, se captura una vez en la empresa; AUTORIDAD_INSPECCION ya no la usa el kit de PTU (D-03 remite al «Inspector del Trabajo competente») y queda solo para INC-1; PORCENTAJE_PTU se carga aprobado en 10 %.
+**Cambios de la v1.4 (01/12/2026, corte del kit de PTU, actualización 6):** SINDICATO_REPRESENTANTE nueva en la empresa (1.8, junto a SINDICATO_NOMBRE); SINDICATO_NOMBRE ya no se precarga en el evento, se captura una vez en la empresa; AUTORIDAD_INSPECCION se elimina (decisión del usuario): el kit de PTU (D-03) y el aviso INC-1 remiten a la autoridad de inspección competente con texto fijo; PORCENTAJE_PTU se carga aprobado en 10 %.
 
 **Cambios de la v1.3 (01/12/2026, decisión del usuario):** con REPSE_LUGAR_TIPO = Cliente, CT_DOMICILIO (centro de adscripción) es obligatorio y el registro patronal sale siempre de él; CLIENTE_INSTALACION_REG_PATRONAL se sustituye por CLIENTE_INSTALACION_CENTRO (2.3); PERSONA_CENTRO_HISTORIAL guarda centro de adscripción y lugar de prestación (6).
 
@@ -43,7 +43,6 @@ Versión 1.4 · 01/12/2026 · Responsable: Cerebro de Axia RH (dueño de las var
 | REP_CARACTER | Texto | Obligatoria | PAQ, PER, M4, M5 |
 | REP_EFIRMA_RFC, REP_EFIRMA_VIGENCIA | Texto / fecha | Se leen del certificado (.cer) del representante; alerta 30 días antes del vencimiento | FIR |
 | COMPETENCIA | Federal · Local | Obligatoria; según la actividad de la Empresa. P2: única fuente del ámbito federal o local | PAQ, PTU, PER |
-| AUTORIDAD_INSPECCION | Texto | P2: solo el nombre de la autoridad de inspección; sin valor por omisión; la pantalla muestra COMPETENCIA junto al campo para que el nombre corresponda al ámbito; vacía, INC-1 imprime el marcador visible. (01/12/2026) El kit de PTU ya no la usa | PER (INC-1) |
 | RH_RESPONSABLE_NOMBRE | Texto | — | RIT (FD-1, FR-2) |
 | RESCISION_RESPONSABLE | Puesto | No se imprime | RIT |
 
@@ -468,7 +467,7 @@ El usuario aprobó las diez propuestas. Cerebro las aplicó directamente; las co
 | # | Decisión | Dónde quedó aplicada |
 |---|---|---|
 | P1 | Registro patronal por centro: CENTRO_REGISTRO_PATRONAL es la fuente única. PATRON_REG_PATRONAL (carátula del contrato) es derivada: el registro del centro de la persona; (01/12/2026) también con REPSE_LUGAR_TIPO = Cliente, porque esa persona conserva su centro de adscripción; CLIENTE_INSTALACION_REG_PATRONAL se sustituye por CLIENTE_INSTALACION_CENTRO | Diccionario 1.1, 2.1 y 2.3; variables del paquete; notas en PTU y RIT |
-| P2 | COMPETENCIA es la única fuente del ámbito federal o local; AUTORIDAD_INSPECCION guarda solo el nombre de la autoridad | Diccionario 1.1; permisos (INC-1); PTU (D-03) hasta el 01/12/2026 |
+| P2 | COMPETENCIA es la única fuente del ámbito federal o local; AUTORIDAD_INSPECCION guarda solo el nombre de la autoridad. (01/12/2026) AUTORIDAD_INSPECCION eliminada: PTU e INC-1 usan texto fijo | Diccionario 1.1; permisos (INC-1) y PTU (D-03), sin la variable desde el 01/12/2026 |
 | P3 | Zona de salario mínimo por centro (CENTRO_ZONA_SM) y por instalación del cliente (CLIENTE_INSTALACION_ZONA_SM), sin valor por omisión | Diccionario 2.1, 2.3 y 4.2; variables del paquete (SALARIO_PERSONA) |
 | P4 | El salario base del puesto se llama PUESTO_SALARIO_BASE | Diccionario 3; variables del paquete (SALARIO_PERSONA) |
 | P5 | La cláusula de propiedad intelectual se imprime con PI_ACTIVAR = Sí y PUESTO_PI con filas | Diccionario 1.5 y 3; variables del paquete (columna «Activa»). Texto completo del paquete (cláusula décima quinta), aplicado por Cerebro el 22/11/2026 |
@@ -484,7 +483,7 @@ Además, INC-1 (permisos) usa SALARIO_PERSONA en lugar de SALARIO_DIARIO.
 
 ## 9. Variables eliminadas (no programar)
 
-SALARIO, SALARIO_LETRA, CENTAVOS y SALARIO_DIARIO como base de cálculo (sustituidas por SALARIO_PERSONA y SALARIO_PERSONA_LETRA) · PUEDE_SALIR · TELE_APTO · PRESTACIONES_SUPERIORES como variable de empresa · TIPO_PATRON · JEFE_INMEDIATO · TRIBUNAL_COMPETENTE · DIA_PAGO como dato de empresa (sigue como texto derivado por persona) · PERIODICIDAD_PAGO · MODULO_TELETRABAJO · MODULO_PAGO_DIAS_ESPERA · TRATAMIENTO_EXCEDENTE · ANEXO5 · ANEXO_COMITE, INTEGRANTES_COMITE, COMITE_PUESTO, COMITE_CARACTER · RIT_REVISION_FIJACION_MESES · ALERTA_PATRON_VENTANAS · BIOMETRICO_CONSENTIMIENTO · CLIENTE_INSTALACION_REG_PATRONAL (sustituida por CLIENTE_INSTALACION_CENTRO) · MOD_ORIGEN, MOD_SOLICITUD_FECHA, MOD_MOTIVO (módulo 5; 01/12/2026) · FALTAS_VENTANA_30 · RENUNCIA_*, RATIFICACION*, RECIBE_NOMBRE, RECIBE_CARGO, CONV_PENA_DIARIA · VAC_PROGRAMACION_EMPRESA_DIAS, VAC_VENTANA_PROGRAMACION_DIAS, VAC_AVISO_REPROGRAMACION_DIAS. El detalle de cada eliminación está en la sección de variables eliminadas de cada especificación.
+SALARIO, SALARIO_LETRA, CENTAVOS y SALARIO_DIARIO como base de cálculo (sustituidas por SALARIO_PERSONA y SALARIO_PERSONA_LETRA) · PUEDE_SALIR · TELE_APTO · PRESTACIONES_SUPERIORES como variable de empresa · TIPO_PATRON · JEFE_INMEDIATO · TRIBUNAL_COMPETENTE · DIA_PAGO como dato de empresa (sigue como texto derivado por persona) · PERIODICIDAD_PAGO · MODULO_TELETRABAJO · MODULO_PAGO_DIAS_ESPERA · TRATAMIENTO_EXCEDENTE · ANEXO5 · ANEXO_COMITE, INTEGRANTES_COMITE, COMITE_PUESTO, COMITE_CARACTER · RIT_REVISION_FIJACION_MESES · ALERTA_PATRON_VENTANAS · BIOMETRICO_CONSENTIMIENTO · CLIENTE_INSTALACION_REG_PATRONAL (sustituida por CLIENTE_INSTALACION_CENTRO) · AUTORIDAD_INSPECCION (01/12/2026; texto fijo en D-03 de PTU e INC-1) · MOD_ORIGEN, MOD_SOLICITUD_FECHA, MOD_MOTIVO (módulo 5; 01/12/2026) · FALTAS_VENTANA_30 · RENUNCIA_*, RATIFICACION*, RECIBE_NOMBRE, RECIBE_CARGO, CONV_PENA_DIARIA · VAC_PROGRAMACION_EMPRESA_DIAS, VAC_VENTANA_PROGRAMACION_DIAS, VAC_AVISO_REPROGRAMACION_DIAS. El detalle de cada eliminación está en la sección de variables eliminadas de cada especificación.
 
 ---
 
@@ -496,7 +495,7 @@ SALARIO, SALARIO_LETRA, CENTAVOS y SALARIO_DIARIO como base de cálculo (sustitu
 | PATRON_REG_PATRONAL (P1; derivada; ajustada el 01/12/2026) | Derivada | Texto | Del centro de adscripción | Carátula del contrato |
 | CLIENTE_INSTALACION_CENTRO (01/12/2026; sustituye a CLIENTE_INSTALACION_REG_PATRONAL) | Catálogo de clientes REPSE, por instalación | Selección del catálogo de centros | Obligatoria | Centro de adscripción propuesto en el alta; con él, registro patronal y RIT |
 | CT_DOMICILIO (01/12/2026; obligatorio también con REPSE) | Alta | Selección del catálogo de centros | Obligatoria siempre | Carátula (centro de trabajo), RIT, FR-1, FR-2 |
-| AUTORIDAD_INSPECCION (P2; cambia el contenido) | Empresa | Texto | Solo el nombre; sin valor por omisión | INC-1 (permisos); D-03 (PTU) ya no, desde el 01/12/2026 |
+| AUTORIDAD_INSPECCION (P2; eliminada el 01/12/2026) | — | — | Sale de la pantalla de la empresa | Nada: D-03 (PTU) e INC-1 (permisos) usan texto fijo |
 | CENTRO_ZONA_SM (P3; nueva) | Catálogo de centros | General · Zona Libre de la Frontera Norte | Obligatoria, sin valor por omisión | Validación del salario mínimo; SALARIO_TOPADO |
 | CLIENTE_INSTALACION_ZONA_SM (P3; nueva) | Catálogo de clientes REPSE, por instalación | General · Zona Libre de la Frontera Norte | Obligatoria, sin valor por omisión | Validación del salario mínimo de quien trabaja en la instalación |
 | PUESTO_SALARIO_BASE (P4; nombre nuevo de un dato existente) | Organigrama | Moneda | ≥ salario mínimo de la zona | Precarga de SALARIO_PERSONA |
