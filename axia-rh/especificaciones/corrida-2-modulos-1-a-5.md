@@ -10,7 +10,7 @@ Preparado por Cerebro el 01/12/2026. Los módulos 1 a 5 ya se corrieron una vez 
 | 2. RIT | `rit.md` | 1.8 | Tabla «Cambios respecto de la versión 1.7» (5 cambios) |
 | 3. PTU | `kit-de-ptu.md` | 1.3 | Cambios 8 a 20 de la tabla «Cambios respecto de las versiones 1.0 a 1.2» (carga de la declaración, fechas automáticas, actas solo de la Comisión, forma de pago por omisión, `PORCENTAJE_PTU` precargado, 45 variables calculadas) y la nota de Cerebro del 01/12/2026 |
 | 4. Terminación | `modulo-4-terminacion.md` | 1.5 (sin cambios de texto) | Reglas de pantalla de la sección 2 y, al registrar la baja, el último registro de `PERSONA_CENTRO_HISTORIAL` (sección 3) |
-| 5. Modificación de condiciones | `modulo-5-modificaciones.md` | 1.2 | Tabla «Cambios respecto de la versión 1.1» (5 cambios) |
+| 5. Modificación de condiciones | `modulo-5-modificaciones.md` | 1.3 | Tabla «Cambios respecto de la versión 1.1» (14 cambios: retroalimentación de la primera corrida y revisión del registro del 30/11). Si ya se tomó la v1.2 de GitHub de esta mañana, se sustituye por la 1.3 |
 
 ## 2. Reglas de pantalla de todo el sistema (nuevas)
 
@@ -55,3 +55,4 @@ No son de esta corrida, pero ya están decididas (registro, sección 2): empresa
 | 14 | PTU: D-07 con un solo integrante de la Empresa marcado | No permite generar el acta por falta de quórum (caso 25) |
 | 15 | PTU: activa y ex trabajadora en el reparto | Transferencia para la activa; cheque en el domicilio de su centro para la ex trabajadora (caso 26) |
 | 16 | PTU: D-03 con desacuerdo en el art. 8 | Imprime «Inspector del Trabajo competente»; la pantalla no pide AUTORIDAD_INSPECCION |
+| 17 | Módulo 5: casos 15, 16, 19 y 20 de su sección 15 | Historial de centros, salario mínimo de la zona de la instalación, paso de la Empresa a un cliente solo con MOD-4 y regreso con la variante de MOD-2 |

@@ -1,23 +1,32 @@
 # AXIA RH — MÓDULO 5: MODIFICACIÓN DE CONDICIONES DE TRABAJO
 
-Especificación para programación · Versión 1.2 · 01/12/2026 (segunda corrida; la 1.1 es del 20/11/2026)
-Fuente: «AXIARH - Módulo 5 - Textos y reglas (borrador)», tercera versión, «Corte - Módulo 5» y encargos del mapa del PMV del 18/11/2026. El usuario dio por terminado el modelo maestro el 15/11/2026; sus aprobaciones siguen siendo provisionales hasta la revisión final.
+Especificación para programación · Versión 1.3 · 01/12/2026
+Fuente: «AXIARH - Módulo 5 - Textos y reglas (borrador)», tercera versión, «Corte - Módulo 5» (01/12/2026), encargos del mapa del PMV del 18/11/2026, registro de decisiones del 01/12/2026 (decisiones P1 a P10 del diccionario único, impresión del navegador, encargos de Axia NOMs y retroalimentación de la primera corrida) y especificación v1.2 del 30/11/2026. El usuario dio por terminado el modelo maestro el 15/11/2026; sus aprobaciones siguen siendo provisionales hasta la revisión final.
+
+> **Nota de Cerebro (01/12/2026).** Hubo dos versiones 1.2: la de la conversación del módulo 5 en el proyecto (30/11/2026, revisión del registro) y la que Cerebro publicó en GitHub el 01/12/2026 sobre la 1.1, con la retroalimentación de la primera corrida (sin «Origen», trabajadores REPSE con centro de adscripción y lugar de prestación, vista previa y «Descargar todos»). Esta v1.3 une las dos y sustituye a ambas. Cerebro hizo además los ajustes que exige el modelo de centro de adscripción del 01/12/2026: `CLIENTE_INSTALACION_CENTRO` sustituye a `CLIENTE_INSTALACION_REG_PATRONAL`; el paso de la Empresa a un cliente se documenta solo con MOD-4, porque el centro de adscripción no cambia; el regreso de un cliente al domicilio de la Empresa usa una variante del apartado «Centro de trabajo» de MOD-2 (`MOD_CAMBIA_ADSCRIPCION`); y la alerta de registro patronal solo se dispara cuando cambia el centro de adscripción. Estos ajustes deben pasar al maestro en su siguiente versión.
 
 ## Cambios respecto de la versión 1.1 (segunda corrida, 01/12/2026)
 
-La 1.1 ya se corrió en el software (primera corrida de los módulos 1 a 5). Aplicar solo estos cambios.
+La 1.1 se corrió en el software (primera corrida de los módulos 1 a 5). Aplicar solo esta tabla. Los textos cambian únicamente en MOD-1 (antecedente II y módulo de centro) y en MOD-2 (apartado «Centro de trabajo»).
 
 | # | Sección | Cambio |
 | --- | --- | --- |
-| 1 | 2; 3.1, paso 4; 11.1, antecedente II; 12.2; 12.3 | **Sin «Origen»** (decisión del usuario): se elimina `MOD_ORIGEN` con `MOD_SOLICITUD_FECHA` y `MOD_MOTIVO`; el cambio simplemente se pacta y el antecedente II dice «Las partes acordaron los cambios que este convenio formaliza». Quedan dos variantes automáticas: lote del catálogo (`MOD_LOTE_CATALOGO`, calculada) y readaptación por riesgo de trabajo (`MOD_READAPTACION`, casilla que solo aparece con `INCAPACIDAD_PARCIAL` = Sí) |
-| 2 | 11.1, módulo de centro | Trabajadores REPSE: el convenio imprime el centro de adscripción (`CT_DOMICILIO`) y el lugar de prestación en la instalación del cliente, con el oficio de asignación |
-| 3 | 5; 9 | Historial de centro: cada cambio de centro, reasignación REPSE o reasignación temporal que queda Vigente escribe en `PERSONA_CENTRO_HISTORIAL` (fecha de efectos, centro de adscripción y lugar de prestación de origen y de destino, tipo y documento). La reasignación temporal no cambia el centro titular. Lo leen Axia NOMs y las demás líneas |
-| 4 | 3 (todas las pantallas) | Vista previa de cada documento antes de generarlo y botón «Descargar todos» (ZIP con un PDF por documento) |
-| 5 | 0 | El PDF se genera con la impresión del navegador, como ya está programado. Solo cambia el texto |
+| 1 | 0 | El PDF se genera con la impresión del navegador, como ya está programado (registro, sección 3, 22/11/2026). Solo cambia el texto de la especificación |
+| 2 | 0; 3 (todas las pantallas) | Reglas de pantalla de todo el sistema (registro 5.0, 01/12/2026): vista previa de cada documento antes de generarlo; botón «Descargar todos» (ZIP con un PDF por documento); formato de moneda $1,000.00; ninguna pantalla pide un dato que el sistema ya tiene |
+| 3 | 2; 3.1, paso 4; 11.1, antecedente II; 12.2; 12.3 | **Sin «Origen»** (decisión del usuario, 01/12/2026): se eliminan `MOD_ORIGEN`, `MOD_SOLICITUD_FECHA` y `MOD_MOTIVO`; el cambio simplemente se pacta y el antecedente II dice «Las partes acordaron los cambios que este convenio formaliza». Quedan dos variantes automáticas: lote del catálogo (`MOD_LOTE_CATALOGO`, calculada) y readaptación por riesgo de trabajo (`MOD_READAPTACION`, casilla que solo aparece con `INCAPACIDAD_PARCIAL` = Sí) |
+| 4 | 2; 3.1; 11.1, módulo de centro; 11.2, «Centro de trabajo»; 12.2 | **Trabajadores REPSE con centro de adscripción y lugar de prestación** (decisión del usuario, 01/12/2026): `CT_DOMICILIO` es siempre el centro de adscripción. MOD-1 imprime el centro de adscripción y, con cliente, el lugar de prestación. El paso de la Empresa a un cliente se documenta solo con MOD-4; el regreso al domicilio de la Empresa, con MOD-2 (variante con `MOD_CAMBIA_ADSCRIPCION` = No). En MOD-4 el sistema propone como adscripción el `CLIENTE_INSTALACION_CENTRO` de la instalación |
+| 5 | 3.3, 5, 9, 12.1, 15 | El módulo alimenta `PERSONA_CENTRO_HISTORIAL` cuando queda Vigente un cambio de centro, una reasignación REPSE o una reasignación temporal en otro centro, con centro de adscripción y lugar de prestación de origen y de destino (registro, sección 2, 30/11 y 01/12/2026) |
+| 6 | 3.1, 12.2 | `REASIGNACION_CENTRO` (nueva, evento; confirmada por el usuario el 01/12/2026): centro del catálogo o instalación del cliente donde se cumple la reasignación temporal; precarga `REASIGNACION_LUGAR`. El texto de MOD-5 no cambia |
+| 7 | 6 | Salario mínimo con la zona del lugar donde se trabaja: `CENTRO_ZONA_SM` o `CLIENTE_INSTALACION_ZONA_SM` (decisión P3), también en MOD-4; MOD-5 en otra zona de mínimo mayor, alerta a RH y nómina sin bloqueo (confirmado por el usuario el 01/12/2026) |
+| 8 | 6 | MOD-4 solo para personas con `REPSE_APLICA` = Sí (decisión P7) |
+| 9 | 7 | Situación protegida con embarazo informado (`EMBARAZO_INFORMADO_FECHA`, registro 4.8, 20/11/2026) |
+| 10 | 8 | Alerta de registro patronal solo cuando cambia el centro de adscripción (`CENTRO_REGISTRO_PATRONAL`; decisión P1 ajustada el 01/12/2026); alerta de cambio de periodicidad de pago en un cambio de puesto (decisión P9) |
+| 11 | 10, 11.4 | La causa y el soporte de MOD-5 por embarazo, lactancia o incapacidad, y el dictamen de la readaptación, solo los ven los usuarios de `DATOS_SENSIBLES_ACCESO` (registro 4.9, 21/11/2026) |
+| 12 | 5, 12.2 | `SALARIO_PERSONA` se precarga con `PUESTO_SALARIO_BASE` (decisión P4) |
+| 13 | 13 | Estado de dependencias y encargos al 01/12/2026 |
+| 14 | 15 | Casos de prueba 15 a 20 |
 
-## Cambios respecto de la versión 1.0
-
-La 1.0 no se ha corrido en el software; esta versión la sustituye completa. Si ya se cargó, basta aplicar esta tabla.
+## Cambios de la versión 1.1 respecto de la 1.0
 
 | # | Sección | Cambio |
 | --- | --- | --- |
@@ -37,10 +46,10 @@ La 1.0 no se ha corrido en el software; esta versión la sustituye completa. Si 
 - Variables `{{MAYÚSCULAS_CON_GUION_BAJO}}`; condiciones `[SI condición] … [FIN SI]`; las marcas nunca se imprimen. Se permiten condiciones anidadas.
 - Términos fijos de los textos: «la Empresa» y «la Persona Trabajadora».
 - Niveles de captura: **E** configuración de la empresa · **O** organigrama o puesto (incluye el catálogo de jornadas) · **A** alta · **V** evento (pantalla «Modificar condiciones» o lote del catálogo) · **S** calculada por el sistema · **B** bitácora (no editable) · **X** solo consultoría.
-- Fechas en formato largo; montos en MXN con dos decimales y en letra cuando se imprimen en un convenio o comunicado.
+- Fechas en formato largo; montos en MXN con dos decimales, capturados y mostrados como $1,000.00, y en letra cuando se imprimen en un convenio o comunicado.
 - Importes en letra: misma fórmula que la carátula del contrato, «… pesos NN/100 M.N.» (por ejemplo, $500.00 se imprime «quinientos pesos 00/100 M.N.»). Una sola función para `SALARIO_PERSONA_LETRA`, `SALARIO_NUEVO_LETRA` y cualquier otro importe en letra del módulo.
-- Arial en todos los documentos (12 en el cuerpo; títulos en negrita del mismo tamaño o uno mayor; papel carta). PDF con la impresión del navegador, sin encabezado ni pie del navegador. (Nota de Cerebro, 22/11/2026: rige la impresión del navegador; ver el registro, sección 3.)
-- Reglas de pantalla de todo el sistema (registro 5.0): campos faltantes resaltados y listados; tablas con «Guardar» y «Quitar» por renglón; la casilla «documento firmado» basta para avanzar y el archivo firmado es opcional (alerta sin bloqueo); un dato, una captura; sin candados por fecha (las validaciones solo impiden la versión definitiva); la opción se pregunta antes que sus campos y sin valor por omisión si la Ley no lo fija; concordancia de número.
+- Arial en todos los documentos (12 en el cuerpo; títulos en negrita del mismo tamaño o uno mayor; papel carta). PDF generado con la impresión del navegador (registro, sección 3, 22/11/2026), sin encabezado ni pie del navegador (fecha, título, URL o número de página).
+- Reglas de pantalla de todo el sistema (registro 5.0): campos faltantes resaltados y listados; tablas con «Guardar» y «Quitar» por renglón; la casilla «documento firmado» basta para avanzar y el archivo firmado es opcional (alerta sin bloqueo); un dato, una captura; sin candados por fecha (las validaciones solo impiden la versión definitiva); la opción se pregunta antes que sus campos y sin valor por omisión si la Ley no lo fija; concordancia de número. (01/12/2026) Vista previa de cada documento antes de generarlo, con marca de agua «BORRADOR» mientras falten datos o validaciones; botón «Descargar todos» (ZIP con un PDF por documento) en toda pantalla que lista varios documentos; ninguna pantalla pide un dato que el sistema ya tiene o puede calcular.
 - Días hábiles: calendario de días inhábiles del módulo 4.
 - Ningún texto fija cifras que cambian por reforma. La jornada se valida con la tabla de máximos y el salario con la tabla de salarios mínimos por zona (parámetros globales, módulo 4, 5.3).
 - Cada documento guarda la versión del modelo con que se emitió.
@@ -64,11 +73,11 @@ La 1.0 no se ha corrido en el software; esta versión la sustituye completa. Si 
 | Actualización del perfil o de las actividades principales sin cambiar la naturaleza del puesto | Nueva versión del perfil (kit), con `PERFIL_AVISO_DIAS` | Solo se firma ese documento. RH confirma en pantalla que no cambian clasificación, nivel de acceso, jornada, salario ni categoría; si marca que alguna cambia, el evento pasa a MOD-1 |
 | Aumento de salario individual o del puesto, o mejora de prestaciones | MOD-2 | El salario individual es libre siempre que sea mayor que el vigente |
 | Ajuste por nuevo salario mínimo | MOD-2 (lote) | Solo para quienes quedarían por debajo del mínimo de su zona |
-| Cambio de centro dentro de `CT_AMBITO` | MOD-2 | Sin plazo de aviso |
-| Cambio de centro fuera de `CT_AMBITO` | MOD-1, módulo de centro | — |
-| Reasignación REPSE entre clientes o instalaciones | MOD-4 | Con `ASIGNACION_AVISO_DIAS` |
-| De domicilio de la Empresa a instalaciones de un cliente | MOD-4 y MOD-2 | Dentro del ámbito |
-| De instalaciones de un cliente al domicilio de la Empresa | MOD-2 | Dentro del ámbito |
+| Cambio de centro de adscripción dentro de `CT_AMBITO` | MOD-2 | Sin plazo de aviso |
+| Cambio de centro de adscripción fuera de `CT_AMBITO` | MOD-1, módulo de centro | — |
+| Reasignación REPSE entre clientes o instalaciones | MOD-4 | Con `ASIGNACION_AVISO_DIAS`; conserva el centro de adscripción salvo que RH lo cambie (3.1) |
+| De domicilio de la Empresa a instalaciones de un cliente | MOD-4 | Conserva el centro de adscripción (01/12/2026); si RH también lo cambia, se agrega el cambio de centro (MOD-2 o MOD-1 según el ámbito) |
+| De instalaciones de un cliente al domicilio de la Empresa | MOD-2, «Centro de trabajo» | Dentro del ámbito; concluye la asignación al cliente |
 | Paso de presencial a híbrido | MOD-1, módulo H | — |
 | Ajuste o revocación de días en casa del híbrido, sin rebasar el 40 % | MOD-2 | Con `TELE_AVISO_DIAS` |
 | Días en casa que rebasan el 40 %, o paso de presencial a teletrabajo | MOD-1, módulo T | Voluntario y por escrito |
@@ -95,22 +104,22 @@ Si un evento combina cambios de MOD-1 y de MOD-2 con la misma fecha de efectos, 
 
 1. **Persona.** Carga la ficha de condiciones vigentes (3.3) y las situaciones protegidas.
 2. **Cambios** (`MOD_CAMBIOS`, selección múltiple): Puesto · Jornada · Salario · Prestaciones · Centro de trabajo · Asignación REPSE · Días en casa (híbrido) · Teletrabajo · Regreso a presencial · Reasignación temporal · Perfil de puesto.
-3. **Datos de cada cambio.** Solo los campos del cambio elegido. Los valores nuevos se eligen del catálogo (puesto, jornada, centro, cliente) o se capturan (salario, días en casa). Junto a cada dato se muestra el valor vigente.
-4. **Readaptación** (`MOD_READAPTACION`, casilla; solo aparece si la persona tiene `INCAPACIDAD_PARCIAL` = Sí). No se pregunta quién propuso el cambio: se pacta (Nota de Cerebro, 01/12/2026). En lotes del catálogo el sistema usa el antecedente del lote.
+3. **Datos de cada cambio.** Solo los campos del cambio elegido. Los valores nuevos se eligen del catálogo (puesto, jornada, centro, cliente) o se capturan (salario, días en casa). Junto a cada dato se muestra el valor vigente. En la asignación REPSE, al elegir la instalación el sistema propone como centro de adscripción su `CLIENTE_INSTALACION_CENTRO`; si RH lo acepta y es distinto del vigente, se agrega el cambio «Centro de trabajo». En la reasignación temporal, `REASIGNACION_CENTRO` se elige del catálogo de centros o de las instalaciones del cliente REPSE (por omisión, el centro titular) y precarga `REASIGNACION_LUGAR`, que RH completa con el área.
+4. **Readaptación** (`MOD_READAPTACION`, casilla; solo aparece si la persona tiene `INCAPACIDAD_PARCIAL` = Sí). No se pregunta quién propuso el cambio: se pacta (01/12/2026). En lotes del catálogo el sistema usa el antecedente del lote.
 5. **Fecha de efectos** (`MOD_FECHA_EFECTOS`).
 6. **Resultado.** El sistema muestra el instrumento, las validaciones (6), las alertas (7 y 8) y los documentos que dispara el cambio (`MOD_DOCUMENTOS_LISTA`).
-7. **Generar y enviar.** Borrador con marca de agua mientras haya validaciones pendientes; versión definitiva y envío a firma o entrega.
+7. **Vista previa, generar y enviar.** Vista previa de cada documento; borrador con marca de agua mientras haya validaciones pendientes; versión definitiva y envío a firma o entrega. «Descargar todos» entrega el ZIP con los documentos del evento.
 8. **Seguimiento.** Estado (4), firma, negativa, evidencia.
 
 ### 3.2 RH — Lote del catálogo
 
 - Se abre al guardar un cambio en el organigrama o en el catálogo de jornadas que afecte a personas vigentes. Mensaje: «Este cambio aplica de inmediato a las altas nuevas. Para las N personas que ocupan el puesto o el turno se generará el documento que corresponde. Sus condiciones no cambian hasta que lo firmen o surta efectos».
 - Pide `MOD_FECHA_EFECTOS` y genera un evento por persona.
-- Tablero: generados, enviados, firmados, negativas, pendientes y «Condiciones anteriores vigentes», con filtros y exportación.
+- Tablero: generados, enviados, firmados, negativas, pendientes y «Condiciones anteriores vigentes», con filtros, exportación y «Descargar todos».
 
 ### 3.3 Ficha de condiciones vigentes
 
-Por persona: puesto y versión de perfil, jornada, salario, prestaciones, centro y ámbito, modalidad (presencial, híbrido, teletrabajo), asignación REPSE, reasignación temporal vigente, y el historial cronológico de contrato, convenios, comunicados y oficios.
+Por persona: puesto y versión de perfil, jornada, salario, prestaciones, centro de adscripción y ámbito, lugar de prestación (con cliente REPSE), modalidad (presencial, híbrido, teletrabajo), asignación REPSE, reasignación temporal vigente, el historial de centros (`PERSONA_CENTRO_HISTORIAL`) y el historial cronológico de contrato, convenios, comunicados y oficios.
 
 ### 3.4 Portal de la Persona Trabajadora
 
@@ -152,13 +161,24 @@ Pendiente → Confirmado sin cambios · Confirmado con cambios (con sus document
 
 ## 5. Versión de condiciones por persona
 
-- El catálogo de puestos, perfiles, jornadas y prestaciones es versionado. Cada persona guarda `PUESTO_VERSION`, `PERFIL_VERSION`, `JORNADA_VERSION`, `PRESTACIONES_VERSION` y su salario `SALARIO_PERSONA` (por omisión, el del puesto).
+- El catálogo de puestos, perfiles, jornadas y prestaciones es versionado. Cada persona guarda `PUESTO_VERSION`, `PERFIL_VERSION`, `JORNADA_VERSION`, `PRESTACIONES_VERSION` y su salario `SALARIO_PERSONA` (por omisión, `PUESTO_SALARIO_BASE`).
 - La persona pasa a la versión nueva solo cuando el evento queda Vigente: MOD-1 firmado, o MOD-2 entregado, en la fecha de efectos.
 - Sin firma de MOD-1, conserva la versión anterior sin plazo y aparece en el tablero como «Condiciones anteriores vigentes».
 - Nómina, vacaciones y aguinaldo, PTU, finiquito, el RIT (Anexo B, solo como resumen de turnos), el módulo 9 y los documentos posteriores leen la versión de cada persona, nunca la del catálogo.
 - Ascenso: durante el periodo, la persona tiene la versión del puesto nuevo y conserva como «puesto titular» la anterior; al regresar, recupera la versión vigente del puesto titular a esa fecha.
 - MOD-5 no cambia la versión: registra una reasignación temporal con su propio horario para el módulo 9.
-- (Nota de Cerebro, 30/11/2026) **Historial de centro.** Al quedar Vigente un cambio de centro (MOD-1 con módulo de centro, MOD-2 de centro), una reasignación REPSE (MOD-4) o una reasignación temporal a otro centro (MOD-5), el sistema agrega a PERSONA_CENTRO_HISTORIAL: fecha de efectos, centro de origen, centro de destino (centro del catálogo o instalación del cliente REPSE), tipo (Cambio o Reasignación temporal; al terminar la temporal, otro registro de regreso) y documento de origen. El alta crea el primer registro y la baja del módulo 4 el último. La reasignación temporal no cambia el centro titular que usan PLANTILLA_NUM y CENTRO_PLANTILLA_NUM.
+
+**Historial de centros (`PERSONA_CENTRO_HISTORIAL`).** Cada renglón guarda fecha de efectos, centro de adscripción y lugar de prestación de origen y de destino, tipo y documento. El alta crea el primero y la baja del módulo 4 el último. Este módulo agrega un renglón en la fecha en que el evento queda Vigente; nunca por un evento en borrador, rechazado, vencido o cancelado.
+
+| Evento Vigente | Tipo | Fecha | Qué cambia | Documento |
+| --- | --- | --- | --- | --- |
+| MOD-1 con módulo de centro | Cambio | `MOD_FECHA_EFECTOS` | Centro de adscripción y, en su caso, lugar de prestación | MOD-1 |
+| MOD-2 «Centro de trabajo» (incluye el regreso de un cliente al domicilio de la Empresa) | Cambio | `MOD_FECHA_EFECTOS` | Centro de adscripción, lugar de prestación o ambos | MOD-2 |
+| MOD-4, solo o con MOD-2 | Cambio | `ASIGNACION_INICIO` | Lugar de prestación (instalación del cliente) y, si RH lo cambió, centro de adscripción | MOD-4 (un solo renglón) |
+| MOD-5 con `REASIGNACION_CENTRO` distinto del centro titular | Reasignación temporal | `REASIGNACION_INICIO` | Lugar de prestación: centro titular → `REASIGNACION_CENTRO` | MOD-5 |
+| Conclusión de ese MOD-5 | Reasignación temporal | Día siguiente al fin de la reasignación | Lugar de prestación: `REASIGNACION_CENTRO` → centro titular | MOD-5 |
+
+La reasignación temporal no cambia el centro titular ni el centro del conteo de plantilla (`CENTRO_PLANTILLA_NUM`). El RIT cuenta por centro de adscripción; Axia NOMs, por lugar de prestación (registro, sección 2). El ascenso, el cambio de jornada y los demás cambios no generan renglón.
 
 ---
 
@@ -166,7 +186,8 @@ Pendiente → Confirmado sin cambios · Confirmado con cambios (con sus document
 
 | Validación | Efecto |
 | --- | --- |
-| Salario resultante menor que el mínimo de la zona del centro de trabajo, también al cambiar de centro | Bloqueo |
+| Salario resultante menor que el mínimo de la zona del lugar donde se trabaja (`CENTRO_ZONA_SM`; con instalación del cliente, `CLIENTE_INSTALACION_ZONA_SM`), también al cambiar de centro y en MOD-4 | Bloqueo |
+| MOD-5 con `REASIGNACION_CENTRO` en una zona cuyo mínimo es mayor que `SALARIO_PERSONA` | Alerta a RH y nómina: pagar al menos el mínimo de esa zona mientras dure la reasignación; la versión de condiciones no cambia |
 | Jornada resultante mayor que el máximo legal vigente en la fecha de efectos | Bloqueo |
 | Jornada continua sin el descanso mínimo; más de seis días de trabajo sin descanso | Bloqueo |
 | Reducción de salario, prestaciones, categoría o duración con salario proporcional por MOD-2 | Bloqueo: solo MOD-1 |
@@ -178,8 +199,10 @@ Pendiente → Confirmado sin cambios · Confirmado con cambios (con sus document
 | Días en casa: 1 a 40 % solo con módulo H; más de 40 % solo con módulo T | Bloqueo; el sistema propone el instrumento |
 | `HIBRIDO_ORIGEN` = Decisión de la Empresa con `HIBRIDO_APOYO_MODO` = Sin apoyo | Bloqueo |
 | MOD-2 de días en casa sin módulo H vigente; MOD-2 de reversibilidad sin módulo T vigente | Bloqueo |
-| Centro fuera de `CT_AMBITO` por MOD-2 | Bloqueo: MOD-1 con módulo de centro |
+| Centro de adscripción fuera de `CT_AMBITO` por MOD-2 | Bloqueo: MOD-1 con módulo de centro |
 | REPSE: cliente sin contrato vigente en el catálogo, sin confirmación del objeto social con soporte, o REPSE vencido | Bloqueo |
+| MOD-4 o paso a instalaciones de un cliente para una persona con `REPSE_APLICA` = No | Bloqueo |
+| Centro de adscripción vacío en cualquier evento | Bloqueo: `CT_DOMICILIO` es obligatorio siempre, también con cliente REPSE |
 | `MOD_CAMBIO_RESIDENCIA` = Sí sin `MOD_APOYO_TRASLADO` | Bloqueo |
 | MOD-5 por falta de documentos sin D4 registrado | Bloqueo |
 | Fecha de efectos futura | Permitida |
@@ -190,7 +213,7 @@ Pendiente → Confirmado sin cambios · Confirmado con cambios (con sus document
 
 Alerta crítica con doble confirmación y registro de usuario, fecha y hora (`MOD_CONFIRMACION_PROTEGIDA`), sin bloqueo, cuando el cambio afecta a una persona:
 
-- dentro del año siguiente al parto (fin de C3), si el cambio la saca de su puesto;
+- con embarazo informado (`EMBARAZO_INFORMADO_FECHA`, expediente) o con C3, y dentro del año siguiente al parto (fin de C3), si el cambio la saca de su puesto o reduce sus condiciones;
 - con incapacidad en curso (C1, C2, C3) o en lactancia (B1);
 - con incapacidad parcial por riesgo de trabajo (`INCAPACIDAD_PARCIAL` = Sí), salvo la readaptación que no reduce el salario;
 - representante obrero en una comisión mixta que pasa a un puesto de confianza (alerta adicional para sustituirla conforme a las reglas de la comisión);
@@ -215,9 +238,10 @@ Destinatarios: **P** Persona Trabajadora · **RH** · **C** consultoría · **Ct
 | Ascenso temporal | 15 días naturales antes de `ASCENSO_FECHA_FIN` y el día | RH | Confirmar regreso o nuevo convenio |
 | Ascenso con adaptación | A la mitad del periodo y 7 días antes del fin | RH, jefatura | Registrar `ASCENSO_RESULTADO`; sin resultado al vencer, Firme en automático |
 | Cambio de salario vigente | Fecha de efectos | N, Ct | Aviso modificatorio ante el IMSS (plazo por verificar en la LSS) |
-| Cambio de centro con otro registro patronal | Fecha de efectos | N, Ct | Baja y alta ante el IMSS con el registro patronal del nuevo centro |
-| Cambio de centro a otro estado | Fecha de efectos | Ct | Impuesto estatal sobre nómina |
+| Cambio del centro de adscripción con otro `CENTRO_REGISTRO_PATRONAL` (también cuando se cambia en MOD-4) | Fecha de efectos | N, Ct | Baja y alta ante el IMSS con el registro patronal del nuevo centro de adscripción. Un cambio solo del lugar de prestación no la dispara (P1, ajustada el 01/12/2026) |
+| Cambio de centro de adscripción a otro estado | Fecha de efectos | Ct | Impuesto estatal sobre nómina |
 | Cambio de puesto | Al generar | RH | Documentos del puesto nuevo (`MOD_DOCUMENTOS_LISTA`) |
+| Cambio de puesto con otra `PERIODICIDAD` | Fecha de efectos | N, RH | Cambio de periodicidad de pago desde la fecha de efectos |
 | Fin del contrato con un cliente REPSE | Al registrarse en el catálogo | RH, C | Reasignar a las personas asignadas; nunca baja |
 | Nuevo salario mínimo aprobado | Al aprobarse en la tabla global | RH, N | Lote de MOD-2 con efectos al inicio de vigencia |
 | Campaña ACT-1 | Día 1 de `ACTUALIZACION_ANUAL_MES`; días 15 y 30; día 45 | P; RH el día 45 | Recordatorios; «Sin respuesta» |
@@ -231,14 +255,14 @@ Destinatarios: **P** Persona Trabajadora · **RH** · **C** consultoría · **Ct
 | --- | --- |
 | Nómina | `SALARIO_PERSONA` vigente por fecha; diferencias de aumentos retroactivos; prestaciones de la versión de la persona; fin del apoyo de gastos de días en casa |
 | Paquete de contratación | La carátula de documentos posteriores imprime `SALARIO_PERSONA`; nuevos perfiles, convenio de confidencialidad, carta responsiva, asignación de correo y acta de devolución que dispara un cambio de puesto o de modalidad |
-| RIT | Lote de «Ajuste legal de jornada» (MOD-2); el Anexo B resume turnos del catálogo; las personas con condiciones anteriores no cambian por depositar uno nuevo |
+| RIT | Lote de «Ajuste legal de jornada» (MOD-2); el Anexo B resume turnos del catálogo; las personas con condiciones anteriores no cambian por depositar uno nuevo; el conteo por centro usa el centro de adscripción |
 | Módulo 4 | Salario, puesto y jornada de la versión de la persona en `BAJA_FECHA`; en ascenso temporal, el salario del puesto ocupado |
 | Vacaciones y aguinaldo | `SALARIO_PERSONA` vigente al iniciar cada bloque y a `AGUINALDO_FECHA_PAGO` |
 | PTU | Salario devengado por persona según sus versiones del ejercicio |
 | Permisos | `D4_REUBICACION` y `D4_REUBICACION_FIN` (MOD-5 por falta de documentos); de permisos recibe `INCAPACIDAD_PARCIAL` (al cerrar C2), `SUSP_DOCUMENTO`, `SUSP_LIMITE` y la alerta de regreso tras el parto |
 | Módulo 9 | Jornada esperada por la versión de la persona y por la reasignación temporal |
 | Firma electrónica | Firmantes y estados (10) |
-| Axia NOMs (y demás líneas) | PERSONA_CENTRO_HISTORIAL, para recalcular la plantilla por centro (CENTRO_PLANTILLA_NUM) y los tramos de cada NOM (Nota de Cerebro, 30/11/2026) |
+| Todas las líneas Axia (Axia NOMs, entre otras) | `PERSONA_CENTRO_HISTORIAL` (5): renglones de cambio de centro, reasignación REPSE y reasignación temporal, con fecha, centro de adscripción y lugar de prestación de origen y de destino, tipo y documento |
 
 ---
 
@@ -253,6 +277,7 @@ Destinatarios: **P** Persona Trabajadora · **RH** · **C** consultoría · **Ct
 | ACT-1 | Confirma en la Plataforma | RH valida | Registro digital, sin firma |
 
 - Sin firmante de RH vigente, firma el representante, con alerta (especificación de firma electrónica, sección 11).
+- Datos sensibles: en MOD-5 por embarazo, lactancia o incapacidad temporal, la causa, `REASIGNACION_SOPORTE` y la constancia firmada, y en la readaptación el dictamen de `INCAPACIDAD_PARCIAL`, solo los ven los usuarios de `DATOS_SENSIBLES_ACCESO`; la jefatura y los reportes generales ven «Reasignación temporal», fechas, funciones, lugar y horario. Cada consulta queda en la bitácora.
 - Negativa en MOD-2, MOD-4 y MOD-5: bloque común de negativa con dos testigos y envío al correo personal. En MOD-1 no hay negativa con testigos: sin firma no hay cambio.
 - Bloque de firma según `FIRMA_MODALIDAD`: con Autógrafa, línea «Firma: ____»; con Electrónica, sellos `FIRMA_SELLO_TRAB` y `FIRMA_SELLO_EMPRESA` y la cláusula `CLAUSULA_FIRMA_ELECTRONICA`.
 - Bitácora, hoja de evidencias, hash y copia al correo personal conforme a la especificación de firma electrónica. Paquete probatorio por persona: contrato, convenios, comunicados, oficios y constancias en orden cronológico, con la ficha de condiciones vigentes a cada fecha.
@@ -373,7 +398,7 @@ La Empresa le comunica lo siguiente, con efectos a partir del {{MOD_FECHA_EFECTO
 
 [SI MOD_TIPO contiene Mejora de prestaciones] **Prestaciones.** A sus prestaciones se agrega o mejora lo siguiente: {{PRESTACIONES_MEJORA}}. Se otorgan en los términos de {{PRESTACIONES_POLITICA}}. [FIN SI]
 
-[SI MOD_TIPO contiene Centro de trabajo] **Centro de trabajo.** Su centro de trabajo será el ubicado en {{CT_DOMICILIO}}, en lugar de {{CT_ANTERIOR}}, dentro del ámbito geográfico pactado en su contrato. El cambio no modifica su puesto, jornada, salario ni prestaciones.[SI REPSE_LUGAR_TIPO_ANTERIOR = Cliente] A partir de esa fecha concluye su asignación a las instalaciones de {{CLIENTE_ANTERIOR}}.[FIN SI] [FIN SI]
+[SI MOD_TIPO contiene Centro de trabajo] **Centro de trabajo.** [SI MOD_CAMBIA_ADSCRIPCION = Sí]Su centro de trabajo será el ubicado en {{CT_DOMICILIO}}, en lugar de {{CT_ANTERIOR}}, dentro del ámbito geográfico pactado en su contrato.[FIN SI][SI MOD_CAMBIA_ADSCRIPCION = No]Prestará sus servicios en su centro de trabajo, ubicado en {{CT_DOMICILIO}}.[FIN SI] El cambio no modifica su puesto, jornada, salario ni prestaciones.[SI REPSE_LUGAR_TIPO_ANTERIOR = Cliente] A partir de esa fecha concluye su asignación a las instalaciones de {{CLIENTE_ANTERIOR}}.[FIN SI] [FIN SI]
 
 [SI MOD_TIPO contiene Días en casa] **Días en casa.** [SI HIBRIDO_REVOCACION = No]Sus días en casa serán {{TELE_DIAS}}, en lugar de {{TELE_DIAS_ANTERIOR}}, equivalentes a {{PORC_TIEMPO_DOMICILIO}}% del tiempo de su jornada.[FIN SI][SI HIBRIDO_REVOCACION = Sí]Queda sin efectos la modalidad híbrida y, a partir de esa fecha, presta sus servicios de forma presencial en su centro de trabajo.[FIN SI] El aviso se da con {{TELE_AVISO_DIAS}} días de anticipación conforme a la cláusula de ajuste de la modalidad híbrida de su contrato[SI MOD_CAUSA_URGENTE = Sí], salvo por la causa urgente siguiente: {{MOD_CAUSA_URGENTE_TEXTO}}[FIN SI]. El cambio no disminuye su salario ni sus demás condiciones de trabajo. [FIN SI]
 
@@ -391,6 +416,7 @@ Cierre y firma: bloque común; la Persona Trabajadora firma de recibido. Por la 
 - `MOD_TIPO` es selección múltiple; un comunicado puede llevar varios apartados con la misma fecha de efectos.
 - Los apartados solo admiten cambios que no reducen condiciones (6). El de días en casa solo con módulo H vigente y sin rebasar el 40 %; el de reversibilidad solo con módulo T vigente.
 - «Ajuste legal de jornada» lo genera el lote del RIT (2.6 de su especificación); es el «comunicado de horarios ajustados».
+- «Centro de trabajo»: `MOD_CAMBIA_ADSCRIPCION` = Sí si cambia el centro de adscripción; con No (regreso de las instalaciones de un cliente a su centro de adscripción), imprime la variante «Prestará sus servicios en su centro de trabajo» (Nota de Cerebro, 01/12/2026).
 - La negativa a firmar de recibido no impide los efectos.
 
 ### 11.3 MOD-4. Oficio de reasignación (REPSE)
@@ -445,7 +471,8 @@ Cierre y firma: bloque común; la Persona Trabajadora firma de recibido. Por la 
 - No cambia la versión de condiciones de la persona (5); nómina sigue igual.
 - Embarazo y lactancia: se genera desde el aviso del art. 65 del RIT o desde B1; alerta a RH y al análisis de jornada si el horario cambia (sin horas extra ni trabajo nocturno, conforme al capítulo X del RIT).
 - Falta de documentos: solo con D4 registrado y antes de generar SUS-2. Al quedar Vigente, el módulo 5 envía al módulo de permisos `D4_REUBICACION` = Sí; al concluir la reasignación (regularización, fin capturado o cancelación), envía `D4_REUBICACION_FIN`. Mientras dure, el módulo de permisos no genera SUS-2, el evento queda «Con reubicación», los días se pagan y cuentan como trabajados, y el plazo de dos meses sigue corriendo desde `SUSP_CONOCIMIENTO_FECHA` (registro 4.9). Si la reubicación termina sin regularizar, el módulo de permisos genera SUS-2 desde esa fecha.
-- La causa nunca se describe con diagnósticos.
+- La causa nunca se describe con diagnósticos. Acceso a la causa y al soporte: sección 10, «Datos sensibles».
+- `REASIGNACION_CENTRO` distinto del centro titular agrega renglones a `PERSONA_CENTRO_HISTORIAL` al quedar Vigente y al concluir (5).
 
 ### 11.5 ACT-1. Registro de actualización anual de datos y beneficiarios
 
@@ -474,30 +501,32 @@ La Persona Trabajadora hace constar, en la fecha de este registro, lo siguiente:
 
 ### 12.1 Reutilizadas
 
-- Del contrato y el kit: `PATRON_RAZON_SOCIAL`, `REP_NOMBRE`, `REP_CARACTER`, `TRAB_NOMBRE`, `TRAB_CURP`, `TRAB_EMAIL`, `TIPO_RELACION_TEXTO`, `FECHA_INICIO`, `CONTRATO_FECHA` (derivada), `PUESTO`, `AREA`, `CLASIFICACION`, `PUESTO_DIRECCION_TECNICO`, `PERFIL_MODALIDAD`, `PERFIL_CLAVE`, `PERFIL_VERSION`, `ACTIVIDADES_PRINCIPALES`, `PERFIL_AVISO_DIAS`, `PRESTACIONES_EXTRA`, `JORNADA_TIPO`, `DIAS_LABORADOS`, `HORARIO`, `HORAS_SEMANA`, `DESCANSO_SEMANAL`, `DESCANSO_MINUTOS`, `JORNADA_RESUMEN`, `PERIODICIDAD`, `CT_DOMICILIO`, `CT_AMBITO`, `NIVEL_ACCESO_INFO`, `FIRMA_MODALIDAD`, `TIPO_FIRMA`, `CLAUSULA_FIRMA_ELECTRONICA`, `FIRMA_SELLO_TRAB`, `FIRMA_SELLO_EMPRESA`, `LUGAR_FIRMA`, `FECHA_FIRMA`, `BENEF_DESIGNACION_FECHA`, `BENEF_CONFIRMACION_FECHA`.
+- Del contrato y el kit: `PATRON_RAZON_SOCIAL`, `REP_NOMBRE`, `REP_CARACTER`, `TRAB_NOMBRE`, `TRAB_CURP`, `TRAB_EMAIL`, `TIPO_RELACION_TEXTO`, `FECHA_INICIO`, `CONTRATO_FECHA` (derivada), `PUESTO`, `AREA`, `CLASIFICACION`, `PUESTO_DIRECCION_TECNICO`, `PERFIL_MODALIDAD`, `PERFIL_CLAVE`, `PERFIL_VERSION`, `ACTIVIDADES_PRINCIPALES`, `PERFIL_AVISO_DIAS`, `PRESTACIONES_EXTRA`, `JORNADA_TIPO`, `DIAS_LABORADOS`, `HORARIO`, `HORAS_SEMANA`, `DESCANSO_SEMANAL`, `DESCANSO_MINUTOS`, `JORNADA_RESUMEN`, `PERIODICIDAD`, `CT_DOMICILIO` (centro de adscripción, obligatorio siempre), `CT_AMBITO`, `NIVEL_ACCESO_INFO`, `FIRMA_MODALIDAD`, `TIPO_FIRMA`, `CLAUSULA_FIRMA_ELECTRONICA`, `FIRMA_SELLO_TRAB`, `FIRMA_SELLO_EMPRESA`, `LUGAR_FIRMA`, `FECHA_FIRMA`, `BENEF_DESIGNACION_FECHA`, `BENEF_CONFIRMACION_FECHA`.
 - De la biblioteca: `TELE_DIAS`, `PORC_TIEMPO_DOMICILIO`, `TELE_AVISO_DIAS`, `TELE_ORIGEN`, `TELE_SOLICITUD_FECHA`, `HIBRIDO_ORIGEN`, `HIBRIDO_APOYO_MODO`, `HIBRIDO_APOYO_MONTO`, `REPSE_LUGAR_TIPO`, `ASIGNACION_AVISO_DIAS`, `ASIGNACION_INICIO`, `CLIENTE_RAZON_SOCIAL`, `CLIENTE_RFC`, `CLIENTE_INSTALACION_DOMICILIO`, `SERVICIO_CONTRATO_FECHA`, `CLIENTE_DECLARACION_FECHA`, `CLIENTE_LINEAMIENTOS_ENTREGA`; cláusulas M-H.1 a M-H.8 y M-T.1 a M-T.11 y Anexos T1 a T3.
 - De firma electrónica: `FIRMANTES_EMPRESA`, `FIRMA_EMPRESA_NOMBRE`, `FIRMA_EMPRESA_CARGO`, `FIRMA_EMPRESA_DOC`.
 - De permisos: bloques comunes, `SALIDA`, `CONSTANCIA_FECHA`, `CONFIRMACION_FECHAHORA`, `NEGATIVA_FIRMA`, `TESTIGO_1_NOMBRE`, `TESTIGO_2_NOMBRE`, `FECHA_ENVIO`, `SUSP_DOCUMENTO`, `SUSP_CONOCIMIENTO_FECHA`, `SUSP_LIMITE`.
+- Del diccionario único y del registro: `PUESTO_SALARIO_BASE`, `CENTRO_ZONA_SM`, `CLIENTE_INSTALACION_ZONA_SM`, `CENTRO_REGISTRO_PATRONAL`, `CLIENTE_INSTALACION_CENTRO` (sustituye a `CLIENTE_INSTALACION_REG_PATRONAL`, 01/12/2026), `REPSE_APLICA`, `EMBARAZO_INFORMADO_FECHA`, `DATOS_SENSIBLES_ACCESO`, `PERSONA_CENTRO_HISTORIAL` (este módulo la alimenta) y `CENTRO_PLANTILLA_NUM` (no la modifica).
 - Globales: tablas de salarios mínimos por zona y de jornada máxima por año; calendario de días inhábiles.
 
 ### 12.2 Variables del módulo
 
 | Variable | Nivel | Tipo | Validación u omisión | Activa |
 | --- | --- | --- | --- | --- |
-| SALARIO_PERSONA / SALARIO_PERSONA_LETRA | A, V / S | Moneda / texto | Por omisión el del puesto; ≥ mínimo de la zona; menor que el vigente solo por MOD-1. Letra: «… pesos NN/100 M.N.» (0) | MOD-1 cláusula cuarta; nómina y demás módulos |
+| SALARIO_PERSONA / SALARIO_PERSONA_LETRA | A, V / S | Moneda / texto | Por omisión `PUESTO_SALARIO_BASE`; ≥ mínimo de la zona del lugar donde se trabaja (6); menor que el vigente solo por MOD-1. Letra: «… pesos NN/100 M.N.» (0) | MOD-1 cláusula cuarta; nómina y demás módulos |
 | PUESTO_VERSION, PERFIL_VERSION, JORNADA_VERSION, PRESTACIONES_VERSION | O (catálogo versionado) / S (persona) | Identificador | Cambian solo con un evento Vigente | Todos los módulos (5) |
 | ACTUALIZACION_ANUAL_MES | E | Mes | Obligatoria | Campaña ACT-1; alerta de revisión de perfiles |
-| INCAPACIDAD_PARCIAL / INCAPACIDAD_PARCIAL_FECHA | V (al cerrar C2, módulo de permisos) | Sí/No / fecha | Fecha obligatoria con Sí | Situación protegida; antecedente de readaptación |
+| INCAPACIDAD_PARCIAL / INCAPACIDAD_PARCIAL_FECHA | V (al cerrar C2, módulo de permisos) | Sí/No / fecha | Fecha obligatoria con Sí | Situación protegida; casilla de readaptación; antecedente de readaptación |
 | CATALOGO_CAMBIO_ID / CATALOGO_CAMBIO_FECHA | S | Identificador / fecha | Uno por cambio del catálogo | Lote; antecedente II de MOD-1 |
 | MOD_FOLIO | S | Texto | Único por empresa | Todos los documentos |
 | MOD_ESTADO | S | Sección 4.1 | — | Flujo |
 | MOD_CAMBIOS | V | Selección múltiple (3.1) | Al menos uno | Instrumento y derivadas |
 | MOD_CAMBIA_PUESTO, MOD_CAMBIA_JORNADA, MOD_CAMBIA_SALARIO, MOD_CAMBIA_PRESTACIONES | S | Sí/No | De MOD_CAMBIOS | MOD-1 cláusulas segunda y tercera; alertas |
+| MOD_CAMBIA_ADSCRIPCION (nueva, 01/12/2026) | S | Sí/No | Sí si el `CT_DOMICILIO` nuevo es distinto de `CT_ANTERIOR` | MOD-2 «Centro de trabajo» (variante); alerta de registro patronal (8) |
 | MOD_REDUCCION / MOD_REDUCCION_CONCEPTOS | S | Sí/No / texto | Sí si algún valor nuevo es menor que el vigente | Instrumento MOD-1; alertas internas; no se imprime |
 | MOD_REDUCCION_ALERTA_FIN | S | Fecha | Firma de MOD-1 + 1 mes (mismo día del mes siguiente; si no existe, el último día del mes) | Alerta interna (8) |
 | MOD_FIRMA_FECHA | B | Fecha | De la bitácora de firma | Alerta interna |
-| MOD_READAPTACION | V | Casilla Sí/No | Solo aparece con `INCAPACIDAD_PARCIAL` = Sí | MOD-1 antecedente II; situación protegida |
-| MOD_LOTE_CATALOGO | S | Sí/No | Sí cuando MOD-1 sale de un lote del catálogo | MOD-1 antecedente II |
+| MOD_READAPTACION (01/12/2026) | V | Casilla Sí/No | Solo aparece con `INCAPACIDAD_PARCIAL` = Sí | MOD-1 antecedente II; situación protegida |
+| MOD_LOTE_CATALOGO (01/12/2026) | S | Sí/No | Sí cuando MOD-1 sale de un lote del catálogo | MOD-1 antecedente II |
 | MOD_FECHA_EFECTOS | V | Fecha | Reglas de 6 | Todos |
 | MOD_CONVENIOS_PREVIOS | S | Lista de fechas | Del expediente | MOD-1 antecedente I |
 | PUESTO_NUEVO, AREA_NUEVA, CLASIFICACION_NUEVA / PUESTO_ANTERIOR | V (del catálogo) / S | Texto | Del organigrama | MOD-1 cláusulas segunda y de ascenso |
@@ -507,7 +536,7 @@ La Persona Trabajadora hace constar, en la fecha de este registro, lo siguiente:
 | ASCENSO_FECHA_FIN / ASCENSO_CAUSA | V | Fecha / texto | Obligatorios con Temporal; fin > efectos | Cláusula de ascenso; alertas |
 | ASCENSO_ADAPTACION_DIAS / ASCENSO_CAPACITACION | V | Entero / texto | 1 a 90; hasta 180 con PUESTO_DIRECCION_TECNICO = Sí del puesto nuevo; capacitación obligatoria | Cláusula de ascenso; alertas |
 | ASCENSO_RESULTADO / ASCENSO_RESULTADO_FECHA / ASCENSO_ESTADO | V / V / S | Satisfactorio · No satisfactorio / fecha / 4.2 | No satisfactorio: comunicado escrito a más tardar el último día | Regreso o firmeza |
-| MOD_MODULO_CENTRO, CT_ANTERIOR, CT_AMBITO_ANTERIOR | S | Sí/No / texto | Sí si el centro nuevo está fuera de CT_AMBITO | Cláusula de centro |
+| MOD_MODULO_CENTRO, CT_ANTERIOR, CT_AMBITO_ANTERIOR | S | Sí/No / texto | Sí si el centro de adscripción nuevo está fuera de CT_AMBITO | Cláusula de centro |
 | MOD_CAMBIO_RESIDENCIA / MOD_APOYO_TRASLADO | V | Sí/No / texto | Apoyo obligatorio con Sí | Cláusula de centro |
 | MOD_MODULO_H, MOD_MODULO_T, MOD_REGRESO_PRESENCIAL, MODALIDAD_ANTERIOR, HIBRIDO_ACTIVO_ANTERIOR | S | Sí/No / texto | De los días en casa capturados y la modalidad vigente | Cláusulas de modalidad |
 | MOD_DOCUMENTOS_LISTA | S | Lista | Documentos que dispara el cambio (8) | MOD-1 cláusula de documentos |
@@ -520,7 +549,8 @@ La Persona Trabajadora hace constar, en la fecha de este registro, lo siguiente:
 | ASIGNACION_URGENTE / ASIGNACION_URGENTE_TEXTO | V | Sí/No / texto | Texto obligatorio con Sí | MOD-4 |
 | REASIGNACION_CAUSA | V | Embarazo · Lactancia · Falta de documentos · Incapacidad temporal para el puesto | Sin valor por omisión | MOD-5 |
 | REASIGNACION_INICIO / REASIGNACION_FIN | V | Fecha | Fin opcional («hasta que cese la causa») | MOD-5; alertas |
-| REASIGNACION_FUNCIONES / REASIGNACION_LUGAR / REASIGNACION_HORARIO | V | Texto | Obligatorios; horario validado contra el capítulo X del RIT en embarazo y lactancia | MOD-5; módulo 9 |
+| REASIGNACION_CENTRO | V | Centro del catálogo o instalación del cliente REPSE | Obligatoria; por omisión el centro titular; zona del salario mínimo (6) | Precarga REASIGNACION_LUGAR; PERSONA_CENTRO_HISTORIAL (5); no se imprime |
+| REASIGNACION_FUNCIONES / REASIGNACION_LUGAR / REASIGNACION_HORARIO | V | Texto | Obligatorios; REASIGNACION_LUGAR precargado con REASIGNACION_CENTRO y completado con el área; horario validado contra el capítulo X del RIT en embarazo y lactancia | MOD-5; módulo 9 |
 | REASIGNACION_SOPORTE | V | Texto + archivo | Obligatorio con Incapacidad temporal; sin diagnóstico | MOD-5 |
 | D4_REUBICACION / D4_REUBICACION_FIN | S (las entrega este módulo al de permisos) | Sí/No / fecha | Sí al quedar Vigente un MOD-5 con causa «Falta de documentos»; fin = fecha en que concluye la reasignación | Evento D4 «Con reubicación»; SUS-2 desde el fin si no se regularizó |
 | MOD_CONFIRMACION_PROTEGIDA | V | Usuario, fecha y hora | Obligatoria con situación protegida | No se imprime |
@@ -531,25 +561,29 @@ La Persona Trabajadora hace constar, en la fecha de este registro, lo siguiente:
 
 ### 12.3 Eliminadas (no programar)
 
-`MOD3_DESCRIPCION`, `MOD_INCONFORMIDAD_LIMITE`, `MOD_INCONFORMIDAD_FECHA`, `MOD_INCONFORMIDAD_TEXTO`, `MOD_INCONFORMIDAD_DECISION`, `MOD_INCONFORMIDAD_RESPUESTA`, `MOD_REDUCCION_CONTRAPRESTACION` y los documentos MOD-3 y MOD-1R. No existe el botón «Manifestar inconformidad». Desde la v1.2: `MOD_ORIGEN`, `MOD_SOLICITUD_FECHA` y `MOD_MOTIVO`.
+`MOD3_DESCRIPCION`, `MOD_INCONFORMIDAD_LIMITE`, `MOD_INCONFORMIDAD_FECHA`, `MOD_INCONFORMIDAD_TEXTO`, `MOD_INCONFORMIDAD_DECISION`, `MOD_INCONFORMIDAD_RESPUESTA`, `MOD_REDUCCION_CONTRAPRESTACION` y los documentos MOD-3 y MOD-1R. No existe el botón «Manifestar inconformidad». Desde el 01/12/2026: `MOD_ORIGEN`, `MOD_SOLICITUD_FECHA` y `MOD_MOTIVO`; y, en este módulo, `CLIENTE_INSTALACION_REG_PATRONAL` (sustituida por `CLIENTE_INSTALACION_CENTRO`).
 
 ---
 
 ## 13. Dependencias y encargos
 
-Estado al 20/11/2026, según el registro de decisiones.
+Estado al 01/12/2026, según el registro de decisiones y el mapa del PMV.
 
 | Pieza | Qué necesita este módulo | Estado |
 | --- | --- | --- |
 | Organigrama y catálogo de jornadas | Versionado por elemento y liga de cada persona a su versión | Registrado (registro, sección 2, 15/11/2026) |
-| Alta | `SALARIO_PERSONA` con precarga del puesto (sustituye el «salario fijo por puesto») | Registrado (sección 2 y 4.1, 17/11/2026) |
+| Alta | `SALARIO_PERSONA` con precarga de `PUESTO_SALARIO_BASE`; `REPSE_APLICA`; `CT_DOMICILIO` obligatorio siempre (centro de adscripción); `EMBARAZO_INFORMADO_FECHA` en el expediente | Registrado (sección 2, decisiones P4 y P7, 21/11/2026; centro de adscripción, 01/12/2026; 4.8, 20/11/2026) |
+| Catálogos de centros y de clientes REPSE | `CENTRO_ZONA_SM`, `CLIENTE_INSTALACION_ZONA_SM`, `CENTRO_REGISTRO_PATRONAL`, `CLIENTE_INSTALACION_CENTRO` | Registrado (decisiones P1 y P3, 21/11/2026; `CLIENTE_INSTALACION_CENTRO`, 01/12/2026) |
+| Historial de centros | `PERSONA_CENTRO_HISTORIAL`, que alimentan el alta, este módulo y el módulo 4 | Registrado (sección 2, 30/11 y 01/12/2026); aplicado en esta versión |
+| Datos sensibles | `DATOS_SENSIBLES_ACCESO`, lista única de la plataforma | Registrado (4.9, 21/11/2026); aplicado en esta versión |
 | Configuración de la empresa | `ACTUALIZACION_ANUAL_MES`; `TELE_AVISO_DIAS` como variable de empresa | Registrado (sección 2, 15/11/2026) |
-| Contrato | Cláusula 1.4: el cierre ya no dice «ningún cambio disminuirá el salario» | Resuelto (registro 4.1, 17/11/2026) |
+| Contrato | Cláusula 1.4: el cierre ya no dice «ningún cambio disminuirá el salario»; carátula con centro de trabajo y lugar de prestación (01/12/2026) | Resuelto (registro 4.1) |
 | Biblioteca | M-H.1 a M-H.8, M-T.1 a M-T.11, Anexos T1 a T3 y oficio 2.3, sin cambios | Vigente |
-| Permisos | `INCAPACIDAD_PARCIAL` al cerrar C2; D4 con reubicación (`D4_REUBICACION`, `D4_REUBICACION_FIN`) | Resuelto (especificación de permisos v1.7 y v1.8) |
-| RIT | El lote de 2.6 genera MOD-2 «Ajuste legal de jornada» | Resuelto (especificación del RIT v1.5) |
-| Firma electrónica | MOD-5 «RH designado» y ACT-1 sin firma en la tabla de la sección 11 | Resuelto (especificación de firma electrónica v1.4) |
-| Nómina, módulo 4, vacaciones y aguinaldo, PTU, módulo 9 | Leer la versión y el salario de cada persona | Módulo 4 v1.5 y vacaciones v1.2 ya lo leen; módulo 9, encargo vigente del mapa |
+| Permisos | `INCAPACIDAD_PARCIAL` al cerrar C2; D4 con reubicación (`D4_REUBICACION`, `D4_REUBICACION_FIN`) | Resuelto (especificación de permisos v1.7 a v1.9) |
+| RIT | El lote de 2.6 genera MOD-2 «Ajuste legal de jornada»; cuenta por centro de adscripción | Resuelto (especificación del RIT v1.5; vigente v1.8) |
+| Firma electrónica | MOD-5 «RH designado» y ACT-1 sin firma en la tabla de la sección 11; sello visible | Resuelto (especificación de firma electrónica v1.4; vigente v1.5) |
+| Nómina, módulo 4, vacaciones y aguinaldo, PTU, módulo 9 | Leer la versión y el salario de cada persona y las constancias MOD-5 vigentes | Resuelto: módulo 4 v1.5, vacaciones v1.2, kit de PTU v1.0 y módulo 9 v1.0 (3.1) |
+| Módulo 4 | Cerrar `PERSONA_CENTRO_HISTORIAL` con `BAJA_FECHA` | A cargo del módulo 4 (registro, sección 2) |
 
 ---
 
@@ -582,3 +616,9 @@ Si cambian, afectan textos o alertas, no la estructura.
 | 12. Perfil que cambia la naturaleza | RH marca que cambia la clasificación | El evento pasa de nueva versión del perfil a MOD-1 |
 | 13. ACT-1 sin respuesta | Campaña abierta el 1/03; sin respuesta | Recordatorios el 16/03 y el 31/03; «Sin respuesta» y alerta a RH el 15/04 |
 | 14. Reubicación en D4 | D4 registrado con `SUSP_CONOCIMIENTO_FECHA` 2/03/2027 (`SUSP_LIMITE` 2/05/2027); MOD-5 aceptado el 5/03; la persona regulariza el 20/04 | MOD-5 imprime el vencimiento del 2 de mayo de 2027; `D4_REUBICACION` = Sí el 5/03 y `D4_REUBICACION_FIN` = 20/04; sin SUS-2; días pagados y computables |
+| 15. Historial de centros | MOD-2 de cambio de centro con efectos 1/02/2027; después MOD-5 por lactancia en otro centro del 1/03 al 31/03/2027; un MOD-1 de centro rechazado | Tres renglones en `PERSONA_CENTRO_HISTORIAL`: Cambio (1/02, MOD-2), Reasignación temporal (1/03, MOD-5) y su regreso (1/04, MOD-5); ninguno por el MOD-1 rechazado; el centro del conteo de plantilla en marzo es el titular |
+| 16. Reasignación REPSE en otra zona | Salario $420.00; MOD-4 a una instalación del cliente con `CLIENTE_INSTALACION_ZONA_SM` = Zona Libre de la Frontera Norte | Bloqueo por salario mínimo de la zona de la instalación |
+| 17. MOD-1 sin origen | Cambio de puesto pactado; persona sin incapacidad parcial | No se pregunta el origen ni aparece la casilla de readaptación; el antecedente II dice «Las partes acordaron los cambios que este convenio formaliza» |
+| 18. MOD-1 de centro con cliente REPSE | Cambio de centro de adscripción fuera del ámbito de una persona con `REPSE_LUGAR_TIPO` = Cliente | El convenio imprime el centro de adscripción y el lugar de prestación en las instalaciones del cliente; renglón en el historial; alerta de registro patronal si el centro nuevo tiene otro `CENTRO_REGISTRO_PATRONAL` |
+| 19. De la Empresa a un cliente | Persona en el domicilio de la Empresa pasa a una instalación del cliente; RH conserva el centro de adscripción | Solo MOD-4 (sin MOD-2); renglón en el historial con el mismo centro de adscripción y nuevo lugar de prestación; sin alerta de registro patronal |
+| 20. Del cliente al domicilio de la Empresa | Persona asignada a un cliente regresa a su centro de adscripción | MOD-2 con `MOD_CAMBIA_ADSCRIPCION` = No: «Prestará sus servicios en su centro de trabajo, ubicado en …» y concluye la asignación al cliente |
