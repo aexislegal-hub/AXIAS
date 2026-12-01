@@ -8,7 +8,7 @@ Preparado por Cerebro el 01/12/2026. Los módulos 1 a 5 ya se corrieron una vez 
 | --- | --- | --- | --- |
 | 1. Paquete de contratación | `paquete-de-contratacion-version-final.txt` y `paquete-de-contratacion-variables.md` | Corte del 01/12/2026 | Tabla «Cambios para la segunda corrida» al inicio del texto completo (6 cambios) y nota de Cerebro del 01/12/2026 del archivo de variables |
 | 2. RIT | `rit.md` | 1.8 | Tabla «Cambios respecto de la versión 1.7» (5 cambios) |
-| 3. PTU | `kit-de-ptu.md` | 1.2 (sin cambios) | Solo las reglas de pantalla de la sección 2 |
+| 3. PTU | `kit-de-ptu.md` | 1.3 | Cambios 8 a 20 de la tabla «Cambios respecto de las versiones 1.0 a 1.2» (carga de la declaración, fechas automáticas, actas solo de la Comisión, forma de pago por omisión, `PORCENTAJE_PTU` precargado, 45 variables calculadas) y la nota de Cerebro del 01/12/2026 |
 | 4. Terminación | `modulo-4-terminacion.md` | 1.5 (sin cambios de texto) | Reglas de pantalla de la sección 2 y, al registrar la baja, el último registro de `PERSONA_CENTRO_HISTORIAL` (sección 3) |
 | 5. Modificación de condiciones | `modulo-5-modificaciones.md` | 1.2 | Tabla «Cambios respecto de la versión 1.1» (5 cambios) |
 
@@ -16,8 +16,10 @@ Preparado por Cerebro el 01/12/2026. Los módulos 1 a 5 ya se corrieron una vez 
 
 1. **Vista previa.** Todo documento tiene vista previa en pantalla antes de generarse, con marca de agua «BORRADOR» mientras falten datos o validaciones. En la primera corrida faltaba en el acta de integración de la CMRIT.
 2. **Descargar todos.** Toda pantalla que lista varios documentos (alta, baja, RIT, expedientes, eventos) tiene, además del botón por documento, un botón «Descargar todos» que entrega un ZIP con un PDF por documento, nombrado con el documento, la persona y la fecha.
+3. **Formato de moneda.** Todo campo de dinero se captura y se muestra como $1,000.00 (negativos -$1,000.00, solo donde se admiten). Salió del corrido del kit de PTU y aplica a todo el sistema.
+4. **Solo se pregunta lo que el sistema no sabe.** Ninguna pantalla pide un dato que el sistema ya tiene o puede calcular; lo muestra precargado y, si procede, editable.
 
-## 3. Datos que cambian (diccionario único v1.3, `base-comun/diccionario-variables.md`)
+## 3. Datos que cambian (diccionario único v1.4, `base-comun/diccionario-variables.md`)
 
 | Dato | Cambio |
 | --- | --- |
@@ -27,6 +29,9 @@ Preparado por Cerebro el 01/12/2026. Los módulos 1 a 5 ya se corrieron una vez 
 | `PERSONA_CENTRO_HISTORIAL` (calculada) | Nueva: una fila por alta, cambio de centro, reasignación REPSE, reasignación temporal y baja, con fecha de efectos, centro de adscripción y lugar de prestación de origen y de destino, tipo y documento de origen |
 | `PLANTILLA_NUM` y `CENTRO_PLANTILLA_NUM` (calculadas) | Conteo a una fecha: relación vigente, incluidas las suspendidas. El RIT cuenta por centro de adscripción; Axia NOMs, por lugar de prestación |
 | `MOD_ORIGEN`, `MOD_SOLICITUD_FECHA`, `MOD_MOTIVO` (módulo 5) | Eliminadas. Nuevas: `MOD_READAPTACION` (casilla) y `MOD_LOTE_CATALOGO` (calculada) |
+| `SINDICATO_REPRESENTANTE` (empresa) | Nueva, solo con `SINDICATO` = Sí; junto con `SINDICATO_NOMBRE`, se captura una vez en la empresa (el evento de PTU ya no los pide) |
+| `AUTORIDAD_INSPECCION` (empresa) | Sin cambio en pantalla; el kit de PTU ya no la usa (D-03 dice «Inspector del Trabajo competente»); queda para INC-1 |
+| `PORCENTAJE_PTU` (parámetros) | Se carga aprobado en 10 % (kit de PTU, Anexo B) |
 
 No son de esta corrida, pero ya están decididas (registro, sección 2): empresas que existen en la plataforma sin Axia RH, acceso por producto contratado y `CLIENTE_AVISO_PROPIO` (Axia NOMs). Las designaciones NOM030-D1 a D3 de la especificación de firma electrónica tampoco son de esta corrida.
 
@@ -44,3 +49,9 @@ No son de esta corrida, pero ya están decididas (registro, sección 2): empresa
 | 8 | MOD-1 de cambio de centro de una persona REPSE con Cliente | El convenio imprime el centro de adscripción y el lugar de prestación; al quedar Vigente se agrega la fila a `PERSONA_CENTRO_HISTORIAL` |
 | 9 | Aviso de privacidad (apartado 7) y art. 61 del RIT | Ya no dicen «dos años»; remiten a la norma sanitaria y al dictamen de aptitud |
 | 10 | Baja de una persona (módulo 4) | Se agrega la última fila de `PERSONA_CENTRO_HISTORIAL` con `BAJA_FECHA` |
+| 11 | PTU: carga de la declaración con el PDF y el acuse de la Empresa | El sistema lee RFC, ejercicio, tipo, fecha, número de operación y renta gravable; RH confirma; los archivos quedan como Anexos 1 y 2 de D-05 (caso 21 del kit) |
+| 12 | PTU: PDF de otra empresa | Bloqueo por RFC distinto; no se guarda (caso 22) |
+| 13 | Renta gravable capturada como 1500000 | Se muestra $1,500,000.00; con -250000, -$250,000.00 y RESULTADO = A (caso 23); el mismo formato en cualquier campo de dinero del sistema |
+| 14 | PTU: D-07 con un solo integrante de la Empresa marcado | No permite generar el acta por falta de quórum (caso 25) |
+| 15 | PTU: activa y ex trabajadora en el reparto | Transferencia para la activa; cheque en el domicilio de su centro para la ex trabajadora (caso 26) |
+| 16 | PTU: D-03 con desacuerdo en el art. 8 | Imprime «Inspector del Trabajo competente»; la pantalla no pide AUTORIDAD_INSPECCION |

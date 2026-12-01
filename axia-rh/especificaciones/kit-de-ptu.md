@@ -1,15 +1,17 @@
 # AXIA RH — MÓDULO 3: PROCEDIMIENTO DE PARTICIPACIÓN DE LOS TRABAJADORES EN LAS UTILIDADES (PTU)
 
-Especificación para programación · Versión 1.2 · 21/11/2026
-Fuente: «Kit maestro – Procedimiento de PTU» (Claude Docs, rev. 87), «Corte - Kit de PTU» (20/11/2026), registro de decisiones (4.5, 4.7, 4.13 y 5.4) y encargos del mapa del PMV al kit (17/11/2026). Aprobaciones provisionales hasta la revisión final del usuario.
+Especificación para programación · Versión 1.3 · 01/12/2026
+Fuente: «Kit maestro – Procedimiento de PTU» (Claude Docs, rev. 97; retroalimentación del corrido en el software, 01/12/2026), «Corte - Kit de PTU» (01/12/2026, actualización 6), registro de decisiones (4.5, 4.7, 4.13 y 5.4) y encargos del mapa del PMV al kit (17/11/2026). Aprobaciones provisionales hasta la revisión final del usuario.
 
 > **Nota de Cerebro (21/11/2026, autorizada por el usuario).** En esta copia se aplicó el encargo 5 del mapa: el cambio 3 y el final de R-4 (5.2) ya no dicen que el módulo 9 descuenta el descanso proporcional en nómina (el módulo 9 v1.1 no lo descuenta). La regla de cálculo no cambia. Cerebro aplicó el mismo cambio en la versión del proyecto el 21/11/2026.
 >
 > **Nota de Cerebro (21/11/2026, decisiones P1 a P10 del diccionario único, aplicadas por Cerebro con autorización del usuario).** `AUTORIDAD_INSPECCION` guarda solo el nombre de la autoridad; el ámbito federal o local sale de `COMPETENCIA` (decisión P2). `REGISTRO_PATRONAL` es el `CENTRO_REGISTRO_PATRONAL` del catálogo de centros (decisión P1). Los textos no cambian.
+>
+> **Nota de Cerebro (01/12/2026, segunda corrida).** Copia sincronizada con la v1.3 del proyecto. La parte de la nota anterior sobre `AUTORIDAD_INSPECCION` ya no aplica a este kit (cambio 19); el campo sigue en la configuración de la empresa solo para INC-1 del módulo de permisos. Cerebro hizo además cuatro ajustes de coherencia con el corte, sin cambiar textos impresos: `EJERCICIO` pasa a S (leído de la declaración, 10.1); la sección 4 ya no dice que la renta gravable la captura el cliente; `FECHA_CONFIRMACION_CALCULO` sale de 10.2 (la fecha queda en la bitácora de `CALCULO_CONFIRMADO`); y la fuente cita el corte del 01/12. También completó 11.1 y 11.3 con las dependencias del corte (sección 6).
 
-## Cambios respecto de las versiones 1.0 y 1.1
+## Cambios respecto de las versiones 1.0 a 1.2
 
-Si la 1.0 ya se cargó, basta aplicar esta tabla (los cambios 5 a 7 son de la 1.2). Ante cualquier duda, rige el texto completo.
+Si la 1.0 ya se cargó, basta aplicar esta tabla (5 a 7 son de la 1.2; 8 a 20, de la 1.3, por el corrido en el software del 01/12/2026). Ante cualquier duda, rige el texto completo.
 
 | # | Sección | Cambio | Origen |
 | --- | --- | --- | --- |
@@ -20,6 +22,19 @@ Si la 1.0 ya se cargó, basta aplicar esta tabla (los cambios 5 a 7 son de la 1.
 | 5 | 8 y 8.1 (nueva) | Los documentos de la Comisión se firman de forma electrónica o autógrafa con `FIRMA_COMISION`, por documento; sustituye el uso de `FIRMA_MODALIDAD` en esos documentos | Decisión del usuario (21/11/2026) |
 | 6 | 10.2, 11.3 | `FIRMA_COMISION` en el diccionario; se cierra el pendiente del nivel de firma | Ídem |
 | 7 | Anexo A.3 | Casos 19 y 20 | — |
+| 8 | 0 | Formato de moneda obligatorio en captura y pantalla: $1,000.00 (negativos: -$1,000.00) | Corrido 01/12 |
+| 9 | 2.3 y 2.5 (nueva) | Pantalla de carga de la declaración anual (arrastrar y soltar PDF y acuse); el sistema lee los datos y RH los confirma | Corrido 01/12 |
+| 10 | 3.1 (nueva) | Fechas automáticas de cada documento, editables | Corrido 01/12 |
+| 11 | 9 (D-04) | Los documentos que se piden y el asunto los fija el sistema según la sesión; sin invitados externos | Corrido 01/12 |
+| 12 | 9 (D-05, D-07, D-10) | Actas solo de la Comisión: sin número de asistentes, representante legal, responsable de información, preguntas, manifestaciones, documentos faltantes, folio ni hora de cierre. La asistencia se marca con casillas y el sistema valida el quórum | Corrido 01/12 |
+| 13 | 9 (D-05) | Copia íntegra de la declaración y del acuse, sin contar fojas; la Empresa la entrega por conducto del Coordinador | Corrido 01/12 |
+| 14 | 9 (D-06) | Sin el punto de objeciones; consulta en el domicilio del centro, en días y horas hábiles | Corrido 01/12 |
+| 15 | 10 | `LUGARES_PUBLICACION` y `LUGAR_SESION` se derivan del domicilio del centro; se eliminan `LUGAR_CONSULTA` y `HORARIO_CONSULTA` | Corrido 01/12 |
+| 16 | 5.3, Anexo B (nuevo) | `PORCENTAJE_PTU` se precarga aprobado en 10 % | Corrido 01/12 |
+| 17 | 7.5 (nueva); 9 (D-08, D-11) | Forma de pago por omisión: transferencia a la cuenta de nómina (activos) y cheque en el centro de trabajo (ex trabajadores); sin lugar ni horario de pago capturados | Corrido 01/12 |
+| 18 | 10.4; Anexo A.3 | Variables eliminadas; casos 21 a 26 | — |
+| 19 | 9 (D-03, art. 8); 10 | Se elimina `AUTORIDAD_INSPECCION`: el desacuerdo se somete al «Inspector del Trabajo competente», porque la autoridad varía por rama y por estado del centro (arts. 527 y 529 LFT) | Decisión del usuario (01/12/2026) |
+| 20 | 2.5; 10 | 45 variables que se capturaban pasan a calculadas por el sistema (S); `SINDICATO_NOMBRE` y `SINDICATO_REPRESENTANTE` pasan a la configuración de la empresa | Decisión del usuario (01/12/2026) |
 
 El módulo genera los 14 documentos del procedimiento (D-01 a D-14), calcula el reparto individual, precalcula el neto de cada persona y controla el pago y la PTU no cobrada junto con el módulo 6. Funciona con y sin sindicato y para cualquier resultado del ejercicio: sin cantidad repartible (A), con reparto (B) o con excepción legal (C).
 
@@ -38,11 +53,11 @@ El módulo genera los 14 documentos del procedimiento (D-01 a D-14), calcula el 
   - **S** = calculada por el sistema (no editable salvo que se indique).
   - **X** = tabla global que administra AEXIS (parámetros con vigencia, aprobación humana).
   - **Módulo 6** = dato que vive en la obligación de pago del módulo 6.
-- Montos: MXN con dos decimales. Factores del reparto con 9 decimales.
+- Montos: MXN con dos decimales. **Todo campo de dinero se captura y se muestra con formato $1,000.00** (máscara de entrada con signo, separador de miles y dos decimales; negativos como -$1,000.00, solo donde se admiten, como la renta gravable). Factores del reparto con 9 decimales.
 - Fechas: formato largo («30 de mayo de 2026»).
 - **Días hábiles:** calendario de días inhábiles del módulo 4 (fines de semana, descansos obligatorios y días que marque la empresa). El conteo empieza el día hábil siguiente al hecho.
 - Ningún texto ni código fija cifras que cambian (porcentaje de PTU, UMA, tarifas): viven en tablas X.
-- Formato de impresión: Arial 12, títulos en negrita del mismo tamaño o uno mayor, papel carta, PDF con la impresión del navegador, sin encabezado ni pie del navegador. (Nota de Cerebro, 22/11/2026: rige la impresión del navegador; ver el registro, sección 3.)
+- Formato de impresión: Arial 12, títulos en negrita del mismo tamaño o uno mayor, papel carta, PDF generado en el servidor sin encabezado ni pie del navegador.
 - Reglas de pantalla del registro 5.0: guardar nunca se bloquea; sin candados por fecha (solo se valida el orden entre fechas); los campos que dependen de una opción aparecen después de ella; la casilla «documento firmado» basta para avanzar (salvo el pago, que sigue el módulo 6); concordancia de número (con valor 1, singular; nunca «(s)»).
 - Los documentos generados para el cliente no llevan «AEXIS» ni «AXIARH».
 
@@ -73,7 +88,7 @@ Reglas generales:
 
 ### 2.1 Configuración (nivel E)
 
-`SINDICATO`, `DESIGNACION_OBRERA` (solo con `SINDICATO` = No; Designación por omisión), `NUM_REPRESENTANTES_POR_PARTE` (mínimo 1; común con la CMRIT), `REPRESENTANTES_SUPLENTES` (Sí por omisión), `EMPRESA_TIPO_PERSONA`, `PTU_ISR_METODO` (Art. 174 RLISR por omisión), `PTU_AVISO_RECORDATORIO_DIAS` (60), `TRABAJO_HOGAR` (No), `AUTORIDAD_INSPECCION` (solo el nombre de la autoridad; el ámbito sale de `COMPETENCIA`) y, del catálogo de centros, domicilio, municipio, registro patronal y lugares de publicación.
+`SINDICATO` (con Sí, `SINDICATO_NOMBRE` y `SINDICATO_REPRESENTANTE`), `DESIGNACION_OBRERA` (solo con `SINDICATO` = No; Designación por omisión), `NUM_REPRESENTANTES_POR_PARTE` (mínimo 1; común con la CMRIT), `REPRESENTANTES_SUPLENTES` (Sí por omisión), `EMPRESA_TIPO_PERSONA`, `PTU_ISR_METODO` (Art. 174 RLISR por omisión), `PTU_AVISO_RECORDATORIO_DIAS` (60), `TRABAJO_HOGAR` (No) y, del catálogo de centros, domicilio, municipio, registro patronal y lugares de publicación.
 
 ### 2.2 Pantalla «Comisión» (fase 0)
 
@@ -87,9 +102,9 @@ Reglas generales:
 
 | Paso | Captura | Documento | Condición para avanzar |
 | --- | --- | --- | --- |
-| 1. Declaración | `EJERCICIO`, `FECHA_PRESENTACION`, `NUM_OPERACION`, `RENTA_GRAVABLE_PTU`, excepción del art. 126 (`FRACCION_126`, `HECHO_EXCEPCION`, `DOCUMENTO_EXCEPCION`, `FECHA_FIN_EXCEPCION`) | — | Calcula `RESULTADO` y el calendario (sección 3) |
+| 1. Declaración | Carga de la declaración (2.5). Casilla «La Empresa está en una excepción del art. 126» (No por omisión); solo con Sí: `FRACCION_126`, `HECHO_EXCEPCION`, `DOCUMENTO_EXCEPCION`, `FECHA_FIN_EXCEPCION` | — | Datos confirmados por RH; calcula `RESULTADO` y el calendario (sección 3) |
 | 2. Convocatoria | Datos de la sesión | D-04 | — |
-| 3. Entrega de la declaración | Asistentes, fojas, lugar y horario de consulta | D-05 (acta) y D-06 (aviso de consulta, sin firmas; evidencia: fotografía fechada por lugar) | Alerta si la sesión rebasa 10 días hábiles desde `FECHA_PRESENTACION` |
+| 3. Entrega de la declaración | Casillas de asistencia de las personas integrantes | D-05 (acta) y D-06 (aviso de consulta, sin firmas; evidencia: fotografía fechada por centro) | Alerta si la sesión rebasa 10 días hábiles desde `FECHA_PRESENTACION` |
 | 4. Datos por persona (solo B) | `VIA_CALCULO` y R-1, R-2 o R-4 | Reporte de validación | Sin errores; con Automático, `CALCULO_CONFIRMADO` = Sí |
 | 5. Proyecto | Sesión de formulación | D-07 y D-08 (módulo A, B o C) | D-08 B solo con datos por persona validados |
 | 6. Publicación y observaciones | `FECHA_PUBLICACION`, observaciones con folio | D-09 al cierre; D-10 si hay observaciones | D-10 a más tardar en `FECHA_LIMITE_RESOLUCION` |
@@ -104,6 +119,45 @@ Con `RESULTADO` = A o C, el flujo termina en D-09 (publicación) y no hay pasos 
 - `EVENTO` = Sustitución → D-13. `CAUSA_VACANTE` es lista: terminación de la relación de trabajo, renuncia al cargo, promoción a puesto de confianza, revocación o ausencia injustificada a dos sesiones consecutivas. Una baja en el alta o un cambio a un puesto de confianza de un integrante obrero genera alerta para levantar D-13.
 
 ---
+
+### 2.5 Carga de la declaración y lo que pregunta cada pantalla (01/12/2026)
+
+**Carga de la declaración.** Pantalla de arrastrar y soltar, como la del layout de nómina:
+
+1. RH suelta el PDF de la declaración anual y el PDF del acuse de recibo (también se aceptan en un solo archivo).
+2. El sistema lee: RFC, ejercicio, tipo de declaración (normal o complementaria), fecha y hora de presentación, número de operación y renta gravable para PTU, si la declaración la trae.
+3. Muestra los datos leídos en un formulario y RH los confirma o corrige. Cada dato corregido queda en la bitácora con el valor leído y el capturado.
+4. Validaciones: RFC distinto del de la Empresa, bloqueo; ejercicio distinto del evento, bloqueo; dato no encontrado, se pide a mano con formato de moneda; tipo Complementaria con un ejercicio ya iniciado, abre `EVENTO` = Complementaria (D-12).
+5. Los archivos quedan como Anexos 1 y 2 de D-05. No se cuentan fojas.
+6. La lectura depende del formato del PDF del SAT; si cambia, el sistema pide los datos a mano. Nunca se usa un dato leído sin la confirmación de RH.
+
+**Qué pregunta cada pantalla.** Todo lo demás lo toma el sistema del alta, el organigrama, el catálogo de centros, la declaración y el calendario.
+
+| Pantalla o documento | Lo único que se captura |
+| --- | --- |
+| Comisión (D-03) | Integrantes (selector del alta), coordinador, secretario; con sindicato, fecha del oficio |
+| Declaración | Los archivos y la confirmación de los datos leídos; casilla de excepción del art. 126 |
+| D-04 convocatoria | Fecha y hora de la sesión (propuestas) y lugar (por omisión, el domicilio del centro principal) |
+| D-05 acta de entrega | Casillas de asistencia |
+| D-06 aviso | Nada |
+| Datos por persona (solo B) | `VIA_CALCULO` y lo que pida R-1, R-2 o R-4 |
+| D-07 acta del proyecto | Casillas de asistencia; «¿Hubo acuerdo?» (Sí por omisión); con No, las dos posturas |
+| D-08 dictamen | Nada (con excepción del art. 126, sus datos ya se capturaron) |
+| D-09 constancia | Observaciones recibidas (se registran durante el periodo); incidencia de publicación (No por omisión) |
+| D-10 acta de resolución | Por observación: resolución, razones y ajuste |
+| D-11 y D-14 | Nada: toman los datos del módulo 6; RH solo cambia la forma de pago o la forma de firma si hace falta |
+
+**Datos que ya no se capturan (01/12/2026).** Se calculan o se toman de otro dato del sistema; ver la columna «Nivel» del diccionario (S). En resumen:
+
+- de la declaración cargada: ejercicio, fecha de presentación, número de operación y, en su caso, los datos de la complementaria;
+- del calendario y de las sesiones: todas las fechas de los documentos, los días hábiles transcurridos, la fecha límite para acudir al Inspector (3 días hábiles después de la sesión sin acuerdo) y la de notificar la resolución de observaciones (3 días hábiles después de D-10);
+- de la Comisión vigente: integrantes convocados y, en la sustitución (D-13), la representación, el cargo, el suplente que entra y quién designa; la causa, fecha y soporte se precargan con la baja o el cambio de puesto que dispara la alerta;
+- del registro de observaciones: folio, persona, número de observaciones, folios sin acuerdo y renglones modificados;
+- en D-12: renta anterior, monto adicional y la razón cuando no hay reparto adicional;
+- del módulo 6: fechas de inicio y fin del pago;
+- con sindicato, su nombre y representante se capturan una vez en la configuración de la empresa.
+
+La asistencia se marca con casillas de las personas integrantes; el sistema valida el quórum del artículo 7 de los estatutos (mitad más uno de los propietarios y al menos una persona de cada representación) y solo imprime en la tabla de firmas a quienes asistieron.
 
 ## 3. Calendario y alertas
 
@@ -128,6 +182,27 @@ Reglas:
 
 ---
 
+### 3.1 Fechas automáticas de los documentos (01/12/2026)
+
+Cada documento toma su fecha del calendario; RH puede cambiarla (sin candados por fecha; solo se valida el orden).
+
+| Documento | Fecha que propone el sistema |
+| --- | --- |
+| D-04 convocatoria a la entrega | Fecha en que se genera; sesión: quinto día hábil después de `FECHA_PRESENTACION`, o el día hábil siguiente si ya pasó, sin rebasar el décimo |
+| D-05 acta de entrega | Fecha de la sesión de D-04 |
+| D-06 aviso de consulta | Mismo día de D-05 |
+| `FECHA_PUBLICACION` | `FECHA_LIMITE_PAGO` menos 45 días hábiles |
+| D-07 acta y D-08 dictamen | `FECHA_PUBLICACION` menos 1 día hábil |
+| D-04 convocatoria al proyecto | 5 días hábiles antes de la sesión del proyecto |
+| D-09 constancia | Día hábil siguiente a `FECHA_FIN_OBSERVACIONES` |
+| D-10 acta de resolución | `FECHA_LIMITE_RESOLUCION`, solo si hubo observaciones |
+| D-11 Parte 1 aviso | `FECHA_INICIO_PAGO` (primer pago registrado en el módulo 6) |
+| D-11 Parte 2 constancia | Día hábil siguiente a `FECHA_LIMITE_PAGO`, o antes si todas las obligaciones ya tienen estado final |
+| D-14 recibo | `FECHA_PAGO` de la obligación en el módulo 6 |
+| `HORA_SESION` | Se captura una vez en D-04 y se repite en el acta |
+
+---
+
 ## 4. Resultado del ejercicio
 
 | `RESULTADO` | Condición | Dictamen | Documentos de pago |
@@ -136,7 +211,7 @@ Reglas:
 | B | `RENTA_GRAVABLE_PTU` > 0 y sin excepción | D-08 módulo B | D-11 y D-14 |
 | C | Excepción del art. 126 capturada | D-08 módulo C | No |
 
-La renta gravable para PTU es la del art. 9 LISR sin disminuir la PTU pagada ni las pérdidas fiscales de ejercicios anteriores. La captura la hace el cliente.
+La renta gravable para PTU es la del art. 9 LISR sin disminuir la PTU pagada ni las pérdidas fiscales de ejercicios anteriores. El sistema la lee de la declaración cargada y RH la confirma o la captura si no se encontró (2.5).
 
 ---
 
@@ -160,7 +235,7 @@ Un archivo CSV o XLSX por ejercicio, una fila por persona que prestó servicios 
 
 | Campo | Tipo | Obligatorio | Validación | Uso |
 | --- | --- | --- | --- | --- |
-| EJERCICIO | Año | Sí | Igual al ejercicio del evento PTU | Control |
+| EJERCICIO | S | Sí | Leído de la declaración cargada | Control |
 | CURP | Texto (18) | Sí | Formato y dígito verificador; debe existir en el sistema; sin duplicados | Llave con el alta |
 | NUM_EMPLEADO | Texto | No | — | Recibo y versión publicable |
 | FECHA_INGRESO | Fecha | Sí | Coincide con el alta; si no, advertencia | Días posibles |
@@ -224,7 +299,7 @@ Reglas: la tabla vive con los parámetros versionados y solo cambia con aprobaci
 
 ### 5.3 Algoritmo del reparto
 
-1. **Total a repartir.** `UTILIDAD_REPARTIBLE` = `RENTA_GRAVABLE_PTU` × `PORCENTAJE_PTU` (tabla X). `TOTAL_A_REPARTIR` = `UTILIDAD_REPARTIBLE` + `MONTO_NO_RECLAMADO_ANTERIOR` (traspasos de R-3).
+1. **Total a repartir.** `UTILIDAD_REPARTIBLE` = `RENTA_GRAVABLE_PTU` × `PORCENTAJE_PTU` (tabla X, precargada aprobada en 10 %; Anexo B). `TOTAL_A_REPARTIR` = `UTILIDAD_REPARTIBLE` + `MONTO_NO_RECLAMADO_ANTERIOR` (traspasos de R-3).
 2. **Personas con derecho.** Todas las que prestaron servicios en el ejercicio, activas y bajas, menos: puestos con `PTU_EXCLUIDO` = Sí (art. 127, fr. I); eventuales con menos de 60 días computables (fr. VII); personas trabajadoras del hogar si `TRABAJO_HOGAR` = Sí (fr. VI).
 3. **Salario computado (tope de confianza, art. 127, fr. II).** `SALARIO_REFERENCIA` = salario diario más alto entre las personas sindicalizadas (`SINDICATO` = Sí y `SINDICALIZADO` = Sí) o, a falta de ellas, entre las de planta (clasificación Base). `SALARIO_MAXIMO_CONFIANZA` = `SALARIO_REFERENCIA` × 1.20. Para cada persona de confianza: salario computado = menor entre su salario diario y `SALARIO_MAXIMO_CONFIANZA`; su salario devengado computado = salario computado × días con salario (en Automático) o salario devengado × (salario computado ÷ salario diario) (en Importación y Captura).
 4. **Primera mitad (días).** `FACTOR_DIAS` = (`TOTAL_A_REPARTIR` ÷ 2) ÷ suma de días computables. `PTU_POR_DIAS` = días computables × `FACTOR_DIAS`.
@@ -314,6 +389,14 @@ Si la persona reclama después de ese plazo, el sistema no paga: registra la rec
 
 ---
 
+### 7.5 Forma de pago (01/12/2026)
+
+- `FORMA_PAGO` se asigna por persona: Transferencia a la cuenta de nómina si la persona está activa en la fecha de pago; Cheque si es `EX_TRABAJADOR`. RH puede cambiarla por persona.
+- El cheque se recoge en el centro de trabajo donde la persona prestó sus servicios, en días y horas hábiles, con identificación oficial. No se capturan lugar ni horario de pago.
+- El módulo 6 recibe la forma de pago con la obligación; la evidencia sigue siendo el CFDI o la dispersión (en cheque, el CFDI).
+
+---
+
 ## 8. Firma de los documentos
 
 | Documento | Quién firma | Forma |
@@ -339,12 +422,11 @@ Decisión del usuario: las actas y constancias de la Comisión se pueden firmar 
 
 ## 9. Plantillas
 
-Texto vigente del modelo maestro (rev. 87). Las notas «Regla del sistema» que aparecen dentro de cada documento son instrucciones para el programador y no se imprimen.
+Texto vigente del modelo maestro (rev. 97). Las notas «Regla del sistema» dentro de cada documento son instrucciones para el programador y no se imprimen. Con `FIRMA_COMISION` = Electrónica, el sistema agrega al final de cada acta o constancia de la Comisión `{{CLAUSULA_FIRMA_ELECTRONICA}}` y los sellos en la tabla de firmas (8.1).
 
 ### Fase 0 – Integración de la Comisión
 
 Se genera una vez y se repite solo al renovar la Comisión completa. Por omisión, la representación obrera se acredita en D-03 con la manifestación de las personas designadas, sin exigir elección ni evidencias de ella. D-01 y D-02 son un módulo opcional para el cliente que decida celebrar una elección formal (DESIGNACION_OBRERA = Elección). Con SINDICATO = Sí, la representación obrera se acredita con el oficio sindical.
-
 
 #### D-01. Aviso de convocatoria a la jornada de elección (módulo opcional)
 
@@ -371,7 +453,6 @@ Este aviso permanece publicado del {{FECHA_INICIO_PUBLICACION}} al {{FECHA_ELECC
 [FIN SI]
 
 > **Regla del sistema.** FECHA_INICIO_PUBLICACION ≤ FECHA_ELECCION − 5 días hábiles, en cada centro y por medio digital.
-
 
 #### D-02. Constancia de publicación y acta de la jornada de elección (módulo opcional)
 
@@ -426,7 +507,6 @@ La mesa verificó que ninguna persona electa ocupa un puesto de confianza ni for
 
 [FIN SI]
 
-
 #### D-03. Acta de integración y estatutos de la Comisión
 
 **ACTA DE INTEGRACIÓN Y ESTATUTOS DE LA COMISIÓN MIXTA DE PARTICIPACIÓN DE LOS TRABAJADORES EN LAS UTILIDADES DE {{RAZON_SOCIAL}}**
@@ -434,7 +514,6 @@ La mesa verificó que ninguna persona electa ocupa un puesto de confianza ni for
 **Datos de la Empresa:** {{RAZON_SOCIAL}} · RFC {{RFC}} · Registro patronal {{REGISTRO_PATRONAL}} · Centro de trabajo: {{DOMICILIO_CENTRO}}.
 
 En {{MUNICIPIO_ESTADO}}, el {{FECHA_ACTA}}, en {{DOMICILIO_CENTRO}}, se hace constar la integración de la Comisión Mixta de Participación de los Trabajadores en las Utilidades (la «Comisión»), con fundamento en el artículo 123, apartado A, fracción IX, de la Constitución Política de los Estados Unidos Mexicanos y en los artículos 117 a 131 de la Ley Federal del Trabajo.
-
 
 ##### Primera parte. Integración
 
@@ -458,7 +537,6 @@ Se verificó que ninguna de estas personas ocupa un puesto de confianza.
 | --- | --- | --- | --- |
 | Empresa | {{REP_EMPRESA_PROPIETARIOS}} | {{REP_EMPRESA_SUPLENTES}} | Coordinador (uno) |
 | Personas trabajadoras | {{REP_TRAB_PROPIETARIOS}} | {{REP_TRAB_SUPLENTES}} | Secretario (uno) |
-
 
 ##### Segunda parte. Estatutos
 
@@ -494,7 +572,7 @@ La vacante la cubre el suplente según su orden de prelación (D-13). Sin suplen
 
 **Artículo 7. Quórum y acuerdos.** La sesión se instala con la mitad más uno de los propietarios y al menos uno de cada representación. Un acuerdo es válido con la mayoría de cada representación, sin voto de calidad.
 
-**Artículo 8. Desacuerdo.** Si las representaciones no se ponen de acuerdo sobre el proyecto o sobre una observación, el acta registra la postura y los cálculos de cada una. Dentro de los 3 días hábiles siguientes, el Coordinador o cualquier integrante somete el desacuerdo al Inspector del Trabajo de {{AUTORIDAD_INSPECCION}}, cuya decisión se incorpora al proyecto (art. 125, fr. II, LFT).
+**Artículo 8. Desacuerdo.** Si las representaciones no se ponen de acuerdo sobre el proyecto o sobre una observación, el acta registra la postura y los cálculos de cada una. Dentro de los 3 días hábiles siguientes, el Coordinador o cualquier integrante somete el desacuerdo al Inspector del Trabajo competente, cuya decisión se incorpora al proyecto (art. 125, fr. II, LFT).
 
 **Artículo 9. Información.** La Empresa pone a disposición de la Comisión las listas de asistencia y de raya y los demás elementos de que disponga (art. 125, fr. I, LFT) dentro de los 5 días hábiles siguientes a la solicitud. Si no los entrega, la Comisión lo hace constar en acta.
 
@@ -514,7 +592,7 @@ La vacante la cubre el suplente según su orden de prelación (D-13). Sin suplen
 
 **Artículo 17. Reforma.** Estos estatutos solo se reforman por acuerdo de ambas representaciones, en sesión cuya convocatoria lo señale.
 
-Se cierra el acta el {{FECHA_ACTA}} a las {{HORA_CIERRE}} horas.
+Leída la presente acta, la firman las personas que en ella intervienen.
 
 | Nombre | Representación y cargo | Firma |
 | --- | --- | --- |
@@ -526,11 +604,9 @@ Se cierra el acta el {{FECHA_ACTA}} a las {{HORA_CIERRE}} horas.
 
 **Anexos:** 1. Según el caso y si existen: oficio sindical, acta de la jornada de elección (D-02) o relación de conformidad · 2. Nombramiento de la representación de la Empresa · 3. Identificaciones.
 
-
 ### Fase 1 – Declaración anual
 
 Se genera cada ejercicio dentro de los 10 días hábiles siguientes a FECHA_PRESENTACION. El sistema alerta si la fecha de la sesión excede ese plazo.
-
 
 #### D-04. Convocatoria a sesión de la Comisión (plantilla única)
 
@@ -539,12 +615,10 @@ Se genera cada ejercicio dentro de los 10 días hábiles siguientes a FECHA_PRES
 {{COORDINADOR}}, Coordinador de la Comisión, con fundamento en el artículo 6 de sus estatutos, convoca a sus integrantes {{INTEGRANTES_CONVOCADOS}} a sesión el {{FECHA_SESION}} a las {{HORA_SESION}} horas, en {{LUGAR_SESION}}, con el siguiente orden del día:
 
 1. Verificación de quórum.
-2. {{ASUNTO_SESION}}: entrega de la declaración anual del ejercicio {{EJERCICIO}} / formulación del proyecto de participación del ejercicio {{EJERCICIO}} / resolución de observaciones al proyecto / {{ASUNTO_EXTRAORDINARIO}}.
+2. {{ASUNTO_SESION}}.
 3. Acuerdos y cierre.
 
-[SI ASISTENTES_EXTERNOS = Sí] Se cita también, sin derecho a voto, a {{ASISTENTES_EXTERNOS_LISTA}}. [FIN SI]
-
-[SI DOCUMENTOS_REQUERIDOS = Sí] Se solicita a la Empresa presentar en la sesión: {{LISTA_DOCUMENTOS}}. [FIN SI]
+Se solicita a la Empresa presentar en la sesión: {{LISTA_DOCUMENTOS}}.
 
 {{MUNICIPIO_ESTADO}}, a {{FECHA_CONVOCATORIA}}. {{COORDINADOR}}, Coordinador.
 
@@ -552,22 +626,21 @@ Se genera cada ejercicio dentro de los 10 días hábiles siguientes a FECHA_PRES
 | --- | --- | --- |
 | {{INTEGRANTE}} |  |  |
 
-
 #### D-05. Acta de entrega de la declaración anual y puesta a disposición de anexos
 
 **ACTA DE SESIÓN ORDINARIA DE LA COMISIÓN MIXTA DE PARTICIPACIÓN DE LOS TRABAJADORES EN LAS UTILIDADES DE {{RAZON_SOCIAL}} · ENTREGA DE LA DECLARACIÓN ANUAL DEL EJERCICIO {{EJERCICIO}}**
 
-En {{MUNICIPIO_ESTADO}}, el {{FECHA_SESION}}, a las {{HORA_SESION}} horas, en {{LUGAR_SESION}}, conforme a la convocatoria de fecha {{FECHA_CONVOCATORIA}}, se reunieron las personas integrantes de la Comisión que firman al final. Asiste también {{REPRESENTANTE_LEGAL}}, en representación de la Empresa. [SI SINDICATO = Sí] Asiste {{SINDICATO_REPRESENTANTE}}, en representación de {{SINDICATO_NOMBRE}}. [FIN SI]
+En {{MUNICIPIO_ESTADO}}, el {{FECHA_SESION}}, a las {{HORA_SESION}} horas, en {{LUGAR_SESION}}, conforme a la convocatoria de fecha {{FECHA_CONVOCATORIA}}, se reunieron las personas integrantes de la Comisión que firman al final. [SI SINDICATO = Sí] Asiste también {{SINDICATO_REPRESENTANTE}}, en representación de {{SINDICATO_NOMBRE}}, para recibir la copia de la declaración. [FIN SI]
 
-**PRIMERO. Quórum.** Asisten {{NUM_ASISTENTES_EMPRESA}} integrantes de la representación de la Empresa y {{NUM_ASISTENTES_TRAB}} de la representación de las personas trabajadoras; la sesión queda instalada conforme al artículo 7 de los estatutos.
+**PRIMERO. Instalación.** Están presentes las personas integrantes de la Comisión que firman al final; la sesión queda instalada conforme al artículo 7 de los estatutos.
 
 **SEGUNDO. Datos de la declaración.** La Empresa informa que presentó ante el Servicio de Administración Tributaria la declaración anual del impuesto sobre la renta del ejercicio {{EJERCICIO}} el {{FECHA_PRESENTACION}}, con número de operación {{NUM_OPERACION}}. [SI COMPLEMENTARIA = Sí] Presentó también declaración complementaria el {{FECHA_COMPLEMENTARIA}}, con número de operación {{NUM_OPERACION_COMPLEMENTARIA}}, que sustituye a la anterior para efectos de este procedimiento. [FIN SI]
 
-**TERCERO. Entrega de la copia.** En este acto, la Empresa entrega copia de la declaración y de su acuse de recibo [SI SINDICATO = Sí] a {{SINDICATO_REPRESENTANTE}}, en representación de {{SINDICATO_NOMBRE}}, titular del contrato colectivo de trabajo [FIN SI] [SI SINDICATO = No] a {{REP_TRAB_PROPIETARIOS}}, en su carácter de representantes electos por la mayoría de las personas trabajadoras [FIN SI], quienes la reciben y firman de recibido. La copia consta de {{NUM_FOJAS}} fojas; un tanto con firma de recibido se agrega como Anexo 1 y el acuse del SAT como Anexo 2.
+**TERCERO. Entrega de la copia.** En este acto, la Empresa, por conducto de {{COORDINADOR}}, entrega copia íntegra de la declaración y de su acuse de recibo [SI SINDICATO = Sí] a {{SINDICATO_REPRESENTANTE}}, en representación de {{SINDICATO_NOMBRE}}, titular del contrato colectivo de trabajo [FIN SI] [SI SINDICATO = No] a {{REP_TRAB_PROPIETARIOS}}, en su carácter de representantes de las personas trabajadoras en la Comisión [FIN SI], quienes la reciben y firman de recibido. La copia y el acuse se agregan como Anexos 1 y 2.
 
 **CUARTO. Oportunidad de la entrega.** Entre la fecha de presentación y la de esta sesión transcurrieron {{DIAS_HABILES_TRANSCURRIDOS}} días hábiles. [SI DIAS_HABILES_TRANSCURRIDOS > 10] La entrega se realiza fuera del plazo de diez días hábiles, por lo que los plazos de consulta y de objeción se computan a partir de esta fecha. [FIN SI]
 
-**QUINTO. Anexos a disposición.** Los anexos de la declaración quedan a disposición en {{LUGAR_CONSULTA}}, en horario de {{HORARIO_CONSULTA}}, del {{FECHA_SESION}} al {{FECHA_FIN_CONSULTA}} (30 días hábiles), así como en la oficina del SAT en la que se presentó o se encuentra la declaración. Las consultas se registran en la bitácora del Anexo 3.
+**QUINTO. Anexos a disposición.** Los anexos de la declaración quedan a disposición de las personas trabajadoras en {{LUGAR_SESION}}, en días y horas hábiles, del {{FECHA_SESION}} al {{FECHA_FIN_CONSULTA}}, así como en la oficina del SAT en la que se presentó o se encuentra la declaración. Las consultas se registran en la bitácora del Anexo 3.
 
 **SEXTO. Información de derechos.** A más tardar el {{FECHA_LIMITE_OBJECIONES}}, [SI SINDICATO = Sí] el sindicato titular [FIN SI] [SI SINDICATO = No] la mayoría de las personas trabajadoras [FIN SI] puede formular ante el SAT las objeciones que juzgue convenientes a la declaración. Este derecho no corresponde a la Comisión como órgano. La presentación de objeciones no suspende el pago de la participación que, en su caso, resulte.
 
@@ -577,9 +650,7 @@ En {{MUNICIPIO_ESTADO}}, el {{FECHA_SESION}}, a las {{HORA_SESION}} horas, en {{
 
 **NOVENO. Alcance.** La recepción de la copia no implica conformidad con su contenido ni revisión de sus cifras.
 
-[SI MANIFESTACIONES = Sí] **DÉCIMO. Manifestaciones.** {{MANIFESTACIONES_ASISTENTES}} [FIN SI]
-
-Se cierra el acta a las {{HORA_CIERRE}} horas del mismo día.
+Leída la presente acta, la firman las personas que en ella intervienen.
 
 | Nombre | Carácter | Firma |
 | --- | --- | --- |
@@ -587,11 +658,9 @@ Se cierra el acta a las {{HORA_CIERRE}} horas del mismo día.
 | {{REP_EMPRESA_PROPIETARIOS}} | Representación de la Empresa |  |
 | {{SECRETARIO}} | Representación de las personas trabajadoras · Secretario |  |
 | {{REP_TRAB_PROPIETARIOS}} | Representación de las personas trabajadoras |  |
-| {{REPRESENTANTE_LEGAL}} | Por la Empresa, quien entrega |  |
 | [SI SINDICATO = Sí] {{SINDICATO_REPRESENTANTE}} [FIN SI] | Por el sindicato, quien recibe |  |
 
 **Anexos:** 1. Copia de la declaración con firma de recibido · 2. Acuse del SAT · 3. Bitácora de consulta (fecha, nombre, hora de entrada y salida, firma).
-
 
 #### D-06. Aviso de consulta de la declaración anual
 
@@ -599,44 +668,37 @@ Se cierra el acta a las {{HORA_CIERRE}} horas del mismo día.
 
 El {{FECHA_SESION}} la Empresa entregó copia de su declaración anual del ejercicio {{EJERCICIO}} [SI SINDICATO = Sí] al sindicato {{SINDICATO_NOMBRE}} [FIN SI] [SI SINDICATO = No] a los representantes de las personas trabajadoras en la Comisión Mixta de Participación de los Trabajadores en las Utilidades, {{REP_TRAB_PROPIETARIOS}} [FIN SI].
 
-1. **Consulta de anexos.** En {{LUGAR_CONSULTA}}, en horario de {{HORARIO_CONSULTA}}, hasta el {{FECHA_FIN_CONSULTA}}. No se permite fotografiar ni copiar los anexos.
-2. **Objeciones.** [SI SINDICATO = Sí] El sindicato titular [FIN SI] [SI SINDICATO = No] La mayoría de las personas trabajadoras [FIN SI] puede presentar objeciones ante el SAT a más tardar el {{FECHA_LIMITE_OBJECIONES}}. Para dudas, acudir con {{SECRETARIO}}.
-3. **Confidencialidad.** Los datos de la declaración son de carácter fiscal y no pueden darse a conocer a terceras personas.
-4. **Siguiente paso.** La Comisión publicará el proyecto de participación a más tardar el {{FECHA_PUBLICACION_PROYECTO}}.
+1. **Consulta de anexos.** En {{LUGAR_SESION}}, en días y horas hábiles, hasta el {{FECHA_FIN_CONSULTA}}. No se permite fotografiar ni copiar los anexos. Para dudas, acudir con {{SECRETARIO}}.
+2. **Confidencialidad.** Los datos de la declaración son de carácter fiscal y no pueden darse a conocer a terceras personas.
+3. **Siguiente paso.** La Comisión publicará el proyecto de participación a más tardar el {{FECHA_PUBLICACION_PROYECTO}}.
 
 Publicado el {{FECHA_PUBLICACION_AVISO}} en {{LUGARES_PUBLICACION}}.
 
 > **Regla del sistema.** El aviso no lleva firmas; su prueba es la fotografía fechada en cada lugar de publicación, que se integra al expediente.
 
-
 ### Fase 2 – Proyecto de participación
 
 La convocatoria se genera con D-04 (asunto: formulación del proyecto). El dictamen D-08 se genera con un solo módulo según RESULTADO. Con RESULTADO = B, el sistema no genera D-08 mientras el reporte de validación de los datos por persona tenga errores (ver reglas del sistema).
-
 
 #### D-07. Acta de sesión de formulación del proyecto
 
 **ACTA DE SESIÓN ORDINARIA DE LA COMISIÓN MIXTA DE PARTICIPACIÓN DE LOS TRABAJADORES EN LAS UTILIDADES DE {{RAZON_SOCIAL}} · FORMULACIÓN DEL PROYECTO DEL EJERCICIO {{EJERCICIO}}**
 
-En {{MUNICIPIO_ESTADO}}, el {{FECHA_SESION}}, a las {{HORA_SESION}} horas, en {{LUGAR_SESION}}, conforme a la convocatoria de fecha {{FECHA_CONVOCATORIA}}, se reunieron las personas integrantes de la Comisión que firman al final. Asisten, sin derecho a voto, {{REPRESENTANTE_LEGAL}} y {{RESPONSABLE_INFORMACION}}, {{PUESTO_RESPONSABLE_INFORMACION}}.
+En {{MUNICIPIO_ESTADO}}, el {{FECHA_SESION}}, a las {{HORA_SESION}} horas, en {{LUGAR_SESION}}, conforme a la convocatoria de fecha {{FECHA_CONVOCATORIA}}, se reunieron las personas integrantes de la Comisión que firman al final.
 
-**PRIMERO. Quórum.** Asisten {{NUM_ASISTENTES_EMPRESA}} integrantes de la representación de la Empresa y {{NUM_ASISTENTES_TRAB}} de la representación de las personas trabajadoras; la sesión queda instalada.
+**PRIMERO. Instalación.** Están presentes las personas integrantes de la Comisión que firman al final; la sesión queda instalada conforme al artículo 7 de los estatutos.
 
 **SEGUNDO. Documentos.** La Empresa pone a disposición de la Comisión los documentos que se relacionan en el Anexo 1:
 
 - La declaración anual del ejercicio {{EJERCICIO}} y su acuse, entregados en sesión de {{FECHA_SESION_ENTREGA}}.
-- [SI RESULTADO = B] La relación por persona de días trabajados y salario devengado en el ejercicio, obtenida [SI VIA_CALCULO = Automático] del cálculo automático del sistema, confirmado por {{RESPONSABLE_CAPTURA}} el {{FECHA_CONFIRMACION_CALCULO}} [FIN SI] [SI VIA_CALCULO = Importación] de la nómina importada al sistema el {{FECHA_IMPORTACION}} [FIN SI] [SI VIA_CALCULO = Captura] de la captura realizada por {{RESPONSABLE_CAPTURA}} el {{FECHA_CAPTURA}} [FIN SI], con su reporte de validación; las listas de raya o nóminas y de asistencia que la respaldan; las constancias de incapacidades por riesgo de trabajo y por maternidad; la relación de personas de confianza con su salario; y la relación de personas que dejaron de prestar servicios durante el ejercicio, con su último domicilio y medio de contacto. [FIN SI]
+- [SI RESULTADO = B] La relación por persona de días trabajados y salario devengado en el ejercicio, obtenida [SI VIA_CALCULO = Automático] con los registros del sistema [FIN SI] [SI VIA_CALCULO = Importación] de la nómina importada [FIN SI] [SI VIA_CALCULO = Captura] de la captura por persona [FIN SI], con su reporte de validación y las listas de raya o nóminas y de asistencia que la respaldan. [FIN SI]
 - [SI RESULTADO = C] El documento que acredita la causa de excepción: {{DOCUMENTO_EXCEPCION}}. [FIN SI]
 
-[SI DOCUMENTOS_FALTANTES = Sí] No se entregaron los siguientes documentos solicitados: {{DOCUMENTOS_FALTANTES_LISTA}}. La Empresa se compromete a entregarlos el {{FECHA_ENTREGA_FALTANTES}}. [FIN SI]
-
-**TERCERO. Exposición de la base.** {{RESPONSABLE_INFORMACION}} expone que la renta gravable del ejercicio {{EJERCICIO}} para efectos de la participación, determinada conforme al artículo 9 de la Ley del Impuesto sobre la Renta, es de {{RENTA_GRAVABLE_PTU}}, y responde las preguntas de las personas integrantes. [SI PREGUNTAS_RELEVANTES = Sí] Se registran las siguientes preguntas y respuestas: {{PREGUNTAS_Y_RESPUESTAS}}. [FIN SI]
+**TERCERO. Base.** La renta gravable del ejercicio {{EJERCICIO}} para efectos de la participación, tomada de la declaración anual, es de {{RENTA_GRAVABLE_PTU}}.
 
 **CUARTO. Formulación del proyecto.** Analizados los documentos, la Comisión: [SI ACUERDO = Sí] aprueba por mayoría de cada representación el dictamen que se agrega como Anexo 2, en su versión completa y en su versión publicable, y acuerda publicar esta última el {{FECHA_PUBLICACION}} en {{LUGARES_PUBLICACION}}. [FIN SI] [SI ACUERDO = No] no alcanza acuerdo. La representación de la Empresa sostiene: {{POSTURA_EMPRESA}}. La representación de las personas trabajadoras sostiene: {{POSTURA_TRABAJADORES}}. Conforme al artículo 8 de los estatutos, el desacuerdo se somete al Inspector del Trabajo a más tardar el {{FECHA_LIMITE_INSPECTOR}}. [FIN SI]
 
-**QUINTO. Expediente.** Esta acta y sus anexos se integran al expediente con el folio {{FOLIO}}.
-
-Se cierra el acta a las {{HORA_CIERRE}} horas del mismo día.
+Leída la presente acta, la firman las personas que en ella intervienen.
 
 | Nombre | Carácter | Firma |
 | --- | --- | --- |
@@ -647,7 +709,6 @@ Se cierra el acta a las {{HORA_CIERRE}} horas del mismo día.
 
 **Anexos:** 1. Relación de documentos recibidos y reporte de validación · 2. Dictamen (D-08), versión completa y publicable.
 
-
 #### D-08. Dictamen de participación de las personas trabajadoras en las utilidades
 
 **DICTAMEN DE LA COMISIÓN MIXTA DE PARTICIPACIÓN DE LOS TRABAJADORES EN LAS UTILIDADES DE {{RAZON_SOCIAL}} · EJERCICIO {{EJERCICIO}}**
@@ -655,7 +716,6 @@ Se cierra el acta a las {{HORA_CIERRE}} horas del mismo día.
 La Comisión, integrada por {{REP_EMPRESA_PROPIETARIOS}}, por la representación de la Empresa, y por {{REP_TRAB_PROPIETARIOS}}, por la representación de las personas trabajadoras, con fundamento en el artículo 125 de la Ley Federal del Trabajo, emite el siguiente dictamen, aprobado en sesión de {{FECHA_SESION}}.
 
 **PRIMERO. Base de la participación.** De la declaración anual del impuesto sobre la renta del ejercicio {{EJERCICIO}}, presentada ante el SAT el {{FECHA_PRESENTACION}} con número de operación {{NUM_OPERACION}} [SI COMPLEMENTARIA = Sí], conforme a la declaración complementaria de {{FECHA_COMPLEMENTARIA}} [FIN SI], se desprende que la renta gravable determinada conforme al artículo 9 de la Ley del Impuesto sobre la Renta, sin disminuir la participación pagada en el ejercicio ni las pérdidas fiscales pendientes de aplicar de ejercicios anteriores, es de {{RENTA_GRAVABLE_PTU}}.
-
 
 ##### Módulo A – Sin cantidad repartible
 
@@ -666,7 +726,6 @@ La Comisión, integrada por {{REP_EMPRESA_PROPIETARIOS}}, por la representación
 **TERCERO. Reserva.** Este dictamen se emite sin perjuicio del reparto que proceda si la Empresa presenta declaración complementaria que modifique la renta gravable, o si la autoridad fiscal determina una renta gravable mayor. En esos supuestos la Comisión sesiona conforme a D-12.
 
 [FIN SI]
-
 
 ##### Módulo B – Con reparto
 
@@ -700,12 +759,11 @@ a) **Versión completa:** nombre, situación (activa o baja y fecha), días comp
 
 b) **Versión publicable:** nombre, días computables y monto de la participación. Es la única que se fija en los lugares de publicación.
 
-**SÉPTIMO. Pago.** La Empresa paga la participación a más tardar el {{FECHA_LIMITE_PAGO}}, mediante {{FORMA_PAGO}}, con las retenciones y deducciones que resulten del precálculo validado (R-5) y con el recibo individual (D-14). La presentación de objeciones ante el SAT no suspende el pago.
+**SÉPTIMO. Pago.** La Empresa paga la participación a más tardar el {{FECHA_LIMITE_PAGO}}: a las personas que laboran en la Empresa, mediante transferencia a la cuenta en la que reciben su salario, y a las que ya no laboran, mediante cheque. Se aplican las retenciones y deducciones del precálculo validado (R-5) y se entrega el recibo individual (D-14). La presentación de objeciones ante el SAT no suspende el pago.
 
-**OCTAVO. Personas que ya no laboran.** El listado de personas que dejaron de prestar servicios y tienen derecho a participación se publica con este dictamen, en su versión publicable, y se les da aviso conforme a D-11. Pueden cobrar en {{LUGAR_PAGO_EX}}, en horario de {{HORARIO_PAGO_EX}}. Las cantidades no reclamadas en el año en que sean exigibles se agregan a la utilidad repartible del año siguiente.
+**OCTAVO. Personas que ya no laboran.** El listado de personas que dejaron de prestar servicios y tienen derecho a participación se publica con este dictamen, en su versión publicable, y se les da aviso conforme a D-11. Pueden recoger su cheque en el centro de trabajo en el que prestaron sus servicios, en días y horas hábiles, presentando identificación oficial. Las cantidades no reclamadas en el año en que sean exigibles se agregan a la utilidad repartible del año siguiente.
 
 [FIN SI]
-
 
 ##### Módulo C – Excepción legal
 
@@ -716,7 +774,6 @@ b) **Versión publicable:** nombre, días computables y monto de la participaci�
 **TERCERO. Vigencia de la excepción.** La excepción concluye el {{FECHA_FIN_EXCEPCION}}; a partir del ejercicio siguiente el reparto se determina conforme a las reglas generales.
 
 [FIN SI]
-
 
 ##### Puntos comunes
 
@@ -731,11 +788,9 @@ b) **Versión publicable:** nombre, días computables y monto de la participaci�
 | {{SECRETARIO}} | Personas trabajadoras · Secretario |  |
 | {{REP_TRAB_PROPIETARIOS}} | Personas trabajadoras |  |
 
-
 ### Fase 3 – Observaciones al proyecto
 
 D-09 se genera siempre al vencer el periodo de observaciones. D-10 solo con OBJECIONES = Sí y debe firmarse a más tardar el {{FECHA_LIMITE_RESOLUCION}}.
-
 
 #### D-09. Constancia de publicación del dictamen y cierre del periodo de observaciones
 
@@ -760,7 +815,6 @@ En {{MUNICIPIO_ESTADO}}, el {{FECHA_CONSTANCIA}}, las personas integrantes de la
 
 **Anexos:** 1. Fotografías fechadas · 2. Registro de observaciones (folio, fecha, nombre, materia).
 
-
 #### D-10. Acta de resolución de observaciones
 
 [SI OBJECIONES = Sí]
@@ -769,7 +823,7 @@ En {{MUNICIPIO_ESTADO}}, el {{FECHA_CONSTANCIA}}, las personas integrantes de la
 
 En {{MUNICIPIO_ESTADO}}, el {{FECHA_SESION}}, a las {{HORA_SESION}} horas, en {{LUGAR_SESION}}, conforme a la convocatoria de fecha {{FECHA_CONVOCATORIA}}, se reunieron las personas integrantes de la Comisión que firman al final.
 
-**PRIMERO. Quórum.** Asisten {{NUM_ASISTENTES_EMPRESA}} integrantes de la representación de la Empresa y {{NUM_ASISTENTES_TRAB}} de la representación de las personas trabajadoras; la sesión queda instalada.
+**PRIMERO. Instalación.** Están presentes las personas integrantes de la Comisión que firman al final; la sesión queda instalada conforme al artículo 7 de los estatutos.
 
 **SEGUNDO. Resolución.** La Comisión analiza cada observación y resuelve:
 
@@ -785,7 +839,7 @@ En {{MUNICIPIO_ESTADO}}, el {{FECHA_SESION}}, a las {{HORA_SESION}} horas, en {{
 
 **QUINTO. Publicación.** [SI AJUSTES = Sí] La versión publicable ajustada se fija en {{LUGARES_PUBLICACION}} el día hábil siguiente. [FIN SI]
 
-Se cierra el acta a las {{HORA_CIERRE}} horas del mismo día.
+Leída la presente acta, la firman las personas que en ella intervienen.
 
 | Nombre | Carácter | Firma |
 | --- | --- | --- |
@@ -798,11 +852,9 @@ Se cierra el acta a las {{HORA_CIERRE}} horas del mismo día.
 
 [FIN SI]
 
-
 ### Fase 4 – Pago
 
 D-11 y D-14 se generan solo con RESULTADO = B. El estado de pago de cada persona se toma del módulo 6 (validación de pago) y, para quienes causan baja, del finiquito; ningún pago se registra dos veces.
-
 
 #### D-11. Aviso a personas que ya no laboran y constancia de cumplimiento del pago
 
@@ -812,7 +864,7 @@ D-11 y D-14 se generan solo con RESULTADO = B. El estado de pago de cada persona
 
 {{NOMBRE_PERSONA}}:
 
-Por los servicios que prestó a {{RAZON_SOCIAL}} durante el ejercicio {{EJERCICIO}}, le corresponde una participación en las utilidades de {{MONTO_PTU}}, antes de retenciones fiscales. Puede cobrarla en {{LUGAR_PAGO_EX}}, de {{HORARIO_PAGO_EX}}, a partir del {{FECHA_INICIO_PAGO}}, presentando identificación oficial. [SI PAGO_TRANSFERENCIA = Sí] También puede solicitar el pago por transferencia escribiendo a {{CORREO_PAGO}} e indicando una cuenta CLABE a su nombre. [FIN SI]
+Por los servicios que prestó a {{RAZON_SOCIAL}} durante el ejercicio {{EJERCICIO}}, le corresponde una participación en las utilidades de {{MONTO_PTU}}, antes de retenciones fiscales. Puede recoger su cheque en el centro de trabajo ubicado en {{DOMICILIO_CENTRO}}, en días y horas hábiles, a partir del {{FECHA_INICIO_PAGO}}, presentando identificación oficial.
 
 La cantidad no reclamada en el año en que sea exigible se agregará a la utilidad repartible del año siguiente, conforme al artículo 122 de la Ley Federal del Trabajo.
 
@@ -850,7 +902,6 @@ El Anexo 1 indica, además, si el recibo individual (D-14) de cada persona está
 > D-11 Parte 2 solo se habilita cuando cada persona del Anexo 1 del dictamen tiene uno de estos estados en el módulo 6: Pagada (con CFDI o dispersión cotejados), Pagada en finiquito o Pendiente con aviso enviado. Su Anexo 1 lo genera el módulo 6 (persona, monto, fecha, UUID o referencia de la dispersión, estado y D14_FIRMADO). Un recibo D-14 sin firma no impide la constancia.
 > Si una persona causa baja después del cierre del ejercicio y antes del pago, el finiquito muestra el concepto «PTU pendiente»: con el monto del dictamen, si ya está firme; sin monto y con la leyenda «se paga en la fecha de reparto», si aún no lo está.
 > Si la PTU se paga con el finiquito, el sistema la marca Pagada en finiquito y bloquea un segundo pago en el reparto.
-
 
 #### D-14. Recibo individual de participación en las utilidades
 
@@ -895,11 +946,9 @@ Recibí de {{RAZON_SOCIAL}} la cantidad neta indicada por concepto de mi partici
 
 > Firma de D-14 (20/11/2026, decisión del usuario). El recibo se firma de forma electrónica o autógrafa. FIRMA_D14 toma por omisión la FIRMA_MODALIDAD de la persona; pasa a Autógrafa cuando la persona lo firma en papel (pago en ventanilla o persona sin acceso a la Plataforma, como quien ya no labora), cuando falla la Plataforma o cuando se niega a firmar (dos testigos y envío al correo personal). Con Electrónica, el recibo imprime el sello FIRMA_SELLO_TRAB (antes de firmar, «Pendiente de firma electrónica») y la cláusula de firma electrónica; con Autógrafa, la línea de firma. Solo firma la persona trabajadora; la Empresa no firma el recibo. D14_FIRMADO se marca con cualquiera de las dos formas.
 
-
 ### Contingencias
 
 D-12 y D-13 se generan cuando ocurre el EVENTO correspondiente, en cualquier momento del año.
-
 
 #### D-12. Acta de sesión extraordinaria por cambio en la base
 
@@ -925,7 +974,6 @@ En {{MUNICIPIO_ESTADO}}, el {{FECHA_SESION}}, a las {{HORA_SESION}} horas, en {{
 | {{REP_TRAB_PROPIETARIOS}} | Representación de las personas trabajadoras |  |
 
 [FIN SI]
-
 
 #### D-13. Acta de sustitución de integrante
 
@@ -964,39 +1012,31 @@ Extraídas del texto de D-01 a D-14 (incluye las que solo aparecen en condicione
 | --- | --- | --- | --- | --- |
 | ACUERDO | V | Sí/No | — | D-07 |
 | AJUSTE | V | Texto | — | D-10 |
-| AJUSTES | V | Sí/No | — | D-10 |
-| ASISTENTES_EXTERNOS | V | Sí/No | — | D-04 |
-| ASISTENTES_EXTERNOS_LISTA | V | Texto | — | D-04 |
-| ASUNTO_EXTRAORDINARIO | V | Texto | — | D-04 |
-| ASUNTO_SESION | V | Texto | — | D-04 |
-| AUTORIDAD_INSPECCION | E | Texto (solo el nombre de la autoridad; el ámbito federal o local sale de `COMPETENCIA`) | Diccionario único, 1.1 (decisión P2). Sin valor por omisión; vacía, D-03 imprime el marcador visible | D-03, art. 8 de los estatutos |
+| AJUSTES | S | Sí/No | Sí si algún AJUSTE cambia un monto | D-10 |
+| ASUNTO_SESION | S | Texto | Según el paso: entrega de la declaración, formulación del proyecto, resolución de observaciones o sesión extraordinaria | D-04 |
 | CANDIDATURA | V | Texto | — | D-02 |
 | CANDIDATURAS_EMPATADAS | V | Texto | — | D-02 |
-| CARGO_VACANTE | V | Texto | — | D-13 |
-| CAUSA_VACANTE | V | Lista (regla de D-13) | — | D-13 |
+| CARGO_VACANTE | S | Texto | Coordinador o Secretario, según la persona que sale | D-13 |
+| CAUSA_VACANTE | S/V | Lista (regla de D-13) | Lista (regla de D-13); se precarga con la baja o el cambio a confianza que dispara la alerta | D-13 |
 | CFDI_REGISTRADO | S | Sí/No | Sí si la obligación tiene UUID_CFDI | D-14 |
 | CLAUSULA_FIRMA_ELECTRONICA | S | Texto común del kit de contratación | — | Documentos firmados electrónicamente |
-| COMPLEMENTARIA | V | Sí/No | — | D-05, D-08 |
+| COMPLEMENTARIA | S | Sí/No | Sí si la declaración cargada es complementaria | D-05, D-08 |
 | CONFORMIDAD_FIRMAS | V | Sí/No | No por omisión; recomendada con RESULTADO = B | Anexo de conformidad de D-03 |
 | CONTACTO_REGISTRO | V | Texto | — | D-01 |
 | COORDINADOR | V | Persona (representación de la Empresa) | — | Actas |
-| CORREO_PAGO | V | Texto | — | D-11 |
 | CURP | A | Texto (18) | Equivale a TRAB_CURP | D-14 |
-| DESACUERDO_OBSERVACION | V | Sí/No | — | D-10 |
+| DESACUERDO_OBSERVACION | S | Sí/No | Sí si alguna resolución es «Sin acuerdo» | D-10 |
 | DESCRIPCION_INCIDENCIA | V | Texto | — | D-02, D-09 |
 | DESIGNACION_OBRERA | E | Designación / Elección | Solo con SINDICATO = No; Designación por omisión | D-01, D-02 y párrafo de elección de D-03 |
 | DIAS_COMPUTABLES | S/V | Entero | R-1, R-2 o R-4 | D-08 Anexo 1, D-14 |
-| DIAS_HABILES_TRANSCURRIDOS | V | Texto | — | D-05 |
+| DIAS_HABILES_TRANSCURRIDOS | S | Texto | Días hábiles entre FECHA_PRESENTACION y la sesión de D-05 | D-05 |
 | DIFERENCIA_POSITIVA | S | Sí/No | RENTA_NUEVA > RENTA_ANTERIOR | D-12 |
-| DOCUMENTOS_FALTANTES | V | Texto + archivo | — | D-07 |
-| DOCUMENTOS_FALTANTES_LISTA | V | Texto + archivo | — | D-07 |
-| DOCUMENTOS_REQUERIDOS | V | Texto + archivo | — | D-04 |
 | DOCUMENTO_DESIGNACION | V | Texto + archivo | — | D-13 |
 | DOCUMENTO_EXCEPCION | V | Texto + archivo | — | D-07, D-08 |
-| DOCUMENTO_SOPORTE | V | Texto + archivo | — | D-13 |
+| DOCUMENTO_SOPORTE | S/V | Texto + archivo | Con baja o cambio de puesto: la constancia del sistema; con renuncia o revocación: archivo | D-13 |
 | DOMICILIO_CENTRO | E (catálogo de centros) | Texto | — | D-03 |
-| EJERCICIO | V | Texto | — | D-04, D-05, D-06, D-07, D-08, D-09, D-10, D-11, D-12, D-14 |
-| EJERCICIO_ANTERIOR | V | Texto | — | D-08 |
+| EJERCICIO | S | Texto | Leído de la declaración cargada (2.5) | D-04, D-05, D-06, D-07, D-08, D-09, D-10, D-11, D-12, D-14 |
+| EJERCICIO_ANTERIOR | S | Texto | Ejercicio de origen de los traspasos de R-3 | D-08 |
 | EMPATE | V | Sí/No | — | D-02 |
 | ESCRUTADOR_MESA | V | Texto | — | D-02 |
 | EVENTO | V | Complementaria / Resolución SAT / Sustitución | — | D-12 o D-13 |
@@ -1005,28 +1045,24 @@ Extraídas del texto de D-01 a D-14 (incluye las que solo aparecen en condicione
 | EX_TRABAJADORES | S | Sí/No | Sí si alguna persona con monto > 0 es EX_TRABAJADOR | D-08 B, D-09, D-11 |
 | FACTOR_DIAS | S | Decimal (9) | Mitad ÷ suma de días computables | D-08 B |
 | FACTOR_SALARIOS | S | Decimal (9) | Mitad ÷ suma de salarios devengados computados | D-08 B |
-| FECHA_ACTA | V | Fecha | — | D-03, D-13 |
-| FECHA_AVISO | V | Fecha | — | D-01, D-02, D-11 |
+| FECHA_ACTA | S, editable | Fecha | D-03: fecha en que se genera; D-13: fecha en que se genera | D-03, D-13 |
+| FECHA_AVISO | S, editable | Fecha | D-01: fecha en que se genera; D-11 Parte 1: FECHA_INICIO_PAGO | D-01, D-02, D-11 |
 | FECHA_BAJA | A/S | Fecha | De la baja (módulo 4) | D-14 |
-| FECHA_CAPTURA | V | Fecha | — | D-07 |
-| FECHA_COMPLEMENTARIA | V | Fecha | — | D-05, D-08, D-12 |
-| FECHA_CONFIRMACION_CALCULO | V | Fecha | — | D-07 |
-| FECHA_CONSTANCIA | V | Fecha | — | D-02, D-09 |
-| FECHA_CONSTANCIA_PAGO | V | Fecha | — | D-11 |
-| FECHA_CONVOCATORIA | V | Fecha | — | D-04, D-05, D-07, D-10 |
+| FECHA_COMPLEMENTARIA | S | Fecha | Leída de la declaración complementaria cargada | D-05, D-08, D-12 |
+| FECHA_CONSTANCIA | S, editable | Fecha | D-09: día hábil siguiente a FECHA_FIN_OBSERVACIONES | D-02, D-09 |
+| FECHA_CONSTANCIA_PAGO | S, editable | Fecha | D-11 Parte 2 (3.1) | D-11 |
+| FECHA_CONVOCATORIA | S | Fecha | Fecha en que se genera D-04 | D-04, D-05, D-07, D-10 |
 | FECHA_ELECCION | V | Fecha | — | D-01, D-02, D-03 |
 | FECHA_ENTREGA_EXPEDIENTE | V | Fecha | — | D-13 |
-| FECHA_ENTREGA_FALTANTES | V | Fecha | — | D-07 |
 | FECHA_FIN_CONSULTA | S | Fecha | Calendario (sección 3) | D-05, D-06 |
 | FECHA_FIN_EXCEPCION | V | Fecha | — | D-08 |
 | FECHA_FIN_OBSERVACIONES | S | Fecha | FECHA_PUBLICACION + 15 días hábiles | D-08, D-09 |
-| FECHA_FIN_PAGO | V | Fecha | — | D-11 |
-| FECHA_IMPORTACION | V | Fecha | — | D-07 |
+| FECHA_FIN_PAGO | S (módulo 6) | Fecha | Último pago registrado | D-11 |
 | FECHA_IMPUGNACION | V | Fecha | — | D-12 |
-| FECHA_INICIO_PAGO | V | Fecha | — | D-11 |
+| FECHA_INICIO_PAGO | S (módulo 6) | Fecha | Primer pago registrado | D-11 |
 | FECHA_INICIO_PUBLICACION | V | Fecha | ≤ FECHA_ELECCION − 5 días hábiles | D-01, D-02 |
-| FECHA_LIMITE_INSPECTOR | V | Fecha | — | D-07 |
-| FECHA_LIMITE_NOTIFICACION | V | Fecha | — | D-10 |
+| FECHA_LIMITE_INSPECTOR | S | Fecha | Sesión de D-07 + 3 días hábiles (art. 8 de los estatutos) | D-07 |
+| FECHA_LIMITE_NOTIFICACION | S | Fecha | Sesión de D-10 + 3 días hábiles | D-10 |
 | FECHA_LIMITE_OBJECIONES | S | Fecha | Calendario | D-05, D-06 |
 | FECHA_LIMITE_PAGO | S | Fecha | 30/05 (moral) o 29/06 (física) del año siguiente | D-08, R-3, módulo 6 |
 | FECHA_LIMITE_PAGO_ADICIONAL | S | Fecha | 60 días desde la notificación de la resolución | D-12, módulo 6 |
@@ -1035,49 +1071,41 @@ Extraídas del texto de D-01 a D-14 (incluye las que solo aparecen en condicione
 | FECHA_NOTIFICACION_SAT | V | Fecha | — | D-12 |
 | FECHA_OFICIO_SINDICATO | V | Fecha | — | D-03 |
 | FECHA_PAGO | Módulo 6 | Fecha | — | D-14 |
-| FECHA_PRESENTACION | V | Fecha | Obligatoria; dispara el calendario | D-05, D-08 |
+| FECHA_PRESENTACION | S | Fecha | Leída de la declaración cargada; dispara el calendario | D-05, D-08 |
 | FECHA_PUBLICACION | S/V | Fecha | ≤ FECHA_LIMITE_PAGO − 45 días hábiles (alerta) | D-07 a D-09 |
 | FECHA_PUBLICACION_ADICIONAL | V | Fecha | — | D-12 |
-| FECHA_PUBLICACION_AVISO | V | Fecha | — | D-06 |
-| FECHA_PUBLICACION_PROYECTO | V | Fecha | — | D-06 |
+| FECHA_PUBLICACION_AVISO | S | Fecha | Fecha de la sesión de D-05 | D-06 |
+| FECHA_PUBLICACION_PROYECTO | S | Fecha | FECHA_PUBLICACION | D-06 |
 | FECHA_SEGUNDA_JORNADA | V | Fecha | — | D-02 |
-| FECHA_SESION | V | Fecha | — | D-04, D-05, D-06, D-07, D-08, D-10, D-12 |
-| FECHA_SESION_DICTAMEN | V | Fecha | — | D-09, D-14 |
-| FECHA_SESION_ENTREGA | V | Fecha | — | D-07 |
-| FECHA_VACANTE | V | Fecha | — | D-13 |
+| FECHA_SESION | S, editable | Fecha | Propuesta por 3.1 | D-04, D-05, D-06, D-07, D-08, D-10, D-12 |
+| FECHA_SESION_DICTAMEN | S | Fecha | Fecha de la sesión de D-07 | D-09, D-14 |
+| FECHA_SESION_ENTREGA | S | Fecha | Fecha de la sesión de D-05 | D-07 |
+| FECHA_VACANTE | S/V | Fecha | Se precarga con la fecha de la baja o del cambio de puesto | D-13 |
 | FIRMA_D14 | V (por persona) | Electrónica / Autógrafa | Por omisión FIRMA_MODALIDAD de la persona | Sello o línea de firma y cláusula de D-14 |
 | FIRMA_SELLO_TRAB | S | Derivada de la firma electrónica | «Pendiente de firma electrónica» antes de firmar | D-14 |
-| FOLIO | V | Texto | — | D-07 |
-| FOLIOS_SIN_ACUERDO | V | Lista o tabla | — | D-10 |
-| FOLIO_OBSERVACION | V | Texto | — | D-10 |
-| FORMA_PAGO | V / módulo 6 | Texto | — | D-08 B, D-14 |
+| FOLIOS_SIN_ACUERDO | S | Lista o tabla | Folios con resolución «Sin acuerdo» | D-10 |
+| FOLIO_OBSERVACION | S | Texto | Consecutivo al registrar la observación | D-10 |
+| FORMA_PAGO | S (por persona), editable | Transferencia / Cheque | Transferencia si está activa; Cheque si es ex trabajador (7.5) | D-08 B, D-11, D-14 |
 | FRACCION_126 | V | Texto | — | D-08 |
 | GARANTIA | V | Texto | Obligatoria con IMPUGNACION_EMPRESA = Sí | D-12 |
-| HAY_SUPLENTE | V | Sí/No | — | D-13 |
+| HAY_SUPLENTE | S | Sí/No | Sí si hay suplente de esa representación en orden de prelación | D-13 |
 | HECHO_EXCEPCION | V | Texto | — | D-08 |
-| HORARIO_CONSULTA | V | Hora | — | D-05, D-06 |
-| HORARIO_PAGO_EX | V | Hora | — | D-08, D-11 |
-| HORA_CIERRE | V | Hora | — | D-03, D-05, D-07, D-10 |
 | HORA_SESION | V | Hora | — | D-04, D-05, D-07, D-10, D-12 |
 | IMPUGNACION_EMPRESA | V | Sí/No | — | D-12 |
 | INCIDENCIA_PUBLICACION | V | Sí/No | — | D-02, D-09 |
-| INTEGRANTE | V | Texto | — | D-04 |
-| INTEGRANTES_CONVOCADOS | V | Lista o tabla | — | D-04 |
-| INTEGRANTES_VIGENTES | V | Lista o tabla | — | D-13 |
+| INTEGRANTE | S | Texto | Cada integrante vigente de la Comisión | D-04 |
+| INTEGRANTES_CONVOCADOS | S | Lista o tabla | Propietarios vigentes de la Comisión | D-04 |
+| INTEGRANTES_VIGENTES | S | Lista o tabla | Integración vigente después de la sustitución | D-13 |
 | INTEGRANTE_SALIENTE | V | Texto | — | D-13 |
 | JORNADA | V | Primera / Segunda | — | D-02 |
-| LISTA_DOCUMENTOS | V | Lista o tabla | — | D-04 |
+| LISTA_DOCUMENTOS | S | Texto | Entrega: copia de la declaración anual del ejercicio y su acuse. Proyecto: relación por persona de días y salarios, con las listas de raya o nóminas y de asistencia. Observaciones: dictamen y registro de observaciones | D-04 |
 | LISTA_EXCLUIDOS_DIRECCION | S | Lista | Personas con PTU_EXCLUIDO = Sí | D-08 B |
-| LUGARES_PUBLICACION | E/V | Texto | Por centro; se precarga del catálogo de centros | D-01 a D-10 |
-| LUGAR_CONSULTA | V | Texto | — | D-05, D-06 |
-| LUGAR_PAGO_EX | V | Texto | — | D-08, D-11 |
-| LUGAR_SESION | V | Texto | — | D-04, D-05, D-07, D-10, D-12 |
-| MANIFESTACIONES | V | Sí/No | — | D-05 |
-| MANIFESTACIONES_ASISTENTES | V | Texto | — | D-05 |
-| MATERIA | V | Texto | — | D-10 |
+| LUGARES_PUBLICACION | S | Texto | «el centro de trabajo ubicado en …» con el domicilio de cada centro del catálogo | D-05 a D-10 |
+| LUGAR_SESION | V | Texto | Por omisión, el domicilio del centro principal; editable | D-04, D-05, D-06, D-07, D-10, D-12 |
+| MATERIA | V, al registrar la observación | Texto | Lista: días, salario, exclusión, otra | D-10 |
 | MECANISMO_DESEMPATE | V | Texto | — | D-02 |
 | MEDIO_DIGITAL | V | Texto | — | D-01, D-02 |
-| MONTO_ADICIONAL | V | Moneda | — | D-12 |
+| MONTO_ADICIONAL | S | Moneda | (RENTA_NUEVA − RENTA_ANTERIOR) × PORCENTAJE_PTU | D-12 |
 | MONTO_EXCEDENTE | S | Moneda | Suma de excedentes del límite individual; no se paga | D-08 B QUINTO, D-11 cuadre |
 | MONTO_NETO | S | Moneda | ≥ 0 (bloqueo) | D-14 |
 | MONTO_NO_RECLAMADO_ANTERIOR | S | Moneda | Suma de traspasos de R-3 | D-08 B |
@@ -1086,17 +1114,14 @@ Extraídas del texto de D-01 a D-14 (incluye las que solo aparecen en condicione
 | MONTO_PTU | S | Moneda | Participación final de la persona (después del límite) | D-11, D-14 |
 | MONTO_TOPE | S | Moneda | Límite aplicado | D-14 |
 | MUNICIPIO_ESTADO | E (catálogo de centros) | Texto | — | Todos |
-| NOMBRE | V | Texto | — | D-10 |
+| NOMBRE | S | Texto | Persona que formuló la observación (se elige al registrarla) | D-10 |
 | NOMBRE_PERSONA | A | Texto | Equivale a TRAB_NOMBRE | D-11, D-14 |
 | NUEVO_INTEGRANTE | V | Texto | — | D-13 |
 | NUEVO_TITULAR_CARGO | V | Texto | — | D-13 |
-| NUM_ASISTENTES_EMPRESA | V | Entero | — | D-05, D-07, D-10 |
-| NUM_ASISTENTES_TRAB | V | Entero | — | D-05, D-07, D-10 |
 | NUM_EMPLEADO | A | Texto | Opcional | D-14 |
-| NUM_FOJAS | V | Entero | — | D-05 |
-| NUM_OBSERVACIONES | V | Entero | — | D-09 |
-| NUM_OPERACION | V | Texto | Acuse del SAT | D-05, D-08 |
-| NUM_OPERACION_COMPLEMENTARIA | V | Entero | — | D-05, D-12 |
+| NUM_OBSERVACIONES | S | Entero | Conteo del registro de observaciones | D-09 |
+| NUM_OPERACION | S | Texto | Leído del acuse cargado | D-05, D-08 |
+| NUM_OPERACION_COMPLEMENTARIA | S | Entero | Leído de la declaración complementaria cargada | D-05, D-12 |
 | NUM_PADRON | V | Entero | — | D-02 |
 | NUM_PAGADAS | S | Entero | Del módulo 6 | D-11 |
 | NUM_PENDIENTES | S | Entero | Del módulo 6 | D-11 |
@@ -1107,59 +1132,53 @@ Extraídas del texto de D-01 a D-14 (incluye las que solo aparecen en condicione
 | OTRAS_DEDUCCIONES_CONCEPTOS | S | Texto | Conceptos de la tabla | D-14 |
 | OTRAS_DEDUCCIONES_PTU | V | Tabla dinámica: tipo, concepto, importe, soporte | Aviso art. 130 LFT | D-14 |
 | PAGADAS_EN_FINIQUITO | S | Entero | Del módulo 4 / 6 | D-11 Parte 2 |
-| PAGO_TRANSFERENCIA | V | Sí/No | — | D-11 |
 | PENSION_PORCENTAJE | A | Porcentaje | De la resolución | D-14 |
 | PENSION_PTU | S | Moneda | R-5 paso 5 | D-14 |
-| PERSONA_QUE_ENTRA | V | Texto | — | D-13 |
+| PERSONA_QUE_ENTRA | S | Texto | SUPLENTE_QUE_ENTRA o NUEVO_INTEGRANTE | D-13 |
 | PERSONA_QUE_PUBLICO | V | Texto | — | D-02 |
-| PORCENTAJE_PTU | X | Porcentaje | 10 % vigente; tabla con vigencia | D-08 B |
+| PORCENTAJE_PTU | X | Porcentaje | Precargado aprobado en 10 % (Sexta Comisión, DOF 18-09-2020); solo cambia con una nueva resolución y aprobación humana | D-08 B |
 | PORC_PARTICIPACION | S | Porcentaje | NUM_VOTANTES ÷ NUM_PADRON; válida > 50 % en la primera jornada | D-02 |
 | POSTURA_EMPRESA | V | Texto | — | D-07 |
 | POSTURA_TRABAJADORES | V | Texto | — | D-07 |
-| PREGUNTAS_RELEVANTES | V | Sí/No | — | D-07 |
-| PREGUNTAS_Y_RESPUESTAS | V | Texto | — | D-07 |
 | PRESIDENTE_MESA | V | Texto | — | D-02 |
 | PTU_EXENTA | S | Moneda | R-5 paso 1; sustituible | D-14 |
 | PTU_GRAVADA | S | Moneda | R-5 paso 2 | D-14 |
 | PTU_POR_DIAS | S | Moneda | Días × FACTOR_DIAS | D-14 |
 | PTU_POR_SALARIOS | S | Moneda | Salario devengado computado × FACTOR_SALARIOS | D-14 |
 | PUESTO_PERSONA_QUE_PUBLICO | V | Texto | — | D-02 |
-| PUESTO_RESPONSABLE_INFORMACION | V | Texto | — | D-07 |
-| QUIEN_DESIGNA | V | Texto | — | D-13 |
+| QUIEN_DESIGNA | S | Texto | La Empresa; las personas trabajadoras; o el sindicato con SINDICATO = Sí | D-13 |
 | RAZONES | V | Texto | — | D-10 |
-| RAZON_SIN_ADICIONAL | V | Texto | — | D-12 |
+| RAZON_SIN_ADICIONAL | S | Texto | Texto fijo: «la renta gravable para la participación no aumenta» | D-12 |
 | RAZON_SOCIAL | E | Texto | Equivale a PATRON_RAZON_SOCIAL | Todos |
 | REFERENCIA_DISPERSION | Módulo 6 | Texto | — | D-14 |
 | REGISTRO_PATRONAL | E (catálogo de centros) | Texto | Del centro | D-03, D-14 |
-| RENGLONES_MODIFICADOS | V | Lista o tabla | — | D-10 |
-| RENTA_ANTERIOR | V | Moneda | — | D-12 |
-| RENTA_GRAVABLE_PTU | V | Moneda (admite negativo) | Obligatoria | RESULTADO; D-07, D-08 |
-| RENTA_NUEVA | V | Moneda | — | D-12 |
-| REPRESENTACION_SALIENTE | V | Texto | — | D-13 |
+| RENGLONES_MODIFICADOS | S | Lista o tabla | Personas cuyo monto cambia por AJUSTE | D-10 |
+| RENTA_ANTERIOR | S | Moneda | RENTA_GRAVABLE_PTU vigente del ejercicio | D-12 |
+| RENTA_GRAVABLE_PTU | V (leída de la declaración, confirmada por RH) | Moneda con formato $1,000.00; admite negativo | Obligatoria | RESULTADO; D-07, D-08 |
+| RENTA_NUEVA | S/V | Moneda | Leída de la complementaria cargada; con resolución del SAT, se captura | D-12 |
+| REPRESENTACION_SALIENTE | S | Texto | De la persona que sale | D-13 |
 | REPRESENTANTES_SUPLENTES | E | Sí/No | Sí por omisión | Suplentes en D-01 a D-03 y D-13 |
 | REPRESENTANTE_LEGAL | E | Texto | Equivale a REP_NOMBRE | D-03, D-05, D-07, D-11 |
 | REP_EMPRESA_PROPIETARIOS | V | Lista de personas del alta | — | D-03 y actas |
 | REP_EMPRESA_SUPLENTES | V | Lista | — | D-03 |
 | REP_TRAB_PROPIETARIOS | V | Lista de personas del alta | Sin clasificación Confianza; del centro | D-02, D-03 y actas |
 | REP_TRAB_SUPLENTES | V | Lista de personas del alta | Ídem; solo con REPRESENTANTES_SUPLENTES = Sí | D-02, D-03 |
-| RESPONSABLE_CAPTURA | V | Texto | — | D-07 |
-| RESPONSABLE_INFORMACION | V | Texto | — | D-07 |
 | RESULTADO | S | A / B / C | A si renta ≤ 0; B si > 0; C con excepción del art. 126 | D-07, D-08, D-09, D-11, D-14 |
 | RETENCION_ISR | S | Moneda | R-5 pasos 3 o 3 bis; sustituible | D-14 |
 | RFC | E | Texto | Equivale a PATRON_RFC | D-03, D-14 |
 | SALARIO_COMPUTADO | S | Moneda | Salario diario, topado si es confianza | D-08 Anexo 1, D-14 |
 | SALARIO_MAXIMO_CONFIANZA | S | Moneda | SALARIO_REFERENCIA × 1.20 | D-08 B |
 | SALARIO_REFERENCIA | S | Moneda | Salario diario más alto de sindicalizados (con SINDICATO = Sí) o de planta | D-08 B |
-| SALIENTE_TENIA_CARGO | V | Sí/No | — | D-13 |
+| SALIENTE_TENIA_CARGO | S | Sí/No | Sí si era Coordinador o Secretario | D-13 |
 | SECRETARIO | V | Persona (representación obrera) | — | Actas |
 | SECRETARIO_MESA | V | Texto | — | D-02 |
 | SINDICATO | E | Sí/No | Obligatoria | D-01 a D-06, D-13; variante sindical |
-| SINDICATO_NOMBRE | V | Texto | — | D-03, D-05, D-06 |
-| SINDICATO_REPRESENTANTE | V | Texto | — | D-03, D-05 |
-| SUPLENTE_QUE_ENTRA | V | Texto | — | D-13 |
+| SINDICATO_NOMBRE | E | Texto | Se captura una vez con SINDICATO = Sí | D-03, D-05, D-06 |
+| SINDICATO_REPRESENTANTE | E | Texto | Se captura una vez con SINDICATO = Sí; se actualiza con el oficio | D-03, D-05 |
+| SUPLENTE_QUE_ENTRA | S | Texto | Primer suplente disponible de esa representación | D-13 |
 | TABLA_MESAS | V | Lista o tabla | — | D-01 |
 | TESTIGO_1 | V | Texto | — | D-02 |
-| TIPO_SESION | V | Texto | — | D-04 |
+| TIPO_SESION | S | ORDINARIA / EXTRAORDINARIA | Extraordinaria solo en D-12 | D-04 |
 | TOPE_APLICADO | S | Sí/No | Sí si la bruta rebasa el límite | D-14 |
 | TOTAL_A_REPARTIR | S | Moneda | UTILIDAD_REPARTIBLE + MONTO_NO_RECLAMADO_ANTERIOR | D-08 B, D-11 |
 | TRABAJO_HOGAR | E | Sí/No | No por omisión | D-08 B |
@@ -1182,7 +1201,7 @@ Extraídas del texto de D-01 a D-14 (incluye las que solo aparecen en condicione
 | PENSION_ALIMENTICIA / PENSION_INCLUYE_PTU / PENSION_BASE_PTU | A | Sí/No; Sí/No; Bruta / Neta de ISR | PENSION_INCLUYE_PTU sin dato: no se calcula | R-5 paso 5 |
 | INGRESO_MENSUAL_ORDINARIO | V | Moneda | Por omisión SALARIO_PERSONA × 30.4; editable | R-5 |
 | PTU_CALCULO_VALIDADO (+ contador y fecha) | V | Sí/No | Se revierte si cambia un monto | D-14 final; obligación del módulo 6 |
-| CALCULO_CONFIRMADO / FECHA_CONFIRMACION_CALCULO | V | Sí/No; fecha | Obligatoria con VIA_CALCULO = Automático | Habilita D-08 B; D-07 |
+| CALCULO_CONFIRMADO | V | Sí/No (la fecha y el usuario quedan en la bitácora) | Obligatoria con VIA_CALCULO = Automático | Habilita D-08 B |
 | PTU_ESTADO_PAGO | Módulo 6 | Pendiente de pago / Pagada / Pagada en finiquito / Pendiente con aviso / No reclamada | R-3 | D-11, alertas |
 | D14_FIRMADO | Módulo 6 | Casilla + archivo opcional | Alerta a RH a los PAGO_EVIDENCIA_DIAS días hábiles; no revierte Pagada | Anexo 1 de D-11 Parte 2 |
 | FECHA_TRASPASO_PTU | S | Fecha | Un año desde el día siguiente a FECHA_LIMITE_PAGO | Estado No reclamada; traspaso |
@@ -1215,6 +1234,7 @@ Extraídas del texto de D-01 a D-14 (incluye las que solo aparecen en condicione
 | `TRATAMIENTO_EXCEDENTE` | El excedente no se reparte; texto fijo en D-08 B (17/11/2026) |
 | Voto secreto y boletas como anexo de D-02 | Eliminados (12/11/2026) |
 | Fonacot como deducción de la PTU | No se descuenta (13/11/2026) |
+| `NUM_ASISTENTES_EMPRESA`, `NUM_ASISTENTES_TRAB`, `ASISTENTES_EXTERNOS`, `ASISTENTES_EXTERNOS_LISTA`, `DOCUMENTOS_REQUERIDOS`, `NUM_FOJAS`, `MANIFESTACIONES`, `MANIFESTACIONES_ASISTENTES`, `HORA_CIERRE`, `RESPONSABLE_INFORMACION`, `PUESTO_RESPONSABLE_INFORMACION`, `PREGUNTAS_RELEVANTES`, `PREGUNTAS_Y_RESPUESTAS`, `DOCUMENTOS_FALTANTES`, `DOCUMENTOS_FALTANTES_LISTA`, `FECHA_ENTREGA_FALTANTES`, `RESPONSABLE_CAPTURA`, `FECHA_CAPTURA`, `FECHA_IMPORTACION`, `FOLIO`, `LUGAR_CONSULTA`, `HORARIO_CONSULTA`, `LUGAR_PAGO_EX`, `HORARIO_PAGO_EX`, `PAGO_TRANSFERENCIA`, `CORREO_PAGO`, `ASUNTO_EXTRAORDINARIO`, `AUTORIDAD_INSPECCION`, `FECHA_CONFIRMACION_CALCULO` | Simplificación del corrido en el software (01/12/2026): actas solo de la Comisión, fechas y lugares derivados, forma de pago por omisión; la fecha de confirmación del cálculo queda en la bitácora |
 | `SALARIO_DIARIO` como base de cálculo | Sustituida por `SALARIO_PERSONA`; en el layout R-1 queda solo como cotejo opcional (20/11/2026) |
 
 
@@ -1226,24 +1246,25 @@ Extraídas del texto de D-01 a D-14 (incluye las que solo aparecen en condicione
 
 | Módulo | Qué necesita este módulo | Qué le envía este módulo |
 | --- | --- | --- |
-| Configuración de la empresa | `SINDICATO`, `DESIGNACION_OBRERA`, `NUM_REPRESENTANTES_POR_PARTE`, `REPRESENTANTES_SUPLENTES`, `EMPRESA_TIPO_PERSONA`, `PTU_ISR_METODO`, `TRABAJO_HOGAR`, `AUTORIDAD_INSPECCION`, catálogos de centros y turnos | — |
+| Configuración de la empresa | `SINDICATO` (con `SINDICATO_NOMBRE` y `SINDICATO_REPRESENTANTE`), `DESIGNACION_OBRERA`, `NUM_REPRESENTANTES_POR_PARTE`, `REPRESENTANTES_SUPLENTES`, `EMPRESA_TIPO_PERSONA`, `PTU_ISR_METODO`, `TRABAJO_HOGAR`, catálogos de centros (domicilio y centro principal) y turnos | — |
 | Organigrama | Clasificación Base o Confianza; `PTU_EXCLUIDO` | — |
-| Alta | CURP, nombre, fechas, tipo de relación, `SINDICALIZADO`, domicilio, correo, teléfono, `FIRMA_MODALIDAD`, pensión alimenticia (`PENSION_INCLUYE_PTU`, `PENSION_BASE_PTU`) | — |
+| Alta | CURP, nombre, fechas, tipo de relación, `SINDICALIZADO`, domicilio, correo, teléfono, `FIRMA_MODALIDAD`, pensión alimenticia (`PENSION_INCLUYE_PTU`, `PENSION_BASE_PTU`); la baja o el cambio a confianza de un integrante precarga D-13 | — |
 | Módulo 5 | `SALARIO_PERSONA` con historial y versión de condiciones | — |
 | Módulo de permisos (10) y de vacaciones (11) | Eventos por persona y día (fuente única de ausencias) | — |
 | Módulo 4 | Parámetros versionados y `REF_EXENCION`; bajas y `PTU_PENDIENTE` | `PTU_PENDIENTE`, `PTU_EJERCICIO`, monto si el dictamen está firme; padrón de ex trabajadores |
-| Módulo 6 | Estado de cada obligación, `UUID_CFDI`, `FECHA_PAGO`, `FORMA_PAGO`, `REFERENCIA_DISPERSION`, `D14_FIRMADO`; Anexo 1 de D-11 Parte 2 | Obligaciones «PTU» y «PTU adicional» con el neto validado; `FECHA_LIMITE_PAGO` y `FECHA_LIMITE_PAGO_ADICIONAL` |
+| Módulo 6 | Estado de cada obligación, `UUID_CFDI`, `FECHA_PAGO`, `FORMA_PAGO`, `REFERENCIA_DISPERSION`, `D14_FIRMADO`; fechas de inicio y fin de pago; Anexo 1 de D-11 Parte 2 | Obligaciones «PTU» y «PTU adicional» con el neto validado y `FORMA_PAGO` por persona; `FECHA_LIMITE_PAGO` y `FECHA_LIMITE_PAGO_ADICIONAL` |
+| Parámetros (X) | Carga inicial aprobada de `PORCENTAJE_PTU` (Anexo B) | — |
 | Firma electrónica | Sello `FIRMA_SELLO_TRAB`, bitácora y cláusula común | D-14 para firma |
 | Axia CYA | Usa D-01 y D-02 para la elección conjunta (boleta separada por comisión) | — |
 
 ### 11.2 Pendientes que no bloquean la programación
 
-1. `AUTORIDAD_INSPECCION` definida en el diccionario único (solo el nombre; el ámbito sale de `COMPETENCIA`). Mientras la pantalla de la empresa no la tenga, D-03 imprime el campo vacío como marcador visible.
-2. Revisión final del usuario del modelo maestro (aprobaciones provisionales).
+1. Revisión final del usuario del modelo maestro (aprobaciones provisionales).
 
-### 11.3 Decisiones resueltas en la v1.2
+### 11.3 Decisiones resueltas
 
-- Sin pendientes de decisión: el nivel de firma de los documentos colectivos quedó resuelto con `FIRMA_COMISION` (21/11/2026).
+- El nivel de firma de los documentos colectivos quedó resuelto con `FIRMA_COMISION` (21/11/2026).
+- La autoridad ante la que se somete el desacuerdo es el «Inspector del Trabajo competente», sin variable (01/12/2026).
 
 ---
 
@@ -1297,8 +1318,26 @@ Parámetros 2026 (UMA $117.31; tarifa mensual del Anexo 8 RMF 2026, la misma del
 | 18. Falta confirmada después | RH confirma una de esas faltas después de `CALCULO_CONFIRMADO` | Se revierte la confirmación de esa persona y se recalcula su día |
 | 19. Acta con firma electrónica | D-07 con `FIRMA_COMISION` = Electrónica; los cuatro integrantes tienen usuario | Sellos en la tabla de firmas y cláusula al final; firmado cuando firman los cuatro |
 | 20. Firmante externo | D-03 con `SINDICATO` = Sí (firma el representante sindical sin usuario) | Solo se ofrece Autógrafa |
+| 21. Carga de la declaración | PDF de la declaración y acuse con RFC de la Empresa | Datos leídos en el formulario; RH confirma; archivos como Anexos 1 y 2 de D-05 |
+| 22. RFC distinto | PDF de otra empresa | Bloqueo con mensaje; no se guarda |
+| 23. Formato de moneda | RH escribe 1500000 en la renta gravable | Se muestra $1,500,000.00; con -250000, -$250,000.00 y `RESULTADO` = A |
+| 24. Fechas propuestas | `FECHA_PRESENTACION` 31/03/2026; persona moral | Sesión de entrega el quinto día hábil siguiente; `FECHA_PUBLICACION` = 30/05/2026 menos 45 días hábiles; D-07 y D-08 un día hábil antes |
+| 25. Quórum | D-07 con un solo integrante de la Empresa marcado y ninguno obrero | El sistema no permite generar el acta: falta al menos una persona de cada representación |
+| 26. Forma de pago | Ana activa y Sara con baja el 30/06 | Ana: Transferencia; Sara: Cheque; D-11 Parte 1 de Sara indica recogerlo en el domicilio de su centro |
 
 Estos valores sirven para probar el programa; el contador valida cada caso real.
+
+---
+
+## Anexo B. Parámetro inicial del kit
+
+Se carga al instalar el módulo como versión aprobada (`PARAM_APROBADO_POR` = «Carga inicial AEXIS»), igual que los parámetros 2026 del módulo 4. Así la pantalla de parámetros ya no muestra el porcentaje como pendiente de aprobar.
+
+| Parámetro | Valor | Vigencia | Fuente |
+| --- | --- | --- | --- |
+| `PORCENTAJE_PTU` | 10 % de la renta gravable | Desde el 18/09/2020, hasta nueva resolución | Resolución del Consejo de Representantes de la Sexta Comisión Nacional para la Participación de los Trabajadores en las Utilidades de las Empresas, DOF 18-09-2020 |
+
+UMA, tarifa del art. 96 LISR y `REF_EXENCION`: los mismos del módulo 4 (su Anexo A.1).
 
 ---
 

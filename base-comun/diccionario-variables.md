@@ -1,6 +1,8 @@
 # AXIA RH — Diccionario único de variables
 
-Versión 1.3 · 01/12/2026 · Responsable: Cerebro de Axia RH (dueño de las variables de empresa, organigrama y alta). Aprobaciones provisionales hasta la revisión final del usuario.
+Versión 1.4 · 01/12/2026 · Responsable: Cerebro de Axia RH (dueño de las variables de empresa, organigrama y alta). Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.4 (01/12/2026, corte del kit de PTU, actualización 6):** SINDICATO_REPRESENTANTE nueva en la empresa (1.8, junto a SINDICATO_NOMBRE); SINDICATO_NOMBRE ya no se precarga en el evento, se captura una vez en la empresa; AUTORIDAD_INSPECCION ya no la usa el kit de PTU (D-03 remite al «Inspector del Trabajo competente») y queda solo para INC-1; PORCENTAJE_PTU se carga aprobado en 10 %.
 
 **Cambios de la v1.3 (01/12/2026, decisión del usuario):** con REPSE_LUGAR_TIPO = Cliente, CT_DOMICILIO (centro de adscripción) es obligatorio y el registro patronal sale siempre de él; CLIENTE_INSTALACION_REG_PATRONAL se sustituye por CLIENTE_INSTALACION_CENTRO (2.3); PERSONA_CENTRO_HISTORIAL guarda centro de adscripción y lugar de prestación (6).
 
@@ -8,7 +10,7 @@ Versión 1.3 · 01/12/2026 · Responsable: Cerebro de Axia RH (dueño de las var
 
 **Cambios de la v1.1:** el usuario aprobó las diez propuestas P1 a P10 (sección 8). Cerebro las aplicó directamente en este diccionario, en el archivo de variables del paquete de contratación y en las especificaciones de firma electrónica, kit de PTU, permisos y licencias y RIT (notas de Cerebro en cada una). Variables nuevas: CLIENTE_INSTALACION_REG_PATRONAL y CLIENTE_INSTALACION_ZONA_SM (sección 10).
 
-**Fuentes:** «Paquete de contratación — Variables y dependencias» (versión final, 21/11/2026, 205 variables; contrato rev. 507, biblioteca rev. 91), registro de decisiones (21/11/2026) y especificaciones vigentes: RIT v1.7, kit de PTU v1.2, módulo 4 v1.5, módulo 5 v1.1, módulos 6 y 8 v1.1, módulo 9 v1.1, permisos y licencias v1.9, vacaciones y aguinaldo v1.4 y firma electrónica v1.5.
+**Fuentes:** «Paquete de contratación — Variables y dependencias» (versión final, 21/11/2026, 205 variables; contrato rev. 507, biblioteca rev. 91), registro de decisiones (21/11/2026) y especificaciones vigentes: RIT v1.7, kit de PTU v1.3, módulo 4 v1.5, módulo 5 v1.1, módulos 6 y 8 v1.1, módulo 9 v1.1, permisos y licencias v1.9, vacaciones y aguinaldo v1.4 y firma electrónica v1.5.
 
 ---
 
@@ -41,7 +43,7 @@ Versión 1.3 · 01/12/2026 · Responsable: Cerebro de Axia RH (dueño de las var
 | REP_CARACTER | Texto | Obligatoria | PAQ, PER, M4, M5 |
 | REP_EFIRMA_RFC, REP_EFIRMA_VIGENCIA | Texto / fecha | Se leen del certificado (.cer) del representante; alerta 30 días antes del vencimiento | FIR |
 | COMPETENCIA | Federal · Local | Obligatoria; según la actividad de la Empresa. P2: única fuente del ámbito federal o local | PAQ, PTU, PER |
-| AUTORIDAD_INSPECCION | Texto | P2: solo el nombre de la autoridad de inspección; sin valor por omisión; la pantalla muestra COMPETENCIA junto al campo para que el nombre corresponda al ámbito; vacía, D-03 e INC-1 imprimen el marcador visible | PTU (D-03), PER (INC-1) |
+| AUTORIDAD_INSPECCION | Texto | P2: solo el nombre de la autoridad de inspección; sin valor por omisión; la pantalla muestra COMPETENCIA junto al campo para que el nombre corresponda al ámbito; vacía, INC-1 imprime el marcador visible. (01/12/2026) El kit de PTU ya no la usa | PER (INC-1) |
 | RH_RESPONSABLE_NOMBRE | Texto | — | RIT (FD-1, FR-2) |
 | RESCISION_RESPONSABLE | Puesto | No se imprime | RIT |
 
@@ -146,7 +148,8 @@ Versión 1.3 · 01/12/2026 · Responsable: Cerebro de Axia RH (dueño de las var
 | Variable | Tipo | Validación u omisión | La usan |
 |---|---|---|---|
 | SINDICATO | Sí/No | Obligatoria | RIT, CMR, PTU |
-| SINDICATO_NOMBRE | Texto | Con SINDICATO = Sí; PTU lo precarga en el evento | CMR, PTU |
+| SINDICATO_NOMBRE | Texto | Con SINDICATO = Sí; se captura una vez (01/12/2026: el evento de PTU ya no lo pide) | CMR, PTU |
+| SINDICATO_REPRESENTANTE (01/12/2026) | Texto | Con SINDICATO = Sí; se captura una vez y se actualiza con cada oficio sindical | PTU (D-03, D-05) |
 | DESIGNACION_OBRERA | Designación · Elección | Designación; solo con SINDICATO = No | CMR, PTU, CYA |
 | NUM_REPRESENTANTES_POR_PARTE | Entero | ≥ 1 | CMR, PTU, CYA |
 | REPRESENTANTES_SUPLENTES | Sí/No | Sí | CMR, PTU, CYA |
@@ -380,7 +383,7 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | SALARIO_MINIMO | Año, zona, monto | Todos los que validan salario; M4 |
 | JORNADA_MAXIMA / TE_LIMITES | Máximos por año y límites del tiempo extra | M9, catálogo de jornadas, RIT |
 | PARAMETROS_LEGALES_VACACIONES / PARAMETROS_LEGALES_PERMISOS | Días, plazos y duraciones | VAC, PER |
-| PORCENTAJE_PTU / PTU_COMPUTA / AGUINALDO_COMPUTA | Porcentaje vigente y tablas gemelas de días computables | PTU, VAC, PER |
+| PORCENTAJE_PTU / PTU_COMPUTA / AGUINALDO_COMPUTA | Porcentaje vigente (PORCENTAJE_PTU se carga aprobado en 10 %, DOF 18-09-2020; kit de PTU, Anexo B) y tablas gemelas de días computables | PTU, VAC, PER |
 | FONACOT_PLAZOS / FONACOT_CALENDARIO / PAGO_CLAVES_SAT | Plazos del convenio, calendario de cédulas, claves de percepción | M8, M4, M6, M9 |
 | PERMISO_LEY_* | Filas fijas de la tabla I del RIT | RIT, PER |
 | Calendario de días inhábiles | Fines de semana y días de descanso obligatorio (global) más los días que marque la empresa | Todos los plazos en días hábiles |
@@ -465,7 +468,7 @@ El usuario aprobó las diez propuestas. Cerebro las aplicó directamente; las co
 | # | Decisión | Dónde quedó aplicada |
 |---|---|---|
 | P1 | Registro patronal por centro: CENTRO_REGISTRO_PATRONAL es la fuente única. PATRON_REG_PATRONAL (carátula del contrato) es derivada: el registro del centro de la persona; (01/12/2026) también con REPSE_LUGAR_TIPO = Cliente, porque esa persona conserva su centro de adscripción; CLIENTE_INSTALACION_REG_PATRONAL se sustituye por CLIENTE_INSTALACION_CENTRO | Diccionario 1.1, 2.1 y 2.3; variables del paquete; notas en PTU y RIT |
-| P2 | COMPETENCIA es la única fuente del ámbito federal o local; AUTORIDAD_INSPECCION guarda solo el nombre de la autoridad | Diccionario 1.1; PTU (D-03); permisos (INC-1) |
+| P2 | COMPETENCIA es la única fuente del ámbito federal o local; AUTORIDAD_INSPECCION guarda solo el nombre de la autoridad | Diccionario 1.1; permisos (INC-1); PTU (D-03) hasta el 01/12/2026 |
 | P3 | Zona de salario mínimo por centro (CENTRO_ZONA_SM) y por instalación del cliente (CLIENTE_INSTALACION_ZONA_SM), sin valor por omisión | Diccionario 2.1, 2.3 y 4.2; variables del paquete (SALARIO_PERSONA) |
 | P4 | El salario base del puesto se llama PUESTO_SALARIO_BASE | Diccionario 3; variables del paquete (SALARIO_PERSONA) |
 | P5 | La cláusula de propiedad intelectual se imprime con PI_ACTIVAR = Sí y PUESTO_PI con filas | Diccionario 1.5 y 3; variables del paquete (columna «Activa»). Texto completo del paquete (cláusula décima quinta), aplicado por Cerebro el 22/11/2026 |
@@ -493,7 +496,7 @@ SALARIO, SALARIO_LETRA, CENTAVOS y SALARIO_DIARIO como base de cálculo (sustitu
 | PATRON_REG_PATRONAL (P1; derivada; ajustada el 01/12/2026) | Derivada | Texto | Del centro de adscripción | Carátula del contrato |
 | CLIENTE_INSTALACION_CENTRO (01/12/2026; sustituye a CLIENTE_INSTALACION_REG_PATRONAL) | Catálogo de clientes REPSE, por instalación | Selección del catálogo de centros | Obligatoria | Centro de adscripción propuesto en el alta; con él, registro patronal y RIT |
 | CT_DOMICILIO (01/12/2026; obligatorio también con REPSE) | Alta | Selección del catálogo de centros | Obligatoria siempre | Carátula (centro de trabajo), RIT, FR-1, FR-2 |
-| AUTORIDAD_INSPECCION (P2; cambia el contenido) | Empresa | Texto | Solo el nombre; sin valor por omisión | D-03 (PTU) e INC-1 (permisos) |
+| AUTORIDAD_INSPECCION (P2; cambia el contenido) | Empresa | Texto | Solo el nombre; sin valor por omisión | INC-1 (permisos); D-03 (PTU) ya no, desde el 01/12/2026 |
 | CENTRO_ZONA_SM (P3; nueva) | Catálogo de centros | General · Zona Libre de la Frontera Norte | Obligatoria, sin valor por omisión | Validación del salario mínimo; SALARIO_TOPADO |
 | CLIENTE_INSTALACION_ZONA_SM (P3; nueva) | Catálogo de clientes REPSE, por instalación | General · Zona Libre de la Frontera Norte | Obligatoria, sin valor por omisión | Validación del salario mínimo de quien trabaja en la instalación |
 | PUESTO_SALARIO_BASE (P4; nombre nuevo de un dato existente) | Organigrama | Moneda | ≥ salario mínimo de la zona | Precarga de SALARIO_PERSONA |
