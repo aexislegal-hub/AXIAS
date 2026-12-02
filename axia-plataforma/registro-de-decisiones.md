@@ -30,6 +30,7 @@ Estados: **provisional** (decisión tomada en conversación, sujeta a revisión 
 - **Lo que las líneas leen de la plataforma:** sellos de firma (FIRMA_SELLO_TRAB, FIRMA_SELLO_EMPRESA), FIRMA_EMPRESA_NOMBRE y FIRMA_EMPRESA_CARGO, CLAUSULA_FIRMA_ELECTRONICA (texto común del paquete de contratación), estados de firma y hoja de evidencias.
 - **Lo que la plataforma lee de las líneas:** la cláusula de formalización por medios electrónicos del contrato (Axia RH, cláusula VIGÉSIMA SEGUNDA) y el aviso de privacidad (Axia RH); la tabla de quién firma cada documento y la lista de firma autógrafa obligatoria; los datos de empresa, centros (CENTRO_ZONA_HORARIA para la hora del sello), puestos (clasificación de confianza para los firmantes de RH) y personas.
 - **Coordinación:** las líneas escriben sus pedidos en `[su carpeta]/encargos-para-axia-plataforma.md`; el Cerebro de Axia Plataforma solo marca ahí los atendidos.
+- (02/12/2026, decisión del usuario) **El repositorio es la única copia.** El conocimiento del proyecto de claude.ai lee el registro, el mapa, las especificaciones y los cortes del repositorio sincronizado (`base-comun/`, `axia-plataforma/` y `axia-rh/encargos-para-axia-plataforma.md`); no se guardan copias aparte como documentos del proyecto. «AXIA PLATAFORMA - Registro de decisiones» y «AXIA PLATAFORMA - Mapa» son `axia-plataforma/registro-de-decisiones.md` y `axia-plataforma/mapa.md`. Las decisiones de usuarios y perfiles y las de firma pendientes se toman en sus conversaciones (mapa, sección 4).
 
 ---
 
