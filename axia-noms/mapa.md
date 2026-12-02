@@ -159,10 +159,10 @@ NOMs de producto y NOMs por sector.
 
 ---
 
-## 7. Orden de trabajo (aprobado el 15/11/2026; avance al 30/11/2026)
+## 7. Orden de trabajo (aprobado el 15/11/2026; ajustado por el usuario el 02/12/2026)
 
-1. ~~NOM-030 con la matriz y el motor~~ — modelos en borrador; falta la revisión del usuario.
-2. ~~NOM-019~~ — modelos y diseño aprobados (02/12/2026).
+1. ~~NOM-030 con la matriz y el motor~~ — especificación aprobada (02/12/2026).
+2. ~~NOM-019~~ — especificación aprobada (02/12/2026).
 3. ~~NOM-035~~ — modelo definitivo y especificación (02/12/2026).
 4. **NOM-017** — siguiente (el usuario la adelantó a la NOM-002 el 02/12/2026).
 5. NOM-002.
