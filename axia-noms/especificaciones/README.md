@@ -4,7 +4,7 @@ La especificación manda sobre los documentos de diseño en el detalle. Los anex
 
 | Archivo | Módulo | Versión | Estado |
 |---|---|---|---|
-| `NOM-035 - Especificación para programación.md` | NOM-035 | v1.0 (02/12/2026) | Aprobada (definitiva) |
+| `NOM-035 - Especificación para programación.md` | NOM-035 | **v1.1** (02/12/2026; trae su tabla de cambios; resuelve C22). La v1.0 queda en el historial del repositorio (commit 2b043d2) | Aprobada (definitiva) |
 | `NOM-030 - Especificación para programación.md` | NOM-030 (incluye matriz de obligaciones y motor de aplicabilidad) | v1.0 (02/12/2026) | Aprobada (definitiva, 02/12/2026) |
 | `NOM-019 - Especificación para programación.md` | NOM-019 | v1.0 (02/12/2026) | Aprobada (definitiva, 02/12/2026) |
 
