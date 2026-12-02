@@ -8,7 +8,7 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 
 ## 1. Alcance de la línea
 
-**Entra:** Comisión Mixta de Capacitación, Adiestramiento y Productividad (integración, Bases, sesiones, opinión sobre los periodos, informe anual); diagnóstico de necesidades de capacitación (DNC); planes y programas; gestión de cursos, instructores y evidencias; constancias DC-3; DC-1 y reporte al SIRCE (por omisión, por confirmar); módulo opcional de productividad.
+**Entra:** Comisión Mixta de Capacitación, Adiestramiento y Productividad (integración, Bases, sesiones, opinión sobre los periodos, informe anual); diagnóstico de necesidades de capacitación (DNC); planes y programas; gestión de cursos, instructores y evidencias; constancias DC-3; DC-1 y reporte al SIRCE (confirmado el 02/12/2026); expediente de la capacitación impartida en la capacitación inicial; módulo opcional de productividad.
 
 **Se queda en Axia RH:** cláusula de prueba o capacitación inicial del contrato; art. 41 del RIT; comunicado de respaldo del módulo 4; exigencia de evidencia para terminar la capacitación inicial; D-01 y D-02 (elección común), que viven en el kit de PTU.
 
