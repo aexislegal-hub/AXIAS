@@ -1,6 +1,6 @@
 # Mapa — Axia NOMs
 
-Lo escribe solo el Cerebro de Axia NOMs. Creado el 15/11/2026; actualizado el 30/11/2026 (cortes de la NOM-030, la NOM-035 y el autodiagnóstico; base común del 17 al 22/11) y el 01/12/2026 (corte de la NOM-035, act. 13; base común y diccionario v1.4). Las decisiones viven en `registro-de-decisiones.md`; aquí solo alcance, avance, dependencias, contradicciones, encargos y orden de trabajo.
+Lo escribe solo el Cerebro de Axia NOMs. Creado el 15/11/2026; actualizado el 30/11/2026 (cortes de la NOM-030, la NOM-035 y el autodiagnóstico; base común del 17 al 22/11) el 01/12/2026 (corte de la NOM-035, act. 13; base común y diccionario v1.4) y el 02/12/2026 (C15 y C16 aprobadas; Axia Plataforma). Las decisiones viven en `registro-de-decisiones.md`; aquí solo alcance, avance, dependencias, contradicciones, encargos y orden de trabajo.
 
 ---
 
@@ -75,10 +75,15 @@ NOMs de producto y NOMs por sector.
 - Variables comunes de comisiones (DESIGNACION_OBRERA, NUM_REPRESENTANTES_POR_PARTE, REPRESENTANTES_SUPLENTES) para la NOM-019.
 - COMPETENCIA para el ámbito federal o local. AUTORIDAD_INSPECCION se eliminó el 01/12/2026: los documentos dirigidos a la autoridad usan texto fijo («la Inspección del Trabajo competente»).
 - CENTRO_PLANTILLA_NUM y PERSONA_CENTRO_HISTORIAL (30/11/2026) para los tramos por centro; CT_DOMICILIO es el centro de adscripción y el conteo va por lugar de prestación titular (instalación del cliente REPSE, si aplica).
-- Usuario maestro de AEXIS y configuración general de perfiles de la familia (por diseñar; encargo del 01/12/2026).
 - INC-1 (aviso de accidente de trabajo): alimenta la investigación de accidentes de la comisión (NOM-019). Usarlo en el diagnóstico de la NOM-030 es buena práctica, no obligación (el 6.1 no exige estadísticas).
 - Firma electrónica: la designación de la NOM-030 entra con los códigos NOM030-D1, NOM030-D2 y NOM030-D3 (sección 11 de la especificación); el representante del externo firma con e.firma o de forma autógrafa.
 - Tabla de cifras con vigencia (UMA y multas de la LFT) para el autodiagnóstico.
+
+**Con Axia Plataforma (a cargo de Giorgio, desde el 02/12/2026)**
+- Usuarios, perfiles y permisos (incluidos el usuario maestro de AEXIS y los perfiles de cada NOM); acceso por producto contratado.
+- Firma electrónica (designaciones NOM030-D1 a D3 y las que pidan la NOM-019 y demás módulos).
+- Reglas de pantallas y documentos (PDF, hoja membretada de AEXIS, formato de moneda, solo se pregunta lo que el sistema no sabe), notificaciones y tareas programadas, bitácora, lista de datos sensibles y mecanismo de conservación.
+- Encargos en `encargos-para-axia-plataforma.md` (seis del 02/12/2026).
 
 **Con Axia Compliance**
 - Política de prevención de riesgos psicosociales (NOM-035, 5.1) para el expediente de inspección; mecanismo de quejas (8.1 b; nombre canónico pedido, provisional COMPLIANCE_MEDIO_QUEJAS); protocolo de violencia laboral (8.2 g) y lineamiento contra la discriminación (8.2 a 2); señal S-5 del autodiagnóstico.
@@ -118,8 +123,8 @@ NOMs de producto y NOMs por sector.
 | C12 | Documentos anteriores del usuario: la comisión emitía el diagnóstico y designaba al responsable | **Resuelta** en D-1 a D-3 y DX: designa el patrón, elabora el responsable, la comisión recibe |
 | C13 | Las instrucciones del proyecto Axia NOMs dicen «PDF generado en el servidor»; la base común cambió el 22/11/2026 a la impresión del navegador, sin encabezado ni pie | **Resuelta** (30/11/2026): rige la base común; el usuario actualiza el renglón de las instrucciones del proyecto |
 | C14 | El mapa atribuía a la NOM-030 «estadísticas del diagnóstico» que el 6.1 no exige | **Resuelta:** pasa a buena práctica (apartado 4) |
-| C15 | **Hoja membretada de AEXIS.** La convención de la familia dice que los documentos que recibe el cliente no llevan la marca AEXIS ni Axia. El usuario aprobó (30/11/2026) que la ficha individual, el reporte y el informe de la NOM-035 salgan en hoja membretada de AEXIS. Falta definir si se extiende a otras salidas | Propuesta de alcance: llevan membrete de AEXIS solo los documentos que **AEXIS emite como trabajo profesional propio** (fichas, reportes e informes de resultados; el informe anual del responsable al patrón, NOM-030, 5.7, cuando el responsable es AEXIS; el informe del autodiagnóstico). Van **sin marca** los que la Empresa emite, adopta, firma o debe exhibir como propios (designaciones, diagnóstico y programa de la NOM-030, programas, respuesta inmediata, comunicados, actas y procedimientos); en ellos AEXIS aparece solo con los datos que exija la NOM. La marca Axia nunca aparece. **Decisión del usuario** |
-| C16 | **Reglas comunes candidatas** que propone la NOM-035: (1) periodicidades por mes calendario con aviso el día exacto; (2) una sola regla de ajuste de tramo; (3) patrón visual de los reportes | Propuesta: (1) extender a todas las NOMs, porque el usuario ya aceptó el riesgo para el 7.9 con «vence hoy» como mitigante; cada NOM conserva su plazo y el aviso del día exacto advierte que contado por días se excede al día siguiente; (2) una sola variable NOMS_DIAS_AJUSTE_TRAMO en la configuración NOMs (empresa) que sustituye a NOM030_DIAS_AJUSTE_TRAMO; (3) adoptarlo como regla de diseño. **Decisión del usuario** |
+| C15 | Hoja membretada de AEXIS frente a la convención de la familia | **Resuelta** (02/12/2026, aprobada por el usuario): membrete solo en lo que AEXIS emite como trabajo propio; sin marca lo que la Empresa emite, adopta, firma o exhibe como suyo; Axia nunca. Registro, sección 2. Implementación: encargo a Axia Plataforma |
+| C16 | Reglas comunes candidatas de la NOM-035 | **Resueltas** (02/12/2026, aprobadas por el usuario): periodicidades por mes calendario con aviso el día exacto; NOMS_DIAS_AJUSTE_TRAMO única; reportes de lo general a lo particular. Registro, sección 2 |
 | C17 | `axia-compliance/README.md` aún dice «expediente clínico durante la relación y 2 años después (RIT, arts. 59 y 61)», ya superado por C5 | Avisar al Cerebro de Axia RH (redactó ese README) para corregirlo |
 
 ---
@@ -128,13 +133,14 @@ NOMs de producto y NOMs por sector.
 
 | Conversación | Encargo |
 |---|---|
-| NOM-035 | Revisión final del modelo completo. Aplicar las decisiones de C15 y C16 cuando el usuario las tome. Revisar contra el diccionario v1.4 (CT_DOMICILIO es el centro de adscripción; el conteo va por lugar de prestación). C4 al revisar la política. Después, especificación funcional |
-| NOM-030 | Esperar la revisión del usuario. Antes de la especificación: TRAMO030 desde CENTRO_PLANTILLA_NUM y TRAMO504 desde PLANTILLA_NUM (ambas incluyen a las suspendidas; confirmar que ese criterio sirve para la NOM-030 o pedir otro); códigos de firma NOM030-D1, NOM030-D2 y NOM030-D3; aplicar C15 y C16 cuando el usuario decida; ningún modelo usa AUTORIDAD_INSPECCION |
+| NOM-035 | Revisión final del modelo completo. Aplicar C15 y C16 (aprobadas el 02/12/2026): NOMS_DIAS_AJUSTE_TRAMO en lugar de NOM030_DIAS_AJUSTE_TRAMO; la matriz de permisos y los perfiles generales los define Axia Plataforma. Revisar contra el diccionario v1.4 (CT_DOMICILIO es el centro de adscripción; el conteo va por lugar de prestación). C4 al revisar la política. Después, especificación funcional |
+| NOM-030 | Esperar la revisión del usuario. Antes de la especificación: TRAMO030 desde CENTRO_PLANTILLA_NUM y TRAMO504 desde PLANTILLA_NUM (ambas incluyen a las suspendidas; confirmar que ese criterio sirve para la NOM-030 o pedir otro); códigos de firma NOM030-D1, NOM030-D2 y NOM030-D3; aplicar C15 (informe anual con membrete solo si el responsable es AEXIS; los demás modelos sin marca) y C16 (periodicidades por mes calendario; NOMS_DIAS_AJUSTE_TRAMO); ningún modelo usa AUTORIDAD_INSPECCION |
 | Autodiagnóstico NOMs | Aprobación de R03, R04, R05, R09, R10, R11 y R15; cotejos de su sección 7; pantallas, informe y aviso de privacidad del prospecto |
-| NOM-019 (por abrir) | Sin AUTORIDAD_INSPECCION (texto fijo y COMPETENCIA). Confirmar los recorridos de verificación que cita la acción D02 de la NOM-035. Diagnóstico por numeral: tramos de plantilla, integración, designación (C3, con las variables comunes de comisiones), recorridos, actas, investigación de accidentes (INC-1). Ser la fuente de CSH_* y de la recepción del diagnóstico y el programa de la NOM-030 (bloque de acuses, sin acta aparte). Resolver 6.4 y 6.5 de la NOM-035. Confirmar en fuente oficial si su revisión sistemática de 2026 la confirmó |
+| NOM-019 | Sin AUTORIDAD_INSPECCION (texto fijo y COMPETENCIA). Confirmar los recorridos de verificación que cita la acción D02 de la NOM-035. Diagnóstico por numeral: tramos de plantilla, integración, designación (C3, con las variables comunes de comisiones), recorridos, actas, investigación de accidentes (INC-1). Ser la fuente de CSH_* y de la recepción del diagnóstico y el programa de la NOM-030 (bloque de acuses, sin acta aparte). Resolver 6.4 y 6.5 de la NOM-035. Confirmar en fuente oficial si su revisión sistemática de 2026 la confirmó |
 | NOM-002 (por abrir) | Numerales vigentes en la matriz; señalar lo que podría tocar la modificación (Apéndice A y mecanismo que cita RI, 5.3 de la NOM-030); aportar el plan de atención a emergencias y el directorio que cita RI |
 | Contrato AEXIS–cliente (por abrir) | Contenido acumulado: encargo de datos, respaldo, confidencialidad y devolución (NOM-035); entrega de plantilla y descarte de columnas (modalidad 2); designación de AEXIS como responsable externo con el 6.5 de «NOM-030 - Diagnóstico y diseño» (4.1 y 4.2, titular y suplente, límites, visita de confirmación por diagnóstico, obligación de la Empresa de dar acceso); revisar si AEXIS requiere registro REPSE según cómo preste el servicio |
-| Encargos para Axia RH | Los cinco del 30/11/2026, atendidos el mismo día. Uno nuevo del 01/12/2026 (usuario maestro de AEXIS) en `encargos-para-axia-rh.md` |
+| Encargos para Axia RH | Los cinco del 30/11/2026, atendidos el mismo día. El del 01/12/2026 (usuario maestro de AEXIS) se redirigió a Axia Plataforma el 02/12/2026 |
+| Encargos para Axia Plataforma (Giorgio) | Seis del 02/12/2026 en `encargos-para-axia-plataforma.md`: hoja membretada, usuario maestro, perfiles, datos sensibles, notificaciones y tareas programadas, funciones de plataforma de la NOM-035 |
 | Encargos para Axia Compliance (por conducto del usuario; la línea aún no tiene registro ni archivo de encargos) | (1) Nombre canónico del medio de quejas y denuncias (NOM-035, 8.1 b), provisional COMPLIANCE_MEDIO_QUEJAS. (2) Exponer COMPLIANCE_POLITICA_ADICCIONES (Sí/No, política vigente) para el programa de la NOM-030. (3) La política de prevención de riesgos psicosociales (5.1) para el expediente de inspección de la NOM-035, resolviendo C4 |
 
 ---
