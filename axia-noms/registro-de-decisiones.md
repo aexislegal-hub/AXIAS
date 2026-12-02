@@ -276,7 +276,8 @@ Detalle de tipo, validación y uso: en el corte de cada módulo. Nombres compart
 - [x] (02/12/2026) NOM-019: modelo terminado; especificación v1.0. NOM-035: modelo definitivo; especificación v1.0.
 - [x] (02/12/2026) El usuario aprobó como definitivas las especificaciones de la NOM-030 y la NOM-019 (incluida la fecha impresa del programa, NOM030_PROG_FIN).
 - [x] (02/12/2026) Especificaciones v1.0 de las tres NOMs y anexos de la NOM-019 y la NOM-030 en `axia-noms/especificaciones/` (subidos por el usuario).
-- [ ] Falta subir: anexo «NOM-030 - Modelo de diagnóstico» y las diez piezas de la NOM-035 (`especificaciones/anexos/*/README.md`).
+- [x] (02/12/2026) Anexo «NOM-030 - Modelo de diagnóstico» subido.
+- [ ] Falta subir: las diez piezas de la NOM-035 (`especificaciones/anexos/nom-035/README.md`).
 - [x] (02/12/2026) C23 aprobada: días naturales para todo plazo en días, en toda la línea.
 - [ ] Aprobar R03, R04, R05, R09, R10, R11 y R15 del autodiagnóstico; pantallas, informe y aviso de privacidad del prospecto.
 - [ ] NOM-035 (no bloquean la programación): valorar CENTRO_ACTIVIDAD para el informe (7.7 a); verificaciones de la LFPDPPP sin cita en los textos; nombre canónico del medio de quejas; C22. Hechos: LFT 330-E, fr. VI y D02 (02/12/2026).
