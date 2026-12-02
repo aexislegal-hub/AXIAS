@@ -1,0 +1,8 @@
+# Encargos de Axia RH para Axia Plataforma
+
+Lo escribe el Cerebro de Axia RH. El Cerebro de Axia Plataforma solo marca cada encargo como atendido, con fecha y dónde quedó registrado.
+
+| Fecha | Encargo | Por qué | Estado |
+|---|---|---|---|
+| 21/11/2026 (encargo 8 del mapa de Axia RH, trasladado el 02/12/2026) | **Varios firmantes por documento** para los documentos de la Comisión de PTU con `FIRMA_COMISION` = Electrónica (D-02 a D-05, D-07 a D-10, D-11 Parte 2, D-12 y D-13): todos con usuario en la Plataforma, cada uno con su tipo de firma y su sello en la tabla de firmas; el documento queda «Firmado» cuando firman todos; si uno rechaza o falla la Plataforma, se regenera como Autógrafa con la misma fecha y contenido y la bitácora conserva la versión anterior. Quitar de la sección 11 «sus firmantes son varios y su modalidad está por confirmar» y del pendiente de la sección 12 la ampliación condicional. Proponer el orden de firma (simultáneo o secuencial) y qué firma por la Empresa en esos documentos (los propios integrantes de su representación, no `FIRMA_EMPRESA_DOC`) | Decisión del usuario en el kit de PTU (registro de Axia RH, 4.7; especificación del kit v1.3, sección 8.1) | Pendiente |
+| 02/12/2026 | Incorporar a la siguiente versión de la especificación de firma electrónica las notas de Cerebro del 21/11 (P8: `PORTAL_DESCARGA` en la empresa) y del 30/11/2026 (NOM030-D1 a D3 y regla del firmante externo), y anotar en el corte que el sello visible quedó aprobado por el usuario el 21/11/2026 | Pendientes de la conversación de firma electrónica al trasladarse | Pendiente |

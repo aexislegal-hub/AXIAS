@@ -1,6 +1,6 @@
 # Axia RH — Mapa del PMV
 
-Actualizado: 1 de diciembre de 2026, después de la retroalimentación de la prueba del software (aplicada por Cerebro) y del corte del kit de PTU (actualización 6, especificación v1.3); antes, 30 de noviembre de 2026, después de los encargos de Axia NOMs del 30/11 (aplicados directamente por Cerebro); antes, 21 de noviembre de 2026, después de las decisiones P1 a P10 del diccionario único (aplicadas directamente por Cerebro), de los cortes del kit de PTU, del módulo 4, de permisos y licencias, de vacaciones y aguinaldo, del módulo 9, de los módulos 6 y 8, del paquete de contratación y de firma electrónica (21/11), de los cortes del paquete de contratación, del módulo 5 y del módulo 9 (20/11), de los cortes de firma electrónica y del RIT (18/11) y de permisos y licencias, vacaciones y aguinaldo, RIT y paquete de contratación (17/11) · Coordinación: «Cerebro»
+Actualizado: 2 de diciembre de 2026, al crear el proyecto Axia Plataforma; antes, 1 de diciembre de 2026, después de la retroalimentación de la prueba del software (aplicada por Cerebro) y del corte del kit de PTU (actualización 6, especificación v1.3); antes, 30 de noviembre de 2026, después de los encargos de Axia NOMs del 30/11 (aplicados directamente por Cerebro); antes, 21 de noviembre de 2026, después de las decisiones P1 a P10 del diccionario único (aplicadas directamente por Cerebro), de los cortes del kit de PTU, del módulo 4, de permisos y licencias, de vacaciones y aguinaldo, del módulo 9, de los módulos 6 y 8, del paquete de contratación y de firma electrónica (21/11), de los cortes del paquete de contratación, del módulo 5 y del módulo 9 (20/11), de los cortes de firma electrónica y del RIT (18/11) y de permisos y licencias, vacaciones y aguinaldo, RIT y paquete de contratación (17/11) · Coordinación: «Cerebro»
 
 Este documento muestra qué necesita cada módulo del PMV, qué ya existe, qué falta, qué choca entre conversaciones y qué debe hacer cada una. Complementa al «AXIARH - Registro de decisiones», que guarda las decisiones.
 
@@ -453,6 +453,11 @@ Cada conversación lee aquí lo que le toca cuando el usuario le dice «revisa e
 - **AUTORIDAD_INSPECCION eliminada (01/12/2026, decisión del usuario):** INC-1 dice «la Inspección del Trabajo competente» con texto fijo (nota de Cerebro en la especificación de permisos, proyecto y GitHub). Programador: quitar el campo de la pantalla de la empresa. **Aviso para Axia NOMs:** la tenía listada como variable de Axia RH para documentos dirigidos a la autoridad; debe usar el mismo criterio de texto fijo.
 - **Módulo 5:** el usuario aprobó el 01/12/2026 los ajustes de Cerebro de la v1.3 (MOD-4 solo para pasar a un cliente, variante de MOD-2 para el regreso, alerta IMSS solo por cambio de adscripción).
 
+**Proyecto Axia Plataforma (02/12/2026, decisión del usuario)**
+- Usuarios y perfiles, firma electrónica, acceso por producto, datos sensibles, reglas generales de pantallas y documentos, notificaciones y bitácora salen de Axia RH al proyecto «AXIA PLATAFORMA» (`axia-plataforma/`). La base común sigue en Axia RH.
+- Lo que Axia RH pide a la plataforma: `axia-rh/encargos-para-axia-plataforma.md`. Lo que la plataforma pide a Axia RH (registrar sus variables en el diccionario, cambios en la cláusula 22 o en el aviso de privacidad): `axia-plataforma/encargos-para-axia-rh.md`.
+- Pendiente del usuario: crear el proyecto en claude.ai con `axia-plataforma/arranque.md`.
+
 **Encargos recibidos de Axia NOMs (30/11/2026; `axia-noms/encargos-para-axia-rh.md`), aplicados por Cerebro**
 - **Módulo 5:** PERSONA_CENTRO_HISTORIAL al quedar Vigente cada cambio de centro, reasignación REPSE o reasignación temporal (nota de Cerebro en GitHub, secciones 5 y 9). Incorporarlo en la siguiente versión.
 - **Módulo 4:** la baja cierra PERSONA_CENTRO_HISTORIAL con BAJA_FECHA; no requiere cambio de texto (registro, sección 2).
@@ -464,7 +469,7 @@ Cada conversación lee aquí lo que le toca cuando el usuario le dice «revisa e
 **Axia Compliance (fuera de Axia RH; se anota para no perderlo)**
 - (20/11, del módulo 9) Política de registro de jornada: limitar las entradas anticipadas y regular el uso del checador, porque la jornada cuenta desde la marca de entrada (art. 9 del RIT).
 
-**Firma electrónica**
+**Firma electrónica** — (02/12/2026) Pasa al proyecto Axia Plataforma (`axia-plataforma/`). El encargo 8 pendiente (varios firmantes por documento para la Comisión de PTU) y la incorporación de las notas de Cerebro se trasladaron a `axia-rh/encargos-para-axia-plataforma.md`. Lo siguiente queda como historial.
 - Cumplidos 1 a 7 (especificación v1.5, 21/11/2026). El sello visible (decisión 19 del corte) quedó **aprobado por el usuario el 21/11/2026**: anotarlo en el corte.
 - (21/11, decisión P8 del diccionario; aplicada por Cerebro en la v1.5 del proyecto y de GitHub) PORTAL_DESCARGA pasa de la tabla del alta (3.2) a la configuración de la empresa (3.1). Solo incorporarlo en la siguiente versión.
 8. (21/11, del kit de PTU; registro 4.7) **Varios firmantes por documento** para los documentos de la Comisión de PTU con FIRMA_COMISION = Electrónica: todos con usuario en la Plataforma, cada uno con su tipo de firma y su sello en la tabla de firmas; el documento queda «Firmado» cuando firman todos; si uno rechaza o falla la Plataforma, se regenera como Autógrafa con la misma fecha y contenido y la bitácora conserva la versión anterior. Quitar de la sección 11 «sus firmantes son varios y su modalidad está por confirmar» y del pendiente 12 la ampliación condicional. Proponer el orden de firma (simultáneo o secuencial) y qué firma por la Empresa en esos documentos (los propios integrantes de la representación de la Empresa, no FIRMA_EMPRESA_DOC).
@@ -537,7 +542,7 @@ Pendiente de confirmar: si las constancias DC-3 de la capacitación inicial entr
 
 1. Correr en el software: módulos 5 (v1.1), 6 y 8 (v1.1), 9 (v1.1), vacaciones (v1.4), permisos (v1.9), firma electrónica (v1.5), kit de PTU (v1.2), módulo 4 (v1.5) y la versión del 21/11 del paquete (205 variables). Todas están copiadas en GitHub (`axia-rh/especificaciones/`), incluido desde el 21/11 el archivo de variables del paquete (`paquete-de-contratacion-variables.md`).
 2. RIT: tercer corrido (especificación v1.7).
-3. Encargos menores pendientes (no detienen el corrido): firma electrónica (8). El marcador de propiedad intelectual del contrato (P5) lo aplicó Cerebro el 22/11. El 5 del kit de PTU quedó aplicado por Cerebro en GitHub y en el proyecto. Cumplidos el 21/11: módulo 9 (3, 4 y 5), vacaciones (4 y 5), módulo 6 (1), paquete (8), firma electrónica (6 y 7), permisos (7 y 8), kit de PTU (4) y módulo 4 (15).
+3. Encargos menores pendientes (no detienen el corrido): firma electrónica (8, trasladado a Axia Plataforma el 02/12/2026). El marcador de propiedad intelectual del contrato (P5) lo aplicó Cerebro el 22/11. El 5 del kit de PTU quedó aplicado por Cerebro en GitHub y en el proyecto. Cumplidos el 21/11: módulo 9 (3, 4 y 5), vacaciones (4 y 5), módulo 6 (1), paquete (8), firma electrónica (6 y 7), permisos (7 y 8), kit de PTU (4) y módulo 4 (15).
 4. Cerebro: ~~diccionario único de variables~~ (v1.1, 21/11/2026, con P1 a P10 aplicadas), tabla única de parámetros legales y tabla de conservación de documentos.
 5. Revisión final y cierre de cada módulo por el usuario (hoy solo el módulo 4 está cerrado).
 

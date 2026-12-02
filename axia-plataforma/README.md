@@ -1,0 +1,37 @@
+# Axia Plataforma — Funciones comunes de la familia Axia
+
+Proyecto de claude.ai «AXIA PLATAFORMA». Reúne lo que no es materia de una línea sino de la página: usuarios y perfiles, firma electrónica, reglas generales de pantallas y documentos, notificaciones, bitácora y conservación. Usa la arquitectura y las convenciones de `base-comun/`.
+
+Creado el 02/12/2026 por el Cerebro de Axia RH, a petición del usuario.
+
+## Archivos
+
+| Archivo | Contenido | Quién escribe |
+|---|---|---|
+| `instrucciones-del-proyecto.md` | Instrucciones del proyecto de claude.ai | Solo el Cerebro de Axia Plataforma |
+| `arranque.md` | Pasos para configurar el proyecto y primer mensaje para el Cerebro | Solo el Cerebro de Axia Plataforma |
+| `registro-de-decisiones.md` | Catálogo, alcance, decisiones (incluidas las heredadas de Axia RH) y pendientes | Solo el Cerebro de Axia Plataforma |
+| `mapa.md` | Avance, inventario de perfiles en uso, dependencias, encargos por conversación y orden de trabajo | Solo el Cerebro de Axia Plataforma |
+| `especificaciones/` | Especificaciones para programación de las funciones comunes (hoy, firma electrónica v1.5) | Solo el Cerebro de Axia Plataforma |
+| `cortes/` | Copias de los cortes de las conversaciones del proyecto | Solo el Cerebro de Axia Plataforma |
+| `encargos-para-axia-rh.md` | Lo que esta plataforma pide a Axia RH (registrar variables en el diccionario, cambios en sus documentos) | Cerebro de Axia Plataforma; el Cerebro de Axia RH solo marca los atendidos |
+
+Las líneas piden cosas a la plataforma en `[su carpeta]/encargos-para-axia-plataforma.md`. El Cerebro de Axia Plataforma solo marca ahí cada encargo como atendido.
+
+## Alcance (decisión del usuario del 02/12/2026)
+
+| Entra a Axia Plataforma | Se queda en cada línea |
+|---|---|
+| Usuarios, perfiles, roles y permisos por pantalla; acceso por producto contratado; consultoría frente a cliente | Quién autoriza o resuelve cada evento de su materia (por ejemplo, la cadena de autorización de permisos de Axia RH) |
+| Lista única de datos sensibles (`DATOS_SENSIBLES_ACCESO`) y sus reglas de acceso y bitácora | Qué datos de sus documentos son sensibles |
+| Firma electrónica completa: tipos, verificación de identidad, firmantes de la Empresa (`FIRMANTES_EMPRESA`), e.firma del representante, sellos, bitácora, hoja de evidencias, NOM-151, paquete probatorio | Quién firma cada documento suyo y con qué forma (las filas de la tabla `FIRMA_EMPRESA_DOC` y la lista de firma autógrafa obligatoria), que la plataforma registra en su especificación |
+| Reglas de pantalla y de documentos de todo el sistema (vista previa, «Descargar todos», PDF con la impresión del navegador, formato de moneda, solo se pregunta lo que el sistema no sabe, campos faltantes, concordancia de número) | Textos de sus documentos y sus pantallas de eventos |
+| Notificaciones (correo, SMS, app), bitácora general y mecanismo de conservación de documentos | Plazos de conservación de sus documentos (tabla de conservación) |
+
+**Base común.** El diccionario único, la arquitectura y las convenciones (`base-comun/`) siguen a cargo del Cerebro de Axia RH (decisión del usuario del 02/12/2026; se revalúa cuando una segunda línea genere documentos). Las variables de configuración de la plataforma las decide Axia Plataforma y Axia RH las registra en el diccionario sin cambiar su contenido.
+
+## Estado al 02/12/2026
+
+- Proyecto preparado: instrucciones, arranque, registro y mapa iniciales, con las decisiones heredadas de Axia RH (registro de Axia RH, secciones 2, 3, 4.9, 4.11 y 5.0).
+- Firma electrónica: especificación v1.5 trasladada desde `axia-rh/especificaciones/`, con notas de Cerebro del 21 y 30/11/2026; corte del 21/11/2026 en `cortes/`.
+- Usuarios y perfiles: por diseñar; el mapa trae el inventario de perfiles que ya usan los módulos.

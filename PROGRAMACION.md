@@ -8,6 +8,7 @@ Este repositorio contiene el diseño de Axia RH: las decisiones, el estado de ca
 2. `base-comun/arquitectura-y-convenciones.md`: niveles de captura (empresa, organigrama, alta, evento), atributos de puesto y convenciones de los textos (`{{VARIABLES}}`, `[SI …] … [FIN SI]`).
 3. `base-comun/diccionario-variables.md`: nombre, nivel y validación de cada dato de empresa, organigrama y alta, y equivalencias de nombres entre módulos.
 4. `axia-rh/especificaciones/README.md`: índice de especificaciones, con la versión vigente de cada módulo y su estado.
+   Las funciones comunes de la página (firma electrónica y, cuando se especifiquen, usuarios y perfiles, notificaciones y reglas generales) están en `axia-plataforma/especificaciones/`; sus decisiones, en `axia-plataforma/registro-de-decisiones.md`.
 5. La especificación del módulo que se vaya a programar.
 6. Para resolver dudas: `axia-rh/registro-de-decisiones.md` (decisiones vigentes, con fecha) y `axia-rh/mapa-del-pmv.md` (avance y pendientes por módulo).
 
@@ -18,7 +19,7 @@ Este repositorio contiene el diseño de Axia RH: las decisiones, el estado de ca
 - **Versiones.** Cada especificación trae una tabla de cambios respecto de la versión anterior. Si una versión anterior ya está cargada en el software, basta aplicar esa tabla. Ante cualquier duda, rige el texto completo.
 - **Índice.** Si el índice indica que la versión vigente todavía no está copiada en el repositorio, hay que pedirla a AEXIS antes de programar ese módulo.
 - **Textos de los documentos.** Se programan tal como están: las marcas `{{…}}` y `[SI …]` nunca se imprimen, y no se corrige la redacción jurídica.
-- **Pantallas de todo el sistema** (registro, 5.0): todo documento tiene vista previa antes de generarse, y toda pantalla con varios documentos tiene, además del botón por documento, «Descargar todos» (ZIP con un PDF por documento). Todo campo de dinero se captura y se muestra como $1,000.00 (negativos -$1,000.00). Ninguna pantalla pide un dato que el sistema ya tiene o puede calcular: lo muestra precargado. Si una especificación no lo menciona, aplica igual.
+- **Pantallas de todo el sistema** (desde el 02/12/2026 las decide Axia Plataforma; registro de Axia RH, 5.0, como historial): todo documento tiene vista previa antes de generarse, y toda pantalla con varios documentos tiene, además del botón por documento, «Descargar todos» (ZIP con un PDF por documento). Todo campo de dinero se captura y se muestra como $1,000.00 (negativos -$1,000.00). Ninguna pantalla pide un dato que el sistema ya tiene o puede calcular: lo muestra precargado. Si una especificación no lo menciona, aplica igual.
 - **PDF.** Los documentos se imprimen con la impresión del navegador, como ya está programado y probado (registro, sección 3, 22/11/2026). Donde una especificación diga que el PDF se genera en el servidor, rige esta regla.
 - **Cifras legales.** UMA, salarios mínimos, tarifas, jornada máxima y límites de tiempo extra viven en tablas con vigencia y aprobación humana. Nunca se escriben en el código ni en los textos.
 - **Partes provisionales.** Las secciones marcadas [DEPENDE STPS] o con pendientes que no bloquean se programan como están y se revisan después.

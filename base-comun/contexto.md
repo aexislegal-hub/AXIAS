@@ -13,7 +13,8 @@ Los datos vienen de tres niveles y cada uno se captura una sola vez: (1) configu
 - **Axia CYA:** capacitación y adiestramiento: comisión mixta de capacitación (formatos F-1 a F-5), DNC, planes y programas, cursos, DC-1, DC-3 y SIRCE (decisión del 15/11/2026, registro de Axia RH, sección 6).
 - **Axia Compliance:** anticorrupción, ética, Comité de Integridad y Disciplina, políticas legales (trabajo híbrido y teletrabajo, prevención de la violencia y el acoso) y políticas organizacionales a las que remite el RIT.
 - **Axia Corporativa:** línea posterior.
+- **Axia Plataforma** (02/12/2026): no es una línea sino el proyecto de las funciones comunes de la página: usuarios, perfiles y permisos, acceso por producto contratado, datos sensibles, firma electrónica, reglas generales de pantallas y documentos, notificaciones y bitácora.
 
 ## Especificaciones transversales
 
-La especificación de firma electrónica («AXIARH - Firma electrónica - Especificación para programación», v1.5; decisiones en el registro de Axia RH, 4.11) rige la firma de todos los documentos de la familia. Hoy vive en el proyecto de Axia RH.
+La especificación de firma electrónica (`axia-plataforma/especificaciones/firma-electronica.md`, v1.5) rige la firma de todos los documentos de la familia. Desde el 02/12/2026 la mantiene Axia Plataforma; cada línea decide quién firma sus documentos y con qué forma.
