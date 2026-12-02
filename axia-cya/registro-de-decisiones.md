@@ -17,8 +17,9 @@ Estados: **provisional** (decisión tomada en conversación, sujeta a revisión 
 | Elección opcional de representantes: D-01 y D-02 del kit de PTU (Axia RH), comunes a las comisiones de PTU y de capacitación, con boleta separada por comisión | DESIGNACION_OBRERA = Elección | Redactados en Axia RH; esta línea solo los usa |
 | Módulo opcional de productividad (Base 3.11 y Base 17) | A elección de la Empresa | Provisional (24/10/2026) |
 | Constancia de competencias o de habilidades laborales (DC-3) | Cada curso concluido | Formato oficial; flujo de autentificación definido (sección 3) |
+| Expediente de la capacitación impartida (capacitación inicial) | Cada capacitación inicial que imparte la Empresa | Decidido (02/12/2026, sección 3); se diseña en «Constancias y SIRCE» |
 | Lista de constancias y exportación para el SIRCE | Cada periodo de reporte | **Falta**; plazos identificados (por verificar) |
-| DC-1 | Por definir | Pasa a esta línea por omisión; **confirmar** (sección 4) |
+| DC-1 | Por definir | En esta línea (confirmado el 02/12/2026, sección 4) |
 | Diagnóstico de necesidades de capacitación (DNC) | Por definir | Por diseñar |
 | Planes y programas (DC-2) | Por definir | Por diseñar; verificar el formato vigente |
 | Gestión de cursos: instructores o agentes capacitadores, asistencia, evaluación y evidencias | Cada curso | Por diseñar |
@@ -29,11 +30,12 @@ Estados: **provisional** (decisión tomada en conversación, sujeta a revisión 
 ## 2. Arquitectura propia de la línea y puntos de contacto
 
 - (27/11/2026, regla heredada) **Datos compartidos.** Personas, puestos, centros, plantilla, sindicato y demás datos de empresa, organigrama y alta se leen de Axia RH con su nombre canónico (`base-comun/diccionario-variables.md`). Esta línea no los captura de nuevo; lo que le falte lo pide en `encargos-para-axia-rh.md`.
-- (27/11/2026, **propuesta** del Cerebro de Axia RH, igual que la aprobada en Axia NOMs) **Configuración propia de Axia CYA**, por empresa y por centro, ligada a la empresa y a los centros de Axia RH, para los datos que solo usa esta línea (catálogo de cursos e instructores, parámetros de la comisión, plazos de reporte). Pendiente de decisión del usuario.
+- (02/12/2026, **aprobada**; antes propuesta del Cerebro de Axia RH del 27/11/2026) **Configuración propia de Axia CYA**, por empresa y por centro, ligada a la empresa y a los centros de Axia RH, para los datos que solo usa esta línea (catálogo de cursos e instructores o agentes capacitadores, parámetros de la comisión, calendario de reporte al SIRCE). Aplica la regla transversal del 17/11/2026 (base común): no duplica datos de Axia RH; lo que use otra línea o se capture en el organigrama o el alta se pide por encargo.
+- (02/12/2026, **aprobada**) **Nombres de los parámetros de la comisión.** Prefijo CMCAP_, paralelo al CMRIT_ de la comisión del RIT (diccionario 1.8), en la configuración propia de Axia CYA: CMCAP_SESIONES_PERIODICIDAD, CMCAP_DURACION_CARGO_ANIOS, CMCAP_ANIOS_CONSERVACION, CMCAP_DIAS_OBJECION y CMCAP_DIAS_RESOLUCION. Sustituyen a PERIODICIDAD, PERIODO_CARGO, ANOS_CONSERVACION, DIAS_OBJECION y DIAS_RESOLUCION del corte del 26/10/2026. No se usa el prefijo COMISION_, que en el diccionario es de las comisiones por ventas (módulo C). Valores por omisión pendientes (sección 5).
 - **Variables comunes de las comisiones** (nivel empresa en Axia RH, diccionario 1.8): SINDICATO, SINDICATO_NOMBRE, DESIGNACION_OBRERA, NUM_REPRESENTANTES_POR_PARTE, REPRESENTANTES_SUPLENTES. CONFORMIDAD_FIRMAS es dato del acta (evento). MOD_PRUEBA es pregunta de la configuración de la empresa en Axia RH (decisión P6 del 21/11/2026), sin valor por omisión; esta línea la lee para activar la comisión. PLANTILLA_NUM es calculada por el sistema.
 - **Lo que Axia RH lee de esta línea** (no cambiar sin avisar al Cerebro de Axia RH):
   - F2_EMITIDA, F2_FECHA, F2_SENTIDO y F2_SOLICITUD_FECHA, que usa el comunicado de respaldo del módulo 4 al terminar el periodo de prueba o de capacitación inicial.
-  - La evidencia de la capacitación impartida (DC-3 u otra constancia), que Axia RH exige cargar para terminar la capacitación inicial.
+  - La evidencia de la capacitación impartida (CAPACITACION_EVIDENCIA en el módulo 4), que Axia RH pide para el comunicado de respaldo al terminar la capacitación inicial. (02/12/2026) Esta línea la entrega como expediente de la capacitación impartida (sección 3); encargo a Axia RH del 02/12/2026.
 - **Lo que se queda en Axia RH:** la cláusula de prueba o capacitación inicial del contrato (cláusula tercera); la remisión del art. 41 del RIT a la opinión de la Comisión; el comunicado de respaldo del módulo 4; la exigencia de evidencia para terminar la capacitación inicial.
 - **Axia NOMs:** indica qué capacitación exige cada NOM; esta línea la programa y la acredita. La NOM-035 pide el diagnóstico de necesidades al menos cada dos años (según el README de esta carpeta, numeral 8.2 i) 3; por verificar).
 - **Axia Compliance:** si una política exige capacitación o difusión, se coordina por encargo.
@@ -68,13 +70,16 @@ Fuente: registro de Axia RH, 4.6 y 4.5 (corte de la comisión del 26/10/2026 y c
 
 **Constancias y reporte**
 - (24/10/2026, provisional) La DC-3 se autentifica con al menos una firma de cada representación. La firma digitalizada solo procede por acuerdo unánime (F-3) y se revoca al sustituir al firmante. Con plantilla de 50 o menos, la Empresa autentifica la DC-3.
+- (02/12/2026, **aprobada**) **Evidencia de la capacitación inicial.** Esta línea genera el expediente de la capacitación impartida cuando la imparte la Empresa: programa, asistencia, evaluación con su resultado y DC-3 solo si la persona aprobó. Admite cargar constancias de capacitadores externos. Motivo: la DC-3 acredita competencias o habilidades adquiridas (por verificar en el acuerdo vigente); en la terminación porque la persona no las adquirió no habría DC-3, y la prueba es el expediente.
 - (24/10/2026, provisional) La Empresa firma y conserva el DC-1. La lista de constancias se presenta por SIRCE (según el corte, el DC-4 se eliminó en abril de 2025). Plazos: DC-3 dentro de 20 días hábiles y presentación en SIRCE dentro de 60 días hábiles. **Por verificar** en la fuente oficial vigente.
 
 ---
 
 ## 4. Decisiones de alcance
 
-- (15/11/2026, decisión del usuario; sustituye la del 26/10) La Comisión Mixta de Capacitación, Adiestramiento y Productividad sale de Axia RH y pasa a Axia CYA, con sus formatos F-1 a F-5, junto con DNC, plan y programa, cursos y DC-3. **Por omisión se van también el SIRCE y el DC-1, salvo que el usuario indique otra cosa** (pendiente de confirmar).
+- (15/11/2026, decisión del usuario; sustituye la del 26/10) La Comisión Mixta de Capacitación, Adiestramiento y Productividad sale de Axia RH y pasa a Axia CYA, con sus formatos F-1 a F-5, junto con DNC, plan y programa, cursos y DC-3. Por omisión se iban también el SIRCE y el DC-1.
+- (02/12/2026, **aprobada**) El SIRCE y el DC-1 quedan en Axia CYA.
+- (02/12/2026, **aprobada**) La normalización de los documentos de la comisión (términos, marcas, referencia a la cláusula tercera del contrato y dependencia del aviso de privacidad) se aplica al traer el modelo, en la conversación «Comisión mixta».
 - (15/11/2026, decisión del usuario) Cada línea Axia tiene su propio proyecto y su propio Cerebro, con la misma estructura de trabajo que Axia RH (registro, mapa, cortes).
 - (26/10/2026, idea del usuario) Etapas: primero DNC, comisión mixta, plan y programa, gestión de capacitaciones y exportación para SIRCE; a futuro, tomar los cursos en la plataforma.
 - (26/10/2026) La capacitación inicial es solo una cláusula del contrato (Axia RH), no un contrato autónomo.
@@ -85,12 +90,12 @@ Fuente: registro de Axia RH, 4.6 y 4.5 (corte de la comisión del 26/10/2026 y c
 
 ## 5. Pendientes heredados
 
-- [ ] Confirmar que el SIRCE y el DC-1 quedan en Axia CYA (por omisión desde el 15/11/2026).
-- [ ] Confirmar si las constancias DC-3 de la capacitación inicial se generan en esta línea (Axia RH solo exige cargarlas como evidencia).
+- [x] Confirmar que el SIRCE y el DC-1 quedan en Axia CYA. Confirmado el 02/12/2026 (sección 4).
+- [x] Confirmar si las constancias DC-3 de la capacitación inicial se generan en esta línea. Resuelto el 02/12/2026: esta línea genera el expediente de la capacitación impartida (sección 3).
 - [ ] Verificar en la fuente oficial los arts. 39-A, 39-B, 153-D y 183 LFT y el capítulo de productividad, formación y capacitación.
 - [ ] Confirmar que no haya un acuerdo de la STPS posterior a abril de 2025 que modifique los formatos DC-1, DC-2 o DC-3; verificar la eliminación del DC-4 y los plazos de DC-3 y SIRCE.
 - [ ] Buscar criterios judiciales sobre procedimientos internos autoimpuestos (riesgo de que la Empresa quede obligada por un procedimiento que no siga).
-- [ ] Fijar valores por omisión de PERIODO_CARGO, ANOS_CONSERVACION, DIAS_OBJECION, DIAS_RESOLUCION y de la periodicidad de las sesiones (ver contradicción 1 del mapa: no puede llamarse PERIODICIDAD).
+- [ ] Fijar valores por omisión de CMCAP_DURACION_CARGO_ANIOS, CMCAP_ANIOS_CONSERVACION, CMCAP_DIAS_OBJECION, CMCAP_DIAS_RESOLUCION y CMCAP_SESIONES_PERIODICIDAD (nombres aprobados el 02/12/2026, sección 2).
 - [ ] Normalizar términos y marcas en los documentos de la comisión: «la Empresa», «las personas trabajadoras», `{{VARIABLES}}` y `[SI …] … [FIN SI]`.
 - [ ] Corregir la referencia a la «Cláusula Cuarta» del contrato (hoy cláusula tercera, temporalidad, apartados 3.1 a 3.4) y retirar la dependencia del aviso de privacidad sobre SIRCE.
 - [ ] Tabla de conservación de documentos: alinear los plazos de la comisión con la tabla transversal que prepara Axia RH.
