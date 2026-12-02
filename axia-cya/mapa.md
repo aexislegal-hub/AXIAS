@@ -66,13 +66,14 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 
 ## 5. Encargos por conversación
 
-**Comisión mixta** (conversación por abrir en este proyecto, con el modelo traído de Axia RH)
+**Comisión mixta** (conversación traída del proyecto de Axia RH el 02/12/2026)
 1. Aplicar el criterio común del 02/11/2026 (registro, sección 3): designación por omisión, sin votación secreta, CONFORMIDAD_FIRMAS opcional, elección solo con D-01 y D-02 del kit de PTU; quitar convocatoria, constancia y acta de elección propias.
 2. Normalizar «la Empresa» y «las personas trabajadoras», `{{VARIABLES}}` y `[SI …] … [FIN SI]`.
 3. Corregir la referencia a la «Cláusula Cuarta» del contrato (hoy cláusula tercera, apartados 3.1 a 3.4) y retirar la dependencia del aviso de privacidad sobre SIRCE.
 4. Usar los nombres CMCAP_ aprobados el 02/12/2026 (registro, sección 2) y proponer sus valores por omisión.
 5. Verificar los formatos y plazos de la sección 6.
-6. Guardar «Corte - Comisión mixta de capacitación».
+6. Resolver la contradicción 7 (plantilla que cruza el umbral de 50).
+7. Guardar «Corte - Comisión mixta de capacitación» y el texto vigente completo como «Modelo - Comisión mixta de capacitación» (02/12/2026: la conversación ya está en este proyecto).
 
 **Constancias y SIRCE** (conversación por abrir)
 1. Verificar los formatos DC-1, DC-2 y DC-3 vigentes y sus campos; listar los datos que exige cada uno y cuáles ya existen en el diccionario único. Los que falten de empresa, organigrama o alta se piden en `encargos-para-axia-rh.md`.
