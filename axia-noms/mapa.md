@@ -54,10 +54,10 @@ NOMs de producto y NOMs por sector.
 
 | Módulo | Estado | Último corte | Siguiente paso |
 |---|---|---|---|
-| NOM-035 | **Modelo definitivo; especificación para programación v1.0** | 02/12/2026, act. 15 | Copiar la especificación y anexos al repositorio; C22 |
-| NOM-030 | **Modelos aprobados; especificación para programación v1.0** (provisional hasta la revisión final de la línea) | 02/12/2026 | Revisión final (NOM030_PROG_FIN); copiar la especificación y anexos al repositorio |
+| NOM-035 | **Modelo definitivo; especificación para programación v1.0**, en el repositorio | 02/12/2026, act. 15 | Subir las diez piezas anexas; C22 |
+| NOM-030 | **Especificación para programación v1.0 aprobada (definitiva)**, en el repositorio | 02/12/2026 | Falta subir el anexo «Modelo de diagnóstico» |
 | Autodiagnóstico NOMs | Diseño aprobado; banco v1 armado | 27/11/2026, act. 1 | Aprobar reglas; pantallas, informe y aviso del prospecto |
-| NOM-019 | **Modelo terminado; especificación para programación v1.0** (provisional hasta la revisión final de la línea) | 02/12/2026, act. 10 | Copiar la especificación y anexos al repositorio |
+| NOM-019 | **Especificación para programación v1.0 aprobada (definitiva)**, con sus anexos, en el repositorio | 02/12/2026, act. 10 | Ninguno; lista para programación |
 | NOM-002 | Sin iniciar | — | **Siguiente conversación** |
 | Contrato AEXIS–cliente | Sin iniciar | — | Abrir cuando cierre la NOM-030 (apartado 6) |
 | Resto | Sin iniciar | — | Apartado 7 |
@@ -144,7 +144,7 @@ NOMs de producto y NOMs por sector.
 | Conversación | Encargo |
 |---|---|
 | NOM-035 | C22: exponer a la NOM-030 la evaluación vigente, su fecha y la distribución por nivel del centro (o confirmar nombres). Atendido el 02/12/2026: D02, P10, revisión final, C15, C16, plazo propio de ajuste, plan anual y diccionario v1.4 |
-| NOM-030 | Atendido el 02/12/2026 (TRAMO030 y TRAMO504, firmas, C15, C16, plan anual, origen de acciones, CSH_* derivadas, límite de AEXIS). Pendiente: confirmar NOM030_PROG_FIN en la revisión final de la línea; ajustar nombres si la NOM-035 responde C22 con otros |
+| NOM-030 | Atendido el 02/12/2026 (TRAMO030 y TRAMO504, firmas, C15, C16, plan anual, origen de acciones, CSH_* derivadas, límite de AEXIS). Pendiente: ajustar nombres si la NOM-035 responde C22 con otros |
 | Autodiagnóstico NOMs | Aprobación de R03, R04, R05, R09, R10, R11 y R15; cotejos de su sección 7; pantallas, informe y aviso de privacidad del prospecto |
 | NOM-019 | Atendido el 02/12/2026 (C18, plan anual, C16 con excepción de días naturales). Sin encargos nuevos; recibe la confirmación de ACC_ORIGEN y de las CSH_* derivadas en la NOM-030 |
 | NOM-002 (siguiente) | Numerales vigentes en la matriz; señalar lo que podría tocar la modificación (Apéndice A y mecanismo que cita RI, 5.3 de la NOM-030); aportar el plan de atención a emergencias, el directorio del centro que cita RI y las acciones de emergencia para EM_* del programa de la NOM-030; plazos con «Unidad de cómputo» (C16 y C23: periodicidades por mes calendario; plazos en días, en días naturales); usar los estados comunes de la matriz y entrar al plan anual con su tabla de referencias; filas de CSH_PUNTOS_VERIFICACION (equipos y rutas de emergencia; las brigadas no son la comisión) |

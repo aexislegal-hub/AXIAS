@@ -4,10 +4,10 @@ La especificación manda sobre los documentos de diseño en el detalle. Los anex
 
 | Archivo | Módulo | Versión | Estado |
 |---|---|---|---|
-| `nom-035-especificacion-v1.0.md` | NOM-035 | v1.0 (02/12/2026) | Definitiva |
-| `nom-030-especificacion-v1.0.md` | NOM-030 (incluye matriz de obligaciones y motor de aplicabilidad) | v1.0 (02/12/2026) | Provisional hasta la revisión final de la línea |
-| `nom-019-especificacion-v1.0.md` | NOM-019 | v1.0 (02/12/2026) | Provisional hasta la revisión final de la línea |
+| `NOM-035 - Especificación para programación.md` | NOM-035 | v1.0 (02/12/2026) | Aprobada (definitiva) |
+| `NOM-030 - Especificación para programación.md` | NOM-030 (incluye matriz de obligaciones y motor de aplicabilidad) | v1.0 (02/12/2026) | Aprobada (definitiva, 02/12/2026) |
+| `NOM-019 - Especificación para programación.md` | NOM-019 | v1.0 (02/12/2026) | Aprobada (definitiva, 02/12/2026) |
 
-Anexos de textos: `anexos/nom-035/`, `anexos/nom-030/` y `anexos/nom-019/` (cada carpeta trae su lista).
+Anexos de textos: `anexos/nom-035/`, `anexos/nom-030/` y `anexos/nom-019/` (cada carpeta trae su lista y su estado).
 
-Una versión nueva se sube con otro nombre (por ejemplo, `-v1.1.md`) y se anota aquí; la anterior se conserva.
+Los archivos conservan el nombre de su documento del proyecto. Una versión nueva se sube con la versión en el nombre (por ejemplo, «… v1.1.md») y se anota aquí; la anterior se conserva.

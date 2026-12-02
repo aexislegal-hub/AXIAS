@@ -14,12 +14,12 @@ Estados: **provisional** (decisión tomada en una conversación, sujeta a revisi
 |---|---|---|---|
 | **Autodiagnóstico NOMs** (banco de preguntas: perfil del centro, prueba del inspector, señales de riesgo, reglas del resultado). Versión pública (gancho comercial, con marca AEXIS) e interna (primera versión de PERFIL_SST_CENTRO) | Todas las del catálogo | Prospecto o centro nuevo | Diseño aprobado (provisional); banco v1 armado; reglas R03, R04, R05, R09, R10, R11 y R15 por aprobar; faltan pantallas, informe y aviso de privacidad del prospecto |
 | **Carga de plantilla** (nómina en Excel, cédula del SUA o formato propio; control contra el «Total de Cotizantes»; asignación de centros; constancia de plantilla) | Todas | Cliente sin Axia RH (modalidad 2) | Reglas aprobadas el 26/11/2026; formato, asignación y constancia en borrador (documento de la NOM-035) |
-| Módulo NOM-035: Guías I, II o III y V, calificación, análisis individual y por centro, borrador del programa de intervención, informe y difusión | NOM-035-STPS-2018 | Todo centro; guía según NOM035_TRAMO | **Modelo aprobado como definitivo** (02/12/2026). **Especificación para programación v1.0** (02/12/2026, documento del proyecto). Documentos NOM035-AV, CA, CN, CP, AB, ST, CC, FI, RC, IN, PR, VP; textos T1 a T12; EXP-035. Matriz N035-01 a N035-16 |
+| Módulo NOM-035: Guías I, II o III y V, calificación, análisis individual y por centro, borrador del programa de intervención, informe y difusión | NOM-035-STPS-2018 | Todo centro; guía según NOM035_TRAMO | **Modelo aprobado como definitivo** (02/12/2026). **Especificación para programación v1.0** (02/12/2026; `especificaciones/`). Documentos NOM035-AV, CA, CN, CP, AB, ST, CC, FI, RC, IN, PR, VP; textos T1 a T12; EXP-035. Matriz N035-01 a N035-16 |
 | Aviso de privacidad de la evaluación de factores de riesgo psicosocial | NOM-035 / LFPDPPP | Cada evaluación | Borrador |
 | Política de prevención de riesgos psicosociales | NOM-035 (5.1) | Todo centro | Axia Compliance, en coordinación con esta línea |
-| Módulo NOM-030: designación (D-1 patrón, D-2 interno, D-3 externo y mixto), diagnóstico (DX), programa (PR), respuesta inmediata (RI), informe anual (IA), comunicado y acuse de las personas trabajadoras (CO-2) | NOM-030-STPS-2009; RFSST | Todo centro | **Modelos aprobados** (02/12/2026, provisionales hasta la revisión final de la línea). **Especificación para programación v1.0** (02/12/2026). Claves NOM030-D1, D2, D3, DX, PR, RI, IA, CO2 y EXP-030. Matriz N030-01 a N030-26. CO-1 eliminado |
+| Módulo NOM-030: designación (D-1 patrón, D-2 interno, D-3 externo y mixto), diagnóstico (DX), programa (PR), respuesta inmediata (RI), informe anual (IA), comunicado y acuse de las personas trabajadoras (CO-2) | NOM-030-STPS-2009; RFSST | Todo centro | **Modelos aprobados; especificación para programación v1.0 aprobada como definitiva** (02/12/2026; `especificaciones/`). Claves NOM030-D1, D2, D3, DX, PR, RI, IA, CO2 y EXP-030. Matriz N030-01 a N030-26. CO-1 eliminado |
 | Matriz de obligaciones, motor de aplicabilidad y catálogo ACCIONES_AUTORIDAD_SALUD (transversales) | Todas | Todo centro | Especificados en la NOM-030 (v1.0, secciones 11 y 12); estados de fila comunes a toda la línea |
-| Módulo NOM-019: comisión de seguridad e higiene. Modelos CSH-1 (solicitud y convocatoria), CSH-2 (designación obrera), CSH-3 (acta de constitución y actualización), CSH-4 (programa de recorridos, generado del calendario), CSH-5 (acta de recorrido), CSH-6 (investigación), CSH-7 (programa de capacitación), CSH-8 a, b y c (difusión), CSH-9 (respuesta de la Empresa a las medidas), CSH-10 (nombramiento y constancia de integrante; BP) y EXP-019 (índice del expediente de inspección). Diseño de la comisión dentro de la plataforma y calendario | NOM-019-STPS-2011 | Todo centro; TRAMO019 (<15 / ≥15) | **Todos los modelos y el diseño aprobados; modelo terminado** (02/12/2026, provisionales hasta la revisión final de la línea). **Especificación para programación v1.0** (02/12/2026). Matriz N019-01 a N019-27 |
+| Módulo NOM-019: comisión de seguridad e higiene. Modelos CSH-1 (solicitud y convocatoria), CSH-2 (designación obrera), CSH-3 (acta de constitución y actualización), CSH-4 (programa de recorridos, generado del calendario), CSH-5 (acta de recorrido), CSH-6 (investigación), CSH-7 (programa de capacitación), CSH-8 a, b y c (difusión), CSH-9 (respuesta de la Empresa a las medidas), CSH-10 (nombramiento y constancia de integrante; BP) y EXP-019 (índice del expediente de inspección). Diseño de la comisión dentro de la plataforma y calendario | NOM-019-STPS-2011 | Todo centro; TRAMO019 (<15 / ≥15) | **Modelo terminado; especificación para programación v1.0 aprobada como definitiva** (02/12/2026; `especificaciones/`). Matriz N019-01 a N019-27 |
 | Módulo NOM-002: prevención y protección contra incendios | NOM-002-STPS-2010 | Todo centro | Por diseñar; se diseña sin esperar la modificación. **Siguiente conversación** |
 | Contrato de prestación de servicios AEXIS–cliente | — | Todo servicio | Otra conversación, sin iniciar. Contenido mínimo acumulado en el mapa, apartado 6 |
 | Resto del catálogo | Ver `mapa.md`, apartado 2 | — | Catálogo y orden aprobados el 15/11/2026 |
@@ -117,7 +117,7 @@ Fuente: «Corte - Módulo NOM-035» (02/12/2026, act. 15) y su especificación v
 
 ### 3.2 NOM-019-STPS-2011 (comisiones de seguridad e higiene)
 
-Fuente: «Corte - Módulo NOM-019» (02/12/2026, act. 8) y sus documentos de trabajo. NOM cotejada literalmente el 02/12/2026.
+Fuente: «Corte - Módulo NOM-019» (02/12/2026, act. 10), su especificación v1.0 y sus documentos de trabajo. NOM cotejada literalmente el 02/12/2026. **El 02/12/2026 el usuario aprobó la especificación como definitiva**: todas las decisiones de esta tabla quedan aprobadas.
 
 | Fecha | Decisión | Estado |
 |---|---|---|
@@ -149,7 +149,7 @@ Fuente: «Corte - Módulo NOM-019» (02/12/2026, act. 8) y sus documentos de tra
 
 ### 3.3 NOM-030-STPS-2009 (servicios preventivos)
 
-Fuente: «Corte - Módulo NOM-030» (act. 02/12/2026), su especificación v1.0 y «NOM-030 - Diagnóstico y diseño». **El 02/12/2026 el usuario aprobó los modelos D-1, D-2, D-3, DX, PR, RI, IA y CO-2**; las propuestas del 27/11/2026 de esta tabla pasan a provisionales.
+Fuente: «Corte - Módulo NOM-030» (act. 02/12/2026), su especificación v1.0 y «NOM-030 - Diagnóstico y diseño». **El 02/12/2026 el usuario aprobó los modelos D-1, D-2, D-3, DX, PR, RI, IA y CO-2 y, después, la especificación v1.0 como definitiva**: todas las decisiones de esta tabla quedan aprobadas.
 
 | Fecha | Decisión | Estado |
 |---|---|---|
@@ -172,7 +172,7 @@ Fuente: «Corte - Módulo NOM-030» (act. 02/12/2026), su especificación v1.0 y
 | 02/12/2026 | TRAMO030 = CENTRO_PLANTILLA_NUM y TRAMO504 = PLANTILLA_NUM, con las suspendidas (lectura conservadora: mantienen la relación de trabajo) | Provisional |
 | 02/12/2026 | Membrete (C15): solo IA lleva AEXIS_MEMBRETE, y solo si el titular del responsable es de tipo AEXIS (NOM030_IA_MEMBRETE_VERSION) | Provisional |
 | 02/12/2026 | C16: programa, informe, revisión del diagnóstico (BP), revisión de RI (BP), conservación y dictamen por mes calendario; plazos internos en días naturales; la NOM-030 no fija plazos en días | Provisional |
-| 02/12/2026 | Fecha impresa del programa: NOM030_PROG_FIN = día anterior al aniversario de la firma, para que la vigencia impresa no rebase el año contado por días; estado y avisos por mes calendario | Propuesta (por confirmar en la revisión final) |
+| 02/12/2026 | Fecha impresa del programa: NOM030_PROG_FIN = día anterior al aniversario de la firma, para que la vigencia impresa no rebase el año contado por días; estado y avisos por mes calendario | **Aprobada** (con la especificación, 02/12/2026) |
 | 02/12/2026 | Plan anual: entran las filas de la instancia (de cualquier NOM) que no cumplen y los ajustes de TRAMO030 y TRAMO504; no entran las acciones del programa; MATRIZ_MES_REGULARIZACION por fila | Provisional |
 | 02/12/2026 | ACC_ORIGEN: Diagnóstico / Comisión / Riesgo grave / Informe anual / Empresa; ACC_DX_REF solo obligatorio con origen Diagnóstico; las acciones con origen Comisión comparten estado con CSH_MEDIDA | Provisional |
 | 02/12/2026 | La visita de confirmación puede ligarse a un recorrido ordinario (NOM030_VISITA_RECORRIDO); los hallazgos de las actas se precargan en el diagnóstico con origen «Recorrido de la comisión» | Provisional |
@@ -274,8 +274,9 @@ Detalle de tipo, validación y uso: en el corte de cada módulo. Nombres compart
 - [x] (30/11/2026) C8 aprobada: solo la capa de datos compartida, sin funciones de Axia RH; encargo enviado.
 - [x] (02/12/2026) Modelos de la NOM-030 aprobados; especificación v1.0.
 - [x] (02/12/2026) NOM-019: modelo terminado; especificación v1.0. NOM-035: modelo definitivo; especificación v1.0.
-- [ ] Revisión final de la línea (NOM-030 y NOM-019, provisionales): confirmar la fecha impresa del programa (NOM030_PROG_FIN).
-- [ ] Copiar al repositorio las especificaciones v1.0 y sus anexos de textos (lo piden los cortes de la NOM-019 y la NOM-035, y la especificación de la NOM-030, sección 16).
+- [x] (02/12/2026) El usuario aprobó como definitivas las especificaciones de la NOM-030 y la NOM-019 (incluida la fecha impresa del programa, NOM030_PROG_FIN).
+- [x] (02/12/2026) Especificaciones v1.0 de las tres NOMs y anexos de la NOM-019 y la NOM-030 en `axia-noms/especificaciones/` (subidos por el usuario).
+- [ ] Falta subir: anexo «NOM-030 - Modelo de diagnóstico» y las diez piezas de la NOM-035 (`especificaciones/anexos/*/README.md`).
 - [x] (02/12/2026) C23 aprobada: días naturales para todo plazo en días, en toda la línea.
 - [ ] Aprobar R03, R04, R05, R09, R10, R11 y R15 del autodiagnóstico; pantallas, informe y aviso de privacidad del prospecto.
 - [ ] NOM-035 (no bloquean la programación): valorar CENTRO_ACTIVIDAD para el informe (7.7 a); verificaciones de la LFPDPPP sin cita en los textos; nombre canónico del medio de quejas; C22. Hechos: LFT 330-E, fr. VI y D02 (02/12/2026).

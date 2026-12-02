@@ -1,6 +1,6 @@
 # Anexos de textos — NOM-035 (especificación v1.0, sección 12)
 
-Documentos en Markdown (o Word); hojas en Excel o CSV.
+Documentos en Markdown (o Word); hojas en Excel o CSV. Estado al 02/12/2026: **pendientes de subir** (el nombre del archivo puede ser el que dé la exportación).
 
 | Archivo esperado | Pieza (artefacto) | Uso en la especificación |
 |---|---|---|
