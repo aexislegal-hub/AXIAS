@@ -54,11 +54,12 @@ NOMs de producto y NOMs por sector.
 
 | Módulo | Estado | Último corte | Siguiente paso |
 |---|---|---|---|
-| NOM-035 | **Modelo definitivo; especificación para programación v1.0**, con sus anexos, en el repositorio | 02/12/2026, act. 15 | Lista para programación; C22 (no bloquea) |
+| NOM-035 | **Modelo definitivo; especificación para programación v1.1** (C22 resuelta); en el repositorio, v1.0 y anexos | 02/12/2026, act. 16 | Subir la v1.1 al repositorio |
 | NOM-030 | **Especificación para programación v1.0 aprobada (definitiva)**, con sus anexos, en el repositorio | 02/12/2026 | Ninguno; lista para programación |
 | Autodiagnóstico NOMs | Diseño aprobado; banco v1 armado | 27/11/2026, act. 1 | Aprobar reglas; pantallas, informe y aviso del prospecto |
 | NOM-019 | **Especificación para programación v1.0 aprobada (definitiva)**, con sus anexos, en el repositorio | 02/12/2026, act. 10 | Ninguno; lista para programación |
-| NOM-002 | Sin iniciar | — | **Siguiente conversación** |
+| NOM-017 | Sin iniciar | — | **Siguiente conversación** (decisión del usuario, 02/12/2026) |
+| NOM-002 | Sin iniciar | — | Después de la NOM-017 |
 | Contrato AEXIS–cliente | Sin iniciar | — | Abrir cuando cierre la NOM-030 (apartado 6) |
 | Resto | Sin iniciar | — | Apartado 7 |
 
@@ -134,7 +135,7 @@ NOMs de producto y NOMs por sector.
 | C19 | RIT, art. 11: «con base en el diagnóstico de la Comisión de Seguridad e Higiene»; la comisión no hace diagnóstico (lo elabora el responsable de la NOM-030) | Encargo de redacción a Axia RH (02/12/2026) |
 | C20 | RIT, art. 54.2: «en tanto la Comisión de Seguridad e Higiene determine otra frecuencia»; la comisión propone y la Empresa determina (LFT 509; RFSST 45, fr. VIII) | Encargo de redacción a Axia RH (02/12/2026) |
 | C21 | Documentos anteriores del usuario sobre la comisión: citaban la LFT 343-D (minas), sometían al representante patronal a votación obrera, ponían a la Empresa a presidir la asamblea, daban a la comisión facultades de dictaminar y contaban el quórum sobre la plantilla de la empresa | **Resuelta** en los modelos CSH-1 a CSH-10 |
-| C22 | La especificación de la NOM-030 (8 y 14) espera de la NOM-035 NOM035_EVALUACION_VIGENTE, NOM035_FECHA_EVALUACION, NOM035_NIVEL y NOM035_PROPORCION (distribución por nivel del centro, con NOM035_GRUPO_MIN); la especificación de la NOM-035 no las define (solo NOM035_PROGRAMA_VIGENTE y NOM035_PROGRAMA_FECHA) | Encargo a la conversación de la NOM-035: exponerlas como derivadas del último evento cerrado del centro (o adoptar los nombres que ya usa, p. ej. NOM035_ULTIMA_EVALUACION_FECHA y NOM035_TABLA_GENERAL, y avisar para ajustar la NOM-030). No bloquea: sin ellas, DX omite el apartado |
+| C22 | Agregados de la NOM-035 que espera la NOM-030 | **Resuelta** (02/12/2026, NOM-035 act. 16, especificación v1.1, 10.1): la NOM-035 adopta los nombres de la NOM-030 (NOM035_EVALUACION_VIGENTE, NOM035_FECHA_EVALUACION, NOM035_NIVEL, NOM035_PROPORCION); la NOM-030 no cambia |
 | C23 | Cómputo de los plazos que la norma fija en días | **Resuelta** (02/12/2026, aprobada por el usuario): regla de toda la línea. Periodicidades por mes calendario; plazos en días (de la norma, de la ley o internos) en días naturales; toda tabla de plazos con «Unidad de cómputo». Registro, sección 2 |
 
 ---
@@ -143,11 +144,12 @@ NOMs de producto y NOMs por sector.
 
 | Conversación | Encargo |
 |---|---|
-| NOM-035 | C22: exponer a la NOM-030 la evaluación vigente, su fecha y la distribución por nivel del centro (o confirmar nombres). Atendido el 02/12/2026: D02, P10, revisión final, C15, C16, plazo propio de ajuste, plan anual y diccionario v1.4 |
-| NOM-030 | Atendido el 02/12/2026 (TRAMO030 y TRAMO504, firmas, C15, C16, plan anual, origen de acciones, CSH_* derivadas, límite de AEXIS). Pendiente: ajustar nombres si la NOM-035 responde C22 con otros |
+| NOM-035 | Sin encargos pendientes (C22 atendida el 02/12/2026) |
+| NOM-030 | Sin encargos pendientes (C22 se resolvió sin cambiar la NOM-030). Recibirá de la NOM-017 las acciones del programa que determinan EPP |
 | Autodiagnóstico NOMs | Aprobación de R03, R04, R05, R09, R10, R11 y R15; cotejos de su sección 7; pantallas, informe y aviso de privacidad del prospecto |
 | NOM-019 | Atendido el 02/12/2026 (C18, plan anual, C16 con excepción de días naturales). Sin encargos nuevos; recibe la confirmación de ACC_ORIGEN y de las CSH_* derivadas en la NOM-030 |
-| NOM-002 (siguiente) | Numerales vigentes en la matriz; señalar lo que podría tocar la modificación (Apéndice A y mecanismo que cita RI, 5.3 de la NOM-030); aportar el plan de atención a emergencias, el directorio del centro que cita RI y las acciones de emergencia para EM_* del programa de la NOM-030; plazos con «Unidad de cómputo» (C16 y C23: periodicidades por mes calendario; plazos en días, en días naturales); usar los estados comunes de la matriz y entrar al plan anual con su tabla de referencias; filas de CSH_PUNTOS_VERIFICACION (equipos y rutas de emergencia; las brigadas no son la comisión) |
+| NOM-017 (siguiente; decisión del usuario del 02/12/2026) | Diagnóstico por numeral de la NOM-017-STPS-2024 (DOF 28/03/2025; vigor 28/09/2025; sustituyó a la de 2008): campo de aplicación (centros donde se requiera EPP), análisis de riesgos por puesto, selección, entrega, reposición, uso, limpieza, almacenamiento y disposición, capacitación, y qué revisa la inspección. Citar la 2024 aunque otras NOMs vigentes remitan a la 2008. Integración: el motor de aplicabilidad (pregunta derivada P20) y las acciones del programa de la NOM-030 que determinan EPP; atributos de puesto y eventos de entrega y reposición (pedir a Axia RH por encargo lo que sea de organigrama o alta, sin crearlo); EPP certificado conforme a las NOMs de producto que remita la NOM-017 (verificar cuáles); contratistas y REPSE (RFSST 7, fr. XX); capacitación con Axia CYA; filas de CSH_PUNTOS_VERIFICACION para los recorridos de la comisión; matriz con estados comunes, plan anual (tabla de referencias), C16 y C23 (periodicidades por mes calendario; plazos en días naturales), C15 (sin marca); alinear las preguntas de la NOM-017 del autodiagnóstico |
+| NOM-002 (después de la NOM-017) | Numerales vigentes en la matriz; señalar lo que podría tocar la modificación (Apéndice A y mecanismo que cita RI, 5.3 de la NOM-030); aportar el plan de atención a emergencias, el directorio del centro que cita RI y las acciones de emergencia para EM_* del programa de la NOM-030; plazos con «Unidad de cómputo» (C16 y C23: periodicidades por mes calendario; plazos en días, en días naturales); usar los estados comunes de la matriz y entrar al plan anual con su tabla de referencias; filas de CSH_PUNTOS_VERIFICACION (equipos y rutas de emergencia; las brigadas no son la comisión) |
 | Autodiagnóstico NOMs | Alinear sus preguntas de la NOM-019 con los criterios del módulo: tramo de 15, periodos de dos años, recorridos trimestrales, solicitud del 5.3, sin suplentes |
 | Contrato AEXIS–cliente (por abrir) | Contenido acumulado: encargo de datos, respaldo, confidencialidad y devolución (NOM-035); entrega de plantilla y descarte de columnas (modalidad 2); designación de AEXIS como responsable externo con el 6.5 de «NOM-030 - Diagnóstico y diseño» (4.1 y 4.2, titular y suplente, límites, visita de confirmación por diagnóstico, obligación de la Empresa de dar acceso); revisar si AEXIS requiere registro REPSE según cómo preste el servicio; AEXIS asesora a la comisión sin voto; acceso del personal REPSE a la instalación del cliente para los recorridos; cláusula que activa NOM030_EJECUCION_EXTERNO si AEXIS ejecuta acciones; de la NOM-035: membrete, uso de IA en borradores revisados por AEXIS, el reporte como documento confidencial de gestión, acceso de la Empresa a su información durante los cinco años de conservación, avisos que siguen al terminar el servicio y evaluación exigida por cambio de tramo a más de 50 como criterio del servicio |
 | Encargos para Axia RH | Los cinco del 30/11/2026, atendidos el mismo día. El del 01/12/2026 (usuario maestro de AEXIS) se redirigió a Axia Plataforma el 02/12/2026 |
@@ -161,11 +163,12 @@ NOMs de producto y NOMs por sector.
 
 1. ~~NOM-030 con la matriz y el motor~~ — modelos en borrador; falta la revisión del usuario.
 2. ~~NOM-019~~ — modelos y diseño aprobados (02/12/2026).
-3. NOM-035, especificación funcional (en paralelo).
-4. **NOM-002** — siguiente.
-5. NOM-017 y NOM-037.
-6. NOM-001, NOM-026 y NOM-025.
-7. Grupo B restante y grupo C como filas de la matriz.
+3. ~~NOM-035~~ — modelo definitivo y especificación (02/12/2026).
+4. **NOM-017** — siguiente (el usuario la adelantó a la NOM-002 el 02/12/2026).
+5. NOM-002.
+6. NOM-037.
+7. NOM-001, NOM-026 y NOM-025.
+8. Grupo B restante y grupo C como filas de la matriz.
 
 El autodiagnóstico (no previsto en el orden original) avanza en paralelo; depende del motor y de la matriz de la NOM-030.
 
