@@ -54,7 +54,7 @@ NOMs de producto y NOMs por sector.
 
 | Módulo | Estado | Último corte | Siguiente paso |
 |---|---|---|---|
-| NOM-035 | **Modelo definitivo; especificación para programación v1.0**, en el repositorio | 02/12/2026, act. 15 | Subir las diez piezas anexas; C22 |
+| NOM-035 | **Modelo definitivo; especificación para programación v1.0**, con sus anexos, en el repositorio | 02/12/2026, act. 15 | Lista para programación; C22 (no bloquea) |
 | NOM-030 | **Especificación para programación v1.0 aprobada (definitiva)**, con sus anexos, en el repositorio | 02/12/2026 | Ninguno; lista para programación |
 | Autodiagnóstico NOMs | Diseño aprobado; banco v1 armado | 27/11/2026, act. 1 | Aprobar reglas; pantallas, informe y aviso del prospecto |
 | NOM-019 | **Especificación para programación v1.0 aprobada (definitiva)**, con sus anexos, en el repositorio | 02/12/2026, act. 10 | Ninguno; lista para programación |
