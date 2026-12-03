@@ -1,6 +1,8 @@
 # AXIA RH — Diccionario único de variables
 
-Versión 1.4 · 01/12/2026 · Responsable: Cerebro de Axia RH (dueño de las variables de empresa, organigrama y alta). Aprobaciones provisionales hasta la revisión final del usuario.
+Versión 1.5 · 03/12/2026 · Responsable: Cerebro de Axia RH (dueño de las variables de empresa, organigrama y alta). Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.5 (03/12/2026, disposiciones de bipedestación, DOF 03/12/2026; aprobado por el usuario):** PUESTO_BIPEDESTACION y PUESTO_ASIENTO_EN_PUESTO (3, organigrama); CENTRO_DESCANSO_BIPEDESTACION y CENTRO_DESCANSO_UBICACION (2.1); validación de MINUTOS_DESCANSO_BIPEDESTACION (≥ 10) y HORAS_ENTRE_DESCANSOS_BIPEDESTACION (≤ 2.5) (1.7).
 
 **Cambios de la v1.4 (01/12/2026, corte del kit de PTU, actualización 6):** SINDICATO_REPRESENTANTE nueva en la empresa (1.8, junto a SINDICATO_NOMBRE); SINDICATO_NOMBRE ya no se precarga en el evento, se captura una vez en la empresa; AUTORIDAD_INSPECCION se elimina (decisión del usuario): el kit de PTU (D-03) y el aviso INC-1 remiten a la autoridad de inspección competente con texto fijo; PORCENTAJE_PTU se carga aprobado en 10 %.
 
@@ -136,7 +138,7 @@ Versión 1.4 · 01/12/2026 · Responsable: Cerebro de Axia RH (dueño de las var
 | VEHICULOS_ASIGNADOS | Sí/No | No | RIT |
 | ANIOS_CONSERVACION_DISCIPLINARIOS | Entero | 5 | RIT |
 | MESES_REINCIDENCIA / MESES_CANCELACION_ANTECEDENTES | Entero | 12 / 12 (≥ reincidencia) | RIT |
-| MINUTOS_LIMPIEZA, HORARIO_LIMPIEZA_GENERAL, PERIODICIDAD_MANTENIMIENTO, MINUTOS_DESCANSO_BIPEDESTACION, HORAS_ENTRE_DESCANSOS_BIPEDESTACION, SIMULACROS_AL_ANIO, UBICACION_PROCEDIMIENTO_PRIMEROS_AUXILIOS | Varios | Valores de RIT 8.2 | RIT |
+| MINUTOS_LIMPIEZA, HORARIO_LIMPIEZA_GENERAL, PERIODICIDAD_MANTENIMIENTO, MINUTOS_DESCANSO_BIPEDESTACION, HORAS_ENTRE_DESCANSOS_BIPEDESTACION, SIMULACROS_AL_ANIO, UBICACION_PROCEDIMIENTO_PRIMEROS_AUXILIOS | Varios | Valores de RIT 8.2; (03/12/2026) MINUTOS_DESCANSO_BIPEDESTACION ≥ 10 y HORAS_ENTRE_DESCANSOS_BIPEDESTACION > 0 y ≤ 2.5 | RIT |
 | CANAL_DENUNCIAS / DIAS_ACUSE_DENUNCIA | Texto / entero | Opcional / 5 | RIT |
 | RIT_ANTERIOR / FECHA_DEPOSITO_RIT_ANTERIOR | Sí/No / fecha | No | RIT |
 | DIAS_EMISION_POLITICAS | Entero | 60 | RIT |
@@ -225,6 +227,8 @@ CONFORMIDAD_FIRMAS no es dato de empresa: se decide en cada acta (dato del event
 | CENTRO_ZONA_HORARIA | Lista | Obligatoria | M9, FIR |
 | CENTRO_FONACOT | Sí · No · No aplica | Sin valor por omisión | M8 |
 | LUGARES_PUBLICACION | Texto | Por centro; se precarga en los documentos de las comisiones | PTU, CMR |
+| CENTRO_DESCANSO_BIPEDESTACION (03/12/2026) | Área cercana · Lugar alejado acordado · Rotación en área común | Sin valor por omisión; obligatoria si el centro tiene algún puesto de pie sin asiento en el puesto. «Lugar alejado acordado»: el lugar se acuerda con las personas trabajadoras en la Comisión Mixta del RIT | RIT (Anexo D), NOM |
+| CENTRO_DESCANSO_UBICACION (03/12/2026) | Texto | Ubicación de los asientos para el descanso (por ejemplo, «sala de descanso de piso de ventas»); obligatoria con la anterior | RIT (Anexo D), NOM |
 
 Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio y estado de CENTRO_DOMICILIO y CENTRO_ESTADO).
 
@@ -289,6 +293,8 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | PUESTO_CRITICO_SEGURIDAD | Sí/No | — | RIT (art. 60) |
 | PUESTO_RIESGO_EMBARAZO_LACTANCIA | Sí/No | — | RIT (art. 65), PER (INC-2) |
 | PUESTO_VEDADO_MENORES | Sí/No | — | RIT (art. 67) |
+| PUESTO_BIPEDESTACION (03/12/2026) | No · Estática · Dinámica | Sin valor por omisión. Estática: de pie con desplazamientos mínimos; Dinámica: de pie con desplazamientos amplios y continuos (disposiciones de bipedestación, Cuarta) | RIT (arts. 11 y 54, Anexo D), NOM, M9 |
+| PUESTO_ASIENTO_EN_PUESTO (03/12/2026) | Sí/No | Solo con PUESTO_BIPEDESTACION ≠ No; sin valor por omisión. Sí: el puesto tiene asiento o silla con respaldo y no aplican los descansos periódicos | RIT (art. 54, Anexo D), NOM, M9 |
 | PUESTO_TIPO_NOM035 | Operativo · Supervisor · Profesional o técnico · Gerente | — | NOM |
 | PUESTO_VERSION, PERFIL_VERSION, PRESTACIONES_VERSION | Identificador | Versionado (M5) | M4, M5, M9, VAC |
 
@@ -509,5 +515,8 @@ SALARIO, SALARIO_LETRA, CENTAVOS y SALARIO_DIARIO como base de cálculo (sustitu
 | PENSION_ALIMENTICIA, PENSION_AUTORIDAD, PENSION_EXPEDIENTE, PENSION_PORCENTAJE, PENSION_INCLUYE_PTU, PENSION_BASE_PTU (alta formal; las pedían M4 y PTU) | Alta | Sección 4.4 | Sección 4.4 | Deducción en el finiquito, la PTU y la prenómina |
 | CENTRO_MUNICIPIO_ESTADO | Derivada | Texto | Del catálogo de centros | Documentos de PTU |
 | CLIENTE_AVISO_PROPIO (30/11/2026; nueva) | Empresa | Sí/No | Sin valor por omisión | Axia NOMs |
+| PUESTO_BIPEDESTACION, PUESTO_ASIENTO_EN_PUESTO (03/12/2026; nuevas) | Organigrama | No · Estática · Dinámica / Sí/No | Sin valor por omisión | Art. 54 y Anexo D del RIT; alerta de depósito |
+| CENTRO_DESCANSO_BIPEDESTACION, CENTRO_DESCANSO_UBICACION (03/12/2026; nuevas) | Catálogo de centros | Opción / texto | Obligatorias con puestos de pie sin asiento en el puesto | Anexo D del RIT; alerta de depósito |
+| MINUTOS_DESCANSO_BIPEDESTACION, HORAS_ENTRE_DESCANSOS_BIPEDESTACION (03/12/2026; cambia la validación) | Empresa | Entero / decimal | ≥ 10 / > 0 y ≤ 2.5 | Art. 54 del RIT |
 | PERSONA_CENTRO_HISTORIAL (30/11/2026; nueva) | Calculada (alta, M5, M4) | Tabla por persona | Un registro por alta, cambio, reasignación y baja, con fecha de efectos | Plantilla por centro y tramos de Axia NOMs |
 | CENTRO_PLANTILLA_NUM (30/11/2026; nueva) y PLANTILLA_NUM (criterio precisado) | Calculadas | Entero por fecha de corte | Relación vigente, incluidas las suspendidas; centro titular | TRAMO030 y TRAMO504 de Axia NOMs; comisión de capacitación (CYA) |

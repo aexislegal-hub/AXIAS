@@ -1,9 +1,22 @@
 # AXIA RH — MÓDULO 2: REGLAMENTO INTERIOR DE TRABAJO Y FORMATOS DISCIPLINARIOS
 
-Especificación para programación · Versión 1.8 · 01/12/2026 (segunda corrida; la 1.7 es del 18/11/2026)
+Especificación para programación · Versión 1.9 · 03/12/2026 (disposiciones de bipedestación; la 1.8 es del 01/12/2026, segunda corrida)
 Fuente: «Modelo maestro — Reglamento Interior de Trabajo» (pestaña principal, rev. 1388, y pestaña «Formatos», rev. 39), «Modelo maestro — Acta de integración de la CMRIT» (rev. 36), «AXIARH - Registro de decisiones» (actualizado al 02/11/2026), «Corte - RIT» y «Corte - Módulo de permisos y licencias» y «Corte - Firma electrónica» (12/11/2026), y encargos del mapa del 13/11/2026.
 
 > **Nota de Cerebro (21/11/2026, decisiones P1 a P10 del diccionario único, aplicadas por Cerebro con autorización del usuario).** `MOD_PRUEBA` es una pregunta de la configuración de la empresa, no un dato del paquete (decisión P6). `REGISTRO_PATRONAL` es el `CENTRO_REGISTRO_PATRONAL` del catálogo de centros (decisión P1). Los textos del RIT no cambian.
+
+## Cambios respecto de la versión 1.8 (disposiciones de bipedestación, DOF 03/12/2026)
+
+> **Nota de Cerebro (03/12/2026, aprobada por el usuario).** Las nuevas «Disposiciones sobre los factores de riesgos de trabajo para garantizar el derecho al descanso durante la jornada laboral de las personas trabajadoras en bipedestación» (DOF 03/12/2026; en vigor a los 90 días, el 3 de marzo de 2027, y abrogan las del 17/07/2025) exigen asentar las medidas en el RIT (Quinta, fr. IV) e inscribir en él los acuerdos sobre el lugar de descanso (Anexo Único). Cerebro aplicó estos cambios en esta copia; la conversación del RIT los pasa al maestro en su siguiente versión y no los revierte.
+
+| # | Sección | Cambio |
+| --- | --- | --- |
+| 1 | 6.1, art. 54; 2.1 | Art. 54 nuevo: asiento en el puesto sin descansos periódicos; descansos de al menos `MINUTOS_DESCANSO_BIPEDESTACION` minutos cada `HORAS_ENTRE_DESCANSOS_BIPEDESTACION` horas como máximo, también con tiempo extra; el traslado no cuenta; el descanso de media hora de la jornada continua cuenta como pausa y reinicia el intervalo; rotación en áreas comunes; reporte de fallas a la Comisión de Seguridad e Higiene y canalización médica. Se quita «en tanto la Comisión de Seguridad e Higiene determine otra frecuencia». El artículo completo y el numeral 1 del art. 11 solo se generan con `HAY_BIPEDESTACION` = Sí; si no, se omiten y se renumera (2.2) |
+| 2 | 1; 2.3; 6.1, Anexo D (nuevo) | Anexo de trabajo de pie (`ANX_BIPEDESTACION`): una fila por centro y puesto de pie, con postura, asiento en el puesto y lugar de descanso. Solo con `HAY_BIPEDESTACION` = Sí; va al final, después del catálogo de conductas |
+| 3 | 6.1, art. 88 | El Anexo D se actualiza y deposita cuando cambian los puestos de pie o sus lugares de descanso |
+| 4 | 2.5 | Validaciones: `MINUTOS_DESCANSO_BIPEDESTACION` ≥ 10; `HORAS_ENTRE_DESCANSOS_BIPEDESTACION` > 0 y ≤ 2.5; cada centro con puestos de pie sin asiento en el puesto tiene `CENTRO_DESCANSO_BIPEDESTACION` y `CENTRO_DESCANSO_UBICACION` |
+| 5 | 3.2 | Alerta de depósito al cambiar los atributos de bipedestación del puesto, el lugar de descanso del centro o las cifras del art. 54. Alerta nueva para RIT ya depositados sin el art. 54 nuevo: modificar y depositar antes del 3 de marzo de 2027 |
+| 6 | 8.1; 8.2; 10 | Variables nuevas del organigrama y del catálogo de centros (diccionario único v1.5) y `HAY_BIPEDESTACION` |
 
 ## Cambios respecto de la versión 1.7 (segunda corrida, 01/12/2026)
 
@@ -168,10 +181,11 @@ El documento maestro tiene partes de diseño que **nunca** se imprimen:
 | Reglamento: capítulos I a XIII, transitorios y firmas | Sí |
 | Anexo A, centros de trabajo | Solo con `NUM_CENTROS_TRABAJO` > 1 |
 | Anexos de horarios y de conductas | Sí, siempre |
+| Anexo D, trabajo de pie | Solo con `HAY_BIPEDESTACION` = Sí |
 | Pendientes de validación y documentos por generar | No |
 | Pestaña «Formatos»: reglas comunes y tabla de variables | No |
 
-Orden de impresión: dictamen, Reglamento, firmas, Anexo A (centros de trabajo, si aplica), Anexo B (horarios) y Anexo C (catálogo de conductas). No hay más anexos.
+Orden de impresión: dictamen, Reglamento, firmas, Anexo A (centros de trabajo, si aplica), Anexo B (horarios), Anexo C (catálogo de conductas) y Anexo D (trabajo de pie, si aplica). No hay más anexos.
 
 ---
 
@@ -198,6 +212,7 @@ Orden de impresión: dictamen, Reglamento, firmas, Anexo A (centros de trabajo, 
 | **Art. 74 completo** (canal de denuncias) | `CANAL_DENUNCIAS` no vacío | Se omite el artículo y se renumera |
 | Dictamen, centros; art. 3, segunda frase; art. 88, Anexo A; **Anexo A completo** | `NUM_CENTROS_TRABAJO` > 1 | Con un centro, el dictamen imprime su domicilio y se omiten las frases y el Anexo A |
 | Transitorio segundo, abrogación | `RIT_ANTERIOR` = Sí | Se omite la frase |
+| **Art. 54 completo**, numeral 1 del art. 11, art. 88 (Anexo D) y **Anexo D completo** (trabajo de pie) | `HAY_BIPEDESTACION` = Sí | Se omiten; el art. 54 se renumera (2.2) |
 
 ### 2.2 Renumeración de artículos
 
@@ -237,7 +252,8 @@ Orden de impresión: dictamen, Reglamento, firmas, Anexo A (centros de trabajo, 
 
 ### 2.3 Letras de los anexos
 
-- Cada anexo tiene un identificador fijo: `ANX_CENTROS`, `ANX_HORARIOS`, `ANX_CONDUCTAS`. El identificador no se imprime.
+- Cada anexo tiene un identificador fijo: `ANX_CENTROS`, `ANX_HORARIOS`, `ANX_CONDUCTAS`, `ANX_BIPEDESTACION`. El identificador no se imprime.
+- (03/12/2026) `ANX_BIPEDESTACION` va siempre al final y solo existe con `HAY_BIPEDESTACION` = Sí: con más de un centro es la D; con un solo centro, la C. En la plantilla, «Anexo D» = `ANX_BIPEDESTACION`.
 - Con `NUM_CENTROS_TRABAJO` > 1: A = centros, B = horarios, C = conductas.
 - Con un solo centro no hay anexo de centros y las letras se recorren: A = horarios, B = conductas.
 - Toda mención de un anexo en el dictamen, el Reglamento y los transitorios («Anexo A», «Anexo B», «Anexo C» en la plantilla 6.1) se resuelve por su identificador y se imprime con la letra final, igual que las remisiones a artículos (2.2). En la plantilla, «Anexo A» = `ANX_CENTROS`, «Anexo B» = `ANX_HORARIOS`, «Anexo C» = `ANX_CONDUCTAS`.
@@ -253,6 +269,7 @@ Orden de impresión: dictamen, Reglamento, firmas, Anexo A (centros de trabajo, 
 | Art. 31, tabla I, última fila | `PERMISO_LEY_*` | Una fila por permiso que agregue consultoría; vacía no se imprime |
 | Anexo de centros | Catálogo de centros de trabajo (`CENTRO_*`) | Una fila por centro activo, numerada con `N`; solo con más de un centro |
 | Anexo de horarios | Catálogo de jornadas (`TURNO_*`) | Una fila por turno activo de los centros de la Empresa. Con `TURNO_DESCANSO_TIPO` = Fijo: días laborables y días de descanso de la tabla. Con Rotativo: «`TURNO_DIAS_TRABAJO_SEMANA` días por semana» y «Rotativo». Tipo de jornada: el calculado con los horarios, nunca «Rotativa» |
+| Anexo de trabajo de pie (03/12/2026) | Organigrama (`PUESTO_BIPEDESTACION`, `PUESTO_ASIENTO_EN_PUESTO`) y catálogo de centros (`CENTRO_DESCANSO_*`) | Una fila por centro y puesto con `PUESTO_BIPEDESTACION` ≠ No que tenga personas activas adscritas a ese centro o un turno del catálogo en él; ordenadas por centro y puesto. Postura impresa como «De pie, con poco desplazamiento» (Estática) o «De pie, con desplazamiento» (Dinámica) |
 
 ### 2.5 Validaciones de los datos del RIT
 
@@ -269,6 +286,8 @@ Orden de impresión: dictamen, Reglamento, firmas, Anexo A (centros de trabajo, 
 | CURP repetida entre los integrantes de la CMRIT o entre las personas del Anexo 1 del acta | Bloqueo |
 | Representante de las personas trabajadoras con clasificación Confianza en el organigrama | Bloqueo |
 | `RIT_ANTERIOR` = Sí sin `FECHA_DEPOSITO_RIT_ANTERIOR` | Bloqueo |
+| `MINUTOS_DESCANSO_BIPEDESTACION` ≥ 10; `HORAS_ENTRE_DESCANSOS_BIPEDESTACION` > 0 y ≤ 2.5 (disposiciones de bipedestación, Quinta, fr. III) | Bloqueo |
+| Centro con algún puesto de pie sin asiento en el puesto (`PUESTO_ASIENTO_EN_PUESTO` = No) sin `CENTRO_DESCANSO_BIPEDESTACION` o sin `CENTRO_DESCANSO_UBICACION` | Bloqueo (resaltar el centro, 0.1) |
 
 ### 2.6 Ajuste por reducción legal de la jornada (art. 8)
 
@@ -298,8 +317,9 @@ Orden de impresión: dictamen, Reglamento, firmas, Anexo A (centros de trabajo, 
 | Alerta | Se activa | Bloquea |
 | --- | --- | --- |
 | Depósito pendiente | Versión firmada sin acuse; desde `FECHA_EMISION`, con vencimiento a los 8 días | No |
-| «RIT modificado: pendiente de depósito» | Cambio en el catálogo de jornadas (alta o cambio de turno), en el catálogo de centros (con más de un centro), en `VAC_PROGRAMACION_MODO` o en `DIAS_EN_CASA_EMPRESA` | No. FR-1 y FR-2 siguen entregando la versión vigente |
+| «RIT modificado: pendiente de depósito» | Cambio en el catálogo de jornadas (alta o cambio de turno), en el catálogo de centros (con más de un centro), en `VAC_PROGRAMACION_MODO` o en `DIAS_EN_CASA_EMPRESA`; (03/12/2026) en `PUESTO_BIPEDESTACION` o `PUESTO_ASIENTO_EN_PUESTO` de un puesto en uso, en `CENTRO_DESCANSO_BIPEDESTACION` o `CENTRO_DESCANSO_UBICACION`, o en las cifras del art. 54 | No. FR-1 y FR-2 siguen entregando la versión vigente |
 | Revisión anual | 12 meses después de `RIT_FECHA_DEPOSITO` de la versión vigente (art. 87) | No |
+| «Disposiciones de bipedestación: modifique y deposite el RIT» (03/12/2026) | RIT depositado con una versión del modelo anterior a la v1.9 y `HAY_BIPEDESTACION` = Sí. Texto: «Las disposiciones de la STPS sobre trabajo de pie (DOF 03/12/2026) exigen asentar en el Reglamento los descansos y los lugares de descanso. Apruebe con la Comisión Mixta la modificación y deposítela antes del 3 de marzo de 2027.» Se repite a los 60, 30 y 7 días de esa fecha; cesa con el acuse de depósito de la nueva versión | No |
 | Constancias FR-1 pendientes | Personas activas sin FR-1 de la versión vigente | No |
 
 - La integración del Comité no forma parte del RIT: cambiarla no genera alerta ni versión.
@@ -494,7 +514,7 @@ Artículo 10. Comida y reposo. En jornada continua se concede un reposo de por l
 
 Artículo 11. Pausas y prevención de la fatiga. Además del reposo del artículo anterior, la Empresa podrá establecer pausas para prevenir la fatiga y los riesgos asociados a ella. Las pausas son tiempo de trabajo, no se descuentan de la jornada y no pueden acumularse ni usarse para salir antes. Se aplican así:
 
-1. Trabajo de pie: los descansos y el uso de asientos del artículo 54.
+[SI HAY_BIPEDESTACION = Sí]1. Trabajo de pie: los descansos y el uso de asientos del artículo 54.[FIN SI]
 2. Tareas repetitivas, manejo manual de cargas o posturas forzadas: pausas activas conforme a la política de ergonomía y pausas activas.
 3. Conducción de vehículos, operación de maquinaria, puestos críticos para la seguridad o jornadas con horas extra: las medidas de la política de prevención de la fatiga, como límites de conducción continua, descanso mínimo entre jornadas y rotación de tareas.
 4. Factores psicosociales: la política del artículo 72.
@@ -691,12 +711,16 @@ Artículo 52. Acceso a áreas. Cada persona trabajadora accede a su área de tra
 
 Artículo 53. Áreas comunes. El comedor, los sanitarios y las áreas de descanso se usan para su fin, se mantienen limpios, sin obstruir accesos ni salidas, y los utensilios comunes se dejan en su lugar. Los alimentos se consumen en el comedor o en las áreas autorizadas, no en las áreas de producción donde la Empresa lo prohíba por seguridad o higiene.
 
-Artículo 54. Asientos y descansos para quienes trabajan de pie. Conforme a la Ley y a las disposiciones de la STPS sobre factores de riesgo por bipedestación:
+[SI HAY_BIPEDESTACION = Sí]
+Artículo 54. Asientos y descansos para quienes trabajan de pie.
 
-1. La Empresa provee asientos o sillas con respaldo suficientes, en el puesto de trabajo cuando la tarea lo permite o, si no, en áreas de descanso señalizadas cercanas.
-2. Quien trabaje de pie puede usar el asiento durante sus funciones cuando la tarea lo permita, y tiene además descansos de {{MINUTOS_DESCANSO_BIPEDESTACION}} minutos cada {{HORAS_ENTRE_DESCANSOS_BIPEDESTACION}} horas, que no se descuentan de la jornada, en tanto la Comisión de Seguridad e Higiene determine otra frecuencia con base en el diagnóstico de riesgos.
-3. Las personas trabajadoras usan y cuidan los asientos, reportan sus fallas a la Comisión de Seguridad e Higiene y participan en la capacitación sobre su uso.
-4. Quien presente molestias relacionadas con la postura será canalizado a atención médica.
+1. La Empresa provee asientos o sillas con respaldo, adecuados a la actividad y con características ergonómicas, a quienes trabajan de pie en los puestos que señala el Anexo D, en su lugar de trabajo cuando la tarea lo permite.
+2. Quien tiene asiento en su puesto puede sentarse durante sus funciones cuando la tarea lo permite; en ese caso no aplican los descansos del numeral siguiente.
+3. Quien no tiene asiento en su puesto descansa sentado al menos {{MINUTOS_DESCANSO_BIPEDESTACION}} minutos después de cada {{HORAS_ENTRE_DESCANSOS_BIPEDESTACION}} horas de pie como máximo, también cuando trabaja tiempo extraordinario, en el área que indica el Anexo D para su centro y puesto. El traslado al área y el regreso no se cuentan como descanso. Los descansos no se descuentan de la jornada.
+4. El descanso de media hora en jornada continua, cuando cae dentro de ese intervalo y permite sentarse, cuenta como descanso; el intervalo vuelve a contarse al terminar.
+5. Donde varias personas trabajan de pie en un área común, descansan por turnos rotativos que organiza la jefatura.
+6. Las personas trabajadoras usan y cuidan los asientos, reportan sus fallas a la Comisión de Seguridad e Higiene e informan a Recursos Humanos cualquier molestia que relacionen con el trabajo de pie; la Empresa las canaliza a atención médica.
+[FIN SI]
 
 Ninguna persona trabajadora será obligada a permanecer de pie durante toda su jornada.
 
@@ -867,7 +891,7 @@ CAPÍTULO XIII. Revisión y modificación del Reglamento
 
 Artículo 87. Revisión. La Comisión revisa este Reglamento al menos una vez al año y cuando se publique una reforma legal que lo afecte, conforme a las reglas de su acta de integración. Las personas trabajadoras y la Empresa pueden presentar propuestas por conducto de sus representantes.
 
-Artículo 88. Modificaciones. Las modificaciones aprobadas por la Comisión se depositan ante el Centro Federal de Conciliación y Registro Laboral en el plazo legal, surten efectos desde su depósito y se difunden en los términos del artículo 6. El Anexo B se actualiza cuando cambia el catálogo de jornadas[SI NUM_CENTROS_TRABAJO > 1], y el Anexo A cuando se abre o se cierra un centro de trabajo o cambian sus datos[FIN SI]; la versión actualizada se aprueba y deposita en los mismos términos. El ajuste de horarios por reducción legal de la jornada del artículo 8 no constituye una modificación de este Reglamento ni requiere depósito.
+Artículo 88. Modificaciones. Las modificaciones aprobadas por la Comisión se depositan ante el Centro Federal de Conciliación y Registro Laboral en el plazo legal, surten efectos desde su depósito y se difunden en los términos del artículo 6. El Anexo B se actualiza cuando cambia el catálogo de jornadas[SI NUM_CENTROS_TRABAJO > 1], y el Anexo A cuando se abre o se cierra un centro de trabajo o cambian sus datos[FIN SI][SI HAY_BIPEDESTACION = Sí], y el Anexo D cuando cambian los puestos en que se trabaja de pie o sus lugares de descanso[FIN SI]; la versión actualizada se aprueba y deposita en los mismos términos. El ajuste de horarios por reducción legal de la jornada del artículo 8 no constituye una modificación de este Reglamento ni requiere depósito.
 
 Artículo 89. Omisiones. Las personas trabajadoras o la Empresa pueden solicitar a la autoridad competente, en los términos de la Ley, que se subsanen las omisiones de este Reglamento o se revisen las disposiciones contrarias a ella.
 
@@ -998,6 +1022,18 @@ Faltas muy graves
 | 58 | Revelar información confidencial o secretos de la Empresa |
 | 59 | Incurrir en faltas de probidad u honradez, incluida la alteración de documentos |
 | 60 | Incurrir en ausentismo reiterado: faltas injustificadas recurrentes que, aunque no sumen más de tres en 30 días, muestren un patrón sistemático, como su repetición en varios periodos o su coincidencia frecuente con días de descanso, festivos o de pago |
+
+[SI HAY_BIPEDESTACION = Sí]
+
+ANEXO D. Trabajo de pie
+
+Puestos en los que se trabaja de pie y lugar de descanso en cada centro de trabajo, conforme al artículo 54.
+
+| Centro de trabajo | Puesto | Postura | Asiento en el puesto | Lugar de descanso |
+| --- | --- | --- | --- | --- |
+| {{CENTRO_NOMBRE}} | {{PUESTO}} | {{PUESTO_BIPEDESTACION}} | {{PUESTO_ASIENTO_EN_PUESTO}} | [SI PUESTO_ASIENTO_EN_PUESTO = Sí]En el propio puesto[FIN SI][SI PUESTO_ASIENTO_EN_PUESTO = No]{{CENTRO_DESCANSO_UBICACION}}[SI CENTRO_DESCANSO_BIPEDESTACION = Rotación en área común], con descansos por turnos rotativos[FIN SI][FIN SI] |
+
+[FIN SI]
 ```
 
 ### 6.2 FD-1. Aviso de hechos y citatorio a audiencia
@@ -1445,6 +1481,9 @@ Son ajustes de impresión, no de contenido. El maestro conserva su redacción.
 | CENTRO_NOMBRE, CENTRO_DOMICILIO, CENTRO_ESTADO, CENTRO_REGISTRO_PATRONAL | O | Catálogo de centros de trabajo (domicilio: calle, número, colonia, código postal y municipio) | Anexo A; hojas del Anexo 1 del acta (nombre) |
 | REPSE_EMPRESA | S | Sí si la Empresa tiene folio REPSE vigente | Art. 9 |
 | PERIODICIDADES_PAGO_EMPRESA | S | Periodicidades de los puestos del organigrama | Art. 24 |
+| PUESTO_BIPEDESTACION, PUESTO_ASIENTO_EN_PUESTO (03/12/2026) | O | Organigrama (diccionario único v1.5) | Art. 54; Anexo D |
+| CENTRO_DESCANSO_BIPEDESTACION, CENTRO_DESCANSO_UBICACION (03/12/2026) | O | Catálogo de centros (diccionario único v1.5) | Anexo D |
+| HAY_BIPEDESTACION (03/12/2026) | S | Sí si algún puesto con personas activas o ligado a un turno del catálogo tiene `PUESTO_BIPEDESTACION` ≠ No | Arts. 11, 54 y 88; Anexo D; alertas |
 | PUESTOS_CRITICOS_SEGURIDAD, AREAS_RESTRINGIDAS_EMBARAZO_LACTANCIA, AREAS_RESTRINGIDAS_MENORES | S | Puestos con el atributo correspondiente del organigrama | Arts. 60, 65 y 67; conducta 25 |
 | MOD_PRUEBA | E | Configuración de la empresa: «¿La Empresa usa periodo de prueba o capacitación inicial?», Sí/No, sin valor por omisión (diccionario único, decisión P6). Cambiarla con el RIT depositado activa la alerta de depósito | Art. 41 |
 | FIRMA_MODALIDAD | A | Paquete de contratación | Solo FR-1; los demás documentos del módulo son autógrafos |
@@ -1488,7 +1527,7 @@ Son ajustes de impresión, no de contenido. El maestro conserva su redacción.
 | MINUTOS_LIMPIEZA / HORARIO_LIMPIEZA_GENERAL | E | Número / texto | 15 / opcional (vacío omite la frase) | Art. 47 |
 | PERIODICIDAD_MANTENIMIENTO | E | Opción | mensual · bimestral · trimestral | Art. 48 |
 | VEHICULOS_ASIGNADOS | E | Sí/No | No | Art. 50 |
-| MINUTOS_DESCANSO_BIPEDESTACION / HORAS_ENTRE_DESCANSOS_BIPEDESTACION | E | Número | 10 / 2 | Art. 54 |
+| MINUTOS_DESCANSO_BIPEDESTACION / HORAS_ENTRE_DESCANSOS_BIPEDESTACION | E | Entero / decimal | 10 / 2; minutos ≥ 10 y horas > 0 y ≤ 2.5 (03/12/2026) | Art. 54 |
 | SIMULACROS_AL_ANIO / UBICACION_PROCEDIMIENTO_PRIMEROS_AUXILIOS | E | Número / texto | 2 / opcional | Arts. 57 y 58 |
 | UBICACION_LACTARIO / LACTARIO_EQUIPAMIENTO | E | Texto | Solo con LACTARIO = Sí; — / refrigeración | Art. 66 |
 | CANAL_DENUNCIAS / DIAS_ACUSE_DENUNCIA | E | Texto / número | Opcional; vacío omite el art. 74 / 5 | Art. 74 |
@@ -1623,7 +1662,8 @@ Para las conductas 23 y 44, el sistema solo marca la posible rescisión si el hi
 | Módulo | Qué necesita este módulo | Qué le da este módulo |
 | --- | --- | --- |
 | Paquete de contratación (módulo 1) | FIRMA_MODALIDAD, correo personal, resguardo o carta responsiva con valor de reposición | FR-1 en cada alta |
-| Organigrama | Atributos de puesto: crítico para la seguridad, riesgo para embarazo o lactancia, vedado a menores, clasificación | — |
+| Organigrama | Atributos de puesto: crítico para la seguridad, riesgo para embarazo o lactancia, vedado a menores, clasificación; (03/12/2026) trabajo de pie y asiento en el puesto | — |
+| Catálogo de centros | (03/12/2026) Lugar de descanso para el trabajo de pie (`CENTRO_DESCANSO_BIPEDESTACION`, `CENTRO_DESCANSO_UBICACION`) | Alerta de depósito al cambiarlo |
 | Catálogo de jornadas | Turnos para el anexo de horarios y días laborables para los plazos | Alerta de depósito al cambiar un turno |
 | Acta de la CMRIT (6.9) | FECHA_ACTA_INTEGRACION y representantes | — |
 | Kit de PTU (D-01, D-02) | Acta de la jornada común si DESIGNACION_OBRERA = Elección | — |
@@ -1665,7 +1705,7 @@ Detectados al preparar esta especificación. No se cambiaron en el maestro porqu
 
 - Fracciones del art. 47 de la tabla de la sección 9 contra el texto oficial vigente de la LFT.
 - Disposiciones de la STPS del registro electrónico de jornada (vigencia 1/01/2027): pueden cambiar el art. 13, el medio alterno y el plazo de aclaración.
-- Frecuencia de descansos por bipedestación (art. 54).
+- ~~Frecuencia de descansos por bipedestación (art. 54).~~ Resuelto (03/12/2026): las disposiciones del DOF 03/12/2026 fijan un máximo de dos horas y media de pie y descansos de al menos 10 minutos; las cifras se validan en 2.5. Confirmar el cómputo de la entrada en vigor (90 días desde el 03/12/2026).
 - ~~Plazo de conservación del expediente clínico (art. 61).~~ Resuelto el 30/11/2026 (Nota de Cerebro).
 - Requisitos vigentes del depósito ante el CFCRL.
 - Límites legales de descuento por deudas para la tabla del sistema (4.5).

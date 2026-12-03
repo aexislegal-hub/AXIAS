@@ -1,6 +1,6 @@
 # Base común de la familia Axia
 
-Generado automáticamente a partir de `axia-rh/registro-de-decisiones.md` (versión del 2 de diciembre de 2026 (proyecto Axia Plataforma: usuarios y perfiles, firma electrónica y reglas generales de pantallas y documentos salen de Axia RH). Antes, 1 de diciembre de 2026 (retroalimentación de la prueba del software: trabajadores REPSE con centro de adscripción y lugar de prestación, vista previa y «Descargar todos», módulo 5 sin «Origen»; kit de PTU rev. 97 y especificación v1.3; módulo 5 v1.3; AUTORIDAD_INSPECCION eliminada). Antes, 30 de noviembre de 2026 (encargos de Axia NOMs)). **No se edita a mano**: cualquier cambio se hace en el registro de Axia RH y Cerebro vuelve a generar este archivo.
+Generado automáticamente a partir de `axia-rh/registro-de-decisiones.md` (versión del 3 de diciembre de 2026 (disposiciones de bipedestación, DOF 03/12/2026: art. 54 y Anexo D del RIT, variables de puesto y de centro). Antes, 2 de diciembre de 2026 (proyecto Axia Plataforma: usuarios y perfiles, firma electrónica y reglas generales de pantallas y documentos salen de Axia RH). Antes, 1 de diciembre de 2026 (retroalimentación de la prueba del software: trabajadores REPSE con centro de adscripción y lugar de prestación, vista previa y «Descargar todos», módulo 5 sin «Origen»; kit de PTU rev. 97 y especificación v1.3; módulo 5 v1.3; AUTORIDAD_INSPECCION eliminada). Antes, 30 de noviembre de 2026 (encargos de Axia NOMs)). **No se edita a mano**: cualquier cambio se hace en el registro de Axia RH y Cerebro vuelve a generar este archivo.
 
 Contiene la arquitectura del sistema (niveles de captura y atributos de puesto) y las convenciones de redacción que comparten todos los productos Axia. Un proyecto distinto de Axia RH que necesite una variable nueva de empresa, organigrama o alta la pide como encargo a Cerebro.
 
@@ -90,6 +90,7 @@ Regla general: las condiciones de trabajo vienen preestablecidas por la empresa 
 | (26/10/2026, propuesto por el RIT) Puesto crítico para la seguridad (PUESTOS_CRITICOS_SEGURIDAD) | Sí / No | Pruebas de alcohol y drogas y retiro de funciones (RIT, art. 60) |
 | (26/10/2026, propuesto por el RIT) Área con riesgo para embarazo o lactancia | Sí / No | RIT, art. 65 |
 | (26/10/2026, propuesto por el RIT) Área vedada a menores | Sí / No | RIT, art. 67 |
+| (03/12/2026, aprobado por el usuario) Trabajo de pie (PUESTO_BIPEDESTACION) y asiento en el puesto (PUESTO_ASIENTO_EN_PUESTO) | No · Estática · Dinámica / Sí / No | Art. 54 y Anexo D del RIT; con asiento en el puesto no aplican los descansos periódicos |
 | (02/11/2026) Excluido de PTU (PTU_EXCLUIDO) | Sí / No | Exclusión de directores, administradores y gerentes generales (art. 127, fr. I) en D-08 B; independiente del atributo de dirección del periodo de prueba |
 | (12/11/2026) Jefatura inmediata (PERSONA_JEFATURA, ya usada en el RIT) | Puesto del organigrama | Primer paso de la cadena de autorización de permisos; sustituye a JEFE_INMEDIATO |
 | (12/11/2026) Dirección del área (DIRECTOR_AREA, nueva) | Puesto del organigrama, opcional | Último paso de la cadena de autorización, si existe |
