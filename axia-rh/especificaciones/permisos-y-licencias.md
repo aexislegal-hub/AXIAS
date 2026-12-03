@@ -7,6 +7,8 @@ Fuente: «AXIARH — Módulo de permisos y licencias (diseño)» (https://claude
 
 > **Nota de Cerebro (03/12/2026, primera corrida de los módulos 6 a 11; decisión del usuario, registro 4.15).** Cambia dónde se muestran las pantallas, no la lógica. La pantalla de RH de la sección 3.2 y la de vacaciones forman una sola pantalla del menú, «Vacaciones y permisos», con un solo calendario (especificación de vacaciones, nota de Cerebro del 03/12/2026): cada evento se ve como barra de color en el calendario y se abre con un clic. Los tipos D1 y D5 se ven como «Suspensión» para quien no está en `DATOS_SENSIBLES_ACCESO`, como en la sección 13.
 
+> **Nota de Cerebro (03/12/2026, decisión del usuario).** La pantalla «Vacaciones y permisos» tiene una zona para soltar archivos: la evidencia de los eventos (certificados de incapacidad, actas, constancias, oficios) se asigna al evento pendiente de evidencia de la persona, propuesto por el sistema cuando puede leer el nombre o la CURP y las fechas, o elegido por RH. Al asignarse cierra el plazo de evidencia (secciones 6 y 7). Detalle en la nota de Cerebro del 03/12/2026 de la especificación de vacaciones.
+
 **Control de cambios**
 
 | Versión | Fecha | Cambio |

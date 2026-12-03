@@ -3,6 +3,8 @@
 Especificación para programación · Versión 1.1 · 21/11/2026
 Fuente: decisiones del usuario del 20/11/2026 en la conversación del módulo 9; «AXIARH - Registro de decisiones» (secciones 2, 4.1, 4.4, 4.9, 4.10, 4.14, 5.0 y 5.4, actualizado al 21/11/2026); «Axia RH - Mapa del PMV» (encargos del 21/11/2026); especificaciones del RIT v1.4, permisos v1.6 a v1.9, vacaciones v1.0 a v1.3, módulo 4 v1.4 y v1.5, módulo 5 v1.0 y módulos 6 y 8 v1.0; LFT compilada por la Cámara de Diputados (última reforma DOF 14-05-2026).
 
+> **Nota de Cerebro (03/12/2026, primera corrida de los módulos 6 a 11; aprobado por el usuario, registro 4.15).** **Configuración del checador con archivo de ejemplo** (sustituye la pantalla en la que RH escribía el encabezado de cada columna). 1. En «Dispositivos del checador», RH da nombre al dispositivo y sube un archivo de ejemplo exportado de su reloj (CSV o XLSX). 2. El sistema detecta el formato (un renglón por marcaje o un renglón por día) y propone qué columna es cada dato, como la carga masiva de colaboradores: número de la persona en el checador, fecha, hora (o fecha y hora juntas), tipo de marca, dispositivo, modo de verificación, CURP y número de empleado. Muestra las primeras 10 filas ya interpretadas. 3. RH confirma o corrige con listas desplegables; los datos opcionales pueden quedar «No viene en el archivo». Si falta un dato obligatorio (número en el checador y fecha y hora), no se guarda y se resalta. 4. Se guarda como `CHECADOR_MAPEO` del dispositivo; las cargas siguientes lo usan solas y solo vuelven a preguntar si el archivo trae columnas distintas. 5. Las columnas de ubicación se ignoran (2.1). 6. **Etiquetas en lenguaje común:** la pantalla no muestra nombres de variables, números de sección ni claves de incidencias (por ejemplo, «Número de la persona en el checador» en lugar de «CHECADOR_ID»; sin «(2.1)» ni «(PN-18 y PN-16)»). La lógica de importación (2.2 a 2.6) no cambia.
+
 ## Cambios respecto de la versión 1.0 (encargos 3, 4 y 5 del mapa, 21/11/2026)
 
 La 1.0 no se ha corrido en el software. Si ya se cargó, basta aplicar esta tabla; ante cualquier duda rige el texto completo.
@@ -61,7 +63,7 @@ La 1.0 no se ha corrido en el software. Si ya se cargó, basta aplicar esta tabl
 | Un renglón por marcaje (CSV o XLSX) | `CHECADOR_ID`, fecha, hora | Tipo (entrada, salida, inicio de reposo, fin de reposo), dispositivo, modo de verificación (biométrico, PIN, tarjeta, manual, remoto), CURP, `NUM_EMPLEADO` |
 | Un renglón por día (CSV o XLSX) | `CHECADOR_ID`, fecha, entrada, salida | Inicio y fin de reposo, más pares de entrada y salida, dispositivo, modo de verificación, CURP, `NUM_EMPLEADO` |
 
-- Mapeo de columnas guardado por empresa y dispositivo (`CHECADOR_MAPEO`). Sin mapeo no se importa.
+- Mapeo de columnas guardado por empresa y dispositivo (`CHECADOR_MAPEO`). Sin mapeo no se importa. (03/12/2026) El mapeo se arma con un archivo de ejemplo (nota de Cerebro al inicio).
 - Se aceptan varios archivos por periodo (varios dispositivos o centros).
 - Sin integración directa ni API con el checador en el PMV.
 - Las columnas de ubicación, si existen, se descartan al importar en los días en casa (cláusula 6.5b del contrato) y no se guardan.
