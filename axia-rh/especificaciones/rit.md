@@ -720,9 +720,9 @@ Artículo 54. Asientos y descansos para quienes trabajan de pie.
 4. El descanso de media hora en jornada continua, cuando cae dentro de ese intervalo y permite sentarse, cuenta como descanso; el intervalo vuelve a contarse al terminar.
 5. Donde varias personas trabajan de pie en un área común, descansan por turnos rotativos que organiza la jefatura.
 6. Las personas trabajadoras usan y cuidan los asientos, reportan sus fallas a la Comisión de Seguridad e Higiene e informan a Recursos Humanos cualquier molestia que relacionen con el trabajo de pie; la Empresa las canaliza a atención médica.
-[FIN SI]
 
 Ninguna persona trabajadora será obligada a permanecer de pie durante toda su jornada.
+[FIN SI]
 
 CAPÍTULO IX. Seguridad y salud en el trabajo
 
