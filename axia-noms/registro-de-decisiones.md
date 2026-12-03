@@ -20,6 +20,7 @@ Estados: **provisional** (decisión tomada en una conversación, sujeta a revisi
 | Módulo NOM-030: designación (D-1 patrón, D-2 interno, D-3 externo y mixto), diagnóstico (DX), programa (PR), respuesta inmediata (RI), informe anual (IA), comunicado y acuse de las personas trabajadoras (CO-2) | NOM-030-STPS-2009; RFSST | Todo centro | **Modelos aprobados; especificación para programación v1.0 aprobada como definitiva** (02/12/2026; `especificaciones/`). Claves NOM030-D1, D2, D3, DX, PR, RI, IA, CO2 y EXP-030. Matriz N030-01 a N030-26. CO-1 eliminado |
 | Matriz de obligaciones, motor de aplicabilidad y catálogo ACCIONES_AUTORIDAD_SALUD (transversales) | Todas | Todo centro | Especificados en la NOM-030 (v1.0, secciones 11 y 12); estados de fila comunes a toda la línea |
 | Módulo NOM-019: comisión de seguridad e higiene. Modelos CSH-1 (solicitud y convocatoria), CSH-2 (designación obrera), CSH-3 (acta de constitución y actualización), CSH-4 (programa de recorridos, generado del calendario), CSH-5 (acta de recorrido), CSH-6 (investigación), CSH-7 (programa de capacitación), CSH-8 a, b y c (difusión), CSH-9 (respuesta de la Empresa a las medidas), CSH-10 (nombramiento y constancia de integrante; BP) y EXP-019 (índice del expediente de inspección). Diseño de la comisión dentro de la plataforma y calendario | NOM-019-STPS-2011 | Todo centro; TRAMO019 (<15 / ≥15) | **Modelo terminado; especificación para programación v1.0 aprobada como definitiva** (02/12/2026; `especificaciones/`). Matriz N019-01 a N019-27 |
+| **Ficha de cumplimiento de trabajo de pie** (por centro; cinco puntos con casilla y evidencia; lee de Axia RH los puestos de pie, el asiento en el puesto, el lugar de descanso y el estado del RIT) | Disposiciones de la STPS sobre bipedestación (DOF 03/12/2026; vigor 03/03/2027) y NOM-030 | Centros con algún puesto de pie (HAY_BIPEDESTACION = Sí) | Por diseñar. Decisión del usuario del 03/12/2026 (aviso de Axia RH). **Fecha límite: 3 de marzo de 2027** |
 | Módulo NOM-017: equipo de protección personal | NOM-017-STPS-2024 | Centros donde se requiera EPP | Por diseñar. **Siguiente conversación** (decisión del usuario, 02/12/2026) |
 | Módulo NOM-002: prevención y protección contra incendios | NOM-002-STPS-2010 | Todo centro | Por diseñar; se diseña sin esperar la modificación. Después de la NOM-017 |
 | Contrato de prestación de servicios AEXIS–cliente | — | Todo servicio | Otra conversación, sin iniciar. Contenido mínimo acumulado en el mapa, apartado 6 |
@@ -181,6 +182,17 @@ Fuente: «Corte - Módulo NOM-030» (act. 02/12/2026), su especificación v1.0 y
 | 02/12/2026 | NOM030_EJECUCION_EXTERNO (Sí/No, No por omisión): el externo solo puede ser responsable de ejecución si el contrato incluye la ejecución | Propuesta |
 | 02/12/2026 | Aviso de riesgo grave sin restricción de turno; los demás avisos a personas trabajadoras, dentro de su turno | Propuesta |
 
+### 3.3 bis Disposiciones de bipedestación (trabajo de pie)
+
+Fuente: aviso de Axia RH del 03/12/2026 (registro de Axia RH, «Disposiciones de bipedestación»; especificación del RIT v1.9).
+
+| Fecha | Decisión | Estado |
+|---|---|---|
+| 03/12/2026 | La ficha de cumplimiento de trabajo de pie va en Axia NOMs, no en Axia RH. Lo que debe constar en el RIT (art. 54 nuevo, numeral 1 del art. 11, art. 88 y Anexo D) sigue en Axia RH y la ficha no lo repite | **Aprobada** (usuario) |
+| 03/12/2026 | Una ficha por centro de trabajo, con casilla y evidencia para cada punto: (1) trabajo de pie incluido en el diagnóstico y en el programa de la NOM-030; (2) áreas de descanso señalizadas; (3) personas trabajadoras informadas de los riesgos de trabajar de pie y de las medidas; (4) canalización médica de quien presente molestias; (5) asientos adecuados y seguimiento de las fallas reportadas a la comisión de seguridad e higiene | **Aprobada** (usuario) |
+| 03/12/2026 | La ficha lee de Axia RH, sin recapturar, PUESTO_BIPEDESTACION y PUESTO_ASIENTO_EN_PUESTO (organigrama), CENTRO_DESCANSO_BIPEDESTACION y CENTRO_DESCANSO_UBICACION (catálogo de centros) y muestra si el RIT depositado ya trae el art. 54 nuevo | **Aprobada** (usuario) |
+| 03/12/2026 | Cada punto entra como fila de la matriz (fuente: disposiciones de la STPS; estados comunes; «Cumple» solo con evidencia) y al plan anual con referencia de advertencia en el 03/03/2027. Los puntos 1 y 5 se cumplen con evidencias de la NOM-030 y de la NOM-019, sin captura doble. El punto 4 registra solo la canalización (fecha y destino), sin datos de salud | Propuesta de Cerebro |
+
 ### 3.4 NOM-002-STPS-2010 (incendios)
 
 | Fecha | Decisión | Estado |
@@ -262,6 +274,7 @@ Detalle de tipo, validación y uso: en el corte de cada módulo. Nombres compart
 | NOM-004-SSA3-2012 | Vigente | DOF 15/10/2012; 5.4: conservación mínima de 5 años desde el último acto médico, a cargo del prestador. Rige sobre el art. 61 del RIT (decisión del 30/11/2026) | 26/11/2026 |
 | NOM-001, NOM-002, NOM-004 (5.2 y 5.3), NOM-006-STPS-2023, NOM-009, NOM-017-STPS-2024, NOM-018, NOM-019, NOM-020 (y acuerdo de simplificación del trámite STPS-08-003), NOM-025, NOM-026, NOM-029, NOM-036-1, NOM-037 | Vigentes | Cotejo de las NOMs con prueba en el autodiagnóstico | 27/11/2026 |
 | NOM-019-STPS-2011 | Vigente | DOF 13/04/2011; vigor 13/07/2011 (tres meses; no 60 días); nombramientos de dos años (no uno); revisión sistemática con informe del 13/05/2026, resultado «Confirmación» (PLATIICA); no está en el PNIC 2026 ni en su Suplemento; cotejo literal | 02/12/2026 |
+| Disposiciones sobre los factores de riesgo de trabajo para garantizar el derecho al descanso durante la jornada laboral de las personas trabajadoras en bipedestación | Publicadas | DOF 03/12/2026; vigor 03/03/2027 (90 días naturales); sustituyen a las del 17/07/2025. Axia RH cita la Quinta, fr. IV (medidas en el RIT) y el Anexo Único. Los cinco puntos de la ficha coinciden con fuentes secundarias (Garrigues, El Contribuyente). **Numerales de cada punto no cotejados en el DOF por Cerebro**: los coteja la conversación de la ficha | 03/12/2026 |
 | NOM-002-STPS-2010 | Vigente; en modificación | Suplemento del PNIC 2026 (DOF 26/08/2026), ago-dic 2026 | 15/11/2026 |
 | NOM-017-STPS-2024 | Vigente | DOF 28/03/2025; vigor 28/09/2025 | 15/11/2026 |
 | LFPDPPP | Vigente | Última reforma DOF 14/11/2025 | 10/11/2026 |
@@ -287,4 +300,5 @@ Detalle de tipo, validación y uso: en el corte de cada módulo. Nombres compart
 - [x] (02/12/2026) Alcance de la hoja membretada (C15) y reglas comunes (C16): aprobados.
 - [ ] Cotejos del autodiagnóstico: NOM-035 (5.2, 5.3, 5.5 y 7.9), LFT 330-A, 992 y 994, fr. V, y el artículo del DC-3; NOM-004, num. 2; fecha del acuerdo del trámite STPS-08-003; Reglamento General de Inspección; Lineamientos Operativos y Programa de Inspección 2026 en fuente oficial; campo de aplicación de las NOMs sin prueba.
 - [ ] No verificado (ningún texto los cita): herramientas informáticas de la STPS del 9.7 y 9.8 de la NOM-019 y del 9.2 de la NOM-030.
+- [ ] Ficha de cumplimiento de trabajo de pie: diseño y especificación antes del 03/03/2027 (mapa, apartado 6).
 - [ ] Tabla de conservación de documentos (transversal).

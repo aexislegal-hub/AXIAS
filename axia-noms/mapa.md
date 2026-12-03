@@ -1,6 +1,6 @@
 # Mapa — Axia NOMs
 
-Lo escribe solo el Cerebro de Axia NOMs. Creado el 15/11/2026; actualizado el 30/11/2026 (cortes de la NOM-030, la NOM-035 y el autodiagnóstico; base común del 17 al 22/11) el 01/12/2026 (corte de la NOM-035, act. 13; base común y diccionario v1.4) y el 02/12/2026 (C15 y C16 aprobadas; Axia Plataforma; corte de la NOM-019, act. 8; y, por la tarde, cortes de la NOM-019 act. 10, NOM-030 y NOM-035 act. 15 con sus especificaciones v1.0). Las decisiones viven en `registro-de-decisiones.md`; aquí solo alcance, avance, dependencias, contradicciones, encargos y orden de trabajo.
+Lo escribe solo el Cerebro de Axia NOMs. Creado el 15/11/2026; actualizado el 30/11/2026 (cortes de la NOM-030, la NOM-035 y el autodiagnóstico; base común del 17 al 22/11) el 01/12/2026 (corte de la NOM-035, act. 13; base común y diccionario v1.4) el 03/12/2026 (ficha de trabajo de pie, aviso de Axia RH) y el 02/12/2026 (C15 y C16 aprobadas; Axia Plataforma; corte de la NOM-019, act. 8; y, por la tarde, cortes de la NOM-019 act. 10, NOM-030 y NOM-035 act. 15 con sus especificaciones v1.0). Las decisiones viven en `registro-de-decisiones.md`; aquí solo alcance, avance, dependencias, contradicciones, encargos y orden de trabajo.
 
 ---
 
@@ -40,6 +40,12 @@ Criterio: peso en la inspección (criterio profesional; no hay estadística ofic
 | B6 | NOM-029-STPS-2011, NOM-004-STPS-1999 | Mantenimiento eléctrico; maquinaria y equipo |
 | B7 | NOM-018-STPS-2015, NOM-005-STPS-1998 | Sustancias químicas peligrosas |
 
+### B bis. Disposiciones de la STPS que no son NOM
+
+| Prioridad | Instrumento | Se activa cuando | Situación |
+|---|---|---|---|
+| B0 | Disposiciones de bipedestación (DOF 03/12/2026) → ficha de cumplimiento de trabajo de pie | Centro con algún puesto de pie (HAY_BIPEDESTACION = Sí) | Publicadas; vigor 03/03/2027 |
+
 ### C. Agentes o actividades de riesgo (estudio de tercero + registro y alerta)
 
 NOM-009 y NOM-020 (cotejadas); NOM-010, NOM-011, NOM-012, NOM-013, NOM-014, NOM-015, NOM-022, NOM-024, NOM-027, NOM-028 y NOM-033 (campo de aplicación por cotejar antes de escribir sus filas o preguntas).
@@ -59,6 +65,7 @@ NOMs de producto y NOMs por sector.
 | Autodiagnóstico NOMs | Diseño aprobado; banco v1 armado | 27/11/2026, act. 1 | Aprobar reglas; pantallas, informe y aviso del prospecto |
 | NOM-019 | **Especificación para programación v1.0 aprobada (definitiva)**, con sus anexos, en el repositorio | 02/12/2026, act. 10 | Ninguno; lista para programación |
 | NOM-017 | Sin iniciar | — | **Siguiente conversación** (decisión del usuario, 02/12/2026) |
+| Ficha de trabajo de pie | Sin iniciar | — | Conversación propia, en paralelo; fecha límite 03/03/2027 |
 | NOM-002 | Sin iniciar | — | Después de la NOM-017 |
 | Contrato AEXIS–cliente | Sin iniciar | — | Abrir cuando cierre la NOM-030 (apartado 6) |
 | Resto | Sin iniciar | — | Apartado 7 |
@@ -85,6 +92,12 @@ NOMs de producto y NOMs por sector.
 - Firma electrónica (designaciones NOM030-D1 a D3 y las que pidan la NOM-019 y demás módulos).
 - Reglas de pantallas y documentos (PDF, hoja membretada de AEXIS, formato de moneda, solo se pregunta lo que el sistema no sabe), notificaciones y tareas programadas, bitácora, lista de datos sensibles y mecanismo de conservación.
 - Encargos en `encargos-para-axia-plataforma.md` (seis del 02/12/2026).
+
+**Disposiciones de bipedestación (ficha de trabajo de pie)**
+- Axia RH: PUESTO_BIPEDESTACION, PUESTO_ASIENTO_EN_PUESTO, CENTRO_DESCANSO_BIPEDESTACION, CENTRO_DESCANSO_UBICACION, HAY_BIPEDESTACION, estado del RIT (RIT_DEPOSITADO, RIT_FECHA_DEPOSITO y si la versión depositada trae el art. 54 nuevo; encargo del 03/12/2026), art. 54 y Anexo D del RIT.
+- NOM-030: punto 1 (aspecto de trabajo de pie en DX y acción en PR); canalización médica en la modalidad de medicina del trabajo del centro.
+- NOM-019: punto 5 (reporte de fallas de asientos por CSH_REPORTE o en el recorrido, seguimiento con CSH_MEDIDA; puntos de verificación de asientos y áreas de descanso).
+- Axia CYA: punto 3, si la información se da como capacitación.
 
 **Con Axia Compliance**
 - Política de prevención de riesgos psicosociales (NOM-035, 5.1) para el expediente de inspección; mecanismo de quejas (8.1 b; nombre canónico pedido, provisional COMPLIANCE_MEDIO_QUEJAS); protocolo de violencia laboral (8.2 g) y lineamiento contra la discriminación (8.2 a 2); señal S-5 del autodiagnóstico.
@@ -145,12 +158,13 @@ NOMs de producto y NOMs por sector.
 | Conversación | Encargo |
 |---|---|
 | NOM-035 | Sin encargos pendientes (C22 atendida el 02/12/2026) |
-| NOM-030 | Sin encargos pendientes (C22 se resolvió sin cambiar la NOM-030). Recibirá de la NOM-017 las acciones del programa que determinan EPP |
+| NOM-030 | (03/12/2026) Trabajo de pie: con HAY_BIPEDESTACION = Sí, precargar en DX un aspecto de trabajo de pie por centro y su acción en PR, para que el punto 1 de la ficha se acredite con el DX y el PR firmados; canalización médica según la modalidad de medicina del trabajo. Coordinar con la conversación de la ficha. Recibirá de la NOM-017 las acciones del programa que determinan EPP |
 | Autodiagnóstico NOMs | Aprobación de R03, R04, R05, R09, R10, R11 y R15; cotejos de su sección 7; pantallas, informe y aviso de privacidad del prospecto |
-| NOM-019 | Atendido el 02/12/2026 (C18, plan anual, C16 con excepción de días naturales). Sin encargos nuevos; recibe la confirmación de ACC_ORIGEN y de las CSH_* derivadas en la NOM-030 |
+| NOM-019 | (03/12/2026) Trabajo de pie: tipo de reporte «falla de asiento o de área de descanso» en CSH_REPORTE y su seguimiento con CSH_MEDIDA; puntos de verificación de asientos, áreas de descanso y señalización en CSH_PUNTOS_VERIFICACION; el RIT v1.9 quitó a la comisión la facultad de fijar otra frecuencia de descansos. Coordinar con la conversación de la ficha |
+| Ficha de trabajo de pie (por abrir; antes del 03/03/2027) | (1) Cotejar en el DOF del 03/12/2026 el texto de las disposiciones y fundar cada punto de la ficha en su numeral (Axia RH ya cita la Quinta, fr. IV, y el Anexo Único); confirmar el campo de aplicación (servicios, comercio, análogos e industria cuando la naturaleza del trabajo lo permita) y qué pide el Anexo Único para determinar si el centro está obligado. (2) Diseñar la ficha por centro: los cinco puntos con casilla, evidencia que da «Cumple», responsable y alerta; vista de solo lectura de los puestos de pie, el asiento en el puesto y el lugar de descanso de Axia RH; estado del RIT. (3) No repetir lo que está en el RIT. (4) Filas de la matriz, entrada al plan anual (referencia: 03/03/2027 y, después, vigente), estados comunes, C16 y C23, C15 (sin marca). (5) Punto 1 con la NOM-030 y punto 5 con la NOM-019, sin captura doble; punto 4 sin datos de salud (solo fecha y destino de la canalización). (6) Clientes sin Axia RH: cómo se capturan esos cuatro datos en la capa de datos de Axia RH (C8) y cómo se acredita el RIT. (7) Pregunta para el autodiagnóstico |
 | NOM-017 (siguiente; decisión del usuario del 02/12/2026) | Diagnóstico por numeral de la NOM-017-STPS-2024 (DOF 28/03/2025; vigor 28/09/2025; sustituyó a la de 2008): campo de aplicación (centros donde se requiera EPP), análisis de riesgos por puesto, selección, entrega, reposición, uso, limpieza, almacenamiento y disposición, capacitación, y qué revisa la inspección. Citar la 2024 aunque otras NOMs vigentes remitan a la 2008. Integración: el motor de aplicabilidad (pregunta derivada P20) y las acciones del programa de la NOM-030 que determinan EPP; atributos de puesto y eventos de entrega y reposición (pedir a Axia RH por encargo lo que sea de organigrama o alta, sin crearlo); EPP certificado conforme a las NOMs de producto que remita la NOM-017 (verificar cuáles); contratistas y REPSE (RFSST 7, fr. XX); capacitación con Axia CYA; filas de CSH_PUNTOS_VERIFICACION para los recorridos de la comisión; matriz con estados comunes, plan anual (tabla de referencias), C16 y C23 (periodicidades por mes calendario; plazos en días naturales), C15 (sin marca); alinear las preguntas de la NOM-017 del autodiagnóstico |
 | NOM-002 (después de la NOM-017) | Numerales vigentes en la matriz; señalar lo que podría tocar la modificación (Apéndice A y mecanismo que cita RI, 5.3 de la NOM-030); aportar el plan de atención a emergencias, el directorio del centro que cita RI y las acciones de emergencia para EM_* del programa de la NOM-030; plazos con «Unidad de cómputo» (C16 y C23: periodicidades por mes calendario; plazos en días, en días naturales); usar los estados comunes de la matriz y entrar al plan anual con su tabla de referencias; filas de CSH_PUNTOS_VERIFICACION (equipos y rutas de emergencia; las brigadas no son la comisión) |
-| Autodiagnóstico NOMs | Alinear sus preguntas de la NOM-019 con los criterios del módulo: tramo de 15, periodos de dos años, recorridos trimestrales, solicitud del 5.3, sin suplentes |
+| Autodiagnóstico NOMs | (03/12/2026) Agregar las preguntas de trabajo de pie que defina la conversación de la ficha. Alinear sus preguntas de la NOM-019 con los criterios del módulo: tramo de 15, periodos de dos años, recorridos trimestrales, solicitud del 5.3, sin suplentes |
 | Contrato AEXIS–cliente (por abrir) | Contenido acumulado: encargo de datos, respaldo, confidencialidad y devolución (NOM-035); entrega de plantilla y descarte de columnas (modalidad 2); designación de AEXIS como responsable externo con el 6.5 de «NOM-030 - Diagnóstico y diseño» (4.1 y 4.2, titular y suplente, límites, visita de confirmación por diagnóstico, obligación de la Empresa de dar acceso); revisar si AEXIS requiere registro REPSE según cómo preste el servicio; AEXIS asesora a la comisión sin voto; acceso del personal REPSE a la instalación del cliente para los recorridos; cláusula que activa NOM030_EJECUCION_EXTERNO si AEXIS ejecuta acciones; de la NOM-035: membrete, uso de IA en borradores revisados por AEXIS, el reporte como documento confidencial de gestión, acceso de la Empresa a su información durante los cinco años de conservación, avisos que siguen al terminar el servicio y evaluación exigida por cambio de tramo a más de 50 como criterio del servicio |
 | Encargos para Axia RH | Los cinco del 30/11/2026, atendidos el mismo día. El del 01/12/2026 (usuario maestro de AEXIS) se redirigió a Axia Plataforma el 02/12/2026 |
 | Encargos para Axia Plataforma (Giorgio) | Once del 02/12/2026 (incluido el plan anual de cumplimiento y los de la NOM-030) en `encargos-para-axia-plataforma.md`: hoja membretada, usuario maestro, perfiles, datos sensibles, notificaciones y tareas programadas, funciones de plataforma de la NOM-035; de la NOM-019, firma de CSH-1 a CSH-10, calendario como componente común y funciones de la comisión en la plataforma |
@@ -163,6 +177,7 @@ NOMs de producto y NOMs por sector.
 
 1. ~~NOM-030 con la matriz y el motor~~ — especificación aprobada (02/12/2026).
 2. ~~NOM-019~~ — especificación aprobada (02/12/2026).
+2 bis. **Ficha de trabajo de pie** — en paralelo a la NOM-017; fecha límite 03/03/2027 (aviso de Axia RH, 03/12/2026).
 3. ~~NOM-035~~ — modelo definitivo y especificación (02/12/2026).
 4. **NOM-017** — siguiente (el usuario la adelantó a la NOM-002 el 02/12/2026).
 5. NOM-002.
@@ -186,4 +201,5 @@ El autodiagnóstico (no previsto en el orden original) avanza en paralelo; depen
 | NOM-017-STPS-2008 | Sustituida por la 2024, pero NOM-006-STPS-2023 y NOM-029-STPS-2011 aún la citan | Los módulos citan la 2024 |
 | Reforma de igualdad sustantiva (DOF 15/01/2026) | Capacitación en prevención de la discriminación y la violencia contra las mujeres | Axia CYA y Axia Compliance; la NOM-035 remite |
 | LFT | Última reforma DOF 14/05/2026 (incluye la de jornada, DOF 01/05/2026) | Cotejada por la NOM-030 |
+| Disposiciones de bipedestación | DOF 03/12/2026; vigor 03/03/2027; sustituyen a las del 17/07/2025 | Ficha de trabajo de pie; RIT v1.9 (Axia RH) |
 | NOM-019-STPS-2011 | Revisión sistemática con informe del 13/05/2026, resultado «Confirmación» (PLATIICA, verificado el 02/12/2026). Datos falsos frecuentes en fuentes no oficiales: vigor a los 60 días (fueron tres meses) y nombramientos de un año (son dos) | Cerrado; ningún texto ni curso usa esos datos falsos |
