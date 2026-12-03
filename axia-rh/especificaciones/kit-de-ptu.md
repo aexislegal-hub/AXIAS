@@ -9,6 +9,8 @@ Fuente: «Kit maestro – Procedimiento de PTU» (Claude Docs, rev. 97; retroali
 >
 > **Nota de Cerebro (01/12/2026, segunda corrida).** Copia sincronizada con la v1.3 del proyecto. La parte de la nota anterior sobre `AUTORIDAD_INSPECCION` ya no aplica a este kit (cambio 19); el mismo 01/12/2026 el usuario decidió que INC-1 también use texto fijo, por lo que el campo sale de la configuración de la empresa. Cerebro hizo además cuatro ajustes de coherencia con el corte, sin cambiar textos impresos: `EJERCICIO` pasa a S (leído de la declaración, 10.1); la sección 4 ya no dice que la renta gravable la captura el cliente; `FECHA_CONFIRMACION_CALCULO` sale de 10.2 (la fecha queda en la bitácora de `CALCULO_CONFIRMADO`); y la fuente cita el corte del 01/12. También completó 11.1 y 11.3 con las dependencias del corte (sección 6).
 
+> **Nota de Cerebro (03/12/2026, primera corrida de los módulos 6 a 11; decisión del usuario, registro 4.15).** Cambia dónde se muestran las pantallas, no la lógica. El registro y la validación del pago (sección 7 y módulo 6) son la última fase de la pantalla «Ejercicio PTU»: tablero de obligaciones de PTU, zona para soltar los XML de los CFDI (o un ZIP) con el resultado del cotejo antes de confirmar, observadas, ex trabajadores y PTU no cobrada. Ya no hay una pantalla aparte de pagos.
+
 ## Cambios respecto de las versiones 1.0 a 1.2
 
 Si la 1.0 ya se cargó, basta aplicar esta tabla (5 a 7 son de la 1.2; 8 a 20, de la 1.3, por el corrido en el software del 01/12/2026). Ante cualquier duda, rige el texto completo.

@@ -17,6 +17,7 @@ Fuente: «Modelo maestro — Reglamento Interior de Trabajo» (pestaña principa
 | 4 | 2.5 | Validaciones: `MINUTOS_DESCANSO_BIPEDESTACION` ≥ 10; `HORAS_ENTRE_DESCANSOS_BIPEDESTACION` > 0 y ≤ 2.5; cada centro con puestos de pie sin asiento en el puesto tiene `CENTRO_DESCANSO_BIPEDESTACION` y `CENTRO_DESCANSO_UBICACION` |
 | 5 | 3.2 | Alerta de depósito al cambiar los atributos de bipedestación del puesto, el lugar de descanso del centro o las cifras del art. 54. Alerta nueva para RIT ya depositados sin el art. 54 nuevo: modificar y depositar antes del 3 de marzo de 2027 |
 | 6 | 8.1; 8.2; 10 | Variables nuevas del organigrama y del catálogo de centros (diccionario único v1.5) y `HAY_BIPEDESTACION` |
+| 7 | 3.2; 8.2 | (Nota de Cerebro, 03/12/2026, encargo de Axia NOMs) `RIT_MODELO_VERSION` (S: versión del modelo con la que se generó cada versión del RIT) y `RIT_BIPEDESTACION_DEPOSITADO` (S, Sí/No: la versión vigente está depositada, se generó con el modelo 1.9 o posterior y contiene el art. 54 y el Anexo D). La alerta de depósito por las disposiciones de bipedestación usa la misma regla. Axia NOMs lee estas dos con `HAY_BIPEDESTACION`, `RIT_ESTADO` y `RIT_FECHA_DEPOSITO` |
 
 ## Cambios respecto de la versión 1.7 (segunda corrida, 01/12/2026)
 
@@ -1538,6 +1539,7 @@ Son ajustes de impresión, no de contenido. El maestro conserva su redacción.
 | NUM_EJEMPLARES | V | Texto | tres | Firmas |
 | RETARDOS_FALTA_GRAVE | E | Número | 4 | Conducta 22 |
 | RIT_ESTADO / RIT_VERSION | S | Opción / número | Borrador · Firmado · Depositado y vigente | Control de versiones (3.1) |
+| RIT_MODELO_VERSION / RIT_BIPEDESTACION_DEPOSITADO (03/12/2026) | S | Número / Sí/No | Versión del modelo con la que se generó cada versión; Sí si la vigente está depositada, es del modelo 1.9 o posterior y contiene el art. 54 y el Anexo D | Alerta de bipedestación (3.2); ficha de trabajo de pie de Axia NOMs |
 | RIT_FECHA_DEPOSITO / RIT_ACUSE_DEPOSITO (archivo) | V | Fecha / archivo | Sin acuse no se generan FR-1 ni FR-2 | FR-1, FR-2, alertas |
 | RIT_ENLACE | S | URL | PDF de la versión vigente | FR-1 |
 | RH_RESPONSABLE_NOMBRE | E | Texto | — | FD-1, FR-2 |

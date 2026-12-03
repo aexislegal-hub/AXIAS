@@ -1,6 +1,8 @@
 # AXIA RH — Diccionario único de variables
 
-Versión 1.5 · 03/12/2026 · Responsable: Cerebro de Axia RH (dueño de las variables de empresa, organigrama y alta). Aprobaciones provisionales hasta la revisión final del usuario.
+Versión 1.6 · 03/12/2026 · Responsable: Cerebro de Axia RH (dueño de las variables de empresa, organigrama y alta). Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.6 (03/12/2026, encargo de Axia NOMs y primera corrida de los módulos 6 a 11):** RIT_MODELO_VERSION y RIT_BIPEDESTACION_DEPOSITADO (6), que lee Axia NOMs con HAY_BIPEDESTACION; el calendario global de días inhábiles guarda el nombre de cada día de descanso obligatorio, que muestran los calendarios (5).
 
 **Cambios de la v1.5 (03/12/2026, disposiciones de bipedestación, DOF 03/12/2026; aprobado por el usuario):** PUESTO_BIPEDESTACION y PUESTO_ASIENTO_EN_PUESTO (3, organigrama); CENTRO_DESCANSO_BIPEDESTACION y CENTRO_DESCANSO_UBICACION (2.1); validación de MINUTOS_DESCANSO_BIPEDESTACION (≥ 10) y HORAS_ENTRE_DESCANSOS_BIPEDESTACION (≤ 2.5) (1.7).
 
@@ -391,7 +393,7 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | PORCENTAJE_PTU / PTU_COMPUTA / AGUINALDO_COMPUTA | Porcentaje vigente (PORCENTAJE_PTU se carga aprobado en 10 %, DOF 18-09-2020; kit de PTU, Anexo B) y tablas gemelas de días computables | PTU, VAC, PER |
 | FONACOT_PLAZOS / FONACOT_CALENDARIO / PAGO_CLAVES_SAT | Plazos del convenio, calendario de cédulas, claves de percepción | M8, M4, M6, M9 |
 | PERMISO_LEY_* | Filas fijas de la tabla I del RIT | RIT, PER |
-| Calendario de días inhábiles | Fines de semana y días de descanso obligatorio (global) más los días que marque la empresa | Todos los plazos en días hábiles |
+| Calendario de días inhábiles | Fines de semana y días de descanso obligatorio (global, con el nombre de cada día, las fechas móviles calculadas por año y el día de la jornada electoral que fijen las autoridades) más los días de descanso que marque la empresa | Todos los plazos en días hábiles; calendario de vacaciones y permisos (03/12/2026) |
 
 ---
 
@@ -406,7 +408,8 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | PLANTILLA_NUM | Función por fecha de corte: personas con relación de trabajo vigente (FECHA_INICIO igual o anterior y sin BAJA_FECHA anterior), incluidas las suspendidas | Sistema | RIT, CYA, NOM (TRAMO504) |
 | CENTRO_PLANTILLA_NUM | El mismo conteo por centro del catálogo y por instalación del cliente REPSE, según el lugar de prestación titular de PERSONA_CENTRO_HISTORIAL a la fecha de corte (el RIT cuenta por centro de adscripción) | Sistema | NOM (TRAMO030 y plantilla de la NOM-035) |
 | PERSONA_CENTRO_HISTORIAL | Por persona: fecha de efectos, centro de adscripción y lugar de prestación (instalación del cliente, si aplica) de origen y de destino, tipo (Alta · Cambio · Reasignación temporal · Baja) y documento de origen | Alta, M5 y M4 | NOM, M9, RIT, todos |
-| RIT_ESTADO / RIT_DEPOSITADO / RIT_FECHA_DEPOSITO | Estado del RIT | RIT | PAQ, PER |
+| RIT_ESTADO / RIT_DEPOSITADO / RIT_FECHA_DEPOSITO | Estado del RIT | RIT | PAQ, PER, NOM |
+| RIT_MODELO_VERSION / RIT_BIPEDESTACION_DEPOSITADO / HAY_BIPEDESTACION (03/12/2026) | Versión del modelo de cada versión del RIT; Sí si la vigente está depositada con el art. 54 y el Anexo D (modelo 1.9 o posterior); Sí si algún puesto activo se trabaja de pie | RIT | NOM (ficha de trabajo de pie) |
 | Versión de condiciones de la persona | PUESTO, PERFIL, JORNADA y PRESTACIONES vigentes de la persona | M5 | Todos |
 | BAJA_FECHA / BAJA_MOTIVO | Baja | M4 | Todos |
 | SITUACION_PROTEGIDA / SITUACION_PROTEGIDA_TIPO | Situación protegida | PER | M4, M5 |
@@ -518,5 +521,6 @@ SALARIO, SALARIO_LETRA, CENTAVOS y SALARIO_DIARIO como base de cálculo (sustitu
 | PUESTO_BIPEDESTACION, PUESTO_ASIENTO_EN_PUESTO (03/12/2026; nuevas) | Organigrama | No · Estática · Dinámica / Sí/No | Sin valor por omisión | Art. 54 y Anexo D del RIT; alerta de depósito |
 | CENTRO_DESCANSO_BIPEDESTACION, CENTRO_DESCANSO_UBICACION (03/12/2026; nuevas) | Catálogo de centros | Opción / texto | Obligatorias con puestos de pie sin asiento en el puesto | Anexo D del RIT; alerta de depósito |
 | MINUTOS_DESCANSO_BIPEDESTACION, HORAS_ENTRE_DESCANSOS_BIPEDESTACION (03/12/2026; cambia la validación) | Empresa | Entero / decimal | ≥ 10 / > 0 y ≤ 2.5 | Art. 54 del RIT |
+| RIT_MODELO_VERSION, RIT_BIPEDESTACION_DEPOSITADO (03/12/2026; nuevas) | Calculadas (RIT) | Número / Sí/No | — | Alerta de depósito por bipedestación; ficha de trabajo de pie de Axia NOMs |
 | PERSONA_CENTRO_HISTORIAL (30/11/2026; nueva) | Calculada (alta, M5, M4) | Tabla por persona | Un registro por alta, cambio, reasignación y baja, con fecha de efectos | Plantilla por centro y tramos de Axia NOMs |
 | CENTRO_PLANTILLA_NUM (30/11/2026; nueva) y PLANTILLA_NUM (criterio precisado) | Calculadas | Entero por fecha de corte | Relación vigente, incluidas las suspendidas; centro titular | TRAMO030 y TRAMO504 de Axia NOMs; comisión de capacitación (CYA) |
