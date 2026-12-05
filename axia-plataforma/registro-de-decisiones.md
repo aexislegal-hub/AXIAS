@@ -15,9 +15,10 @@ Estados: **provisional** (decisión tomada en conversación, sujeta a revisión 
 | Firma electrónica: especificación para programación v1.5 (`especificaciones/firma-electronica.md`, 21/11/2026), con notas de Cerebro del 21/11 (P8) y del 30/11/2026 (NOM030-D1 a D3, firmante externo); corte del 21/11/2026 (`cortes/corte-firma-electronica.md`) | Entregada y corrida en el software con los módulos de Axia RH; **no cerrada**. Pendientes en el mapa |
 | Constancia de designación de firmante de la Empresa (texto en la especificación de firma, 5.8) | Redactada |
 | Hoja de evidencias y paquete probatorio (especificación de firma, 6.2 y 8) | Definidos |
-| Usuarios, perfiles, roles y permisos por pantalla | **Por diseñar** (inventario de perfiles en uso en el mapa) |
+| Usuarios, perfiles, roles y permisos; acceso por producto contratado; acceso pericial | Decidida en conversación (documento del proyecto «Corte - Usuarios y perfiles», 04/12/2026; sección 7). **Especificación para programación pendiente** (la redacta el Cerebro) |
+| Muro de comunicación interna, bandeja de entrada y entrevista inicial del cliente | Decididas en la conversación «Usuarios y perfiles» (04/12/2026; sección 8). Especificación pendiente |
 | Reglas de pantalla y de documentos de todo el sistema | Vigentes (sección 4) |
-| Notificaciones (correo, SMS, app) y bitácora general | Por diseñar; hoy cada especificación de línea describe sus avisos |
+| Notificaciones (correo, SMS, app) y bitácora general | Por diseñar; hoy cada especificación de línea describe sus avisos. Insumos del corte de Usuarios y perfiles (sección 7.9) |
 | Mecanismo de conservación de documentos | Por diseñar; los plazos los fija cada línea en su tabla de conservación (registro de Axia RH, 5.6) |
 
 ---
@@ -70,6 +71,7 @@ Documento de referencia: `especificaciones/firma-electronica.md` (antes «AXIARH
 - (01/12/2026, mismo origen) **Solo se pregunta lo que el sistema no sabe:** ninguna pantalla pide un dato que el sistema ya tiene (alta, organigrama, catálogos, otro módulo, un archivo cargado) o puede calcular; esos datos se muestran precargados y, si procede, editables.
 - (01/12/2026, decisión del usuario) **Descargar todos:** toda pantalla que lista varios documentos (alta, baja, RIT, expedientes, eventos) tiene, además del botón por documento, un botón «Descargar todos» que entrega un ZIP con un PDF por documento, nombrado con el documento, la persona y la fecha.
 - (01/12/2026, criterio del usuario en el corrido del kit de PTU, extendido por Cerebro a todo el sistema) Ya incluidas arriba: formato de moneda y «solo se pregunta lo que el sistema no sabe».
+- (02 y 03/12/2026, decisión del usuario; corte de Usuarios y perfiles, decisión 30) **Visor sin descarga para el perfil Trabajador:** la Persona Trabajadora consulta sus documentos en su portal, sin botón de descarga ni de impresión, con marca de agua en pantalla (nombre de quien consulta, fecha, hora y «Confidencial»). La leyenda va como capa de la pantalla, no dentro del PDF firmado, para no alterar su hash. Los demás perfiles conservan la descarga, «Descargar todos» y la exportación del paquete probatorio.
 
 ---
 
@@ -81,14 +83,75 @@ Documento de referencia: `especificaciones/firma-electronica.md` (antes «AXIARH
 - Si después contrata Axia RH, sus datos se completan sin recaptura: el alta pide solo lo que falta.
 - Variable nueva de empresa: CLIENTE_AVISO_PROPIO (Sí/No, sin valor por omisión): si el cliente tiene aviso de privacidad propio para personas trabajadoras. Por ahora la usa solo Axia NOMs; no cambia la generación del aviso de privacidad del paquete de contratación.
 - (21/11/2026, encargo 8; decisión 32 del paquete, 4.3 bis) **D1 y D5, datos sensibles:** la evidencia, el SUS-1 de D1 y el tipo del evento solo los ve el personal de RH autorizado en DATOS_SENSIBLES_ACCESO (nueva, configuración de la empresa; consultoría solo si la Empresa la incluye); jefatura, dirección y reportes generales solo ven «Suspensión» y las fechas; en SUS-3, EVENTO_ORIGEN_NOMBRE dice «suspensión de la relación de trabajo»; cada consulta queda en la bitácora. (21/11/2026, propuesta de Cerebro aprobada por el usuario) DATOS_SENSIBLES_ACCESO es la lista única de usuarios autorizados para datos sensibles de toda la plataforma: la usan también el expediente clínico, la verificación con INE y video y cualquier otro dato sensible del aviso.
+- (04/12/2026, decisiones del usuario; corte de Usuarios y perfiles, decisiones 2, 4 y 37) **Sustituye en parte lo anterior.** Se elimina «consultoría solo si la Empresa la incluye»: Administración AEXIS y Consultoría AEXIS ven los datos sensibles de sus clientes por su perfil. DATOS_SENSIBLES_ACCESO sigue siendo la lista única, pero solo de **usuarios de la Empresa** autorizados. El Administrador de la Empresa ve además los resultados individuales de la NOM-035 (sección 7, decisión 37; ver la contradicción con Axia NOMs en el mapa, sección 7).
 
 ---
 
-## 6. Pendientes heredados
+## 6. Pendientes
 
 - [ ] Varios firmantes por documento para la Comisión de PTU (`axia-rh/encargos-para-axia-plataforma.md`).
-- [ ] Incorporar en la siguiente versión de la especificación de firma las notas de Cerebro del 21/11 y del 30/11/2026.
+- [ ] Incorporar en la siguiente versión de la especificación de firma las notas de Cerebro del 21/11, del 30/11 y del 05/12/2026.
+- [ ] Firma electrónica: prueba de integridad sin copia en poder de la Persona Trabajadora y puesta a disposición con confirmación (sección 7, decisiones 30 y 31); firma de externos por enlace sin usuario (decisión 40).
 - [ ] Elegir proveedor de verificación de identidad (INE y video) y, si se ofrece, prestador acreditado para la NOM-151; contrato de encargo con el proveedor.
 - [ ] Decisiones técnicas del programador (especificación de firma, sección 10).
 - [ ] Plazo de conservación de documentos firmados, evidencias, videos y designaciones (coordinar con la tabla de conservación de Axia RH, 5.6).
-- [ ] Diseñar usuarios, perfiles, roles y permisos (mapa, sección 2).
+- [x] ~~Diseñar usuarios, perfiles, roles y permisos~~ (decidido el 04/12/2026; sección 7).
+- [ ] Especificación para programación de «Usuarios y perfiles» y de las tres funciones nuevas (sección 8), en `especificaciones/`.
+- [ ] Contrato de servicios AEXIS–cliente (fuera del proyecto): cláusulas de la sección 7.8.
+- [ ] Verificar si ya se publicó el reglamento de la LFPDPPP 2025.
+
+---
+
+## 7. Usuarios, perfiles y accesos (corte de «Usuarios y perfiles» del 04/12/2026)
+
+Fuente: documento del proyecto «Corte - Usuarios y perfiles» (04/12/2026, 21:35). Los números entre paréntesis son los de sus decisiones. Aprobaciones provisionales hasta la revisión final; «provisional» indica regla propuesta sin objeción del usuario.
+
+**7.1 Niveles y perfiles**
+- (1) Nivel 0, Administración AEXIS; nivel 1, Consultoría AEXIS; nivel 2, la Empresa (Administrador de la Empresa, Recursos Humanos, perfil configurable, funciones y Trabajador). El nivel indica quién administra a quién.
+- (2) **Administración AEXIS:** parámetros globales, alta de clientes, activación de líneas, asignación de consultoría y recuperación del acceso del Administrador de la Empresa; ve los datos de los clientes, incluidos los sensibles, con los candados de consultoría. (3) Solo ella carga y edita plantillas, con versión, vigencia, motivo y revisión de origen; los documentos generados conservan su versión y los firmados no cambian.
+- (4) **Consultoría AEXIS:** ve todo lo de sus clientes asignados, incluidos datos sensibles, con las facultades del Administrador de la Empresa. Candados: autorización en el contrato de servicios, siempre con su usuario y en bitácora, sin modo para entrar como otro usuario, no firma por la Empresa, pierde el acceso al terminar la asignación.
+- (5) **Recuperación del acceso del Administrador de la Empresa:** AEXIS restablece el acceso, nunca la contraseña (enlace de un solo uso); si ya no está, el representante legal lo pide por escrito con e.firma.
+- (12, 20) **Administrador de la Empresa:** uno solo, creado por AEXIS al contratar; tiene todo lo de RH más usuarios, perfiles configurables y la lista de datos sensibles (excepto expedientes de denuncia, decisión 37). Lo que le concierne a él lo resuelve Consultoría.
+- (10, 13) **Recursos Humanos:** plantilla fija; no gestiona usuarios, no ve datos sensibles si no está en la lista, no tramita ni valida lo suyo ni lo que él capturó.
+- (9, 14, 23) **Perfil configurable:** por módulo y acción (ver, capturar, autorizar o validar, descargar), solo de líneas contratadas, nunca con datos sensibles, nadie otorga más de lo que tiene; se puede limitar a centros de trabajo (centro de adscripción vigente; sin centros, ve todos).
+- (6) **Funciones calculadas:** jefatura, dirección, representante legal, firmante de RH, integrantes de comisiones mixtas y responsables de NOM no se asignan a mano; salen del organigrama, de la designación o del acta, se suman a cualquier perfil y se quitan solas. (46) La jefatura ve de su equipo solo la solicitud, las fechas y el saldo de vacaciones.
+- (7) **Trabajador:** portal para solicitar, firmar, confirmar y consultar lo suyo.
+- (8, 19) **Contador:** contacto externo sin usuario. Aprueba u observa por botones en el correo, que lleva toda la información (riesgo de enviar salarios explicado; el usuario lo mantiene). La aprobación vale para una versión del cálculo; su correo se confirma antes del primer envío.
+- (11) Solo firman por la Empresa el representante legal y los firmantes designados de RH.
+
+**7.2 Reglas comunes**
+- (15) Un usuario por persona, sin cuentas compartidas. (16, 24) El usuario que es trabajador se liga a su alta; nadie genera sus propios documentos de contratación ni modifica sus propias condiciones (control por USUARIO_CURP frente a TRAB_CURP). (17) Varios perfiles por persona, sin validar lo que uno mismo capturó. (38) Una persona en varias empresas: un usuario con selector de empresa y permisos por empresa.
+- (21) Permisos por módulo y acción, heredados por pantalla; las excepciones las fija cada línea. (22) Configuración de la empresa: Administrador y Consultoría (RH la ve). Organigrama: Administrador, RH y Consultoría, con versión y bitácora; cambios en atributos legales del puesto alertan a Consultoría.
+- Matriz de permisos por módulo: corte, sección 3 bis.
+
+**7.3 Alta, cambio y baja de usuarios**
+- (25) AEXIS crea solo al Administrador de la Empresa y a Consultoría; los demás los crean el Administrador o Consultoría. Contraseña propia por enlace de un solo uso. El portal del Trabajador se crea con su alta o con la carga de plantilla y la invitación sale cuando tiene algo que hacer. (26) Sin segundo factor (decisión del usuario).
+- (27) Los cambios surten efecto de inmediato; si reducen permisos, se cierran las sesiones. El cambio de puesto recalcula las funciones y suspende el perfil hasta confirmarlo. (28, 29) La baja del módulo 4 desactiva al usuario y al portal en la fecha de efectos; sus pendientes pasan a RH. Ningún usuario se borra. Todo queda en bitácora con antes y después.
+
+**7.4 Documentos de la Persona Trabajadora**
+- (30) No se le envían por correo; los consulta en su portal sin descarga, con marca de agua (regla de pantalla, sección 4). Riesgo del art. 24 LFT explicado una vez; el usuario lo mantiene sin excepciones.
+- (31) Acceso acreditado por la «puesta a disposición» al quedar firmado cada documento (fecha, hora, hash), confirmada por la persona con un clic, y por la bitácora de consultas. La cláusula VIGÉSIMA SEGUNDA del contrato se cambia para pactar esta forma de entrega (encargo a Axia RH).
+
+**7.5 Líneas por cliente**
+- (32) Administración AEXIS activa cada línea con fecha de inicio. (33) Suspensión: solo consulta, sin documentos nuevos ni envíos a firma; el portal sigue mostrando documentos; se avisa que las alertas están detenidas. (34) Cancelación: exportación completa durante 15 días (LINEA_EXPORTACION_DIAS) con hash y datos de localización (art. 836-C LFT), aviso al Administrador sobre el acceso de las personas y la conservación de los arts. 804 y 805 LFT; después, devolución o eliminación según el contrato de servicios. (35) Todo en bitácora.
+
+**7.6 Acceso pericial**
+- (36) Paquete pericial de los documentos ofrecidos y, si el perito lo pide, usuario temporal de solo lectura limitado a esos documentos, con vencimiento y bitácora (art. 836-D LFT).
+
+**7.7 Casos especiales**
+- (37) Las denuncias van directo a AEXIS; ni el Administrador ni RH ven sus expedientes. Los resultados individuales de la NOM-035 los ven AEXIS y el Administrador de la Empresa (contradicción con Axia NOMs: mapa, sección 7). (39) Portal desde la carga de plantilla para clientes sin Axia RH. (40) Externos con función (responsable externo de NOM y similares) firman y consultan por enlace sin usuario; la forma de firma la decide «Firma electrónica». (41) Acceso del cliente beneficiario REPSE: se deja para el módulo REPSE. (42) Reingreso: el portal se reactiva solo con los documentos de la nueva relación.
+
+**7.8 Contrato de servicios AEXIS–cliente (fuera del proyecto)**
+Debe regular: autorización de acceso de AEXIS a todos los datos; tratamiento por cuenta de la Empresa y medidas de seguridad; confidencialidad del personal de AEXIS; suspensión por falta de pago; exportación y devolución o eliminación al cancelar; responsabilidad frente a las personas titulares; requerimientos de autoridad dirigidos a AEXIS; canal de denuncias; responsabilidad del cliente por los datos que confirma en la entrevista inicial y alcance de la validación de Consultoría (corte, sección 4, punto 11).
+
+**7.9 Insumos para otras funciones de la plataforma**
+- Bitácora general y Notificaciones: listas del corte, sección 4, puntos 12 y 13.
+- Variables nuevas de configuración de la plataforma (corte, sección 5), encargadas a Axia RH para el diccionario el 05/12/2026: CONTADOR_NOMBRE, CONTADOR_CORREO, CONTADOR_CORREO_CONFIRMADO, USUARIO_EMPRESAS, USUARIO_CENTROS, USUARIO_CURP, USUARIO_ESTADO, DOC_PUESTA_DISPOSICION, LINEA_ESTADO, LINEA_EXPORTACION_DIAS, ACCESO_PERICIAL, DOC_EMPRESA_ESTADO; cambio de descripción de DATOS_SENSIBLES_ACCESO.
+
+---
+
+## 8. Funciones nuevas de la plataforma (corte de «Usuarios y perfiles» del 04/12/2026)
+
+- (43) **Muro de comunicación interna**, uno por empresa: RH publica comunicados, fotos y actividades; las personas trabajadoras comentan. Sin protocolo ni acuses; no sustituye notificaciones con efectos legales. Comentarios con nombre, que se ocultan pero no se borran. Botón para pedir el retiro de una foto propia. Según el usuario, el aviso de privacidad del primer ingreso ya contempla las fotografías; Axia RH lo verifica.
+- (44) **Bandeja de entrada y acciones rápidas:** cada línea define sus tipos de pendiente y la plataforma los reúne por usuario, según perfil, funciones, centros y líneas activas; nunca un pendiente sobre sí mismo. Cada pendiente con estado, fecha límite, responsable y bitácora. Bandeja mínima para la Persona Trabajadora.
+- (45) **Entrevista inicial del cliente** (primer acceso del Administrador de la Empresa): preguntas amigables, carga de plantilla y de documentos completos; datos extraídos precargados que el cliente confirma; Consultoría valida cada documento (Cargado · Validado · Observado). Una línea no genera documentos hasta tener confirmada y validada la información obligatoria. Cargar la plantilla no envía invitaciones. Las preguntas las aporta cada línea; los nombres de los datos, el diccionario único.

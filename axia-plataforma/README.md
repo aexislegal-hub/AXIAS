@@ -35,3 +35,9 @@ Las líneas piden cosas a la plataforma en `[su carpeta]/encargos-para-axia-plat
 - Proyecto preparado: instrucciones, arranque, registro y mapa iniciales, con las decisiones heredadas de Axia RH (registro de Axia RH, secciones 2, 3, 4.9, 4.11 y 5.0).
 - Firma electrónica: especificación v1.5 trasladada desde `axia-rh/especificaciones/`, con notas de Cerebro del 21 y 30/11/2026; corte del 21/11/2026 en `cortes/`.
 - Usuarios y perfiles: por diseñar; el mapa trae el inventario de perfiles que ya usan los módulos.
+
+## Estado al 05/12/2026
+
+- Usuarios y perfiles: decidido en conversación (corte del 04/12/2026), con acceso por producto, acceso pericial, muro, bandeja de entrada y entrevista inicial; integrado al registro (secciones 7 y 8) y al mapa. Falta la especificación para programación.
+- Firma electrónica: nota de Cerebro del 05/12/2026 (datos sensibles, sin copia al correo de la Persona Trabajadora, externos por enlace).
+- El proyecto de claude.ai lee el registro y el mapa del repositorio; no hay copias aparte.
