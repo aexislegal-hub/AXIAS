@@ -19,6 +19,7 @@ Fuente: «Modelo maestro — Reglamento Interior de Trabajo» (pestaña principa
 | 6 | 8.1; 8.2; 10 | Variables nuevas del organigrama y del catálogo de centros (diccionario único v1.5) y `HAY_BIPEDESTACION` |
 | 7 | 3.2; 8.2 | (Nota de Cerebro, 03/12/2026, encargo de Axia NOMs) `RIT_MODELO_VERSION` (S: versión del modelo con la que se generó cada versión del RIT) y `RIT_BIPEDESTACION_DEPOSITADO` (S, Sí/No: la versión vigente está depositada, se generó con el modelo 1.9 o posterior y contiene el art. 54 y el Anexo D). La alerta de depósito por las disposiciones de bipedestación usa la misma regla. Axia NOMs lee estas dos con `HAY_BIPEDESTACION`, `RIT_ESTADO` y `RIT_FECHA_DEPOSITO` |
 | 8 | 6.1, art. 11 | (Nota de Cerebro, 05/12/2026, encargo de Axia NOMs) Último párrafo: las pausas se fijan «con base en el diagnóstico de seguridad y salud en el trabajo y, en su caso, en las propuestas de la Comisión de Seguridad e Higiene». La comisión no elabora el diagnóstico: lo hace el responsable de la NOM-030, y la comisión propone |
+| 9 | 3.2, 4 (reglas de los formatos), 6.2 (FD-1, FD-3 y FR-1), 8.2 | (Nota de Cerebro, 05/12/2026, decisión del usuario) Negativa a firmar: el documento ya no se envía al correo personal; se pone a disposición en el portal y al correo solo va un aviso, sin el documento. Bloques impresos: «…quedó a su disposición en su portal electrónico…». `FD1_FECHA_ENVIO` y `FR1_FECHA_ENVIO` guardan la fecha de la puesta a disposición |
 
 ## Cambios respecto de la versión 1.7 (segunda corrida, 01/12/2026)
 
@@ -335,7 +336,7 @@ Orden de impresión: dictamen, Reglamento, firmas, Anexo A (centros de trabajo, 
   - **Modificación:** al depositar una versión nueva, una por persona activa.
 - No se genera sin `RIT_ACUSE_DEPOSITO`. Siempre entrega la versión depositada vigente.
 - `FR1_MEDIO` = Electrónico: imprime `RIT_ENLACE`, enlace al PDF de la versión vigente.
-- Se firma con la modalidad de la persona (`FIRMA_MODALIDAD`) en sus tres momentos. Es autógrafa solo si la persona firma en papel, si falla la Plataforma o si se niega a firmar (dos testigos y envío al correo personal).
+- Se firma con la modalidad de la persona (`FIRMA_MODALIDAD`) en sus tres momentos. Es autógrafa solo si la persona firma en papel, si falla la Plataforma o si se niega a firmar (dos testigos; el ejemplar se pone a disposición en el portal y al correo solo va un aviso).
 - Firma por la Empresa (`FIRMA_EMPRESA_NOMBRE`, `FIRMA_EMPRESA_CARGO`): el representante en el momento Ingreso (dentro del paquete de contratación); la persona de RH designada en `FIRMANTES_EMPRESA` en Emisión y Modificación; sin firmante de RH vigente, el representante, con alerta (especificación de firma electrónica, sección 11).
 - `FR1_MEDIO` (Papel · Electrónico) solo indica cómo se entrega el ejemplar del RIT; no determina la firma.
 - Con el RIT depositado, la FR-1 de ingreso sustituye a la fila `RIT_ENTREGA` del Anexo 3 del contrato.
@@ -412,7 +413,7 @@ Un expediente tiene un solo folio (`EXP_FOLIO`) para todos sus formatos.
 ### 4.6 Firmas, negativas y declaraciones
 
 - Toda versión o manifestación de la persona trabajadora se escribe a mano en `[RECUADRO_MANUSCRITO]`. Si no sabe o no puede escribir, dicta a quien ella elija, se le lee, firma o pone su huella y firman dos testigos. Si se niega a escribir, se asienta la negativa con dos testigos y el procedimiento continúa.
-- En cada formato, la bandera `FDx_NEGATIVA` (o `FR1_NEGATIVA`) muestra el bloque de negativa y hace obligatorios `TESTIGO_1_NOMBRE` y `TESTIGO_2_NOMBRE`, distintos de la persona y de la jefatura. En FD-1, FD-3 y FR-1 el sistema envía el documento a `PERSONA_CORREO` y registra la fecha de envío.
+- En cada formato, la bandera `FDx_NEGATIVA` (o `FR1_NEGATIVA`) muestra el bloque de negativa y hace obligatorios `TESTIGO_1_NOMBRE` y `TESTIGO_2_NOMBRE`, distintos de la persona y de la jefatura. En FD-1, FD-3 y FR-1 el sistema pone el documento a disposición en el portal (`DOC_PUESTA_DISPOSICION`), envía a `PERSONA_CORREO` solo un aviso, sin el documento ni adjuntos, y registra la fecha y hora de la puesta a disposición.
 - **FD-1 a FD-5 se firman siempre de forma autógrafa**, aunque `FIRMA_MODALIDAD` = Electrónica. Se imprimen, se firman y se digitalizan al expediente; la casilla «firmado» basta para avanzar y la falta del archivo genera alerta (0.1).
 
 ### 4.7 Conservación
@@ -1074,7 +1075,7 @@ Si no puede asistir por una causa justificada, avíselo a Recursos Humanos antes
 | Recibí este aviso    | {{PERSONA_NOMBRE}}           |       |
 
 [SI FD1_NEGATIVA = Sí]
-La persona trabajadora se negó a firmar de recibido. El aviso se le leyó y se le ofreció copia en presencia de los testigos que firman, y se envió a su correo personal {{PERSONA_CORREO}} el {{FD1_FECHA_ENVIO}}.
+La persona trabajadora se negó a firmar de recibido. El aviso se le leyó y se le ofreció copia en presencia de los testigos que firman, y quedó a su disposición en su portal electrónico el {{FD1_FECHA_ENVIO}}.
 
 | Testigo | Nombre                  | Firma |
 | 1       | {{TESTIGO_1_NOMBRE}}    |       |
@@ -1183,7 +1184,7 @@ Los hechos acreditados pueden constituir una causa de rescisión en los término
 | Notificada a la persona trabajadora el {{FD3_FECHA_NOTIFICACION}} | {{PERSONA_NOMBRE}}              |
 
 [SI FD3_NEGATIVA = Sí]
-La persona trabajadora se negó a firmar de recibido. Lo hacen constar {{TESTIGO_1_NOMBRE}} y {{TESTIGO_2_NOMBRE}}, y la resolución se envió a su correo personal {{PERSONA_CORREO}}.
+La persona trabajadora se negó a firmar de recibido. Lo hacen constar {{TESTIGO_1_NOMBRE}} y {{TESTIGO_2_NOMBRE}}, y la resolución quedó a su disposición en su portal electrónico.
 [FIN SI]
 ```
 
@@ -1291,7 +1292,7 @@ Esta constancia se firma por medios electrónicos en los términos de la cláusu
 [FIN SI]
 
 [SI FR1_NEGATIVA = Sí]
-La persona trabajadora recibió el ejemplar y se negó a firmar. Lo hacen constar {{TESTIGO_1_NOMBRE}} y {{TESTIGO_2_NOMBRE}}, y el Reglamento se envió a su correo personal {{PERSONA_CORREO}} el {{FR1_FECHA_ENVIO}}.
+La persona trabajadora recibió el ejemplar y se negó a firmar. Lo hacen constar {{TESTIGO_1_NOMBRE}} y {{TESTIGO_2_NOMBRE}}, y el Reglamento quedó a su disposición en su portal electrónico el {{FR1_FECHA_ENVIO}}.
 [FIN SI]
 ```
 
@@ -1565,7 +1566,7 @@ Son ajustes de impresión, no de contenido. El maestro conserva su redacción.
 | EXP_POSIBLE_RESCISION | S/V | Sí/No | Sí en automático si alguna conducta está en la tabla de la sección 9; editable | Párrafo de FD-1 |
 | EXP_MEDIDA_PROVISIONAL, _DESCRIPCION, EXP_MEDIDA_INICIO, EXP_MEDIDA_FIN | V | Sí/No, texto, fechas | Siempre con goce de salario | FD-1, punto 6 |
 | FD1_FECHA, FD1_FECHA_AUDIENCIA, FD1_HORA_AUDIENCIA, FD1_LUGAR_AUDIENCIA | V | Fecha, hora, texto | Audiencia entre 1 y 5 días naturales después de FD1_FECHA (reglas de 0 y 4.3) | FD-1 |
-| FD1_NEGATIVA / FD1_FECHA_ENVIO (y sus equivalentes FD2_, FD3_, FD4_, FD5_, FR1_) | V | Sí/No / fecha | Con Sí: dos testigos obligatorios | Bloques de negativa |
+| FD1_NEGATIVA / FD1_FECHA_ENVIO (y sus equivalentes FD2_, FD3_, FD4_, FD5_, FR1_) | V / S | Sí/No / fecha y hora de la puesta a disposición en el portal (05/12/2026) | Con Sí: dos testigos obligatorios | Bloques de negativa |
 | FD2_LUGAR, FD2_FECHA, FD2_HORA_INICIO, FD2_HORA_CIERRE, FD2_ACOMPANANTE | V | Texto, fecha, hora | — | FD-2 |
 | FD2_INASISTENCIA | V | Sí/No | — | Variante de FD-2 |
 | FD2_ESCRITO / FD2_ESCRITO_FOJAS | V | Sí/No / número | — | FD-2 |

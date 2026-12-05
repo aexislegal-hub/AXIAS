@@ -8,6 +8,8 @@ Fuente: «AXIARH - Módulo 5 - Textos y reglas (borrador)», tercera versión, �
 
 > **Nota de Cerebro (05/12/2026, encargo de Axia Plataforma, decisión 24).** Ningún usuario de la Empresa modifica sus propias condiciones: el sistema compara `USUARIO_CURP` del usuario con `TRAB_CURP` de la persona y bloquea la generación, la validación y la firma por la Empresa de MOD-1 a MOD-5 y ACT-1 sobre sí mismo; el trámite lo hace otro usuario con permiso o Consultoría.
 
+> **Nota de Cerebro (05/12/2026, decisión del usuario; negativa a firmar y decisión 30 de Axia Plataforma).** Ningún documento se envía al correo personal de la Persona Trabajadora. Con negativa a firmar, los dos testigos firman como hasta ahora; el sistema pone el documento a disposición en su portal (`DOC_PUESTA_DISPOSICION`) y al correo personal solo se envía un aviso, sin el documento ni adjuntos («Tiene un documento nuevo en su portal»). Las variables de fecha de envío conservan su nombre y guardan la fecha y hora de la puesta a disposición. No aplica a los documentos de la baja (módulo 4), que conservan su forma de entrega. Cambios: sección 8 (alerta de negativa en MOD-2, MOD-4 y MOD-5) y sección 10 (negativa y evidencia). Los textos de MOD-2, MOD-4 y MOD-5 usan el bloque común de negativa de permisos, ya ajustado.
+
 ## Cambios respecto de la versión 1.1 (segunda corrida, 01/12/2026)
 
 La 1.1 se corrió en el software (primera corrida de los módulos 1 a 5). Aplicar solo esta tabla. Los textos cambian únicamente en MOD-1 (antecedente II y módulo de centro) y en MOD-2 (apartado «Centro de trabajo»).
@@ -235,7 +237,7 @@ Destinatarios: **P** Persona Trabajadora · **RH** · **C** consultoría · **Ct
 | MOD-1 sin firma | Recordatorios y vencimiento de la especificación de firma | P, RH | El cambio no surte efectos |
 | MOD-1 con reducción, al generar | Inmediata | C | Informativa |
 | MOD-1 con reducción, firmado | Desde la firma hasta `MOD_REDUCCION_ALERTA_FIN` (firma + 1 mes) | RH, C | Alerta interna en el expediente: «Reducción firmada el {{MOD_FIRMA_FECHA}}: durante un mes la persona puede separarse con causa. Atienda cualquier reclamo con consultoría.» Aviso 7 días antes del fin; cierre automático. Nunca visible para P |
-| MOD-2, MOD-4, MOD-5 con negativa | Al registrarla | RH | Dos testigos y envío al correo personal; no impide el efecto |
+| MOD-2, MOD-4, MOD-5 con negativa | Al registrarla | RH | Dos testigos; puesta a disposición en el portal y aviso al correo personal, sin el documento; no impide el efecto |
 | MOD-4 | `ASIGNACION_AVISO_DIAS` antes de `ASIGNACION_INICIO` | RH | Alerta si se emite con menos anticipación sin `ASIGNACION_URGENTE` |
 | Perfil nuevo | `PERFIL_AVISO_DIAS` naturales antes de su aplicación | RH | Alerta si se emite con menos anticipación |
 | Ascenso temporal | 15 días naturales antes de `ASCENSO_FECHA_FIN` y el día | RH | Confirmar regreso o nuevo convenio |
@@ -281,9 +283,9 @@ Destinatarios: **P** Persona Trabajadora · **RH** · **C** consultoría · **Ct
 
 - Sin firmante de RH vigente, firma el representante, con alerta (especificación de firma electrónica, sección 11).
 - Datos sensibles: en MOD-5 por embarazo, lactancia o incapacidad temporal, la causa, `REASIGNACION_SOPORTE` y la constancia firmada, y en la readaptación el dictamen de `INCAPACIDAD_PARCIAL`, solo los ven los usuarios de `DATOS_SENSIBLES_ACCESO`; la jefatura y los reportes generales ven «Reasignación temporal», fechas, funciones, lugar y horario. Cada consulta queda en la bitácora.
-- Negativa en MOD-2, MOD-4 y MOD-5: bloque común de negativa con dos testigos y envío al correo personal. En MOD-1 no hay negativa con testigos: sin firma no hay cambio.
+- Negativa en MOD-2, MOD-4 y MOD-5: bloque común de negativa con dos testigos; el documento se pone a disposición en el portal y al correo personal solo se envía un aviso, sin el documento ni adjuntos. En MOD-1 no hay negativa con testigos: sin firma no hay cambio.
 - Bloque de firma según `FIRMA_MODALIDAD`: con Autógrafa, línea «Firma: ____»; con Electrónica, sellos `FIRMA_SELLO_TRAB` y `FIRMA_SELLO_EMPRESA` y la cláusula `CLAUSULA_FIRMA_ELECTRONICA`.
-- Bitácora, hoja de evidencias, hash y copia al correo personal conforme a la especificación de firma electrónica. Paquete probatorio por persona: contrato, convenios, comunicados, oficios y constancias en orden cronológico, con la ficha de condiciones vigentes a cada fecha.
+- Bitácora, hoja de evidencias, hash y puesta a disposición en el portal conforme a la especificación de firma electrónica y a la de usuarios y perfiles (sin copia al correo). Paquete probatorio por persona: contrato, convenios, comunicados, oficios y constancias en orden cronológico, con la ficha de condiciones vigentes a cada fecha.
 
 ---
 

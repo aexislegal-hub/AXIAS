@@ -9,7 +9,9 @@ Fuente: «AXIARH — Módulo de permisos y licencias (diseño)» (https://claude
 
 > **Nota de Cerebro (03/12/2026, decisión del usuario).** La pantalla «Vacaciones y permisos» tiene una zona para soltar archivos: la evidencia de los eventos (certificados de incapacidad, actas, constancias, oficios) se asigna al evento pendiente de evidencia de la persona, propuesto por el sistema cuando puede leer el nombre o la CURP y las fechas, o elegido por RH. Al asignarse cierra el plazo de evidencia (secciones 6 y 7). Detalle en la nota de Cerebro del 03/12/2026 de la especificación de vacaciones.
 
-> **Nota de Cerebro (05/12/2026, encargo de Axia NOMs).** Al cerrar C2 por accidente o enfermedad de trabajo, en lugar de la sola pregunta de incapacidad parcial, RH registra `RT_RESULTADO` (Sin incapacidad permanente · Incapacidad permanente parcial · Incapacidad permanente total · Defunción) con `RT_RESULTADO_FECHA` y el dictamen del IMSS como evidencia, sin diagnóstico. `INCAPACIDAD_PARCIAL` = Sí se deriva de «Incapacidad permanente parcial»; Defunción se toma también de `RT_FALLECIMIENTO`. El resultado queda disponible para Axia NOMs (recorrido extraordinario de la NOM-019) y no se imprime.
+> **Nota de Cerebro (05/12/2026, encargo de Axia NOMs).** Al cerrar C2 por accidente o enfermedad de trabajo, en lugar de la sola pregunta de incapacidad parcial, RH registra `RT_RESULTADO` (Sin incapacidad permanente · Incapacidad permanente parcial · Incapacidad permanente total · Defunción) con `RT_RESULTADO_FECHA` y el dictamen del IMSS como evidencia, sin diagnóstico. `INCAPACIDAD_PARCIAL` = Sí se deriva de «Incapacidad permanente parcial», con `INCAPACIDAD_PARCIAL_FECHA` = `RT_RESULTADO_FECHA`; Defunción se toma también de `RT_FALLECIMIENTO`. El resultado queda disponible para Axia NOMs (recorrido extraordinario de la NOM-019) y no se imprime.
+
+> **Nota de Cerebro (05/12/2026, decisión del usuario; negativa a firmar y decisión 30 de Axia Plataforma).** Ningún documento se envía al correo personal de la Persona Trabajadora. Con negativa a firmar, los dos testigos firman como hasta ahora; el sistema pone el documento a disposición en su portal (`DOC_PUESTA_DISPOSICION`) y al correo personal solo se envía un aviso, sin el documento ni adjuntos («Tiene un documento nuevo en su portal»). Las variables de fecha de envío conservan su nombre y guardan la fecha y hora de la puesta a disposición. No aplica a los documentos de la baja (módulo 4), que conservan su forma de entrega. Cambios: 12.2 (firma y negativa), 12.3 (LIC-2), 17.1 (bloque de negativa: «El documento quedó a su disposición en su portal electrónico el {{FECHA_ENVIO}}»), 17.4 (LIC-2), SUS-1 con persona no disponible, y diccionario (`FECHA_ENVIO`). Las cláusulas «Comunicaciones» de LIC-2 y de las suspensiones no cambian: el correo sigue sirviendo para avisos.
 
 **Control de cambios**
 
@@ -300,12 +302,12 @@ Los textos están en la sección 17. Esta tabla define cuándo se genera cada pi
 
 ### 12.2 Firma
 
-- **Persona Trabajadora.** Rige la «Especificación de firma electrónica»: con `FIRMA_MODALIDAD` = Electrónica, firma según `TIPO_FIRMA` (FES con código al correo y, según `FES_CANAL_OTP`, al celular; o e.firma), con los estados, la bitácora, la hoja de evidencias, el hash SHA-256, la copia al correo personal y la constancia NOM-151 (solo si `NOM151_SERVICIO` = Sí) que ahí se describen.
+- **Persona Trabajadora.** Rige la «Especificación de firma electrónica»: con `FIRMA_MODALIDAD` = Electrónica, firma según `TIPO_FIRMA` (FES con código al correo y, según `FES_CANAL_OTP`, al celular; o e.firma), con los estados, la bitácora, la hoja de evidencias, el hash SHA-256, la puesta a disposición en el portal (sin copia al correo) y la constancia NOM-151 (solo si `NOM151_SERVICIO` = Sí) que ahí se describen.
 - **Empresa.** En LIC-1, LIC-3, INC-2, SUS-1 y SUS-2 firma la persona de RH designada (`FIRMANTES_EMPRESA`), conforme a la especificación de firma electrónica v1.2: designación firmada por el representante con e.firma (5.6), firma con usuario y código de un solo uso a su correo institucional y, según `FES_CANAL_OTP`, a su celular, o con su e.firma si la registró (5.5); tipo «RH designado» en `FIRMA_EMPRESA_DOC` (sección 11). `FIRMA_EMPRESA_NOMBRE` y `FIRMA_EMPRESA_CARGO` se toman del firmante. El firmante de RH no firma un documento en el que él mismo es la Persona Trabajadora.
 - **Excepción.** INC-1 lo firma el representante legal (`REP_NOMBRE`) con e.firma, por el flujo de la especificación de firma electrónica, o de forma autógrafa.
 - **Sin firmante de RH vigente.** El documento pasa al representante, con alerta; no se manda a papel (especificación de firma electrónica, sección 11).
 - Si la Plataforma falla o la persona no puede usarla, se firma de forma autógrafa.
-- La negativa a firmar (SP-1 y SUS-3 con respaldo, SUS-1 y SUS-2) se documenta con dos testigos y envío al correo personal (`NEGATIVA_FIRMA`).
+- La negativa a firmar (SP-1 y SUS-3 con respaldo, SUS-1 y SUS-2) se documenta con dos testigos (`NEGATIVA_FIRMA`); el documento se pone a disposición en el portal y al correo personal solo se envía un aviso, sin el documento ni adjuntos.
 - En el formato de respaldo de SP-1 firman quienes autorizaron, en el orden de la cadena.
 
 ### 12.3 Registros digitales (SP-1 y SUS-3) y notificación (LIC-2)
@@ -313,7 +315,7 @@ Los textos están en la sección 17. Esta tabla define cuándo se genera cada pi
 - El registro de la Plataforma es la prueba: guarda usuario, fecha y hora, IP y dispositivo de cada acción (misma bitácora del corte de firma electrónica) y no se puede alterar sin dejar rastro.
 - **`SALIDA` = Constancia** (por omisión): el sistema exporta la constancia con el cierre de bitácora (fechas y horas de solicitud, resolución o confirmación, y quién las hizo). No lleva firmas.
 - **`SALIDA` = Respaldo:** formato en papel para personal sin dispositivo o falla del sistema. Lleva firmas. RH lo captura en la Plataforma el mismo día y marca «documento firmado»; la imagen del original es opcional (alerta si falta, sin bloqueo).
-- **LIC-2:** se envía por la Plataforma y al correo personal; sin acuse en 3 días hábiles, alerta y reenvío.
+- **LIC-2:** se pone a disposición en el portal y al correo personal solo se envía un aviso, sin el documento ni adjuntos; sin acuse en 3 días hábiles, alerta y reenvío.
 - El sistema exporta un paquete probatorio por evento: documento o constancia, hoja de evidencias y evidencia del evento.
 
 ---
@@ -379,7 +381,7 @@ Del RIT: `PERSONA_JEFATURA` (jefatura inmediata, tomada del organigrama; el regi
 | AUTORIZACIONES | S | Lista: nombre, cargo, fecha y hora de cada paso | De la bitácora | SP-1 |
 | DEVOLUCION_MOTIVO | V | Texto | Obligatorio al devolver | 3.4 |
 | NEGATIVA_AUTOR / NEGATIVA_NIVEL | S | Nombre y cargo / Jefatura, RH, Dirección | Del paso que negó | SP-1 |
-| TESTIGO_1_NOMBRE / TESTIGO_2_NOMBRE / FECHA_ENVIO | V | Texto / fecha | Obligatorios con NEGATIVA_FIRMA = Sí | Bloque de negativa |
+| TESTIGO_1_NOMBRE / TESTIGO_2_NOMBRE / FECHA_ENVIO | V / V / S | Texto / fecha y hora de la puesta a disposición en el portal (05/12/2026) | Obligatorios con NEGATIVA_FIRMA = Sí | Bloque de negativa |
 | SALIDA | V (al exportar) | Constancia / Respaldo | Por omisión Constancia | SP-1, SUS-3 |
 | CONSTANCIA_FECHA | S | Fecha | Fecha de exportación | SP-1, SUS-3 |
 | EVENTO_SOLICITUD_FECHAHORA / EVENTO_RESOLUCION_FECHAHORA / CONFIRMACION_FECHAHORA | B | Fecha y hora | No editables | Constancias |
@@ -484,7 +486,7 @@ Todos los documentos comparten encabezado, datos de la persona, cierre y firma. 
 
 **Negativa a firmar** (SP-1 y SUS-3 con SALIDA = Respaldo, SUS-1 y SUS-2)
 
-> [SI NEGATIVA_FIRMA = Sí] La Persona Trabajadora se negó a firmar el presente documento, que se le leyó y entregó en presencia de {{TESTIGO_1_NOMBRE}} y {{TESTIGO_2_NOMBRE}}, quienes firman como testigos. Una copia se envió el {{FECHA_ENVIO}} al correo personal {{TRAB_EMAIL}}. [FIN SI]
+> [SI NEGATIVA_FIRMA = Sí] La Persona Trabajadora se negó a firmar el presente documento, que se le leyó y entregó en presencia de {{TESTIGO_1_NOMBRE}} y {{TESTIGO_2_NOMBRE}}, quienes firman como testigos. El documento quedó a su disposición en su portal electrónico el {{FECHA_ENVIO}}. [FIN SI]
 
 **Notas para programación**
 
@@ -563,7 +565,7 @@ La Empresa y la Persona Trabajadora celebran el presente acuerdo para el ejercic
 
 ### 17.4 LIC-2. Notificación de licencia por comisión permanente
 
-Evento B4. RH la envía por la Plataforma y al correo personal; la persona acusa recibo. No requiere firma.
+Evento B4. RH la pone a disposición en el portal y al correo personal solo se envía un aviso, sin el documento ni adjuntos; la persona acusa recibo. No requiere firma.
 
 La Empresa hace constar lo siguiente:
 
@@ -684,7 +686,7 @@ Si no regresa en el plazo sin causa justificada, sus ausencias se registrarán c
 
 **4. Comunicaciones.** Mientras dure la suspensión, las comunicaciones de la Empresa se enviarán al correo personal {{TRAB_EMAIL}}.
 
-[SI TRAB_DISPONIBLE_FIRMA = No] La Persona Trabajadora no está disponible para firmar. La constancia se envió el {{FECHA_ENVIO}} a su correo personal y se le entregará en mano a su regreso. [FIN SI]
+[SI TRAB_DISPONIBLE_FIRMA = No] La Persona Trabajadora no está disponible para firmar. La constancia quedó a su disposición en su portal electrónico el {{FECHA_ENVIO}} y se le entregará en mano a su regreso. [FIN SI]
 
 **Notas para programación.** SUSP_REGRESO_LIMITE lo calcula el sistema al registrar el fin de la causa. En D1, el documento nunca describe los hechos ni el delito; la evidencia y este documento solo los ve el personal de RH autorizado para datos sensibles (sección 13). En D2 y D3 la suspensión puede durar hasta 6 años; las alertas siguen la regla de B4. Si el proceso de D1 es por un delito contra la Empresa o sus compañeros, el sistema alerta a consultoría sin mostrarle la evidencia, salvo que esté en `DATOS_SENSIBLES_ACCESO` (el plazo de 15 días tiene una excepción legal).
 

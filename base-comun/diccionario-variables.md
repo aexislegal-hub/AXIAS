@@ -1,6 +1,8 @@
 # AXIA RH — Diccionario único de variables
 
-Versión 1.7 · 05/12/2026 · Responsable: Cerebro de Axia RH (dueño de las variables de empresa, organigrama y alta). Aprobaciones provisionales hasta la revisión final del usuario.
+Versión 1.8 · 05/12/2026 · Responsable: Cerebro de Axia RH (dueño de las variables de empresa, organigrama y alta). Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.8 (05/12/2026, decisiones del usuario y encargo de Axia Plataforma):** AEXIS_MEMBRETE, DOC_MEMBRETE y DOC_MEMBRETE_VERSION (sección 11), con la equivalencia NOM035_MEMBRETE_VERSION → DOC_MEMBRETE_VERSION (7); sindicato del centro solo para la NOM-019, a cargo de Axia NOMs (2.1); FECHA_ENVIO, FD1_FECHA_ENVIO y FR1_FECHA_ENVIO guardan la fecha de la puesta a disposición en el portal: con negativa a firmar ya no se envía el documento al correo (10).
 
 **Cambios de la v1.7 (05/12/2026, encargos de Axia Plataforma y de Axia NOMs):** variables de configuración de la plataforma (sección 11, las decide Axia Plataforma); DATOS_SENSIBLES_ACCESO con su nueva descripción; PORTAL_DESCARGA eliminada (entrega por puesta a disposición en el portal); EMPRESA_MEMBRETE (1.1); CENTRO_FECHA_INICIO_OPERACIONES y CENTRO_NUM_TURNOS (2.1); TRAB_TELEFONO obligatorio para integrantes de comisiones (4.1); PERSONA_CLASIFICACION_HISTORIAL y RT_RESULTADO (6).
 
@@ -233,6 +235,7 @@ CONFORMIDAD_FIRMAS no es dato de empresa: se decide en cada acta (dato del event
 | LUGARES_PUBLICACION | Texto | Por centro; se precarga en los documentos de las comisiones | PTU, CMR |
 | CENTRO_FECHA_INICIO_OPERACIONES (05/12/2026) | Fecha | Opcional para Axia RH; la pide Axia NOMs para constituir la comisión de seguridad e higiene | NOM |
 | CENTRO_NUM_TURNOS (05/12/2026) | Calculada | Número de turnos del catálogo de jornadas asignados al centro | NOM |
+| Sindicato del centro para la NOM-019 (05/12/2026, decisión del usuario) | Lo nombra y lo captura Axia NOMs | Por centro, solo en su módulo de NOM-019; precarga SINDICATO y SINDICATO_NOMBRE de la empresa y se cambia solo cuando la titularidad del contrato colectivo no es la misma en ese centro. Axia RH no lo lee: el RIT, la CMR y la PTU usan el sindicato de la empresa | NOM |
 | CENTRO_DESCANSO_BIPEDESTACION (03/12/2026) | Área cercana · Lugar alejado acordado · Rotación en área común | Sin valor por omisión; obligatoria si el centro tiene algún puesto de pie sin asiento en el puesto. «Lugar alejado acordado»: el lugar se acuerda con las personas trabajadoras en la Comisión Mixta del RIT | RIT (Anexo D), NOM |
 | CENTRO_DESCANSO_UBICACION (03/12/2026) | Texto | Ubicación de los asientos para el descanso (por ejemplo, «sala de descanso de piso de ventas»); obligatoria con la anterior | RIT (Anexo D), NOM |
 
@@ -446,6 +449,7 @@ El motor de plantillas resuelve el nombre de la izquierda al campo de la derecha
 | PERSONA_PUESTO | RIT | PUESTO |
 | PERSONA_CENTRO, CENTRO_TRABAJO, CENTRO_TRABAJO_NOMBRE | RIT, PER, VAC | CENTRO_NOMBRE del centro de la persona (CT_DOMICILIO) |
 | PERSONA_CORREO | RIT | TRAB_EMAIL |
+| NOM035_MEMBRETE_VERSION (05/12/2026) | NOM-035 (Axia NOMs) | DOC_MEMBRETE_VERSION |
 | DOMICILIO_CENTRO | PTU | CENTRO_DOMICILIO |
 | MUNICIPIO_ESTADO | PTU | CENTRO_MUNICIPIO_ESTADO (derivada) |
 | FECHA_BAJA | PTU | BAJA_FECHA |
@@ -532,6 +536,8 @@ SALARIO, SALARIO_LETRA, CENTAVOS y SALARIO_DIARIO como base de cálculo (sustitu
 | CENTRO_PLANTILLA_NUM (30/11/2026; nueva) y PLANTILLA_NUM (criterio precisado) | Calculadas | Entero por fecha de corte | Relación vigente, incluidas las suspendidas; centro titular | TRAMO030 y TRAMO504 de Axia NOMs; comisión de capacitación (CYA) |
 | EMPRESA_MEMBRETE, CENTRO_FECHA_INICIO_OPERACIONES, CENTRO_NUM_TURNOS (05/12/2026; nuevas, encargos de Axia NOMs) | Empresa / catálogo de centros | Archivo / fecha / calculada | Opcionales para Axia RH | NOM-019 de Axia NOMs |
 | PERSONA_CLASIFICACION_HISTORIAL, RT_RESULTADO (05/12/2026; nuevas) | Calculada / evento (PER) | Tabla / opción | — | Sustitución de representantes y recorrido extraordinario (Axia NOMs) |
+| FECHA_ENVIO, FD1_FECHA_ENVIO, FR1_FECHA_ENVIO (05/12/2026; cambia su contenido, no su nombre) | Sistema, por documento | Fecha y hora | Igual a la de DOC_PUESTA_DISPOSICION | Bloque de negativa a firmar: «…quedó a su disposición en su portal electrónico el…»; al correo solo va un aviso, sin el documento |
+| AEXIS_MEMBRETE, DOC_MEMBRETE, DOC_MEMBRETE_VERSION (05/12/2026; nuevas, encargo de Axia Plataforma) | Plataforma / tipo de documento / sistema | Imagen con versión / Ninguno · AEXIS / versión | DOC_MEMBRETE por omisión Ninguno | Membrete de AEXIS de fondo. En Axia RH ningún documento lo lleva: todos quedan en Ninguno |
 
 ---
 
@@ -552,4 +558,7 @@ Registradas el 05/12/2026 por encargo de Axia Plataforma (corte de «Usuarios y 
 | ACCESO_PERICIAL | Plataforma | Usuario temporal de solo lectura para peritos, limitado a los documentos ofrecidos, con vencimiento | Todas |
 | DOC_PUESTA_DISPOSICION | Sistema, por documento | Fecha, hora y hash de la puesta a disposición en el portal y confirmación de la persona | PAQ (22.4) y todo documento firmado |
 | DOC_EMPRESA_ESTADO | Sistema, por documento | Estado del documento para la Empresa (lo define Axia Plataforma) | Todas |
+| AEXIS_MEMBRETE (05/12/2026) | Configuración de la plataforma (Administración AEXIS) | Imagen de fondo de página carta, con versión y fecha de vigencia; solo Administración AEXIS la carga y se conservan las versiones anteriores | Documentos con DOC_MEMBRETE = AEXIS |
+| DOC_MEMBRETE (05/12/2026) | Por tipo de documento, en la especificación de cada línea | Ninguno · AEXIS (con su condición, si la hay); por omisión Ninguno | Todas las líneas; en Axia RH, Ninguno en todos los documentos |
+| DOC_MEMBRETE_VERSION (05/12/2026) | Sistema, por documento generado | Versión de AEXIS_MEMBRETE con que se emitió; un documento firmado no cambia. Sustituye a NOM035_MEMBRETE_VERSION (equivalencia, sección 7) | Todas |
 

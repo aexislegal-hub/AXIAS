@@ -5,6 +5,8 @@ Fuente: decisiones del usuario del 20/11/2026 en la conversación del módulo 9;
 
 > **Nota de Cerebro (03/12/2026, primera corrida de los módulos 6 a 11; aprobado por el usuario, registro 4.15).** **Configuración del checador con archivo de ejemplo** (sustituye la pantalla en la que RH escribía el encabezado de cada columna). 1. En «Dispositivos del checador», RH da nombre al dispositivo y sube un archivo de ejemplo exportado de su reloj (CSV o XLSX). 2. El sistema detecta el formato (un renglón por marcaje o un renglón por día) y propone qué columna es cada dato, como la carga masiva de colaboradores: número de la persona en el checador, fecha, hora (o fecha y hora juntas), tipo de marca, dispositivo, modo de verificación, CURP y número de empleado. Muestra las primeras 10 filas ya interpretadas. 3. RH confirma o corrige con listas desplegables; los datos opcionales pueden quedar «No viene en el archivo». Si falta un dato obligatorio (número en el checador y fecha y hora), no se guarda y se resalta. 4. Se guarda como `CHECADOR_MAPEO` del dispositivo; las cargas siguientes lo usan solas y solo vuelven a preguntar si el archivo trae columnas distintas. 5. Las columnas de ubicación se ignoran (2.1). 6. **Etiquetas en lenguaje común:** la pantalla no muestra nombres de variables, números de sección ni claves de incidencias (por ejemplo, «Número de la persona en el checador» en lugar de «CHECADOR_ID»; sin «(2.1)» ni «(PN-18 y PN-16)»). La lógica de importación (2.2 a 2.6) no cambia.
 
+> **Nota de Cerebro (05/12/2026, decisión del usuario; negativa a firmar y decisión 30 de Axia Plataforma).** Ningún documento se envía al correo personal de la Persona Trabajadora. Con negativa a firmar, los dos testigos firman como hasta ahora; el sistema pone el documento a disposición en su portal (`DOC_PUESTA_DISPOSICION`) y al correo personal solo se envía un aviso, sin el documento ni adjuntos («Tiene un documento nuevo en su portal»). Las variables de fecha de envío conservan su nombre y guardan la fecha y hora de la puesta a disposición. No aplica a los documentos de la baja (módulo 4), que conservan su forma de entrega. Cambios: 7.1 (resumen del periodo: queda en «Mis registros»; al correo solo el aviso) y 7.2 (respuesta a la aclaración en el portal; al correo solo el aviso). 7.3 no cambia: ya era solo un aviso.
+
 ## Cambios respecto de la versión 1.0 (encargos 3, 4 y 5 del mapa, 21/11/2026)
 
 La 1.0 no se ha corrido en el software. Si ya se cargó, basta aplicar esta tabla; ante cualquier duda rige el texto completo.
@@ -253,12 +255,12 @@ La validación de RH no espera al cierre: la nómina se paga con lo registrado y
 ### 7.1 Consulta de la Persona Trabajadora (portal)
 
 - Pantalla «Mis registros» en el portal de la Plataforma, de solo lectura: días del periodo, marcas, tiempo laborado, tiempo extra, incidencias que le afectan y estado del periodo. No muestra conductas ni expedientes sugeridos.
-- Al pasar a «Exportado», el sistema envía al correo personal (`TRAB_EMAIL`) el resumen del periodo, con la leyenda: «Puede consultar sus registros y solicitar su aclaración por la Plataforma dentro de los {{DIAS_ACLARACION_REGISTRO}} días hábiles siguientes al cierre del periodo de pago. Sin aclaración en ese plazo, el registro se tiene por conforme para el cálculo de la nómina, sin perjuicio de sus derechos.» El envío queda en la bitácora.
+- Al pasar a «Exportado», el resumen del periodo queda en «Mis registros» y el sistema envía al correo personal (`TRAB_EMAIL`) solo un aviso, sin el resumen ni adjuntos, con la leyenda: «Puede consultar sus registros y solicitar su aclaración por la Plataforma dentro de los {{DIAS_ACLARACION_REGISTRO}} días hábiles siguientes al cierre del periodo de pago. Sin aclaración en ese plazo, el registro se tiene por conforme para el cálculo de la nómina, sin perjuicio de sus derechos.» El envío queda en la bitácora.
 
 ### 7.2 Aclaraciones (art. 13 del RIT)
 
 - La persona solicita por la Plataforma dentro de `DIAS_ACLARACION_REGISTRO` días hábiles (sección 0) desde el cierre del periodo de pago, señalando día y motivo; puede adjuntar soporte.
-- RH responde dentro de `DIAS_RESPUESTA_NOMINA` días hábiles: «Procede» (genera corrección y ajuste) o «No procede» (con motivo). La respuesta se envía al correo personal.
+- RH responde dentro de `DIAS_RESPUESTA_NOMINA` días hábiles: «Procede» (genera corrección y ajuste) o «No procede» (con motivo). La respuesta se muestra en el portal y el sistema avisa al correo personal, sin el texto de la respuesta.
 - Sin aclaración en plazo, el registro de la persona queda «Conforme».
 
 ### 7.3 Correcciones
