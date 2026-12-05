@@ -1,9 +1,11 @@
 # AXIA PLATAFORMA — Usuarios, perfiles y accesos — Especificación funcional para programación
 
-Versión 1.1 · 05/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.2 · 05/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.2 (05/12/2026, corte de «Usuarios y perfiles» de las 11:55, decisiones 2 y 47 a 53, y corrida 3 de Axia RH): funciones de Administración AEXIS (2.1); funciones designadas de la NOM-035 (4); filas de la NOM-035 en la matriz (5); datos individuales de la NOM-035 solo para AEXIS y el contacto de canalización, jefatura y expediente de inspección (7); entrada de la Persona Trabajadora con código de un solo uso cuando el cliente solo tiene Axia NOMs (8.2 y 12); usuario temporal para el validador de salud o el contacto de canalización externos (11); excepciones de entrega por correo que fijó Axia RH: recibos de nómina y CFDI, y documentos de la baja (12); exportación y paquete pericial de la NOM-035 sin datos individuales (13 y 14); impacto en el sistema (21).
 
 Cambios de la v1.1 (05/12/2026): el usuario aprobó los seis detalles que la v1.0 proponía el Cerebro (contraseña olvidada, reingreso, integrantes de DATOS_SENSIBLES_ACCESO, acuse del aviso de cancelación, externo que opera módulos y plazos de los enlaces); dejan de estar marcados como propuesta.
-Fuentes: «Corte - Usuarios y perfiles» (04/12/2026), registro de Axia Plataforma (secciones 4, 5, 7 y 8) y decisiones del usuario del 05/12/2026 (resultados individuales de la NOM-035; pantallas sin nombres técnicos). Los números entre paréntesis, por ejemplo (24), remiten a las decisiones del corte. Aprobaciones provisionales hasta la revisión final del usuario.
+Fuentes: «Corte - Usuarios y perfiles» (04/12/2026 y 05/12/2026, 11:55), registro de Axia Plataforma (secciones 4, 5, 7 y 8) y decisiones del usuario del 05/12/2026 (resultados individuales de la NOM-035; pantallas sin nombres técnicos). Los números entre paréntesis, por ejemplo (24), remiten a las decisiones del corte. Aprobaciones provisionales hasta la revisión final del usuario.
 
 Cubre: usuarios, perfiles, funciones calculadas, matriz de permisos, reglas sobre lo propio, datos sensibles, alta, cambio y baja de usuarios, varias empresas, contador y externos sin usuario, portal de la Persona Trabajadora, activación de líneas por cliente, acceso pericial, muro, bandeja de entrada y entrevista inicial.
 
@@ -60,6 +62,7 @@ El nivel dice quién administra a quién: el nivel 0 crea al 1 y al Administrado
 - Asignación y retiro de Consultoría por cliente.
 - Recuperación del acceso del Administrador de la Empresa (8.7).
 - Ve los datos de los clientes, incluidos los sensibles, con los candados de Consultoría (2.2).
+- **Usuario maestro** (encargo de Axia NOMs): seguimiento en tiempo real de los eventos abiertos, las acciones vencidas y las periodicidades de todos los clientes y todas las líneas; mantenimiento de los catálogos de plataforma con versión y vigencia (por ejemplo, los de la NOM-035), con la misma mecánica de versiones que las plantillas; asignación de perfiles y consultores por cliente. La carga del membrete de AEXIS está en la especificación de reglas generales (1.9).
 - No captura ni edita documentos de los clientes; no firma por la Empresa.
 
 **Plantillas** (3). Solo Administración AEXIS carga y edita las plantillas de las líneas. Cada cambio crea una versión nueva con fecha de inicio de vigencia, motivo, revisión de la línea de origen y usuario que la cargó; la anterior se conserva. Cada documento generado guarda la versión de plantilla con la que se generó; para usar la nueva se regenera; los firmados no cambian. El contenido lo decide la línea; Consultoría y la Empresa no editan plantillas, salvo los ajustes que cada línea permita dentro de su documento.
@@ -107,7 +110,8 @@ Solo firman por la Empresa el representante legal y los firmantes designados de 
 | Representante legal | Registro del representante en la configuración de la empresa (con su certificado) | Se da de baja el representante o su certificado vence o se revoca (para firmar) | Firmar con e.firma lo que le corresponde y las designaciones |
 | Firmante de RH | FIRMANTES_EMPRESA (designación firmada) | Revocación, baja, cambio a puesto que no sea de confianza o fecha de fin | Firmar los documentos de tipo «RH designado» |
 | Integrante de comisión mixta | Acta de integración o de sustitución de la comisión | Acta de sustitución, baja o fin del cargo | Firmar las actas y consultar el expediente de su comisión |
-| Responsable de NOM y figuras de cada NOM | Designación o configuración de Axia NOMs (por ejemplo, contacto de canalización, responsable de acción) | Lo que fije Axia NOMs para cada figura, y siempre la baja | Lo que defina la especificación de la NOM |
+| Responsable de NOM y figuras de cada NOM | Designación o configuración de Axia NOMs | Lo que fije Axia NOMs para cada figura, y siempre la baja o el cambio de puesto | Lo que defina la especificación de la NOM |
+| Funciones de la NOM-035 (47): contacto de canalización, responsable de acción, validador de salud, firmante del programa | Designación por persona en Axia NOMs (NOM035_PERFILES, NOM035_FIRMANTE_PROGRAMA) | Baja, cambio de puesto o retiro de la designación | Lo que defina la especificación de la NOM-035. El contacto de canalización ve el resultado de la Guía I y la valoración, no las respuestas (7) |
 
 Reglas:
 - Ninguna función se asigna a mano: la pantalla de usuarios solo las muestra. Para darla o quitarla se cambia el dato de origen.
@@ -123,7 +127,7 @@ V ver · C capturar · A autorizar o validar · D descargar · — sin acceso. E
 
 | Módulo | Admin. AEXIS | Consultoría | Administrador de la Empresa | RH | Configurable | Trabajador |
 |---|---|---|---|---|---|---|
-| Parámetros globales | C | V | V | V | V | — |
+| Parámetros globales y catálogos de plataforma | C | V | V | V | V | — |
 | Plantillas | C | — | — | — | — | — |
 | Clientes, líneas contratadas, asignación de consultoría | C | V | V | V | — | — |
 | Usuarios, perfiles y lista de datos sensibles | Solo recuperación del acceso (8.7) | C | C | — | — | — |
@@ -139,7 +143,10 @@ V ver · C capturar · A autorizar o validar · D descargar · — sin acceso. E
 | Permisos y vacaciones | V | C A D | C A D | C A D (paso de RH; resuelve las vencidas) | Lo habilitado | Solicita |
 | Firma electrónica | V | Envía a firma | Envía a firma | Envía a firma | Lo habilitado | Firma |
 | Axia NOMs, Axia CYA, Axia Compliance | V | C A D | C D | C D | Lo habilitado | Lo que defina su línea, sin descarga |
-| Datos sensibles | V | V | Solo si está en la lista | Solo si está en la lista | Nunca | Los suyos, sin descarga |
+| NOM-035: respuestas y ficha individual | V | V | — | — | Nunca | Los suyos, sin descarga |
+| NOM-035: resultado de la Guía I y valoración | V | V | — (solo si es contacto de canalización) | — | Nunca | Los suyos, sin descarga |
+| NOM-035: resultados agregados | V | V | V | V | Lo habilitado | — |
+| Datos sensibles (otros) | V | V | Solo si está en la lista | Solo si está en la lista | Nunca | Los suyos, sin descarga |
 | Bitácora | V | V | V | — | — | — |
 | Muro | V | Publica y modera | Publica y modera | Publica y modera | Si se le habilita | Comenta |
 | Bandeja de entrada | — | Sus pendientes | Sus pendientes | Sus pendientes | Sus pendientes | Bandeja mínima |
@@ -182,13 +189,15 @@ Mensaje al bloquear: «No puedes realizar esta acción sobre tu propio expedient
 
 **Excepciones:**
 - **Expedientes de denuncia** (37): solo AEXIS. Ni el Administrador de la Empresa ni RH los ven. Si la persona denunciada o denunciante es de AEXIS (por ejemplo, el consultor asignado), el sistema permite a Administración AEXIS reasignar el expediente a otra persona de AEXIS y retira el acceso del involucrado. Lo que la Empresa recibe de cada denuncia lo define Axia Compliance.
-- **Resultados individuales de la NOM-035** (decisión del usuario del 05/12/2026): las respuestas y fichas individuales solo las ve AEXIS; NOM035_VALORACION, AEXIS y el contacto de canalización; la Empresa (Administrador incluido) ve estados de participación y resultados por grupo, nunca respuestas. El detalle lo fija la matriz de permisos de la NOM-035.
+- **Datos individuales de la NOM-035** (50; definitiva, precisada con la especificación de la NOM-035 v1.1, sección 11): las respuestas y la ficha individual solo las ve AEXIS (Administración y Consultoría); el resultado de la Guía I y NOM035_VALORACION, AEXIS y el contacto de canalización, para canalizar. El Administrador de la Empresa, RH, la jefatura y los demás perfiles ven solo resultados agregados. No se rigen por DATOS_SENSIBLES_ACCESO. Si la Empresa designa al Administrador como contacto de canalización, los ve por esa función, con bitácora.
+- **Jefatura en la NOM-035** (48): ve los resultados de su área solo si se alcanza el mínimo de respuestas que fija Axia NOMs, y no tiene lista de quién no ha contestado (tampoco en la bandeja).
+- **Expediente de inspección de la NOM-035** (49): sin respuestas ni fichas individuales. La misma regla aplica a la exportación por cancelación (13) y al paquete pericial (14), salvo que el juicio verse sobre esos datos y la Empresa decida ofrecerlos.
 
 **Catálogo de datos sensibles.** Cada línea marca en su especificación qué campos, documentos y evidencias son sensibles. A la fecha: evidencia, SUS-1 y tipo de los eventos D1 y D5 (permisos); causa y soporte de MOD-5 y dictamen de incapacidad parcial (modificación de condiciones); video y resultados de la verificación con INE (firma); expediente clínico; respuestas, fichas individuales, Guía I y NOM035_VALORACION (NOM-035); opinión médica y datos de salud de la NOM-030.
 
 **Reglas:**
 - Para quien no tiene acceso, el dato sensible se sustituye por su texto genérico (por ejemplo, «Suspensión» y las fechas) en pantallas, reportes, exportaciones y «Descargar todos»; nunca aparece vacío sin explicación ni se filtra por un reporte general.
-- Cada consulta, descarga o exportación que incluya un dato sensible queda en la bitácora (quién, qué, cuándo, desde dónde). Esa bitácora no se puede editar ni borrar desde ninguna pantalla.
+- Cada consulta, descarga o exportación que incluya un dato sensible queda en la bitácora de accesos (quién, qué, cuándo, desde dónde). Esa bitácora es **inalterable**: nadie la edita ni la borra, ni siquiera AEXIS (51). NOM035_BITACORA_ACCESOS es la parte de la NOM-035.
 - Al sacar a un usuario de DATOS_SENSIBLES_ACCESO se cierran sus sesiones.
 
 ---
@@ -208,6 +217,7 @@ Mensaje al bloquear: «No puedes realizar esta acción sobre tu propio expedient
 
 ### 8.2 Entrada
 - Correo y contraseña. Sin segundo factor (26, decisión del usuario).
+- **Excepción, Persona Trabajadora de un cliente que solo tiene Axia NOMs** (52): entra a su portal con un código de un solo uso enviado a su correo o celular, sin contraseña (PORTAL_ACCESO_MODO = Código de un solo uso). Si el cliente contrata Axia RH, en su siguiente entrada recibe un enlace de un solo uso para crear su contraseña y desde ahí entra con contraseña; si el cliente deja Axia RH y conserva Axia NOMs, vuelve la entrada con código.
 - Si el usuario tiene más de una empresa, elige la empresa al entrar y puede cambiarla con el selector (sección 9).
 - **Contraseña olvidada** (aprobada por el usuario el 05/12/2026): el usuario pide un enlace de un solo uso a su correo registrado; nadie más interviene. Si ya no tiene acceso a ese correo, el Administrador de la Empresa o Consultoría le cambian el correo (8.3) y se envía el enlace al nuevo; para el Administrador de la Empresa rige 8.7.
 
@@ -279,6 +289,7 @@ El responsable externo de una NOM y cualquier otro externo con una función (por
 - La forma de firma la fija la especificación de firma electrónica.
 - Cada apertura y acción queda en la bitácora del documento.
 - Si la función requiere operar módulos (por ejemplo, un responsable externo que da seguimiento continuo), la línea lo indica y se le da un usuario de la Empresa con perfil configurable, sujeto a estas reglas.
+- **Excepción, datos de salud** (53): si la Empresa designa como validador de salud o contacto de canalización de la NOM-035 a una persona externa (por ejemplo, un médico), recibe un usuario temporal de solo lectura (USUARIO_TEMPORAL_NOM035), limitado a los datos de la NOM-035 de esa Empresa, con fecha de vencimiento. Al primer ingreso acepta la obligación de confidencialidad (art. 20 LFPDPPP), con fecha y hora; sin aceptarla no ve nada. Cada consulta queda en la bitácora inalterable (7).
 
 ---
 
@@ -288,12 +299,13 @@ El responsable externo de una NOM y cualquier otro externo con una función (por
 - con el alta de Axia RH, con TRAB_EMAIL; o
 - con la carga de plantilla, cuando el cliente no tiene Axia RH y una línea contratada pide que la persona participe (por ejemplo, cuestionarios de la NOM-035 o constancias). En ese caso el portal muestra solo lo de esa línea.
 
-**Invitación.** Cargar la plantilla o registrar el alta no envía invitaciones. El enlace de activación sale cuando la persona tiene algo que hacer en el portal (un documento por firmar, un cuestionario, una confirmación). Si no tiene correo, la línea define el medio alterno (por ejemplo, código de acceso de un solo uso por SMS).
+**Invitación y entrada.** Cargar la plantilla o registrar el alta no envía invitaciones. La invitación sale cuando la persona tiene algo que hacer en el portal (un documento por firmar, un cuestionario, una confirmación). Con Axia RH entra con contraseña (enlace de activación); si el cliente solo tiene Axia NOMs, con código de un solo uso a su correo o celular (8.2).
 
 **Qué ve.** Sus documentos, solicitudes, confirmaciones, «Mis registros» y su bandeja mínima (sección 17), según las líneas activas.
 
 **Consulta sin descarga** (30):
-- Los documentos no se le envían por correo. Los consulta en un visor dentro de la plataforma, sin botón de descarga ni de impresión, con marca de agua superpuesta en la pantalla: nombre de quien consulta, fecha y hora, y «Confidencial».
+- Los documentos no se le envían por correo: al correo solo llegan avisos, sin el documento ni adjuntos («Tiene un documento nuevo en su portal»). Excepciones que fijó Axia RH (corrida 3, decisión del usuario del 05/12/2026): los recibos de nómina y CFDI, que genera nómina y se envían al correo según la cláusula 8.3 del contrato; y los documentos de la baja (módulo 4), que conservan su forma de entrega porque el portal se desactiva en la fecha de la baja.
+- Los consulta en un visor dentro de la plataforma, sin botón de descarga ni de impresión, con marca de agua superpuesta en la pantalla: nombre de quien consulta, fecha y hora, y «Confidencial».
 - La marca y la leyenda son una capa de la pantalla; el PDF firmado no se modifica (su hash no cambia).
 - En un navegador no se puede impedir técnicamente una captura de pantalla ni una foto con otro teléfono: la marca de agua la desalienta y permite rastrear una filtración. En la app de la fase 2, en Android se bloquea la captura; en iOS solo se puede detectar o dificultar.
 - Aplica solo al perfil Trabajador. Los demás perfiles conservan la descarga.
@@ -316,7 +328,7 @@ LINEA_ESTADO, por empresa y línea:
 | Cancelada | Administración AEXIS, con fecha | Abre el plazo de exportación (abajo); al vencer, la línea deja de mostrarse |
 
 **Cancelación:**
-1. Durante LINEA_EXPORTACION_DIAS (15) el Administrador de la Empresa puede descargar una exportación completa de la línea: un ZIP con un PDF por documento y los paquetes probatorios, con su hash, y por documento los datos para localizarlo (folio, hash, fecha de firma, sistema de origen y custodio; art. 836-C, fr. II, LFT).
+1. Durante LINEA_EXPORTACION_DIAS (15) el Administrador de la Empresa puede descargar una exportación completa de la línea: un ZIP con un PDF por documento y los paquetes probatorios, con su hash, y por documento los datos para localizarlo (folio, hash, fecha de firma, sistema de origen y custodio; art. 836-C, fr. II, LFT). En la NOM-035, sin datos individuales (49).
 2. Al cancelar se envía al Administrador un aviso escrito (con acuse en la plataforma) que dice: (a) las personas trabajadoras dejan de tener acceso a sus documentos de esa línea en el portal y la Empresa debe ponérselos a disposición por otro medio; (b) la Empresa debe conservar y exhibir en juicio los contratos, nóminas o recibos, controles de asistencia y comprobantes de pago en los plazos del art. 804 LFT, y si no los exhibe se presumen ciertos los hechos de la demanda (art. 805).
 3. Vencido el plazo, los datos se devuelven o eliminan según el contrato de servicios de AEXIS, salvo lo que deba conservarse por ley (mecanismo de conservación, por diseñar).
 
@@ -328,7 +340,8 @@ Toda activación, suspensión, reactivación y cancelación queda en bitácora c
 
 1. El Administrador de la Empresa o Consultoría seleccionan los documentos ofrecidos en un juicio y generan el **paquete pericial**: PDF original, hash, sellos, hoja de evidencias, bitácora de firma, puesta a disposición y consultas, y versión de plantilla.
 2. Si el perito o el actuario lo piden, generan un **acceso de consulta pericial** (ACCESO_PERICIAL): nombre del perito, juicio, documentos incluidos, fecha de vencimiento y quién lo otorgó. El sistema crea un usuario temporal de solo lectura con enlace de activación al correo del perito.
-3. El acceso pericial ve solo esos documentos y su bitácora; no ve datos de otras personas ni otras pantallas; no descarga salvo el paquete pericial. Cada consulta queda en la bitácora. Al vencer se desactiva solo; quien lo otorgó puede revocarlo antes.
+3. En documentos de la NOM-035 el paquete no incluye datos individuales, salvo que el juicio verse sobre ellos y la Empresa decida ofrecerlos (49).
+4. El acceso pericial ve solo esos documentos y su bitácora; no ve datos de otras personas ni otras pantallas; no descarga salvo el paquete pericial. Cada consulta queda en la bitácora. Al vencer se desactiva solo; quien lo otorgó puede revocarlo antes.
 
 ---
 
@@ -355,7 +368,7 @@ Toda activación, suspensión, reactivación y cancelación queda en bitácora c
 ## 17. Bandeja de entrada y acciones rápidas (44)
 
 - Cada línea declara sus tipos de pendiente (por ejemplo, solicitud por autorizar, solicitud vencida, documento por firmar, vencimiento, observaciones del contador, alerta por cambio en el organigrama, documento por validar). La plataforma los reúne en una bandeja por usuario.
-- Cada usuario ve solo los pendientes que su perfil, sus funciones, sus centros y las líneas activas le permiten; nunca un pendiente sobre sí mismo; sin datos sensibles si no tiene acceso.
+- Cada usuario ve solo los pendientes que su perfil, sus funciones, sus centros y las líneas activas le permiten; nunca un pendiente sobre sí mismo; sin datos sensibles si no tiene acceso. En la NOM-035, la jefatura no recibe pendientes de quién no ha contestado (48).
 - Cada pendiente tiene tipo, empresa, persona o asunto, estado (Pendiente · En proceso · Vencido · Resuelto), fecha límite, responsable y enlace a la pantalla donde se resuelve. Cuándo llegó y cuándo se atendió quedan en la bitácora, como evidencia de diligencia.
 - Si el responsable pierde el acceso o la función, el pendiente pasa a RH como vencido para reasignarlo.
 - **Acciones rápidas** (por ejemplo, contratar, dar de baja): aparecen solo si el perfil tiene «Capturar» en ese módulo y la línea está Activa.
@@ -381,7 +394,8 @@ Toda activación, suspensión, reactivación y cancelación queda en bitácora c
 Cada registro: fecha y hora (UTC y hora local), usuario, perfil con el que actuó, empresa, IP y dispositivo, acción, objeto y resultado; en los cambios, antes y después. Nadie la edita ni la borra.
 
 Eventos mínimos de esta especificación:
-- Alta, cambio, suspensión, desactivación y reactivación de usuarios; cambios de perfil, módulos, acciones, centros y DATOS_SENSIBLES_ACCESO; envío y uso de enlaces de activación y de recuperación; entradas y salidas; cierres de sesión forzados.
+- Alta, cambio, suspensión, desactivación y reactivación de usuarios; cambios de perfil, módulos, acciones, centros y DATOS_SENSIBLES_ACCESO; envío y uso de enlaces de activación y de recuperación; entradas y salidas, incluidas las entradas con código de un solo uso; cierres de sesión forzados.
+- Usuarios temporales de la NOM-035: alta, aceptación de confidencialidad, consultas y vencimiento.
 - Cálculo y pérdida de funciones calculadas, con su dato de origen.
 - Bloqueos por la regla de lo propio (intento y bloqueo).
 - Toda acción de Administración AEXIS y de Consultoría, con su perfil.
@@ -432,9 +446,11 @@ La bitácora la ven Administración AEXIS, Consultoría y el Administrador de la
 | ACCESO_PERICIAL | Configuración de la plataforma, por acceso | Registro: perito, juicio, documentos, vencimiento, quién lo otorgó | Vencimiento obligatorio | Usuario temporal de solo lectura (14) |
 | DOC_PUESTA_DISPOSICION | Sistema, por documento | Fecha y hora, hash, fecha y hora de la confirmación | Se crea al quedar firmado | Acreditación del acceso de la Persona Trabajadora (12) |
 | DOC_EMPRESA_ESTADO | Sistema, por documento cargado en la entrevista | Cargado · Validado · Observado, con comentario, quién y fecha | Solo Consultoría valida u observa | Candado de generación de las líneas (18) |
+| PORTAL_ACCESO_MODO | Calculada, por empresa | Contraseña · Código de un solo uso | «Código de un solo uso» si la empresa tiene activa Axia NOMs y no Axia RH; «Contraseña» si tiene Axia RH | Cómo entra la Persona Trabajadora a su portal (8.2) |
+| USUARIO_TEMPORAL_NOM035 | Configuración de la plataforma, por persona externa designada en la NOM-035 | Registro: empresa, función, fecha de vencimiento, aceptación de confidencialidad con fecha y hora | Vencimiento obligatorio; sin aceptación no accede | Usuario de solo lectura limitado a los datos de la NOM-035 (11) |
 | Versión de plantilla | Sistema | Versión, vigencia, motivo, revisión de origen, quién la cargó | Solo Administración AEXIS | Cada documento guarda la suya (2.1) |
 
-Las variables nuevas se piden a Axia RH para el diccionario único (encargo del 05/12/2026 en `axia-plataforma/encargos-para-axia-rh.md`).
+Las variables de la v1.0 ya están en el diccionario único (v1.7, sección 11). PORTAL_ACCESO_MODO y USUARIO_TEMPORAL_NOM035 se piden a Axia RH por encargo del 05/12/2026.
 
 ---
 

@@ -1,6 +1,6 @@
 # AXIA PLATAFORMA — Mapa
 
-Creado el 02/12/2026 por el Cerebro de Axia RH como arranque del proyecto. **Desde esta fecha lo escribe solo el Cerebro de Axia Plataforma.** Es el documento «AXIA PLATAFORMA - Mapa»; el proyecto lo lee del repositorio (sin copia aparte). Última actualización: 05/12/2026 (corte de «Usuarios y perfiles», encargos recibidos, decisiones C1 y de pantallas, especificación de usuarios v1.0).
+Creado el 02/12/2026 por el Cerebro de Axia RH como arranque del proyecto. **Desde esta fecha lo escribe solo el Cerebro de Axia Plataforma.** Es el documento «AXIA PLATAFORMA - Mapa»; el proyecto lo lee del repositorio (sin copia aparte). Última actualización: 05/12/2026 (corte de «Usuarios y perfiles» de las 11:55, especificaciones de usuarios v1.2 y de reglas generales v1.1, encargos de Axia NOMs y corrida 3 de Axia RH).
 
 Prioridad: **A** = sin esto alguna línea no funciona o queda expuesta en una inspección o un juicio · **B** = necesario para el PMV · **C** = puede esperar.
 
@@ -11,17 +11,17 @@ Prioridad: **A** = sin esto alguna línea no funciona o queda expuesta en una in
 | Función | Qué existe | Qué falta | Prioridad |
 |---|---|---|---|
 | Firma electrónica | Especificación v1.5 con notas de Cerebro (21/11, 30/11 y 05/12/2026); corrida en el software con los módulos de Axia RH | Varios firmantes (Comisión de PTU y comisión de seguridad e higiene); prueba de integridad sin copia en poder de la Persona Trabajadora y puesta a disposición (nota del 05/12); firma de externos por enlace sin usuario; tipos de documento de la NOM-030 y la NOM-019; incorporar las notas; proveedores de correo, SMS, verificación de identidad y NOM-151; decisiones técnicas del programador | A |
-| Usuarios, perfiles y permisos | **Especificación v1.1** (05/12/2026, `especificaciones/usuarios-y-perfiles.md`); detalles del Cerebro aprobados | Axia NOMs armoniza su matriz de la NOM-035 (C2); revisión final | A |
+| Usuarios, perfiles y permisos | **Especificación v1.2** (05/12/2026, `especificaciones/usuarios-y-perfiles.md`), con el corte de las 11:55 (NOM-035, entrada con código, usuario temporal externo) | Axia NOMs armoniza su matriz de la NOM-035 (C2); revisión final | A |
 | Acceso por producto contratado | En la especificación de usuarios v1.0, sección 13 | Revisión del usuario | B |
-| Datos sensibles | Reglas comunes, catálogo por línea y excepciones (denuncias, NOM-035) en la especificación de usuarios v1.0, sección 7 | Cada línea marca sus campos sensibles en su especificación | A |
+| Datos sensibles | Reglas comunes, catálogo por línea, bitácora inalterable y excepciones (denuncias, NOM-035) en la especificación de usuarios v1.2, sección 7 | Cada línea marca sus campos sensibles en su especificación | A |
 | Acceso pericial | En la especificación de usuarios v1.0, sección 14 | Revisión del usuario | B |
 | Muro de comunicación interna | En la especificación de usuarios v1.0, sección 15 | Axia RH verifica el aviso de privacidad (fotografías) | C |
 | Bandeja de entrada y acciones rápidas | En la especificación de usuarios v1.0, sección 17 | Cada línea declara sus tipos de pendiente | B |
 | Entrevista inicial del cliente | En la especificación de usuarios v1.0, sección 18 | Preguntas y documentos de cada línea (encargo a Axia RH; Axia NOMs y Axia Compliance aportan las suyas) | B |
-| Reglas de pantalla y documentos | **Especificación v1.0** (05/12/2026, `especificaciones/reglas-de-pantallas-y-documentos.md`): reglas decididas, hoja membretada de AEXIS, semáforo y componentes comunes | Confirmar las reglas marcadas [Propuesta] (sección 8 de la especificación); cada línea asigna sus estados al semáforo y declara DOC_MEMBRETE | B |
-| Notificaciones | Cada línea describe sus avisos; insumos del corte de usuarios (registro, 7.9) | Canales, plantillas comunes, bitácora de envío, reintentos; propuestas de Axia NOMs (sección 6) | B |
+| Reglas de pantalla y documentos | **Especificación v1.1** (05/12/2026, `especificaciones/reglas-de-pantallas-y-documentos.md`): todas sus reglas decididas, incluidos semáforo, componentes comunes y membretes de AEXIS y de la Empresa | Cada línea asigna sus estados al semáforo, declara DOC_MEMBRETE y define su gráfica | B |
+| Notificaciones | Cada línea describe sus avisos; insumos del corte de usuarios (registro, 7.9); códigos de un solo uso del portal ya especificados (usuarios, 8.2) | **Especificación pendiente:** canales, plantillas de avisos («Tiene un documento nuevo en su portal», corrida 3 de Axia RH), bitácora de envío, reintentos; periodicidades por mes calendario con «vence hoy», ventanas y recordatorios por evento, avisos dentro del turno (encargos de Axia NOMs) | B |
 | Bitácora general y conservación | Bitácora de firma definida; lista de eventos del corte de usuarios (registro, 7.9); plazos en la tabla de conservación de Axia RH (5.6) | Mecanismo común de bitácora y de conservación y borrado | B |
-| Funciones comunes que proponen las líneas | Encargos de Axia NOMs (sección 6); gráfica, ruta, asistente y panel general ya en la especificación de reglas generales | Decidir si son de la plataforma: calendario común, plan anual de cumplimiento, usuario maestro de AEXIS, motor de IA con lista cerrada, captura móvil sin conexión, hoja membretada de la Empresa | B |
+| Funciones comunes que proponen las líneas | Aprobadas por el usuario al encargarlas (criterio del 05/12/2026); gráfica, ruta, asistente, panel general y membretes ya en la especificación de reglas generales | **Especificaciones pendientes:** calendario común, plan anual de cumplimiento, motor de IA con lista cerrada, captura móvil sin conexión, funciones de la comisión de seguridad e higiene | B |
 
 ---
 
@@ -85,9 +85,9 @@ Ver la sección 13 de las instrucciones del proyecto. Verificado en el corte de 
 
 **Axia NOMs** (`axia-noms/encargos-para-axia-plataforma.md`, 02/12/2026), además de los de firma (sección 4):
 - ~~Hoja membretada de AEXIS~~: atendida el 05/12/2026 (reglas generales, 1.9). Queda sin decisión la hoja membretada de la Empresa (EMPRESA_MEMBRETE).
-- Usuario maestro de AEXIS: seguimiento en tiempo real de todos los clientes, ventanas y recordatorios por evento, catálogos de plataforma con versión y vigencia, asignación de perfiles y consultores. Parte ya cubierta por las decisiones 2 y 3 de «Usuarios y perfiles».
+- ~~Usuario maestro de AEXIS~~: atendido el 05/12/2026 (usuarios, 2.1); ventanas y recordatorios por evento pasan a «Notificaciones».
 - ~~Perfiles~~ y ~~datos sensibles~~: atendidos el 05/12/2026 en la especificación de usuarios v1.0 (secciones 4 y 7).
-- Notificaciones y tareas programadas: periodicidades por mes calendario con aviso «vence hoy»; correo de dominio neutro, SMS o mensajería; códigos de un solo uso para personas trabajadoras; avisos a integrantes de comisión solo dentro de su turno (propuesta como regla general), salvo riesgo grave e inminente.
+- Notificaciones y tareas programadas: ~~códigos de un solo uso~~ atendidos el 05/12/2026 (usuarios, 8.2 y 12); lo demás (periodicidades por mes calendario con «vence hoy», correo de dominio neutro, SMS o mensajería, avisos dentro del turno salvo riesgo grave) queda para la especificación de «Notificaciones».
 - Motor de gráficas que se impriman igual que en pantalla; motor de IA con lista cerrada de numerales, revisado por AEXIS.
 - Calendario común de la familia (vistas, colores, arrastrar y soltar, conexión por fases con calendarios externos).
 - Funciones de la comisión de seguridad e higiene: perfiles INTEGRANTE_CSH y ASESOR_CSH, bandeja con guía, captura móvil sin conexión, reportes por QR, asistente con IA opcional.
@@ -111,9 +111,9 @@ Ver la sección 13 de las instrucciones del proyecto. Verificado en el corte de 
 
 ## 8. Orden de trabajo sugerido (05/12/2026)
 
-1. ~~Especificaciones de usuarios (v1.1) y de reglas generales (v1.0)~~: entregadas el 05/12/2026; quedan para la revisión final las reglas marcadas como propuesta.
+1. ~~Especificaciones de usuarios (v1.2) y de reglas generales (v1.1)~~: entregadas el 05/12/2026, todas sus reglas decididas.
 2. ~~C1 y pantallas sin nombres técnicos~~ (decididas el 05/12/2026).
 3. Firma electrónica: v1.6 con las notas de Cerebro, varios firmantes (PTU y comisión de seguridad e higiene), prueba de integridad sin copia y tipos de la NOM-030 y la NOM-019.
-4. Funciones comunes que proponen las líneas (calendario, plan anual, usuario maestro, membretes): decidir cuáles son de la plataforma.
+4. Especificaciones de las funciones comunes que pidieron las líneas (ya aprobadas): notificaciones, calendario común, plan anual, funciones de la comisión de seguridad e higiene, motor de IA.
 5. ~~Especificación de reglas generales de pantallas y documentos~~ (v1.0, 05/12/2026).
 6. Notificaciones, bitácora general y conservación.
