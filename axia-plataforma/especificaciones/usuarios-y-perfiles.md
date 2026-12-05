@@ -1,0 +1,448 @@
+# AXIA PLATAFORMA — Usuarios, perfiles y accesos — Especificación funcional para programación
+
+Versión 1.0 · 05/12/2026 · Responsable: Cerebro de Axia Plataforma
+Fuentes: «Corte - Usuarios y perfiles» (04/12/2026), registro de Axia Plataforma (secciones 4, 5, 7 y 8) y decisiones del usuario del 05/12/2026 (resultados individuales de la NOM-035; pantallas sin nombres técnicos). Los números entre paréntesis, por ejemplo (24), remiten a las decisiones del corte. Aprobaciones provisionales hasta la revisión final del usuario.
+
+Cubre: usuarios, perfiles, funciones calculadas, matriz de permisos, reglas sobre lo propio, datos sensibles, alta, cambio y baja de usuarios, varias empresas, contador y externos sin usuario, portal de la Persona Trabajadora, activación de líneas por cliente, acceso pericial, muro, bandeja de entrada y entrevista inicial.
+
+No cubre: cómo se firma (especificación de firma electrónica), el texto de las notificaciones (función «Notificaciones», por diseñar) ni lo que cada perfil ve **dentro** de un módulo de una línea (lo fija la especificación de esa línea, dentro de estas reglas).
+
+Este documento dice **qué** debe hacer el sistema. **Cómo** se implementa lo decide el programador; sus decisiones están en la sección 20.
+
+---
+
+## 0. Reglas que no tienen excepción
+
+1. **Un usuario por persona** (15). Nadie comparte usuario ni contraseña; la contraseña solo la conoce su titular. Nadie de AEXIS ni del cliente puede ver, fijar ni restablecer la contraseña de otro: solo se envían enlaces de un solo uso.
+2. **Nadie resuelve lo suyo** (13, 16, 24). Ningún usuario autoriza, valida, tramita ni firma por la Empresa un permiso, evento o documento que le concierne, ni lo que él mismo capturó.
+3. **Nadie otorga más de lo que tiene** (14).
+4. **Sin suplantación** (4). No existe un modo para entrar «como» otro usuario. Cada acción queda a nombre de quien la hizo, con su perfil.
+5. **Solo líneas activas** (32). Cada pantalla, módulo, documento, pendiente y acción rápida pertenece a una línea y solo existe para el cliente mientras esa línea está Activa (sección 13).
+6. **Datos sensibles** (sección 7). Solo los ven los usuarios de la Empresa en DATOS_SENSIBLES_ACCESO, Administración AEXIS y la Consultoría asignada, salvo las excepciones de la sección 7. Cada consulta y descarga queda en la bitácora.
+7. **Nada se borra.** Usuarios, perfiles, permisos, comentarios y documentos se desactivan u ocultan; su historial se conserva.
+8. **Todo cambio de acceso queda en la bitácora** con quién lo hizo, cuándo y el antes y el después.
+9. **Pantallas sin nombres técnicos** (regla de todo el sistema, 05/12/2026): las pantallas del cliente y del portal no muestran nombres de variables, claves internas ni números de sección.
+
+---
+
+## 1. Conceptos
+
+| Concepto | Qué es |
+|---|---|
+| Usuario | Una persona con credenciales propias (correo y contraseña). Puede tener acceso a una o varias empresas |
+| Acceso por empresa (USUARIO_EMPRESAS) | Por cada empresa del usuario: perfil, módulos y acciones (si es configurable), centros (USUARIO_CENTROS) y estado (USUARIO_ESTADO) |
+| Perfil | Conjunto fijo de permisos que se asigna a mano: Administración AEXIS, Consultoría AEXIS, Administrador de la Empresa, Recursos Humanos, perfil configurable, Trabajador |
+| Función calculada | Permiso adicional que el sistema da y quita solo, según un dato del organigrama, una designación o un acta (sección 4). Se suma a cualquier perfil |
+| Contacto externo sin usuario | Persona que actúa solo por correo o por enlace: el contador (sección 10) y los externos con función (sección 11) |
+| Acceso temporal | Usuario de solo lectura con vencimiento: el acceso pericial (sección 14) |
+| Usuario ligado a su alta | Usuario de la Empresa que es o será Persona Trabajadora de esa Empresa; se identifica por USUARIO_CURP (16, 24) |
+
+---
+
+## 2. Niveles y perfiles
+
+| Nivel | Perfil | Quién lo crea | Cuántos |
+|---|---|---|---|
+| 0 | Administración AEXIS | AEXIS | Los que AEXIS decida |
+| 1 | Consultoría AEXIS | Administración AEXIS, asignándolo a uno o varios clientes | Uno o varios por cliente |
+| 2 | Administrador de la Empresa | Administración AEXIS, al dar de alta al cliente | **Uno** por empresa (12) |
+| 2 | Recursos Humanos | Administrador de la Empresa o Consultoría | Sin límite |
+| 2 | Perfil configurable | Administrador de la Empresa o Consultoría | Sin límite |
+| 2 | Trabajador | El sistema, con el alta o con la carga de plantilla (25, 39) | Uno por Persona Trabajadora |
+
+El nivel dice quién administra a quién: el nivel 0 crea al 1 y al Administrador de la Empresa; el nivel 1 y el Administrador crean a los demás del nivel 2.
+
+### 2.1 Administración AEXIS (2, 3, 5, 32 a 34)
+- Parámetros globales (tablas con vigencia y aprobación humana) y plantillas de las líneas.
+- Alta de clientes; activación, suspensión, reactivación y cancelación de líneas por cliente (sección 13).
+- Asignación y retiro de Consultoría por cliente.
+- Recuperación del acceso del Administrador de la Empresa (8.7).
+- Ve los datos de los clientes, incluidos los sensibles, con los candados de Consultoría (2.2).
+- No captura ni edita documentos de los clientes; no firma por la Empresa.
+
+**Plantillas** (3). Solo Administración AEXIS carga y edita las plantillas de las líneas. Cada cambio crea una versión nueva con fecha de inicio de vigencia, motivo, revisión de la línea de origen y usuario que la cargó; la anterior se conserva. Cada documento generado guarda la versión de plantilla con la que se generó; para usar la nueva se regenera; los firmados no cambian. El contenido lo decide la línea; Consultoría y la Empresa no editan plantillas, salvo los ajustes que cada línea permita dentro de su documento.
+
+### 2.2 Consultoría AEXIS (4)
+- Ve todos los módulos, documentos y datos de sus clientes asignados, incluidos los sensibles, y tiene las facultades del Administrador de la Empresa.
+- Candados: (a) la Empresa la autoriza en el contrato de servicios con AEXIS (requisito comercial previo a la asignación; el sistema no lo verifica); (b) actúa siempre con su usuario; (c) no firma por la Empresa; (d) al terminar su asignación pierde el acceso a ese cliente y se cierran sus sesiones en él.
+- Resuelve lo que concierne al Administrador de la Empresa (12, 24).
+
+### 2.3 Administrador de la Empresa (12, 20, 22)
+- Todo lo de Recursos Humanos, más: alta, cambio y baja de usuarios de su empresa; armado de perfiles configurables; integración de DATOS_SENSIBLES_ACCESO; edición de la configuración de la empresa.
+- Excepción: no ve los expedientes de denuncia (sección 7).
+- Es el primer usuario del cliente: su primer acceso abre la entrevista inicial (sección 18).
+
+### 2.4 Recursos Humanos (10, 13, 22)
+- Plantilla fija: opera los módulos de las líneas contratadas según la matriz (sección 5) y edita el organigrama.
+- No gestiona usuarios ni perfiles; ve la configuración de la empresa sin editarla.
+- Ve datos sensibles solo si está en DATOS_SENSIBLES_ACCESO.
+
+### 2.5 Perfil configurable (9, 14, 23)
+- Se arma por módulo y por acción: Ver · Capturar · Autorizar o validar · Descargar.
+- Solo ofrece módulos de líneas activas. Si una línea se suspende o cancela, esos permisos quedan inactivos, sin borrarse, y vuelven si la línea se reactiva.
+- **Nunca** da acceso a datos sensibles (aunque la persona esté en DATOS_SENSIBLES_ACCESO por otro perfil, ese acceso no se hereda al configurable).
+- Quien lo arma solo puede otorgar módulos y acciones que él mismo tiene.
+- Se puede limitar a uno o varios centros del catálogo (USUARIO_CENTROS). Ve las personas cuyo centro de adscripción vigente, según PERSONA_CENTRO_HISTORIAL, es uno de sus centros, y los registros propios de esos centros. La reasignación temporal no cambia el centro. Sin centros asignados, ve todos.
+- Ejemplos de uso: auxiliar de RH, responsable de NOMs, capacitación.
+
+### 2.6 Trabajador (7, 30, 31)
+- Portal de la Persona Trabajadora: solicita, firma, confirma y consulta lo suyo, sin descarga (sección 12).
+
+---
+
+## 3. Firma por la Empresa (11)
+
+Solo firman por la Empresa el representante legal y los firmantes designados de RH, como funciones calculadas (sección 4) y según la especificación de firma electrónica. Ningún perfil (Administración AEXIS, Consultoría, Administrador de la Empresa, RH, configurable) da por sí mismo facultad de firmar por la Empresa.
+
+---
+
+## 4. Funciones calculadas (6, 46)
+
+| Función | De dónde sale | Se quita cuando | Qué habilita |
+|---|---|---|---|
+| Jefatura | PERSONA_JEFATURA del puesto que ocupa la persona (organigrama) | Cambia el organigrama o el puesto de la persona, o causa baja | Autorizar permisos y vacaciones de su equipo y confirmar tiempo extra. Ve solo la solicitud, las fechas y el saldo de vacaciones; nunca salario, contrato, expediente ni datos sensibles (46) |
+| Dirección del área | DIRECTOR_AREA | Igual | Último paso de la cadena de autorización, si existe |
+| Representante legal | Registro del representante en la configuración de la empresa (con su certificado) | Se da de baja el representante o su certificado vence o se revoca (para firmar) | Firmar con e.firma lo que le corresponde y las designaciones |
+| Firmante de RH | FIRMANTES_EMPRESA (designación firmada) | Revocación, baja, cambio a puesto que no sea de confianza o fecha de fin | Firmar los documentos de tipo «RH designado» |
+| Integrante de comisión mixta | Acta de integración o de sustitución de la comisión | Acta de sustitución, baja o fin del cargo | Firmar las actas y consultar el expediente de su comisión |
+| Responsable de NOM y figuras de cada NOM | Designación o configuración de Axia NOMs (por ejemplo, contacto de canalización, responsable de acción) | Lo que fije Axia NOMs para cada figura, y siempre la baja | Lo que defina la especificación de la NOM |
+
+Reglas:
+- Ninguna función se asigna a mano: la pantalla de usuarios solo las muestra. Para darla o quitarla se cambia el dato de origen.
+- Una función requiere un usuario. Si la persona es Persona Trabajadora, la función se suma a su usuario Trabajador sin crear otro.
+- El cálculo es inmediato: al cambiar el dato de origen, el sistema recalcula las funciones y los pendientes de la bandeja (sección 17).
+- Los pendientes de una función que se pierde pasan a RH como vencidos para reasignarlos (28).
+
+---
+
+## 5. Matriz de permisos por módulo
+
+V ver · C capturar · A autorizar o validar · D descargar · — sin acceso. El permiso se da por módulo y acción y lo heredan todas las pantallas del módulo (21); las excepciones por pantalla o campo (campos sensibles, pasos de autorización) las fija la especificación de cada línea. Cada fila solo existe si su línea está Activa. En todas rige la regla 0.2.
+
+| Módulo | Admin. AEXIS | Consultoría | Administrador de la Empresa | RH | Configurable | Trabajador |
+|---|---|---|---|---|---|---|
+| Parámetros globales | C | V | V | V | V | — |
+| Plantillas | C | — | — | — | — | — |
+| Clientes, líneas contratadas, asignación de consultoría | C | V | V | V | — | — |
+| Usuarios, perfiles y lista de datos sensibles | Solo recuperación del acceso (8.7) | C | C | — | — | — |
+| Configuración de la empresa | V | C | C | V | Lo habilitado, solo V | — |
+| Organigrama | V | C | C | C | Lo habilitado | — |
+| Contratación | V | C A D | C D | C D | Lo habilitado | Firma y consulta lo suyo |
+| RIT y acta de la CMRIT | V | C D | C D | C D (solo los ajustes que permite la línea) | Lo habilitado | Consulta |
+| PTU | V | C D | C D | C D | Lo habilitado | Consulta lo suyo |
+| Terminación | V | C A D (visto bueno, rescisiones) | C D | C D | Lo habilitado | Consulta lo suyo |
+| Modificación de condiciones | V | C A D | C D | C D | Lo habilitado | Confirma su actualización anual |
+| Validación de pagos y Fonacot | V | C D | C D | C D | Lo habilitado | — |
+| Análisis de jornada | V | C D | C D | C D | Lo habilitado | «Mis registros» |
+| Permisos y vacaciones | V | C A D | C A D | C A D (paso de RH; resuelve las vencidas) | Lo habilitado | Solicita |
+| Firma electrónica | V | Envía a firma | Envía a firma | Envía a firma | Lo habilitado | Firma |
+| Axia NOMs, Axia CYA, Axia Compliance | V | C A D | C D | C D | Lo habilitado | Lo que defina su línea, sin descarga |
+| Datos sensibles | V | V | Solo si está en la lista | Solo si está en la lista | Nunca | Los suyos, sin descarga |
+| Bitácora | V | V | V | — | — | — |
+| Muro | V | Publica y modera | Publica y modera | Publica y modera | Si se le habilita | Comenta |
+| Bandeja de entrada | — | Sus pendientes | Sus pendientes | Sus pendientes | Sus pendientes | Bandeja mínima |
+| Entrevista inicial | V | C y valida documentos | C | C (sus secciones) | — | — |
+
+**Configuración de la empresa y organigrama** (22):
+- La configuración de la empresa la editan el Administrador y Consultoría; RH la ve.
+- El organigrama lo editan el Administrador, RH y Consultoría. Nadie edita el puesto que ocupa ni la línea de jefatura que lo involucra (regla 0.2; lo hacen el Administrador o Consultoría; si es el Administrador, solo Consultoría).
+- Cada cambio del organigrama crea versión y queda en bitácora. Un cambio en un atributo legal del puesto (clasificación, puesto de dirección o especializado, trabajo material, periodicidad de pago, salario base, nivel de acceso a la información, jornada) genera una alerta a Consultoría. Los documentos ya generados no cambian; las condiciones de las personas en funciones se modifican por el módulo de modificación de condiciones.
+
+---
+
+## 6. Reglas sobre lo propio (13, 16, 17, 24)
+
+**Identificación.** Todo usuario de la Empresa que es o será Persona Trabajadora de esa Empresa tiene USUARIO_CURP. Si su alta existe, se precarga de TRAB_CURP y el usuario queda ligado a esa alta; si no existe, se captura y el sistema la liga en cuanto se registre un alta con esa CURP.
+
+**Bloqueos.** El sistema impide que un usuario, en cualquier perfil:
+
+| Acción | Sobre | Quién la hace en su lugar |
+|---|---|---|
+| Capturar o generar un alta o el paquete de contratación | La persona con su CURP, aunque el alta aún no exista | Consultoría o el Administrador; si el interesado es el Administrador, solo Consultoría |
+| Capturar o generar un evento de modificación de condiciones | Su propia persona | Igual |
+| Editar el puesto o la línea de jefatura | El puesto que ocupa o uno que tenga su puesto en su línea de jefatura | Igual |
+| Autorizar, validar o resolver un permiso, vacaciones, terminación u otro evento | Su propia persona | El siguiente paso de la cadena o RH; si es RH, el Administrador o Consultoría |
+| Validar o autorizar | Lo que él mismo capturó | Otro usuario con permiso de autorizar |
+| Firmar por la Empresa | Un documento en el que él es la Persona Trabajadora | Otro firmante o el representante (especificación de firma) |
+
+Mensaje al bloquear: «No puedes realizar esta acción sobre tu propio expediente. La resuelve [quién]». La bandeja (sección 17) nunca le muestra un pendiente sobre sí mismo.
+
+**Varios perfiles para una persona** (17): permitidos en la misma empresa; recibe la suma de permisos, con la regla de que nadie valida lo que él mismo capturó.
+
+---
+
+## 7. Datos sensibles
+
+**Quién los ve:**
+- Usuarios de la Empresa incluidos en DATOS_SENSIBLES_ACCESO, que integra el Administrador de la Empresa (o Consultoría). Solo pueden estar el Administrador y usuarios de RH; el perfil configurable nunca.
+- Administración AEXIS y la Consultoría asignada al cliente, por su perfil (2, 4).
+- La Persona Trabajadora, los suyos, en su portal y sin descarga.
+
+**Excepciones:**
+- **Expedientes de denuncia** (37): solo AEXIS. Ni el Administrador de la Empresa ni RH los ven. Si la persona denunciada o denunciante es de AEXIS (por ejemplo, el consultor asignado), el sistema permite a Administración AEXIS reasignar el expediente a otra persona de AEXIS y retira el acceso del involucrado. Lo que la Empresa recibe de cada denuncia lo define Axia Compliance.
+- **Resultados individuales de la NOM-035** (decisión del usuario del 05/12/2026): las respuestas y fichas individuales solo las ve AEXIS; NOM035_VALORACION, AEXIS y el contacto de canalización; la Empresa (Administrador incluido) ve estados de participación y resultados por grupo, nunca respuestas. El detalle lo fija la matriz de permisos de la NOM-035.
+
+**Catálogo de datos sensibles.** Cada línea marca en su especificación qué campos, documentos y evidencias son sensibles. A la fecha: evidencia, SUS-1 y tipo de los eventos D1 y D5 (permisos); causa y soporte de MOD-5 y dictamen de incapacidad parcial (modificación de condiciones); video y resultados de la verificación con INE (firma); expediente clínico; respuestas, fichas individuales, Guía I y NOM035_VALORACION (NOM-035); opinión médica y datos de salud de la NOM-030.
+
+**Reglas:**
+- Para quien no tiene acceso, el dato sensible se sustituye por su texto genérico (por ejemplo, «Suspensión» y las fechas) en pantallas, reportes, exportaciones y «Descargar todos»; nunca aparece vacío sin explicación ni se filtra por un reporte general.
+- Cada consulta, descarga o exportación que incluya un dato sensible queda en la bitácora (quién, qué, cuándo, desde dónde). Esa bitácora no se puede editar ni borrar desde ninguna pantalla.
+- Al sacar a un usuario de DATOS_SENSIBLES_ACCESO se cierran sus sesiones.
+
+---
+
+## 8. Alta, activación, cambio y baja de usuarios
+
+### 8.1 Alta (25)
+1. Quien crea: Administración AEXIS (solo Administrador de la Empresa y Consultoría); el Administrador de la Empresa o Consultoría (los demás de la Empresa).
+2. **¿Es o será Persona Trabajadora de esta Empresa?** (sin valor por omisión).
+   - Sí, con alta: se elige la persona y se precargan nombre, TRAB_EMAIL, TRAB_TELEFONO y TRAB_CURP (USUARIO_CURP).
+   - Sí, sin alta todavía: se capturan nombre, correo, celular y USUARIO_CURP (obligatoria; 18 caracteres con dígito verificador).
+   - No: se capturan nombre, correo y celular.
+3. Perfil. Con perfil configurable: módulos, acciones y, si aplica, centros.
+4. Si el correo ya pertenece a un usuario de la plataforma (otra empresa), no se crea otro: se agrega esta empresa a su acceso (sección 9) y se le avisa.
+5. El sistema envía un enlace de activación de un solo uso al correo. El usuario crea su contraseña. Mientras no lo use, USUARIO_ESTADO = Pendiente de activación; el enlace vence (plazo en la sección 20) y se puede reenviar.
+6. El portal del Trabajador no se da de alta aquí: se crea solo (sección 12).
+
+### 8.2 Entrada
+- Correo y contraseña. Sin segundo factor (26, decisión del usuario).
+- Si el usuario tiene más de una empresa, elige la empresa al entrar y puede cambiarla con el selector (sección 9).
+- **Contraseña olvidada** (propuesta de Cerebro; no la decidió el corte): el usuario pide un enlace de un solo uso a su correo registrado; nadie más interviene. Si ya no tiene acceso a ese correo, el Administrador de la Empresa o Consultoría le cambian el correo (8.3) y se envía el enlace al nuevo; para el Administrador de la Empresa rige 8.7.
+
+### 8.3 Cambio (27)
+- El perfil, los módulos, las acciones, los centros y el correo los cambian el Administrador o Consultoría.
+- Surte efecto de inmediato. Si reduce permisos o cambia el correo, se cierran las sesiones abiertas del usuario.
+- El usuario ligado a su alta no cambia sus datos de contacto aquí: se cambian en su expediente (TRAB_EMAIL, TRAB_TELEFONO) y el usuario los toma de ahí. El cambio de correo o teléfono que use la firma electrónica sigue la especificación de firma (verificación presencial).
+
+### 8.4 Cambio de puesto del usuario ligado a su alta (27)
+Al quedar vigente un evento de modificación de condiciones que cambia su puesto:
+1. Sus funciones calculadas se recalculan.
+2. Su perfil en esa empresa pasa a USUARIO_ESTADO = Suspendido (conserva el portal de Trabajador y las funciones calculadas).
+3. El Administrador y Consultoría reciben el pendiente «Confirmar perfil de [nombre] por cambio de puesto», con dos acciones: conservar (vuelve a Activo) o cambiar o desactivar.
+
+### 8.5 Baja (28, 29)
+- **Ligado a su alta:** en la fecha de efectos de la baja (BAJA_FECHA) el sistema, sin intervención: desactiva el usuario en esa empresa, cierra sus sesiones, revoca funciones y designaciones (incluida la de firmante de RH), retira su portal y pasa sus pendientes a RH como vencidos para reasignarlos.
+- **No ligado:** lo desactivan el Administrador o Consultoría cuando deja de colaborar.
+- **Consultoría:** al retirarla Administración AEXIS de un cliente.
+- Ningún usuario se borra: USUARIO_ESTADO = Desactivado; conserva su nombre y su historial.
+
+### 8.6 Reingreso (42)
+Si la persona vuelve a trabajar en la Empresa (alta nueva con la misma CURP), su portal se reactiva y muestra solo los documentos de la nueva relación. Los de la relación anterior los siguen viendo los usuarios internos. Un perfil interno que tenía no se reactiva solo: se da de alta de nuevo.
+
+### 8.7 Recuperación del acceso del Administrador de la Empresa (5)
+AEXIS restablece el acceso, nunca la contraseña.
+- **Sigue en la Empresa:** Administración AEXIS activa la recuperación; el sistema envía un enlace de un solo uso a su correo y celular registrados; el Administrador crea su contraseña; se cierran todas sus sesiones.
+- **Ya no está o perdió su correo:** el representante legal lo solicita por escrito firmado con su e.firma (la plataforma valida el certificado). Administración AEXIS desactiva al anterior y da de alta al nuevo con enlace de un solo uso. Los usuarios y permisos que otorgó el anterior siguen vigentes; el nuevo recibe el pendiente «Revisar usuarios y permisos vigentes».
+- En ambos casos: bitácora de quién lo pidió, quién de AEXIS lo ejecutó y cuándo, y aviso al representante legal.
+
+### 8.8 Estados del usuario por empresa (USUARIO_ESTADO)
+
+| Estado | Significa | Pasa a |
+|---|---|---|
+| Pendiente de activación | Alta hecha; no ha usado el enlace | Activo · Desactivado |
+| Activo | Opera según su perfil | Suspendido · Desactivado |
+| Suspendido | Cambio de puesto por confirmar (8.4) | Activo · Desactivado |
+| Desactivado | Baja o retiro; no entra a esa empresa | Activo solo por alta nueva (reingreso o reactivación por el Administrador o Consultoría, con bitácora) |
+
+---
+
+## 9. Una persona en varias empresas (38)
+
+- Un solo usuario (mismo correo y contraseña) con selector de empresa. Los permisos se dan por empresa (USUARIO_EMPRESAS): alguien puede ser RH en una empresa y solo Trabajador en otra.
+- Cada pantalla muestra solo los datos de la empresa seleccionada; nada se cruza entre empresas, ni en búsquedas, reportes o bandeja (la bandeja indica a qué empresa pertenece cada pendiente).
+- Las reglas sobre lo propio se aplican en cada empresa con la CURP de la persona.
+- La baja en una empresa solo desactiva el acceso a esa empresa.
+- Consultoría ve en el selector solo los clientes que tiene asignados.
+
+---
+
+## 10. Contador (8, 19)
+
+Contacto externo sin usuario. Datos en la configuración de la empresa: CONTADOR_NOMBRE y CONTADOR_CORREO (obligatorios si alguna línea contratada pide validación del contador).
+
+1. **Confirmación del correo.** Al capturar o cambiar CONTADOR_CORREO, el sistema envía un correo de confirmación. Mientras no confirme (CONTADOR_CORREO_CONFIRMADO = No), no se le envía ningún cálculo y RH ve la alerta «Correo del contador sin confirmar».
+2. **Correo de aprobación.** Lleva toda la información que necesita para aprobar u observar sin entrar a la plataforma (el riesgo de enviar salarios por correo se explicó; el usuario lo mantiene), con el folio y la fecha de generación de la versión del cálculo, y dos botones: «Aprobar» y «Hacer observaciones».
+3. «Aprobar» marca la validación de esa versión (por ejemplo, PTU_CALCULO_VALIDADO o AGUINALDO_VALIDADO). «Hacer observaciones» abre un formulario de texto sin usuario; las observaciones llegan a RH y a Consultoría como pendiente.
+4. La aprobación vale solo para esa versión. Si el cálculo cambia, los botones del correo anterior dejan de funcionar y se envía uno nuevo. Al cambiar CONTADOR_CORREO, los botones pendientes del anterior dejan de funcionar.
+5. Bitácora: correo, fecha y hora, versión y acción (aprobada u observada), con el texto de la observación.
+6. Qué pasa si no responde lo decide cada línea.
+7. Alertas de IMSS y nómina: solo por correo.
+
+---
+
+## 11. Externos con función (40)
+
+El responsable externo de una NOM y cualquier otro externo con una función (por ejemplo, el representante del externo en NOM030-D3) no tienen usuario:
+- Reciben por correo un enlace de un solo uso, ligado a su correo y al documento, con vencimiento, para consultar y firmar su designación.
+- La forma de firma la fija la especificación de firma electrónica.
+- Cada apertura y acción queda en la bitácora del documento.
+- Si la función requiere operar módulos (por ejemplo, un responsable externo que da seguimiento continuo), la línea lo indica y se le da un usuario de la Empresa con perfil configurable, sujeto a estas reglas.
+
+---
+
+## 12. Portal de la Persona Trabajadora (25, 30, 31, 39, 42)
+
+**Creación.** El usuario Trabajador se crea solo:
+- con el alta de Axia RH, con TRAB_EMAIL; o
+- con la carga de plantilla, cuando el cliente no tiene Axia RH y una línea contratada pide que la persona participe (por ejemplo, cuestionarios de la NOM-035 o constancias). En ese caso el portal muestra solo lo de esa línea.
+
+**Invitación.** Cargar la plantilla o registrar el alta no envía invitaciones. El enlace de activación sale cuando la persona tiene algo que hacer en el portal (un documento por firmar, un cuestionario, una confirmación). Si no tiene correo, la línea define el medio alterno (por ejemplo, código de acceso de un solo uso por SMS).
+
+**Qué ve.** Sus documentos, solicitudes, confirmaciones, «Mis registros» y su bandeja mínima (sección 17), según las líneas activas.
+
+**Consulta sin descarga** (30):
+- Los documentos no se le envían por correo. Los consulta en un visor dentro de la plataforma, sin botón de descarga ni de impresión, con marca de agua superpuesta en la pantalla: nombre de quien consulta, fecha y hora, y «Confidencial».
+- La marca y la leyenda son una capa de la pantalla; el PDF firmado no se modifica (su hash no cambia).
+- En un navegador no se puede impedir técnicamente una captura de pantalla ni una foto con otro teléfono: la marca de agua la desalienta y permite rastrear una filtración. En la app de la fase 2, en Android se bloquea la captura; en iOS solo se puede detectar o dificultar.
+- Aplica solo al perfil Trabajador. Los demás perfiles conservan la descarga.
+
+**Puesta a disposición** (31). Al quedar firmado cada documento, el sistema registra DOC_PUESTA_DISPOSICION (documento, fecha y hora, hash) y la persona ve en su bandeja «Confirma que tienes acceso a este documento». Al pulsar «Tengo acceso a este documento en mi portal» se guarda la fecha y hora de la confirmación. Cada consulta posterior queda en la bitácora. Si no confirma, el documento sigue disponible y RH ve el pendiente sin confirmar.
+
+**Baja.** En la fecha de efectos de la baja deja de tener acceso (29). Reingreso: sección 8.6.
+
+---
+
+## 13. Líneas por cliente (32 a 35)
+
+LINEA_ESTADO, por empresa y línea:
+
+| Estado | Quién lo pone | Efectos |
+|---|---|---|
+| Activa | Administración AEXIS, con fecha de inicio | Aparecen los módulos, documentos, pendientes y acciones rápidas de la línea; los datos que ya existen se usan sin recaptura; el perfil configurable puede habilitar sus módulos |
+| Suspendida | Administración AEXIS (por ejemplo, por falta de pago), con motivo | Solo consulta: no se generan documentos nuevos ni se envían a firma; los procesos de firma ya enviados concluyen. Los usuarios internos ven y descargan lo existente; el portal sigue mostrando sus documentos. Las alertas de la línea se detienen; el Administrador y Consultoría reciben el aviso «La línea [nombre] está suspendida; no se están emitiendo sus alertas», que se mantiene visible mientras dure |
+| Activa (reactivada) | Administración AEXIS | Todo vuelve sin pérdida de datos; las alertas se recalculan a la fecha |
+| Cancelada | Administración AEXIS, con fecha | Abre el plazo de exportación (abajo); al vencer, la línea deja de mostrarse |
+
+**Cancelación:**
+1. Durante LINEA_EXPORTACION_DIAS (15) el Administrador de la Empresa puede descargar una exportación completa de la línea: un ZIP con un PDF por documento y los paquetes probatorios, con su hash, y por documento los datos para localizarlo (folio, hash, fecha de firma, sistema de origen y custodio; art. 836-C, fr. II, LFT).
+2. Al cancelar se envía al Administrador un aviso escrito (con acuse en la plataforma) que dice: (a) las personas trabajadoras dejan de tener acceso a sus documentos de esa línea en el portal y la Empresa debe ponérselos a disposición por otro medio; (b) la Empresa debe conservar y exhibir en juicio los contratos, nóminas o recibos, controles de asistencia y comprobantes de pago en los plazos del art. 804 LFT, y si no los exhibe se presumen ciertos los hechos de la demanda (art. 805).
+3. Vencido el plazo, los datos se devuelven o eliminan según el contrato de servicios de AEXIS, salvo lo que deba conservarse por ley (mecanismo de conservación, por diseñar).
+
+Toda activación, suspensión, reactivación y cancelación queda en bitácora con quién, cuándo y motivo.
+
+---
+
+## 14. Acceso pericial (36)
+
+1. El Administrador de la Empresa o Consultoría seleccionan los documentos ofrecidos en un juicio y generan el **paquete pericial**: PDF original, hash, sellos, hoja de evidencias, bitácora de firma, puesta a disposición y consultas, y versión de plantilla.
+2. Si el perito o el actuario lo piden, generan un **acceso de consulta pericial** (ACCESO_PERICIAL): nombre del perito, juicio, documentos incluidos, fecha de vencimiento y quién lo otorgó. El sistema crea un usuario temporal de solo lectura con enlace de activación al correo del perito.
+3. El acceso pericial ve solo esos documentos y su bitácora; no ve datos de otras personas ni otras pantallas; no descarga salvo el paquete pericial. Cada consulta queda en la bitácora. Al vencer se desactiva solo; quien lo otorgó puede revocarlo antes.
+
+---
+
+## 15. Muro de comunicación interna (43)
+
+- Un muro por empresa; es de la plataforma, no de una línea. En un grupo con varias empresas, cada empresa tiene el suyo.
+- Publican y moderan RH, el Administrador, Consultoría y el perfil configurable al que se le habilite. La publicación puede ser para toda la Empresa o para uno o varios centros. Las personas trabajadoras comentan; no publican.
+- Sin protocolo: no hay comunicados con acuse. El muro no sustituye las notificaciones con efectos legales, que se dan en los módulos de cada línea; la pantalla de publicar lo recuerda.
+- Comentarios con nombre visible. Quien modera puede ocultarlos; no se borran y quedan en bitácora.
+- Cada publicación con fotografía tiene el botón «Pedir que se retire una foto en la que aparezco» (art. 26 LFPDPPP); la solicitud llega a RH como pendiente y RH oculta la foto. Sin casillas ni consentimientos adicionales (el aviso de privacidad del primer ingreso cubre las fotografías, según el usuario; Axia RH lo verifica).
+
+---
+
+## 16. Pantalla de usuarios
+
+**Lista:** nombre, correo, perfil, funciones calculadas (solo lectura), centros, estado, último acceso, si está en DATOS_SENSIBLES_ACCESO. Filtros por perfil, estado y centro.
+
+**Acciones:** dar de alta, cambiar, desactivar, reenviar enlace de activación, ver historial (bitácora del usuario). La acción «agregar a datos sensibles» solo aparece para el Administrador y usuarios de RH.
+
+**Perfil configurable:** pantalla de módulos de las líneas activas con cuatro casillas (Ver · Capturar · Autorizar o validar · Descargar) y selección de centros. Las casillas que quien configura no tiene aparecen deshabilitadas.
+
+---
+
+## 17. Bandeja de entrada y acciones rápidas (44)
+
+- Cada línea declara sus tipos de pendiente (por ejemplo, solicitud por autorizar, solicitud vencida, documento por firmar, vencimiento, observaciones del contador, alerta por cambio en el organigrama, documento por validar). La plataforma los reúne en una bandeja por usuario.
+- Cada usuario ve solo los pendientes que su perfil, sus funciones, sus centros y las líneas activas le permiten; nunca un pendiente sobre sí mismo; sin datos sensibles si no tiene acceso.
+- Cada pendiente tiene tipo, empresa, persona o asunto, estado (Pendiente · En proceso · Vencido · Resuelto), fecha límite, responsable y enlace a la pantalla donde se resuelve. Cuándo llegó y cuándo se atendió quedan en la bitácora, como evidencia de diligencia.
+- Si el responsable pierde el acceso o la función, el pendiente pasa a RH como vencido para reasignarlo.
+- **Acciones rápidas** (por ejemplo, contratar, dar de baja): aparecen solo si el perfil tiene «Capturar» en ese módulo y la línea está Activa.
+- **Bandeja mínima de la Persona Trabajadora:** documentos por firmar, lo que debe confirmar (incluida la puesta a disposición) y respuestas a sus solicitudes.
+
+---
+
+## 18. Entrevista inicial del cliente (45)
+
+1. Es el primer acceso del Administrador de la Empresa. No es un diagnóstico de cumplimiento: son preguntas amigables para conocer a la Empresa (jornada, puestos, si tiene tabulador, etc.).
+2. Solo pregunta lo que piden las líneas contratadas y lo que el sistema no sabe. Guarda el avance y se puede retomar.
+3. Cada sección la responde quien tiene permiso: la configuración de la empresa, el Administrador o Consultoría; el organigrama y la plantilla, el Administrador, RH o Consultoría.
+4. **Plantilla de trabajadores:** se carga con el mismo mecanismo que ya existe en Axia NOMs (nómina, cédula del SUA o formato propio) y llena las mismas tablas. No envía invitaciones al portal.
+5. **Documentos:** el cliente sube los documentos completos (constancia de situación fiscal, constancia REPSE, poder del representante, etc.). Lo que el sistema extrae de cada uno aparece precargado y el cliente lo confirma; queda en bitácora quién confirmó y cuándo.
+6. **Validación** (DOC_EMPRESA_ESTADO): cada documento pasa de Cargado a Validado u Observado por Consultoría, con nombre y fecha. Cada documento por validar es un pendiente de Consultoría con fecha límite. El cliente ve «En validación», «Validado» u «Observado» con el comentario; un documento observado regresa al cliente para corregirlo o sustituirlo.
+7. **Candado:** una línea no genera documentos hasta que la información obligatoria que necesita está confirmada por el cliente y validada por Consultoría. La pantalla de generación dice qué falta y lleva a la sección de la entrevista correspondiente.
+8. Las preguntas de cada sección las aporta cada línea; los nombres y validaciones de los datos son los del diccionario único.
+
+---
+
+## 19. Bitácora
+
+Cada registro: fecha y hora (UTC y hora local), usuario, perfil con el que actuó, empresa, IP y dispositivo, acción, objeto y resultado; en los cambios, antes y después. Nadie la edita ni la borra.
+
+Eventos mínimos de esta especificación:
+- Alta, cambio, suspensión, desactivación y reactivación de usuarios; cambios de perfil, módulos, acciones, centros y DATOS_SENSIBLES_ACCESO; envío y uso de enlaces de activación y de recuperación; entradas y salidas; cierres de sesión forzados.
+- Cálculo y pérdida de funciones calculadas, con su dato de origen.
+- Bloqueos por la regla de lo propio (intento y bloqueo).
+- Toda acción de Administración AEXIS y de Consultoría, con su perfil.
+- Carga y versiones de plantillas.
+- Consultas, descargas y exportaciones con datos sensibles.
+- Confirmación del correo del contador, aprobaciones y observaciones.
+- Enlaces a externos: envío, apertura y acción.
+- Puesta a disposición, confirmación y cada consulta de un documento por la Persona Trabajadora.
+- Cambios de estado de las líneas y exportaciones por cancelación.
+- Accesos periciales: otorgamiento, consultas, revocación y vencimiento.
+- Cambios de la configuración de la empresa y del organigrama, con versión.
+- Muro: publicaciones, comentarios ocultos y fotos retiradas.
+- Bandeja: llegada, reasignación y atención de cada pendiente.
+- Entrevista inicial: confirmaciones del cliente y validaciones u observaciones de Consultoría.
+
+La bitácora la ven Administración AEXIS, Consultoría y el Administrador de la Empresa (sección 5); cada uno solo de las empresas a las que tiene acceso.
+
+---
+
+## 20. Decisiones técnicas del programador
+
+1. Almacenamiento de contraseñas (nunca recuperables), política mínima de contraseñas, bloqueo por intentos fallidos y vigencia de los enlaces de activación y recuperación (propuesta: 72 horas para activación y 1 hora para recuperación).
+2. Duración y cierre de sesiones, incluido el cierre forzado al reducir permisos, cambiar el correo, desactivar o retirar a Consultoría.
+3. Control de permisos en el servidor (no solo ocultar botones): cada consulta valida empresa, línea activa, perfil, módulo, acción, centro, datos sensibles y regla de lo propio.
+4. Cálculo de funciones calculadas al cambiar el dato de origen.
+5. Visor sin descarga con marca de agua superpuesta, sin alterar el PDF.
+6. Botones del correo del contador y enlaces de externos: de un solo uso, ligados al correo y a la versión, con vencimiento.
+7. Extracción de datos de los documentos de la entrevista inicial.
+8. Bitácora no modificable y su consulta.
+9. Exportación por cancelación y paquete pericial.
+
+---
+
+## 21. Impacto en el sistema
+
+| Variable | Nivel | Tipo | Validación | Qué activa |
+|---|---|---|---|---|
+| USUARIO_EMPRESAS | Configuración de la plataforma, por usuario | Lista: empresa, perfil, módulos y acciones, centros, estado | Al menos una empresa | Acceso y selector de empresa (9) |
+| USUARIO_CENTROS | Configuración de la plataforma, por usuario y empresa | Lista de centros del catálogo | Solo con perfil configurable; vacía = todos | Filtro por centro de adscripción vigente (2.5) |
+| USUARIO_CURP | Configuración de la plataforma, por usuario de la Empresa | Texto | 18 caracteres con dígito verificador; obligatoria si es o será Persona Trabajadora; precargada de TRAB_CURP | Ligue con el alta y bloqueos de lo propio (6) |
+| USUARIO_ESTADO | Configuración de la plataforma, por usuario y empresa | Pendiente de activación · Activo · Suspendido · Desactivado | Nunca se borra | Acceso (8.8) |
+| CONTADOR_NOMBRE | Empresa | Texto | Obligatoria si una línea contratada pide validación del contador | Saludo del correo y bitácora (10) |
+| CONTADOR_CORREO | Empresa | Correo | Igual; al cambiarlo se invalida la confirmación y los botones pendientes | Correos de aprobación y alertas (10) |
+| CONTADOR_CORREO_CONFIRMADO | Sistema | Sí/No con fecha y hora | No al cambiar el correo | Envío de cálculos; alerta a RH con No |
+| DATOS_SENSIBLES_ACCESO | Empresa | Lista de usuarios | Solo el Administrador y usuarios de RH; nunca perfil configurable | Acceso de usuarios de la Empresa a datos sensibles (7). Cambia su descripción: AEXIS accede por su perfil |
+| LINEA_ESTADO | Configuración de la plataforma, por empresa y línea | Activa · Suspendida · Cancelada, con fecha y motivo | La pone solo Administración AEXIS | Qué se muestra y qué se genera (13) |
+| LINEA_EXPORTACION_DIAS | Configuración de la plataforma | Entero | 15 (valor comercial, no legal) | Plazo de exportación tras la cancelación |
+| ACCESO_PERICIAL | Configuración de la plataforma, por acceso | Registro: perito, juicio, documentos, vencimiento, quién lo otorgó | Vencimiento obligatorio | Usuario temporal de solo lectura (14) |
+| DOC_PUESTA_DISPOSICION | Sistema, por documento | Fecha y hora, hash, fecha y hora de la confirmación | Se crea al quedar firmado | Acreditación del acceso de la Persona Trabajadora (12) |
+| DOC_EMPRESA_ESTADO | Sistema, por documento cargado en la entrevista | Cargado · Validado · Observado, con comentario, quién y fecha | Solo Consultoría valida u observa | Candado de generación de las líneas (18) |
+| Versión de plantilla | Sistema | Versión, vigencia, motivo, revisión de origen, quién la cargó | Solo Administración AEXIS | Cada documento guarda la suya (2.1) |
+
+Las variables nuevas se piden a Axia RH para el diccionario único (encargo del 05/12/2026 en `axia-plataforma/encargos-para-axia-rh.md`).
+
+---
+
+## 22. Pendientes
+
+- Contrato de servicios AEXIS–cliente (registro, 7.8): autorización de acceso de AEXIS, suspensión, exportación y devolución, denuncias, alcance de la validación de Consultoría.
+- Firma electrónica: forma de firma de los externos por enlace (11) y prueba de integridad sin copia en poder de la Persona Trabajadora (12).
+- Axia NOMs ajusta su matriz de permisos de la NOM-035 al catálogo de esta especificación (contradicción C2 del mapa).
+- Axia Compliance: procedimiento de denuncias y lo que se reporta a la Empresa.
+- Cada línea: tipos de pendiente de la bandeja, campos sensibles y preguntas de la entrevista inicial.
+- Notificaciones, bitácora general y mecanismo de conservación (funciones por diseñar).
+- Acceso del cliente beneficiario de servicios REPSE: módulo REPSE (41).
+- Detalles operativos que propone el Cerebro para cerrar huecos del corte, sin decisión expresa del usuario (por confirmar en la revisión final): «contraseña olvidada» por enlace al correo registrado (8.2); un perfil interno no se reactiva solo en el reingreso (8.6); en DATOS_SENSIBLES_ACCESO solo pueden estar el Administrador y usuarios de RH (7, consecuencia de la decisión 14); el aviso de cancelación con acuse en la plataforma (13); usuario configurable para el externo que opere módulos (11); plazos propuestos de los enlaces (20.1).
