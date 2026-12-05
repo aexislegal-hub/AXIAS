@@ -1,0 +1,213 @@
+# AXIA PLATAFORMA — Reglas generales de pantallas y documentos — Especificación funcional para programación
+
+Versión 1.0 · 05/12/2026 · Responsable: Cerebro de Axia Plataforma
+Fuentes: registro de Axia Plataforma, sección 4 (reglas heredadas de Axia RH y decisiones del 01, 02, 03 y 05/12/2026); encargos de Axia NOMs del 02 y del 05/12/2026 (hoja membretada; experiencia de uso tras la primera corrida, `axia-noms/especificaciones/corrida-1-experiencia-de-axia-noms.md`); encargos de Axia RH del 03/12/2026 (pantallas sin nombres técnicos; aviso de proveedor de correo; acceso a «Firmas electrónicas»).
+
+**Cómo se lee.** Cada regla dice su origen: **[Decidida]** (decisión del usuario, ya en el registro) o **[Propuesta]** (propuesta del Cerebro a partir de un encargo; se programa igual y queda por confirmar en la revisión final, sección 8). Aprobaciones provisionales hasta la revisión final.
+
+**Alcance y jerarquía.**
+- Rigen en todas las pantallas y todos los documentos de todas las líneas, aunque la especificación de una línea no las mencione.
+- Una línea puede **reforzar** una regla (por ejemplo, más candados en un documento), nunca relajarla. Si una especificación de línea la contradice en la forma, rige esta especificación; en el fondo (qué se valida, qué se firma, qué estado tiene un registro), rige la de la línea.
+- Las reglas de acceso (quién ve qué) están en la especificación de usuarios, perfiles y accesos; las de firma, en la de firma electrónica.
+
+Este documento dice **qué** debe hacer el sistema. **Cómo** lo decide el programador (sección 7).
+
+---
+
+## 1. Documentos
+
+### 1.1 Generación del PDF [Decidida, 22/11/2026]
+- El PDF se genera con la impresión del navegador, en todos los módulos. Lo que digan las especificaciones de las líneas sobre generarlo en el servidor queda sustituido.
+- El resultado sale **sin encabezado ni pie del navegador** (fecha, título, URL, número de página del navegador).
+- Si un documento lleva membrete (1.9), el membrete va como imagen de fondo en cada página, con este mismo mecanismo.
+
+### 1.2 Formato [Decidida, 13/11/2026]
+- Arial en todos los documentos: 12 puntos en el cuerpo; títulos en negrita del mismo tamaño o uno mayor; papel carta.
+- Única excepción: el recibo de finiquito, que se ajusta para caber en una hoja.
+
+### 1.3 Vista previa [Decidida, 01/12/2026]
+- Todo documento que genera el sistema tiene vista previa en pantalla antes de generarse.
+- Mientras falten datos o validaciones, la vista previa lleva la marca de agua «BORRADOR» y no se puede generar la versión definitiva.
+
+### 1.4 Datos faltantes y validaciones [Decidida]
+- Guardar nunca se bloquea. Las validaciones solo impiden la versión definitiva.
+- Al intentar generar con datos obligatorios vacíos, la pantalla resalta cada campo faltante, los lista arriba con enlace a cada uno y lleva al primero.
+- Sin candados por fecha: se puede capturar, guardar, generar, imprimir y marcar como firmado un documento con fecha futura. Solo se valida el orden entre fechas.
+
+### 1.5 Redacción automática [Decidida]
+- Concordancia de número: con valor 1, singular; nunca «(s)» ni «(a)».
+- Las marcas de condición `[SI …] … [FIN SI]` y los nombres de variables nunca se imprimen.
+
+### 1.6 Moneda [Decidida, 01/12/2026]
+- Todo campo de dinero se captura y se muestra como $1,000.00: signo, separador de miles y dos decimales. Negativos como -$1,000.00, solo donde la línea los admite.
+
+### 1.7 «Descargar todos» [Decidida, 01/12/2026]
+- Toda pantalla que lista varios documentos (alta, baja, RIT, expedientes, eventos) tiene, además del botón por documento, el botón «Descargar todos»: un ZIP con un PDF por documento, nombrado con el documento, la persona y la fecha (por ejemplo, `Contrato - Ana López Pérez - 2026-12-05.pdf`).
+- No aparece en el portal de la Persona Trabajadora (consulta sin descarga).
+- Respeta los datos sensibles: para quien no tiene acceso, el ZIP no incluye documentos ni anexos sensibles.
+
+### 1.8 «Documento firmado» [Decidida]
+- La casilla «Documento firmado» basta para avanzar; el archivo firmado escaneado es opcional y su falta solo genera una alerta.
+- Excepción: en el módulo de validación de pagos, la casilla «pagado» no da por cumplido un pago (lo cumple la evidencia que exige ese módulo).
+
+### 1.9 Marca en los documentos [Decidida]
+- Regla general: los documentos que recibe el cliente **no llevan la marca AEXIS ni Axia**.
+- Excepción (decisión del usuario del 02/12/2026, aprobada en Axia NOMs, C15): llevan **hoja membretada de AEXIS** solo los documentos que AEXIS emite como trabajo profesional propio. Hoy: ficha individual, reporte del centro e informe de la NOM-035; informe anual del responsable de la NOM-030 (NOM030-IA) cuando el responsable es AEXIS; informe del autodiagnóstico. Van sin marca los que la Empresa emite, adopta, firma o exhibe como propios (designaciones, diagnósticos, programas, comunicados, actas, procedimientos); en ellos AEXIS aparece solo con los datos que exija la norma.
+- La marca Axia nunca aparece en ningún documento.
+- **Cómo funciona:** cada línea declara en su especificación, por tipo de documento, DOC_MEMBRETE (Ninguno · AEXIS), con el caso condicional cuando aplica (por ejemplo, NOM030-IA solo si el responsable es AEXIS). Administración AEXIS carga y versiona AEXIS_MEMBRETE (imagen de fondo de página carta). Cada documento generado guarda DOC_MEMBRETE_VERSION; regenerarlo no cambia el membrete de un documento ya firmado.
+
+### 1.10 Versión de plantilla [Decidida, 02/12/2026]
+Cada documento guarda la versión de plantilla con la que se generó (especificación de usuarios, 2.1).
+
+---
+
+## 2. Pantallas: lenguaje y captura
+
+### 2.1 Sin nombres técnicos [Decidida, 05/12/2026]
+- Ninguna etiqueta, leyenda, mensaje ni aviso muestra nombres de variables («CHECADOR_ID»), números de sección de las especificaciones («(2.1)»), claves internas («PN-18», «D1», «N030-01», «CSH-3») ni nombres de servicios técnicos.
+- Las claves solo aparecen en reportes técnicos, en la bitácora, en el expediente y en las pantallas de Administración AEXIS.
+- Ejemplos de nombre en pantalla: la tabla de obligaciones se llama «Obligaciones» (no «matriz»); el plan anual, «Plan anual».
+
+### 2.2 Mensajes de configuración técnica [Decidida, 05/12/2026, aplicación de 2.1]
+Los avisos de configuración técnica de la plataforma (por ejemplo, «No hay proveedor de correo configurado») solo los ve Administración AEXIS. Al cliente se le muestra, solo si le impide hacer algo, un mensaje en lenguaje común («Por ahora no podemos enviar correos. Ya lo estamos atendiendo») y no puede quedar bloqueado sin alternativa: si la firma electrónica no se puede usar, se ofrece la firma autógrafa.
+
+### 2.3 Títulos y explicaciones [Propuesta, de Axia NOMs]
+- Los títulos de tareas llevan verbo («Designa al responsable», «Constituye la comisión»), no el nombre técnico del documento.
+- Cada paso puede tener un enlace «¿Por qué?» con una línea sencilla: qué pide la norma, con su artículo o numeral, y qué revisa el inspector. Solo se muestra si la persona lo abre.
+
+### 2.4 Solo se pregunta lo que el sistema no sabe [Decidida, 01/12/2026]
+- Ninguna pantalla pide un dato que el sistema ya tiene (alta, organigrama, catálogos, otro módulo, otra línea, un archivo cargado) o puede calcular. Esos datos se muestran precargados y, si procede, editables.
+- Un dato, una captura: lo capturado en un documento llena los demás.
+- [Propuesta, de Axia NOMs] Cuando el dato viene de otra línea o de otro módulo, se marca en pantalla «Viene de Axia RH» (o de la NOM, del alta, etc.) con un enlace para corregirlo en su origen.
+
+### 2.5 Campos que dependen de una opción [Decidida]
+- La opción se pregunta primero, sin valor por omisión si la ley no lo fija; sus campos solo aparecen cuando aplican.
+
+### 2.6 Tablas editables [Decidida]
+- Botones visibles de guardar y quitar por renglón.
+- Aviso al salir de la pantalla si hay renglones sin guardar.
+
+### 2.7 Pantallas que llevan a la acción [Propuesta, de Axia NOMs]
+1. **Ninguna pantalla solo de texto.** Toda pantalla de entrada abre con lo que hay que hacer ahora: una cifra, un estado y un botón. El texto explicativo va en una línea o en «¿Por qué?».
+2. **Siempre un siguiente paso.** Cada tarjeta, aviso, fila o estado que no esté cumplido tiene un botón que lleva exactamente al paso que lo resuelve, no a una página general. Si el paso está bloqueado por otro, el botón lo dice y lleva a él («Primero: constituye la comisión»), aunque esté en otra línea.
+3. **Estados vacíos útiles.** Una pantalla sin datos explica en una línea qué va ahí y ofrece el botón para empezar. Nunca «Aún no hay registros» sin acción.
+
+### 2.8 Celular [Propuesta, de Axia NOMs]
+El panel general, la bandeja, los tableros de las líneas, las rutas y el portal de la Persona Trabajadora se usan en el teléfono (una columna). Las capturas en campo con modo sin conexión las define cada línea.
+
+---
+
+## 3. Semáforo único de estados [Propuesta, de Axia NOMs]
+
+Un solo significado de color en toda la familia. El color siempre va con ícono y texto (nunca solo color).
+
+| Color | Significa | Ejemplos |
+|---|---|---|
+| Verde | Cumplido, con evidencia | Cumple; Al corriente (periodicidad con evidencia); Firmado; Validado |
+| Azul | En curso, sin atraso | En curso; En firma; En validación |
+| Ámbar | Falta algo, todavía en plazo | Pendiente; Por determinar; Declarada sin evidencia; Por vencer; Observado |
+| Rojo | Atraso o incumplimiento | Vencida; Incumplida; Rechazado; Sin designar cuando la norma ya lo exige |
+| Gris | No toca ahora | No aplica; Todavía no aplica (depende de un paso anterior); Cancelado |
+
+Reglas:
+- Verde **solo** para lo cumplido. «Sin documentos», «No aplica» o «Sin programa firmado» nunca son verdes.
+- Cada línea asigna cada uno de sus estados a un color de esta tabla en su especificación; no crea colores propios.
+- Los estados de firma, de usuarios y de documentos de la entrevista inicial usan la misma tabla.
+
+---
+
+## 4. Componentes comunes
+
+Se programan una vez en la plataforma y los usan todas las líneas. Mientras la plataforma no los entregue, una línea puede programarlos dentro de sí con la misma forma, para no detenerse (criterio de Axia NOMs), y después los sustituye.
+
+### 4.1 Panel general [Propuesta]
+Lo primero que se ve al entrar, antes de cualquier línea:
+- selector de empresa (si el usuario tiene más de una) y saludo;
+- bandeja de entrada completa (especificación de usuarios, 17);
+- accesos a las líneas activas, cada uno con su porcentaje de cumplimiento y su siguiente paso;
+- muro de la empresa;
+- funciones comunes de la plataforma: **«Firmas electrónicas»** (bandeja de firmas), usuarios (según perfil) y entrevista inicial mientras no esté completa. «Firmas electrónicas» sale del menú de Axia RH, porque la firma es de todas las líneas (encargo de Axia RH del 03/12/2026).
+
+### 4.2 Tablero de cada línea [Propuesta, de Axia NOMs; dirección aprobada por el usuario el 05/12/2026 para Axia NOMs]
+Cada línea tiene su pantalla de entrada con:
+- encabezado con la empresa y, si la línea trabaja por centro, selector de centro («Todos los centros» por omisión) que filtra todo el tablero;
+- la gráfica de cumplimiento (4.3);
+- la bandeja filtrada a esa línea y al centro elegido, con «Ver toda mi bandeja»;
+- los accesos a sus módulos, cada uno con avance, estado y botón con el siguiente paso.
+
+### 4.3 Gráfica de cumplimiento [Propuesta, de Axia NOMs; un solo componente para Axia NOMs y Axia Compliance]
+Cada línea define qué es una **categoría** (en Axia NOMs, cada NOM; en Axia Compliance, cada categoría de su tablero) y qué registros cuentan como **obligación**.
+
+| Elemento | Cálculo |
+|---|---|
+| Porcentaje de cumplimiento (cifra grande, en anillo) | Obligaciones en verde ÷ obligaciones que no están en gris «No aplica». Lo que está «Por determinar» cuenta en el divisor: lo que no se sabe no se da por cumplido |
+| Distribución por estado | Número de obligaciones por estado, con los colores del semáforo |
+| Por categoría | Una barra por categoría con su porcentaje y su número de pendientes; pulsarla abre esa categoría |
+| Pendientes | Total de obligaciones que no cumplen y cuántas están en rojo |
+| Buenas prácticas | Aparte y en texto pequeño; no entran al porcentaje |
+
+- Con varios centros, el porcentaje suma registros (no promedia porcentajes).
+- Se imprime igual que en pantalla.
+
+### 4.4 Ruta de implementación [Propuesta, de Axia NOMs]
+Para todo lo que se implementa por pasos (una NOM, la puesta en marcha de una línea):
+- arriba, el porcentaje, el estado y el botón grande «Continuar: [siguiente paso]»;
+- los pasos en orden, numerados, cada uno con título con verbo, estado con semáforo, una línea de explicación, «¿Por qué?» y su botón (Empezar · Continuar · Ver · Renovar);
+- los pasos bloqueados muestran un candado y su botón lleva al paso que los bloquea, aunque esté en otra línea;
+- el **primer paso es «Configura»**: la configuración de esa parte vive dentro de su ruta, no en una pantalla aparte; queda el botón «Configuración» visible para cambiarla después;
+- al terminar, los pasos de una sola vez se pliegan y quedan arriba las tareas recurrentes con su próxima fecha.
+
+### 4.5 Asistente paso a paso [Propuesta, de Axia NOMs]
+Toda tarea que genera un documento se hace en un asistente de pocos pasos:
+- barra de avance;
+- guardado automático (regla 1.4: guardar nunca se bloquea);
+- vista previa del documento en vivo, con «BORRADOR» mientras falte algo (1.3);
+- lista de faltantes que se puede pulsar (1.4);
+- «Firmar», «Emitir» o «Generar» se activa solo cuando no falta nada.
+
+### 4.6 Primeros pasos [Propuesta, de Axia NOMs]
+Mientras una línea o un centro tenga su configuración básica incompleta, su tablero muestra arriba la tarjeta «Primeros pasos»: una lista de casillas que se marcan solas, cada una con su asistente. Lo que el cliente ya contestó en la entrevista inicial (especificación de usuarios, 18) llega precargado y su casilla aparece marcada. Al completar todas, la tarjeta desaparece.
+
+### 4.7 Bandeja dentro de los tableros [Decidida, 04/12/2026; forma propuesta por Axia NOMs]
+Es la misma bandeja de la plataforma (especificación de usuarios, 17), mostrada también dentro del tablero de cada línea, filtrada por línea y centro. Cada pendiente muestra el ícono de la línea o de su categoría, título con verbo, centro, fecha límite con cuenta regresiva y color del semáforo, y el botón **«Resolver»**, que abre el paso exacto. Orden: primero los rojos, después por fecha límite. Los avisos solo informativos van a notificaciones, no a la bandeja.
+
+---
+
+## 5. Documentos de la Persona Trabajadora [Decidida, 02 y 03/12/2026]
+
+La Persona Trabajadora consulta sus documentos en su portal en un visor sin descarga ni impresión, con marca de agua en la pantalla (nombre, fecha, hora y «Confidencial»). La marca es una capa de la pantalla y no altera el PDF firmado. Detalle: especificación de usuarios, sección 12.
+
+---
+
+## 6. Impacto en el sistema
+
+| Variable | Nivel | Tipo | Validación | Qué activa |
+|---|---|---|---|---|
+| AEXIS_MEMBRETE | Configuración de la plataforma (Administración AEXIS) | Imagen de fondo de página carta, con versión y fecha de vigencia | Solo Administración AEXIS la carga; las versiones anteriores se conservan | Membrete de los documentos con DOC_MEMBRETE = AEXIS (1.9) |
+| DOC_MEMBRETE | Por tipo de documento, en la especificación de cada línea | Ninguno · AEXIS (con su condición, si la hay) | Por omisión Ninguno | Si el documento lleva el membrete de AEXIS |
+| DOC_MEMBRETE_VERSION | Sistema, por documento generado | Versión de AEXIS_MEMBRETE | Se guarda al generar; un documento firmado no cambia | Prueba de con qué membrete se emitió. Sustituye, como nombre común, a NOM035_MEMBRETE_VERSION (el motor de plantillas lo resuelve como equivalencia) |
+| Estado común del semáforo | Sistema | Verde · Azul · Ámbar · Rojo · Gris | Cada estado de cada línea se asigna a uno en su especificación | Color, ícono y texto de cada estado (3) |
+| Categoría y obligación de la gráfica | Especificación de cada línea | Definición | Obligatoria para usar la gráfica | Cálculo de la gráfica de cumplimiento (4.3) |
+
+Variables nuevas para el diccionario único: AEXIS_MEMBRETE, DOC_MEMBRETE y DOC_MEMBRETE_VERSION (encargo a Axia RH del 05/12/2026).
+
+---
+
+## 7. Decisiones técnicas del programador
+
+1. Impresión del navegador sin encabezado ni pie, con membrete de fondo en cada página y misma salida en los navegadores que se soporten.
+2. Componente de vista previa con marca «BORRADOR».
+3. Generación del ZIP de «Descargar todos» con el filtro de datos sensibles.
+4. Componentes comunes (sección 4): gráfica imprimible igual que en pantalla, ruta, asistente con guardado automático y vista previa en vivo.
+5. Diseño en una columna para el teléfono.
+6. Catálogo de estados por línea con su color del semáforo.
+
+---
+
+## 8. Pendientes
+
+- **Por confirmar en la revisión final** (reglas [Propuesta] de esta versión): títulos con verbo y «¿Por qué?» (2.3); marca «Viene de…» (2.4); pantallas que llevan a la acción (2.7); celular (2.8); semáforo único (3); panel general con «Firmas electrónicas» fuera de Axia RH (4.1); tablero de cada línea, gráfica común, ruta, asistente y primeros pasos (4.2 a 4.6).
+- Hoja membretada de la Empresa (EMPRESA_MEMBRETE), que propone Axia NOMs para la comisión de seguridad e higiene: sin decisión del usuario.
+- Motor de IA para borradores con lista cerrada de numerales (encargo de Axia NOMs): sin decisión sobre si es de la plataforma.
+- Calendario común y plan anual de cumplimiento (encargos de Axia NOMs): por especificar.
+- Cada línea: asignar sus estados al semáforo, declarar DOC_MEMBRETE por documento y definir categorías y obligaciones de su gráfica.

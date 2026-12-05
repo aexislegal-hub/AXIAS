@@ -11,17 +11,17 @@ Prioridad: **A** = sin esto alguna línea no funciona o queda expuesta en una in
 | Función | Qué existe | Qué falta | Prioridad |
 |---|---|---|---|
 | Firma electrónica | Especificación v1.5 con notas de Cerebro (21/11, 30/11 y 05/12/2026); corrida en el software con los módulos de Axia RH | Varios firmantes (Comisión de PTU y comisión de seguridad e higiene); prueba de integridad sin copia en poder de la Persona Trabajadora y puesta a disposición (nota del 05/12); firma de externos por enlace sin usuario; tipos de documento de la NOM-030 y la NOM-019; incorporar las notas; proveedores de correo, SMS, verificación de identidad y NOM-151; decisiones técnicas del programador | A |
-| Usuarios, perfiles y permisos | **Especificación v1.0** (05/12/2026, `especificaciones/usuarios-y-perfiles.md`), sobre el corte del 04/12/2026 | Revisión del usuario (detalles propuestos por el Cerebro, sección 22 de la especificación); Axia NOMs armoniza su matriz de la NOM-035 (C2) | A |
+| Usuarios, perfiles y permisos | **Especificación v1.1** (05/12/2026, `especificaciones/usuarios-y-perfiles.md`); detalles del Cerebro aprobados | Axia NOMs armoniza su matriz de la NOM-035 (C2); revisión final | A |
 | Acceso por producto contratado | En la especificación de usuarios v1.0, sección 13 | Revisión del usuario | B |
 | Datos sensibles | Reglas comunes, catálogo por línea y excepciones (denuncias, NOM-035) en la especificación de usuarios v1.0, sección 7 | Cada línea marca sus campos sensibles en su especificación | A |
 | Acceso pericial | En la especificación de usuarios v1.0, sección 14 | Revisión del usuario | B |
 | Muro de comunicación interna | En la especificación de usuarios v1.0, sección 15 | Axia RH verifica el aviso de privacidad (fotografías) | C |
 | Bandeja de entrada y acciones rápidas | En la especificación de usuarios v1.0, sección 17 | Cada línea declara sus tipos de pendiente | B |
 | Entrevista inicial del cliente | En la especificación de usuarios v1.0, sección 18 | Preguntas y documentos de cada línea (encargo a Axia RH; Axia NOMs y Axia Compliance aportan las suyas) | B |
-| Reglas de pantalla y documentos | Vigentes (registro, 4), con el visor sin descarga del perfil Trabajador y pantallas sin nombres técnicos (05/12/2026) | Reunirlas en una especificación; decidir la hoja membretada (sección 6) | B |
+| Reglas de pantalla y documentos | **Especificación v1.0** (05/12/2026, `especificaciones/reglas-de-pantallas-y-documentos.md`): reglas decididas, hoja membretada de AEXIS, semáforo y componentes comunes | Confirmar las reglas marcadas [Propuesta] (sección 8 de la especificación); cada línea asigna sus estados al semáforo y declara DOC_MEMBRETE | B |
 | Notificaciones | Cada línea describe sus avisos; insumos del corte de usuarios (registro, 7.9) | Canales, plantillas comunes, bitácora de envío, reintentos; propuestas de Axia NOMs (sección 6) | B |
 | Bitácora general y conservación | Bitácora de firma definida; lista de eventos del corte de usuarios (registro, 7.9); plazos en la tabla de conservación de Axia RH (5.6) | Mecanismo común de bitácora y de conservación y borrado | B |
-| Funciones comunes que proponen las líneas | Encargos de Axia NOMs (sección 6) | Decidir si son de la plataforma: calendario común, plan anual de cumplimiento, usuario maestro de AEXIS, motor de gráficas, motor de IA con lista cerrada, captura móvil sin conexión | B |
+| Funciones comunes que proponen las líneas | Encargos de Axia NOMs (sección 6); gráfica, ruta, asistente y panel general ya en la especificación de reglas generales | Decidir si son de la plataforma: calendario común, plan anual de cumplimiento, usuario maestro de AEXIS, motor de IA con lista cerrada, captura móvil sin conexión, hoja membretada de la Empresa | B |
 
 ---
 
@@ -84,7 +84,7 @@ Ver la sección 13 de las instrucciones del proyecto. Verificado en el corte de 
 ## 6. Encargos recibidos de las líneas (pendientes al 05/12/2026)
 
 **Axia NOMs** (`axia-noms/encargos-para-axia-plataforma.md`, 02/12/2026), además de los de firma (sección 4):
-- Hoja membretada de AEXIS como excepción a la convención de marca (aprobada por el usuario en Axia NOMs): regla de documentos con marca por tipo de documento, carga y versionado de AEXIS_MEMBRETE, membrete como fondo con el PDF por impresión del navegador; además, hoja membretada de la Empresa (EMPRESA_MEMBRETE).
+- ~~Hoja membretada de AEXIS~~: atendida el 05/12/2026 (reglas generales, 1.9). Queda sin decisión la hoja membretada de la Empresa (EMPRESA_MEMBRETE).
 - Usuario maestro de AEXIS: seguimiento en tiempo real de todos los clientes, ventanas y recordatorios por evento, catálogos de plataforma con versión y vigencia, asignación de perfiles y consultores. Parte ya cubierta por las decisiones 2 y 3 de «Usuarios y perfiles».
 - ~~Perfiles~~ y ~~datos sensibles~~: atendidos el 05/12/2026 en la especificación de usuarios v1.0 (secciones 4 y 7).
 - Notificaciones y tareas programadas: periodicidades por mes calendario con aviso «vence hoy»; correo de dominio neutro, SMS o mensajería; códigos de un solo uso para personas trabajadoras; avisos a integrantes de comisión solo dentro de su turno (propuesta como regla general), salvo riesgo grave e inminente.
@@ -92,10 +92,10 @@ Ver la sección 13 de las instrucciones del proyecto. Verificado en el corte de 
 - Calendario común de la familia (vistas, colores, arrastrar y soltar, conexión por fases con calendarios externos).
 - Funciones de la comisión de seguridad e higiene: perfiles INTEGRANTE_CSH y ASESOR_CSH, bandeja con guía, captura móvil sin conexión, reportes por QR, asistente con IA opcional.
 - Plan anual de cumplimiento común a todo el software.
-- (05/12/2026) Experiencia de uso tras la primera corrida de Axia NOMs («cero visual»): gráfica de cumplimiento común con Axia Compliance; la bandeja de entrada también dentro del tablero de cada línea, con botón «Resolver» al paso exacto; componentes comunes de ruta de implementación y de asistente paso a paso; semáforo único de estados para la familia; posibles reglas generales de pantallas (ninguna pantalla solo de texto, siempre un siguiente paso, estados vacíos con acción); «Primeros pasos» enlazado con la entrevista inicial. Los puntos (2) y (6) encajan con las secciones 17 y 18 de la especificación de usuarios; los demás, con la especificación de reglas generales de pantallas.
+- ~~(05/12/2026) Experiencia de uso~~: atendida en la especificación de reglas generales (secciones 2 a 4), con reglas por confirmar. Texto original: experiencia de uso tras la primera corrida de Axia NOMs («cero visual»): gráfica de cumplimiento común con Axia Compliance; la bandeja de entrada también dentro del tablero de cada línea, con botón «Resolver» al paso exacto; componentes comunes de ruta de implementación y de asistente paso a paso; semáforo único de estados para la familia; posibles reglas generales de pantallas (ninguna pantalla solo de texto, siempre un siguiente paso, estados vacíos con acción); «Primeros pasos» enlazado con la entrevista inicial. Los puntos (2) y (6) encajan con las secciones 17 y 18 de la especificación de usuarios; los demás, con la especificación de reglas generales de pantallas.
 - NOM-030: perfiles (responsable, suplente, enlace interno, responsable de ejecución, puestos de respuesta inmediata), visita en el calendario, membrete solo en NOM030-IA, plan anual y captura móvil sin conexión.
 
-**Axia RH** (`axia-rh/encargos-para-axia-plataforma.md`, 03/12/2026): ~~pantallas sin nombres técnicos~~, atendido el 05/12/2026 (registro, 4); los demás son de firma (sección 4).
+**Axia RH** (`axia-rh/encargos-para-axia-plataforma.md`, 03/12/2026): ~~pantallas sin nombres técnicos~~, ~~aviso técnico de proveedor de correo~~ y ~~«Firmas electrónicas» en el panel general~~ atendidos el 05/12/2026; quedan los de firma (sección 4).
 
 ---
 
@@ -111,9 +111,9 @@ Ver la sección 13 de las instrucciones del proyecto. Verificado en el corte de 
 
 ## 8. Orden de trabajo sugerido (05/12/2026)
 
-1. Revisión del usuario de la especificación de usuarios v1.0.
+1. ~~Especificaciones de usuarios (v1.1) y de reglas generales (v1.0)~~: entregadas el 05/12/2026; quedan para la revisión final las reglas marcadas como propuesta.
 2. ~~C1 y pantallas sin nombres técnicos~~ (decididas el 05/12/2026).
 3. Firma electrónica: v1.6 con las notas de Cerebro, varios firmantes (PTU y comisión de seguridad e higiene), prueba de integridad sin copia y tipos de la NOM-030 y la NOM-019.
 4. Funciones comunes que proponen las líneas (calendario, plan anual, usuario maestro, membretes): decidir cuáles son de la plataforma.
-5. Especificación de reglas generales de pantallas y documentos.
+5. ~~Especificación de reglas generales de pantallas y documentos~~ (v1.0, 05/12/2026).
 6. Notificaciones, bitácora general y conservación.

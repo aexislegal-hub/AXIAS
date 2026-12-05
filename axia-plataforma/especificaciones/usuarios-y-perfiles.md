@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Usuarios, perfiles y accesos — Especificación funcional para programación
 
-Versión 1.0 · 05/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.1 · 05/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.1 (05/12/2026): el usuario aprobó los seis detalles que la v1.0 proponía el Cerebro (contraseña olvidada, reingreso, integrantes de DATOS_SENSIBLES_ACCESO, acuse del aviso de cancelación, externo que opera módulos y plazos de los enlaces); dejan de estar marcados como propuesta.
 Fuentes: «Corte - Usuarios y perfiles» (04/12/2026), registro de Axia Plataforma (secciones 4, 5, 7 y 8) y decisiones del usuario del 05/12/2026 (resultados individuales de la NOM-035; pantallas sin nombres técnicos). Los números entre paréntesis, por ejemplo (24), remiten a las decisiones del corte. Aprobaciones provisionales hasta la revisión final del usuario.
 
 Cubre: usuarios, perfiles, funciones calculadas, matriz de permisos, reglas sobre lo propio, datos sensibles, alta, cambio y baja de usuarios, varias empresas, contador y externos sin usuario, portal de la Persona Trabajadora, activación de líneas por cliente, acceso pericial, muro, bandeja de entrada y entrevista inicial.
@@ -207,7 +209,7 @@ Mensaje al bloquear: «No puedes realizar esta acción sobre tu propio expedient
 ### 8.2 Entrada
 - Correo y contraseña. Sin segundo factor (26, decisión del usuario).
 - Si el usuario tiene más de una empresa, elige la empresa al entrar y puede cambiarla con el selector (sección 9).
-- **Contraseña olvidada** (propuesta de Cerebro; no la decidió el corte): el usuario pide un enlace de un solo uso a su correo registrado; nadie más interviene. Si ya no tiene acceso a ese correo, el Administrador de la Empresa o Consultoría le cambian el correo (8.3) y se envía el enlace al nuevo; para el Administrador de la Empresa rige 8.7.
+- **Contraseña olvidada** (aprobada por el usuario el 05/12/2026): el usuario pide un enlace de un solo uso a su correo registrado; nadie más interviene. Si ya no tiene acceso a ese correo, el Administrador de la Empresa o Consultoría le cambian el correo (8.3) y se envía el enlace al nuevo; para el Administrador de la Empresa rige 8.7.
 
 ### 8.3 Cambio (27)
 - El perfil, los módulos, las acciones, los centros y el correo los cambian el Administrador o Consultoría.
@@ -401,7 +403,7 @@ La bitácora la ven Administración AEXIS, Consultoría y el Administrador de la
 
 ## 20. Decisiones técnicas del programador
 
-1. Almacenamiento de contraseñas (nunca recuperables), política mínima de contraseñas, bloqueo por intentos fallidos y vigencia de los enlaces de activación y recuperación (propuesta: 72 horas para activación y 1 hora para recuperación).
+1. Almacenamiento de contraseñas (nunca recuperables), política mínima de contraseñas y bloqueo por intentos fallidos. Vigencia de los enlaces, aprobada por el usuario el 05/12/2026: 72 horas el de activación y 1 hora el de recuperación.
 2. Duración y cierre de sesiones, incluido el cierre forzado al reducir permisos, cambiar el correo, desactivar o retirar a Consultoría.
 3. Control de permisos en el servidor (no solo ocultar botones): cada consulta valida empresa, línea activa, perfil, módulo, acción, centro, datos sensibles y regla de lo propio.
 4. Cálculo de funciones calculadas al cambiar el dato de origen.
@@ -445,4 +447,4 @@ Las variables nuevas se piden a Axia RH para el diccionario único (encargo del 
 - Cada línea: tipos de pendiente de la bandeja, campos sensibles y preguntas de la entrevista inicial.
 - Notificaciones, bitácora general y mecanismo de conservación (funciones por diseñar).
 - Acceso del cliente beneficiario de servicios REPSE: módulo REPSE (41).
-- Detalles operativos que propone el Cerebro para cerrar huecos del corte, sin decisión expresa del usuario (por confirmar en la revisión final): «contraseña olvidada» por enlace al correo registrado (8.2); un perfil interno no se reactiva solo en el reingreso (8.6); en DATOS_SENSIBLES_ACCESO solo pueden estar el Administrador y usuarios de RH (7, consecuencia de la decisión 14); el aviso de cancelación con acuse en la plataforma (13); usuario configurable para el externo que opere módulos (11); plazos propuestos de los enlaces (20.1).
+- ~~Detalles operativos propuestos por el Cerebro~~: aprobados por el usuario el 05/12/2026 (contraseña olvidada, 8.2; reingreso sin reactivar perfiles internos, 8.6; solo el Administrador y RH en DATOS_SENSIBLES_ACCESO, 7; acuse del aviso de cancelación, 13; usuario configurable para el externo que opera módulos, 11; plazos de los enlaces, 20.1).

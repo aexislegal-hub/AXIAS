@@ -15,9 +15,9 @@ Estados: **provisional** (decisión tomada en conversación, sujeta a revisión 
 | Firma electrónica: especificación para programación v1.5 (`especificaciones/firma-electronica.md`, 21/11/2026), con notas de Cerebro del 21/11 (P8) y del 30/11/2026 (NOM030-D1 a D3, firmante externo); corte del 21/11/2026 (`cortes/corte-firma-electronica.md`) | Entregada y corrida en el software con los módulos de Axia RH; **no cerrada**. Pendientes en el mapa |
 | Constancia de designación de firmante de la Empresa (texto en la especificación de firma, 5.8) | Redactada |
 | Hoja de evidencias y paquete probatorio (especificación de firma, 6.2 y 8) | Definidos |
-| Usuarios, perfiles, roles y permisos; acceso por producto contratado; acceso pericial | Decidida en conversación (documento del proyecto «Corte - Usuarios y perfiles», 04/12/2026; sección 7). **Especificación para programación v1.0** (`especificaciones/usuarios-y-perfiles.md`, 05/12/2026) |
+| Usuarios, perfiles, roles y permisos; acceso por producto contratado; acceso pericial | Decidida en conversación (documento del proyecto «Corte - Usuarios y perfiles», 04/12/2026; sección 7). **Especificación para programación v1.1** (`especificaciones/usuarios-y-perfiles.md`, 05/12/2026) |
 | Muro de comunicación interna, bandeja de entrada y entrevista inicial del cliente | Decididas en la conversación «Usuarios y perfiles» (04/12/2026; sección 8). En la especificación de usuarios v1.0 (secciones 15, 17 y 18) |
-| Reglas de pantalla y de documentos de todo el sistema | Vigentes (sección 4) |
+| Reglas de pantalla y de documentos de todo el sistema | Vigentes (sección 4). **Especificación para programación v1.0** (`especificaciones/reglas-de-pantallas-y-documentos.md`, 05/12/2026), con reglas decididas y propuestas por confirmar |
 | Notificaciones (correo, SMS, app) y bitácora general | Por diseñar; hoy cada especificación de línea describe sus avisos. Insumos del corte de Usuarios y perfiles (sección 7.9) |
 | Mecanismo de conservación de documentos | Por diseñar; los plazos los fija cada línea en su tabla de conservación (registro de Axia RH, 5.6) |
 
@@ -72,6 +72,8 @@ Documento de referencia: `especificaciones/firma-electronica.md` (antes «AXIARH
 - (01/12/2026, decisión del usuario) **Descargar todos:** toda pantalla que lista varios documentos (alta, baja, RIT, expedientes, eventos) tiene, además del botón por documento, un botón «Descargar todos» que entrega un ZIP con un PDF por documento, nombrado con el documento, la persona y la fecha.
 - (01/12/2026, criterio del usuario en el corrido del kit de PTU, extendido por Cerebro a todo el sistema) Ya incluidas arriba: formato de moneda y «solo se pregunta lo que el sistema no sabe».
 - (05/12/2026, decisión del usuario; encargo de Axia RH del 03/12/2026) **Pantallas sin nombres técnicos:** ninguna etiqueta, leyenda, mensaje ni aviso al usuario muestra nombres de variables (por ejemplo, «CHECADOR_ID»), números de sección de las especificaciones («(2.1)»), claves internas («PN-18», «D1») ni nombres de servicios técnicos; se usa lenguaje común. Las claves solo aparecen en reportes técnicos, en la bitácora y en las pantallas de Administración AEXIS.
+- (05/12/2026, aplicación de la regla anterior por el Cerebro) Los avisos de configuración técnica (por ejemplo, «No hay proveedor de correo configurado») solo los ve Administración AEXIS; al cliente se le da un mensaje en lenguaje común y una alternativa (encargo de Axia RH del 03/12/2026).
+- (02/12/2026, decisión del usuario aprobada en Axia NOMs, C15; encargo de Axia NOMs) **Hoja membretada de AEXIS:** excepción a la regla de que los documentos que recibe el cliente no llevan la marca AEXIS ni Axia. Llevan membrete de AEXIS solo los documentos que AEXIS emite como trabajo profesional propio (fichas, reportes e informes de resultados de la NOM-035; informe anual de la NOM-030 cuando el responsable es AEXIS; informe del autodiagnóstico). Van sin marca los que la Empresa emite, adopta, firma o exhibe como propios. La marca Axia nunca aparece. Cada línea lo declara por documento (DOC_MEMBRETE); especificación de reglas generales, 1.9.
 - (02 y 03/12/2026, decisión del usuario; corte de Usuarios y perfiles, decisión 30) **Visor sin descarga para el perfil Trabajador:** la Persona Trabajadora consulta sus documentos en su portal, sin botón de descarga ni de impresión, con marca de agua en pantalla (nombre de quien consulta, fecha, hora y «Confidencial»). La leyenda va como capa de la pantalla, no dentro del PDF firmado, para no alterar su hash. Los demás perfiles conservan la descarga, «Descargar todos» y la exportación del paquete probatorio.
 
 ---
@@ -97,7 +99,7 @@ Documento de referencia: `especificaciones/firma-electronica.md` (antes «AXIARH
 - [ ] Decisiones técnicas del programador (especificación de firma, sección 10).
 - [ ] Plazo de conservación de documentos firmados, evidencias, videos y designaciones (coordinar con la tabla de conservación de Axia RH, 5.6).
 - [x] ~~Diseñar usuarios, perfiles, roles y permisos~~ (decidido el 04/12/2026; sección 7).
-- [x] Especificación para programación de «Usuarios y perfiles» y de las tres funciones nuevas: v1.0 del 05/12/2026 (`especificaciones/usuarios-y-perfiles.md`). Pendiente su revisión por el usuario, en particular los detalles que propuso el Cerebro (especificación, sección 22).
+- [x] Especificación para programación de «Usuarios y perfiles» y de las tres funciones nuevas: v1.0 del 05/12/2026 (`especificaciones/usuarios-y-perfiles.md`). (05/12/2026, decisión del usuario) Aprobados los seis detalles que propuso el Cerebro (especificación, sección 22); v1.1.
 - [ ] Contrato de servicios AEXIS–cliente (fuera del proyecto): cláusulas de la sección 7.8.
 - [ ] Verificar si ya se publicó el reglamento de la LFPDPPP 2025.
 
