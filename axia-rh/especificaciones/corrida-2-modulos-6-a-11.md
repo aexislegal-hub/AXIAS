@@ -65,7 +65,7 @@ En todas: un XML de otro concepto no se rechaza, se ofrece asignarlo donde corre
 | `MINUTOS_DESCANSO_BIPEDESTACION`, `HORAS_ENTRE_DESCANSOS_BIPEDESTACION` (empresa) | Validación nueva: ≥ 10 minutos; horas > 0 y ≤ 2.5 |
 | `RIT_MODELO_VERSION`, `RIT_BIPEDESTACION_DEPOSITADO` (calculadas, RIT) | Nuevas; las lee Axia NOMs con `HAY_BIPEDESTACION` |
 | Calendario de días inhábiles (tabla global) | Guarda el nombre de cada día de descanso obligatorio, que muestran los calendarios |
-| `PAGO_CLAVES_SAT` (tabla global) | Fila nueva «Prima vacacional», 021, por cotejar con el catálogo oficial del SAT |
+| `PAGO_CLAVES_SAT` (tabla global) | Fila nueva «Prima vacacional», 021, verificada por el usuario con el catálogo del SAT el 04/12/2026 |
 | `CHECADOR_MAPEO` (empresa) | Se arma con el archivo de ejemplo; el contenido guardado no cambia |
 
 ## 6. No son de esta corrida

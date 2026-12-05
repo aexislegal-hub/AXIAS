@@ -555,7 +555,22 @@ Tomadas también el 26/10/2026:
 
 Pendiente de confirmar: si las constancias DC-3 de la capacitación inicial entran a Axia RH, porque el candado de la terminación las exige y el SIRCE las reporta.
 
-## Orden sugerido de trabajo (20/11/2026)
+## Orden sugerido de trabajo (04/12/2026)
+
+Las segundas corridas de los módulos 1 a 5 y 6 a 11 quedaron verificadas por el usuario el 04/12/2026 y pasan al beta tester; no se esperan más comentarios de esos módulos por ahora.
+
+1. **Antes del 1 de enero de 2027 (con fecha):**
+   - Parámetros 2027 en la tabla de parámetros, con aprobación: salarios mínimos (resolución de la CONASAMI de diciembre), tarifa del ISR y subsidio (Anexo 8 de la RMF 2027, fin de diciembre) y UMA (enero). Módulo 4, 5.3; pendiente del registro, sección 7.
+   - Jornada máxima de 46 horas: `JORNADA_MAXIMA` ya la tiene; a los clientes con turnos de más de 46 horas el sistema les genera el lote de MOD-2 «Ajuste legal de jornada» con `DIAS_AVISO_AJUSTE_HORARIO` días de anticipación (RIT 2.6).
+   - Disposiciones de la STPS del registro electrónico de jornada (vigencia 1/01/2027; no publicadas al 1/12/2026): al publicarse, revisar la sección 16 del módulo 9 y los arts. 13 y 22 del RIT.
+2. **Cerebro:** encargos de Axia NOMs del 02/12/2026 (NOM-019); tabla de conservación de documentos (registro 5.6) y tabla única de parámetros legales.
+3. **Conversaciones de documento** (cuando el usuario las abra): pasar al maestro las notas de Cerebro (RIT encargo 19 y notas del 01/12; módulo 5, textos de MOD-1 y MOD-2; kit de PTU, ajustes de coherencia; permisos, INC-1; vacaciones, notas del 03/12).
+4. **Redacción pendiente:** módulo 4 (suspensión por fin de temporada, terminación por incapacidad del art. 54 y hoja interna del escenario de negociación); módulo 1 (módulo H y LIC-3 en la carta responsiva, Anexo A del convenio, variables sin estructura); MOD-6 (prioridad C).
+5. **Decisiones abiertas del usuario:** cuadro general de antigüedades (art. 158); propuestas de programación 11.1 del RIT; contradicción 15 (lineamientos de perfiles).
+6. **Otras líneas con dependencia directa de Axia RH:** Axia Compliance (documento del Comité de Integridad y Disciplina al que remite el art. 79 del RIT y políticas a las que remite el RIT; transitorio quinto: 60 días desde la vigencia del RIT) y Axia Plataforma (varios firmantes, proveedores de correo y SMS, pantallas sin nombres técnicos, perfiles para el expediente completo).
+7. Revisión final y cierre de cada módulo por el usuario (hoy solo el módulo 4 está cerrado).
+
+## Orden sugerido de trabajo (20/11/2026; historial)
 
 1. Correr en el software: módulos 5 (v1.1), 6 y 8 (v1.1), 9 (v1.1), vacaciones (v1.4), permisos (v1.9), firma electrónica (v1.5), kit de PTU (v1.2), módulo 4 (v1.5) y la versión del 21/11 del paquete (205 variables). Todas están copiadas en GitHub (`axia-rh/especificaciones/`), incluido desde el 21/11 el archivo de variables del paquete (`paquete-de-contratacion-variables.md`).
 2. RIT: tercer corrido (especificación v1.7).
