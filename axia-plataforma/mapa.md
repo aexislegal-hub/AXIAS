@@ -92,6 +92,7 @@ Ver la sección 13 de las instrucciones del proyecto. Verificado en el corte de 
 - Calendario común de la familia (vistas, colores, arrastrar y soltar, conexión por fases con calendarios externos).
 - Funciones de la comisión de seguridad e higiene: perfiles INTEGRANTE_CSH y ASESOR_CSH, bandeja con guía, captura móvil sin conexión, reportes por QR, asistente con IA opcional.
 - Plan anual de cumplimiento común a todo el software.
+- (05/12/2026) Experiencia de uso tras la primera corrida de Axia NOMs («cero visual»): gráfica de cumplimiento común con Axia Compliance; la bandeja de entrada también dentro del tablero de cada línea, con botón «Resolver» al paso exacto; componentes comunes de ruta de implementación y de asistente paso a paso; semáforo único de estados para la familia; posibles reglas generales de pantallas (ninguna pantalla solo de texto, siempre un siguiente paso, estados vacíos con acción); «Primeros pasos» enlazado con la entrevista inicial. Los puntos (2) y (6) encajan con las secciones 17 y 18 de la especificación de usuarios; los demás, con la especificación de reglas generales de pantallas.
 - NOM-030: perfiles (responsable, suplente, enlace interno, responsable de ejecución, puestos de respuesta inmediata), visita en el calendario, membrete solo en NOM030-IA, plan anual y captura móvil sin conexión.
 
 **Axia RH** (`axia-rh/encargos-para-axia-plataforma.md`, 03/12/2026): ~~pantallas sin nombres técnicos~~, atendido el 05/12/2026 (registro, 4); los demás son de firma (sección 4).
