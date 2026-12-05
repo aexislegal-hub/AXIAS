@@ -5,6 +5,9 @@ Fuente: «AXIARH - Módulo 5 - Textos y reglas (borrador)», tercera versión, �
 
 > **Nota de Cerebro (01/12/2026).** Hubo dos versiones 1.2: la de la conversación del módulo 5 en el proyecto (30/11/2026, revisión del registro) y la que Cerebro publicó en GitHub el 01/12/2026 sobre la 1.1, con la retroalimentación de la primera corrida (sin «Origen», trabajadores REPSE con centro de adscripción y lugar de prestación, vista previa y «Descargar todos»). Esta v1.3 une las dos y sustituye a ambas. Cerebro hizo además los ajustes que exige el modelo de centro de adscripción del 01/12/2026: `CLIENTE_INSTALACION_CENTRO` sustituye a `CLIENTE_INSTALACION_REG_PATRONAL`; el paso de la Empresa a un cliente se documenta solo con MOD-4, porque el centro de adscripción no cambia; el regreso de un cliente al domicilio de la Empresa usa una variante del apartado «Centro de trabajo» de MOD-2 (`MOD_CAMBIA_ADSCRIPCION`); y la alerta de registro patronal solo se dispara cuando cambia el centro de adscripción. El usuario los aprobó el 01/12/2026; deben pasar al maestro en su siguiente versión.
 
+
+> **Nota de Cerebro (05/12/2026, encargo de Axia Plataforma, decisión 24).** Ningún usuario de la Empresa modifica sus propias condiciones: el sistema compara `USUARIO_CURP` del usuario con `TRAB_CURP` de la persona y bloquea la generación, la validación y la firma por la Empresa de MOD-1 a MOD-5 y ACT-1 sobre sí mismo; el trámite lo hace otro usuario con permiso o Consultoría.
+
 ## Cambios respecto de la versión 1.1 (segunda corrida, 01/12/2026)
 
 La 1.1 se corrió en el software (primera corrida de los módulos 1 a 5). Aplicar solo esta tabla. Los textos cambian únicamente en MOD-1 (antecedente II y módulo de centro) y en MOD-2 (apartado «Centro de trabajo»).

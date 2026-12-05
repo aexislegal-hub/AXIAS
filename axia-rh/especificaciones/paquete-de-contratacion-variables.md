@@ -14,6 +14,8 @@ Actualizado: 21 de noviembre de 2026 · Versión final para programación. Alcan
 >
 > **Nota de Cerebro (01/12/2026, decisión del usuario).** Con `REPSE_LUGAR_TIPO` = Cliente, `CT_DOMICILIO` (centro de adscripción en la Empresa) es obligatorio y se imprime junto con el lugar de prestación en la instalación del cliente. `PATRON_REG_PATRONAL` sale siempre del centro de adscripción; `CLIENTE_INSTALACION_REG_PATRONAL` se sustituye por `CLIENTE_INSTALACION_CENTRO`.
 >
+> **Nota de Cerebro (05/12/2026, encargos de Axia Plataforma).** `PORTAL_DESCARGA` se elimina: la entrega del ejemplar es la puesta a disposición en el portal de la plataforma (cláusula 22.4; `DOC_PUESTA_DISPOSICION`, variable de la plataforma). En las pantallas del paquete ningún usuario de la Empresa genera su propia contratación: el sistema compara `USUARIO_CURP` con `TRAB_CURP`, aunque el alta aún no exista (decisión 24 de Axia Plataforma). Cambios 7 a 12 del texto completo.
+>
 > Nombres, niveles y validaciones comunes con otros módulos: «AXIARH - Diccionario único de variables».
 
 ## 1. Variables (205)

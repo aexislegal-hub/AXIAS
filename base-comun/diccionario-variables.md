@@ -1,6 +1,8 @@
 # AXIA RH — Diccionario único de variables
 
-Versión 1.6 · 03/12/2026 · Responsable: Cerebro de Axia RH (dueño de las variables de empresa, organigrama y alta). Aprobaciones provisionales hasta la revisión final del usuario.
+Versión 1.7 · 05/12/2026 · Responsable: Cerebro de Axia RH (dueño de las variables de empresa, organigrama y alta). Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.7 (05/12/2026, encargos de Axia Plataforma y de Axia NOMs):** variables de configuración de la plataforma (sección 11, las decide Axia Plataforma); DATOS_SENSIBLES_ACCESO con su nueva descripción; PORTAL_DESCARGA eliminada (entrega por puesta a disposición en el portal); EMPRESA_MEMBRETE (1.1); CENTRO_FECHA_INICIO_OPERACIONES y CENTRO_NUM_TURNOS (2.1); TRAB_TELEFONO obligatorio para integrantes de comisiones (4.1); PERSONA_CLASIFICACION_HISTORIAL y RT_RESULTADO (6).
 
 **Cambios de la v1.6 (03/12/2026, encargo de Axia NOMs y primera corrida de los módulos 6 a 11):** RIT_MODELO_VERSION y RIT_BIPEDESTACION_DEPOSITADO (6), que lee Axia NOMs con HAY_BIPEDESTACION; el calendario global de días inhábiles guarda el nombre de cada día de descanso obligatorio, que muestran los calendarios (5).
 
@@ -44,6 +46,7 @@ Versión 1.6 · 03/12/2026 · Responsable: Cerebro de Axia RH (dueño de las var
 | PATRON_REG_PATRONAL | Derivada (no se captura) | P1 (ajustada el 01/12/2026): CENTRO_REGISTRO_PATRONAL del centro de adscripción de la persona (CT_DOMICILIO), también con REPSE_LUGAR_TIPO = Cliente | PAQ |
 | PATRON_NACIONALIDAD, PATRON_EDAD, PATRON_SEXO, PATRON_ESTADO_CIVIL, PATRON_CURP | Texto / número | Solo persona física; mayor de edad; formato CURP | PAQ |
 | REP_NOMBRE | Texto | Obligatoria; puede haber más de un representante | Todos |
+| EMPRESA_MEMBRETE (05/12/2026) | Archivo con versión | Opcional; hoja membretada de la empresa empleadora para toda la familia. En los documentos de Axia RH solo se usa con el nivel de servicio que incluye el logo del cliente (registro, decisión 18 del 26/10/2026); la impresión como fondo del PDF la define Axia Plataforma | NOM (CSH-10), nivel con logo |
 | REP_CARACTER | Texto | Obligatoria | PAQ, PER, M4, M5 |
 | REP_EFIRMA_RFC, REP_EFIRMA_VIGENCIA | Texto / fecha | Se leen del certificado (.cer) del representante; alerta 30 días antes del vencimiento | FIR |
 | COMPETENCIA | Federal · Local | Obligatoria; según la actividad de la Empresa. P2: única fuente del ámbito federal o local | PAQ, PTU, PER |
@@ -70,14 +73,13 @@ Versión 1.6 · 03/12/2026 · Responsable: Cerebro de Axia RH (dueño de las var
 | REGISTRO_BIOMETRICO | Sí/No | Con Sí exige SISTEMA_REGISTRO_ALTERNO; la casilla del aviso se imprime siempre (decisión del 21/11/2026) | PAQ, M9 |
 | SISTEMA_REGISTRO_ALTERNO ⚑ | Texto | Obligatoria con REGISTRO_BIOMETRICO = Sí; solo PIN o tarjeta | PAQ, M9 |
 | PLATAFORMA_FIRMA ⚑ | Texto | Obligatoria si algún alta usa firma electrónica | PAQ, FIR |
-| PORTAL_DESCARGA | Texto | P8: una sola captura en la empresa, prellenado con la intranet; obligatoria si algún alta usa firma electrónica; no se captura en el alta | PAQ, FIR |
 | FES_CANAL_OTP | Correo · Correo y SMS | Por omisión Correo y SMS | PAQ, FIR |
 | NOM151_SERVICIO | Sí/No | Por omisión No | PAQ, FIR |
 | IDV_SERVICIO | Sí/No | Por omisión No; se cobra aparte | PAQ, FIR |
 | FIRMA_ENLACE_DIAS | Entero | 5; de 1 a 30 | FIR |
 | FIRMANTES_EMPRESA | Tabla | Persona, puesto (solo Confianza), correo institucional, celular, inicio, fin, folio de designación | FIR, PAQ, PER, M5, VAC, M8 |
 | FIRMA_EMPRESA_DOC | Por tipo de documento y momento | Representante · RH designado · Sin firma de la Empresa; valores fijos de FIR, sección 11 | FIR, PAQ |
-| DATOS_SENSIBLES_ACCESO | Lista de usuarios | Al menos uno; lista única de toda la plataforma para datos sensibles (registro 4.9) | PER, FIR, M8, expediente clínico |
+| DATOS_SENSIBLES_ACCESO | Lista de usuarios de la Empresa | Al menos uno; lista única de **usuarios de la Empresa** autorizados para datos sensibles. Administración AEXIS y Consultoría acceden por su perfil, no por esta lista; los resultados individuales de la NOM-035 no entran a esta lista: los ve solo AEXIS (05/12/2026, decisión del usuario; Axia Plataforma, registro 7) | PER, FIR, M8, expediente clínico, expediente completo, NOM |
 
 ### 1.4 Comunicaciones, intranet y datos personales
 
@@ -229,6 +231,8 @@ CONFORMIDAD_FIRMAS no es dato de empresa: se decide en cada acta (dato del event
 | CENTRO_ZONA_HORARIA | Lista | Obligatoria | M9, FIR |
 | CENTRO_FONACOT | Sí · No · No aplica | Sin valor por omisión | M8 |
 | LUGARES_PUBLICACION | Texto | Por centro; se precarga en los documentos de las comisiones | PTU, CMR |
+| CENTRO_FECHA_INICIO_OPERACIONES (05/12/2026) | Fecha | Opcional para Axia RH; la pide Axia NOMs para constituir la comisión de seguridad e higiene | NOM |
+| CENTRO_NUM_TURNOS (05/12/2026) | Calculada | Número de turnos del catálogo de jornadas asignados al centro | NOM |
 | CENTRO_DESCANSO_BIPEDESTACION (03/12/2026) | Área cercana · Lugar alejado acordado · Rotación en área común | Sin valor por omisión; obligatoria si el centro tiene algún puesto de pie sin asiento en el puesto. «Lugar alejado acordado»: el lugar se acuerda con las personas trabajadoras en la Comisión Mixta del RIT | RIT (Anexo D), NOM |
 | CENTRO_DESCANSO_UBICACION (03/12/2026) | Texto | Ubicación de los asientos para el descanso (por ejemplo, «sala de descanso de piso de ventas»); obligatoria con la anterior | RIT (Anexo D), NOM |
 
@@ -318,7 +322,7 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | TRAB_ESCOLARIDAD, TRAB_EXPERIENCIA_LABORAL | Texto | Los captura la persona; precarga en la siguiente captura | NOM |
 | TRAB_DOMICILIO | Texto por campos | Obligatoria | PAQ, PER, M4 |
 | TRAB_EMAIL | Correo | Obligatoria; medio de notificaciones | Todos |
-| TRAB_TELEFONO | Celular, 10 dígitos | Obligatoria con FES y Correo y SMS | PAQ, FIR |
+| TRAB_TELEFONO | Celular, 10 dígitos | Obligatoria con FES y Correo y SMS; (05/12/2026) también para quien integre una comisión (lo valida la línea al designarla). TRAB_EMAIL es siempre obligatoria y JORNADA_ID sale del puesto | PAQ, FIR, NOM |
 | TRAB_CONTACTO_NOMBRE, TRAB_CONTACTO_PARENTESCO, TRAB_CONTACTO_TELEFONO | Texto / teléfono | Obligatorias | PAQ |
 | NUM_EMPLEADO | Texto | Opcional; único por empresa | PTU, M9 |
 | CHECADOR_ID | Texto (uno por dispositivo si difiere) | Obligatorio para importar al M9; único por empresa | M9 |
@@ -418,6 +422,8 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | CFDI_REGISTRADO / UUID_CFDI | Evidencia del pago | M6 | PTU |
 | D4_REUBICACION / D4_REUBICACION_FIN | Reubicación en D4 | M5 | PER, VAC, PTU |
 | INCAPACIDAD_PARCIAL / INCAPACIDAD_PARCIAL_FECHA | Al cerrar C2 | PER | M5 |
+| RT_RESULTADO / RT_RESULTADO_FECHA (05/12/2026) | Al cerrar C2: Sin incapacidad permanente · Incapacidad permanente parcial · Incapacidad permanente total · Defunción | PER | M5, NOM (recorrido extraordinario, NOM-019) |
+| PERSONA_CLASIFICACION_HISTORIAL (05/12/2026) | Por persona: fecha de efectos y clasificación (Base · Confianza) de origen y destino, por cambio de puesto (MOD-1 o MOD-2) o por cambio del atributo del puesto en el organigrama | Alta, M5, organigrama | NOM (sustitución de representantes obreros), comisiones |
 
 ---
 
@@ -482,7 +488,7 @@ El usuario aprobó las diez propuestas. Cerebro las aplicó directamente; las co
 | P5 | La cláusula de propiedad intelectual se imprime con PI_ACTIVAR = Sí y PUESTO_PI con filas | Diccionario 1.5 y 3; variables del paquete (columna «Activa»). Texto completo del paquete (cláusula décima quinta), aplicado por Cerebro el 22/11/2026 |
 | P6 | MOD_PRUEBA es pregunta de la empresa, sin valor por omisión, con alerta frente a PRUEBA_OPCION | Diccionario 1.5; RIT; variables del paquete (PRUEBA_OPCION) |
 | P7 | REPSE_EMPRESA calculada (folio y vigencia); REPSE_APLICA se pregunta en el alta y solo aparece con REPSE_EMPRESA = Sí | Diccionario 1.2 y 4.2; variables del paquete |
-| P8 | PORTAL_DESCARGA se captura una vez en la empresa | Diccionario 1.3; firma electrónica (3.1); variables del paquete |
+| P8 | PORTAL_DESCARGA se captura una vez en la empresa. (05/12/2026) Eliminada | Diccionario 1.3; firma electrónica (3.1); variables del paquete |
 | P9 | PERIODICIDAD es atributo del puesto, con bloqueo de Quincenal si TRABAJO_MATERIAL = Sí | Diccionario 3; variables del paquete |
 | P10 | TRAB_EDAD y TRAB_SEXO se toman de la CURP; editables solo si la CURP no permite derivarlas | Diccionario 4.1; variables del paquete |
 
@@ -492,7 +498,7 @@ Además, INC-1 (permisos) usa SALARIO_PERSONA en lugar de SALARIO_DIARIO.
 
 ## 9. Variables eliminadas (no programar)
 
-SALARIO, SALARIO_LETRA, CENTAVOS y SALARIO_DIARIO como base de cálculo (sustituidas por SALARIO_PERSONA y SALARIO_PERSONA_LETRA) · PUEDE_SALIR · TELE_APTO · PRESTACIONES_SUPERIORES como variable de empresa · TIPO_PATRON · JEFE_INMEDIATO · TRIBUNAL_COMPETENTE · DIA_PAGO como dato de empresa (sigue como texto derivado por persona) · PERIODICIDAD_PAGO · MODULO_TELETRABAJO · MODULO_PAGO_DIAS_ESPERA · TRATAMIENTO_EXCEDENTE · ANEXO5 · ANEXO_COMITE, INTEGRANTES_COMITE, COMITE_PUESTO, COMITE_CARACTER · RIT_REVISION_FIJACION_MESES · ALERTA_PATRON_VENTANAS · BIOMETRICO_CONSENTIMIENTO · CLIENTE_INSTALACION_REG_PATRONAL (sustituida por CLIENTE_INSTALACION_CENTRO) · AUTORIDAD_INSPECCION (01/12/2026; texto fijo en D-03 de PTU e INC-1) · MOD_ORIGEN, MOD_SOLICITUD_FECHA, MOD_MOTIVO (módulo 5; 01/12/2026) · FALTAS_VENTANA_30 · RENUNCIA_*, RATIFICACION*, RECIBE_NOMBRE, RECIBE_CARGO, CONV_PENA_DIARIA · VAC_PROGRAMACION_EMPRESA_DIAS, VAC_VENTANA_PROGRAMACION_DIAS, VAC_AVISO_REPROGRAMACION_DIAS. El detalle de cada eliminación está en la sección de variables eliminadas de cada especificación.
+SALARIO, SALARIO_LETRA, CENTAVOS y SALARIO_DIARIO como base de cálculo (sustituidas por SALARIO_PERSONA y SALARIO_PERSONA_LETRA) · PUEDE_SALIR · TELE_APTO · PRESTACIONES_SUPERIORES como variable de empresa · TIPO_PATRON · JEFE_INMEDIATO · TRIBUNAL_COMPETENTE · DIA_PAGO como dato de empresa (sigue como texto derivado por persona) · PERIODICIDAD_PAGO · MODULO_TELETRABAJO · MODULO_PAGO_DIAS_ESPERA · TRATAMIENTO_EXCEDENTE · ANEXO5 · ANEXO_COMITE, INTEGRANTES_COMITE, COMITE_PUESTO, COMITE_CARACTER · RIT_REVISION_FIJACION_MESES · ALERTA_PATRON_VENTANAS · BIOMETRICO_CONSENTIMIENTO · CLIENTE_INSTALACION_REG_PATRONAL (sustituida por CLIENTE_INSTALACION_CENTRO) · AUTORIDAD_INSPECCION (01/12/2026; texto fijo en D-03 de PTU e INC-1) · MOD_ORIGEN, MOD_SOLICITUD_FECHA, MOD_MOTIVO (módulo 5; 01/12/2026) · FALTAS_VENTANA_30 · RENUNCIA_*, RATIFICACION*, RECIBE_NOMBRE, RECIBE_CARGO, CONV_PENA_DIARIA · VAC_PROGRAMACION_EMPRESA_DIAS, VAC_VENTANA_PROGRAMACION_DIAS, VAC_AVISO_REPROGRAMACION_DIAS · PORTAL_DESCARGA (05/12/2026; entrega por puesta a disposición en el portal, DOC_PUESTA_DISPOSICION). El detalle de cada eliminación está en la sección de variables eliminadas de cada especificación.
 
 ---
 
@@ -511,7 +517,7 @@ SALARIO, SALARIO_LETRA, CENTAVOS y SALARIO_DIARIO como base de cálculo (sustitu
 | PI_ACTIVAR + PUESTO_PI (P5; cambia la condición) | Empresa + organigrama | Sí/No + tabla | — | Cláusula de propiedad intelectual: [SI PI_ACTIVAR = Sí Y PUESTO_PI tiene filas] |
 | MOD_PRUEBA (P6; nueva) | Empresa | Sí/No | Sin valor por omisión; alerta con PRUEBA_OPCION ≠ No aplica y MOD_PRUEBA = No | Art. 41 del RIT; activación de la comisión de capacitación |
 | REPSE_APLICA (P7; cambia de empresa a alta) | Alta | Sí/No | Visible solo con REPSE_EMPRESA = Sí | Módulo R, oficio de asignación y fila REPSE del Anexo 3 |
-| PORTAL_DESCARGA (P8; se confirma en empresa) | Empresa | Texto | Prellenado con la intranet | Cláusula de formalización por medios electrónicos; envío del PDF firmado |
+| PORTAL_DESCARGA (P8; eliminada el 05/12/2026) | — | — | — | Nada: la cláusula 22.4 pacta la puesta a disposición en el portal |
 | PERIODICIDAD (P9; cambia de derivada a organigrama) | Organigrama | Semanal · Quincenal | Quincenal bloqueada con TRABAJO_MATERIAL = Sí | Carátula (periodicidad y DIA_PAGO) |
 | TRAB_EDAD, TRAB_SEXO (P10; cambian de capturadas a derivadas) | Alta, derivadas de TRAB_CURP | Número / texto | Editables solo si la CURP no permite derivarlas | Carátula del contrato |
 | PUESTO_CRITICO_SEGURIDAD, PUESTO_RIESGO_EMBARAZO_LACTANCIA, PUESTO_VEDADO_MENORES (nombres) | Organigrama | Sí/No | — | Arts. 60, 65 y 67 del RIT; INC-2 |
@@ -524,3 +530,26 @@ SALARIO, SALARIO_LETRA, CENTAVOS y SALARIO_DIARIO como base de cálculo (sustitu
 | RIT_MODELO_VERSION, RIT_BIPEDESTACION_DEPOSITADO (03/12/2026; nuevas) | Calculadas (RIT) | Número / Sí/No | — | Alerta de depósito por bipedestación; ficha de trabajo de pie de Axia NOMs |
 | PERSONA_CENTRO_HISTORIAL (30/11/2026; nueva) | Calculada (alta, M5, M4) | Tabla por persona | Un registro por alta, cambio, reasignación y baja, con fecha de efectos | Plantilla por centro y tramos de Axia NOMs |
 | CENTRO_PLANTILLA_NUM (30/11/2026; nueva) y PLANTILLA_NUM (criterio precisado) | Calculadas | Entero por fecha de corte | Relación vigente, incluidas las suspendidas; centro titular | TRAMO030 y TRAMO504 de Axia NOMs; comisión de capacitación (CYA) |
+| EMPRESA_MEMBRETE, CENTRO_FECHA_INICIO_OPERACIONES, CENTRO_NUM_TURNOS (05/12/2026; nuevas, encargos de Axia NOMs) | Empresa / catálogo de centros | Archivo / fecha / calculada | Opcionales para Axia RH | NOM-019 de Axia NOMs |
+| PERSONA_CLASIFICACION_HISTORIAL, RT_RESULTADO (05/12/2026; nuevas) | Calculada / evento (PER) | Tabla / opción | — | Sustitución de representantes y recorrido extraordinario (Axia NOMs) |
+
+---
+
+## 11. Variables de configuración de la plataforma (las decide Axia Plataforma)
+
+Registradas el 05/12/2026 por encargo de Axia Plataforma (corte de «Usuarios y perfiles» del 04/12/2026, sección 5; registro de Axia Plataforma, 7.9), sin cambiar su contenido. Cualquier cambio lo decide Axia Plataforma.
+
+| Variable | Nivel | Qué es | La usan |
+|---|---|---|---|
+| CONTADOR_NOMBRE / CONTADOR_CORREO | Empresa | Contador externo, sin usuario; aprueba u observa por botones en el correo. Obligatorias si alguna línea contratada pide validación del contador | M4 (CALCULO_VALIDADO), PTU (PTU_CALCULO_VALIDADO), VAC (AGUINALDO_VALIDADO), M6 (observadas) |
+| CONTADOR_CORREO_CONFIRMADO | Sistema | El correo del contador se confirma antes del primer envío | Ídem |
+| USUARIO_EMPRESAS | Plataforma | Empresas a las que tiene acceso un usuario, con permisos por empresa | Todas |
+| USUARIO_CENTROS | Plataforma | Centros a los que se limita un perfil configurable (sin centros, ve todos) | Todas |
+| USUARIO_CURP | Plataforma | Liga el usuario con su alta; bloquea que tramite lo suyo (frente a TRAB_CURP) | PAQ, M5 y toda pantalla de trámite |
+| USUARIO_ESTADO | Plataforma | Estado del usuario (activo, suspendido, desactivado); la baja del módulo 4 lo desactiva | Todas |
+| LINEA_ESTADO | Plataforma, por cliente y línea | Activa · Suspendida · Cancelada | Todas |
+| LINEA_EXPORTACION_DIAS | Plataforma | Días de exportación completa al cancelar una línea; 15 | Todas |
+| ACCESO_PERICIAL | Plataforma | Usuario temporal de solo lectura para peritos, limitado a los documentos ofrecidos, con vencimiento | Todas |
+| DOC_PUESTA_DISPOSICION | Sistema, por documento | Fecha, hora y hash de la puesta a disposición en el portal y confirmación de la persona | PAQ (22.4) y todo documento firmado |
+| DOC_EMPRESA_ESTADO | Sistema, por documento | Estado del documento para la Empresa (lo define Axia Plataforma) | Todas |
+

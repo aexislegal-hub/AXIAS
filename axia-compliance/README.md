@@ -20,7 +20,7 @@ Línea de cumplimiento de la familia Axia. Usa la arquitectura y las convencione
 - Las políticas desarrollan el RIT y no pueden contradecirlo; son obligatorias una vez comunicadas con acuse (RIT, art. 4).
 - La política de trabajo híbrido regula la solicitud, la autorización y el cambio de los días en casa (RIT, art. 22; contrato, módulo H).
 - Pruebas de alcohol y drogas: RH recibe solo el resultado confirmado; el detalle clínico se queda con el servicio médico (RIT, art. 60).
-- Exámenes médicos: resultados confidenciales, solo para verificar la aptitud; expediente clínico durante la relación y 2 años después (RIT, arts. 59 y 61).
+- Exámenes médicos: resultados confidenciales, solo para verificar la aptitud; el expediente clínico lo conserva el servicio médico que lo genera por el plazo de la norma sanitaria; RH solo recibe el dictamen de aptitud y el resultado confirmado de las pruebas (RIT, arts. 59 y 61; decisión del 30/11/2026).
 - Quejas de violencia y acoso: se tramitan por el protocolo, no por la ruta disciplinaria ordinaria, salvo para imponer la medida (RIT, arts. 71 y 85).
 - Sin la política de TIC, la revisión del correo institucional que prevén la carta responsiva y el aviso de privacidad es impugnable (registro de Axia RH, pendientes).
 

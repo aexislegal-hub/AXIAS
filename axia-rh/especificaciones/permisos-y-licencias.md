@@ -9,6 +9,8 @@ Fuente: «AXIARH — Módulo de permisos y licencias (diseño)» (https://claude
 
 > **Nota de Cerebro (03/12/2026, decisión del usuario).** La pantalla «Vacaciones y permisos» tiene una zona para soltar archivos: la evidencia de los eventos (certificados de incapacidad, actas, constancias, oficios) se asigna al evento pendiente de evidencia de la persona, propuesto por el sistema cuando puede leer el nombre o la CURP y las fechas, o elegido por RH. Al asignarse cierra el plazo de evidencia (secciones 6 y 7). Detalle en la nota de Cerebro del 03/12/2026 de la especificación de vacaciones.
 
+> **Nota de Cerebro (05/12/2026, encargo de Axia NOMs).** Al cerrar C2 por accidente o enfermedad de trabajo, en lugar de la sola pregunta de incapacidad parcial, RH registra `RT_RESULTADO` (Sin incapacidad permanente · Incapacidad permanente parcial · Incapacidad permanente total · Defunción) con `RT_RESULTADO_FECHA` y el dictamen del IMSS como evidencia, sin diagnóstico. `INCAPACIDAD_PARCIAL` = Sí se deriva de «Incapacidad permanente parcial»; Defunción se toma también de `RT_FALLECIMIENTO`. El resultado queda disponible para Axia NOMs (recorrido extraordinario de la NOM-019) y no se imprime.
+
 **Control de cambios**
 
 | Versión | Fecha | Cambio |

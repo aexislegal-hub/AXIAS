@@ -18,6 +18,7 @@ Fuente: «Modelo maestro — Reglamento Interior de Trabajo» (pestaña principa
 | 5 | 3.2 | Alerta de depósito al cambiar los atributos de bipedestación del puesto, el lugar de descanso del centro o las cifras del art. 54. Alerta nueva para RIT ya depositados sin el art. 54 nuevo: modificar y depositar antes del 3 de marzo de 2027 |
 | 6 | 8.1; 8.2; 10 | Variables nuevas del organigrama y del catálogo de centros (diccionario único v1.5) y `HAY_BIPEDESTACION` |
 | 7 | 3.2; 8.2 | (Nota de Cerebro, 03/12/2026, encargo de Axia NOMs) `RIT_MODELO_VERSION` (S: versión del modelo con la que se generó cada versión del RIT) y `RIT_BIPEDESTACION_DEPOSITADO` (S, Sí/No: la versión vigente está depositada, se generó con el modelo 1.9 o posterior y contiene el art. 54 y el Anexo D). La alerta de depósito por las disposiciones de bipedestación usa la misma regla. Axia NOMs lee estas dos con `HAY_BIPEDESTACION`, `RIT_ESTADO` y `RIT_FECHA_DEPOSITO` |
+| 8 | 6.1, art. 11 | (Nota de Cerebro, 05/12/2026, encargo de Axia NOMs) Último párrafo: las pausas se fijan «con base en el diagnóstico de seguridad y salud en el trabajo y, en su caso, en las propuestas de la Comisión de Seguridad e Higiene». La comisión no elabora el diagnóstico: lo hace el responsable de la NOM-030, y la comisión propone |
 
 ## Cambios respecto de la versión 1.7 (segunda corrida, 01/12/2026)
 
@@ -520,7 +521,7 @@ Artículo 11. Pausas y prevención de la fatiga. Además del reposo del artícul
 3. Conducción de vehículos, operación de maquinaria, puestos críticos para la seguridad o jornadas con horas extra: las medidas de la política de prevención de la fatiga, como límites de conducción continua, descanso mínimo entre jornadas y rotación de tareas.
 4. Factores psicosociales: la política del artículo 72.
 
-La frecuencia y duración de las pausas se fijan en esas políticas con base en el diagnóstico de la Comisión de Seguridad e Higiene. Quien advierta en sí o en otra persona una fatiga que comprometa la seguridad avisará a la jefatura, que concederá una pausa o reasignará la tarea; el aviso nunca es motivo de sanción.
+La frecuencia y duración de las pausas se fijan en esas políticas con base en el diagnóstico de seguridad y salud en el trabajo y, en su caso, en las propuestas de la Comisión de Seguridad e Higiene. Quien advierta en sí o en otra persona una fatiga que comprometa la seguridad avisará a la jefatura, que concederá una pausa o reasignará la tarea; el aviso nunca es motivo de sanción.
 
 Artículo 12. Descanso semanal. Los días de descanso son los del Anexo B.[SI TURNOS_ROTATIVOS = Sí] En los turnos con descanso rotativo, el día de descanso se asigna conforme al contrato de cada persona trabajadora, sin que transcurran más de seis días consecutivos de trabajo.[FIN SI] El trabajo en domingo o en el día de descanso se paga en los términos de la Ley.
 
