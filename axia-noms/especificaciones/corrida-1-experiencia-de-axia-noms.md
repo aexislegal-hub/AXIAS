@@ -1,6 +1,6 @@
 # Axia NOMs — Corrida 1: experiencia de uso (tablero, bandeja y acceso por NOM)
 
-**05/12/2026 · Cerebro de Axia NOMs · Observaciones del usuario a la primera corrida de la NOM-030, la NOM-019 y la NOM-035.** Dirección aprobada por el usuario el 05/12/2026; el detalle es propuesta de Cerebro y se ajusta con la siguiente revisión del usuario. **Se programa antes de seguir con las funciones de cada NOM.**
+**05/12/2026 · Cerebro de Axia NOMs · Observaciones del usuario a la primera corrida de la NOM-030, la NOM-019 y la NOM-035.** Dirección aprobada por el usuario el 05/12/2026, y también los bocetos del tablero (sección 3) y de la ruta de una NOM (sección 4) que Cerebro le presentó ese día; el resto del detalle es propuesta de Cerebro y se ajusta con la siguiente revisión del usuario. **Se programa antes de seguir con las funciones de cada NOM.**
 
 Esta corrida no cambia reglas, estados, plazos, documentos ni textos de las especificaciones v1.1 de la NOM-030 y la NOM-019 ni de la v1.1 de la NOM-035. Cambia **cómo se ven y se recorren**. Si una pantalla de una especificación contradice este documento en la forma, rige este documento; en el fondo (qué se valida, qué se firma, qué estado tiene una fila), rige la especificación.
 
