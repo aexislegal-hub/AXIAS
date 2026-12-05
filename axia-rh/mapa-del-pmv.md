@@ -478,7 +478,7 @@ Cada conversación lee aquí lo que le toca cuando el usuario le dice «revisa e
 - **Pendiente de Cerebro:** encargo 7 de Axia Plataforma, entrevista inicial (qué variables se toman de documentos cargados, qué documento respalda cada grupo, cuáles son obligatorias por documento de Axia RH y preguntas en lenguaje amigable).
 - **Resuelto por el usuario (05/12):** (a) el sindicato por centro es solo de la NOM-019; (b) con negativa a firmar, el documento se pone a disposición en el portal y al correo solo va un aviso; los documentos de la baja conservan su forma de entrega (notas de Cerebro en el RIT, permisos, módulo 5, vacaciones y módulo 9).
 - **Corrida 3 de Axia RH: lista para cargar** con `axia-rh/especificaciones/corrida-3-ajustes-plataforma-y-noms.md` (paquete, RIT, módulos 5, 9, 10 y 11 y diccionario v1.8). Requiere el portal y las reglas sobre lo propio de «Usuarios y perfiles» de Axia Plataforma.
-- **Pendiente de decisión del usuario:** recibos de nómina y CFDI por correo (contrato, 8.3) y envío de recibos al correo personal antes de cerrar la cuenta institucional (18.3, inciso f), frente a la decisión 30 de Axia Plataforma.
+- **Resuelto por el usuario (05/12):** los recibos de nómina y los CFDI sí se envían al correo personal (8.3 sin cambio); la cláusula 18.3, inciso f), ya no envía copias al correo (cambio 13 del paquete, en la corrida 3).
 
 **Proyecto Axia Plataforma (02/12/2026, decisión del usuario)**
 - Usuarios y perfiles, firma electrónica, acceso por producto, datos sensibles, reglas generales de pantallas y documentos, notificaciones y bitácora salen de Axia RH al proyecto «AXIA PLATAFORMA» (`axia-plataforma/`). La base común sigue en Axia RH.
