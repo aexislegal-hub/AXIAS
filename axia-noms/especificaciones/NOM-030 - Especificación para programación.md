@@ -1,6 +1,6 @@
 # AXIA NOMs — MÓDULO NOM-030: SERVICIOS PREVENTIVOS DE SEGURIDAD Y SALUD EN EL TRABAJO
 
-**Especificación para programación v1.0** · 02/12/2026 · Conversación NOM-030
+**Especificación para programación v1.1** · 04/12/2026 · Conversación NOM-030 · Aprobada por el usuario el 04/12/2026 (provisional hasta la revisión final de la línea), con los ajustes del cotejo de las disposiciones de bipedestación
 
 Estado: modelo aprobado por el usuario el 02/12/2026, provisional hasta la revisión final de la línea. Incluye el encargo del mapa de Axia NOMs del 02/12/2026 para la NOM-030:
 - TRAMO030 y TRAMO504 con el conteo de Axia RH;
@@ -27,7 +27,31 @@ Documentos de diseño (en caso de duda sobre el porqué; **la especificación ma
 - «NOM-030 - Modelos de respuesta inmediata, informe y comunicación» (RI, IA, CO-2);
 - «Corte - Módulo NOM-030».
 
-Versión anterior: ninguna.
+Versión anterior: v1.0 (02/12/2026), aprobada y registrada en el repositorio.
+
+**Cambios de la v1.1 (04/12/2026, encargo del mapa del 03/12/2026: disposiciones de bipedestación, DOF 03/12/2026, vigor 03/03/2027):**
+
+| Sección | Cambio |
+|---|---|
+| 1 | Nuevo cálculo BIPEDESTACION_CENTRO |
+| 3.1 y 5.2 | Con BIPEDESTACION_CENTRO = Sí, NOM030_DIAG_COMPLETO queda fijo en Sí: así el aspecto de trabajo de pie se imprime en el apartado 3 del DX, sin cambiar el texto del modelo |
+| 3.5 y 3.7 | Precarga del aspecto de trabajo de pie en el DX y de su acción en el PR |
+| 5.3 | La acción de trabajo de pie no se elimina mientras exista el aspecto |
+| 8 | Integración con la ficha de trabajo de pie: punto 1 (aspecto y acción en DX y PR firmados) y punto 4 (destino de la canalización médica según la modalidad de medicina del trabajo) |
+| 12.3 | Revalidación por cambio de BIPEDESTACION_CENTRO |
+| 13 y 14 | Variables nuevas: BIPEDESTACION_CENTRO, NOM030_BIPEDESTACION_DX_PR y NOM030_DESTINO_CANALIZACION. Dependencia de la ficha de trabajo de pie. La NOM-035 ya expone los agregados con los nombres de la NOM-030 (C22, resuelta) |
+| 6.1 | Se anota C23: todo plazo en días se cuenta en días naturales |
+| 17 | Casos 23 a 26 |
+
+Los textos de los modelos no cambian.
+
+**Cotejo de las disposiciones de bipedestación (04/12/2026, DOF del 03/12/2026, PDF entregado por el usuario).**
+- **Quinta, fr. IV.** Las medidas deben asentarse en el reglamento interior de trabajo y considerarse «en el diagnóstico, el programa y las medidas de seguridad e higiene» de la NOM-030. Es el fundamento del aspecto y de la acción.
+- **Quinta, fr. VI.** Ordena considerar las características de los puestos: espacios, tipo de piso, tiempo de pie y tipo de calzado. Pasan a ser campos del aspecto del DX (3.5).
+- **Cuarta, fr. IV.** Define los factores de riesgo (tiempo, postura, movilidad, descansos, superficie y puesto).
+- **Lo que la NOM-030 solo cita:** la Quinta, fr. IX a XI (informar, señalizar, canalizar) y la Sexta, inciso c) (reporte de fallas de asientos por la comisión). Los diseña la ficha.
+- **Vigor:** a los 90 días de la publicación (03/03/2027); abroga las disposiciones del 17/07/2025.
+- **No cotejado aquí:** el Anexo Único (en el PDF es una imagen sin texto). Lo resuelve la conversación de la ficha, porque define si el centro es sujeto obligado (Quinta, fr. I).
 
 ---
 
@@ -71,6 +95,11 @@ Versión anterior: ninguna.
   - Criterio confirmado para la NOM-030 (02/12/2026): contar a las suspendidas es la lectura conservadora, porque mantienen la relación de trabajo con el centro.
 - **TRAMO504**, por empresa: «≤100», «101-300» o «>300».
   - Sale de PLANTILLA_NUM, con el mismo criterio y los umbrales de UMBRALES_NOM (LFT 504, «a su servicio»; decisión del 17/11/2026).
+- **BIPEDESTACION_CENTRO**, por centro (v1.1): «Sí», «No» o «Por determinar».
+  - «Sí» si alguna persona con relación vigente y lugar de prestación titular en el centro ocupa un puesto con PUESTO_BIPEDESTACION distinto de «No» (organigrama de Axia RH).
+  - «Por determinar» si algún puesto del centro no tiene ese dato (modalidad 2 o puesto sin capturar); la visita de confirmación lo resuelve.
+  - Se recalcula con cada evento de alta, baja o cambio de centro y con cada cambio del organigrama.
+  - Es un cálculo con datos de Axia RH, no una variable de captura.
 
 ---
 
@@ -103,7 +132,7 @@ Versión anterior: ninguna.
   - selección de RESPONSABLES_NOMS: titular y suplente;
   - en Mixto, además el enlace interno (persona del alta).
 - NOM030_CONTRATO_FECHA (Externo o Mixto) y NOM030_APOYO_EXTERNO (Patrón).
-- NOM030_DIAGNOSTICO_ALCANCE (Integral / Por área, con tabla de áreas) y NOM030_DIAG_COMPLETO (solo con <100; Sí por omisión).
+- NOM030_DIAGNOSTICO_ALCANCE (Integral / Por área, con tabla de áreas) y NOM030_DIAG_COMPLETO (solo con <100; Sí por omisión; fijo en Sí y sin edición cuando BIPEDESTACION_CENTRO = Sí).
 - **CENTRO_MEDICINA_MODALIDAD:**
   - Interna (personal propio / proveedor privado contratado) o Externa (institución pública de seguridad social).
   - Con proveedor privado: razón social, médico responsable y contrato.
@@ -137,6 +166,15 @@ Además:
    - Precarga de los hallazgos de las actas de recorrido de la comisión (origen «Recorrido de la comisión»).
    - Precarga de los estudios de terceros (grupo C).
    - Los peligros circundantes se eligen de CATALOGO_PELIGROS_EXTERNOS.
+   - **Trabajo de pie (v1.1).** Con BIPEDESTACION_CENTRO = Sí, el sistema crea una fila DX con origen «Puestos de pie (Axia RH)»:
+     - área: las áreas de esos puestos;
+     - elemento: Proceso;
+     - condición: «Puestos que se desempeñan de pie:», seguida de la lista de puestos con su tipo (estática o dinámica) y si tienen asiento en el puesto (PUESTO_ASIENTO_EN_PUESTO);
+     - por puesto, los factores de la Quinta, fr. VI (campos BIP_* del evento del diagnóstico): BIP_TIEMPO_PIE (tiempo que permanecen de pie en la jornada), BIP_PISO (tipo de piso o superficie), BIP_ESPACIO (espacio del puesto) y BIP_CALZADO (tipo de calzado). Los captura la Empresa y se confirman en la visita. Cuando el módulo NOM-017 exista y el puesto tenga calzado asignado como EPP, BIP_CALZADO se precarga con ese dato (editable), sin captura doble;
+     - las características físicas de cada persona (también de la fr. VI) **no** se registran en el DX: son datos personales y se atienden con los exámenes médicos (LFT 423, fr. VIII; Sexta, inciso d) y la canalización (Quinta, fr. XI), sin datos de salud en este módulo;
+     - riesgo sugerido: «Fatiga y molestias musculoesqueléticas y circulatorias por trabajo de pie prolongado»;
+     - prioridad: Media.
+     El responsable puede editar la redacción, la prioridad y la evidencia, pero no eliminar la fila mientras BIPEDESTACION_CENTRO = Sí. La lista de puestos se actualiza sola en cada versión.
 2. **Requisitos:** se generan de la instancia de la matriz (REQ_* y NA_*). No se capturan.
 3. **NOM-035:** se agregan sus resultados agregados si hay evaluación vigente y el grupo alcanza NOM035_GRUPO_MIN.
 4. **Estado Preliminar:** se puede imprimir con la leyenda, pero no se firma.
@@ -168,7 +206,11 @@ Además:
 - medidas aceptadas de la comisión, con origen «Comisión»;
 - acciones vigentes de ACCIONES_AUTORIDAD_SALUD;
 - acciones de emergencia del módulo NOM-002 y de los PC_*;
-- ajustes aceptados del último informe, con origen «Informe anual».
+- ajustes aceptados del último informe, con origen «Informe anual»;
+- **trabajo de pie (v1.1):** una acción ligada a la fila DX de trabajo de pie, con origen Diagnóstico, que el responsable puede editar:
+  - texto sugerido: «Aplicar y verificar las medidas para el trabajo de pie previstas en las disposiciones de bipedestación (Quinta) y en el reglamento interior de trabajo: asientos o sillas con respaldo en el puesto o en un área de descanso señalizada; descansos periódicos; atención a las características de los puestos (espacio, piso, tiempo de pie y calzado); información al personal sobre los riesgos y las medidas; canalización médica de quien presente molestias, y atención de las fallas de los asientos reportadas por la comisión de seguridad e higiene»;
+  - responsable de ejecución sugerido: RH;
+  - término sugerido: el que sea anterior entre el fin de vigencia del programa y FECHA_VIGOR_BIPEDESTACION (tabla de plazos), si esta fecha todavía no ha llegado.
 
 **Indicador de cobertura:** muestra los aspectos sin acción. Mientras falte alguno, «Emitir» está desactivado.
 
@@ -261,6 +303,7 @@ Borrador → Pendiente de firma → Firmado → Entregado (acuses) → No vigent
 2. Cada fila DX lleva prioridad y origen.
 3. Si hay agentes sin estudio, AG_ESTADO = «Por determinar». El texto «no aplica» no existe en este apartado.
 4. Con TRAMO030 = ≥100, o con NOM030_DIAG_COMPLETO = Sí, se exigen los apartados 3 a 5, aunque sea con la frase de «no se identificaron».
+5. (v1.1) Con BIPEDESTACION_CENTRO = Sí, NOM030_DIAG_COMPLETO no puede ser «No» y la fila DX de trabajo de pie es obligatoria.
 
 ### 5.3 Programa
 1. Cobertura completa: cada aspecto DX, cada requisito no cumplido y cada «Por determinar» tiene al menos una acción.
@@ -270,6 +313,7 @@ Borrador → Pendiente de firma → Firmado → Entregado (acuses) → No vigent
 5. La fecha de término debe ser igual o posterior a la de inicio. Si pasa NOM030_PROG_FIN, la acción se marca «Multianual».
 6. SAL_FUENTE y EM_FUENTE son obligatorias.
 7. NOM030_OPINION_MEDICA_FECHA es obligatoria con CENTRO_MEDICINA_MODALIDAD = Interna.
+8. (v1.1) Mientras exista la fila DX de trabajo de pie, su acción no se puede eliminar; solo se edita. La cobertura (regla 1) ya la exige.
 
 ### 5.4 Respuesta inmediata
 - Al menos un puesto en NOM030_RI_PUESTOS_AUTORIZADOS y otro en NOM030_RI_PUESTOS_AVISO, con persona activa en el centro.
@@ -300,7 +344,9 @@ El porcentaje de acuses de CO-2 es un indicador, no una condición.
 | CONSERVACION_NOM030 | 24 | Meses calendario (C16) | 4.8 y 9.3 | Obligación (mínimo) |
 | VIGENCIA_NOM030_DICTAMEN_UV | 24 | Meses calendario (C16) | Capítulo 8 | Estratégica (opcional) |
 
-**Plazos internos** (configuración NOMs, empresa), en días naturales y sin valor legal: NOM030_ALERTA_DIAS, NOM030_DIAS_AJUSTE_TRAMO y NOM030_DIAS_COMUNICACION.
+**Plazos internos** (configuración NOMs, empresa), en días naturales y sin valor legal: NOM030_ALERTA_DIAS, NOM030_DIAS_AJUSTE_TRAMO y NOM030_DIAS_COMUNICACION. Todo plazo en días, de la norma, de la ley o interno, se cuenta en días naturales (C23).
+
+**Fecha con vigencia (v1.1):** FECHA_VIGOR_BIPEDESTACION, plataforma, 03/03/2027 (disposiciones de bipedestación, DOF 03/12/2026, Transitorio Primero; cotejado). Solo se usa para sugerir el término de la acción de trabajo de pie; no se imprime en los textos.
 
 La NOM-030 no fija plazos en días.
 
@@ -390,8 +436,9 @@ El plan es común a todo el software y lo diseña Axia Plataforma. Esta sección
 | NOM-019 | CSH_INTEGRANTES (derivan CSH_INTEGRANTE_NOMBRE, CSH_INTEGRANTE_REPRESENTACION y CSH_CONSTITUIDA); hallazgos de las actas de recorrido (insumo del inciso a); medidas «Aceptada» o «Alternativa» (CSH_MEDIDA), que crean ACC con origen «Comisión» y comparten estado; reportes QR de riesgo grave | NOM030_DIAG_FECHA; aspectos del diagnóstico por área para la lista del recorrido; NOM030_RI_PUESTOS_AVISO; acuses de la comisión dentro de DX y PR; ligas visita–recorrido (P12) |
 | NOM-035 | NOM035_EVALUACION_VIGENTE, NOM035_FECHA_EVALUACION, distribución por nivel del centro (NOM035_NIVEL, NOM035_PROPORCION) con NOM035_GRUPO_MIN; NOM035_PROGRAMA_VIGENTE y NOM035_PROGRAMA_FECHA | Nada. El responsable de la NOM-030 nunca ve datos individuales |
 | NOM-002 (por diseñar) | Plan de atención a emergencias y directorio del centro (los cita RI); acciones de emergencia para EM_* | Peligros circundantes (PC_*) |
-| NOM-017 y grupo C | Filas de la matriz y estudios de terceros | Acciones del programa que determinan EPP o estudios |
+| NOM-017 y grupo C | Filas de la matriz y estudios de terceros; (v1.1) calzado asignado como EPP a cada puesto, para precargar BIP_CALZADO | Acciones del programa que determinan EPP o estudios; (v1.1) puestos de pie con sus campos BIP_*, para que la selección del calzado de seguridad considere el trabajo de pie |
 | Autodiagnóstico | AUTODIAG_RESPUESTAS → PERFIL_SST_CENTRO e instancia de la matriz (nada entra como «Cumple», R13) | — |
+| Ficha de trabajo de pie (v1.1; por diseñar en su conversación) | De Axia RH, por la ficha: PUESTO_BIPEDESTACION, PUESTO_ASIENTO_EN_PUESTO, HAY_BIPEDESTACION | **Punto 1:** NOM030_BIPEDESTACION_DX_PR = Sí cuando el DX y el PR vigentes están firmados y contienen la fila de trabajo de pie y su acción; con eso la ficha da el punto por cumplido, sin captura doble. **Punto 4:** NOM030_DESTINO_CANALIZACION, el destino de la canalización médica según CENTRO_MEDICINA_MODALIDAD (servicio médico del centro, propio o del proveedor contratado, o la institución pública de seguridad social); sin datos de salud |
 | Axia Compliance | COMPLIANCE_POLITICA_ADICCIONES (encargo) | Remisión en el apartado 3 de PR |
 | Axia CYA | Constancias de capacitación del responsable interno, suplente y enlace (4.7) | Asignación del curso al designar (encargo) |
 | Axia Plataforma | Firma electrónica, perfiles, notificaciones, calendario común, membrete, plan anual, bitácora | Tipos de documento y firmantes (9.3) |
@@ -506,7 +553,7 @@ Las filas N030-01 a N030-26 son las de «NOM-030 - Diagnóstico y diseño», 4.3
 
 ### 12.3 Revalidación
 - Con cada revisión anual del diagnóstico.
-- **Por evento:** cambio de domicilio del centro; alta de un proceso, maquinaria o sustancia; riesgo grave; INC-1; cambio de TRAMO030; nueva versión de una fila del catálogo.
+- **Por evento:** cambio de domicilio del centro; alta de un proceso, maquinaria o sustancia; riesgo grave; INC-1; cambio de TRAMO030; nueva versión de una fila del catálogo; (v1.1) cambio de BIPEDESTACION_CENTRO o de la lista de puestos de pie del centro.
 
 Cualquier cambio de respuesta pone el diagnóstico en «Por revisar».
 
@@ -521,7 +568,7 @@ Cualquier cambio de respuesta pone el diagnóstico en «Por revisar».
 ## 13. Diccionario de variables
 
 ### 13.1 Reutilizadas (Axia RH, base común y plataforma)
-PATRON_RAZON_SOCIAL, PATRON_TIPO_PERSONA, REP_NOMBRE, CENTRO_NOMBRE, CENTRO_DOMICILIO, CENTRO_PLANTILLA_NUM, PLANTILLA_NUM, PERSONA_CENTRO_HISTORIAL, PUESTO, AREA, JORNADA_ID, TRAB_NOMBRE, TRAB_EMAIL, TRAB_TELEFONO, TELETRABAJO, INC-1, LUGAR_FIRMA, FECHA_FIRMA, AEXIS_MEMBRETE, UMBRALES_NOM.
+PATRON_RAZON_SOCIAL, PATRON_TIPO_PERSONA, REP_NOMBRE, PUESTO_BIPEDESTACION, PUESTO_ASIENTO_EN_PUESTO (v1.1), CENTRO_NOMBRE, CENTRO_DOMICILIO, CENTRO_PLANTILLA_NUM, PLANTILLA_NUM, PERSONA_CENTRO_HISTORIAL, PUESTO, AREA, JORNADA_ID, TRAB_NOMBRE, TRAB_EMAIL, TRAB_TELEFONO, TELETRABAJO, INC-1, LUGAR_FIRMA, FECHA_FIRMA, AEXIS_MEMBRETE, UMBRALES_NOM.
 
 No se usa AUTORIDAD_INSPECCION.
 
@@ -537,7 +584,9 @@ Definición completa (nivel, tipo y validación) en el apartado «Impacto en el 
 
 | Grupo | Variables | Documento |
 |---|---|---|
-| Sistema | TRAMO030, TRAMO504 | Esta especificación, 1 |
+| Sistema | TRAMO030, TRAMO504, BIPEDESTACION_CENTRO (v1.1) | Esta especificación, 1 |
+| Diagnóstico, trabajo de pie (v1.1) | BIP_TIEMPO_PIE, BIP_PISO, BIP_ESPACIO, BIP_CALZADO (evento del diagnóstico, por puesto de pie; texto o catálogo editable; los captura la Empresa y se confirman en la visita) | Esta especificación, 3.5 |
+| Hacia la ficha de trabajo de pie (v1.1) | NOM030_BIPEDESTACION_DX_PR (sistema, centro: Sí/No), NOM030_DESTINO_CANALIZACION (derivada, centro: texto) | Esta especificación, 8 |
 | Configuración (empresa) | NOM030_ALERTA_DIAS, NOM030_DIAS_AJUSTE_TRAMO, NOM030_DIAS_COMUNICACION | Diagnóstico y diseño, 10 |
 | Configuración (centro) | NOM030_MODALIDAD, NOM030_RESPONSABLE, NOM030_CONTRATO_FECHA, NOM030_APOYO_EXTERNO, NOM030_EJECUCION_EXTERNO (nueva, Sí/No, No por omisión; aprobada el 02/12/2026), NOM030_DIAGNOSTICO_ALCANCE, NOM030_DIAG_COMPLETO, PERFIL_SST_CENTRO, CENTRO_PASST_SAST, CENTRO_RECIBE_CONTRATISTAS, CENTRO_MEDICINA_MODALIDAD, NOM030_RI_PUESTOS_AUTORIZADOS, NOM030_RI_PUESTOS_AVISO, CO2_CONSULTA | Diagnóstico y diseño, 10; modelos |
 | Designación | NOM030_DESIGNACION, NOM030_FECHA_INICIO; derivadas NOM030_TITULAR_*, NOM030_SUPLENTE_*, NOM030_ENLACE_*, NOM030_EXTERNO_* | Modelos de designación |
@@ -563,7 +612,8 @@ Definición completa (nivel, tipo y validación) en el apartado «Impacto en el 
 | Destino | Encargo | Bloquea |
 |---|---|---|
 | Axia Plataforma | Firmas de la sección 9.3 (nuevos NOM030-DX, -PR, -RI, -IA; suplente en D2; enlace en D3; AEXIS con FES); hoja final de acuses sin alterar el sello; perfiles de la sección 10 (responsable, suplente, enlace, responsable de ejecución, puestos de RI); aviso de riesgo grave sin restricción de turno; calendario común con la visita de confirmación; AEXIS_MEMBRETE en IA; plan anual con las reglas de la sección 7 y MATRIZ_MES_REGULARIZACION; captura móvil sin conexión para la visita | Firmas y perfiles: sí. Lo demás, no |
-| NOM-035 | Exponer NOM035_EVALUACION_VIGENTE, NOM035_FECHA_EVALUACION y la distribución por nivel del centro (NOM035_NIVEL, NOM035_PROPORCION), respetando NOM035_GRUPO_MIN | No (sin ellas, DX omite el apartado) |
+| NOM-035 | Atendido (C22, especificación de la NOM-035 v1.1, 10.1): expone NOM035_EVALUACION_VIGENTE, NOM035_FECHA_EVALUACION, NOM035_NIVEL y NOM035_PROPORCION con NOM035_GRUPO_MIN | — |
+| Ficha de trabajo de pie (v1.1) | Leer NOM030_BIPEDESTACION_DX_PR (punto 1) y NOM030_DESTINO_CANALIZACION (punto 4); no repetir el aspecto ni la acción | No |
 | NOM-002 | Plan de atención a emergencias, directorio del centro y acciones de emergencia | No (mientras tanto, EM_* se captura a mano y RI remite al plan que tenga la Empresa) |
 | Axia Compliance | COMPLIANCE_POLITICA_ADICCIONES | No (sin ella no se imprime la remisión) |
 | Axia CYA | Curso de funciones de la NOM-030 para responsable interno, suplente y enlace; constancias | No (se cargan constancias externas) |
@@ -620,3 +670,7 @@ Para el repositorio: el Cerebro copia esos documentos junto con esta especificac
 | 20 | Medicina del trabajo con proveedor privado | Modalidad Interna; NOM030_OPINION_MEDICA_FECHA obligatoria en el programa |
 | 21 | Generar EXP-030 | PDF en el orden de 9.2; sin datos individuales de salud ni de la NOM-035 |
 | 22 | Alta de una persona en el centro | Envío de CO-2 y RI con acuse dentro de su turno |
+| 23 | Centro de 30 personas con un puesto de cajero de pie (estática, sin asiento) y NOM030_DIAG_COMPLETO = No | El sistema cambia NOM030_DIAG_COMPLETO a Sí y lo bloquea; DX con fila de trabajo de pie (origen «Puestos de pie (Axia RH)») y campos BIP_* del puesto por capturar; PR con la acción sugerida |
+| 24 | DX y PR firmados con la fila y la acción de trabajo de pie | NOM030_BIPEDESTACION_DX_PR = Sí; la ficha marca el punto 1 |
+| 25 | Se elimina el último puesto de pie del centro | BIPEDESTACION_CENTRO = No; DX «Por revisar»; NOM030_DIAG_COMPLETO vuelve a ser editable; la fila y su acción se pueden cerrar en la siguiente versión |
+| 26 | Centro con medicina del trabajo externa | NOM030_DESTINO_CANALIZACION = institución pública de seguridad social; sin datos de salud en la ficha |

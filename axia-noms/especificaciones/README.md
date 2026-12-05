@@ -5,9 +5,9 @@ La especificación manda sobre los documentos de diseño en el detalle. Los anex
 | Archivo | Módulo | Versión | Estado |
 |---|---|---|---|
 | `NOM-035 - Especificación para programación.md` | NOM-035 | **v1.1** (02/12/2026; trae su tabla de cambios; resuelve C22). La v1.0 queda en el historial del repositorio (commit 2b043d2) | Aprobada (definitiva) |
-| `NOM-030 - Especificación para programación.md` | NOM-030 (incluye matriz de obligaciones y motor de aplicabilidad) | v1.0 (02/12/2026) | Aprobada (definitiva, 02/12/2026) |
-| `NOM-019 - Especificación para programación.md` | NOM-019 | v1.0 (02/12/2026) | Aprobada (definitiva, 02/12/2026) |
+| `NOM-030 - Especificación para programación.md` | NOM-030 (incluye matriz de obligaciones y motor de aplicabilidad) | **v1.1** (04/12/2026; trae su tabla de cambios; trabajo de pie). La v1.0 queda en el historial (commit 889e265) | Aprobada (04/12/2026, provisional hasta la revisión final de la línea) |
+| `NOM-019 - Especificación para programación.md` | NOM-019 | **v1.1** (04/12/2026; trae su tabla de cambios; trabajo de pie). La v1.0 queda en el historial (commit 889e265) | v1.0 aprobada (definitiva, 02/12/2026); **v1.1 pendiente del visto bueno del usuario** |
 
 Anexos de textos: `anexos/nom-035/`, `anexos/nom-030/` y `anexos/nom-019/` (cada carpeta trae su lista y su estado).
 
-Los archivos conservan el nombre de su documento del proyecto. Una versión nueva se sube con la versión en el nombre (por ejemplo, «… v1.1.md») y se anota aquí; la anterior se conserva.
+Los archivos conservan el nombre de su documento del proyecto. Una versión nueva sustituye a la anterior en el mismo archivo; la versión vigente se anota aquí y la anterior queda en el historial del repositorio, con el commit indicado.

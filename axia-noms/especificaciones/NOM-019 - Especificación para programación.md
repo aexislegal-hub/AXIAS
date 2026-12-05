@@ -1,13 +1,13 @@
 # AXIA NOMs — MÓDULO NOM-019: COMISIÓN DE SEGURIDAD E HIGIENE
 
-**Especificación para programación v1.0** · 02/12/2026 · Conversación NOM-019
+**Especificación para programación v1.1** · 04/12/2026 · Conversación NOM-019
 
 Estado: modelo aprobado por el usuario (02/12/2026, provisional hasta la revisión final de la línea). Incluye el encargo del mapa de Axia NOMs del 02/12/2026 para la NOM-019:
 - se mantiene el plazo propio de ajuste de tramo (C18);
 - se preparan los pendientes para el plan anual de cumplimiento;
-- las periodicidades se cuentan por mes calendario, con aviso el día exacto (C16).
+- las periodicidades se cuentan por mes calendario, con aviso el día exacto (C16); los plazos que la norma fija en días se quedan en días naturales (decisión del usuario, 02/12/2026).
 
-Fuente normativa: NOM-019-STPS-2011 (DOF 13/04/2011; confirmada en la revisión sistemática del 13/05/2026); RFSST, arts. 7, 8, 45, 47 y 115 a 117; LFT, arts. 11, 183, 509 y 510.
+Fuente normativa: NOM-019-STPS-2011 (DOF 13/04/2011; confirmada en la revisión sistemática del 13/05/2026); RFSST, arts. 7, 8, 45, 47 y 115 a 117; LFT, arts. 11, 132, fr. V, 183, 509 y 510; Disposiciones sobre trabajo en bipedestación (DOF 03/12/2026; vigor 03/03/2027), Quinta, frs. II, VII y X, y Sexta, inciso c), cotejadas el 04/12/2026 sobre el DOF.
 
 Documentos de diseño (en caso de duda sobre el porqué; **la especificación manda** en el detalle):
 - «NOM-019 - Diagnóstico y diseño»;
@@ -18,7 +18,17 @@ Documentos de diseño (en caso de duda sobre el porqué; **la especificación ma
 - «NOM-019 - Modelos de operación de la comisión»;
 - «Corte - Módulo NOM-019».
 
-Versión anterior: ninguna.
+Versión anterior: v1.0 (02/12/2026, aprobada como definitiva).
+
+### Cambios respecto de la v1.0 (encargo del mapa del 03/12/2026, trabajo de pie)
+
+1. Tipo de reporte nuevo «Falla de asiento o de área de descanso» (secciones 2, 3.11 y 3.13). Las disposiciones de bipedestación ordenan que las personas trabajadoras informen esas fallas a la Empresa **a través de la comisión** (Sexta, c). La comisión solo transmite: el reporte se convierte en una medida (CSH_MEDIDA) con origen «Reporte» y la Empresa responde con CSH-9.
+2. Puntos de verificación de trabajo de pie (BIP-1 a BIP-4) en CSH_PUNTOS_VERIFICACION, solo en centros con HAY_BIPEDESTACION = Sí (sección 3.13).
+3. La comisión no fija la frecuencia ni la duración de los descansos: viven en el RIT (art. 54 y Anexo D, Axia RH) y en las tablas de Axia RH. Ninguna pantalla de este módulo los edita.
+4. CSH-9 admite el origen «Reporte» (texto en «NOM-019 - Modelos de operación de la comisión»).
+5. Datos que este módulo entrega a la ficha de trabajo de pie (sección 3.13.4).
+6. El acta de recorrido (CSH-5) no cambia: las disposiciones no piden asentar el trabajo de pie en las actas de la comisión.
+7. Casos de prueba 21 a 24.
 
 ---
 
@@ -66,10 +76,10 @@ Clientes sin Axia RH (modalidad 2): las personas vienen de la carga de plantilla
 | CSH_PROGRAMA | Coordinador | Constitución, renovación o inicio del año | CSH-4 (se genera del calendario) | Coordinador y secretario; acuse de la Empresa |
 | CSH_RECORRIDO | Coordinador o sistema (extraordinario) | Fecha del programa o disparador del 9.9 | CSH-5 | Integrantes que participaron; acuse de la Empresa |
 | CSH_INVESTIGACION | Sistema (INC-1), coordinador o reporte calificado | Accidente, enfermedad o incidente | CSH-6 | Integrantes que investigaron; acuse de la Empresa; acuse de la comisión por la información recibida |
-| CSH_MEDIDA | Sistema | Cierre de CSH-5 o CSH-6 | CSH-9 (respuesta de la Empresa) | Representante o persona designada (CSH_RESP_FIRMA_NOMBRE); acuse del coordinador |
+| CSH_MEDIDA | Sistema | Cierre de CSH-5 o CSH-6, o transmisión de un reporte de falla de asiento o de área de descanso (3.13.1) | CSH-9 (respuesta de la Empresa) | Representante o persona designada (CSH_RESP_FIRMA_NOMBRE); acuse del coordinador |
 | CSH_CAPACITACION | Secretario (programa); sistema (inducción) | Inicio de año; alta de integrante | CSH-7; constancias de Axia CYA | Secretario, coordinador y representante |
 | CSH_DIFUSION | Sistema | Cambio de integración, investigación concluida, acta de recorrido | CSH-8 a, b o c | Sin firma; registro de publicación |
-| CSH_REPORTE | Persona trabajadora (QR, sin cuenta) o integrante | Reporte de condición insegura (RFSST 8, fr. III) | Sin documento; puede abrir un extraordinario | — |
+| CSH_REPORTE | Persona trabajadora (QR, sin cuenta) o integrante | Reporte de condición insegura (RFSST 8, fr. III) o de falla de asiento o de área de descanso (disposiciones de bipedestación, Sexta, c) | Sin documento; puede abrir un extraordinario. La falla de asiento crea una CSH_MEDIDA con origen «Reporte» (3.13) | — |
 | CSH_CANALIZACION | Integrante | Reporte de violencia laboral o acontecimiento traumático severo | Sin documento; solo folio y fecha | — |
 | CSH_SUSTITUCION | Sistema o coordinador | Baja, cambio de centro, cambio a confianza, más de dos inasistencias consecutivas injustificadas o petición de quien designó | Abre CSH_SOLICITUD (vacante obrera) o CSH_ACTA (actualización) | — |
 
@@ -194,13 +204,56 @@ Pantalla para la mesa de la asamblea o para quienes reúnen firmas, con acceso t
 ### 3.11 Reportes (público por QR)
 
 - Formulario sin cuenta, con opción anónima.
-- Tipos: condición insegura, propuesta, violencia laboral o acontecimiento traumático severo, riesgo grave e inminente.
+- Tipos: condición insegura, propuesta, violencia laboral o acontecimiento traumático severo, riesgo grave e inminente y, solo en centros con HAY_BIPEDESTACION = Sí, falla de asiento o de área de descanso (flujo en 3.13).
 - **Riesgo grave e inminente:** dispara el procedimiento RI de la NOM-030 y avisa de inmediato a NOM030_RI_PUESTOS_AVISO, sin esperar a la comisión.
 - **Violencia laboral o acontecimiento traumático severo:** se canaliza (sección 12) y no se guarda el contenido en la comisión.
 
 ### 3.12 Expediente de inspección (EXP-019)
 
 PDF con el índice y los documentos en el orden de la sección 13.2. Lo pueden generar RH, Dirección, AEXIS y el secretario.
+
+### 3.13 Trabajo de pie (solo con HAY_BIPEDESTACION = Sí)
+
+Datos que se leen de Axia RH, sin recapturarlos: HAY_BIPEDESTACION, PUESTO_BIPEDESTACION, PUESTO_ASIENTO_EN_PUESTO, CENTRO_DESCANSO_BIPEDESTACION y CENTRO_DESCANSO_UBICACION. Sin Axia RH (modalidad 2) se capturan en la capa de datos de Axia RH, como el resto de la plantilla.
+
+#### 3.13.1 Reporte de falla de asiento o de área de descanso
+
+1. **Quién reporta.** Cualquier persona trabajadora por QR (con opción anónima) o un integrante desde su bandeja.
+2. **Captura.** Puesto o área, tipo de falla (asiento dañado o inestable; respaldo dañado; asientos insuficientes; área de descanso sin asientos, ocupada para otro uso o sin señalización; otra), descripción y fotografía opcional tomada en la aplicación.
+3. **Transmisión.** El reporte llega a la bandeja de la comisión. Cualquier integrante lo confirma con un clic y el sistema crea una CSH_MEDIDA con:
+   - origen «Reporte» y referencia al reporte;
+   - recomendación precargada: «Reparar o reemplazar el asiento o acondicionar el área de descanso», editable;
+   - fundamento: disposiciones de bipedestación, Quinta, fr. VII, y Sexta, inciso c); para las áreas de descanso, además, Quinta, frs. II y X; antes del 03/03/2027, LFT, art. 132, fr. V;
+   - prioridad Alta por omisión, editable.
+4. **Si la comisión lo descarta** (duplicado, no es falla), anota el motivo y el reporte se cierra sin medida.
+5. **Respuesta de la Empresa.** Con CSH-9, origen «Reporte». Como el fundamento es obligatorio, no se ofrece «No procedente» (5.6).
+6. **Seguimiento.** El de cualquier medida (3.8 y 6.2). La comisión verifica el arreglo en el siguiente recorrido (punto BIP-2).
+7. **No abre recorrido extraordinario.** Solo lo abre si la comisión lo califica como condición insegura que lo amerita (9.9 c), con el flujo general.
+
+#### 3.13.2 Puntos de verificación (catálogo CSH_PUNTOS_VERIFICACION)
+
+| Clave | Punto (lenguaje sencillo) | Se incluye en | Fundamento (con vigencia) |
+|---|---|---|---|
+| BIP-1 | Los puestos que trabajan de pie con asiento en el puesto lo tienen, con respaldo, adecuado a la actividad y sin estorbar ni generar riesgos | Áreas con algún puesto con PUESTO_ASIENTO_EN_PUESTO = Sí | LFT 132, fr. V; desde el 03/03/2027, disposiciones, Quinta, frs. II a) y VII |
+| BIP-2 | Los asientos y sillas están completos, estables y con el respaldo en buen estado; las fallas reportadas se atendieron | Todas las áreas con puestos de pie | LFT 132, fr. V; desde el 03/03/2027, disposiciones, Quinta, fr. VII, y Sexta, c) |
+| BIP-3 | El área de descanso del Anexo D existe, está en el lugar acordado y tiene asientos o sillas con respaldo suficientes y libres | Centros con algún puesto de pie sin asiento en el puesto; el lugar se lee de CENTRO_DESCANSO_UBICACION | LFT 132, fr. V; desde el 03/03/2027, disposiciones, Quinta, fr. II |
+| BIP-4 | El área de descanso está señalizada | Igual que BIP-3 | Desde el 03/03/2027, disposiciones, Quinta, fr. X. Antes, no se incluye |
+
+Un «No cumple» genera una recomendación con el flujo normal del recorrido (consenso, CSH-5, CSH_MEDIDA y CSH-9). El acta no lleva un apartado propio de trabajo de pie.
+
+#### 3.13.3 Lo que la comisión no hace
+
+- No fija la frecuencia ni la duración de los descansos; esas cifras están en el RIT y en las tablas de Axia RH.
+- No evalúa la salud ni recibe molestias de las personas trabajadoras: la canalización médica es de la Empresa (disposiciones, Quinta, fr. XI) y se registra en la ficha de trabajo de pie.
+- No acuerda el lugar de descanso: lo acuerda la Comisión Mixta del RIT (Axia RH).
+
+#### 3.13.4 Datos para la ficha de trabajo de pie (por centro, derivados)
+
+- CSH_BIP_FALLAS_ABIERTAS: medidas con origen «Reporte» de tipo falla de asiento o de área que no están «Concluida con evidencia».
+- CSH_BIP_ULTIMA_VERIFICACION: fecha del último recorrido cerrado que evaluó BIP-1 a BIP-4.
+- CSH_BIP_HALLAZGOS: resultado de BIP-1 a BIP-4 en ese recorrido.
+
+La ficha los muestra como evidencia de su punto 5, sin captura doble.
 
 ---
 
@@ -275,7 +328,7 @@ Se usan los estados comunes de la NOM-030: No aplica · Por determinar · Pendie
 
 ### 5.6 Respuesta a medidas (P6)
 
-- «No procedente» no se ofrece si CSH_MED_FUNDAMENTO cita una obligación del RFSST o de una NOM (catálogo de fundamentos marcados como obligatorios).
+- «No procedente» no se ofrece si CSH_MED_FUNDAMENTO cita una obligación del RFSST, de una NOM, de la LFT o de las disposiciones de bipedestación (catálogo de fundamentos marcados como obligatorios).
 - El motivo es obligatorio en «Alternativa equivalente» y en «No procedente».
 - «Aceptada» y «Alternativa» exigen acción, responsable y fecha de término, y crean la acción en el programa de la NOM-030.
 
@@ -303,7 +356,7 @@ Se usan los estados comunes de la NOM-030: No aplica · Por determinar · Pendie
 | CONSERVACION_CSH | 24 | Meses calendario (C16) | 12.4 |
 | VIGENCIA_CSH_DICTAMEN_UV | 24 | Meses calendario (C16) | 11.4 |
 
-La columna «Unidad de cómputo» es un dato de la tabla, no del código. Si el usuario decide contar por mes calendario los plazos que la norma fija en días, solo cambia esa columna (ver la nota de la sección 18).
+La columna «Unidad de cómputo» es un dato de la tabla, no del código. Los cuatro plazos que la norma fija en días (constitución, programa a la constitución, programa anual y recorrido extraordinario) se cuentan en días naturales por decisión del usuario (02/12/2026): son plazos cortos de los que depende el cumplimiento, y contarlos por mes calendario podría alargarlos hasta casi el doble. Las periodicidades se cuentan por mes calendario (6.2).
 
 ### 6.2 Regla de mes calendario (C16)
 
@@ -344,6 +397,7 @@ Anclas:
 | Investigación | Al vencer CSH_DIAS_INVESTIGACION | Coordinador, secretario |
 | Difusión | Si un evento que exige aviso no tiene CSH_DIFUSION en CSH_ALERTA_DIAS | RH |
 | Constancia sin acuse | CSH_ALERTA_DIAS después de emitida | Persona integrante |
+| Reporte de falla de asiento sin transmitir | CSH_ALERTA_DIAS después de recibido | Coordinador, secretario |
 
 Los avisos a personas trabajadoras se envían dentro de su turno. Los avisos a RH, Dirección y AEXIS siguen la regla general de notificaciones de Axia Plataforma.
 
@@ -384,7 +438,7 @@ El plan es común a todo el software y lo diseña Axia Plataforma. Esta sección
 
 ## 8. Medidas y conexión con la NOM-030
 
-- Cada recomendación confirmada en CSH-5 y cada medida de CSH-6 crea una fila de CSH_MEDIDA.
+- Cada recomendación confirmada en CSH-5, cada medida de CSH-6 y cada reporte de falla de asiento o de área de descanso transmitido (3.13.1) crea una fila de CSH_MEDIDA.
 - La respuesta «Aceptada» o «Alternativa» crea una acción en el programa de la NOM-030 (filas ACC_*), con origen «Comisión» (encargo a la NOM-030). La acción y la medida comparten responsable, fechas, evidencia y estado.
 - Los hallazgos de cada acta quedan disponibles como insumo del inciso a) de la siguiente versión del diagnóstico de la NOM-030.
 - El acuse de recepción del diagnóstico y del programa de la NOM-030 por la comisión lo genera la NOM-030 (bloque de acuses). Este módulo solo aporta CSH_INTEGRANTES, de donde se derivan CSH_INTEGRANTE_NOMBRE y CSH_INTEGRANTE_REPRESENTACION.
@@ -507,7 +561,7 @@ Las filas N019-01 a N019-27 son las de «NOM-019 - Diagnóstico y diseño», apa
 | N019-17 | Capacitación: PERIODICIDAD_CSH_CAPACITACION por mes calendario por persona |
 | N019-25 | Vigencia: VIGENCIA_CSH_DICTAMEN_UV por mes calendario |
 
-Las filas N019-02, N019-10 y N019-12 conservan su cómputo en días naturales (sección 18, nota 1). Ver también la sección 7 para su entrada al plan anual.
+Las filas N019-02, N019-10 y N019-12 conservan su cómputo en días naturales (6.1). Ver también la sección 7 para su entrada al plan anual.
 
 ---
 
@@ -515,7 +569,7 @@ Las filas N019-02, N019-10 y N019-12 conservan su cómputo en días naturales (s
 
 ### 16.1 Reutilizadas (Axia RH y base común)
 
-PATRON_RAZON_SOCIAL, PATRON_RFC, PATRON_ACTIVIDAD, REP_NOMBRE, CENTRO_NOMBRE, CENTRO_DOMICILIO, CENTRO_ESTADO, CENTRO_MUNICIPIO_ESTADO, CENTRO_REGISTRO_PATRONAL, CENTRO_PLANTILLA_NUM, PERSONA_CENTRO_HISTORIAL, LUGARES_PUBLICACION, SINDICATO, SINDICATO_NOMBRE, SINDICATO_REPRESENTANTE, DESIGNACION_OBRERA, CLASIFICACION, PUESTO, AREA, JORNADA_ID, TRAB_NOMBRE, TRAB_EMAIL, TRAB_TELEFONO, TELETRABAJO, INC-1, LUGAR_FIRMA, FECHA_FIRMA.
+PATRON_RAZON_SOCIAL, PATRON_RFC, PATRON_ACTIVIDAD, REP_NOMBRE, HAY_BIPEDESTACION, PUESTO_BIPEDESTACION, PUESTO_ASIENTO_EN_PUESTO, CENTRO_DESCANSO_BIPEDESTACION, CENTRO_DESCANSO_UBICACION (Axia RH, 03/12/2026), CENTRO_NOMBRE, CENTRO_DOMICILIO, CENTRO_ESTADO, CENTRO_MUNICIPIO_ESTADO, CENTRO_REGISTRO_PATRONAL, CENTRO_PLANTILLA_NUM, PERSONA_CENTRO_HISTORIAL, LUGARES_PUBLICACION, SINDICATO, SINDICATO_NOMBRE, SINDICATO_REPRESENTANTE, DESIGNACION_OBRERA, CLASIFICACION, PUESTO, AREA, JORNADA_ID, TRAB_NOMBRE, TRAB_EMAIL, TRAB_TELEFONO, TELETRABAJO, INC-1, LUGAR_FIRMA, FECHA_FIRMA.
 
 Ninguna variable de este módulo usa AUTORIDAD_INSPECCION ni NUM_REPRESENTANTES_POR_PARTE ni REPRESENTANTES_SUPLENTES.
 
@@ -537,6 +591,7 @@ Definición completa (nivel, tipo y validación) en el apartado «Impacto en el 
 | Calendario | CSH_REC_HORA_PROG, CSH_REC_DURACION_EST, CSH_REC_CONVOCADOS, CSH_PROG_BITACORA, CSH_PROG_VERSION, CSH_CAL_RESPUESTA | Comisión en la plataforma (9) |
 | Catálogos de plataforma | CSH_PUNTOS_VERIFICACION, CSH_INV_CLASIF_CATEGORIA (categorías de la Guía de referencia I), CSH_CAUSAS_NO_ADMITIDAS (nuevo; textos de culpa individual), catálogo de fundamentos obligatorios para P6 (marca en MATRIZ_OBLIGACIONES) | Modelos de operación; esta especificación |
 | Tabla de plazos | Claves de la sección 6.1 | Esta especificación |
+| Trabajo de pie (v1.1) | CSH_REP_TIPO (tipos de 3.11; incluye «Falla de asiento o de área de descanso»), CSH_REP_FALLA (tipo de falla, catálogo de 3.13.1), CSH_REP_DESCARTE_MOTIVO, CSH_MED_ORIGEN (Recorrido / Investigación / Reporte), CSH_RESP_ORIGEN (valor nuevo «Reporte»); derivadas CSH_BIP_FALLAS_ABIERTAS, CSH_BIP_ULTIMA_VERIFICACION y CSH_BIP_HALLAZGOS; filas BIP-1 a BIP-4 del catálogo | Esta especificación (3.13); Modelos de operación (CSH-9) |
 
 ### 16.4 Eliminadas (no programar)
 
@@ -550,21 +605,21 @@ Definición completa (nivel, tipo y validación) en el apartado «Impacto en el 
 
 | Destino | Encargo | Bloquea |
 |---|---|---|
-| Axia RH | CENTRO_FECHA_INICIO_OPERACIONES; CENTRO_NUM_TURNOS; evento de cambio de CLASIFICACION; evento de resultado del riesgo de trabajo ligado a INC-1; SINDICATO por centro (si aplica); RIT, arts. 11 y 54.2; nota del criterio de comisiones (C3); EMPRESA_MEMBRETE | No. Mientras tanto, captura provisional en la configuración NOMs y apertura manual del extraordinario |
+| Axia RH | CENTRO_FECHA_INICIO_OPERACIONES; CENTRO_NUM_TURNOS; evento de cambio de CLASIFICACION; evento de resultado del riesgo de trabajo ligado a INC-1; SINDICATO por centro (si aplica); RIT, art. 11 (el 54.2 quedó resuelto en el RIT v1.9); nota del criterio de comisiones (C3); EMPRESA_MEMBRETE | No. Mientras tanto, captura provisional en la configuración NOMs y apertura manual del extraordinario |
 | Axia Plataforma | Firma de CSH-1 a CSH-10 con varios firmantes y acuse; calendario común; perfiles INTEGRANTE_CSH y ASESOR_CSH; notificaciones dentro del turno; captura móvil sin conexión; QR; asistente con IA; hoja membretada; plan anual de cumplimiento | Firma y perfiles: sí, para operar en la plataforma (sin ellos, solo papel). Los demás no |
 | NOM-030 | Origen «Comisión» en ACC_*; derivación de CSH_* | No |
 | NOM-035 | Recepción de canalizaciones del 6.5; redacción de D02 | No |
 | Axia Compliance | Recepción de canalizaciones del 6.4 en COMPLIANCE_MEDIO_QUEJAS | No (sin él, la canalización va a RH con aviso) |
 | Axia CYA | Cursos de inducción y anual; cápsulas | No (sin ellos, CSH-7 se imparte presencial y se cargan constancias) |
+| Ficha de trabajo de pie (Axia NOMs) | Lee CSH_BIP_FALLAS_ABIERTAS, CSH_BIP_ULTIMA_VERIFICACION y CSH_BIP_HALLAZGOS para su punto 5 | No |
 | Catálogo CSH_PUNTOS_VERIFICACION | Carga inicial con las NOMs del grupo A del mapa; crece con cada NOM | No (sin él, la lista solo trae pendientes, diagnóstico y puntos libres) |
 
 ---
 
 ## 18. Pendientes que no bloquean
 
-1. **Cómputo de los plazos en días** (decisión del usuario pendiente). El encargo pide contar por mes calendario «los periodos de dos años y los demás plazos». Se aplicó a las periodicidades (recorridos, seguimiento, capacitación, periodo de nombramientos, conservación y dictamen). Los plazos que la norma fija en días naturales se dejaron en días (constitución en 90 días, programa en 30 y extraordinario en 30): contarlos por mes calendario puede alargarlos hasta casi el doble. Si el usuario decide otra cosa, solo cambia la columna «Unidad de cómputo» de la tabla 6.1.
-2. No verificado: vigencia y dirección de las herramientas informáticas de la STPS del 9.7 y 9.8. Ningún texto las cita.
-3. Fase 3 del calendario (conexión de cuenta) y asistente con IA: se programan después.
+1. No verificado: vigencia y dirección de las herramientas informáticas de la STPS del 9.7 y 9.8. Ningún texto las cita.
+2. Fase 3 del calendario (conexión de cuenta) y asistente con IA: se programan después.
 
 ---
 
@@ -606,3 +661,7 @@ Para el repositorio: el Cerebro copia esos tres documentos junto con esta especi
 | 18 | Empresa sin EMPRESA_MEMBRETE cargado | CSH-10 sale en hoja blanca y RH recibe aviso |
 | 19 | Centro de 9 personas: aviso CSH-8 b | Aviso de redactar en términos generales; el PDF no lleva nombre, puesto ni turno, y la fecha sale solo por mes |
 | 20 | Generar EXP-019 | PDF en el orden de 13.2, con la relación de recorridos y sus acuses |
+| 21 | Centro sin puestos de pie (HAY_BIPEDESTACION = No) | El formulario QR no ofrece «Falla de asiento o de área de descanso» y la lista del recorrido no trae BIP-1 a BIP-4 |
+| 22 | Persona trabajadora reporta por QR una silla con el respaldo roto | Llega a la bandeja; un integrante lo confirma; se crea CSH_MEDIDA con origen «Reporte», prioridad Alta y fundamento obligatorio; la Empresa no ve «No procedente» en CSH-9 |
+| 23 | Reporte de falla sin confirmar después de CSH_ALERTA_DIAS | Aviso al coordinador y al secretario |
+| 24 | Recorrido el 15/02/2027 en un centro con puestos de pie sin asiento en el puesto | La lista trae BIP-2 y BIP-3, pero no BIP-4 (vigente desde el 03/03/2027); si el puesto tiene asiento, trae BIP-1 |

@@ -1,6 +1,6 @@
 # NOM-019 — Modelos de operación de la comisión de seguridad e higiene
 
-Conversación NOM-019 · 02/12/2026 · Estado: **borrador para revisión**. No es la versión final para programación.
+Conversación NOM-019 · 02/12/2026 · Estado: **aprobado por el usuario (02/12/2026, provisional)**. No es la versión final para programación.
 
 | Modelo | Documento | Numerales | Sustituye |
 |---|---|---|---|
@@ -55,7 +55,7 @@ a) Ocurra un accidente o enfermedad de trabajo que cause una defunción o una in
 b) Haya modificaciones significativas en las instalaciones o cambios en los procesos de trabajo, según la información de la Empresa o a solicitud de las personas trabajadoras.
 c) Las personas trabajadoras reporten agentes o condiciones peligrosas o inseguras que, a juicio de la comisión, lo ameriten.
 
-**4. Cambios al calendario.** Si un recorrido no puede realizarse en la fecha programada, se reprograma dentro del mismo trimestre y el cambio queda registrado.
+**4. Cambios al calendario.** Si un recorrido no puede realizarse en la fecha programada, se reprograma sin exceder la periodicidad que señala la norma aplicable, y el cambio queda registrado.
 
 ______________________________          ______________________________
 {{CSH_COORDINADOR_NOMBRE}}                    {{CSH_SECRETARIO_NOMBRE}}
@@ -331,7 +331,7 @@ Si ves una condición insegura, avisa a cualquier integrante de la comisión o u
 |---|---|
 | Empresa | {{PATRON_RAZON_SOCIAL}} |
 | Centro de trabajo | {{CENTRO_NOMBRE}} |
-| Documento de origen | [SI CSH_RESP_ORIGEN = Recorrido]Acta de recorrido {{CSH_REC_FOLIO}}[FIN SI][SI CSH_RESP_ORIGEN = Investigación]Investigación {{CSH_INV_FOLIO}}[FIN SI], recibida el {{CSH_RESP_RECEPCION}} |
+| Documento de origen | [SI CSH_RESP_ORIGEN = Recorrido]Acta de recorrido {{CSH_REC_FOLIO}}[FIN SI][SI CSH_RESP_ORIGEN = Investigación]Investigación {{CSH_INV_FOLIO}}[FIN SI][SI CSH_RESP_ORIGEN = Reporte]Reporte de una persona trabajadora del {{CSH_REP_FECHA}}, transmitido por la comisión[FIN SI]. Fecha de recepción: {{CSH_RESP_RECEPCION}} |
 
 La Empresa atiende las medidas propuestas por la comisión de seguridad e higiene como sigue:
 
@@ -397,7 +397,7 @@ Lo genera la plataforma al pedir el expediente. Lleva el índice, seguido de los
 4. **CSH-6 toma de la Guía de referencia I** solo lo necesario para encontrar causas: lugar, momento, actividad, antigüedad en el puesto, clasificación del agente o condición y causa. Omite salario, NSS, CURP, domicilio, teléfono, beneficiarios, edad y sexo (P8). La consecuencia se registra por tipo y días, sin diagnóstico médico.
 5. **Las causas de fondo de CSH-6** obligan a ir más allá del acto de la persona. La plataforma rechaza como única causa «negligencia», «descuido» o «falta de atención» y pide la condición organizacional detrás.
 6. **La versión de difusión** (CSH-8 b) no lleva nombre, puesto ni turno de la persona, y la fecha se publica solo por mes. En centros pequeños, donde aun así se podría identificar a la persona, CSH_DIF_RESUMEN debe redactarse en términos generales; la plataforma lo advierte cuando TRAMO019 = <15.
-7. **CSH-9 y la regla de P6.** La respuesta «No procedente» no se ofrece para una medida cuyo CSH_MED_FUNDAMENTO cite una obligación del RFSST o de una NOM. El motivo es obligatorio para «Alternativa equivalente» y «No procedente». CSH-9 la firma el representante o la persona que la Empresa designe para responder (CSH_RESP_FIRMA_NOMBRE).
+7. **CSH-9 y la regla de P6.** La respuesta «No procedente» no se ofrece para una medida cuyo CSH_MED_FUNDAMENTO cite una obligación del RFSST, de una NOM, de la LFT o de las disposiciones de bipedestación. El motivo es obligatorio para «Alternativa equivalente» y «No procedente». CSH-9 la firma el representante o la persona que la Empresa designe para responder (CSH_RESP_FIRMA_NOMBRE).
 8. **CSH-7 imprime los ocho temas del 10.2 siempre,** aunque la duración, la modalidad y quién imparte varíen. El tema e) lleva la lista de NOMs activas del centro, que sale del motor de aplicabilidad (CSH_CAP_NOMS_CENTRO). Lo aprueba la Empresa, porque la obligación de capacitar es suya (5.13).
 9. **EXP-019 sustituye a la constancia de recorridos** que el usuario eliminó: la relación de recorridos se genera del registro, con el folio y el acuse de entrega de cada acta, en el orden de revisión del 12.3.
 
@@ -410,7 +410,7 @@ Lo genera la plataforma al pedir el expediente. Lleva el índice, seguido de los
 | CSH_PROG_INICIO, CSH_PROG_FIN, CSH_PROG_FECHA, CSH_PROG_PRIMERO | Evento (CSH_PROGRAMA) | Fechas; el primer programa va de la constitución al fin del año; los siguientes, por año calendario. CSH_PROG_FECHA dentro del plazo de la tabla (N019-10) | CSH-4 |
 | CSH_PROG_FUENTE_DX, CSH_PROG_FUENTE_ACTAS | Sistema | Sí/No, según existan diagnóstico de la NOM-030 o actas anteriores | CSH-4 |
 | CSH_PROG_AREA, CSH_PROG_PRIORIDAD, CSH_PROG_MOTIVO | Evento (filas) | Áreas del centro; Alta / Media / Baja; texto sugerido por el sistema y editable | CSH-4 |
-| CSH_PROG_NUM, CSH_PROG_TRIMESTRE, CSH_PROG_FECHA_REC, CSH_PROG_AREAS_REC, CSH_PROG_TURNO | Evento (filas) | Al menos un recorrido por trimestre del periodo; el sistema no deja guardar el programa sin él | CSH-4 |
+| CSH_PROG_NUM, CSH_PROG_TRIMESTRE, CSH_PROG_FECHA_REC, CSH_PROG_AREAS_REC, CSH_PROG_TURNO | Evento (filas) | Regla de periodicidad (C16): entre un recorrido ordinario y el siguiente no pasan más de tres meses calendario; el primero, a más tardar tres meses calendario después del mes de constitución. El sistema no deja presentar el programa si un intervalo la excede. CSH_PROG_TRIMESTRE es solo informativo | CSH-4 |
 | CSH_PROG_ACUSE_FECHA, CSH_PROG_RECIBE_NOMBRE | Evento | Acuse de la Empresa | CSH-4 (8.2 d) |
 | CSH_REC_FOLIO, CSH_REC_TIPO, CSH_REC_MOTIVO, CSH_REC_INICIO, CSH_REC_TERMINO, CSH_REC_AREAS, CSH_REC_PLANTILLA | Evento (CSH_RECORRIDO) | Folio consecutivo; Ordinario / Extraordinario; el motivo sale del disparador (P7); plantilla = CENTRO_PLANTILLA_NUM a la fecha | CSH-5 |
 | CSH_REC_PART_* | Evento (filas) | Integrantes presentes; al menos uno de cada representación | CSH-5 |
@@ -427,25 +427,25 @@ Lo genera la plataforma al pedir el expediente. Lleva el índice, seguido de los
 | CSH_INV_CLASIF_CATEGORIA, CSH_INV_CLASIF_DESCRIPCION | Evento | Catálogo de plataforma basado en las categorías de la Guía de referencia I (4.2 y 4.4) | CSH-6 |
 | CSH_INV_PORQUE_*, CSH_INV_CAUSAS_INMEDIATAS, CSH_INV_CAUSAS_FONDO, CSH_INV_CONCLUSION | Evento | Al menos una causa de fondo distinta de las de culpa individual (nota 5) | CSH-6, CSH-8 b |
 | CSH_INV_LUGAR_CIERRE, CSH_INV_FECHA_CIERRE, CSH_INV_ACUSE_FECHA, CSH_INV_RECIBE_NOMBRE | Evento | Fechas y texto | CSH-6 |
-| INC1_FECHA, CSH_REP_FECHA | Derivadas | De INC-1 (Axia RH) y de CSH_REPORTE | CSH-6 |
+| INC1_FECHA, CSH_REP_FECHA | Derivadas | De INC-1 (Axia RH) y de CSH_REPORTE | CSH-6; CSH-9 con origen «Reporte» |
 | CSH_CAP_INICIO, CSH_CAP_FIN, CSH_CAP_RESPONSABLE_NOMBRE, CSH_CAP_RESPONSABLE_PUESTO | Evento (CSH_CAPACITACION) / derivadas de CSH_CAP_RESPONSABLE | Fechas; persona del alta | CSH-7 |
 | CSH_CAP_DUR_*, CSH_CAP_MOD_*, CSH_CAP_PER_*, CSH_CAP_IMP_* | Evento (filas por tema) | Duración por omisión de CSH_CAP_DURACION; modalidad: En línea / Presencial / Remota; periodo: mes o meses; imparte: Axia CYA, AEXIS u otro | CSH-7 |
 | CSH_CAP_NOMS_CENTRO | Derivada | NOMs activas del centro según el motor de aplicabilidad | CSH-7 (tema e) |
 | CSH_INT_REPRESENTACION, CSH_INT_INDUCCION_FECHA | Derivadas de CSH_INTEGRANTES | — | CSH-7, CSH-8 a |
 | CSH_DIF_FECHA, CSH_DIF_RESUMEN, CSH_DIF_MES_EVENTO, CSH_DIF_CONSECUENCIA, CSH_DIF_INDICACION | Evento (CSH_DIFUSION) | Texto; el resumen y la consecuencia sin datos que identifiquen a la persona; aviso cuando TRAMO019 = <15 | CSH-8 |
 | CSH_QR_REPORTE | Sistema | Código QR al formulario de reportes del centro | CSH-8 a y c |
-| CSH_RESP_ORIGEN, CSH_RESP_RECEPCION, CSH_RESP_FIRMA_NOMBRE, CSH_RESP_ACUSE_FECHA | Evento | Recorrido / Investigación; plazo de respuesta CSH_DIAS_RESPUESTA_MEDIDAS desde la recepción | CSH-9 |
+| CSH_RESP_ORIGEN, CSH_RESP_RECEPCION, CSH_RESP_FIRMA_NOMBRE, CSH_RESP_ACUSE_FECHA | Evento | Recorrido / Investigación / Reporte (falla de asiento o de área de descanso; v1.1 de la especificación, 04/12/2026); plazo de respuesta CSH_DIAS_RESPUESTA_MEDIDAS desde la recepción | CSH-9 |
 | EXP_* | Sistema | Fechas y folios tomados de los eventos del centro dentro del periodo de conservación | EXP-019 |
 
 Variables existentes que se usan sin cambios: PATRON_RAZON_SOCIAL, CENTRO_NOMBRE, CENTRO_DOMICILIO, CENTRO_MUNICIPIO_ESTADO, LUGARES_PUBLICACION, REP_NOMBRE, NOM030_DIAG_FECHA, CSH_ACTA_FECHA, CSH_COORDINADOR_NOMBRE, CSH_SECRETARIO_NOMBRE, CSH_ASESOR_RAZON_SOCIAL, CSH_INT_*, TRAMO019, LUGAR_FIRMA y FECHA_FIRMA.
 
 Reglas que activan la matriz:
 - **N019-10.** Programa con acuse de la Empresa dentro del plazo.
-- **N019-11.** Un CSH-5 ordinario por trimestre.
+- **N019-11.** Un CSH-5 ordinario dentro de cada intervalo de tres meses calendario, con aviso el día exacto (C16).
 - **N019-12.** CSH-5 extraordinario dentro del plazo desde el disparador.
 - **N019-13.** CSH-5 con todos los incisos, todas las firmas y el acuse de la Empresa.
 - **N019-14.** CSH-6 con las fechas del punto 5 y su acuse.
-- **N019-15.** Una respuesta por medida (CSH-9) dentro de CSH_DIAS_RESPUESTA_MEDIDAS y un seguimiento por trimestre.
+- **N019-15.** Una respuesta por medida (CSH-9) dentro de CSH_DIAS_RESPUESTA_MEDIDAS y un seguimiento cada tres meses calendario como máximo (C16).
 - **N019-16.** CSH-8 publicado tras cada cambio de integración, investigación concluida y acta de recorrido.
 - **N019-17 y N019-18.** CSH-7 aprobado y constancias de cada integrante.
 
