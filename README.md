@@ -17,10 +17,10 @@ Documentos de diseño y decisiones de la familia de software Axia (AEXIS Complia
 
 ## Reglas
 
-0. **Un Cerebro por línea.** Cada producto Axia tiene su propio proyecto en claude.ai y su propio Cerebro, que es el único que escribe en su carpeta. El Cerebro de Axia RH es además dueño de `base-comun/`.
+0. **Un Cerebro por línea.** Cada producto Axia tiene su propio proyecto en claude.ai y su propio Cerebro, que es el único que escribe en su carpeta. El Cerebro de Axia RH es además dueño de `base-comun/`, salvo el diccionario único (`base-comun/diccionario-variables.md`), que desde el 05/12/2026 mantiene solo el Cerebro de Axia Plataforma.
 
 1. **Una sola fuente.** Cada decisión vive en un solo archivo. La base común se deriva del registro de Axia RH; nadie la copia ni la reescribe en otro proyecto.
-2. **Variables compartidas.** Toda variable de los niveles empresa, organigrama o alta, aunque la proponga otro producto, se decide en Axia RH. Cada línea escribe sus pedidos en `[su carpeta]/encargos-para-axia-rh.md`; el Cerebro de Axia RH solo marca ahí cada encargo como atendido. Excepción: las variables de configuración de la plataforma (usuarios, accesos, firma, notificaciones) las decide Axia Plataforma y Axia RH las registra en el diccionario.
+2. **Variables compartidas (05/12/2026).** Toda variable de los niveles empresa, organigrama o alta, o que lean varias líneas, se registra en el diccionario único, que mantiene el Cerebro de Axia Plataforma. Cada línea le pide variables nuevas o cambios en `[su carpeta]/encargos-para-axia-plataforma.md`. Antes de cambiar una variable que usa un documento de Axia RH, Axia Plataforma lo avisa en `axia-plataforma/encargos-para-axia-rh.md`; las validaciones que aplican una regla legal de un documento de Axia RH no cambian sin su visto bueno. Lo que otra línea pida a los documentos de Axia RH se sigue escribiendo en `[su carpeta]/encargos-para-axia-rh.md`.
 3. **Funciones comunes.** Lo que una línea necesita de la plataforma lo escribe en `[su carpeta]/encargos-para-axia-plataforma.md`; el Cerebro de Axia Plataforma solo marca ahí los atendidos. Estas dos son las únicas excepciones a que cada Cerebro escribe solo en su carpeta.
 4. **Sincronización.** Antes de cada cambio, traer la última versión del repositorio; cada commit lleva fecha y motivo.
 5. **Cortes.** Las conversaciones de cada proyecto siguen guardando su «Corte - [documento]» en el conocimiento del proyecto de claude.ai. El Cerebro de cada producto los integra y actualiza aquí su registro y su mapa.

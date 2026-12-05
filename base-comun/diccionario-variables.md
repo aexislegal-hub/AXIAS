@@ -1,6 +1,6 @@
 # AXIA RH — Diccionario único de variables
 
-Versión 1.8 · 05/12/2026 · Responsable: Cerebro de Axia RH (dueño de las variables de empresa, organigrama y alta). Aprobaciones provisionales hasta la revisión final del usuario.
+Versión 1.8 · 05/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
 
 **Cambios de la v1.8 (05/12/2026, decisiones del usuario y encargo de Axia Plataforma):** AEXIS_MEMBRETE, DOC_MEMBRETE y DOC_MEMBRETE_VERSION (sección 11), con la equivalencia NOM035_MEMBRETE_VERSION → DOC_MEMBRETE_VERSION (7); sindicato del centro solo para la NOM-019, a cargo de Axia NOMs (2.1); FECHA_ENVIO, FD1_FECHA_ENVIO y FR1_FECHA_ENVIO guardan la fecha de la puesta a disposición en el portal: con negativa a firmar ya no se envía el documento al correo (10).
 
@@ -29,6 +29,7 @@ Versión 1.8 · 05/12/2026 · Responsable: Cerebro de Axia RH (dueño de las var
 - **Un dato, un campo.** El sistema guarda un solo campo por dato, con el **nombre canónico** de este diccionario. Si una especificación o una plantilla usa otro nombre, la sección 7 da la equivalencia y el motor de plantillas lo resuelve al canónico. No hace falta renombrar las especificaciones ya entregadas.
 - **Texto que activa.** El detalle de en qué cláusula o documento se imprime cada variable del paquete de contratación está en su archivo de variables (columnas «Documento y apartado» y «Activa»). Aquí solo se indica qué módulos la usan.
 - **Marcas.** ⚑ nivel inferido de una regla, por confirmar. «P1» a «P10» remiten a las decisiones del usuario de la sección 8. Las variables nuevas de este diccionario se listan en la sección 10, «Impacto en el sistema».
+- **Quién lo mantiene (05/12/2026, decisión del usuario).** El Cerebro de Axia Plataforma, como Cerebro general, es el único que escribe en este archivo. Cada línea le pide variables nuevas o cambios en `[su carpeta]/encargos-para-axia-plataforma.md`. Antes de cambiar el nombre, el nivel, el tipo o la validación de una variable que usa un documento de Axia RH (columna «La usan»), lo avisa a Axia RH por encargo, para que ajuste sus especificaciones; las validaciones que aplican una regla legal de un documento de Axia RH (por ejemplo, salario mínimo por zona, jornada máxima, duración del periodo de prueba) no cambian sin el visto bueno de Axia RH.
 - **Claves de módulo.** PAQ paquete de contratación (contrato, biblioteca y kit) · RIT · PTU (módulo 3) · M4 terminación · M5 modificación · M6 validación de pagos · M8 Fonacot · M9 análisis de jornada · PER permisos y licencias · VAC vacaciones y aguinaldo · FIR firma electrónica · CMR acta de la CMRIT · NOM Axia NOMs · CYA Axia CYA.
 
 ---
@@ -537,7 +538,7 @@ SALARIO, SALARIO_LETRA, CENTAVOS y SALARIO_DIARIO como base de cálculo (sustitu
 | EMPRESA_MEMBRETE, CENTRO_FECHA_INICIO_OPERACIONES, CENTRO_NUM_TURNOS (05/12/2026; nuevas, encargos de Axia NOMs) | Empresa / catálogo de centros | Archivo / fecha / calculada | Opcionales para Axia RH | NOM-019 de Axia NOMs |
 | PERSONA_CLASIFICACION_HISTORIAL, RT_RESULTADO (05/12/2026; nuevas) | Calculada / evento (PER) | Tabla / opción | — | Sustitución de representantes y recorrido extraordinario (Axia NOMs) |
 | FECHA_ENVIO, FD1_FECHA_ENVIO, FR1_FECHA_ENVIO (05/12/2026; cambia su contenido, no su nombre) | Sistema, por documento | Fecha y hora | Igual a la de DOC_PUESTA_DISPOSICION | Bloque de negativa a firmar: «…quedó a su disposición en su portal electrónico el…»; al correo solo va un aviso, sin el documento |
-| AEXIS_MEMBRETE, DOC_MEMBRETE, DOC_MEMBRETE_VERSION (05/12/2026; nuevas, encargo de Axia Plataforma) | Plataforma / tipo de documento / sistema | Imagen con versión / Ninguno · AEXIS / versión | DOC_MEMBRETE por omisión Ninguno | Membrete de AEXIS de fondo. En Axia RH ningún documento lo lleva: todos quedan en Ninguno |
+| AEXIS_MEMBRETE, DOC_MEMBRETE, DOC_MEMBRETE_VERSION (05/12/2026; nuevas, encargo de Axia Plataforma) | Plataforma / tipo de documento / sistema | Imagen con versión / Ninguno · AEXIS / versión | DOC_MEMBRETE por omisión Ninguno | Membrete de AEXIS de fondo. En Axia RH: nunca AEXIS (los documentos que recibe el cliente no llevan «AEXIS» ni «AXIARH», registro del 26/10/2026); Empresa (con EMPRESA_MEMBRETE) solo con el nivel de servicio que incluye el logo del cliente; en otro caso, Ninguno |
 
 ---
 
@@ -559,6 +560,6 @@ Registradas el 05/12/2026 por encargo de Axia Plataforma (corte de «Usuarios y 
 | DOC_PUESTA_DISPOSICION | Sistema, por documento | Fecha, hora y hash de la puesta a disposición en el portal y confirmación de la persona | PAQ (22.4) y todo documento firmado |
 | DOC_EMPRESA_ESTADO | Sistema, por documento | Estado del documento para la Empresa (lo define Axia Plataforma) | Todas |
 | AEXIS_MEMBRETE (05/12/2026) | Configuración de la plataforma (Administración AEXIS) | Imagen de fondo de página carta, con versión y fecha de vigencia; solo Administración AEXIS la carga y se conservan las versiones anteriores | Documentos con DOC_MEMBRETE = AEXIS |
-| DOC_MEMBRETE (05/12/2026) | Por tipo de documento, en la especificación de cada línea | Ninguno · AEXIS (con su condición, si la hay); por omisión Ninguno | Todas las líneas; en Axia RH, Ninguno en todos los documentos |
+| DOC_MEMBRETE (05/12/2026) | Por tipo de documento, en la especificación de cada línea | Ninguno · AEXIS (con su condición, si la hay); por omisión Ninguno | Todas las líneas. En Axia RH: nunca AEXIS (los documentos que recibe el cliente no llevan «AEXIS» ni «AXIARH», registro del 26/10/2026); Empresa (con EMPRESA_MEMBRETE) solo con el nivel de servicio que incluye el logo del cliente; en otro caso, Ninguno |
 | DOC_MEMBRETE_VERSION (05/12/2026) | Sistema, por documento generado | Versión de AEXIS_MEMBRETE con que se emitió; un documento firmado no cambia. Sustituye a NOM035_MEMBRETE_VERSION (equivalencia, sección 7) | Todas |
 

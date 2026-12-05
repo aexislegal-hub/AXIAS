@@ -69,7 +69,7 @@ El sistema compara `USUARIO_CURP` del usuario con `TRAB_CURP` de la persona, aun
 | `PERSONA_CLASIFICACION_HISTORIAL` | Calculada | Nueva: cada cambio de base a confianza o al revés, con fecha |
 | `EMPRESA_MEMBRETE` | Configuración de la empresa | Nueva, opcional; en Axia RH solo con el nivel de servicio que incluye el logo del cliente |
 | `TRAB_TELEFONO` | Alta | Obligatorio también para quien integre una comisión |
-| `DOC_MEMBRETE` | Tipo de documento | Ninguno en todos los documentos de Axia RH |
+| `DOC_MEMBRETE` | Tipo de documento | En Axia RH nunca AEXIS; Empresa solo con el nivel de servicio que incluye el logo del cliente; en otro caso, Ninguno |
 | Sindicato por centro | No se captura en Axia RH | Lo captura Axia NOMs solo para la NOM-019; el RIT, la CMR y la PTU siguen usando el sindicato de la empresa |
 
 ## 5. Qué no entra en esta corrida
