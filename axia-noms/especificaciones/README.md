@@ -8,7 +8,7 @@ La especificación manda sobre los documentos de diseño en el detalle. Los anex
 | `NOM-030 - Especificación para programación.md` | NOM-030 (incluye matriz de obligaciones y motor de aplicabilidad) | **v1.1** (04/12/2026; trae su tabla de cambios; trabajo de pie). La v1.0 queda en el historial (commit 889e265) | Aprobada (04/12/2026, provisional hasta la revisión final de la línea) |
 | `NOM-019 - Especificación para programación.md` | NOM-019 | **v1.1** (04/12/2026; trae su tabla de cambios; trabajo de pie). La v1.0 queda en el historial (commit 889e265) | Aprobada (05/12/2026, provisional hasta la revisión final de la línea) |
 
-**Corridas.** `corrida-1-experiencia-de-axia-noms.md` (05/12/2026): observaciones del usuario a la primera corrida de la NOM-030, la NOM-019 y la NOM-035 (tablero de control con gráfica y bandeja, acceso guiado por NOM). **Se programa antes de seguir con las funciones de cada NOM** y rige sobre la forma de las pantallas de las especificaciones; en el fondo rige cada especificación.
+**Corridas.** `corrida-2-experiencia-de-axia-noms.md` (06/12/2026): ancho completo, un paso por pantalla, jerarquía de botones, configuración dividida y como preguntas, NOM-019 sin justificación de la representación de la Empresa; se programa sobre la corrida 1. `corrida-1-experiencia-de-axia-noms.md` (05/12/2026): observaciones del usuario a la primera corrida de la NOM-030, la NOM-019 y la NOM-035 (tablero de control con gráfica y bandeja, acceso guiado por NOM). **Se programa antes de seguir con las funciones de cada NOM** y rige sobre la forma de las pantallas de las especificaciones; en el fondo rige cada especificación.
 
 Anexos de textos: `anexos/nom-035/`, `anexos/nom-030/` y `anexos/nom-019/` (cada carpeta trae su lista y su estado).
 
