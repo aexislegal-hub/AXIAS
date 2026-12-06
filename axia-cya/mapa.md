@@ -20,11 +20,11 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 
 | # | Módulo | Documentos y funciones | Estado | Prioridad |
 |---|---|---|---|---|
-| 1 | Comisión mixta | Oficio al sindicato o designación; acta de integración e instalación con Bases; F-1 a F-5 | **Cerrado** (aprobado el 06/12/2026). Especificación v1.0 con Nota de Cerebro (decisiones 8, 9 a y 10 aplicadas); falta la 9 b) (acceso a los F-2) y que Axia RH y Axia Plataforma atiendan sus encargos | A |
-| 2 | Constancias y reporte | DC-3 con su autentificación; expediente de la capacitación impartida (capacitación inicial); lista de constancias y exportación al SIRCE; DC-1 | DC-3: flujo definido. Expediente: decidido el 02/12/2026, por diseñar. SIRCE: falta. DC-1: en esta línea (02/12/2026) | A |
+| 1 | Comisión mixta | Oficio al sindicato o designación; acta de integración e instalación con Bases; F-1 a F-5 | **Cerrado** (aprobado el 06/12/2026). Especificación v1.0 con Nota de Cerebro (decisiones 8 a 10 aplicadas); falta que Axia RH y Axia Plataforma atiendan sus encargos | A |
+| 2 | Constancias y reporte | DC-3 con su autentificación; lista de constancias y exportación al SIRCE; DC-1 | DC-3: flujo definido. SIRCE: falta. DC-1: en esta línea (02/12/2026). Se trabaja después de gestión de cursos (orden del 06/12/2026) | A |
 | 3 | DNC | Diagnóstico por puesto, área o centro; liga con perfiles de puesto, NOM y evaluaciones | Por diseñar | B |
 | 4 | Planes y programas | Plan y programa (DC-2 si sigue vigente), calendario, presupuesto | Por diseñar | B |
-| 5 | Gestión de cursos | Catálogo de cursos, instructores o agentes capacitadores, convocatoria, asistencia, evaluación, evidencias | Por diseñar | B |
+| 5 | Gestión de cursos | Catálogo de cursos, instructores o agentes capacitadores, convocatoria, asistencia, evaluación, evidencias; expediente de la capacitación impartida en la capacitación inicial (movido aquí el 06/12/2026) | Por diseñar | A (por el expediente que usa Axia RH) |
 | 6 | Productividad | Base 3.11 y Base 17 de la comisión | Provisional | C |
 | 7 | Cursos en la plataforma | — | Etapa futura | C |
 
@@ -50,7 +50,7 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 
 ## 4. Contradicciones y decisiones que necesita el usuario
 
-(02/12/2026) El usuario aprobó las propuestas 1 a 5; quedan en el registro (secciones 2, 3 y 4). (06/12/2026) La 7 quedó resuelta en el modelo de la comisión. La 6 sigue abierta en «Constancias y SIRCE». Las 8 a 10 son nuevas, de la especificación de la comisión. (06/12/2026) El usuario aprobó la 8, la 9 a) y la 10; queda la 9 b).
+(02/12/2026) El usuario aprobó las propuestas 1 a 5; quedan en el registro (secciones 2, 3 y 4). (06/12/2026) La 7 quedó resuelta en el modelo de la comisión. La 6 sigue abierta en «Constancias y SIRCE». Las 8 a 10 son nuevas, de la especificación de la comisión. (06/12/2026) El usuario aprobó la 8, la 9 y la 10.
 
 | # | Asunto | Propuesta del Cerebro de Axia RH |
 |---|---|---|
@@ -62,7 +62,7 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 | 6 | (27/11/2026, Cerebro de Axia CYA) **Autentificación de la DC-3 con 50 personas o menos.** El registro (sección 3) dice que con plantilla de 50 o menos la autentifica la Empresa, pero la comisión también se integra con MOD_PRUEBA = Sí aunque la plantilla sea menor. No está dicho quién autentifica en ese caso | Que autentifique la comisión siempre que exista; la Empresa solo cuando no haya comisión. Resolver en «Constancias y SIRCE» después de verificar el acuerdo vigente. (06/12/2026) Dato de la comisión: el art. 153-T LFT no fija umbral; el de 50 sale del art. 24 del Acuerdo STPS. La Base 15 del modelo quedó con nota de sistema y la especificación pide programar la condición como parámetro |
 | 7 | ✔ Resuelta (06/12/2026, Base 19 y alerta de integración; registro sección 3). **Plantilla que cruza el umbral de 50.** La comisión se activa con PLANTILLA_NUM > 50, que es calculada y cambia | Definir en la conversación de la comisión qué pasa al subir de 50 (alerta y plazo para integrarla) y al bajar (la comisión integrada no se disuelve sola) |
 | 8 | ✔ Resuelta (06/12/2026, registro sección 3). **Firma del F-2 y de la terminación el mismo día.** La especificación (§4.4) bloquea la firma de la terminación si su fecha es igual o anterior a F2_FECHA. Pero el F-2 se genera junto con la terminación al vencer el periodo (decisión del 26/10/2026), así que lo normal es que ambos se firmen el mismo día, y la regla bloquearía el caso ordinario. Además, la regla se ejecuta en el módulo 4 de Axia RH, que desde el 10/11/2026 no bloquea por requisitos | Permitir la misma fecha y exigir solo que el F-2 firmado se cargue antes que la terminación firmada (orden por hora de carga). Si el F-2 tiene fecha posterior a la terminación, aviso no bloqueante y no se genera el comunicado de respaldo. Encargo a Axia RH del 06/12/2026, sujeto a esta decisión |
-| 9 | a) ✔ Resuelta (06/12/2026). b) **Pendiente.** **Reglas ⚑ con efecto jurídico** de la especificación: (a) omitir los apartados 3 y 4 del F-2 cuando la comisión no emitió opinión (§4.4); (b) los F-2 solo los ven RH, la coordinación y la secretaría vigentes (§7) | Aprobar ambas. (a) Evita imprimir un análisis y una opinión vacíos junto a la constancia de solicitud oportuna. (b) Los F-2 contienen evaluaciones y datos personales; limitar el acceso es coherente con la Base 18 y con el aviso de privacidad |
+| 9 | ✔ Resuelta (06/12/2026, registro sección 3). **Reglas ⚑ con efecto jurídico** de la especificación: (a) omitir los apartados 3 y 4 del F-2 cuando la comisión no emitió opinión (§4.4); (b) los F-2 solo los ven RH, la coordinación y la secretaría vigentes (§7) | Aprobar ambas. (a) Evita imprimir un análisis y una opinión vacíos junto a la constancia de solicitud oportuna. (b) Los F-2 contienen evaluaciones y datos personales; limitar el acceso es coherente con la Base 18 y con el aviso de privacidad |
 | 10 | ✔ Resuelta (06/12/2026, registro sección 3). **Reglas ⚑ operativas** de la especificación: folios `CMPCA-{TIPO}-{AAAA}-{n}`; repetición de la alerta de integración (mitad del plazo, 5 días hábiles antes y semanal); alertas de renovación (30 días naturales), prórroga y sesión (5 días hábiles); CMPCA_CENTROS_ALCANCE y CMPCA_OFICIO_ACUSE_FECHA; una comisión por empresa; DOC-2 de renovación; F-1 extraordinario para no conservar la comisión; sesión sin quórum imprimible; Anexo B como hoja simple; avisos no bloqueantes; imagen de firma PNG de 1 MB; registro de objeciones; conservación sin borrado automático; «Expediente para inspección» | Aprobarlas como están, salvo los folios: usar el folio de documento de Axia Plataforma (DOC_FOLIO) con el prefijo CMPCA como tipo, para que no haya dos sistemas de folios (encargo a Axia Plataforma) |
 
 ---
@@ -78,13 +78,36 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 6. Resolver la contradicción 7 (plantilla que cruza el umbral de 50).
 7. Guardar «Corte - Comisión mixta de capacitación» y el texto vigente completo como «Modelo - Comisión mixta de capacitación» (02/12/2026: la conversación ya está en este proyecto).
 
-**Constancias y SIRCE** (conversación por abrir)
+**DNC** (conversación por abrir; la siguiente)
+1. Definir la unidad del diagnóstico (persona, puesto, área o centro) y su periodicidad, ligada a la vigencia del plan (periodos no mayores de dos años, Base 3, numeral 2).
+2. Fuentes de las necesidades, cada una con su evidencia: perfil de puesto (PERFIL_REQUISITOS y PERFIL_CAPACITACION, de Axia RH), capacitación que exige cada NOM (matriz de Axia NOMs), diagnóstico de la NOM-035 (verificar el numeral), evaluaciones, cambios de puesto, de equipo o de proceso, y propuestas e inconformidades recibidas por la comisión (Base 3, numerales 1 y 8).
+3. Cómo participa la comisión (Base 3, numeral 1) y cómo consta: F-1 de la sesión en que se revisa el diagnóstico, sin que la comisión decida por la Empresa.
+4. Salida: necesidades priorizadas que alimentan el plan y programas, con su origen.
+5. Datos personales: resultados individuales de evaluaciones y quién los ve.
+6. Variables: leer de Axia RH con su nombre canónico; lo que falte de empresa, organigrama o alta, por encargo a Axia RH; el alta en el diccionario, por encargo a Axia Plataforma. Prefijo propio por definir (no CMPCA_, que es de la comisión).
+7. Guardar «Corte - DNC».
+
+**Planes y programas** (después de la DNC)
+1. Verificar el formato DC-2 vigente y sus campos (Acuerdo STPS del 14/06/2013) y los requisitos legales del plan y programas.
+2. Plan formulado de común acuerdo con la comisión (Base 3, numeral 2), por periodos no mayores de dos años y por etapas; cómo consta el acuerdo y qué pasa si no hay acuerdo (Base 13: la falta de acuerdo no suspende la obligación de capacitar).
+3. Liga con la DNC y con la capacitación que exigen las NOM.
+4. Programa de la capacitación inicial por puesto: hoy el contrato (cláusula 3.2) remite al programa indicado en el perfil de puesto; definir si ese programa vive en el perfil (Axia RH) o en el plan (Axia CYA) sin duplicarlo.
+5. Datos que leen otros documentos: acta de instalación (PLAN_VIGENTE, VIGENCIA_PLAN, FECHA_LIMITE_PLAN) y F-5, apartado 3 (INICIO_PLAN, FIN_PLAN, ETAPA_ACTUAL, TOTAL_ETAPAS).
+6. Capacitación dentro o fuera de la jornada y efecto de la reducción gradual a 40 horas (2027-2030); verificar la fuente vigente.
+7. Guardar «Corte - Planes y programas».
+
+**Gestión de cursos** (después de planes y programas)
+1. Catálogo de cursos e instructores o agentes capacitadores (internos y externos con registro), convocatoria, asistencia, evaluación y evidencias.
+2. Expediente de la capacitación impartida en la capacitación inicial (decisión del 02/12/2026; movido aquí desde «Constancias y SIRCE»): contenido, quién lo integra y cómo se entrega. El F-2 lo selecciona como EXPEDIENTE_CAPACITACION y lo publica a Axia RH como CAPACITACION_EVIDENCIA.
+3. Datos del F-5, apartado 4 (cursos, agente, horas, personas aprobadas).
+4. Guardar «Corte - Gestión de cursos».
+
+**Constancias y SIRCE** (después de gestión de cursos)
 1. Verificar los formatos DC-1, DC-2 y DC-3 vigentes y sus campos; listar los datos que exige cada uno y cuáles ya existen en el diccionario único. Los que falten de empresa, organigrama o alta se piden en `encargos-para-axia-rh.md`.
 2. Diseñar el flujo DC-3: emisión, autentificación (sección 3 del registro), entrega, carga de constancias externas y salida hacia Axia RH. Usar CMPCA_FIRMA_DC3 y el F-3 de la comisión; no crear variables propias para la firma digitalizada.
 3. Diseñar la exportación al SIRCE con su calendario de alertas.
-4. Diseñar el expediente de la capacitación impartida en la capacitación inicial (decisión del 02/12/2026): contenido, quién lo integra y cómo se entrega. El F-2 lo selecciona como EXPEDIENTE_CAPACITACION y lo publica a Axia RH como CAPACITACION_EVIDENCIA.
-5. Resolver la contradicción 6 (autentificación de la DC-3 con 50 personas o menos y comisión integrada por MOD_PRUEBA).
-6. Dar los datos de los apartados 4 y 5 del F-5 (cursos, constancias entregadas a tiempo y acuses del SIRCE).
+4. Resolver la contradicción 6 (autentificación de la DC-3 con 50 personas o menos y comisión integrada por MOD_PRUEBA).
+5. Dar los datos de los apartados 4 y 5 del F-5 (constancias entregadas a tiempo y acuses del SIRCE).
 
 ---
 
@@ -101,7 +124,9 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 ## 7. Orden de trabajo sugerido (27/11/2026; actualizado el 06/12/2026)
 
 1. ~~Traer al proyecto el modelo maestro de la comisión y cumplir sus encargos.~~ Cerrado el 06/12/2026. Falta la decisión 9 b) de la sección 4.
-2. Constancias y SIRCE: es lo que Axia RH necesita para cerrar la terminación de la capacitación inicial y lo que más se revisa en una inspección.
-3. ~~Resolver las decisiones 2 a 4 de la sección 4.~~ Resueltas el 02/12/2026.
-4. DNC, después planes y programas, después gestión de cursos.
-5. Productividad y, en una etapa posterior, cursos en la plataforma.
+2. ~~Resolver las decisiones 2 a 4 de la sección 4.~~ Resueltas el 02/12/2026.
+3. (06/12/2026, decisión del usuario) DNC.
+4. Planes y programas (DC-2).
+5. Gestión de cursos, con el expediente de la capacitación inicial.
+6. Constancias DC-3 y SIRCE.
+7. Productividad y, en una etapa posterior, cursos en la plataforma.
