@@ -16,4 +16,5 @@ Documentos de diseño a los que remite la especificación (no son textos que se 
 | Archivo | Para qué | Estado |
 |---|---|---|
 | `NOM-017 - Diagnóstico y diseño.md` | Diagnóstico por numeral, puntos PV-017 (4.5), filas de la matriz (4.3) y variables (8.1) | Subido (06/12/2026) |
-| `NOM-017 - Experiencia en la plataforma.md` | Forma de las pantallas: ruta, bandeja, semáforo, figuras, silueta, kiosco, «Mi equipo» | Subido (06/12/2026) |
+| `NOM-017 - Experiencia en la plataforma.md` | Forma de las pantallas: ruta, bandeja, semáforo, figuras, silueta, kiosco, «Mi equipo» | Actualizado con la v1.1 (06/12/2026) |
+| `NOM-017 - Revisión de sencillez y flujo.md` | Por qué cambian la ruta, las preguntas y los textos de pantalla en la v1.1 | Subido (06/12/2026) |
