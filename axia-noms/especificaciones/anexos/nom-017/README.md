@@ -1,4 +1,4 @@
-# Anexos — NOM-017 (especificación v1.0, sección 16)
+# Anexos — NOM-017 (especificación v1.1, sección 16)
 
 Textos que se programan literalmente. Las tablas de depuración, las notas de redacción y los escenarios no se programan.
 

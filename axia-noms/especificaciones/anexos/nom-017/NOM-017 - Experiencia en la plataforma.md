@@ -1,6 +1,18 @@
 # NOM-017 — Experiencia en la plataforma
 
-Conversación NOM-017 · 04/12/2026, act. 05/12/2026 · Estado: **revisada por el usuario el 05/12/2026 (provisional)**.
+Conversación NOM-017 · 04/12/2026, act. 06/12/2026 · Estado: **revisada por el usuario el 05/12/2026 (provisional); actualizada con la revisión de sencillez y flujo aprobada el 06/12/2026**.
+
+**Cambios del 06/12/2026 (revisión de sencillez y flujo):**
+- ruta de ocho pasos;
+- precargas en Configura y un supervisor por centro por omisión;
+- preguntas del análisis en lenguaje común;
+- selección llenada por el sistema;
+- verificaciones de la entrega solo cuando algo cambia;
+- el contratista acusa primero;
+- «Todos con su equipo completo» en la ronda;
+- regla de lenguaje de pantalla.
+
+El detalle está en la especificación v1.1 y en «NOM-017 - Revisión de sencillez y flujo».
 
 **Cambios del 05/12/2026:** se adapta a la forma de la corrida 1 de experiencia de Axia NOMs (encargo del mapa del 05/12/2026):
 - tarjeta en el tablero de la línea;
@@ -39,35 +51,34 @@ Rigen las diez reglas de experiencia de la línea (corrida 1, sección 2): ningu
 
 ---
 
-## 3. Ruta de implementación
+## 3. Ruta de implementación (v1.1: ocho pasos)
 
-| # | Paso | Qué hace la persona | Se completa con | Bloqueado por |
-|---|---|---|---|---|
-| 1 | Configura | Quién realiza el análisis (catálogo de responsables), responsables de entrega del centro, supervisores por área, lavado de ropa contaminada, opciones (revisión antes del turno, registro de visitantes, procedimiento impreso en áreas). Los plazos internos se ven solo de lectura | Configuración completa | — |
-| 2 | Confirma si te aplica | Preguntas de aplicabilidad que deciden la NOM-017 (P21 y P06 a P15), una por pantalla | NOM017_REQUIERE ≠ Por determinar por preguntas (Sí o «Por determinar» con análisis pendiente) | — |
-| 3 | Analiza los riesgos | Asistente del análisis (sección 7) y visita de confirmación en el teléfono (AEXIS); firma | NOM017-AR firmado. Si no requiere equipo, la NOM pasa a «No aplica» y la ruta termina | Paso 1; diagnóstico de la NOM-030 firmado o, al menos, su visita registrada (NOM-030, paso 4) |
-| 4 | Carga tu equipo | Catálogo con carga asistida de fichas y certificados (sección 9) | Cada tipo determinado tiene al menos un modelo con certificado o ficha confirmados | Paso 3 |
-| 5 | Elige el equipo | Comparador de modelos; envío a recomendación; firma (sección 8) | NOM017-SE firmada | Paso 4; responsable designado (NOM-030, paso 2). La comisión no bloquea: si no está constituida, la selección se envía solo al responsable y queda la constancia; el rojo queda en «Constituye la comisión» de la NOM-019 |
-| 6 | Prepara el procedimiento | Revisión de las fichas generadas; lavado; traducción validada si hace falta; firma | NOM017-PU firmado en todas las lenguas que se requieran | Paso 5 |
-| 7 | Informa a cada persona | Envío de la hoja de riesgos de su puesto con el procedimiento y sus fichas | Todas las personas expuestas con acuse de la versión vigente | Pasos 3 y 6 |
-| 8 | Capacita | Asignación del curso por tipo de equipo (Axia CYA), con práctica presencial | Todas las personas expuestas con constancia vigente | Paso 5 |
-| 9 | Entrega el equipo | Entrega en modo kiosco o dentro del alta (sección 11) | Todas las personas expuestas con entrega vigente de cada equipo de su puesto | Paso 5 |
-| 10 | Señaliza y prepara visitantes y emergencias | Fotografía de la señalización por área de uso obligatorio; existencias para visitantes y para el plan de emergencias | Evidencia por área; existencias en el mínimo o arriba | Paso 3 (áreas); paso 5 (modelos); plan de emergencias (NOM-002), cuando exista el módulo, para las de emergencia |
-| 11 | Recibe a contratistas | Comunicación NOM017-CT por enlace antes del inicio de los trabajos | Cada contratista activo con CT acusado | Paso 3. Solo con CENTRO_RECIBE_CONTRATISTAS = Sí |
-| 12 | Opera | Ronda semanal, reposiciones, reportes, refuerzos de capacitación, revalidación del análisis, revisión anual | Recurrente | Paso 9 |
+La ruta, con qué hace la persona, cómo se completa cada paso y sus bloqueos, está en la especificación v1.1, sección 3.1 (manda la especificación):
+
+1. Configura
+2. ¿Te aplica?
+3. Analiza los riesgos
+4. Elige el equipo: carga, compara, firma la selección, revisa y firma el procedimiento
+5. Prepara a cada persona: una lista por persona con «Conoce sus riesgos», «Tomó su curso» y «Tiene su equipo»
+6. Señaliza y prepara visitantes y emergencias
+7. Contratistas (solo si el centro los recibe)
+8. Opera
 
 **Al terminar la ruta** la NOM pasa a «Operación». Quedan arriba las tareas recurrentes con su próxima fecha:
-- ronda semanal por área;
-- personas con refuerzo de capacitación por vencer;
+- ronda semanal;
+- refuerzos de capacitación por vencer;
 - equipo con vida útil por cumplirse;
 - revisión anual del análisis;
 - existencias bajo el mínimo.
 
-**Personas «No aptas para tareas expuestas»** (NOM017_APTA_EXPUESTA = No): aparecen como contador ámbar en la ruta con el botón «Completar su paquete», que abre lo que le falta a cada una (acuse, curso o entrega).
+**Contador ámbar:** «N personas todavía no pueden hacer tareas que requieren equipo de protección», con «Completar».
 
 ---
 
 ## 4. Tipos de pendiente para la bandeja
+
+> v1.1: los títulos de los pendientes en lenguaje común están en la especificación, 3.2, que manda.
+
 
 | Origen | Pendiente | Para quién | Se cierra cuando |
 |---|---|---|---|
@@ -101,7 +112,7 @@ Rigen las diez reglas de experiencia de la línea (corrida 1, sección 2): ningu
 | Fila N017 en «Cumple» | Verde | «Cumple» |
 | Análisis en «Preliminar» | Azul | «En curso: falta la visita de confirmación» |
 | NOM017_REQUIERE = Por determinar | Ámbar | «Por confirmar si te aplica», con botón a las preguntas |
-| Persona «No apta para tareas expuestas» | Ámbar | «Falta su curso / su entrega / su acuse», con botón |
+| Persona con NOM017_APTA_EXPUESTA = No | Ámbar | «Todavía no puede hacer tareas que requieren equipo de protección: falta su hoja / su curso / su equipo», con botón. La jefatura ve solo la primera frase |
 | Certificado por vencer | Ámbar | «Por vencer», con botón «Cargar el nuevo» |
 | Certificado vencido o modelo sin documento | Rojo | «Vencido», con botón |
 | Entregas, procedimiento o capacitación sin selección firmada | Gris | «Todavía no aplica: primero elige el equipo» |
@@ -118,7 +129,7 @@ Son funciones calculadas de la plataforma («Responsable de NOM y figuras de cad
 | Figura | Se configura en | Qué habilita |
 |---|---|---|
 | Responsable de entrega de EPP | Paso 1, por centro (una o más personas) | Modo kiosco; registro de entregas, reposiciones, revisiones, limpieza, mantenimiento, resguardo y disposición final; existencias; ver los ajustes de equipo de las personas del centro |
-| Supervisor de EPP | Paso 1, por área | Ronda semanal; supervisión de contratistas; ver la silueta esperada de las personas de su área |
+| Supervisor de EPP | Paso 1: uno para todo el centro por omisión; por área si se elige «Asignar por área» (NOM017_SUPERVISOR_MODO) | Ronda semanal; supervisión de contratistas; ver la silueta esperada de las personas de su área |
 | Quien realiza el análisis o la selección | Paso 1, del catálogo de responsables | Asistentes del análisis y la selección; firma de esos documentos |
 
 La persona responsable de entrega puede ser la misma que la supervisora; el sistema no lo impide.
@@ -126,6 +137,9 @@ La persona responsable de entrega puede ser la misma que la supervisora; el sist
 ---
 
 ## 7. Silueta del cuerpo y asistente del análisis
+
+> v1.1: la parte del cuerpo se marca sola al elegir el equipo. «¿Para qué se usa?» se sustituye por «¿Hay otra forma de controlar este riesgo?» con tres respuestas comunes. Las medidas existentes se proponen del diagnóstico. El análisis por área es una sola pregunta al final de cada área. Detalle: especificación, 3.4.
+
 
 **Silueta.** Es una figura humana interactiva con las regiones del apéndice de la norma (cabeza; ojos y cara; oídos; aparato respiratorio; extremidades superiores; tronco; extremidades inferiores; otra). Se usa en cuatro lugares:
 - **en el análisis:** se tocan las regiones expuestas por un riesgo y aparecen como tarjetas los tipos de equipo sugeridos (apéndice no normativo);
@@ -152,6 +166,9 @@ La persona responsable de entrega puede ser la misma que la supervisora; el sist
 
 ## 8. Selección y recomendación
 
+> v1.1: los cinco elementos del 5.3 a) los llena el sistema; la persona solo ve los pendientes (especificación, 3.6).
+
+
 - **Comparador** por tipo de equipo, en tarjetas lado a lado: protección, limitaciones, tallas, vida útil, semáforo de certificación y si es compartible.
 - **Envío a recomendación** con un botón.
 - **Bandeja** de los integrantes de la comisión y del responsable: tarjeta con el puesto, el riesgo, la silueta y el modelo, y tres botones: «Sin observaciones», «Recomiendo con cambios», «No recomiendo».
@@ -161,6 +178,9 @@ La persona responsable de entrega puede ser la misma que la supervisora; el sist
 
 ## 9. Catálogo de equipo
 
+> v1.1: los campos obligatorios dependen del tipo de equipo (cuatro para desechables) y las etiquetas van en lenguaje común (especificación, 3.5).
+
+
 - **Carga asistida.** La Empresa sube el PDF del fabricante o el certificado. El sistema propone los campos del catálogo y de la ficha (protección, grado, limitaciones, cuándo no protege, verificación, limpieza, almacenamiento, vida útil, disposición, NOM de producto, organismo, número y vigencia). Una persona los confirma antes de guardar.
 - **Alertas** de certificado por vencer y de vida útil de lo entregado.
 - **Vista previa de la ficha de uso** (NOM017-PU, parte B) mientras se captura.
@@ -168,6 +188,9 @@ La persona responsable de entrega puede ser la misma que la supervisora; el sist
 ---
 
 ## 10. Contratistas y visitantes
+
+> v1.1: el contratista marca sus riesgos y su equipo en casillas y acusa primero; la lista de personal y las constancias las sube después, en el mismo enlace (especificación, 3.11).
+
 
 **Contratistas.** Son externos sin usuario (Axia Plataforma, usuarios y perfiles, sección 11).
 - **Comunicación.** La Empresa elige el contratista, las áreas donde trabajará y las fechas. El sistema arma NOM017-CT con los riesgos y el equipo de esas áreas y adjunta los reglamentos y procedimientos del centro.
@@ -184,6 +207,9 @@ La persona responsable de entrega puede ser la misma que la supervisora; el sist
 ---
 
 ## 11. Entrega
+
+> v1.1: las verificaciones solo se preguntan en la primera entrega, en un cambio de modelo o talla, o con ajuste; el motivo y el destino se sugieren; el valor de reposición lleva la leyenda de que no se cobra por desgaste normal (especificación, 3.9).
+
 
 **Modo kiosco en el almacén:**
 1. La persona se identifica con el QR de su gafete, número de empleado o nombre.
@@ -203,6 +229,9 @@ La persona responsable de entrega puede ser la misma que la supervisora; el sist
 ---
 
 ## 12. «Mi equipo», supervisión, tablero e inspección
+
+> v1.1: en la ronda, «Todos con su equipo completo» y solo se marcan las excepciones; en el portal, «Conoce los riesgos de tu puesto y tu equipo» (especificación, 3.12 y 3.13).
+
 
 **«Mi equipo»** (portal de la Persona Trabajadora, visor sin descarga):
 - su silueta;
@@ -251,7 +280,8 @@ Ningún documento de la NOM-017 lleva el membrete de AEXIS.
 | Variable | Nivel | Tipo y validación | Qué activa |
 |---|---|---|---|
 | NOM017_RESP_ENTREGA | Configuración NOMs (centro) | Una o más personas del alta; obligatoria con NOM017_REQUIERE = Sí | Figura «Responsable de entrega de EPP» |
-| NOM017_SUPERVISOR | Configuración NOMs (área del centro) | Una o más personas del alta por área de uso obligatorio o con puestos expuestos | Figura «Supervisor de EPP»; ronda semanal |
+| NOM017_SUPERVISOR_MODO | Configuración NOMs (centro) | Centro / Por área; Centro por omisión (v1.1) | Cómo se pide NOM017_SUPERVISOR |
+| NOM017_SUPERVISOR | Configuración NOMs (centro o área, según el modo) | Una o más personas del alta; con modo Por área, por cada área de uso obligatorio o con puestos expuestos | Figura «Supervisor de EPP»; ronda semanal |
 | NOM017_REVISION_PRETURNO | Configuración NOMs (centro) | Sí/No; No por omisión | Lista antes del turno |
 | NOM017_CHECK_PRETURNO | Evento (persona y turno) | Casillas por equipo; una falla crea NOM017_REPORTE | Evidencia de 6.3 (BP) |
 | NOM017_PLANO_CENTRO | Configuración NOMs (centro) | Imagen opcional con áreas marcadas | Vista de áreas |

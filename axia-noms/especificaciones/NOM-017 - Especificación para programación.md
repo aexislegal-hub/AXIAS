@@ -1,6 +1,29 @@
 # AXIA NOMs — MÓDULO NOM-017: EQUIPO DE PROTECCIÓN PERSONAL
 
-**Especificación para programación v1.0** · 06/12/2026 · Conversación NOM-017 · Aprobada por el usuario el 06/12/2026 (provisional hasta la revisión final de la línea).
+**Especificación para programación v1.1** · 06/12/2026 · Conversación NOM-017 · Aprobada por el usuario el 06/12/2026 (provisional hasta la revisión final de la línea).
+
+Versión anterior: v1.0 (06/12/2026), aprobada, no registrada en el repositorio. **Cerebro registra directamente la v1.1.**
+
+> Nota de Cerebro (06/12/2026): la v1.0 sí llegó a subirse al repositorio (commit aab3e7b); queda en el historial y esta v1.1 la sustituye.
+
+**Cambios de la v1.1** (revisión de sencillez y flujo aprobada por el usuario el 06/12/2026; detalle en «NOM-017 - Revisión de sencillez y flujo»):
+
+| Sección | Cambio |
+|---|---|
+| 0 | Regla de lenguaje de pantalla |
+| 1 | Configuración con NOM017_SUPERVISOR_MODO |
+| 3.1 | Ruta de ocho pasos (antes doce). Los bloqueos y las evidencias no cambian |
+| 3.2 | Títulos de los pendientes en lenguaje común |
+| 3.3 | Precargas que solo se confirman; un supervisor por centro por omisión; «Más opciones»; plazos fuera de la pantalla |
+| 3.4 | Preguntas en lenguaje común; parte del cuerpo marcada por el equipo; medidas propuestas del diagnóstico; pregunta única de área |
+| 3.5 | Campos obligatorios del catálogo según el tipo de equipo |
+| 3.6 | Elementos del 5.3 a) llenados por el sistema |
+| 3.8 y 3.9 | Presentación de la hoja en el portal; verificaciones solo cuando algo cambia; motivo y destino sugeridos; leyenda del valor de reposición |
+| 3.11 | El contratista acusa primero y carga su personal después; riesgos y equipo en casillas |
+| 3.12 | «Todos con su equipo completo» en la ronda |
+| 4.6 | Texto en pantalla del estado de la persona |
+| 5.2 y 5.5 | Validaciones ajustadas |
+| 13 y 17 | Variables nuevas y casos de prueba nuevos |
 
 Estado del modelo: aprobado por el usuario entre el 04 y el 06/12/2026, provisional hasta la revisión final de la línea:
 - diseño, propuestas P1 a P12 y decisiones del 04/12/2026;
@@ -37,6 +60,20 @@ Documentos de diseño (en caso de duda sobre el porqué; **la especificación ma
 - **Experiencia.** Rigen las reglas de la corrida 1 (sección 2 de ese documento): semáforo único, siguiente paso en cada estado, asistentes con vista previa y faltantes, títulos con verbo, «¿Por qué?», «Obligaciones» en lugar de «matriz», celular, sin recaptura.
 - **Clientes sin Axia RH (modalidad 2):** personas, puestos, áreas y centros vienen de la carga de plantilla con los mismos nombres de variable. FIRMA_MODALIDAD y el idioma se capturan en la capa de datos de Axia RH (C8).
 - **Plazos:** periodicidades por mes calendario; plazos en días, en días naturales (C16 y C23).
+- **Lenguaje de pantalla (v1.1).** En pantalla, palabras comunes; en los documentos, las de la norma. Equivalencias obligatorias:
+
+  | En el documento | En pantalla |
+  |---|---|
+  | Equipo de protección personal (EPP) | Equipo de protección |
+  | Análisis de riesgos y determinación | Riesgos del puesto y equipo que necesita |
+  | Región anatómica | Parte del cuerpo |
+  | Medida transitoria / complemento / respaldo | Respuestas de 3.4 |
+  | Selección | Elegir el equipo |
+  | Disposición final | Desecho |
+  | Resguardo | Guardado o devolución |
+  | Dotación periódica | Entrega semanal (o por turno) |
+  | Área de uso obligatorio | Área donde el equipo es obligatorio |
+  | Personal ocupacionalmente expuesto | Personas que usan equipo |
 
 ---
 
@@ -44,7 +81,7 @@ Documentos de diseño (en caso de duda sobre el porqué; **la especificación ma
 
 | Entidad | Nivel | Contenido |
 |---|---|---|
-| Configuración NOM-017 | Centro | Figuras (responsables de entrega, supervisores por área, quien realiza el análisis y la selección), lavado de ropa contaminada, opciones (revisión antes del turno, visitantes, procedimiento impreso en áreas, plano) |
+| Configuración NOM-017 | Centro | Figuras (responsables de entrega; supervisor del centro o por área según NOM017_SUPERVISOR_MODO; quien realiza el análisis y la selección), lavado de ropa contaminada, «Más opciones» (revisión antes del turno, visitantes, procedimiento impreso en áreas, plano) |
 | Catálogo de equipo | Empresa | EPP_CATALOGO: modelos con certificado o ficha y los campos de la ficha de uso |
 | Análisis | Centro | NOM017_AR versionado, con filas NOM017_AR_FILA (por puesto y por área) |
 | Selección | Centro | NOM017_SE versionada, ligada a una versión del análisis, con NOM017_SE_RECOMENDACION |
@@ -98,49 +135,47 @@ Documentos de diseño (en caso de duda sobre el porqué; **la especificación ma
 
 La forma de cada pantalla está en «NOM-017 - Experiencia en la plataforma». Aquí van la ruta, la bandeja y las reglas de cada pantalla.
 
-### 3.1 Ruta de implementación (encargo del 05/12/2026)
+### 3.1 Ruta de implementación (encargo del 05/12/2026; v1.1: ocho pasos)
 
 | # | Paso | Qué hace la persona | Se completa con | Bloqueado por |
 |---|---|---|---|---|
-| 1 | Configura | Figuras, lavado, opciones; plazos internos de solo lectura | Configuración completa | — |
-| 2 | Confirma si te aplica | P21 y P06 a P15 sin respuesta, una por pantalla | Respuestas completas | — |
+| 1 | Configura | Confirma lo precargado: quién analiza (responsable de la NOM-030), quién entrega (RH que configura) y un supervisor para todo el centro. Lavado de ropa contaminada, solo si aplica. «Más opciones», cerradas | Configuración completa | — |
+| 2 | ¿Te aplica? | P21 y P06 a P15 sin respuesta, una por pantalla | Respuestas completas | — |
 | 3 | Analiza los riesgos | Asistente del análisis; visita de confirmación; firma | NOM017-AR firmado. Si NOM017_REQUIERE = No, la NOM pasa a «No aplica» y la ruta termina | Paso 1; NOM-030: diagnóstico firmado o visita registrada (paso 4 de su ruta) |
-| 4 | Carga tu equipo | Catálogo con carga asistida | Cada tipo determinado con al menos un modelo con certificado o ficha confirmados | Paso 3 |
-| 5 | Elige el equipo | Comparador; envío a recomendación; firma | NOM017-SE firmada | Paso 4; NOM-030: responsable designado (paso 2). La comisión no bloquea |
-| 6 | Prepara el procedimiento | Revisión de fichas; lavado; traducciones validadas; firma | NOM017-PU firmado en todas las lenguas requeridas | Paso 5 |
-| 7 | Informa a cada persona | Envío de CR | Personas expuestas con CR vigente firmada | Pasos 3 y 6 |
-| 8 | Capacita | Asignación del curso (Axia CYA) | Personas expuestas con constancia vigente | Paso 5 |
-| 9 | Entrega el equipo | Kiosco o flujo del alta | Personas expuestas con entrega vigente de todo su equipo | Paso 5 |
-| 10 | Señaliza y prepara visitantes y emergencias | Fotografías por área; existencias | Evidencia por área; existencias en el mínimo o arriba | Pasos 3 y 5; plan de emergencias (NOM-002) para las de emergencia, cuando exista |
-| 11 | Recibe a contratistas | NOM017-CT por enlace antes del inicio | Contratistas activos con CT acusada | Paso 3; solo con CENTRO_RECIBE_CONTRATISTAS = Sí |
-| 12 | Opera | Ronda semanal, reposiciones, reportes, refuerzos, revalidación, revisión anual | Recurrente | Paso 9 |
+| 4 | Elige el equipo | Subpasos: a) carga el equipo al catálogo; b) compara y elige, con envío a recomendación; c) firma la selección; d) revisa y firma el procedimiento (generado solo) | NOM017-SE firmada y NOM017-PU firmado en todas las lenguas requeridas | Paso 3; NOM-030: responsable designado (paso 2). La comisión no bloquea |
+| 5 | Prepara a cada persona | Una lista por persona expuesta con tres casillas: «Conoce sus riesgos» (CR firmada), «Tomó su curso» (constancia) y «Tiene su equipo» (RE). Cada casilla abre su acción | Personas expuestas con las tres casillas completas | Paso 4 |
+| 6 | Señaliza y prepara visitantes y emergencias | Fotografías por área; existencias | Evidencia por área; existencias en el mínimo o arriba | Pasos 3 y 4; plan de emergencias (NOM-002) para las de emergencia, cuando exista |
+| 7 | Contratistas | NOM017-CT por enlace antes del inicio | Contratistas activos con CT acusada | Paso 3; solo se muestra con CENTRO_RECIBE_CONTRATISTAS = Sí |
+| 8 | Opera | Ronda semanal, reposiciones, reportes, refuerzos, revalidación, revisión anual | Recurrente | Paso 5 |
 
-- **Al completar los pasos 1 a 11** la NOM pasa a «Operación».
-- **Contador ámbar** en la ruta: personas con NOM017_APTA_EXPUESTA = No, con «Completar su paquete».
-- **Tarjeta del tablero:** «Equipo de protección personal · NOM-017». Con NOM017_REQUIERE = Por determinar aparece en «Por confirmar si te aplican», con «Responder N preguntas». Con «No aplica» sale del tablero.
+- **Al completar los pasos 1 a 7,** la NOM pasa a «Operación».
+- **Contador ámbar** en la ruta: «N personas todavía no pueden hacer tareas que requieren equipo de protección», con «Completar» (abre el paso 5 filtrado).
+- **Tarjeta del tablero:** «Equipo de protección personal · NOM-017».
+  - Con NOM017_REQUIERE = Por determinar, aparece en «Por confirmar si te aplican», con «Responder N preguntas».
+  - Con «No aplica», sale del tablero.
 
 ### 3.2 Tipos de pendiente para la bandeja
 
 | Pendiente | Para quién | Se cierra cuando |
 |---|---|---|
-| Configurar responsables de entrega y supervisores del centro | RH, AEXIS | Configuración completa |
+| Confirmar quién analiza, quién entrega y quién supervisa | RH, AEXIS | Configuración completa |
 | Hacer el análisis de riesgos; programar la visita; firmar el análisis | Quien realiza el análisis, AEXIS; representante | NOM017-AR firmado |
 | Revisar el análisis por un cambio | Quien realiza el análisis | Nueva versión firmada |
-| Cargar el certificado o la ficha de un modelo; renovar un certificado por vencer | RH (o quien compra) | Documento vigente confirmado |
-| Dar opinión sobre la selección del equipo | Responsable de la NOM-030; integrantes de la comisión | Respuesta o plazo vencido |
-| Firmar la selección; firmar el procedimiento | Quien realizó la selección; representante | Documento firmado |
+| Cargar el certificado o la ficha de un equipo; renovar un certificado por vencer | RH (o quien compra) | Documento vigente confirmado |
+| Dar opinión sobre el equipo elegido | Responsable de la NOM-030; integrantes de la comisión | Respuesta o plazo vencido |
+| Firmar la elección del equipo; firmar el procedimiento | Quien realizó la selección; representante | Documento firmado |
 | Validar la traducción del procedimiento | RH | Traducción validada |
-| Firmar la hoja de riesgos | Persona Trabajadora | CR firmada (o negativa con testigos) |
-| Tomar el curso de equipo de protección o su refuerzo | Persona Trabajadora (Axia CYA) | Constancia registrada |
+| Conoce los riesgos de tu puesto y tu equipo | Persona Trabajadora | CR firmada (o negativa con testigos) |
+| Toma tu curso de equipo de protección (o su refuerzo) | Persona Trabajadora (Axia CYA) | Constancia registrada |
 | Entregar equipo a una persona nueva o que cambió de puesto; reponer equipo que cumple su vida útil | Responsable de entrega | RE firmado |
-| Firmar la recepción del equipo | Persona Trabajadora | Firma registrada (o negativa con testigos) |
+| Firma que recibiste tu equipo | Persona Trabajadora | Firma registrada (o negativa con testigos) |
 | Atender un reporte de equipo que ya no protege | Responsable de entrega | Reposición o reparación registrada |
-| Hacer la ronda semanal del área | Supervisor del área | SV de la semana |
+| Hacer la ronda semanal | Supervisor | SV de la semana |
 | Resolver la causa de un uso incorrecto atribuible a la Empresa | RH; responsable de entrega | Causa resuelta |
 | Reponer existencias para visitantes o emergencias | Responsable de entrega | Existencias en el mínimo o arriba |
-| Comunicar riesgos y equipo a un contratista antes del inicio | Quien contrata, RH | CT acusada |
-| Supervisar a un contratista durante sus trabajos | Supervisor del área | SV del periodo de trabajos |
-| Colocar la señalización de un área de uso obligatorio | RH, mantenimiento | Fotografía registrada |
+| Avisar a un contratista de los riesgos y el equipo antes de que empiece | Quien contrata, RH | CT acusada |
+| Supervisar a un contratista durante sus trabajos | Supervisor | SV del periodo de trabajos |
+| Colocar la señalización de un área donde el equipo es obligatorio | RH, mantenimiento | Fotografía registrada |
 
 **Privacidad de los pendientes:**
 - Un ajuste del equipo se titula «Entregar equipo con ajuste», sin la causa, y solo lo ven RH y el responsable de entrega.
@@ -148,92 +183,126 @@ La forma de cada pantalla está en «NOM-017 - Experiencia en la plataforma». A
 - Nunca hay un pendiente sobre uno mismo (regla de la plataforma).
 
 ### 3.3 Configura (paso 1)
-- NOM017_RESP_ENTREGA (una o más personas por centro) y NOM017_SUPERVISOR (por área de uso obligatorio o con puestos expuestos). Son figuras calculadas de la plataforma, no se asignan a mano en usuarios.
-- Quien realiza el análisis y la selección: del catálogo RESPONSABLES_NOMS.
-- NOM017_PU_LAVADO (obligatoria si hay ropa de protección con riesgo químico o biológico).
-- Opciones apagadas por omisión: NOM017_REVISION_PRETURNO, NOM017_VISITANTES_REGISTRO (exige el aviso de privacidad de visitantes vigente), NOM017_PU_IMPRESO_AREAS, NOM017_PLANO_CENTRO.
-- De solo lectura, con enlace a la configuración general: NOM017_DIAS_COMUNICACION, NOM017_DIAS_REPORTE, NOM017_FRECUENCIA_SUPERVISION, NOM017_DIAS_RECOMENDACION, NOM017_ALERTA_DIAS.
+- **Precargas que solo se confirman:**
+  - **Quien realiza el análisis y la selección:** la persona titular de NOM030_RESPONSABLE; se cambia por otra del catálogo RESPONSABLES_NOMS solo si es distinta.
+  - **NOM017_RESP_ENTREGA:** la persona de RH que configura; se cambia si hay almacén.
+  - **NOM017_SUPERVISOR_MODO** = Centro por omisión: un supervisor para todo el centro (NOM017_SUPERVISOR). Con «Asignar por área», se pide uno por área de uso obligatorio o con puestos expuestos y se proponen las jefaturas del organigrama si existen.
+
+  Las figuras son funciones calculadas de la plataforma.
+- **Lavado de ropa contaminada (NOM017_PU_LAVADO):** solo se pregunta si hay ropa de protección con riesgo químico o biológico.
+- **«Más opciones», cerradas:** NOM017_REVISION_PRETURNO, NOM017_VISITANTES_REGISTRO (exige el aviso de privacidad de visitantes vigente), NOM017_PU_IMPRESO_AREAS y NOM017_PLANO_CENTRO.
+- Los plazos internos no se muestran aquí: viven en la configuración general.
 
 ### 3.4 Análisis (paso 3)
 
 Asistente de la experiencia, sección 7.
-- **Precargas, con su origen marcado:** puestos, áreas y actividades («Viene de Axia RH»); aspectos y agentes del diagnóstico del área («Viene de la NOM-030»); hallazgos de recorridos; sugerencias de TIPOS_EPP y de CONSECUENCIAS_RIESGO.
-- **Por fila:** tipo de riesgo, regiones (silueta), ¿requiere equipo?, tipo de equipo, uso T/C/R y consecuencia sencilla (AR_CONSECUENCIA; no se imprime en el AR).
+- **Precargas, con su origen marcado:**
+  - puestos, áreas y actividades («Viene de Axia RH»);
+  - aspectos y agentes del diagnóstico del área («Viene de la NOM-030»);
+  - hallazgos de recorridos;
+  - sugerencias de TIPOS_EPP y de CONSECUENCIAS_RIESGO.
+- **Por cada riesgo, preguntas en lenguaje común (v1.1):**
+  - **Tipo de riesgo:** lo fija la pregunta de Sí/No que creó el riesgo. La lista (físico, mecánico, químico, biológico, otro) solo aparece al agregar un riesgo a mano, con ejemplos en cada opción.
+  - **«¿Necesita equipo de protección?»:** Sí / No. Con No: «¿Cómo se controla?», con las medidas del diagnóstico del área para elegir.
+  - **Equipo:** se elige de TIPOS_EPP. **La parte del cuerpo se marca sola** en la silueta según el equipo (TIPOS_EPP.region) y se corrige solo si hace falta.
+  - **«¿Hay otra forma de controlar este riesgo?»:**
+    - «Sí, se va a instalar; el equipo es mientras tanto» = T;
+    - «Sí, ya existe, pero no basta» = C;
+    - «Sí, ya existe; el equipo es por si falla» = R.
+  - **Medida existente (C o R):** se proponen las del diagnóstico del área; texto libre solo si no está.
+  - **Consecuencia (AR_CONSECUENCIA):** ya escrita, con «Editar»; no se imprime en el AR.
 - **Con T:** creación en línea de la acción del programa de la NOM-030 (ACC_ORIGEN = «Diagnóstico», con el aspecto «Análisis de EPP»).
-- **Áreas:** un riesgo del lugar marca el área como de uso obligatorio y crea las tareas de señalización y existencias.
+- **Áreas:** al final de cada área, una sola pregunta: «¿Hay algo en esta área que obligue a cualquiera que entre a usar equipo, aunque no trabaje ahí?». Con Sí, se capturan riesgo y equipo; el área queda como de uso obligatorio y se crean las tareas de señalización y existencias.
 - **Visita de confirmación** en el teléfono, sin conexión. Sin visita, «Preliminar».
 - **Al firmar:**
   - aspectos al diagnóstico de la NOM-030 (DX_ORIGEN «Análisis de EPP») y el diagnóstico pasa a «Por revisar»;
   - tareas de selección y CR;
   - recálculo de NOM017_REQUIERE, NOM017_AREA_USO_OBLIGATORIO y NOM017_CALZADO_PUESTO.
 
-### 3.5 Catálogo (paso 4)
-- Carga asistida: el PDF del fabricante o el certificado se sube y el sistema propone los campos. Una persona los confirma (EPP_FICHA_EXTRACCION); sin confirmación no se guardan.
+### 3.5 Elige el equipo: catálogo (paso 4 a)
+- **Carga asistida:** el PDF del fabricante o el certificado se sube y el sistema propone los campos. Una persona los confirma (EPP_FICHA_EXTRACCION); sin confirmación no se guardan.
+- **Campos obligatorios según el tipo** (EPP_CAMPOS_OBLIGATORIOS en TIPOS_EPP; v1.1):
+  - **desechables:** protege contra, limitaciones, cuándo se cambia y cómo se desecha;
+  - **reutilizables:** además, cómo se revisa, cómo se limpia y cómo se guarda.
+
+  El resto es opcional.
+- **Etiquetas en pantalla:** «Nivel o clase de protección (viene en la etiqueta o la ficha)», «Cómo se desecha».
 - Un modelo sin certificado vigente (cuando existe NOM de producto en NOM_PRODUCTO_EPP) o sin ficha confirmada (cuando no existe) no se puede asignar.
 - Tipos de EPP_NO_COMPARTIBLE: el campo compartible queda fijo en No.
 - Vista previa de la ficha de uso.
 
-### 3.6 Selección (paso 5)
+### 3.6 Elige el equipo: selección (paso 4 b y c)
 - Comparador por tipo de equipo.
-- Elementos del 5.3 a), uno por uno: Considerado (fuente) / No aplica (motivo) / Pendiente. Con riesgo químico, SE_C3 es obligatorio.
-- Envío a recomendación: a la persona titular de NOM030_RESPONSABLE y a los integrantes vigentes de CSH_INTEGRANTES.
+- **Elementos del 5.3 a), llenados por el sistema (v1.1):**
+  - SE_C1, del análisis firmado;
+  - SE_C2, de las NOMs activas del motor;
+  - SE_C3, de las hojas de datos cargadas, o «No aplica» sin riesgo químico;
+  - SE_C4, del envío a recomendación;
+  - SE_C5, de la ficha confirmada.
+
+  La persona solo ve los que quedan en «Pendiente», con un botón para resolverlos.
+- **Envío a recomendación:** a la persona titular de NOM030_RESPONSABLE y a los integrantes vigentes de CSH_INTEGRANTES.
   - Si no hay comisión constituida, solo al responsable, con la constancia «sin comisión constituida».
   - Si quien hizo la selección es el responsable, su recomendación se tiene por incluida.
-- Respuestas: «Sin observaciones» / «Recomiendo con cambios» / «No recomiendo». SE_REC_ATENCION es obligatoria si la recomendación no se sigue.
-- Firma habilitada cuando todos respondieron o venció NOM017_DIAS_RECOMENDACION.
-- Visitantes y emergencias: modelos y existencia mínima sugerida (personal expuesto y plan de emergencias), editable.
+- **Respuestas:** «Sin observaciones» / «Recomiendo con cambios» / «No recomiendo». SE_REC_ATENCION es obligatoria si la recomendación no se sigue.
+- **Firma** habilitada cuando todos respondieron o venció NOM017_DIAS_RECOMENDACION.
+- **Visitantes y emergencias:** modelos y existencia mínima sugerida (personal expuesto y plan de emergencias), editable.
 
-### 3.7 Procedimiento (paso 6)
-- Parte A con sus bloques condicionales y una ficha por modelo, generados.
-- Traducción por lengua: la de las personas con idioma distinto del español (encargo a Axia RH). Propuesta asistida opcional; se publica solo con validación humana (nombre y fecha).
-- No se emite si a una ficha le falta un campo obligatorio confirmado.
+### 3.7 Elige el equipo: procedimiento (paso 4 d)
+- Parte A con sus bloques condicionales y una ficha por modelo, generados. La persona revisa y firma.
+- **Traducción por lengua:** la de las personas con idioma distinto del español (encargo a Axia RH). Propuesta asistida opcional; se publica solo con validación humana (nombre y fecha).
+- No se emite si a una ficha le falta un campo obligatorio de su tipo.
 
-### 3.8 Hoja de riesgos (paso 7)
+### 3.8 Prepara a cada persona (paso 5): hoja de riesgos
 - Se genera por persona con AR_EPP_PERSONA no vacío.
-- Firma según FIRMA_MODALIDAD. Se puede registrar la lectura asistida.
+- En el portal se presenta como «Conoce los riesgos de tu puesto y tu equipo», con la silueta antes del botón de firma.
+- **Firma:** código de un solo uso, e.firma o papel impreso, según FIRMA_MODALIDAD y TIPO_FIRMA. Sin trazo. Se puede registrar la lectura asistida.
 - **Negativa a firmar:** puesta a disposición en el portal (DOC_PUESTA_DISPOSICION), aviso al correo sin el documento y dos testigos.
 - Con capacitación pendiente, imprime la fecha programada (Axia CYA).
 
-### 3.9 Entrega (paso 9)
+### 3.9 Prepara a cada persona (paso 5): entrega
 
 **Modo kiosco:**
 1. Identificación de la persona (QR, número o nombre).
 2. El sistema muestra su equipo y su talla anterior.
-3. Se captura el motivo y la cantidad.
-4. Verificación: talla, compatibilidad y ajuste.
-5. Firma.
+3. Motivo y cantidad. El motivo se sugiere: vida útil cumplida → «Caducidad»; viene de un reporte → «Daño»; cambio en la selección → «Cambio de modelo». Se puede cambiar.
+4. **Verificación (talla, compatibilidad y ajuste):** solo en la primera entrega de ese equipo, en un cambio de modelo o de talla, o cuando hay un ajuste. En las demás reposiciones se tienen por confirmadas con la entrega anterior y el RE lo dice así (v1.1).
+5. Firma: trazo en tableta con los candados de 9.3, código de un solo uso o papel.
 6. Se genera el RE.
 
-En una reposición se registra además el equipo anterior y su destino. La dotación periódica se ofrece solo para desechables.
+**Reposición:** se registra además el equipo anterior. Su destino se sugiere «Desecho» para desechables y «Revisión» para reutilizables.
+
+**Desechables:** se ofrece la entrega semanal o por turno (dotación periódica).
+
+**Valor de reposición:** se precarga de EPP_VALOR_REPOSICION y es editable. Es obligatorio en entrega y reposición cuando NOM017_PU_REMITE_RIT = Sí. En la pantalla que ve la persona se muestra con la leyenda «Valor del equipo para inventario. No se le cobra por desgaste normal».
 
 **Dentro del alta y del cambio de puesto (Axia RH):** bloque «Equipo de protección» con CR y RE en el mismo paquete de firma.
 - Sin análisis firmado, el bloque dice «Todavía no aplica» y abre el pendiente del análisis, **sin detener el alta**.
 
 **Negativa a firmar el RE:** el equipo se entrega igual y la negativa queda con dos testigos.
 
-**Valor de reposición:** se precarga de EPP_VALOR_REPOSICION y es editable. Es obligatorio en entrega y reposición cuando NOM017_PU_REMITE_RIT = Sí.
-
-### 3.10 Señalización, visitantes y emergencias (paso 10)
+### 3.10 Señalización, visitantes y emergencias (paso 6)
 - Por área de uso obligatorio: fotografía de la señalización (sin rostros).
 - Existencias por modelo y destino, con mínimo y alerta.
-- Visitantes (opcional): pantalla de acceso sin usuario. Primero muestra el aviso simplificado, con «Continuar con el registro» o «Continuar sin registrarme». Después, el equipo del área y el préstamo y la devolución con firma. Sin registro, el préstamo se anota sin datos personales; el equipo se presta igual.
+- **Visitantes (opcional):** pantalla de acceso sin usuario.
+  - Primero muestra el aviso simplificado, con «Continuar con el registro» o «Continuar sin registrarme».
+  - Después, el equipo del área, y el préstamo y la devolución con firma.
+  - Sin registro, el préstamo se anota sin datos personales; el equipo se presta igual.
 
-### 3.11 Contratistas (paso 11)
+### 3.11 Contratistas (paso 7)
 - **Captura de la Empresa:** contratista, tipo, folio REPSE si aplica, trabajos, áreas, fechas, medidas adicionales y documentos (por omisión: PU con fichas, RIT de seguridad si existe y plan de emergencias si existe).
-- **Enlace de un solo uso** al representante del contratista. En él:
-  - consulta la comunicación;
-  - captura los riesgos de sus trabajos y el equipo que da a su personal;
-  - sube la lista de su personal y sus constancias;
-  - acusa.
+- **Enlace de un solo uso** al representante del contratista, en dos momentos (v1.1):
+  1. **Acuse:** consulta la comunicación, marca los riesgos de sus trabajos y el equipo que da a su personal **en una lista de casillas** (los riesgos y tipos de TIPOS_EPP, con «Otro» para escribir) y acusa.
+  2. **Después del acuse,** en el mismo enlace, que sigue activo hasta CT_INICIO: sube la lista de su personal y sus constancias.
 
   Todo queda en la bitácora.
 - **Antes del inicio,** el supervisor ve el estado del acuse y la lista con constancias. Las constancias se registran, no se validan.
 
-### 3.12 Operación (paso 12)
+### 3.12 Opera (paso 8)
 - **Ronda semanal:**
   - lista del turno con su silueta esperada;
-  - resultado por persona y por contratista;
-  - cálculo de SV_CAUSA;
+  - botón **«Todos con su equipo completo»**; solo se marcan las excepciones, persona por persona o por contratista (v1.1);
+  - cálculo de SV_CAUSA en cada excepción;
   - con «Persona», se ofrece a RH abrir el procedimiento del RIT en Axia RH;
   - con «Empresa», se crea el pendiente de la causa;
   - con «Equipo en mal estado», se abre la reposición inmediata.
@@ -246,14 +315,14 @@ En una reposición se registra además el equipo anterior y su destino. La dotac
 ### 3.13 «Mi equipo» (portal de la Persona Trabajadora)
 Visor sin descarga. Contiene:
 - su silueta;
-- su CR;
+- su hoja de riesgos;
 - sus fichas y cápsulas;
 - la revisión antes del turno (si está activa);
 - «Mi equipo ya no protege»;
 - «Mis entregas»;
 - «Mis cursos».
 
-Bandeja mínima: firmar la CR y la recepción.
+Bandeja mínima: «Conoce los riesgos de tu puesto y tu equipo» y «Firma que recibiste tu equipo».
 
 ### 3.14 Inspección hoy (EXP-017)
 - Índice por numeral con estado y botón «Resolver» en lo que falta.
@@ -282,7 +351,7 @@ Pendiente de firma → Firmada / Puesta a disposición con negativa → No vigen
 Pendiente de firma → Firmado / Firmado con negativa. Se puede anular con motivo y bitácora; nunca se borra.
 
 ### 4.6 Persona
-NOM017_APTA_EXPUESTA: Sí / No (con la causa: CR, entrega o constancia).
+NOM017_APTA_EXPUESTA: Sí / No (con la causa: CR, entrega o constancia). En pantalla, con No: «Todavía no puede hacer tareas que requieren equipo de protección», seguido de lo que le falta («su hoja», «su curso», «su equipo»). La jefatura ve solo la primera frase.
 
 ### 4.7 Contratista
 Por comunicar → Enviada → Acusada → Vencida (fin del periodo) / Por actualizar (cambio de áreas o trabajos).
@@ -307,13 +376,13 @@ Borrador → Pendiente de firma → Firmado → Entregado (acuses) → No vigent
 
 ### 5.2 Selección
 - Solo modelos del catálogo con documento vigente.
-- SE_C1 a SE_C5 sin «Pendiente».
+- SE_C1 a SE_C5 sin «Pendiente» (los llena el sistema; v1.1).
 - SE_REC_ATENCION obligatoria si una recomendación no se sigue.
 - No compartible para los tipos de EPP_NO_COMPARTIBLE.
 - Con suministro de aire: estudio de calidad del aire vigente.
 
 ### 5.3 Procedimiento
-- Campos obligatorios de cada ficha confirmados.
+- Campos obligatorios de cada ficha, según EPP_CAMPOS_OBLIGATORIOS de su tipo, confirmados (v1.1).
 - NOM017_PU_LAVADO elegido cuando aplica.
 - Cada lengua requerida con traducción validada.
 
@@ -322,7 +391,7 @@ Borrador → Pendiente de firma → Firmado → Entregado (acuses) → No vigent
 - La negativa exige dos testigos distintos de la persona.
 
 ### 5.5 Registro del equipo
-- RE_VERIF_TALLA y RE_VERIF_COMPATIBLE en Sí para firmar una entrega o reposición.
+- RE_VERIF_TALLA y RE_VERIF_COMPATIBLE: se preguntan y deben estar en Sí en la primera entrega del equipo, en un cambio de modelo o de talla, o con ajuste. En las demás reposiciones toman el valor «Confirmada en la entrega del {{fecha}}» de la entrega anterior (v1.1).
 - Talla obligatoria en entrega y reposición de equipo con tallas.
 - Desechables: solo Entrega y Reposición.
 - RE_ANTERIOR_MOTIVO obligatorio si no se recibió el equipo anterior.
@@ -333,7 +402,7 @@ Borrador → Pendiente de firma → Firmado → Entregado (acuses) → No vigent
 ### 5.6 Contratistas
 - CT_INICIO no anterior a la emisión.
 - Folio REPSE obligatorio con «Servicios u obras especializadas».
-- El contratista declara al menos una fila de riesgos de sus trabajos, o «sin riesgos que requieran equipo».
+- El contratista marca al menos un riesgo de sus trabajos, o «sin riesgos que requieran equipo», para poder acusar. La lista de personal y las constancias no se exigen para el acuse (v1.1).
 
 ### 5.7 Supervisión
 - Al menos una persona o contratista observado.
@@ -409,7 +478,7 @@ Rigen las reglas de la especificación de la NOM-030, sección 7.1.
 
 | Con | Qué recibe | Qué entrega |
 |---|---|---|
-| NOM-030 | Diagnóstico del área (DX_*, AG_*) para precargar; visita (NOM030_VISITA); responsable (NOM030_RESPONSABLE); bloqueo de los pasos 3 y 5 | Aspectos con DX_ORIGEN «Análisis de EPP»; acciones con uso T; NOM017_CALZADO_PUESTO para BIP_CALZADO; NOM017_CT y NOM017_SV para N030-25 |
+| NOM-030 | Diagnóstico del área (DX_*, AG_*) para precargar; visita (NOM030_VISITA); responsable (NOM030_RESPONSABLE); bloqueo de los pasos 3 y 4 | Aspectos con DX_ORIGEN «Análisis de EPP»; acciones con uso T; NOM017_CALZADO_PUESTO para BIP_CALZADO; NOM017_CT y NOM017_SV para N030-25 |
 | NOM-019 | CSH_INTEGRANTES; hallazgos de recorridos; medidas aceptadas sobre EPP (revalidación) | Tarea «Opinión sobre selección de EPP»; filas PV-017-01 a 10 en CSH_PUNTOS_VERIFICACION |
 | NOM-002 (cuando exista) | Plan de emergencias y brigadas | Existencias de emergencia (5.5 b) |
 | NOM-018 (cuando exista) | Hojas de datos de seguridad | SE_C3 |
@@ -543,7 +612,7 @@ Definición completa (nivel, tipo, validación y qué activa) en el apartado «I
 | Grupo | Variables | Definición en |
 |---|---|---|
 | Cálculos | NOM017_REQUIERE, NOM017_AREA_USO_OBLIGATORIO, AR_EPP_PERSONA, NOM017_APTA_EXPUESTA, NOM017_CALZADO_PUESTO, EPP_TALLA_ULTIMA, SV_CAUSA, NOM017_RUTA_PASO | Sección 1 de esta especificación |
-| Configuración | NOM017_RESP_ENTREGA, NOM017_SUPERVISOR, NOM017_REVISION_PRETURNO, NOM017_VISITANTES_REGISTRO, NOM017_PU_IMPRESO_AREAS, NOM017_PLANO_CENTRO, NOM017_PU_LAVADO | Experiencia, 15; modelo PU, 6 |
+| Configuración | NOM017_RESP_ENTREGA, NOM017_SUPERVISOR_MODO (Centro / Por área; Centro por omisión; v1.1), NOM017_SUPERVISOR (por centro o por área según el modo), NOM017_REVISION_PRETURNO, NOM017_VISITANTES_REGISTRO, NOM017_PU_IMPRESO_AREAS, NOM017_PLANO_CENTRO, NOM017_PU_LAVADO | Experiencia, 15; modelo PU, 6 |
 | Catálogo | EPP_CATALOGO con EPP_FABRICANTE, EPP_MODELO, EPP_PROTECCION, EPP_GRADO, EPP_LIMITACIONES, EPP_NO_PROTEGE, EPP_USO, EPP_VERIFICACION, EPP_REVISION_DURANTE_DESPUES, EPP_VIDA_UTIL, EPP_LIMPIEZA, EPP_DESCONTAMINACION, EPP_MANTENIMIENTO, EPP_MANTENIMIENTO_TEXTO, EPP_ALMACENAMIENTO, EPP_REACCIONES, EPP_DISPOSICION, EPP_INDICACION_EMPRESA, EPP_FICHA_CONFIRMADA_FECHA, EPP_TALLAS, EPP_COMPARTIBLE, EPP_VALOR_REPOSICION, EPP_REQUIERE_DEVOLUCION y certificación; EPP_FICHA_EXTRACCION | Diseño, 8.1; modelos SE, PU y CR-RE |
 | Análisis | NOM017_AR_* y AR_* (incluida AR_CONSECUENCIA) | Modelo AR, 5; modelo CR-RE, 9 |
 | Selección | NOM017_SE_*, SE_*, SE_REC_* | Modelo SE, 5 |
@@ -555,7 +624,7 @@ Definición completa (nivel, tipo, validación y qué activa) en el apartado «I
 | Supervisión y reportes | NOM017_SV, SV_*, NOM017_REPORTE, NOM017_CHECK_PRETURNO | Modelo CT-SV-EXP, 9; experiencia, 15 |
 | Expediente | EXP017_*, EXP_* | Modelo CT-SV-EXP, 9 |
 | Plazos y tablas | Sección 6.1 | Esta especificación |
-| Catálogos de plataforma | REGIONES_ANATOMICAS, TIPOS_EPP, EPP_NO_COMPARTIBLE, NOM_PRODUCTO_EPP, CONSECUENCIAS_RIESGO, NOM017_AIRE_LIMITES, NOM017_MUESTREO_ENTREVISTAS | Diseño, 8.1; modelos |
+| Catálogos de plataforma | REGIONES_ANATOMICAS, TIPOS_EPP (con región y EPP_CAMPOS_OBLIGATORIOS por tipo; v1.1), EPP_NO_COMPARTIBLE, NOM_PRODUCTO_EPP, CONSECUENCIAS_RIESGO, NOM017_AIRE_LIMITES, NOM017_MUESTREO_ENTREVISTAS | Diseño, 8.1; modelos |
 
 ### 13.4 Eliminadas o sustituidas (no programar)
 - SUGERENCIAS_APENDICE_I: la sustituye TIPOS_EPP.
@@ -605,6 +674,8 @@ Definición completa (nivel, tipo, validación y qué activa) en el apartado «I
 4. Cotejo literal de los arts. 9, 15 y 16 de la LFPDPPP (DOF 20/03/2025, última reforma 14/11/2025) para el aviso de visitantes. El aviso sigue la estructura del aviso de candidatos de Axia RH, ya en uso.
 
 Resueltos el 06/12/2026: la constancia de habilidades laborales (DC-3) es la evidencia del 5.9; el aviso de privacidad de visitantes está redactado («NOM-017 - Aviso de privacidad de visitantes»).
+
+> Nota de Cerebro (06/12/2026): el punto 2 quedó resuelto al integrar el corte: C-017-1 = C25 y C-017-2 = C26 en el mapa.
 
 ---
 
@@ -665,3 +736,13 @@ Para el repositorio: el Cerebro copia esos documentos junto con esta especificac
 | 32 | Persona con ajuste de equipo | La jefatura y el supervisor no ven la descripción; el pendiente dice «Entregar equipo con ajuste» |
 | 33 | Empresa sin membrete cargado | Documentos sin membrete; ninguno con AEXIS |
 | 34 | Empresa en la instalación de un cliente REPSE | La instalación es un centro con su propio análisis; los riesgos del lugar se toman de la información del cliente |
+| 35 | (v1.1) Configuración de un centro nuevo | Quien analiza, quien entrega y un supervisor para todo el centro ya precargados; la persona solo confirma; «Más opciones» cerradas |
+| 36 | (v1.1) Se elige «guantes contra cortes» para un riesgo | La silueta marca «extremidades superiores» sin que nadie la toque |
+| 37 | (v1.1) Respuesta «Sí, se va a instalar; el equipo es mientras tanto» | AR_USO = T; se abre la creación de la acción del programa |
+| 38 | (v1.1) Selección de un modelo con ficha confirmada, sin riesgo químico, con envío hecho | SE_C1 a SE_C5 llenos; la persona no ve ninguna casilla |
+| 39 | (v1.1) Alta de un guante desechable en el catálogo | Solo cuatro campos obligatorios |
+| 40 | (v1.1) Reposición del mismo modelo y talla, sin ajuste | No se preguntan las verificaciones; el RE imprime «Confirmada en la entrega del …» |
+| 41 | (v1.1) Reposición con cambio de talla | Se preguntan las verificaciones |
+| 42 | (v1.1) Contratista sin su lista de personal a la mano | Puede acusar; la lista queda pendiente en el mismo enlace hasta el inicio |
+| 43 | (v1.1) Ronda en un área de veinte personas, todas con su equipo | Un toque: «Todos con su equipo completo» |
+| 44 | (v1.1) Persona sin curso vista por su jefatura | «Todavía no puede hacer tareas que requieren equipo de protección», sin detalle |
