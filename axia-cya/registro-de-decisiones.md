@@ -15,10 +15,10 @@ Estados: **provisional** (decisión tomada en conversación, sujeta a revisión 
 | Comisión Mixta de Capacitación, Adiestramiento y Productividad: oficio al sindicato (con sindicato) o designación por las personas trabajadoras; acta de integración e instalación con Bases de Funcionamiento | PLANTILLA_NUM > 50, o la Empresa usa periodo de prueba o capacitación inicial (MOD_PRUEBA = Sí) | **Cerrado; aprobado por el usuario en revisión final el 06/12/2026.** Modelo: «Modelo - Comisión mixta de capacitación» (06/12/2026). Especificación para programación v1.0 (06/12/2026), con Nota de Cerebro del 06/12/2026 y reglas ⚑ pendientes (mapa, sección 4). Corte: 06/12/2026 |
 | F-1 acta de sesión · F-2 opinión sobre el periodo de prueba o de capacitación inicial · F-3 firma digitalizada · F-4 sustitución · F-5 informe anual | Según el evento | Cerrados con el modelo (06/12/2026) |
 | Elección opcional de representantes: D-01 y D-02 del kit de PTU (Axia RH), comunes a las comisiones de PTU y de capacitación, con boleta separada por comisión | DESIGNACION_OBRERA = Elección | Redactados en Axia RH; esta línea solo los usa |
-| Módulo opcional de productividad (Base 3.11 y Base 17) | A elección de la Empresa | Provisional (24/10/2026) |
+| Módulo opcional de productividad (Base 17) | CMPCA_MOD_PRODUCTIVIDAD = Sí | Cerrado con el modelo (06/12/2026). Las funciones de productividad de la Base 3 (numerales 11 a 13) van siempre (sección 3) |
 | Constancia de competencias o de habilidades laborales (DC-3) | Cada curso concluido | Formato oficial; flujo de autentificación definido (sección 3) |
 | Expediente de la capacitación impartida (capacitación inicial) | Cada capacitación inicial que imparte la Empresa | Decidido (02/12/2026, sección 3); se diseña en «Constancias y SIRCE» |
-| Lista de constancias y exportación para el SIRCE | Cada periodo de reporte | **Falta**; plazos identificados (por verificar) |
+| Lista de constancias y exportación para el SIRCE | Cada periodo de reporte | **Falta**; plazos verificados el 06/12/2026 (sección 3) |
 | DC-1 | Por definir | En esta línea (confirmado el 02/12/2026, sección 4) |
 | Diagnóstico de necesidades de capacitación (DNC) | Por definir | Por diseñar |
 | Planes y programas (DC-2) | Por definir | Por diseñar; verificar el formato vigente |

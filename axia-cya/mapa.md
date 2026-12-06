@@ -83,22 +83,22 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 2. Diseñar el flujo DC-3: emisión, autentificación (sección 3 del registro), entrega, carga de constancias externas y salida hacia Axia RH. Usar CMPCA_FIRMA_DC3 y el F-3 de la comisión; no crear variables propias para la firma digitalizada.
 3. Diseñar la exportación al SIRCE con su calendario de alertas.
 4. Diseñar el expediente de la capacitación impartida en la capacitación inicial (decisión del 02/12/2026): contenido, quién lo integra y cómo se entrega. El F-2 lo selecciona como EXPEDIENTE_CAPACITACION y lo publica a Axia RH como CAPACITACION_EVIDENCIA.
-6. Dar los datos de los apartados 4 y 5 del F-5 (cursos, constancias entregadas a tiempo y acuses del SIRCE).
 5. Resolver la contradicción 6 (autentificación de la DC-3 con 50 personas o menos y comisión integrada por MOD_PRUEBA).
+6. Dar los datos de los apartados 4 y 5 del F-5 (cursos, constancias entregadas a tiempo y acuses del SIRCE).
 
 ---
 
 ## 6. Vigilancia normativa
 
 - Capítulo de productividad, formación y capacitación de la LFT y arts. 39-A a 39-F.
-- Acuerdo de la STPS sobre criterios, requisitos y formatos de capacitación (DC-1, DC-2, DC-3) y sus reformas; eliminación del DC-4 en abril de 2025 (por verificar).
-- Lineamientos del SIRCE y sus plazos (por verificar).
+- Acuerdo de la STPS sobre criterios, requisitos y formatos de capacitación (DC-1, DC-2, DC-3) y sus reformas. (06/12/2026) Verificado: el acuerdo de simplificación (DOF 04/04/2025) dejó sin efectos el DC-4 y convirtió la lista de constancias en aviso por formulario en línea; no tocó DC-1 a DC-3 ni los plazos.
+- Lineamientos del SIRCE y sus plazos (20 y 60 días hábiles, verificados el 06/12/2026; volver a revisar al diseñar el reporte).
 - NOM-035 y NOM que exigen capacitación (vía Axia NOMs).
 - LFPDPPP 2025 y su reglamento (datos de las personas capacitadas).
 
 ---
 
-## 7. Orden de trabajo sugerido (27/11/2026)
+## 7. Orden de trabajo sugerido (27/11/2026; actualizado el 06/12/2026)
 
 1. ~~Traer al proyecto el modelo maestro de la comisión y cumplir sus encargos.~~ Cerrado el 06/12/2026. Faltan las decisiones 8 a 10 de la sección 4.
 2. Constancias y SIRCE: es lo que Axia RH necesita para cerrar la terminación de la capacitación inicial y lo que más se revisa en una inspección.
