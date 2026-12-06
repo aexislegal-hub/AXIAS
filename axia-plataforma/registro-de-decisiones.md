@@ -17,6 +17,7 @@ Estados: **provisional** (decisión tomada en conversación, sujeta a revisión 
 | Hoja de evidencias y paquete probatorio (especificación de firma, 6.2 y 8) | Definidos |
 | Usuarios, perfiles, roles y permisos; acceso por producto contratado; acceso pericial | Decidida en conversación (documento del proyecto «Corte - Usuarios y perfiles», 04/12/2026; sección 7). **Especificación para programación v1.2** (`especificaciones/usuarios-y-perfiles.md`, 05/12/2026), con el corte del 05/12/2026 (11:55) |
 | Muro de comunicación interna, bandeja de entrada y entrevista inicial del cliente | Decididas en la conversación «Usuarios y perfiles» (04/12/2026; sección 8). En la especificación de usuarios v1.0 (secciones 15, 17 y 18) |
+| Entrevista inicial del cliente (preguntas, documentos fuente y candado) | **Especificación para programación v1.0** (`especificaciones/entrevista-inicial.md`, 05/12/2026); preguntas con efecto jurídico en revisión de Axia RH |
 | Reglas de pantalla y de documentos de todo el sistema | Vigentes (sección 4). **Especificación para programación v1.1** (`especificaciones/reglas-de-pantallas-y-documentos.md`, 05/12/2026); todas sus reglas decididas |
 | Notificaciones (correo, SMS, app) y bitácora general | Por diseñar; hoy cada especificación de línea describe sus avisos. Insumos del corte de Usuarios y perfiles (sección 7.9) |
 | Mecanismo de conservación de documentos | Por diseñar; los plazos los fija cada línea en su tabla de conservación (registro de Axia RH, 5.6) |

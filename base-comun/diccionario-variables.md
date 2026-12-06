@@ -1,6 +1,8 @@
 # AXIA — Diccionario único de variables (familia Axia)
 
-Versión 1.9 · 05/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+Versión 1.10 · 05/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.10 (05/12/2026, entrevista inicial):** ENTREVISTA_AVANCE, DOC_EMPRESA_TIPO y DATO_ORIGEN (sección 11). El documento fuente de cada dato, la pregunta con que se pide y qué datos necesita cada documento de Axia RH para generarse están en `axia-plataforma/especificaciones/entrevista-inicial.md` (secciones 2 a 4); no se duplican aquí. No cambia ninguna variable que use un documento de Axia RH.
 
 **Cambios de la v1.9 (05/12/2026, primera versión del Cerebro de Axia Plataforma):** PORTAL_ACCESO_MODO y USUARIO_TEMPORAL_NOM035 (sección 11; especificación de usuarios v1.2); valor «Empresa» de DOC_MEMBRETE, con EMPRESA_MEMBRETE, y DOC_MEMBRETE_VERSION para cualquiera de los dos membretes (secciones 10 y 11; reglas generales v1.1); descripción precisa de DOC_EMPRESA_ESTADO. No cambia ninguna variable que use un documento de Axia RH.
 
@@ -561,6 +563,9 @@ Registradas el 05/12/2026 (v1.7 a v1.9). Las decide y las mantiene Axia Platafor
 | ACCESO_PERICIAL | Plataforma | Usuario temporal de solo lectura para peritos, limitado a los documentos ofrecidos, con vencimiento | Todas |
 | DOC_PUESTA_DISPOSICION | Sistema, por documento | Fecha, hora y hash de la puesta a disposición en el portal y confirmación de la persona | PAQ (22.4) y todo documento firmado |
 | DOC_EMPRESA_ESTADO | Sistema, por documento cargado en la entrevista inicial | Cargado · Validado · Observado, con comentario, quién validó y fecha; solo con Validado se habilita la generación de los documentos que dependen de él | Todas |
+| ENTREVISTA_AVANCE (05/12/2026) | Sistema, por empresa y sección de la entrevista inicial | Por contestar · En validación · Completa · No aplica | Plataforma; «Primeros pasos» de cada línea |
+| DOC_EMPRESA_TIPO (05/12/2026) | Catálogo de la plataforma (Administración AEXIS, con versión) | Tipos de documento de la entrevista inicial (constancia de situación fiscal, acta, poder, registro patronal, REPSE, contrato colectivo, etc.), cuándo se piden y qué variables respaldan | Plataforma; candado de generación |
+| DATO_ORIGEN (05/12/2026) | Sistema, por variable de empresa, catálogo u organigrama | De dónde viene el dato (documento con su estado, respuesta, valor sugerido confirmado o cálculo), quién lo confirmó y cuándo | Plataforma; candado de generación |
 | PORTAL_ACCESO_MODO (05/12/2026) | Calculada, por empresa | Cómo entra la Persona Trabajadora a su portal: «Código de un solo uso» si la empresa tiene activa Axia NOMs y no Axia RH; «Contraseña» si tiene Axia RH | Portal; NOM |
 | USUARIO_TEMPORAL_NOM035 (05/12/2026) | Plataforma, por persona externa designada en la NOM-035 | Usuario de solo lectura para el validador de salud o el contacto de canalización externos: empresa, función, vencimiento y aceptación de confidencialidad con fecha y hora | NOM (NOM-035) |
 | AEXIS_MEMBRETE (05/12/2026) | Configuración de la plataforma (Administración AEXIS) | Imagen de fondo de página carta, con versión y fecha de vigencia; solo Administración AEXIS la carga y se conservan las versiones anteriores | Documentos con DOC_MEMBRETE = AEXIS |

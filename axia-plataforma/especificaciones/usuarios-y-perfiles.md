@@ -385,7 +385,7 @@ Toda activación, suspensión, reactivación y cancelación queda en bitácora c
 5. **Documentos:** el cliente sube los documentos completos (constancia de situación fiscal, constancia REPSE, poder del representante, etc.). Lo que el sistema extrae de cada uno aparece precargado y el cliente lo confirma; queda en bitácora quién confirmó y cuándo.
 6. **Validación** (DOC_EMPRESA_ESTADO): cada documento pasa de Cargado a Validado u Observado por Consultoría, con nombre y fecha. Cada documento por validar es un pendiente de Consultoría con fecha límite. El cliente ve «En validación», «Validado» u «Observado» con el comentario; un documento observado regresa al cliente para corregirlo o sustituirlo.
 7. **Candado:** una línea no genera documentos hasta que la información obligatoria que necesita está confirmada por el cliente y validada por Consultoría. La pantalla de generación dice qué falta y lleva a la sección de la entrevista correspondiente.
-8. Las preguntas de cada sección las aporta cada línea; los nombres y validaciones de los datos son los del diccionario único.
+8. Las preguntas, los documentos y el candado por documento están en `axia-plataforma/especificaciones/entrevista-inicial.md` (preparada por Axia Plataforma también para Axia RH, decisión del usuario del 05/12/2026); los nombres y validaciones de los datos son los del diccionario único.
 
 ---
 

@@ -1,6 +1,6 @@
 # AXIA PLATAFORMA — Mapa
 
-Creado el 02/12/2026 por el Cerebro de Axia RH como arranque del proyecto. **Desde esta fecha lo escribe solo el Cerebro de Axia Plataforma.** Es el documento «AXIA PLATAFORMA - Mapa»; el proyecto lo lee del repositorio (sin copia aparte). Última actualización: 05/12/2026 (corte de «Usuarios y perfiles» de las 11:55, especificaciones de usuarios v1.2 y de reglas generales v1.1, encargos de Axia NOMs y corrida 3 de Axia RH).
+Creado el 02/12/2026 por el Cerebro de Axia RH como arranque del proyecto. **Desde esta fecha lo escribe solo el Cerebro de Axia Plataforma.** Es el documento «AXIA PLATAFORMA - Mapa»; el proyecto lo lee del repositorio (sin copia aparte). Última actualización: 05/12/2026 (diccionario único a cargo de Axia Plataforma, v1.10; especificación de la entrevista inicial v1.0).
 
 Prioridad: **A** = sin esto alguna línea no funciona o queda expuesta en una inspección o un juicio · **B** = necesario para el PMV · **C** = puede esperar.
 
@@ -17,7 +17,7 @@ Prioridad: **A** = sin esto alguna línea no funciona o queda expuesta en una in
 | Acceso pericial | En la especificación de usuarios v1.0, sección 14 | Revisión del usuario | B |
 | Muro de comunicación interna | En la especificación de usuarios v1.0, sección 15 | Axia RH verifica el aviso de privacidad (fotografías) | C |
 | Bandeja de entrada y acciones rápidas | En la especificación de usuarios v1.0, sección 17 | Cada línea declara sus tipos de pendiente | B |
-| Entrevista inicial del cliente | En la especificación de usuarios v1.0, sección 18 | Preguntas y documentos de cada línea (encargo a Axia RH; Axia NOMs y Axia Compliance aportan las suyas) | B |
+| Entrevista inicial del cliente | Reglas en usuarios v1.2, sección 18; **especificación v1.0** (`especificaciones/entrevista-inicial.md`): documentos fuente, preguntas por sección y candado por documento de Axia RH | Revisión de Axia RH de las preguntas ★; preguntas de Axia CYA y Axia Compliance | B |
 | Reglas de pantalla y documentos | **Especificación v1.1** (05/12/2026, `especificaciones/reglas-de-pantallas-y-documentos.md`): todas sus reglas decididas, incluidos semáforo, componentes comunes y membretes de AEXIS y de la Empresa | Cada línea asigna sus estados al semáforo, declara DOC_MEMBRETE y define su gráfica | B |
 | Notificaciones | Cada línea describe sus avisos; insumos del corte de usuarios (registro, 7.9); códigos de un solo uso del portal ya especificados (usuarios, 8.2) | **Especificación pendiente:** canales, plantillas de avisos («Tiene un documento nuevo en su portal», corrida 3 de Axia RH), bitácora de envío, reintentos; periodicidades por mes calendario con «vence hoy», ventanas y recordatorios por evento, avisos dentro del turno (encargos de Axia NOMs) | B |
 | Bitácora general y conservación | Bitácora de firma definida; lista de eventos del corte de usuarios (registro, 7.9); plazos en la tabla de conservación de Axia RH (5.6) | Mecanismo común de bitácora y de conservación y borrado | B |
