@@ -20,7 +20,7 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 
 | # | Módulo | Documentos y funciones | Estado | Prioridad |
 |---|---|---|---|---|
-| 1 | Comisión mixta | Oficio al sindicato o designación; acta de integración e instalación con Bases; F-1 a F-5 | Redactados; en revisión por el usuario; falta aplicar el criterio común del 02/11/2026 y hacer corte nuevo | A |
+| 1 | Comisión mixta | Oficio al sindicato o designación; acta de integración e instalación con Bases; F-1 a F-5 | **Cerrado** (aprobado el 06/12/2026). Especificación v1.0 con Nota de Cerebro; faltan las decisiones de las reglas ⚑ (sección 4, puntos 8 a 10) y los encargos a Axia RH y Axia Plataforma | A |
 | 2 | Constancias y reporte | DC-3 con su autentificación; expediente de la capacitación impartida (capacitación inicial); lista de constancias y exportación al SIRCE; DC-1 | DC-3: flujo definido. Expediente: decidido el 02/12/2026, por diseñar. SIRCE: falta. DC-1: en esta línea (02/12/2026) | A |
 | 3 | DNC | Diagnóstico por puesto, área o centro; liga con perfiles de puesto, NOM y evaluaciones | Por diseñar | B |
 | 4 | Planes y programas | Plan y programa (DC-2 si sigue vigente), calendario, presupuesto | Por diseñar | B |
@@ -28,7 +28,7 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 | 6 | Productividad | Base 3.11 y Base 17 de la comisión | Provisional | C |
 | 7 | Cursos en la plataforma | — | Etapa futura | C |
 
-**Dónde están los documentos de la comisión:** se redactaron en la conversación de la comisión de capacitación del proyecto de Axia RH; su último corte es del 26/10/2026 y no está en el conocimiento de ese proyecto. Hay que traer el modelo maestro y su corte a este proyecto (paso 1 del orden de trabajo). (27/11/2026, revisión del Cerebro de Axia CYA) Todavía no están en el conocimiento del proyecto, ni `LFT.pdf`.
+**Dónde están los documentos de la comisión** (06/12/2026): en el conocimiento del proyecto, «Modelo - Comisión mixta de capacitación», «Corte - Comisión mixta de capacitación» y «Especificación - Comisión mixta de capacitación». En el repositorio, la especificación en `especificaciones/` y la copia del corte en `cortes/`.
 
 ---
 
@@ -36,7 +36,7 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 
 | Con | Qué | Dirección |
 |---|---|---|
-| Axia RH, módulo 4 | F2_EMITIDA, F2_FECHA, F2_SENTIDO, F2_SOLICITUD_FECHA | Axia CYA entrega; Axia RH lee |
+| Axia RH, módulo 4 | F2_EMITIDA, F2_FECHA, F2_SENTIDO (Favorable · Desfavorable · Sin acuerdo), F2_SOLICITUD_FECHA; PERIODO_FIN y la fecha de firma de la terminación (que este módulo lee) | Axia CYA entrega los F2_; Axia RH entrega PERIODO_FIN |
 | Axia RH, módulo 4 | Evidencia de la capacitación impartida (CAPACITACION_EVIDENCIA) para el comunicado de respaldo de la capacitación inicial: el expediente de la capacitación impartida o la carga manual. Relación con la evaluación final (EVAL_FECHA, EVAL_RESUMEN) por definir (encargo del 02/12/2026) | Axia CYA entrega; Axia RH lee |
 | Axia RH, configuración de la empresa | MOD_PRUEBA, SINDICATO, SINDICATO_NOMBRE, DESIGNACION_OBRERA, NUM_REPRESENTANTES_POR_PARTE, REPRESENTANTES_SUPLENTES; PLANTILLA_NUM (calculada) | Axia RH entrega; Axia CYA lee |
 | Axia RH, organigrama y alta | Puestos, CLASIFICACION (confianza no puede ser representante obrero), perfiles de puesto (requisitos y capacitación del puesto, PERFIL_CAPACITACION), centros, TRAB_ESCOLARIDAD | Axia RH entrega; Axia CYA lee |
@@ -44,29 +44,32 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 | Axia RH, RIT | Art. 41 remite a la opinión de la Comisión | Axia RH mantiene |
 | Axia NOMs | Qué capacitación exige cada NOM; DNC de la NOM-035 | Axia NOMs indica; Axia CYA programa y acredita |
 | Axia Compliance | Capacitación o difusión que exijan las políticas | Por encargo |
-| Firma electrónica (Axia RH, especificación v1.5) | Firma de actas y constancias; la autentificación de la DC-3 con firma digitalizada (F-3) | Verificar compatibilidad |
+| Axia Plataforma | Diccionario único (desde el 05/12/2026); firma electrónica (desde el 02/12/2026): tipos de documento de la comisión y firma digitalizada del F-3; función «Integrante de comisión mixta» y acceso a los F-2; acceso por producto contratado; folios | Por encargo (`encargos-para-axia-plataforma.md`) |
 
 ---
 
 ## 4. Contradicciones y decisiones que necesita el usuario
 
-(02/12/2026) El usuario aprobó las propuestas 1 a 5; quedan en el registro (secciones 2, 3 y 4). Las 6 y 7 siguen abiertas y se resuelven en las conversaciones indicadas.
+(02/12/2026) El usuario aprobó las propuestas 1 a 5; quedan en el registro (secciones 2, 3 y 4). (06/12/2026) La 7 quedó resuelta en el modelo de la comisión. La 6 sigue abierta en «Constancias y SIRCE». Las 8 a 10 son nuevas, de la especificación de la comisión, y necesitan decisión del usuario.
 
 | # | Asunto | Propuesta del Cerebro de Axia RH |
 |---|---|---|
-| 1 | ✔ Resuelta (02/12/2026). **PERIODICIDAD.** Los pendientes de la comisión usan PERIODICIDAD (sesiones de la comisión); en Axia RH, PERIODICIDAD es la periodicidad de pago, atributo del puesto (decisión P9 del 21/11/2026) | Renombrar en esta línea (por ejemplo, CMCAP_SESIONES_PERIODICIDAD). Revisar igual PERIODO_CARGO, ANOS_CONSERVACION, DIAS_OBJECION y DIAS_RESOLUCION contra el diccionario único antes de darlas de alta. (27/11/2026, Cerebro de Axia CYA) Propuesta concreta: prefijo CMCAP_, paralelo al CMRIT_ de la comisión del RIT (diccionario 1.8): CMCAP_SESIONES_PERIODICIDAD, CMCAP_DURACION_CARGO_ANIOS, CMCAP_ANIOS_CONSERVACION, CMCAP_DIAS_OBJECION, CMCAP_DIAS_RESOLUCION. No usar el prefijo COMISION_: en el diccionario es de las comisiones por ventas (módulo C; COMISION_OBJECION_DIAS ya existe) |
+| 1 | ✔ Resuelta (02/12/2026; prefijo cambiado a CMPCA_ el 06/12/2026, registro sección 2). **PERIODICIDAD.** Los pendientes de la comisión usan PERIODICIDAD (sesiones de la comisión); en Axia RH, PERIODICIDAD es la periodicidad de pago, atributo del puesto (decisión P9 del 21/11/2026) | Renombrar en esta línea (por ejemplo, CMCAP_SESIONES_PERIODICIDAD). Revisar igual PERIODO_CARGO, ANOS_CONSERVACION, DIAS_OBJECION y DIAS_RESOLUCION contra el diccionario único antes de darlas de alta. (27/11/2026, Cerebro de Axia CYA) Propuesta concreta: prefijo CMCAP_, paralelo al CMRIT_ de la comisión del RIT (diccionario 1.8): CMCAP_SESIONES_PERIODICIDAD, CMCAP_DURACION_CARGO_ANIOS, CMCAP_ANIOS_CONSERVACION, CMCAP_DIAS_OBJECION, CMCAP_DIAS_RESOLUCION. No usar el prefijo COMISION_: en el diccionario es de las comisiones por ventas (módulo C; COMISION_OBJECION_DIAS ya existe) |
 | 2 | ✔ Resuelta (02/12/2026). **SIRCE y DC-1.** Pasaron a esta línea «por omisión» el 15/11/2026, sin confirmación expresa | Confirmar que quedan en Axia CYA |
 | 3 | ✔ Resuelta (02/12/2026). **DC-3 de la capacitación inicial.** Axia RH la exige como evidencia, pero no la genera | Que esta línea la genere cuando la capacitación inicial la imparta la Empresa, y que admita cargar constancias externas. (27/11/2026, Cerebro de Axia CYA) Matiz: la DC-3 acredita competencias o habilidades adquiridas (por verificar en el acuerdo vigente); en el caso que importa a Axia RH, la terminación porque la persona no las adquirió, no habría DC-3. La evidencia que debe entregar esta línea es el expediente de la capacitación impartida (programa, asistencia, evaluación con su resultado y DC-3 solo si aprobó) |
 | 4 | ✔ Resuelta (02/12/2026). **Configuración propia de la línea** | Aprobar el mismo criterio que Axia NOMs: configuración por empresa y por centro, ligada a Axia RH, sin duplicar sus datos |
 | 5 | ✔ Resuelta (02/12/2026). **Normalización de los documentos de la comisión** (términos, marcas y referencia a la «Cláusula Cuarta») | Aplicarla al traer el modelo, en la misma conversación de la comisión |
-| 6 | (27/11/2026, Cerebro de Axia CYA) **Autentificación de la DC-3 con 50 personas o menos.** El registro (sección 3) dice que con plantilla de 50 o menos la autentifica la Empresa, pero la comisión también se integra con MOD_PRUEBA = Sí aunque la plantilla sea menor. No está dicho quién autentifica en ese caso | Que autentifique la comisión siempre que exista; la Empresa solo cuando no haya comisión. Resolver en «Constancias y SIRCE» después de verificar el acuerdo vigente |
-| 7 | (27/11/2026, Cerebro de Axia CYA) **Plantilla que cruza el umbral de 50.** La comisión se activa con PLANTILLA_NUM > 50, que es calculada y cambia | Definir en la conversación de la comisión qué pasa al subir de 50 (alerta y plazo para integrarla) y al bajar (la comisión integrada no se disuelve sola) |
+| 6 | (27/11/2026, Cerebro de Axia CYA) **Autentificación de la DC-3 con 50 personas o menos.** El registro (sección 3) dice que con plantilla de 50 o menos la autentifica la Empresa, pero la comisión también se integra con MOD_PRUEBA = Sí aunque la plantilla sea menor. No está dicho quién autentifica en ese caso | Que autentifique la comisión siempre que exista; la Empresa solo cuando no haya comisión. Resolver en «Constancias y SIRCE» después de verificar el acuerdo vigente. (06/12/2026) Dato de la comisión: el art. 153-T LFT no fija umbral; el de 50 sale del art. 24 del Acuerdo STPS. La Base 15 del modelo quedó con nota de sistema y la especificación pide programar la condición como parámetro |
+| 7 | ✔ Resuelta (06/12/2026, Base 19 y alerta de integración; registro sección 3). **Plantilla que cruza el umbral de 50.** La comisión se activa con PLANTILLA_NUM > 50, que es calculada y cambia | Definir en la conversación de la comisión qué pasa al subir de 50 (alerta y plazo para integrarla) y al bajar (la comisión integrada no se disuelve sola) |
+| 8 | (06/12/2026, Cerebro de Axia CYA) **Firma del F-2 y de la terminación el mismo día.** La especificación (§4.4) bloquea la firma de la terminación si su fecha es igual o anterior a F2_FECHA. Pero el F-2 se genera junto con la terminación al vencer el periodo (decisión del 26/10/2026), así que lo normal es que ambos se firmen el mismo día, y la regla bloquearía el caso ordinario. Además, la regla se ejecuta en el módulo 4 de Axia RH, que desde el 10/11/2026 no bloquea por requisitos | Permitir la misma fecha y exigir solo que el F-2 firmado se cargue antes que la terminación firmada (orden por hora de carga). Si el F-2 tiene fecha posterior a la terminación, aviso no bloqueante y no se genera el comunicado de respaldo. Encargo a Axia RH del 06/12/2026, sujeto a esta decisión |
+| 9 | (06/12/2026, Cerebro de Axia CYA) **Reglas ⚑ con efecto jurídico** de la especificación: (a) omitir los apartados 3 y 4 del F-2 cuando la comisión no emitió opinión (§4.4); (b) los F-2 solo los ven RH, la coordinación y la secretaría vigentes (§7) | Aprobar ambas. (a) Evita imprimir un análisis y una opinión vacíos junto a la constancia de solicitud oportuna. (b) Los F-2 contienen evaluaciones y datos personales; limitar el acceso es coherente con la Base 18 y con el aviso de privacidad |
+| 10 | (06/12/2026, Cerebro de Axia CYA) **Reglas ⚑ operativas** de la especificación: folios `CMPCA-{TIPO}-{AAAA}-{n}`; repetición de la alerta de integración (mitad del plazo, 5 días hábiles antes y semanal); alertas de renovación (30 días naturales), prórroga y sesión (5 días hábiles); CMPCA_CENTROS_ALCANCE y CMPCA_OFICIO_ACUSE_FECHA; una comisión por empresa; DOC-2 de renovación; F-1 extraordinario para no conservar la comisión; sesión sin quórum imprimible; Anexo B como hoja simple; avisos no bloqueantes; imagen de firma PNG de 1 MB; registro de objeciones; conservación sin borrado automático; «Expediente para inspección» | Aprobarlas como están, salvo los folios: usar el folio de documento de Axia Plataforma (DOC_FOLIO) con el prefijo CMPCA como tipo, para que no haya dos sistemas de folios (encargo a Axia Plataforma) |
 
 ---
 
 ## 5. Encargos por conversación
 
-**Comisión mixta** (conversación traída del proyecto de Axia RH el 02/12/2026)
+**Comisión mixta** (conversación traída del proyecto de Axia RH el 02/12/2026) — ✔ Cumplidos el 06/12/2026; modelo cerrado. Las decisiones 8 a 10 de la sección 4 las aplica el Cerebro en la especificación con Nota de Cerebro.
 1. Aplicar el criterio común del 02/11/2026 (registro, sección 3): designación por omisión, sin votación secreta, CONFORMIDAD_FIRMAS opcional, elección solo con D-01 y D-02 del kit de PTU; quitar convocatoria, constancia y acta de elección propias.
 2. Normalizar «la Empresa» y «las personas trabajadoras», `{{VARIABLES}}` y `[SI …] … [FIN SI]`.
 3. Corregir la referencia a la «Cláusula Cuarta» del contrato (hoy cláusula tercera, apartados 3.1 a 3.4) y retirar la dependencia del aviso de privacidad sobre SIRCE.
@@ -77,9 +80,10 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 
 **Constancias y SIRCE** (conversación por abrir)
 1. Verificar los formatos DC-1, DC-2 y DC-3 vigentes y sus campos; listar los datos que exige cada uno y cuáles ya existen en el diccionario único. Los que falten de empresa, organigrama o alta se piden en `encargos-para-axia-rh.md`.
-2. Diseñar el flujo DC-3: emisión, autentificación (sección 3 del registro), entrega, carga de constancias externas y salida hacia Axia RH.
+2. Diseñar el flujo DC-3: emisión, autentificación (sección 3 del registro), entrega, carga de constancias externas y salida hacia Axia RH. Usar CMPCA_FIRMA_DC3 y el F-3 de la comisión; no crear variables propias para la firma digitalizada.
 3. Diseñar la exportación al SIRCE con su calendario de alertas.
-4. Diseñar el expediente de la capacitación impartida en la capacitación inicial (decisión del 02/12/2026): contenido, quién lo integra y cómo se entrega a CAPACITACION_EVIDENCIA del módulo 4.
+4. Diseñar el expediente de la capacitación impartida en la capacitación inicial (decisión del 02/12/2026): contenido, quién lo integra y cómo se entrega. El F-2 lo selecciona como EXPEDIENTE_CAPACITACION y lo publica a Axia RH como CAPACITACION_EVIDENCIA.
+6. Dar los datos de los apartados 4 y 5 del F-5 (cursos, constancias entregadas a tiempo y acuses del SIRCE).
 5. Resolver la contradicción 6 (autentificación de la DC-3 con 50 personas o menos y comisión integrada por MOD_PRUEBA).
 
 ---
@@ -96,7 +100,7 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 
 ## 7. Orden de trabajo sugerido (27/11/2026)
 
-1. Traer al proyecto el modelo maestro de la comisión y su corte del 26/10/2026; abrir la conversación «Comisión mixta» y cumplir sus encargos.
+1. ~~Traer al proyecto el modelo maestro de la comisión y cumplir sus encargos.~~ Cerrado el 06/12/2026. Faltan las decisiones 8 a 10 de la sección 4.
 2. Constancias y SIRCE: es lo que Axia RH necesita para cerrar la terminación de la capacitación inicial y lo que más se revisa en una inspección.
 3. ~~Resolver las decisiones 2 a 4 de la sección 4.~~ Resueltas el 02/12/2026.
 4. DNC, después planes y programas, después gestión de cursos.

@@ -4,6 +4,15 @@ Versión 1.0 · 06/12/2026 · Fuente: «Modelo - Comisión mixta de capacitació
 
 Marcas: ⚑ regla de sistema que esta especificación propone para completar el flujo y que no decidió el usuario; queda por confirmar en la revisión del programador o del Cerebro. «Ver §» remite a otra sección de este documento.
 
+> **Nota de Cerebro (06/12/2026).** El Cerebro de Axia CYA la aplicó al integrar el corte del 06/12/2026. Donde esta nota y el texto difieran, manda la nota.
+> 1. **§9.1 Prefijo.** El registro de Axia CYA ya usa CMPCA_ para la configuración propia y el sufijo _CMPCA para las personas integrantes. Desde el 05/12/2026 el diccionario único lo mantiene el Cerebro de Axia Plataforma; el alta de estas variables se le pidió en `axia-cya/encargos-para-axia-plataforma.md`.
+> 2. **§0.6 Firma.** La especificación de firma electrónica pasó a Axia Plataforma el 02/12/2026 (`axia-plataforma/especificaciones/firma-electronica.md`). La inclusión de los tipos de documento de este módulo y el tratamiento de la firma digitalizada del F-3 se pidieron a Axia Plataforma.
+> 3. **§0.7 Días hábiles.** El calendario global de días inhábiles ya existe (diccionario único, sección 5). La ⚑ queda resuelta; no hace falta encargo.
+> 4. **§4.4, §6.2 y §9.3 FECHA_VENCIMIENTO_PERIODO.** Axia RH ya usa PERIODO_FIN para el último día del periodo (contrato y módulo 4, comunicado 7.4). Este módulo lee PERIODO_FIN; FECHA_VENCIMIENTO_PERIODO queda como alias en el modelo y en esta especificación. La equivalencia se pidió a Axia Plataforma.
+> 5. **§7 Accesos.** «Usuarios y perfiles» de Axia Plataforma ya prevé la función «Integrante de comisión mixta» (firmar las actas y consultar el expediente de su comisión). Se pidió a Axia Plataforma que esa función no abra los F-2 a todos los integrantes, sino solo a la coordinación y la secretaría vigentes, además de RH.
+> 6. **§4.4 Regla de orden con la terminación.** La valida el módulo 4 de Axia RH, no este módulo; se pidió por encargo a Axia RH. Pendiente de decisión del usuario: tal como está, bloquea la firma de la terminación el mismo día que el F-2, y ambos se generan juntos al vencer el periodo (mapa de Axia CYA, sección 4).
+> 7. **Las demás ⚑** quedan pendientes de la decisión del usuario (mapa de Axia CYA, sección 4).
+
 ---
 
 ## 0. Reglas generales
