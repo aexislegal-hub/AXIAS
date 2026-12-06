@@ -118,13 +118,18 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 7. (06/12/2026, de planes y programas) Lo que espera la especificación de planes y programas (§10.4 y §13, punto 7): catálogo de cursos y de agentes con registro STPS, con datos de proveedores, instructores extranjeros y estándar de competencia; avisos de curso a los puestos destinatarios PPC_AVISO_DIAS antes, con registro de lectura; formación de grupos con el procedimiento de selección (I.6); cierre con lista de asistencia que pasa el Anexo A de «P» a «R» y devuelve las personas capacitadas; evaluación de aprendizaje con criterio de aprobación; evaluación de satisfacción opcional; convenio para capacitación fuera de la jornada; validación contra la jornada de cada persona durante la reducción a 40 horas.
 8. Guardar «Corte - Gestión de cursos».
 
-**Constancias y SIRCE** (después de gestión de cursos)
+**Constancias y SIRCE** (06/12/2026, decisión del usuario: se hace ahora, antes de gestión de cursos)
 0. (06/12/2026, acta de inspección) Cotejar el diseño contra los rubros 10 y 11 de «Referencia - Inspección en capacitación» (documento del proyecto; en el repositorio, `referencias/Inspección en capacitación - lo que revisa la STPS.md`) (constancias del último año, autentificación, acuse de la lista).
 1. Verificar los formatos DC-1, DC-2 y DC-3 vigentes y sus campos; listar los datos que exige cada uno y cuáles ya existen en el diccionario único. Los que falten de empresa, organigrama o alta se piden en `encargos-para-axia-rh.md`.
 2. Diseñar el flujo DC-3: emisión, autentificación (sección 3 del registro), entrega, carga de constancias externas y salida hacia Axia RH. Usar CMPCA_FIRMA_DC3 y el F-3 de la comisión; no crear variables propias para la firma digitalizada.
 3. Diseñar la exportación al SIRCE con su calendario de alertas.
 4. Resolver la contradicción 6 (autentificación de la DC-3 con 50 personas o menos y comisión integrada por MOD_PRUEBA).
 5. Dar los datos de los apartados 4 y 5 del F-5 (constancias entregadas a tiempo y acuses del SIRCE).
+6. (06/12/2026, por ir antes de gestión de cursos) Definir el contrato de datos que este módulo necesita de un curso cerrado (curso del plan, agente y su registro, horas, fechas, lista de aprobados firmada por el instructor o agente) y el sustituto mientras gestión de cursos no exista: captura de RH del curso cerrado y carga de la lista firmada, como hicieron la DNC y planes y programas. Gestión de cursos heredará ese contrato.
+7. Datos del DC-3 que dependan de catálogos oficiales (ocupación, área temática u otros): verificar en el formato vigente cuáles son y de dónde salen.
+8. Revisar de nuevo, en la fuente vigente, el aviso de la lista de constancias en el SIRCE (acuerdo de simplificación del 04/04/2025) y los plazos de 20 y 60 días hábiles.
+9. Constancias de capacitadores externos y negativa a capacitarse (art. 153-U, por verificar): registrar el certificado de competencia o el examen de suficiencia, si cabe en este módulo; si no, dejarlo como encargo para gestión de cursos.
+10. Guardar «Corte - Constancias y SIRCE».
 
 ---
 
@@ -144,7 +149,8 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 2. ~~Resolver las decisiones 2 a 4 de la sección 4.~~ Resueltas el 02/12/2026.
 3. (06/12/2026, decisión del usuario) DNC.
 4. ~~Planes y programas (DC-2).~~ Cerrado el 06/12/2026.
-5. Gestión de cursos, con el expediente de la capacitación inicial. (06/12/2026) Siguiente conversación.
-6. Constancias DC-3 y SIRCE.
+5. (06/12/2026, decisión del usuario) Constancias DC-3 y SIRCE. Siguiente conversación.
+6. Gestión de cursos, con el expediente de la capacitación inicial; hereda el contrato de datos que defina constancias.
+6 bis. (06/12/2026, decisión del usuario) Los encargos a Axia RH, Axia Plataforma, Axia NOMs y Axia Compliance se acumulan y se entregan todos juntos al terminar la línea.
 7. (06/12/2026, decisión del usuario) Productividad, verificando primero el fundamento del programa para elevar la productividad. Al especificar el último de estos módulos, el expediente único para inspección.
 8. En una etapa posterior, cursos en la plataforma.
