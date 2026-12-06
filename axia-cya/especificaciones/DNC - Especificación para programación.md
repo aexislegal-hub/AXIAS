@@ -13,6 +13,7 @@ Marcas: ⚑ regla de sistema que esta especificación propone para completar el 
 >    - **§11.2** Las respuestas, evaluaciones y brechas no se exponen a los módulos de disciplina, terminación ni evaluación del desempeño.
 >    - **§11.1 DNC-1:** la jefatura la ve en solo lectura; los integrantes de la comisión, al aprobarse.
 >    - **Reglas operativas** (estados, alertas, plazos internos, reenvío, sugerencias automáticas de la DNC-0, tablero a 90 días, valores mínimos, conservación y demás ⚑): como están.
+> 5. **Planes y programas** (06/12/2026, decisión del usuario en esa conversación). (a) **DNC anual:** DNC_PERIODICIDAD_MESES = 12 por omisión (§2.3); el tope sigue en 24 por la tabla normativa. La DNC del periodo debe cerrarse antes de la fecha de inicio del plan siguiente. (b) **Estándar de competencia:** cuando el tema del mapa del puesto tenga una norma o estándar de competencia (de la matriz de Axia NOMs o capturado por RH), la necesidad lo entrega a planes y programas junto con el resto de sus datos (§10.2). (c) Idea del usuario para una versión futura: aplicar cada año una serie de cuestionarios; no cambia esta especificación.
 
 ---
 

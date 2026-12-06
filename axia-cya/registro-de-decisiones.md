@@ -21,7 +21,7 @@ Estados: **provisional** (decisión tomada en conversación, sujeta a revisión 
 | Lista de constancias y exportación para el SIRCE | Cada periodo de reporte | **Falta**; plazos verificados el 06/12/2026 (sección 3) |
 | DC-1 | Por definir | En esta línea (confirmado el 02/12/2026, sección 4) |
 | Diagnóstico de necesidades de capacitación (DNC): DNC-0 a DNC-5 | Una por ciclo del plan; necesidades por evento entre ciclos | **Cerrado; aprobado por el usuario en revisión final el 06/12/2026.** Modelo: «Modelo - DNC». Especificación para programación v1.0 (06/12/2026), con Nota de Cerebro y reglas ⚑ pendientes (mapa, sección 4, puntos 12 y 13). Corte: 06/12/2026 (novena versión) |
-| Planes y programas (DC-2) | Por definir | Por diseñar; verificar el formato vigente |
+| Planes y programas: PPC-1 con anexos, DC-2, PPC-3 (capacitación inicial por puesto) y PPC-4 (modificaciones) | Un plan por periodo (12 meses por omisión); PPC-3 por puesto | **Cerrado; aprobado por el usuario en revisión final el 06/12/2026.** Modelo v3.1; especificación v1.1 con Nota de Cerebro y reglas ⚑ pendientes (mapa, sección 4, puntos 17 y 18). Corte: 06/12/2026 (novena versión). Decisiones en la sección 7 |
 | Gestión de cursos: instructores o agentes capacitadores, asistencia, evaluación y evidencias | Cada curso | Por diseñar |
 | Cursos tomados en la plataforma | — | Etapa futura (idea del usuario, 26/10/2026) |
 
@@ -164,3 +164,35 @@ Fuente: corte de la conversación «DNC» del 06/12/2026. **Aprobadas** por el u
 - Las respuestas, evaluaciones y brechas de la DNC no se exponen a los módulos de disciplina, terminación ni evaluación del desempeño.
 - La jefatura ve la DNC-1 en solo lectura; los integrantes de la comisión, al aprobarse. La DNC-1 no lleva nombres.
 - Las reglas operativas ⚑ de la especificación v1.0 quedan aprobadas como están.
+
+---
+
+## 7. Planes y programas
+
+Fuente: corte de la conversación «Planes y programas» del 06/12/2026 (novena versión). **Aprobadas** por el usuario en la revisión final del modelo v3.1.
+
+**Verificación normativa (06/12/2026, conversación «Planes y programas»)**
+- LFT (última reforma DOF 14-05-2026): 153-A (cinco párrafos), 153-B segundo párrafo, 153-D, 153-E fr. I, 153-F Bis, 153-H (60 días hábiles; requisitos I a V), 153-S, 39-B y 39-C; 153-O, 153-P y 153-R derogados.
+- Acuerdo STPS del 14/06/2013: arts. 7 (fr. II a V), 9, 10 (fr. I a VIII), 11, 12 (fr. I a III) y 13. Formato DC-2 cotejado con el oficial (anverso y reverso); fecha del formato en el DOF: 14/06/2013 (el acuerdo de 2015 solo tocó DC-4 y DC-5; el de 2025 no tocó el DC-2).
+- Jornada: el art. 153-A consultado ya es posterior a la reforma de la jornada; el modelo no fija horas. El efecto de la reducción a 40 horas se resuelve en gestión de cursos.
+
+**Decisiones**
+1. **Común acuerdo, opción B.** El plan se acuerda en la comisión y consta en el F-1; firman la Empresa, la coordinación y la secretaría. Sin acuerdo, la Empresa emite el plan con constancia (Base 13). Riesgo frente al art. 153-A informado y asumido; no se vuelve a plantear.
+2. **Sin comisión.** Se recomienda integrarla a toda empresa con más de 10 personas (CMPCA_PLANTILLA_RECOMENDADA = 10; sin bloqueo). Con sindicato y sin comisión, el sindicato firma con la Empresa. Sin sindicato ni comisión, firma la Empresa y lo notifica por el sistema con constancia de difusión.
+3. **Capacitación inicial dentro del plan:** los PPC-3 vigentes van como Anexo B; uno nuevo rige desde su aprobación y entra al plan por PPC-4 informado a la comisión.
+4. **Alta con capacitación inicial sin PPC-3:** aviso no bloqueante en Axia RH. Riesgo informado y asumido.
+5. **Vigencia de 12 meses por omisión** (hasta 24); una etapa; solo modalidad específica en el PMV.
+6. **DNC anual**, alineada con el plan anual (DNC_PERIODICIDAD_MESES = 12 por omisión; aplicado en la especificación de la DNC con Nota de Cerebro). Idea del usuario para el futuro: una serie anual de cuestionarios.
+7. **Avisos de curso** por el sistema a las personas de los puestos destinatarios, con registro de lectura; sin documento impreso; se operan en gestión de cursos.
+8. **Presupuesto:** dato interno; no se imprime.
+9. **Plan sin DNC aprobada:** permitido, con constancia (I.5).
+10. **Prefijo PPC_.**
+11. **Modelos de referencia:** uno de 2021 como base operativa (tabla de cursos y calendario por puesto con Programado/Realizado) y otro de 2023 como esqueleto de requisitos.
+12. **Criterios de selección por omisión:** NOM o ley sin vigencia (fijo); prioridad A; nuevo ingreso o cambio de puesto; menor antigüedad en el puesto.
+13. **Valores técnicos:** PPC_AVISO_DIAS 5 días hábiles; PPC_ALERTA_DIAS 60 días naturales; PPC3_MARGEN_EVALUACION_DIAS 5 días hábiles; PPC_DC2_VARIACION_PCT 20 %.
+14. **Hallazgos particulares del acta de inspección:** no se trasladan a los modelos (se retiró el aviso sobre bonos fuera de nómina).
+15. **Comisión que no sesiona y sindicato que no firma:** no se regulan en el modelo; el acompañamiento de Axia CYA asegura que la comisión sesione y que el sindicato firme. El sistema exige el F-1 o la firma del sindicato para aprobar el plan y, vencido PPC_COMISION_DIAS sin F-1, alerta a RH, a la coordinación y al equipo de acompañamiento de Axia. (Observación del Cerebro en el mapa, punto 17.)
+
+**Precisiones del Cerebro (06/12/2026)**
+- El tope de seis meses del art. 39-B se lee de PUESTO_DIRECCION_TECNICO, que ya existe en Axia RH; se elimina PPC3_PUESTO_TOPE_SEIS_MESES.
+- El fin del periodo de capacitación inicial se lee de PERIODO_FIN.

@@ -1,0 +1,441 @@
+# AXIA CYA — Planes y programas de capacitación, adiestramiento y productividad — Especificación para programación
+
+Versión 1.1 · 06/12/2026 · Fuente: «Modelo - Planes y programas» v3.1 (cerrado y aprobado por el usuario en revisión final el 06/12/2026) y «Corte - Planes y programas» de la misma fecha. Si este documento y el modelo difieren en el texto que se imprime, manda el modelo; si difieren en una regla del sistema, manda esta especificación y la diferencia se reporta al Cerebro.
+
+> **Cambio de la v1.1 (06/12/2026, decisión del usuario):** la Comisión que no sesiona y el sindicato que no firma no se regulan en el modelo; el sistema exige el F-1 o la firma y alerta al equipo de acompañamiento (§5.1, punto 5; §5.2; §13, punto 1).
+
+Marcas: ⚑ regla de sistema que esta especificación propone para completar el flujo y que no decidió el usuario; queda por confirmar en la revisión del programador o del Cerebro. «Ver §» remite a otra sección de este documento. «Modelo, I.n» remite al apartado del PPC-1 en el modelo.
+
+> **Nota de Cerebro (06/12/2026).** El Cerebro de Axia CYA la aplicó al integrar el corte de planes y programas del 06/12/2026. Donde esta nota y el texto difieran, manda la nota.
+> 1. **§2.1 y §8.3 (c) Tope de seis meses del art. 39-B.** El atributo ya existe en el diccionario único: PUESTO_DIRECCION_TECNICO (organigrama, Sí/No, lo captura consultoría). Axia RH ya lo usa para el tope de 180 días en el módulo 5. La validación (c) lo lee: con Sí, tope de seis meses; con No, el tope general de la tabla normativa. PPC3_PUESTO_TOPE_SEIS_MESES ya no hace falta y se elimina; tampoco hace falta encargo.
+> 2. **§2.1 Fin del periodo de capacitación inicial.** Axia RH usa PERIODO_FIN (contrato y módulo 4) para el último día del periodo; este módulo lo lee con ese nombre. La duración la sigue confirmando Axia RH (encargo).
+> 3. **§13, puntos 2 a 4.** Escritos en `axia-cya/encargos-para-axia-rh.md`, `encargos-para-axia-plataforma.md` y `encargos-para-axia-noms.md` (06/12/2026).
+> 4. **§13, punto 5.** Aplicado en la especificación de la Comisión con Nota de Cerebro (punto 13).
+> 5. **§13, punto 6.** Aplicado en la especificación de la DNC con Nota de Cerebro (punto 5).
+> 6. **§5.1, punto 5, y §5.2 (Comisión que no sesiona, sindicato que no firma).** Observación del Cerebro pendiente de decisión del usuario (mapa de Axia CYA, sección 4, punto 17). Mientras tanto rige el texto.
+> 7. **Reglas ⚑.** Pendientes de la decisión del usuario (mapa de Axia CYA, sección 4, punto 18).
+
+---
+
+## 0. Reglas generales
+
+1. **Alcance.** Este módulo arma, aprueba, modifica y da seguimiento al plan y programas (PPC-1 con sus anexos), genera el formato oficial DC-2, administra los programas de capacitación inicial por puesto (PPC-3 y su copia individual) y las modificaciones del plan (PPC-4). No imparte cursos, no registra asistencia ni evaluaciones, no emite DC-3 ni reporta al SIRCE: eso es de gestión de cursos y de constancias y SIRCE. Recibe las necesidades de la DNC y le devuelve su destino (§10.1).
+2. **Disponibilidad comercial.** Solo existe para empresas que contratan Axia CYA.
+3. **Datos compartidos.** Toda variable de empresa, organigrama o alta se lee con su nombre canónico del diccionario único (`base-comun/diccionario-variables.md`). Este módulo no la captura ni la edita. Los datos que faltan se piden por encargo (§13).
+4. **Plantillas.** Variables `{{VARIABLE}}`; condiciones `[SI condición] … [FIN SI]`. Las marcas y todo párrafo marcado «Nota de uso» o «Nota de sistema» nunca se imprimen. Una condición falsa elimina su texto y el espacio que deja. Los apartados de la Parte I se numeran de forma consecutiva según los condicionales activos.
+5. **Formato de salida.** Arial 12 en el cuerpo; títulos en negrita del mismo tamaño o uno mayor; papel carta. La Parte II y el Anexo A del PPC-1 en orientación horizontal; el resto vertical. PDF con la impresión del navegador, sin encabezado ni pie del navegador. Sin marca AEXIS ni AXIA. El DC-2 se llena sobre el formato oficial, sin rediseñarlo (§6).
+6. **Firma.** Rige la especificación transversal de firma electrónica (Axia Plataforma). Todos los documentos admiten firma autógrafa sobre el PDF; la electrónica solo si la empresa la tiene configurada. Firmantes por documento en §5.4, §6, §8.5 y §9.3.
+7. **Plazos.** Los días hábiles se calculan con el calendario global de días inhábiles (diccionario único, sección 5). Los plazos legales (primer plan, centro nuevo) se toman de la tabla normativa con vigencia; los internos, de la configuración.
+8. **Bitácora.** Toda creación, edición, cambio de estado, vínculo de necesidad, justificación, entrega a la Comisión, notificación, generación de PDF, carga de documento firmado y aprobación queda en bitácora con usuario, fecha y hora.
+9. **Folios.** Folio de documento de Axia Plataforma (DOC_FOLIO) con el tipo PPC y los subtipos PPC1, PPC3 y PPC4. El DC-2 no lleva folio propio: se liga al folio del PPC-1 ⚑. La copia individual del PPC-3 lleva el folio del PPC-3 y la persona ⚑.
+
+---
+
+## 1. Ciclo del plan
+
+### 1.1 Estados del PPC-1
+
+| Estado | Entra cuando | Sale cuando |
+|---|---|---|
+| Borrador | RH pulsa «Nuevo plan» | RH pulsa «Enviar a la Comisión», «Enviar al sindicato» o «Aprobar y notificar», según PPC_VIA_ACUERDO, con las validaciones bloqueantes cumplidas (§4.4) |
+| En revisión | Se entrega el proyecto a la Comisión o al sindicato | Se liga el F-1 (vía Comisión) o se carga el plan firmado por el sindicato (vía Sindicato) |
+| Aprobado | Se carga o firma el PPC-1 con las firmas de §5.4 | Llega PPC_FECHA_INICIO (pasa a Vigente) |
+| Vigente | PPC_FECHA_INICIO ≤ hoy ≤ PPC_FECHA_FIN | Pasa PPC_FECHA_FIN |
+| Concluido | Pasa PPC_FECHA_FIN | — |
+
+- Vía Empresa: de Borrador pasa directamente a Aprobado al firmarse; la notificación se envía en el mismo acto (§5.3).
+- Solo un PPC-1 Vigente por empresa. Puede existir un plan Aprobado que empiece cuando concluya el Vigente.
+- Un plan Aprobado o Vigente no se edita: todo cambio es un PPC-4 (§9). Un plan Concluido no admite PPC-4.
+- Un plan en Borrador o En revisión puede editarse; si se edita En revisión, se reinicia la revisión ⚑ (el proyecto entregado y el aprobado deben ser el mismo).
+
+### 1.2 Fechas
+
+| Variable | Regla |
+|---|---|
+| PPC_FECHA_INICIO | La captura RH. Si existe plan anterior, el sistema propone el día siguiente a su PPC_FECHA_FIN (validación 10) |
+| PPC_FECHA_FIN | PPC_FECHA_INICIO + PPC_VIGENCIA_MESES − 1 día |
+| PPC_ETAPA_INICIO_n, PPC_ETAPA_FIN_n | Por omisión, una etapa igual a la vigencia. RH puede dividirla; etapas contiguas, sin huecos ni traslapes |
+| PPC_FECHA_APROBACION | Fecha de firma del PPC-1 (la última firma requerida) |
+| PPC_FECHA_LIMITE_PRIMER | CENTRO_INICIO_OPERACIONES del primer centro + plazo de la tabla normativa (hoy 60 días hábiles). Alimenta FECHA_LIMITE_PLAN de la Comisión |
+
+Validaciones: PPC_FECHA_INICIO ≤ PPC_FECHA_FIN; PPC_FECHA_APROBACION ≤ PPC_FECHA_INICIO o, si el plan se aprueba con la vigencia ya iniciada, aviso no bloqueante ⚑.
+
+### 1.3 Alertas
+
+| Alerta | Disparo | Destinatarios | Se cierra con |
+|---|---|---|---|
+| Primer plan | Empresa con Axia CYA sin PPC-1 aprobado; muestra PPC_FECHA_LIMITE_PRIMER si se conoce | Usuarios de RH | PPC-1 aprobado |
+| Plan fuera de plazo | Pasa PPC_FECHA_LIMITE_PRIMER sin PPC-1 aprobado, o la empresa ya operaba sin plan al contratar; semanal | Usuarios de RH | PPC-1 aprobado |
+| Siguiente plan | PPC_FECHA_FIN − PPC_ALERTA_DIAS días naturales sin plan sucesor Aprobado; semanal | Usuarios de RH | Plan sucesor Aprobado |
+| Sin plan vigente | Pasa PPC_FECHA_FIN sin plan sucesor; semanal | Usuarios de RH; coordinación de la Comisión ⚑ | Plan sucesor Aprobado |
+| DNC del periodo | Al crear el borrador del siguiente plan sin DNC aprobada del periodo | Usuarios de RH | DNC aprobada o plan aprobado con la constancia de I.5 |
+| Centro nuevo | Alta de un centro con CENTRO_INICIO_OPERACIONES; plazo de la tabla normativa | Usuarios de RH | PPC-4 aprobado que incluya el centro |
+| Necesidades sin destino | Necesidad A o B de la DNC base sin curso ni justificación al intentar enviar el plan | RH (en pantalla) | Vínculo o justificación |
+| Revisión de la Comisión | PPC_COMISION_FECHA_ENTREGA + PPC_COMISION_DIAS días hábiles sin F-1 ligado ⚑ | RH, coordinación y equipo de acompañamiento de Axia ⚑ | F-1 ligado (§5.1) |
+
+---
+
+## 2. Datos de entrada
+
+### 2.1 Leídos de Axia RH (no se capturan aquí)
+
+| Variable | Nivel | Uso |
+|---|---|---|
+| PATRON_RAZON_SOCIAL, PATRON_RFC, PATRON_DOMICILIO, PATRON_ACTIVIDAD | Empresa | Carátula; DC-2 |
+| REP_NOMBRE, REP_CARACTER | Empresa | Firmas del PPC-1 y del DC-2 |
+| SINDICATO, SINDICATO_NOMBRE | Empresa | PPC_VIA_ACUERDO |
+| MOD_PRUEBA | Empresa | I.11; Anexo B; PPC-3 |
+| PLANTILLA_NUM | Calculada | Recomendación de la Comisión |
+| CENTRO_NOMBRE, CENTRO_REGISTRO_PATRONAL, CENTRO_MUNICIPIO_ESTADO | Catálogo de centros | Carátula; DC-2; lugar de firma |
+| CENTRO_INICIO_OPERACIONES | Catálogo de centros | Plazo del primer plan y del centro nuevo (**encargo**) |
+| Domicilio del centro por campos; teléfono y correo de la empresa; CURP del titular si es persona física | Catálogo de centros y empresa | DC-2 (**encargo**) |
+| PUESTO, AREA | Organigrama | Destinatarios; Anexo A; PPC-3 |
+| PERFIL_CAPACITACION, PERFIL_FUNCIONES, PERFIL_CONEXAS, ACTIVIDADES_PRINCIPALES, PERFIL_VERSION | Organigrama | Fuentes de los temas del PPC-3 (§8.1) |
+| PERFIL_INDICADORES | Organigrama | Propuesta de la acción de productividad, fila 2 |
+| Atributo del puesto para el tope de seis meses del art. 39-B | Organigrama | Validación (c) del PPC-3 (**encargo**; mientras no exista, ver §8.3) |
+| TRAB_NOMBRE, FECHA_INICIO, PRUEBA_OPCION, TRAB_SEXO, CT_DOMICILIO, relación vigente | Alta | Personas consideradas; copia individual del PPC-3 |
+| Duración y fecha de fin del periodo de capacitación inicial (PERIODO_FIN o nombre canónico) | Alta | Validación (d) del PPC-3 en la copia individual (**encargo**) |
+
+### 2.2 Leídos de otras líneas y módulos
+
+| Fuente | Dato | Uso | Sin la fuente |
+|---|---|---|---|
+| DNC (este proyecto) | Necesidades aprobadas: número, tipo, texto, orígenes, alcance, prioridad, personas, plazo sugerido, brechas; folio y fecha de la DNC-1; registros DNC-5 | Bandeja de necesidades (§4.2); I.5; II.B | I.5 con el párrafo «en elaboración»; sin bandeja |
+| Comisión (este proyecto) | Estado; integrantes vigentes (coordinación y secretaría); F-1 ligado y su resultado; CMPCA_SESIONES_PERIODICIDAD; CMPCA_MOD_PRODUCTIVIDAD | PPC_VIA_ACUERDO; firmas; I.12 | Vía Sindicato o Empresa |
+| Axia NOMs | Matriz de capacitación por puesto o centro, con periodicidad y, si la hay, norma o estándar de competencia | Cursos sugeridos «obligatorio por NOM» (§4.2); validación 11 | Captura de RH |
+| Gestión de cursos (futuro) | Catálogo de cursos y agentes (con registro STPS); cursos cerrados con lista de asistencia por puesto | Selección de cursos y agentes al armar el plan; «R» del Anexo A | Captura libre del curso en el plan; el Anexo A solo con «P» ⚑ |
+| Axia Plataforma | DOC_FOLIO; firma electrónica; notificaciones y registro de lectura; funciones y permisos | §0.9; §5.3; §11 | — |
+
+### 2.3 Configuración propia de Axia CYA (por empresa)
+
+| Variable | Tipo | Por omisión | Validación | Activa |
+|---|---|---|---|---|
+| PPC_VIGENCIA_MESES | Entero | 12 | 1 al tope de la tabla normativa (hoy 24) | PPC_FECHA_FIN |
+| PPC_CRITERIOS_SELECCION | Lista ordenada | (2) prioridad A; (3) nuevo ingreso o cambio de puesto; (4) menor antigüedad en el puesto | Criterio 1 fijo y no editable; opciones adicionales: mayor antigüedad en el puesto; resultado más bajo en la evaluación del tema | I.6 |
+| PPC_PREFERENCIA_INTERNOS | Sí/No | No | — | I.7 |
+| PPC_AVISO_DIAS | Entero (días hábiles) | 5 | ≥ 1 | I.9; avisos de curso (gestión de cursos) |
+| PPC_ALERTA_DIAS | Entero (días naturales) | 60 | ≥ 1 | Alerta del siguiente plan |
+| PPC_DC2_VARIACION_PCT | Porcentaje | 20 | 1 a 100 | DC-2 actualizado |
+| PPC3_MARGEN_EVALUACION_DIAS | Entero (días hábiles) | 5 | ≥ 0 | Validación (d) del PPC-3 |
+| PPC_APOYO_ESTUDIOS, PPC_APOYO_ESTUDIOS_TERMINOS | Sí/No · texto | No | Texto obligatorio con Sí | I.13 |
+| PPC_COMISION_DIAS | Entero (días hábiles) | 10 ⚑ | ≥ 1 | Alerta de revisión de la Comisión (§5.1) |
+| CMPCA_PLANTILLA_RECOMENDADA | Entero | 10 | ≥ 1 | Recomendación de integrar la Comisión (§5) |
+
+Cambiar un parámetro no afecta los planes ya aprobados; aplica al siguiente plan o a la siguiente modificación.
+
+---
+
+## 3. Entidades
+
+| Entidad | Campos principales | Relación |
+|---|---|---|
+| Plan (PPC-1) | Folio; estado; fechas de §1.2; PPC_VIA_ACUERDO; PPC_ACUERDO; F-1 ligado; firmantes; PPC_OBJETIVO_GENERAL; PPC_OBJ_* (5); PPC_CENTRO_PRINCIPAL; centros; DNC base (folio); plan anterior; PPC_PROD_ACUERDOS; versión de la configuración aplicada; PDF firmado | Uno vigente por empresa |
+| Etapa | Plan; número; inicio; fin | N por plan |
+| Curso del plan | Plan; clave; nombre; objetivo; contenido; puestos destinatarios; centros; personas (calculado); necesidades vinculadas; modalidad; horas; sesiones; etapa; fechas (exacta o mes); horario; jornada (PPC_CURSO_JORNADA); agente; tipo de agente; evaluación; criterio de aprobación; NOM (si aplica); norma o estándar de competencia o «No aplica»; presupuesto (interno); origen del curso (DNC · NOM · Capacitación inicial · Propuesta · RH); referencia al catálogo de gestión de cursos (si existe) | N por plan |
+| Vínculo necesidad–curso | Necesidad de la DNC; curso; fecha; usuario | N:N |
+| Justificación de necesidad no programada | Necesidad; motivo (opciones de la especificación de la DNC, §7.4); texto; fecha; usuario | 1 por necesidad A o B sin curso |
+| Acción de productividad | Plan; materia (Cambios · Medidas · Vigilancia · Objeciones); acción; responsable; fecha o periodicidad | Al menos 1 en Cambios o Medidas |
+| Celda del calendario | Plan; curso; puesto; semana; estado (P · R) | Calculada (§7) |
+| Programa de capacitación inicial (PPC-3) | Folio; puesto; versión; estado (Borrador · Vigente · Sustituido); objetivo; semanas; responsable; temas; evaluación intermedia y final; criterio; fecha de aprobación; aprobó | Uno Vigente por puesto |
+| Tema del PPC-3 | Programa; número; tema; objetivo; horas; semanas; modalidad; imparte; fuente (tipo y elemento de origen; versión de la fuente) | N por programa |
+| Copia individual del PPC-3 | Programa (versión); persona; fecha de alta; fecha de entrega; acuse (firmado · pendiente) | 1 por persona con PRUEBA_OPCION = Capacitación inicial |
+| Modificación (PPC-4) | Folio; plan; número consecutivo; fecha; tipo (Sustantiva · Operativa); cambios (elemento, antes, después, motivo, origen); vía y resultado; F-1 ligado; firmas; genera DC-2 (Sí/No) | N por plan |
+| Notificación del plan (vía Empresa) | Plan o PPC-4; persona; fecha de notificación; fecha de lectura | 1 por persona y documento |
+| Autodiagnóstico | Plan; inciso (a a j); resultado; motivo; documento; fecha de cálculo | Calculado al consultar (§10.6) |
+
+---
+
+## 4. Armado del plan
+
+### 4.1 Nuevo plan
+
+Al pulsar «Nuevo plan», el sistema crea el borrador con:
+
+1. **Centros:** todos los centros activos de la empresa; RH puede quitar alguno con motivo ⚑ (un centro sin plan queda en alerta, porque el plan debe regir en todos).
+2. **Fechas:** §1.2.
+3. **DNC base:** la última DNC aprobada. Si no hay, o la última es de un periodo anterior al del plan, aviso y alerta «DNC del periodo» (§1.3); el plan puede seguir (decisión del usuario, corte, decisión 9).
+4. **Plan anterior:** el último PPC-1 aprobado, si existe (carátula).
+5. **Bandeja de necesidades** (§4.2), **cursos sugeridos** (§4.2), **objetivos sugeridos** (§4.3) y **acciones de productividad sugeridas** (§4.3).
+6. **Programas de capacitación inicial vigentes** (Anexo B), si MOD_PRUEBA = Sí.
+
+### 4.2 Bandeja de necesidades y cursos sugeridos
+
+- **Bandeja:** lista las necesidades aprobadas de la DNC base y los registros DNC-5 posteriores no programados en el plan anterior, con número, tipo, texto, alcance, prioridad, personas y plazo sugerido. Las necesidades Pendientes del plan anterior aparecen con la marca «Pendiente del plan anterior».
+- **Acciones sobre cada necesidad:** vincular a un curso existente del plan; crear un curso a partir de ella (precarga nombre, objetivo, puestos y origen); o justificar (motivo obligatorio para A y B). Las C pueden quedar sin curso ni justificación ⚑; quedan como Pendientes en la DNC.
+- **Cursos sugeridos por NOM:** por cada capacitación de la matriz de Axia NOMs que aplica a un puesto o centro del plan, el sistema propone un curso con origen «NOM», PPC_CURSO_NOM con la norma y PPC_CURSO_NORMA si la matriz trae estándar. Si la periodicidad de la matriz es menor que la vigencia, propone tantas fechas como repeticiones caben ⚑. RH no puede eliminar un curso sugerido por NOM sin justificación ⚑.
+- **Cursos sugeridos por capacitación inicial:** no. Los PPC-3 se listan en el Anexo B; sus temas no se duplican como cursos del plan ⚑.
+- **Personas del curso (PPC_CURSO_PERSONAS):** número de personas activas, a la fecha del cálculo, que ocupan los puestos destinatarios en los centros del curso. Si el curso atiende solo necesidades individuales, el número exacto de personas de esas necesidades ⚑. Se recalcula hasta la aprobación y se congela al aprobar.
+- **Prioridad A en la etapa 1:** si una necesidad A se vincula a un curso de etapa posterior a la 1, el sistema pide registrar el plazo propio o una justificación (validación 2).
+
+### 4.3 Propuestas del sistema
+
+- **Objetivos (I.2):** el sistema cuenta los cursos por origen y propone el orden: NOM → «Prevenir riesgos de trabajo»; funciones, sistemas, requisitos y cambios → «Actualizar»; productividad → «Incrementar la productividad»; desarrollo → «Preparar para vacantes»; apoyo para estudios → «Mejorar el nivel educativo». A igual número, el orden de la lista del formato ⚑. RH confirma.
+- **Acciones de productividad (I.12):** las de la nota de sistema del modelo. RH las edita. Con PPC_PROD_ACUERDOS = Sí, se agregan las filas de vigilancia y objeciones con responsable la Comisión (o RH sin Comisión).
+- **Normas de competencia:** si la matriz de Axia NOMs o el mapa del puesto de la DNC trae un estándar asociado al tema del curso, el sistema precarga PPC_CURSO_NORMA.
+
+### 4.4 Validaciones
+
+Las once del modelo (sección 0). Las bloqueantes (1 a 5, 8 y 9) impiden enviar o aprobar el plan; las demás muestran aviso y piden confirmar. Además:
+
+- PPC_CENTRO_PRINCIPAL obligatorio; por omisión, el centro con más personas activas ⚑.
+- Todo curso con PPC_CURSO_TIPO_AGENTE = Externo registrado y agente del catálogo sin registro STPS capturado: aviso (validación 6).
+- Curso con fecha fuera de su etapa: bloqueante ⚑.
+
+---
+
+## 5. Vía del acuerdo y aprobación
+
+PPC_VIA_ACUERDO se calcula al enviar el plan y al iniciar un PPC-4 sustantivo: Comisión (estado Instalada o En renovación) · Sindicato (sin Comisión y SINDICATO = Sí) · Empresa (sin Comisión ni sindicato). Si PLANTILLA_NUM > CMPCA_PLANTILLA_RECOMENDADA y no hay Comisión, al pulsar «Nuevo plan» se muestra la recomendación del modelo, sin bloqueo.
+
+### 5.1 Vía Comisión
+
+1. RH pulsa «Enviar a la Comisión»: PPC_COMISION_FECHA_ENTREGA; estado En revisión; la coordinación y la secretaría reciben el proyecto en solo lectura; los demás integrantes vigentes también ⚑.
+2. El sistema propone en la siguiente sesión ordinaria el punto «Aprobación del plan y programas {{PPC_PERIODO}}»; si no hay sesión dentro de PPC_COMISION_DIAS días hábiles, propone una extraordinaria ⚑ (mismo criterio que la DNC-4).
+3. RH liga el F-1 y captura PPC_ACUERDO: **Sí** si el acta registra el acuerdo de aprobar el plan; **No** si el asunto quedó en el apartado V del F-1 (sin acuerdo). Con No, el sistema exige que el F-1 tenga POSICION_EMPRESA y POSICION_TRABAJADORES capturadas.
+4. Cambios acordados en la sesión: RH los aplica al borrador antes de generar el PDF final; la bitácora los liga al F-1.
+5. **Comisión que no sesiona o sin quórum:** decisión del usuario (06/12/2026): el supuesto no se regula en el modelo, porque el acompañamiento de Axia CYA asegura que la Comisión sesione. Regla del sistema: el plan por vía Comisión no se aprueba sin F-1 ligado con PPC_ACUERDO capturado. Vencido PPC_COMISION_DIAS sin F-1, la alerta de §1.3 se dirige a RH, a la coordinación y al equipo de acompañamiento de Axia ⚑, para convocar y celebrar la sesión.
+
+### 5.2 Vía Sindicato
+
+RH pulsa «Enviar al sindicato»: genera el PDF del proyecto; estado En revisión. RH captura PPC_SINDICATO_FIRMANTE y PPC_SINDICATO_CARGO y carga el PPC-1 firmado por la Empresa y por el sindicato. Sin firma del sindicato, el plan no pasa a Aprobado. Decisión del usuario (06/12/2026): la falta de firma del sindicato no se regula en el modelo; el acompañamiento de Axia CYA la previene.
+
+### 5.3 Vía Empresa
+
+RH pulsa «Aprobar y notificar»: la Empresa firma; el sistema notifica el PPC-1 a cada persona activa de los centros del plan en su usuario y por correo (TRAB_EMAIL), con registro de notificación y lectura; PPC_NOTIFICACION_FECHA = fecha del envío; PPC_NOTIFICADAS = número de notificaciones. La constancia de difusión se imprime con PPC_LEIDAS y PPC_CORTE_LECTURA a la fecha en que RH la genera; puede regenerarse ⚑. Las altas posteriores reciben el plan vigente al darse de alta ⚑.
+
+### 5.4 Firmas del PPC-1
+
+| Vía | Firmantes |
+|---|---|
+| Comisión, con acuerdo | REP_NOMBRE (Empresa); coordinación (INTEGRANTE_EMPRESA_CMPCA_1) y secretaría (INTEGRANTE_TRAB_CMPCA_1) vigentes a la fecha del F-1 |
+| Comisión, sin acuerdo | REP_NOMBRE |
+| Sindicato | REP_NOMBRE y PPC_SINDICATO_FIRMANTE |
+| Empresa | REP_NOMBRE |
+
+Si la empresa tiene varios representantes, RH elige uno. Si la coordinación o la secretaría cambian entre el F-1 y la firma, firman las vigentes a la fecha del F-1 ⚑ (son quienes participaron en el acuerdo).
+
+### 5.5 Efectos de la aprobación
+
+- Estado Aprobado (o Vigente si PPC_FECHA_INICIO ya pasó).
+- Se congela el contenido del plan y PPC_CURSO_PERSONAS.
+- Se genera el DC-2 (§6).
+- La DNC recibe, por cada necesidad vinculada, DNC_NECESIDAD_ESTADO = Programada y DNC_PLAN_DESTINO = PPC_FOLIO + PPC_CURSO_CLAVE; por cada justificada, Justificada con su motivo (§10.1).
+- DNC_FECHA_SIGUIENTE se recalcula con el PPC_FECHA_INICIO del plan sucesor cuando exista (especificación de la DNC, §1.2).
+- Las variables de la Comisión (PLAN_VIGENTE, VIGENCIA_PLAN, INICIO_PLAN, FIN_PLAN, ETAPA_ACTUAL, TOTAL_ETAPAS) se actualizan (§10.2).
+- Gestión de cursos recibe los cursos del plan para programarlos y avisarlos (§10.4).
+
+---
+
+## 6. DC-2
+
+- **Disparador:** aprobación del PPC-1; y PPC-4 que cambie la vigencia, las etapas, los centros o el número de personas en más de PPC_DC2_VARIACION_PCT % respecto del último DC-2 (DC-2 actualizado, con la fecha del PPC-4).
+- **Llenado:** campo por campo según el modelo, sección 2 (anverso y reverso). Fecha de publicación del formato en el DOF: 14/06/2013, de la tabla normativa. Si los centros adicionales no caben en un reverso, se imprimen los reversos necesarios.
+- **Datos faltantes:** si falta un dato obligatorio del formato (domicilio por campos, teléfono), el sistema genera el DC-2 con el campo en blanco y aviso a RH ⚑ (no bloquea la aprobación del plan).
+- **Firma:** REP_NOMBRE, autógrafa o electrónica. Se conserva ligado al PPC-1; no se presenta a la autoridad salvo requerimiento.
+
+---
+
+## 7. Calendario (Anexo A) y seguimiento
+
+- **Construcción:** columnas por semana de la vigencia (semanas de lunes a domingo; la semana 1 es la que contiene PPC_FECHA_INICIO ⚑); una marca por curso en la semana de su fecha; si el curso tiene solo mes, la marca va en la primera semana del mes y la celda muestra «mes» ⚑. Filas: puestos activos de los centros del plan, agrupados por área.
+- **Estados de celda:** «P» al aprobarse; «R» cuando gestión de cursos cierra el curso con lista de asistencia en la que aparece al menos una persona del puesto ⚑. Un curso reprogramado por PPC-4 operativo mueve su «P».
+- **Calendario de avance:** botón de RH; mismo formato con «P» y «R» a la fecha de corte (PPC_FECHA_CORTE_CALENDARIO). Lo usan las sesiones de la Comisión, el F-5 (apartado 3) y el expediente único.
+- **Tablero de RH:** cursos programados, realizados y vencidos sin realizar por etapa; necesidades A y B pendientes (de la DNC); PPC-3 por vencer de revisión (fuente cambiada).
+
+---
+
+## 8. PPC-3 · Programa de capacitación inicial del puesto
+
+### 8.1 Construcción
+
+- Solo con MOD_PRUEBA = Sí. RH pulsa «Programa de capacitación inicial» en un puesto.
+- **Temas propuestos**, del primer origen con datos: (1) PERFIL_CAPACITACION (si es lista, un tema por elemento; si es texto, se muestra como referencia y RH lo desglosa); (2) PERFIL_FUNCIONES y PERFIL_CONEXAS; (3) ACTIVIDADES_PRINCIPALES; (4) captura de RH o de la jefatura del puesto (PERSONA_JEFATURA puede capturar si RH se lo pide ⚑). Sin perfil ni lista, el programa se arma con captura libre; nunca se bloquea.
+- **Temas obligatorios sugeridos** ⚑: los temas de la matriz de Axia NOMs para el puesto que deban darse al ingreso (si la matriz lo indica).
+- Cada tema guarda su fuente y la versión de la fuente (PERFIL_VERSION).
+
+### 8.2 Estados y versiones
+
+| Estado | Entra cuando | Sale cuando |
+|---|---|---|
+| Borrador | RH crea el programa o una nueva versión | RH lo aprueba (firma de un usuario de RH ⚑) |
+| Vigente | Aprobación | Se aprueba otra versión del mismo puesto |
+| Sustituido | Se aprueba otra versión | — |
+
+- Al aprobarse un PPC-3 (nuevo o versión), el sistema crea un PPC-4 con origen «Capacitación inicial» sobre el plan vigente, que se aprueba en automático por la Empresa y se informa: con Comisión, punto propuesto en la siguiente sesión ordinaria; sin Comisión, notificación como el plan (vía Empresa) o entrega al sindicato ⚑.
+- Si cambia la versión de la fuente de un tema (perfil), aviso a RH «Revisar el programa de capacitación inicial del puesto»; no cambia el programa.
+
+### 8.3 Validaciones
+
+- (a) Al menos un tema con horas — bloqueante.
+- (b) Criterio de aprobación — bloqueante.
+- (c) PPC3_SEMANAS ≤ tope del art. 39-B de la tabla normativa — bloqueante. Tope de seis meses solo si el atributo del puesto lo indica; mientras Axia RH no entregue ese atributo, RH marca en el PPC-3 «Puesto de dirección, gerencial o de labores profesionales especializadas» con confirmación, y el dato se ofrece a Axia RH ⚑.
+- (d) En el programa del puesto: PPC3_EVAL_FINAL_SEMANA ≤ PPC3_SEMANAS − semanas equivalentes a PPC3_MARGEN_EVALUACION_DIAS ⚑ (aviso). En la copia individual: fecha de la evaluación final (FECHA_INICIO + semanas) ≤ fin del periodo − PPC3_MARGEN_EVALUACION_DIAS días hábiles (aviso a RH).
+- Semanas de los temas dentro de 1..PPC3_SEMANAS — bloqueante.
+
+### 8.4 Copia individual y entrega
+
+- **Disparador:** alta con PRUEBA_OPCION = Capacitación inicial (evento de Axia RH).
+- **Contenido:** el PPC-3 Vigente del PUESTO a la fecha de alta, con la sección 6 (Recepción) llena con TRAB_NOMBRE y FECHA_INICIO.
+- **Entrega y acuse:** los hace Axia RH en su flujo de firma del alta; PPC3_FECHA_RECEPCION regresa a este módulo.
+- **Sin PPC-3 Vigente:** aviso no bloqueante en Axia RH (decisión del usuario; encargo) y alerta a RH de Axia CYA «Puesto sin programa de capacitación inicial con alta en capacitación inicial» ⚑.
+- **Versión:** la copia conserva la versión entregada; un cambio posterior del PPC-3 no la modifica.
+
+### 8.5 Firmas
+
+Programa del puesto: usuario de RH que aprueba. Copia individual: la Persona Trabajadora (acuse), en el flujo de Axia RH.
+
+---
+
+## 9. PPC-4 · Modificación del plan
+
+### 9.1 Disparadores
+
+Manual (RH pulsa «Modificar plan») o automático: PPC-3 aprobado; alta de centro (borrador con el centro agregado); necesidades nuevas de la DNC-5 que RH decide programar (desde la bandeja); acuerdo de productividad registrado (PPC_PROD_ACUERDOS pasa a Sí).
+
+### 9.2 Clasificación
+
+El sistema clasifica como **Sustantiva** si el cambio agrega o suprime cursos, cambia puestos destinatarios, vigencia, etapas, centros o acciones de productividad; si no, **Operativa** (fecha, horario, agente equivalente, grupos). RH no puede bajar una sustantiva a operativa ⚑.
+
+### 9.3 Flujo y firmas
+
+| Tipo | Flujo | Firmas |
+|---|---|---|
+| Sustantiva | Misma vía que el plan (§5.1 a §5.3), con PPC4_F1_FOLIO o PPC4_NOTIFICACION_FECHA | Las del PPC-1 según la vía |
+| Operativa | La aprueba RH; con Comisión, el sistema propone el punto «Modificaciones operativas al plan» en la siguiente sesión ordinaria | Usuario de RH |
+| Origen Capacitación inicial | §8.2 | Usuario de RH |
+
+### 9.4 Efectos
+
+Actualiza el plan vigente (los cursos y el calendario reflejan la última modificación aprobada; el PPC-1 original no se reimprime). Genera DC-2 actualizado según §6. Actualiza vínculos con la DNC.
+
+---
+
+## 10. Interfaces
+
+### 10.1 Con la DNC
+
+Lee: necesidades aprobadas y DNC-5 (§4.2), folio y fecha de la DNC-1. Entrega: DNC_NECESIDAD_ESTADO (Programada · Justificada) y DNC_PLAN_DESTINO; la justificación con su motivo; PPC_FECHA_INICIO del plan sucesor para DNC_FECHA_SIGUIENTE; los PPC-3 Vigentes por puesto para la DNC-1, apartado VII.D. Con la DNC anual (decisión del usuario), la DNC del periodo debe cerrarse antes de PPC_FECHA_INICIO del plan siguiente.
+
+### 10.2 Con la Comisión
+
+Lee: estado e integrantes; F-1 ligados. Entrega: el proyecto del plan y los PPC-4 en solo lectura; los puntos propuestos del orden del día («Aprobación del plan y programas», «Modificaciones operativas al plan», «Programas de capacitación inicial aprobados»); las variables calculadas:
+
+| Variable de la Comisión | Valor |
+|---|---|
+| PLAN_VIGENTE | Sí si hay PPC-1 Vigente |
+| VIGENCIA_PLAN | «del PPC_FECHA_INICIO al PPC_FECHA_FIN» |
+| FECHA_LIMITE_PLAN | PPC_FECHA_LIMITE_PRIMER |
+| INICIO_PLAN, FIN_PLAN | PPC_FECHA_INICIO, PPC_FECHA_FIN |
+| ETAPA_ACTUAL | Número de la etapa que contiene la fecha del documento |
+| TOTAL_ETAPAS | PPC_TOTAL_ETAPAS |
+
+### 10.3 Con Axia RH
+
+Lee las variables de §2.1. Entrega: el PPC-3 Vigente por puesto (folio, versión, PDF) para la copia individual; recibe PPC3_FECHA_RECEPCION. Ofrece el atributo de tope de seis meses capturado en §8.3 como sugerencia ⚑.
+
+### 10.4 Con gestión de cursos (futuro)
+
+Entrega por curso aprobado: clave, plan, nombre, objetivo, contenido, puestos y centros, personas, modalidad, horas, sesiones, etapa, fechas, horario, jornada, agente y tipo, evaluación y criterio, NOM y norma. Gestión de cursos genera los avisos a las personas de los puestos destinatarios (PPC_AVISO_DIAS antes), aplica el procedimiento de selección (I.6) para formar grupos y devuelve el cierre con lista de asistencia (para la «R» del Anexo A) y el número de personas capacitadas. Mientras el módulo no exista, el plan captura los cursos en forma libre y el Anexo A queda solo con «P».
+
+### 10.5 Con Axia NOMs
+
+Lee la matriz (§4.2). No entrega datos.
+
+### 10.6 Con el expediente único de inspección
+
+Entrega PPC_AUTODIAGNOSTICO calculado al momento con las reglas del modelo (sección 0), el PPC-1 vigente con sus PPC-4, el DC-2 vigente, el calendario de avance y, por puesto, el PPC-3 vigente. El diseño del expediente se especifica con el último módulo.
+
+---
+
+## 11. Accesos, datos personales y archivo
+
+### 11.1 Accesos
+
+| Dato | RH | Jefatura | Personas trabajadoras | Integrantes de la Comisión |
+|---|---|---|---|---|
+| PPC-1 vigente, PPC-4 aprobados, calendario | Sí | Sí, solo lectura ⚑ | Sí, solo lectura, en su usuario ⚑ | Sí, solo lectura |
+| Proyecto del plan en revisión | Sí | No | No | Sí (vía Comisión) |
+| Presupuesto | Sí | No | No | No |
+| PPC-3 del puesto | Sí | El de los puestos a su cargo ⚑ | No (recibe su copia individual) | Sí, solo lectura |
+| Copia individual del PPC-3 con acuse | Sí | La de su equipo ⚑ | La suya | No |
+| DC-2 | Sí | No | No | Sí, solo lectura ⚑ |
+
+Motivo de que las personas trabajadoras vean el plan: no contiene nombres y, en una inspección, el inspector les pregunta qué cursos recibieron y de qué temas (referencia, sección 3).
+
+### 11.2 Datos personales
+
+El PPC-1, el DC-2, el calendario y el PPC-4 no llevan nombres de personas. La copia individual del PPC-3 lleva TRAB_NOMBRE y se trata conforme al aviso de privacidad para personas trabajadoras. El presupuesto es información interna.
+
+### 11.3 Archivo
+
+Se conservan, sin borrado automático, todos los planes, modificaciones, DC-2, PPC-3 (todas las versiones) y copias individuales, a disposición de la STPS (art. 153-F Bis LFT), conforme a la tabla transversal de conservación ⚑. Botón «Expediente del plan» (además del expediente único): índice en PDF con el PPC-1 vigente, sus PPC-4, el DC-2 vigente, el calendario de avance, el F-1 ligado o la constancia de difusión, y el autodiagnóstico del rubro 8.
+
+---
+
+## 12. Casos de prueba
+
+| # | Caso | Resultado esperado |
+|---|---|---|
+| 1 | Empresa contrata Axia CYA, opera desde hace años y no tiene plan | Alertas «Primer plan» y «Plan fuera de plazo» |
+| 2 | Centro con CENTRO_INICIO_OPERACIONES hace 20 días hábiles, sin plan | Alerta «Primer plan» con fecha límite a 40 días hábiles |
+| 3 | Nuevo plan con PPC_VIGENCIA_MESES = 12 e inicio 01/01 | Fin 31/12; una etapa del 01/01 al 31/12 |
+| 4 | RH captura vigencia de 30 meses | Bloqueo (validación 5) |
+| 5 | Puesto activo sin ningún curso | Bloqueo al enviar (validación 1) |
+| 6 | Necesidad A en curso de la etapa 2 sin plazo propio ni justificación | Bloqueo (validación 2) |
+| 7 | Necesidad B sin curso ni justificación | Bloqueo (validación 3) |
+| 8 | Necesidad C sin curso | Permitido; queda Pendiente en la DNC |
+| 9 | Curso sin criterio de aprobación | Bloqueo (validación 4) |
+| 10 | Dos objetivos con el mismo orden | Bloqueo (validación 8) |
+| 11 | I.12 sin acción en Cambios ni Medidas | Bloqueo (validación 9) |
+| 12 | Plan sucesor que inicia 15 días después del fin del anterior | Aviso de hueco (validación 10); permite aprobar |
+| 13 | Curso de la matriz de NOM con estándar y PPC_CURSO_NORMA = «No aplica» | Aviso (validación 11) |
+| 14 | Ningún curso con norma | I.4 imprime el párrafo «La Empresa no identificó…» |
+| 15 | Curso con agente «Proveedor de bienes o servicios» | I.7 imprime el párrafo de proveedores |
+| 16 | Comisión instalada; F-1 con acuerdo | PPC_ACUERDO = Sí; firman Empresa, coordinación y secretaría; I.1 variante con acuerdo |
+| 17 | Comisión instalada; F-1 con el asunto sin acuerdo | PPC_ACUERDO = No; firma solo la Empresa; I.1 variante sin acuerdo |
+| 18 | Sin Comisión, con sindicato | Vía Sindicato; firma del sindicato obligatoria |
+| 19 | Sin Comisión ni sindicato, 30 personas | Recomendación de integrar la Comisión; vía Empresa; notificación a cada persona; constancia de difusión |
+| 20 | Sin Comisión ni sindicato, 8 personas | Sin recomendación; vía Empresa |
+| 21 | Plan aprobado | DC-2 generado con fecha 14/06/2013 en el recuadro; necesidades vinculadas pasan a Programada en la DNC |
+| 22 | Empresa con 5 centros | DC-2: anverso con el centro principal, reverso con 4 centros |
+| 23 | PPC-4 que agrega un curso | Sustantiva; misma vía que el plan |
+| 24 | PPC-4 que cambia solo la fecha de un curso | Operativa; aprueba RH; punto propuesto en la siguiente sesión |
+| 25 | PPC-4 que agrega un centro y sube personas 25 % | DC-2 actualizado |
+| 26 | Puesto sin perfil ni lista; RH crea PPC-3 | Captura libre de temas; se aprueba |
+| 27 | PPC-3 de 14 semanas en puesto operativo | Bloqueo (validación c) |
+| 28 | PPC-3 con evaluación final en la última semana | Aviso (validación d) |
+| 29 | Se aprueba la versión 2 de un PPC-3 | La versión 1 pasa a Sustituido; PPC-4 automático con origen Capacitación inicial; las copias ya entregadas conservan la versión 1 |
+| 30 | Alta con capacitación inicial en un puesto sin PPC-3 vigente | Aviso en Axia RH; alerta en Axia CYA |
+| 31 | Gestión de cursos cierra un curso con asistentes de 2 de 3 puestos destinatarios | Anexo A: «R» en esos 2 puestos; «P» en el tercero |
+| 32 | Autodiagnóstico con plan vigente completo, sin cursos de proveedores | Incisos a) a i) «Cuenta»; j) «No aplica» |
+| 33 | Cualquier impreso del módulo | Sin nombres de personas (salvo la copia individual del PPC-3); sin marcas; Arial 12; sin AEXIS ni AXIA |
+
+---
+
+## 13. Pendientes que afectan la programación
+
+1. **Comisión que no sesiona y sindicato que no firma:** resuelto por el usuario el 06/12/2026; no se regulan en el modelo (§5.1, punto 5, y §5.2). Al equipo de acompañamiento de Axia le llega la alerta de revisión de la Comisión (Axia Plataforma: destinatario interno ⚑).
+2. **Encargos a Axia RH:** CENTRO_INICIO_OPERACIONES; domicilio del centro por campos; teléfono y correo de la empresa; CURP del titular si es persona física; nombre canónico de la duración y fecha de fin del periodo de capacitación inicial; atributo del puesto para el tope de seis meses del art. 39-B; lectura del PPC-3 vigente y generación de la copia individual con acuse; aviso no bloqueante del alta sin PPC-3.
+3. **Encargos a Axia Plataforma:** prefijo PPC_ en el diccionario y equivalencias con las variables PLAN_ de la Comisión; tipos PPC1, PPC3 y PPC4 en DOC_FOLIO; notificación con registro de lectura del plan y de los PPC-4 (vía Empresa) y de los avisos de curso; función de solo lectura del plan para todas las personas trabajadoras; fecha del DC-2 en la tabla normativa; plazos del primer plan y del centro nuevo, y tope de vigencia, en la tabla normativa.
+4. **Encargo a Axia NOMs:** en la matriz, periodicidad, si la capacitación se da al ingreso y, si existe, la norma o estándar de competencia.
+5. **Comisión (especificación):** puntos del orden del día «Aprobación del plan y programas», «Modificaciones operativas al plan» y «Programas de capacitación inicial aprobados»; captura de PPC_ACUERDO desde el F-1; integración voluntaria recomendada con más de CMPCA_PLANTILLA_RECOMENDADA personas.
+6. **DNC:** DNC_PERIODICIDAD_MESES = 12 por omisión (decisión del usuario: DNC anual).
+7. **Gestión de cursos (módulo futuro):** catálogo de cursos y agentes con registro STPS; avisos con registro de lectura; grupos según I.6; cierre con lista de asistencia; convenio para capacitación fuera de la jornada; validación contra la jornada de cada persona (M9). Mientras no exista, aplican los sustitutos de §2.2 y §10.4.
+8. **Reglas ⚑:** requieren confirmación del Cerebro o del programador. Ninguna cambia el texto que se imprime.
+
+---
+
+## 14. Impacto en el sistema
+
+Variables nuevas que define esta especificación (las del modelo están en su apartado «Impacto en el sistema» y no se repiten):
+
+| Variable | Nivel | Tipo | Validación | Qué activa |
+|---|---|---|---|---|
+| PPC_ESTADO | Calculada (plan) | Borrador · En revisión · Aprobado · Vigente · Concluido | §1.1 | Flujo; alertas; PLAN_VIGENTE |
+| PPC_FECHA_LIMITE_PRIMER | Calculada | Fecha | CENTRO_INICIO_OPERACIONES + plazo de la tabla normativa | Alertas; FECHA_LIMITE_PLAN de la Comisión |
+| PPC_COMISION_FECHA_ENTREGA | Evento (plan y PPC-4) | Fecha | Fecha de «Enviar a la Comisión» | Alerta de revisión de la Comisión |
+| PPC_COMISION_DIAS | Configuración propia de Axia CYA | Entero (días hábiles) | 10 ⚑; ≥ 1 | Alerta de revisión de la Comisión |
+| PPC_CURSO_ORIGEN | Evento (curso) | DNC · NOM · Capacitación inicial · Propuesta · RH | Obligatorio | Objetivos sugeridos; reglas de eliminación |
+| PPC3_ESTADO | Calculada (PPC-3) | Borrador · Vigente · Sustituido | §8.2 | Copia individual; Anexo B |
+| PPC3_PUESTO_TOPE_SEIS_MESES | Evento (PPC-3), provisional | Sí/No | Con confirmación de RH; se ofrece a Axia RH | Validación (c) mientras Axia RH no entregue el atributo |
+| PPC_NOTIFICACION_ESTADO | Evento (por persona) | Notificada · Leída | — | PPC_NOTIFICADAS; PPC_LEIDAS |
