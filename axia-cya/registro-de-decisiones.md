@@ -154,3 +154,9 @@ Fuente: corte de la conversación «DNC» del 06/12/2026. **Aprobadas** por el u
 - Firma de la DNC-1: cualquier usuario de RH aprueba por la Empresa; quien elabora y quien aprueba pueden ser la misma persona.
 - Tiempo estimado del cuestionario: cálculo automático por persona, 20 segundos por pregunta de opción y 1 minuto por pregunta abierta, redondeado hacia arriba a múltiplos de 5 minutos.
 - Valores falsos de la pregunta de valores (sección F): el sistema los propone de un banco propio y RH puede cambiarlos.
+
+**Reglas de la especificación (aprobadas por el usuario el 06/12/2026, a propuesta del Cerebro)**
+- La persona no ve en el sistema la evaluación que hizo su jefatura. Es dato personal suyo: si la pide en ejercicio de su derecho de acceso (LFPDPPP), se le entrega por el procedimiento que defina Axia Plataforma (encargo del 06/12/2026).
+- Las respuestas, evaluaciones y brechas de la DNC no se exponen a los módulos de disciplina, terminación ni evaluación del desempeño.
+- La jefatura ve la DNC-1 en solo lectura; los integrantes de la comisión, al aprobarse. La DNC-1 no lleva nombres.
+- Las reglas operativas ⚑ de la especificación v1.0 quedan aprobadas como están.

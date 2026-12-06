@@ -8,7 +8,11 @@ Marcas: ⚑ regla de sistema que esta especificación propone para completar el 
 > 1. **§2.1 Teletrabajo.** El dato de la persona ya existe en el diccionario único: TELETRABAJO (alta, Sí/No). No hace falta encargo; se lee con ese nombre.
 > 2. **§13 Encargos.** Quedaron escritos en `axia-cya/encargos-para-axia-rh.md`, `encargos-para-axia-noms.md`, `encargos-para-axia-compliance.md` y `encargos-para-axia-plataforma.md` (06/12/2026), incluidos los que esta especificación agrega: correspondencia tipo de falta ↔ tema del RIT (§7.2), sugerencias de corrección al perfil de puesto (§4.2 y §10.3), entrega a Axia NOMs de la evidencia del numeral 8.2 i) (§10.4), lista de palabras de temas sensibles, banco de valores y de opciones incorrectas, y la DNC-4 y la DNC-1 en la función «Integrante de comisión mixta».
 > 3. **§8.2 DNC_APRUEBA.** Cualquier usuario de RH (decisión del usuario del 06/12/2026); ya no se toma de FIRMANTES_EMPRESA. Quien elabora y quien aprueba pueden ser la misma persona.
-> 4. **Reglas ⚑.** Pendientes de la decisión del usuario (mapa de Axia CYA, sección 4, puntos 12 y 13).
+> 4. **Reglas ⚑** (aprobadas por el usuario el 06/12/2026; todas quedan como reglas):
+>    - **§11.1 Evaluación de la jefatura:** la persona no la ve en el sistema. Precisión: es dato personal de la persona; si la solicita en ejercicio de su derecho de acceso (LFPDPPP), se le entrega por el procedimiento que defina Axia Plataforma (encargo del 06/12/2026).
+>    - **§11.2** Las respuestas, evaluaciones y brechas no se exponen a los módulos de disciplina, terminación ni evaluación del desempeño.
+>    - **§11.1 DNC-1:** la jefatura la ve en solo lectura; los integrantes de la comisión, al aprobarse.
+>    - **Reglas operativas** (estados, alertas, plazos internos, reenvío, sugerencias automáticas de la DNC-0, tablero a 90 días, valores mínimos, conservación y demás ⚑): como están.
 
 ---
 
