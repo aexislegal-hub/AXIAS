@@ -64,7 +64,7 @@ NOMs de producto y NOMs por sector.
 | NOM-030 | **Especificación para programación v1.1 aprobada** (04/12/2026, provisional; trabajo de pie), con sus anexos, en el repositorio | 04/12/2026 | Ninguno; lista para programación |
 | Autodiagnóstico NOMs | Diseño aprobado; banco v1 armado | 27/11/2026, act. 1 | Aprobar reglas; pantallas, informe y aviso del prospecto |
 | NOM-019 | **Especificación para programación v1.1 aprobada** (05/12/2026, provisional; trabajo de pie), con sus anexos, en el repositorio | 04/12/2026, act. 12 | Ninguno; lista para programación |
-| NOM-017 | **Especificación para programación v1.0 aprobada** (06/12/2026, provisional) | 06/12/2026, act. 12 | Copiar al repositorio la especificación y sus anexos |
+| NOM-017 | **Especificación para programación v1.0 aprobada** (06/12/2026, provisional) | 06/12/2026, act. 12 | Ninguno; lista para programación |
 | Ficha de trabajo de pie | Sin iniciar; puntos 1, 4 (destino) y 5 y estado del RIT ya resueltos en la NOM-030, la NOM-019 y Axia RH | — | Conversación propia, en paralelo; fecha límite 03/03/2027 |
 | NOM-002 | Sin iniciar | — | Después de la NOM-017 |
 | Contrato AEXIS–cliente | Sin iniciar | — | Abrir cuando cierre la NOM-030 (apartado 6) |

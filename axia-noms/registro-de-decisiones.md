@@ -333,7 +333,7 @@ Detalle de tipo, validación y uso: en el corte de cada módulo. Nombres compart
 - [ ] No verificado (ningún texto los cita): herramientas informáticas de la STPS del 9.7 y 9.8 de la NOM-019 y del 9.2 de la NOM-030.
 - [x] (04/12/2026) Especificaciones v1.1 de la NOM-030 (aprobada) y de la NOM-019 (pendiente del visto bueno del usuario) en `especificaciones/`, con el anexo «NOM-019 - Modelos de operación de la comisión» actualizado (CSH-9 con origen «Reporte»; además traía la versión anterior a C16). Las v1.0 quedan en el historial (commit 889e265).
 - [x] (05/12/2026) Visto bueno del usuario a la especificación de la NOM-019 v1.1 (trabajo de pie).
-- [ ] NOM-017: copiar al repositorio la especificación v1.0 y sus seis anexos de textos (sección 16 de la especificación).
+- [x] (06/12/2026) NOM-017: especificación v1.0 y sus seis anexos de textos en `especificaciones/` y `anexos/nom-017/`.
 - [ ] Corrida 2 de experiencia (06/12/2026): revisión del usuario; ajuste del modelo CSH-3 por la conversación de la NOM-019.
 - [ ] Corrida 1 de experiencia de uso (`especificaciones/corrida-1-experiencia-de-axia-noms.md`): revisión del usuario al detalle; rutas y tipos de pendiente de cada NOM nueva.
 - [ ] Ficha de cumplimiento de trabajo de pie: diseño y especificación antes del 03/03/2027 (mapa, apartado 6). Ya resueltos los puntos 1, 4 (destino) y 5 y el estado del RIT.
