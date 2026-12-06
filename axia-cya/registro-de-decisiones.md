@@ -20,7 +20,7 @@ Estados: **provisional** (decisión tomada en conversación, sujeta a revisión 
 | Expediente de la capacitación impartida (capacitación inicial) | Cada capacitación inicial que imparte la Empresa | Decidido (02/12/2026, sección 3); se diseña en «Constancias y SIRCE» |
 | Lista de constancias y exportación para el SIRCE | Cada periodo de reporte | **Falta**; plazos verificados el 06/12/2026 (sección 3) |
 | DC-1 | Por definir | En esta línea (confirmado el 02/12/2026, sección 4) |
-| Diagnóstico de necesidades de capacitación (DNC) | Por definir | Por diseñar |
+| Diagnóstico de necesidades de capacitación (DNC): DNC-0 a DNC-5 | Una por ciclo del plan; necesidades por evento entre ciclos | **En redacción.** «Modelo - DNC» v2 en borrador; decisiones provisionales (sección 6). Corte: 06/12/2026 |
 | Planes y programas (DC-2) | Por definir | Por diseñar; verificar el formato vigente |
 | Gestión de cursos: instructores o agentes capacitadores, asistencia, evaluación y evidencias | Cada curso | Por diseñar |
 | Cursos tomados en la plataforma | — | Etapa futura (idea del usuario, 26/10/2026) |
@@ -39,7 +39,7 @@ Estados: **provisional** (decisión tomada en conversación, sujeta a revisión 
   - F2_EMITIDA, F2_FECHA, F2_SENTIDO y F2_SOLICITUD_FECHA, que usa el comunicado de respaldo del módulo 4 al terminar el periodo de prueba o de capacitación inicial. (06/12/2026) F2_SENTIDO tiene tres valores: Favorable, Desfavorable y Sin acuerdo (encargo a Axia RH del 06/12/2026).
   - La evidencia de la capacitación impartida (CAPACITACION_EVIDENCIA en el módulo 4), que Axia RH pide para el comunicado de respaldo al terminar la capacitación inicial. (02/12/2026) Esta línea la entrega como expediente de la capacitación impartida (sección 3); encargo a Axia RH del 02/12/2026.
 - **Lo que se queda en Axia RH:** la cláusula de prueba o capacitación inicial del contrato (cláusula tercera); la remisión del art. 41 del RIT a la opinión de la Comisión; el comunicado de respaldo del módulo 4; la exigencia de evidencia para terminar la capacitación inicial.
-- **Axia NOMs:** indica qué capacitación exige cada NOM; esta línea la programa y la acredita. La NOM-035 pide el diagnóstico de necesidades al menos cada dos años (según el README de esta carpeta, numeral 8.2 i) 3; por verificar).
+- **Axia NOMs:** indica qué capacitación exige cada NOM; esta línea la programa y la acredita. NOM-035, numeral 8.2 inciso i): verificado el 06/12/2026 en la conversación «DNC» (subincisos 1 a 3; aplica a todo centro; evidencias al menos un año, 10.4). La DNC de la NOM-035 la hace Axia CYA (sección 6).
 - **Axia Compliance:** si una política exige capacitación o difusión, se coordina por encargo.
 
 ---
@@ -58,7 +58,7 @@ Fuente: registro de Axia RH, 4.6 y 4.5 (corte de la comisión del 26/10/2026 y c
 - (06/12/2026, **aprobada**) **Funciones de productividad.** Las del art. 153-E, fr. III a V, LFT (medidas de los comités de productividad, vigilancia de los acuerdos de productividad y resolución de objeciones al reparto de beneficios) son siempre parte de la Base 3 (numerales 11 a 13). CMPCA_MOD_PRODUCTIVIDAD solo activa el procedimiento con plazos de la Base 17. El apartado 7 del F-5 deja de ser condicional.
 - (06/12/2026, **aprobada**) **Continuidad (Base 19).** La comisión no se disuelve al bajar de 50 personas: continúa hasta que termine el periodo del cargo y, al renovarse, la Empresa decide si la conserva y lo hace constar en acta.
 - (06/12/2026, **aprobada**) **Alerta de integración.** Si la plantilla pasa de 50 o MOD_PRUEBA cambia a Sí sin comisión integrada, el sistema alerta a Recursos Humanos con plazo de CMPCA_PLAZO_INTEGRACION_DIAS días hábiles. Mientras exista la comisión, la opinión de la Base 14 se pide aunque la plantilla sea de 50 o menos.
-- Objeto reducido a las funciones legales. (24/10/2026) La Base 2 excluye expresamente la disciplina, las sanciones, la terminación, el salario y la nómina.
+- Objeto reducido a las funciones legales. (06/12/2026, precisión del Cerebro) La Base 3, numeral 1 (participar en la detección de necesidades), es participación acordada en las Bases, no función del art. 153-E LFT (mapa, observación 11). (24/10/2026) La Base 2 excluye expresamente la disciplina, las sanciones, la terminación, el salario y la nómina.
 - Coordinación fija patronal y secretaría obrera. (26/10/2026, aprobada) La secretaría puede suplir a la coordinación solo para convocar y conducir una sesión, sin cambiar su titularidad.
 - (24/10/2026, provisional) Variante con sindicato (oficio de designación; sin convocatoria, constancia ni acta de elección) y variante sin sindicato.
 - (02/11/2026) Instrumento base: acta de integración e instalación con Bases de Funcionamiento. La convocatoria, la constancia y el acta de elección propias se sustituyen por D-01 y D-02 del kit de PTU, solo si se elige el módulo de elección.
@@ -114,4 +114,37 @@ Fuente: registro de Axia RH, 4.6 y 4.5 (corte de la comisión del 26/10/2026 y c
 - [x] Fijar valores por omisión de los parámetros de la comisión. Hecho el 06/12/2026, con el prefijo CMPCA_ (sección 2).
 - [x] Normalizar términos y marcas en los documentos de la comisión. Hecho (modelo del 06/12/2026).
 - [x] Corregir la referencia a la «Cláusula Cuarta» del contrato y retirar la dependencia del aviso de privacidad sobre SIRCE. Hecho: el modelo del 06/12/2026 ya no cita apartados del contrato.
-- [ ] Tabla de conservación de documentos: alinear CMPCA_ANIOS_CONSERVACION (5 por omisión) con la tabla transversal que prepara Axia RH.
+- [ ] Tabla de conservación de documentos: alinear CMPCA_ANIOS_CONSERVACION (5 por omisión) con la tabla transversal que prepara Axia RH; y la DNC (al menos un año, NOM-035, 10.4).
+
+---
+
+## 6. Diagnóstico de necesidades de capacitación (DNC)
+
+Fuente: corte de la conversación «DNC» del 06/12/2026. Todas son **provisionales** hasta la revisión final del «Modelo - DNC».
+
+**Verificación normativa (06/12/2026, conversación «DNC»)**
+- El Acuerdo STPS del 14/06/2013 no regula un «diagnóstico» ni tiene formato de DNC. Art. 10, fr. I: los planes y programas toman en cuenta las necesidades de todos los puestos y niveles; fr. III: planes específicos, comunes o sistema general. Art. 12: la Empresa conserva el DC-2, los objetivos y contenidos de los cursos y el procedimiento de selección. Art. 9: DC-2 dentro de 60 días hábiles desde el inicio de operaciones. Art. 7: la detección de necesidades no es función expresa de la comisión. El Cerebro confirmó el 06/12/2026 que el art. 153-E LFT tampoco se la atribuye (vigila, instrumenta, opera y mejora los programas; propone cambios; productividad).
+- NOM-035-STPS-2018, 8.2 i): obligatorio, subincisos 1) a 3); aplica a todo centro (numeral 2); evidencias al menos un año (10.4).
+- LFT, art. 425: el RIT se imprime, reparte y fija en lugares visibles. Capacitar sobre el RIT es medida estratégica, no obligación legal.
+
+**Decisiones**
+- **D1. Unidad.** Necesidades por puesto y brechas individuales; área y centro son filtros y totales.
+- **D2. Periodicidad.** Una DNC por ciclo del plan, cerrada antes de iniciarlo y nunca más de 24 meses después de la anterior (tope en tabla normativa con vigencia). Necesidades por evento entre ciclos (DNC-5). La primera DNC se liga al plazo del DC-2.
+- **D3. Fuentes.** Ninguna es indispensable: la DNC nunca se bloquea y hace constar las fuentes no disponibles. Perfil de puesto (o actividades principales, o captura de la jefatura), matriz de NOM, RIT, filosofía empresarial, políticas de Compliance, eventos, consulta a las personas trabajadoras (cuestionario que llega directo a cada persona; no se puede desactivar), jefaturas, evaluaciones registradas en el sistema y propuestas de la comisión.
+- **D4. Comisión.** Revisa el resumen por puesto y hace observaciones en F-1 dentro de 10 días hábiles; la Empresa aprueba y responde cada observación con motivo; sin sesión en plazo, constancia de entrega oportuna. Es la participación que prevé la Base 3, numeral 1, del modelo de la comisión; la comisión no decide.
+- **D5. Salida.** DNC-1 con método, fuentes, necesidades con origen, prioridad, personas y plazo, observaciones y aprobación.
+- **D6. Capacitación inicial.** Su programa no espera a la DNC; la DNC verifica que exista. Para «Planes y programas»: el programa debe poder armarse sin perfil de puesto.
+- **D7. Datos personales.** Resultados individuales: RH, la jefatura inmediata (de su equipo) y la propia persona. Comisión: números exactos por puesto, sin nombres. Ningún impreso con nombres ni datos individuales. Áreas y puestos pequeños se muestran por separado, con totales exactos (decisión del usuario; no se usa mínimo de agregación).
+- **D8. Prefijo DNC_.**
+- **R1. Tres niveles de análisis:** organización (DNC-0), puesto (mapa del puesto) y persona (brecha).
+- **R2. Cuestionario por secciones** (A a J) armado con el mapa del puesto, con escala de dominio de cuatro niveles; la jefatura evalúa los mismos temas (DNC-3).
+- **R3. Preguntas de conocimiento** sobre el RIT y las políticas, activables en configuración y desactivadas por omisión. En el RIT, la respuesta correcta sale de su configuración vigente.
+- **R4. Datos de otras líneas** para el nivel organizacional (incidentes y NOM-035, faltas por tipo, bajas por causa), por encargo y sin nombres. Sin datos de denuncias (decisión del usuario): la DNC pregunta si la persona conoce el procedimiento de denuncias (sección D).
+- **Cuestionario a la medida.** RH edita, agrega o desactiva preguntas y secciones por empresa, puesto, área o centro (DNC_CUESTIONARIO_PERSONALIZADO, versionado). No se desactivan la sección G ni el envío a cada persona (NOM-035, 8.2 i) 1 y 2); los temas de A, B y C se cambian en el mapa del puesto; cada pregunta agregada define qué respuesta genera necesidad y pasa por el aviso de datos sensibles. Módulos de preguntas de RH reutilizables.
+- **Consulta.** Plazo de 15 o 30 días naturales (15 por omisión); solo por el software (notificación en el usuario y aviso por correo), sin papel; respuesta asistida por RH dentro del sistema para quien no tenga dispositivo.
+- **Prioridad.** A para la capacitación que exija una política derivada de una obligación legal. Toda necesidad A o B termina en el plan o con justificación registrada; indicador en el tablero de RH; la DNC-1 informa cómo se atendió el diagnóstico anterior.
+- **Expediente para inspección:** DNC-1, constancia de notificación por persona sin contenido, DNC-4 con el F-1 y DNC-5. La DNC-0, las respuestas y las evaluaciones son internas. Riesgo probatorio de no exhibir las respuestas: informado y asumido; no se vuelve a plantear.
+- **NOM-035.** La DNC la hace Axia CYA; al cliente con Axia NOMs sin Axia CYA, aviso en Axia NOMs.
+- **Conservación:** al menos un año (NOM-035, 10.4), alineado con la tabla transversal.
+- **Teletrabajo:** según la matriz de Axia NOMs.
+- **Valores técnicos:** DNC_MAX_PREGUNTAS 40 (aviso); DNC_EQUIPO_GRANDE 10; DNC_DISCREPANCIA_NIVELES 2; DNC_UMBRAL_PUESTO_PCT 50. Eliminadas: DNC_MINIMO_AGREGADO y DNC_DENUNCIAS_AGREGADAS.

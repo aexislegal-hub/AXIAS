@@ -12,6 +12,7 @@ Línea de capacitación y adiestramiento de la familia Axia (proyecto de claude.
 | `mapa.md` | Alcance, avance, dependencias, contradicciones, encargos por conversación, vigilancia normativa y orden de trabajo | Solo el Cerebro de Axia CYA |
 | `encargos-para-axia-rh.md` | Variables y cambios que esta línea pide a Axia RH | Cerebro de Axia CYA; el Cerebro de Axia RH solo marca los encargos atendidos |
 | `encargos-para-axia-plataforma.md` | Lo que esta línea pide a Axia Plataforma (diccionario único, firma electrónica, perfiles, acceso por producto) | Cerebro de Axia CYA; el Cerebro de Axia Plataforma solo marca los encargos atendidos |
+| `encargos-para-axia-noms.md` · `encargos-para-axia-compliance.md` | Lo que esta línea pide a Axia NOMs y a Axia Compliance | Cerebro de Axia CYA; la otra línea solo marca los encargos atendidos |
 | `cortes/` | Copias de los cortes de las conversaciones del proyecto | Solo el Cerebro de Axia CYA |
 | `especificaciones/` | Especificaciones para programación de los módulos cerrados | Solo el Cerebro de Axia CYA |
 
@@ -27,7 +28,8 @@ Línea de capacitación y adiestramiento de la familia Axia (proyecto de claude.
 ## Estado al 06/12/2026
 
 - Comisión mixta: **cerrada** (modelo aprobado el 06/12/2026); especificación para programación v1.0 en `especificaciones/`, con Nota de Cerebro; reglas ⚑ pendientes de decisión (mapa, sección 4).
-- Constancias y SIRCE: siguiente conversación.
+- DNC: en redacción (modelo v2 en borrador, 06/12/2026).
+- Orden siguiente: planes y programas, gestión de cursos, constancias y SIRCE.
 
 ## Estado al 27/11/2026
 
