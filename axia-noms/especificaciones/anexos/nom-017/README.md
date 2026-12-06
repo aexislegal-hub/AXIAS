@@ -11,4 +11,9 @@ Textos que se programan literalmente. Las tablas de depuración, las notas de re
 | `NOM-017 - Modelos de contratistas, supervisión y expediente de inspección.md` | NOM017-CT, NOM017-SV y EXP-017 (apartados 2, 4 y 6) | Subido (06/12/2026) |
 | `NOM-017 - Aviso de privacidad de visitantes.md` | Aviso simplificado e integral (apartados 2 y 3) | Subido (06/12/2026) |
 
-Documentos de diseño a los que remite la especificación (no son textos que se impriman): `NOM-017 - Diagnóstico y diseño.md` (puntos PV-017, catálogos, sección 8.1) y `NOM-017 - Experiencia en la plataforma.md` (forma de las pantallas).
+Documentos de diseño a los que remite la especificación (no son textos que se impriman):
+
+| Archivo | Para qué | Estado |
+|---|---|---|
+| `NOM-017 - Diagnóstico y diseño.md` | Diagnóstico por numeral, puntos PV-017 (4.5), filas de la matriz (4.3) y variables (8.1) | Subido (06/12/2026) |
+| `NOM-017 - Experiencia en la plataforma.md` | Forma de las pantallas: ruta, bandeja, semáforo, figuras, silueta, kiosco, «Mi equipo» | Subido (06/12/2026) |
