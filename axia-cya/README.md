@@ -14,6 +14,7 @@ Línea de capacitación y adiestramiento de la familia Axia (proyecto de claude.
 | `encargos-para-axia-plataforma.md` | Lo que esta línea pide a Axia Plataforma (diccionario único, firma electrónica, perfiles, acceso por producto) | Cerebro de Axia CYA; el Cerebro de Axia Plataforma solo marca los encargos atendidos |
 | `encargos-para-axia-noms.md` · `encargos-para-axia-compliance.md` | Lo que esta línea pide a Axia NOMs y a Axia Compliance | Cerebro de Axia CYA; la otra línea solo marca los encargos atendidos |
 | `cortes/` | Copias de los cortes de las conversaciones del proyecto | Solo el Cerebro de Axia CYA |
+| `referencias/` | Material de consulta sin datos personales (por ejemplo, lo que revisa la STPS en una inspección de capacitación) | Solo el Cerebro de Axia CYA |
 | `especificaciones/` | Especificaciones para programación de los módulos cerrados | Solo el Cerebro de Axia CYA |
 
 ## Alcance (decisión del usuario del 15/11/2026; sustituye la del 26/10)
