@@ -50,7 +50,7 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 
 ## 4. Contradicciones y decisiones que necesita el usuario
 
-(02/12/2026) El usuario aprobó las propuestas 1 a 5; quedan en el registro (secciones 2, 3 y 4). (06/12/2026) La 7 quedó resuelta en el modelo de la comisión. La 6 sigue abierta en «Constancias y SIRCE». Las 8 a 10 son nuevas, de la especificación de la comisión. (06/12/2026) El usuario aprobó la 8, la 9 y la 10. La 11 es una observación del Cerebro, sin decisión pendiente. Las 12 y 13, de la especificación de la DNC, las aprobó el usuario el 06/12/2026. Las 14 a 16 salen del acta de inspección real que aportó el usuario el 06/12/2026 (`referencias/Inspección en capacitación - lo que revisa la STPS.md`). El usuario aprobó la 14, la 15 y la 16 (esta, con la propuesta revisada).
+(02/12/2026) El usuario aprobó las propuestas 1 a 5; quedan en el registro (secciones 2, 3 y 4). (06/12/2026) La 7 quedó resuelta en el modelo de la comisión. La 6 sigue abierta en «Constancias y SIRCE». Las 8 a 10 son nuevas, de la especificación de la comisión. (06/12/2026) El usuario aprobó la 8, la 9 y la 10. La 11 es una observación del Cerebro, sin decisión pendiente. Las 12 y 13, de la especificación de la DNC, las aprobó el usuario el 06/12/2026. Las 14 a 16 salen del acta de inspección real que aportó el usuario el 06/12/2026 («Referencia - Inspección en capacitación» (documento del proyecto; en el repositorio, `referencias/Inspección en capacitación - lo que revisa la STPS.md`)). El usuario aprobó la 14, la 15 y la 16 (esta, con la propuesta revisada).
 
 | # | Asunto | Propuesta del Cerebro de Axia RH |
 |---|---|---|
@@ -102,7 +102,7 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 6. Capacitación dentro o fuera de la jornada y efecto de la reducción gradual a 40 horas (2027-2030); verificar la fuente vigente.
 7. Recibir de la DNC las necesidades con origen y prioridad (DNC_PLAN_DESTINO como referencia al plan): las A en la primera etapa salvo plazo propio; registrar la justificación de las A y B no programadas; calcular el plazo del DC-2 (60 días hábiles desde el inicio de operaciones, Acuerdo STPS, art. 9, con tabla con vigencia). Definir aquí o en gestión de cursos la forma de convocar a cada curso.
 8. El programa de la capacitación inicial debe poder armarse sin perfil de puesto (DNC, D6).
-10. (06/12/2026, acta de inspección) Cotejar el PPC-1 y el DC-2 contra el rubro 8 de `referencias/Inspección en capacitación - lo que revisa la STPS.md`. En particular: apartado de acciones en temas de productividad «conforme al Acuerdo» (verificar el artículo del Acuerdo STPS) y cursos por adquisición de bienes o servicios, de instructores extranjeros o en el extranjero, como texto condicional.
+10. (06/12/2026, acta de inspección) Cotejar el PPC-1 y el DC-2 contra el rubro 8 de «Referencia - Inspección en capacitación» (documento del proyecto; en el repositorio, `referencias/Inspección en capacitación - lo que revisa la STPS.md`). En particular: apartado de acciones en temas de productividad «conforme al Acuerdo» (verificar el artículo del Acuerdo STPS) y cursos por adquisición de bienes o servicios, de instructores extranjeros o en el extranjero, como texto condicional.
 9. Guardar «Corte - Planes y programas».
 
 **Gestión de cursos** (después de planes y programas)
@@ -115,7 +115,7 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 5. Guardar «Corte - Gestión de cursos».
 
 **Constancias y SIRCE** (después de gestión de cursos)
-0. (06/12/2026, acta de inspección) Cotejar el diseño contra los rubros 10 y 11 de `referencias/Inspección en capacitación - lo que revisa la STPS.md` (constancias del último año, autentificación, acuse de la lista).
+0. (06/12/2026, acta de inspección) Cotejar el diseño contra los rubros 10 y 11 de «Referencia - Inspección en capacitación» (documento del proyecto; en el repositorio, `referencias/Inspección en capacitación - lo que revisa la STPS.md`) (constancias del último año, autentificación, acuse de la lista).
 1. Verificar los formatos DC-1, DC-2 y DC-3 vigentes y sus campos; listar los datos que exige cada uno y cuáles ya existen en el diccionario único. Los que falten de empresa, organigrama o alta se piden en `encargos-para-axia-rh.md`.
 2. Diseñar el flujo DC-3: emisión, autentificación (sección 3 del registro), entrega, carga de constancias externas y salida hacia Axia RH. Usar CMPCA_FIRMA_DC3 y el F-3 de la comisión; no crear variables propias para la firma digitalizada.
 3. Diseñar la exportación al SIRCE con su calendario de alertas.
