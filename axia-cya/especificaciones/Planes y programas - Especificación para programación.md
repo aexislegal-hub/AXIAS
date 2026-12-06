@@ -12,8 +12,14 @@ Marcas: ⚑ regla de sistema que esta especificación propone para completar el 
 > 3. **§13, puntos 2 a 4.** Escritos en `axia-cya/encargos-para-axia-rh.md`, `encargos-para-axia-plataforma.md` y `encargos-para-axia-noms.md` (06/12/2026).
 > 4. **§13, punto 5.** Aplicado en la especificación de la Comisión con Nota de Cerebro (punto 13).
 > 5. **§13, punto 6.** Aplicado en la especificación de la DNC con Nota de Cerebro (punto 5).
-> 6. **§5.1, punto 5, y §5.2 (Comisión que no sesiona, sindicato que no firma).** Observación del Cerebro pendiente de decisión del usuario (mapa de Axia CYA, sección 4, punto 17). Mientras tanto rige el texto.
-> 7. **Reglas ⚑.** Pendientes de la decisión del usuario (mapa de Axia CYA, sección 4, punto 18).
+> 6. **§5.1, punto 5, y §5.2 (Comisión que no sesiona, sindicato que no firma).** Sustituidos por el punto 8 de esta nota (decisión del usuario del 06/12/2026).
+> 7. **Reglas ⚑.** Aprobadas por el usuario el 06/12/2026 como están.
+> 8. **El plan existe aunque no haya sesión o firma** (decisión del usuario del 06/12/2026). El camino normal sigue siendo el F-1 (vía Comisión) o la firma del sindicato (vía Sindicato), con la alerta de §1.3 a RH, la coordinación y el equipo de acompañamiento al vencer PPC_COMISION_DIAS. Además:
+>    - Nueva configuración propia PPC_PLAZO_CONSTANCIA_DIAS (entero, días hábiles; 20 por omisión; ≥ PPC_COMISION_DIAS + 1), contado desde PPC_COMISION_FECHA_ENTREGA (vía Comisión) o desde la fecha de envío al sindicato (vía Sindicato).
+>    - Vencido ese plazo sin F-1 ligado o sin plan firmado por el sindicato, se habilita el botón «Aprobar por la Empresa con constancia». Firma REP_NOMBRE. El PPC-1 imprime la variante de I.1 y la constancia de solicitud oportuna que redacta la conversación «Planes y programas» (encargo 11 del mapa); PPC_VIA_ACUERDO conserva su valor y se registra PPC_ACUERDO = «Sin sesión» o «Sin firma».
+>    - El plan pasa a Aprobado con todos los efectos de §5.5. Si después la Comisión sesiona o el sindicato firma, sus observaciones se atienden por PPC-4.
+>    - Lo mismo aplica a un PPC-4 sustantivo.
+>    - Caso de prueba nuevo: Comisión instalada, proyecto entregado, 20 días hábiles sin F-1 → se habilita la aprobación con constancia; firma solo la Empresa; la DNC recibe los vínculos; el expediente único muestra el plan como «Cuenta» con su constancia.
 
 ---
 
