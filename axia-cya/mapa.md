@@ -91,7 +91,7 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 1. Verificar el formato DC-2 vigente y sus campos (Acuerdo STPS del 14/06/2013) y los requisitos legales del plan y programas.
 2. Plan formulado de común acuerdo con la comisión (Base 3, numeral 2), por periodos no mayores de dos años y por etapas; cómo consta el acuerdo y qué pasa si no hay acuerdo (Base 13: la falta de acuerdo no suspende la obligación de capacitar).
 3. Liga con la DNC y con la capacitación que exigen las NOM.
-4. Programa de la capacitación inicial por puesto: hoy el contrato (cláusula 3.2) remite al programa indicado en el perfil de puesto; definir si ese programa vive en el perfil (Axia RH) o en el plan (Axia CYA) sin duplicarlo.
+4. Programa de la capacitación inicial por puesto (decisión del usuario del 06/12/2026: vive en Axia CYA). Diseñarlo como programa por puesto que existe antes del alta, independiente del ciclo del plan, con su vigencia y versiones; contenido mínimo que permita acreditar la capacitación impartida (objetivos, temas, horas, instructor, evaluación y criterio de aprobación); liga con PERFIL_CAPACITACION (lo que requiere el puesto) sin copiarlo; y qué recibe Axia RH para entregarlo con acuse.
 5. Datos que leen otros documentos: acta de instalación (PLAN_VIGENTE, VIGENCIA_PLAN, FECHA_LIMITE_PLAN) y F-5, apartado 3 (INICIO_PLAN, FIN_PLAN, ETAPA_ACTUAL, TOTAL_ETAPAS).
 6. Capacitación dentro o fuera de la jornada y efecto de la reducción gradual a 40 horas (2027-2030); verificar la fuente vigente.
 7. Guardar «Corte - Planes y programas».
