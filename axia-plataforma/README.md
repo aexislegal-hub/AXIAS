@@ -14,7 +14,7 @@ Creado el 02/12/2026 por el Cerebro de Axia RH, a petición del usuario.
 | `mapa.md` | Avance, inventario de perfiles en uso, dependencias, encargos por conversación y orden de trabajo | Solo el Cerebro de Axia Plataforma |
 | `especificaciones/` | Especificaciones para programación de las funciones comunes (firma electrónica v1.5; usuarios, perfiles y accesos v1.2; reglas generales de pantallas y documentos v1.1) | Solo el Cerebro de Axia Plataforma |
 | `cortes/` | Copias de los cortes de las conversaciones del proyecto | Solo el Cerebro de Axia Plataforma |
-| `encargos-para-axia-rh.md` | Lo que esta plataforma pide a Axia RH (registrar variables en el diccionario, cambios en sus documentos) | Cerebro de Axia Plataforma; el Cerebro de Axia RH solo marca los atendidos |
+| `encargos-para-axia-rh.md` | Lo que esta plataforma pide a Axia RH (cambios en sus documentos, avisos de cambios en variables que usan) | Cerebro de Axia Plataforma; el Cerebro de Axia RH solo marca los atendidos |
 
 Las líneas piden cosas a la plataforma en `[su carpeta]/encargos-para-axia-plataforma.md`. El Cerebro de Axia Plataforma solo marca ahí cada encargo como atendido.
 
@@ -28,7 +28,7 @@ Las líneas piden cosas a la plataforma en `[su carpeta]/encargos-para-axia-plat
 | Reglas de pantalla y de documentos de todo el sistema (vista previa, «Descargar todos», PDF con la impresión del navegador, formato de moneda, solo se pregunta lo que el sistema no sabe, campos faltantes, concordancia de número) | Textos de sus documentos y sus pantallas de eventos |
 | Notificaciones (correo, SMS, app), bitácora general y mecanismo de conservación de documentos | Plazos de conservación de sus documentos (tabla de conservación) |
 
-**Base común.** El diccionario único, la arquitectura y las convenciones (`base-comun/`) siguen a cargo del Cerebro de Axia RH (decisión del usuario del 02/12/2026; se revalúa cuando una segunda línea genere documentos). Las variables de configuración de la plataforma las decide Axia Plataforma y Axia RH las registra en el diccionario sin cambiar su contenido.
+**Base común.** Desde el 05/12/2026 (decisión del usuario) el diccionario único (`base-comun/diccionario-variables.md`) lo mantiene el Cerebro de Axia Plataforma, como Cerebro general: registra las variables de todas las líneas, que se las piden en `[su carpeta]/encargos-para-axia-plataforma.md`, y avisa a Axia RH antes de cambiar una variable que usan sus documentos. La arquitectura y convenciones y el contexto siguen a cargo del Cerebro de Axia RH.
 
 ## Estado al 02/12/2026
 
