@@ -125,7 +125,7 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 3. Diseñar la exportación al SIRCE con su calendario de alertas.
 4. Resolver la contradicción 6 (autentificación de la DC-3 con 50 personas o menos y comisión integrada por MOD_PRUEBA).
 5. Dar los datos de los apartados 4 y 5 del F-5 (constancias entregadas a tiempo y acuses del SIRCE).
-6. (06/12/2026, por ir antes de gestión de cursos) Definir el contrato de datos que este módulo necesita de un curso cerrado (curso del plan, agente y su registro, horas, fechas, lista de aprobados firmada por el instructor o agente) y el sustituto mientras gestión de cursos no exista: captura de RH del curso cerrado y carga de la lista firmada, como hicieron la DNC y planes y programas. Gestión de cursos heredará ese contrato.
+6. (06/12/2026, por ir antes de gestión de cursos) Definir el contrato de datos que este módulo necesita de un curso cerrado (curso del plan, agente y su registro, horas, fechas, lista de aprobados firmada por el instructor o agente). Gestión de cursos heredará ese contrato. **Sin sustituto manual:** el usuario no lanzará constancias sin gestión de cursos (06/12/2026).
 7. Datos del DC-3 que dependan de catálogos oficiales (ocupación, área temática u otros): verificar en el formato vigente cuáles son y de dónde salen.
 8. Revisar de nuevo, en la fuente vigente, el aviso de la lista de constancias en el SIRCE (acuerdo de simplificación del 04/04/2025) y los plazos de 20 y 60 días hábiles.
 9. Constancias de capacitadores externos y negativa a capacitarse (art. 153-U, por verificar): registrar el certificado de competencia o el examen de suficiencia, si cabe en este módulo; si no, dejarlo como encargo para gestión de cursos.
