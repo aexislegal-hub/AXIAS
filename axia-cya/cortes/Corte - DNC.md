@@ -2,7 +2,7 @@
 
 > Copia del corte guardado en el conocimiento del proyecto Axia CYA por la conversación «DNC». Integrado al registro (sección 6) y al mapa por el Cerebro de Axia CYA el 06/12/2026.
 
-Fecha: 06/12/2026 (séptima versión del día) · Conversación: DNC · Estado: **D1 a D8 y R1 a R4 aprobadas (provisionales hasta la revisión final). «Modelo - DNC» versión 2 (06/12/2026), con los ajustes de los comentarios del usuario, en borrador; quedan los ⚑ de la sección 4.**
+Fecha: 06/12/2026 (novena versión del día) · Conversación: DNC · Estado: **Cerrado. «Modelo - DNC» aprobado por el usuario en revisión final el 06/12/2026; decisiones D1 a D8, R1 a R4 y detalles técnicos aprobadas. «Especificación - DNC» v1.0 (06/12/2026) generada, con reglas ⚑ por confirmar del Cerebro o del programador.**
 
 ---
 
@@ -20,7 +20,7 @@ Fecha: 06/12/2026 (séptima versión del día) · Conversación: DNC · Estado: 
 - **NOM-035-STPS-2018** (DOF): 8.2, inciso i), obligatorio, subincisos 1) a 3); aplica a todo centro (numeral 2); evidencias conservadas al menos un año (10.4). **El pendiente del registro (sección 2, «8.2 i) 3; por verificar») queda verificado.**
 - **LFT, art. 425:** el RIT debe imprimirse, repartirse y fijarse en lugares visibles. Capacitar sobre el RIT es medida estratégica, no obligación legal.
 
-## 3. Decisiones aprobadas (06/12/2026, provisionales)
+## 3. Decisiones aprobadas (06/12/2026; confirmadas en la revisión final)
 
 - **D1. Unidad.** Necesidades por puesto y brechas individuales; área y centro son filtros y totales.
 - **D2. Periodicidad.** Una DNC por ciclo del plan, cerrada antes de iniciarlo y nunca más de 24 meses después de la anterior (tope de tabla normativa con vigencia). Necesidades por evento entre ciclos (DNC-5). Primera DNC ligada al plazo del DC-2.
@@ -50,12 +50,14 @@ Fecha: 06/12/2026 (séptima versión del día) · Conversación: DNC · Estado: 
   - **Cuestionario a la medida:** la regla de personalización prevalece sobre la redacción base. RH puede editar, agregar o desactivar preguntas y secciones, por empresa, puesto, área o centro (DNC_CUESTIONARIO_PERSONALIZADO, versionado). Límites: la sección G y el envío a cada persona no se desactivan (NOM-035 8.2 i) 1 y 2); los temas de A, B y C se cambian en el mapa del puesto; las preguntas agregadas definen qué respuesta genera necesidad y pasan por el aviso de datos sensibles. Con DNC_REACTIVOS_CONOCIMIENTO = Sí, la sección F pide seleccionar los valores de la Empresa (y, si hay misión, identificarla).
   - Valores técnicos confirmados: DNC_MAX_PREGUNTAS 40 (aviso); DNC_EQUIPO_GRANDE 10; DNC_DISCREPANCIA_NIVELES 2; DNC_UMBRAL_PUESTO_PCT 50.
 
-## 4. ⚑ por confirmar
+## 4. Detalles técnicos (decididos por el usuario el 06/12/2026)
 
-1. Revisión por palabras clave de los módulos de RH.
-2. DNC_APRUEBA de FIRMANTES_EMPRESA; tipos DNC0 a DNC5 en DOC_FOLIO; forma de solicitar permisos tomada del módulo de permisos de Axia RH.
-3. DNC_MINUTOS_ESTIMADOS: regla de cálculo.
-4. Opciones incorrectas para la pregunta de valores (sección F): las captura RH o salen de un banco del sistema.
+1. **Preguntas que RH agrega o edita:** el sistema detecta palabras de temas sensibles y pide a RH confirmar antes de guardar; no bloquea. La lista de palabras la administra la plataforma.
+2. **Firma de la DNC-1:** cualquier usuario de RH aprueba por la Empresa; quien elabora y quien aprueba pueden ser la misma persona.
+3. **Tiempo estimado del cuestionario:** cálculo automático por persona, 20 segundos por pregunta de opción y 1 minuto por pregunta abierta, redondeado hacia arriba a múltiplos de 5 minutos.
+4. **Valores falsos en la pregunta de valores (sección F):** el sistema los propone de un banco propio y RH puede cambiarlos.
+
+Dependencias que no son decisiones del usuario: tipos DNC0 a DNC5 en DOC_FOLIO y forma de solicitar permisos (encargos); alerta de la primera DNC y referencia al plan (se definen en planes y programas).
 
 ## 5. Puntos para el Cerebro (encargos propuestos; esta conversación no los escribe)
 
@@ -68,11 +70,13 @@ Fecha: 06/12/2026 (séptima versión del día) · Conversación: DNC · Estado: 
 7. **Gestión de cursos:** historial de cursos y constancias por persona y tema, con vigencia, que la DNC lee para la regla 1 de brechas y la sección C del cuestionario.
 8. **Conservación** con la tabla transversal; **aviso de privacidad** con la finalidad de detección de necesidades y evaluación para capacitación.
 
-## 6. Siguiente paso
+## 6. Especificación y siguiente paso
 
-Revisión final del «Modelo - DNC» por el usuario. No se genera especificación hasta que el modelo esté cerrado.
+- «Especificación - DNC» v1.0 (06/12/2026), en el conocimiento del proyecto. Sus reglas ⚑ completan el flujo (estados, alertas, deduplicación de temas, reenvío del cuestionario, sustitutos mientras no existan gestión de cursos y planes y programas, accesos, sugerencias automáticas de la DNC-0) y ninguna cambia el texto que se imprime. La sección 13 lista los encargos para Axia RH, Axia NOMs, Axia Compliance y Axia Plataforma.
+- Para el Cerebro: integrar este corte, copiar la especificación a `especificaciones/` del repositorio y revisar sus ⚑.
+- Siguiente módulo: «Planes y programas», en conversación nueva.
 
-## Integración del Cerebro (06/12/2026)
+## Integración del Cerebro (06/12/2026, versión séptima del corte)
 
 1. Decisiones al registro, sección 6, como provisionales.
 2. Puntos 1 a 4 y 8: encargos a Axia NOMs, Axia RH (datos para la DNC y aviso de privacidad), Axia Compliance y Axia Plataforma.
@@ -80,3 +84,9 @@ Revisión final del «Modelo - DNC» por el usuario. No se genera especificació
 4. Puntos 6 y 7: encargos de las conversaciones «Planes y programas» y «Gestión de cursos» en el mapa.
 5. Art. 7 del Acuerdo STPS: el Cerebro confirmó que el art. 153-E LFT tampoco atribuye a la comisión la detección de necesidades. La Base 3, numeral 1, de la comisión es convencional (mapa, observación 11); no se cambia el modelo.
 6. Conservación: al menos un año (NOM-035) frente a la tabla transversal, junto con el pendiente de CMPCA_ANIOS_CONSERVACION (registro, sección 5).
+
+## Integración del Cerebro (06/12/2026, versión novena del corte)
+1. Registro, sección 6: decisiones marcadas como aprobadas en revisión final; detalles técnicos agregados. Catálogo: DNC cerrada.
+2. Especificación v1.0 copiada a `especificaciones/DNC - Especificación para programación.md` con Nota de Cerebro (TELETRABAJO ya existe; encargos escritos; DNC_APRUEBA de RH).
+3. Encargos nuevos de la especificación: correspondencia falta ↔ tema del RIT y sugerencias al perfil (Axia RH); periodicidad en la matriz y evidencia del numeral 8.2 i) (Axia NOMs); palabras sensibles, bancos, función de integrante y procedimiento de derechos de acceso (Axia Plataforma).
+4. Reglas ⚑: decisiones 12 y 13 del mapa, pendientes del usuario.

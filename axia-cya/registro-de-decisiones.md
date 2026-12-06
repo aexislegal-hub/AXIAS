@@ -20,7 +20,7 @@ Estados: **provisional** (decisión tomada en conversación, sujeta a revisión 
 | Expediente de la capacitación impartida (capacitación inicial) | Cada capacitación inicial que imparte la Empresa | Decidido (02/12/2026, sección 3); se diseña en «Constancias y SIRCE» |
 | Lista de constancias y exportación para el SIRCE | Cada periodo de reporte | **Falta**; plazos verificados el 06/12/2026 (sección 3) |
 | DC-1 | Por definir | En esta línea (confirmado el 02/12/2026, sección 4) |
-| Diagnóstico de necesidades de capacitación (DNC): DNC-0 a DNC-5 | Una por ciclo del plan; necesidades por evento entre ciclos | **En redacción.** «Modelo - DNC» v2 en borrador; decisiones provisionales (sección 6). Corte: 06/12/2026 |
+| Diagnóstico de necesidades de capacitación (DNC): DNC-0 a DNC-5 | Una por ciclo del plan; necesidades por evento entre ciclos | **Cerrado; aprobado por el usuario en revisión final el 06/12/2026.** Modelo: «Modelo - DNC». Especificación para programación v1.0 (06/12/2026), con Nota de Cerebro y reglas ⚑ pendientes (mapa, sección 4, puntos 12 y 13). Corte: 06/12/2026 (novena versión) |
 | Planes y programas (DC-2) | Por definir | Por diseñar; verificar el formato vigente |
 | Gestión de cursos: instructores o agentes capacitadores, asistencia, evaluación y evidencias | Cada curso | Por diseñar |
 | Cursos tomados en la plataforma | — | Etapa futura (idea del usuario, 26/10/2026) |
@@ -120,7 +120,7 @@ Fuente: registro de Axia RH, 4.6 y 4.5 (corte de la comisión del 26/10/2026 y c
 
 ## 6. Diagnóstico de necesidades de capacitación (DNC)
 
-Fuente: corte de la conversación «DNC» del 06/12/2026. Todas son **provisionales** hasta la revisión final del «Modelo - DNC».
+Fuente: corte de la conversación «DNC» del 06/12/2026. **Aprobadas** por el usuario en la revisión final del «Modelo - DNC» (06/12/2026).
 
 **Verificación normativa (06/12/2026, conversación «DNC»)**
 - El Acuerdo STPS del 14/06/2013 no regula un «diagnóstico» ni tiene formato de DNC. Art. 10, fr. I: los planes y programas toman en cuenta las necesidades de todos los puestos y niveles; fr. III: planes específicos, comunes o sistema general. Art. 12: la Empresa conserva el DC-2, los objetivos y contenidos de los cursos y el procedimiento de selección. Art. 9: DC-2 dentro de 60 días hábiles desde el inicio de operaciones. Art. 7: la detección de necesidades no es función expresa de la comisión. El Cerebro confirmó el 06/12/2026 que el art. 153-E LFT tampoco se la atribuye (vigila, instrumenta, opera y mejora los programas; propone cambios; productividad).
@@ -148,3 +148,9 @@ Fuente: corte de la conversación «DNC» del 06/12/2026. Todas son **provisiona
 - **Conservación:** al menos un año (NOM-035, 10.4), alineado con la tabla transversal.
 - **Teletrabajo:** según la matriz de Axia NOMs.
 - **Valores técnicos:** DNC_MAX_PREGUNTAS 40 (aviso); DNC_EQUIPO_GRANDE 10; DNC_DISCREPANCIA_NIVELES 2; DNC_UMBRAL_PUESTO_PCT 50. Eliminadas: DNC_MINIMO_AGREGADO y DNC_DENUNCIAS_AGREGADAS.
+
+**Detalles técnicos (decididos por el usuario el 06/12/2026)**
+- Preguntas que RH agrega o edita: el sistema detecta palabras de temas sensibles y pide confirmar antes de guardar; no bloquea. La lista de palabras la administra Axia Plataforma.
+- Firma de la DNC-1: cualquier usuario de RH aprueba por la Empresa; quien elabora y quien aprueba pueden ser la misma persona.
+- Tiempo estimado del cuestionario: cálculo automático por persona, 20 segundos por pregunta de opción y 1 minuto por pregunta abierta, redondeado hacia arriba a múltiplos de 5 minutos.
+- Valores falsos de la pregunta de valores (sección F): el sistema los propone de un banco propio y RH puede cambiarlos.
