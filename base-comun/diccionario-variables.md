@@ -1,6 +1,8 @@
 # AXIA — Diccionario único de variables (familia Axia)
 
-Versión 1.10 · 05/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+Versión 1.11 · 06/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.11 (06/12/2026, encargos de Axia CYA y posición de Axia RH):** sección 12 nueva con las variables de Axia CYA (prefijos reservados CMPCA_, DNC_, PPC_, PPC3_, PPC4_, DC3_, SIRCE_, CERT_ y GC_); PATRON_TELEFONO, PATRON_CORREO y EMPRESA_MISION, EMPRESA_VISION y EMPRESA_VALORES (1.1); PUESTO_DIRECCION_TECNICO con cuatro valores y nivel de captura (3; decisión del usuario del 06/12/2026, aviso de Axia RH); PUESTO_OCUPACION_SIRCE (3); PERFIL_CAPACITACION como lista de temas (3); escolaridad con catálogos del SIRCE y TRAB_ESCOLARIDAD derivada (4.1); CAPINICIAL_PROGRAMA_ARCHIVO (4.2); PERIODO_FIN, TERMINACION_FIRMA_FECHA, registro único de evaluación (EVAL_), CAPACITACION_RESUMEN, CAPACITACION_EVIDENCIA, variables del F-2 y del plan que leen otros módulos (6); tablas normativas de capacitación (5); equivalencias (7); Axia CYA en «La usan» de las variables que lee.
 
 **Cambios de la v1.10 (05/12/2026, entrevista inicial):** ENTREVISTA_AVANCE, DOC_EMPRESA_TIPO y DATO_ORIGEN (sección 11). El documento fuente de cada dato, la pregunta con que se pide y qué datos necesita cada documento de Axia RH para generarse están en `axia-plataforma/especificaciones/entrevista-inicial.md` (secciones 2 a 4); no se duplican aquí. No cambia ninguna variable que use un documento de Axia RH.
 
@@ -50,6 +52,8 @@ Versión 1.10 · 05/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde
 | PATRON_RFC | Texto | 12 caracteres (moral) o 13 (física) | PAQ, RIT, PTU, M4, M6 |
 | PATRON_DOMICILIO | Texto por campos | Obligatoria; domicilio fiscal | PAQ, RIT, PER, M4 |
 | PATRON_ACTIVIDAD | Texto | Obligatoria | PAQ, RIT |
+| PATRON_TELEFONO, PATRON_CORREO (06/12/2026) | Teléfono, 10 dígitos / correo | Teléfono y correo de contacto de la Empresa; un solo dato para el DC-1 y el DC-2 | CYA (DC-1, DC-2) |
+| EMPRESA_MISION, EMPRESA_VISION, EMPRESA_VALORES (06/12/2026) | Texto / texto / lista | Opcionales; filosofía de la Empresa. Una sola captura: la hace Axia Compliance si está contratada; si no, Axia CYA | CYA (DNC, banco de valores), Compliance |
 | PATRON_REG_PATRONAL | Derivada (no se captura) | P1 (ajustada el 01/12/2026): CENTRO_REGISTRO_PATRONAL del centro de adscripción de la persona (CT_DOMICILIO), también con REPSE_LUGAR_TIPO = Cliente | PAQ |
 | PATRON_NACIONALIDAD, PATRON_EDAD, PATRON_SEXO, PATRON_ESTADO_CIVIL, PATRON_CURP | Texto / número | Solo persona física; mayor de edad; formato CURP | PAQ |
 | REP_NOMBRE | Texto | Obligatoria; puede haber más de un representante | Todos |
@@ -238,7 +242,7 @@ CONFORMIDAD_FIRMAS no es dato de empresa: se decide en cada acta (dato del event
 | CENTRO_ZONA_HORARIA | Lista | Obligatoria | M9, FIR |
 | CENTRO_FONACOT | Sí · No · No aplica | Sin valor por omisión | M8 |
 | LUGARES_PUBLICACION | Texto | Por centro; se precarga en los documentos de las comisiones | PTU, CMR |
-| CENTRO_FECHA_INICIO_OPERACIONES (05/12/2026) | Fecha | Opcional para Axia RH; la pide Axia NOMs para constituir la comisión de seguridad e higiene | NOM |
+| CENTRO_FECHA_INICIO_OPERACIONES (05/12/2026) | Fecha | Opcional para Axia RH; la pide Axia NOMs para constituir la comisión de seguridad e higiene y Axia CYA para el plazo del primer plan y del centro nuevo | NOM, CYA |
 | CENTRO_NUM_TURNOS (05/12/2026) | Calculada | Número de turnos del catálogo de jornadas asignados al centro | NOM |
 | Sindicato del centro para la NOM-019 (05/12/2026, decisión del usuario) | Lo nombra y lo captura Axia NOMs | Por centro, solo en su módulo de NOM-019; precarga SINDICATO y SINDICATO_NOMBRE de la empresa y se cambia solo cuando la titularidad del contrato colectivo no es la misma en ese centro. Axia RH no lo lee: el RIT, la CMR y la PTU usan el sindicato de la empresa | NOM |
 | CENTRO_DESCANSO_BIPEDESTACION (03/12/2026) | Área cercana · Lugar alejado acordado · Rotación en área común | Sin valor por omisión; obligatoria si el centro tiene algún puesto de pie sin asiento en el puesto. «Lugar alejado acordado»: el lugar se acuerda con las personas trabajadoras en la Comisión Mixta del RIT | RIT (Anexo D), NOM |
@@ -283,10 +287,10 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | Variable | Tipo | Validación u omisión | La usan |
 |---|---|---|---|
 | PUESTO | Texto | Del catálogo; igual en carátula, perfil y nómina | Todos |
-| AREA | Texto | — | PAQ, PER, M5 |
+| AREA | Texto | — | PAQ, PER, M5, CYA |
 | CLASIFICACION | Base · Confianza | Confianza exige FUNCIONES_CONFIANZA | PAQ, RIT, PTU, CMR, FIR |
 | FUNCIONES_CONFIANZA | Texto largo | Obligatoria con Confianza | PAQ |
-| PUESTO_DIRECCION_TECNICO | Sí/No | Lo captura consultoría; independiente de la clasificación | PAQ, M5 |
+| PUESTO_DIRECCION_TECNICO | No · Dirección o administración · Técnico especializado · Profesional especializado | (06/12/2026, decisión del usuario; arts. 39-A y 39-B LFT; validación de Axia RH) Lo contesta el cliente y lo confirma Consultoría; independiente de la clasificación. Distinto de No: periodo de prueba hasta 180 días; capacitación inicial hasta 6 meses solo con Dirección o administración o Profesional especializado, 3 meses con Técnico especializado. Migración: los puestos con Sí quedan «Por reclasificar», con 180 días de prueba y 3 meses de capacitación inicial mientras tanto, y alerta a Consultoría (revisión de Axia RH de la entrevista inicial, punto 4) | PAQ, M5, CYA (tope del art. 39-B) |
 | TRABAJO_MATERIAL | Sí/No | Con Sí, periodicidad solo semanal | PAQ |
 | PERIODICIDAD | Semanal · Quincenal | P9: atributo del puesto, no derivada ni capturada en el alta; con TRABAJO_MATERIAL = Sí solo Semanal (bloqueo de Quincenal) | PAQ, RIT, PER, M9 |
 | PUESTO_SALARIO_BASE | Moneda | P4: ≥ salario mínimo de la zona de los centros donde se usa el puesto; precarga SALARIO_PERSONA en el alta | PAQ, M5 |
@@ -299,9 +303,11 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | PUESTO_INFO_CATEGORIAS | Texto largo | Obligatoria con Calificado | PAQ |
 | PUESTO_PI | Selección de PI_CATALOGO | P5: con PI_ACTIVAR = Sí y filas, activa la cláusula de propiedad intelectual del contrato | PAQ |
 | PERFIL_CLAVE, PERFIL_FECHA, PERFIL_OBJETIVO, PERFIL_FUNCIONES, PERFIL_CONEXAS, PERFIL_REQUISITOS, PERFIL_INDICADORES, PERFIL_RIESGOS, PERFIL_CAPACITACION | Varios | Lineamientos de perfiles; sin criterios discriminatorios | PAQ |
+| PERFIL_CAPACITACION (06/12/2026) | Lista de temas | Lista estructurada de temas de capacitación del puesto, no texto libre; el perfil de puesto la imprime como lista | PAQ, CYA (mapa del puesto en la DNC) |
+| PUESTO_OCUPACION_SIRCE (06/12/2026) | Clave del catálogo de ocupaciones del SIRCE | Al crear o editar un puesto, el sistema propone las tres ocupaciones más parecidas al nombre y RH elige; para los puestos existentes, confirmación en lote con la primera preseleccionada. Obligatoria solo para generar la DC-3; no afecta documentos de Axia RH | CYA (DC-3, SIRCE) |
 | PERFIL_APROBADO_POR / PERFIL_APROBADO_FECHA | Texto / fecha | Obligatorias con PERFIL_ORIGEN = Sistema | PAQ |
 | ACTIVIDADES_PRINCIPALES (lista del puesto) | Lista | 5 a 10; precarga del alta | PAQ |
-| PERSONA_JEFATURA | Puesto | Jefatura inmediata; sustituye a JEFE_INMEDIATO | RIT, PER, VAC, M9 |
+| PERSONA_JEFATURA | Puesto | Jefatura inmediata; sustituye a JEFE_INMEDIATO | RIT, PER, VAC, M9, CYA |
 | DIRECTOR_AREA | Puesto | Opcional | PER, VAC |
 | PTU_EXCLUIDO | Sí/No | Independiente del atributo de dirección | PTU |
 | PUESTO_CRITICO_SEGURIDAD | Sí/No | — | RIT (art. 60) |
@@ -327,7 +333,9 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | TRAB_EDAD, TRAB_SEXO | Derivadas (número / texto) | P10: se toman de TRAB_CURP (edad cumplida a FECHA_FIRMA; sexo de la CURP); editables solo si la CURP no permite derivarlas | PAQ, M9 (menores), VAC |
 | TRAB_NACIONALIDAD | Texto | Obligatoria | PAQ |
 | TRAB_ESTADO_CIVIL | Texto | La captura la persona; se guarda en el expediente | PAQ, NOM |
-| TRAB_ESCOLARIDAD, TRAB_EXPERIENCIA_LABORAL | Texto | Los captura la persona; precarga en la siguiente captura | NOM |
+| TRAB_ESCOLARIDAD_NIVEL, TRAB_ESCOLARIDAD_DOCUMENTO, TRAB_ESCOLARIDAD_INSTITUCION (06/12/2026) | Claves de los catálogos del SIRCE | Las captura la persona; nivel con la opción «Ninguno», documento e institución vacíos en ese caso; precarga en la siguiente captura | CYA (DC-3, SIRCE), NOM |
+| TRAB_ESCOLARIDAD | Derivada (texto) | (06/12/2026) Ya no se captura: es el nombre del nivel de TRAB_ESCOLARIDAD_NIVEL (un dato, un campo; posición de Axia RH). Axia NOMs la sigue leyendo con este nombre | NOM |
+| TRAB_EXPERIENCIA_LABORAL | Texto | La captura la persona; precarga en la siguiente captura | NOM |
 | TRAB_DOMICILIO | Texto por campos | Obligatoria | PAQ, PER, M4 |
 | TRAB_EMAIL | Correo | Obligatoria; medio de notificaciones | Todos |
 | TRAB_TELEFONO | Celular, 10 dígitos | Obligatoria con FES y Correo y SMS; (05/12/2026) también para quien integre una comisión (lo valida la línea al designarla). TRAB_EMAIL es siempre obligatoria y JORNADA_ID sale del puesto | PAQ, FIR, NOM |
@@ -342,7 +350,8 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | FECHA_INICIO | Fecha | Obligatoria; vacía por omisión | Todos |
 | TIPO_RELACION | Tiempo indeterminado · Obra determinada · Tiempo determinado · Temporada | Obligatoria | PAQ, PTU, M4, M5 |
 | CAUSA_TEMPORALIDAD, CAUSA_TIPO, CAUSA_OBRA, OBRA_DESCRIPCION, FECHA_TERMINO, PERSONA_SUSTITUIDA_PUESTO, TEMPORADA_PERIODOS, TEMPORADA_AVISO_DIAS ⚑ | Varios | Según TIPO_RELACION (PAQ) | PAQ, M4 |
-| PRUEBA_OPCION | No aplica · Periodo de prueba · Capacitación inicial | No se repite con la misma persona | PAQ, M4 |
+| PRUEBA_OPCION | No aplica · Periodo de prueba · Capacitación inicial | No se repite con la misma persona | PAQ, M4, CYA |
+| CAPINICIAL_PROGRAMA_ARCHIVO (06/12/2026) | Archivo | Solo con PRUEBA_OPCION = Capacitación inicial y sin Axia CYA: el programa de la capacitación inicial que entrega la Empresa | PAQ, M4 |
 | PERFIL_MODALIDAD | Perfil de puesto · Lista de actividades | Precarga de la empresa | PAQ |
 | ACTIVIDADES_PRINCIPALES | Lista | 5 a 10; obligatoria con Lista de actividades | PAQ |
 | CT_DOMICILIO ⚑ | Selección del catálogo de centros | Centro de adscripción de la persona; obligatorio siempre, también con REPSE_LUGAR_TIPO = Cliente (se propone CLIENTE_INSTALACION_CENTRO). Lo usan el RIT, sus constancias y el registro patronal | PAQ, RIT, todos (centro de la persona) |
@@ -406,6 +415,10 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | FONACOT_PLAZOS / FONACOT_CALENDARIO / PAGO_CLAVES_SAT | Plazos del convenio, calendario de cédulas, claves de percepción | M8, M4, M6, M9 |
 | PERMISO_LEY_* | Filas fijas de la tabla I del RIT | RIT, PER |
 | Calendario de días inhábiles | Fines de semana y días de descanso obligatorio (global, con el nombre de cada día, las fechas móviles calculadas por año y el día de la jornada electoral que fijen las autoridades) más los días de descanso que marque la empresa | Todos los plazos en días hábiles; calendario de vacaciones y permisos (03/12/2026) |
+| CAPACITACION_PLAZOS (06/12/2026) | Tabla normativa de capacitación con vigencia: fecha del formato DC-2 publicado en el DOF; plazo del primer plan y del centro nuevo (60 días hábiles); tope de vigencia del plan (24 meses); topes del art. 39-B; plazo de entrega de la DC-3 (20 días hábiles); plazo del aviso de la lista de constancias (60 días hábiles); umbral de autentificación por la Comisión (más de 50 personas) | CYA |
+| SIRCE_CATALOGOS (06/12/2026) | Plantilla de carga del SIRCE vigente y sus catálogos (entidades, municipios, ocupaciones, niveles de estudio, documentos probatorios, instituciones, áreas temáticas, modalidades, objetivos, tipos de agente, normas de competencia), cargados de «Manuales y Ayuda» del SIRCE con versión | CYA, organigrama (PUESTO_OCUPACION_SIRCE), alta (escolaridad) |
+| ARCO_PLAZOS (06/12/2026) | Plazos de respuesta y de entrega de las solicitudes de derechos de los titulares, con vigencia (hoy 20 y 15 días; arts. 31 y 32 LFPDPPP) | Plataforma |
+| DNC_TEMAS_SENSIBLES / DNC_BANCO_OPCIONES (06/12/2026) | Catálogos de plataforma con versión: lista de palabras de temas sensibles (aviso al guardar preguntas de RH, sin bloquear) y banco de valores y de opciones incorrectas para las preguntas de comprobación | CYA (DNC) |
 
 ---
 
@@ -432,6 +445,13 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | INCAPACIDAD_PARCIAL / INCAPACIDAD_PARCIAL_FECHA | Al cerrar C2 | PER | M5 |
 | RT_RESULTADO / RT_RESULTADO_FECHA (05/12/2026) | Al cerrar C2: Sin incapacidad permanente · Incapacidad permanente parcial · Incapacidad permanente total · Defunción | PER | M5, NOM (recorrido extraordinario, NOM-019) |
 | PERSONA_CLASIFICACION_HISTORIAL (05/12/2026) | Por persona: fecha de efectos y clasificación (Base · Confianza) de origen y destino, por cambio de puesto (MOD-1 o MOD-2) o por cambio del atributo del puesto en el organigrama | Alta, M5, organigrama | NOM (sustitución de representantes obreros), comisiones |
+| PERIODO_FIN (06/12/2026, en el diccionario) | Último día del periodo de prueba o de capacitación inicial de la persona | PAQ / M4 | M4, CYA (F-2, GC, PPC-3) |
+| TERMINACION_FIRMA_FECHA (06/12/2026) | Fecha de firma de la terminación al vencer el periodo | M4 | CYA (orden del F-2) |
+| EVAL_RESULTADO, EVAL_ORIGEN, EVAL_FECHA, EVAL_RESUMEN (06/12/2026) | Registro único de la evaluación del periodo entre Axia CYA y el módulo 4: Acredita · No acredita · Sin evaluación; origen Axia CYA · Módulo 4; fecha y resumen | CYA o M4, según EVAL_ORIGEN | M4, CYA |
+| CAPACITACION_RESUMEN (06/12/2026) | Programa, fechas y horas de la capacitación inicial impartida | CYA (o M4 sin Axia CYA) | M4 |
+| CAPACITACION_EVIDENCIA (06/12/2026, en el diccionario) | Referencia al expediente de la capacitación inicial (EXPEDIENTE_CAPACITACION de Axia CYA) | CYA | M4 |
+| F2_EMITIDA, F2_FECHA, F2_SENTIDO, F2_SOLICITUD_FECHA (06/12/2026) | Opinión de la Comisión sobre el periodo de prueba o la capacitación inicial: emitida (Sí/No), fecha, sentido (Favorable · Desfavorable · Sin acuerdo) y fecha de la solicitud | CYA | M4 |
+| INICIO_PLAN, FIN_PLAN, ETAPA_ACTUAL, TOTAL_ETAPAS, PLAN_VIGENTE, VIGENCIA_PLAN, FECHA_LIMITE_PLAN (06/12/2026) | Datos del plan de capacitación vigente: inicio, fin, etapa actual y total de etapas; PLAN_VIGENTE es Sí cuando PPC_ESTADO = Vigente; VIGENCIA_PLAN es el periodo de INICIO_PLAN a FIN_PLAN; FECHA_LIMITE_PLAN es PPC_FECHA_LIMITE_PRIMER para el primer plan y, después, la fecha límite del siguiente | CYA (planes y programas) | CYA (comisión, constancias y SIRCE) |
 
 ---
 
@@ -479,6 +499,9 @@ El motor de plantillas resuelve el nombre de la izquierda al campo de la derecha
 | CMRIT_INTEGRACION_MODO | Versiones anteriores | DESIGNACION_OBRERA |
 | BIOMETRICO_CONSENTIMIENTO | M9 v1.0 | BIOMETRICO_JORNADA_CONSENT |
 | FALTAS_VENTANA_30 | PER v1.8 | FALTAS_VENTANA_30_CONFIRMADAS / _POR_CONFIRMAR |
+| FECHA_VENCIMIENTO_PERIODO (06/12/2026) | Comisión mixta de capacitación (CYA) | PERIODO_FIN |
+| CENTRO_INICIO_OPERACIONES (06/12/2026) | Planes y programas (CYA) | CENTRO_FECHA_INICIO_OPERACIONES |
+| EXPEDIENTE_CAPACITACION (06/12/2026) | Comisión mixta de capacitación (CYA) | CAPACITACION_EVIDENCIA |
 
 Nombres que el módulo 4 pidió verificar: TRAB_RFC (confirmado, 4.1), PRIMA_VACACIONAL_PCT (confirmado, 1.7), BENEFICIARIOS (confirmado, 4.3); JORNADA_RESUMEN y CARTA_RESPONSIVA son textos o documentos del propio módulo 4, no datos de captura.
 
@@ -563,6 +586,8 @@ Registradas el 05/12/2026 (v1.7 a v1.9). Las decide y las mantiene Axia Platafor
 | ACCESO_PERICIAL | Plataforma | Usuario temporal de solo lectura para peritos, limitado a los documentos ofrecidos, con vencimiento | Todas |
 | DOC_PUESTA_DISPOSICION | Sistema, por documento | Fecha, hora y hash de la puesta a disposición en el portal y confirmación de la persona | PAQ (22.4) y todo documento firmado |
 | DOC_EMPRESA_ESTADO | Sistema, por documento cargado en la entrevista inicial | Cargado · Validado · Observado, con comentario, quién validó y fecha; solo con Validado se habilita la generación de los documentos que dependen de él | Todas |
+| DOC_FOLIO / DOC_FOLIO_TIPO (06/12/2026) | Sistema, por documento / catálogo de la plataforma | Folio de cada documento, `{TIPO}-{SUBTIPO}-{AAAA}-{NNNNN}`, único por empresa y nunca reutilizado; tipos y subtipos que registran las líneas (reglas generales, 1.11) | Todas |
+| ARCO_SOLICITUD (06/12/2026) | Evento, por solicitud | Solicitudes de derechos de acceso, rectificación, cancelación y oposición (usuarios, 7.1) | Todas |
 | ENTREVISTA_AVANCE (05/12/2026) | Sistema, por empresa y sección de la entrevista inicial | Por contestar · En validación · Completa · No aplica | Plataforma; «Primeros pasos» de cada línea |
 | DOC_EMPRESA_TIPO (05/12/2026) | Catálogo de la plataforma (Administración AEXIS, con versión) | Tipos de documento de la entrevista inicial (constancia de situación fiscal, acta, poder, registro patronal, REPSE, contrato colectivo, etc.), cuándo se piden y qué variables respaldan | Plataforma; candado de generación |
 | DATO_ORIGEN (05/12/2026) | Sistema, por variable de empresa, catálogo u organigrama | De dónde viene el dato (documento con su estado, respuesta, valor sugerido confirmado o cálculo), quién lo confirmó y cuándo | Plataforma; candado de generación |
@@ -571,4 +596,41 @@ Registradas el 05/12/2026 (v1.7 a v1.9). Las decide y las mantiene Axia Platafor
 | AEXIS_MEMBRETE (05/12/2026) | Configuración de la plataforma (Administración AEXIS) | Imagen de fondo de página carta, con versión y fecha de vigencia; solo Administración AEXIS la carga y se conservan las versiones anteriores | Documentos con DOC_MEMBRETE = AEXIS |
 | DOC_MEMBRETE (05/12/2026) | Por tipo de documento, en la especificación de cada línea | Ninguno · AEXIS · Empresa (con su condición, si la hay); por omisión Ninguno; «Empresa» sin EMPRESA_MEMBRETE cargado sale sin membrete | Todas las líneas. En Axia RH: nunca AEXIS (los documentos que recibe el cliente no llevan «AEXIS» ni «AXIARH», registro del 26/10/2026); Empresa (con EMPRESA_MEMBRETE) solo con el nivel de servicio que incluye el logo del cliente; en otro caso, Ninguno |
 | DOC_MEMBRETE_VERSION (05/12/2026) | Sistema, por documento generado | Versión de AEXIS_MEMBRETE o de EMPRESA_MEMBRETE con que se emitió; un documento firmado no cambia. Sustituye a NOM035_MEMBRETE_VERSION (equivalencia, sección 7) | Todas |
+
+---
+
+## 12. Variables de Axia CYA (06/12/2026)
+
+Registradas por encargo de Axia CYA (`axia-cya/encargos-para-axia-plataforma.md`, 06/12/2026). Las define y las cambia Axia CYA por encargo; su nivel, tipo, validación y texto que activan están en el apartado «Impacto en el sistema» de cada modelo de Axia CYA y en la sección indicada de cada especificación (`axia-cya/especificaciones/`). Aquí se reserva el prefijo y se listan los nombres, para que ninguna otra línea los use con otro significado.
+
+### 12.1 Prefijos reservados
+
+| Prefijo | Módulo de Axia CYA | Detalle |
+|---|---|---|
+| CMPCA_ y sufijo _CMPCA | Comisión mixta de capacitación, adiestramiento y productividad | Especificación de la comisión, §10. El prefijo COMISION_ es de las comisiones por ventas (organigrama) y no se usa aquí |
+| DNC_ | Detección de necesidades de capacitación | Especificación de la DNC, §14 |
+| PPC_, PPC3_, PPC4_ | Planes y programas | Especificación de planes y programas, §14 |
+| DC3_, SIRCE_, CERT_ | Constancias y SIRCE | Especificación de constancias y SIRCE, §10 |
+| GC_ | Gestión de cursos | Especificación de gestión de cursos, §10 |
+| F2_ | Opinión de la Comisión sobre el periodo (F-2) | Sección 6 de este diccionario |
+
+### 12.2 Variables nombradas en los encargos
+
+| Variables | Nivel | Notas |
+|---|---|---|
+| CMPCA_DURACION_CARGO_ANIOS, CMPCA_SESIONES_PERIODICIDAD, CMPCA_ANIOS_CONSERVACION, CMPCA_DIAS_OBJECION, CMPCA_DIAS_RESOLUCION, CMPCA_PRORROGA_DIAS, CMPCA_MODALIDAD_SESIONES, CMPCA_FIRMA_DC3, CMPCA_MOD_PRODUCTIVIDAD, CMPCA_PLAZO_DESIGNACION_DIAS, CMPCA_PLAZO_INTEGRACION_DIAS, CMPCA_SUBCOMISIONES, CMPCA_LISTA_SUBCOMISIONES, CMPCA_CENTROS_ALCANCE, CMPCA_PLANTILLA_RECOMENDADA | Configuración propia de Axia CYA (empresa) | — |
+| CMPCA_OBLIGATORIA, CMPCA_FECHA_LIMITE_INTEGRACION | Calculadas | CMPCA_OBLIGATORIA = (PLANTILLA_NUM > 50) o (MOD_PRUEBA = Sí) |
+| CMPCA_OFICIO_ACUSE_FECHA, ARTICULO_LFT, FOLIO_OPINION | Evento | FOLIO_OPINION es el DOC_FOLIO del F-2 (reglas generales, 1.11) |
+| INTEGRANTE_EMPRESA_CMPCA_n, INTEGRANTE_TRAB_CMPCA_n, SUPLENTE_EMPRESA_CMPCA_n, SUPLENTE_TRAB_CMPCA_n y sus PUESTO_ | Evento (acta de integración) | Alimentan la función calculada «Integrante de comisión mixta» (usuarios, 4) |
+| PERSONAS_CON_ACCESO | Comisión (evento) | Quienes pueden ver las imágenes de la firma digitalizada del F-3 |
+| DNC_ESTADO, DNC_VERSION_CUESTIONARIO, DNC_BANCO_VALORES, DNC_CUESTIONARIO_ESTADO, DNC_NECESIDAD_ESTADO, DNC_TEMA_OBLIGATORIO y las del modelo de la DNC | Calculadas, evento y configuración propia | DNC_BANCO_VALORES no coincide con EMPRESA_VALORES |
+| PPC_ESTADO, PPC_FECHA_LIMITE_PRIMER, PPC_COMISION_FECHA_ENTREGA, PPC_COMISION_DIAS, PPC_PLAZO_CONSTANCIA_DIAS, PPC_CONSTANCIA_FECHA_ENTREGA, PPC_CONSTANCIA_FECHA_VENCIMIENTO, PPC_CONSTANCIA_DESTINATARIOS, PPC_CONSTANCIA_MEDIO, PPC4_ACUERDO, PPC4_CONSTANCIA_FECHA_ENTREGA, PPC_CURSO_ORIGEN, PPC3_ESTADO, PPC_NOTIFICACION_ESTADO y las del modelo v3.2 | Calculadas, evento y configuración propia | PPC3_PUESTO_TOPE_SEIS_MESES eliminada: se usa PUESTO_DIRECCION_TECNICO |
+| DC3_ESTADO, DC3_ORIGEN, DC3_ENTREGA_TARDIA, DC3_REEXPIDE_FOLIO, DC3_ANULACION_MOTIVO, DC3_ALERTA_DIAS (10 y 5), DC3_FECHA_INICIO, DC3_FECHA_TERMINO y las del modelo | Calculadas, evento y configuración propia | — |
+| SIRCE_REVISION_DIAS, SIRCE_MODO_LISTA, SIRCE_CENTRO_LISTA | Configuración propia de Axia CYA (empresa) | — |
+| SIRCE_CLAVE_ESTADO, SIRCE_CLAVE_MUNICIPIO, SIRCE_CLAVE_ESTABLECIMIENTO | Por centro (catálogo de centros) | Claves del SIRCE del centro; CYA |
+| SIRCE_PERIODO_ESTADO, SIRCE_EXTEMPORANEO, SIRCE_CIERRE_PLAN | Calculadas | — |
+| CERT_NORMA, CERT_FECHA, CERT_ARCHIVO | Evento (por persona) | Certificaciones de competencia; opcional |
+| GC_GRUPO_ESTADO, GC_INSCRIPCION_ESTADO, GC_INSCRIPCION_FECHA, GC_AVISO_FECHA, GC_AVISO_LECTURA, GC_CORTE_NUM, GC_CORTE_FECHA, GC_CANCELACION_MOTIVO, GC_SELECCION_MOTIVO, GC_EXCUSA_TIPO, GC_EXT_ESTADO, GC_EXT_CARGO, GC_EXT_VIGENTE_HASTA, GC_AVISO_INICIO_ASINC_DIAS, GC_RECORDATORIO_FIN_ASINC_DIAS y las del modelo | Calculadas, evento y configuración propia | — |
+
+Las variables que Axia CYA lee de otras líneas (FECHA_INICIO, PRUEBA_OPCION, PERIODO_FIN, AREA, PERSONA_JEFATURA, CT_DOMICILIO, PLANTILLA_NUM, PUESTO_DIRECCION_TECNICO, MOD_PRUEBA, CLASIFICACION, SINDICATO, DESIGNACION_OBRERA, NUM_REPRESENTANTES_POR_PARTE, REPRESENTANTES_SUPLENTES) conservan su nombre canónico; su columna «La usan» incluye CYA.
 

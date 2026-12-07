@@ -1,6 +1,6 @@
 # AXIA PLATAFORMA — Mapa
 
-Creado el 02/12/2026 por el Cerebro de Axia RH como arranque del proyecto. **Desde esta fecha lo escribe solo el Cerebro de Axia Plataforma.** Es el documento «AXIA PLATAFORMA - Mapa»; el proyecto lo lee del repositorio (sin copia aparte). Última actualización: 05/12/2026 (diccionario único a cargo de Axia Plataforma, v1.10; especificación de la entrevista inicial v1.0).
+Creado el 02/12/2026 por el Cerebro de Axia RH como arranque del proyecto. **Desde esta fecha lo escribe solo el Cerebro de Axia Plataforma.** Es el documento «AXIA PLATAFORMA - Mapa»; el proyecto lo lee del repositorio (sin copia aparte). Última actualización: 06/12/2026 (encargos de Axia CYA y de Axia RH; diccionario v1.11; usuarios v1.3; reglas generales v1.2; entrevista inicial v1.1; contradicción C4).
 
 Prioridad: **A** = sin esto alguna línea no funciona o queda expuesta en una inspección o un juicio · **B** = necesario para el PMV · **C** = puede esperar.
 
@@ -13,6 +13,7 @@ Prioridad: **A** = sin esto alguna línea no funciona o queda expuesta en una in
 | Firma electrónica | Especificación v1.5 con notas de Cerebro (21/11, 30/11 y 05/12/2026); corrida en el software con los módulos de Axia RH | Varios firmantes (Comisión de PTU y comisión de seguridad e higiene); prueba de integridad sin copia en poder de la Persona Trabajadora y puesta a disposición (nota del 05/12); firma de externos por enlace sin usuario; tipos de documento de la NOM-030 y la NOM-019; incorporar las notas; proveedores de correo, SMS, verificación de identidad y NOM-151; decisiones técnicas del programador | A |
 | Usuarios, perfiles y permisos | **Especificación v1.2** (05/12/2026, `especificaciones/usuarios-y-perfiles.md`), con el corte de las 11:55 (NOM-035, entrada con código, usuario temporal externo) | Axia NOMs armoniza su matriz de la NOM-035 (C2); revisión final | A |
 | Acceso por producto contratado | En la especificación de usuarios v1.0, sección 13 | Revisión del usuario | B |
+| Derechos de los titulares (ARCO) | **Decidido** (usuarios v1.3, 7.1): procedimiento en la plataforma, búsqueda por CURP en todas las líneas | Cada línea declara qué datos son de la persona | A |
 | Datos sensibles | Reglas comunes, catálogo por línea, bitácora inalterable y excepciones (denuncias, NOM-035) en la especificación de usuarios v1.2, sección 7 | Cada línea marca sus campos sensibles en su especificación | A |
 | Acceso pericial | En la especificación de usuarios v1.0, sección 14 | Revisión del usuario | B |
 | Muro de comunicación interna | En la especificación de usuarios v1.0, sección 15 | Axia RH verifica el aviso de privacidad (fotografías) | C |
@@ -49,7 +50,7 @@ Reglas que el catálogo respeta: nadie resuelve, valida ni firma lo suyo; un usu
 
 - **Axia RH:** cláusula VIGÉSIMA SEGUNDA y aviso de privacidad (encargos del 05/12/2026); diccionario único (registro de variables por encargo); tabla de conservación (5.6); preguntas de la entrevista inicial.
 - **Axia NOMs:** designaciones NOM030 y firmante externo; plantilla cargada para empresas sin Axia RH; matriz de permisos de la NOM-035; encargos de la sección 6.
-- **Axia CYA:** autentificación de constancias DC-3 (firma de cada representación; firma digitalizada solo por acuerdo unánime).
+- **Axia CYA:** encargos del 06/12/2026 atendidos (registro, sección 9), salvo la contradicción C4; firma digitalizada del F-3 regulada en la especificación de firma.
 - **Axia Compliance:** procedimiento de denuncias y lo que AEXIS reporta a la Empresa (decisión 37); preguntas de la entrevista inicial.
 - **Contrato de servicios AEXIS–cliente** (fuera del proyecto): registro, 7.8.
 - **Proveedores:** correo y SMS (sin ellos no funciona la FES); verificación de identidad con INE y video; prestador acreditado para la NOM-151.
@@ -95,6 +96,8 @@ Ver la sección 13 de las instrucciones del proyecto. Verificado en el corte de 
 - ~~(05/12/2026) Experiencia de uso~~: atendida en la especificación de reglas generales (secciones 2 a 4), con reglas por confirmar. Texto original: experiencia de uso tras la primera corrida de Axia NOMs («cero visual»): gráfica de cumplimiento común con Axia Compliance; la bandeja de entrada también dentro del tablero de cada línea, con botón «Resolver» al paso exacto; componentes comunes de ruta de implementación y de asistente paso a paso; semáforo único de estados para la familia; posibles reglas generales de pantallas (ninguna pantalla solo de texto, siempre un siguiente paso, estados vacíos con acción); «Primeros pasos» enlazado con la entrevista inicial. Los puntos (2) y (6) encajan con las secciones 17 y 18 de la especificación de usuarios; los demás, con la especificación de reglas generales de pantallas.
 - NOM-030: perfiles (responsable, suplente, enlace interno, responsable de ejecución, puestos de respuesta inmediata), visita en el calendario, membrete solo en NOM030-IA, plan anual y captura móvil sin conexión.
 
+**Axia CYA** (`axia-cya/encargos-para-axia-plataforma.md`, 06/12/2026): diez encargos atendidos el 06/12/2026 (registro, sección 9); quedan la contradicción C4 y el registro opcional de evaluaciones de la Empresa (DNC, punto 4), si Axia CYA decide ofrecerlo.
+
 **Axia RH** (`axia-rh/encargos-para-axia-plataforma.md`, 03/12/2026): ~~pantallas sin nombres técnicos~~, ~~aviso técnico de proveedor de correo~~ y ~~«Firmas electrónicas» en el panel general~~ atendidos el 05/12/2026; quedan los de firma (sección 4).
 
 ---
@@ -106,6 +109,7 @@ Ver la sección 13 de las instrucciones del proyecto. Verificado en el corte de 
 | C1 | **Resultados individuales de la NOM-035.** «Usuarios y perfiles» (decisión 37, 04/12/2026) los deja ver a AEXIS y al Administrador de la Empresa. Axia NOMs (matriz de permisos de la NOM-035, principio 1, y registro del 30/11/2026) decidió antes que solo los ve AEXIS y que NOM035_VALORACION solo la ven AEXIS y el contacto de canalización; la Empresa ve estados, nunca respuestas | Rige el criterio de Axia NOMs: respuestas y fichas individuales solo AEXIS; NOM035_VALORACION, AEXIS y el contacto de canalización; la Empresa ve estados y resultados por grupo | **Resuelta** (05/12/2026, decisión del usuario; registro, 5 y 7.7). La conversación «Usuarios y perfiles» lo incorpora a su corte al revisar el registro |
 | C2 | **Perfiles de la matriz de la NOM-035 frente al catálogo de la plataforma.** La matriz de Axia NOMs trata a Recursos Humanos como «Administrador del cliente», asignado por AEXIS, y a la jefatura como perfil que asigna RH. En la plataforma son figuras distintas: Administrador de la Empresa y RH; y la jefatura es una función calculada del organigrama | Axia NOMs ajusta su matriz al catálogo de la plataforma al emitir su siguiente versión (sin cambiar lo que cada perfil ve dentro de la NOM-035). Cerebro lo comunica por el usuario | Propuesta |
 | C3 | **Copia de los documentos en poder de la Persona Trabajadora.** La especificación de firma v1.5 entrega la copia por correo; las decisiones 30 y 31 la suprimen | Aplicada por nota de Cerebro del 05/12/2026; falta el rediseño de la prueba de integridad (sección 4, Firma, punto 6) | En curso |
+| C4 | **Firma de documentos de Axia CYA por «un usuario de RH».** Axia CYA hace firmar la DNC-1 (aprobación por la Empresa), el programa del puesto (PPC-3), la modificación operativa del plan (PPC-4) y el GC-5 por cualquier usuario de RH, y permite que la DNC-1 la firme quien la elaboró (decisión del usuario en Axia CYA, 06/12/2026). En la plataforma solo firman por la Empresa el representante legal y los firmantes designados de RH (usuarios, sección 3; decisión 11), y nadie aprueba lo que él mismo capturó (regla 0.2) | Para el Cerebro de Axia CYA: (a) que firme un firmante designado de RH (FIRMANTES_EMPRESA), que puede ser cualquier persona de confianza de RH ya designada, o (b) que esos documentos no lleven firma de la Empresa sino un registro de aprobación interna, si no son actos que la Empresa deba suscribir. La autoaprobación de la DNC-1 solo cabe con (b) | **Pendiente:** se lleva al Cerebro de Axia CYA |
 
 ---
 

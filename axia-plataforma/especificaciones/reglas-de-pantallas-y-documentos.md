@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Reglas generales de pantallas y documentos — Especificación funcional para programación
 
-Versión 1.1 · 05/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.2 · 06/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.2 (06/12/2026, encargos de Axia CYA): folios de documentos (1.11); avisos con registro de lectura, formularios dentro del sistema, acuses físicos, importación de archivos de terceros y catálogos de contenido (4.8 a 4.12).
 
 Cambios de la v1.1 (05/12/2026, criterio del usuario: lo que una línea pide a la plataforma en sus encargos ya está aprobado para todo el sistema): todas las reglas que la v1.0 marcaba como propuesta quedan decididas; se agrega la hoja membretada de la Empresa (EMPRESA_MEMBRETE, registrada por Axia RH en la corrida 3) como tercer valor de DOC_MEMBRETE.
 Fuentes: registro de Axia Plataforma, sección 4 (reglas heredadas de Axia RH y decisiones del 01, 02, 03 y 05/12/2026); encargos de Axia NOMs del 02 y del 05/12/2026 (hoja membretada; experiencia de uso tras la primera corrida, `axia-noms/especificaciones/corrida-1-experiencia-de-axia-noms.md`); encargos de Axia RH del 03/12/2026 (pantallas sin nombres técnicos; aviso de proveedor de correo; acceso a «Firmas electrónicas»).
@@ -61,6 +63,13 @@ Este documento dice **qué** debe hacer el sistema. **Cómo** lo decide el progr
 
 ### 1.10 Versión de plantilla [Decidida, 02/12/2026]
 Cada documento guarda la versión de plantilla con la que se generó (especificación de usuarios, 2.1).
+
+### 1.11 Folios de documentos (DOC_FOLIO) [Decidida, encargos de Axia CYA del 06/12/2026]
+- Todo documento que genera el sistema tiene un folio, DOC_FOLIO, que se imprime en el documento y en el sello de firma (especificación de firma, 6.1).
+- Formato: `{TIPO}-{SUBTIPO}-{AAAA}-{NNNNN}`; sin subtipo, `{TIPO}-{AAAA}-{NNNNN}`. AAAA es el año de generación; NNNNN, un consecutivo de cinco dígitos por empresa, tipo, subtipo y año. Ejemplos: `CMPCA-ACT-2026-00003`, `DNC1-2026-00001`, `GC-4-2026-00012`.
+- Cada línea registra sus tipos y subtipos en el catálogo DOC_FOLIO_TIPO, que mantiene Administración AEXIS. Registrados al 06/12/2026 (Axia CYA): CMPCA con OFI, ACT, F1, F2, F3, F4 y F5; DNC0 a DNC5; PPC1, PPC3 y PPC4; DC3; CSI con 1 a 6; DC1; GC con 1 a 7. Las demás líneas registran los suyos cuando los pidan; mientras tanto, sus documentos usan como tipo la clave del módulo.
+- Un folio nunca se reutiliza. Un documento anulado conserva su folio y su estado. Regenerar un documento antes de firmarlo conserva el folio (la versión queda en la bitácora); una reexpedición después de firmado lleva folio nuevo y la referencia al anterior (por ejemplo, DC3_REEXPIDE_FOLIO).
+- Los folios propios de evento que ya existen (EXP_FOLIO, MOD_FOLIO, DESIGNACION_FOLIO, etc.) siguen igual: identifican el expediente o el evento; DOC_FOLIO identifica cada documento.
 
 ---
 
@@ -174,6 +183,29 @@ Mientras una línea o un centro tenga su configuración básica incompleta, su t
 ### 4.7 Bandeja dentro de los tableros [Decidida, 04/12/2026; forma del encargo de Axia NOMs del 05/12/2026]
 Es la misma bandeja de la plataforma (especificación de usuarios, 17), mostrada también dentro del tablero de cada línea, filtrada por línea y centro. Cada pendiente muestra el ícono de la línea o de su categoría, título con verbo, centro, fecha límite con cuenta regresiva y color del semáforo, y el botón **«Resolver»**, que abre el paso exacto. Orden: primero los rojos, después por fecha límite. Los avisos solo informativos van a notificaciones, no a la bandeja.
 
+### 4.8 Aviso con registro de lectura [Decidida, encargos de Axia CYA del 06/12/2026]
+Para todo aviso que una línea necesite acreditar (cuestionarios de la DNC, notificación del plan y de sus modificaciones, avisos de curso, entrega del proyecto del plan a la Comisión):
+- el aviso aparece en la bandeja del usuario y llega un correo (y SMS, si la línea lo pide) sin el contenido ni adjuntos, con enlace a la plataforma;
+- se registran el envío, la apertura y, si la línea lo pide, la confirmación de lectura («Leí este documento») o la respuesta, con usuario, fecha y hora;
+- los recordatorios y su frecuencia los fija la línea;
+- cada línea guarda el estado con sus propias variables (por ejemplo, PPC_NOTIFICACION_ESTADO o GC_AVISO_LECTURA); la plataforma entrega los registros;
+- el registro de lectura no es firma: no sustituye la firma cuando la línea la exige.
+
+### 4.9 Formularios dentro del sistema [Decidida, encargo de Axia CYA del 06/12/2026]
+Para cuestionarios y evaluaciones que se responden en la plataforma (por ejemplo, la DNC-2 y la DNC-3):
+- guardado automático de cada respuesta; se puede retomar;
+- envío con confirmación final, que registra usuario, fecha, hora y versión del formulario;
+- **respuesta asistida:** un usuario de RH puede capturar las respuestas junto con la persona (por ejemplo, si no tiene acceso a un equipo). Queda registrado quién asistió, y la persona confirma el envío con su propio acceso o, si no puede, RH marca «Respuesta asistida sin confirmación de la persona» y el registro lo muestra así.
+
+### 4.10 Acuse físico cargado [Decidida, encargo de Axia CYA del 06/12/2026]
+Cuando un documento se entrega en papel (por ejemplo, el proyecto del plan al sindicato), el sistema permite cargar el acuse escaneado ligado al documento, con fecha de recepción y quién lo cargó. Lo que dependa del acuse (por ejemplo, habilitar la aprobación con constancia) se activa al cargarlo.
+
+### 4.11 Importación de archivos de terceros [Decidida, encargo de Axia CYA del 06/12/2026]
+La carga de archivos externos (plantilla, reportes de plataformas de capacitación de terceros, etc.) usa un solo mecanismo: el usuario sube el archivo, el sistema reconoce las columnas con un mapeo guardado por formato, muestra una vista previa con errores por renglón y solo guarda los renglones válidos. El formato de cada archivo lo define la línea (por ejemplo, el reporte de cursos asincrónicos: por persona, primer acceso, avance, conclusión, tiempo y resultado, especificación de gestión de cursos de Axia CYA).
+
+### 4.12 Catálogos de contenido [Decidida, encargo de Axia CYA del 06/12/2026]
+Los catálogos que alimentan textos o preguntas de una línea (por ejemplo, la lista de palabras de temas sensibles de la DNC, que avisa al guardar sin bloquear, y el banco de valores y de opciones incorrectas de sus preguntas de comprobación) son catálogos de plataforma: los mantiene Administración AEXIS con versión y vigencia, como los demás (especificación de usuarios, 2.1). Su contenido lo decide la línea.
+
 ---
 
 ## 5. Documentos de la Persona Trabajadora [Decidida, 02 y 03/12/2026]
@@ -192,6 +224,8 @@ La Persona Trabajadora consulta sus documentos en su portal en un visor sin desc
 | DOC_MEMBRETE_VERSION | Sistema, por documento generado | Versión de AEXIS_MEMBRETE | Se guarda al generar; un documento firmado no cambia | Prueba de con qué membrete se emitió (AEXIS o Empresa). Sustituye, como nombre común, a NOM035_MEMBRETE_VERSION (el motor de plantillas lo resuelve como equivalencia) |
 | Estado común del semáforo | Sistema | Verde · Azul · Ámbar · Rojo · Gris | Cada estado de cada línea se asigna a uno en su especificación | Color, ícono y texto de cada estado (3) |
 | Categoría y obligación de la gráfica | Especificación de cada línea | Definición | Obligatoria para usar la gráfica | Cálculo de la gráfica de cumplimiento (4.3) |
+| DOC_FOLIO | Sistema, por documento | Texto `{TIPO}-{SUBTIPO}-{AAAA}-{NNNNN}` | Único por empresa; nunca se reutiliza | Folio impreso y sello de firma (1.11) |
+| DOC_FOLIO_TIPO | Catálogo de la plataforma (Administración AEXIS) | Tipo, subtipo, línea y nombre del documento | Lo piden las líneas por encargo | Composición de DOC_FOLIO |
 
 AEXIS_MEMBRETE, DOC_MEMBRETE y DOC_MEMBRETE_VERSION ya están en el diccionario único (v1.8, sección 11), y EMPRESA_MEMBRETE también (corrida 3). Se pide a Axia RH agregar el valor «Empresa» a DOC_MEMBRETE (encargo del 05/12/2026).
 

@@ -15,10 +15,12 @@ Estados: **provisional** (decisión tomada en conversación, sujeta a revisión 
 | Firma electrónica: especificación para programación v1.5 (`especificaciones/firma-electronica.md`, 21/11/2026), con notas de Cerebro del 21/11 (P8) y del 30/11/2026 (NOM030-D1 a D3, firmante externo); corte del 21/11/2026 (`cortes/corte-firma-electronica.md`) | Entregada y corrida en el software con los módulos de Axia RH; **no cerrada**. Pendientes en el mapa |
 | Constancia de designación de firmante de la Empresa (texto en la especificación de firma, 5.8) | Redactada |
 | Hoja de evidencias y paquete probatorio (especificación de firma, 6.2 y 8) | Definidos |
-| Usuarios, perfiles, roles y permisos; acceso por producto contratado; acceso pericial | Decidida en conversación (documento del proyecto «Corte - Usuarios y perfiles», 04/12/2026; sección 7). **Especificación para programación v1.2** (`especificaciones/usuarios-y-perfiles.md`, 05/12/2026), con el corte del 05/12/2026 (11:55) |
+| Usuarios, perfiles, roles y permisos; acceso por producto contratado; acceso pericial | Decidida en conversación (documento del proyecto «Corte - Usuarios y perfiles», 04/12/2026; sección 7). **Especificación para programación v1.3** (`especificaciones/usuarios-y-perfiles.md`, 06/12/2026) |
 | Muro de comunicación interna, bandeja de entrada y entrevista inicial del cliente | Decididas en la conversación «Usuarios y perfiles» (04/12/2026; sección 8). En la especificación de usuarios v1.0 (secciones 15, 17 y 18) |
-| Entrevista inicial del cliente (preguntas, documentos fuente y candado) | **Especificación para programación v1.0** (`especificaciones/entrevista-inicial.md`, 05/12/2026); preguntas con efecto jurídico en revisión de Axia RH |
-| Reglas de pantalla y de documentos de todo el sistema | Vigentes (sección 4). **Especificación para programación v1.1** (`especificaciones/reglas-de-pantallas-y-documentos.md`, 05/12/2026); todas sus reglas decididas |
+| Entrevista inicial del cliente (preguntas, documentos fuente y candado) | **Especificación para programación v1.1** (`especificaciones/entrevista-inicial.md`, 06/12/2026), con la revisión de Axia RH |
+| Folios de documentos (DOC_FOLIO) | Reglas generales v1.2, 1.11 (06/12/2026) |
+| Derechos de acceso, rectificación, cancelación y oposición | Usuarios v1.3, 7.1 (06/12/2026) |
+| Reglas de pantalla y de documentos de todo el sistema | Vigentes (sección 4). **Especificación para programación v1.2** (`especificaciones/reglas-de-pantallas-y-documentos.md`, 06/12/2026) |
 | Notificaciones (correo, SMS, app) y bitácora general | Por diseñar; hoy cada especificación de línea describe sus avisos. Insumos del corte de Usuarios y perfiles (sección 7.9) |
 | Mecanismo de conservación de documentos | Por diseñar; los plazos los fija cada línea en su tabla de conservación (registro de Axia RH, 5.6) |
 
@@ -172,3 +174,17 @@ Debe regular: autorización de acceso de AEXIS a todos los datos; tratamiento po
 - (43) **Muro de comunicación interna**, uno por empresa: RH publica comunicados, fotos y actividades; las personas trabajadoras comentan. Sin protocolo ni acuses; no sustituye notificaciones con efectos legales. Comentarios con nombre, que se ocultan pero no se borran. Botón para pedir el retiro de una foto propia. Según el usuario, el aviso de privacidad del primer ingreso ya contempla las fotografías; Axia RH lo verifica.
 - (44) **Bandeja de entrada y acciones rápidas:** cada línea define sus tipos de pendiente y la plataforma los reúne por usuario, según perfil, funciones, centros y líneas activas; nunca un pendiente sobre sí mismo. Cada pendiente con estado, fecha límite, responsable y bitácora. Bandeja mínima para la Persona Trabajadora.
 - (45) **Entrevista inicial del cliente** (primer acceso del Administrador de la Empresa): preguntas amigables, carga de plantilla y de documentos completos; datos extraídos precargados que el cliente confirma; Consultoría valida cada documento (Cargado · Validado · Observado). Una línea no genera documentos hasta tener confirmada y validada la información obligatoria. Cargar la plantilla no envía invitaciones. Las preguntas las aporta cada línea; los nombres de los datos, el diccionario único.
+
+---
+
+## 9. Encargos de Axia CYA (06/12/2026)
+
+Fuente: `axia-cya/encargos-para-axia-plataforma.md` (diez encargos del 06/12/2026); aprobados por el usuario al encargarlos (sección 2).
+- **Diccionario v1.11:** variables de Axia CYA con prefijos reservados (sección 12 del diccionario), tablas normativas de capacitación y catálogos del SIRCE (sección 5), variables que cruzan con Axia RH (sección 6) y equivalencias (sección 7). Por la misma versión se aplicó la posición de Axia RH: PATRON_TELEFONO, PATRON_CORREO, filosofía de la Empresa, PUESTO_OCUPACION_SIRCE, escolaridad con catálogos del SIRCE y PUESTO_DIRECCION_TECNICO con cuatro valores (decisión del usuario del 06/12/2026).
+- **Folios:** DOC_FOLIO con tipo y subtipo, consecutivo por empresa, tipo, subtipo y año (reglas generales, 1.11).
+- **Componentes comunes:** aviso con registro de lectura, formularios con guardado automático y respuesta asistida, acuse físico cargado, importación de archivos de terceros y catálogos de contenido (reglas generales, 4.8 a 4.12).
+- **Usuarios:** F-2 solo para RH, coordinación y secretaría; DNC-1 y DNC-4 en solo lectura para los integrantes; plan vigente y «Mi capacitación» en el portal, con la única carga de archivos del portal; instructores y tutores; Consultoría como destinatario interno de las alertas a AEXIS (usuarios, 2.2, 4, 11 y 12).
+- **Derechos ARCO:** el procedimiento vive en la plataforma (usuarios, 7.1).
+- **Firma:** tipos de documento de Axia CYA y firma digitalizada del F-3 (Nota de Cerebro del 06/12/2026 en la especificación de firma).
+- **Pendiente por contradicción C4 (mapa, sección 7):** firmas por «un usuario de RH» y DNC-1 firmada por quien la elaboró.
+

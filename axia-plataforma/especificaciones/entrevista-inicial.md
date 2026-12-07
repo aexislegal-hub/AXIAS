@@ -1,9 +1,11 @@
 # AXIA PLATAFORMA — Entrevista inicial del cliente — Especificación funcional para programación
 
-Versión 1.0 · 05/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.1 · 06/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.1 (06/12/2026): se aplica la revisión de Axia RH (`axia-rh/revision-entrevista-inicial.md`): 14 preguntas con redacción nueva (dos cambiaban el sentido del dato: revisión de correos y elección de la representación obrera), dos agregados al candado y PUESTO_DIRECCION_TECNICO con cuatro valores (decisión del usuario del 06/12/2026).
 Fuentes: decisión 45 del corte de «Usuarios y perfiles» y sección 18 de su especificación (v1.2); encargo de Axia RH del 05/12/2026 (la entrevista la prepara Axia Plataforma, también para Axia RH); diccionario único v1.9 (nombres, niveles, validaciones y columna «La usan»); corrida 1 de Axia NOMs (sección 3.6, «Primeros pasos»).
 
-**Estado.** Las preguntas marcadas ★ tienen efecto jurídico y están en revisión de Axia RH (encargo del 05/12/2026): Axia RH revisa que la redacción amigable no cambie su sentido. Se pueden programar ya; si Axia RH ajusta una redacción, cambia solo el texto de la pregunta. Aprobaciones provisionales hasta la revisión final.
+**Estado.** Las preguntas marcadas ★ tienen efecto jurídico; Axia RH las revisó el 06/12/2026 y esta versión ya trae su redacción. Aprobaciones provisionales hasta la revisión final.
 
 Este documento dice **qué** pregunta la entrevista, de qué documento sale cada dato y qué hace falta para generar cada documento de Axia RH. Las reglas de flujo, permisos y validación de documentos están en la especificación de usuarios, sección 18; aquí no se repiten.
 
@@ -87,17 +89,17 @@ Los puestos se proponen a partir de la plantilla (3.6). Una ficha por puesto. Lo
 | Pregunta | Dato | Origen | Para |
 |---|---|---|---|
 | ¿En qué área está este puesto y a quién reporta? | AREA, PERSONA_JEFATURA, DIRECTOR_AREA | P | PER, VAC, M9, PAQ |
-| ★ ¿Este puesto es de confianza? Es de confianza si dirige, inspecciona, vigila o fiscaliza de forma general, o hace trabajos personales para la persona titular de la Empresa. Si sí, describe esas funciones | CLASIFICACION, FUNCIONES_CONFIANZA | P | PAQ, RIT, PTU, CMR, Firma |
-| ★ ¿Es un puesto de dirección o un puesto técnico especializado? | PUESTO_DIRECCION_TECNICO | P | PAQ, M5 |
+| ★ Las funciones de este puesto, ¿son de dirección, inspección, vigilancia o fiscalización de carácter general, o son trabajos personales de la persona titular de la Empresa dentro de ella? Si sí, describe esas funciones. ¿Por qué? Un puesto es de confianza por lo que hace, no por su nombre | CLASIFICACION, FUNCIONES_CONFIANZA | P | PAQ, RIT, PTU, CMR, Firma |
+| ★ ¿Este puesto es de dirección, de gerencia o de administración general de la empresa? Si no: ¿requiere conocimientos profesionales especializados (por ejemplo, una carrera profesional) o es una labor técnica especializada? Opciones: No · Dirección o administración · Técnico especializado · Profesional especializado. ¿Por qué? De esto depende cuánto pueden durar el periodo de prueba y la capacitación inicial | PUESTO_DIRECCION_TECNICO | P; lo confirma Consultoría al validar | PAQ, M5, CYA |
 | ★ ¿El trabajo es principalmente físico o manual? | TRABAJO_MATERIAL | P | PAQ |
 | ¿Cada cuándo se paga este puesto: semanal o quincenal? (si el trabajo es físico, solo semanal) | PERIODICIDAD | P | PAQ, RIT, PER, M9 |
 | ¿Cuál es el salario base del puesto? | PUESTO_SALARIO_BASE | P (precargado de la plantilla si viene) | PAQ, M5 |
 | ¿Cómo se paga: salario fijo, base más comisión o solo comisión? | ESTRUCTURA_SALARIO | P | PAQ |
 | ¿Tiene prestaciones superiores a las de la ley? Descríbelas (opcional) | PRESTACIONES_EXTRA | P | PAQ, M4, VAC |
-| ★ ¿Quien ocupa este puesto maneja información confidencial de la empresa? ¿De qué tipo? | NIVEL_ACCESO_INFO, PUESTO_INFO_CATEGORIAS | P | PAQ, M4 |
+| ★ Además de la información de su trabajo diario, ¿este puesto tiene acceso a información cuya filtración dañaría gravemente a la empresa: secretos industriales o fórmulas, información financiera o estratégica que no es pública, código fuente, o bases de datos completas de clientes o de personas? Si sí, ¿de qué tipo? ¿Por qué? Si la respuesta es sí, la persona firma además un convenio de confidencialidad | NIVEL_ACCESO_INFO, PUESTO_INFO_CATEGORIAS | P | PAQ, M4 |
 | ¿Con qué horario trabaja? (elige del catálogo de horarios, 3.4) | JORNADA_ID | P | PAQ, RIT, M9 |
-| ★ ¿Este puesto participa en el reparto de utilidades? Los de dirección, administración y gerencia general no participan | PTU_EXCLUIDO | P | PTU |
-| ★ ¿El trabajo se hace de pie? ¿Sin moverse mucho o caminando todo el tiempo? ¿Hay asiento en el puesto? | PUESTO_BIPEDESTACION, PUESTO_ASIENTO_EN_PUESTO | P (sin valor por omisión) | RIT, NOM, M9 |
+| ★ ¿Este puesto es el de director, administrador o gerente general de la empresa? ¿Por qué? Solo esos puestos no participan en el reparto de utilidades; los demás puestos de confianza sí participan, con un tope | PTU_EXCLUIDO | P | PTU |
+| ★ ¿El trabajo se hace de pie? Si sí: ¿la persona se mueve poco, en el mismo lugar, o se desplaza de forma amplia y continua? ¿Hay asiento en el puesto? | PUESTO_BIPEDESTACION, PUESTO_ASIENTO_EN_PUESTO | P (sin valor por omisión) | RIT, NOM, M9 |
 | ¿Es un puesto peligroso para una mujer embarazada o en lactancia? ¿Está prohibido para menores de edad? ¿Una falla en él pone en riesgo a otras personas? | PUESTO_RIESGO_EMBARAZO_LACTANCIA, PUESTO_VEDADO_MENORES, PUESTO_CRITICO_SEGURIDAD | P | RIT, PER |
 | ¿Qué tipo de puesto es: operativo, supervisión, profesional o técnico, o gerencia? | PUESTO_TIPO_NOM035 | P | NOM |
 | ¿Cuáles son sus 5 a 10 actividades principales? (opcional ahora; se pide al contratar) | ACTIVIDADES_PRINCIPALES | P | PAQ |
@@ -118,8 +120,8 @@ Los puestos se proponen a partir de la plantilla (3.6). Una ficha por puesto. Lo
 | ¿Cómo programas las vacaciones: un calendario anual, periodos para pedirlas o a solicitud? | VAC_PROGRAMACION_MODO, MES_CALENDARIO_VACACIONES | P (sin valor por omisión) | RIT, VAC |
 | Usaremos estos valores (cámbialos si tu empresa hace otra cosa): prima vacacional 25 %; aguinaldo de 15 días, pagado el 15 de diciembre; vacaciones solicitadas con 15 días de anticipación; los permisos de la tabla (matrimonio, fallecimiento, citas médicas, etc.); autorizan jefatura, RH y dirección, en 1 día | PRIMA_VACACIONAL_PCT, AGUINALDO_DIAS, AGUINALDO_FECHA_PAGO, DIAS_ANTICIPACION_VACACIONES, PERMISOS_EMPRESA, CADENA_AUTORIZACION, AUTORIZACION_PLAZO_DIAS | S | RIT, VAC, PER, M4, M6 |
 | ¿Cuándo pagas la prima vacacional? | MOMENTO_PAGO_PRIMA | P | RIT, VAC |
-| ★ ¿Usas periodo de prueba o capacitación inicial al contratar? | MOD_PRUEBA | P (sin valor por omisión) | RIT, PAQ, CYA |
-| ★ ¿Alguien en tu empresa trabaja días en casa? | DIAS_EN_CASA_EMPRESA | P (sin valor por omisión) | RIT |
+| ★ ¿Usas periodo de prueba o capacitación inicial al contratar? ¿Por qué? Para terminar la relación al concluir esos periodos, la ley pide tomar en cuenta la opinión de la Comisión Mixta de Capacitación, Adiestramiento y Productividad | MOD_PRUEBA | P (sin valor por omisión) | RIT, PAQ, CYA |
+| ★ ¿Alguien en tu empresa trabaja desde casa de forma regular, en días fijos o acordados (no solo de vez en cuando)? | DIAS_EN_CASA_EMPRESA | P (sin valor por omisión) | RIT |
 | Si sí: ¿les das un apoyo para gastos (monto fijo o reembolso)? | HIBRIDO_APOYO_MODO, HIBRIDO_APOYO_MONTO | P | PAQ, M5, M9 |
 | ¿En qué mes revisas cada año los datos de tu personal? | ACTUALIZACION_ANUAL_MES | P | M5 |
 | ¿Hay personas que trabajan en el hogar (trabajo doméstico)? | TRABAJO_HOGAR | P | PTU |
@@ -130,7 +132,7 @@ Los puestos se proponen a partir de la plantilla (3.6). Una ficha por puesto. Lo
 |---|---|---|---|
 | Sube tu plantilla: archivo de nómina, cédula del SUA o nuestro formato | TRAB_NOMBRE, TRAB_CURP, TRAB_RFC, TRAB_NSS, PUESTO, centro (por registro patronal o columna), SALARIO_PERSONA (solo de nómina o formato propio), FECHA_INICIO (propuesta), NUM_EMPLEADO, TRAB_EMAIL, TRAB_TELEFONO | Doc (PLANTILLA), mismo mecanismo que Axia NOMs | Todas |
 | Revisa a las personas sin centro o sin puesto y asígnalos | CT_DOMICILIO, PUESTO | P | Todas |
-| ★ ¿Todas las personas tienen contrato por tiempo indeterminado? Si no, marca quiénes son por obra, por tiempo determinado o de temporada, y la causa | TIPO_RELACION, CAUSA_TEMPORALIDAD (y sus datos) | P (por persona, solo las excepciones) | PTU, M4, M5 |
+| ★ ¿Hay personas contratadas por obra, por tiempo determinado o por temporada? Márcalas y escribe la causa de cada una. ¿Por qué? Sin una causa que lo justifique (por ejemplo, sustituir a alguien que está de licencia), la ley considera que la relación es por tiempo indeterminado | TIPO_RELACION, CAUSA_TEMPORALIDAD (y sus datos) | P (por persona, solo las excepciones) | PTU, M4, M5 |
 | ★ ¿Quiénes son sindicalizados? | SINDICALIZADO | P (solo con SINDICATO = Sí) | PTU |
 | — | TRAB_EDAD, TRAB_SEXO | C (de la CURP) | PAQ, M9, VAC |
 
@@ -141,9 +143,9 @@ El resto del expediente de cada persona (domicilio, contacto de emergencia, bene
 | Pregunta | Dato | Origen | Para |
 |---|---|---|---|
 | ★ ¿Con qué sistema registra tu personal su entrada y salida? ¿Es app, reloj checador o página web? | SISTEMA_REGISTRO_NOMBRE, SISTEMA_REGISTRO_TIPO | P | PAQ |
-| ★ ¿Ese sistema guarda la ubicación de quien registra? | REGISTRO_GEOLOC | P | PAQ, M9 |
+| ★ ¿Ese sistema guarda la ubicación en el momento de registrar la entrada o la salida? | REGISTRO_GEOLOC | P | PAQ, M9 |
 | ★ ¿Usa huella o rostro? Si sí, ¿qué otro medio tiene quien no quiera usarlos (PIN o tarjeta)? | REGISTRO_BIOMETRICO, SISTEMA_REGISTRO_ALTERNO | P | PAQ, M9 |
-| ★ ¿Quieres que tu personal firme sus documentos de forma electrónica? | PLATAFORMA_FIRMA (y FIRMA_MODALIDAD por omisión del alta) | P | PAQ, Firma |
+| ★ ¿Quieres que tu personal firme sus documentos de forma electrónica? ¿Por qué? Algunos documentos se firman siempre en papel, aunque elijas la firma electrónica (por ejemplo, el convenio y el recibo de finiquito, y las actas disciplinarias) | PLATAFORMA_FIRMA (y FIRMA_MODALIDAD por omisión del alta) | P | PAQ, Firma |
 | Usaremos estos valores: código de firma por correo y celular; enlace de firma válido 5 días; sin constancia NOM-151 ni verificación con INE (servicios opcionales) | FES_CANAL_OTP, FIRMA_ENLACE_DIAS, NOM151_SERVICIO, IDV_SERVICIO | S | Firma |
 | ¿Quién firmará por la Empresa los documentos de Recursos Humanos? (solo personas de confianza; se designan con un documento que firma tu representante) | FIRMANTES_EMPRESA | P (la designación se genera después) | Firma, PAQ, PER, M5, VAC, M8 |
 | ¿Cómo se llama tu reloj checador o sistema de asistencia y cómo exporta los registros? | CHECADOR_MAPEO | P | M9 |
@@ -156,8 +158,8 @@ El resto del expediente de cada persona (domicilio, contacto de emergencia, bene
 | ¿Tienes intranet o correo institucional para tu personal? ¿Cómo se llama? ¿Registra quién leyó cada aviso, con fecha y hora? | INTRANET_NOMBRE, INTRANET_ACUSE_MEDIO, CANAL_AVISO_AUSENCIA, MEDIO_ENTREGA_RECIBOS | P | PAQ |
 | ¿A qué correo pueden escribir las personas sobre sus datos personales? | AVISO_CORREO_DATOS | P | PAQ |
 | ¿Publicas vacantes en internet? ¿En qué página? | AVISO_URL | P | PAQ |
-| ★ ¿Cuánto tiempo guardas los datos de quienes no contrataste? ¿Los conservas para futuras vacantes? | CAND_PLAZO_CONSERVACION, CAND_PLAZO_BOLSA | P | PAQ |
-| ★ ¿Revisas los correos institucionales de tu personal? Si sí, ¿por cuántos meses los conservas? | CORREO_AUDITORIA, CORREO_RETENCION_MESES | P | PAQ |
+| ★ ¿Cuánto tiempo guardas los datos de quienes no contrataste? Y, si la persona lo acepta, ¿por cuánto tiempo los conservas en tu bolsa de trabajo para futuras vacantes? | CAND_PLAZO_CONSERVACION, CAND_PLAZO_BOLSA | P | PAQ |
+| ★ ¿Tu servicio de correo institucional (por ejemplo, Google Workspace o Microsoft 365) tiene activado el registro de actividad de las cuentas: accesos, envíos, reenvíos y descargas? Si sí, ¿por cuántos meses se conservan esos registros? | CORREO_AUDITORIA, CORREO_RETENCION_MESES | P | PAQ |
 | ¿Ya tienes tu propio aviso de privacidad para tu personal? | CLIENTE_AVISO_PROPIO | P (sin valor por omisión) | NOM |
 | ¿Tienes un canal para denuncias? ¿Cuál? | CANAL_DENUNCIAS | P | RIT |
 
@@ -166,7 +168,7 @@ El resto del expediente de cada persona (domicilio, contacto de emergencia, bene
 | Pregunta | Dato | Origen | Para |
 |---|---|---|---|
 | ★ ¿Tu empresa tiene sindicato con contrato colectivo? Si sí, sube el contrato y la toma de nota | SINDICATO, SINDICATO_NOMBRE, SINDICATO_REPRESENTANTE | P y Doc (SINDICATO) | RIT, CMR, PTU, NOM |
-| ★ Sin sindicato: ¿cómo eliges a quienes representan a tu personal en las comisiones: los designa el personal o por votación? | DESIGNACION_OBRERA | P | CMR, PTU, CYA |
+| ★ Sin sindicato, las personas trabajadoras eligen a quienes las representan en las comisiones. ¿Cómo los eligen: por designación directa o por votación? | DESIGNACION_OBRERA | P | CMR, PTU, CYA |
 | Usaremos estos valores: un representante por cada parte, con suplente; plazos de la comisión del reglamento (60 días para el reglamento, 10 para difundirlo, etc.) | NUM_REPRESENTANTES_POR_PARTE, REPRESENTANTES_SUPLENTES, plazos CMRIT | S | CMR, PTU, CYA |
 
 ### 3.10 Reglamento interior
@@ -191,7 +193,7 @@ El resto del expediente de cada persona (domicilio, contacto de emergencia, bene
 
 | Pregunta | Dato | Origen | Para |
 |---|---|---|---|
-| ★ ¿Tu empresa presta servicios especializados a otras empresas (REPSE)? Si sí, sube tu aviso de registro | REPSE_FOLIO, REPSE_VIGENCIA, REPSE_ACTIVIDADES | P y Doc (REPSE) | PAQ, RIT, M5 |
+| ★ ¿Tu empresa está registrada en el REPSE para prestar servicios u obras especializadas? Si sí, sube tu aviso de registro. ¿Por qué? Sin registro vigente no se pueden generar contratos de personal REPSE; si prestas esos servicios sin registro, consulta a AEXIS antes de continuar | REPSE_FOLIO, REPSE_VIGENCIA, REPSE_ACTIVIDADES | P y Doc (REPSE) | PAQ, RIT, M5 |
 | ¿Tu personal trabaja en instalaciones de tus clientes? Sube el contrato de cada cliente y dinos en qué instalación y centro queda cada uno | Catálogo de clientes REPSE (sección 2.3 del diccionario) | Doc (CLIENTE_SE) y P | PAQ, M4, M5 |
 | ★ ¿En qué zona de salario mínimo está cada instalación? | CLIENTE_INSTALACION_ZONA_SM | P (propuesta por el municipio; sin valor por omisión) | PAQ, M4, M5 |
 | ¿Con cuántos días avisas a la persona de un cambio de instalación? | ASIGNACION_AVISO_DIAS | P | PAQ, M5 |
@@ -216,24 +218,24 @@ Un documento de Axia RH no se genera hasta que los datos de su columna están co
 
 | Módulo | Datos de la entrevista que necesita | Documentos validados que necesita |
 |---|---|---|
-| Contratación (PAQ) | Empresa: tipo de persona, razón social, RFC, domicilio, actividad, competencia, representante y cargo (con persona física, sus datos). Centro de la persona: domicilio, registro patronal, zona de salario mínimo. Puesto: clasificación (y funciones de confianza), dirección o técnico, trabajo material, periodicidad, salario base, estructura del salario, nivel de acceso a la información, horario. Día de pago de su periodicidad. Sistema de registro (nombre, tipo, ubicación, biométrico y alterno). Correo de datos personales y plazos de candidatos. Con firma electrónica: plataforma de firma. Con intranet: su nombre y acuse. Con REPSE: folio, vigencia y actividades | CSF; PODER; IMSS del centro; REPSE si presta servicios especializados; CLIENTE_SE si la persona trabaja en un cliente |
+| Contratación (PAQ) | Empresa: tipo de persona, razón social, RFC, domicilio, actividad, competencia, representante y cargo (con persona física, sus datos). Centro de la persona: domicilio, registro patronal, zona de salario mínimo. Puesto: clasificación (y funciones de confianza), dirección o técnico, trabajo material, periodicidad, salario base, estructura del salario, nivel de acceso a la información, horario. Día de pago de su periodicidad. Sistema de registro (nombre, tipo, ubicación, biométrico y alterno). Correo de datos personales y plazos de candidatos. Con firma electrónica: plataforma de firma. Con intranet: su nombre y acuse, y si el correo registra la actividad (CORREO_AUDITORIA) y, con Sí, los meses de conservación. Con REPSE: folio, vigencia y actividades | CSF; PODER; IMSS del centro; REPSE si presta servicios especializados; CLIENTE_SE si la persona trabaja en un cliente |
 | RIT | Empresa, centros (domicilio, estado, registro patronal), horarios, días de pago, sindicato, modo de vacaciones, lactario, periodo de prueba, días en casa, puestos (clasificación, de pie y asiento, riesgos), descanso de los puestos de pie, valores del reglamento | CSF; IMSS de cada centro; RIT_ANT si existe; SINDICATO si hay |
 | Comisión Mixta del RIT (CMR) | Sindicato o forma de designación, número de representantes y suplentes, lugares de publicación | SINDICATO si hay |
-| PTU | Tipo de persona, razón social, RFC, competencia, centros, sindicato (nombre y representante), forma de designación, puestos excluidos, trabajo del hogar, plantilla con tipo de relación y sindicalizados | CSF; IMSS de cada centro; SINDICATO si hay |
-| Terminación (M4) | Empresa, representante y cargo, centro de la persona, prima vacacional, aguinaldo, nivel de acceso a la información del puesto | CSF; PODER |
+| PTU | Tipo de persona, razón social, RFC, competencia, centros, sindicato (nombre y representante), forma de designación, puestos excluidos, trabajo del hogar, plantilla con tipo de relación y sindicalizados, contador confirmado | CSF; IMSS de cada centro; SINDICATO si hay |
+| Terminación (M4) | Empresa, representante y cargo, centro de la persona, prima vacacional, aguinaldo, nivel de acceso a la información del puesto, contador confirmado | CSF; PODER |
 | Modificación (M5) | Representante y cargo, mes de actualización anual, zona de salario mínimo del centro, salario base del puesto | PODER |
-| Validación de pagos (M6) | Fecha de pago del aguinaldo, valores de pagos | — |
+| Validación de pagos (M6) | Fecha de pago del aguinaldo, valores de pagos, contador confirmado | — |
 | Fonacot (M8) | Afiliación al Fonacot (y sus datos), Fonacot por centro | FONACOT si está afiliada o en trámite |
 | Análisis de jornada (M9) | Modo de prenómina, checador y su mapeo, inicio de semana, registro de comida, zona horaria del centro, horarios | — |
 | Permisos y licencias (PER) | Competencia, lactario, cadena de autorización, catálogo de permisos, lista de datos sensibles | — |
-| Vacaciones y aguinaldo (VAC) | Modo de programación (y mes), aguinaldo, cadena de autorización | — |
+| Vacaciones y aguinaldo (VAC) | Modo de programación (y mes), aguinaldo, cadena de autorización, contador confirmado | — |
 | Firma electrónica | Plataforma de firma; firmantes de RH si algún documento lo pide; certificado del representante si firma con e.firma; zona horaria del centro | EFIRMA_REP si el representante firma con e.firma |
 
 ---
 
-## 5. Preguntas con efecto jurídico (★) para revisión de Axia RH
+## 5. Preguntas con efecto jurídico (★)
 
-Encargo del 05/12/2026 en `axia-plataforma/encargos-para-axia-rh.md`. Son las marcadas ★ en la sección 3: competencia federal o local; zona de salario mínimo del centro y de la instalación del cliente; clasificación de confianza; puesto de dirección o técnico; trabajo material; nivel de acceso a la información; exclusión de la PTU; trabajo de pie y asiento; tipo de relación y causa de temporalidad; sindicalizados; periodo de prueba; días en casa; sistema de registro, ubicación y biométrico; firma electrónica; plazos de candidatos; revisión de correos institucionales; sindicato y forma de designación; lactario; REPSE. Axia RH revisa que la redacción no cambie el sentido del dato; no cambia nombres ni validaciones.
+Revisadas por Axia RH el 06/12/2026 (`axia-rh/revision-entrevista-inicial.md`); esta versión trae su redacción. Cualquier cambio futuro a una pregunta ★ se envía a Axia RH antes de aplicarlo.
 
 ---
 
@@ -263,6 +265,5 @@ Se registran en el diccionario único v1.10 (sección 11).
 
 ## 8. Pendientes
 
-- Revisión de Axia RH de las preguntas ★ (sección 5).
 - Preguntas de Axia CYA y Axia Compliance cuando especifiquen sus módulos.
 - Formato propio de plantilla (columnas) común con Axia NOMs: lo fija el mecanismo de carga que ya existe en Axia NOMs.

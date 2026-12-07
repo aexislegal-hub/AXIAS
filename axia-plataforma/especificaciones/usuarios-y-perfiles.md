@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Usuarios, perfiles y accesos — Especificación funcional para programación
 
-Versión 1.2 · 05/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.3 · 06/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.3 (06/12/2026, encargos de Axia CYA): Consultoría como «equipo de acompañamiento» (2.2); excepciones de la comisión mixta de capacitación (4); derechos de acceso, rectificación, cancelación y oposición (7.1); instructores y tutores (11); plan de capacitación y «Mi capacitación» en el portal (12).
 
 Cambios de la v1.2 (05/12/2026, corte de «Usuarios y perfiles» de las 11:55, decisiones 2 y 47 a 53, y corrida 3 de Axia RH): funciones de Administración AEXIS (2.1); funciones designadas de la NOM-035 (4); filas de la NOM-035 en la matriz (5); datos individuales de la NOM-035 solo para AEXIS y el contacto de canalización, jefatura y expediente de inspección (7); entrada de la Persona Trabajadora con código de un solo uso cuando el cliente solo tiene Axia NOMs (8.2 y 12); usuario temporal para el validador de salud o el contacto de canalización externos (11); excepciones de entrega por correo que fijó Axia RH: recibos de nómina y CFDI, y documentos de la baja (12); exportación y paquete pericial de la NOM-035 sin datos individuales (13 y 14); impacto en el sistema (21).
 
@@ -71,6 +73,7 @@ El nivel dice quién administra a quién: el nivel 0 crea al 1 y al Administrado
 - Ve todos los módulos, documentos y datos de sus clientes asignados, incluidos los sensibles, y tiene las facultades del Administrador de la Empresa.
 - Candados: (a) la Empresa la autoriza en el contrato de servicios con AEXIS (requisito comercial previo a la asignación; el sistema no lo verifica); (b) actúa siempre con su usuario; (c) no firma por la Empresa; (d) al terminar su asignación pierde el acceso a ese cliente y se cierran sus sesiones en él.
 - Resuelve lo que concierne al Administrador de la Empresa (12, 24).
+- Es el destinatario de las alertas internas que las líneas dirigen a AEXIS (por ejemplo, el «equipo de acompañamiento» de Axia CYA para las revisiones de la Comisión o del sindicato y las constancias habilitadas). Si el cliente no tiene Consultoría asignada, las recibe Administración AEXIS. Al cliente nunca se le muestra ese nombre interno.
 
 ### 2.3 Administrador de la Empresa (12, 20, 22)
 - Todo lo de Recursos Humanos, más: alta, cambio y baja de usuarios de su empresa; armado de perfiles configurables; integración de DATOS_SENSIBLES_ACCESO; edición de la configuración de la empresa.
@@ -109,7 +112,7 @@ Solo firman por la Empresa el representante legal y los firmantes designados de 
 | Dirección del área | DIRECTOR_AREA | Igual | Último paso de la cadena de autorización, si existe |
 | Representante legal | Registro del representante en la configuración de la empresa (con su certificado) | Se da de baja el representante o su certificado vence o se revoca (para firmar) | Firmar con e.firma lo que le corresponde y las designaciones |
 | Firmante de RH | FIRMANTES_EMPRESA (designación firmada) | Revocación, baja, cambio a puesto que no sea de confianza o fecha de fin | Firmar los documentos de tipo «RH designado» |
-| Integrante de comisión mixta | Acta de integración o de sustitución de la comisión | Acta de sustitución, baja o fin del cargo | Firmar las actas y consultar el expediente de su comisión |
+| Integrante de comisión mixta | Acta de integración o de sustitución de la comisión | Acta de sustitución, baja o fin del cargo | Firmar las actas y consultar el expediente de su comisión. En la comisión mixta de capacitación (Axia CYA, 06/12/2026): los F-2 (opinión sobre el periodo de prueba o la capacitación inicial) solo los ven RH, la coordinación y la secretaría vigentes; el resto del expediente, la DNC-1 y la DNC-4, en solo lectura |
 | Responsable de NOM y figuras de cada NOM | Designación o configuración de Axia NOMs | Lo que fije Axia NOMs para cada figura, y siempre la baja o el cambio de puesto | Lo que defina la especificación de la NOM |
 | Funciones de la NOM-035 (47): contacto de canalización, responsable de acción, validador de salud, firmante del programa | Designación por persona en Axia NOMs (NOM035_PERFILES, NOM035_FIRMANTE_PROGRAMA) | Baja, cambio de puesto o retiro de la designación | Lo que defina la especificación de la NOM-035. El contacto de canalización ve el resultado de la Guía I y la valoración, no las respuestas (7) |
 
@@ -200,6 +203,17 @@ Mensaje al bloquear: «No puedes realizar esta acción sobre tu propio expedient
 - Cada consulta, descarga o exportación que incluya un dato sensible queda en la bitácora de accesos (quién, qué, cuándo, desde dónde). Esa bitácora es **inalterable**: nadie la edita ni la borra, ni siquiera AEXIS (51). NOM035_BITACORA_ACCESOS es la parte de la NOM-035.
 - Al sacar a un usuario de DATOS_SENSIBLES_ACCESO se cierran sus sesiones.
 
+### 7.1 Derechos de acceso, rectificación, cancelación y oposición [Decidida, encargo de Axia CYA del 06/12/2026; propuesta del Cerebro sobre dónde vive]
+
+El procedimiento vive en la plataforma, no en una línea, porque los datos de una persona están en varias líneas.
+
+1. **Recepción.** La Persona Trabajadora lo pide desde su portal («Solicitar mis datos») o por el medio del aviso de privacidad (AVISO_CORREO_DATOS). Si llega por otro medio, RH la registra. Cada solicitud (ARCO_SOLICITUD) guarda el tipo (acceso, rectificación, cancelación u oposición), la persona (por su CURP), la fecha de recepción, el medio, lo pedido y el estado.
+2. **Plazos.** Los de la tabla normativa ARCO_PLAZOS, con vigencia (hoy, respuesta en 20 días desde la recepción y entrega en los 15 siguientes; arts. 31 y 32 LFPDPPP, verificados en el corte de «Usuarios y perfiles»). La solicitud entra a la bandeja del Administrador de la Empresa y de Consultoría con su fecha límite.
+3. **Localización.** El sistema busca a la persona por su CURP en todas las líneas activas de la Empresa y arma un índice de sus datos por línea y módulo, incluidos los que una línea oculta en pantalla (por ejemplo, la evaluación de su jefatura en la DNC de Axia CYA) y los sensibles. Cada línea declara en su especificación qué datos son de la persona.
+4. **Quién la atiende.** El Administrador de la Empresa o Consultoría. Los datos individuales de la NOM-035 que pida su titular los prepara AEXIS (sección 7). Un dato sensible solo lo ve quien tiene acceso a él (sección 7).
+5. **Respuesta.** Acceso: el paquete con los datos se pone a disposición de la persona en su portal, sin descarga, mientras dure la relación de trabajo; después de la baja, por el medio que fije el aviso de privacidad. Rectificación: el sistema lleva al dato en su pantalla de origen; el cambio queda en la bitácora con la solicitud como motivo. Cancelación u oposición: la Empresa resuelve; lo que la ley obliga a conservar no se borra y se indica así en la respuesta.
+6. **Bitácora.** Recepción, consultas para armar la respuesta, respuesta, entrega y fechas.
+
 ---
 
 ## 8. Alta, activación, cambio y baja de usuarios
@@ -289,6 +303,7 @@ El responsable externo de una NOM y cualquier otro externo con una función (por
 - La forma de firma la fija la especificación de firma electrónica.
 - Cada apertura y acción queda en la bitácora del documento.
 - Si la función requiere operar módulos (por ejemplo, un responsable externo que da seguimiento continuo), la línea lo indica y se le da un usuario de la Empresa con perfil configurable, sujeto a estas reglas.
+- **Instructores y tutores** (Axia CYA, gestión de cursos): un instructor o tutor con usuario (perfil configurable limitado a sus grupos) firma electrónicamente las listas de resultados; sin usuario, firma autógrafa y se carga el escaneo.
 - **Excepción, datos de salud** (53): si la Empresa designa como validador de salud o contacto de canalización de la NOM-035 a una persona externa (por ejemplo, un médico), recibe un usuario temporal de solo lectura (USUARIO_TEMPORAL_NOM035), limitado a los datos de la NOM-035 de esa Empresa, con fecha de vencimiento. Al primer ingreso acepta la obligación de confidencialidad (art. 20 LFPDPPP), con fecha y hora; sin aceptarla no ve nada. Cada consulta queda en la bitácora inalterable (7).
 
 ---
@@ -301,7 +316,7 @@ El responsable externo de una NOM y cualquier otro externo con una función (por
 
 **Invitación y entrada.** Cargar la plantilla o registrar el alta no envía invitaciones. La invitación sale cuando la persona tiene algo que hacer en el portal (un documento por firmar, un cuestionario, una confirmación). Con Axia RH entra con contraseña (enlace de activación); si el cliente solo tiene Axia NOMs, con código de un solo uso a su correo o celular (8.2).
 
-**Qué ve.** Sus documentos, solicitudes, confirmaciones, «Mis registros» y su bandeja mínima (sección 17), según las líneas activas.
+**Qué ve.** Sus documentos, solicitudes, confirmaciones, «Mis registros» y su bandeja mínima (sección 17), según las líneas activas. Con Axia CYA, además: el plan de capacitación vigente en solo lectura (también lo ve la jefatura) y «Mi capacitación» (sus cursos, avances y constancias), donde la persona puede **cargar** documentos de capacitación externa para que RH los revise. Es la única carga de archivos del portal; lo cargado entra a revisión y queda en la bitácora.
 
 **Consulta sin descarga** (30):
 - Los documentos no se le envían por correo: al correo solo llegan avisos, sin el documento ni adjuntos («Tiene un documento nuevo en su portal»). Excepciones que fijó Axia RH (corrida 3, decisión del usuario del 05/12/2026): los recibos de nómina y CFDI, que genera nómina y se envían al correo según la cláusula 8.3 del contrato; y los documentos de la baja (módulo 4), que conservan su forma de entrega porque el portal se desactiva en la fecha de la baja.
@@ -448,6 +463,7 @@ La bitácora la ven Administración AEXIS, Consultoría y el Administrador de la
 | DOC_EMPRESA_ESTADO | Sistema, por documento cargado en la entrevista | Cargado · Validado · Observado, con comentario, quién y fecha | Solo Consultoría valida u observa | Candado de generación de las líneas (18) |
 | PORTAL_ACCESO_MODO | Calculada, por empresa | Contraseña · Código de un solo uso | «Código de un solo uso» si la empresa tiene activa Axia NOMs y no Axia RH; «Contraseña» si tiene Axia RH | Cómo entra la Persona Trabajadora a su portal (8.2) |
 | USUARIO_TEMPORAL_NOM035 | Configuración de la plataforma, por persona externa designada en la NOM-035 | Registro: empresa, función, fecha de vencimiento, aceptación de confidencialidad con fecha y hora | Vencimiento obligatorio; sin aceptación no accede | Usuario de solo lectura limitado a los datos de la NOM-035 (11) |
+| ARCO_SOLICITUD | Evento, por solicitud | Tipo, persona (CURP), fecha de recepción, medio, lo pedido, estado, respuesta y fechas | Fecha límite de la tabla ARCO_PLAZOS | Bandeja y bitácora (7.1) |
 | Versión de plantilla | Sistema | Versión, vigencia, motivo, revisión de origen, quién la cargó | Solo Administración AEXIS | Cada documento guarda la suya (2.1) |
 
 Las variables de la v1.0 ya están en el diccionario único (v1.7, sección 11). PORTAL_ACCESO_MODO y USUARIO_TEMPORAL_NOM035 se piden a Axia RH por encargo del 05/12/2026.
