@@ -1014,6 +1014,8 @@ Se cargan al instalar el módulo como versión aprobada (`PARAM_APROBADO_POR` = 
 | Subsidio para el empleo (enero de 2026) | 15.59 % de la UMA mensual de 2025 | 01/01/2026 – 31/01/2026 | Mismo decreto, transitorio |
 | Salario mínimo general | $315.04 diarios | 01/01/2026 | CONASAMI, DOF |
 | Salario mínimo Zona Libre de la Frontera Norte | $440.87 diarios | 01/01/2026 | CONASAMI, DOF |
+| Salario mínimo general 2027 (07/12/2026) | $348.12 diarios | 01/01/2027 | Tabla oficial de la CONASAMI vigente a partir del 1/01/2027 (entregada por el usuario el 07/12/2026); carga aprobada por el usuario; cotejar con la resolución en el DOF. Detalle y salarios profesionales: `parametros/salarios-minimos-2027.md` |
+| Salario mínimo Zona Libre de la Frontera Norte 2027 (07/12/2026) | $462.91 diarios | 01/01/2027 | Misma fuente y misma regla de cotejo |
 | Cuotas obreras IMSS | Enfermedades y maternidad, excedente de 3 UMA: 0.40 % · Prestaciones en dinero: 0.25 % · Gastos médicos de pensionados: 0.375 % · Invalidez y vida: 0.625 % · Cesantía en edad avanzada y vejez: 1.125 % · Tope del SBC: 25 UMA | Vigentes | LSS arts. 25, 28, 106, 107, 147 y 168 |
 | Tope de ingresos anuales para cálculo anual del retenedor | $400,000.00 | Vigente | Art. 97, inciso b) LISR |
 | Exenciones art. 93 LISR | Aguinaldo 30 · prima vacacional 15 · PTU 15 · prima dominical 1 por domingo · tiempo extra 50 % hasta 5 por semana · separación 90 por año de servicio (unidad: UMA) | Vigentes | Art. 93, fr. I, XIII y XIV LISR |
