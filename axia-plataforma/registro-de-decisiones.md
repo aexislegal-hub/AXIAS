@@ -186,5 +186,5 @@ Fuente: `axia-cya/encargos-para-axia-plataforma.md` (diez encargos del 06/12/202
 - **Usuarios:** F-2 solo para RH, coordinación y secretaría; DNC-1 y DNC-4 en solo lectura para los integrantes; plan vigente y «Mi capacitación» en el portal, con la única carga de archivos del portal; instructores y tutores; Consultoría como destinatario interno de las alertas a AEXIS (usuarios, 2.2, 4, 11 y 12).
 - **Derechos ARCO:** el procedimiento vive en la plataforma (usuarios, 7.1).
 - **Firma:** tipos de documento de Axia CYA y firma digitalizada del F-3 (Nota de Cerebro del 06/12/2026 en la especificación de firma).
-- **Pendiente por contradicción C4 (mapa, sección 7):** firmas por «un usuario de RH» y DNC-1 firmada por quien la elaboró.
+- (06/12/2026, decisión del usuario; resuelve la contradicción C4) **DNC-1, PPC-3, PPC-4 operativa y GC-5 van sin firma de la Empresa**, con aprobación interna registrada que puede hacer cualquier usuario de RH, incluso quien elaboró el documento (reglas generales, 4.13). No cambia la regla de que solo el representante y los firmantes designados de RH firman por la Empresa.
 

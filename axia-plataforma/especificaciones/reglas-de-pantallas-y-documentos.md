@@ -2,7 +2,7 @@
 
 Versión 1.2 · 06/12/2026 · Responsable: Cerebro de Axia Plataforma
 
-Cambios de la v1.2 (06/12/2026, encargos de Axia CYA): folios de documentos (1.11); avisos con registro de lectura, formularios dentro del sistema, acuses físicos, importación de archivos de terceros y catálogos de contenido (4.8 a 4.12).
+Cambios de la v1.2 (06/12/2026, encargos de Axia CYA): folios de documentos (1.11); avisos con registro de lectura, formularios dentro del sistema, acuses físicos, importación de archivos de terceros y catálogos de contenido (4.8 a 4.12); aprobación interna sin firma (4.13, decisión del usuario del 06/12/2026).
 
 Cambios de la v1.1 (05/12/2026, criterio del usuario: lo que una línea pide a la plataforma en sus encargos ya está aprobado para todo el sistema): todas las reglas que la v1.0 marcaba como propuesta quedan decididas; se agrega la hoja membretada de la Empresa (EMPRESA_MEMBRETE, registrada por Axia RH en la corrida 3) como tercer valor de DOC_MEMBRETE.
 Fuentes: registro de Axia Plataforma, sección 4 (reglas heredadas de Axia RH y decisiones del 01, 02, 03 y 05/12/2026); encargos de Axia NOMs del 02 y del 05/12/2026 (hoja membretada; experiencia de uso tras la primera corrida, `axia-noms/especificaciones/corrida-1-experiencia-de-axia-noms.md`); encargos de Axia RH del 03/12/2026 (pantallas sin nombres técnicos; aviso de proveedor de correo; acceso a «Firmas electrónicas»).
@@ -205,6 +205,13 @@ La carga de archivos externos (plantilla, reportes de plataformas de capacitaci�
 
 ### 4.12 Catálogos de contenido [Decidida, encargo de Axia CYA del 06/12/2026]
 Los catálogos que alimentan textos o preguntas de una línea (por ejemplo, la lista de palabras de temas sensibles de la DNC, que avisa al guardar sin bloquear, y el banco de valores y de opciones incorrectas de sus preguntas de comprobación) son catálogos de plataforma: los mantiene Administración AEXIS con versión y vigencia, como los demás (especificación de usuarios, 2.1). Su contenido lo decide la línea.
+
+### 4.13 Aprobación interna sin firma [Decidida por el usuario, 06/12/2026]
+Para documentos que la Empresa no tiene que suscribir y que una línea declara «Sin firma de la Empresa» con aprobación interna (hoy, en Axia CYA: DNC-1, programa del puesto PPC-3, modificación operativa del plan PPC-4 y GC-5):
+- el botón es «Aprobar», no «Firmar»; lo puede usar cualquier usuario con permiso de autorizar en ese módulo, **incluso quien elaboró el documento** (excepción a la regla de no aprobar lo propio, solo para estos documentos);
+- se registran usuario, perfil, fecha, hora y huella (hash) de la versión aprobada; cambiar el documento después exige aprobarlo de nuevo;
+- el documento puede imprimir la leyenda «Aprobado en el sistema por {nombre}, {puesto}, el {fecha}», sin sello de firma;
+- la aprobación no es firma de la Empresa ni la sustituye en documentos que la línea declare con firma.
 
 ---
 
