@@ -2,7 +2,7 @@
 
 Versión 1.5 · 07/12/2026 · Responsable: Cerebro de Axia Plataforma
 
-Cambios de la v1.5 (07/12/2026, encargo de Axia RH): PUESTO_OFICIO_CONASAMI solo lo capturan Consultoría y Administración AEXIS (5).
+Cambios de la v1.5 (07/12/2026, encargo de Axia RH y corrección del usuario): PUESTO_OFICIO_CONASAMI lo capturan Consultoría, Administración AEXIS, RH y el Administrador de la Empresa (5).
 
 Cambios de la v1.4 (07/12/2026, encargos de Axia NOMs y Axia CYA): funciones de la comisión de seguridad e higiene, de la NOM-030 y de la NOM-017 (4); acceso temporal de la Comisión al expediente para inspección (4); contratistas y visitantes de la NOM-017 (11).
 
@@ -167,7 +167,7 @@ V ver · C capturar · A autorizar o validar · D descargar · — sin acceso. E
 
 **Configuración de la empresa y organigrama** (22):
 - La configuración de la empresa la editan el Administrador y Consultoría; RH la ve.
-- El organigrama lo editan el Administrador, RH y Consultoría. **Excepción por campo** (encargo de Axia RH del 07/12/2026, decisión del usuario): el oficio de salario mínimo profesional del puesto (PUESTO_OFICIO_CONASAMI) solo lo capturan y confirman Consultoría y Administración AEXIS; el Administrador de la Empresa y RH lo ven, pero no lo editan. Nadie edita el puesto que ocupa ni la línea de jefatura que lo involucra (regla 0.2; lo hacen el Administrador o Consultoría; si es el Administrador, solo Consultoría).
+- El organigrama lo editan el Administrador, RH y Consultoría. **Regla por campo** (encargo de Axia RH del 07/12/2026; el usuario la corrigió el mismo día para incluir a RH): el oficio de salario mínimo profesional del puesto (PUESTO_OFICIO_CONASAMI) lo capturan y confirman Consultoría, Administración AEXIS, RH y el Administrador de la Empresa (este último por tener todo lo de RH); Administración AEXIS también, como excepción a su acceso de solo ver; un perfil configurable no, aunque tenga habilitado el organigrama. Nadie edita el puesto que ocupa ni la línea de jefatura que lo involucra (regla 0.2; lo hacen el Administrador o Consultoría; si es el Administrador, solo Consultoría).
 - Cada cambio del organigrama crea versión y queda en bitácora. Un cambio en un atributo legal del puesto (clasificación, puesto de dirección o especializado, trabajo material, periodicidad de pago, salario base, nivel de acceso a la información, jornada) genera una alerta a Consultoría. Los documentos ya generados no cambian; las condiciones de las personas en funciones se modifican por el módulo de modificación de condiciones.
 
 ---

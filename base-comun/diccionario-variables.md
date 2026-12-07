@@ -2,7 +2,7 @@
 
 Versión 1.17 · 07/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
 
-**Cambios de la v1.17 (07/12/2026, encargo de Axia RH: salarios mínimos profesionales):** PUESTO_OFICIO_CONASAMI (3; solo lo capturan Consultoría y Administración AEXIS) y SALARIO_MINIMO_PROFESIONAL (5).
+**Cambios de la v1.17 (07/12/2026, encargo de Axia RH: salarios mínimos profesionales):** PUESTO_OFICIO_CONASAMI (3; lo capturan Consultoría, Administración AEXIS, RH y el Administrador de la Empresa, corrección del usuario del 07/12/2026) y SALARIO_MINIMO_PROFESIONAL (5).
 
 **Cambios de la v1.16 (07/12/2026, bitácora general y conservación):** TABLA_CONSERVACION (sección 5; reúne los plazos que ya fijan las líneas, que conservan sus variables) y variables BIT_ y CONS_ (sección 11; prefijos reservados). No cambia ninguna variable que use un documento de Axia RH.
 
@@ -303,7 +303,7 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | CLASIFICACION | Base · Confianza | Confianza exige FUNCIONES_CONFIANZA | PAQ, RIT, PTU, CMR, FIR |
 | FUNCIONES_CONFIANZA | Texto largo | Obligatoria con Confianza | PAQ |
 | PUESTO_DIRECCION_TECNICO | No · Dirección o administración · Técnico especializado · Profesional especializado | (06/12/2026, decisión del usuario; arts. 39-A y 39-B LFT; validación de Axia RH) Lo contesta el cliente y lo confirma Consultoría; independiente de la clasificación. Distinto de No: periodo de prueba hasta 180 días; capacitación inicial hasta 6 meses solo con Dirección o administración o Profesional especializado, 3 meses con Técnico especializado. Migración: los puestos con Sí quedan «Por reclasificar», con 180 días de prueba y 3 meses de capacitación inicial mientras tanto, y alerta a Consultoría (revisión de Axia RH de la entrevista inicial, punto 4) | PAQ, M5, CYA (tope del art. 39-B) |
-| PUESTO_OFICIO_CONASAMI (07/12/2026) | Número del oficio del catálogo de salarios mínimos profesionales de la CONASAMI · Ninguno · Sin revisar | Valor inicial Sin revisar. **Solo lo capturan Consultoría y Administración AEXIS** (decisión del usuario del 07/12/2026; no editable para el Administrador de la Empresa ni para RH). El sistema sugiere hasta tres oficios por nombre y actividades del puesto; se confirma uno por uno o en lote | PAQ, M5 |
+| PUESTO_OFICIO_CONASAMI (07/12/2026) | Número del oficio del catálogo de salarios mínimos profesionales de la CONASAMI · Ninguno · Sin revisar | Valor inicial Sin revisar. **Lo capturan Consultoría, Administración AEXIS, RH y el Administrador de la Empresa** (decisión del usuario del 07/12/2026, corregida el mismo día para incluir a RH; el Administrador lo tiene porque tiene todo lo de RH, decisión 20); no un perfil configurable. Nadie lo edita en el puesto que ocupa (regla sobre lo propio). El sistema sugiere hasta tres oficios por nombre y actividades del puesto; se confirma uno por uno o en lote | PAQ, M5 |
 | TRABAJO_MATERIAL | Sí/No | Con Sí, periodicidad solo semanal | PAQ |
 | PERIODICIDAD | Semanal · Quincenal | P9: atributo del puesto, no derivada ni capturada en el alta; con TRABAJO_MATERIAL = Sí solo Semanal (bloqueo de Quincenal) | PAQ, RIT, PER, M9 |
 | PUESTO_SALARIO_BASE | Moneda | P4: ≥ salario mínimo de la zona de los centros donde se usa el puesto; precarga SALARIO_PERSONA en el alta | PAQ, M5 |
