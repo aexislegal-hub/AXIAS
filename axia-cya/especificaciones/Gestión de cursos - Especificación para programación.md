@@ -24,7 +24,7 @@ Marcas: ⚑ regla de sistema que esta especificación propone para completar el 
 >    - **§2.3 Axia NOMs:** la llave del historial para los temas de la matriz es CAP_ID + CAP_SUBCLAVE (CAP_ID estable; un cambio de fondo crea otro con CAP_SUSTITUIDA_POR); periodicidad en CAP_PERIODICIDAD; estándar en CAP_ESTANDAR.
 >    - **§6.5 a §6.7** (encargos): entregados el 06/12/2026 y atendidos por Axia RH, Axia Plataforma (reglas generales 1.11 y 4.11; usuarios v1.3, 11 y 12) y Axia NOMs.
 >    - **§7.4 Expediente del módulo (E6 del expediente único).** El GC-5 no entra por omisión en el expediente del módulo ni en el exhibible del expediente único: se genera a demanda. El GC-7 de las personas entrevistadas va en el EXP-4 del expediente único.
->    - **Reglas ⚑ nuevas de la v1.1** (mixta: ventanas, horas, fechas de la DC-3 y reposición de sesiones; conexión menor al 80 % en línea sincrónica como Retardo; recordatorio de sesión; aviso de cambio; orden de propuestas por vencimiento): pendientes del usuario (mapa de Axia CYA, sección 4, punto 22). Las ⚑ de la v1.0 siguen aprobadas (punto 10 de esta nota).
+>    - **Reglas ⚑ nuevas de la v1.1** (mixta: ventanas, horas, fechas de la DC-3 y reposición de sesiones; conexión menor al 80 % en línea sincrónica como Retardo; recordatorio de sesión; aviso de cambio; orden de propuestas por vencimiento): aprobadas por el usuario el 07/12/2026 (mapa de Axia CYA, sección 4, punto 22); todas las marcas ⚑ de este documento quedan como reglas.
 
 ---
 

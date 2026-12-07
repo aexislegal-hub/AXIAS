@@ -1,8 +1,8 @@
 # AXIA CYA — Planes y programas de capacitación, adiestramiento y productividad — Especificación para programación
 
-Versión 1.3 · 07/12/2026 · Fuente: «Modelo - Planes y programas» v3.3 (v3.2 aprobada por el usuario el 06/12/2026; v3.3 con la decisión E10, pendiente de aprobación) y «Corte - Planes y programas» del 07/12/2026. Si este documento y el modelo difieren en el texto que se imprime, manda el modelo; si difieren en una regla del sistema, manda esta especificación y la diferencia se reporta al Cerebro.
+Versión 1.3 · 07/12/2026 · Fuente: «Modelo - Planes y programas» v3.3 (v3.2 aprobada por el usuario el 06/12/2026; v3.3 con la decisión E10, aprobada por el usuario el 07/12/2026) y «Corte - Planes y programas» del 07/12/2026. Si este documento y el modelo difieren en el texto que se imprime, manda el modelo; si difieren en una regla del sistema, manda esta especificación y la diferencia se reporta al Cerebro.
 
-> **Cambio de la v1.3 (07/12/2026, decisión E10 del usuario en el expediente único; corte del expediente, sección 4, punto 5):** la Empresa puede tener varios planes vigentes, por centro, área o tema, cada uno con su vigencia, etapas, vía del acuerdo, DC-2 y PPC-4 (§0.10, §1, §3, §4, §6, §7, §8.2, §9, §10, §12 y §14). Se incorporan al cuerpo las notas de Cerebro 9 y 11. Pendiente de aprobación del usuario.
+> **Cambio de la v1.3 (07/12/2026, decisión E10 del usuario en el expediente único; corte del expediente, sección 4, punto 5):** la Empresa puede tener varios planes vigentes, por centro, área o tema, cada uno con su vigencia, etapas, vía del acuerdo, DC-2 y PPC-4 (§0.10, §1, §3, §4, §6, §7, §8.2, §9, §10, §12 y §14). Se incorporan al cuerpo las notas de Cerebro 9 y 11. Aprobada por el usuario el 07/12/2026.
 >
 
 > **Cambio de la v1.2 (06/12/2026, decisión 15 precisada por el usuario; registro, sección 7):** el plan existe aunque la Comisión no sesione o el sindicato no firme. Vencido PPC_PLAZO_CONSTANCIA_DIAS, RH aprueba por la Empresa con constancia de solicitud oportuna (§5.1, punto 5; §5.2; §5.4; casos 34 y 35). Se incorporan al cuerpo las notas de Cerebro 1 y 2 (PUESTO_DIRECCION_TECNICO y PERIODO_FIN). Sustituye el cambio de la v1.1. Aprobada por el usuario el 06/12/2026, con las reglas ⚑ nuevas (acuse o lectura para habilitar la constancia; punto «Revisión del plan aprobado con constancia» en la siguiente sesión ordinaria).
@@ -35,7 +35,7 @@ Marcas: ⚑ regla de sistema que esta especificación propone para completar el 
 >    - **§2.1 Nombres canónicos** (Axia RH, diccionario v1.11): CENTRO_FECHA_INICIO_OPERACIONES (CENTRO_INICIO_OPERACIONES queda como alias); domicilio del centro: CENTRO_DOMICILIO y CENTRO_ESTADO; PATRON_TELEFONO, PATRON_CORREO y PATRON_CURP para el DC-2; duración del periodo: PRUEBA_DIAS, CAPINICIAL_MESES y PERIODO_DURACION.
 >    - **§10.2 F-5, apartado 3, con varios planes:** la Comisión (especificación v1.1) lee una fila por plan vigente con PLAN_FOLIO_N, PLAN_ALCANCE_N, INICIO_PLAN_N, FIN_PLAN_N, ETAPA_ACTUAL_N y TOTAL_ETAPAS_N (nombres aprobados por el usuario el 07/12/2026); este módulo los entrega con esos nombres.
 >    - **§13, punto 9:** Comisión aplicado (v1.1); DNC (Nota de Cerebro 8, punto 4) y constancias (Nota de Cerebro 9) aplicados; el alta de las variables PPC_ALCANCE_* y PPC_I12_PAGINA se pidió a Axia Plataforma (mensaje adicional del 07/12/2026).
->    - **E10 (v3.3 y v1.3) y sus reglas ⚑ nuevas:** pendientes de aprobación del usuario (mapa de Axia CYA, sección 4, punto 23).
+>    - **E10 (v3.3 y v1.3) y sus reglas ⚑ nuevas:** aprobados por el usuario el 07/12/2026 como están (mapa de Axia CYA, sección 4, punto 23); las marcas ⚑ de este documento quedan como reglas.
 
 ---
 
