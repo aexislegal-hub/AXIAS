@@ -14,6 +14,12 @@ Marcas: ⚑ regla de sistema que esta especificación propone para completar el 
 >    - **§11.1 DNC-1:** la jefatura la ve en solo lectura; los integrantes de la comisión, al aprobarse.
 >    - **Reglas operativas** (estados, alertas, plazos internos, reenvío, sugerencias automáticas de la DNC-0, tablero a 90 días, valores mínimos, conservación y demás ⚑): como están.
 > 5. **Planes y programas** (06/12/2026, decisión del usuario en esa conversación). (a) **DNC anual:** DNC_PERIODICIDAD_MESES = 12 por omisión (§2.3); el tope sigue en 24 por la tabla normativa. La DNC del periodo debe cerrarse antes de la fecha de inicio del plan siguiente. (b) **Estándar de competencia:** cuando el tema del mapa del puesto tenga una norma o estándar de competencia (de la matriz de Axia NOMs o capturado por RH), la necesidad lo entrega a planes y programas junto con el resto de sus datos (§10.2). (c) Idea del usuario para una versión futura: aplicar cada año una serie de cuestionarios; no cambia esta especificación.
+> 6. **La línea sale completa** (decisión del usuario del 06/12/2026; registro, sección 4). Axia CYA no se lanza sin gestión de cursos ni sin planes y programas. Se eliminan los sustitutos para operar sin ellos:
+>    - §1.2: DNC_FECHA_SIGUIENTE siempre es la que ocurra primero entre DNC_FECHA_CIERRE + DNC_PERIODICIDAD_MESES y PPC_FECHA_INICIO del plan siguiente; se elimina «Antes de que exista ese módulo, solo la primera».
+>    - §1.3: la alerta de la primera DNC se liga a PPC_FECHA_LIMITE_PRIMER de planes y programas; se elimina «Mientras tanto, la alerta solo informa».
+>    - §2.2: la columna «Sin la fuente» no aplica a gestión de cursos ni a planes y programas; donde dice «(futuro)», léase sin esa palabra.
+>    - §7.1, regla 1: se aplica siempre con el historial de gestión de cursos. Se elimina la viñeta «Sin historial de cursos (módulo aún no existe)…». Si la persona responde en la sección C que sí recibió la capacitación y el historial no la registra, el sistema avisa a RH para que cargue la constancia externa en gestión de cursos; mientras no se cargue, la necesidad se mantiene ⚑.
+>    - §13, punto 6: se elimina.
 
 ---
 
