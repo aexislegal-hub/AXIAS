@@ -13,7 +13,7 @@ Vigencia: desde el 01/01/2027. La versión de 2026 queda como anterior.
 
 ## 2. Salarios mínimos profesionales 2027 (pesos diarios)
 
-Se cargan como tabla `SALARIO_MINIMO_PROFESIONAL` (año, número, oficio, ZLFN, ZSMG). **Mientras el usuario no decida cómo se liga cada puesto a un oficio, la tabla solo se carga y no valida nada** (ver la corrida 4, sección 5).
+Se cargan como tabla `SALARIO_MINIMO_PROFESIONAL` (año, número, oficio, ZLFN, ZSMG). Valida el salario de los puestos que tengan oficio en `PUESTO_OFICIO_CONASAMI` (decisión del usuario del 07/12/2026; corrida 4, sección 2, y paquete, cambio 18).
 
 | No. | Profesión, oficio o trabajo especial | ZLFN | ZSMG |
 | --- | --- | --- | --- |

@@ -20,7 +20,7 @@ Preparado por Cerebro el 07/12/2026. Reúne lo que cambió en Axia RH después d
 | Módulo | Archivo | Qué aplicar |
 | --- | --- | --- |
 | Diccionario único | `base-comun/diccionario-variables.md` v1.14 | Lo carga la corrida 4 de la plataforma. Trae todas las variables nuevas de esta corrida (sección 4) |
-| 1. Paquete de contratación | `paquete-de-contratacion-version-final.txt` | Tabla «Cambios posteriores», cambios **14 a 17** |
+| 1. Paquete de contratación | `paquete-de-contratacion-version-final.txt` | Tabla «Cambios posteriores», cambios **14 a 18** |
 | 1. Paquete de contratación (variables) | `paquete-de-contratacion-variables.md` | Fila de `PUESTO_DIRECCION_TECNICO` con cuatro valores |
 | 2. RIT | `rit.md` | Tabla «Cambios respecto de la versión 1.8», cambios **10 y 11**, y la sección 9.1 nueva |
 | 4. Terminación | `modulo-4-terminacion.md` | Nota de Cerebro del 06/12/2026, puntos **1 a 8**; Anexo A.1, salarios mínimos 2027 |
@@ -45,6 +45,7 @@ Preparado por Cerebro el 07/12/2026. Reúne lo que cambió en Axia RH después d
   - **Módulo 4:** desde el 01/01/2027, salario topado de la prima de antigüedad y regla del ISR para quien gana el salario mínimo.
   - **PTU:** advertencia del salario devengado.
 - **Sin cifras en los textos:** ningún documento imprime estos montos.
+- **Salarios mínimos profesionales (paquete, cambio 18; decisión del usuario del 07/12/2026).** `PUESTO_OFICIO_CONASAMI` (organigrama; lo capturan solo Consultoría y Administración AEXIS, decisión del usuario del 07/12/2026): número del oficio del catálogo de salarios mínimos profesionales de la CONASAMI que corresponde al puesto, «Ninguno» o «Sin revisar» (valor inicial). El sistema sugiere hasta tres oficios por el nombre y las actividades del puesto y Consultoría confirma, también en lote. Con un oficio, el salario no puede ser menor que el mínimo profesional de ese oficio en la zona del lugar de trabajo (`CENTRO_ZONA_SM` o `CLIENTE_INSTALACION_ZONA_SM`), con las mismas reglas que el mínimo general: bloqueo en el alta, en `PUESTO_SALARIO_BASE` y en el módulo 5, y lote de MOD-2 «Salario mínimo» al aprobarse una tabla nueva. Con «Sin revisar», solo se valida el mínimo general y Consultoría recibe la alerta «Puesto sin revisar contra los salarios mínimos profesionales».
 
 ---
 
@@ -126,6 +127,8 @@ Solo con Axia NOMs y su módulo NOM-017 activos para la empresa.
 | `CONTRATO_FIRMADO` | Calculada, por persona | Para el expediente de Axia CYA |
 | `CL_CAPACITACION` | Identificador de cláusula | Cláusula de capacitación, adiestramiento y productividad |
 | `RE_AUTORIZA_DESCUENTO` | De Axia NOMs (registro de entrega) | Si no existe todavía, se toma como No |
+| `PUESTO_OFICIO_CONASAMI` | Organigrama; solo Consultoría y Administración AEXIS | Oficio del catálogo de salarios mínimos profesionales, «Ninguno» o «Sin revisar» |
+| `SALARIO_MINIMO_PROFESIONAL` | Tabla global (AEXIS) | Año, número, oficio, ZLFN, ZSMG |
 
 ---
 
@@ -135,7 +138,6 @@ Solo con Axia NOMs y su módulo NOM-017 activos para la empresa.
 | --- | --- |
 | Autorización de descuento en el NOM017-RE (encargo a Axia NOMs del 07/12/2026) | `RE_AUTORIZA_DESCUENTO` se toma como No: no hay descuento por equipo de protección |
 | Pendientes de Axia RH en el plan anual de cumplimiento (encargo de Axia Plataforma del 07/12/2026) | No entra nada de Axia RH al plan; los avisos de cada módulo siguen como están |
-| Validación de los salarios mínimos profesionales (61 oficios de la CONASAMI): falta decidir cómo se liga cada puesto a un oficio | La tabla `SALARIO_MINIMO_PROFESIONAL` se carga, pero no valida nada; el sistema sigue validando solo el mínimo general de la zona |
 | Contador como contacto externo (armonización de los módulos 4, 6, PTU y aguinaldo) | Las validaciones del contador siguen como están programadas |
 | UMA, tarifas del ISR y subsidio 2027 | Se cargan cuando se publiquen (alerta 5.3 del módulo 4) |
 | Disposiciones de la STPS sobre el registro electrónico de jornada | Partes [DEPENDE STPS] del módulo 9 sin cambio |
@@ -169,4 +171,6 @@ Solo con Axia NOMs y su módulo NOM-017 activos para la empresa.
 | 21. Estadística con pocos casos | Un área con 2 accidentes en el periodo | Aparecen en «Otros», no en el renglón del área |
 | 22. Ausencias para Axia CYA | Persona con incapacidad por maternidad (C3) | Axia CYA ve «Incapacidad» con sus fechas, sin el tipo |
 | 23. Falta a curso | Axia CYA reporta una falta a una sesión | Expediente sugerido con la conducta 15 precargada; RH decide |
+| 25. Mínimo profesional | Puesto con oficio 44 «Recamarero(a)» en zona general; alta en 2027 con salario $350.00 | Bloqueo: menor que $353.95 |
+| 26. Puesto sin revisar | Puesto con `PUESTO_OFICIO_CONASAMI` = Sin revisar | Solo se valida el mínimo general; alerta a Consultoría; RH no puede editar el dato |
 | 24. Expediente para inspección | Persona con contrato firmado electrónicamente | Axia CYA ve el texto de las dos cláusulas tal como se imprimieron, `CONTRATO_FIRMADO` = Sí, folio y fecha, y el PDF en solo lectura; la consulta queda en la bitácora |
