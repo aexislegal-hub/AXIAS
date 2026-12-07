@@ -1,0 +1,258 @@
+# AXIA PLATAFORMA — Notificaciones y tareas programadas
+
+Especificación para programación · versión 1.0 · 07/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Origen y fuentes:**
+- encargo de Axia NOMs del 02/12/2026 «Notificaciones y tareas programadas» (C16: periodicidades por mes calendario, avisos de anticipación configurables y «vence hoy»; tareas diarias y mensuales; correo con dominio neutro, SMS o mensajería);
+- encargo de Axia RH del 03/12/2026 (proveedores de correo y SMS en modo de prueba; aviso técnico solo para AEXIS);
+- corte de «Usuarios y perfiles», sección 4, punto 14 (avisos de la plataforma), y decisiones 30, 31, 33, 34, 45 y 52;
+- corrida 3 de Axia RH, regla común 2 (al correo solo va el aviso; el texto lo fija la plataforma);
+- NOM-019, 6.2 (regla de mes calendario) y 6.3; NOM-035, 7.9 (calendario de avisos);
+- reglas generales v1.4 (2.2 avisos técnicos solo para AEXIS; 4.7 bandeja; 4.16 avisos dentro del turno);
+- usuarios v1.4 (8, 10, 11, 12, 17 y 20);
+- calendario común v1.0, plan anual v1.1 y componentes de campo v1.0.
+
+---
+
+## 0. Qué es
+
+Un solo motor que **calcula cuándo avisar, a quién, por qué medio y con qué texto**, y que guarda prueba de cada envío. Cada línea declara sus tipos de aviso; la plataforma los envía con las mismas reglas para todas.
+
+| Concepto | Qué es | Dónde vive |
+|---|---|---|
+| **Pendiente** | Algo que una persona debe hacer, con fecha límite y «Resolver» | Bandeja (usuarios, 17) |
+| **Notificación** | Un aviso que informa o recuerda; puede apuntar a un pendiente | Centro de notificaciones (la campana) y, según el tipo, correo, SMS o mensajería |
+| **Tarea programada** | Proceso automático que calcula estados y genera avisos y pendientes | Servidor |
+
+---
+
+## 1. Diagnóstico jurídico (resumen)
+
+| Tema | Hallazgo | Tipo |
+|---|---|---|
+| Notificación con efectos legales | Un aviso de la plataforma **no** es una notificación con efectos legales (aviso de rescisión, citatorios, comunicados que la ley ordena entregar). Esas se hacen en el módulo de la línea con la forma que exige la ley. El aviso solo informa que hay algo en el portal; la entrega se acredita con la puesta a disposición y su confirmación (DOC_PUESTA_DISPOSICION, decisión 31) | Obligación legal |
+| Prueba del envío | El proveedor puede acreditar entrega al servidor del destinatario, no lectura. La prueba útil es la bitácora: qué se envió, cuándo, a qué medio, con qué texto y versión, si rebotó y si la persona entró por el enlace | Hallazgo |
+| Datos personales | Correo, SMS y mensajería pasan por terceros y pueden verlos otras personas (teléfono compartido, bandeja vista por otro). Por eso el texto lleva lo mínimo: nunca salarios, datos de salud, resultados de la NOM-035, investigaciones, denuncias ni el contenido de un documento | Obligación legal (minimización) |
+| Rastreo de lectura | Los píxeles de rastreo en el correo registran sin aviso cuándo y dónde se abrió. No se usan: la lectura se acredita cuando la persona entra por el enlace | Decisión de este proyecto |
+| Desconexión | Hoy la LFT reconoce el derecho a la desconexión al terminar la jornada solo en teletrabajo (art. 330-E, fr. VI). Está en trámite una reforma que lo extiende a todas las personas trabajadoras (arts. 3o. Ter y 132): la aprobó la Cámara de Diputados en marzo de 2026 y una comisión del Senado, con cambios, en octubre de 2026; no estaba publicada en el DOF a la fecha de esta especificación. Por eso la regla del turno (reglas 4.16) se aplica desde ahora a **toda persona ligada a un alta**, sea Persona Trabajadora en su portal o usuario de la Empresa que es trabajador, para avisos que no son inmediatos | Obligación legal (teletrabajo) y decisión de este proyecto (anticipación) |
+| Mensajería instantánea | Requiere que la persona la active (las plataformas de mensajería exigen la aceptación previa del destinatario) y que el aviso de privacidad la contemple | Obligación del proveedor y legal |
+
+---
+
+## 2. Medios (canales)
+
+| Medio | Para qué | Reglas |
+|---|---|---|
+| **Plataforma** (campana y bandeja) | Todo aviso | Siempre se genera, aunque se use otro medio. Queda leído al abrirlo |
+| **Correo** | Avisos, invitaciones, códigos y enlaces de un solo uso, correos al contador y a externos | Dominio neutro (NOTIF_DOMINIO), sin marca AEXIS ni Axia. Remitente visible: el nombre de la Empresa (NOTIF_REMITENTE_NOMBRE). Sin adjuntos, salvo las excepciones de la sección 6 |
+| **SMS** | Códigos de un solo uso (firma, entrada al portal), riesgo grave e inminente, y avisos a quien no tiene correo | Máximo un mensaje corto: código, o «Tienes un pendiente en el portal de [Empresa]» con enlace |
+| **Mensajería** (por ejemplo, WhatsApp Business) | Los mismos usos que el SMS | **Fase 2.** Solo si la persona la activa en su perfil (NOTIF_MENSAJERIA_ACTIVA, con fecha y hora) y el aviso de privacidad la contempla. Se desactiva cuando la persona quiera |
+| **Notificación de la aplicación** | Igual que la campana | Fase 2, con la aplicación móvil |
+
+**Destinos:**
+- Personas Trabajadoras: TRAB_EMAIL y TRAB_TELEFONO de su expediente.
+- Usuarios: el correo y celular de su usuario.
+- Externos sin usuario (contador, contratistas, responsable externo): el correo que registró la línea.
+
+---
+
+## 3. Tipos de aviso (catálogo NOTIF_TIPO)
+
+Cada línea registra sus tipos. Por cada tipo:
+
+| Dato | Valores |
+|---|---|
+| Clave, línea y módulo | Por ejemplo, NOM035-VENCE, VAC-N1, PLAT-DOC-PORTAL |
+| Destinatarios | Por perfil o función, calculados al enviar (nunca una lista fija de nombres). Regla 0.2: nadie recibe un pendiente sobre sí mismo |
+| **Urgencia** | **Inmediata** (sale al momento, sin restricción de turno: riesgo grave, códigos que la persona pidió) · **Dentro del turno** (reglas 4.16; aplica a toda persona ligada a un alta, con su JORNADA_ID; a AEXIS y a externos no les aplica) · **Resumen diario** (se agrupa en un solo correo al día, dentro del turno si la persona está ligada a un alta) |
+| Medios | Plataforma siempre; además Correo, SMS o Mensajería, según el tipo y la preferencia de la persona (sección 4) |
+| ¿Crea pendiente? | Sí o No; si sí, cuál |
+| ¿Es obligatorio? | Si es obligatorio, la persona no lo puede apagar; solo elige el medio entre los permitidos |
+| Plantilla | Texto por medio, con variables permitidas (sección 5) |
+| Anticipaciones | Para avisos de vencimiento (sección 7) |
+
+Lo informativo va a la campana y, si el tipo lo pide, al correo. Lo que hay que hacer va a la bandeja (reglas 4.7). Un aviso no duplica un pendiente: lo enlaza.
+
+---
+
+## 4. Preferencias de la persona
+
+- Cada usuario y cada Persona Trabajadora ve en su perfil «Cómo te avisamos» (NOTIF_PREFERENCIAS): por grupo de avisos, el medio entre los que permite el tipo.
+- **Obligatorios:** no se pueden apagar (por ejemplo, documento por firmar, puesta a disposición, código pedido, riesgo grave).
+- **Informativos:** se pueden apagar fuera de la campana.
+- **Resumen diario:** hora del correo de resumen (NOTIF_RESUMEN_HORA, dentro del turno si es Persona Trabajadora).
+- **Canales que ya fijó una línea:** si una línea fija medios para sus avisos (por ejemplo, VAC_NOTIFICACION_CANALES en vacaciones: Correo personal · App · Ambos), esa configuración manda para esos avisos. La plataforma siempre los muestra en la campana y la bandeja.
+
+---
+
+## 5. Contenido de los mensajes
+
+### 5.1 Reglas
+1. **Mínimo:** a quién va, de qué empresa, qué tiene que hacer, fecha límite y enlace.
+2. **Nunca:** salarios o montos (salvo el correo del contador, decidido por el usuario), datos de salud, resultados de la NOM-035, contenido de investigaciones o denuncias, motivo de una baja o de una sanción, ni el documento.
+3. **El enlace pide iniciar sesión,** salvo los enlaces y códigos de un solo uso que la especificación ya prevé (activación 72 horas, recuperación 1 hora, externos, contador), que vencen y quedan en bitácora (usuarios, 20).
+4. **Lenguaje:** el de las pantallas (reglas 2.1), en español. Si la persona tiene TRAB_IDIOMA y existe plantilla validada en su lengua (componentes de campo, 8), se usa esa.
+5. **Sin marcas:** sin AEXIS ni Axia en el remitente ni en el texto.
+6. Las plantillas las mantiene Administración AEXIS, con versión. Cada envío guarda la versión usada.
+
+### 5.2 Plantillas de la plataforma
+
+| Clave | Cuándo | Texto del correo (asunto · cuerpo) | Medios |
+|---|---|---|---|
+| PLAT-DOC-PORTAL | Puesta a disposición de un documento (corrida 3 de Axia RH) | «Tienes un documento nuevo en tu portal» · «Hola, [nombre]. [Empresa] puso a tu disposición el documento «[nombre del documento]» en tu portal. Entra para consultarlo y confirmar que tienes acceso.» | Plataforma + correo |
+| PLAT-FIRMA | Documento por firmar | «Tienes un documento por firmar» · «[Empresa] te envió «[documento]» para firma. Fecha límite: [fecha].» | Plataforma + correo |
+| PLAT-CODIGO | Código de firma o de entrada | SMS o correo: «Tu código para [firmar / entrar al portal de [Empresa]] es [código]. Vence en [n] minutos. No lo compartas.» | El que pidió la persona |
+| PLAT-ACTIVACION | Alta de usuario | «Activa tu acceso» · enlace de un solo uso (72 horas) | Correo |
+| PLAT-RECUPERACION | Contraseña olvidada | «Restablece tu contraseña» · enlace de un solo uso (1 hora) | Correo |
+| PLAT-INVITACION-PORTAL | Primera vez que la persona tiene algo que hacer en el portal (decisión 45) | «[Empresa] te invita a tu portal» · qué tiene pendiente y enlace | Correo o SMS |
+| PLAT-CONTADOR | Cálculo por aprobar (decisión 8) | Cálculo completo con botones «Aprobar» y «Hacer observaciones», de un solo uso, ligados a la versión | Correo |
+| PLAT-CONTADOR-CONFIRMA | Alta o cambio de CONTADOR_CORREO | «Confirma tu correo» | Correo |
+| PLAT-ORGANIGRAMA | Cambio en un atributo legal del puesto (usuarios, 5) | Aviso a Consultoría | Plataforma + correo |
+| PLAT-LINEA-SUSPENDIDA | Suspensión de una línea (decisión 33) | «La línea [X] está suspendida; no se están emitiendo sus alertas» | Plataforma + correo al Administrador y a Consultoría |
+| PLAT-LINEA-CANCELADA | Cancelación (decisión 34) | Aviso con plazo de exportación y las advertencias de la decisión 34 (acceso al portal, conservación, arts. 804 y 805 LFT) | Correo al Administrador, con acuse en la plataforma |
+| PLAT-ENTREVISTA | Documento de la entrevista validado u observado | «Tu documento «[nombre]» fue validado» / «tiene observaciones» | Plataforma + correo |
+| PLAT-PERFIL-PUESTO | Cambio de puesto de un usuario (usuarios, 8.4) | Pendiente «Confirmar perfil de [nombre] por cambio de puesto» | Plataforma |
+| PLAT-RESUMEN | Resumen diario | Lista de avisos del día que no son inmediatos | Correo |
+| PLAT-CAL-INVITACION | Calendario común (5) | Invitación con datos mínimos | Plataforma + correo |
+| PLAT-PAC-MES | Plan anual (5) | «Este mes tienes N pendientes en tu plan anual» | Plataforma + correo |
+| PLAT-CAMPO-PERDIDA | Captura sin conexión borrada (componentes de campo, 1.3) | «Se perdió una captura sin enviar de [actividad]; hay que repetirla» | Plataforma + correo |
+
+---
+
+## 6. Excepciones de envío con documento
+
+Por regla, al correo de la Persona Trabajadora no va ningún documento (decisión 30; corrida 3 de Axia RH). Las únicas excepciones son las que ya fijó Axia RH (usuarios, 12):
+- **Recibos de nómina y CFDI:** los genera nómina, no la plataforma.
+- **Documentos de la baja:** porque con la baja termina el acceso al portal.
+
+Cualquier otra excepción la decide la línea y se registra aquí.
+
+---
+
+## 7. Tareas programadas y avisos de vencimiento
+
+### 7.1 Cálculo diario
+- Cada día, a las 00:05 de la zona horaria del centro (CENTRO_ZONA_HORARIA), una tarea recalcula los estados de periodicidades y plazos de todas las líneas activas: Al corriente, Por vencer, Vence hoy, Vencida. También genera los avisos y pendientes que tocan ese día. Los avisos «dentro del turno» se encolan para el turno de cada persona.
+- El primer día de cada mes corren además las tareas mensuales: avisos «al iniciar el mes», corte del plan anual (PAC_CORTE_MENSUAL) y aviso de pendientes del plan del mes.
+- Las líneas **suspendidas** no generan avisos (decisión 33); solo el aviso PLAT-LINEA-SUSPENDIDA.
+- Si la tarea falla un día, al reanudarse recalcula desde el último día procesado. No se pierden avisos, pero no se reenvían avisos cuyo día ya pasó: se juntan en uno («Avisos atrasados»).
+
+### 7.2 Regla de mes calendario (C16, común a todas las líneas)
+Para una periodicidad de N meses con ancla en una fecha del mes M:
+- **Vencimiento:** último día del mes M + N.
+- **Día exacto:** la misma fecha del mes M + N (o el último día del mes si esa fecha no existe). Ese día sale el aviso «Vence hoy contado por días», que advierte que, contado por días, el plazo se excede al día siguiente.
+
+Los **plazos en días** (de la norma, de la ley o internos) se cuentan en días naturales, salvo que la línea diga hábiles. Para días hábiles se usa el calendario de días inhábiles: el de la Empresa o el de la autoridad, según el plazo (diccionario, sección 5).
+
+Cada tabla de plazos lleva su unidad de cómputo; el motor no la supone.
+
+### 7.3 Anticipaciones (NOTIF_ANTICIPACION)
+Cada línea fija, por tipo de vencimiento, cuándo avisar antes del vencimiento, con valores editables por empresa dentro de un rango que fija la línea. Opciones del motor:
+- n meses antes;
+- n días antes;
+- al iniciar el mes del vencimiento;
+- el día exacto;
+- el día del vencimiento;
+- cada n días después de vencido, hasta que se resuelva.
+
+Ejemplo ya decidido (NOM-035, 7.9): tres meses antes, un mes antes, al iniciar el mes, el día exacto («vence hoy», a AEXIS, RH y Dirección).
+
+### 7.4 Escalamiento
+Una línea puede declarar que, si un pendiente vence sin atenderse, se avise además a otra función (por ejemplo, a la jefatura del responsable o al Administrador de la Empresa). La plataforma ejecuta lo que la línea declare. Si el responsable perdió el acceso, el pendiente pasa a RH como vencido (usuarios, 17).
+
+---
+
+## 8. Envío, reintentos y prueba
+
+### 8.1 Bitácora de envío (NOTIF_ENVIO)
+Por cada aviso y cada medio se guarda:
+- tipo y versión de la plantilla;
+- destinatario (usuario o contacto) y medio;
+- fecha y hora de creación, de envío programado y de envío;
+- respuesta del proveedor (aceptado, entregado, rebotado, fallido) con su identificador;
+- lectura en la plataforma y entrada por el enlace.
+
+No se guarda el contenido de códigos ni de enlaces de un solo uso. Es inalterable, como el resto de la bitácora.
+
+### 8.2 Reintentos
+- Correo o SMS fallido: hasta tres reintentos en NOTIF_REINTENTO_HORAS.
+- Si sigue fallando: un código de un solo uso pasa al otro medio disponible (correo ↔ SMS); un aviso queda solo en la plataforma.
+- Si el proveedor está caído, los envíos se encolan. El aviso técnico («No hay proveedor de correo configurado», «Proveedor sin respuesta») lo ve solo Administración AEXIS (reglas 2.2).
+
+### 8.3 Contactos inválidos
+- Un rebote definitivo marca el contacto como inválido (NOTIF_CONTACTO_INVALIDO).
+- RH recibe el pendiente «Corrige el correo de [nombre]»; se corrige en el expediente.
+- No se reintenta a un contacto inválido hasta que se corrija.
+
+### 8.4 Modo de prueba (encargo de Axia RH del 03/12/2026)
+- Con NOTIF_MODO_PRUEBA = Sí, los correos y SMS solo salen a las direcciones de NOTIF_LISTA_PRUEBA; los demás se registran como «No enviado (modo de prueba)».
+- Administración AEXIS ve una franja «Modo de prueba» en la plataforma.
+- La firma con clientes no se habilita mientras el modo de prueba esté activo o no haya proveedores configurados (firma electrónica, IDV_SERVICIO y NOM151_SERVICIO siguen su regla).
+
+---
+
+## 9. Escenarios
+
+| Escenario | Qué pasa |
+|---|---|
+| Persona sin correo ni celular | Aviso solo en el portal. RH recibe el pendiente «Registra un medio de contacto». Mientras tanto, lo que requiera acción se resuelve en papel por la línea |
+| Persona de vacaciones o con permiso | Los avisos «dentro del turno» se encolan hasta su regreso. Los inmediatos salen. La línea decide si el pendiente se reasigna |
+| Aviso generado a las 23:00 para alguien del turno matutino | Se encola y sale al inicio de su turno |
+| Riesgo grave e inminente a las 03:00 | Sale de inmediato por SMS y plataforma a los puestos de aviso (NOM-030, 3.9) |
+| Baja de la persona | Dejan de salir sus avisos. Excepción: los documentos de la baja (sección 6) |
+| Línea suspendida | Sin avisos de la línea; aviso expreso al Administrador y a Consultoría |
+| Cambia la plantilla de un aviso | Los avisos ya enviados conservan su versión en la bitácora |
+| Proveedor de correo caído un día | Los envíos se encolan y salen al restablecerse. Los códigos pasan a SMS |
+| La persona pide un código diez veces en un minuto | Límite de envíos por persona y hora (NOTIF_LIMITE_CODIGOS); el exceso queda en bitácora y se avisa a AEXIS |
+
+---
+
+## 10. Integración con las líneas
+
+| Línea | Qué toma | Qué decide la línea |
+|---|---|---|
+| Axia RH | Motor, plantillas de la plataforma, preferencias, bitácora. Vacaciones N-1 a N-6 con VAC_NOTIFICACION_CANALES | Sus tipos de aviso, textos de sus avisos y anticipaciones |
+| Axia NOMs | Cálculo diario, regla de mes calendario, «vence hoy», anticipaciones, avisos inmediatos de riesgo grave | Sus tipos, destinatarios y anticipaciones (NOM-035, 7.9; NOM-019, 6.3; las demás) |
+| Axia CYA | Recordatorios de sesiones (calendario), avisos con registro de lectura (reglas 4.8) | Sus tipos y anticipaciones |
+| Axia Compliance | Motor y plantillas | Sus tipos. Las denuncias nunca generan avisos con contenido |
+| Aviso de privacidad (Axia RH) | Avisos a correo y celular personales; mensajería solo si la persona la activa | Encargo del 07/12/2026: verificar que el aviso contemple estos medios |
+
+Cada línea registra sus tipos de aviso en el catálogo NOTIF_TIPO cuando programe. Mientras no lo haga, sus avisos actuales siguen funcionando con el envío que ya tienen. Al migrar, se respetan sus textos.
+
+---
+
+## 11. Decisiones técnicas del programador
+
+1. Proveedores de correo, SMS y, en la fase 2, mensajería (los elige AEXIS; se prueban en modo de prueba).
+2. Cola de envíos, reintentos y su almacenamiento.
+3. Programación de las tareas diarias y mensuales por zona horaria del centro.
+4. Configuración del dominio de envío (SPF, DKIM y DMARC) para que los correos no caigan en spam.
+
+---
+
+## 12. Pendientes de validación
+
+1. Fase 2: mensajería instantánea y notificaciones de la aplicación móvil.
+2. Los textos de los avisos de cada línea se revisan al migrarlos al catálogo.
+
+---
+
+## 13. Impacto en el sistema
+
+| Variable | Nivel | Tipo | Validación | Qué activa |
+|---|---|---|---|---|
+| NOTIF_TIPO | Catálogo de la plataforma (cada línea registra sus tipos; lo administra AEXIS) | Registro: clave, línea, módulo, destinatarios por función o perfil, urgencia, medios, crea pendiente, obligatorio, plantilla, anticipaciones | Destinatarios nunca por nombre; regla 0.2 | Todo aviso |
+| NOTIF_PLANTILLA | Catálogo, por tipo, medio y lengua | Texto con variables permitidas y versión | Sin variables de datos sensibles ni montos (salvo PLAT-CONTADOR) | Contenido |
+| NOTIF_ENVIO | Sistema, por aviso y medio | Registro de la sección 8.1 | Inalterable | Prueba de envío |
+| NOTIF_PREFERENCIAS | Persona o usuario | Medio por grupo de avisos; hora del resumen | Los obligatorios no se apagan | Medios de envío |
+| NOTIF_RESUMEN_HORA | Persona o usuario | Hora | Dentro del turno para Personas Trabajadoras; 08:00 por omisión | Resumen diario |
+| NOTIF_MENSAJERIA_ACTIVA | Persona | Sí / No, con fecha y hora de activación y desactivación | Solo en la fase 2 | Envío por mensajería |
+| NOTIF_ANTICIPACION | Por tipo de vencimiento (la fija la línea; editable por empresa dentro del rango) | Lista de reglas de la sección 7.3 | Dentro del rango de la línea | Avisos previos y posteriores |
+| NOTIF_CONTACTO_INVALIDO | Sistema, por correo o teléfono | Sí / No, con fecha y motivo | Se limpia al corregir el dato | Pendiente a RH; sin reintentos |
+| NOTIF_DOMINIO | Configuración de la plataforma (AEXIS) | Dominio de envío | Neutro: sin AEXIS ni Axia | Remitente |
+| NOTIF_REMITENTE_NOMBRE | Empresa | Texto | Por omisión, el nombre comercial o la razón social | Nombre visible del remitente |
+| NOTIF_MODO_PRUEBA, NOTIF_LISTA_PRUEBA | Configuración de la plataforma (AEXIS) | Sí / No; lista de correos y teléfonos | Con Sí, no se habilita la firma con clientes | Envíos de prueba |
+| NOTIF_REINTENTO_HORAS | Configuración de la plataforma (AEXIS) | Horas | 1 a 24; 2 por omisión | Reintentos |
+| NOTIF_LIMITE_CODIGOS | Configuración de la plataforma (AEXIS) | Número por persona y hora | 3 a 20; 5 por omisión | Protección contra abuso |
+
+Usa sin cambio: CENTRO_ZONA_HORARIA, JORNADA_ID, TRAB_EMAIL, TRAB_TELEFONO, TRAB_IDIOMA, VAC_NOTIFICACION_CANALES, DOC_PUESTA_DISPOSICION, CONTADOR_CORREO. El prefijo NOTIF_ queda reservado para esta función.

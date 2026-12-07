@@ -20,6 +20,7 @@ Axia RH tiene sus propios cambios para la siguiente corrida (mapa del PMV de Axi
 | 6 | `axia-plataforma/especificaciones/calendario-comun.md` | 1.0 | Completa, **sin la fase 3** de calendarios externos (Google y Microsoft 365) |
 | 7 | `axia-plataforma/especificaciones/plan-anual-de-cumplimiento.md` | 1.1 | Completa, con el «Resumen para juntas» (4.5) |
 | 8 | `axia-plataforma/especificaciones/componentes-de-campo.md` | 1.0 | Completa, **sin la firma con trazo en tableta** dentro del kiosco |
+| 9 | `axia-plataforma/especificaciones/notificaciones.md` | 1.0 | Completa, **sin mensajería ni notificaciones de la aplicación** (fase 2). Las líneas migran sus avisos al catálogo NOTIF_TIPO conservando sus textos |
 
 ---
 
@@ -29,7 +30,7 @@ Axia RH tiene sus propios cambios para la siguiente corrida (mapa del PMV de Axi
 |---|---|
 | Firma con varios firmantes y bloque de acuses (PTU, CSH-4 a CSH-7, CSH-9, NOM030-DX y NOM030-PR) | Esos documentos se firman en papel y se cargan como acuse físico (reglas 4.10) |
 | Firma con trazo en tableta del NOM017-RE | FES con código de un solo uso o papel |
-| Especificación de notificaciones (canales, plantillas, reintentos) | Los avisos del calendario, del plan y de los componentes usan el envío que ya tiene el software (notificación en la plataforma y correo con dominio neutro), con la regla de avisos dentro del turno |
+| Mensajería instantánea y notificaciones de la aplicación (fase 2 de notificaciones) | Plataforma, correo y SMS |
 | Fase 3 del calendario | Fases 1 y 2 |
 | Tipos de evento y obligaciones regularizables de Axia RH, Axia CYA y Axia Compliance | Solo entran los de Axia NOMs; las demás líneas se suman cuando los declaren |
 
@@ -54,6 +55,11 @@ Axia RH tiene sus propios cambios para la siguiente corrida (mapa del PMV de Axi
 | 13 | Kiosco: terminar una entrega | La pantalla vuelve sola al inicio, sin datos de la persona anterior |
 | 14 | Cambiar el procedimiento NOM017-PU en español | Sus traducciones pasan a «Por actualizar» |
 | 15 | Generar EXP-017 como PDF único y como ZIP | Índice con folio, fecha, estado de firma y huella SHA-256 de cada documento |
+| 16 | Poner a disposición un documento de Axia RH | Aviso «Tienes un documento nuevo en tu portal» al correo, sin adjunto ni datos del documento más que su nombre; queda en NOTIF_ENVIO |
+| 17 | Aviso de tarea generado a las 23:00 para una persona del turno matutino | Se encola y sale al inicio de su turno; un aviso de riesgo grave sale de inmediato |
+| 18 | Correo que rebota | El contacto queda inválido y RH recibe «Corrige el correo de [nombre]» |
+| 19 | Modo de prueba activo | Solo reciben los correos y teléfonos de la lista de prueba; la firma con clientes no se habilita |
+| 20 | Una NOM con periodicidad de 12 meses anclada el 31/01 | Vence el 28 o 29/02 del año siguiente (último día del mes); el aviso «vence hoy contado por días» sale ese mismo día |
 
 ---
 

@@ -20,7 +20,7 @@ Prioridad: **A** = sin esto alguna línea no funciona o queda expuesta en una in
 | Bandeja de entrada y acciones rápidas | En la especificación de usuarios v1.0, sección 17 | Cada línea declara sus tipos de pendiente | B |
 | Entrevista inicial del cliente | Reglas en usuarios v1.2, sección 18; **especificación v1.0** (`especificaciones/entrevista-inicial.md`): documentos fuente, preguntas por sección y candado por documento de Axia RH | Revisión de Axia RH de las preguntas ★; preguntas de Axia CYA y Axia Compliance | B |
 | Reglas de pantalla y documentos | **Especificación v1.1** (05/12/2026, `especificaciones/reglas-de-pantallas-y-documentos.md`): todas sus reglas decididas, incluidos semáforo, componentes comunes y membretes de AEXIS y de la Empresa | Cada línea asigna sus estados al semáforo, declara DOC_MEMBRETE y define su gráfica | B |
-| Notificaciones | Cada línea describe sus avisos; insumos del corte de usuarios (registro, 7.9); códigos de un solo uso del portal ya especificados (usuarios, 8.2) | **Especificación pendiente:** canales, plantillas de avisos («Tiene un documento nuevo en su portal», corrida 3 de Axia RH), bitácora de envío, reintentos; periodicidades por mes calendario con «vence hoy», ventanas y recordatorios por evento, avisos dentro del turno (encargos de Axia NOMs) | B |
+| Notificaciones | **Especificación v1.0** (07/12/2026, `especificaciones/notificaciones.md`): medios, catálogo de tipos, plantillas de la plataforma, preferencias, tareas programadas, regla de mes calendario, anticipaciones, bitácora, reintentos y modo de prueba | Cada línea registra sus tipos al programar; fase 2 (mensajería y aplicación); elección de proveedores (AEXIS) | B |
 | Bitácora general y conservación | Bitácora de firma definida; lista de eventos del corte de usuarios (registro, 7.9); plazos en la tabla de conservación de Axia RH (5.6) | Mecanismo común de bitácora y de conservación y borrado | B |
 | Funciones comunes que proponen las líneas | Aprobadas por el usuario al encargarlas (criterio del 05/12/2026); gráfica, ruta, asistente, panel general y membretes ya en la especificación de reglas generales | Ninguna especificación pendiente | B |
 | Componentes de campo | **Especificación v1.0** (07/12/2026, `especificaciones/componentes-de-campo.md`) | Firma con trazo en tableta en el kiosco (conversación «Firma electrónica»); lenguas con borrador automático (AEXIS) | B |
@@ -78,7 +78,7 @@ Reglas que el catálogo respeta: nadie resuelve, valida ni firma lo suyo; un usu
 **Usuarios y perfiles** — encargos 1 y 2 cumplidos (corte del 04/12/2026). La conversación no tiene encargos abiertos; si el usuario resuelve la contradicción de la sección 7, la aplica en su corte.
 
 **Cerebro**
-2. (07/12/2026) Especificaciones pendientes de funciones que pidieron las líneas (ya aprobadas): ~~calendario común~~, ~~plan anual de cumplimiento~~ y ~~componentes de campo~~ (entregadas el 07/12/2026); **notificaciones** (canales, plantillas, reintentos, periodicidades por mes calendario).
+2. (07/12/2026) Especificaciones pendientes de funciones que pidieron las líneas (ya aprobadas): ~~calendario común~~, ~~plan anual de cumplimiento~~ y ~~componentes de campo~~ (entregadas el 07/12/2026); ~~notificaciones~~ (entregada el 07/12/2026). Queda: bitácora general y conservación.
 1. ~~Especificación para programación de «Usuarios y perfiles»~~: v1.0 entregada el 05/12/2026.
 
 ---
@@ -86,6 +86,8 @@ Reglas que el catálogo respeta: nadie resuelve, valida ni firma lo suyo; un usu
 ## 5. Vigilancia normativa
 
 Ver la sección 13 de las instrucciones del proyecto. Verificado en el corte de «Usuarios y perfiles» (03 y 04/12/2026) con los textos que entregó el usuario: Código de Comercio (reforma DOF 14-11-2025), LFPDPPP 2025 (DOF 20-03-2025, reforma 14-11-2025) y LFT (reforma DOF 14-05-2026). Pendientes: acreditación del prestador para la NOM-151 en el padrón de la Secretaría de Economía; convenio del proveedor de verificación con el INE; reglamento de la LFPDPPP 2025.
+
+- **(07/12/2026) Desconexión digital para todas las personas trabajadoras** (reforma a los arts. 3o. Ter y 132 LFT): aprobada por la Cámara de Diputados el 03/03/2026 y, con cambios, por la comisión del Senado el 15/10/2026; sin publicar en el DOF a esta fecha. La plataforma ya aplica la regla del turno a toda persona ligada a un alta (notificaciones v1.0). Si se publica: revisar si pide algo más a la plataforma y avisar a Axia RH y Axia Compliance (la minuta pide una política interna de la Empresa).
 
 ---
 

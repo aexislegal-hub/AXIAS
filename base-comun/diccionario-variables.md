@@ -1,6 +1,8 @@
 # AXIA — Diccionario único de variables (familia Axia)
 
-Versión 1.14 · 07/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+Versión 1.15 · 07/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.15 (07/12/2026, notificaciones):** variables NOTIF_ (sección 11; prefijo reservado). VAC_NOTIFICACION_CANALES no cambia: manda para los avisos de vacaciones. No cambia ninguna variable que use un documento de Axia RH.
 
 **Cambios de la v1.14 (07/12/2026, componentes de campo y resumen para juntas del plan anual):** variables CAMPO_ (prefijo reservado) y PAC_CORTE_MENSUAL y PAC_RESUMEN_GENERADO (sección 11). No cambia ninguna variable que use un documento de Axia RH.
 
@@ -628,6 +630,13 @@ Registradas el 05/12/2026 (v1.7 a v1.9). Las decide y las mantiene Axia Platafor
 | CAMPO_PLANO, CAMPO_PLANO_ZONAS (07/12/2026) | Centro | Plano del centro con versión; zonas ligadas a áreas existentes de la línea | NOM-017; las NOMs que lo usen |
 | CAMPO_FOTO_DIFUMINADA, CAMPO_EXTRACCION_CONFIRMADA, CAMPO_TRADUCCION_VALIDADA (07/12/2026) | Sistema, por fotografía, campo extraído o documento traducido | Versión difuminada con la original restringida; confirmación humana de un campo propuesto; validación de una traducción (quién, fecha, lengua y versión del español) | NOM-017; las que lo usen |
 | CAMPO_LENGUAS_ASISTIDAS (07/12/2026) | Catálogo de la plataforma (AEXIS) | Lenguas del catálogo de TRAB_IDIOMA con borrador automático de traducción | Componentes de campo |
+| NOTIF_TIPO, NOTIF_PLANTILLA (07/12/2026) | Catálogo de la plataforma (cada línea registra sus tipos; AEXIS mantiene las plantillas con versión) | Tipo de aviso (destinatarios por función o perfil, urgencia: inmediata · dentro del turno · resumen diario, medios, si crea pendiente, si es obligatorio, anticipaciones) y su texto por medio y lengua, sin datos sensibles ni montos (salvo el correo del contador) | Notificaciones; todas las líneas |
+| NOTIF_ENVIO (07/12/2026) | Sistema, por aviso y medio | Bitácora inalterable del envío: plantilla y versión, destinatario, medio, horas, respuesta del proveedor, lectura y entrada por el enlace; sin píxeles de rastreo | Notificaciones |
+| NOTIF_PREFERENCIAS, NOTIF_RESUMEN_HORA, NOTIF_MENSAJERIA_ACTIVA (07/12/2026) | Persona o usuario | Medio por grupo de avisos (los obligatorios no se apagan); hora del resumen diario; activación de mensajería (fase 2) con fecha y hora | Notificaciones |
+| NOTIF_ANTICIPACION (07/12/2026) | Por tipo de vencimiento (la fija la línea; editable por empresa dentro del rango) | Cuándo avisar: meses o días antes, al iniciar el mes, día exacto, día del vencimiento, cada n días después | Notificaciones; NOM, RH, CYA |
+| NOTIF_CONTACTO_INVALIDO (07/12/2026) | Sistema, por correo o teléfono | Rebote definitivo con fecha y motivo; se limpia al corregir el dato | Notificaciones; RH |
+| NOTIF_DOMINIO, NOTIF_MODO_PRUEBA, NOTIF_LISTA_PRUEBA, NOTIF_REINTENTO_HORAS, NOTIF_LIMITE_CODIGOS (07/12/2026) | Configuración de la plataforma (AEXIS) | Dominio neutro de envío; modo de prueba con su lista (con Sí no se habilita la firma con clientes); horas entre reintentos (2); límite de códigos por persona y hora (5) | Notificaciones; FIR |
+| NOTIF_REMITENTE_NOMBRE (07/12/2026) | Empresa | Nombre visible del remitente; por omisión, el nombre comercial o la razón social | Notificaciones |
 
 ---
 
