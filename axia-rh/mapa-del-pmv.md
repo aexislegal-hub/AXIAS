@@ -208,7 +208,7 @@ El precálculo dice «antes de impuestos y deducciones»; el recibo remite al CF
 | Plan y programa de capacitación (DC-2) | Fuera del PMV: Axia Capacitación | — |
 | Exportación para el SIRCE | **Falta**; plazos ya identificados (DC-3 en 20 días hábiles, SIRCE en 60) | B |
 
-**Límite decidido (26/10/2026):** Axia RH cubre el SIRCE, la comisión mixta y el DC-1; DNC, plan y programa y gestión de cursos quedan en Axia Capacitación. Pendiente: confirmar si las constancias DC-3 de la capacitación inicial entran, porque las exige el candado de terminación.
+**Límite vigente (15/11/2026, confirmado el 02/12/2026):** todo el módulo (comisión mixta, F-1 a F-5, DC-1, DC-3, SIRCE, DNC, planes y programas y gestión de cursos) está en Axia CYA. La DC-3 solo existe si la persona aprobó; en la terminación por no acreditar, la prueba es el expediente de la capacitación impartida (GC-5), que lee el módulo 4. ~~Límite del 26/10/2026: Axia RH cubría el SIRCE, la comisión mixta y el DC-1.~~
 
 ---
 
@@ -477,6 +477,9 @@ Cada conversación lee aquí lo que le toca cuando el usuario le dice «revisa e
 - **Encargo a las conversaciones del módulo 4, del kit de PTU, de vacaciones y aguinaldo y de los módulos 6 y 8:** el contador es un contacto externo sin usuario que aprueba u observa por botones en el correo (CONTADOR_NOMBRE, CONTADOR_CORREO); armonizar CALCULO_VALIDADO, PTU_CALCULO_VALIDADO, AGUINALDO_VALIDADO y la bandeja de observadas en la siguiente versión.
 - **Entrevista inicial (encargo 7 de Axia Plataforma):** por decisión del usuario del 05/12/2026 la prepara Axia Plataforma, también para Axia RH (encargo en `axia-rh/encargos-para-axia-plataforma.md`). Axia RH revisa las preguntas de los datos con efecto jurídico.
 - **Diccionario único (05/12/2026, decisión del usuario):** pasa al Cerebro de Axia Plataforma, que lo mantiene para todas las líneas desde la v1.8. Axia RH le pide variables por encargo; Plataforma avisa a Axia RH antes de cambiar una variable que usan sus documentos. Cerebro de Axia RH solo actualiza la copia del proyecto «AXIARH - Diccionario único de variables» desde GitHub cuando revisa el registro.
+- **Encargos de Axia CYA (02 y 06/12/2026), atendidos el 06/12/2026.** Notas de Cerebro en el módulo 4 (evaluación de registro único, `CAPACITACION_RESUMEN`, `F2_SENTIDO` con tres valores, orden del F-2, leyenda sin Axia CYA, evento y estadística de bajas), el paquete (cambios 14 y 15: cláusula 3.2, Anexo 3 y programa de capacitación inicial en el alta; aviso de privacidad con la DNC), el RIT (cambio 10: tabla 9.1 de conducta y artículo, incidencias de cursos, lecturas y estadística sin nombres), permisos (consulta de ausencias con tipo genérico) y módulo 5 (evento de cambio de puesto). Van en la **siguiente corrida** de Axia RH, no en la corrida 3. Las variables nuevas se pidieron a Axia Plataforma.
+- **Pendiente de decisión del usuario (06/12/2026):** (a) remisión a la STPS por el SIRCE en el aviso de privacidad, que contradice la decisión del aviso (comunicación de datos genérica); (b) `PUESTO_DIRECCION_TECNICO` sirve para los dos periodos, pero el art. 39-B no incluye las labores técnicas para la capacitación inicial de seis meses.
+- **Para valorar (informativo de Axia CYA, inspección de capacitación):** constancia de entrega del recibo de nómina (la bitácora del envío al correo de la cláusula 8.3 o el acuse en el portal), que todo bono o incentivo se pague y timbre en la nómina (cláusula 8.5 y cotejo del módulo 6) y coherencia entre lo que la persona dice ganar y lo que se reporta al IMSS.
 - **Resuelto por el usuario (05/12):** (a) el sindicato por centro es solo de la NOM-019; (b) con negativa a firmar, el documento se pone a disposición en el portal y al correo solo va un aviso; los documentos de la baja conservan su forma de entrega (notas de Cerebro en el RIT, permisos, módulo 5, vacaciones y módulo 9).
 - **Corrida 3 de Axia RH: lista para cargar** con `axia-rh/especificaciones/corrida-3-ajustes-plataforma-y-noms.md` (paquete, RIT, módulos 5, 9, 10 y 11 y diccionario v1.8). Requiere el portal y las reglas sobre lo propio de «Usuarios y perfiles» de Axia Plataforma.
 - **Resuelto por el usuario (05/12):** los recibos de nómina y los CFDI sí se envían al correo personal (8.3 sin cambio); la cláusula 18.3, inciso f), ya no envía copias al correo (cambio 13 del paquete, en la corrida 3).
@@ -560,11 +563,11 @@ Tomadas el 26/10/2026: entran la comisión mixta de capacitación, todo tipo de 
 
 Tomadas también el 26/10/2026:
 - La capacitación inicial es solo una cláusula del contrato.
-- De capacitación, Axia RH cubre el SIRCE, la comisión mixta y el DC-1; lo demás queda en Axia Capacitación.
+- ~~De capacitación, Axia RH cubre el SIRCE, la comisión mixta y el DC-1; lo demás queda en Axia Capacitación.~~ Sustituida el 15/11/2026: todo pasa a Axia CYA (confirmado el 02/12/2026 para el SIRCE y el DC-1).
 - Fonacot: solo alertas y evidencia.
 - Análisis de jornada: datos del reloj checador del cliente.
 
-Pendiente de confirmar: si las constancias DC-3 de la capacitación inicial entran a Axia RH, porque el candado de la terminación las exige y el SIRCE las reporta.
+~~Pendiente de confirmar: si las constancias DC-3 de la capacitación inicial entran a Axia RH.~~ Resuelto (02/12/2026, Axia CYA): no entran; el candado de la terminación usa la evaluación final y el expediente de la capacitación impartida.
 
 ## Orden sugerido de trabajo (04/12/2026)
 

@@ -20,6 +20,7 @@ Fuente: «Modelo maestro — Reglamento Interior de Trabajo» (pestaña principa
 | 7 | 3.2; 8.2 | (Nota de Cerebro, 03/12/2026, encargo de Axia NOMs) `RIT_MODELO_VERSION` (S: versión del modelo con la que se generó cada versión del RIT) y `RIT_BIPEDESTACION_DEPOSITADO` (S, Sí/No: la versión vigente está depositada, se generó con el modelo 1.9 o posterior y contiene el art. 54 y el Anexo D). La alerta de depósito por las disposiciones de bipedestación usa la misma regla. Axia NOMs lee estas dos con `HAY_BIPEDESTACION`, `RIT_ESTADO` y `RIT_FECHA_DEPOSITO` |
 | 8 | 6.1, art. 11 | (Nota de Cerebro, 05/12/2026, encargo de Axia NOMs) Último párrafo: las pausas se fijan «con base en el diagnóstico de seguridad y salud en el trabajo y, en su caso, en las propuestas de la Comisión de Seguridad e Higiene». La comisión no elabora el diagnóstico: lo hace el responsable de la NOM-030, y la comisión propone |
 | 9 | 3.2, 4 (reglas de los formatos), 6.2 (FD-1, FD-3 y FR-1), 8.2 | (Nota de Cerebro, 05/12/2026, decisión del usuario) Negativa a firmar: el documento ya no se envía al correo personal; se pone a disposición en el portal y al correo solo va un aviso, sin el documento. Bloques impresos: «…quedó a su disposición en su portal electrónico…». `FD1_FECHA_ENVIO` y `FR1_FECHA_ENVIO` guardan la fecha de la puesta a disposición |
+| 10 | 4, 9.1 (nueva), 10 | (Nota de Cerebro, 06/12/2026, encargos de Axia CYA) (a) Tabla interna 9.1: conducta del catálogo → artículo del RIT que regula la regla (por identificador `ART_n`). (b) Incidencias que recibe el expediente desde Axia CYA, como en el módulo 9: «Falta a curso de capacitación» (fecha, curso, sesión) genera un expediente sugerido con la conducta 15 precargada; «Curso no concluido en el plazo» (curso, ventana) genera un expediente sugerido sin conducta precargada. Solo el hecho: RH decide si abre FD-4 o FD-1. (c) Lectura para Axia CYA: versión vigente del RIT, fecha de depósito, `TOLERANCIA_MIN`, `RETARDOS_FALTA_GRAVE`, `DIAS_ACLARACION_REGISTRO`, `DIAS_ACLARACION_NOMINA`, `CANAL_DENUNCIAS` (nombres canónicos confirmados) y el art. 30 (`ART_30`, cómo se solicita un permiso). (d) Estadística sin nombres para la DNC: medidas disciplinarias resueltas por área, puesto, conducta y nivel; cuando una celda tiene menos de 3 personas se agrupa en «Otros», para que no se identifique a nadie |
 
 ## Cambios respecto de la versión 1.7 (segunda corrida, 01/12/2026)
 
@@ -1658,6 +1659,47 @@ Uso en este módulo: marcar `EXP_POSIBLE_RESCISION` y habilitar «Propuesta de r
 | 58 | IX |
 
 Para las conductas 23 y 44, el sistema solo marca la posible rescisión si el historial de asistencia registra más de tres faltas injustificadas en 30 días.
+
+### 9.1 Correspondencia del catálogo de conductas con el artículo del RIT que regula la regla (uso interno; no se imprime)
+
+(06/12/2026, encargo de Axia CYA para la DNC.) Propuesta de Cerebro; la conversación del RIT puede ajustarla. Se usa el identificador fijo del artículo (2.2), porque el número impreso cambia con la renumeración. Axia CYA la lee, junto con el título del artículo y la versión vigente del RIT, para sugerir capacitación sobre la regla incumplida. ⚑ correspondencia por confirmar.
+
+| Conducta | Artículo del RIT |
+| --- | --- |
+| 1, 22 | `ART_14` |
+| 2, 23, 44, 60 | `ART_15` |
+| 3, 45 | `ART_13` |
+| 4 | `ART_10` |
+| 5 | `ART_17`, `ART_18` |
+| 6, 37 | `ART_52` |
+| 7, 25, 59 | `ART_39` |
+| 8, 9, 38 | `ART_51` ⚑ (con la política de TIC) |
+| 10, 11, 12, 32 | `ART_53` |
+| 13 | `ART_49` |
+| 14 | `ART_39`, `ART_40` |
+| 15 | `ART_42` |
+| 16, 48 | `ART_57` |
+| 17 | `ART_47` |
+| 18 | `ART_62` |
+| 19, 20 | `ART_45`, `ART_46` |
+| 21 | `ART_4` (políticas comunicadas con acuse) |
+| 24 | `ART_16` |
+| 26 | `ART_40` |
+| 27, 28 | `ART_70`, `ART_72` |
+| 29, 30, 31, 46, 47 | `ART_56`; la 31 también `ART_62` |
+| 33 | `ART_59`, `ART_60` |
+| 34, 49, 50 | `ART_60` |
+| 35, 57 | `ART_45`; la 35 también `ART_50` |
+| 36, 39, 58 | `ART_75` |
+| 40 | `ART_69` |
+| 41 | `ART_73` |
+| 42, 55 | `ART_74` |
+| 43 | `ART_81` |
+| 51 | `ART_56` ⚑ |
+| 52 | `ART_70` |
+| 53 | `ART_71`, `ART_72` |
+| 54 | `ART_71` |
+| 56 | `ART_75`, `ART_51` |
 
 ---
 

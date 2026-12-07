@@ -3,6 +3,15 @@
 Especificación para programación · Versión 1.5 · 17/11/2026 (con los encargos 12 a 15 del mapa agregados el 20 y 21/11/2026)
 Fuente: documento de trabajo «Axia RH — Módulo 4», registro de decisiones (4.8, 4.10, 4.12, 4.13 y 5.5), encargos del mapa del PMV al módulo 4 (15, 17 y 18/11/2026) y ajustes del usuario del 10 y 12/11/2026.
 
+> **Nota de Cerebro (06/12/2026, encargos de Axia CYA del 02 y 06/12/2026; decisiones del usuario registradas en Axia CYA).** Cambios para la siguiente corrida; el texto del convenio no cambia.
+> 1. **Evaluación final, registro único.** Nueva `EVAL_RESULTADO` (Acredita · No acredita · Sin evaluación) junto a `EVAL_FECHA` y `EVAL_RESUMEN`. Si la empresa tiene Axia CYA activa y la evaluación ya se registró ahí (formato GC-5), este módulo la muestra en solo lectura y no crea otra (`EVAL_ORIGEN` = Axia CYA). Si no, RH la captura aquí (`EVAL_ORIGEN` = Módulo 4) y Axia CYA la lee. Las correcciones solo se hacen en la línea que la capturó, con motivo y bitácora. El requisito de 2.3 es `EVAL_RESULTADO` = No acredita.
+> 2. **Evidencia de la capacitación inicial.** `CAPACITACION_EVIDENCIA` sigue siendo el archivo de soporte (con Axia CYA, el PDF del expediente GC-5 con su folio; sin Axia CYA, carga manual). El comunicado ya no imprime el archivo: imprime `CAPACITACION_RESUMEN` (programa, fechas y horas impartidas), que se precarga del expediente de Axia CYA o captura RH.
+> 3. **Opinión de la comisión con tres sentidos.** `F2_SENTIDO`: Favorable · Desfavorable · Sin acuerdo (Favorable = la comisión opina que la persona sí acreditó). Textos de 7.4 ajustados. Con Favorable, antes de generar el comunicado el sistema muestra, sin bloquear: «La Comisión opinó que la persona sí acreditó. La Empresa puede decidir en contra, porque la ley le pide tomar en cuenta la opinión, no seguirla; pero esta terminación es más fácil de impugnar. Revísela con Consultoría.»
+> 4. **Orden del F-2 y la terminación.** Este módulo entrega a Axia CYA `PERIODO_FIN` (Axia CYA lo llama FECHA_VENCIMIENTO_PERIODO) y `TERMINACION_FIRMA_FECHA` (nueva: fecha en que el comunicado 7.4 o el convenio de la baja se marca firmado). El F-2 y la terminación pueden tener la misma fecha. Si `F2_FECHA` es posterior a `TERMINACION_FIRMA_FECHA`, o el F-2 firmado se carga después de marcar firmada la terminación, aviso no bloqueante: «El F-2 debe quedar fechado y firmado a más tardar el día de la terminación; sin eso no se genera el comunicado de respaldo». La baja sigue (regla del 10/11/2026).
+> 5. **Leyenda sin Axia CYA.** Con `MOD_PRUEBA` = Sí y Axia CYA no activa (`LINEA_ESTADO`), al elegir el motivo «Fin del periodo» se muestra: «Para terminar la relación al concluir el periodo de prueba o de capacitación inicial, la ley pide tomar en cuenta la opinión de la Comisión Mixta de Capacitación, Adiestramiento y Productividad; las empresas con más de 50 personas trabajadoras deben tenerla integrada. Se integra y opera con Axia CYA.» Misma leyenda en la configuración de la empresa, junto a `MOD_PRUEBA`.
+> 6. **Evento de baja para Axia CYA.** Al registrar la baja (y al cancelarla), se publica el evento con `BAJA_FECHA` y el motivo, para que Axia CYA cierre los cursos de la persona.
+> 7. **Estadística sin nombres para la DNC.** Bajas por área, puesto y motivo de baja; cuando una celda tiene menos de 3 personas se agrupa en «Otros».
+
 ## Cambios respecto de la versión 1.4 (la que está cargada en el software)
 
 Aplicar estos cambios sobre la 1.4. Ante cualquier duda, rige el texto completo de este documento. Todos vienen de decisiones ya registradas en otros módulos; ninguno cambia el texto del convenio.
@@ -104,7 +113,7 @@ Los requisitos ya no bloquean la baja. Si falta alguno, el sistema muestra qué 
 
 | Motivo | Requisitos para generar el comunicado de respaldo |
 | --- | --- |
-| Fin del periodo | Evaluación final (`EVAL_FECHA`, `EVAL_RESUMEN`) con resultado no aprobatorio; F-2 firmado o constancia de solicitud (`F2_*`); en capacitación inicial, evidencia de la capacitación (`CAPACITACION_EVIDENCIA`); `BAJA_FECHA` igual al último día del periodo |
+| Fin del periodo | Evaluación final (`EVAL_FECHA`, `EVAL_RESUMEN`) con `EVAL_RESULTADO` = No acredita (06/12/2026); F-2 firmado o constancia de solicitud (`F2_*`); en capacitación inicial, evidencia de la capacitación (`CAPACITACION_EVIDENCIA`); `BAJA_FECHA` igual al último día del periodo |
 | Vencimiento | `CAUSA_TEMPORALIDAD` en el contrato; tipo de relación distinto de temporada |
 
 Con «Continuar sin requisitos»:
@@ -638,16 +647,16 @@ Puesto: {{PUESTO}}
 
 En su contrato de trabajo, firmado el {{CONTRATO_FECHA}}, se pactó un {{PERIODO_TIPO}} de {{PERIODO_DURACION}}, del {{FECHA_INICIO}} al {{PERIODO_FIN}}, para [SI PRUEBA_OPCION = Periodo de prueba]verificar que usted cumple con los requisitos y conocimientos necesarios para desarrollar el trabajo[FIN SI][SI PRUEBA_OPCION = Capacitación inicial]que usted adquiriera los conocimientos o habilidades necesarios para el puesto[FIN SI].
 
-La Empresa evaluó su desempeño el {{EVAL_FECHA}}, con el resultado siguiente: {{EVAL_RESUMEN}}.[SI PRUEBA_OPCION = Capacitación inicial] Durante el periodo se le impartió la capacitación que consta en {{CAPACITACION_EVIDENCIA}}.[FIN SI]
+La Empresa evaluó su desempeño el {{EVAL_FECHA}}, con el resultado siguiente: {{EVAL_RESUMEN}}.[SI PRUEBA_OPCION = Capacitación inicial] Durante el periodo se le impartió la capacitación siguiente: {{CAPACITACION_RESUMEN}}.[FIN SI]
 
 [SI F2_EMITIDA = Sí]
-La Comisión Mixta de Capacitación, Adiestramiento y Productividad emitió su opinión el {{F2_FECHA}}, en el sentido siguiente: {{F2_SENTIDO}}.
+[SI F2_SENTIDO ≠ Sin acuerdo]La Comisión Mixta de Capacitación, Adiestramiento y Productividad emitió su opinión el {{F2_FECHA}}, en el sentido de que usted [SI F2_SENTIDO = Favorable]sí[FIN SI][SI F2_SENTIDO = Desfavorable]no[FIN SI] [SI PRUEBA_OPCION = Periodo de prueba]acreditó satisfacer los requisitos y conocimientos necesarios para desarrollar las labores del puesto[FIN SI][SI PRUEBA_OPCION = Capacitación inicial]acreditó la competencia requerida para el puesto[FIN SI].[FIN SI][SI F2_SENTIDO = Sin acuerdo]La Comisión Mixta de Capacitación, Adiestramiento y Productividad sesionó el {{F2_FECHA}} sin que sus representaciones llegaran a un acuerdo; cada una expresó su opinión en el formato correspondiente.[FIN SI]
 [FIN SI]
 [SI F2_EMITIDA = No]
 La Empresa solicitó la opinión de la Comisión Mixta de Capacitación, Adiestramiento y Productividad el {{F2_SOLICITUD_FECHA}}, sin que se emitiera dentro del plazo.
 [FIN SI]
 
-Tomando en cuenta la evaluación, [SI F2_EMITIDA = Sí]la opinión de la Comisión [FIN SI]y la naturaleza del puesto, la Empresa determina que usted no [SI PRUEBA_OPCION = Periodo de prueba]acreditó satisfacer los requisitos y conocimientos necesarios para desarrollar las labores del puesto[FIN SI][SI PRUEBA_OPCION = Capacitación inicial]acreditó la competencia requerida para el puesto[FIN SI]. En consecuencia, la relación de trabajo termina con esta fecha, sin responsabilidad para la Empresa, con fundamento en el artículo {{PERIODO_ARTICULO}} de la Ley Federal del Trabajo.
+Tomando en cuenta la evaluación, [SI F2_EMITIDA = Sí Y F2_SENTIDO ≠ Sin acuerdo]la opinión de la Comisión [FIN SI][SI F2_SENTIDO = Sin acuerdo]las opiniones expresadas en la Comisión [FIN SI]y la naturaleza del puesto, la Empresa determina que usted no [SI PRUEBA_OPCION = Periodo de prueba]acreditó satisfacer los requisitos y conocimientos necesarios para desarrollar las labores del puesto[FIN SI][SI PRUEBA_OPCION = Capacitación inicial]acreditó la competencia requerida para el puesto[FIN SI]. En consecuencia, la relación de trabajo termina con esta fecha, sin responsabilidad para la Empresa, con fundamento en el artículo {{PERIODO_ARTICULO}} de la Ley Federal del Trabajo.
 
 Las prestaciones que le corresponden se detallan en el recibo de finiquito que se le presenta con este comunicado.
 
@@ -916,9 +925,11 @@ Faltan en el alta: `PENSION_ALIMENTICIA`, `PENSION_AUTORIDAD`, `PENSION_PORCENTA
 | BAJA_SEGUIMIENTO_CERRADO | V | Botón + nota opcional; registra usuario y fecha | — | Cierra el seguimiento 5.2 |
 | ALERTA_BAJA_INTERVALO | E | Entero (días hábiles) | Por omisión 5 | Seguimiento 5.2 |
 | PERIODO_TIPO / PERIODO_TIPO_MAYUS / PERIODO_DURACION / PERIODO_FIN / PERIODO_ARTICULO | S | Texto; fecha | Del contrato | Comunicado 7.4 |
-| EVAL_FECHA / EVAL_RESUMEN | V | Fecha; texto | Opcionales; requisito del comunicado 7.4 | Comunicado 7.4 |
-| F2_EMITIDA / F2_FECHA / F2_SENTIDO / F2_SOLICITUD_FECHA | V (de Axia CYA) | Sí/No; fecha; texto; fecha | Opcionales; requisito del comunicado 7.4 | Comunicado 7.4 |
-| CAPACITACION_EVIDENCIA | V | Archivo | Opcional; requisito del comunicado 7.4 en capacitación inicial | Comunicado 7.4 |
+| EVAL_FECHA / EVAL_RESUMEN / EVAL_RESULTADO (06/12/2026) / EVAL_ORIGEN (06/12/2026) | V (aquí o en Axia CYA, GC-5) / S | Fecha; texto; Acredita · No acredita · Sin evaluación; Axia CYA · Módulo 4 | Registro único: si existe en Axia CYA, solo lectura; correcciones solo en la línea que capturó, con motivo y bitácora. Requisito del comunicado 7.4: No acredita | Comunicado 7.4; Axia CYA |
+| F2_EMITIDA / F2_FECHA / F2_SENTIDO / F2_SOLICITUD_FECHA | V (de Axia CYA) | Sí/No; fecha; Favorable · Desfavorable · Sin acuerdo (06/12/2026); fecha | Opcionales; requisito del comunicado 7.4 | Comunicado 7.4 |
+| CAPACITACION_EVIDENCIA | V (con Axia CYA, se llena con el expediente GC-5: folio y PDF) | Archivo | Opcional; requisito del comunicado 7.4 en capacitación inicial; no se imprime | Soporte del comunicado 7.4 |
+| CAPACITACION_RESUMEN (06/12/2026) | V / S | Texto: programa, fechas y horas impartidas | Con Axia CYA se precarga del expediente; sin ella la captura RH; obligatoria con capacitación inicial para generar 7.4 | Comunicado 7.4 |
+| TERMINACION_FIRMA_FECHA (06/12/2026) | S | Fecha | Fecha en que el comunicado 7.4 o el convenio se marca firmado | Regla de orden con el F-2; Axia CYA |
 | VENCIMIENTO_TITULO | S | Texto | Según TIPO_RELACION | Comunicado 7.5 |
 | VENCIMIENTO_HECHOS | V | Texto | Opcional | Comunicado 7.5 |
 | VENC_AVISO_DIAS | E | Entero | Por omisión 5 | Alerta 5.1 |
@@ -965,7 +976,7 @@ Recuperada en la 1.5: `SITUACION_PROTEGIDA`, que la 1.2 había eliminado. Ahora 
 | Módulo | Qué necesita este módulo | Qué le envía este módulo |
 | --- | --- | --- |
 | Contrato de trabajo | `CAUSA_TEMPORALIDAD`, `FECHA_TERMINO` y `OBRA_DESCRIPCION` en las variantes por tiempo u obra determinada (nombres ya unificados con el contrato) | — |
-| Axia CYA (comisión de capacitación) | `F2_EMITIDA`, `F2_FECHA`, `F2_SENTIDO` y `F2_SOLICITUD_FECHA` del formato F-2 (solo para el comunicado de respaldo) | — |
+| Axia CYA (comisión de capacitación y gestión de cursos) | `F2_EMITIDA`, `F2_FECHA`, `F2_SENTIDO` y `F2_SOLICITUD_FECHA` del formato F-2 (solo para el comunicado de respaldo); evaluación final y expediente de la capacitación inicial (GC-5) | `PERIODO_FIN`, `TERMINACION_FIRMA_FECHA`, la evaluación final cuando se captura aquí y el evento de baja (06/12/2026) |
 | Kit de contratación | Acta de devolución (reglas 1 y 2 de 7.7); fecha de confirmación anual de la designación de beneficiarios | — |
 | Kit de PTU | `PTU_PENDIENTE` y `PTU_EJERCICIO`; padrón de ex trabajadores con domicilio y correo | — |
 | Módulo 5 (modificación) | `SALARIO_PERSONA` y versión de condiciones a `BAJA_FECHA`; en ascenso, el salario del puesto ocupado | — |

@@ -10,6 +10,8 @@ Fuente: «AXIARH - Módulo 5 - Textos y reglas (borrador)», tercera versión, �
 
 > **Nota de Cerebro (05/12/2026, decisión del usuario; negativa a firmar y decisión 30 de Axia Plataforma).** Ningún documento se envía al correo personal de la Persona Trabajadora. Con negativa a firmar, los dos testigos firman como hasta ahora; el sistema pone el documento a disposición en su portal (`DOC_PUESTA_DISPOSICION`) y al correo personal solo se envía un aviso, sin el documento ni adjuntos («Tiene un documento nuevo en su portal»). Las variables de fecha de envío conservan su nombre y guardan la fecha y hora de la puesta a disposición. No aplica a los documentos de la baja (módulo 4), que conservan su forma de entrega. Cambios: sección 8 (alerta de negativa en MOD-2, MOD-4 y MOD-5) y sección 10 (negativa y evidencia). Los textos de MOD-2, MOD-4 y MOD-5 usan el bloque común de negativa de permisos, ya ajustado.
 
+> **Nota de Cerebro (06/12/2026, encargo de Axia CYA, gestión de cursos).** Cuando queda Vigente un evento con cambio de puesto (incluidos el ascenso y su regreso), el módulo publica el evento con la persona, `MOD_FECHA_EFECTOS`, el puesto anterior y el nuevo, para que Axia CYA ajuste los cursos y el plan de la persona. Un evento rechazado, vencido o cancelado no se publica.
+
 ## Cambios respecto de la versión 1.1 (segunda corrida, 01/12/2026)
 
 La 1.1 se corrió en el software (primera corrida de los módulos 1 a 5). Aplicar solo esta tabla. Los textos cambian únicamente en MOD-1 (antecedente II y módulo de centro) y en MOD-2 (apartado «Centro de trabajo»).

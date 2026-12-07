@@ -13,6 +13,8 @@ Fuente: «AXIARH — Módulo de permisos y licencias (diseño)» (https://claude
 
 > **Nota de Cerebro (05/12/2026, decisión del usuario; negativa a firmar y decisión 30 de Axia Plataforma).** Ningún documento se envía al correo personal de la Persona Trabajadora. Con negativa a firmar, los dos testigos firman como hasta ahora; el sistema pone el documento a disposición en su portal (`DOC_PUESTA_DISPOSICION`) y al correo personal solo se envía un aviso, sin el documento ni adjuntos («Tiene un documento nuevo en su portal»). Las variables de fecha de envío conservan su nombre y guardan la fecha y hora de la puesta a disposición. No aplica a los documentos de la baja (módulo 4), que conservan su forma de entrega. Cambios: 12.2 (firma y negativa), 12.3 (LIC-2), 17.1 (bloque de negativa: «El documento quedó a su disposición en su portal electrónico el {{FECHA_ENVIO}}»), 17.4 (LIC-2), SUS-1 con persona no disponible, y diccionario (`FECHA_ENVIO`). Las cláusulas «Comunicaciones» de LIC-2 y de las suspensiones no cambian: el correo sigue sirviendo para avisos.
 
+> **Nota de Cerebro (06/12/2026, encargo de Axia CYA, gestión de cursos).** Consulta para Axia CYA (justificar faltas a cursos y excusa del curso asincrónico): por persona y fecha, las ausencias justificadas con su fecha y hora de registro (`EVENTO_SOLICITUD_FECHAHORA` o, en incapacidades, la de registro del certificado), con solo cuatro tipos genéricos: Incapacidad · Vacaciones · Permiso o licencia · Suspensión. No se entregan la familia, la clave del evento, el ramo del seguro ni la evidencia: C1 a C3 se ven como «Incapacidad» y D1 y D5 como «Suspensión», como en el calendario (`DATOS_SENSIBLES_ACCESO`).
+
 **Control de cambios**
 
 | Versión | Fecha | Cambio |
