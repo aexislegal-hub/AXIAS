@@ -81,7 +81,7 @@ La 1.1 se corrió en el software (primera corrida de los módulos 1 a 5). Aplica
 | --- | --- | --- |
 | Actualización del perfil o de las actividades principales sin cambiar la naturaleza del puesto | Nueva versión del perfil (kit), con `PERFIL_AVISO_DIAS` | Solo se firma ese documento. RH confirma en pantalla que no cambian clasificación, nivel de acceso, jornada, salario ni categoría; si marca que alguna cambia, el evento pasa a MOD-1 |
 | Aumento de salario individual o del puesto, o mejora de prestaciones | MOD-2 | El salario individual es libre siempre que sea mayor que el vigente |
-| Ajuste por nuevo salario mínimo | MOD-2 (lote) | Solo para quienes quedarían por debajo del mínimo de su zona |
+| Ajuste por nuevo salario mínimo | MOD-2 (lote) | Solo para quienes quedarían por debajo del mínimo de su zona o, con `PUESTO_OFICIO_CONASAMI`, del mínimo profesional de su oficio (07/12/2026) |
 | Cambio de centro de adscripción dentro de `CT_AMBITO` | MOD-2 | Sin plazo de aviso |
 | Cambio de centro de adscripción fuera de `CT_AMBITO` | MOD-1, módulo de centro | — |
 | Reasignación REPSE entre clientes o instalaciones | MOD-4 | Con `ASIGNACION_AVISO_DIAS`; conserva el centro de adscripción salvo que RH lo cambie (3.1) |
@@ -196,6 +196,7 @@ La reasignación temporal no cambia el centro titular ni el centro del conteo de
 | Validación | Efecto |
 | --- | --- |
 | Salario resultante menor que el mínimo de la zona del lugar donde se trabaja (`CENTRO_ZONA_SM`; con instalación del cliente, `CLIENTE_INSTALACION_ZONA_SM`), también al cambiar de centro y en MOD-4 | Bloqueo |
+| (07/12/2026) Salario resultante menor que el mínimo profesional del oficio del puesto (`PUESTO_OFICIO_CONASAMI`) en la zona del lugar donde se trabaja | Bloqueo, igual que el mínimo general |
 | MOD-5 con `REASIGNACION_CENTRO` en una zona cuyo mínimo es mayor que `SALARIO_PERSONA` | Alerta a RH y nómina: pagar al menos el mínimo de esa zona mientras dure la reasignación; la versión de condiciones no cambia |
 | Jornada resultante mayor que el máximo legal vigente en la fecha de efectos | Bloqueo |
 | Jornada continua sin el descanso mínimo; más de seis días de trabajo sin descanso | Bloqueo |
