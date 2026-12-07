@@ -104,6 +104,8 @@ El nivel dice quién administra a quién: el nivel 0 crea al 1 y al Administrado
 
 Solo firman por la Empresa el representante legal y los firmantes designados de RH, como funciones calculadas (sección 4) y según la especificación de firma electrónica. Ningún perfil (Administración AEXIS, Consultoría, Administrador de la Empresa, RH, configurable) da por sí mismo facultad de firmar por la Empresa.
 
+**Excepción única** (decisión del usuario del 07/12/2026): el F-2 de Axia CYA cuando la Comisión no emitió opinión lo firma, junto con la coordinación, cualquier usuario de RH que la Empresa elija (F2_FIRMANTE_RH), aunque no sea firmante designado. Los documentos que una línea declara «Sin firma de la Empresa» llevan aprobación interna (reglas generales, 4.13).
+
 ---
 
 ## 4. Funciones calculadas (6, 46)
