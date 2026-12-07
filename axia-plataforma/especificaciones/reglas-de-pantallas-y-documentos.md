@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Reglas generales de pantallas y documentos — Especificación funcional para programación
 
-Versión 1.3 · 07/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.4 · 07/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.4 (07/12/2026, encargo de Axia NOMs para la NOM-017): expedientes para inspección como PDF único con índice o ZIP (1.12).
 
 Cambios de la v1.3 (07/12/2026, encargos de Axia NOMs y Axia CYA): diseño de pantalla (2.9) y configuración en preguntas (2.10), un paso por pantalla y jerarquía de botones (4.5); tipo EXP en DOC_FOLIO (1.11); motor de gráficas (4.14), asistente de redacción con lista cerrada (4.15) y avisos dentro del turno (4.16).
 
@@ -72,6 +74,15 @@ Cada documento guarda la versión de plantilla con la que se generó (especifica
 - Cada línea registra sus tipos y subtipos en el catálogo DOC_FOLIO_TIPO, que mantiene Administración AEXIS. Registrados al 07/12/2026 (Axia CYA): CMPCA con OFI, ACT, F1, F2, F3, F4 y F5; DNC0 a DNC5; PPC1, PPC3 y PPC4; DC3; CSI con 1 a 6; DC1; GC con 1 a 7; EXP con 1 a 4 (expediente único para inspección). Cada archivo que emite el expediente guarda su huella SHA-256. Las demás líneas registran los suyos cuando los pidan; mientras tanto, sus documentos usan como tipo la clave del módulo.
 - Un folio nunca se reutiliza. Un documento anulado conserva su folio y su estado. Regenerar un documento antes de firmarlo conserva el folio (la versión queda en la bitácora); una reexpedición después de firmado lleva folio nuevo y la referencia al anterior (por ejemplo, DC3_REEXPIDE_FOLIO).
 - Los folios propios de evento que ya existen (EXP_FOLIO, MOD_FOLIO, DESIGNACION_FOLIO, etc.) siguen igual: identifican el expediente o el evento; DOC_FOLIO identifica cada documento.
+
+### 1.12 Expedientes para inspección [Decidida, encargo de Axia NOMs del 06/12/2026 (EXP-017); aplica a EXP-019, EXP-030, EXP-035 y al expediente único de Axia CYA]
+- Cada línea define qué contiene su expediente y en qué orden. La plataforma lo entrega en dos formas, a elegir al generarlo:
+  - **PDF único:** índice al inicio con el número de página de cada documento, marcadores por documento y el folio de cada uno al pie;
+  - **ZIP:** un PDF por documento, nombrados con su número de orden y su folio, más el índice en PDF.
+- El índice lista, por documento: orden, nombre, DOC_FOLIO, fecha, estado de firma y huella SHA-256 del archivo incluido. Así se puede comprobar que lo entregado a la autoridad no cambió.
+- Los documentos firmados se incluyen tal como se firmaron, con su hoja de evidencias cuando la línea la pida.
+- El expediente es una fotografía a la fecha en que se genera: si después cambia algo, se genera otro, con folio nuevo.
+- Respeta datos sensibles: para quien no tiene acceso, no incluye documentos ni anexos sensibles (como en 1.7). Los datos individuales de la NOM-035 nunca entran (usuarios, 13 y 14).
 
 ---
 

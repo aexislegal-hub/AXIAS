@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Plan anual de cumplimiento
 
-Especificación para programación · versión 1.0 · 07/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+Especificación para programación · versión 1.1 · 07/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.1 (07/12/2026, decisión del usuario):** «Resumen para juntas» (4.5): reporte visual de uso interno, con gráficas, porcentajes y datos concretos para decidir, que sí se imprime y se descarga. La regla 5 y la sección 0 se ajustan; se agregan PAC_CORTE_MENSUAL y PAC_RESUMEN_GENERADO. El usuario aprobó además los colores del calendario, el texto de la advertencia por plazo interno y los meses elegibles (sección 1, regla 1).
 
 **Origen:** encargo de Axia NOMs del 02/12/2026 («Plan anual de cumplimiento, común a todo el software», decisión del usuario) y NOM-030 punto (6). **Fuentes de la línea:** NOM-030, sección 7 (reglas comunes de Axia NOMs y dueña de la matriz); NOM-019, sección 7; NOM-035, sección 8; NOM-017, sección 7; «Corrida 1 — Experiencia de Axia NOMs», 3.8. **Reglas generales que aplican:** reglas de pantallas y documentos v1.3 (semáforo 3; panel 4.1; tablero 4.2; bandeja 4.7; asistente 4.5; avisos dentro del turno 4.16); usuarios y perfiles v1.4 (matriz 5; bitácora 19). **Componente relacionado:** calendario común v1.0 (mismo control de arrastrar y soltar).
 
@@ -13,7 +15,7 @@ El plan anual es una herramienta **interna de gestión**: el cliente decide en q
 | Es | No es |
 |---|---|
 | Una agenda de regularización, por mes, con avisos | Una prórroga, ni un programa que se presente a la autoridad |
-| Visible solo dentro de la plataforma | Un documento: no se imprime, no se descarga y no entra a ningún expediente (EXP-019, EXP-030, EXP-035, expediente único de Axia CYA, etc.) |
+| Visible dentro de la plataforma y en el «Resumen para juntas» de uso interno (4.5) | Un documento de ninguna línea: no entra a ningún expediente (EXP-019, EXP-030, EXP-035, expediente único de Axia CYA, etc.) ni a documentos para la autoridad |
 | Un dato más de cada obligación (su mes) | Un estado: no cambia el semáforo de la obligación ni detiene sus avisos |
 
 **Diagnóstico jurídico (hallazgo).** Ninguna norma reconoce efectos a un plan interno de regularización: mientras la obligación no se cumpla, el incumplimiento existe y es sancionable aunque el mes elegido no haya llegado. Por eso la regla de oro de esta especificación es que la obligación solo pasa a «Cumple» con evidencia vigente (decisión del usuario del 02/12/2026; el riesgo ya se explicó a Axia NOMs y el usuario lo aceptó).
@@ -26,7 +28,7 @@ El plan anual es una herramienta **interna de gestión**: el cliente decide en q
 2. **Advertencia sin bloqueo.** Si el mes elegido rebasa la referencia que fija la línea para esa obligación (sección 3), el sistema advierte en ámbar y deja guardar.
 3. **El plan no cambia el estado.** La obligación conserva su estado y su color del semáforo; sus avisos de vencimiento siguen saliendo como si el plan no existiera.
 4. **Solo con evidencia.** La obligación sale del plan cuando pasa a «Cumple» con evidencia vigente, o a «No aplica».
-5. **Interno.** No se imprime, no se descarga y no entra a expedientes, reportes para la autoridad ni documentos de ninguna línea.
+5. **Interno.** No entra a expedientes, reportes para la autoridad ni documentos de ninguna línea. La única salida impresa o descargable es el «Resumen para juntas» (4.5), de uso interno (decisión del usuario del 07/12/2026).
 6. **Cada línea decide qué entra y su referencia** (sección 2 y 3). La plataforma decide la vista, los avisos y los permisos.
 
 ---
@@ -106,6 +108,45 @@ La misma información en tabla (obligación, centro, estado, mes, advertencia, �
 - «Sugerir meses» propone para cada obligación sin mes: el mes de su referencia si es normativa o interna y aún no pasa; el mes en curso si está vigente o ya pasó. El cliente revisa la propuesta en la vista principal, mueve lo que quiera y confirma con «Guardar plan». Nada se asigna sin esa confirmación.
 - La propuesta nunca reparte por carga de trabajo ni prioriza: eso lo decide el cliente.
 
+### 4.5 Resumen para juntas (decisión del usuario del 07/12/2026)
+
+Reporte visual para que la dirección decida en una junta. Se abre con «Resumen para juntas» en la pantalla del plan, se ve en pantalla y se imprime igual que en pantalla, con la impresión del navegador (reglas 1.1). Usa la gráfica de cumplimiento (reglas 4.3) y el motor de gráficas (4.14). Cada gráfica lleva cifras visibles (no solo barras) y cada color va con texto (semáforo 3).
+
+**Antes de generarlo** se eligen: línea o todas, centro o todos, y fecha de corte (por omisión, hoy). El resumen solo trae las obligaciones de los módulos que el usuario puede ver.
+
+**Página 1 — Cómo estamos**
+- Porcentaje de cumplimiento en anillo (cálculo de reglas 4.3), con la variación contra el mes anterior y contra el inicio del año (de PAC_CORTE_MENSUAL).
+- Línea del porcentaje en los últimos doce meses.
+- Cinco cifras grandes: pendientes; en rojo (incumplimiento); con advertencia (mes planeado posterior al plazo); sin mes; con mes del plan vencido.
+- Porcentaje por línea y, dentro de cada línea, por categoría (en Axia NOMs, por NOM), en barras ordenadas de menor a mayor cumplimiento.
+
+**Página 2 — Cómo va el plan**
+- Barras por mes del año: obligaciones planeadas y regularizadas.
+- **Cumplimiento del plan:** de lo que se planeó para los meses ya cerrados, qué porcentaje se regularizó en su mes, después de su mes o sigue pendiente.
+- Carga de los próximos tres meses por línea y por centro, con el mes más cargado marcado.
+
+**Página 3 — Dónde está el riesgo**
+- Barras por centro con pendientes y rojos (si hay más de un centro).
+- **Las diez obligaciones de mayor exposición**, en este orden: primero las rojas con advertencia; después las rojas; después las vigentes con advertencia; dentro de cada grupo, la que lleva más tiempo sin cumplirse. Columnas: obligación, línea y categoría, centro, estado, desde cuándo (días), mes del plan, veces reprogramada y responsable (por función o puesto, no por nombre).
+
+**Página 4 — Decisiones que se piden**
+Lista calculada, con números concretos y sin recomendar prioridades (el sistema no las fija):
+- N obligaciones sin mes: asignarles mes.
+- N con advertencia: confirmar el mes o adelantarlo.
+- N con mes del plan vencido: elegir mes nuevo.
+- N reprogramadas dos veces o más: revisar recursos o responsable.
+- El mes más cargado de los próximos tres, con su número de pendientes.
+
+**Reglas del resumen**
+- **Leyenda al pie de cada página:** «Documento interno de gestión. No es un programa, una prórroga ni un compromiso ante autoridad alguna. Generado el [fecha y hora] por [nombre del usuario].» La misma leyenda, en tenue, como marca de agua.
+- **Membrete:** el de la Empresa (EMPRESA_MEMBRETE) si lo tiene cargado y su nivel de servicio lo incluye; si no, ninguno. Nunca AEXIS ni AXIA (los documentos que recibe el cliente no llevan esas marcas).
+- **Sin folio:** no es un documento de ninguna línea.
+- **Sin datos personales de Personas Trabajadoras** ni datos individuales de la NOM-035: solo obligaciones, cifras y funciones.
+- **Bitácora:** cada vez que se genera o se imprime queda en bitácora quién, cuándo y con qué filtros (PAC_RESUMEN_GENERADO).
+- **Mientras no haya historia:** si no existen cortes mensuales anteriores, las variaciones dicen «Sin dato del mes anterior» y la línea de doce meses empieza en el primer corte.
+
+> **Hallazgo jurídico (se explica una vez).** A diferencia de la pantalla, un resumen impreso puede salir de la junta y terminar en una inspección o en un juicio. Ahí probaría que la Empresa conocía cada incumplimiento y eligió una fecha posterior. La LFT, art. 992, fr. I, ordena considerar el carácter intencional o no de la infracción al imponer la sanción. **Consecuencia:** puede pesar al fijar la multa. **Lo que mitiga el diseño:** la leyenda, la marca de agua con el nombre de quien lo generó, la bitácora y la ausencia de datos de personas. **Alternativa:** proyectarlo en la junta sin imprimirlo. El usuario ya decidió tenerlo; esta nota no vuelve a plantearse.
+
 ---
 
 ## 5. Avisos
@@ -127,11 +168,13 @@ Se envían por la función «Notificaciones» (pendiente de especificar) y con l
 |---|---|
 | Ver el plan | Quien tiene V en el módulo de la obligación (usuarios v1.4, matriz 5). Cada quien ve solo las obligaciones de los módulos que puede ver |
 | Elegir o cambiar el mes, «Sugerir meses», «Guardar plan» | Quien tiene C en el módulo de la obligación: Consultoría, Administrador de la Empresa, RH y los perfiles configurables a los que se les habilite |
+| Generar e imprimir el «Resumen para juntas» | Quien tiene D en el módulo de la obligación (Consultoría, Administrador de la Empresa, RH y los configurables a los que se les habilite); el resumen trae solo esos módulos |
 | Administración AEXIS | Solo ve |
 | Persona Trabajadora, integrantes de comisiones, usuarios temporales y externos | Sin acceso (los integrantes ven sus fechas en el calendario común) |
 
 - Cada asignación o cambio de mes queda en bitácora (usuarios v1.4, 19): quién, cuándo, obligación, mes anterior y mes nuevo, y si había advertencia. Con eso se cuenta PAC_REPROGRAMACIONES.
-- La bitácora del plan tampoco se exporta en expedientes; se consulta en la bitácora general con los permisos de siempre.
+- La bitácora del plan no se exporta en expedientes; se consulta en la bitácora general con los permisos de siempre.
+- El primer día de cada mes el sistema guarda un corte (PAC_CORTE_MENSUAL) para las variaciones y la línea de doce meses del resumen.
 
 ---
 
@@ -163,8 +206,7 @@ Se envían por la función «Notificaciones» (pendiente de especificar) y con l
 
 ## 9. Pendientes de validación
 
-1. Si el usuario quisiera un resumen descargable del plan para uso interno (por ejemplo, para una junta de dirección), habría que cambiar la regla 5. Esta versión lo prohíbe, en línea con «no se imprime».
-2. Canales y horarios de los avisos: función «Notificaciones».
+1. Canales y horarios de los avisos: función «Notificaciones».
 
 ---
 
@@ -178,6 +220,8 @@ Se envían por la función «Notificaciones» (pendiente de especificar) y con l
 | PAC_ADVERTENCIA | Calculada | Sí / No | Se recalcula al cambiar PAC_MES o la referencia | Aviso ámbar en la tarjeta; filtro «Solo con advertencia» |
 | PAC_REPROGRAMACIONES | Calculada desde la bitácora | Número | ≥ 0 | «Movida N veces» |
 | PAC_MES_VENCIDO | Calculada | Sí / No | Sí si terminó el mes de PAC_MES y la obligación no salió del plan | «Mes del plan vencido» y tarea en la bandeja |
+| PAC_CORTE_MENSUAL | Sistema, por empresa, línea, categoría y centro, el primer día de cada mes | Registro: fecha, porcentaje de cumplimiento, pendientes, rojos, con advertencia, sin mes, planeadas y regularizadas del mes anterior | Inalterable una vez guardado | Variaciones y línea de doce meses del resumen (4.5) |
+| PAC_RESUMEN_GENERADO | Evento, bitácora | Registro: usuario, fecha y hora, filtros (línea, centro, fecha de corte) | — | Leyenda y marca de agua con nombre y fecha; rastreo de copias |
 | PAC_AVISO_DIAS_FIN_MES | Configuración de la plataforma (por empresa; la cambia el Administrador de la Empresa o Consultoría) | Número de días | 1 a 15; por omisión 7 | Aviso de fin de mes |
 
 El prefijo PAC_ queda reservado para esta función (no se usa PLAN_, que ya ocupa Axia CYA).

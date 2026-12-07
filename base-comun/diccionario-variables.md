@@ -1,6 +1,8 @@
 # AXIA — Diccionario único de variables (familia Axia)
 
-Versión 1.13 · 07/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+Versión 1.14 · 07/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.14 (07/12/2026, componentes de campo y resumen para juntas del plan anual):** variables CAMPO_ (prefijo reservado) y PAC_CORTE_MENSUAL y PAC_RESUMEN_GENERADO (sección 11). No cambia ninguna variable que use un documento de Axia RH.
 
 **Cambios de la v1.13 (07/12/2026, calendario común y plan anual de cumplimiento de Axia Plataforma):** variables CAL_ y PAC_ (sección 11; prefijos reservados para esas funciones); equivalencias MATRIZ_MES_REGULARIZACION → PAC_MES, CSH_CAL_MODO → CAL_EXTERNO_MODO y CSH_CAL_RESPUESTA → CAL_RESPUESTA (sección 7); F2_FIRMANTE_RH con la contradicción C5 resuelta (12.3).
 
@@ -618,6 +620,14 @@ Registradas el 05/12/2026 (v1.7 a v1.9). Las decide y las mantiene Axia Platafor
 | PAC_REFERENCIA_TIPO, PAC_REFERENCIA_FECHA (07/12/2026) | Calculadas (las entrega cada línea) | Plazo normativo · Vigente · Plazo interno · Sin plazo, con su fecha cuando la hay | Plan anual |
 | PAC_ADVERTENCIA, PAC_MES_VENCIDO, PAC_REPROGRAMACIONES (07/12/2026) | Calculadas | Advertencia sin bloqueo; mes del plan vencido; número de cambios de mes (de la bitácora) | Plan anual |
 | PAC_AVISO_DIAS_FIN_MES (07/12/2026) | Configuración de la plataforma, por empresa | Días antes de fin de mes para el aviso de pendientes del plan (1 a 15; 7 por omisión) | Plan anual |
+| PAC_CORTE_MENSUAL, PAC_RESUMEN_GENERADO (07/12/2026) | Sistema (corte el primer día de cada mes, inalterable); evento de bitácora | Corte mensual de cifras del plan para el resumen para juntas; registro de cada resumen generado (usuario, fecha y hora, filtros) | Plan anual |
+| CAMPO_HORA_DISPOSITIVO, CAMPO_HORA_RECEPCION (07/12/2026) | Sistema, por registro capturado | Hora del teléfono al capturar y hora del servidor al recibir | Componentes de campo; NOM-019, NOM-030, NOM-017 |
+| CAMPO_DESFASE_MINUTOS, CAMPO_OFFLINE_HORAS, CAMPO_QR_LIMITE_HORA (07/12/2026) | Configuración de la plataforma (AEXIS) | Desfase que imprime la nota «Capturado sin conexión» (30 min); horas de vigencia de la copia sin conexión (72; se borra al doble); límite de reportes por QR por dispositivo y hora (10) | Componentes de campo |
+| CAMPO_KIOSCO_MINUTOS (07/12/2026) | Configuración de la empresa, por centro | Minutos de inactividad para que el kiosco vuelva al inicio (1 a 10; 2) | NOM-017 |
+| CAMPO_QR_TOKEN (07/12/2026) | Sistema, por QR de área o de persona | Identificador opaco, regenerable; el anterior queda inválido | NOM-019, NOM-017 |
+| CAMPO_PLANO, CAMPO_PLANO_ZONAS (07/12/2026) | Centro | Plano del centro con versión; zonas ligadas a áreas existentes de la línea | NOM-017; las NOMs que lo usen |
+| CAMPO_FOTO_DIFUMINADA, CAMPO_EXTRACCION_CONFIRMADA, CAMPO_TRADUCCION_VALIDADA (07/12/2026) | Sistema, por fotografía, campo extraído o documento traducido | Versión difuminada con la original restringida; confirmación humana de un campo propuesto; validación de una traducción (quién, fecha, lengua y versión del español) | NOM-017; las que lo usen |
+| CAMPO_LENGUAS_ASISTIDAS (07/12/2026) | Catálogo de la plataforma (AEXIS) | Lenguas del catálogo de TRAB_IDIOMA con borrador automático de traducción | Componentes de campo |
 
 ---
 
