@@ -12,4 +12,6 @@
 
 **Aplicado por el Cerebro (06/12/2026):** sección 4 del corte. F-5, apartado 4, desde gestión de cursos; fechas por persona en el contrato de datos de constancias; EXPEDIENTE_CAPACITACION = GC-5; identificadores de temas, evento de vencimiento y cambio de puesto sin duplicar en la DNC; G5 en planes y programas; acuerdo de mayo de 2026 sin efecto en el DC-1; G8 sin cambio en el PPC-3. Notas de Cerebro en las especificaciones de gestión de cursos, constancias, comisión (17), DNC (7) y planes (11). Encargos acumulados a Axia RH, Axia Plataforma y Axia NOMs.
 
+**Séptima versión (07/12/2026):** modelo v1.1 y especificación v1.1 con G10 (presencial, en línea sincrónica, en línea asincrónica y mixta, por igual); reglas ⚑ nuevas pendientes (mapa, punto 22). Nota de Cerebro 11: GC-5 con aprobación interna (C4), nombres del registro único (EVAL_RESULTADO), incidencias en el RIT, llave CAP_ID de Axia NOMs, GC-5 fuera del expediente del módulo.
+
 **Resuelto el 06/12/2026:** los textos de I.8 del PPC-1 y de la sección 5 del PPC-3 se quedan (mapa, punto 20); la incidencia por falta sale al cierre del grupo y antes puede justificarse con motivo y evidencia; reglas ⚑ operativas aprobadas (mapa, punto 21). Siguiente módulo: productividad, con el expediente único para inspección.

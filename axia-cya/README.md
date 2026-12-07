@@ -28,8 +28,8 @@ Línea de capacitación y adiestramiento de la familia Axia (proyecto de claude.
 
 ## Estado al 06/12/2026
 
-- Comisión mixta, DNC, planes y programas, constancias y SIRCE y gestión de cursos: **cerrados** (modelos aprobados el 06/12/2026); especificaciones en `especificaciones/` con Nota de Cerebro y resúmenes de corte en `cortes/`. Sin decisiones pendientes en los módulos cerrados.
-- Orden siguiente: expediente único para inspección (no hay módulo de productividad aparte). Encargos acumulados entregados el 06/12/2026 a Axia RH, Axia Plataforma y Axia NOMs.
+- Comisión mixta, DNC, constancias y SIRCE, gestión de cursos y expediente único para inspección: **cerrados**; planes y programas, reabierto por E10 (varios planes por empresa), con la v3.3/v1.3 pendiente de aprobación. Especificaciones en `especificaciones/` con Nota de Cerebro y resúmenes de corte en `cortes/`.
+- Pendiente (07/12/2026): decisiones de los puntos 22 a 24 del mapa y mensaje adicional de encargos a Axia RH y Axia Plataforma. Encargos acumulados entregados el 06/12/2026 y atendidos por Axia RH, Axia Plataforma y Axia NOMs.
 
 ## Estado al 27/11/2026
 

@@ -1,8 +1,10 @@
 # AXIA CYA — Gestión de cursos — Especificación para programación
 
-Versión 1.0 · 06/12/2026 · Fuente: «Modelo - Gestión de cursos» v1.0 (cerrado y aprobado por el usuario en revisión final el 06/12/2026; decisiones G1 a G9) y su corte de la misma fecha. Boceto de pantallas: https://claude.ai/artifact/VDRa84JjjsPDwhLk7aUidK. Si este documento y el modelo difieren en el texto que se imprime, manda el modelo; si difieren en una regla del sistema, manda esta especificación y la diferencia se reporta al Cerebro.
+Versión 1.1 · 07/12/2026 · Fuente: «Modelo - Gestión de cursos» v1.1 (v1.0 aprobada por el usuario en revisión final el 06/12/2026; v1.1 del 07/12/2026 con G10; decisiones G1 a G10) y su corte de la misma fecha. Boceto de pantallas: https://claude.ai/artifact/VDRa84JjjsPDwhLk7aUidK. Si este documento y el modelo difieren en el texto que se imprime, manda el modelo; si difieren en una regla del sistema, manda esta especificación y la diferencia se reporta al Cerebro.
 
 Marcas: ⚑ regla de sistema que esta especificación propone para completar el flujo y que no decidió el usuario; queda por confirmar en la revisión del Cerebro o del programador. «Ver §» remite a otra sección de este documento. «Modelo, 0.n» remite a las notas para el sistema del modelo.
+
+> **Cambio de la v1.1 (07/12/2026, decisión del usuario G10).** El módulo contempla las cuatro modalidades por igual: presencial, en línea sincrónica, en línea asincrónica y mixta. Se define la modalidad mixta (sesiones más unidades asincrónicas, §4.6), las faltas y la excusa en cada modalidad (§4.7), la aprobación y las fechas de la mixta (§4.8), los vencimientos con cualquier modalidad (§4.11, punto 5), recordatorios de sesión (§5) y casos 33 a 39. Se incorpora al cuerpo la Nota de Cerebro 9 (faltas justificadas y envío al cierre). Las reglas nuevas llevan ⚑.
 
 > **Nota de Cerebro (06/12/2026).** El Cerebro de Axia CYA la aplicó al integrar el corte de gestión de cursos del 06/12/2026 (sexta versión). Donde esta nota y el texto difieran, manda la nota.
 > 1. **§6.4 F-5, apartado 4.** Gestión de cursos es la fuente de CURSO_N, AGENTE_N, HORAS_N y APROBADAS_N; constancias solo aporta ENTREGA_OPORTUNA_N. La ⚑ queda como regla. Aplicado en las especificaciones de constancias (Nota de Cerebro, punto 7) y de la comisión (Nota de Cerebro 17). §9, punto 2, queda resuelto.
@@ -14,7 +16,15 @@ Marcas: ⚑ regla de sistema que esta especificación propone para completar el 
 > 7. **G8, horas del PPC-3.** Decisión del usuario (redondeo con aviso); no se cambia el PPC-3.
 > 8. **PPC-1 (I.8) y PPC-3 (sección 5) frente a G5.** Decisión del usuario (06/12/2026; mapa, punto 20): los textos se quedan como están. No cambia este módulo.
 > 9. **§4.6 y §4.7 Faltas a una sesión** (aprobada por el usuario el 06/12/2026; mapa, punto 21 a). La incidencia «Falta a curso de capacitación» no sale al registrarse la falta, sino al cerrar el grupo o el corte (§4.8). Hasta el cierre, RH o el instructor puede marcar la falta como «Justificada» con motivo y evidencia (archivo o texto), aunque no haya incapacidad, vacaciones ni permiso en Axia RH (por ejemplo, comisión de trabajo, cita médica o permiso no capturado). Al cerrar, se envían solo las faltas que sigan injustificadas. Variables: GC_FALTA_JUSTIFICACION_MOTIVO (texto, obligatorio al marcar) y GC_FALTA_JUSTIFICACION_EVIDENCIA (archivo o texto); evento por persona y sesión; bitácora. Caso de prueba 7 corregido: la incidencia sale al cierre del grupo. Caso nuevo: falta marcada como justificada por comisión de trabajo antes del cierre → sin incidencia.
-> 10. **Reglas ⚑ operativas.** Aprobadas por el usuario el 06/12/2026 como están; las marcas ⚑ de este documento quedan como reglas.
+> 10. **Reglas ⚑ operativas.** Aprobadas por el usuario el 06/12/2026 como están; las marcas ⚑ de la v1.0 quedan como reglas.
+> 11. **Integración de la v1.1, del expediente único y de los encargos atendidos** (07/12/2026, Cerebro de Axia CYA).
+>    - **§0.5 GC-5 sin firma de la Empresa** (decisión del usuario del 06/12/2026; contradicción C4 de Axia Plataforma). El GC-5 lleva la **aprobación interna** de la plataforma (reglas generales 4.13: botón «Aprobar», usuario, fecha, hora y huella de la versión; leyenda opcional «Aprobado en el sistema por…»), que puede dar cualquier usuario de RH con permiso de autorizar. La captura de la evaluación final queda registrada con GC5_EVALUADOR. El enterado de la Persona Trabajadora sigue siendo firma (o negativa con dos testigos). En §4.10, punto 5, «el GC-5 firmado» se lee «el GC-5 aprobado».
+>    - **§4.10, punto 4. Nombres del registro único** (Axia RH, diccionario v1.11): GC5_RESULTADO es EVAL_RESULTADO (Acredita · No acredita · Sin evaluación), con EVAL_ORIGEN (Axia CYA · Módulo 4), EVAL_FECHA y EVAL_RESUMEN. Este módulo publica además CAPACITACION_RESUMEN (programa, fechas y horas de la capacitación inicial impartida), que imprime el comunicado de respaldo del módulo 4; CAPACITACION_EVIDENCIA recibe el GC-5 y no se imprime.
+>    - **§4.7 Incidencias** (Axia RH, RIT, cambio 10): «Falta a curso de capacitación» se recibe con la conducta 15 de la tabla 9.1 precargada; «Curso no concluido en el plazo» se recibe sin conducta precargada. La consecuencia la sigue decidiendo Axia RH.
+>    - **§2.3 Axia NOMs:** la llave del historial para los temas de la matriz es CAP_ID + CAP_SUBCLAVE (CAP_ID estable; un cambio de fondo crea otro con CAP_SUSTITUIDA_POR); periodicidad en CAP_PERIODICIDAD; estándar en CAP_ESTANDAR.
+>    - **§6.5 a §6.7** (encargos): entregados el 06/12/2026 y atendidos por Axia RH, Axia Plataforma (reglas generales 1.11 y 4.11; usuarios v1.3, 11 y 12) y Axia NOMs.
+>    - **§7.4 Expediente del módulo (E6 del expediente único).** El GC-5 no entra por omisión en el expediente del módulo ni en el exhibible del expediente único: se genera a demanda. El GC-7 de las personas entrevistadas va en el EXP-4 del expediente único.
+>    - **Reglas ⚑ nuevas de la v1.1** (mixta: ventanas, horas, fechas de la DC-3 y reposición de sesiones; conexión menor al 80 % en línea sincrónica como Retardo; recordatorio de sesión; aviso de cambio; orden de propuestas por vencimiento): pendientes del usuario (mapa de Axia CYA, sección 4, punto 22). Las ⚑ de la v1.0 siguen aprobadas (punto 10 de esta nota).
 
 ---
 
@@ -52,8 +62,8 @@ Versiones: un cambio de objetivo, contenido, horas o criterio crea versión nuev
 |---|---|---|
 | Programado | RH crea el grupo con fecha o ventana, lugar o plataforma, instructor y cupo | Se envían los avisos |
 | Convocado | Avisos enviados (§4.4) | Llega la fecha de inicio o GC_VENTANA_INICIO |
-| En curso | Inicio | Término de la última sesión, o GC_VENTANA_FIN |
-| Por cerrar | Término (sincrónico) o corte generado (asincrónico) | Cierre (§4.8) |
+| En curso | Inicio (primera sesión o GC_VENTANA_INICIO, lo que ocurra antes) | Término de la última actividad: última sesión (presencial, en línea sincrónica), GC_VENTANA_FIN (asincrónico) o la última de ambas (mixta) |
+| Por cerrar | Término (presencial, en línea sincrónica y mixta) o corte generado (asincrónico) | Cierre (§4.8) |
 | Cerrado | Cierre con todos los requisitos | — (las correcciones crean versión de la GC-4, §4.9) |
 | Cancelado ⚑ | RH lo cancela antes del inicio, con motivo | — (las personas vuelven a la bolsa de pendientes del curso) |
 
@@ -65,10 +75,10 @@ En el asincrónico, el grupo pasa a Cerrado cuando la ventana terminó y todas l
 |---|---|
 | Convocada | Aviso enviado; DC3_FECHA_LECTURA del aviso cuando lo abra |
 | Negativa 153-U | Manifestó tener los conocimientos (§4.5); sale del grupo |
-| En curso | Asistió a la primera sesión o tiene primer acceso en la plataforma |
-| Concluida | Terminó todas las sesiones o la plataforma reporta conclusión |
+| En curso | Asistió a una sesión o tiene primer acceso en la plataforma |
+| Concluida | Presencial o en línea sincrónica: se impartieron todas las sesiones; asincrónico: la plataforma reporta conclusión; mixta: ambas cosas |
 | Aprobada · No aprobada | Resultado en una GC-4 firmada |
-| No concluida | Ventana cerrada sin conclusión; incidencia enviada (§4.7) |
+| No concluida | Ventana del curso o de una unidad asincrónica cerrada sin conclusión; incidencia enviada (§4.7) |
 | Excusada | Ausencia que excusa (§4.7); se le abre una ventana nueva o pasa a otro grupo |
 | Reasignada ⚑ | No aprobada o no concluida y asignada a un grupo posterior del mismo curso |
 
@@ -113,8 +123,9 @@ Matriz de capacitación por puesto o centro, con identificador estable de cada c
 | GC_SATISFACCION | Sí/No | No | — | GC-6 |
 | GC_CORTE_ASINC_DIAS | Entero (días hábiles) | 10 | ≥ 1 | Cortes del asincrónico |
 | GC_VENCIMIENTO_ALERTA_DIAS | Entero (días naturales) | 30 | ≥ 1 | Vencimientos (§4.11) |
-| GC_AVISO_INICIO_ASINC_DIAS ⚑ | Entero (días hábiles) | 3 | ≥ 1 | Recordatorio a quien no ha iniciado un curso asincrónico |
-| GC_RECORDATORIO_FIN_ASINC_DIAS ⚑ | Entero (días hábiles) | 3 | ≥ 1 | Recordatorio antes de GC_VENTANA_FIN |
+| GC_AVISO_INICIO_ASINC_DIAS ⚑ | Entero (días hábiles) | 3 | ≥ 1 | Recordatorio a quien no ha iniciado un curso o una unidad asincrónica |
+| GC_RECORDATORIO_FIN_ASINC_DIAS ⚑ | Entero (días hábiles) | 3 | ≥ 1 | Recordatorio antes del fin de la ventana del curso o de la unidad |
+| GC_RECORDATORIO_SESION_DIAS ⚑ | Entero (días hábiles) | 1 | ≥ 0; 0 lo desactiva | Recordatorio antes de cada sesión presencial o en línea sincrónica |
 
 ---
 
@@ -127,8 +138,9 @@ Matriz de capacitación por puesto o centro, con identificador estable de cada c
 | Consulta al padrón | Agente; fecha; estatus; evidencia; usuario | N por agente |
 | Instructor | Agente; nombre; registrado en la plantilla (Sí/No, con la consulta que lo respalda); persona trabajadora si es interno | N por agente |
 | Grupo | Curso (versión); estado; fechas o ventana; sesiones; lugar o plataforma; instructor o tutor; cupo; cortes | N por curso |
-| Sesión | Grupo; número; fecha; horario; lugar; GC-3 firmada | N por grupo (sincrónico) |
-| Inscripción | Grupo; persona; estado (§1.3); fechas de aviso y lectura; asistencia por sesión; primer acceso, avance, conclusión, tiempo y reporte (asincrónico); resultado; aprobada; corte | N por grupo |
+| Sesión | Grupo; número; fecha; horario; horas; lugar o enlace; GC-3 firmada o registro de conexión | N por grupo (presencial, en línea sincrónica, mixta) |
+| Unidad asincrónica | Grupo; número; nombre; horas; plataforma; ventana (inicio y fin) | N por grupo (mixta); el curso asincrónico es una sola unidad con la ventana del grupo |
+| Inscripción | Grupo; persona; estado (§1.3); fechas de aviso y lectura; asistencia por sesión, con justificación de faltas; primer acceso, avance, conclusión, tiempo y reporte por unidad asincrónica; resultado; aprobada; corte | N por grupo |
 | Corte | Grupo; número; fecha; personas; GC-4 (versión) | N por grupo (asincrónico) |
 | Lista de resultados (GC-4) | Grupo o corte; versión; archivo firmado; motivo de la versión | N por grupo o corte |
 | Expediente inicial (GC-5) | Persona; periodo; PPC-3 (versión); temas con fechas, horas, quién impartió, modalidad, asistencia y evidencia; reprogramaciones; evaluación intermedia; evaluación final (registro único); enterado; firmas | 1 por persona y periodo |
@@ -158,17 +170,24 @@ Matriz de capacitación por puesto o centro, con identificador estable de cada c
 
 ### 4.3 Programación y selección
 
-1. RH crea un grupo de un curso Activo: modalidad (la del curso o una compatible ⚑), fechas y horario por sesión, o ventana; lugar o plataforma; instructor o tutor; cupo.
-2. Validaciones: con agente externo, la consulta más reciente anterior a la fecha de inicio debe tener estatus «Activo» y el instructor debe estar registrado en la plantilla, o el grupo se puede programar con aviso pero no cerrar (§4.8) ⚑; fechas dentro de la etapa del plan del curso (aviso, no bloqueo ⚑); ventana con fin ≥ inicio.
+1. RH crea un grupo de un curso Activo con la modalidad del curso:
+   - **Presencial:** sesiones con fecha, horario, horas y lugar.
+   - **En línea sincrónica:** sesiones con fecha, horario, horas y plataforma o enlace.
+   - **En línea asincrónica:** una ventana (GC_VENTANA_INICIO, GC_VENTANA_FIN) y la plataforma.
+   - **Mixta:** al menos una sesión (presencial o en línea sincrónica) y al menos una unidad asincrónica, cada unidad con su ventana dentro del periodo del grupo ⚑.
+   - En todas: instructor o tutor y cupo. Validación bloqueante: la suma de las horas de las sesiones y de las unidades es igual a GC_HORAS ⚑.
+2. Validaciones: con agente externo, la consulta más reciente anterior a la fecha de inicio debe tener estatus «Activo» y el instructor debe estar registrado en la plantilla, o el grupo se puede programar con aviso pero no cerrar (§4.8) ⚑; fechas dentro de la etapa del plan del curso (aviso, no bloqueo ⚑); ventanas con fin ≥ inicio; en la mixta, las ventanas de las unidades no terminan después de la última sesión más GC_CORTE_ASINC_DIAS días hábiles ⚑.
 3. **Selección:** el sistema lista a las personas activas de los puestos y centros destinatarios que no tengan registro vigente de los temas del curso, en el orden de PPC_CRITERIOS_SELECCION; precarga hasta el cupo. RH confirma, agrega o quita con motivo ⚑.
 4. **Capacitación inicial:** al registrarse en Axia RH un alta con PRUEBA_OPCION = Capacitación inicial, el sistema inscribe a la persona en el curso de capacitación inicial de su puesto (versión de su copia individual) y abre su GC-5 (§4.10). Los temas se programan por persona o se agregan a sesiones de otros grupos ⚑.
 
 ### 4.4 Aviso
 
-- PPC_AVISO_DIAS días hábiles antes del inicio o de GC_VENTANA_INICIO, el sistema envía el aviso a cada persona inscrita en su usuario y por correo (TRAB_EMAIL), con registro de lectura. Si el grupo se programa con menos anticipación, el aviso sale al confirmar la selección, con aviso a RH ⚑.
-- Contenido: nombre del curso, fechas o ventana, horario, lugar o plataforma, horas, instructor o tutor y las obligaciones del art. 153-D (texto del modelo, 0.6, punto 3).
+- PPC_AVISO_DIAS días hábiles antes de la primera actividad del grupo (primera sesión o GC_VENTANA_INICIO, lo que ocurra antes), el sistema envía el aviso a cada persona inscrita en su usuario y por correo (TRAB_EMAIL), con registro de lectura. Si el grupo se programa con menos anticipación, el aviso sale al confirmar la selección, con aviso a RH ⚑.
+- Contenido: nombre del curso y modalidad; cada sesión con fecha, horario y lugar o enlace; cada unidad asincrónica con su ventana y plataforma; horas, instructor o tutor y las obligaciones del art. 153-D (texto del modelo, 0.6, punto 3).
 - Copia a la jefatura de la persona, sin datos de otras personas ⚑.
 - Sin lectura a los 2 días hábiles, recordatorio ⚑. La falta de lectura no detiene el curso.
+- GC_RECORDATORIO_SESION_DIAS días hábiles antes de cada sesión presencial o en línea sincrónica, recordatorio a la persona con fecha, horario y lugar o enlace ⚑.
+- Un cambio de fecha, horario, lugar o ventana después del aviso genera un aviso de cambio con registro de lectura ⚑.
 
 ### 4.5 Negativa del art. 153-U
 
@@ -176,39 +195,56 @@ Matriz de capacitación por puesto o centro, con identificador estable de cada c
 - La inscripción pasa a Negativa 153-U y el sistema envía a constancias el registro (persona, curso del plan, vía, fecha de la manifestación), que abre el CSI-3.
 - Con resultado «No acreditada» en el CSI-3, la persona vuelve a la bolsa de pendientes del curso para el siguiente grupo ⚑. Con «Acreditada», constancias devuelve la marca «capacidad acreditada» para el historial.
 
-### 4.6 Asistencia y curso asincrónico
+### 4.6 Asistencia por modalidad
 
-**Sincrónico (presencial, en línea sincrónica, mixta):**
-- Por sesión, RH o el instructor registra Asistió · Retardo · Falta justificada · Falta injustificada, y carga la GC-3 firmada (presencial) o el registro de conexión de la plataforma (en línea).
-- Falta justificada solo si existe en Axia RH una incapacidad, vacaciones o permiso que cubra la fecha; si no, la falta queda injustificada ⚑.
-- GC_ASISTENCIA_PCT = horas de las sesiones con Asistió o Retardo ÷ GC_HORAS.
+**Sesiones (presencial, en línea sincrónica y las sesiones de la mixta):**
+- Por sesión, RH o el instructor registra Asistió · Retardo · Falta justificada · Falta injustificada. Evidencia: GC-3 firmada (presencial) o registro de conexión de la plataforma cargado o importado (en línea sincrónica).
+- **Falta justificada** (Nota de Cerebro 9): la que cubre una incapacidad, vacaciones o permiso registrados en Axia RH, o la que RH o el instructor marca como justificada antes del cierre, con motivo y evidencia (GC_FALTA_JUSTIFICACION_MOTIVO, GC_FALTA_JUSTIFICACION_EVIDENCIA). Hasta el cierre, toda falta sin justificación queda como injustificada provisional.
+- **En línea sincrónica:** cuenta como asistencia la conexión registrada por la plataforma durante la sesión; una conexión menor al 80 % de la duración de la sesión se registra como Retardo y RH puede cambiarla con motivo ⚑.
+- Horas asistidas = horas de las sesiones con Asistió o Retardo.
 
-**Asincrónico:**
-- El reporte de la plataforma (importado o cargado por RH) actualiza por persona: GC_PRIMER_ACCESO, GC_AVANCE_PCT, GC_CONCLUSION_FECHA, GC_TIEMPO_REGISTRADO, resultado de la evaluación y archivo del reporte. Formato de importación: lo define Axia Plataforma (**encargo**); mientras tanto, carga de archivo y captura por RH ⚑.
-- Recordatorios: a quien no ha iniciado GC_AVISO_INICIO_ASINC_DIAS días hábiles después de GC_VENTANA_INICIO, y a quien no ha concluido GC_RECORDATORIO_FIN_ASINC_DIAS días hábiles antes de GC_VENTANA_FIN, con copia a la jefatura ⚑.
-- Fechas de la persona: DC3_FECHA_INICIO = GC_PRIMER_ACCESO; DC3_FECHA_TERMINO = GC_CONCLUSION_FECHA (contrato de datos: ver §6.1).
+**Unidades asincrónicas (curso asincrónico, que es una sola unidad, y las unidades de la mixta):**
+- El reporte de la plataforma (importado o cargado por RH) actualiza por persona y unidad: GC_PRIMER_ACCESO, GC_AVANCE_PCT, GC_CONCLUSION_FECHA, GC_TIEMPO_REGISTRADO, resultado de la evaluación (si la unidad la tiene) y archivo del reporte. Formato de importación: lo define Axia Plataforma (**encargo**); mientras tanto, carga de archivo y captura por RH ⚑.
+- Recordatorios: a quien no ha iniciado GC_AVISO_INICIO_ASINC_DIAS días hábiles después del inicio de la ventana, y a quien no ha concluido GC_RECORDATORIO_FIN_ASINC_DIAS días hábiles antes de su fin, con copia a la jefatura ⚑.
+- Horas concluidas = horas de las unidades con conclusión al 100 %.
+
+**Porcentaje de asistencia:** GC_ASISTENCIA_PCT = (horas asistidas + horas concluidas) ÷ GC_HORAS.
+
+**Fechas de la persona para la DC-3** (contrato con fechas por persona, Nota de Cerebro 2):
+
+| Modalidad | DC3_FECHA_INICIO | DC3_FECHA_TERMINO |
+|---|---|---|
+| Presencial y en línea sincrónica | Fecha de la primera sesión del grupo | Fecha de la última sesión del grupo |
+| En línea asincrónica | GC_PRIMER_ACCESO de la persona | GC_CONCLUSION_FECHA de la persona |
+| Mixta | La primera entre la primera sesión del grupo y el primer acceso de la persona a una unidad ⚑ | La última entre la última sesión del grupo y la conclusión de la última unidad de la persona ⚑ |
 
 ### 4.7 Incidencias a Axia RH (G4)
 
-| Hecho | Se envía | Excepción |
-|---|---|---|
-| Falta injustificada a una sesión sincrónica | Incidencia «Falta a curso de capacitación», con fecha, curso y sesión | Falta justificada (§4.6) |
-| Curso asincrónico no concluido al cerrar la ventana | Incidencia «Curso no concluido en el plazo», con curso y ventana; aviso a la jefatura | Ver la regla de excusa |
+| Hecho | Modalidad | Se envía | Excepción |
+|---|---|---|---|
+| Falta injustificada a una sesión | Presencial, en línea sincrónica, mixta | Al cerrar el grupo: incidencia «Falta a curso de capacitación», con fecha, curso y sesión | Falta justificada antes del cierre (§4.6) |
+| Curso o unidad asincrónica no concluidos al cerrar su ventana | En línea asincrónica, mixta | Incidencia «Curso no concluido en el plazo», con curso, unidad y ventana; aviso a la jefatura | Regla de excusa |
 
-**Regla de excusa del asincrónico (decisión del usuario).** No se envía la incidencia, y la inscripción pasa a Excusada con una ventana nueva, si durante la ventana la persona tuvo:
+**Regla de excusa del curso o de la unidad asincrónica (decisión del usuario).** No se envía la incidencia, y la inscripción pasa a Excusada con una ventana nueva para el curso o la unidad, si durante la ventana la persona tuvo:
 - una incapacidad (cualquier fecha de registro); o
 - vacaciones o un permiso cuya fecha de registro en Axia RH es posterior a la fecha de inscripción de la persona en el grupo.
 
-Las vacaciones o permisos registrados antes de la inscripción no excusan. Ventana nueva: la misma duración de la original, a partir del día hábil siguiente al fin de la ausencia ⚑; nuevo aviso.
+Las vacaciones o permisos registrados antes de la inscripción no excusan. Ventana nueva: la misma duración de la original, a partir del día hábil siguiente al fin de la ausencia ⚑; nuevo aviso. En la mixta, la ventana nueva de una unidad puede terminar después de la última sesión; el grupo se cierra para las demás personas y esa persona se cierra después, con sus fechas ⚑.
+
+**Sesiones perdidas por una ausencia que excusa:** la persona puede reponerlas en otro grupo del mismo curso; la reposición se registra como asistencia de la sesión equivalente ⚑.
 
 El sistema no aplica ninguna medida: Axia RH decide la consecuencia conforme al RIT. La incidencia lleva solo el hecho; no lleva calificaciones ni avances.
 
 ### 4.8 Evaluación, GC-4 y cierre
 
-1. **Resultado por persona:** GC_RESULTADO (calificación o texto) y DC3_APROBADA. Con GC_ASISTENCIA_MIN_PCT > 0, el sistema no permite DC3_APROBADA = Sí con asistencia menor (bloqueante en el sincrónico; en el asincrónico se exige conclusión al 100 % ⚑).
-2. **GC-4:** el sistema genera el PDF con las personas del grupo (sincrónico) o del corte (asincrónico); RH lo imprime o lo envía a firma; carga la lista firmada. Sin lista firmada no hay cierre.
-3. **Cortes del asincrónico:** cada GC_CORTE_ASINC_DIAS días hábiles desde GC_VENTANA_INICIO y al cerrarse la ventana, el sistema genera un corte con las personas que concluyeron desde el corte anterior. Corte sin personas: no se genera ⚑.
-4. **Cierre.** Requisitos, todos bloqueantes: (a) asistencia o conclusión registrada de cada persona; (b) resultado de cada persona que concluyó; (c) GC-4 firmada cargada; (d) con agente externo: consulta al padrón «Activo» anterior al inicio e instructor registrado en la plantilla; (e) nombre y horas válidos. Alerta a RH si no se cierra dentro de GC_CIERRE_PLAZO_DIAS días hábiles después del término o del corte.
+1. **Resultado por persona:** GC_RESULTADO (calificación o texto) y DC3_APROBADA. Requisitos para DC3_APROBADA = Sí, según la modalidad:
+   - Presencial y en línea sincrónica: GC_ASISTENCIA_PCT ≥ GC_ASISTENCIA_MIN_PCT.
+   - En línea asincrónica: conclusión al 100 % ⚑.
+   - Mixta: todas las unidades asincrónicas concluidas y GC_ASISTENCIA_PCT ≥ GC_ASISTENCIA_MIN_PCT ⚑.
+   - En todas: el criterio de aprobación del curso.
+2. **GC-4:** el sistema genera el PDF con las personas del grupo (presencial, en línea sincrónica y mixta) o del corte (asincrónico); RH lo imprime o lo envía a firma; carga la lista firmada. Sin lista firmada no hay cierre.
+3. **Cortes (solo en línea asincrónica; la mixta se cierra por grupo):** cada GC_CORTE_ASINC_DIAS días hábiles desde GC_VENTANA_INICIO y al cerrarse la ventana, el sistema genera un corte con las personas que concluyeron desde el corte anterior. Corte sin personas: no se genera ⚑.
+4. **Cierre.** Requisitos, todos bloqueantes: (a) asistencia de cada sesión y conclusión o no conclusión de cada unidad registradas para cada persona; (b) resultado de cada persona que concluyó; (c) GC-4 firmada cargada; (d) con agente externo: consulta al padrón «Activo» anterior al inicio e instructor registrado en la plantilla; (e) nombre y horas válidos. Alerta a RH si no se cierra dentro de GC_CIERRE_PLAZO_DIAS días hábiles después del término o del corte.
 5. **Efectos del cierre:**
    - Publica a constancias el evento «curso cerrado» con el contrato 0.2 (§6.1), por grupo o por corte.
    - Entrega a planes y programas el cierre con lista de asistencia por puesto (la «R» del Anexo A) y el número de personas capacitadas.
@@ -244,16 +280,18 @@ El sistema no aplica ninguna medida: Axia RH decide la consecuencia conforme al 
 2. **Vigencia:** GC_VIGENTE_HASTA = DC3_FECHA_TERMINO (o la fecha del registro) + GC_VIGENCIA_MESES; sin meses, «Sin vencimiento». En la capacitación externa, la vigencia la captura RH al reconocerla ⚑. GC_VIGENCIA_ESTADO se calcula a la fecha de consulta: Vigente; Por vencer (dentro de GC_VENCIMIENTO_ALERTA_DIAS); Vencida; Sin vencimiento.
 3. **Regla 1 de la DNC y sección C:** «registro vigente» de un tema = al menos un registro que cuente como capacitación vigente (modelo, 0.10) con estado Vigente, Por vencer o Sin vencimiento. Se expone a la DNC como consulta por persona y tema (§6.3).
 4. **Anulación:** un registro cuya DC-3 anula constancias sale del cálculo; la bitácora lo conserva.
-5. **Vencimientos:** GC_VENCIMIENTO_ALERTA_DIAS días naturales antes del vencimiento de un tema obligatorio (DNC_TEMA_OBLIGATORIO = Sí o capacitación de la matriz de NOM):
-   - Si existe un curso asincrónico Activo que cubra el tema: el sistema propone a RH inscribir a la persona en un grupo con ventana que termine antes del vencimiento (uno existente o uno nuevo); RH confirma. Desde ahí aplica §4.4 a §4.8.
-   - Si no existe: propone a la DNC una necesidad por evento (DNC-5) con prioridad A y origen «Vencimiento».
-   - Aviso a RH y a la jefatura en ambos casos.
+5. **Vencimientos:** GC_VENCIMIENTO_ALERTA_DIAS días naturales antes del vencimiento de un tema obligatorio (DNC_TEMA_OBLIGATORIO = Sí o capacitación de la matriz de NOM), el sistema propone a RH la primera opción disponible que termine antes del vencimiento, en este orden ⚑:
+   1. un grupo ya programado, de cualquier modalidad, de un curso Activo que cubra el tema, con cupo;
+   2. un grupo nuevo de un curso asincrónico Activo que cubra el tema (preferencia del usuario por lo asincrónico), con ventana que termine antes del vencimiento;
+   3. un grupo nuevo de un curso presencial, en línea sincrónico o mixto que cubra el tema;
+   4. si ningún curso Activo cubre el tema: una necesidad por evento (DNC-5) con prioridad A y origen «Vencimiento».
+   - RH confirma o elige otra opción; desde ahí aplica §4.4 a §4.8. Aviso a RH y a la jefatura en todos los casos.
 6. **Cambio de puesto:** con el evento de Axia RH, el sistema compara el historial con los temas obligatorios del puesto nuevo y propone a la DNC una DNC-5 por cada tema sin registro vigente.
 7. **Conservación:** sin borrado al terminar la relación; conforme a la tabla transversal.
 
 ### 4.12 Vista «Mi capacitación»
 
-Pantalla del usuario de la persona (boceto: artboard «Persona · Mi capacitación»). Secciones del modelo, 0.11: totales, por hacer (cursos convocados y asincrónicos en curso con avance, ventana y enlace a la plataforma; opción de negativa del 153-U), cursos recibidos (curso, temas, de quién, dónde, cuándo, horas, resultado, constancia, vigencia), vencimientos, programa de capacitación inicial durante el periodo, y carga de capacitación externa. Solo sus propios datos; sin evaluaciones de la jefatura ni notas de RH.
+Pantalla del usuario de la persona (boceto: artboard «Persona · Mi capacitación»). Secciones del modelo, 0.11: totales, por hacer (próximas sesiones presenciales o en línea con fecha, horario y lugar o enlace; cursos y unidades asincrónicas en curso con avance, ventana y enlace a la plataforma; opción de negativa del 153-U), cursos recibidos (curso, temas, de quién, dónde, cuándo, horas, resultado, constancia, vigencia), vencimientos, programa de capacitación inicial durante el periodo, y carga de capacitación externa. Solo sus propios datos; sin evaluaciones de la jefatura ni notas de RH.
 
 ### 4.13 Capacitación externa
 
@@ -280,8 +318,10 @@ Pantalla del usuario de la persona (boceto: artboard «Persona · Mi capacitaci�
 | Agente externo sin consulta vigente | Grupo programado sin consulta «Activo» anterior al inicio | RH | Consulta registrada |
 | Instructor no registrado | Grupo con agente externo e instructor sin registro en la plantilla | RH | Instructor registrado o cambio de instructor |
 | Aviso sin leer | 2 días hábiles sin lectura ⚑ | La persona | Lectura |
-| Asincrónico sin iniciar | GC_AVISO_INICIO_ASINC_DIAS después de GC_VENTANA_INICIO | La persona y la jefatura | Primer acceso |
-| Asincrónico por vencer | GC_RECORDATORIO_FIN_ASINC_DIAS antes de GC_VENTANA_FIN sin conclusión | La persona y la jefatura | Conclusión |
+| Sesión próxima | GC_RECORDATORIO_SESION_DIAS antes de cada sesión presencial o en línea sincrónica ⚑ | La persona | — |
+| Asincrónico sin iniciar | GC_AVISO_INICIO_ASINC_DIAS después del inicio de la ventana del curso o de la unidad | La persona y la jefatura | Primer acceso |
+| Asincrónico por vencer | GC_RECORDATORIO_FIN_ASINC_DIAS antes del fin de la ventana del curso o de la unidad sin conclusión | La persona y la jefatura | Conclusión |
+| Faltas sin justificar antes del cierre | Al pasar el grupo a Por cerrar con faltas injustificadas provisionales ⚑ | RH y el instructor | Justificación o cierre |
 | Curso por cerrar | GC_CIERRE_PLAZO_DIAS después del término o del corte sin cierre | RH | Cierre |
 | GC-4 sin firma | Corte o grupo terminado sin lista firmada | RH y el instructor o tutor | Carga de la lista |
 | Capacitación inicial | §4.10, punto 3 | RH, responsable del programa y acompañamiento | Tema impartido o evaluación capturada |
@@ -393,6 +433,14 @@ Botón que arma en un PDF, en este orden: índice; por cada curso cerrado del pe
 | 29 | Baja de la persona | GC-7 generado y enviado a su correo; historial conservado |
 | 30 | Jefatura abre el historial de su equipo | Sin CURP; sin calificaciones |
 | 31 | Cualquier impreso | Sin marcas, sin AXIA ni AEXIS, Arial |
+| 32 | Falta marcada como justificada por comisión de trabajo antes del cierre (Nota de Cerebro 9) | Sin incidencia |
+| 33 | Grupo mixto de 2 sesiones (4 h) y 1 unidad asincrónica (2 h) en un curso de 6 h | Se programa; si las horas no suman 6, bloqueo |
+| 34 | Mixta: asistió a las 2 sesiones y no concluyó la unidad | No aprobada; incidencia «Curso no concluido en el plazo» por la unidad, salvo excusa |
+| 35 | Mixta: concluyó la unidad y faltó a 1 de 2 sesiones (50 %) con mínimo 80 % | No aprobada; incidencia por la falta al cierre si sigue injustificada |
+| 36 | Mixta aprobada: primera sesión 05/01, unidad concluida 12/01, última sesión 09/01 | DC-3 del 05/01 al 12/01 |
+| 37 | En línea sincrónica: conexión de 40 minutos en una sesión de 2 horas | Retardo; RH puede cambiarlo con motivo |
+| 38 | Capacitación de NOM por vencer; hay un grupo presencial con cupo que termina antes | Se propone ese grupo antes que abrir uno asincrónico |
+| 39 | Cambio de lugar de una sesión después del aviso | Aviso de cambio con registro de lectura |
 
 ---
 
@@ -423,4 +471,8 @@ Variables nuevas que define esta especificación (las del modelo están en su ap
 | GC_EXT_ESTADO | Evento (capacitación externa) | Pendiente de revisar · Reconocida · No reconocida | — | §4.13; historial |
 | GC_EXT_CARGO | Evento | Persona · RH | — | §4.13 |
 | GC_EXT_VIGENTE_HASTA ⚑ | Evento (RH) | Fecha o vacío | Al reconocer | Historial |
-| GC_AVISO_INICIO_ASINC_DIAS ⚑, GC_RECORDATORIO_FIN_ASINC_DIAS ⚑ | Configuración propia de Axia CYA | Entero (días hábiles) | 3 y 3; ≥ 1 | Recordatorios del asincrónico |
+| GC_AVISO_INICIO_ASINC_DIAS ⚑, GC_RECORDATORIO_FIN_ASINC_DIAS ⚑ | Configuración propia de Axia CYA | Entero (días hábiles) | 3 y 3; ≥ 1 | Recordatorios del curso o de la unidad asincrónica |
+| GC_RECORDATORIO_SESION_DIAS ⚑ | Configuración propia de Axia CYA | Entero (días hábiles) | 1; 0 lo desactiva | Recordatorio de sesión |
+| GC_SESION_HORAS | Evento (sesión) | Decimal | > 0; con las unidades, suma GC_HORAS | Horas asistidas; validación del grupo |
+| GC_UNIDAD_NUM, GC_UNIDAD_NOMBRE, GC_UNIDAD_HORAS, GC_UNIDAD_VENTANA_INICIO, GC_UNIDAD_VENTANA_FIN | Evento (unidad asincrónica de un grupo mixto) | Entero · texto · decimal · fechas | Al menos una en la mixta; fin ≥ inicio | §4.3; §4.6; §4.7; GC-3 asincrónica por unidad |
+| GC_FALTA_JUSTIFICACION_MOTIVO, GC_FALTA_JUSTIFICACION_EVIDENCIA | Evento (persona y sesión) | Texto · archivo o texto | Motivo obligatorio al marcar (Nota de Cerebro 9) | Falta justificada; incidencia al cierre |
