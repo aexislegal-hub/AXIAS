@@ -10,7 +10,7 @@ Marcas: ⚑ regla de sistema que esta especificación propone para completar el 
 > 3. **§6.4 Correo de la Empresa para el DC-1.** Ya está pedido en el encargo a Axia RH de los datos del DC-2 (06/12/2026); el DC-1 usa el mismo dato.
 > 4. **§6.5 Aviso de privacidad.** La mención de la remisión de la lista de constancias a la STPS se agregó al encargo existente a Axia RH sobre el aviso de privacidad para personas trabajadoras (ahí vive ese aviso), no a Axia Plataforma.
 > 5. **§6.2 Base 15 de la comisión.** Aplicado en la especificación de la comisión (Nota de Cerebro 16): la Base 15 queda como está y su nota de sistema sobre la contradicción 6 queda sin efecto.
-> 6. **Reglas ⚑.** Pendientes de la decisión del usuario (mapa de Axia CYA, sección 4, punto 19).
+> 6. **Reglas ⚑.** Aprobadas por el usuario el 06/12/2026 las dos con efecto jurídico: §4.1, paso 2 (con más de 50 personas y sin Comisión, la constancia queda En autentificación y no se cambia a Empresa) y §4.2 (DC3_FECHA_ENTREGA = fecha de publicación). Las operativas siguen pendientes (mapa de Axia CYA, sección 4, punto 19).
 
 ---
 
