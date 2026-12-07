@@ -12,7 +12,7 @@ Creado el 02/12/2026 por el Cerebro de Axia RH, a petición del usuario.
 | `arranque.md` | Pasos para configurar el proyecto y primer mensaje para el Cerebro | Solo el Cerebro de Axia Plataforma |
 | `registro-de-decisiones.md` | Catálogo, alcance, decisiones (incluidas las heredadas de Axia RH) y pendientes | Solo el Cerebro de Axia Plataforma |
 | `mapa.md` | Avance, inventario de perfiles en uso, dependencias, encargos por conversación y orden de trabajo | Solo el Cerebro de Axia Plataforma |
-| `especificaciones/` | Especificaciones para programación de las funciones comunes (firma electrónica v1.5; usuarios, perfiles y accesos v1.4; reglas generales de pantallas y documentos v1.3; entrevista inicial v1.1) | Solo el Cerebro de Axia Plataforma |
+| `especificaciones/` | Especificaciones para programación de las funciones comunes (firma electrónica v1.5; usuarios, perfiles y accesos v1.4; reglas generales de pantallas y documentos v1.3; entrevista inicial v1.1; calendario común v1.0; plan anual de cumplimiento v1.0) | Solo el Cerebro de Axia Plataforma |
 | `cortes/` | Copias de los cortes de las conversaciones del proyecto | Solo el Cerebro de Axia Plataforma |
 | `encargos-para-axia-rh.md` | Lo que esta plataforma pide a Axia RH (cambios en sus documentos, avisos de cambios en variables que usan) | Cerebro de Axia Plataforma; el Cerebro de Axia RH solo marca los atendidos |
 
@@ -42,3 +42,8 @@ Las líneas piden cosas a la plataforma en `[su carpeta]/encargos-para-axia-plat
 - Reglas generales de pantallas y documentos: especificación v1.1 en `especificaciones/reglas-de-pantallas-y-documentos.md`.
 - Firma electrónica: nota de Cerebro del 05/12/2026 (datos sensibles, sin copia al correo de la Persona Trabajadora, externos por enlace).
 - El proyecto de claude.ai lee el registro y el mapa del repositorio; no hay copias aparte.
+
+## Estado al 07/12/2026
+
+- Calendario común y plan anual de cumplimiento: especificaciones v1.0 en `especificaciones/` (encargos de Axia NOMs del 02/12/2026); registro, sección 11.
+- Contradicción C5 resuelta por el usuario (F-2 de Axia CYA).

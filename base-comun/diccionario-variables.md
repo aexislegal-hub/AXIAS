@@ -1,6 +1,8 @@
 # AXIA — Diccionario único de variables (familia Axia)
 
-Versión 1.12 · 07/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+Versión 1.13 · 07/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.13 (07/12/2026, calendario común y plan anual de cumplimiento de Axia Plataforma):** variables CAL_ y PAC_ (sección 11; prefijos reservados para esas funciones); equivalencias MATRIZ_MES_REGULARIZACION → PAC_MES, CSH_CAL_MODO → CAL_EXTERNO_MODO y CSH_CAL_RESPUESTA → CAL_RESPUESTA (sección 7); F2_FIRMANTE_RH con la contradicción C5 resuelta (12.3).
 
 **Cambios de la v1.12 (07/12/2026, encargos de Axia CYA y Axia RH):** variables del expediente único para inspección, de varios planes y de gestión de cursos v1.1 (sección 12; el prefijo EXP_ es compartido y EXP_FOLIO sigue siendo del RIT); TRAB_IDIOMA (4.1), ACCIDENTE_TIPO y CONTRATO_FIRMADO (6), CL_CAPACITACION (6); calendario de días inhábiles de la autoridad del trabajo y plazo de observaciones tras una visita (5); NOM en «La usan» de PERFIL_RIESGOS y CYA en la de PERSONA_CENTRO_HISTORIAL.
 
@@ -508,6 +510,9 @@ El motor de plantillas resuelve el nombre de la izquierda al campo de la derecha
 | FECHA_VENCIMIENTO_PERIODO (06/12/2026) | Comisión mixta de capacitación (CYA) | PERIODO_FIN |
 | CENTRO_INICIO_OPERACIONES (06/12/2026) | Planes y programas (CYA) | CENTRO_FECHA_INICIO_OPERACIONES |
 | EXPEDIENTE_CAPACITACION (06/12/2026) | Comisión mixta de capacitación (CYA) | CAPACITACION_EVIDENCIA |
+| MATRIZ_MES_REGULARIZACION (07/12/2026) | Axia NOMs (instancia de la matriz) | PAC_MES |
+| CSH_CAL_MODO (07/12/2026) | NOM-019 | CAL_EXTERNO_MODO |
+| CSH_CAL_RESPUESTA (07/12/2026) | NOM-019 | CAL_RESPUESTA |
 
 Nombres que el módulo 4 pidió verificar: TRAB_RFC (confirmado, 4.1), PRIMA_VACACIONAL_PCT (confirmado, 1.7), BENEFICIARIOS (confirmado, 4.3); JORNADA_RESUMEN y CARTA_RESPONSIVA son textos o documentos del propio módulo 4, no datos de captura.
 
@@ -602,6 +607,17 @@ Registradas el 05/12/2026 (v1.7 a v1.9). Las decide y las mantiene Axia Platafor
 | AEXIS_MEMBRETE (05/12/2026) | Configuración de la plataforma (Administración AEXIS) | Imagen de fondo de página carta, con versión y fecha de vigencia; solo Administración AEXIS la carga y se conservan las versiones anteriores | Documentos con DOC_MEMBRETE = AEXIS |
 | DOC_MEMBRETE (05/12/2026) | Por tipo de documento, en la especificación de cada línea | Ninguno · AEXIS · Empresa (con su condición, si la hay); por omisión Ninguno; «Empresa» sin EMPRESA_MEMBRETE cargado sale sin membrete | Todas las líneas. En Axia RH: nunca AEXIS (los documentos que recibe el cliente no llevan «AEXIS» ni «AXIARH», registro del 26/10/2026); Empresa (con EMPRESA_MEMBRETE) solo con el nivel de servicio que incluye el logo del cliente; en otro caso, Ninguno |
 | DOC_MEMBRETE_VERSION (05/12/2026) | Sistema, por documento generado | Versión de AEXIS_MEMBRETE o de EMPRESA_MEMBRETE con que se emitió; un documento firmado no cambia. Sustituye a NOM035_MEMBRETE_VERSION (equivalencia, sección 7) | Todas |
+| CAL_EVENTO_TIPO (07/12/2026) | Catálogo de la plataforma (cada línea registra sus tipos; lo administra AEXIS) | Tipo de evento del calendario común: línea, módulo dueño, nombre, ícono, color de tipo (fuera de los cinco del semáforo), si se crea o se mueve en el calendario, convocados, respuesta, recordatorio y título fijo para calendarios externos (sin datos de persona) | Calendario común; NOM-019, NOM-030, GC |
+| CAL_EVENTO, CAL_EVENTO_LIGADO (07/12/2026) | Evento (lo crea el módulo dueño) | Evento: tipo, módulo, centro, inicio, fin, lugar o áreas, convocados, estado (Programado · Realizado · Cancelado · Vencido). La liga une dos eventos (la visita de la NOM-030 con un recorrido: NOM030_VISITA_RECORRIDO se guarda así) | Calendario común; todas |
+| CAL_BITACORA (07/12/2026) | Evento, por cambio | Quién, cuándo, antes, después, motivo y respuesta del módulo; alimenta CSH_PROG_BITACORA | Calendario común; NOM-019 |
+| CAL_RESPUESTA (07/12/2026) | Evento, por convocado | Asistiré · No asistiré · Sin respuesta | Calendario común; NOM-019, GC |
+| CAL_RECORDATORIO_DIAS (07/12/2026) | Catálogo, por tipo de evento | Días de anticipación de los recordatorios (0 a 60); el módulo puede fijar el suyo (GC_RECORDATORIO_SESION_DIAS) | Calendario común |
+| CAL_EXTERNO_MODO (07/12/2026) | Persona (la elige ella) | Ninguno · Invitación por correo · Suscripción · Cuenta de Google · Cuenta de Microsoft 365 (las dos últimas en la fase 3) | Calendario común; NOM-019 |
+| CAL_SUSCRIPCION_ENLACE (07/12/2026) | Sistema, por persona | Enlace personal de suscripción; no visible, cifrado, revocable y revocado con la baja | Calendario común |
+| PAC_MES (07/12/2026) | Evento, por obligación regularizable (en Axia NOMs, por fila de la instancia de la matriz) | Mes y año en que el cliente planea regularizar; del mes en curso a diciembre del año siguiente; vacío = «Sin mes». No cambia el estado de la obligación | Plan anual; NOM; las líneas que declaren obligaciones regularizables |
+| PAC_REFERENCIA_TIPO, PAC_REFERENCIA_FECHA (07/12/2026) | Calculadas (las entrega cada línea) | Plazo normativo · Vigente · Plazo interno · Sin plazo, con su fecha cuando la hay | Plan anual |
+| PAC_ADVERTENCIA, PAC_MES_VENCIDO, PAC_REPROGRAMACIONES (07/12/2026) | Calculadas | Advertencia sin bloqueo; mes del plan vencido; número de cambios de mes (de la bitácora) | Plan anual |
+| PAC_AVISO_DIAS_FIN_MES (07/12/2026) | Configuración de la plataforma, por empresa | Días antes de fin de mes para el aviso de pendientes del plan (1 a 15; 7 por omisión) | Plan anual |
 
 ---
 

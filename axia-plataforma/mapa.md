@@ -22,7 +22,9 @@ Prioridad: **A** = sin esto alguna línea no funciona o queda expuesta en una in
 | Reglas de pantalla y documentos | **Especificación v1.1** (05/12/2026, `especificaciones/reglas-de-pantallas-y-documentos.md`): todas sus reglas decididas, incluidos semáforo, componentes comunes y membretes de AEXIS y de la Empresa | Cada línea asigna sus estados al semáforo, declara DOC_MEMBRETE y define su gráfica | B |
 | Notificaciones | Cada línea describe sus avisos; insumos del corte de usuarios (registro, 7.9); códigos de un solo uso del portal ya especificados (usuarios, 8.2) | **Especificación pendiente:** canales, plantillas de avisos («Tiene un documento nuevo en su portal», corrida 3 de Axia RH), bitácora de envío, reintentos; periodicidades por mes calendario con «vence hoy», ventanas y recordatorios por evento, avisos dentro del turno (encargos de Axia NOMs) | B |
 | Bitácora general y conservación | Bitácora de firma definida; lista de eventos del corte de usuarios (registro, 7.9); plazos en la tabla de conservación de Axia RH (5.6) | Mecanismo común de bitácora y de conservación y borrado | B |
-| Funciones comunes que proponen las líneas | Aprobadas por el usuario al encargarlas (criterio del 05/12/2026); gráfica, ruta, asistente, panel general y membretes ya en la especificación de reglas generales | **Especificaciones pendientes:** calendario común, plan anual de cumplimiento, motor de IA con lista cerrada, captura móvil sin conexión, funciones de la comisión de seguridad e higiene | B |
+| Funciones comunes que proponen las líneas | Aprobadas por el usuario al encargarlas (criterio del 05/12/2026); gráfica, ruta, asistente, panel general y membretes ya en la especificación de reglas generales | **Especificaciones pendientes:** componentes de campo (captura móvil sin conexión, QR, kiosco, silueta, plano, traducción asistida) | B |
+| Calendario común | **Especificación v1.0** (07/12/2026, `especificaciones/calendario-comun.md`) | Cada línea registra sus tipos de evento; fase 3 (Google y Microsoft 365) después; canales en «Notificaciones» | B |
+| Plan anual de cumplimiento | **Especificación v1.0** (07/12/2026, `especificaciones/plan-anual-de-cumplimiento.md`) | Axia RH y Axia CYA definen qué entra (encargos del 07/12/2026); Axia Compliance cuando tenga tablero; canales en «Notificaciones» | B |
 
 ---
 
@@ -74,7 +76,7 @@ Reglas que el catálogo respeta: nadie resuelve, valida ni firma lo suyo; un usu
 **Usuarios y perfiles** — encargos 1 y 2 cumplidos (corte del 04/12/2026). La conversación no tiene encargos abiertos; si el usuario resuelve la contradicción de la sección 7, la aplica en su corte.
 
 **Cerebro**
-2. (07/12/2026) Especificaciones pendientes de funciones que pidieron las líneas (ya aprobadas): **calendario común** (Axia NOMs: vistas, colores, arrastrar y soltar, bitácora, conexión por fases con calendarios externos; visita de la NOM-030 y recorridos de la NOM-019); **plan anual de cumplimiento** (reglas de Axia NOMs del 02/12/2026; MATRIZ_MES_REGULARIZACION); **componentes de campo** (captura móvil sin conexión, QR, modo kiosco, silueta, plano del centro con áreas, carga asistida y traducción con validación humana; NOM-019, NOM-030 y NOM-017); **notificaciones** (canales, plantillas, reintentos, periodicidades por mes calendario).
+2. (07/12/2026) Especificaciones pendientes de funciones que pidieron las líneas (ya aprobadas): ~~calendario común~~ y ~~plan anual de cumplimiento~~ (v1.0 entregadas el 07/12/2026); **componentes de campo** (captura móvil sin conexión, QR, modo kiosco, silueta, plano del centro con áreas, carga asistida y traducción con validación humana; NOM-019, NOM-030 y NOM-017); **notificaciones** (canales, plantillas, reintentos, periodicidades por mes calendario).
 1. ~~Especificación para programación de «Usuarios y perfiles»~~: v1.0 entregada el 05/12/2026.
 
 ---

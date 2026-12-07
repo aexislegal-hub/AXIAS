@@ -21,6 +21,8 @@ Estados: **provisional** (decisión tomada en conversación, sujeta a revisión 
 | Folios de documentos (DOC_FOLIO) | Reglas generales v1.2, 1.11 (06/12/2026) |
 | Derechos de acceso, rectificación, cancelación y oposición | Usuarios v1.3, 7.1 (06/12/2026) |
 | Reglas de pantalla y de documentos de todo el sistema | Vigentes (sección 4). **Especificación para programación v1.3** (`especificaciones/reglas-de-pantallas-y-documentos.md`, 07/12/2026) |
+| Calendario común | **Especificación para programación v1.0** (`especificaciones/calendario-comun.md`, 07/12/2026; sección 11) |
+| Plan anual de cumplimiento | **Especificación para programación v1.0** (`especificaciones/plan-anual-de-cumplimiento.md`, 07/12/2026; sección 11) |
 | Notificaciones (correo, SMS, app) y bitácora general | Por diseñar; hoy cada especificación de línea describe sus avisos. Insumos del corte de Usuarios y perfiles (sección 7.9) |
 | Mecanismo de conservación de documentos | Por diseñar; los plazos los fija cada línea en su tabla de conservación (registro de Axia RH, 5.6) |
 
@@ -196,3 +198,14 @@ Fuente: `axia-cya/encargos-para-axia-plataforma.md` (diez encargos del 06/12/202
 - **Axia CYA:** tipo EXP en DOC_FOLIO; días inhábiles de la autoridad del trabajo y plazo de observaciones; acceso temporal de la Comisión al expediente; variables del expediente, varios planes y gestión de cursos v1.1. EXP_FOLIO no se registra para Axia CYA porque ya es del RIT. (07/12/2026, decisión del usuario; resuelve C5) El F-2 sin opinión de la Comisión lo firma cualquier usuario de RH que la Empresa elija (F2_FIRMANTE_RH), aunque no sea firmante designado: única excepción a la regla de quién firma por la Empresa.
 - **Axia RH:** TRAB_IDIOMA, ACCIDENTE_TIPO, CONTRATO_FIRMADO y CL_CAPACITACION en el diccionario v1.12.
 
+---
+
+## 11. Calendario común y plan anual de cumplimiento (07/12/2026)
+
+Encargos de Axia NOMs del 02/12/2026 (aprobados por el usuario al encargarlos). Decisiones de este proyecto al especificarlos:
+
+- **Calendario.** El calendario no es dueño de ningún evento: cada evento pertenece al módulo que lo crea, que valida todo cambio (aceptar, advertir y confirmar, o bloquear) y calcula sus plazos. Tipos de evento en un catálogo que registra cada línea (CAL_EVENTO_TIPO). Las fechas límite de la bandeja aparecen solas. Bitácora CAL_BITACORA, que alimenta la de la NOM-019.
+- **Colores del calendario.** El tipo de evento se distingue con ícono y una paleta que no usa los cinco colores del semáforo; el estado del evento lleva la marca del semáforo. Excepción: las fechas límite usan el color de su pendiente.
+- **Calendarios externos.** Las fases, la conexión voluntaria, la regla de que la plataforma manda y el retiro al dejar la función siguen la NOM-019. Se agregan: invitaciones individuales, sin la lista de los demás convocados; títulos fijos por tipo, sin nombres ni datos sensibles; enlaces y autorizaciones cifrados, revocables por la persona y revocados con la baja; la consulta de disponibilidad trae solo «libre u ocupado».
+- **Plan anual.** Se pueden elegir meses desde el mes en curso hasta diciembre del año siguiente. Cada línea declara qué entra y su referencia (contrato, sección 2.3 de la especificación); de Axia RH y Axia CYA no entra nada hasta que lo definan (encargos del 07/12/2026). La advertencia salta si el mes elegido es posterior al mes de la referencia. Para plazos internos usa un texto que no atribuye el plazo a la norma. «Sugerir meses» propone y el cliente confirma. «Mes del plan vencido» es un atraso del plan, no un estado nuevo de la obligación. El plan no se descarga ni se imprime (pendiente de validación si el usuario quisiera un resumen interno).
+- **Variables.** Prefijos reservados CAL_ y PAC_ (no PLAN_, que ya ocupa Axia CYA). Equivalencias: MATRIZ_MES_REGULARIZACION → PAC_MES; CSH_CAL_MODO → CAL_EXTERNO_MODO; CSH_CAL_RESPUESTA → CAL_RESPUESTA (diccionario v1.13).
