@@ -202,7 +202,7 @@ La reasignación temporal no cambia el centro titular ni el centro del conteo de
 | Aumento con fecha de efectos anterior a la emisión | Permitido; alerta a nómina para pagar la diferencia |
 | Periodo de prueba o de capacitación inicial en un cambio de puesto | No existe la opción |
 | Módulo de ascenso sin cambio a categoría superior | No se ofrece |
-| `ASCENSO_ADAPTACION_DIAS` vacío, menor que 1 o mayor que 90 (180 si el puesto nuevo tiene `PUESTO_DIRECCION_TECNICO` = Sí) | Bloqueo |
+| `ASCENSO_ADAPTACION_DIAS` vacío, menor que 1 o mayor que 90 (180 si el puesto nuevo tiene `PUESTO_DIRECCION_TECNICO` distinto de No; 06/12/2026) | Bloqueo |
 | Días en casa: 1 a 40 % solo con módulo H; más de 40 % solo con módulo T | Bloqueo; el sistema propone el instrumento |
 | `HIBRIDO_ORIGEN` = Decisión de la Empresa con `HIBRIDO_APOYO_MODO` = Sin apoyo | Bloqueo |
 | MOD-2 de días en casa sin módulo H vigente; MOD-2 de reversibilidad sin módulo T vigente | Bloqueo |
@@ -541,7 +541,7 @@ La Persona Trabajadora hace constar, en la fecha de este registro, lo siguiente:
 | SALARIO_ANTERIOR / SALARIO_NUEVO / SALARIO_NUEVO_LETRA | S / V / S | Moneda / texto | Letra con la misma función que SALARIO_PERSONA_LETRA (0) | MOD-2; ficha y bitácora (no se imprimen en MOD-1) |
 | MOD_MODULO_ASCENSO / ASCENSO_TIPO | S / V | Sí/No / Temporal · Con periodo de adaptación | Solo con cambio a categoría superior | Cláusula de ascenso |
 | ASCENSO_FECHA_FIN / ASCENSO_CAUSA | V | Fecha / texto | Obligatorios con Temporal; fin > efectos | Cláusula de ascenso; alertas |
-| ASCENSO_ADAPTACION_DIAS / ASCENSO_CAPACITACION | V | Entero / texto | 1 a 90; hasta 180 con PUESTO_DIRECCION_TECNICO = Sí del puesto nuevo; capacitación obligatoria | Cláusula de ascenso; alertas |
+| ASCENSO_ADAPTACION_DIAS / ASCENSO_CAPACITACION | V | Entero / texto | 1 a 90; hasta 180 con PUESTO_DIRECCION_TECNICO distinto de No en el puesto nuevo (06/12/2026); capacitación obligatoria | Cláusula de ascenso; alertas |
 | ASCENSO_RESULTADO / ASCENSO_RESULTADO_FECHA / ASCENSO_ESTADO | V / V / S | Satisfactorio · No satisfactorio / fecha / 4.2 | No satisfactorio: comunicado escrito a más tardar el último día | Regreso o firmeza |
 | MOD_MODULO_CENTRO, CT_ANTERIOR, CT_AMBITO_ANTERIOR | S | Sí/No / texto | Sí si el centro de adscripción nuevo está fuera de CT_AMBITO | Cláusula de centro |
 | MOD_CAMBIO_RESIDENCIA / MOD_APOYO_TRASLADO | V | Sí/No / texto | Apoyo obligatorio con Sí | Cláusula de centro |
@@ -613,7 +613,7 @@ Si cambian, afectan textos o alertas, no la estructura.
 | 2. Reducción por comunicado | Salario $600.00 → $550.00 por MOD-2 | Bloqueo: «La reducción solo se documenta con convenio» |
 | 3. Reducción por convenio | MOD-1 firmado el 31/01/2027 con salario menor | Vigente; alerta interna hasta el 28/02/2027; aviso a RH el 21/02/2027; nada visible para la persona |
 | 4. Convenio no firmado | Lote de cambio de horario de 9:00–18:00 a 10:00–19:00 para 20 personas; 18 firman | 18 pasan a la versión nueva; 2 quedan en «Condiciones anteriores vigentes» y nómina y el módulo 9 siguen leyendo el horario anterior |
-| 5. Ascenso con adaptación | Puesto nuevo sin PUESTO_DIRECCION_TECNICO; 120 días | Bloqueo (máximo 90) |
+| 5. Ascenso con adaptación | Puesto nuevo con PUESTO_DIRECCION_TECNICO = No; 120 días | Bloqueo (máximo 90) |
 | 6. Ascenso no satisfactorio | 60 días; resultado no satisfactorio comunicado el día 55 | Regreso al puesto titular el día 56, con el salario vigente de ese puesto; estado Concluido |
 | 7. Ascenso sin resultado | 60 días; sin `ASCENSO_RESULTADO` al vencer | Firme en automático |
 | 8. Días en casa | 5 días laborados; híbrido de 2 a 3 días en casa | 60 % > 40 %: MOD-2 bloqueado; el sistema propone MOD-1 con módulo T |
