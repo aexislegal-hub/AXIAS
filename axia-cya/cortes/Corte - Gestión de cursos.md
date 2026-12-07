@@ -12,4 +12,4 @@
 
 **Aplicado por el Cerebro (06/12/2026):** sección 4 del corte. F-5, apartado 4, desde gestión de cursos; fechas por persona en el contrato de datos de constancias; EXPEDIENTE_CAPACITACION = GC-5; identificadores de temas, evento de vencimiento y cambio de puesto sin duplicar en la DNC; G5 en planes y programas; acuerdo de mayo de 2026 sin efecto en el DC-1; G8 sin cambio en el PPC-3. Notas de Cerebro en las especificaciones de gestión de cursos, constancias, comisión (17), DNC (7) y planes (11). Encargos acumulados a Axia RH, Axia Plataforma y Axia NOMs.
 
-**Pendiente:** decisión del usuario sobre los textos de I.8 del PPC-1 y de la sección 5 del PPC-3 frente a G5 (mapa, punto 20) y sobre las reglas ⚑ (mapa, punto 21). Siguiente módulo: productividad, con el expediente único para inspección.
+**Resuelto el 06/12/2026:** los textos de I.8 del PPC-1 y de la sección 5 del PPC-3 se quedan (mapa, punto 20); la incidencia por falta sale al cierre del grupo y antes puede justificarse con motivo y evidencia; reglas ⚑ operativas aprobadas (mapa, punto 21). Siguiente módulo: productividad, con el expediente único para inspección.

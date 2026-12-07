@@ -20,7 +20,7 @@ Estados: **provisional** (decisión tomada en conversación, sujeta a revisión 
 | Expediente de la capacitación impartida (capacitación inicial) | Cada capacitación inicial que imparte la Empresa | **Cerrado** como GC-5 de gestión de cursos (06/12/2026, sección 9) |
 | Diagnóstico de necesidades de capacitación (DNC): DNC-0 a DNC-5 | Una por ciclo del plan; necesidades por evento entre ciclos | **Cerrado; aprobado por el usuario en revisión final el 06/12/2026.** Modelo: «Modelo - DNC». Especificación para programación v1.0 (06/12/2026), con Nota de Cerebro y reglas ⚑ pendientes (mapa, sección 4, puntos 12 y 13). Corte: 06/12/2026 (novena versión) |
 | Planes y programas: PPC-1 con anexos, DC-2, PPC-3 (capacitación inicial por puesto) y PPC-4 (modificaciones) | Un plan por periodo (12 meses por omisión); PPC-3 por puesto | **Cerrado; aprobado por el usuario el 06/12/2026.** Modelo v3.2; especificación v1.2 con Nota de Cerebro. Corte: 06/12/2026 (undécima versión). Decisiones en la sección 7 |
-| Gestión de cursos: GC-1 a GC-7 (cursos, agentes, asistencia, resultados, expediente de la capacitación inicial, satisfacción, historial), vista «Mi capacitación» y capacitación externa | Cada curso; GC-5 por persona con capacitación inicial | **Cerrado; aprobado por el usuario en revisión final el 06/12/2026.** Modelo v1.0; especificación v1.0 con Nota de Cerebro; puntos 20 y 21 del mapa pendientes. Corte: 06/12/2026 (sexta versión). Decisiones en la sección 9 |
+| Gestión de cursos: GC-1 a GC-7 (cursos, agentes, asistencia, resultados, expediente de la capacitación inicial, satisfacción, historial), vista «Mi capacitación» y capacitación externa | Cada curso; GC-5 por persona con capacitación inicial | **Cerrado; aprobado por el usuario en revisión final el 06/12/2026.** Modelo v1.0; especificación v1.0 con Nota de Cerebro; puntos 20 y 21 del mapa resueltos. Corte: 06/12/2026 (sexta versión). Decisiones en la sección 9 |
 | Cursos tomados en la plataforma | — | Etapa futura (idea del usuario, 26/10/2026) |
 
 ---
@@ -260,5 +260,7 @@ Fuente: corte de la conversación «Gestión de cursos» del 06/12/2026 (sexta v
 - El contrato de datos del curso cerrado admite fechas de inicio y término por persona (asincrónico y capacitación inicial); constancias calcula por persona plazo, plantilla y periodo del SIRCE.
 - La DNC-5 por cambio de puesto la calcula la DNC con el historial de gestión de cursos; la de vencimiento la propone gestión de cursos como evento nuevo de la DNC.
 - G8 se mantiene: no se exige en el PPC-3 que las horas sean enteras.
-- Pendientes del usuario: texto de I.8 del PPC-1 y de la sección 5 del PPC-3 frente a G5 (mapa, punto 20); reglas ⚑ de la especificación (mapa, punto 21).
+- (06/12/2026, **decisión del usuario**) **Textos del plan frente a G5** (mapa, punto 20): I.8 del PPC-1 y la sección 5 del PPC-3 se quedan como están (dentro de la jornada, art. 153-A). G5 es una permisión del sistema, no una política escrita.
+- (06/12/2026, **aprobada** por el usuario; propuesta del Cerebro) **Faltas a una sesión** (mapa, punto 21 a): la incidencia «Falta a curso de capacitación» no sale el mismo día, sino al cerrar el grupo o el corte; antes, RH o el instructor puede marcar la falta como justificada con motivo y evidencia (por ejemplo, comisión de trabajo, cita médica o permiso no capturado). Sin marca ni incidencia de Axia RH que la cubra, se envía como injustificada.
+- (06/12/2026, **aprobadas** por el usuario) Las demás reglas ⚑ de la especificación v1.0 quedan aprobadas como están.
 
