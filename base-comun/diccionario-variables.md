@@ -1,6 +1,8 @@
 # AXIA — Diccionario único de variables (familia Axia)
 
-Versión 1.16 · 07/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+Versión 1.17 · 07/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.17 (07/12/2026, encargo de Axia RH: salarios mínimos profesionales):** PUESTO_OFICIO_CONASAMI (3; solo lo capturan Consultoría y Administración AEXIS) y SALARIO_MINIMO_PROFESIONAL (5).
 
 **Cambios de la v1.16 (07/12/2026, bitácora general y conservación):** TABLA_CONSERVACION (sección 5; reúne los plazos que ya fijan las líneas, que conservan sus variables) y variables BIT_ y CONS_ (sección 11; prefijos reservados). No cambia ninguna variable que use un documento de Axia RH.
 
@@ -301,6 +303,7 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | CLASIFICACION | Base · Confianza | Confianza exige FUNCIONES_CONFIANZA | PAQ, RIT, PTU, CMR, FIR |
 | FUNCIONES_CONFIANZA | Texto largo | Obligatoria con Confianza | PAQ |
 | PUESTO_DIRECCION_TECNICO | No · Dirección o administración · Técnico especializado · Profesional especializado | (06/12/2026, decisión del usuario; arts. 39-A y 39-B LFT; validación de Axia RH) Lo contesta el cliente y lo confirma Consultoría; independiente de la clasificación. Distinto de No: periodo de prueba hasta 180 días; capacitación inicial hasta 6 meses solo con Dirección o administración o Profesional especializado, 3 meses con Técnico especializado. Migración: los puestos con Sí quedan «Por reclasificar», con 180 días de prueba y 3 meses de capacitación inicial mientras tanto, y alerta a Consultoría (revisión de Axia RH de la entrevista inicial, punto 4) | PAQ, M5, CYA (tope del art. 39-B) |
+| PUESTO_OFICIO_CONASAMI (07/12/2026) | Número del oficio del catálogo de salarios mínimos profesionales de la CONASAMI · Ninguno · Sin revisar | Valor inicial Sin revisar. **Solo lo capturan Consultoría y Administración AEXIS** (decisión del usuario del 07/12/2026; no editable para el Administrador de la Empresa ni para RH). El sistema sugiere hasta tres oficios por nombre y actividades del puesto; se confirma uno por uno o en lote | PAQ, M5 |
 | TRABAJO_MATERIAL | Sí/No | Con Sí, periodicidad solo semanal | PAQ |
 | PERIODICIDAD | Semanal · Quincenal | P9: atributo del puesto, no derivada ni capturada en el alta; con TRABAJO_MATERIAL = Sí solo Semanal (bloqueo de Quincenal) | PAQ, RIT, PER, M9 |
 | PUESTO_SALARIO_BASE | Moneda | P4: ≥ salario mínimo de la zona de los centros donde se usa el puesto; precarga SALARIO_PERSONA en el alta | PAQ, M5 |
@@ -420,6 +423,7 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 |---|---|---|
 | Parámetros fiscales y de seguridad social (UMA, TARIFA_ISR_96, SUBSIDIO_EMPLEO, CUOTAS_IMSS, EXENCIONES_93) y REF_EXENCION | M4, 5.3 | M4, PTU |
 | SALARIO_MINIMO | Año, zona, monto | Todos los que validan salario; M4 |
+| SALARIO_MINIMO_PROFESIONAL (07/12/2026) | Año, número, oficio, monto en la Zona Libre de la Frontera Norte y monto en la zona del salario mínimo general, con vigencia y aprobación; carga 2027 en `axia-rh/especificaciones/parametros/salarios-minimos-2027.md` | PAQ, M5 (con PUESTO_OFICIO_CONASAMI) |
 | JORNADA_MAXIMA / TE_LIMITES | Máximos por año y límites del tiempo extra | M9, catálogo de jornadas, RIT |
 | PARAMETROS_LEGALES_VACACIONES / PARAMETROS_LEGALES_PERMISOS | Días, plazos y duraciones | VAC, PER |
 | PORCENTAJE_PTU / PTU_COMPUTA / AGUINALDO_COMPUTA | Porcentaje vigente (PORCENTAJE_PTU se carga aprobado en 10 %, DOF 18-09-2020; kit de PTU, Anexo B) y tablas gemelas de días computables | PTU, VAC, PER |

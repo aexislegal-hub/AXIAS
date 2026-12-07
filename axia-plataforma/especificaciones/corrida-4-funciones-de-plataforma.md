@@ -2,7 +2,7 @@
 
 Preparado por el Cerebro de Axia Plataforma el 07/12/2026. Reúne lo que cambió en la plataforma **después de la corrida 3** (05/12/2026, `axia-rh/especificaciones/corrida-3-ajustes-plataforma-y-noms.md`), que cargó el portal de la Persona Trabajadora y las reglas sobre lo propio.
 
-Axia RH tiene sus propios cambios para la siguiente corrida (mapa del PMV de Axia RH, 07/12/2026: paquete, cambio 17; RIT, cambio 11; notas de Cerebro en los módulos 4 y 5 y en permisos). Los prepara su Cerebro. Este archivo puede correrse solo o junto con el suyo.
+Axia RH preparó su propia corrida 4 (`axia-rh/especificaciones/corrida-4-modulos-axia-rh.md`), que se corre junto con esta o después, porque usa su diccionario.
 
 **Si algo ya está programado,** se verifica contra la especificación y se sigue. **Si una especificación de línea choca con una de la plataforma,** no se elige: se reporta a AEXIS.
 
@@ -12,8 +12,8 @@ Axia RH tiene sus propios cambios para la siguiente corrida (mapa del PMV de Axi
 
 | # | Archivo | Versión | Qué aplicar |
 |---|---|---|---|
-| 1 | `base-comun/diccionario-variables.md` | 1.14 | Cambios de la v1.9 a la v1.14 (al inicio del archivo): sección 11 (variables de la plataforma, incluidas CAL_, PAC_ y CAMPO_), sección 12 (Axia CYA) y equivalencias nuevas de la sección 7 |
-| 2 | `axia-plataforma/especificaciones/usuarios-y-perfiles.md` | 1.4 | Cambios de la v1.3 y la v1.4: Consultoría como «equipo de acompañamiento» (2.2); excepción del F-2 (3); funciones de la comisión mixta de capacitación, la comisión de seguridad e higiene, la NOM-030, la NOM-017 y la NOM-035 (4); derechos ARCO (7.1); instructores, tutores, contratistas y visitantes (11); «Mi capacitación» en el portal (12) |
+| 1 | `base-comun/diccionario-variables.md` | 1.17 | Cambios de la v1.9 a la v1.17 (al inicio del archivo): sección 11 (variables de la plataforma, incluidas CAL_, PAC_, CAMPO_, NOTIF_, BIT_ y CONS_), TABLA_CONSERVACION y SALARIO_MINIMO_PROFESIONAL (sección 5), PUESTO_OFICIO_CONASAMI (sección 3), sección 12 (Axia CYA) y equivalencias nuevas de la sección 7 |
+| 2 | `axia-plataforma/especificaciones/usuarios-y-perfiles.md` | 1.5 | Cambios de la v1.3 a la v1.5: PUESTO_OFICIO_CONASAMI solo editable por Consultoría y Administración AEXIS (5); Consultoría como «equipo de acompañamiento» (2.2); excepción del F-2 (3); funciones de la comisión mixta de capacitación, la comisión de seguridad e higiene, la NOM-030, la NOM-017 y la NOM-035 (4); derechos ARCO (7.1); instructores, tutores, contratistas y visitantes (11); «Mi capacitación» en el portal (12) |
 | 3 | `axia-plataforma/especificaciones/reglas-de-pantallas-y-documentos.md` | 1.4 | Cambios de la v1.2 a la v1.4: folios DOC_FOLIO (1.11); expedientes para inspección (1.12); diseño de pantalla y configuración en preguntas (2.9 y 2.10); un paso por pantalla y jerarquía de botones (4.5); componentes 4.8 a 4.16 (aviso con registro de lectura, formularios, acuse físico, importación, catálogos de contenido, **aprobación interna sin firma**, motor de gráficas, asistente con lista cerrada, avisos dentro del turno) |
 | 4 | `axia-plataforma/especificaciones/entrevista-inicial.md` | 1.1 | Completa, si no se cargó antes |
 | 5 | `axia-plataforma/especificaciones/firma-electronica.md` | 1.5 con notas | Notas de Cerebro del 06/12 y del 07/12/2026: tipos de documento de Axia CYA y de Axia NOMs; documentos sin firma de la Empresa con aprobación interna (DNC-1, PPC-3, PPC-4 operativa, GC-5); el F-2 sin opinión de la Comisión lo firma cualquier usuario de RH que la Empresa elija (F2_FIRMANTE_RH) |
