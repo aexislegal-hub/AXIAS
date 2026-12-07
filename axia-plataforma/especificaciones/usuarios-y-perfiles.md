@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Usuarios, perfiles y accesos — Especificación funcional para programación
 
-Versión 1.3 · 06/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.4 · 07/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.4 (07/12/2026, encargos de Axia NOMs y Axia CYA): funciones de la comisión de seguridad e higiene, de la NOM-030 y de la NOM-017 (4); acceso temporal de la Comisión al expediente para inspección (4); contratistas y visitantes de la NOM-017 (11).
 
 Cambios de la v1.3 (06/12/2026, encargos de Axia CYA): Consultoría como «equipo de acompañamiento» (2.2); excepciones de la comisión mixta de capacitación (4); derechos de acceso, rectificación, cancelación y oposición (7.1); instructores y tutores (11); plan de capacitación y «Mi capacitación» en el portal (12).
 
@@ -112,8 +114,12 @@ Solo firman por la Empresa el representante legal y los firmantes designados de 
 | Dirección del área | DIRECTOR_AREA | Igual | Último paso de la cadena de autorización, si existe |
 | Representante legal | Registro del representante en la configuración de la empresa (con su certificado) | Se da de baja el representante o su certificado vence o se revoca (para firmar) | Firmar con e.firma lo que le corresponde y las designaciones |
 | Firmante de RH | FIRMANTES_EMPRESA (designación firmada) | Revocación, baja, cambio a puesto que no sea de confianza o fecha de fin | Firmar los documentos de tipo «RH designado» |
-| Integrante de comisión mixta | Acta de integración o de sustitución de la comisión | Acta de sustitución, baja o fin del cargo | Firmar las actas y consultar el expediente de su comisión. En la comisión mixta de capacitación (Axia CYA, 06/12/2026): los F-2 (opinión sobre el periodo de prueba o la capacitación inicial) solo los ven RH, la coordinación y la secretaría vigentes; el resto del expediente, la DNC-1 y la DNC-4, en solo lectura |
+| Integrante de comisión mixta | Acta de integración o de sustitución de la comisión | Acta de sustitución, baja o fin del cargo | Firmar las actas y consultar el expediente de su comisión. En la comisión mixta de capacitación (Axia CYA, 06/12/2026): los F-2 (opinión sobre el periodo de prueba o la capacitación inicial) solo los ven RH, la coordinación y la secretaría vigentes; el resto del expediente, la DNC-1 y la DNC-4, en solo lectura. (07/12/2026) La coordinación y la secretaría vigentes ven la variante «Comisión» del expediente único para inspección desde que se registra una visita hasta la fecha límite de observaciones; el acceso se retira solo |
 | Responsable de NOM y figuras de cada NOM | Designación o configuración de Axia NOMs | Lo que fije Axia NOMs para cada figura, y siempre la baja o el cambio de puesto | Lo que defina la especificación de la NOM |
+| Integrante de la comisión de seguridad e higiene (Axia NOMs, NOM-019) | Acta de integración de la comisión, con su cargo: coordinación, secretaría o vocal | Acta de sustitución, baja o fin del cargo | Permisos según el cargo, que fija Axia NOMs; firma de actas y recorridos; su bandeja de tareas con guía |
+| Asesor de la comisión de seguridad e higiene | Designación en Axia NOMs: Consultoría AEXIS u otro asesor (externo, con usuario de solo lectura de la comisión) | Retiro de la designación | Consulta y comenta; **sin firma ni voto** |
+| Figuras de la NOM-030: responsable, suplente, enlace interno, responsable de ejecución, puestos de respuesta inmediata | Designaciones NOM030-D1 a D3 y configuración de Axia NOMs | Revocación, baja o cambio de puesto | Lo que fija la especificación de la NOM-030; el responsable de ejecución ve solo sus acciones |
+| Responsable de entrega de equipo de protección (NOM-017), por centro; Supervisor de equipo de protección, uno por centro por omisión o por área si se elige (NOM017_SUPERVISOR_MODO) | Designación en Axia NOMs | Revocación, baja o cambio de puesto | Entregas, rondas y pendientes de la NOM-017 de su centro o área |
 | Funciones de la NOM-035 (47): contacto de canalización, responsable de acción, validador de salud, firmante del programa | Designación por persona en Axia NOMs (NOM035_PERFILES, NOM035_FIRMANTE_PROGRAMA) | Baja, cambio de puesto o retiro de la designación | Lo que defina la especificación de la NOM-035. El contacto de canalización ve el resultado de la Guía I y la valoración, no las respuestas (7) |
 
 Reglas:
@@ -303,6 +309,8 @@ El responsable externo de una NOM y cualquier otro externo con una función (por
 - La forma de firma la fija la especificación de firma electrónica.
 - Cada apertura y acción queda en la bitácora del documento.
 - Si la función requiere operar módulos (por ejemplo, un responsable externo que da seguimiento continuo), la línea lo indica y se le da un usuario de la Empresa con perfil configurable, sujeto a estas reglas.
+- **Contratistas (NOM-017):** enlace de un solo uso por contratista, sin usuario, para acusar las reglas de equipo de protección y después cargar su personal y sus archivos; activo hasta el inicio de los trabajos. Cada acción queda en la bitácora.
+- **Visitantes (NOM-017):** pantalla de registro sin usuario en el modo kiosco del centro; no ven datos de nadie.
 - **Instructores y tutores** (Axia CYA, gestión de cursos): un instructor o tutor con usuario (perfil configurable limitado a sus grupos) firma electrónicamente las listas de resultados; sin usuario, firma autógrafa y se carga el escaneo.
 - **Excepción, datos de salud** (53): si la Empresa designa como validador de salud o contacto de canalización de la NOM-035 a una persona externa (por ejemplo, un médico), recibe un usuario temporal de solo lectura (USUARIO_TEMPORAL_NOM035), limitado a los datos de la NOM-035 de esa Empresa, con fecha de vencimiento. Al primer ingreso acepta la obligación de confidencialidad (art. 20 LFPDPPP), con fecha y hora; sin aceptarla no ve nada. Cada consulta queda en la bitácora inalterable (7).
 

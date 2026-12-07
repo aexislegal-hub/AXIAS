@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Reglas generales de pantallas y documentos — Especificación funcional para programación
 
-Versión 1.2 · 06/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.3 · 07/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.3 (07/12/2026, encargos de Axia NOMs y Axia CYA): diseño de pantalla (2.9) y configuración en preguntas (2.10), un paso por pantalla y jerarquía de botones (4.5); tipo EXP en DOC_FOLIO (1.11); motor de gráficas (4.14), asistente de redacción con lista cerrada (4.15) y avisos dentro del turno (4.16).
 
 Cambios de la v1.2 (06/12/2026, encargos de Axia CYA): folios de documentos (1.11); avisos con registro de lectura, formularios dentro del sistema, acuses físicos, importación de archivos de terceros y catálogos de contenido (4.8 a 4.12); aprobación interna sin firma (4.13, decisión del usuario del 06/12/2026).
 
@@ -67,7 +69,7 @@ Cada documento guarda la versión de plantilla con la que se generó (especifica
 ### 1.11 Folios de documentos (DOC_FOLIO) [Decidida, encargos de Axia CYA del 06/12/2026]
 - Todo documento que genera el sistema tiene un folio, DOC_FOLIO, que se imprime en el documento y en el sello de firma (especificación de firma, 6.1).
 - Formato: `{TIPO}-{SUBTIPO}-{AAAA}-{NNNNN}`; sin subtipo, `{TIPO}-{AAAA}-{NNNNN}`. AAAA es el año de generación; NNNNN, un consecutivo de cinco dígitos por empresa, tipo, subtipo y año. Ejemplos: `CMPCA-ACT-2026-00003`, `DNC1-2026-00001`, `GC-4-2026-00012`.
-- Cada línea registra sus tipos y subtipos en el catálogo DOC_FOLIO_TIPO, que mantiene Administración AEXIS. Registrados al 06/12/2026 (Axia CYA): CMPCA con OFI, ACT, F1, F2, F3, F4 y F5; DNC0 a DNC5; PPC1, PPC3 y PPC4; DC3; CSI con 1 a 6; DC1; GC con 1 a 7. Las demás líneas registran los suyos cuando los pidan; mientras tanto, sus documentos usan como tipo la clave del módulo.
+- Cada línea registra sus tipos y subtipos en el catálogo DOC_FOLIO_TIPO, que mantiene Administración AEXIS. Registrados al 07/12/2026 (Axia CYA): CMPCA con OFI, ACT, F1, F2, F3, F4 y F5; DNC0 a DNC5; PPC1, PPC3 y PPC4; DC3; CSI con 1 a 6; DC1; GC con 1 a 7; EXP con 1 a 4 (expediente único para inspección). Cada archivo que emite el expediente guarda su huella SHA-256. Las demás líneas registran los suyos cuando los pidan; mientras tanto, sus documentos usan como tipo la clave del módulo.
 - Un folio nunca se reutiliza. Un documento anulado conserva su folio y su estado. Regenerar un documento antes de firmarlo conserva el folio (la versión queda en la bitácora); una reexpedición después de firmado lleva folio nuevo y la referencia al anterior (por ejemplo, DC3_REEXPIDE_FOLIO).
 - Los folios propios de evento que ya existen (EXP_FOLIO, MOD_FOLIO, DESIGNACION_FOLIO, etc.) siguen igual: identifican el expediente o el evento; DOC_FOLIO identifica cada documento.
 
@@ -106,6 +108,13 @@ Los avisos de configuración técnica de la plataforma (por ejemplo, «No hay pr
 
 ### 2.8 Celular [Decidida, encargo de Axia NOMs del 05/12/2026]
 El panel general, la bandeja, los tableros de las líneas, las rutas y el portal de la Persona Trabajadora se usan en el teléfono (una columna). Las capturas en campo con modo sin conexión las define cada línea.
+
+### 2.9 Diseño de pantalla [Decidida, encargo de Axia NOMs del 06/12/2026]
+- Las pantallas usan el ancho completo; no queda un lado vacío.
+- En los asistentes, el formulario va a la izquierda y la vista previa del documento a la derecha; en el teléfono, la vista previa se abre con un botón.
+
+### 2.10 Configuración en preguntas [Decidida, encargo de Axia NOMs del 06/12/2026]
+La configuración de un módulo se presenta como preguntas en lenguaje sencillo, con la respuesta más común ya precargada (respetando 2.5: sin valor por omisión si la ley no lo fija). Los parámetros técnicos van en «Opciones avanzadas», que solo ve Administración AEXIS.
 
 ---
 
@@ -169,8 +178,10 @@ Para todo lo que se implementa por pasos (una NOM, la puesta en marcha de una l�
 - el **primer paso es «Configura»**: la configuración de esa parte vive dentro de su ruta, no en una pantalla aparte; queda el botón «Configuración» visible para cambiarla después;
 - al terminar, los pasos de una sola vez se pliegan y quedan arriba las tareas recurrentes con su próxima fecha.
 
-### 4.5 Asistente paso a paso [Decidida, encargo de Axia NOMs del 05/12/2026]
+### 4.5 Asistente paso a paso [Decidida, encargo de Axia NOMs del 05/12/2026; ajustado el 06/12/2026]
 Toda tarea que genera un documento se hace en un asistente de pocos pasos:
+- **un paso por pantalla**, con «Guardar y continuar»; al terminar, el asistente lleva al siguiente paso de la ruta (4.4);
+- **jerarquía de botones:** una sola acción principal por pantalla, en el rojo de la marca; las secundarias con contorno e ícono («Vista previa» siempre visible); las terciarias, como texto;
 - barra de avance;
 - guardado automático (regla 1.4: guardar nunca se bloquea);
 - vista previa del documento en vivo, con «BORRADOR» mientras falte algo (1.3);
@@ -212,6 +223,19 @@ Para documentos que la Empresa no tiene que suscribir y que una línea declara �
 - se registran usuario, perfil, fecha, hora y huella (hash) de la versión aprobada; cambiar el documento después exige aprobarlo de nuevo;
 - el documento puede imprimir la leyenda «Aprobado en el sistema por {nombre}, {puesto}, el {fecha}», sin sello de firma;
 - la aprobación no es firma de la Empresa ni la sustituye en documentos que la línea declare con firma.
+
+### 4.14 Motor de gráficas [Decidida, encargo de Axia NOMs del 02/12/2026]
+Las gráficas de todas las líneas (cumplimiento, reportes, resultados por grupo de la NOM-035, etc.) salen de un solo componente de la plataforma: se ven y se imprimen igual (en el PDF por impresión del navegador, 1.1), con los colores del semáforo cuando representan estados y con texto alternativo. Nunca muestran un grupo tan pequeño que permita identificar a una persona cuando la línea fija un mínimo de respuestas.
+
+### 4.15 Asistente de redacción con lista cerrada [Decidida, encargo de Axia NOMs del 02/12/2026]
+Componente común para borradores con inteligencia artificial (por ejemplo, el reporte, el informe y el programa de la NOM-035, o el asistente opcional de la comisión de seguridad e higiene):
+- solo puede citar lo que está en la lista cerrada que fija la línea (por ejemplo, NOM035_NUMERALES_PERMITIDOS); lo que no esté, no lo escribe;
+- el texto sale marcado como borrador y no se puede emitir ni firmar sin revisión humana; en los documentos que emite AEXIS, la revisión es de AEXIS;
+- recibe solo los datos necesarios: resultados agregados, nunca datos individuales sensibles ni nombres cuando no hacen falta;
+- la bitácora guarda qué se generó, con qué datos, quién lo revisó y qué cambió.
+
+### 4.16 Avisos dentro del turno [Decidida, encargo de Axia NOMs del 02/12/2026]
+Los avisos a personas trabajadoras sobre tareas (incluidas las de integrantes de comisiones) se envían dentro de su jornada, según su horario (JORNADA_ID); los que se generan fuera de ella se encolan para el inicio del siguiente turno. Excepciones: avisos de riesgo grave e inminente (NOM-030 y similares), que salen de inmediato; y los que la persona provoca en ese momento (por ejemplo, su código de acceso o de firma).
 
 ---
 

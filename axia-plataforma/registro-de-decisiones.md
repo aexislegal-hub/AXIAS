@@ -15,12 +15,12 @@ Estados: **provisional** (decisión tomada en conversación, sujeta a revisión 
 | Firma electrónica: especificación para programación v1.5 (`especificaciones/firma-electronica.md`, 21/11/2026), con notas de Cerebro del 21/11 (P8) y del 30/11/2026 (NOM030-D1 a D3, firmante externo); corte del 21/11/2026 (`cortes/corte-firma-electronica.md`) | Entregada y corrida en el software con los módulos de Axia RH; **no cerrada**. Pendientes en el mapa |
 | Constancia de designación de firmante de la Empresa (texto en la especificación de firma, 5.8) | Redactada |
 | Hoja de evidencias y paquete probatorio (especificación de firma, 6.2 y 8) | Definidos |
-| Usuarios, perfiles, roles y permisos; acceso por producto contratado; acceso pericial | Decidida en conversación (documento del proyecto «Corte - Usuarios y perfiles», 04/12/2026; sección 7). **Especificación para programación v1.3** (`especificaciones/usuarios-y-perfiles.md`, 06/12/2026) |
+| Usuarios, perfiles, roles y permisos; acceso por producto contratado; acceso pericial | Decidida en conversación (documento del proyecto «Corte - Usuarios y perfiles», 04/12/2026; sección 7). **Especificación para programación v1.4** (`especificaciones/usuarios-y-perfiles.md`, 07/12/2026) |
 | Muro de comunicación interna, bandeja de entrada y entrevista inicial del cliente | Decididas en la conversación «Usuarios y perfiles» (04/12/2026; sección 8). En la especificación de usuarios v1.0 (secciones 15, 17 y 18) |
 | Entrevista inicial del cliente (preguntas, documentos fuente y candado) | **Especificación para programación v1.1** (`especificaciones/entrevista-inicial.md`, 06/12/2026), con la revisión de Axia RH |
 | Folios de documentos (DOC_FOLIO) | Reglas generales v1.2, 1.11 (06/12/2026) |
 | Derechos de acceso, rectificación, cancelación y oposición | Usuarios v1.3, 7.1 (06/12/2026) |
-| Reglas de pantalla y de documentos de todo el sistema | Vigentes (sección 4). **Especificación para programación v1.2** (`especificaciones/reglas-de-pantallas-y-documentos.md`, 06/12/2026) |
+| Reglas de pantalla y de documentos de todo el sistema | Vigentes (sección 4). **Especificación para programación v1.3** (`especificaciones/reglas-de-pantallas-y-documentos.md`, 07/12/2026) |
 | Notificaciones (correo, SMS, app) y bitácora general | Por diseñar; hoy cada especificación de línea describe sus avisos. Insumos del corte de Usuarios y perfiles (sección 7.9) |
 | Mecanismo de conservación de documentos | Por diseñar; los plazos los fija cada línea en su tabla de conservación (registro de Axia RH, 5.6) |
 
@@ -187,4 +187,12 @@ Fuente: `axia-cya/encargos-para-axia-plataforma.md` (diez encargos del 06/12/202
 - **Derechos ARCO:** el procedimiento vive en la plataforma (usuarios, 7.1).
 - **Firma:** tipos de documento de Axia CYA y firma digitalizada del F-3 (Nota de Cerebro del 06/12/2026 en la especificación de firma).
 - (06/12/2026, decisión del usuario; resuelve la contradicción C4) **DNC-1, PPC-3, PPC-4 operativa y GC-5 van sin firma de la Empresa**, con aprobación interna registrada que puede hacer cualquier usuario de RH, incluso quien elaboró el documento (reglas generales, 4.13). No cambia la regla de que solo el representante y los firmantes designados de RH firman por la Empresa.
+
+---
+
+## 10. Encargos atendidos el 07/12/2026
+
+- **Axia NOMs:** diseño de pantalla, un paso por pantalla, jerarquía de botones y configuración en preguntas (reglas generales, 2.9, 2.10 y 4.5); motor de gráficas y asistente de redacción con lista cerrada como componentes de la plataforma (4.14 y 4.15); avisos a personas trabajadoras dentro de su turno, salvo riesgo grave e inminente (4.16); funciones de la NOM-019, la NOM-030 y la NOM-017 (usuarios, 4); contratistas y visitantes sin usuario (usuarios, 11); tipos de documento de la NOM-019, la NOM-030 y la NOM-017 (firma, Nota de Cerebro del 07/12/2026). Pendientes: varios firmantes, acuses y firma con trazo en tableta (conversación «Firma electrónica»); calendario común, plan anual y componentes de campo (especificaciones por hacer).
+- **Axia CYA:** tipo EXP en DOC_FOLIO; días inhábiles de la autoridad del trabajo y plazo de observaciones; acceso temporal de la Comisión al expediente; variables del expediente, varios planes y gestión de cursos v1.1. EXP_FOLIO no se registra para Axia CYA porque ya es del RIT. Pendiente: contradicción C5 (F2_FIRMANTE_RH).
+- **Axia RH:** TRAB_IDIOMA, ACCIDENTE_TIPO, CONTRATO_FIRMADO y CL_CAPACITACION en el diccionario v1.12.
 
