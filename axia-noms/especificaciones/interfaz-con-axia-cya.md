@@ -1,6 +1,6 @@
 # Axia NOMs — Interfaz con Axia CYA (capacitación)
 
-**v1.0** · 06/12/2026 · Cerebro de Axia NOMs · Provisional hasta la revisión final de la línea.
+**v1.1** · 06/12/2026 (v1.1: DNC hecha por otro medio y accidentes pedidos a Axia RH, decisiones del usuario) · Cerebro de Axia NOMs · Provisional hasta la revisión final de la línea.
 
 Atiende los encargos de Axia CYA del 06/12/2026 (`axia-cya/encargos-para-axia-noms.md`): aviso y evidencia de la DNC de la NOM-035, datos para la DNC, matriz de capacitación con periodicidad, ingreso, norma o estándar e identificador estable.
 
@@ -61,7 +61,7 @@ Catálogo de plataforma con versión y vigencia, que administra AEXIS. Tiene una
 | Dato que pide Axia CYA | Qué entrega Axia NOMs | Nivel | Reglas |
 |---|---|---|---|
 | (1) Matriz de capacitación por puesto o por centro | Sección 1 | Puesto y centro | Teletrabajo cuando exista la NOM-037 |
-| (2) Incidentes y accidentes por área, puesto y tipo | **El registro de accidentes y enfermedades no es de Axia NOMs: es INC-1, de Axia RH.** Axia CYA lo pide a Axia RH. Axia NOMs entrega lo que sí registra, por periodo: investigaciones de la comisión por tipo (CSH_INVESTIGACION: accidente, enfermedad, incidente); eventos de riesgo grave de la NOM-030; usos incorrectos del EPP en la ronda (NOM017_SV), separados por SV_CAUSA; reportes de equipo que ya no protege (NOM017_REPORTE) | Área, puesto y tipo | Solo conteos. Sin nombres ni datos de salud |
+| (2) Incidentes y accidentes por área, puesto y tipo | **El registro de accidentes de trabajo no es de Axia NOMs: es INC-1, de Axia RH.** Por decisión del usuario (06/12/2026), Axia NOMs se lo encarga a Axia RH (`encargos-para-axia-rh.md`, 06/12/2026): que exponga a Axia CYA los conteos, sin nombres. Axia NOMs entrega lo que sí registra, por periodo: investigaciones de la comisión por tipo (CSH_INVESTIGACION: accidente, enfermedad, incidente); eventos de riesgo grave de la NOM-030; usos incorrectos del EPP en la ronda (NOM017_SV), separados por SV_CAUSA; reportes de equipo que ya no protege (NOM017_REPORTE) | Área, puesto y tipo | Solo conteos. Sin nombres ni datos de salud |
 | (3) Resultados de la NOM-035 por área relacionados con capacitación | Porcentaje en nivel medio o más, por área, de las dimensiones y dominios que AEXIS marque como relacionados con capacitación en el catálogo de ítems y cortes de la NOM-035 (campo nuevo CAP_RELACIONADA) | Área | **Se aplican las protecciones de grupo de la NOM-035** (especificación, 5.7): solo áreas con al menos NOM035_GRUPO_MIN respuestas y regla contra la resta. Sale solo de la versión para la Empresa y de una evaluación vigente. Nunca respuestas, fichas, Guía I ni grupos bajo el mínimo (C24). Centros sin evaluación: «sin dato» |
 
 Axia CYA consulta estos datos en solo lectura al abrir cada DNC, con fecha de corte.
@@ -76,7 +76,7 @@ Axia CYA consulta estos datos en solo lectura al abrir cada DNC, con fecha de co
 
 **Dónde lo muestra Axia NOMs:**
 - **Fila N035-16** («Detección de necesidades de capacitación al menos cada dos años»):
-  - «Cumple» con DNC_FECHA_CIERRE dentro del tope de la tabla normativa (24 meses, por mes calendario, C16);
+  - «Cumple» con DNC_FECHA_CIERRE dentro del tope de la tabla normativa (24 meses, por mes calendario, C16), o con una DNC hecha por otro medio y cargada en Axia NOMs (abajo);
   - «Vencida» al pasar el tope;
   - «Pendiente» sin DNC.
 
@@ -84,8 +84,15 @@ Axia CYA consulta estos datos en solo lectura al abrir cada DNC, con fecha de co
 - **EXP-035:** nuevo punto después del 6 (programa): «Constancia de la detección de necesidades de capacitación: fecha de cierre y constancia de la consulta (totales y fechas)». Sin respuestas ni resultados individuales.
 - **Conservación:** al menos un año (NOM-035, 10.4), en la tabla transversal de conservación.
 
+**DNC hecha por otro medio (decisión del usuario, 06/12/2026):**
+- Cualquier cliente, tenga o no Axia CYA, puede cargar en la fila N035-16 una DNC hecha por otro medio (NOM035_DNC_EXTERNA): documento, fecha de cierre, quien la carga y fecha de carga.
+- La carga se registra, no se valida: el sistema no revisa su contenido, igual que con las constancias de contratistas.
+- Con la fecha de cierre dentro del tope, la fila pasa a «Cumple». Si hay DNC de Axia CYA y externa, cuenta la de cierre más reciente.
+- En EXP-035 el punto nuevo lleva la DNC que da «Cumple» a la fila.
+
 **Aviso al cliente con Axia NOMs sin Axia CYA:**
 - Se muestra en la tarjeta y en la ruta de la NOM-035 y junto a la fila N035-16, con acuse de lectura registrado (persona, fecha y hora). El acuse no cambia el estado de la fila.
+- Junto al aviso, el botón «Ya la hice por otro medio: cargarla».
 - **Redacción pendiente:** ver la nota de Cerebro al final.
 
 ---
@@ -94,7 +101,7 @@ Axia CYA consulta estos datos en solo lectura al abrir cada DNC, con fecha de co
 
 - **Especificación de la NOM-035 (v1.2, encargo del mapa):**
   - aviso con acuse para el cliente sin Axia CYA;
-  - evidencia de N035-16 con DNC_FECHA_CIERRE y la constancia;
+  - evidencia de N035-16 con DNC_FECHA_CIERRE y la constancia, o con NOM035_DNC_EXTERNA;
   - nuevo punto de EXP-035;
   - campo CAP_RELACIONADA en el catálogo de ítems y cortes, y entrega de los datos de la sección 2 (3).
 - **Todas las conversaciones de NOM:** entregar con su especificación sus filas de MATRIZ_CAPACITACION_NOM (sección 1.1).
@@ -110,8 +117,9 @@ Axia CYA consulta estos datos en solo lectura al abrir cada DNC, con fecha de co
 | MATRIZ_CAPACITACION_PUESTO | Derivada (centro y puesto) | CAP_ID + CAP_SUBCLAVE y número de personas, sin nombres | DNC (análisis organizacional y mapa del puesto) |
 | CAP_RELACIONADA | Catálogo de ítems y cortes de la NOM-035 | Sí / No por dimensión o dominio | Dato (3) de la sección 2 |
 | DNC_FECHA_CIERRE, constancia de consulta | Recibidas de Axia CYA (centro) | Fecha; totales y fechas | Fila N035-16; EXP-035 |
+| NOM035_DNC_EXTERNA | Evento (centro) | Documento; fecha de cierre (obligatoria, no futura); quien carga; fecha de carga. Se registra, no se valida | Fila N035-16; EXP-035 |
 | NOM035_AVISO_DNC_ACUSE | Evento (persona usuaria y centro) | Persona, fecha y hora | Constancia de que el cliente sin Axia CYA conoce la obligación |
 
 ---
 
-> **Nota de Cerebro (06/12/2026).** Queda abierta la redacción del aviso para el cliente sin Axia CYA. El encargo pide decir que la DNC «se realiza con Axia CYA». Junto a «es obligatorio», eso puede leerse como que la ley obliga a usar Axia CYA. Además, hoy la fila N035-16 solo da «Cumple» con una DNC de Axia CYA, así que ese cliente no tiene cómo acreditar una DNC hecha por otro medio. Ambos puntos se llevan al Cerebro de Axia CYA por conducto del usuario; no se resuelven aquí.
+> **Nota de Cerebro (06/12/2026).** Queda abierta la redacción del aviso para el cliente sin Axia CYA. El encargo pide decir que la DNC «se realiza con Axia CYA». Junto a «es obligatorio», eso puede leerse como que la ley obliga a usar Axia CYA. Se lleva al Cerebro de Axia CYA por conducto del usuario; no se resuelve aquí. El otro punto (acreditar una DNC hecha por otro medio) lo resolvió el usuario el 06/12/2026: sí se puede cargar (sección 3).
