@@ -12,4 +12,4 @@
 
 **Aplicado por el Cerebro (06/12/2026):** Nota de Cerebro en la especificación (centro REPSE por CT_DOMICILIO; PLANTILLA_NUM por fecha ya existe; correo y aviso de privacidad por encargos de Axia RH); Nota de Cerebro 16 en la especificación de la comisión (Base 15 sin nota de sistema); registro, secciones 1, 3, 4, 5, 6 y 8; mapa, catálogo, contradicción 6, punto 19 nuevo, encargos y orden de trabajo; encargos acumulados a Axia RH y Axia Plataforma.
 
-**Pendiente:** decisión del usuario sobre las reglas ⚑ (mapa, sección 4, punto 19). Siguiente módulo: gestión de cursos.
+**Reglas ⚑:** aprobadas por el usuario el 06/12/2026 (mapa, sección 4, punto 19). Siguiente módulo: gestión de cursos.
