@@ -25,7 +25,7 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 | 3 | DNC | DNC-0 a DNC-5: análisis organizacional, mapa del puesto, cuestionario a cada persona, evaluación de la jefatura, revisión de la comisión, necesidades por evento; aprobación (DNC-1) | **Cerrado** (aprobado el 06/12/2026). Especificación v1.0 con Nota de Cerebro en `especificaciones/` (reglas ⚑ aprobadas); falta que las otras líneas atiendan sus encargos | A (la NOM-035 la exige en todo centro) |
 | 4 | Planes y programas | PPC-1 con calendario (Anexo A) y capacitación inicial (Anexo B), DC-2, PPC-3 por puesto, PPC-4 | **Cerrado** (aprobado el 06/12/2026). Modelo v3.2 y especificación v1.2 (06/12/2026) con Nota de Cerebro en `especificaciones/`; falta que las otras líneas atiendan sus encargos | A |
 | 5 | Gestión de cursos | Catálogo de cursos, instructores o agentes capacitadores, convocatoria, asistencia, evaluación, evidencias; expediente de la capacitación impartida en la capacitación inicial (movido aquí el 06/12/2026) | **Cerrado** (aprobado el 06/12/2026). Modelo v1.0 y especificación v1.0 con Nota de Cerebro en `especificaciones/`; puntos 20 y 21 resueltos; encargos acumulados | A (por el expediente que usa Axia RH) |
-| 6 | Productividad | Base 3.11 y Base 17 de la comisión; acciones de productividad del plan; programa para elevar la productividad; expediente único para inspección | **Siguiente** | A (lo revisa el inspector; registro sección 4) |
+| 6 | Expediente único para inspección (antes «Productividad») | Botón que arma en un PDF todo lo de la línea, ordenado por los rubros del acta, con índice «cuenta / no cuenta / no aplica»; lo de productividad ya quedó en la comisión (Base 3, numerales 4 y 11 a 13; Base 17; F-5, apartado 7) y en el PPC-1 | **Siguiente** (06/12/2026: el «programa para elevar la productividad» era propio de la inspección; no hay módulo de productividad aparte) | A |
 | 7 | Cursos en la plataforma | — | Etapa futura | C |
 
 **Dónde están los documentos de la comisión** (06/12/2026): en el conocimiento del proyecto, «Modelo - Comisión mixta de capacitación», «Corte - Comisión mixta de capacitación» y «Especificación - Comisión mixta de capacitación». En el repositorio, la especificación en `especificaciones/` y la copia del corte en `cortes/`.
@@ -44,7 +44,7 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 | Axia RH, RIT | Art. 41 remite a la opinión de la Comisión | Axia RH mantiene |
 | Axia NOMs | Matriz de capacitación por puesto o centro (incluido teletrabajo); incidentes y accidentes y resultados de la NOM-035 por área, sin nombres; aviso al cliente sin Axia CYA. La DNC de la NOM-035 la hace Axia CYA | Por encargo (`encargos-para-axia-noms.md`) |
 | Axia Compliance | Catálogo de capacitaciones por política para la DNC (destinatarios, periodicidad, si deriva de una obligación legal); posible fuente de misión, visión y valores | Por encargo (`encargos-para-axia-compliance.md`) |
-| Axia Plataforma | Diccionario único (desde el 05/12/2026); firma electrónica (desde el 02/12/2026): tipos de documento de la comisión y firma digitalizada del F-3; función «Integrante de comisión mixta» y acceso a los F-2; acceso por producto contratado; folios | Por encargo (`encargos-para-axia-plataforma.md`) |
+| Axia Plataforma (Cerebro: Giorgio) | Diccionario único (desde el 05/12/2026); firma electrónica (desde el 02/12/2026): tipos de documento de la comisión y firma digitalizada del F-3; función «Integrante de comisión mixta» y acceso a los F-2; acceso por producto contratado; folios | Por encargo (`encargos-para-axia-plataforma.md`) |
 
 ---
 
@@ -123,12 +123,12 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 10. (06/12/2026) La DC-3 solo acredita al que aprobó (art. 153-V): para la capacitación inicial que no se aprueba, la prueba es el expediente de la capacitación impartida (punto 2).
 8. Guardar «Corte - Gestión de cursos».
 
-**Productividad** (siguiente conversación; 06/12/2026)
-1. Verificar primero el fundamento del «programa para elevar la productividad» y del diagnóstico que revisó el inspector (rubro 9 de «Referencia - Inspección en capacitación»), y el artículo del Acuerdo STPS que pide acciones de productividad en el plan. No dar por obligatorio lo que no tenga fuente.
-2. Partir de lo ya decidido (registro, sección 4): apartado de productividad del PPC-1; puntos de productividad en cada sesión ordinaria de la comisión (Base 3, numerales 4, 11 y 12); módulo opcional de la Base 17 (CMPCA_MOD_PRODUCTIVIDAD) y apartado 7 del F-5.
-3. Distinguir lo que es obligación legal (art. 153-E, fr. III a V; art. 153-J y siguientes, por verificar en la LFT vigente), lo que decide la Empresa y lo que solo opina la comisión. Sin consecuencias salariales ni disciplinarias fuera de lo que diga la ley.
-4. Al especificarlo, el **expediente único para inspección** de toda la línea (registro, sección 4): rubros del acta, índice «cuenta / no cuenta / no aplica» y los botones de expediente de cada módulo (comisión, DNC, planes, constancias, gestión de cursos).
-5. Guardar «Corte - Productividad».
+**Expediente único para inspección** (siguiente conversación; 06/12/2026; sustituye a «Productividad»)
+1. Diseñar el expediente único de la línea (registro, sección 4): un PDF generado en segundos, ordenado por los rubros de «Referencia - Inspección en capacitación» (capacitación, cláusulas, comisión, planes y programas, productividad, constancias, lista de constancias), con índice de autodiagnóstico «cuenta / no cuenta / no aplica» y la fuente de cada rubro.
+2. Reunir los botones de expediente de cada módulo (comisión §7; DNC §11.3; planes §10.6 y §11.3; constancias §7; gestión de cursos §7.4), sin duplicarlos: el expediente único los ordena y los indexa.
+3. Rubro de productividad: tomar lo que ya existe (puntos de productividad en los F-1, Base 17 si está activa, apartado 7 del F-5, acciones de productividad del PPC-1). No se crea un «programa para elevar la productividad»: el usuario indicó el 06/12/2026 que era propio de esa inspección. Si al verificar la LFT vigente aparece una obligación expresa de ese programa, se plantea al usuario una sola vez.
+4. Acceso de la coordinación y la secretaría durante una visita de inspección (registro, sección 4) y GC-7 de las personas entrevistadas.
+5. Guardar «Corte - Expediente único para inspección».
 
 **Constancias y SIRCE** (06/12/2026, decisión del usuario: se hace ahora, antes de gestión de cursos) — ✔ Cumplidos (corte del 06/12/2026, quinta versión). Modelo v1.0 cerrado y especificación v1.0; la contradicción 6 quedó resuelta (C1-A); reglas ⚑ en el punto 19.
 0. (06/12/2026, acta de inspección) Cotejar el diseño contra los rubros 10 y 11 de «Referencia - Inspección en capacitación» (documento del proyecto; en el repositorio, `referencias/Inspección en capacitación - lo que revisa la STPS.md`) (constancias del último año, autentificación, acuse de la lista).
@@ -165,6 +165,6 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 4. ~~Planes y programas (DC-2).~~ Cerrado el 06/12/2026.
 5. ~~Constancias DC-3 y SIRCE.~~ Cerrado el 06/12/2026. Reglas ⚑ aprobadas el mismo día.
 6. ~~Gestión de cursos.~~ Cerrado el 06/12/2026, con los puntos 20 y 21 resueltos.
-6 bis. (06/12/2026, decisión del usuario) Los encargos a Axia RH, Axia Plataforma, Axia NOMs y Axia Compliance se acumulan y se entregan todos juntos al terminar la línea.
-7. (06/12/2026, decisión del usuario) Productividad, verificando primero el fundamento del programa para elevar la productividad. **Siguiente conversación** (encargos en la sección 5). Al especificar el último de estos módulos, el expediente único para inspección.
+6 bis. (06/12/2026, decisión del usuario) Los encargos acumulados se entregan el 06/12/2026, antes de cerrar la línea: a Lenin (Cerebro de Axia RH), Giorgio (Axia Plataforma) y Minerva (Axia NOMs), en ese orden; Axia Compliance, después. Lo que agregue el expediente único irá en un mensaje adicional.
+7. (06/12/2026) Expediente único para inspección; absorbe lo que quedaba de productividad. **Siguiente conversación** (encargos en la sección 5).
 8. En una etapa posterior, cursos en la plataforma.

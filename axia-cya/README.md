@@ -29,7 +29,7 @@ Línea de capacitación y adiestramiento de la familia Axia (proyecto de claude.
 ## Estado al 06/12/2026
 
 - Comisión mixta, DNC, planes y programas, constancias y SIRCE y gestión de cursos: **cerrados** (modelos aprobados el 06/12/2026); especificaciones en `especificaciones/` con Nota de Cerebro y resúmenes de corte en `cortes/`. Sin decisiones pendientes en los módulos cerrados.
-- Orden siguiente: productividad (con el expediente único para inspección) y, al final, entrega de los encargos acumulados a las otras líneas.
+- Orden siguiente: expediente único para inspección (no hay módulo de productividad aparte) (con el expediente único para inspección) y, al final, entrega de los encargos acumulados a las otras líneas.
 
 ## Estado al 27/11/2026
 
