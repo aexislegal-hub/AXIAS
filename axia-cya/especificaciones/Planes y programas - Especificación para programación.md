@@ -1,8 +1,8 @@
 # AXIA CYA — Planes y programas de capacitación, adiestramiento y productividad — Especificación para programación
 
-Versión 1.1 · 06/12/2026 · Fuente: «Modelo - Planes y programas» v3.1 (cerrado y aprobado por el usuario en revisión final el 06/12/2026) y «Corte - Planes y programas» de la misma fecha. Si este documento y el modelo difieren en el texto que se imprime, manda el modelo; si difieren en una regla del sistema, manda esta especificación y la diferencia se reporta al Cerebro.
+Versión 1.2 · 06/12/2026 · Fuente: «Modelo - Planes y programas» v3.2 (v3.1 aprobada por el usuario en revisión final el 06/12/2026; v3.2 con la decisión 15 precisada) y «Corte - Planes y programas» de la misma fecha. Si este documento y el modelo difieren en el texto que se imprime, manda el modelo; si difieren en una regla del sistema, manda esta especificación y la diferencia se reporta al Cerebro.
 
-> **Cambio de la v1.1 (06/12/2026, decisión del usuario):** la Comisión que no sesiona y el sindicato que no firma no se regulan en el modelo; el sistema exige el F-1 o la firma y alerta al equipo de acompañamiento (§5.1, punto 5; §5.2; §13, punto 1).
+> **Cambio de la v1.2 (06/12/2026, decisión 15 precisada por el usuario; registro, sección 7):** el plan existe aunque la Comisión no sesione o el sindicato no firme. Vencido PPC_PLAZO_CONSTANCIA_DIAS, RH aprueba por la Empresa con constancia de solicitud oportuna (§5.1, punto 5; §5.2; §5.4; casos 34 y 35). Se incorporan al cuerpo las notas de Cerebro 1 y 2 (PUESTO_DIRECCION_TECNICO y PERIODO_FIN). Sustituye el cambio de la v1.1. Aprobada por el usuario el 06/12/2026, con las reglas ⚑ nuevas (acuse o lectura para habilitar la constancia; punto «Revisión del plan aprobado con constancia» en la siguiente sesión ordinaria).
 
 Marcas: ⚑ regla de sistema que esta especificación propone para completar el flujo y que no decidió el usuario; queda por confirmar en la revisión del programador o del Cerebro. «Ver §» remite a otra sección de este documento. «Modelo, I.n» remite al apartado del PPC-1 en el modelo.
 
@@ -20,6 +20,11 @@ Marcas: ⚑ regla de sistema que esta especificación propone para completar el 
 >    - El plan pasa a Aprobado con todos los efectos de §5.5. Si después la Comisión sesiona o el sindicato firma, sus observaciones se atienden por PPC-4.
 >    - Lo mismo aplica a un PPC-4 sustantivo.
 >    - Caso de prueba nuevo: Comisión instalada, proyecto entregado, 20 días hábiles sin F-1 → se habilita la aprobación con constancia; firma solo la Empresa; la DNC recibe los vínculos; el expediente único muestra el plan como «Cuenta» con su constancia.
+>
+> *(06/12/2026, conversación «Planes y programas», v1.2.)* Las notas 1, 2, 6 y 8 ya están incorporadas al cuerpo de esta versión; el texto de la variante y de la constancia está en el modelo v3.2 (I.1, firmas y PPC-4).
+>
+> 9. **La línea sale completa** (decisión del usuario del 06/12/2026; registro, sección 4). Axia CYA no se lanza sin gestión de cursos. Se eliminan los sustitutos para operar sin ese módulo: en §2.2, la columna «Sin la fuente» de gestión de cursos no aplica (el catálogo de cursos y agentes y el cierre con lista de asistencia son obligatorios); en §10.4 se elimina la última oración («Mientras el módulo no exista…»); en §13, punto 7, se elimina «Mientras no exista, aplican los sustitutos de §2.2 y §10.4». Donde el texto dice «gestión de cursos (futuro)», léase «gestión de cursos».
+> 10. **Comisión (corte de planes y programas, undécima versión).** El punto «Revisión del plan aprobado con constancia» y la liga de un F-1 de sesión sin quórum como PPC_F1_FOLIO se aplicaron en la especificación de la Comisión (Nota de Cerebro 14).
 
 ---
 
@@ -44,7 +49,7 @@ Marcas: ⚑ regla de sistema que esta especificación propone para completar el 
 | Estado | Entra cuando | Sale cuando |
 |---|---|---|
 | Borrador | RH pulsa «Nuevo plan» | RH pulsa «Enviar a la Comisión», «Enviar al sindicato» o «Aprobar y notificar», según PPC_VIA_ACUERDO, con las validaciones bloqueantes cumplidas (§4.4) |
-| En revisión | Se entrega el proyecto a la Comisión o al sindicato | Se liga el F-1 (vía Comisión) o se carga el plan firmado por el sindicato (vía Sindicato) |
+| En revisión | Se entrega el proyecto a la Comisión o al sindicato | Se liga el F-1 (vía Comisión) o se carga el plan firmado por el sindicato (vía Sindicato); o, vencido PPC_PLAZO_CONSTANCIA_DIAS, RH aprueba por la Empresa con constancia (§5.1, punto 5; §5.2) |
 | Aprobado | Se carga o firma el PPC-1 con las firmas de §5.4 | Llega PPC_FECHA_INICIO (pasa a Vigente) |
 | Vigente | PPC_FECHA_INICIO ≤ hoy ≤ PPC_FECHA_FIN | Pasa PPC_FECHA_FIN |
 | Concluido | Pasa PPC_FECHA_FIN | — |
@@ -77,7 +82,8 @@ Validaciones: PPC_FECHA_INICIO ≤ PPC_FECHA_FIN; PPC_FECHA_APROBACION ≤ PPC_F
 | DNC del periodo | Al crear el borrador del siguiente plan sin DNC aprobada del periodo | Usuarios de RH | DNC aprobada o plan aprobado con la constancia de I.5 |
 | Centro nuevo | Alta de un centro con CENTRO_INICIO_OPERACIONES; plazo de la tabla normativa | Usuarios de RH | PPC-4 aprobado que incluya el centro |
 | Necesidades sin destino | Necesidad A o B de la DNC base sin curso ni justificación al intentar enviar el plan | RH (en pantalla) | Vínculo o justificación |
-| Revisión de la Comisión | PPC_COMISION_FECHA_ENTREGA + PPC_COMISION_DIAS días hábiles sin F-1 ligado ⚑ | RH, coordinación y equipo de acompañamiento de Axia ⚑ | F-1 ligado (§5.1) |
+| Revisión de la Comisión o del sindicato | PPC_CONSTANCIA_FECHA_ENTREGA + PPC_COMISION_DIAS días hábiles sin F-1 ligado o sin firma del sindicato; semanal | RH, coordinación (vía Comisión) y equipo de acompañamiento de Axia | F-1 ligado, firma del sindicato o aprobación con constancia |
+| Constancia habilitada | PPC_CONSTANCIA_FECHA_VENCIMIENTO sin F-1 ni firma | RH y equipo de acompañamiento de Axia | F-1 ligado, firma del sindicato o aprobación con constancia |
 
 ---
 
@@ -98,9 +104,9 @@ Validaciones: PPC_FECHA_INICIO ≤ PPC_FECHA_FIN; PPC_FECHA_APROBACION ≤ PPC_F
 | PUESTO, AREA | Organigrama | Destinatarios; Anexo A; PPC-3 |
 | PERFIL_CAPACITACION, PERFIL_FUNCIONES, PERFIL_CONEXAS, ACTIVIDADES_PRINCIPALES, PERFIL_VERSION | Organigrama | Fuentes de los temas del PPC-3 (§8.1) |
 | PERFIL_INDICADORES | Organigrama | Propuesta de la acción de productividad, fila 2 |
-| Atributo del puesto para el tope de seis meses del art. 39-B | Organigrama | Validación (c) del PPC-3 (**encargo**; mientras no exista, ver §8.3) |
+| PUESTO_DIRECCION_TECNICO | Organigrama | Validación (c) del PPC-3: con Sí, tope de seis meses del art. 39-B; con No, el tope general (Nota de Cerebro 1) |
 | TRAB_NOMBRE, FECHA_INICIO, PRUEBA_OPCION, TRAB_SEXO, CT_DOMICILIO, relación vigente | Alta | Personas consideradas; copia individual del PPC-3 |
-| Duración y fecha de fin del periodo de capacitación inicial (PERIODO_FIN o nombre canónico) | Alta | Validación (d) del PPC-3 en la copia individual (**encargo**) |
+| PERIODO_FIN | Alta (contrato y módulo 4) | Validación (d) del PPC-3 en la copia individual (Nota de Cerebro 2); la duración del periodo, por encargo |
 
 ### 2.2 Leídos de otras líneas y módulos
 
@@ -124,7 +130,8 @@ Validaciones: PPC_FECHA_INICIO ≤ PPC_FECHA_FIN; PPC_FECHA_APROBACION ≤ PPC_F
 | PPC_DC2_VARIACION_PCT | Porcentaje | 20 | 1 a 100 | DC-2 actualizado |
 | PPC3_MARGEN_EVALUACION_DIAS | Entero (días hábiles) | 5 | ≥ 0 | Validación (d) del PPC-3 |
 | PPC_APOYO_ESTUDIOS, PPC_APOYO_ESTUDIOS_TERMINOS | Sí/No · texto | No | Texto obligatorio con Sí | I.13 |
-| PPC_COMISION_DIAS | Entero (días hábiles) | 10 ⚑ | ≥ 1 | Alerta de revisión de la Comisión (§5.1) |
+| PPC_COMISION_DIAS | Entero (días hábiles) | 10 | ≥ 1 | Alerta de revisión de la Comisión o del sindicato |
+| PPC_PLAZO_CONSTANCIA_DIAS | Entero (días hábiles) | 20 | ≥ PPC_COMISION_DIAS + 1 | Habilita «Aprobar por la Empresa con constancia» (§5.1, §5.2) |
 | CMPCA_PLANTILLA_RECOMENDADA | Entero | 10 | ≥ 1 | Recomendación de integrar la Comisión (§5) |
 
 Cambiar un parámetro no afecta los planes ya aprobados; aplica al siguiente plan o a la siguiente modificación.
@@ -199,11 +206,16 @@ PPC_VIA_ACUERDO se calcula al enviar el plan y al iniciar un PPC-4 sustantivo: C
 2. El sistema propone en la siguiente sesión ordinaria el punto «Aprobación del plan y programas {{PPC_PERIODO}}»; si no hay sesión dentro de PPC_COMISION_DIAS días hábiles, propone una extraordinaria ⚑ (mismo criterio que la DNC-4).
 3. RH liga el F-1 y captura PPC_ACUERDO: **Sí** si el acta registra el acuerdo de aprobar el plan; **No** si el asunto quedó en el apartado V del F-1 (sin acuerdo). Con No, el sistema exige que el F-1 tenga POSICION_EMPRESA y POSICION_TRABAJADORES capturadas.
 4. Cambios acordados en la sesión: RH los aplica al borrador antes de generar el PDF final; la bitácora los liga al F-1.
-5. **Comisión que no sesiona o sin quórum:** decisión del usuario (06/12/2026): el supuesto no se regula en el modelo, porque el acompañamiento de Axia CYA asegura que la Comisión sesione. Regla del sistema: el plan por vía Comisión no se aprueba sin F-1 ligado con PPC_ACUERDO capturado. Vencido PPC_COMISION_DIAS sin F-1, la alerta de §1.3 se dirige a RH, a la coordinación y al equipo de acompañamiento de Axia ⚑, para convocar y celebrar la sesión.
+5. **Comisión que no sesiona o sin quórum** (decisión 15 precisada por el usuario, 06/12/2026). El camino normal es el F-1. Vencido PPC_COMISION_DIAS sin F-1, alerta de §1.3 a RH, a la coordinación y al equipo de acompañamiento de Axia. Vencido PPC_PLAZO_CONSTANCIA_DIAS desde PPC_CONSTANCIA_FECHA_ENTREGA sin F-1 ligado, o con un F-1 de sesión sin quórum, se habilita el botón «Aprobar por la Empresa con constancia»:
+   - PPC_ACUERDO = Sin sesión; PPC_VIA_ACUERDO conserva el valor Comisión.
+   - El sistema llena la constancia de solicitud oportuna: PPC_CONSTANCIA_DESTINATARIOS (coordinación y secretaría vigentes a la fecha de entrega), PPC_CONSTANCIA_FECHA_ENTREGA, PPC_CONSTANCIA_MEDIO («Sistema, con registro de lectura del {fecha}» si la notificación se leyó; si no, RH carga el acuse físico) y PPC_CONSTANCIA_FECHA_VENCIMIENTO. Si hay F-1 de sesión sin quórum, se liga como PPC_F1_FOLIO.
+   - Sin registro de lectura ni acuse físico cargado, el botón no se habilita ⚑ (la constancia debe acreditar la entrega).
+   - Firma REP_NOMBRE. El plan pasa a Aprobado con todos los efectos de §5.5.
+   - Si después la Comisión sesiona sobre el plan, sus observaciones se atienden por PPC-4; el sistema propone el punto «Revisión del plan aprobado con constancia» en la siguiente sesión ordinaria ⚑.
 
 ### 5.2 Vía Sindicato
 
-RH pulsa «Enviar al sindicato»: genera el PDF del proyecto; estado En revisión. RH captura PPC_SINDICATO_FIRMANTE y PPC_SINDICATO_CARGO y carga el PPC-1 firmado por la Empresa y por el sindicato. Sin firma del sindicato, el plan no pasa a Aprobado. Decisión del usuario (06/12/2026): la falta de firma del sindicato no se regula en el modelo; el acompañamiento de Axia CYA la previene.
+RH pulsa «Enviar al sindicato»: genera el PDF del proyecto; PPC_CONSTANCIA_FECHA_ENTREGA; estado En revisión. RH registra el acuse de entrega (medio y fecha). Camino normal: RH captura PPC_SINDICATO_FIRMANTE y PPC_SINDICATO_CARGO y carga el PPC-1 firmado por la Empresa y por el sindicato (PPC_ACUERDO = Sí). Vencido PPC_COMISION_DIAS sin firma, alerta a RH y al equipo de acompañamiento de Axia. Vencido PPC_PLAZO_CONSTANCIA_DIAS sin firma, se habilita «Aprobar por la Empresa con constancia»: PPC_ACUERDO = Sin firma; constancia con la representación del sindicato como destinataria y el acuse de entrega; firma REP_NOMBRE; efectos de §5.5. Las observaciones posteriores del sindicato se atienden por PPC-4.
 
 ### 5.3 Vía Empresa
 
@@ -215,7 +227,9 @@ RH pulsa «Aprobar y notificar»: la Empresa firma; el sistema notifica el PPC-1
 |---|---|
 | Comisión, con acuerdo | REP_NOMBRE (Empresa); coordinación (INTEGRANTE_EMPRESA_CMPCA_1) y secretaría (INTEGRANTE_TRAB_CMPCA_1) vigentes a la fecha del F-1 |
 | Comisión, sin acuerdo | REP_NOMBRE |
-| Sindicato | REP_NOMBRE y PPC_SINDICATO_FIRMANTE |
+| Comisión, sin sesión (con constancia) | REP_NOMBRE |
+| Sindicato, sin firma (con constancia) | REP_NOMBRE |
+| Sindicato, con firma | REP_NOMBRE y PPC_SINDICATO_FIRMANTE |
 | Empresa | REP_NOMBRE |
 
 Si la empresa tiene varios representantes, RH elige uno. Si la coordinación o la secretaría cambian entre el F-1 y la firma, firman las vigentes a la fecha del F-1 ⚑ (son quienes participaron en el acuerdo).
@@ -274,8 +288,8 @@ Si la empresa tiene varios representantes, RH elige uno. Si la coordinación o l
 
 - (a) Al menos un tema con horas — bloqueante.
 - (b) Criterio de aprobación — bloqueante.
-- (c) PPC3_SEMANAS ≤ tope del art. 39-B de la tabla normativa — bloqueante. Tope de seis meses solo si el atributo del puesto lo indica; mientras Axia RH no entregue ese atributo, RH marca en el PPC-3 «Puesto de dirección, gerencial o de labores profesionales especializadas» con confirmación, y el dato se ofrece a Axia RH ⚑.
-- (d) En el programa del puesto: PPC3_EVAL_FINAL_SEMANA ≤ PPC3_SEMANAS − semanas equivalentes a PPC3_MARGEN_EVALUACION_DIAS ⚑ (aviso). En la copia individual: fecha de la evaluación final (FECHA_INICIO + semanas) ≤ fin del periodo − PPC3_MARGEN_EVALUACION_DIAS días hábiles (aviso a RH).
+- (c) PPC3_SEMANAS ≤ tope del art. 39-B de la tabla normativa — bloqueante. Con PUESTO_DIRECCION_TECNICO = Sí, tope de seis meses; con No, el tope general.
+- (d) En el programa del puesto: PPC3_EVAL_FINAL_SEMANA ≤ PPC3_SEMANAS − semanas equivalentes a PPC3_MARGEN_EVALUACION_DIAS (aviso). En la copia individual: fecha de la evaluación final (FECHA_INICIO + semanas) ≤ PERIODO_FIN − PPC3_MARGEN_EVALUACION_DIAS días hábiles (aviso a RH).
 - Semanas de los temas dentro de 1..PPC3_SEMANAS — bloqueante.
 
 ### 8.4 Copia individual y entrega
@@ -306,7 +320,7 @@ El sistema clasifica como **Sustantiva** si el cambio agrega o suprime cursos, c
 
 | Tipo | Flujo | Firmas |
 |---|---|---|
-| Sustantiva | Misma vía que el plan (§5.1 a §5.3), con PPC4_F1_FOLIO o PPC4_NOTIFICACION_FECHA | Las del PPC-1 según la vía |
+| Sustantiva | Misma vía que el plan (§5.1 a §5.3), con PPC4_F1_FOLIO o PPC4_NOTIFICACION_FECHA; con la misma salida de constancia (PPC4_ACUERDO = Sin sesión o Sin firma, PPC4_CONSTANCIA_FECHA_ENTREGA) | Las del PPC-1 según la vía y el resultado |
 | Operativa | La aprueba RH; con Comisión, el sistema propone el punto «Modificaciones operativas al plan» en la siguiente sesión ordinaria | Usuario de RH |
 | Origen Capacitación inicial | §8.2 | Usuario de RH |
 
@@ -337,7 +351,7 @@ Lee: estado e integrantes; F-1 ligados. Entrega: el proyecto del plan y los PPC-
 
 ### 10.3 Con Axia RH
 
-Lee las variables de §2.1. Entrega: el PPC-3 Vigente por puesto (folio, versión, PDF) para la copia individual; recibe PPC3_FECHA_RECEPCION. Ofrece el atributo de tope de seis meses capturado en §8.3 como sugerencia ⚑.
+Lee las variables de §2.1. Entrega: el PPC-3 Vigente por puesto (folio, versión, PDF) para la copia individual; recibe PPC3_FECHA_RECEPCION.
 
 ### 10.4 Con gestión de cursos (futuro)
 
@@ -414,14 +428,16 @@ Se conservan, sin borrado automático, todos los planes, modificaciones, DC-2, P
 | 30 | Alta con capacitación inicial en un puesto sin PPC-3 vigente | Aviso en Axia RH; alerta en Axia CYA |
 | 31 | Gestión de cursos cierra un curso con asistentes de 2 de 3 puestos destinatarios | Anexo A: «R» en esos 2 puestos; «P» en el tercero |
 | 32 | Autodiagnóstico con plan vigente completo, sin cursos de proveedores | Incisos a) a i) «Cuenta»; j) «No aplica» |
+| 34 | Comisión instalada; proyecto entregado con lectura registrada; PPC_PLAZO_CONSTANCIA_DIAS vencido sin F-1 | Se habilita «Aprobar por la Empresa con constancia»; PPC_ACUERDO = Sin sesión; I.1 variante sin sesión; constancia de solicitud oportuna; firma solo la Empresa; la DNC recibe los vínculos; autodiagnóstico a) «Cuenta» |
+| 35 | Vía Sindicato; plazo vencido sin plan firmado y sin acuse de entrega cargado | El botón de constancia no se habilita hasta cargar el acuse; con el acuse, PPC_ACUERDO = Sin firma y firma solo la Empresa |
 | 33 | Cualquier impreso del módulo | Sin nombres de personas (salvo la copia individual del PPC-3); sin marcas; Arial 12; sin AEXIS ni AXIA |
 
 ---
 
 ## 13. Pendientes que afectan la programación
 
-1. **Comisión que no sesiona y sindicato que no firma:** resuelto por el usuario el 06/12/2026; no se regulan en el modelo (§5.1, punto 5, y §5.2). Al equipo de acompañamiento de Axia le llega la alerta de revisión de la Comisión (Axia Plataforma: destinatario interno ⚑).
-2. **Encargos a Axia RH:** CENTRO_INICIO_OPERACIONES; domicilio del centro por campos; teléfono y correo de la empresa; CURP del titular si es persona física; nombre canónico de la duración y fecha de fin del periodo de capacitación inicial; atributo del puesto para el tope de seis meses del art. 39-B; lectura del PPC-3 vigente y generación de la copia individual con acuse; aviso no bloqueante del alta sin PPC-3.
+1. **Comisión que no sesiona y sindicato que no firma:** resuelto por la decisión 15 precisada (aprobación con constancia, §5.1, punto 5, y §5.2). Al equipo de acompañamiento de Axia le llegan las alertas de revisión y de constancia habilitada (Axia Plataforma: destinatario interno).
+2. **Encargos a Axia RH:** CENTRO_INICIO_OPERACIONES; domicilio del centro por campos; teléfono y correo de la empresa; CURP del titular si es persona física; duración del periodo de capacitación inicial (PERIODO_FIN y PUESTO_DIRECCION_TECNICO ya existen); lectura del PPC-3 vigente y generación de la copia individual con acuse; aviso no bloqueante del alta sin PPC-3.
 3. **Encargos a Axia Plataforma:** prefijo PPC_ en el diccionario y equivalencias con las variables PLAN_ de la Comisión; tipos PPC1, PPC3 y PPC4 en DOC_FOLIO; notificación con registro de lectura del plan y de los PPC-4 (vía Empresa) y de los avisos de curso; función de solo lectura del plan para todas las personas trabajadoras; fecha del DC-2 en la tabla normativa; plazos del primer plan y del centro nuevo, y tope de vigencia, en la tabla normativa.
 4. **Encargo a Axia NOMs:** en la matriz, periodicidad, si la capacitación se da al ingreso y, si existe, la norma o estándar de competencia.
 5. **Comisión (especificación):** puntos del orden del día «Aprobación del plan y programas», «Modificaciones operativas al plan» y «Programas de capacitación inicial aprobados»; captura de PPC_ACUERDO desde el F-1; integración voluntaria recomendada con más de CMPCA_PLANTILLA_RECOMENDADA personas.
@@ -439,9 +455,11 @@ Variables nuevas que define esta especificación (las del modelo están en su ap
 |---|---|---|---|---|
 | PPC_ESTADO | Calculada (plan) | Borrador · En revisión · Aprobado · Vigente · Concluido | §1.1 | Flujo; alertas; PLAN_VIGENTE |
 | PPC_FECHA_LIMITE_PRIMER | Calculada | Fecha | CENTRO_INICIO_OPERACIONES + plazo de la tabla normativa | Alertas; FECHA_LIMITE_PLAN de la Comisión |
-| PPC_COMISION_FECHA_ENTREGA | Evento (plan y PPC-4) | Fecha | Fecha de «Enviar a la Comisión» | Alerta de revisión de la Comisión |
-| PPC_COMISION_DIAS | Configuración propia de Axia CYA | Entero (días hábiles) | 10 ⚑; ≥ 1 | Alerta de revisión de la Comisión |
+| PPC_COMISION_FECHA_ENTREGA | Evento (plan y PPC-4) | Fecha | Fecha de «Enviar a la Comisión»; equivale a PPC_CONSTANCIA_FECHA_ENTREGA (vía Comisión) | Alertas |
+| PPC_COMISION_DIAS | Configuración propia de Axia CYA | Entero (días hábiles) | 10; ≥ 1 | Alerta de revisión de la Comisión o del sindicato |
+| PPC_PLAZO_CONSTANCIA_DIAS, PPC_CONSTANCIA_FECHA_ENTREGA, PPC_CONSTANCIA_FECHA_VENCIMIENTO, PPC_CONSTANCIA_DESTINATARIOS, PPC_CONSTANCIA_MEDIO, PPC4_ACUERDO, PPC4_CONSTANCIA_FECHA_ENTREGA | Ver el «Impacto en el sistema» del modelo v3.2 | — | — | Aprobación con constancia |
 | PPC_CURSO_ORIGEN | Evento (curso) | DNC · NOM · Capacitación inicial · Propuesta · RH | Obligatorio | Objetivos sugeridos; reglas de eliminación |
 | PPC3_ESTADO | Calculada (PPC-3) | Borrador · Vigente · Sustituido | §8.2 | Copia individual; Anexo B |
-| PPC3_PUESTO_TOPE_SEIS_MESES | Evento (PPC-3), provisional | Sí/No | Con confirmación de RH; se ofrece a Axia RH | Validación (c) mientras Axia RH no entregue el atributo |
 | PPC_NOTIFICACION_ESTADO | Evento (por persona) | Notificada · Leída | — | PPC_NOTIFICADAS; PPC_LEIDAS |
+
+**Eliminada en la v1.2:** PPC3_PUESTO_TOPE_SEIS_MESES (sustituida por PUESTO_DIRECCION_TECNICO, Nota de Cerebro 1).
