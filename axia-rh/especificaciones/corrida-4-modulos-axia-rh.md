@@ -171,6 +171,6 @@ Solo con Axia NOMs y su módulo NOM-017 activos para la empresa.
 | 21. Estadística con pocos casos | Un área con 2 accidentes en el periodo | Aparecen en «Otros», no en el renglón del área |
 | 22. Ausencias para Axia CYA | Persona con incapacidad por maternidad (C3) | Axia CYA ve «Incapacidad» con sus fechas, sin el tipo |
 | 23. Falta a curso | Axia CYA reporta una falta a una sesión | Expediente sugerido con la conducta 15 precargada; RH decide |
+| 24. Expediente para inspección | Persona con contrato firmado electrónicamente | Axia CYA ve el texto de las dos cláusulas tal como se imprimieron, `CONTRATO_FIRMADO` = Sí, folio y fecha, y el PDF en solo lectura; la consulta queda en la bitácora |
 | 25. Mínimo profesional | Puesto con oficio 44 «Recamarero(a)» en zona general; alta en 2027 con salario $350.00 | Bloqueo: menor que $353.95 |
 | 26. Puesto sin revisar | Puesto con `PUESTO_OFICIO_CONASAMI` = Sin revisar | Solo se valida el mínimo general; alerta a Consultoría; RH no puede editar el dato |
-| 24. Expediente para inspección | Persona con contrato firmado electrónicamente | Axia CYA ve el texto de las dos cláusulas tal como se imprimieron, `CONTRATO_FIRMADO` = Sí, folio y fecha, y el PDF en solo lectura; la consulta queda en la bitácora |
