@@ -16,13 +16,11 @@ Estados: **provisional** (decisión tomada en conversación, sujeta a revisión 
 | F-1 acta de sesión · F-2 opinión sobre el periodo de prueba o de capacitación inicial · F-3 firma digitalizada · F-4 sustitución · F-5 informe anual | Según el evento | Cerrados con el modelo (06/12/2026) |
 | Elección opcional de representantes: D-01 y D-02 del kit de PTU (Axia RH), comunes a las comisiones de PTU y de capacitación, con boleta separada por comisión | DESIGNACION_OBRERA = Elección | Redactados en Axia RH; esta línea solo los usa |
 | Módulo opcional de productividad (Base 17) | CMPCA_MOD_PRODUCTIVIDAD = Sí | Cerrado con el modelo (06/12/2026). Las funciones de productividad de la Base 3 (numerales 11 a 13) van siempre (sección 3) |
-| Constancia de competencias o de habilidades laborales (DC-3) | Cada curso concluido | Formato oficial; flujo de autentificación definido (sección 3) |
-| Expediente de la capacitación impartida (capacitación inicial) | Cada capacitación inicial que imparte la Empresa | Decidido (02/12/2026, sección 3); se diseña en «Constancias y SIRCE» |
-| Lista de constancias y exportación para el SIRCE | Cada periodo de reporte | **Falta**; plazos verificados el 06/12/2026 (sección 3) |
-| DC-1 | Por definir | En esta línea (confirmado el 02/12/2026, sección 4) |
+| Constancias y SIRCE: DC-3, CSI-1 a CSI-6, archivo de carga del SIRCE y DC-1 | DC-3 por persona aprobada en cada curso cerrado; aviso por periodo del plan; DC-1 al instalar o renovar la comisión | **Cerrado; aprobado por el usuario en revisión final el 06/12/2026.** Modelo v1.0; especificación v1.0 con Nota de Cerebro y reglas ⚑ pendientes (mapa, sección 4, punto 19). Corte: 06/12/2026 (quinta versión). Decisiones en la sección 8 |
+| Expediente de la capacitación impartida (capacitación inicial) | Cada capacitación inicial que imparte la Empresa | Decidido (02/12/2026, sección 3); se diseña en «Gestión de cursos» (06/12/2026) |
 | Diagnóstico de necesidades de capacitación (DNC): DNC-0 a DNC-5 | Una por ciclo del plan; necesidades por evento entre ciclos | **Cerrado; aprobado por el usuario en revisión final el 06/12/2026.** Modelo: «Modelo - DNC». Especificación para programación v1.0 (06/12/2026), con Nota de Cerebro y reglas ⚑ pendientes (mapa, sección 4, puntos 12 y 13). Corte: 06/12/2026 (novena versión) |
 | Planes y programas: PPC-1 con anexos, DC-2, PPC-3 (capacitación inicial por puesto) y PPC-4 (modificaciones) | Un plan por periodo (12 meses por omisión); PPC-3 por puesto | **Cerrado; aprobado por el usuario el 06/12/2026.** Modelo v3.2; especificación v1.2 con Nota de Cerebro. Corte: 06/12/2026 (undécima versión). Decisiones en la sección 7 |
-| Gestión de cursos: instructores o agentes capacitadores, asistencia, evaluación y evidencias | Cada curso | Por diseñar |
+| Gestión de cursos: instructores o agentes capacitadores, asistencia, evaluación, evidencias y expediente de la capacitación impartida | Cada curso | **Siguiente.** Debe cumplir el contrato de datos del curso cerrado del modelo de constancias (sección 8, C2) |
 | Cursos tomados en la plataforma | — | Etapa futura (idea del usuario, 26/10/2026) |
 
 ---
@@ -80,11 +78,11 @@ Fuente: registro de Axia RH, 4.6 y 4.5 (corte de la comisión del 26/10/2026 y c
 - (06/12/2026, **aprobada**) **Fórmula de la opinión (F-2, apartado 4) según PRUEBA_OPCION:** periodo de prueba, «satisfacer los requisitos y conocimientos necesarios» (art. 39-A); capacitación inicial, «acreditar competencia» para la actividad (art. 39-B). El apartado 5 agrega que la Empresa considera también la naturaleza de la categoría o puesto.
 
 **Constancias y reporte**
-- (24/10/2026, provisional) La DC-3 se autentifica con al menos una firma de cada representación. La firma digitalizada solo procede por acuerdo unánime (F-3) y se revoca al sustituir al firmante. Con plantilla de 50 o menos, la Empresa autentifica la DC-3.
-- (02/12/2026, **aprobada**) **Evidencia de la capacitación inicial.** Esta línea genera el expediente de la capacitación impartida cuando la imparte la Empresa: programa, asistencia, evaluación con su resultado y DC-3 solo si la persona aprobó. Admite cargar constancias de capacitadores externos. Motivo: la DC-3 acredita competencias o habilidades adquiridas (por verificar en el acuerdo vigente); en la terminación porque la persona no las adquirió no habría DC-3, y la prueba es el expediente.
-- (24/10/2026, provisional) La Empresa firma y conserva el DC-1. La lista de constancias se presenta por SIRCE. Plazos: DC-3 dentro de 20 días hábiles y presentación en SIRCE dentro de 60 días hábiles.
+- (24/10/2026; **confirmada** el 06/12/2026, sección 8, C1-A) La DC-3 se autentifica con al menos una firma de cada representación. La firma digitalizada solo procede por acuerdo unánime (F-3) y se revoca al sustituir al firmante. Con plantilla de 50 o menos, la Empresa autentifica la DC-3, aunque exista comisión.
+- (02/12/2026, **aprobada**) **Evidencia de la capacitación inicial.** Esta línea genera el expediente de la capacitación impartida cuando la imparte la Empresa: programa, asistencia, evaluación con su resultado y DC-3 solo si la persona aprobó. Admite cargar constancias de capacitadores externos. Motivo: la DC-3 acredita competencias o habilidades adquiridas (verificado el 06/12/2026: art. 153-V LFT, la constancia acredita haber llevado y aprobado un curso; sección 8); en la terminación porque la persona no las adquirió no habría DC-3, y la prueba es el expediente.
+- (24/10/2026; **confirmada** el 06/12/2026, sección 8) La Empresa firma y conserva el DC-1. La lista de constancias se presenta por SIRCE. Plazos: DC-3 dentro de 20 días hábiles y presentación en SIRCE dentro de 60 días hábiles.
 - (06/12/2026, verificado en la conversación de la comisión) El «Acuerdo por el que se establecen acciones de simplificación para trámites que se realizan ante la STPS» (DOF 04/04/2025) solo cambia el trámite STPS-04-002: la lista de constancias pasa a ser un aviso de cumplimiento por formulario en línea en el SIRCE y el formato DC-4 queda sin efectos. No modifica el Acuerdo del 14/06/2013 ni toca DC-1, DC-2, DC-3, comisiones mixtas ni los plazos de 20 y 60 días hábiles. Cotejo con la LFT vigente (Cámara de Diputados, última reforma DOF 14-05-2026) de los arts. 39-A a 39-E, 132 fr. XV y XXVIII, 153-A, 153-D, 153-E, 153-F, 153-F Bis, 153-H, 153-T, 153-U, 153-V y 183.
-- (06/12/2026, dato de la conversación de la comisión para «Constancias y SIRCE») El art. 153-T LFT atribuye la autentificación de constancias a la comisión de la empresa sin umbral; el de 50 personas proviene del art. 24 del Acuerdo STPS. Apoya que autentifique la comisión siempre que exista (contradicción 6 del mapa).
+- (06/12/2026, dato de la conversación de la comisión para «Constancias y SIRCE») El art. 153-T LFT atribuye la autentificación de constancias a la comisión de la empresa sin umbral; el de 50 personas proviene del art. 24 del Acuerdo STPS. Apoya que autentifique la comisión siempre que exista (contradicción 6 del mapa). **Resuelta de otro modo por el usuario el 06/12/2026 (sección 8, C1-A):** se sigue el art. 24, fr. II, del Acuerdo.
 
 ---
 
@@ -100,11 +98,12 @@ Fuente: registro de Axia RH, 4.6 y 4.5 (corte de la comisión del 26/10/2026 y c
 - (06/12/2026, **aprobada**; propuesta del Cerebro a partir del acta de inspección) **La comisión en las visitas de inspección:** sin cambio al modelo (la obligación de auxiliar al inspector viene del reglamento y la Base 18 ya cubre el tiempo). Regla del sistema: cuando RH registra una visita de inspección, el sistema avisa a la coordinación y la secretaría vigentes y les da acceso al expediente único; y propone en la siguiente sesión el punto «Visita de inspección del [fecha]» para dejar constancia en el F-1.
 - (06/12/2026, **aprobada**, decisión del usuario) **La línea Axia CYA sale completa**, con gestión de cursos y todos sus módulos. Se eliminan los sustitutos para operar sin algún módulo (Notas de Cerebro en las especificaciones de la DNC, de la comisión y de planes y programas).
 - (06/12/2026, **aprobada**, decisión del usuario) **Constancias y SIRCE antes de gestión de cursos.** Constancias define el contrato de datos que necesita de un curso cerrado; no lleva sustituto manual porque el usuario no lo lanzará sin gestión de cursos. **Los encargos a otras líneas se acumulan** y se entregan todos juntos al terminar la línea, para no enviar mensajes sueltos.
-- (06/12/2026, **aprobada**; a propuesta del usuario) **Orden de trabajo después de la comisión:** DNC → planes y programas (DC-2) → gestión de cursos (incluye el expediente de la capacitación impartida en la capacitación inicial) → constancias DC-3 y SIRCE. Sigue la trazabilidad que exige la ley: necesidad, plan, curso, constancia, reporte. Mientras tanto, Axia RH funciona con la carga manual de CAPACITACION_EVIDENCIA.
+- (06/12/2026, **aprobada**; a propuesta del usuario; **orden modificado el mismo día** por la decisión «Constancias y SIRCE antes de gestión de cursos») **Orden de trabajo después de la comisión:** DNC → planes y programas (DC-2) → constancias DC-3 y SIRCE → gestión de cursos (incluye el expediente de la capacitación impartida en la capacitación inicial) → productividad. Sigue la trazabilidad que exige la ley: necesidad, plan, curso, constancia, reporte. Mientras tanto, Axia RH funciona con la carga manual de CAPACITACION_EVIDENCIA.
 - (26/10/2026) La capacitación inicial es solo una cláusula del contrato (Axia RH), no un contrato autónomo.
 - (06/12/2026, **aprobada**, decisión del usuario) **El programa de la capacitación inicial vive en Axia CYA**, como parte de planes y programas, uno por puesto. El perfil de puesto de Axia RH conserva PERFIL_CAPACITACION como la capacitación que requiere el puesto (insumo de la DNC), no como el programa. Axia RH lee el programa de Axia CYA para entregarlo con acuse al inicio de la relación (encargo del 06/12/2026). Consecuencias: el programa de cada puesto debe existir antes del alta, fuera del ciclo del plan; y un cliente con capacitación inicial sin Axia CYA necesita otra fuente del programa (propuesta en el encargo a Axia RH).
 - (27/11/2026) Proyecto de claude.ai «AXIA CAPACITACIÓN» y su Cerebro configurados por el Cerebro de Axia RH (instrucciones en `instrucciones-del-proyecto.md`).
 - (06/12/2026) El usuario aportó un acta real de inspección extraordinaria en materia de capacitación (2023). El Cerebro la resumió, sin datos de la empresa ni de personas, en `referencias/Inspección en capacitación - lo que revisa la STPS.md`; el acta no se guarda. De ella salen las propuestas 14 a 16 del mapa y encargos a planes y programas, gestión de cursos, constancias, Axia RH y Axia Compliance.
+- (06/12/2026) El Cerebro de Axia CYA integró el corte de constancias y SIRCE del 06/12/2026 (quinta versión). Copias en `cortes/` y `especificaciones/`.
 - (06/12/2026) El Cerebro de Axia CYA integró el corte de la comisión del 06/12/2026. Copias en el repositorio: `cortes/` y `especificaciones/`.
 - (27/11/2026) El Cerebro de Axia CYA asume este registro y el mapa. Copias en el conocimiento del proyecto («AXIA CYA - Registro de decisiones» y «AXIA CYA - Mapa»), con el mismo contenido que estos archivos.
 
@@ -115,7 +114,7 @@ Fuente: registro de Axia RH, 4.6 y 4.5 (corte de la comisión del 26/10/2026 y c
 - [x] Confirmar que el SIRCE y el DC-1 quedan en Axia CYA. Confirmado el 02/12/2026 (sección 4).
 - [x] Confirmar si las constancias DC-3 de la capacitación inicial se generan en esta línea. Resuelto el 02/12/2026: esta línea genera el expediente de la capacitación impartida (sección 3).
 - [x] Verificar en la fuente oficial los arts. 39-A, 39-B, 153-D y 183 LFT y el capítulo de productividad, formación y capacitación. Hecho el 06/12/2026 (sección 3).
-- [x] Confirmar que no haya un acuerdo de la STPS posterior a abril de 2025 que modifique los formatos DC-1, DC-2 o DC-3; verificar la eliminación del DC-4 y los plazos de DC-3 y SIRCE. Hecho el 06/12/2026 (sección 3). «Constancias y SIRCE» debe volver a revisarlo al diseñar el reporte.
+- [x] Confirmar que no haya un acuerdo de la STPS posterior a abril de 2025 que modifique los formatos DC-1, DC-2 o DC-3; verificar la eliminación del DC-4 y los plazos de DC-3 y SIRCE. Hecho el 06/12/2026 (sección 3). «Constancias y SIRCE» lo volvió a revisar el 06/12/2026 (sección 8).
 - [x] ~~Buscar criterios judiciales sobre procedimientos internos autoimpuestos.~~ Descartado el 06/12/2026: la comisión se limita a sus funciones legales (Base 3) y las materias ajenas quedan fuera (Base 2).
 - [x] Fijar valores por omisión de los parámetros de la comisión. Hecho el 06/12/2026, con el prefijo CMPCA_ (sección 2).
 - [x] Normalizar términos y marcas en los documentos de la comisión. Hecho (modelo del 06/12/2026).
@@ -166,6 +165,7 @@ Fuente: corte de la conversación «DNC» del 06/12/2026. **Aprobadas** por el u
 - Las respuestas, evaluaciones y brechas de la DNC no se exponen a los módulos de disciplina, terminación ni evaluación del desempeño.
 - La jefatura ve la DNC-1 en solo lectura; los integrantes de la comisión, al aprobarse. La DNC-1 no lleva nombres.
 - Las reglas operativas ⚑ de la especificación v1.0 quedan aprobadas como están.
+- (06/12/2026, **aprobada** por el usuario; propuesta del Cerebro) **Capacitación externa declarada por la persona.** Si en la sección C del cuestionario la persona dice haber recibido una capacitación que no está en su historial, RH carga la constancia externa (CSI-2 o certificación); mientras no se cargue, la necesidad sigue abierta. Aplicada en la especificación de la DNC (Nota de Cerebro 6).
 
 ---
 
@@ -199,3 +199,32 @@ Fuente: corte de la conversación «Planes y programas» del 06/12/2026 (novena 
 - El tope de seis meses del art. 39-B se lee de PUESTO_DIRECCION_TECNICO, que ya existe en Axia RH; se elimina PPC3_PUESTO_TOPE_SEIS_MESES.
 - El fin del periodo de capacitación inicial se lee de PERIODO_FIN.
 - (06/12/2026, **aprobada** por el usuario) Las reglas ⚑ de la especificación v1.1 quedan aprobadas como están.
+
+---
+
+## 8. Constancias y SIRCE
+
+Fuente: corte de la conversación «Constancias y SIRCE» del 06/12/2026 (quinta versión). **Aprobadas** por el usuario en la revisión final del modelo v1.0.
+
+**Verificación normativa (06/12/2026, conversación «Constancias y SIRCE»)**
+- LFT (última reforma DOF 14-05-2026): arts. 153-T, 153-U y 153-V (la constancia acredita haber llevado y aprobado un curso; cierra el «por verificar» de la sección 3).
+- Acuerdo STPS del 14/06/2013: arts. 7, 8 (DC-1: se conserva y se exhibe si se requiere; no se presenta), 24 (fr. II: con más de 50 personas autentifica la comisión; con 50 o menos, la Empresa, y se omite la firma del representante de las personas trabajadoras), 25 (logotipos), 26 (lista: 60 días hábiles por cada año del plan y al finalizarlo; imagen de la constancia al menos por el último año) y 27 (reformado el 16/11/2017). DC-1 y DC-3 cotejados con los formatos oficiales. Guía y plantilla de carga del SIRCE aportadas por el usuario (21 columnas, A a U; catálogos).
+
+**Decisiones**
+- **C1-A. Autentificación.** Comisión con más de 50 personas a la fecha de término del curso; con 50 o menos, la Empresa por su representante legal, aunque exista comisión (integrada, por ejemplo, por MOD_PRUEBA). Resuelve la contradicción 6 del mapa. La Base 15 de la comisión queda como está; su nota de sistema se retira (Nota de Cerebro 16 en la especificación de la comisión).
+- **C2.** Contrato de datos del curso cerrado (modelo, 0.2): lo debe entregar gestión de cursos; no hay captura manual.
+- **C3.** Entrega por el sistema por omisión, con registro de lectura (CSI-1); impresa con acuse como alternativa.
+- **C4.** Solicitud oportuna de autentificación (CSI-6) cuando vence el plazo de 20 días hábiles con firmas pendientes.
+- **C5.** Las constancias no se editan: se reexpiden con folio nuevo y la anterior se anula y se conserva.
+- **C6.** El sistema no envía nada a la STPS: genera el archivo de carga y RH presenta el aviso en el SIRCE y carga el acuse (CSI-5).
+- **C7.** Revisión de la relación de constancias por la comisión (CSI-4) antes del aviso (SIRCE_REVISION_DIAS, 15 por omisión); nunca bloquea el aviso.
+- **C8 y C9.** Constancia del agente externo con cotejo (CSI-2) y negativa del art. 153-U con documento o examen de suficiencia (CSI-3).
+- **C10.** DC-1 generado al cargar el DOC-2 firmado y en cada renovación; lo firma la Empresa y se conserva.
+- **R1 a R9.** Reglas de llenado: plantilla a la fecha de término (R1); ocupación del catálogo del SIRCE vigente a esa fecha (R2); entidad y municipio del centro de la persona (R3); diferencias del agente justificadas por escrito (R4); DC-3 por examen con la fecha del examen (R5); coordinación y secretaría ven la lista sin CURP (R6); registro patronal del centro principal en el DC-1 (R7); integrantes con suplentes (R8); ocupación propuesta por el sistema y confirmada una vez por puesto, y escolaridad capturada por la persona (R9).
+- **REPSE.** La persona que trabaja en la instalación de un cliente se reporta con el centro de la Empresa que tiene el registro patronal asignado a esa instalación. Con el diccionario v1.3 de Axia RH, ese centro es su CT_DOMICILIO (Nota de Cerebro de la especificación).
+
+**Precisiones del Cerebro (06/12/2026)**
+- PLANTILLA_NUM ya es una función por fecha de corte en el diccionario único: no hace falta encargo ni sustituto.
+- El correo de la Empresa para el DC-1 ya está pedido a Axia RH con los datos del DC-2. La mención de la remisión a la STPS va en el aviso de privacidad para personas trabajadoras (encargo a Axia RH).
+- Reglas ⚑ de la especificación v1.0: pendientes del usuario (mapa, sección 4, punto 19).
+

@@ -28,9 +28,8 @@ Línea de capacitación y adiestramiento de la familia Axia (proyecto de claude.
 
 ## Estado al 06/12/2026
 
-- Comisión mixta: **cerrada** (modelo aprobado el 06/12/2026); especificación para programación v1.0 en `especificaciones/`, con Nota de Cerebro; reglas ⚑ pendientes de decisión (mapa, sección 4).
-- DNC: en redacción (modelo v2 en borrador, 06/12/2026).
-- Orden siguiente: planes y programas, gestión de cursos, constancias y SIRCE.
+- Comisión mixta, DNC, planes y programas y constancias y SIRCE: **cerrados** (modelos aprobados el 06/12/2026); especificaciones en `especificaciones/` con Nota de Cerebro y resúmenes de corte en `cortes/`. Reglas ⚑ de constancias pendientes de decisión (mapa, sección 4, punto 19).
+- Orden siguiente: gestión de cursos, productividad (con el expediente único para inspección) y, al final, entrega de los encargos acumulados a las otras líneas.
 
 ## Estado al 27/11/2026
 
