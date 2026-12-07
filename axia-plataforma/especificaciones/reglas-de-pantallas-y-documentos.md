@@ -2,7 +2,7 @@
 
 Versión 1.4 · 07/12/2026 · Responsable: Cerebro de Axia Plataforma
 
-Cambios de la v1.4 (07/12/2026, encargo de Axia NOMs para la NOM-017): expedientes para inspección como PDF único con índice o ZIP (1.12).
+Cambios de la v1.4 (07/12/2026, encargo de Axia NOMs para la NOM-017): expedientes para inspección como PDF único con índice o ZIP (1.12); tipo ELI de DOC_FOLIO (1.11).
 
 Cambios de la v1.3 (07/12/2026, encargos de Axia NOMs y Axia CYA): diseño de pantalla (2.9) y configuración en preguntas (2.10), un paso por pantalla y jerarquía de botones (4.5); tipo EXP en DOC_FOLIO (1.11); motor de gráficas (4.14), asistente de redacción con lista cerrada (4.15) y avisos dentro del turno (4.16).
 
@@ -71,7 +71,7 @@ Cada documento guarda la versión de plantilla con la que se generó (especifica
 ### 1.11 Folios de documentos (DOC_FOLIO) [Decidida, encargos de Axia CYA del 06/12/2026]
 - Todo documento que genera el sistema tiene un folio, DOC_FOLIO, que se imprime en el documento y en el sello de firma (especificación de firma, 6.1).
 - Formato: `{TIPO}-{SUBTIPO}-{AAAA}-{NNNNN}`; sin subtipo, `{TIPO}-{AAAA}-{NNNNN}`. AAAA es el año de generación; NNNNN, un consecutivo de cinco dígitos por empresa, tipo, subtipo y año. Ejemplos: `CMPCA-ACT-2026-00003`, `DNC1-2026-00001`, `GC-4-2026-00012`.
-- Cada línea registra sus tipos y subtipos en el catálogo DOC_FOLIO_TIPO, que mantiene Administración AEXIS. Registrados al 07/12/2026 (Axia CYA): CMPCA con OFI, ACT, F1, F2, F3, F4 y F5; DNC0 a DNC5; PPC1, PPC3 y PPC4; DC3; CSI con 1 a 6; DC1; GC con 1 a 7; EXP con 1 a 4 (expediente único para inspección). Cada archivo que emite el expediente guarda su huella SHA-256. Las demás líneas registran los suyos cuando los pidan; mientras tanto, sus documentos usan como tipo la clave del módulo.
+- Cada línea registra sus tipos y subtipos en el catálogo DOC_FOLIO_TIPO, que mantiene Administración AEXIS. Registrados al 07/12/2026 (Axia CYA): CMPCA con OFI, ACT, F1, F2, F3, F4 y F5; DNC0 a DNC5; PPC1, PPC3 y PPC4; DC3; CSI con 1 a 6; DC1; GC con 1 a 7; EXP con 1 a 4 (expediente único para inspección). Plataforma: ELI (acta de eliminación, bitácora y conservación v1.0, 5.5). Cada archivo que emite el expediente guarda su huella SHA-256. Las demás líneas registran los suyos cuando los pidan; mientras tanto, sus documentos usan como tipo la clave del módulo.
 - Un folio nunca se reutiliza. Un documento anulado conserva su folio y su estado. Regenerar un documento antes de firmarlo conserva el folio (la versión queda en la bitácora); una reexpedición después de firmado lleva folio nuevo y la referencia al anterior (por ejemplo, DC3_REEXPIDE_FOLIO).
 - Los folios propios de evento que ya existen (EXP_FOLIO, MOD_FOLIO, DESIGNACION_FOLIO, etc.) siguen igual: identifican el expediente o el evento; DOC_FOLIO identifica cada documento.
 

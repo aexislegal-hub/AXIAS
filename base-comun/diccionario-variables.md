@@ -1,6 +1,8 @@
 # AXIA — Diccionario único de variables (familia Axia)
 
-Versión 1.15 · 07/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+Versión 1.16 · 07/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.16 (07/12/2026, bitácora general y conservación):** TABLA_CONSERVACION (sección 5; reúne los plazos que ya fijan las líneas, que conservan sus variables) y variables BIT_ y CONS_ (sección 11; prefijos reservados). No cambia ninguna variable que use un documento de Axia RH.
 
 **Cambios de la v1.15 (07/12/2026, notificaciones):** variables NOTIF_ (sección 11; prefijo reservado). VAC_NOTIFICACION_CANALES no cambia: manda para los avisos de vacaciones. No cambia ninguna variable que use un documento de Axia RH.
 
@@ -424,6 +426,7 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | FONACOT_PLAZOS / FONACOT_CALENDARIO / PAGO_CLAVES_SAT | Plazos del convenio, calendario de cédulas, claves de percepción | M8, M4, M6, M9 |
 | PERMISO_LEY_* | Filas fijas de la tabla I del RIT | RIT, PER |
 | Calendario de días inhábiles | Fines de semana y días de descanso obligatorio (global, con el nombre de cada día, las fechas móviles calculadas por año y el día de la jornada electoral que fijen las autoridades) más los días de descanso que marque la empresa. (07/12/2026) Lleva además, por separado, los días inhábiles de la autoridad del trabajo (STPS y autoridades locales, según el centro), que no siempre coinciden con los de la Empresa; los plazos ante la autoridad usan esos | Todos los plazos en días hábiles; calendario de vacaciones y permisos (03/12/2026); CYA (plazos ante la autoridad) |
+| TABLA_CONSERVACION (07/12/2026) | Tabla única de conservación con vigencia: por tipo de documento o dato, plazo y unidad, evento de inicio, fuente, variable de la línea si existe (PAGO_CONSERVACION_ANIOS, CONSERVACION_CSH, NOM035_CONSERVACION_ANOS, CMPCA_ANIOS_CONSERVACION, etc., que no cambian), quién conserva y acción al cumplirse. La llenan las líneas; las evidencias siguen al documento | Todas; bitácora y conservación v1.0 |
 | CAPACITACION_PLAZOS (06/12/2026) | Tabla normativa de capacitación con vigencia: (07/12/2026) plazo para observaciones y pruebas después de una visita de inspección (5 días hábiles de la autoridad); fecha del formato DC-2 publicado en el DOF; plazo del primer plan y del centro nuevo (60 días hábiles); tope de vigencia del plan (24 meses); topes del art. 39-B; plazo de entrega de la DC-3 (20 días hábiles); plazo del aviso de la lista de constancias (60 días hábiles); umbral de autentificación por la Comisión (más de 50 personas) | CYA |
 | SIRCE_CATALOGOS (06/12/2026) | Plantilla de carga del SIRCE vigente y sus catálogos (entidades, municipios, ocupaciones, niveles de estudio, documentos probatorios, instituciones, áreas temáticas, modalidades, objetivos, tipos de agente, normas de competencia), cargados de «Manuales y Ayuda» del SIRCE con versión | CYA, organigrama (PUESTO_OCUPACION_SIRCE), alta (escolaridad) |
 | ARCO_PLAZOS (06/12/2026) | Plazos de respuesta y de entrega de las solicitudes de derechos de los titulares, con vigencia (hoy 20 y 15 días; arts. 31 y 32 LFPDPPP) | Plataforma |
@@ -637,6 +640,11 @@ Registradas el 05/12/2026 (v1.7 a v1.9). Las decide y las mantiene Axia Platafor
 | NOTIF_CONTACTO_INVALIDO (07/12/2026) | Sistema, por correo o teléfono | Rebote definitivo con fecha y motivo; se limpia al corregir el dato | Notificaciones; RH |
 | NOTIF_DOMINIO, NOTIF_MODO_PRUEBA, NOTIF_LISTA_PRUEBA, NOTIF_REINTENTO_HORAS, NOTIF_LIMITE_CODIGOS (07/12/2026) | Configuración de la plataforma (AEXIS) | Dominio neutro de envío; modo de prueba con su lista (con Sí no se habilita la firma con clientes); horas entre reintentos (2); límite de códigos por persona y hora (5) | Notificaciones; FIR |
 | NOTIF_REMITENTE_NOMBRE (07/12/2026) | Empresa | Nombre visible del remitente; por omisión, el nombre comercial o la razón social | Notificaciones |
+| BIT_EVENTO, BIT_TIPO, BIT_SELLO_DIARIO (07/12/2026) | Sistema; catálogo de la plataforma | Registro de la bitácora general (quién, cuándo, qué, antes y después, desde dónde, motivo) en modo solo agregar con cadena de huellas; tipos de evento; sello diario de la cadena (NOM-151 si se contrata, o sello de tiempo). Nunca contiene el dato sensible | Todas |
+| BIT_SEGURIDAD_MESES (07/12/2026) | Configuración de la plataforma (AEXIS) | Conservación de registros de acceso y seguridad que no tocan un documento (24 meses) | Bitácora |
+| CONS_ESTADO, CONS_FECHA_VENCE, CONS_VERIFICACION (07/12/2026) | Sistema, por documento o dato | Vigente · Plazo cumplido · Retenido · Bloqueado · Eliminado; vencimiento calculado desde el evento de inicio (nunca se acorta sin aprobación de AEXIS); última verificación mensual de la huella | Todas |
+| CONS_RETENCION, CONS_BLOQUEO_MESES (07/12/2026) | Evento | Retención por litigio, inspección, requerimiento, queja o solicitud de derechos (motivo, alcance, quién la ordenó); meses de bloqueo | Todas |
+| CONS_DIAS_DECISION, CONS_RESPALDO_DIAS, CONS_ACTA_ANIOS (07/12/2026) | Configuración de la plataforma (AEXIS) | Días para decidir antes del bloqueo automático (60); rotación de respaldos; años de conservación del acta de eliminación (10) | Conservación |
 
 ---
 

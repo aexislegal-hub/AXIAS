@@ -21,6 +21,7 @@ Axia RH tiene sus propios cambios para la siguiente corrida (mapa del PMV de Axi
 | 7 | `axia-plataforma/especificaciones/plan-anual-de-cumplimiento.md` | 1.1 | Completa, con el «Resumen para juntas» (4.5) |
 | 8 | `axia-plataforma/especificaciones/componentes-de-campo.md` | 1.0 | Completa, **sin la firma con trazo en tableta** dentro del kiosco |
 | 9 | `axia-plataforma/especificaciones/notificaciones.md` | 1.0 | Completa, **sin mensajería ni notificaciones de la aplicación** (fase 2). Las líneas migran sus avisos al catálogo NOTIF_TIPO conservando sus textos |
+| 10 | `axia-plataforma/especificaciones/bitacora-y-conservacion.md` | 1.0 | Completa. La tabla de conservación se carga con las filas que ya existen; las de Axia RH y Axia CYA llegan por sus encargos. Nada se elimina sin aprobación |
 
 ---
 
@@ -60,6 +61,11 @@ Axia RH tiene sus propios cambios para la siguiente corrida (mapa del PMV de Axi
 | 18 | Correo que rebota | El contacto queda inválido y RH recibe «Corrige el correo de [nombre]» |
 | 19 | Modo de prueba activo | Solo reciben los correos y teléfonos de la lista de prueba; la firma con clientes no se habilita |
 | 20 | Una NOM con periodicidad de 12 meses anclada el 31/01 | Vence el 28 o 29/02 del año siguiente (último día del mes); el aviso «vence hoy contado por días» sale ese mismo día |
+| 21 | Intentar editar o borrar un registro de la bitácora desde cualquier perfil, incluido Administración AEXIS | No es posible; la verificación semanal de la cadena pasa |
+| 22 | Un documento cumple su plazo y nadie decide en 60 días | Pasa a «Bloqueado»; no se elimina; el pendiente sigue abierto |
+| 23 | Retención por litigio sobre una persona con documentos de plazo cumplido | Nada de su alcance se bloquea ni se elimina mientras esté vigente |
+| 24 | Aprobar la eliminación de un grupo de documentos | Acta ELI con folio, huellas y regla aplicada; los documentos dejan de existir |
+| 25 | Subir una copia de un documento en «Verificar un documento» | Dice si coincide con un documento conservado, con su folio y fecha |
 
 ---
 

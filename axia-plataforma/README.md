@@ -12,7 +12,7 @@ Creado el 02/12/2026 por el Cerebro de Axia RH, a petición del usuario.
 | `arranque.md` | Pasos para configurar el proyecto y primer mensaje para el Cerebro | Solo el Cerebro de Axia Plataforma |
 | `registro-de-decisiones.md` | Catálogo, alcance, decisiones (incluidas las heredadas de Axia RH) y pendientes | Solo el Cerebro de Axia Plataforma |
 | `mapa.md` | Avance, inventario de perfiles en uso, dependencias, encargos por conversación y orden de trabajo | Solo el Cerebro de Axia Plataforma |
-| `especificaciones/` | Especificaciones para programación de las funciones comunes (firma electrónica v1.5; usuarios, perfiles y accesos v1.4; reglas generales de pantallas y documentos v1.4; entrevista inicial v1.1; calendario común v1.0; plan anual de cumplimiento v1.1; componentes de campo v1.0; notificaciones v1.0; corrida 4 de la plataforma) | Solo el Cerebro de Axia Plataforma |
+| `especificaciones/` | Especificaciones para programación de las funciones comunes (firma electrónica v1.5; usuarios, perfiles y accesos v1.4; reglas generales de pantallas y documentos v1.4; entrevista inicial v1.1; calendario común v1.0; plan anual de cumplimiento v1.1; componentes de campo v1.0; notificaciones v1.0; bitácora y conservación v1.0; corrida 4 de la plataforma) | Solo el Cerebro de Axia Plataforma |
 | `cortes/` | Copias de los cortes de las conversaciones del proyecto | Solo el Cerebro de Axia Plataforma |
 | `encargos-para-axia-rh.md` | Lo que esta plataforma pide a Axia RH (cambios en sus documentos, avisos de cambios en variables que usan) | Cerebro de Axia Plataforma; el Cerebro de Axia RH solo marca los atendidos |
 
@@ -49,4 +49,5 @@ Las líneas piden cosas a la plataforma en `[su carpeta]/encargos-para-axia-plat
 - Contradicción C5 resuelta por el usuario (F-2 de Axia CYA).
 - Plan anual v1.1 con resumen para juntas (decisión del usuario); componentes de campo v1.0; expedientes para inspección (reglas v1.4, 1.12).
 - Notificaciones v1.0 (encargos de Axia NOMs y Axia RH).
+- Bitácora general y conservación v1.0; con ella quedan especificadas todas las funciones comunes. Queda cerrar la firma electrónica (v1.6).
 - Corrida 4 de funciones de la plataforma lista para cargar: `especificaciones/corrida-4-funciones-de-plataforma.md` (incluye notificaciones).
