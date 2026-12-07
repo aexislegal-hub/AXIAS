@@ -20,6 +20,7 @@ Marcas: ⚑ regla de sistema que esta especificación propone para completar el 
 >    - §2.2: la columna «Sin la fuente» no aplica a gestión de cursos ni a planes y programas; donde dice «(futuro)», léase sin esa palabra.
 >    - §7.1, regla 1: se aplica siempre con el historial de gestión de cursos. Se elimina la viñeta «Sin historial de cursos (módulo aún no existe)…». Si la persona responde en la sección C que sí recibió la capacitación y el historial no la registra, el sistema avisa a RH para que cargue la constancia externa en gestión de cursos; mientras no se cargue, la necesidad se mantiene ⚑.
 >    - §13, punto 6: se elimina.
+> 7. **Gestión de cursos** (06/12/2026, integración de su corte). (a) **Identificadores de temas:** cada tema del mapa del puesto tiene un identificador estable que no cambia entre ciclos ni versiones del mapa; gestión de cursos lo usa como llave del historial (GC_TEMAS). Los temas de la matriz de NOM usan el identificador que entregue Axia NOMs (encargo). (b) **Regla 1 (§7.1) y sección C:** «registro vigente» es la consulta por persona y tema que expone gestión de cursos (GC_VIGENCIA_ESTADO = Vigente, Por vencer o Sin vencimiento). (c) **§8.4 DNC-5:** nuevo evento automático «Vencimiento de capacitación obligatoria», que propone gestión de cursos cuando no hay curso asincrónico que cubra el tema; prioridad A y origen «Vencimiento». (d) **Cambio de puesto:** lo sigue calculando la DNC con el evento de Axia RH y el historial de gestión de cursos; gestión de cursos no genera una propuesta propia, para no duplicarla.
 
 ---
 
