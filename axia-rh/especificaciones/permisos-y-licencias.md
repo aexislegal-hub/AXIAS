@@ -15,6 +15,8 @@ Fuente: «AXIARH — Módulo de permisos y licencias (diseño)» (https://claude
 
 > **Nota de Cerebro (06/12/2026, encargo de Axia CYA, gestión de cursos).** Consulta para Axia CYA (justificar faltas a cursos y excusa del curso asincrónico): por persona y fecha, las ausencias justificadas con su fecha y hora de registro (`EVENTO_SOLICITUD_FECHAHORA` o, en incapacidades, la de registro del certificado), con solo cuatro tipos genéricos: Incapacidad · Vacaciones · Permiso o licencia · Suspensión. No se entregan la familia, la clave del evento, el ramo del seguro ni la evidencia: C1 a C3 se ven como «Incapacidad» y D1 y D5 como «Suspensión», como en el calendario (`DATOS_SENSIBLES_ACCESO`).
 
+> **Nota de Cerebro (07/12/2026, encargo de Axia NOMs para la DNC de Axia CYA; decisión del usuario del 06/12/2026).** Consulta para Axia CYA, en solo lectura y con fecha de corte: conteo de los accidentes de trabajo registrados (C2 con INC-1) por centro, área, puesto, tipo y periodo, sin nombres ni datos de salud (sin diagnóstico, ramo, días de incapacidad ni resultado). Celdas con menos de 3 casos se agrupan en «Otros», para que no se identifique a nadie. Para el tipo, INC-1 agrega `ACCIDENTE_TIPO` (nueva; En el trabajo · En trayecto; sin valor por omisión; la captura RH al registrar el accidente); los accidentes registrados antes se cuentan como «Sin dato».
+
 **Control de cambios**
 
 | Versión | Fecha | Cambio |

@@ -12,6 +12,8 @@ Fuente: «AXIARH - Módulo 5 - Textos y reglas (borrador)», tercera versión, �
 
 > **Nota de Cerebro (06/12/2026, encargo de Axia CYA, gestión de cursos).** Cuando queda Vigente un evento con cambio de puesto (incluidos el ascenso y su regreso), el módulo publica el evento con la persona, `MOD_FECHA_EFECTOS`, el puesto anterior y el nuevo, para que Axia CYA ajuste los cursos y el plan de la persona. Un evento rechazado, vencido o cancelado no se publica.
 
+> **Nota de Cerebro (07/12/2026, encargo de Axia NOMs, NOM-017).** Los eventos que quedan Vigentes con cambio de puesto, de área o de lugar de prestación (renglón nuevo de `PERSONA_CENTRO_HISTORIAL`) se publican también a Axia NOMs. Con NOM-017 activa, un cambio de puesto agrega a `MOD_DOCUMENTOS_LISTA` la hoja de riesgos (NOM017-CR) y el registro de entrega (NOM017-RE) del puesto nuevo, en el mismo paquete de firma; sin análisis de riesgos firmado del puesto nuevo, el bloque dice «Todavía no aplica», abre el pendiente en Axia NOMs y no detiene el evento.
+
 ## Cambios respecto de la versión 1.1 (segunda corrida, 01/12/2026)
 
 La 1.1 se corrió en el software (primera corrida de los módulos 1 a 5). Aplicar solo esta tabla. Los textos cambian únicamente en MOD-1 (antecedente II y módulo de centro) y en MOD-2 (apartado «Centro de trabajo»).
