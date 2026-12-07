@@ -251,6 +251,16 @@ Fuente: «Corte - Autodiagnóstico NOMs» (27/11/2026, act. 1) y la hoja «Autod
 
 ---
 
+### 3.6 Interfaz con Axia CYA (capacitación)
+
+Fuente: encargos de Axia CYA del 06/12/2026 (`axia-cya/encargos-para-axia-noms.md`). Detalle en `especificaciones/interfaz-con-axia-cya.md` v1.0.
+
+| Fecha | Decisión | Estado |
+|---|---|---|
+| 06/12/2026 | **MATRIZ_CAPACITACION_NOM:** catálogo de plataforma con versión y vigencia; una fila por capacitación que exige una NOM o el RFSST. Cada fila trae identificador estable (CAP_ID, nunca se reutiliza; un cambio de fondo crea un CAP_ID nuevo), subclave opcional (la llave del historial es CAP_ID + CAP_SUBCLAVE), si se da al ingreso, periodicidad como clave de la tabla de plazos (sin cifra), eventos que obligan a repetirla, norma o estándar de competencia solo si AEXIS lo verificó, evidencia y fila de la matriz de obligaciones. Carga inicial: CAP-017-01, CAP-019-01, CAP-019-02, CAP-030-01 y CAP-035-01. Teletrabajo cuando exista la NOM-037 | Atiende encargos de Axia CYA (provisional) |
+| 06/12/2026 | **Datos para la DNC, sin nombres:** MATRIZ_CAPACITACION_PUESTO; conteos por área, puesto y tipo de lo que registra Axia NOMs (investigaciones de la comisión, riesgo grave, usos incorrectos del EPP y reportes del 6.4). El registro de accidentes es INC-1 de Axia RH. Resultados de la NOM-035 por área solo con las protecciones de grupo (NOM035_GRUPO_MIN y regla contra la resta; C24) | Atiende encargos de Axia CYA (provisional) |
+| 06/12/2026 | **Evidencia de la DNC (NOM-035, 8.2 i):** N035-16 se cumple con DNC_FECHA_CIERRE dentro del tope y la constancia de la consulta (totales y fechas); nuevo punto en EXP-035; conservación de al menos un año (10.4). Aviso con acuse al cliente sin Axia CYA; su redacción queda abierta (nota de Cerebro de la interfaz) | Atiende encargos de Axia CYA (provisional); redacción del aviso, por resolver con Axia CYA |
+
 ## 4. Reglas del sistema
 
 - (10/11/2026, provisional) NOM035_TRAMO se calcula por centro con la plantilla a la fecha de corte: ≤15 / 16-50 / >50.
@@ -336,6 +346,7 @@ Detalle de tipo, validación y uso: en el corte de cada módulo. Nombres compart
 - [x] (04/12/2026) Especificaciones v1.1 de la NOM-030 (aprobada) y de la NOM-019 (pendiente del visto bueno del usuario) en `especificaciones/`, con el anexo «NOM-019 - Modelos de operación de la comisión» actualizado (CSH-9 con origen «Reporte»; además traía la versión anterior a C16). Las v1.0 quedan en el historial (commit 889e265).
 - [x] (05/12/2026) Visto bueno del usuario a la especificación de la NOM-019 v1.1 (trabajo de pie).
 - [x] (06/12/2026) NOM-017: especificación v1.0 y sus seis anexos de textos en `especificaciones/` y `anexos/nom-017/`.
+- [ ] (06/12/2026) Interfaz con Axia CYA: redacción del aviso de la DNC al cliente sin Axia CYA y acreditación de una DNC hecha por otro medio (nota de Cerebro en `especificaciones/interfaz-con-axia-cya.md`); se lleva al Cerebro de Axia CYA por conducto del usuario.
 - [x] (06/12/2026) NOM-017: especificación v1.1 (sencillez y flujo) en lugar de la v1.0; «Experiencia en la plataforma» actualizada y «Revisión de sencillez y flujo» como documento de diseño en `anexos/nom-017/`. Contradicciones del módulo numeradas C25 y C26.
 - [ ] Corrida 2 de experiencia (06/12/2026): revisión del usuario; ajuste del modelo CSH-3 por la conversación de la NOM-019.
 - [ ] Corrida 1 de experiencia de uso (`especificaciones/corrida-1-experiencia-de-axia-noms.md`): revisión del usuario al detalle; rutas y tipos de pendiente de cada NOM nueva.
