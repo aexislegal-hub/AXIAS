@@ -1,6 +1,17 @@
 # Axia Compliance — Cumplimiento avanzado
 
-Línea de cumplimiento de la familia Axia. Usa la arquitectura y las convenciones de `base-comun/`.
+Línea de cumplimiento de la familia Axia (proyecto de claude.ai «AXIA COMPLIANCE»). Usa la arquitectura y las convenciones de `base-comun/`.
+
+## Archivos
+
+| Archivo | Contenido | Quién escribe |
+|---|---|---|
+| `instrucciones-del-proyecto.md` | Instrucciones del proyecto de claude.ai | Solo el Cerebro de Axia Compliance |
+| `arranque.md` | Pasos para configurar el proyecto y primer mensaje para el Cerebro | Ídem |
+| `registro-de-decisiones.md` | Catálogo de documentos, reglas heredadas, decisiones, contradicciones y pendientes | Ídem |
+| `mapa.md` | Alcance, avance, dependencias, decisiones de arranque, encargos recibidos y orden de trabajo | Ídem |
+| `encargos-para-axia-rh.md` · `encargos-para-axia-plataforma.md` · `encargos-para-axia-noms.md` · `encargos-para-axia-cya.md` | Lo que esta línea pide a cada una | Cerebro de Axia Compliance; la otra línea solo marca los atendidos |
+| `especificaciones/` | Especificaciones para programación de los documentos cerrados (cuando existan) | Solo el Cerebro de Axia Compliance |
 
 ## Alcance (decisión del usuario, 15/11/2026)
 
@@ -28,6 +39,11 @@ Línea de cumplimiento de la familia Axia. Usa la arquitectura y las convencione
 
 - La política de prevención de riesgos psicosociales del usuario atribuye la investigación de quejas a las «Comisiones Mixtas»; el RIT la asigna al Comité de Integridad y Disciplina (corte de la NOM-035).
 
+## Estado al 08/12/2026
+
+- Arranque preparado por el Cerebro de Axia Plataforma (decisión del usuario del 08/12/2026): instrucciones, arranque, registro y mapa iniciales y archivos de encargos.
+- Sin documentos redactados. Primeras decisiones: mapa, sección 4.
+
 ## Estado al 15/11/2026
 
-Sin documentos. Por crear: `registro-de-decisiones.md` y `mapa.md` de la línea.
+Sin documentos.

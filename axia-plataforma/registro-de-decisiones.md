@@ -228,3 +228,4 @@ Encargos de Axia NOMs del 02/12/2026 (aprobados por el usuario al encargarlos). 
   - Axia CYA: ocho obligaciones en el plan anual y 15 filas de conservación.
 
   Versiones: usuarios v1.6, componentes de campo v1.1, plan anual v1.2, bitácora y conservación v1.1, diccionario v1.18.
+- **(08/12/2026, usuario) Arranque de Axia Compliance.** El Cerebro de Axia Plataforma preparó la carpeta `axia-compliance/` (instrucciones, arranque, registro, mapa y archivos de encargos), como excepción a la regla de no escribir en carpetas de líneas. Desde que exista el Cerebro de Axia Compliance, solo él escribe ahí. Para esta línea, lo que la plataforma ya decidió está en su registro, sección 2: denuncias solo para AEXIS, avisos sin contenido, bitácora sin el dato sensible y acuse con registro de lectura o firma.
