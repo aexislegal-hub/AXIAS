@@ -1,4 +1,4 @@
-# Anexos de textos — NOM-035 (especificación v1.0, sección 12)
+# Anexos de textos — NOM-035 (especificación v1.2, sección 12)
 
 Exportados de sus documentos y hojas de Claude y subidos por el usuario el 02/12/2026. Los archivos conservan el nombre de la exportación.
 
@@ -14,5 +14,8 @@ Exportados de sus documentos y hojas de Claude y subidos por el usuario el 02/12
 | `NOM-035 – Catálogo de acciones por dominio.xlsx` | Pestaña «Acciones» (43 acciones del programa) |
 | `NOM-035 – Matriz de permisos por perfil.md` | Permisos |
 | `NOM-035 – Alerta de nueva evaluación (7.9) y registros (5.8).md` | Periodicidad y registros |
+| `NOM-035 – Modelo de política de prevención de riesgos psicosociales.md` | Política NOM035-PO (apartados B y F.3 bis); subido por Cerebro el 08/12/2026 |
+
+**Nota de Cerebro (08/12/2026).** La columna CAP_RELACIONADA del catálogo de ítems y cortes (especificación v1.2, 10.2) todavía no está en el `.xlsx`; su carga inicial está en la especificación, 10.2, y la mantiene AEXIS con versión y vigencia. La matriz de permisos se lee con las tres precisiones de la especificación v1.2 (perfiles en Axia Plataforma, hasta tres contactos de canalización, compromiso de confidencialidad del contacto externo).
 
 Si se corrige una pieza, se sube de nuevo con la versión en el nombre y se anota aquí.
