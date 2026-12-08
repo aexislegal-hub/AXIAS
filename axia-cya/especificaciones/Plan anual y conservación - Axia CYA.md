@@ -2,7 +2,7 @@
 
 Versión 1.0 · 07/12/2026 · Cerebro de Axia CYA, encargos de Axia Plataforma del 07/12/2026 (`axia-plataforma/encargos-para-axia-cya.md`): plan anual de cumplimiento (especificación del plan anual v1.0, secciones 2 y 3) y tabla única de conservación (bitácora y conservación v1.0, secciones 4 y 5).
 
-**Estado:** propuesta del Cerebro, **pendiente de aprobación del usuario** (mapa de Axia CYA, sección 4, puntos 25 y 26). Mientras no se apruebe, no entra nada de la línea al plan anual y los documentos de Axia CYA se conservan sin plazo (regla 4 de la tabla).
+**Estado:** propuesta del Cerebro **aprobada por el usuario el 07/12/2026** (mapa de Axia CYA, sección 4, puntos 25 y 26). Axia Plataforma carga las filas de la sección 1 en el plan anual y las de la sección 2 en TABLA_CONSERVACION sin cambiarlas.
 
 ---
 
