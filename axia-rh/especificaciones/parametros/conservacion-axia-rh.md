@@ -85,7 +85,7 @@ Axia Plataforma carga estas filas en `TABLA_CONSERVACION` sin cambiarlas (bitác
 
 1. Cotejar CFF 30 y LSS 15, fr. II, con la publicación oficial vigente.
 2. Confirmar la numeración vigente de la LFPDPPP para citar el principio de calidad y el bloqueo.
-3. **Bloqueo después de la baja.** El aviso de privacidad (apartado 7) dice que, terminada la relación, los datos «quedan bloqueados y solo se usan» para fines legales. La plataforma solo pasa a «Bloqueado» al cumplirse el plazo. Hoy se cumple en lo esencial porque la persona dada de baja pierde el portal y su expediente solo se usa para obligaciones y defensa, pero no hay restricción de acceso propia. Decidir si basta o si se pide a Axia Plataforma un estado «Baja» con acceso restringido.
+3. **Bloqueo después de la baja.** El aviso de privacidad (apartado 7) dice que, terminada la relación, los datos «quedan bloqueados y solo se usan» para fines legales. La plataforma solo pasa a «Bloqueado» al cumplirse el plazo. Hoy se cumple en lo esencial porque la persona dada de baja pierde el portal y su expediente solo se usa para obligaciones y defensa, pero no hay restricción de acceso propia. **Resuelto (07/12/2026, decisión del usuario):** al cerrarse la baja en el módulo 4 (cierre con la evidencia de pago o «Cerrar seguimiento»), el expediente de Axia RH de la persona pasa a acceso restringido: solo lo ven RH, Consultoría, el Administrador de la Empresa y Administración AEXIS, y cada consulta queda en la bitácora; las jefaturas y los demás perfiles dejan de verlo. Las estadísticas sin nombres no cambian. En un reingreso, el expediente de la relación anterior sigue restringido (encargo a Axia Plataforma).
 
 ---
 
