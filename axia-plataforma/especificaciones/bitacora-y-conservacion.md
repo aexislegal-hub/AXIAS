@@ -1,6 +1,10 @@
 # AXIA PLATAFORMA — Bitácora general y conservación de documentos
 
-Especificación para programación · versión 1.0 · 07/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+Especificación para programación · versión 1.1 · 07/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.1 (07/12/2026):**
+- carga de las filas de Axia RH (23) y de Axia CYA (15);
+- eventos de inicio calculados, piso mínimo y fila que remite a otra (4.1).
 
 **Origen y fuentes:**
 - alcance de Axia Plataforma (decisión del usuario del 02/12/2026: bitácora general y mecanismo de conservación);
@@ -115,7 +119,9 @@ Una tabla global con vigencia (diccionario, sección 5), TABLA_CONSERVACION, que
 |---|---|
 | Línea y tipo de documento o dato (por DOC_FOLIO_TIPO o clave del módulo) | Axia RH · Contrato individual |
 | Plazo y unidad | 1 año |
-| Evento de inicio | Terminación de la relación (BAJA_FECHA) |
+| Evento de inicio | Terminación de la relación (BAJA_FECHA); fecha del documento; un evento calculado, como el **cierre fiscal** (30 de abril del año siguiente al ejercicio, regla de Axia RH) |
+| Piso | Nunca termina antes de N años después de otro evento (por ejemplo, un año después de BAJA_FECHA, LFT 804) |
+| Remite a | «Igual que la fila N de otra línea»: el documento sigue el plazo y el evento de esa fila (por ejemplo, el F-2 y el GC-5 de Axia CYA siguen la fila 7 de Axia RH, documentos de la terminación) |
 | Fuente | LFT 804, fr. I |
 | Variable de la línea, si ya existe | PAGO_CONSERVACION_ANIOS |
 | Quién conserva | La Empresa en la plataforma; un tercero (por ejemplo, el expediente clínico, el servicio médico) |
@@ -132,9 +138,9 @@ Una tabla global con vigencia (diccionario, sección 5), TABLA_CONSERVACION, que
 ### 4.3 Carga inicial
 | Línea | Lo que ya existe | Lo que falta |
 |---|---|---|
-| Axia RH | Registro de Axia RH, 5.6 (expediente clínico y dictamen de aptitud); PAGO_CONSERVACION_ANIOS, REGISTRO_CONSERVACION_ANIOS, ANIOS_CONSERVACION_DISCIPLINARIOS, CMRIT_ANIOS_CONSERVACION, CAND_PLAZO_CONSERVACION | Las filas «por agregar» de su 5.6 y las de los documentos firmados y sus evidencias (encargo del 07/12/2026) |
+| Axia RH | **23 filas** en `axia-rh/especificaciones/parametros/conservacion-axia-rh.md`, sección 3 (regímenes laboral, nómina y fiscal con cierre fiscal, y probatorio) | Se cargan sin cambio (encargo de Axia RH del 07/12/2026, atendido) |
 | Axia NOMs | CONSERVACION_CSH, CONSERVACION_NOM030, NOM035_CONSERVACION_ANOS, CONSERVACION_NOM017, CONSERVACION_NOM017_VISITANTES, CONSERVACION_NOM017_ENTREGA_CAP y las columnas «Conservación» de sus catálogos de documentos | Se cargan de sus especificaciones; no requiere encargo |
-| Axia CYA | CMPCA_ANIOS_CONSERVACION, CMCAP_ANIOS_CONSERVACION y su sección de archivo | Revisar que cada tipo de su DOC_FOLIO_TIPO tenga plazo (encargo del 07/12/2026) |
+| Axia CYA | **15 filas** en `axia-cya/especificaciones/Plan anual y conservación - Axia CYA.md`, sección 2.3 (aprobadas por el usuario el 07/12/2026) | Se cargan sin cambio. CMCAP_ANIOS_CONSERVACION queda como alias de CMPCA_ANIOS_CONSERVACION |
 | Axia Compliance | — | Cuando especifique sus documentos |
 
 ---
@@ -218,8 +224,8 @@ CONS_FECHA_VENCE se calcula al ocurrir el evento de inicio (por ejemplo, con BAJ
 |---|---|---|
 | Todas | Bitácora general, huellas, verificación, ciclo de conservación, retención y actas | Plazos, fuentes y acción al cumplirse de sus documentos; qué eventos propios registran además de los mínimos |
 | Firma electrónica | Conservación de evidencias igual al documento; sello diario con NOM-151 si se contrata | — (resuelve su pendiente de conservación) |
-| Axia RH | Encargo del 07/12/2026: completar sus filas | Sus plazos |
-| Axia CYA | Encargo del 07/12/2026: plazo para cada tipo de documento | Sus plazos |
+| Axia RH | Sus 23 filas cargadas; expediente restringido después de la baja (usuarios, 8.5 bis), distinto de «Bloqueado» | Sus plazos |
+| Axia CYA | Sus 15 filas cargadas | Sus plazos |
 | Contrato de servicios de AEXIS (fuera del proyecto) | Devolución o eliminación al cancelar; respaldos; atención de requerimientos | Ya está en los pendientes del corte de usuarios (sección 4, punto 12) |
 
 ---
@@ -237,7 +243,6 @@ CONS_FECHA_VENCE se calcula al ocurrir el evento de inicio (por ejemplo, con BAJ
 ## 10. Pendientes de validación
 
 1. Reglamento de la LFPDPPP 2025: ajustar, si hace falta, el bloqueo y la supresión (5.3 y 5.5).
-2. Filas de Axia RH y Axia CYA en la tabla (encargos del 07/12/2026).
 
 ---
 

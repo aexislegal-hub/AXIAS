@@ -1,6 +1,8 @@
 # AXIA — Diccionario único de variables (familia Axia)
 
-Versión 1.17 · 07/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+Versión 1.18 · 07/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.18 (07/12/2026, encargos de Axia RH, Axia NOMs y Axia CYA):** RE_AUTORIZA_DESCUENTO (6); PAC_ID y CAMPO_COMPROBACION_REMOTA (11); TABLA_CONSERVACION con piso, remisión a otra fila y cierre fiscal como evento de inicio (5); PAGO_CONSERVACION_ANIOS cuenta desde el cierre fiscal del ejercicio del pago (encargo de Axia RH; no cambia su valor). Ninguna otra variable que usen documentos de Axia RH cambia.
 
 **Cambios de la v1.17 (07/12/2026, encargo de Axia RH: salarios mínimos profesionales):** PUESTO_OFICIO_CONASAMI (3; lo capturan Consultoría, Administración AEXIS, RH y el Administrador de la Empresa, corrección del usuario del 07/12/2026) y SALARIO_MINIMO_PROFESIONAL (5).
 
@@ -218,7 +220,7 @@ CONFORMIDAD_FIRMAS no es dato de empresa: se decide en cada acta (dato del event
 | PAGO_TOLERANCIA | Moneda | 1.00 | M6, PTU |
 | PAGO_EVIDENCIA_DIAS | Entero | 5 | M6, PTU |
 | PAGO_ALERTAS_AGUINALDO / PAGO_ALERTAS_PTU | Lista de días | 10 y 3 hábiles / 15 y 5 hábiles | M6 |
-| PAGO_CONSERVACION_ANIOS | Entero | 5; nunca menos que el art. 804 | M6 |
+| PAGO_CONSERVACION_ANIOS | Entero | 5; nunca menos que el art. 804. (07/12/2026, encargo de Axia RH) Cuenta desde el **cierre fiscal** del ejercicio del pago (30 de abril del año siguiente) | M6 |
 | FONACOT_AFILIACION_ESTADO | Afiliada · En trámite · No procedente · No afiliada | Sin valor por omisión | M8 |
 | FONACOT_NUM_CLIENTE, FONACOT_AFILIACION_FECHA, FONACOT_CONVENIO_ARCHIVO, FONACOT_CONVENIO_VERSION, FONACOT_RESPONSABLE, FONACOT_SOLICITUD_FECHA, FONACOT_NO_PROCEDENTE_MOTIVO | Varios | Según estado (M8, 18.2) | M8 |
 | FONACOT_AFILIACION_ALERTA_DIAS / FONACOT_REINTENTO_MESES | Entero | 30 / 12 | M8 |
@@ -430,7 +432,7 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | FONACOT_PLAZOS / FONACOT_CALENDARIO / PAGO_CLAVES_SAT | Plazos del convenio, calendario de cédulas, claves de percepción | M8, M4, M6, M9 |
 | PERMISO_LEY_* | Filas fijas de la tabla I del RIT | RIT, PER |
 | Calendario de días inhábiles | Fines de semana y días de descanso obligatorio (global, con el nombre de cada día, las fechas móviles calculadas por año y el día de la jornada electoral que fijen las autoridades) más los días de descanso que marque la empresa. (07/12/2026) Lleva además, por separado, los días inhábiles de la autoridad del trabajo (STPS y autoridades locales, según el centro), que no siempre coinciden con los de la Empresa; los plazos ante la autoridad usan esos | Todos los plazos en días hábiles; calendario de vacaciones y permisos (03/12/2026); CYA (plazos ante la autoridad) |
-| TABLA_CONSERVACION (07/12/2026) | Tabla única de conservación con vigencia: por tipo de documento o dato, plazo y unidad, evento de inicio, fuente, variable de la línea si existe (PAGO_CONSERVACION_ANIOS, CONSERVACION_CSH, NOM035_CONSERVACION_ANOS, CMPCA_ANIOS_CONSERVACION, etc., que no cambian), quién conserva y acción al cumplirse. La llenan las líneas; las evidencias siguen al documento | Todas; bitácora y conservación v1.0 |
+| TABLA_CONSERVACION (07/12/2026) | Tabla única de conservación con vigencia: por tipo de documento o dato, plazo y unidad, evento de inicio (también calculado, como el cierre fiscal: 30 de abril del año siguiente al ejercicio), piso mínimo (por ejemplo, nunca antes de un año después de BAJA_FECHA), remisión a otra fila, fuente, variable de la línea si existe (PAGO_CONSERVACION_ANIOS, CONSERVACION_CSH, NOM035_CONSERVACION_ANOS, CMPCA_ANIOS_CONSERVACION, etc., que no cambian), quién conserva y acción al cumplirse. La llenan las líneas; las evidencias siguen al documento | Todas; bitácora y conservación v1.0 |
 | CAPACITACION_PLAZOS (06/12/2026) | Tabla normativa de capacitación con vigencia: (07/12/2026) plazo para observaciones y pruebas después de una visita de inspección (5 días hábiles de la autoridad); fecha del formato DC-2 publicado en el DOF; plazo del primer plan y del centro nuevo (60 días hábiles); tope de vigencia del plan (24 meses); topes del art. 39-B; plazo de entrega de la DC-3 (20 días hábiles); plazo del aviso de la lista de constancias (60 días hábiles); umbral de autentificación por la Comisión (más de 50 personas) | CYA |
 | SIRCE_CATALOGOS (06/12/2026) | Plantilla de carga del SIRCE vigente y sus catálogos (entidades, municipios, ocupaciones, niveles de estudio, documentos probatorios, instituciones, áreas temáticas, modalidades, objetivos, tipos de agente, normas de competencia), cargados de «Manuales y Ayuda» del SIRCE con versión | CYA, organigrama (PUESTO_OCUPACION_SIRCE), alta (escolaridad) |
 | ARCO_PLAZOS (06/12/2026) | Plazos de respuesta y de entrega de las solicitudes de derechos de los titulares, con vigencia (hoy 20 y 15 días; arts. 31 y 32 LFPDPPP) | Plataforma |
@@ -469,6 +471,7 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | EVAL_RESULTADO, EVAL_ORIGEN, EVAL_FECHA, EVAL_RESUMEN (06/12/2026) | Registro único de la evaluación del periodo entre Axia CYA y el módulo 4: Acredita · No acredita · Sin evaluación; origen Axia CYA · Módulo 4; fecha y resumen | CYA o M4, según EVAL_ORIGEN | M4, CYA |
 | CAPACITACION_RESUMEN (06/12/2026) | Programa, fechas y horas de la capacitación inicial impartida | CYA (o M4 sin Axia CYA) | M4 |
 | CAPACITACION_EVIDENCIA (06/12/2026, en el diccionario) | Referencia al expediente de la capacitación inicial (EXPEDIENTE_CAPACITACION de Axia CYA) | CYA | M4 |
+| RE_AUTORIZA_DESCUENTO (07/12/2026) | Evento del registro de entrega de equipo NOM017-RE: Sí/No, sin valor por omisión. Con Sí, la Persona Trabajadora firmó por separado el bloque «Autorización de descuento» (firma, Nota de Cerebro del 07/12/2026); si no lo firma, el registro se cierra con No | NOM-017 (Axia NOMs) | NOM-017; Axia RH (descuento por equipo de protección) |
 | F2_EMITIDA, F2_FECHA, F2_SENTIDO, F2_SOLICITUD_FECHA (06/12/2026) | Opinión de la Comisión sobre el periodo de prueba o la capacitación inicial: emitida (Sí/No), fecha, sentido (Favorable · Desfavorable · Sin acuerdo) y fecha de la solicitud | CYA | M4 |
 | INICIO_PLAN, FIN_PLAN, ETAPA_ACTUAL, TOTAL_ETAPAS, PLAN_VIGENTE, VIGENCIA_PLAN, FECHA_LIMITE_PLAN (06/12/2026) | Datos del plan de capacitación vigente: inicio, fin, etapa actual y total de etapas; PLAN_VIGENTE es Sí cuando PPC_ESTADO = Vigente; VIGENCIA_PLAN es el periodo de INICIO_PLAN a FIN_PLAN; FECHA_LIMITE_PLAN es PPC_FECHA_LIMITE_PRIMER para el primer plan y, después, la fecha límite del siguiente | CYA (planes y programas) | CYA (comisión, constancias y SIRCE) |
 
@@ -649,6 +652,8 @@ Registradas el 05/12/2026 (v1.7 a v1.9). Las decide y las mantiene Axia Platafor
 | CONS_ESTADO, CONS_FECHA_VENCE, CONS_VERIFICACION (07/12/2026) | Sistema, por documento o dato | Vigente · Plazo cumplido · Retenido · Bloqueado · Eliminado; vencimiento calculado desde el evento de inicio (nunca se acorta sin aprobación de AEXIS); última verificación mensual de la huella | Todas |
 | CONS_RETENCION, CONS_BLOQUEO_MESES (07/12/2026) | Evento | Retención por litigio, inspección, requerimiento, queja o solicitud de derechos (motivo, alcance, quién la ordenó); meses de bloqueo | Todas |
 | CONS_DIAS_DECISION, CONS_RESPALDO_DIAS, CONS_ACTA_ANIOS (07/12/2026) | Configuración de la plataforma (AEXIS) | Días para decidir antes del bloqueo automático (60); rotación de respaldos; años de conservación del acta de eliminación (10) | Conservación |
+| PAC_ID (07/12/2026) | Sistema, por obligación regularizable (lo entrega la línea) | Identificador estable de la obligación en el plan anual, único por empresa (en Axia NOMs, la fila de la instancia por centro; en Axia CYA, CYA-CMPCA-INT, CYA-DC1, CYA-PPC-PRIMER-{centro}, etc.) | Plan anual; NOM, CYA |
+| CAMPO_COMPROBACION_REMOTA (07/12/2026) | Evento, por comprobación | Comprobación a distancia del lugar de teletrabajo: fecha y hora, participantes, medio, resultado y declaración obligatoria de que no se grabó | NOM-037 |
 
 ---
 

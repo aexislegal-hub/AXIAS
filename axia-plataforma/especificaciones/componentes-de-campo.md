@@ -1,6 +1,10 @@
 # AXIA PLATAFORMA — Componentes de campo
 
-Especificación para programación · versión 1.0 · 07/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+Especificación para programación · versión 1.1 · 07/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.1 (07/12/2026):**
+- encargo de Axia NOMs (NOM-037): fotografías del lugar de teletrabajo (2.1) y comprobación a distancia por videollamada sin grabación (8 bis);
+- encargos de Axia RH: aviso de privacidad en el formulario del QR y uso del identificador del dispositivo (3.2).
 
 **Origen:** encargos de Axia NOMs ya aprobados por el usuario al encargarlos (criterio del 05/12/2026):
 - comisión de seguridad e higiene, 02/12/2026: captura móvil sin conexión y reportes por QR;
@@ -69,6 +73,12 @@ El diseño separa la hora del dispositivo de la del servidor y cifra todo lo gua
 - **Reportes por QR sin cuenta** (3.2): la foto es opcional y sigue las mismas reglas desde el navegador del teléfono, con la cámara.
 - Si una fotografía muestra a una persona identificable, el responsable del módulo puede marcarla «Difuminar». La plataforma guarda la original con acceso restringido al responsable y a AEXIS, y usa la difuminada en documentos y pantallas.
 
+### 2.1 Fotografías del lugar de teletrabajo (NOM-037; encargo de Axia NOMs del 07/12/2026)
+- Las toma la Persona Trabajadora en su portal, con la cámara de la aplicación y con las mismas reglas de 2: no salen de la galería ni se suben de ella, no llevan metadatos de ubicación y guardan su huella.
+- El aviso fijo al abrir la cámara cambia: «Fotografía solo tu lugar de trabajo. No incluyas personas, documentos ni objetos personales».
+- **Acceso restringido:** solo RH y los integrantes de la comisión del centro de la persona (usuarios, 4), además de Consultoría y Administración AEXIS. Son imágenes del interior de un domicilio: no aparecen en tableros, en el muro ni en reportes con más personas.
+- La línea puede exigir un número mínimo de fotografías para enviar un formulario: la NOM-037 bloquea el envío de la lista de verificación sin fotografías.
+
 ---
 
 ## 3. Códigos QR
@@ -81,6 +91,8 @@ Solo un enlace con un identificador opaco (CAMPO_QR_TOKEN). Nunca nombres, núme
 - Abre un formulario sin cuenta, con opción anónima. Los tipos y su destino los fija la línea: NOM-019, 3.11 y 3.13.1, y NOM-017, 6.4. Los reportes de violencia laboral o de acontecimiento traumático severo van directo a su destino, sin pasar por la comisión (NOM-019, 12).
 - **Riesgo grave e inminente:** aviso inmediato, sin restricción de turno (reglas 4.16; NOM-030, 3.9).
 - Un mismo QR puede servir a varias líneas en el área: el formulario muestra los tipos de las líneas activas del centro.
+- **Aviso de privacidad** (encargo de Axia RH del 07/12/2026): el formulario muestra el aviso simplificado de `axia-rh/especificaciones/aviso-privacidad-reportes-qr.md` (sección 1) antes del botón «Enviar». Va siempre visible y sin casilla. El aviso integral (sección 2) se publica en una página sin cuenta por empresa, enlazada desde el simplificado. Usa PATRON_RAZON_SOCIAL, PATRON_DOMICILIO y AVISO_CORREO_DATOS. El formulario lo usan contratistas, proveedores y visitantes, a quienes no cubre el aviso de personas trabajadoras.
+- **Identificador del dispositivo:** se calcula solo para el límite de envíos y se descarta al vencer la ventana de ese límite. No se liga al reporte, no identifica a quien reporta y no se usa para nada más, como promete el aviso.
 - **Protección contra abuso:** límite de envíos por dispositivo y por hora (CAMPO_QR_LIMITE_HORA); los reportes que lo exceden quedan «En revisión» y no disparan avisos, salvo riesgo grave. Al enviar, la persona recibe un folio para dar seguimiento sin identificarse.
 
 ### 3.3 QR de la persona (gafete)
@@ -160,6 +172,16 @@ Tableta compartida en el almacén para entregar equipo (NOM-017, 3.9).
 
 ---
 
+## 8 bis. Comprobación a distancia por videollamada (NOM-037; encargo de Axia NOMs del 07/12/2026)
+
+- **Para qué:** comprobar a distancia el lugar de teletrabajo cuando la línea lo prevé, en lugar de una visita.
+- **Cómo:** se programa como evento del calendario común (tipo «Comprobación a distancia», de Axia NOMs). En la primera versión, la llamada se hace con la herramienta de videollamada que use la Empresa: el enlace se captura en el evento. Una videollamada propia de la plataforma queda para una fase posterior.
+- **Sin grabación:** la plataforma no graba ni toma capturas. El registro (CAMPO_COMPROBACION_REMOTA) guarda fecha y hora, participantes, medio usado, resultado que capture quien comprueba y la declaración «No se grabó la videollamada», confirmada por quien comprueba. Si la persona en teletrabajo acepta, puede enviar fotografías por su portal (2.1) como evidencia en lugar de imágenes de la llamada.
+- **Aviso previo:** la persona recibe con anticipación la invitación con fecha, hora y qué se va a revisar. No se hace sin aviso.
+- **Acceso:** el mismo que las fotografías del lugar (2.1).
+
+---
+
 ## 9. Escenarios
 
 | Escenario | Qué pasa |
@@ -212,6 +234,7 @@ Tableta compartida en el almacén para entregar equipo (NOM-017, 3.9).
 | CAMPO_FOTO_DIFUMINADA | Sistema, por fotografía | Sí / No, con la original restringida | La marca el responsable del módulo | Versión que va a documentos y pantallas |
 | CAMPO_EXTRACCION_CONFIRMADA | Sistema, por campo extraído | Registro: quién y cuándo | Obligatorio para que el campo cuente | Ficha completa |
 | CAMPO_TRADUCCION_VALIDADA | Documento traducido | Registro: quién valida, fecha, lengua y versión del texto en español | Obligatorio para publicar; se invalida si cambia el español | Publicación; pie del documento |
+| CAMPO_COMPROBACION_REMOTA | Evento, por comprobación | Registro: fecha y hora, participantes, medio, resultado, declaración de que no se grabó y quién la confirmó | La declaración es obligatoria para cerrar | Evidencia de la comprobación a distancia (NOM-037) |
 | CAMPO_LENGUAS_ASISTIDAS | Catálogo de la plataforma (AEXIS) | Lista de lenguas del catálogo de TRAB_IDIOMA | — | Botón «Proponer traducción» |
 
 El prefijo CAMPO_ queda reservado para esta función.

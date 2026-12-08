@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Plan anual de cumplimiento
 
-Especificación para programación · versión 1.1 · 07/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+Especificación para programación · versión 1.2 · 07/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.2 (07/12/2026):** entran las ocho obligaciones de Axia CYA (2.2); el identificador de cada obligación es PAC_ID.
 
 **Cambios de la v1.1 (07/12/2026, decisión del usuario):** «Resumen para juntas» (4.5): reporte visual de uso interno, con gráficas, porcentajes y datos concretos para decidir, que sí se imprime y se descarga. La regla 5 y la sección 0 se ajustan; se agregan PAC_CORTE_MENSUAL y PAC_RESUMEN_GENERADO. El usuario aprobó además los colores del calendario, el texto de la advertencia por plazo interno y los meses elegibles (sección 1, regla 1).
 
@@ -46,13 +48,13 @@ Entra toda obligación que una línea declare **regularizable** y que esté en u
 | Axia NOMs | Filas de la instancia de la matriz de cada centro (de cualquier NOM) en los estados de 2.1; ajustes por cambio de tramo (TRAMO030, TRAMO504, TRAMO019, cambio de tramo de la NOM-035 y los que creen las demás NOMs) | Periodicidades que se cumplen a tiempo (recorridos, seguimiento y capacitación se programan en el calendario); acciones de los programas (se reprograman en su programa o en el informe anual); canalizaciones y valoraciones de la NOM-035 (inmediatas, datos sensibles); filas estratégicas, opcionales y de buena práctica | Definido (NOM-030 §7, NOM-019 §7, NOM-035 §8, NOM-017 §7) |
 | Axia Compliance | Las obligaciones de su tablero que declare regularizables (usa la misma gráfica de cumplimiento, reglas 4.3) | Lo que la línea excluya | Por definir. Mientras tanto no entra nada. Las filas de la matriz de NOMs que resuelve Compliance (N035-01, 08, 14) ya entran por Axia NOMs |
 | Axia RH | Lo que la línea declare | — | Por definir (encargo a Axia RH del 07/12/2026). Mientras tanto no entra nada |
-| Axia CYA | Lo que la línea declare (por ejemplo, la DNC vencida que hoy entra como N035-16) | — | Por definir (encargo a Axia CYA del 07/12/2026). Mientras tanto no entra nada |
+| Axia CYA | Ocho obligaciones: integrar la Comisión, firmar el DC-1, aprobar el primer plan del centro, aprobar el plan sucesor, incluir puestos sin cursos, entregar constancias DC-3, presentar en el SIRCE y aprobar la DNC (esta última solo si la empresa no tiene Axia NOMs, porque ahí ya entra como N035-16) | Periodicidades a tiempo (sesiones, cursos, recordatorios), controles internos sin fuente legal (F-5, alertas de cursos, faltas), capacitación por NOM vencida de una persona | **Definido** (`axia-cya/especificaciones/Plan anual y conservación - Axia CYA.md`, sección 1, aprobado por el usuario el 07/12/2026) |
 
 ### 2.3 Lo que entrega la línea por cada obligación regularizable (contrato)
 
 | Dato | Para qué |
 |---|---|
-| Identificador estable de la obligación (en Axia NOMs, la fila de la instancia por centro) | El mes se guarda contra él |
+| Identificador estable de la obligación (PAC_ID; en Axia NOMs, la fila de la instancia por centro; en Axia CYA, claves como CYA-DC1 o CYA-PPC-PRIMER-{centro}) | El mes se guarda contra él |
 | Línea y categoría (en Axia NOMs, la NOM) | Ícono, filtros y agrupación |
 | Centro de trabajo, o «Toda la empresa» | Filtro por centro |
 | Título con verbo («Constituye la comisión de seguridad e higiene») | Lo que se lee en la tarjeta |
@@ -199,7 +201,7 @@ Se envían por la función «Notificaciones» (pendiente de especificar) y con l
 | Axia NOMs | Vista de 12 meses, mes por fila de la instancia, advertencia, avisos por mes | Qué filas entran y su referencia (ya lo hizo) | Programar el contrato 2.3 desde la instancia. MATRIZ_MES_REGULARIZACION se resuelve a PAC_MES (equivalencia en el diccionario); sus especificaciones no se reescriben |
 | Axia Compliance | La misma vista | Sus obligaciones regularizables y su referencia | Cuando defina su tablero (sin encargo por ahora: aún no hay especificación) |
 | Axia RH | La misma vista | Qué pendientes suyos entran y su referencia | Encargo del 07/12/2026 en `axia-plataforma/encargos-para-axia-rh.md` |
-| Axia CYA | La misma vista | Qué pendientes suyos entran y su referencia | Encargo del 07/12/2026 en `axia-plataforma/encargos-para-axia-cya.md` |
+| Axia CYA | La misma vista | Qué pendientes suyos entran y su referencia | Definido (sección 1 de su archivo de plan anual y conservación) |
 | Aviso de privacidad (Axia RH) | No agrega datos personales ni finalidades | — | Ninguno |
 
 ---
@@ -214,6 +216,7 @@ Se envían por la función «Notificaciones» (pendiente de especificar) y con l
 
 | Variable | Nivel | Tipo | Validación | Qué activa |
 |---|---|---|---|---|
+| PAC_ID | Sistema, por obligación regularizable (lo entrega la línea) | Texto estable | Único por empresa | Identifica la obligación en el plan |
 | PAC_MES | Evento, por obligación regularizable (en Axia NOMs, por fila de la instancia de la matriz por centro) | Mes y año | Del mes en curso a diciembre del año siguiente; vacío = «Sin mes» | Posición en el plan, avisos del mes, advertencia. Equivalencia: MATRIZ_MES_REGULARIZACION (Axia NOMs) → PAC_MES |
 | PAC_REFERENCIA_TIPO | Calculada, por obligación (la entrega la línea) | Lista: Plazo normativo · Vigente · Plazo interno · Sin plazo | Obligatoria para toda obligación regularizable | Regla de la advertencia y su texto |
 | PAC_REFERENCIA_FECHA | Calculada, por obligación (la entrega la línea) | Fecha | Obligatoria con Plazo normativo y Plazo interno; vacía en los demás | Advertencia; «Antes del [día]» |

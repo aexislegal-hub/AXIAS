@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Usuarios, perfiles y accesos — Especificación funcional para programación
 
-Versión 1.5 · 07/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.6 · 07/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.6 (07/12/2026): pantalla de usuarios detallada (16), por lo que se vio programado; expediente de Axia RH restringido después de la baja (8.5 bis, encargo de Axia RH); comisión y teletrabajo de la NOM-037 (4 y 12, encargo de Axia NOMs).
 
 Cambios de la v1.5 (07/12/2026, encargo de Axia RH y corrección del usuario): PUESTO_OFICIO_CONASAMI lo capturan Consultoría, Administración AEXIS, RH y el Administrador de la Empresa (5).
 
@@ -119,6 +121,7 @@ Solo firman por la Empresa el representante legal y los firmantes designados de 
 | Representante legal | Registro del representante en la configuración de la empresa (con su certificado) | Se da de baja el representante o su certificado vence o se revoca (para firmar) | Firmar con e.firma lo que le corresponde y las designaciones |
 | Firmante de RH | FIRMANTES_EMPRESA (designación firmada) | Revocación, baja, cambio a puesto que no sea de confianza o fecha de fin | Firmar los documentos de tipo «RH designado» |
 | Integrante de comisión mixta | Acta de integración o de sustitución de la comisión | Acta de sustitución, baja o fin del cargo | Firmar las actas y consultar el expediente de su comisión. En la comisión mixta de capacitación (Axia CYA, 06/12/2026): los F-2 (opinión sobre el periodo de prueba o la capacitación inicial) solo los ven RH, la coordinación y la secretaría vigentes; el resto del expediente, la DNC-1 y la DNC-4, en solo lectura. (07/12/2026) La coordinación y la secretaría vigentes ven la variante «Comisión» del expediente único para inspección desde que se registra una visita hasta la fecha límite de observaciones; el acceso se retira solo |
+| Integrante de la comisión de seguridad e higiene del centro, en teletrabajo (NOM-037; encargo de Axia NOMs del 07/12/2026) | La misma acta de la comisión del centro | Igual | Recibe los avisos de la Persona Trabajadora en teletrabajo de su centro y consulta, solo de su centro, lo del 5.12 de la NOM-037: listas de verificación, validaciones, fotografías del lugar de trabajo y Anexo T1. Nunca de otro centro |
 | Responsable de NOM y figuras de cada NOM | Designación o configuración de Axia NOMs | Lo que fije Axia NOMs para cada figura, y siempre la baja o el cambio de puesto | Lo que defina la especificación de la NOM |
 | Integrante de la comisión de seguridad e higiene (Axia NOMs, NOM-019) | Acta de integración de la comisión, con su cargo: coordinación, secretaría o vocal | Acta de sustitución, baja o fin del cargo | Permisos según el cargo, que fija Axia NOMs; firma de actas y recorridos; su bandeja de tareas con guía |
 | Asesor de la comisión de seguridad e higiene | Designación en Axia NOMs: Consultoría AEXIS u otro asesor (externo, con usuario de solo lectura de la comisión) | Retiro de la designación | Consulta y comenta; **sin firma ni voto** |
@@ -262,6 +265,13 @@ Al quedar vigente un evento de modificación de condiciones que cambia su puesto
 - **Consultoría:** al retirarla Administración AEXIS de un cliente.
 - Ningún usuario se borra: USUARIO_ESTADO = Desactivado; conserva su nombre y su historial.
 
+### 8.5 bis Expediente de Axia RH después de la baja (encargo de Axia RH del 07/12/2026; aviso de privacidad, apartado 7)
+- Al cerrarse la baja en el módulo 4 de Axia RH (cierre con la evidencia de pago o «Cerrar seguimiento»), el expediente de Axia RH de la persona (documentos, datos y «Expediente completo») solo lo ven **RH, Consultoría, el Administrador de la Empresa y Administración AEXIS**. Las jefaturas, los perfiles configurables y las demás funciones dejan de verlo.
+- Cada consulta y descarga de ese expediente queda en la bitácora.
+- Las estadísticas sin nombres no cambian.
+- Si se cancela la baja, vuelve el acceso anterior. En un reingreso, el expediente de la relación anterior sigue restringido (8.6).
+- Es distinto del estado «Bloqueado» de la conservación (bitácora y conservación, 5.1), que se aplica además cuando se cumple el plazo.
+
 ### 8.6 Reingreso (42)
 Si la persona vuelve a trabajar en la Empresa (alta nueva con la misma CURP), su portal se reactiva y muestra solo los documentos de la nueva relación. Los de la relación anterior los siguen viendo los usuarios internos. Un perfil interno que tenía no se reactiva solo: se da de alta de nuevo.
 
@@ -321,6 +331,8 @@ El responsable externo de una NOM y cualquier otro externo con una función (por
 ---
 
 ## 12. Portal de la Persona Trabajadora (25, 30, 31, 39, 42)
+
+**Formularios de teletrabajo (NOM-037; encargo de Axia NOMs del 07/12/2026).** A la Persona Trabajadora en teletrabajo, su portal le muestra los formularios que defina Axia NOMs, con lo que el sistema sabe ya prellenado (reglas 4.9): lista de verificación del lugar de trabajo (NOM037-LV) y avisos de alteración, fuerza mayor o acontecimiento traumático severo, cambio de domicilio del lugar y riesgo de trabajo. Se envían a la vez a la Empresa y a la comisión de su centro. Fotografías del lugar: componentes de campo, 2.1. Comprobación a distancia: componentes de campo, 8 bis.
 
 **Creación.** El usuario Trabajador se crea solo:
 - con el alta de Axia RH, con TRAB_EMAIL; o
@@ -382,15 +394,56 @@ Toda activación, suspensión, reactivación y cancelación queda en bitácora c
 
 ---
 
-## 16. Pantalla de usuarios
+## 16. Pantalla de usuarios (detallada el 07/12/2026)
 
-**Lista:** nombre, correo, perfil, funciones calculadas (solo lectura), centros, estado, último acceso, si está en DATOS_SENSIBLES_ACCESO. Filtros por perfil, estado y centro.
+> **Por qué se detalla.** En la versión programada al 07/12/2026, la pantalla mostraba la cuenta maestra de AEXIS como «Administrador de la Empresa». Cada usuario aparecía como una tarjeta con listas editables de perfil, «¿Es o será persona trabajadora?» y estado, más un botón «Guardar». El usuario que tenía la sesión abierta podía cambiar su propio perfil y su propio estado. Nada de eso corresponde a esta especificación.
 
-**Acciones:** dar de alta, cambiar, desactivar, reenviar enlace de activación, ver historial (bitácora del usuario). La acción «agregar a datos sensibles» solo aparece para el Administrador y usuarios de RH.
+**1. Quién entra a la pantalla.** El Administrador de la Empresa y Consultoría (matriz 5). Administración AEXIS no administra usuarios de la Empresa: crea solo al primer Administrador de la Empresa y asigna Consultoría desde la administración de clientes (8.1, 8.7). RH y los demás perfiles no ven esta pantalla.
 
-**Perfil configurable:** pantalla de módulos de las líneas activas con cuatro casillas (Ver · Capturar · Autorizar o validar · Descargar) y selección de centros. Las casillas que quien configura no tiene aparecen deshabilitadas.
+**2. Cuentas de AEXIS.** Las cuentas de Administración AEXIS (incluida la cuenta maestra) **nunca** tienen un perfil de la Empresa ni aparecen en su lista de usuarios. Consultoría asignada aparece aparte, en un bloque de solo lectura «Equipo de acompañamiento» con nombre, correo y desde cuándo. La asignación y el retiro se hacen en la administración de clientes. Si hoy una cuenta de AEXIS tiene perfil de la Empresa en algún cliente, se le quita. Antes, Administración AEXIS da de alta al Administrador de la Empresa real con su enlace de activación (8.1).
 
----
+**3. Lista.** Tabla a todo el ancho (reglas 2.9) con columnas:
+- nombre y correo;
+- perfil;
+- funciones calculadas (solo lectura, con su origen al pasar el cursor);
+- centros;
+- estado;
+- último acceso;
+- datos sensibles (sí o no).
+
+Filtros por perfil, estado y centro, y búsqueda por nombre. **La lista no se edita en la misma fila.**
+
+**4. Estado.** No se elige de una lista: lo calcula el sistema y se muestra como etiqueta con color, ícono y texto (reglas 3):
+- Pendiente de activación;
+- Activo;
+- Suspendido (cambio de puesto, 8.4);
+- Desactivado.
+
+Las acciones que lo cambian son botones con confirmación: «Desactivar», «Reactivar» y «Reenviar enlace de activación».
+
+**5. «Agregar usuario».** Botón principal (rojo de marca, reglas 4.5) arriba a la derecha. Abre el asistente paso a paso de 8.1:
+1. ¿Es o será persona trabajadora de esta empresa? Sin valor por omisión; con Sí, se elige la persona o se captura la CURP.
+2. Datos de contacto.
+3. Perfil y, si es configurable, módulos, acciones y centros.
+4. Resumen y envío del enlace.
+
+La pregunta del paso 1 se contesta **solo en el alta**. Después solo la cambian Consultoría o el Administrador desde «Cambiar», con la misma validación de CURP. Ligar o desligar a un usuario de una persona queda en bitácora.
+
+**6. «Cambiar».** Al pulsar una fila se abre el detalle del usuario con pestañas:
+- **Datos:** si está ligado a su alta, sus datos de contacto se leen del expediente.
+- **Perfil y permisos.**
+- **Funciones:** solo lectura.
+- **Historial:** su bitácora.
+
+Los cambios se guardan con «Guardar cambios» y un resumen de lo que cambia antes de confirmar.
+
+**7. Lo propio no se edita.** En la fila y el detalle de **quien tiene la sesión abierta**, perfil, permisos, centros, estado y «Desactivar» aparecen deshabilitados, con la explicación «Tus propios permisos los cambia otro administrador o Consultoría» (reglas 0.2 y 0.3). Lo mismo para un usuario de mayor alcance que quien edita (nadie otorga más de lo que tiene).
+
+**8. Texto de ayuda.** Una línea bajo el título: «Cada persona tiene su propio usuario. Quien también es persona trabajadora no puede tramitar ni autorizar lo de su propio expediente.» Sin nombres técnicos.
+
+**9. Perfil configurable.** Pantalla de módulos de las líneas activas con cuatro casillas (Ver · Capturar · Autorizar o validar · Descargar) y selección de centros. Las casillas que quien configura no tiene aparecen deshabilitadas.
+
+**10. «Agregar a datos sensibles».** Solo la ve el Administrador de la Empresa y Consultoría; se agrega o quita desde el detalle, con confirmación y bitácora.
 
 ## 17. Bandeja de entrada y acciones rápidas (44)
 
