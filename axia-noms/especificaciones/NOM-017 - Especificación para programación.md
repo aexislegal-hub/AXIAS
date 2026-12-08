@@ -399,6 +399,8 @@ Borrador → Pendiente de firma → Firmado → Entregado (acuses) → No vigent
 - CENTRO_DOMICILIO_COMPLETO con todos sus componentes.
 - La negativa exige dos testigos.
 
+> **Nota de Cerebro (07/12/2026; encargo de Axia RH, decisión del usuario del 07/12/2026).** **Autorización de descuento.** En Entrega o Reposición de equipo no desechable con RE_VALOR_REPOSICION, el RE ofrece el bloque «Autorización de descuento» (texto literal en el anexo «NOM-017 - Modelos de hoja de riesgos y registro de entrega», modelo NOM017-RE) con firma propia de la Persona Trabajadora, aparte de la de recibido. RE_AUTORIZA_DESCUENTO: Sí/No, sin valor por omisión; si no firma, se registra No y el equipo se entrega igual. La regla «ningún campo de cargo a la persona» se mantiene: la autorización no es un cargo; el descuento lo tramita Axia RH solo por pérdida o daño por dolo o negligencia establecidos conforme al RIT. En el kiosco, la autorización va en una pantalla aparte, después de la firma de recibido, con «Firmar la autorización» y «No firmar».
+
 ### 5.6 Contratistas
 - CT_INICIO no anterior a la emisión.
 - Folio REPSE obligatorio con «Servicios u obras especializadas».
@@ -618,7 +620,7 @@ Definición completa (nivel, tipo, validación y qué activa) en el apartado «I
 | Selección | NOM017_SE_*, SE_*, SE_REC_* | Modelo SE, 5 |
 | Procedimiento | NOM017_PU_*, FICHA_ID, FICHA_PUESTOS_AREAS | Modelo PU, 6 |
 | Hoja de riesgos | NOM017_CR_*, CR_* | Modelo CR-RE, 9 |
-| Registro | EPP_REGISTRO con RE_*; EPP_AJUSTE_PERSONA (EPP_AJUSTE, EPP_AJUSTE_DESCRIPCION); CENTRO_DOMICILIO_COMPLETO | Modelo CR-RE, 9 |
+| Registro | EPP_REGISTRO con RE_* (incluida RE_AUTORIZA_DESCUENTO, nota de Cerebro del 07/12/2026); EPP_AJUSTE_PERSONA (EPP_AJUSTE, EPP_AJUSTE_DESCRIPCION); CENTRO_DOMICILIO_COMPLETO | Modelo CR-RE, 9 |
 | Existencias y visitantes | NOM017_EXISTENCIAS, NOM017_VISITANTE | Diseño, 8.1; experiencia, 15 |
 | Contratistas | NOM017_CT, CT_*, NOM017_CT_ENLACE, NOM017_CONTRATISTA_PERSONAL | Modelo CT-SV-EXP, 9; experiencia, 15 |
 | Supervisión y reportes | NOM017_SV, SV_*, NOM017_REPORTE, NOM017_CHECK_PRETURNO | Modelo CT-SV-EXP, 9; experiencia, 15 |

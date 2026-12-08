@@ -1,6 +1,6 @@
 # Axia NOMs — Interfaz con Axia CYA (capacitación)
 
-**v1.1** · 06/12/2026 (v1.1: DNC hecha por otro medio y accidentes pedidos a Axia RH, decisiones del usuario) · Cerebro de Axia NOMs · Provisional hasta la revisión final de la línea.
+**v1.2** · 07/12/2026 (v1.2: texto del aviso de la DNC, aprobado por el usuario el 07/12/2026; v1.1: DNC hecha por otro medio y accidentes pedidos a Axia RH) · Cerebro de Axia NOMs · Provisional hasta la revisión final de la línea.
 
 Atiende los encargos de Axia CYA del 06/12/2026 (`axia-cya/encargos-para-axia-noms.md`): aviso y evidencia de la DNC de la NOM-035, datos para la DNC, matriz de capacitación con periodicidad, ingreso, norma o estándar e identificador estable.
 
@@ -93,14 +93,15 @@ Axia CYA consulta estos datos en solo lectura al abrir cada DNC, con fecha de co
 **Aviso al cliente con Axia NOMs sin Axia CYA:**
 - Se muestra en la tarjeta y en la ruta de la NOM-035 y junto a la fila N035-16, con acuse de lectura registrado (persona, fecha y hora). El acuse no cambia el estado de la fila.
 - Junto al aviso, el botón «Ya la hice por otro medio: cargarla».
-- **Redacción pendiente:** ver la nota de Cerebro al final.
+- **Texto del aviso** (aprobado por el usuario el 07/12/2026; encargo de Axia CYA): «La NOM-035-STPS-2018 (numeral 8.2, inciso i) pide detectar las necesidades de capacitación al menos cada dos años y dar a las personas trabajadoras la oportunidad de señalar las suyas. Puede hacerla con Axia CYA o por otro medio; si ya la hizo, cárguela aquí.»
+- **Redacción:** la del punto siguiente.
 
 ---
 
 ## 4. Cambios que esto pide en otros documentos
 
 - **Especificación de la NOM-035 (v1.2, encargo del mapa):**
-  - aviso con acuse para el cliente sin Axia CYA;
+  - aviso con acuse para el cliente sin Axia CYA, con el texto de la sección 3;
   - evidencia de N035-16 con DNC_FECHA_CIERRE y la constancia, o con NOM035_DNC_EXTERNA;
   - nuevo punto de EXP-035;
   - campo CAP_RELACIONADA en el catálogo de ítems y cortes, y entrega de los datos de la sección 2 (3).
@@ -122,4 +123,4 @@ Axia CYA consulta estos datos en solo lectura al abrir cada DNC, con fecha de co
 
 ---
 
-> **Nota de Cerebro (06/12/2026).** Queda abierta la redacción del aviso para el cliente sin Axia CYA. El encargo pide decir que la DNC «se realiza con Axia CYA». Junto a «es obligatorio», eso puede leerse como que la ley obliga a usar Axia CYA. Se lleva al Cerebro de Axia CYA por conducto del usuario; no se resuelve aquí. El otro punto (acreditar una DNC hecha por otro medio) lo resolvió el usuario el 06/12/2026: sí se puede cargar (sección 3).
+> **Nota de Cerebro (06/12/2026; cerrada el 07/12/2026 con el texto aprobado por el usuario, sección 3).** Quedaba abierta la redacción del aviso para el cliente sin Axia CYA. El encargo pide decir que la DNC «se realiza con Axia CYA». Junto a «es obligatorio», eso puede leerse como que la ley obliga a usar Axia CYA. Se lleva al Cerebro de Axia CYA por conducto del usuario; no se resuelve aquí. El otro punto (acreditar una DNC hecha por otro medio) lo resolvió el usuario el 06/12/2026: sí se puede cargar (sección 3).

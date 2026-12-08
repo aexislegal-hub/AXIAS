@@ -124,6 +124,8 @@ Testigo                                          Testigo
 4. **Reposición por desgaste.** El RIT 45 pide entregar el bien desgastado. El registro marca si se recibió el equipo anterior y su destino; si no se recibió, se anota el motivo. **No se condiciona la reposición a la devolución**: el equipo nuevo se entrega igual.
 5. **Verificación en la entrega (5.3 c y e):** talla y medidas; compatibilidad con anteojos, auxiliares auditivos, prótesis u otros aparatos; ajuste, si lo hay. Las tres casillas son obligatorias para firmar.
 6. **Sin costo (LFT 132, fr. III).** El registro no admite cargo a la Persona Trabajadora. El descuento solo procede por el camino del RIT 46 (reconocimiento o investigación) y se tramita en Axia RH, nunca aquí.
+
+   > **Nota de Cerebro (07/12/2026; encargo de Axia RH por decisión del usuario del 07/12/2026).** La regla 6 se conserva y se completa con la **autorización de descuento**: en entrega y reposición de equipo **reutilizable** (no desechable) con RE_VALOR_REPOSICION, el registro ofrece un bloque con **firma propia** de la Persona Trabajadora, aparte de la firma de recibido (modelo, después del párrafo de recepción). RE_AUTORIZA_DESCUENTO (evento del registro; Sí/No, **sin valor por omisión**) guarda si la firmó. Si no la firma, el equipo se entrega igual, se registra No y no hay descuento posible por ese registro. Con firma electrónica sigue FIRMA_MODALIDAD; en papel o con trazo en tableta, firma junto al bloque. El descuento solo procede por pérdida o daño por dolo o negligencia, establecidos conforme al RIT, y lo tramita Axia RH (FD-3 solo ofrece el bloque de descuento con RE_AUTORIZA_DESCUENTO = Sí). La conversación de la NOM-017 lo incorpora al modelo en su siguiente versión.
 7. **Firmas (5.12 f y g):**
    - la Persona Trabajadora que recibe o, en devolución y disposición, la que entrega el equipo;
    - el responsable de entregar el equipo y llevar el registro;
@@ -154,6 +156,21 @@ Verificación al entregar: talla y medidas acordes a la Persona Trabajadora: {{R
 
 La Persona Trabajadora recibe el equipo descrito, en buen estado y sin costo, y lo usará y cuidará conforme al procedimiento, las fichas y la capacitación recibida. Este registro es también el resguardo del equipo.
 [FIN SI]
+
+[SI RE_TIPO = Entrega o Reposición y el equipo no es desechable y hay RE_VALOR_REPOSICION]
+**Autorización de descuento.** Autorizo a la Empresa a descontar de mi salario el valor de reposición del equipo reutilizable descrito en este registro que pierda o dañe por mi dolo o negligencia, únicamente cuando mi responsabilidad haya quedado establecida conforme al procedimiento del Reglamento Interior de Trabajo, por mi reconocimiento escrito o por determinación del órgano que el Reglamento señala. El valor será el de reposición indicado en este registro, ajustado por su desgaste al momento de la pérdida o el daño. No procede descuento por el desgaste normal, por caso fortuito o fuerza mayor, por la mala calidad del equipo ni por equipo desechable. El descuento se hará dentro de los límites que fija la ley.
+
+[SI RE_AUTORIZA_DESCUENTO = Sí]
+______________________________
+{{TRAB_NOMBRE}}
+Firma de la autorización de descuento
+[FIN SI]
+[SI RE_AUTORIZA_DESCUENTO = No]
+La Persona Trabajadora no firmó la autorización de descuento.
+[FIN SI]
+[FIN SI]
+
+> Nota de Cerebro (07/12/2026): bloque agregado por encargo de Axia RH (regla 6). Texto literal del encargo.
 
 [SI RE_TIPO = Revisión, Limpieza o Mantenimiento]
 Resultado: {{RE_RESULTADO}}. [SI RE_ACCION]Acción realizada: {{RE_ACCION}}.[FIN SI] Realizó: {{RE_REALIZO}}.
@@ -267,6 +284,7 @@ En una reposición, la pantalla pregunta por el equipo anterior y su destino.
 | RE_IDENTIFICACION | Evento | Lote o número de serie; opcional para desechables | RE; BIEN_IDENTIFICACION |
 | RE_TALLA, RE_CANTIDAD | Evento | Talla del catálogo del modelo; entero > 0 | RE; EPP_TALLA_ULTIMA |
 | RE_ESTADO | Evento | Catálogo de la nota 3 | RE; BIEN_ESTADO_ENTREGA |
+| RE_AUTORIZA_DESCUENTO (nota de Cerebro, 07/12/2026) | Evento (registro) | Sí / No, sin valor por omisión; solo en Entrega o Reposición de equipo no desechable con RE_VALOR_REPOSICION; firma propia, aparte de la de recibido | Axia RH: FD-3 ofrece el bloque de descuento solo con Sí |
 | RE_VALOR_REPOSICION | Evento | Moneda; precarga de EPP_VALOR_REPOSICION; obligatorio en entrega y reposición con NOM017_PU_REMITE_RIT = Sí | Resguardo (RIT 44); BIEN_VALOR_REPOSICION |
 | RE_MOTIVO | Evento | Desgaste normal · Daño · Caducidad o vida útil · Pérdida · Cambio de modelo · Incidente | Reposición; alerta a RH con Daño o Pérdida |
 | RE_ANTERIOR_RECIBIDO, RE_ANTERIOR_DESTINO, RE_ANTERIOR_MOTIVO | Evento | Sí/No; destino del catálogo; texto obligatorio con No | Reposición (RIT 45) |
