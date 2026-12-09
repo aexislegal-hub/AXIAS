@@ -233,5 +233,6 @@ Encargos de Axia NOMs del 02/12/2026 (aprobados por el usuario al encargarlos). 
   - **Urgente:** publicar ya, por separado, la corrección de la configuración compartida entre empresas (NOM-030), y revisar si hubo datos cruzados.
   - **Antes de publicar:** no mostrar el enlace de activación en pantalla, y aplicar el filtro por centros u ocultar el campo.
   - **Versiones nuevas:** notificaciones v1.1, bitácora y conservación v1.2, plan anual v1.3, componentes de campo v1.2, usuarios v1.7, reglas generales v1.5 (editor de tablas globales, folio al generarse, ZIP con lo ya guardado, sin nombres de producto), diccionario v1.19.
-  - **Pendiente del usuario:** N3.1 (instalaciones de clientes REPSE como centros).
+  - **(09/12/2026, usuario) N3.1, opción (a):** las instalaciones de clientes REPSE son lugares de trabajo de tipo «Instalación de cliente» (LUGAR_TIPO). Ahí aplican solo las obligaciones de la Empresa sobre su propio personal, contado por su lugar de prestación. Encargo a Axia NOMs para definir qué filas aplican.
+  - **(09/12/2026, usuario)** El software aún no opera con clientes: la configuración compartida de la NOM-030 no afectó datos reales y su corrección es condición para publicar.
 

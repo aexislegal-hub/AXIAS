@@ -101,7 +101,7 @@ El nivel dice quién administra a quién: el nivel 0 crea al 1 y al Administrado
 - Solo ofrece módulos de líneas activas. Si una línea se suspende o cancela, esos permisos quedan inactivos, sin borrarse, y vuelven si la línea se reactiva.
 - **Nunca** da acceso a datos sensibles (aunque la persona esté en DATOS_SENSIBLES_ACCESO por otro perfil, ese acceso no se hereda al configurable).
 - Quien lo arma solo puede otorgar módulos y acciones que él mismo tiene.
-- **(09/12/2026, N1.3 y P3)** La restricción por centros se aplica en **todas** las consultas y pantallas de todas las líneas (listas, tableros, bandeja, documentos, exportaciones, plan anual, calendario). Mientras no esté así, el campo de centros no se ofrece al configurar un perfil, para que nadie crea que restringe algo que no restringe.
+- **(09/12/2026, N1.3 y P3)** Los centros que se pueden elegir incluyen las instalaciones de clientes REPSE (LUGAR_TIPO, decisión del usuario del 09/12/2026). La restricción por centros se aplica en **todas** las consultas y pantallas de todas las líneas (listas, tableros, bandeja, documentos, exportaciones, plan anual, calendario). Mientras no esté así, el campo de centros no se ofrece al configurar un perfil, para que nadie crea que restringe algo que no restringe.
 - Se puede limitar a uno o varios centros del catálogo (USUARIO_CENTROS). Ve las personas cuyo centro de adscripción vigente, según PERSONA_CENTRO_HISTORIAL, es uno de sus centros, y los registros propios de esos centros. La reasignación temporal no cambia el centro. Sin centros asignados, ve todos.
 - Ejemplos de uso: auxiliar de RH, responsable de NOMs, capacitación.
 

@@ -6,10 +6,7 @@ Cerebro de Axia Plataforma · 09/12/2026. Responde al documento «Corrida 4: pun
 
 ## 1. Urgente, antes de cualquier otra cosa
 
-1. **Fuga entre empresas en producción.** El documento dice que la configuración de la NOM-030 y el cuestionario del centro partían de un mismo valor en memoria: un centro sin datos podía arrastrar cambios de otro centro **o de otra empresa**. Eso ya está publicado.
-   - Esa corrección se publica sola, ya, sin esperar al resto del PR #58.
-   - El programador revisa si algún centro guardó datos que venían de otra empresa y lo reporta a AEXIS: qué empresas, qué centros, desde cuándo.
-   - Si hubo datos de otra empresa, se valora con la asesoría si procede avisar a los clientes afectados.
+1. **Configuración compartida entre empresas (NOM-030).** La configuración de la NOM-030 y el cuestionario del centro partían de un mismo valor en memoria, así que un centro sin datos podía tomar cambios de otro centro o de otra empresa. El software todavía no está en operación con clientes (aclaración del usuario del 09/12/2026), así que no hay datos reales afectados. La corrección es condición para publicar: se integra con el PR #58 y se prueba con dos empresas de prueba atendidas por el mismo proceso.
 2. **Paso 3 de la sección 5 (enlace de activación en pantalla): no.** Si la cuenta maestra ve el enlace, puede crear la contraseña del Administrador del cliente. Eso rompe la regla de que nadie más la conoce (usuarios v1.7, 8.1). Primero los pasos 4 y 5 (correo con Resend, webhook de rebotes y dominio neutro) y después las altas.
 3. **Restricción por centros (N1.3 y P3).** Hoy un perfil configurable «limitado» a un centro ve todos: es un acceso mayor al que se configuró. Antes de publicar, o se aplica el filtro en todas las consultas, o se oculta el campo de centros (usuarios v1.7, perfil configurable).
 
@@ -46,20 +43,19 @@ Cerebro de Axia Plataforma · 09/12/2026. Responde al documento «Corrida 4: pun
 
 ---
 
-## 3. Decisión del usuario pendiente
+## 3. Decisión del usuario: N3.1, instalaciones de clientes REPSE (09/12/2026: opción a)
 
-**N3.1 — Instalaciones de clientes REPSE como centros.** Hace falta una regla de plataforma. Se proponen dos opciones:
-- **(a)** Cada instalación de cliente donde la Empresa presta servicios especializados es un **centro de tipo «Instalación de cliente»**. Lo que aplica ahí son las obligaciones de la Empresa respecto de **su propio personal** asignado a esa instalación (por ejemplo, el equipo de protección de la NOM-017), no las del cliente. El cuestionario de aplicabilidad lo responde la Empresa con lo que hace su personal en esa instalación. Las personas cuentan por su asignación a la instalación.
-- **(b)** Las instalaciones no son centros; su personal se gestiona en el centro de la Empresa al que está adscrito, con la instalación como dato de la asignación.
-
-**Recomendación:** (a), porque una inspección revisa en la instalación del cliente lo que hace el personal del contratista. Necesita una variable de empresa (tipo de centro), que decide Axia RH.
-
----
+**Regla de plataforma.** Cada instalación de cliente donde la Empresa presta servicios especializados (catálogo CLIENTE_INSTALACION_* de Axia RH) cuenta como un **lugar de trabajo de tipo «Instalación de cliente»** (LUGAR_TIPO) en Axia NOMs y en todo lo que se organiza por centro:
+- **Obligaciones.** Ahí aplican solo las obligaciones de la Empresa respecto de **su propio personal**. Las del cliente beneficiario sobre su centro son del cliente. Qué NOMs y filas de la matriz aplican en una instalación lo decide Axia NOMs (encargo del 09/12/2026).
+- **Personas.** Cuentan por su lugar de prestación titular (PERSONA_CENTRO_HISTORIAL), con el mismo criterio que CENTRO_PLANTILLA_NUM. Su centro de adscripción (CT_DOMICILIO) no cambia: sigue dando el registro patronal.
+- **Cuestionario de aplicabilidad.** Lo responde la Empresa (RH, el responsable de la NOM o Consultoría) con lo que hace su personal en esa instalación.
+- **Restricción por centros.** Un perfil configurable puede limitarse también a instalaciones (USUARIO_CENTROS).
+- **Variables.** No hace falta una variable nueva de empresa: el catálogo de instalaciones ya existe en Axia RH. LUGAR_TIPO es calculada.
 
 ## 4. Lo que resuelve cada línea
 
 | Línea | Claves | Nota de la plataforma |
 |---|---|---|
 | Axia RH | A2.1 a A2.4, A2.6; N2.3 y P1 (con Axia NOMs) | A2.2: definir la cancelación de una baja (quién, hasta cuándo, qué pasa con finiquito, acta y recibos); usuarios 8.5 bis ya prevé que, al cancelarse, el expediente vuelve al acceso anterior. A2.5 ya está resuelta (editor de tablas) |
-| Axia NOMs | A3.1 a A3.8; N3.3, N3.6 (con Axia CYA), N3.8 | N3.1 espera la decisión de la sección 3. N3.2 y N3.5, resueltas arriba |
+| Axia NOMs | A3.1 a A3.8; N3.1 (con la regla de la sección 3), N3.3, N3.6 (con Axia CYA), N3.8 | N3.2 y N3.5, resueltas arriba |
 | Axia CYA | A4.1 a A4.14, A4.16, A4.17, A4.21 a A4.27; N4.1, N4.3, N4.6, N4.7 | A4.15, A4.18, A4.19 y A4.20 ya están resueltas por reglas comunes. N4.1 y N4.3: AEXIS debe mandar los textos «Modelo» y el modelo del archivo del SIRCE (pasos 6 y 9) |

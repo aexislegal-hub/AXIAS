@@ -1,6 +1,8 @@
 # AXIA — Diccionario único de variables (familia Axia)
 
-Versión 1.19 · 09/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+Versión 1.20 · 09/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.20 (09/12/2026, decisión del usuario N3.1):** LUGAR_TIPO (6). No cambia ninguna variable que use un documento de Axia RH.
 
 **Cambios de la v1.19 (09/12/2026, revisión de la corrida 4):** CONS_ESTADO agrega «Anonimizado»; evento CONS_ANONIMIZAR (sección 11). No cambia ninguna variable que use un documento de Axia RH.
 
@@ -473,6 +475,7 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | EVAL_RESULTADO, EVAL_ORIGEN, EVAL_FECHA, EVAL_RESUMEN (06/12/2026) | Registro único de la evaluación del periodo entre Axia CYA y el módulo 4: Acredita · No acredita · Sin evaluación; origen Axia CYA · Módulo 4; fecha y resumen | CYA o M4, según EVAL_ORIGEN | M4, CYA |
 | CAPACITACION_RESUMEN (06/12/2026) | Programa, fechas y horas de la capacitación inicial impartida | CYA (o M4 sin Axia CYA) | M4 |
 | CAPACITACION_EVIDENCIA (06/12/2026, en el diccionario) | Referencia al expediente de la capacitación inicial (EXPEDIENTE_CAPACITACION de Axia CYA) | CYA | M4 |
+| LUGAR_TIPO (09/12/2026) | Calculada, por lugar de trabajo: Centro propio (catálogo de centros) · Instalación de cliente (catálogo CLIENTE_INSTALACION_*). En una instalación de cliente aplican solo las obligaciones de la Empresa respecto de su propio personal, que cuenta por su lugar de prestación titular (PERSONA_CENTRO_HISTORIAL) | Plataforma (decisión del usuario del 09/12/2026, N3.1) | Axia NOMs, Axia CYA, USUARIO_CENTROS |
 | RE_AUTORIZA_DESCUENTO (07/12/2026) | Evento del registro de entrega de equipo NOM017-RE: Sí/No, sin valor por omisión. Con Sí, la Persona Trabajadora firmó por separado el bloque «Autorización de descuento» (firma, Nota de Cerebro del 07/12/2026); si no lo firma, el registro se cierra con No | NOM-017 (Axia NOMs) | NOM-017; Axia RH (descuento por equipo de protección) |
 | F2_EMITIDA, F2_FECHA, F2_SENTIDO, F2_SOLICITUD_FECHA (06/12/2026) | Opinión de la Comisión sobre el periodo de prueba o la capacitación inicial: emitida (Sí/No), fecha, sentido (Favorable · Desfavorable · Sin acuerdo) y fecha de la solicitud | CYA | M4 |
 | INICIO_PLAN, FIN_PLAN, ETAPA_ACTUAL, TOTAL_ETAPAS, PLAN_VIGENTE, VIGENCIA_PLAN, FECHA_LIMITE_PLAN (06/12/2026) | Datos del plan de capacitación vigente: inicio, fin, etapa actual y total de etapas; PLAN_VIGENTE es Sí cuando PPC_ESTADO = Vigente; VIGENCIA_PLAN es el periodo de INICIO_PLAN a FIN_PLAN; FECHA_LIMITE_PLAN es PPC_FECHA_LIMITE_PRIMER para el primer plan y, después, la fecha límite del siguiente | CYA (planes y programas) | CYA (comisión, constancias y SIRCE) |
