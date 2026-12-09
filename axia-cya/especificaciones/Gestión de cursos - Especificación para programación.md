@@ -1,5 +1,7 @@
 # AXIA CYA — Gestión de cursos — Especificación para programación
 
+> **Nota de Cerebro (09/12/2026), corrida 4.** Rigen las respuestas A4.16 y N4.7 de `axia-cya/revision-corrida-4.md`, que prevalecen sobre esta especificación donde difieran.
+
 Versión 1.1 · 07/12/2026 · Fuente: «Modelo - Gestión de cursos» v1.1 (v1.0 aprobada por el usuario en revisión final el 06/12/2026; v1.1 del 07/12/2026 con G10; decisiones G1 a G10) y su corte de la misma fecha. Boceto de pantallas: https://claude.ai/artifact/VDRa84JjjsPDwhLk7aUidK. Si este documento y el modelo difieren en el texto que se imprime, manda el modelo; si difieren en una regla del sistema, manda esta especificación y la diferencia se reporta al Cerebro.
 
 Marcas: ⚑ regla de sistema que esta especificación propone para completar el flujo y que no decidió el usuario; queda por confirmar en la revisión del Cerebro o del programador. «Ver §» remite a otra sección de este documento. «Modelo, 0.n» remite a las notas para el sistema del modelo.

@@ -2,7 +2,7 @@
 
 Versión 1.0 · 07/12/2026 · Cerebro de Axia CYA, encargos de Axia Plataforma del 07/12/2026 (`axia-plataforma/encargos-para-axia-cya.md`): plan anual de cumplimiento (especificación del plan anual v1.0, secciones 2 y 3) y tabla única de conservación (bitácora y conservación v1.0, secciones 4 y 5).
 
-**Estado:** propuesta del Cerebro **aprobada por el usuario el 07/12/2026** (mapa de Axia CYA, sección 4, puntos 25 y 26). Axia Plataforma carga las filas de la sección 1 en el plan anual y las de la sección 2 en TABLA_CONSERVACION sin cambiarlas.
+**Estado:** propuesta del Cerebro **aprobada por el usuario el 07/12/2026** (mapa de Axia CYA, sección 4, puntos 25 y 26). Nota de Cerebro del 09/12/2026: CYA-DNC usa DNC_FECHA_TOPE y salida «No aplica» (corrida 4, A4.25 y A4.27; `axia-cya/revision-corrida-4.md`). Axia Plataforma carga las filas de la sección 1 en el plan anual y las de la sección 2 en TABLA_CONSERVACION sin cambiarlas.
 
 ---
 
@@ -28,9 +28,9 @@ Entran solo las obligaciones de la Empresa que fija la ley o el Acuerdo de la ST
 | CYA-PPC-PUESTO-{centro} | Planes y programas | Centro | Incluye en un plan los puestos que no tienen cursos | Alerta «Puesto sin curso en un programa vigente» del centro | **Vigente** (art. 153-H, fr. II) | PPC-4 desde la alerta | RH |
 | CYA-DC3-{curso} | Constancias | Centro del curso | Entrega las constancias del curso {nombre} | Constancias del curso con DC3_FECHA_LIMITE_ENTREGA vencida sin entregar | **Plazo normativo** con la DC3_FECHA_LIMITE_ENTREGA más próxima del curso | Constancias del curso | RH |
 | CYA-SIRCE-{periodo} | Constancias | Toda la empresa | Presenta en el SIRCE la lista de constancias del periodo {inicio}–{fin} | Periodo del SIRCE Abierto con SIRCE_FECHA_LIMITE próxima, o Vencido | **Plazo normativo** con SIRCE_FECHA_LIMITE (Acuerdo STPS, art. 26); vencido, **Vigente** | Periodo del SIRCE, archivo de carga y CSI-5 | RH |
-| CYA-DNC | DNC | Toda la empresa | Aprueba el diagnóstico de necesidades de capacitación | Solo si la empresa **no** tiene Axia NOMs: DNC vencida o primera DNC sin aprobar | **Plazo normativo** con la fecha tope de la NOM-035, 8.2 i) (tabla normativa); sin DNC previa, **Vigente** | «Abrir diagnóstico» | RH |
+| CYA-DNC | DNC | Toda la empresa | Aprueba el diagnóstico de necesidades de capacitación | Solo si la empresa **no** tiene Axia NOMs: DNC vencida o primera DNC sin aprobar | **Plazo normativo** con DNC_FECHA_TOPE: DNC_FECHA_CIERRE de la última DNC aprobada + tope de la tabla normativa (hoy 24 meses; NOM-035, 8.2 i) 3), «al menos cada dos años»). DNC_FECHA_SIGUIENTE es plazo interno y no es la referencia; sin DNC previa, **Vigente** | «Abrir diagnóstico» | RH |
 
-Cada fila sale del plan al cumplirse (por ejemplo, DOC-2 firmado, plan aprobado, constancias entregadas, CSI-5 con acuse). El semáforo y los avisos de cada módulo no cambian.
+Cada fila sale del plan como «Cumplida» solo con el acto que la regulariza (por ejemplo, DOC-2 firmado, plan aprobado, constancias entregadas, CSI-5 con acuse). Si sale porque la obligación dejó de aplicar (Comisión que deja de ser obligatoria, centro dado de baja, periodo anulado), sale como «No aplica», con motivo y fecha, y no cuenta como regularizada (Nota de Cerebro del 09/12/2026, corrida 4, A4.27). El semáforo y los avisos de cada módulo no cambian.
 
 ---
 

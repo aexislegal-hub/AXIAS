@@ -1,5 +1,7 @@
 # AXIA CYA — Expediente único para inspección — Especificación para programación
 
+> **Nota de Cerebro (09/12/2026), corrida 4.** Rigen las respuestas A4.22 de `axia-cya/revision-corrida-4.md`, que prevalecen sobre esta especificación donde difieran.
+
 Versión 1.0 · 06/12/2026 · Fuente: «Modelo - Expediente único para inspección» v1.0 (cerrado y aprobado por el usuario el 06/12/2026) y «Corte - Expediente único para inspección» (novena versión), de la misma fecha. **Reglas operativas aprobadas por el usuario el 06/12/2026; sin pendientes propios.** Si este documento y el modelo difieren en el texto que se imprime, manda el modelo; si difieren en una regla del sistema, manda esta especificación y la diferencia se reporta al Cerebro.
 
 «Modelo, 0.n» remite a las notas para el sistema del modelo. «Ver §» remite a otra sección de este documento.

@@ -1,5 +1,7 @@
 # AXIA CYA — Comisión Mixta de Capacitación, Adiestramiento y Productividad — Especificación para programación
 
+> **Nota de Cerebro (09/12/2026), corrida 4.** Rigen las respuestas A4.1 (caso 1), A4.3 y A4.4 de `axia-cya/revision-corrida-4.md`, que prevalecen sobre esta especificación donde difieran.
+
 Versión 1.1 · 07/12/2026 · Fuente: «Modelo - Comisión mixta de capacitación» v1.1 (07/12/2026; modelo aprobado por el usuario el 06/12/2026) y su corte del 07/12/2026. La versión 1.1 integra en el cuerpo las Notas de Cerebro 1 a 17 de la versión 1.0 y los efectos del expediente único para inspección (ver §11, historial). Si este documento y el modelo difieren en el texto que se imprime, manda el modelo; si difieren en una regla del sistema, manda esta especificación y la diferencia se reporta al Cerebro.
 
 Marcas: las reglas que en la versión 1.0 llevaban ⚑ quedaron aprobadas por el usuario el 06/12/2026 y ya no se marcan. «Ver §» remite a otra sección de este documento.

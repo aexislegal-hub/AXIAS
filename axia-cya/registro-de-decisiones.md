@@ -115,6 +115,7 @@ Fuente: registro de Axia RH, 4.6 y 4.5 (corte de la comisión del 26/10/2026 y c
 - (07/12/2026) El Cerebro de Axia CYA integró el corte del expediente único (novena versión) y las nuevas versiones de la comisión (v1.1), planes y programas (v1.3) y gestión de cursos (v1.1); revisó los encargos atendidos por Axia RH, Axia Plataforma y Axia NOMs.
 - (06/12/2026) El Cerebro de Axia CYA integró el corte de gestión de cursos del 06/12/2026 (sexta versión). Especificación en `especificaciones/` y resumen en `cortes/`; el modelo vive en el proyecto («Modelo - Gestión de cursos»).
 - (06/12/2026) El Cerebro de Axia CYA integró el corte de constancias y SIRCE del 06/12/2026 (quinta versión). Copias en `cortes/` y `especificaciones/`.
+- (09/12/2026) **Revisión de la corrida 4.** Respuestas del Cerebro al paquete 4 en `revision-corrida-4.md`, con una nota en cada especificación afectada. A4.25: la referencia de CYA-DNC en el plan anual es DNC_FECHA_TOPE (cierre de la última DNC + 24 meses, NOM-035, 8.2 i) 3); DNC_FECHA_SIGUIENTE es plazo interno. A4.27: salida «No aplica» distinta de «Cumplida». Los seis «Modelo» los sube el usuario a `modelos/` (N4.1). Provisionales hasta la revisión final del usuario.
 - (06/12/2026) El Cerebro de Axia CYA integró el corte de la comisión del 06/12/2026. Copias en el repositorio: `cortes/` y `especificaciones/`.
 - (27/11/2026) El Cerebro de Axia CYA asume este registro y el mapa. Copias en el conocimiento del proyecto («AXIA CYA - Registro de decisiones» y «AXIA CYA - Mapa»), con el mismo contenido que estos archivos.
 
