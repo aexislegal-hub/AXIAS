@@ -1,6 +1,12 @@
 # AXIA PLATAFORMA — Reglas generales de pantallas y documentos — Especificación funcional para programación
 
-Versión 1.4 · 07/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.5 · 09/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.5 (09/12/2026, revisión de la corrida 4):
+- cuándo toma folio un documento (1.11; A4.20);
+- ZIP de expedientes con los archivos ya guardados (1.12; N3.5);
+- ningún documento lleva el nombre de un producto (1.9 bis; A4.18);
+- editor de tablas globales para Administración AEXIS (4.17; A2.5 y N4.4).
 
 Cambios de la v1.4 (07/12/2026, encargo de Axia NOMs para la NOM-017): expedientes para inspección como PDF único con índice o ZIP (1.12); tipo ELI de DOC_FOLIO (1.11).
 
@@ -68,10 +74,14 @@ Este documento dice **qué** debe hacer el sistema. **Cómo** lo decide el progr
 ### 1.10 Versión de plantilla [Decidida, 02/12/2026]
 Cada documento guarda la versión de plantilla con la que se generó (especificación de usuarios, 2.1).
 
+### 1.9 bis Sin nombres de producto en los documentos (09/12/2026, A4.18)
+Ningún documento que genera el sistema, exhibible o interno, lleva «AXIA», «Axia CYA», «AEXIS» ni otro nombre de producto, salvo el membrete AEXIS donde la línea lo permite (1.9). Para lo registrado fuera de la plataforma se usa la leyenda «Registrado fuera de la plataforma».
+
 ### 1.11 Folios de documentos (DOC_FOLIO) [Decidida, encargos de Axia CYA del 06/12/2026]
 - Todo documento que genera el sistema tiene un folio, DOC_FOLIO, que se imprime en el documento y en el sello de firma (especificación de firma, 6.1).
 - Formato: `{TIPO}-{SUBTIPO}-{AAAA}-{NNNNN}`; sin subtipo, `{TIPO}-{AAAA}-{NNNNN}`. AAAA es el año de generación; NNNNN, un consecutivo de cinco dígitos por empresa, tipo, subtipo y año. Ejemplos: `CMPCA-ACT-2026-00003`, `DNC1-2026-00001`, `GC-4-2026-00012`.
 - Cada línea registra sus tipos y subtipos en el catálogo DOC_FOLIO_TIPO, que mantiene Administración AEXIS. Registrados al 07/12/2026 (Axia CYA): CMPCA con OFI, ACT, F1, F2, F3, F4 y F5; DNC0 a DNC5; PPC1, PPC3 y PPC4; DC3; CSI con 1 a 6; DC1; GC con 1 a 7; EXP con 1 a 4 (expediente único para inspección). Plataforma: ELI (acta de eliminación, bitácora y conservación v1.0, 5.5). Cada archivo que emite el expediente guarda su huella SHA-256. Las demás líneas registran los suyos cuando los pidan; mientras tanto, sus documentos usan como tipo la clave del módulo.
+- **Cuándo toma folio (09/12/2026, A4.20):** al generarse el documento (su primera emisión), no al imprimirse. Imprimir o descargar otra vez el mismo documento conserva el folio.
 - Un folio nunca se reutiliza. Un documento anulado conserva su folio y su estado. Regenerar un documento antes de firmarlo conserva el folio (la versión queda en la bitácora); una reexpedición después de firmado lleva folio nuevo y la referencia al anterior (por ejemplo, DC3_REEXPIDE_FOLIO).
 - Los folios propios de evento que ya existen (EXP_FOLIO, MOD_FOLIO, DESIGNACION_FOLIO, etc.) siguen igual: identifican el expediente o el evento; DOC_FOLIO identifica cada documento.
 
@@ -79,6 +89,7 @@ Cada documento guarda la versión de plantilla con la que se generó (especifica
 - Cada línea define qué contiene su expediente y en qué orden. La plataforma lo entrega en dos formas, a elegir al generarlo:
   - **PDF único:** índice al inicio con el número de página de cada documento, marcadores por documento y el folio de cada uno al pie;
   - **ZIP:** un PDF por documento, nombrados con su número de orden y su folio, más el índice en PDF.
+  - **Cómo se arma (09/12/2026, N3.5):** el ZIP junta los PDF **ya guardados** (firmados, cargados o generados antes), como «Descargar todos», sin generar PDF en el servidor. El índice y los documentos que solo existen en pantalla salen con la impresión del navegador (PROGRAMACION.md). Si un documento del expediente aún no tiene PDF guardado, el sistema pide imprimirlo y guardarlo antes de armar el ZIP.
 - El índice lista, por documento: orden, nombre, DOC_FOLIO, fecha, estado de firma y huella SHA-256 del archivo incluido. Así se puede comprobar que lo entregado a la autoridad no cambió.
 - Los documentos firmados se incluyen tal como se firmaron, con su hoja de evidencias cuando la línea la pida.
 - El expediente es una fotografía a la fecha en que se genera: si después cambia algo, se genera otro, con folio nuevo.
@@ -247,6 +258,15 @@ Componente común para borradores con inteligencia artificial (por ejemplo, el r
 
 ### 4.16 Avisos dentro del turno [Decidida, encargo de Axia NOMs del 02/12/2026]
 Los avisos a personas trabajadoras sobre tareas (incluidas las de integrantes de comisiones) se envían dentro de su jornada, según su horario (JORNADA_ID); los que se generan fuera de ella se encolan para el inicio del siguiente turno. Excepciones: avisos de riesgo grave e inminente (NOM-030 y similares), que salen de inmediato; y los que la persona provoca en ese momento (por ejemplo, su código de acceso o de firma).
+
+
+### 4.17 Editor de tablas globales (09/12/2026, A2.5 y N4.4)
+Toda tabla global con vigencia (diccionario, sección 5) se edita en el panel de Administración AEXIS, sin corrida. Por ejemplo: salarios mínimos y profesionales, UMA, tarifas, días inhábiles, plantilla del SIRCE, caracteres prohibidos en nombres de curso y tabla de conservación.
+- **Cambios:** cada cambio crea una versión con fecha de inicio de vigencia, fuente (por ejemplo, la publicación en el DOF) y motivo.
+- **Aprobación:** una segunda persona de Administración AEXIS aprueba la versión antes de que entre en vigor (aprobación humana de las cifras legales, PROGRAMACION.md).
+- **Versiones anteriores:** se conservan, y los cálculos ya hechos no cambian.
+- **Bitácora:** todo queda en ella.
+- **Prioridad:** la pantalla debe existir antes del 01/01/2027, para cotejar los salarios mínimos 2027 con el DOF.
 
 ---
 

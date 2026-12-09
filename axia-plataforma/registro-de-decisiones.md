@@ -229,3 +229,9 @@ Encargos de Axia NOMs del 02/12/2026 (aprobados por el usuario al encargarlos). 
 
   Versiones: usuarios v1.6, componentes de campo v1.1, plan anual v1.2, bitácora y conservación v1.1, diccionario v1.18.
 - **(08/12/2026, usuario) Arranque de Axia Compliance.** El Cerebro de Axia Plataforma preparó la carpeta `axia-compliance/` (instrucciones, arranque, registro, mapa y archivos de encargos), como excepción a la regla de no escribir en carpetas de líneas. Desde que exista el Cerebro de Axia Compliance, solo él escribe ahí. Para esta línea, lo que la plataforma ya decidió está en su registro, sección 2: denuncias solo para AEXIS, avisos sin contenido, bitácora sin el dato sensible y acuse con registro de lectura o firma.
+- **(09/12/2026) Revisión de la corrida 4** (documento del programador «Corrida 4: puntos por revisar»). Respuestas de la plataforma en `axia-plataforma/revision-corrida-4.md`.
+  - **Urgente:** publicar ya, por separado, la corrección de la configuración compartida entre empresas (NOM-030), y revisar si hubo datos cruzados.
+  - **Antes de publicar:** no mostrar el enlace de activación en pantalla, y aplicar el filtro por centros u ocultar el campo.
+  - **Versiones nuevas:** notificaciones v1.1, bitácora y conservación v1.2, plan anual v1.3, componentes de campo v1.2, usuarios v1.7, reglas generales v1.5 (editor de tablas globales, folio al generarse, ZIP con lo ya guardado, sin nombres de producto), diccionario v1.19.
+  - **Pendiente del usuario:** N3.1 (instalaciones de clientes REPSE como centros).
+

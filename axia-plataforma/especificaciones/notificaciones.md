@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Notificaciones y tareas programadas
 
-Especificación para programación · versión 1.0 · 07/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+Especificación para programación · versión 1.1 · 09/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.1 (09/12/2026, revisión de la corrida 4):** ejemplos de la regla de mes calendario (7.2; A1.1); qué avisos de la firma y de la NOM-035 salen de inmediato y cuáles pasan por la cola del turno (3; P4).
 
 **Origen y fuentes:**
 - encargo de Axia NOMs del 02/12/2026 «Notificaciones y tareas programadas» (C16: periodicidades por mes calendario, avisos de anticipación configurables y «vence hoy»; tareas diarias y mensuales; correo con dominio neutro, SMS o mensajería);
@@ -70,6 +72,8 @@ Cada línea registra sus tipos. Por cada tipo:
 | ¿Es obligatorio? | Si es obligatorio, la persona no lo puede apagar; solo elige el medio entre los permitidos |
 | Plantilla | Texto por medio, con variables permitidas (sección 5) |
 | Anticipaciones | Para avisos de vencimiento (sección 7) |
+
+**Qué es inmediato y qué no (09/12/2026, P4):** solo son inmediatos los códigos que la persona pidió en ese momento (firma, entrada al portal) y los avisos de riesgo grave e inminente. «Tienes un documento por firmar», los recordatorios de firma y las invitaciones y recordatorios de los cuestionarios de la NOM-035 son **dentro del turno** y pasan por la cola del motor. Ninguna línea ni función envía por su cuenta: todo envío pasa por el motor.
 
 Lo informativo va a la campana y, si el tipo lo pide, al correo. Lo que hay que hacer va a la bandeja (reglas 4.7). Un aviso no duplica un pendiente: lo enlaza.
 
@@ -141,6 +145,7 @@ Cualquier otra excepción la decide la línea y se registra aquí.
 Para una periodicidad de N meses con ancla en una fecha del mes M:
 - **Vencimiento:** último día del mes M + N.
 - **Día exacto:** la misma fecha del mes M + N (o el último día del mes si esa fecha no existe). Ese día sale el aviso «Vence hoy contado por días», que advierte que, contado por días, el plazo se excede al día siguiente.
+- **Ejemplos:** ancla 15/03/2026 y N = 12: vence el 31/03/2027 y el aviso del día exacto sale el 15/03/2027. Ancla 31/01/2026 y N = 1: vence el 28/02/2026, y ese mismo día es el día exacto, porque el 31/02 no existe. Ancla 31/01/2026 y N = 12: vence el 31/01/2027 y el día exacto es el mismo.
 
 Los **plazos en días** (de la norma, de la ley o internos) se cuentan en días naturales, salvo que la línea diga hábiles. Para días hábiles se usa el calendario de días inhábiles: el de la Empresa o el de la autoridad, según el plazo (diccionario, sección 5).
 

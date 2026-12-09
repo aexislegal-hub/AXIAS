@@ -1,6 +1,11 @@
 # AXIA PLATAFORMA — Bitácora general y conservación de documentos
 
-Especificación para programación · versión 1.1 · 07/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+Especificación para programación · versión 1.2 · 09/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.2 (09/12/2026, revisión de la corrida 4):**
+- estado «Anonimizado» (5.1; A1.2);
+- la anonimización la ejecuta también el módulo dueño de los datos (5.5; N4.5);
+- registro retroactivo de los documentos generados antes de la corrida 4 (3.1; N1.1).
 
 **Cambios de la v1.1 (07/12/2026):**
 - carga de las filas de Axia RH (23) y de Axia CYA (15);
@@ -105,6 +110,7 @@ Todo evento que crea, cambia, aprueba, firma, envía, descarga, consulta un dato
 - **Verificación periódica (CONS_VERIFICACION):** cada mes una tarea recalcula la huella de los archivos guardados y la compara.
   - Si coincide, registra «verificado».
   - Si no, avisa a Administración AEXIS, marca el archivo como «Integridad por revisar» y recupera la copia de respaldo íntegra. El incidente queda en bitácora.
+- **Documentos anteriores al registro (09/12/2026, N1.1):** lo que Axia RH y Axia NOMs generaron antes de la corrida 4 entra al registro con una migración. Se calcula la huella del archivo guardado (con la nota «huella calculada el [fecha de la migración]»), se le asigna su fila de conservación por tipo de documento y se registra el evento «Registro retroactivo» en la bitácora. No se imprime un folio nuevo en documentos ya emitidos: si no tenían DOC_FOLIO, se les asigna uno interno marcado «asignado en migración», que no cambia el PDF.
 - **Verificar un archivo externo:** pantalla «Verificar un documento». Se sube un PDF y la plataforma dice si su huella coincide con un documento conservado, con su folio, fecha y estado. Sirve para cotejar una copia en una inspección o un juicio sin abrir el expediente.
 - **Constancia NOM-151 de documentos firmados:** cuando existe (firma v1.5), se conserva con el documento, en el paquete probatorio y en los expedientes.
 
@@ -154,6 +160,7 @@ Una tabla global con vigencia (diccionario, sección 5), TABLA_CONSERVACION, que
 | Plazo cumplido | Ámbar | Ya puede eliminarse o anonimizarse; espera decisión |
 | Retenido | Azul | Hay una retención por litigio u otro motivo; no se elimina |
 | Bloqueado | Gris | Fuera de uso ordinario: solo lo ven Administración AEXIS, Consultoría y el Administrador de la Empresa para defensa legal; nadie más lo consulta ni lo descarga |
+| Anonimizado | Gris | Se quitaron los datos que identifican a las personas; quedan las cifras. Queda su renglón en el acta |
 | Eliminado | Gris | Ya no existe; queda su registro en el acta de eliminación |
 
 ### 5.2 Fecha de vencimiento
@@ -184,6 +191,8 @@ CONS_FECHA_VENCE se calcula al ocurrir el evento de inicio (por ejemplo, con BAJ
 
   El acta se conserva CONS_ACTA_ANIOS (10 por omisión) y es la prueba de que se eliminó conforme a una regla y no para ocultar algo.
 - **Anonimizar:** se quitan nombre, CURP, RFC, número de empleado y cualquier dato que identifique; se conservan cifras para estadística (por ejemplo, tasas de accidentes o avance de capacitación).
+- **Quién anonimiza (09/12/2026, N4.5):** la plataforma anonimiza su registro del documento y, al aprobarse, avisa al módulo dueño de los datos (evento CONS_ANONIMIZAR) para que quite los datos de persona de sus propias tablas (por ejemplo, las respuestas de la DNC o las evaluaciones) y deje los totales. El módulo confirma. Hasta que confirma, el estado es «Plazo cumplido» con la marca «Anonimización en curso». El acta registra ambas confirmaciones.
+- El acta se llama **acta de eliminación y anonimización** cuando incluye las dos acciones; conserva el tipo ELI.
 
 ### 5.6 Situaciones especiales
 | Situación | Qué pasa |
@@ -255,7 +264,8 @@ CONS_FECHA_VENCE se calcula al ocurrir el evento de inicio (por ejemplo, con BAJ
 | BIT_SELLO_DIARIO | Sistema, por día | Huella del último registro y constancia o sello de tiempo | Uno por día | Prueba de fecha de la bitácora |
 | BIT_SEGURIDAD_MESES | Configuración de la plataforma (AEXIS) | Meses | 12 a 120; 24 por omisión | Conservación de registros de acceso |
 | TABLA_CONSERVACION | Tabla global con vigencia (AEXIS; filas de las líneas) | Filas de 4.1 | Plazo y fuente obligatorios por fila | Fechas de vencimiento |
-| CONS_ESTADO | Sistema, por documento o dato | Vigente · Plazo cumplido · Retenido · Bloqueado · Eliminado | — | Acceso y bandeja |
+| CONS_ESTADO | Sistema, por documento o dato | Vigente · Plazo cumplido · Retenido · Bloqueado · Anonimizado · Eliminado |
+| CONS_ANONIMIZAR | Evento al módulo dueño | Aviso y confirmación de anonimización | La confirmación del módulo es obligatoria para pasar a «Anonimizado» | Anonimización en las tablas de la línea | — | Acceso y bandeja |
 | CONS_FECHA_VENCE | Calculada, por documento o dato | Fecha | Desde el evento de inicio; nunca se acorta sin aprobación de AEXIS | Paso a «Plazo cumplido» |
 | CONS_RETENCION | Evento | Registro: motivo, alcance, fechas, quién la ordenó, levantamiento | Motivo obligatorio | Suspende bloqueo y eliminación |
 | CONS_BLOQUEO_MESES | Por decisión de bloqueo | Meses | 1 a 120 | Fin del bloqueo |

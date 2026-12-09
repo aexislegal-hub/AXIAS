@@ -82,7 +82,7 @@ En lo programado al 07/12/2026, la pantalla «Usuarios» de la Empresa muestra l
 | 17 | Aviso de tarea generado a las 23:00 para una persona del turno matutino | Se encola y sale al inicio de su turno; un aviso de riesgo grave sale de inmediato |
 | 18 | Correo que rebota | El contacto queda inválido y RH recibe «Corrige el correo de [nombre]» |
 | 19 | Modo de prueba activo | Solo reciben los correos y teléfonos de la lista de prueba; la firma con clientes no se habilita |
-| 20 | Una NOM con periodicidad de 12 meses anclada el 31/01 | Vence el 28 o 29/02 del año siguiente (último día del mes); el aviso «vence hoy contado por días» sale ese mismo día |
+| 20 | (Corregido el 09/12/2026, A1.1) Periodicidad de 1 mes anclada el 31/01/2026, y otra de 12 meses anclada el 15/03/2026 | La primera vence el 28/02/2026, con el aviso del día exacto ese mismo día. La segunda vence el 31/03/2027, con el aviso del día exacto el 15/03/2027 |
 | 21 | Intentar editar o borrar un registro de la bitácora desde cualquier perfil, incluido Administración AEXIS | No es posible; la verificación semanal de la cadena pasa |
 | 22 | Un documento cumple su plazo y nadie decide en 60 días | Pasa a «Bloqueado»; no se elimina; el pendiente sigue abierto |
 | 23 | Retención por litigio sobre una persona con documentos de plazo cumplido | Nada de su alcance se bloquea ni se elimina mientras esté vigente |

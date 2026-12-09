@@ -1,6 +1,8 @@
 # AXIA — Diccionario único de variables (familia Axia)
 
-Versión 1.18 · 07/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+Versión 1.19 · 09/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.19 (09/12/2026, revisión de la corrida 4):** CONS_ESTADO agrega «Anonimizado»; evento CONS_ANONIMIZAR (sección 11). No cambia ninguna variable que use un documento de Axia RH.
 
 **Cambios de la v1.18 (07/12/2026, encargos de Axia RH, Axia NOMs y Axia CYA):** RE_AUTORIZA_DESCUENTO (6); PAC_ID y CAMPO_COMPROBACION_REMOTA (11); TABLA_CONSERVACION con piso, remisión a otra fila y cierre fiscal como evento de inicio (5); PAGO_CONSERVACION_ANIOS cuenta desde el cierre fiscal del ejercicio del pago (encargo de Axia RH; no cambia su valor). Ninguna otra variable que usen documentos de Axia RH cambia.
 
@@ -649,7 +651,8 @@ Registradas el 05/12/2026 (v1.7 a v1.9). Las decide y las mantiene Axia Platafor
 | NOTIF_REMITENTE_NOMBRE (07/12/2026) | Empresa | Nombre visible del remitente; por omisión, el nombre comercial o la razón social | Notificaciones |
 | BIT_EVENTO, BIT_TIPO, BIT_SELLO_DIARIO (07/12/2026) | Sistema; catálogo de la plataforma | Registro de la bitácora general (quién, cuándo, qué, antes y después, desde dónde, motivo) en modo solo agregar con cadena de huellas; tipos de evento; sello diario de la cadena (NOM-151 si se contrata, o sello de tiempo). Nunca contiene el dato sensible | Todas |
 | BIT_SEGURIDAD_MESES (07/12/2026) | Configuración de la plataforma (AEXIS) | Conservación de registros de acceso y seguridad que no tocan un documento (24 meses) | Bitácora |
-| CONS_ESTADO, CONS_FECHA_VENCE, CONS_VERIFICACION (07/12/2026) | Sistema, por documento o dato | Vigente · Plazo cumplido · Retenido · Bloqueado · Eliminado; vencimiento calculado desde el evento de inicio (nunca se acorta sin aprobación de AEXIS); última verificación mensual de la huella | Todas |
+| CONS_ESTADO, CONS_FECHA_VENCE, CONS_VERIFICACION (07/12/2026) | Sistema, por documento o dato | Vigente · Plazo cumplido · Retenido · Bloqueado · Anonimizado · Eliminado; vencimiento calculado desde el evento de inicio (nunca se acorta sin aprobación de AEXIS); última verificación mensual de la huella | Todas |
+| CONS_ANONIMIZAR (09/12/2026) | Evento de la plataforma al módulo dueño de los datos | Al aprobarse una anonimización, el módulo quita los datos de persona de sus tablas y confirma; el acta registra la confirmación | Todas |
 | CONS_RETENCION, CONS_BLOQUEO_MESES (07/12/2026) | Evento | Retención por litigio, inspección, requerimiento, queja o solicitud de derechos (motivo, alcance, quién la ordenó); meses de bloqueo | Todas |
 | CONS_DIAS_DECISION, CONS_RESPALDO_DIAS, CONS_ACTA_ANIOS (07/12/2026) | Configuración de la plataforma (AEXIS) | Días para decidir antes del bloqueo automático (60); rotación de respaldos; años de conservación del acta de eliminación (10) | Conservación |
 | PAC_ID (07/12/2026) | Sistema, por obligación regularizable (lo entrega la línea) | Identificador estable de la obligación en el plan anual, único por empresa (en Axia NOMs, la fila de la instancia por centro; en Axia CYA, CYA-CMPCA-INT, CYA-DC1, CYA-PPC-PRIMER-{centro}, etc.) | Plan anual; NOM, CYA |

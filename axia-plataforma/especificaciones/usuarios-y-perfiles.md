@@ -1,6 +1,11 @@
 # AXIA PLATAFORMA — Usuarios, perfiles y accesos — Especificación funcional para programación
 
-Versión 1.6 · 07/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.7 · 09/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.7 (09/12/2026, revisión de la corrida 4):
+- reemplazo del Administrador de la Empresa (8.7; N1.5);
+- el enlace de activación nunca se muestra en pantalla (8.1);
+- la restricción por centros se aplica en todas las consultas o no se ofrece (perfil configurable; N1.3 y P3).
 
 Cambios de la v1.6 (07/12/2026): pantalla de usuarios detallada (16), por lo que se vio programado; expediente de Axia RH restringido después de la baja (8.5 bis, encargo de Axia RH); comisión y teletrabajo de la NOM-037 (4 y 12, encargo de Axia NOMs).
 
@@ -96,6 +101,7 @@ El nivel dice quién administra a quién: el nivel 0 crea al 1 y al Administrado
 - Solo ofrece módulos de líneas activas. Si una línea se suspende o cancela, esos permisos quedan inactivos, sin borrarse, y vuelven si la línea se reactiva.
 - **Nunca** da acceso a datos sensibles (aunque la persona esté en DATOS_SENSIBLES_ACCESO por otro perfil, ese acceso no se hereda al configurable).
 - Quien lo arma solo puede otorgar módulos y acciones que él mismo tiene.
+- **(09/12/2026, N1.3 y P3)** La restricción por centros se aplica en **todas** las consultas y pantallas de todas las líneas (listas, tableros, bandeja, documentos, exportaciones, plan anual, calendario). Mientras no esté así, el campo de centros no se ofrece al configurar un perfil, para que nadie crea que restringe algo que no restringe.
 - Se puede limitar a uno o varios centros del catálogo (USUARIO_CENTROS). Ve las personas cuyo centro de adscripción vigente, según PERSONA_CENTRO_HISTORIAL, es uno de sus centros, y los registros propios de esos centros. La reasignación temporal no cambia el centro. Sin centros asignados, ve todos.
 - Ejemplos de uso: auxiliar de RH, responsable de NOMs, capacitación.
 
@@ -239,7 +245,7 @@ El procedimiento vive en la plataforma, no en una línea, porque los datos de un
    - No: se capturan nombre, correo y celular.
 3. Perfil. Con perfil configurable: módulos, acciones y, si aplica, centros.
 4. Si el correo ya pertenece a un usuario de la plataforma (otra empresa), no se crea otro: se agrega esta empresa a su acceso (sección 9) y se le avisa.
-5. El sistema envía un enlace de activación de un solo uso al correo. El usuario crea su contraseña. Mientras no lo use, USUARIO_ESTADO = Pendiente de activación; el enlace vence (plazo en la sección 20) y se puede reenviar.
+5. El sistema envía un enlace de activación de un solo uso al correo. El usuario crea su contraseña. **El enlace nunca se muestra en pantalla ni lo ve quien da el alta** (09/12/2026), porque quien lo viera podría crear la contraseña por otra persona (decisión 25: nadie más la conoce). Sin proveedor de correo no se dan altas. Mientras no lo use, USUARIO_ESTADO = Pendiente de activación; el enlace vence (plazo en la sección 20) y se puede reenviar.
 6. El portal del Trabajador no se da de alta aquí: se crea solo (sección 12).
 
 ### 8.2 Entrada
@@ -278,7 +284,7 @@ Si la persona vuelve a trabajar en la Empresa (alta nueva con la misma CURP), su
 ### 8.7 Recuperación del acceso del Administrador de la Empresa (5)
 AEXIS restablece el acceso, nunca la contraseña.
 - **Sigue en la Empresa:** Administración AEXIS activa la recuperación; el sistema envía un enlace de un solo uso a su correo y celular registrados; el Administrador crea su contraseña; se cierran todas sus sesiones.
-- **Ya no está o perdió su correo:** el representante legal lo solicita por escrito firmado con su e.firma (la plataforma valida el certificado). Administración AEXIS desactiva al anterior y da de alta al nuevo con enlace de un solo uso. Los usuarios y permisos que otorgó el anterior siguen vigentes; el nuevo recibe el pendiente «Revisar usuarios y permisos vigentes».
+- **Ya no está o perdió su correo:** el representante legal lo solicita por escrito firmado con su e.firma. **Lo ejecuta solo Administración AEXIS, no Consultoría** (09/12/2026, N1.5). El escrito se carga como adjunto obligatorio. Mientras la plataforma no valide en automático la e.firma de un archivo cargado, quien ejecuta confirma «Verifiqué la firma del escrito», y eso queda en la bitácora con el archivo. Administración AEXIS desactiva al anterior y da de alta al nuevo con enlace de un solo uso. Los usuarios y permisos que otorgó el anterior siguen vigentes; el nuevo recibe el pendiente «Revisar usuarios y permisos vigentes».
 - En ambos casos: bitácora de quién lo pidió, quién de AEXIS lo ejecutó y cuándo, y aviso al representante legal.
 
 ### 8.8 Estados del usuario por empresa (USUARIO_ESTADO)

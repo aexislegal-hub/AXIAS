@@ -123,7 +123,9 @@ Ver la sección 13 de las instrucciones del proyecto. Verificado en el corte de 
 
 ---
 
-## 8. Orden de trabajo sugerido (05/12/2026)
+## 8. Orden de trabajo
+
+- (09/12/2026) Revisión de la corrida 4: respuestas de la plataforma en `revision-corrida-4.md`; las claves de cada línea las responde su Cerebro; la corrida 5 se arma con todas las respuestas. sugerido (05/12/2026)
 
 1. ~~Especificaciones de usuarios (v1.2) y de reglas generales (v1.1)~~: entregadas el 05/12/2026, todas sus reglas decididas.
 2. ~~C1 y pantallas sin nombres técnicos~~ (decididas el 05/12/2026).

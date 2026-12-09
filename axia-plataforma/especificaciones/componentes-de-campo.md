@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Componentes de campo
 
-Especificación para programación · versión 1.1 · 07/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+Especificación para programación · versión 1.2 · 09/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.2 (09/12/2026, revisión de la corrida 4):** en la versión web, qué se hace cuando no se puede impedir una foto de la galería (2; N1.8 y P2).
 
 **Cambios de la v1.1 (07/12/2026):**
 - encargo de Axia NOMs (NOM-037): fotografías del lugar de teletrabajo (2.1) y comprobación a distancia por videollamada sin grabación (8 bis);
@@ -67,6 +69,7 @@ El diseño separa la hora del dispositivo de la del servidor y cifra todo lo gua
 ## 2. Fotografía de evidencia
 
 - **Se toma dentro de la aplicación.** No se guarda en la galería del teléfono y no se pueden subir fotos de la galería. Así la foto se tomó en ese momento y no queda una copia fuera de la plataforma.
+- **En la versión web (09/12/2026):** un navegador no siempre permite impedir que se elija una foto de la galería. Ahí el botón abre la cámara y, al recibir el archivo, el sistema compara la fecha de toma de la foto con la hora de la captura. Si no tiene fecha o es anterior en más de CAMPO_DESFASE_MINUTOS, la foto se acepta con la marca visible «Fotografía de archivo». La marca aparece en la pantalla, en el documento que la incluya y en la bitácora, y quien la subió debe explicar por qué. La aplicación móvil (fase 2) sí impide la galería.
 - **Aviso fijo al abrir la cámara:** «No fotografíes rostros ni personas identificables; enfoca la condición».
 - Se quitan los metadatos de ubicación del archivo. La ubicación no se guarda.
 - Cada fotografía guarda su huella SHA-256 al recibirse en el servidor, la hora del dispositivo y la de recepción (1.2).

@@ -1,6 +1,12 @@
 # AXIA PLATAFORMA — Plan anual de cumplimiento
 
-Especificación para programación · versión 1.2 · 07/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+Especificación para programación · versión 1.3 · 09/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.3 (09/12/2026, revisión de la corrida 4):**
+- responsables de los avisos (5; A1.3);
+- fecha de corte del resumen (4.5; A1.4);
+- mes en que se regulariza una obligación (4.2; A1.5);
+- cifras del corte mensual para líneas sin gráfica de cumplimiento (10; N4.8).
 
 **Cambios de la v1.2 (07/12/2026):** entran las ocho obligaciones de Axia CYA (2.2); el identificador de cada obligación es PAC_ID.
 
@@ -96,6 +102,7 @@ La calcula la línea (cada módulo con su tabla de plazos, con vigencia y unidad
 - Selector de año (enero a diciembre). Filtros: línea, centro, categoría, estado y «Solo con advertencia».
 - Primera columna **«Sin mes»** con las obligaciones que entraron y no tienen mes; arriba, el contador «N pendientes sin mes».
 - Una columna por mes. En cada columna: número de pendientes, cuántas tienen advertencia y cuántas se regularizaron en ese mes.
+- **Mes en que se regulariza (09/12/2026, A1.5):** el mes en que la plataforma vio la obligación en verde por primera vez, no la fecha de la evidencia, porque la evidencia puede llevar una fecha anterior a cuando se cargó. La tarjeta regularizada muestra las dos: «Regularizada el [fecha en que quedó en verde]; evidencia del [fecha]».
 - **Tarjeta** de cada obligación: ícono de la línea y la categoría, título con verbo, centro, estado con su color, ícono y texto (semáforo 3), «Antes del [día]» si aplica, la advertencia en ámbar con su texto, «Movida N veces» si se reprogramó, y el botón «Resolver».
 - **Cambiar el mes:** arrastrar y soltar la tarjeta (mismo control que el calendario común) o el selector de mes de la tarjeta. Ambos guardan al instante y muestran la advertencia si la hay.
 - Las obligaciones regularizadas quedan en su mes, plegadas en «Regularizadas (N)», para que el plan muestre el avance.
@@ -114,7 +121,7 @@ La misma información en tabla (obligación, centro, estado, mes, advertencia, �
 
 Reporte visual para que la dirección decida en una junta. Se abre con «Resumen para juntas» en la pantalla del plan, se ve en pantalla y se imprime igual que en pantalla, con la impresión del navegador (reglas 1.1). Usa la gráfica de cumplimiento (reglas 4.3) y el motor de gráficas (4.14). Cada gráfica lleva cifras visibles (no solo barras) y cada color va con texto (semáforo 3).
 
-**Antes de generarlo** se eligen: línea o todas, centro o todos, y fecha de corte (por omisión, hoy). El resumen solo trae las obligaciones de los módulos que el usuario puede ver.
+**Antes de generarlo** se eligen: línea o todas, centro o todos, y la fecha de corte: «Hoy» o «Cierre de [mes]» de un mes ya cerrado (09/12/2026, A1.4). Con un cierre de mes, las páginas 1 y 2 salen del corte mensual (PAC_CORTE_MENSUAL). Las páginas 3 y 4 son siempre al día de hoy y lo dicen en su encabezado («Al [fecha de hoy]»), porque el corte no guarda el estado de cada obligación. No se reconstruye el estado de un día pasado. El resumen solo trae las obligaciones de los módulos que el usuario puede ver.
 
 **Página 1 — Cómo estamos**
 - Porcentaje de cumplimiento en anillo (cálculo de reglas 4.3), con la variación contra el mes anterior y contra el inicio del año (de PAC_CORTE_MENSUAL).
@@ -157,7 +164,7 @@ Se envían por la función «Notificaciones» (pendiente de especificar) y con l
 
 | Cuándo | Aviso | A quién |
 |---|---|---|
-| Primer día hábil del mes | «Este mes tienes N pendientes en tu plan anual» con la lista | Responsables de cada obligación (2.3); resumen a la Consultoría asignada |
+| Primer día hábil del mes | «Este mes tienes N pendientes en tu plan anual» con la lista | Responsables de cada obligación (2.3); resumen a la Consultoría asignada. **Cómo se resuelve el responsable (09/12/2026, A1.3):** si la línea da una función o un rol (por ejemplo, el responsable de una NOM), el aviso va al usuario de la persona designada en ese rol, por su vínculo usuario–alta (usuarios, decisión 16) o por su usuario de externo. Si la persona designada no tiene usuario, o no hay designación, va al Administrador de la Empresa y a la Consultoría asignada |
 | PAC_AVISO_DIAS_FIN_MES días antes de terminar el mes | «Te quedan N pendientes de este mes» | Los mismos |
 | Al terminar el mes sin regularizar | La tarjeta muestra «Mes del plan vencido» (rojo, con ícono y texto: es un atraso del plan, no un estado nuevo de la obligación) y pide elegir otro mes | Bandeja de los responsables: «Elige un nuevo mes para [obligación]» |
 | Al entrar una obligación nueva al plan | Sin aviso individual; sube el contador «Sin mes» | — |
@@ -223,7 +230,7 @@ Se envían por la función «Notificaciones» (pendiente de especificar) y con l
 | PAC_ADVERTENCIA | Calculada | Sí / No | Se recalcula al cambiar PAC_MES o la referencia | Aviso ámbar en la tarjeta; filtro «Solo con advertencia» |
 | PAC_REPROGRAMACIONES | Calculada desde la bitácora | Número | ≥ 0 | «Movida N veces» |
 | PAC_MES_VENCIDO | Calculada | Sí / No | Sí si terminó el mes de PAC_MES y la obligación no salió del plan | «Mes del plan vencido» y tarea en la bandeja |
-| PAC_CORTE_MENSUAL | Sistema, por empresa, línea, categoría y centro, el primer día de cada mes | Registro: fecha, porcentaje de cumplimiento, pendientes, rojos, con advertencia, sin mes, planeadas y regularizadas del mes anterior | Inalterable una vez guardado | Variaciones y línea de doce meses del resumen (4.5) |
+| PAC_CORTE_MENSUAL | Sistema, por empresa, línea, categoría y centro, el primer día de cada mes | Registro: fecha, porcentaje de cumplimiento, pendientes, rojos, con advertencia, sin mes, planeadas y regularizadas del mes anterior. **Las cifras del plan se guardan para todas las líneas** con obligaciones en el plan. El porcentaje de cumplimiento solo para las que tienen gráfica de cumplimiento (hoy Axia NOMs y Axia Compliance). En las demás, el resumen dice «Sin porcentaje: la línea no tiene gráfica de cumplimiento» (09/12/2026, N4.8) | Inalterable una vez guardado | Variaciones y línea de doce meses del resumen (4.5) |
 | PAC_RESUMEN_GENERADO | Evento, bitácora | Registro: usuario, fecha y hora, filtros (línea, centro, fecha de corte) | — | Leyenda y marca de agua con nombre y fecha; rastreo de copias |
 | PAC_AVISO_DIAS_FIN_MES | Configuración de la plataforma (por empresa; la cambia el Administrador de la Empresa o Consultoría) | Número de días | 1 a 15; por omisión 7 | Aviso de fin de mes |
 
