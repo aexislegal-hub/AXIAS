@@ -6,6 +6,14 @@ Versión anterior: v1.0 (06/12/2026), aprobada, no registrada en el repositorio.
 
 > Nota de Cerebro (06/12/2026): la v1.0 sí llegó a subirse al repositorio (commit aab3e7b); queda en el historial y esta v1.1 la sustituye.
 
+> **Nota de Cerebro (09/12/2026; revisión de la corrida 4, `axia-noms/revision-corrida-4.md`).** Rige sobre el texto de esta v1.1 hasta que la conversación de la NOM-017 emita la v1.2:
+> - **A3.1 (3.1 y caso 2).** La fila «Por confirmar si te aplican» depende de que falten preguntas del paso 2, no de NOM017_REQUIERE. Con todas respondidas y P20 activa, la tarjeta va a la fila normal con «Analiza los riesgos», aunque NOM017_REQUIERE siga en «Por determinar». Caso 2: «P21 = "No sé" y las demás respondidas → Por determinar; fila normal con "Analiza los riesgos"». Caso 2 bis: «P21 = "No sé" con preguntas sin responder → "Por confirmar si te aplican"».
+> - **A3.3 (3.9 y 5.5).** Con NOM017_PU_REMITE_RIT = Sí, el valor de reposición es obligatorio solo en equipo reutilizable; en desechables no se pide ni se imprime en el RE.
+> - **A3.5 (3.1, paso 8, y 3.12).** «Opera» se abre con la selección firmada (paso 4 c). En la ronda, las personas con NOM017_APTA_EXPUESTA = No aparecen aparte («Todavía no pueden hacer tareas que requieren equipo de protección», con «Completar») y no se marcan solas como excepción; el supervisor las marca solo si las ve en una tarea expuesta. La NOM sigue pasando a «Operación» al completar los pasos 1 a 7.
+> - **N3.6 (3.13, 3.14 y 14).** Sin cápsulas: «Mi equipo» muestra como repaso las fichas del PU y la «Inspección hoy» no ofrece cápsula de repaso.
+> - **N3.1 (caso 34).** Instalación de cliente REPSE (lugar de tipo «Instalación de cliente»): aplica todo lo que es por persona; no aplican señalización, visitantes ni contratistas (pasos 6 y 7). Ver la revisión, sección 3.
+> - A3.2 y A3.4: se confirma lo que hace el sistema.
+
 **Cambios de la v1.1** (revisión de sencillez y flujo aprobada por el usuario el 06/12/2026; detalle en «NOM-017 - Revisión de sencillez y flujo»):
 
 | Sección | Cambio |

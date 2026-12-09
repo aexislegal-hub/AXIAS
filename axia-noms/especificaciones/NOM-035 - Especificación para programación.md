@@ -39,6 +39,8 @@
 
 > Nota de Cerebro (08/12/2026): en el repositorio, los documentos de diseño están en `anexos/nom-035/`, incluido «NOM-035 – Modelo de política de prevención de riesgos psicosociales.md». La v1.2 sustituye a la v1.1, que queda en el historial.
 
+> **Nota de Cerebro (09/12/2026; revisión de la corrida 4, `axia-noms/revision-corrida-4.md`).** **A3.7:** NOM035_PROGRAMA_ALCANCE deja de ser texto libre: «Todo el centro» o lista de áreas del centro, más una descripción opcional. Solo se eligen por separado las áreas con al menos NOM035_GRUPO_MIN respuestas (caso 13). Las personas de CAP-035-01 son las de las áreas elegidas, o todo el centro, a la fecha de la asignación. **A3.6:** el valor de una dimensión en NOM035_RESULTADOS_DNC es NOM035_DIMENSIONES_PCT (10.2), sin nivel. **A3.8:** las evidencias cargadas antes en N035-16 no se migran; el software no opera con clientes.
+
 **Cambios respecto de la v1.1** (06 y 08/12/2026):
 
 | Sección | Cambio |
@@ -617,7 +619,7 @@ Si NOM035_EVALUACION_VIGENTE = No, el diagnóstico de la NOM-030 omite el aparta
 
 | CAP_ID | NOM y numeral | Tema | Subclave | Destinatarios | Al ingreso | Periodicidad | Por evento | Modalidad | Evidencia | Fila |
 |---|---|---|---|---|---|---|---|---|---|---|
-| CAP-035-01 | NOM-035, capítulo 8 | Acciones de capacitación y sensibilización del programa de intervención | Acción del catálogo de la NOM-035: M05, D06, D10, D16, D26, D27 y **D28** | Alcance que fije el programa adoptado | No | — (las fija el programa) | Programa adoptado o actualizado | Según la acción | Evidencias del programa | N035-04 |
+| CAP-035-01 | NOM-035, capítulo 8 | Acciones de capacitación y sensibilización del programa de intervención | Acción del catálogo de la NOM-035: M05, D06, D10, D16, D26, D27 y **D28** | Áreas del alcance del programa adoptado (NOM035_PROGRAMA_ALCANCE: todo el centro o lista de áreas) | No | — (las fija el programa) | Programa adoptado o actualizado | Según la acción | Evidencias del programa | N035-04 |
 
 Se agrega D28 a la carga de Cerebro: «Establecer o revisar el procedimiento de actuación y seguimiento ante violencia laboral, y **capacitar a quien lo aplica**» (8.2 g) 2) también es capacitación. La DNC de la fila N035-16 no es una capacitación y no lleva fila en la matriz.
 
