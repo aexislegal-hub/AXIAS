@@ -23,7 +23,7 @@ Estado: decisiones de Cerebro, provisionales hasta la revisión final del usuari
 
 | Clave | Respuesta |
 |---|---|
-| N3.1 | Encargo de Axia Plataforma del 09/12/2026 (opción a del usuario). **Propuesta en la sección 3; la NOM-019 necesita decisión del usuario.** El caso 34 de la NOM-017 queda como está: la instalación tiene su propio análisis y los riesgos del lugar se toman de la información del cliente |
+| N3.1 | Encargo de Axia Plataforma del 09/12/2026 (opción a del usuario). **Resuelta en la sección 3 (decisión del usuario del 09/12/2026).** El caso 34 de la NOM-017 queda como está: la instalación tiene su propio análisis y los riesgos del lugar se toman de la información del cliente |
 | N3.2 | Resuelta por Axia Plataforma (aviso con destinatario externo). El texto ya está en la NOM-017, 6.3 |
 | N3.3 | **Se confirma que no entra.** Es opcional y depende del aviso de privacidad de visitantes, que sigue provisional. Se programa cuando AEXIS lo pida |
 | N3.4 y N3.7 | Siguen en «Firma electrónica». Mientras tanto, código de un solo uso o papel |
@@ -31,7 +31,9 @@ Estado: decisiones de Cerebro, provisionales hasta la revisión final del usuari
 | N3.6 | **Se quitan las cápsulas de la NOM-017.** No son obligación de la norma y Axia CYA no las tiene. «Mi equipo» muestra como repaso las fichas del procedimiento (PU); la «Inspección hoy» no ofrece cápsula de repaso. Si después se quieren, será encargo a Axia CYA |
 | N3.8 | Igual que A3.6 |
 
-## 3. N3.1: instalaciones de clientes REPSE (propuesta)
+## 3. N3.1: instalaciones de clientes REPSE (decisión del usuario, 09/12/2026)
+
+**Principio (usuario):** las instalaciones de los clientes no son de la Empresa. En ellas la Empresa responde solo por su propio personal; todo lo que es del lugar (condiciones, señalización, recorridos, comisión, diagnóstico del centro) es del cliente beneficiario.
 
 Regla de la plataforma: en una «Instalación de cliente» aplican solo las obligaciones de la Empresa respecto de su propio personal; el personal cuenta por su lugar de prestación titular; el cuestionario lo responde la Empresa.
 
@@ -40,12 +42,12 @@ Regla de la plataforma: en una «Instalación de cliente» aplican solo las obli
 | NOM-017 | Todo lo que es por persona: análisis de las actividades de su personal en la instalación (con la información de riesgos que dé el cliente), selección, procedimiento, hoja de riesgos, entrega, capacitación y supervisión del uso por la propia Empresa. Cuestionario: P21 y P06 a P15 sobre lo que hace su personal ahí | Señalización de áreas, visitantes y contratistas (pasos 6 y 7): son del cliente. Existencias, opcional |
 | NOM-035 | Toda la norma, con el tramo por el personal de la Empresa en la instalación: nadie más cubre a esas personas (el cliente solo responde por las suyas). La política es la misma de la Empresa; se difunde en la instalación | — |
 | NOM-037 | No aplica: una instalación de cliente no es domicilio de teletrabajo | Todo |
-| NOM-030 | **Propuesta:** sin responsable, diagnóstico ni programa propios en la instalación. El responsable del centro de adscripción cubre al personal, y el diagnóstico de ese centro agrega un aspecto «Personal en instalaciones de clientes» con las instalaciones y los riesgos de sus tareas (tomados del análisis de la NOM-017) | Diagnóstico de las condiciones del centro del cliente |
-| NOM-019 | **Decisión del usuario** (abajo) | — |
+| NOM-030 | Sin responsable, diagnóstico ni programa propios en la instalación. El responsable del centro de adscripción cubre al personal, y el diagnóstico de ese centro agrega un aspecto «Personal en instalaciones de clientes» con las instalaciones y los riesgos de sus tareas (tomados del análisis de la NOM-017) | Diagnóstico de las condiciones del centro del cliente |
+| NOM-019 | **Sin comisión en la instalación** (decisión del usuario). El personal queda en la comisión de su centro de adscripción (CT_DOMICILIO) y cuenta ahí para el tramo de la NOM-019, como excepción a la regla de conteo por lugar de prestación. Esa comisión investiga sus accidentes y recibe sus reportes; no hace recorridos en la instalación, que corresponden a la comisión del cliente | Comisión, recorridos y actas en la instalación |
 
-**NOM-019, por decidir.** La NOM-019 (5.1) pide al menos una comisión «en el centro de trabajo», y su definición de centro de trabajo incluye el lugar donde laboren personas con relación de trabajo. No encontré un criterio de la STPS sobre si el contratista debe tener comisión propia en la instalación del cliente.
-- **(a) Sin comisión en la instalación.** El personal queda en la comisión del centro de adscripción, que investiga sus accidentes y recibe sus reportes; los recorridos del lugar los hace la comisión del cliente. Es lo más ligero. Riesgo: un inspector que lea el 5.1 al pie de la letra puede pedir la comisión en la instalación.
-- **(b) Comisión propia en cada instalación** donde la Empresa tenga personal. Cumple al pie de la letra. Carga: una comisión, recorridos y actas por instalación.
+**Cuestionario de aplicabilidad de la instalación:** solo las preguntas de la NOM-017 (P21 y P06 a P15) sobre lo que hace el personal ahí. La NOM-035 se activa sola con el personal de la Empresa; la NOM-019, la NOM-030 y la NOM-037 no se preguntan.
+
+**Riesgo (dicho una vez al usuario):** la NOM-019, 5.1, pide una comisión «en el centro de trabajo» y no hay criterio de la STPS para contratistas; un inspector puede pedirla en la instalación. El usuario decidió sin comisión porque las instalaciones no son de la Empresa.
 
 ## 4. Claves de otros paquetes que tocan a esta línea
 
