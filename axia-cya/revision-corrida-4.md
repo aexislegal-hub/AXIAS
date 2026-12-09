@@ -49,7 +49,7 @@ CYA-DNC entra al plan anual como hoy (DNC vencida o primera DNC sin aprobar, sol
 
 | Clave | Respuesta |
 |---|---|
-| N4.1 | Los seis «Modelo» están en el proyecto de Axia CYA. AEXIS los sube a `axia-cya/modelos/` con el mismo nombre del documento del proyecto. La programación toma de ahí los textos que se imprimen |
+| N4.1 | **Atendido el 09/12/2026.** Los seis «Modelo» ya están en `axia-cya/modelos/`. AEXIS los subió a `axia-cya/modelos/` con el mismo nombre del documento del proyecto. La programación toma de ahí los textos que se imprimen |
 | N4.2 | Aceptado por ahora (papel y acuse físico), hasta la conversación «Firma electrónica» |
 | N4.3 | El orden A a U está en «Modelo - Constancias y SIRCE», sección «Archivo de carga». El mapa por omisión se programa con esa tabla; cada versión de la plantilla del SIRCE que cargue AEXIS lo confirma |
 | N4.4 | La lista es la del contrato 0.2 del modelo de constancias: °, !, ", /, #, $, %, &, paréntesis, =, ?, ¡, *, ¨, corchetes, <, >, comas, apóstrofos y guiones medios. Se carga en la tabla global editable (Plataforma, A2.5 y N4.4). La lista provisional del sistema se sustituye por esa |
