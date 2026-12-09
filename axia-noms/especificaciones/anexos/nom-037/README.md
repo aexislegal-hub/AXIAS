@@ -1,0 +1,11 @@
+# Anexos — NOM-037 (especificación v1.0, sección 17)
+
+Copiados por Cerebro el 08/12/2026 desde los documentos del proyecto. Se programan literalmente los apartados que indica la sección 17 de la especificación; los criterios, mapas de cumplimiento, notas y decisiones no se programan.
+
+| Archivo | Documentos |
+|---|---|
+| `NOM-037 - Modelos de lista de verificación y validación.md` | NOM037-LV, acuerdo de adopción (acta de la NOM-019), NOM037-VL, NOM037-VL-C y NOM037-NR (apartados 1 a 5) |
+| `NOM-037 - Modelo de política de teletrabajo.md` | NOM037-PT (apartado B); cifras en el apartado C |
+| `NOM-037 - Modelos de información de riesgos, avisos, mantenimiento y expediente.md` | NOM037-IR, NOM037-AV (AV-1 a AV-3), NOM037-PM y EXP-037 (apartados 1 a 4) |
+
+Los documentos de diseño («NOM-037 - Diagnóstico y diseño» y «NOM-037 - Revisión de sencillez y flujo») quedan en el proyecto: la especificación ya incorpora lo que se programa de ellos. Si hace falta alguno en el repositorio, Cerebro lo sube.

@@ -1,6 +1,6 @@
 # Axia NOMs — Interfaz con Axia CYA (capacitación)
 
-**v1.2** · 07/12/2026 (v1.2: texto del aviso de la DNC, aprobado por el usuario el 07/12/2026; v1.1: DNC hecha por otro medio y accidentes pedidos a Axia RH) · Cerebro de Axia NOMs · Provisional hasta la revisión final de la línea.
+**v1.3** · 08/12/2026 (v1.3: filas CAP-037-01 y CAP-037-02, D28 en CAP-035-01 y resultados de la NOM-035 con las reglas de su especificación v1.2, 10.2; v1.2: texto del aviso de la DNC, aprobado por el usuario el 07/12/2026; v1.1: DNC hecha por otro medio y accidentes pedidos a Axia RH) · Cerebro de Axia NOMs · Provisional hasta la revisión final de la línea.
 
 Atiende los encargos de Axia CYA del 06/12/2026 (`axia-cya/encargos-para-axia-noms.md`): aviso y evidencia de la DNC de la NOM-035, datos para la DNC, matriz de capacitación con periodicidad, ingreso, norma o estándar e identificador estable.
 
@@ -41,10 +41,11 @@ Catálogo de plataforma con versión y vigencia, que administra AEXIS. Tiene una
 | CAP-019-01 | NOM-019 (especificación v1.1, sección 11) | Inducción de integrantes de la comisión de seguridad e higiene | — | Alta en CSH_INTEGRANTES | Sí (al ser designado) | — | Alta de integrante | Según el curso de Axia CYA | Constancia de Axia CYA (DC-3 opcional) | N019-18 |
 | CAP-019-02 | NOM-019, 5.13 | Capacitación anual de integrantes de la comisión | — | Integrantes vigentes de CSH_INTEGRANTES | No | PERIODICIDAD_CSH_CAPACITACION | — | Según el curso de Axia CYA. Los temas 10.2 e) y f) los imparte AEXIS con contenido de las NOMs del centro | Constancias de Axia CYA (DC-3 opcional) | N019-17 |
 | CAP-030-01 | NOM-030, 4.7 | Funciones del responsable de los servicios preventivos | — | Responsable interno, suplente y enlace (RESPONSABLES_NOMS) | Sí (al ser designado) | — (la especificación no fija periodicidad) | Nueva designación | Según el curso de Axia CYA | Constancia | N030-16 |
-| CAP-035-01 | NOM-035, capítulo 8 | Acciones de capacitación y sensibilización del programa de intervención | Acción del catálogo de la NOM-035 (M05, D06, D10, D16, D26, D27) | Alcance que fije el programa adoptado | No | — (las fija el programa) | Programa adoptado o actualizado | Según la acción | Evidencias del programa | N035-04 |
+| CAP-035-01 | NOM-035, capítulo 8 | Acciones de capacitación y sensibilización del programa de intervención | Acción del catálogo de la NOM-035 (M05, D06, D10, D16, D26, D27 y D28) | Alcance que fije el programa adoptado | No | — (las fija el programa) | Programa adoptado o actualizado | Según la acción | Evidencias del programa | N035-04 |
+| CAP-037-01 | NOM-037, 5.9 y 8.1 a), b) | Seguridad y salud en el lugar de teletrabajo y política de teletrabajo | — | Personas con TELETRABAJO_ACTIVO = Sí del centro | Sí (antes de iniciar la modalidad) | PERIODICIDAD_NOM037_CAPACITACION | Nueva versión de la política | Teórica (remota, presencial o mixta, dentro de la jornada) | Constancia de Axia CYA ligada a la versión de la política | N037-11 |
+| CAP-037-02 | NOM-037, 5.9 y 8.1 c); LFT 330-E, fr. VIII | Manejo de las tecnologías de la información y comunicación para el teletrabajo | — | Personas con TELETRABAJO_ACTIVO = Sí del centro | Sí (al iniciar la modalidad) | — | Cambio de los sistemas o herramientas de trabajo | Teórica y práctica | Constancia de Axia CYA | N037-11 |
 
 **Por agregar cuando se diseñen sus módulos** (cada conversación entrega sus filas con su especificación):
-- **NOM-037 (teletrabajo):** sus temas de capacitación. Hasta entonces, la matriz no trae filas de teletrabajo.
 - **NOM-002:** capacitación de brigadas y del personal.
 - Las demás NOMs del catálogo, según el orden de trabajo.
 
@@ -62,7 +63,7 @@ Catálogo de plataforma con versión y vigencia, que administra AEXIS. Tiene una
 |---|---|---|---|
 | (1) Matriz de capacitación por puesto o por centro | Sección 1 | Puesto y centro | Teletrabajo cuando exista la NOM-037 |
 | (2) Incidentes y accidentes por área, puesto y tipo | **El registro de accidentes de trabajo no es de Axia NOMs: es INC-1, de Axia RH.** Por decisión del usuario (06/12/2026), Axia NOMs se lo encarga a Axia RH (`encargos-para-axia-rh.md`, 06/12/2026): que exponga a Axia CYA los conteos, sin nombres. Axia NOMs entrega lo que sí registra, por periodo: investigaciones de la comisión por tipo (CSH_INVESTIGACION: accidente, enfermedad, incidente); eventos de riesgo grave de la NOM-030; usos incorrectos del EPP en la ronda (NOM017_SV), separados por SV_CAUSA; reportes de equipo que ya no protege (NOM017_REPORTE) | Área, puesto y tipo | Solo conteos. Sin nombres ni datos de salud |
-| (3) Resultados de la NOM-035 por área relacionados con capacitación | Porcentaje en nivel medio o más, por área, de las dimensiones y dominios que AEXIS marque como relacionados con capacitación en el catálogo de ítems y cortes de la NOM-035 (campo nuevo CAP_RELACIONADA) | Área | **Se aplican las protecciones de grupo de la NOM-035** (especificación, 5.7): solo áreas con al menos NOM035_GRUPO_MIN respuestas y regla contra la resta. Sale solo de la versión para la Empresa y de una evaluación vigente. Nunca respuestas, fichas, Guía I ni grupos bajo el mínimo (C24). Centros sin evaluación: «sin dato» |
+| (3) Resultados de la NOM-035 por área relacionados con capacitación | NOM035_RESULTADOS_DNC (especificación de la NOM-035 v1.2, 10.2): por área, porcentaje en nivel medio o más de cada **dominio** con CAP_RELACIONADA = Sí; las **dimensiones** con CAP_RELACIONADA = Sí van solo con el total del centro, porque no se segmentan por grupo. Carga inicial confirmada por AEXIS el 08/12/2026 | Área (dominios); centro (dimensiones) | **Se aplican las protecciones de grupo de la NOM-035** (especificación, 5.7): solo áreas con al menos NOM035_GRUPO_MIN respuestas y regla contra la resta. Sale solo de la versión para la Empresa y de una evaluación vigente. Nunca respuestas, fichas, Guía I ni grupos bajo el mínimo (C24). Centros sin evaluación: «sin dato» |
 
 Axia CYA consulta estos datos en solo lectura al abrir cada DNC, con fecha de corte.
 

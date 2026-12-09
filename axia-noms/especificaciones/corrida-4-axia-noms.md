@@ -38,6 +38,8 @@ Las capturas del 07/12/2026 muestran dos pantallas que la corrida 2 (`corrida-2-
 | 3 | `NOM-017 - Especificación para programación.md` y `anexos/nom-017/` | **v1.1** (06/12/2026), con las notas de Cerebro del 07/12/2026 | Módulo completo (sección 2) |
 | 4 | `interfaz-con-axia-cya.md` | **v1.2** (07/12/2026) | Matriz de capacitación, datos para la DNC y evidencia de la DNC de la NOM-035 (sección 3) |
 | 5 | Sección 4 de este archivo | — | Ajustes por las observaciones del 07/12/2026: NOM-035, NOM-030 y NOM-019 |
+| 6 | `NOM-035 - Especificación para programación.md` y `anexos/nom-035/` | **v1.2** (actualizada el 08/12/2026) | Agregado el 08/12/2026: configuración en el paso 1 de la ruta, política de prevención NOM035-PO en el paso 2, DNC, entrega a Axia CYA y casos 29 a 44. Sustituye lo que la sección 3 de este archivo tomaba de la interfaz |
+| 7 | `NOM-037 - Especificación para programación.md` y `anexos/nom-037/` | **v1.0** (08/12/2026) | Agregado el 08/12/2026: módulo de teletrabajo completo, con sus casos 1 a 36. Solo aparece en centros con alguna persona con TELETRABAJO_ACTIVO = Sí |
 
 ---
 
@@ -104,7 +106,7 @@ Si Axia CYA no está activa para la empresa, la matriz y los datos quedan listos
 | AEXIS responsable, Recursos Humanos, Dirección | Son perfiles de la plataforma («Usuarios»). Axia NOMs no los vuelve a preguntar |
 | Jefatura y su área | Salen del organigrama de Axia RH: quien tiene personas a cargo es jefatura de su área |
 | Contacto de canalización | Pregunta 3 del asistente de la NOM-035 (4.2) |
-| Validador de salud | Pregunta 3 del asistente, como «¿Hay un médico o profesional de la salud que revise los casos?» (opcional, después del contacto) |
+| Validador de salud | Se elige al validar cada programa de intervención (especificación de la NOM-035 v1.2, 3.1 y 3.7); no se pregunta en la configuración |
 | Responsable de acción | Se elige en cada acción del programa de intervención, cuando se arma el programa; no antes |
 
 ### 4.2 NOM-035: configuración en cuatro preguntas
@@ -118,7 +120,7 @@ Si Axia CYA no está activa para la empresa, la matriz y los datos quedan listos
 - firmante, cargo y usuario;
 - «Activar la vista de empresa».
 
-**Corrección:** el asistente de cuatro pantallas de la corrida 2, sección 4, con estas precisiones:
+**Corrección:** el asistente de cuatro pantallas de la especificación de la NOM-035 v1.2, 3.1 (manda sobre la corrida 2, sección 4), con estas precisiones:
 - **Pregunta 2** (a dónde se envía a quien necesita atención): el campo del nombre de la institución o del profesional aparece **solo** con la opción «Profesional o institución externa». Con «Institución de seguridad social» no se pide nada más.
 - **Pregunta 3** (quién recibe el aviso confidencial): un solo contacto visible, con «Agregar otro» hasta tres. El correo se toma del personal; solo se escribe si la persona es externa.
 - **Pregunta 4** (quién atiende y quién firma): precargada, con un toque para cambiar. El cargo del firmante sale de su puesto; «Su usuario» no se pregunta, porque la plataforma lo encuentra por la persona.
@@ -220,8 +222,6 @@ Estas correcciones entran también en el encargo de la v1.2 de la especificació
 
 | Pendiente | Mientras tanto |
 |---|---|
-| NOM-037 (teletrabajo) | En diseño. Se programa con su especificación |
-| Especificación de la NOM-019 v1.2 (sin CSH_EMP_FUNCIONES, validación de teletrabajo, tarea «Validar lugar de teletrabajo») | Lo de la corrida 2, sección 5, y lo de 4.4 de este archivo se programan ya. Lo de la NOM-037 espera a su especificación |
-| Especificación de la NOM-035 v1.2 | Lo de la interfaz con Axia CYA se programa ya desde `interfaz-con-axia-cya.md` |
+| Especificación de la NOM-019 v1.2 (sin CSH_EMP_FUNCIONES, validación de teletrabajo, tarea «Validar lugar de teletrabajo») | Lo de la corrida 2, sección 5, y lo de 4.4 de este archivo se programan ya. La tarea «Validar lugar de teletrabajo» y el acuerdo de adopción se programan desde la especificación de la NOM-037 v1.0 (3.6, 3.7 y 15) |
 | Ficha de trabajo de pie | Sin diseñar; fecha límite 03/03/2027 |
 | Autodiagnóstico NOMs | Sin especificación de pantallas |
