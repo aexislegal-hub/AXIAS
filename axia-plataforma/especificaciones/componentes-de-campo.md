@@ -80,6 +80,7 @@ El diseño separa la hora del dispositivo de la del servidor y cifra todo lo gua
 - Las toma la Persona Trabajadora en su portal, con la cámara de la aplicación y con las mismas reglas de 2: no salen de la galería ni se suben de ella, no llevan metadatos de ubicación y guardan su huella.
 - El aviso fijo al abrir la cámara cambia: «Fotografía solo tu lugar de trabajo. No incluyas personas, documentos ni objetos personales».
 - **Acceso restringido:** solo RH y los integrantes de la comisión del centro de la persona (usuarios, 4), además de Consultoría y Administración AEXIS. Son imágenes del interior de un domicilio: no aparecen en tableros, en el muro ni en reportes con más personas.
+- **Cada consulta de una de estas fotografías queda en la bitácora** (encargo de Axia NOMs del 08/12/2026): quién, cuándo y qué fotografía.
 - La línea puede exigir un número mínimo de fotografías para enviar un formulario: la NOM-037 bloquea el envío de la lista de verificación sin fotografías.
 
 ---

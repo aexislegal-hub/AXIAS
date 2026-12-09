@@ -1,6 +1,8 @@
 # AXIA — Diccionario único de variables (familia Axia)
 
-Versión 1.20 · 09/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+Versión 1.21 · 09/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.21 (09/12/2026, encargos de Axia RH y Axia NOMs):** variables de la corrida 5 de Axia RH (2.1, 4 y 6); tablas NOM037_CANALIZACION_BASE y LFT_LACTANCIA (5). Ninguna variable existente que use un documento de Axia RH cambia de nombre.
 
 **Cambios de la v1.20 (09/12/2026, decisión del usuario N3.1):** LUGAR_TIPO (6). No cambia ninguna variable que use un documento de Axia RH.
 
@@ -259,6 +261,7 @@ CONFORMIDAD_FIRMAS no es dato de empresa: se decide en cada acta (dato del event
 | CENTRO_ZONA_SM | General · Zona Libre de la Frontera Norte | P3: obligatoria, sin valor por omisión | Validación de salario mínimo (PAQ, M5), SALARIO_TOPADO (M4) |
 | CENTRO_ZONA_HORARIA | Lista | Obligatoria | M9, FIR |
 | CENTRO_FONACOT | Sí · No · No aplica | Sin valor por omisión | M8 |
+| CENTRO_ACTIVIDAD (09/12/2026) | Texto | Opcional. Actividad propia del centro cuando es distinta de la de la empresa; si está vacía se usa PATRON_ACTIVIDAD. Ningún documento de Axia RH la imprime | NOM-035 (informe 7.7 a) |
 | LUGARES_PUBLICACION | Texto | Por centro; se precarga en los documentos de las comisiones | PTU, CMR |
 | CENTRO_FECHA_INICIO_OPERACIONES (05/12/2026) | Fecha | Opcional para Axia RH; la pide Axia NOMs para constituir la comisión de seguridad e higiene y Axia CYA para el plazo del primer plan y del centro nuevo | NOM, CYA |
 | CENTRO_NUM_TURNOS (05/12/2026) | Calculada | Número de turnos del catálogo de jornadas asignados al centro | NOM |
@@ -385,6 +388,9 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | TELETRABAJO | Sí/No | «¿Trabaja días en casa?» | PAQ, M5 |
 | TELE_DIAS | Selección de días | Dentro de los días laborados | PAQ, M5, M9 |
 | TELE_DOMICILIO_IGUAL / TELE_DOMICILIO | Casilla / texto | — | PAQ |
+| TELE_FECHA_INICIO (09/12/2026) | Fecha | Con NOM-037 activa, no anterior a la fecha en que NOM037_PUEDE_INICIAR = Sí; nunca bloquea el alta ni la firma | PAQ (M-T.1), M5, NOM-037 |
+| TELE_T2_ARCHIVO (09/12/2026) | Archivo | Anexo T2 cuando la empresa no tiene Axia NOMs | PAQ |
+| T1_SILLA_NEGATIVA / T1_SILLA_NEGATIVA_MOTIVOS (09/12/2026) | Sí/No / texto | Negativa firmada a la silla de trabajo; si falta silla y negativa, aviso a RH sin bloqueo | PAQ (Anexo T1), NOM-037 |
 | TELE_ORIGEN, TELE_SOLICITUD_FECHA, TELE_AUTORIZACION_ORGANO, TELE_AUTORIZACION_FECHA, TELE_ADAPTACION ⚑, TELE_ADAPTACION_DIAS ⚑ | Varios | Módulo T | PAQ, M5 |
 | HIBRIDO_ORIGEN | Solicitud de la Persona Trabajadora · Decisión de la Empresa | — | PAQ, M5 |
 | SINDICALIZADO | Sí/No | Solo con SINDICATO = Sí | PTU |
@@ -401,7 +407,7 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | FECHA_FIRMA / LUGAR_FIRMA | Fecha / texto | LUGAR_FIRMA: municipio del centro por omisión | Todos |
 | INTRANET | Sí/No | Obligatoria | PAQ |
 | CORREO_INSTITUCIONAL | Correo | Dominio de la empresa; obligatoria con INTRANET = Sí | PAQ, M4 |
-| EQUIPO_DESCRIPCION | Tabla: descripción, marca y modelo, serie o identificador, estado, valor de reposición | Una fila por bien | PAQ, RIT (FD-5), M4 |
+| EQUIPO_DESCRIPCION | Tabla: descripción, marca y modelo, serie o identificador, estado, valor de reposición; (09/12/2026) tipo de bien: TIC · Mobiliario · Otro, que no se imprime | Una fila por bien | PAQ, RIT (FD-5), M4 |
 | BENEFICIARIOS | Tabla | Hasta 4; suman 100 | PAQ, M4 |
 | BENEF_CONFIRMACION_FECHA | Fecha | La actualiza ACT-1 | M4, M5, PER |
 | AVISO_ENTREGA, DOCUMENTOS_ENTREGA, DOCUMENTOS_ENTREGADOS, RIT_ENTREGA, CLIENTE_LINEAMIENTOS_ENTREGA ⚑ | Texto (fecha y medio) | Anexo 3 | PAQ |
@@ -436,6 +442,8 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | FONACOT_PLAZOS / FONACOT_CALENDARIO / PAGO_CLAVES_SAT | Plazos del convenio, calendario de cédulas, claves de percepción | M8, M4, M6, M9 |
 | PERMISO_LEY_* | Filas fijas de la tabla I del RIT | RIT, PER |
 | Calendario de días inhábiles | Fines de semana y días de descanso obligatorio (global, con el nombre de cada día, las fechas móviles calculadas por año y el día de la jornada electoral que fijen las autoridades) más los días de descanso que marque la empresa. (07/12/2026) Lleva además, por separado, los días inhábiles de la autoridad del trabajo (STPS y autoridades locales, según el centro), que no siempre coinciden con los de la Empresa; los plazos ante la autoridad usan esos | Todos los plazos en días hábiles; calendario de vacaciones y permisos (03/12/2026); CYA (plazos ante la autoridad) |
+| NOM037_CANALIZACION_BASE (09/12/2026) | Tabla de plataforma con vigencia de lugares a los que se canaliza a una persona en situación de violencia familiar (nombre, número, cómo acudir). Carga inicial: «Emergencias, 911» y «Línea de las Mujeres, 079 opción 1». Se edita en el editor de tablas globales (reglas generales, 4.17) | NOM-037 |
+| LFT_LACTANCIA (09/12/2026) | Cifras con vigencia de los periodos de lactancia (LFT, art. 170, fr. IV): LFT_LACTANCIA_MESES (6), LFT_LACTANCIA_REPOSOS (2), LFT_LACTANCIA_REPOSO_MINUTOS (30) y LFT_LACTANCIA_REDUCCION_HORAS (1) | NOM-037; Axia RH si las usa |
 | TABLA_CONSERVACION (07/12/2026) | Tabla única de conservación con vigencia: por tipo de documento o dato, plazo y unidad, evento de inicio (también calculado, como el cierre fiscal: 30 de abril del año siguiente al ejercicio), piso mínimo (por ejemplo, nunca antes de un año después de BAJA_FECHA), remisión a otra fila, fuente, variable de la línea si existe (PAGO_CONSERVACION_ANIOS, CONSERVACION_CSH, NOM035_CONSERVACION_ANOS, CMPCA_ANIOS_CONSERVACION, etc., que no cambian), quién conserva y acción al cumplirse. La llenan las líneas; las evidencias siguen al documento | Todas; bitácora y conservación v1.0 |
 | CAPACITACION_PLAZOS (06/12/2026) | Tabla normativa de capacitación con vigencia: (07/12/2026) plazo para observaciones y pruebas después de una visita de inspección (5 días hábiles de la autoridad); fecha del formato DC-2 publicado en el DOF; plazo del primer plan y del centro nuevo (60 días hábiles); tope de vigencia del plan (24 meses); topes del art. 39-B; plazo de entrega de la DC-3 (20 días hábiles); plazo del aviso de la lista de constancias (60 días hábiles); umbral de autentificación por la Comisión (más de 50 personas) | CYA |
 | SIRCE_CATALOGOS (06/12/2026) | Plantilla de carga del SIRCE vigente y sus catálogos (entidades, municipios, ocupaciones, niveles de estudio, documentos probatorios, instituciones, áreas temáticas, modalidades, objetivos, tipos de agente, normas de competencia), cargados de «Manuales y Ayuda» del SIRCE con versión | CYA, organigrama (PUESTO_OCUPACION_SIRCE), alta (escolaridad) |
@@ -475,6 +483,11 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | EVAL_RESULTADO, EVAL_ORIGEN, EVAL_FECHA, EVAL_RESUMEN (06/12/2026) | Registro único de la evaluación del periodo entre Axia CYA y el módulo 4: Acredita · No acredita · Sin evaluación; origen Axia CYA · Módulo 4; fecha y resumen | CYA o M4, según EVAL_ORIGEN | M4, CYA |
 | CAPACITACION_RESUMEN (06/12/2026) | Programa, fechas y horas de la capacitación inicial impartida | CYA (o M4 sin Axia CYA) | M4 |
 | CAPACITACION_EVIDENCIA (06/12/2026, en el diccionario) | Referencia al expediente de la capacitación inicial (EXPEDIENTE_CAPACITACION de Axia CYA) | CYA | M4 |
+| FD3_DESCUENTO_PROCEDE, FD3_SIN_DESCUENTO_CAUSA, FD3_AUTORIZACION_DOC (09/12/2026) | Calculadas del FD-3: si procede el descuento por el bien dañado; causa por la que no procede (sin valor de reposición, sin autorización firmada, equipo desechable); documento de la autorización («la carta responsiva» o «el registro de entrega del equipo de protección») | Axia RH (RIT, cambio 12) | RIT (FD-3) |
+| BAJA_CANCELACION, BAJA_IMSS_PRESENTADA, BAJA_DIAS_CLASIFICACION (09/12/2026) | Evento del módulo 4: cancelación de una baja (usuario, fecha y hora, motivo; solo sin documentos firmados ni pago del finiquito); si la baja ya se presentó ante el IMSS (Sí/No, sin valor por omisión); clasificación de cada día entre la baja y la cancelación (Laborado · No laborado por la baja · Falta por confirmar). La cancelación anula con su folio los documentos sin firmar (reglas generales, 1.11) y regresa el expediente al acceso anterior (usuarios, 8.5 bis) | Axia RH (módulo 4) | M4, M6, Axia NOMs, Axia CYA |
+| TELE_FECHA_REGRESO, TELE_DOMICILIO_NUEVO (09/12/2026) | Evento del módulo 5: fecha de regreso de la modalidad de teletrabajo; nuevo lugar de teletrabajo (MOD-1, cambio definitivo) | Axia RH (módulo 5) | M5, NOM-037 |
+| RT_LUGAR_TIPO, RT_AVISA (09/12/2026) | Evento del INC-1: tipo de lugar del accidente (con «Lugar de teletrabajo» precarga TELE_DOMICILIO y avisa a la comisión); quién avisó (si fue un familiar, RH captura en nombre de la persona) | Axia RH (permisos y licencias) | PER, NOM-037, NOM-019 |
+| NOM035_POLITICA_PUBLICADA (09/12/2026) | Calculada: Sí si la política de prevención de riesgos psicosociales (NOM035-PO) del centro está publicada; activa su fila en el Anexo 3 y su publicación en el portal con acuse de lectura | Axia NOMs | PAQ (Anexo 3), NOM-035 |
 | LUGAR_TIPO (09/12/2026) | Calculada, por lugar de trabajo: Centro propio (catálogo de centros) · Instalación de cliente (catálogo CLIENTE_INSTALACION_*). En una instalación de cliente aplican solo las obligaciones de la Empresa respecto de su propio personal, que cuenta por su lugar de prestación titular (PERSONA_CENTRO_HISTORIAL) | Plataforma (decisión del usuario del 09/12/2026, N3.1) | Axia NOMs, Axia CYA, USUARIO_CENTROS |
 | RE_AUTORIZA_DESCUENTO (07/12/2026) | Evento del registro de entrega de equipo NOM017-RE: Sí/No, sin valor por omisión. Con Sí, la Persona Trabajadora firmó por separado el bloque «Autorización de descuento» (firma, Nota de Cerebro del 07/12/2026); si no lo firma, el registro se cierra con No | NOM-017 (Axia NOMs) | NOM-017; Axia RH (descuento por equipo de protección) |
 | F2_EMITIDA, F2_FECHA, F2_SENTIDO, F2_SOLICITUD_FECHA (06/12/2026) | Opinión de la Comisión sobre el periodo de prueba o la capacitación inicial: emitida (Sí/No), fecha, sentido (Favorable · Desfavorable · Sin acuerdo) y fecha de la solicitud | CYA | M4 |

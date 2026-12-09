@@ -12,7 +12,7 @@ Creado el 02/12/2026 por el Cerebro de Axia RH, a petición del usuario.
 | `arranque.md` | Pasos para configurar el proyecto y primer mensaje para el Cerebro | Solo el Cerebro de Axia Plataforma |
 | `registro-de-decisiones.md` | Catálogo, alcance, decisiones (incluidas las heredadas de Axia RH) y pendientes | Solo el Cerebro de Axia Plataforma |
 | `mapa.md` | Avance, inventario de perfiles en uso, dependencias, encargos por conversación y orden de trabajo | Solo el Cerebro de Axia Plataforma |
-| `especificaciones/` | Especificaciones para programación de las funciones comunes (firma electrónica v1.5 con notas de Cerebro; usuarios, perfiles y accesos v1.6; reglas generales de pantallas y documentos v1.4; entrevista inicial v1.1; calendario común v1.0; plan anual de cumplimiento v1.2; componentes de campo v1.1; notificaciones v1.0; bitácora y conservación v1.1; corrida 4 de la plataforma) | Solo el Cerebro de Axia Plataforma |
+| `especificaciones/` | Especificaciones para programación de las funciones comunes (firma electrónica v1.5 con notas de Cerebro; usuarios, perfiles y accesos v1.6; reglas generales de pantallas y documentos v1.5; entrevista inicial v1.1; calendario común v1.0; plan anual de cumplimiento v1.3; componentes de campo v1.2; notificaciones v1.1; bitácora y conservación v1.1; corridas 4 y 5 de la plataforma y sus prompts) | Solo el Cerebro de Axia Plataforma |
 | `cortes/` | Copias de los cortes de las conversaciones del proyecto | Solo el Cerebro de Axia Plataforma |
 | `encargos-para-axia-rh.md` | Lo que esta plataforma pide a Axia RH (cambios en sus documentos, avisos de cambios en variables que usan) | Cerebro de Axia Plataforma; el Cerebro de Axia RH solo marca los atendidos |
 

@@ -338,7 +338,14 @@ El responsable externo de una NOM y cualquier otro externo con una función (por
 
 ## 12. Portal de la Persona Trabajadora (25, 30, 31, 39, 42)
 
-**Formularios de teletrabajo (NOM-037; encargo de Axia NOMs del 07/12/2026).** A la Persona Trabajadora en teletrabajo, su portal le muestra los formularios que defina Axia NOMs, con lo que el sistema sabe ya prellenado (reglas 4.9): lista de verificación del lugar de trabajo (NOM037-LV) y avisos de alteración, fuerza mayor o acontecimiento traumático severo, cambio de domicilio del lugar y riesgo de trabajo. Se envían a la vez a la Empresa y a la comisión de su centro. Fotografías del lugar: componentes de campo, 2.1. Comprobación a distancia: componentes de campo, 8 bis.
+**«Apoyo confidencial» (NOM-037 v1.0; encargo de Axia NOMs del 08/12/2026).** Entrada aparte del menú del portal de la Persona Trabajadora en teletrabajo. No muestra la palabra «violencia» hasta entrar.
+- **Quién lo ve:** solo NOM037_CONTACTO_VF y su suplente. Ni RH, ni la jefatura, ni el Administrador de la Empresa, ni la comisión.
+- **Avisos:** la notificación al contacto no lleva el nombre de la persona.
+- **Rastro:** no queda nada en el historial del portal ni en la bandeja de nadie más.
+- **Bitácora:** los registros existen, porque la bitácora no se interrumpe (bitácora y conservación, 2.3), pero solo los ven el contacto y su suplente; la cadena de huellas se verifica sin mostrarlos.
+- **Canalización:** usa la tabla NOM037_CANALIZACION_BASE.
+
+**Formularios de teletrabajo (NOM-037; encargo de Axia NOMs del 07/12/2026).** A la Persona Trabajadora en teletrabajo, su portal le muestra los formularios que defina Axia NOMs, con lo que el sistema sabe ya prellenado (reglas 4.9): lista de verificación del lugar de trabajo (NOM037-LV) y avisos de alteración, fuerza mayor o acontecimiento traumático severo, cambio de domicilio del lugar y riesgo de trabajo. Se envían a la vez a la Empresa y a la comisión de su centro. Además (NOM-037 v1.0, 08/12/2026): horario flexible, horario de lactancia (solo lo ve RH), sugerencias sobre la política y autorización de visita. Fotografías del lugar: componentes de campo, 2.1. Comprobación a distancia: componentes de campo, 8 bis.
 
 **Creación.** El usuario Trabajador se crea solo:
 - con el alta de Axia RH, con TRAB_EMAIL; o
@@ -452,6 +459,8 @@ Los cambios se guardan con «Guardar cambios» y un resumen de lo que cambia ant
 **10. «Agregar a datos sensibles».** Solo la ve el Administrador de la Empresa y Consultoría; se agrega o quita desde el detalle, con confirmación y bitácora.
 
 ## 17. Bandeja de entrada y acciones rápidas (44)
+
+> **Nota de Cerebro (09/12/2026, encargo de Axia NOMs, NOM-037).** Una línea puede declarar un tipo de pendiente **sin fecha límite** y con un número fijo de recordatorios. Ejemplo: «Revisa el lugar de teletrabajo de [persona]», con un solo recordatorio al recibir la lista. Ese pendiente no pasa a «Vencido».
 
 - Cada línea declara sus tipos de pendiente (por ejemplo, solicitud por autorizar, solicitud vencida, documento por firmar, vencimiento, observaciones del contador, alerta por cambio en el organigrama, documento por validar). La plataforma los reúne en una bandeja por usuario.
 - Cada usuario ve solo los pendientes que su perfil, sus funciones, sus centros y las líneas activas le permiten; nunca un pendiente sobre sí mismo; sin datos sensibles si no tiene acceso. En la NOM-035, la jefatura no recibe pendientes de quién no ha contestado (48).
