@@ -40,12 +40,14 @@ Regla de la plataforma: en una «Instalación de cliente» aplican solo las obli
 | NOM | Qué aplica en la instalación | Qué no |
 |---|---|---|
 | NOM-017 | Todo lo que es por persona: análisis de las actividades de su personal en la instalación (con la información de riesgos que dé el cliente), selección, procedimiento, hoja de riesgos, entrega, capacitación y supervisión del uso por la propia Empresa. Cuestionario: P21 y P06 a P15 sobre lo que hace su personal ahí | Señalización de áreas, visitantes y contratistas (pasos 6 y 7): son del cliente. Existencias, opcional |
-| NOM-035 | Toda la norma, con el tramo por el personal de la Empresa en la instalación: nadie más cubre a esas personas (el cliente solo responde por las suyas). La política es la misma de la Empresa; se difunde en la instalación | — |
+| NOM-035 | No aplica en la instalación (decisión del usuario, 09/12/2026). El personal en instalaciones de clientes se contempla en su centro de adscripción (CT_DOMICILIO): cuenta ahí para el tramo, entra en su evaluación y recibe ahí la política y su difusión | Todo, en la instalación |
 | NOM-037 | No aplica: una instalación de cliente no es domicilio de teletrabajo | Todo |
-| NOM-030 | Sin responsable, diagnóstico ni programa propios en la instalación. El responsable del centro de adscripción cubre al personal, y el diagnóstico de ese centro agrega un aspecto «Personal en instalaciones de clientes» con las instalaciones y los riesgos de sus tareas (tomados del análisis de la NOM-017) | Diagnóstico de las condiciones del centro del cliente |
+| NOM-030 | No aplica en la instalación (decisión del usuario, 09/12/2026): sin responsable, diagnóstico ni programa propios y sin apartado especial en el diagnóstico del centro de adscripción. El personal cuenta en su centro de adscripción, igual que en la NOM-019 y la NOM-035 | Todo, en la instalación |
 | NOM-019 | **Sin comisión en la instalación** (decisión del usuario). El personal queda en la comisión de su centro de adscripción (CT_DOMICILIO) y cuenta ahí para el tramo de la NOM-019, como excepción a la regla de conteo por lugar de prestación. Esa comisión investiga sus accidentes y recibe sus reportes; no hace recorridos en la instalación, que corresponden a la comisión del cliente | Comisión, recorridos y actas en la instalación |
 
-**Cuestionario de aplicabilidad de la instalación:** solo las preguntas de la NOM-017 (P21 y P06 a P15) sobre lo que hace el personal ahí. La NOM-035 se activa sola con el personal de la Empresa; la NOM-019, la NOM-030 y la NOM-037 no se preguntan.
+**Cuestionario de aplicabilidad de la instalación:** solo las preguntas de la NOM-017 (P21 y P06 a P15) sobre lo que hace el personal ahí. La NOM-019, la NOM-030, la NOM-035 y la NOM-037 no se preguntan.
+
+**Conteo del personal:** solo la NOM-017 usa la instalación. Para la NOM-019, la NOM-030 y la NOM-035, el personal cuenta en su centro de adscripción (excepción de esta línea a la regla de conteo por lugar de prestación).
 
 **Riesgo (dicho una vez al usuario):** la NOM-019, 5.1, pide una comisión «en el centro de trabajo» y no hay criterio de la STPS para contratistas; un inspector puede pedirla en la instalación. El usuario decidió sin comisión porque las instalaciones no son de la Empresa.
 
