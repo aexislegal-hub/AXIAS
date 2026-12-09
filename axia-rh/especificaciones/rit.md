@@ -22,6 +22,7 @@ Fuente: «Modelo maestro — Reglamento Interior de Trabajo» (pestaña principa
 | 9 | 3.2, 4 (reglas de los formatos), 6.2 (FD-1, FD-3 y FR-1), 8.2 | (Nota de Cerebro, 05/12/2026, decisión del usuario) Negativa a firmar: el documento ya no se envía al correo personal; se pone a disposición en el portal y al correo solo va un aviso, sin el documento. Bloques impresos: «…quedó a su disposición en su portal electrónico…». `FD1_FECHA_ENVIO` y `FR1_FECHA_ENVIO` guardan la fecha de la puesta a disposición |
 | 10 | 4, 9.1 (nueva), 10 | (Nota de Cerebro, 06/12/2026, encargos de Axia CYA) (a) Tabla interna 9.1: conducta del catálogo → artículo del RIT que regula la regla (por identificador `ART_n`). (b) Incidencias que recibe el expediente desde Axia CYA, como en el módulo 9: «Falta a curso de capacitación» (fecha, curso, sesión) genera un expediente sugerido con la conducta 15 precargada; «Curso no concluido en el plazo» (curso, ventana) genera un expediente sugerido sin conducta precargada. Solo el hecho: RH decide si abre FD-4 o FD-1. (c) Lectura para Axia CYA: versión vigente del RIT, fecha de depósito, `TOLERANCIA_MIN`, `RETARDOS_FALTA_GRAVE`, `DIAS_ACLARACION_REGISTRO`, `DIAS_ACLARACION_NOMINA`, `CANAL_DENUNCIAS` (nombres canónicos confirmados) y el art. 30 (`ART_30`, cómo se solicita un permiso). (d) Estadística sin nombres para la DNC: medidas disciplinarias resueltas por área, puesto, conducta y nivel; cuando una celda tiene menos de 3 personas se agrupa en «Otros», para que no se identifique a nadie |
 | 11 | 4 (FD-5 y FD-3) | (Nota de Cerebro, 07/12/2026, encargo de Axia NOMs, NOM-017; sin cambio de texto del RIT) Cuando el bien es equipo de protección personal, FD-5 toma los datos del bien del registro de entrega de Axia NOMs (`EPP_REGISTRO`): `BIEN_DESCRIPCION` = AR_EPP_TIPO; `BIEN_IDENTIFICACION` = EPP_FABRICANTE, EPP_MODELO y RE_IDENTIFICACION; `RESGUARDO_FECHA` = RE_FECHA de la última entrega o reposición de ese equipo; `BIEN_ESTADO_ENTREGA` = RE_ESTADO; `BIEN_VALOR_REPOSICION` = RE_VALOR_REPOSICION. **Descuento por equipo de protección (decisión del usuario, 07/12/2026):** solo por pérdida o daño causados por dolo o negligencia, en equipo reutilizable con valor de reposición y con la autorización previa firmada por separado en el registro de entrega (`RE_AUTORIZA_DESCUENTO` = Sí; encargo a Axia NOMs del 07/12/2026). Nunca por equipo desechable ni por desgaste normal. Sin esa autorización, FD-3 no ofrece el bloque de descuento: solo la medida disciplinaria que proceda. En FD-3, `RESGUARDO_FECHA` es la fecha del registro de entrega que contiene la autorización |
+| 12 | 4.5; 6.4 (FD-3); 9.1 | (Nota de Cerebro, 09/12/2026, revisión de la corrida 4, A2.3 y A2.4) **(a) FD-3 con negligencia y sin descuento.** El bloque de daño se divide: `FD3_DESCUENTO_PROCEDE` (S, Sí/No) es Sí solo si el bien tiene valor de reposición, existe la autorización previa firmada (carta responsiva o, en equipo de protección, `RE_AUTORIZA_DESCUENTO` = Sí) y no es equipo desechable. Con Sí se imprime el texto vigente, con `FD3_AUTORIZACION_DOC` («la carta responsiva» o «el registro de entrega del equipo de protección») en lugar de «el resguardo». Con No se imprime: «Se determina que la pérdida o el daño del bien {{BIEN_DESCRIPCION}} obedeció a negligencia de la persona trabajadora. No procede descuento por este bien, porque {{FD3_SIN_DESCUENTO_CAUSA}}.», donde `FD3_SIN_DESCUENTO_CAUSA` (S) es «no tiene valor de reposición registrado», «no existe autorización previa de descuento firmada» o «se trata de equipo desechable», en ese orden de prioridad. **(b) Aviso de 4.5:** con equipo de protección dice «Sin autorización de descuento firmada, o con equipo desechable, no procede descuento»; con otros bienes, el aviso vigente. **(c) Tabla 9.1:** se confirman las conductas 8, 9 y 38 en `ART_51` (sin marca); la conducta 51 (portar armas) no tiene artículo que regule la regla: pasa a «Sin artículo» y Axia CYA no sugiere capacitación por ella |
 
 ## Cambios respecto de la versión 1.7 (segunda corrida, 01/12/2026)
 
@@ -1674,7 +1675,7 @@ Para las conductas 23 y 44, el sistema solo marca la posible rescisión si el hi
 | 5 | `ART_17`, `ART_18` |
 | 6, 37 | `ART_52` |
 | 7, 25, 59 | `ART_39` |
-| 8, 9, 38 | `ART_51` ⚑ (con la política de TIC) |
+| 8, 9, 38 | `ART_51` (con la política de TIC; confirmado el 09/12/2026) |
 | 10, 11, 12, 32 | `ART_53` |
 | 13 | `ART_49` |
 | 14 | `ART_39`, `ART_40` |
@@ -1696,7 +1697,7 @@ Para las conductas 23 y 44, el sistema solo marca la posible rescisión si el hi
 | 41 | `ART_73` |
 | 42, 55 | `ART_74` |
 | 43 | `ART_81` |
-| 51 | `ART_56` ⚑ |
+| 51 | Sin artículo (09/12/2026: la regla solo está en el catálogo; sin sugerencia de capacitación) |
 | 52 | `ART_70` |
 | 53 | `ART_71`, `ART_72` |
 | 54 | `ART_71` |

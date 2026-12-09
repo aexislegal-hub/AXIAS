@@ -4,6 +4,22 @@ Especificación para programación · Versión 1.5 · 17/11/2026 (con los encarg
 Fuente: documento de trabajo «Axia RH — Módulo 4», registro de decisiones (4.8, 4.10, 4.12, 4.13 y 5.5), encargos del mapa del PMV al módulo 4 (15, 17 y 18/11/2026) y ajustes del usuario del 10 y 12/11/2026.
 
 > **Nota de Cerebro (06/12/2026, encargos de Axia CYA del 02 y 06/12/2026; decisiones del usuario registradas en Axia CYA).** Cambios para la siguiente corrida; el texto del convenio no cambia.
+
+> **Nota de Cerebro (09/12/2026, revisión de la corrida 4, A2.2; propuesta de Cerebro, aprobación provisional del usuario).** **Cancelación de una baja registrada.**
+> 1. **Quién:** RH con permiso de baja o Consultoría, con motivo obligatorio (Error de captura · La persona continúa la relación · Otro, con texto) y confirmación. Nadie cancela su propia baja. Queda en la bitácora con usuario, fecha y hora (`BAJA_CANCELACION`), y se avisa a Consultoría.
+> 2. **Hasta cuándo:** solo mientras ningún documento de la baja esté firmado (convenio, recibo, comunicados, acta de devolución, FON-1) y no haya pago del finiquito registrado. Con alguno firmado o pagado, el botón no aparece y el sistema dice: «La baja ya tiene documentos firmados o pago registrado. Si la persona vuelve a trabajar, regístrela como reingreso. Si una autoridad ordenó su reinstalación, consulte a Consultoría.»
+> 3. **Días entre `BAJA_FECHA` y la cancelación:** antes de confirmar, RH clasifica cada día laborable de ese lapso, sin valor por omisión: Laborado · No laborado por la baja (con goce) · Falta por confirmar. Sin clasificar no se confirma. El módulo 9 los recalcula con esa clasificación.
+> 4. **IMSS:** el sistema pregunta «¿Ya se presentó la baja ante el IMSS?» (`BAJA_IMSS_PRESENTADA`, Sí/No, sin valor por omisión). Con Sí, alerta crítica a RH: «Presente el reingreso ante el IMSS con la fecha que corresponda».
+> 5. **Efectos:**
+>    - Los documentos de la baja sin firmar quedan «Anulados», con su folio y su estado (reglas generales de la plataforma, 1.11). Si se timbró el CFDI del finiquito, alerta a RH: «Cancele el CFDI del finiquito».
+>    - Se reactivan el portal de la persona y su expediente vuelve al acceso anterior (usuarios 8.5 bis). Los accesos institucionales que se cerraron generan alerta a RH para reactivarlos.
+>    - Módulo 9: los conceptos «Revisar en el finiquito» vuelven a su estado anterior (8.4, regla 4).
+>    - Módulo 6: la obligación del finiquito se cancela con motivo «Baja cancelada»; las de aguinaldo o PTU canceladas por «Pago en finiquito» se restablecen.
+>    - Módulo 8: si la incidencia de baja de Fonacot ya estaba «Reportada», alerta a RH para reportar el reingreso en la cédula; si no, se cierra sin reporte.
+>    - Vacaciones: los bloques cancelados por la baja no se restauran solos; alerta a RH.
+>    - `PERSONA_CENTRO_HISTORIAL`: el renglón de baja queda «Cancelado», no se borra.
+>    - Equipo: si en el acta sin firmar se marcaron bienes como devueltos, alerta a RH para entregarlos de nuevo con un inventario actualizado de la carta responsiva.
+>    - Se publican los eventos de cancelación a Axia NOMs y Axia CYA (ya definidos).
 > 1. **Evaluación final, registro único.** Nueva `EVAL_RESULTADO` (Acredita · No acredita · Sin evaluación) junto a `EVAL_FECHA` y `EVAL_RESUMEN`. Si la empresa tiene Axia CYA activa y la evaluación ya se registró ahí (formato GC-5), este módulo la muestra en solo lectura y no crea otra (`EVAL_ORIGEN` = Axia CYA). Si no, RH la captura aquí (`EVAL_ORIGEN` = Módulo 4) y Axia CYA la lee. Las correcciones solo se hacen en la línea que la capturó, con motivo y bitácora. El requisito de 2.3 es `EVAL_RESULTADO` = No acredita.
 > 2. **Evidencia de la capacitación inicial.** `CAPACITACION_EVIDENCIA` sigue siendo el archivo de soporte (con Axia CYA, el PDF del expediente GC-5 con su folio; sin Axia CYA, carga manual). El comunicado ya no imprime el archivo: imprime `CAPACITACION_RESUMEN` (programa, fechas y horas impartidas), que se precarga del expediente de Axia CYA o captura RH.
 > 3. **Opinión de la comisión con tres sentidos.** `F2_SENTIDO`: Favorable · Desfavorable · Sin acuerdo (Favorable = la comisión opina que la persona sí acreditó). Textos de 7.4 ajustados. Con Favorable, antes de generar el comunicado el sistema muestra, sin bloquear: «La Comisión opinó que la persona sí acreditó. La Empresa puede decidir en contra, porque la ley le pide tomar en cuenta la opinión, no seguirla; pero esta terminación es más fácil de impugnar. Revísela con Consultoría.»

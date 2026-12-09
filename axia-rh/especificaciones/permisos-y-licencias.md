@@ -17,6 +17,8 @@ Fuente: «AXIARH — Módulo de permisos y licencias (diseño)» (https://claude
 
 > **Nota de Cerebro (07/12/2026, encargo de Axia NOMs para la DNC de Axia CYA; decisión del usuario del 06/12/2026).** Consulta para Axia CYA, en solo lectura y con fecha de corte: conteo de los accidentes de trabajo registrados (C2 con INC-1) por centro, área, puesto, tipo y periodo, sin nombres ni datos de salud (sin diagnóstico, ramo, días de incapacidad ni resultado). Celdas con menos de 3 casos se agrupan en «Otros», para que no se identifique a nadie. Para el tipo, INC-1 agrega `ACCIDENTE_TIPO` (nueva; En el trabajo · En trayecto; sin valor por omisión; la captura RH al registrar el accidente); los accidentes registrados antes se cuentan como «Sin dato».
 
+> **Nota de Cerebro (09/12/2026, encargos de Axia NOMs del 07 y 08/12/2026, NOM-037).** INC-1 agrega `RT_LUGAR_TIPO` (V; Centro de trabajo · Instalación de cliente · Lugar de teletrabajo · Otro lugar; sin valor por omisión). Con «Lugar de teletrabajo», `RT_LUGAR` precarga `TELE_DOMICILIO` (editable) y el evento a Axia NOMs avisa a la comisión de seguridad e higiene del centro. `RT_AVISA` (V; La persona trabajadora · Un familiar · Otra persona): quién dio el aviso del accidente; cuando avisa un familiar, RH captura el evento en nombre de la persona (no hay enlace público). Ninguna de las dos se imprime; el texto de INC-1 no cambia.
+
 **Control de cambios**
 
 | Versión | Fecha | Cambio |

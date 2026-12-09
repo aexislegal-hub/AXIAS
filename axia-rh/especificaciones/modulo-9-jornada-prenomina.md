@@ -9,6 +9,8 @@ Fuente: decisiones del usuario del 20/11/2026 en la conversación del módulo 9;
 
 > **Nota de Cerebro (07/12/2026, encargo de Axia Plataforma: tabla única de conservación).** Las marcas, la ubicación de cada registro, las aclaraciones y las correcciones siguen con `REGISTRO_CONSERVACION_ANIOS` desde la baja. La **prenómina validada** de cada periodo (días trabajados, faltas, tiempo extra, prima dominical, descansos y festivos laborados) y su exportación se conservan como documentación de nómina: `PAGO_CONSERVACION_ANIOS` (5) desde el cierre fiscal del ejercicio del periodo (LSS 15, fr. II; CFF 30). Por eso la prenómina validada debe poder leerse sola, sin las marcas. Detalle en `parametros/conservacion-axia-rh.md`, filas 12 y 13.
 
+> **Nota de Cerebro (09/12/2026, encargo de Axia NOMs del 07/12/2026, NOM-037).** Consulta para Axia NOMs, en solo lectura, por persona y mes calendario: días laborables esperados, días en casa pactados (`TELE_DIAS` de su versión) y días con registro de origen remoto (pactados o no). Axia NOMs calcula con ella `NOM037_TELETRABAJO_DE_HECHO`. Solo modo Conectado. No cambia la lógica del módulo.
+
 ## Cambios respecto de la versión 1.0 (encargos 3, 4 y 5 del mapa, 21/11/2026)
 
 La 1.0 no se ha corrido en el software. Si ya se cargó, basta aplicar esta tabla; ante cualquier duda rige el texto completo.
