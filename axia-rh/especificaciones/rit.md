@@ -23,6 +23,7 @@ Fuente: «Modelo maestro — Reglamento Interior de Trabajo» (pestaña principa
 | 10 | 4, 9.1 (nueva), 10 | (Nota de Cerebro, 06/12/2026, encargos de Axia CYA) (a) Tabla interna 9.1: conducta del catálogo → artículo del RIT que regula la regla (por identificador `ART_n`). (b) Incidencias que recibe el expediente desde Axia CYA, como en el módulo 9: «Falta a curso de capacitación» (fecha, curso, sesión) genera un expediente sugerido con la conducta 15 precargada; «Curso no concluido en el plazo» (curso, ventana) genera un expediente sugerido sin conducta precargada. Solo el hecho: RH decide si abre FD-4 o FD-1. (c) Lectura para Axia CYA: versión vigente del RIT, fecha de depósito, `TOLERANCIA_MIN`, `RETARDOS_FALTA_GRAVE`, `DIAS_ACLARACION_REGISTRO`, `DIAS_ACLARACION_NOMINA`, `CANAL_DENUNCIAS` (nombres canónicos confirmados) y el art. 30 (`ART_30`, cómo se solicita un permiso). (d) Estadística sin nombres para la DNC: medidas disciplinarias resueltas por área, puesto, conducta y nivel; cuando una celda tiene menos de 3 personas se agrupa en «Otros», para que no se identifique a nadie |
 | 11 | 4 (FD-5 y FD-3) | (Nota de Cerebro, 07/12/2026, encargo de Axia NOMs, NOM-017; sin cambio de texto del RIT) Cuando el bien es equipo de protección personal, FD-5 toma los datos del bien del registro de entrega de Axia NOMs (`EPP_REGISTRO`): `BIEN_DESCRIPCION` = AR_EPP_TIPO; `BIEN_IDENTIFICACION` = EPP_FABRICANTE, EPP_MODELO y RE_IDENTIFICACION; `RESGUARDO_FECHA` = RE_FECHA de la última entrega o reposición de ese equipo; `BIEN_ESTADO_ENTREGA` = RE_ESTADO; `BIEN_VALOR_REPOSICION` = RE_VALOR_REPOSICION. **Descuento por equipo de protección (decisión del usuario, 07/12/2026):** solo por pérdida o daño causados por dolo o negligencia, en equipo reutilizable con valor de reposición y con la autorización previa firmada por separado en el registro de entrega (`RE_AUTORIZA_DESCUENTO` = Sí; encargo a Axia NOMs del 07/12/2026). Nunca por equipo desechable ni por desgaste normal. Sin esa autorización, FD-3 no ofrece el bloque de descuento: solo la medida disciplinaria que proceda. En FD-3, `RESGUARDO_FECHA` es la fecha del registro de entrega que contiene la autorización |
 | 12 | 4.5; 6.4 (FD-3); 9.1 | (Nota de Cerebro, 09/12/2026, revisión de la corrida 4, A2.3 y A2.4) **(a) FD-3 con negligencia y sin descuento.** El bloque de daño se divide: `FD3_DESCUENTO_PROCEDE` (S, Sí/No) es Sí solo si el bien tiene valor de reposición, existe la autorización previa firmada (carta responsiva o, en equipo de protección, `RE_AUTORIZA_DESCUENTO` = Sí) y no es equipo desechable. Con Sí se imprime el texto vigente, con `FD3_AUTORIZACION_DOC` («la carta responsiva» o «el registro de entrega del equipo de protección») en lugar de «el resguardo». Con No se imprime: «Se determina que la pérdida o el daño del bien {{BIEN_DESCRIPCION}} obedeció a negligencia de la persona trabajadora. No procede descuento por este bien, porque {{FD3_SIN_DESCUENTO_CAUSA}}.», donde `FD3_SIN_DESCUENTO_CAUSA` (S) es «no tiene valor de reposición registrado», «no existe autorización previa de descuento firmada» o «se trata de equipo desechable», en ese orden de prioridad. **(b) Aviso de 4.5:** con equipo de protección dice «Sin autorización de descuento firmada, o con equipo desechable, no procede descuento»; con otros bienes, el aviso vigente. **(c) Tabla 9.1:** se confirman las conductas 8, 9 y 38 en `ART_51` (sin marca); la conducta 51 (portar armas) no tiene artículo que regule la regla: pasa a «Sin artículo» y Axia CYA no sugiere capacitación por ella |
+| 13 | 2.1; 2.2; 3.2; 4.1; 4.3; 6.1, arts. 74, 81, 82, 83 y 85 y conducta 43; 6.2 (FD-1); 6.4 (FD-3); 6.9, regla 1; 6.10 y 6.11 (nuevas); 8.2; 8.3; 8.5; 10 | (Nota de Cerebro, 13/12/2026, encargos de Axia Compliance del 13/12/2026 aprobados por el usuario; decisiones D1, D2, D3, Q2 y Q3 de Axia Compliance) **Canal de denuncias y protocolo.** (a) `CANAL_DENUNCIAS_PLATAFORMA` (X): con Sí, el sistema escribe `CANAL_DENUNCIAS` y `DIAS_ACUSE_DENUNCIA`; el art. 74 dice «El acuse de recibo se emite…» en lugar de «la Empresa… acusa recibo». (b) Persona de enlace y suplente (`DENUNCIAS_ENLACE`, `DENUNCIAS_ENLACE_SUPLENTE`). (c) Expediente con origen «Canal de denuncias» (`EXP_ORIGEN`): se abre con el paquete de hechos de AEXIS, RH no ve el expediente de la denuncia y el FD-1 no imprime quién reportó; sin alerta de conducta 43. Administración y Consultoría AEXIS sí ven el expediente de la denuncia, con la identidad de quien denunció cuando no es anónima (pregunta del usuario, 13/12/2026; decisión 37 de Axia Plataforma). (d) Plazo: art. 83 «o desde que la denuncia se recibió en el canal de denuncias, lo que ocurra primero»; la fecha límite se calcula desde la fecha más antigua (4.3). (e) Art. 82: medidas provisionales también antes de iniciar el procedimiento, sin perjuicio para quien denunció; formato nuevo FD-6 (6.10). (f) Art. 81.1 y conducta 43: en los hechos del protocolo, el reporte por el canal cumple. (g) Art. 85: el aviso de hechos y la audiencia los hace quien investiga conforme al protocolo; el Comité emite el FD-3 con el informe de conclusión, sin nueva audiencia. (h) Regla 1 del acta de la CMRIT: la Comisión también acuerda el protocolo; acta de sesión nueva para acordarlo (6.11). (i) Cambiar `CANAL_DENUNCIAS` con el RIT depositado activa la alerta de depósito. (j) C4 de Axia Compliance: sin cambio; el art. 4, segundo párrafo, ya dice que las políticas obligan una vez comunicadas con acuse, y la tabla 9.1 conserva `ART_4` para la conducta 21 |
 
 ## Cambios respecto de la versión 1.7 (segunda corrida, 01/12/2026)
 
@@ -216,6 +217,7 @@ Orden de impresión: dictamen, Reglamento, firmas, Anexo A (centros de trabajo, 
 | Art. 58, ubicación del procedimiento | `UBICACION_PROCEDIMIENTO_PRIMEROS_AUXILIOS` no vacío | Imprime «lo conserva la persona responsable designada» |
 | Art. 66, lactancia | `LACTARIO` = Sí: espacio de lactancia. `LACTARIO` = No: reducción de una hora de la jornada | — |
 | **Art. 74 completo** (canal de denuncias) | `CANAL_DENUNCIAS` no vacío | Se omite el artículo y se renumera |
+| Art. 81.1, última frase; art. 83, frase del canal; conducta 43, frase del canal (13/12/2026) | `CANAL_DENUNCIAS` no vacío | Se omiten las frases |
 | Dictamen, centros; art. 3, segunda frase; art. 88, Anexo A; **Anexo A completo** | `NUM_CENTROS_TRABAJO` > 1 | Con un centro, el dictamen imprime su domicilio y se omiten las frases y el Anexo A |
 | Transitorio segundo, abrogación | `RIT_ANTERIOR` = Sí | Se omite la frase |
 | **Art. 54 completo**, numeral 1 del art. 11, art. 88 (Anexo D) y **Anexo D completo** (trabajo de pie) | `HAY_BIPEDESTACION` = Sí | Se omiten; el art. 54 se renumera (2.2) |
@@ -242,7 +244,10 @@ Orden de impresión: dictamen, Reglamento, firmas, Anexo A (centros de trabajo, 
 | Art. 63 y art. 65 | `ART_61` |
 | Art. 81, párrafo final | `ART_83` |
 | Art. 84 | `ART_81` |
-| Art. 85 | `ART_71` |
+| Art. 85 | `ART_71`, `ART_81` |
+| Art. 81.1, última frase; conducta 43 (13/12/2026) | `ART_71` |
+| FD-3, antecedentes de la ruta del protocolo; acta 6.11 (13/12/2026) | `ART_71` |
+| FD-6 («artículo 82 del Reglamento») (13/12/2026) | `ART_82` |
 | Art. 36 | `ART_30` |
 | Art. 88 | `ART_6`, `ART_8` |
 | Transitorios cuarto y quinto | `ART_13`, `ART_4` |
@@ -323,7 +328,7 @@ Orden de impresión: dictamen, Reglamento, firmas, Anexo A (centros de trabajo, 
 | Alerta | Se activa | Bloquea |
 | --- | --- | --- |
 | Depósito pendiente | Versión firmada sin acuse; desde `FECHA_EMISION`, con vencimiento a los 8 días | No |
-| «RIT modificado: pendiente de depósito» | Cambio en el catálogo de jornadas (alta o cambio de turno), en el catálogo de centros (con más de un centro), en `VAC_PROGRAMACION_MODO` o en `DIAS_EN_CASA_EMPRESA`; (03/12/2026) en `PUESTO_BIPEDESTACION` o `PUESTO_ASIENTO_EN_PUESTO` de un puesto en uso, en `CENTRO_DESCANSO_BIPEDESTACION` o `CENTRO_DESCANSO_UBICACION`, o en las cifras del art. 54 | No. FR-1 y FR-2 siguen entregando la versión vigente |
+| «RIT modificado: pendiente de depósito» | Cambio en el catálogo de jornadas (alta o cambio de turno), en el catálogo de centros (con más de un centro), en `VAC_PROGRAMACION_MODO` o en `DIAS_EN_CASA_EMPRESA`; (03/12/2026) en `PUESTO_BIPEDESTACION` o `PUESTO_ASIENTO_EN_PUESTO` de un puesto en uso, en `CENTRO_DESCANSO_BIPEDESTACION` o `CENTRO_DESCANSO_UBICACION`, o en las cifras del art. 54; (13/12/2026) en `CANAL_DENUNCIAS`, incluida la activación del canal de la plataforma | No. FR-1 y FR-2 siguen entregando la versión vigente |
 | Revisión anual | 12 meses después de `RIT_FECHA_DEPOSITO` de la versión vigente (art. 87) | No |
 | «Disposiciones de bipedestación: modifique y deposite el RIT» (03/12/2026) | RIT depositado con una versión del modelo anterior a la v1.9 y `HAY_BIPEDESTACION` = Sí. Texto: «Las disposiciones de la STPS sobre trabajo de pie (DOF 03/12/2026) exigen asentar en el Reglamento los descansos y los lugares de descanso. Apruebe con la Comisión Mixta la modificación y deposítela antes del 3 de marzo de 2027.» Se repite a los 60, 30 y 7 días de esa fecha; cesa con el acuse de depósito de la nueva versión | No |
 | Constancias FR-1 pendientes | Personas activas sin FR-1 de la versión vigente | No |
@@ -362,8 +367,18 @@ Orden de impresión: dictamen, Reglamento, firmas, Anexo A (centros de trabajo, 
 | Disciplinario, falta leve | FD-4. Revisión opcional ante el Comité dentro de 3 días naturales (regla b de 0) |
 | Disciplinario, falta grave o muy grave | FD-1 → FD-2 → FD-3 |
 | Daño o pérdida de bienes | FD-5. Si `FD5_RECONOCE` = No (o hay negativa a firmar): FD-1 → FD-2 → FD-3 con el bloque de daño |
+| (13/12/2026) Origen «Canal de denuncias», ruta ordinaria (`EXP_RUTA_PROTOCOLO` = No) | FD-1 → FD-2 → FD-3, con los datos del paquete de hechos de AEXIS |
+| (13/12/2026) Origen «Canal de denuncias», ruta del protocolo (`EXP_RUTA_PROTOCOLO` = Sí) | Solo FD-3, con el informe de conclusión (art. 85). El aviso de hechos y la audiencia son del protocolo y no se generan en este módulo |
 
 Un expediente tiene un solo folio (`EXP_FOLIO`) para todos sus formatos.
+
+**Expedientes con origen en el canal de denuncias (Nota de Cerebro, 13/12/2026).**
+
+- AEXIS envía el informe de conclusión con su paquete de hechos a `DENUNCIAS_ENLACE` (o a la suplente). El informe tiene el botón «Abrir expediente disciplinario», que usa RH. El expediente queda con `EXP_ORIGEN` = Canal de denuncias, ligado al folio del canal.
+- Del paquete se precargan: persona denunciada, `EXP_HECHOS` (y fecha, hora y lugar si constan), `EXP_CONDUCTAS_CATALOGO`, `EXP_EVIDENCIA_LISTA` (solo las pruebas que se le pueden mostrar a la persona), `EXP_FOLIO_CANAL`, `EXP_FECHA_RECEPCION_CANAL`, `EXP_RUTA_PROTOCOLO` y, en la ruta del protocolo, `EXP_PROTOCOLO_AVISO_FECHA` y `EXP_PROTOCOLO_AUDIENCIA_FECHA`. RH completa lo que falte. No puede cambiar el folio, la fecha de recepción ni la ruta, ni borrar lo precargado.
+- RH, el Administrador de la Empresa y el Comité ven solo el paquete de hechos, nunca el expediente de la denuncia ni la identidad de quien denunció. Administración AEXIS y Consultoría AEXIS sí ven el expediente de la denuncia, con la identidad de quien denunció cuando la denuncia no es anónima. Si la persona denunciada o la denunciante es de AEXIS, el caso lo atiende otra persona de AEXIS (decisión 37 de Axia Plataforma).
+- Medidas de protección: cuando AEXIS pide una, la recibe `DENUNCIAS_ENLACE` (qué medida y a quién, no por qué) y RH genera el FD-6 (6.10), aunque todavía no haya expediente. Al abrirse el expediente, el FD-6 se liga a él y, si la medida sigue vigente, se imprime en el punto 6 del FD-1.
+- El módulo devuelve a Axia Compliance el estado del expediente, la medida impuesta y la fecha de notificación del FD-3, para cerrar la denuncia.
 
 ### 4.2 Nivel de la falta
 
@@ -379,9 +394,9 @@ Un expediente tiene un solo folio (`EXP_FOLIO`) para todos sus formatos.
 
 | Dato | Regla |
 | --- | --- |
-| `EXP_FECHA_CONOCIMIENTO_JEFATURA` | Obligatoria; no posterior a la fecha de captura |
-| `EXP_FECHA_AVISO_COMITE` | Obligatoria; igual o posterior a la anterior. Si pasa del día siguiente a `EXP_FECHA_CONOCIMIENTO_JEFATURA`: alerta «Reporte tardío de la jefatura (conducta 43)» y botón «Abrir expediente a la jefatura», que crea un expediente nuevo con la conducta 43 precargada |
-| `EXP_FECHA_LIMITE_NOTIFICACION` | La menor entre (a) `EXP_FECHA_CONOCIMIENTO_JEFATURA` + 30 días naturales y (b) el mismo día del mes siguiente a `EXP_FECHA_CONOCIMIENTO_JEFATURA` (prescripción de un mes; si ese día no existe, el último día del mes). Se imprime en FD-3 |
+| `EXP_FECHA_CONOCIMIENTO_JEFATURA` | Obligatoria; no posterior a la fecha de captura. (13/12/2026) Con origen «Canal de denuncias» es opcional: se captura solo si la jefatura conoció los hechos antes por otra vía |
+| `EXP_FECHA_AVISO_COMITE` | Obligatoria, salvo con origen «Canal de denuncias», en que no se pide ni se genera la alerta de la conducta 43 (13/12/2026); igual o posterior a la anterior. Si pasa del día siguiente a `EXP_FECHA_CONOCIMIENTO_JEFATURA`: alerta «Reporte tardío de la jefatura (conducta 43)» y botón «Abrir expediente a la jefatura», que crea un expediente nuevo con la conducta 43 precargada |
+| `EXP_FECHA_LIMITE_NOTIFICACION` | La menor entre (a) la fecha base + 30 días naturales y (b) el mismo día del mes siguiente a la fecha base (prescripción de un mes; si ese día no existe, el último día del mes). Fecha base: `EXP_FECHA_CONOCIMIENTO_JEFATURA`; (13/12/2026) con origen «Canal de denuncias», la más antigua entre `EXP_FECHA_RECEPCION_CANAL` y `EXP_FECHA_CONOCIMIENTO_JEFATURA`, si existe (art. 83; decisión Q2 de Axia Compliance). Se imprime en FD-3 |
 | Alertas del plazo | A 10, 5 y 2 días naturales del vencimiento. Vencido, FD-3 solo admite «Sin responsabilidad» y el expediente se cierra |
 | `FD1_FECHA_AUDIENCIA` | Entre 1 y 5 días naturales después de `FD1_FECHA`; si cae en día de descanso de la persona, su siguiente día laborable (regla a). El sistema la propone; RH puede cambiarla dentro del plazo. Fuera de plazo: alerta y confirmación de RH |
 | Reprogramación | Una sola vez, con causa justificada acreditada; la nueva fecha debe respetar `EXP_FECHA_LIMITE_NOTIFICACION` |
@@ -846,7 +861,7 @@ Artículo 73. Código de ética, regalos y vestimenta. El código de ética, la 
 
 [SI CANAL_DENUNCIAS ≠ vacío]
 
-Artículo 74. Canal de denuncias. Cualquier persona puede denunciar incumplimientos de este Reglamento, de las políticas o de la ley por {{CANAL_DENUNCIAS}}, incluso de forma anónima. La Empresa garantiza confidencialidad, prohíbe represalias contra quien denuncie de buena fe o colabore en una investigación, y acusa recibo en {{DIAS_ACUSE_DENUNCIA}} días hábiles.
+Artículo 74. Canal de denuncias. Cualquier persona puede denunciar incumplimientos de este Reglamento, de las políticas o de la ley por {{CANAL_DENUNCIAS}}, incluso de forma anónima. La Empresa garantiza confidencialidad y prohíbe represalias contra quien denuncie de buena fe o colabore en una investigación. El acuse de recibo se emite dentro de los {{DIAS_ACUSE_DENUNCIA}} días hábiles siguientes a la denuncia.
 
 [FIN SI]
 
@@ -876,20 +891,20 @@ Artículo 80. Ruta para faltas leves.
 
 Artículo 81. Ruta para faltas graves y muy graves.
 
-1. Reporte. La jefatura inmediata, o quien conozca los hechos, los reporta de inmediato a Recursos Humanos y al Comité, a más tardar al día siguiente de conocerlos, con la evidencia disponible. El reporte tardío de la jefatura es una falta conforme al Anexo C.
+1. Reporte. La jefatura inmediata, o quien conozca los hechos, los reporta de inmediato a Recursos Humanos y al Comité, a más tardar al día siguiente de conocerlos, con la evidencia disponible. El reporte tardío de la jefatura es una falta conforme al Anexo C.[SI CANAL_DENUNCIAS ≠ vacío] Cuando los hechos sean de los que atiende el protocolo del artículo 71, el reporte se hace por el canal de denuncias, con lo que se cumple este numeral.[FIN SI]
 2. Aviso de hechos. Recursos Humanos entrega a la persona trabajadora el aviso de hechos (formato FD-1), con los hechos, las conductas del Anexo C que podrían actualizarse, la fecha de la audiencia (entre 1 y 5 días naturales después de la entrega del aviso) y su derecho a presentar pruebas y testigos y a acompañarse de una persona trabajadora de su confianza.
 3. Audiencia. El Comité escucha a la persona, recibe sus pruebas y levanta el acta de audiencia (formato FD-2), que firman los asistentes. Si la persona se niega a firmar, lo hacen constar dos testigos. Si no asiste sin causa justificada, habiendo recibido el aviso, el Comité resuelve con lo que obre en el expediente.
 4. Resolución. El Comité resuelve por escrito, en el formato FD-3, indicando hechos, pruebas, conducta, medida y razones, y la notifica dentro de los 5 días naturales siguientes a la audiencia. Si impone una suspensión, señala su duración, que se cuenta en días laborables del turno de la persona, y la suspensión inicia a más tardar 10 días naturales después de la notificación.
 
 Recursos Humanos fija la fecha de la audiencia y las del inicio y el término de la suspensión dentro de los plazos de este artículo y del artículo 83. Si la audiencia o el inicio de la suspensión caen en un día de descanso de la persona trabajadora, se trasladan a su siguiente día laborable.
 
-Artículo 82. Medidas provisionales. Cuando sea necesario para proteger a personas o pruebas, durante el procedimiento la Empresa puede reasignar temporalmente a la persona trabajadora de área, turno o funciones, o separarla del centro de trabajo con goce de salario. Ninguna medida provisional es sin goce de salario.
+Artículo 82. Medidas provisionales. Cuando sea necesario para proteger a personas o pruebas, durante el procedimiento o durante la atención de una denuncia, aun antes de iniciar el procedimiento, la Empresa puede reasignar temporalmente a la persona trabajadora de área, turno o funciones, o separarla del centro de trabajo con goce de salario. Ninguna medida provisional es sin goce de salario ni constituye una sanción. La medida no puede perjudicar a la persona que denunció ni modificar sus condiciones de trabajo sin su conformidad.
 
-Artículo 83. Plazo. La medida disciplinaria se notifica en un plazo de 30 días naturales contados a partir de la fecha en que la jefatura inmediata, o cualquier persona con mando sobre la persona trabajadora, tuvo conocimiento de la falta, sin exceder en ningún caso el plazo de prescripción que establece la Ley.
+Artículo 83. Plazo. La medida disciplinaria se notifica en un plazo de 30 días naturales contados a partir de la fecha en que la jefatura inmediata, o cualquier persona con mando sobre la persona trabajadora, tuvo conocimiento de la falta[SI CANAL_DENUNCIAS ≠ vacío], o desde que la denuncia se recibió en el canal de denuncias, lo que ocurra primero[FIN SI], sin exceder en ningún caso el plazo de prescripción que establece la Ley.
 
 Artículo 84. Relación con la rescisión. Si la conducta puede constituir una causa de rescisión conforme a la Ley, la Empresa puede seguir el procedimiento del artículo 81 para documentar los hechos y escuchar a la persona trabajadora. La rescisión se comunica mediante el aviso correspondiente, entregado personalmente o por conducto de la autoridad jurisdiccional, dentro del plazo legal.
 
-Artículo 85. Casos de acoso y violencia. Se investigan conforme al protocolo del artículo 71. El Comité solo interviene para imponer la medida que corresponda con base en el resultado de esa investigación.
+Artículo 85. Casos de acoso y violencia. Se investigan conforme al protocolo del artículo 71. El Comité solo interviene para imponer la medida que corresponda con base en el resultado de esa investigación. En esos casos, la persona que investiga conforme al protocolo entrega a la persona trabajadora el aviso de hechos y la escucha en audiencia, con los derechos de los numerales 2 y 3 del artículo 81, y el Comité resuelve con el informe de conclusión, sin nueva audiencia.
 
 Artículo 86. Expediente. Cada medida se integra al expediente de la persona trabajadora, que puede consultarlo. Las amonestaciones no se consideran para la reincidencia después de {{MESES_CANCELACION_ANTECEDENTES}} meses sin una nueva falta.
 
@@ -1005,7 +1020,7 @@ Faltas graves
 | 40 | Omitir la declaración de un conflicto de interés |
 | 41 | Dar, recibir u ofrecer regalos o atenciones contrarios a la política |
 | 42 | Presentar una denuncia falsa a sabiendas |
-| 43 | Siendo jefatura, no reportar a Recursos Humanos y al Comité una falta grave o muy grave de inmediato, a más tardar al día siguiente de conocerla |
+| 43 | Siendo jefatura, no reportar a Recursos Humanos y al Comité una falta grave o muy grave de inmediato, a más tardar al día siguiente de conocerla[SI CANAL_DENUNCIAS ≠ vacío] o, si los hechos son de los que atiende el protocolo del artículo 71, no reportarlos en ese plazo por el canal de denuncias[FIN SI] |
 
 Faltas muy graves
 
@@ -1053,7 +1068,7 @@ FD-1. AVISO DE HECHOS Y CITATORIO A AUDIENCIA
 | Puesto y centro de trabajo   | {{PERSONA_PUESTO}}, {{PERSONA_CENTRO}}   |
 | Jefatura inmediata           | {{PERSONA_JEFATURA}}                     |
 
-1. Hechos. El {{EXP_FECHA_HECHOS}}, aproximadamente a las {{EXP_HORA_HECHOS}} horas, en {{EXP_LUGAR_HECHOS}}, ocurrieron los hechos siguientes: {{EXP_HECHOS}}. La jefatura inmediata tuvo conocimiento de los hechos el {{EXP_FECHA_CONOCIMIENTO_JEFATURA}}, y {{EXP_REPORTA}} los reportó a Recursos Humanos y al Comité el {{EXP_FECHA_AVISO_COMITE}}.
+1. Hechos. El {{EXP_FECHA_HECHOS}}, aproximadamente a las {{EXP_HORA_HECHOS}} horas, en {{EXP_LUGAR_HECHOS}}, ocurrieron los hechos siguientes: {{EXP_HECHOS}}. [SI EXP_ORIGEN = Interno]La jefatura inmediata tuvo conocimiento de los hechos el {{EXP_FECHA_CONOCIMIENTO_JEFATURA}}, y {{EXP_REPORTA}} los reportó a Recursos Humanos y al Comité el {{EXP_FECHA_AVISO_COMITE}}.[FIN SI][SI EXP_ORIGEN = Canal de denuncias]Los hechos se recibieron por el canal de denuncias de la Empresa el {{EXP_FECHA_RECEPCION_CANAL}}.[FIN SI]
 
 2. Evidencia disponible. {{EXP_EVIDENCIA_LISTA}}. Usted puede consultarla antes de la audiencia en {{EXP_LUGAR_CONSULTA}}.
 
@@ -1147,10 +1162,11 @@ FD-3. RESOLUCIÓN DEL COMITÉ DE INTEGRIDAD Y DISCIPLINA
 | Folio                          | {{EXP_FOLIO}}                                                                        |
 | Fecha de la resolución         | {{FD3_FECHA}}                                                                        |
 | Persona trabajadora            | {{PERSONA_NOMBRE}}, {{PERSONA_PUESTO}}                                               |
-| Conocimiento de la falta       | {{EXP_FECHA_CONOCIMIENTO_JEFATURA}} (aviso al Comité: {{EXP_FECHA_AVISO_COMITE}})    |
+[SI EXP_ORIGEN = Interno]| Conocimiento de la falta       | {{EXP_FECHA_CONOCIMIENTO_JEFATURA}} (aviso al Comité: {{EXP_FECHA_AVISO_COMITE}})    |[FIN SI]
+[SI EXP_ORIGEN = Canal de denuncias]| Recepción de la denuncia       | {{EXP_FECHA_RECEPCION_CANAL}} (folio del canal: {{EXP_FOLIO_CANAL}})                 |[FIN SI]
 | Fecha límite para notificar    | {{EXP_FECHA_LIMITE_NOTIFICACION}}                                                    |
 
-1. Antecedentes. El {{FD1_FECHA}} se entregó el aviso de hechos y el {{FD2_FECHA}} se celebró la audiencia, cuya acta forma parte de esta resolución.
+1. Antecedentes. [SI EXP_RUTA_PROTOCOLO ≠ Sí]El {{FD1_FECHA}} se entregó el aviso de hechos y el {{FD2_FECHA}} se celebró la audiencia, cuya acta forma parte de esta resolución.[FIN SI][SI EXP_RUTA_PROTOCOLO = Sí]Los hechos se investigaron conforme al protocolo del artículo 71 del Reglamento. El {{EXP_PROTOCOLO_AVISO_FECHA}} se entregó a la persona trabajadora el aviso de hechos y el {{EXP_PROTOCOLO_AUDIENCIA_FECHA}} se le escuchó en audiencia. El Comité resuelve con el informe de conclusión, sin nueva audiencia.[FIN SI]
 
 2. Hechos acreditados. {{FD3_HECHOS_ACREDITADOS}}
 
@@ -1400,7 +1416,7 @@ SEXTO. Difusión. Dentro de los {{DIAS_DIFUSION_RIT}} días hábiles siguientes 
 
 Reglas de funcionamiento de la Comisión
 
-Regla 1. Objeto. La Comisión formula el Reglamento Interior de Trabajo, lo revisa y dictamina sus modificaciones. No investiga conductas, no impone sanciones ni interviene en procedimientos disciplinarios, que corresponden a la Empresa conforme al propio Reglamento.
+Regla 1. Objeto. La Comisión formula el Reglamento Interior de Trabajo, lo revisa y dictamina sus modificaciones.[SI SINDICATO = No] Además, acuerda con la Empresa el protocolo para prevenir la discriminación por razones de género y atender los casos de violencia y acoso u hostigamiento sexual, y sus modificaciones.[FIN SI] No investiga conductas, no impone sanciones ni interviene en procedimientos disciplinarios, que corresponden a la Empresa conforme al propio Reglamento.
 
 Regla 2. Cargos. La Coordinación corresponde a la representación de la Empresa: convoca y conduce las sesiones, custodia el archivo y realiza el depósito del Reglamento y de sus modificaciones. La Secretaría corresponde a la representación de las personas trabajadoras: levanta las actas de sesión, verifica el quórum y puede convocar y conducir una sesión cuando la Coordinación no lo haga, sin que cambie la titularidad de esta.[SI NUM_REPRESENTANTES_POR_PARTE > 1] Los demás integrantes participan con voz y voto y canalizan las propuestas de las personas a quienes representan.[FIN SI]
 
@@ -1459,6 +1475,74 @@ Reglas del acta:
 - Validaciones: representantes de las personas trabajadoras sin clasificación Confianza; `NUM_REPRESENTANTES_POR_PARTE` ≥ 1; una persona puede representar en más de una comisión.
 - `FECHA_ACTA_INTEGRACION` del dictamen del RIT = `CMRIT_FECHA`, y las filas de firmas del RIT (`REP_*`, con CURP) salen del acta: se llenan solas (0.1, regla 4). El RIT no se puede pasar a Firmado sin el acta marcada como firmada.
 - CURP obligatoria de 18 caracteres con dígito verificador en cada integrante y en cada persona del Anexo 1 (la del Anexo 1 se toma del alta).
+
+### 6.10 FD-6. Aviso de medida provisional (Nota de Cerebro, 13/12/2026)
+
+Se genera cuando la Empresa aplica una medida del art. 82, haya o no expediente abierto (por ejemplo, la medida de protección que pide AEXIS). No menciona denuncias, denunciantes ni hechos. Firma autógrafa, como FD-1 a FD-5.
+
+```text
+FD-6. AVISO DE MEDIDA PROVISIONAL
+
+| Folio                         | {{FD6_FOLIO}}                            |
+| Fecha de entrega              | {{FD6_FECHA}}                            |
+| Persona trabajadora           | {{PERSONA_NOMBRE}}                       |
+| Puesto y centro de trabajo    | {{PERSONA_PUESTO}}, {{PERSONA_CENTRO}}   |
+
+1. Medida. Conforme al artículo {{REF_ART_82}} del Reglamento Interior de Trabajo, a partir del {{FD6_INICIO}} se aplica la medida siguiente: {{FD6_MEDIDA_DESCRIPCION}}[SI FD6_FIN ≠ vacío], hasta el {{FD6_FIN}}[FIN SI][SI FD6_FIN = vacío], hasta que concluya la atención de los hechos que la motivan[FIN SI].
+
+2. Naturaleza. La medida es preventiva: no es una sanción, no prejuzga sobre hecho alguno y no afecta su salario, sus prestaciones ni su antigüedad.[SI FD6_MEDIDA_TIPO = Separación del centro de trabajo con goce de salario] Mientras dure, usted no se presenta al centro de trabajo y permanece localizable por los medios de contacto que tiene registrados.[FIN SI][SI FD6_CONFORMIDAD = Sí] La medida se aplica con su conformidad.[FIN SI]
+
+3. Seguimiento. Si se inicia un procedimiento disciplinario, se le entregará el aviso de hechos con sus derechos. La medida termina en la fecha señalada, al concluir la atención de los hechos o antes, si la Empresa se lo comunica por escrito.
+
+| Firma                                          | Nombre                       |
+| Recursos Humanos                               | {{RH_RESPONSABLE_NOMBRE}}    |
+| [SI FD6_CONFORMIDAD = Sí]De conformidad[FIN SI][SI FD6_CONFORMIDAD ≠ Sí]Recibí[FIN SI] | {{PERSONA_NOMBRE}} |
+
+[SI FD6_NEGATIVA = Sí]
+La persona trabajadora se negó a firmar de recibido. Lo hacen constar {{TESTIGO_1_NOMBRE}} y {{TESTIGO_2_NOMBRE}}, y el aviso quedó a su disposición en su portal electrónico el {{FD6_FECHA_ENVIO}}.
+[FIN SI]
+```
+
+- `REF_ART_82`: número final de `ART_82` (2.2).
+- FD-6 se liga al folio del canal y, al abrirse el expediente, a `EXP_FOLIO`. Sin `FD6_FIN`, alerta a `DENUNCIAS_ENLACE` y a RH cada 15 días naturales para confirmar con AEXIS si la medida sigue. Termina en automático con la notificación del FD-3 o con el informe de AEXIS que concluye sin responsabilidad.
+- La última frase del art. 82 la cuida AEXIS al pedir la medida: no pide medidas que cambien las condiciones de quien denunció sin su conformidad, y cuando la persona la pidió o la acepta lo indica con `FD6_CONFORMIDAD` = Sí. El sistema no marca a nadie como denunciante ante RH.
+
+### 6.11 Acta de sesión de la Comisión del RIT: acuerdo del protocolo (Nota de Cerebro, 13/12/2026)
+
+Acredita que el protocolo del art. 71 se acordó con las personas trabajadoras (decisión Q3 de Axia Compliance). Se genera para su adopción y para cada modificación; las modificaciones del procedimiento del canal no la requieren. Con `SINDICATO` = Sí no se genera: se carga la constancia del sindicato titular. Firma autógrafa (regla 9 del acta de integración). El protocolo, en la versión acordada, se agrega como anexo.
+
+```text
+ACTA DE SESIÓN DE LA COMISIÓN MIXTA DEL REGLAMENTO INTERIOR DE TRABAJO
+ACUERDO DEL PROTOCOLO PARA PREVENIR LA DISCRIMINACIÓN POR RAZONES DE GÉNERO Y ATENDER LOS CASOS DE VIOLENCIA Y ACOSO U HOSTIGAMIENTO SEXUAL
+
+| Empresa                        | {{RAZON_SOCIAL}}                                                                        |
+| Lugar, fecha y hora            | {{PR_ACTA_LUGAR}}, {{PR_ACTA_FECHA}}, de {{PR_ACTA_HORA_INICIO}} a {{PR_ACTA_HORA_CIERRE}} horas |
+| Asunto                         | [SI PR_ACTA_TIPO = Adopción]Adopción del protocolo[FIN SI][SI PR_ACTA_TIPO = Modificación]Modificación del protocolo[FIN SI], versión {{COMPLIANCE_PROTOCOLO_VERSION}} |
+| Integrantes presentes          | {{PR_ACTA_ASISTENTES}}                                                                  |
+
+1. Quórum. Está presente al menos una persona de cada representación, por lo que hay quórum conforme a la regla 4 del acta de integración de la Comisión.
+
+2. Presentación. La representación de la Empresa presentó [SI PR_ACTA_TIPO = Adopción]el protocolo para prevenir la discriminación por razones de género y atender los casos de violencia y acoso u hostigamiento sexual[FIN SI][SI PR_ACTA_TIPO = Modificación]la modificación del protocolo para prevenir la discriminación por razones de género y atender los casos de violencia y acoso u hostigamiento sexual[FIN SI], previsto en el artículo {{REF_ART_71}} del Reglamento Interior de Trabajo, cuyo texto se entregó con la convocatoria.
+
+3. Observaciones. [SI PR_ACTA_OBSERVACIONES ≠ vacío]La representación de las personas trabajadoras manifestó: {{PR_ACTA_OBSERVACIONES}}.[FIN SI][SI PR_ACTA_OBSERVACIONES = vacío]La representación de las personas trabajadoras no formuló observaciones.[FIN SI]
+
+[SI PR_ACTA_RESULTADO = Acuerdo]
+4. Acuerdo. Las dos representaciones acuerdan el protocolo en la versión que se agrega como anexo de esta acta y forma parte de ella. La Empresa lo difundirá entre las personas trabajadoras y recabará el acuse firmado de cada una.
+[FIN SI]
+[SI PR_ACTA_RESULTADO = Sin acuerdo]
+4. Falta de acuerdo. No se alcanzó acuerdo. Las posturas de las representaciones son: {{PR_ACTA_POSTURAS}}. El asunto se tratará en una nueva sesión, conforme a la regla 5 del acta de integración.
+[FIN SI]
+
+Leída esta acta, la firman las personas presentes.
+
+| Representación          | Nombre                          | Cargo                          | Firma |
+| Empresa                 | {{REP_EMPRESA_NOMBRE}}          | {{REP_EMPRESA_CARGO}}          |       |
+| Personas trabajadoras   | {{REP_TRABAJADORES_NOMBRE}}     | {{REP_TRABAJADORES_CARGO}}     |       |
+```
+
+- Firmas: una fila por integrante presente (`PR_ACTA_ASISTENTES`), propietario o suplente en funciones.
+- Con `PR_ACTA_RESULTADO` = Acuerdo y la casilla «firmado por todos» (0.1, regla 3), el sistema escribe `COMPLIANCE_PROTOCOLO_ACUERDO_FECHA` = `PR_ACTA_FECHA` y Axia Compliance puede emitir la versión final del protocolo.
+- Sin acta de integración de la CMRIT firmada no se puede generar esta acta.
 
 ---
 
@@ -1536,7 +1620,9 @@ Son ajustes de impresión, no de contenido. El maestro conserva su redacción.
 | MINUTOS_DESCANSO_BIPEDESTACION / HORAS_ENTRE_DESCANSOS_BIPEDESTACION | E | Entero / decimal | 10 / 2; minutos ≥ 10 y horas > 0 y ≤ 2.5 (03/12/2026) | Art. 54 |
 | SIMULACROS_AL_ANIO / UBICACION_PROCEDIMIENTO_PRIMEROS_AUXILIOS | E | Número / texto | 2 / opcional | Arts. 57 y 58 |
 | UBICACION_LACTARIO / LACTARIO_EQUIPAMIENTO | E | Texto | Solo con LACTARIO = Sí; — / refrigeración | Art. 66 |
-| CANAL_DENUNCIAS / DIAS_ACUSE_DENUNCIA | E | Texto / número | Opcional; vacío omite el art. 74 / 5 | Art. 74 |
+| CANAL_DENUNCIAS / DIAS_ACUSE_DENUNCIA | E / S | Texto / número | Con `CANAL_DENUNCIAS_PLATAFORMA` = Sí (13/12/2026), los escribe el sistema y no se editan: CANAL_DENUNCIAS = «el canal de denuncias de la Plataforma, que administra un tercero ajeno a la Empresa»; DIAS_ACUSE_DENUNCIA = plazo de acuse del procedimiento del canal (Axia Compliance). Con No: texto libre opcional (vacío omite el art. 74) / 5 | Art. 74; frases del canal en los arts. 81.1 y 83 y en la conducta 43 |
+| CANAL_DENUNCIAS_PLATAFORMA (13/12/2026) | X | Sí/No | No por omisión. La activa Administración AEXIS al contratar el canal; no se imprime | Valor de CANAL_DENUNCIAS y DIAS_ACUSE_DENUNCIA; obliga DENUNCIAS_ENLACE |
+| DENUNCIAS_ENLACE / DENUNCIAS_ENLACE_SUPLENTE (13/12/2026) | E | Persona de la Empresa con relación de trabajo vigente | Obligatorias con CANAL_DENUNCIAS_PLATAFORMA = Sí; distintas entre sí. Las captura el Administrador de la Empresa o Consultoría. Al terminar la relación de una de ellas, alerta para sustituirla. No se imprimen | Destinatarias de las medidas de protección y de los informes de conclusión de AEXIS. Si la persona de enlace tiene relación con los hechos, AEXIS envía a la suplente; si ambas la tienen, al representante legal |
 | MESES_REINCIDENCIA | E | Número | 12 | Art. 78; catálogo de conductas; FD-3 |
 | MESES_CANCELACION_ANTECEDENTES | E | Número | 12; ≥ MESES_REINCIDENCIA | Art. 86; FD-3 |
 | RIT_ANTERIOR / FECHA_DEPOSITO_RIT_ANTERIOR | E | Sí/No / fecha | No / — | Transitorio segundo |
@@ -1560,9 +1646,13 @@ Son ajustes de impresión, no de contenido. El maestro conserva su redacción.
 | EXP_TIPO | V | Opción | Disciplinario · Daño | Ruta (4.1); bloque de daño de FD-3 |
 | EXP_CONDUCTAS_CATALOGO | V | Selección múltiple del catálogo de conductas | Al menos una | FD-1, FD-4; deriva EXP_NIVEL |
 | EXP_NIVEL | S | Opción | Leve · Grave · Muy grave; reglas de 4.2 | Ruta; medidas admitidas (4.4) |
+| EXP_ORIGEN (13/12/2026) | S | Opción | Interno · Canal de denuncias. Canal de denuncias solo al abrir el expediente desde un informe de AEXIS | Variantes de FD-1 y FD-3; reglas de 4.3 |
+| EXP_FOLIO_CANAL, EXP_FECHA_RECEPCION_CANAL, EXP_RUTA_PROTOCOLO (13/12/2026) | S | Texto, fecha, Sí/No | Del informe de AEXIS; no editables | FD-1, FD-3; fecha límite (4.3); ruta (4.1) |
+| EXP_PROTOCOLO_AVISO_FECHA, EXP_PROTOCOLO_AUDIENCIA_FECHA (13/12/2026) | S | Fecha | Del informe de AEXIS; solo con EXP_RUTA_PROTOCOLO = Sí | FD-3, antecedentes |
+| FD6_FOLIO, FD6_FECHA, FD6_MEDIDA_TIPO, FD6_MEDIDA_DESCRIPCION, FD6_INICIO, FD6_FIN, FD6_CONFORMIDAD, FD6_NEGATIVA, FD6_FECHA_ENVIO (13/12/2026) | V / S | Texto, fecha, opción, Sí/No | FD6_MEDIDA_TIPO: Reasignación de área · Cambio de turno · Cambio de funciones · Separación del centro de trabajo con goce de salario. FD6_FIN opcional (vacío: hasta que concluya la atención de los hechos). FD6_CONFORMIDAD = Sí cuando AEXIS indica que la medida la pidió o la acepta la persona a quien se aplica | FD-6 (6.10) |
 | EXP_TENTATIVA (nueva) | V | Sí/No | No por omisión; Sí baja un nivel | EXP_NIVEL |
-| EXP_FECHA_HECHOS, EXP_HORA_HECHOS, EXP_LUGAR_HECHOS, EXP_HECHOS, EXP_REPORTA | V | Fecha, hora, texto | Obligatorios | FD-1, FD-4 |
-| EXP_FECHA_CONOCIMIENTO_JEFATURA | V | Fecha | No posterior a la captura | FD-1, FD-3; base de la fecha límite |
+| EXP_FECHA_HECHOS, EXP_HORA_HECHOS, EXP_LUGAR_HECHOS, EXP_HECHOS, EXP_REPORTA | V | Fecha, hora, texto | Obligatorios; (13/12/2026) EXP_REPORTA no se pide con EXP_ORIGEN = Canal de denuncias | FD-1, FD-4 |
+| EXP_FECHA_CONOCIMIENTO_JEFATURA | V | Fecha | No posterior a la captura; opcional con EXP_ORIGEN = Canal de denuncias | FD-1, FD-3; base de la fecha límite |
 | EXP_FECHA_AVISO_COMITE | V | Fecha | ≥ EXP_FECHA_CONOCIMIENTO_JEFATURA; alerta si pasa del día siguiente | FD-1, FD-3; alerta de conducta 43 |
 | EXP_FECHA_LIMITE_NOTIFICACION | S | Fecha | Regla de 4.3 | FD-3; alertas y cierre |
 | EXP_EVIDENCIA_LISTA, EXP_LUGAR_CONSULTA | V | Lista / texto | Alerta si no hay evidencia | FD-1 |
@@ -1614,6 +1704,9 @@ Son ajustes de impresión, no de contenido. El maestro conserva su redacción.
 | PERSONA_CURP | A | Texto | Del alta | Anexo 1 |
 | CMRIT_PLAZO_RIT_DIAS / DIAS_DIFUSION_RIT / CMRIT_DIAS_CONVOCATORIA / CMRIT_DIAS_VACANTE / CMRIT_ANIOS_CONSERVACION / CMRIT_DURACION_CARGO_ANIOS | E | Número | 60 / 10 / 5 / 30 / 5 / 2 | Acuerdos cuarto y sexto; reglas 3, 7, 8 y 10 |
 | N | S | Número | Consecutivo | Anexo 1 |
+| PR_ACTA_LUGAR, PR_ACTA_FECHA, PR_ACTA_HORA_INICIO, PR_ACTA_HORA_CIERRE, PR_ACTA_ASISTENTES (13/12/2026) | V | Texto, fecha, hora, selección de integrantes | Al menos un integrante de cada representación (regla 4) | Acta 6.11 |
+| PR_ACTA_TIPO / PR_ACTA_RESULTADO / PR_ACTA_OBSERVACIONES / PR_ACTA_POSTURAS (13/12/2026) | V | Opción / opción / texto / texto | Adopción · Modificación / Acuerdo · Sin acuerdo / opcional / obligatorio con Sin acuerdo | Acta 6.11 |
+| COMPLIANCE_PROTOCOLO_VERSION / COMPLIANCE_PROTOCOLO_ACUERDO_FECHA (13/12/2026) | S | Texto / fecha | De Axia Compliance. Con PR_ACTA_RESULTADO = Acuerdo, el sistema escribe COMPLIANCE_PROTOCOLO_ACUERDO_FECHA = PR_ACTA_FECHA; con SINDICATO = Sí, la fecha de la constancia del sindicato | Acta 6.11; versión final del protocolo |
 
 ### 8.4 Variables eliminadas (no programar)
 
@@ -1722,6 +1815,7 @@ Para las conductas 23 y 44, el sistema solo marca la posible rescisión si el hi
 | Módulo de vacaciones y aguinaldo | Periodos de solicitud, bloqueos y cupos (`VAC_PERIODOS_SOLICITUD`, `VAC_BLOQUEOS`, `VAC_CUPOS`) | Art. 36, con `VAC_PROGRAMACION_MODO` |
 | Políticas internas | Registro de políticas y acuses | Alerta del transitorio quinto |
 | Documento de integración del Comité de Integridad y Disciplina (Axia Compliance, por redactar) | COMITE_INTEGRANTES | Art. 79 |
+| Canal de denuncias y protocolo (Axia Compliance) (13/12/2026) | Informe de conclusión con paquete de hechos; medidas de protección; ruta del protocolo; plazo de acuse del procedimiento del canal; versión del protocolo | Estado del expediente abierto desde el canal, medida impuesta y fecha de notificación del FD-3; FD-6 ejecutados; fecha del acuerdo del protocolo (acta 6.11) |
 | Módulo de permisos y licencias | Eventos de ausencia, alerta de patrón de ausentismo (conducta 60), regla de evidencia vencida, COMISION_GOCE | Reglas de los arts. 30 a 34 y tablas I y II |
 | Kit de PTU | — | Criterio de días computables (art. 31) |
 
