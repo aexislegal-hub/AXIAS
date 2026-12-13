@@ -1,6 +1,6 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.2 · 13/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.3 · 13/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
 
 **Cambios de la v1.2 (13/12/2026):** avance del hilo 1 (2); encargo de capacitación de Axia CYA en parte atendido (5); C5 (6); fuentes verificadas por el hilo 1 (7).
 
@@ -28,7 +28,7 @@ Versión 1.2 · 13/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026
 Al 13/12/2026:
 - Adoptadas: política de teletrabajo NOM037-PT (sin cambios) y política de prevención de riesgos psicosociales NOM035-PO con versión propia (`modelos/Política de prevención de riesgos psicosociales - versión Compliance.md`).
 - Los demás documentos del registro, sección 1, están **por diseñar**. No hay especificaciones ni cortes.
-- Hilo 1 (canal de denuncias y protocolo): corte 1 del 13/12/2026 en el PR 2, con Q1 a Q4 y Q6 decididas y Q5 pendiente (registro, sección 3). Siguiente corte: texto final, aviso de privacidad del canal y preguntas de comprobación.
+- Hilo 1 (canal de denuncias y protocolo): corte 1 del 13/12/2026 en el PR 2, con Q1 a Q6 y Q8 decididas (registro, sección 3). El corte 2 agregó el aviso de privacidad del canal. Siguiente: texto final y preguntas de comprobación.
 
 En el software existe ya una pestaña de Compliance con la gráfica «Cumplimiento por categoría» (Axia NOMs, corrida 1, punto 11). Su contenido se revisa cuando esta línea defina su tablero.
 
