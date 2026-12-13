@@ -1,8 +1,10 @@
 # Corte — Canal de denuncias y protocolo
 
-Hilo 1 de Axia Compliance · Corte 2 · 13/12/2026 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta la revisión final del documento).
+Hilo 1 de Axia Compliance · Corte 3 · 13/12/2026 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta la revisión final del documento).
 
-**Cambios del corte 2 (13/12/2026):** el usuario confirmó Q1 (clientes solo de Axia NOMs), Q2 (plazo desde la recepción en el canal), Q3 (acuerdo en la Comisión del RIT o con el sindicato), Q4 (aviso de privacidad propio del canal) y Q6 (firma del protocolo). Nuevo apartado VII.3 con el aviso de privacidad del canal. `RAZON_SOCIAL` sustituida por el nombre canónico `PATRON_RAZON_SOCIAL`. Q5 sigue abierta.
+**Cambios del corte 3 (13/12/2026):** el usuario confirmó Q5 (conservación de 5 años después del cierre; capacitación de todo el personal al ingreso y cada año) y aprobó el ajuste de COMP-PO-035, 6.2 (ruta de entorno organizacional sin efectos disciplinarios). No quedan preguntas abiertas al usuario en este corte; siguen las verificaciones [PV] de Q7.
+
+**Cambios del corte 2 (13/12/2026):** el usuario confirmó Q1 (clientes solo de Axia NOMs), Q2 (plazo desde la recepción en el canal), Q3 (acuerdo en la Comisión del RIT o con el sindicato), Q4 (aviso de privacidad propio del canal) y Q6 (firma del protocolo). Nuevo apartado VII.3 con el aviso de privacidad del canal. `RAZON_SOCIAL` sustituida por el nombre canónico `PATRON_RAZON_SOCIAL`. Q5 quedó abierta (resuelta en el corte 3).
 
 Base: registro de decisiones v1.1 (D1 a D5), mapa v1.1, `base-comun/`, RIT v1.9 (arts. 4, 9, 11, 22, 49 a 51, 59 a 61, 70 a 86, transitorio quinto, Anexo C y tablas 9 y 9.1), versión propia de la política psicosocial (COMP-PO-035), especificación NOM-035 v1.2 (secciones 10, 11, 14 y caso 43) y Axia Plataforma (decisión 37; notificaciones 5.1; bitácora 2.4; componentes de campo 3.2).
 
@@ -196,17 +198,17 @@ La persona que denuncia elige la categoría; la Unidad de Atención la reclasifi
 ### P16. Datos personales y conservación [OBL]
 - Acceso mínimo: solo la Unidad de Atención y, por excepción, la persona investigadora designada en su caso (encargo ya pedido a Axia Plataforma). Bitácora de cada consulta.
 - **Aviso de privacidad del canal:** las personas externas y las anónimas no están cubiertas por el aviso de personas trabajadoras. El aviso de reportes por QR (Axia RH) cubre a externos, pero solo en reportes del área. **Confirmado por el usuario (13/12/2026, Q4):** aviso propio del canal, en el apartado VII.3.
-- **Conservación [S3]:** el expediente de denuncia se conserva COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS (5) años desde el cierre, y el paquete o informe que recibe la Empresa sigue la regla del expediente disciplinario (ANIOS_CONSERVACION_DISCIPLINARIOS). Fila para la tabla de conservación de Axia Plataforma.
+- **Conservación (confirmada por el usuario el 13/12/2026, Q5):** el expediente de denuncia se conserva COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS (5) años desde el cierre, y el paquete o informe que recibe la Empresa sigue la regla del expediente disciplinario (ANIOS_CONSERVACION_DISCIPLINARIOS). Fila para la tabla de conservación de Axia Plataforma.
 
 ### P17. Capacitación (encargo de Axia CYA) [OBL]
 | Capacitación | Destinatarios | Periodicidad | Fuente | Tipo |
 |---|---|---|---|---|
-| Prevención de las violencias contra las mujeres y del acoso y hostigamiento sexual | Todo el personal | Al ingreso y anual [S4] | LFT, art. 16 (DOF 15/01/2026) | [OBL] (periodicidad: [BP]) |
+| Prevención de las violencias contra las mujeres y del acoso y hostigamiento sexual | Todo el personal | Al ingreso y cada año (confirmado por el usuario el 13/12/2026) | LFT, art. 16 (DOF 15/01/2026) | [OBL] (periodicidad: [BP]) |
 | Sensibilización sobre violencia laboral | Personas trabajadoras, directivos, gerentes y supervisores | Con la difusión de la política | NOM-035, 8.2 g 1 | [OBL] |
 | Aplicación del protocolo | Persona investigadora designada por la Empresa, persona de enlace, integrantes del Comité | Antes de actuar y cada dos años [S4] | NOM-035, 8.2 g 2 | [OBL] |
 | Recepción de denuncias sin revictimizar | Jefaturas, RH, comisión de seguridad e higiene (puertas de entrada) | Anual [S4] | Protocolo modelo STPS | [BP] |
 
-Preguntas de comprobación: las propone el siguiente corte, cuando el usuario apruebe el texto.
+Las periodicidades de las otras tres filas siguen como propuesta [S4]; Axia CYA puede ajustarlas en su catálogo. Preguntas de comprobación: las propone el siguiente corte, cuando el usuario apruebe el texto.
 
 ---
 
@@ -255,7 +257,7 @@ Sustituir el tercer guion («las demás quejas se atienden conforme al procedimi
 > - las quejas por prácticas opuestas al entorno organizacional favorable que no constituyan una falta se analizan de forma confidencial y se atienden con acciones de prevención y control, sin efectos disciplinarios para nadie; la persona que se quejó recibe respuesta en {{COMPLIANCE_DIAS_RESPUESTA_ENTORNO}} días hábiles;
 > - las demás denuncias se atienden conforme al procedimiento del canal de denuncias;
 
-Y añadir al primer guion: «… en {{DIAS_ACUSE_DENUNCIA}} días hábiles». Este cambio lo aplica el Cerebro en `modelos/` si el usuario lo aprueba; el hilo no modifica ese archivo.
+Y añadir al primer guion: «… en {{DIAS_ACUSE_DENUNCIA}} días hábiles». **Aprobado por el usuario el 13/12/2026.** Lo aplica el Cerebro en `modelos/`; el hilo no modifica ese archivo.
 
 ---
 
@@ -424,7 +426,7 @@ Los datos no se usan para ninguna otra finalidad.
 | COMPLIANCE_DIAS_PAQUETE | Configuración propia de Axia Compliance | Entero, días hábiles | 3; de 1 a 5 | Plazo interno de la ruta ordinaria; no se imprime | **Nueva** |
 | COMPLIANCE_DIAS_MARGEN_COMITE | Configuración propia de Axia Compliance | Entero, días naturales | 7; de 5 a 10 | Fecha límite del informe = LN − margen; no se imprime | **Nueva** |
 | COMPLIANCE_DIAS_RESPUESTA_ENTORNO | Configuración propia de Axia Compliance | Entero, días hábiles | 20; de 10 a 30 | COMP-CD 7.2; COMP-PO-035, 6.2 | **Nueva** |
-| COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS | Configuración propia de Axia Compliance | Entero | 5; ≥ ANIOS_CONSERVACION_DISCIPLINARIOS | COMP-CD 12; aviso del canal, 7; fila de TABLA_CONSERVACION | **Nueva** [S3] |
+| COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS | Configuración propia de Axia Compliance | Entero | 5; ≥ ANIOS_CONSERVACION_DISCIPLINARIOS | COMP-CD 12; aviso del canal, 7; fila de TABLA_CONSERVACION | **Nueva** (5 años confirmados el 13/12/2026) |
 | COMPLIANCE_PROTOCOLO_ACUERDO_FECHA | Configuración propia de Axia Compliance (evento) | Fecha | Obligatoria para generar la versión final; ≤ hoy | COMP-PR 1 | **Nueva** |
 | COMPLIANCE_INVESTIGADOR_DESIGNADO | Evento (folio) | Usuario | Requisitos de COMP-PR 7.3; bloqueo si la persona señalada está en la lista de exclusión | Acceso excepcional al expediente | **Nueva**; depende del encargo de excepción a la decisión 37 |
 | SINDICATO / SINDICATO_NOMBRE | Empresa (Axia RH) | Sí/No / texto | Existentes | Condición y nombre en COMP-PR 1 | Existen; sin cambios |
@@ -454,7 +456,7 @@ El aviso del canal (VII.3) usa además `PATRON_RAZON_SOCIAL`, `PATRON_DOMICILIO`
 11. Filas de capacitación de P17, en especial la obligación del art. 16 de la LFT desde el 16/01/2026.
 
 **Para el registro de Axia Compliance**
-12. C5 nueva. Ajuste de COMP-PO-035, 6.2 (VI.3), si el usuario lo aprueba. Las fuentes [V] de II.1 para la sección 7 del mapa (vigilancia normativa).
+12. C5 nueva. Ajuste de COMP-PO-035, 6.2 (VI.3), aprobado por el usuario el 13/12/2026. Las fuentes [V] de II.1 para la sección 7 del mapa (vigilancia normativa).
 
 ---
 
@@ -466,7 +468,7 @@ El aviso del canal (VII.3) usa además `PATRON_RAZON_SOCIAL`, `PATRON_DOMICILIO`
 | Q2 | Cómputo del plazo desde FR (P4) | **Confirmado** por el usuario el 13/12/2026 |
 | Q3 | Acuerdo del protocolo en la Comisión del RIT o con el sindicato | **Confirmado** el 13/12/2026. Falta que Axia RH diga si basta el acta de la Comisión o se requiere formato propio (encargo 4) |
 | Q4 | Aviso de privacidad propio del canal | **Confirmado** el 13/12/2026; redactado en VII.3 |
-| Q5 | Conservación de 5 años (S3) y periodicidades de capacitación (S4) | Pendiente; no se planteó todavía al usuario |
+| Q5 | Conservación de 5 años y capacitación de todo el personal al ingreso y cada año | **Confirmado** el 13/12/2026. Las periodicidades de las demás capacitaciones (P17) quedan como propuesta para Axia CYA |
 | Q6 | Acuse del protocolo por firma en lugar de registro de lectura | **Confirmado** el 13/12/2026 |
 | Q7 | Verificaciones pendientes [PV] | Registro digital del criterio sobre investigación y prescripción; art. 994 LFT; LGRA, art. 25; Convenio 190; numeral de la definición de violencia laboral en la NOM-035; CNPP, art. 222; cotejo literal del art. 3o. Bis |
 
