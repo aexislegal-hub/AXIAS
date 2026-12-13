@@ -1,6 +1,8 @@
 # Corte — Canal de denuncias y protocolo
 
-Hilo 1 de Axia Compliance · Corte 6 · 13/12/2026 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta la revisión final del documento).
+Hilo 1 de Axia Compliance · Corte 7 · 13/12/2026 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta la revisión final del documento).
+
+**Cambios del corte 7 (13/12/2026):** piezas que faltaban para cerrar el modelo maestro (apartado VII.4): carta compromiso (VII.4.1), acta de cierre del subcomité (VII.4.2), formato de queja (VII.4.3), variante para clientes que solo tienen Axia NOMs (VII.4.4) y preguntas de comprobación de las capacitaciones (VII.4.5). Variables nuevas en VIII y encargos 23 a 27 en IX.
 
 **Cambios del corte 6 (13/12/2026):**
 - Respuestas de Axia RH (RIT, cambio 13) y Axia Plataforma (usuarios v1.8, 7.2; diccionario v1.22 y v1.23) aplicadas: nombres definitivos `DENUNCIAS_ENLACE`, `DENUNCIAS_ENLACE_SUPLENTE`, `CANAL_DENUNCIAS_PLATAFORMA`, `COMPLIANCE_FECHA_RECEPCION` y `COMPLIANCE_FECHA_LIMITE_NOTIFICACION`; FD-6 y `FD6_CONFORMIDAD`; acta 6.11 del RIT.
@@ -522,6 +524,131 @@ Los datos no se usan para ninguna otra finalidad.
 
 *[Notas de redacción, no se imprimen: (1) Corte 6: se nombra a la Secretaría Anticorrupción y Buen Gobierno, como el aviso de QR, porque así lo dice la LFPDPPP vigente (art. 2, fr. XV) [V]. (2) El acceso a datos de la persona denunciada sobre su propio expediente se limita para proteger a quien denunció y a testigos [PV: criterio de la autoridad sobre las excepciones de la LFPDPPP de 2025].]*
 
+### VII.4 Piezas complementarias del protocolo (corte 7)
+
+Son anexos del protocolo o formatos de la plataforma. Siguen las convenciones de VII: Arial, «la Empresa», sin marca AEXIS ni AXIA, marcas que no se imprimen. Los textos usan las variables de VIII.
+
+#### VII.4.1 Carta compromiso (Anexo 1 del protocolo)
+
+**Por qué.** El modelo de la STPS (3.6.1 y Anexo 1) la pide a la persona consejera y a quienes integran el comité. La del modelo solo enumera principios. Esta añade lo que hace exigible el compromiso: confidencialidad que sobrevive al cargo, deber de excusa, prohibición de copias y consecuencia por incumplir. **Firma:** autógrafa o electrónica avanzada, según la firma electrónica de Axia Plataforma; una vez por persona y de nuevo con cada versión del texto. Sin ella, la persona no puede actuar (VIII: fechas en COMPLIANCE_PERSONAS_CONSEJERAS y COMPLIANCE_PADRON_SUBCOMITE).
+
+> **CARTA COMPROMISO**
+>
+> {{CC_NOMBRE}}, [SI CC_CARACTER = Persona consejera]designada persona consejera[FIN SI][SI CC_CARACTER = Padrón del subcomité]incorporada al padrón para integrar los subcomités de atención y seguimiento[FIN SI] del protocolo para prevenir la discriminación y atender la violencia laboral, el acoso y el hostigamiento sexual de {{PATRON_RAZON_SOCIAL}} (la «Empresa»), me comprometo a:
+>
+> 1. Actuar con dignidad, respeto, imparcialidad, confidencialidad, debida diligencia y perspectiva de género, y sin revictimizar a nadie.
+> 2. Guardar absoluta reserva sobre las personas y los hechos que conozca con motivo de esta función, incluida la identidad de quien presente una queja. Solo comunicaré esa información a quien el protocolo autorice. Esta obligación continúa después de concluir el caso y de dejar la función o la Empresa.
+> 3. No hacer copias, fotografías ni anotaciones fuera de la plataforma del canal de denuncias, ni comentar los casos con nadie, ni siquiera de forma anónima.
+> 4. Excusarme de inmediato, en cuanto lo advierta, si tengo relación de parentesco, amistad, enemistad, interés o jerarquía con alguna de las personas involucradas, o si conocí los hechos de otra forma.
+> 5. No tomar ni permitir represalias contra quien presente una queja o colabore en una investigación.
+> 6. Asistir a la capacitación que me corresponda y mantenerla actualizada.
+> 7. Avisar a la Unidad de Atención del canal de denuncias de cualquier acceso o uso indebido de la información.
+>
+> Sé que incumplir este compromiso puede constituir una falta conforme al Anexo C del Reglamento Interior de Trabajo y dar lugar a la responsabilidad que establezca la ley en materia de protección de datos personales. También sé que dejaré de ejercer esta función.
+>
+> {{CC_LUGAR}}, a {{CC_FECHA}}. Versión del texto: {{CC_VERSION}}.
+>
+> Firma: ______________________
+
+*[Nota, no se imprime: el punto final no crea una sanción. Remite a las conductas que ya existen: 58 (revelar información confidencial), 55 (represalias) y 21 (incumplir una política con acuse). La carta no se exige a la persona investigadora de AEXIS, que tiene su obligación en el contrato AEXIS–cliente. A la persona investigadora que designe la Empresa la cubre la aceptación de confidencialidad de la plataforma (usuarios 7.2 (6)).]*
+
+#### VII.4.2 Acta de cierre del subcomité
+
+**Por qué.** Es el documento con el que el Comité impone la medida (P20) y el que se ofrecerá en juicio (P22). Por eso debe motivar cada hecho con su prueba y dejar constancia de la audiencia. **Firma:** autógrafa o electrónica de quienes integran el subcomité; la Unidad de Atención la resguarda. A la Empresa llega por el tablero de la persona de enlace, sin el nombre de quien denunció.
+
+> **ACTA DE CIERRE DEL SUBCOMITÉ DE ATENCIÓN Y SEGUIMIENTO**
+>
+> | Folio | {{COMPLIANCE_FOLIO}} |
+> | Fecha de recepción de la queja | {{COMPLIANCE_FECHA_RECEPCION}} |
+> | Fecha límite de notificación | {{COMPLIANCE_FECHA_LIMITE_NOTIFICACION}} |
+> | Sesión | {{ACTA_CIERRE_FECHA}}, de {{ACTA_CIERRE_HORA_INICIO}} a {{ACTA_CIERRE_HORA_CIERRE}} horas |
+> | Integrantes | {{COMPLIANCE_SUBCOMITE_INTEGRANTES}} |
+> | Persona señalada | {{ACTA_PERSONA_SENALADA}}, {{ACTA_PERSONA_PUESTO}} |
+>
+> 1. **Antecedentes.** La queja se recibió por el canal de denuncias de la Empresa el {{COMPLIANCE_FECHA_RECEPCION}}. La investigó {{ACTA_INVESTIGADOR}}, que entregó a la persona señalada el aviso de hechos el {{EXP_PROTOCOLO_AVISO_FECHA}} y la escuchó en audiencia el {{EXP_PROTOCOLO_AUDIENCIA_FECHA}}[SI ACTA_RECONOCIMIENTO = Sí], en la que reconoció los hechos[FIN SI]. El informe de investigación se recibió el {{ACTA_INFORME_FECHA}}.[SI ACTA_AMPLIACION = Sí] El subcomité pidió ampliar la investigación el {{ACTA_AMPLIACION_FECHA}} y recibió la ampliación el {{ACTA_AMPLIACION_RECEPCION}}.[FIN SI]
+> 2. **Hechos.** Para cada hecho imputado se asienta: el hecho; si se tiene o no por acreditado; las pruebas en que se apoya, y las razones. {{ACTA_HECHOS}}
+> 3. **Defensa.** Lo que manifestó la persona señalada y las pruebas que ofreció, y por qué se acogen o no. {{ACTA_DEFENSA}}
+> 4. **Conclusión.** [SI ACTA_RESULTADO = Acreditado]Los hechos acreditados actualizan la conducta {{ACTA_CONDUCTAS}} del Anexo C del Reglamento Interior de Trabajo, clasificada como falta {{ACTA_NIVEL}}. El subcomité propone al Comité de Integridad y Disciplina la medida {{ACTA_MEDIDA_PROPUESTA}}, dentro del rango del Reglamento.[SI ACTA_POSIBLE_RESCISION = Sí] La conducta puede constituir causa de rescisión; la Empresa lo valorará conforme al artículo {{REF_ART_84}} del Reglamento.[FIN SI][FIN SI][SI ACTA_RESULTADO = No acreditado]Con las pruebas que pueden mostrarse a la persona señalada, los hechos no se tienen por acreditados. Esto no significa que la queja sea falsa.[FIN SI][SI ACTA_RESULTADO = Acreditado en parte]Se acreditan solo los hechos señalados en el punto 2, que actualizan la conducta {{ACTA_CONDUCTAS}} del Anexo C, clasificada como falta {{ACTA_NIVEL}}; se propone la medida {{ACTA_MEDIDA_PROPUESTA}}.[FIN SI]
+> 5. **Medidas de protección.** {{ACTA_MEDIDAS_PROTECCION}} (subsisten hasta {{ACTA_MEDIDAS_FIN}} o se levantan con esta acta).
+> 6. **Medidas de modificación de conducta y para el área.** Sin efectos disciplinarios ni salariales: {{ACTA_MEDIDAS_NO_DISCIPLINARIAS}}.
+> 7. **Votación.** {{ACTA_VOTACION}}[SI ACTA_VOTO_DISIDENTE ≠ vacío] Voto disidente: {{ACTA_VOTO_DISIDENTE}}.[FIN SI]
+>
+> Firman quienes integran el subcomité. Levantó el acta la Unidad de Atención del canal de denuncias.
+
+**Reglas del sistema.**
+- ACTA_RESULTADO: Acreditado · Acreditado en parte · No acreditado. Con «No acreditado» no se ofrecen ACTA_CONDUCTAS, ACTA_NIVEL ni ACTA_MEDIDA_PROPUESTA.
+- ACTA_NIVEL se deriva de la conducta más grave, con la misma regla del RIT, 4.2; ACTA_MEDIDA_PROPUESTA solo ofrece las medidas de ese nivel (RIT, 4.4), y la reincidencia la calcula Axia RH al abrir el expediente.
+- ACTA_POSIBLE_RESCISION se marca sola con la tabla 9 del RIT; el subcomité puede desmarcarla.
+- Bloqueo: el acta no se firma después de COMPLIANCE_FECHA_LIMITE_NOTIFICACION − 3 días naturales sin confirmación de la Unidad de Atención, que deja constancia de la causa.
+- Con la firma, el tablero de la persona de enlace recibe el contenido mínimo de P11 y el botón «Abrir expediente disciplinario» (RIT, cambio 13). Los puntos 2 y 3 viajan como `EXP_HECHOS`; las pruebas, solo las que pueden mostrarse.
+- En Empresas con menos de 15 personas trabajadoras, el encabezado dice «Acta de cierre» y firman las dos personas de la Unidad de Atención (COMP-PR 6 ter.5).
+
+#### VII.4.3 Formato de queja (formulario del canal)
+
+**Por qué.** Toma el Anexo 4 del modelo de la STPS, pero en formulario de la plataforma. Pide lo indispensable para clasificar y valorar el riesgo, nada que revictimice, y deja todo lo demás a la entrevista. **Dónde:** portal de la Persona Trabajadora, enlace público y QR (usuarios 7.2 (2)). Antes de «Enviar» se muestra el aviso simplificado (VII.3.1).
+
+| # | Campo | Tipo | Obligatorio | Nota |
+|---|---|---|---|---|
+| 1 | ¿Quieres identificarte? | Sí / No | Sí | Con No, se ocultan 2 y 3 y al enviar se muestran folio y clave (una sola vez) |
+| 2 | Nombre y medio de contacto | Texto | Con 1 = Sí | Si entra desde el portal, se precarga y puede borrarse |
+| 3 | Tu relación con la Empresa | Persona trabajadora · contratista · proveedor · cliente · visitante · otra | Con 1 = Sí | — |
+| 4 | ¿Los hechos te ocurrieron a ti? | Sí · No, los presencié · No, me los contaron | Sí | Con «No», se pregunta si la persona afectada sabe que se presenta la queja |
+| 5 | ¿Qué quieres reportar? | Categorías de P2 en lenguaje llano: «Violencia, acoso, hostigamiento sexual o discriminación» · «Algo del ambiente de trabajo que te afecta (cargas, trato, comunicación)» · «Incumplimiento de reglas o de la ley» · «Corrupción, regalos o conflictos de interés» · «Represalia por haber denunciado» · «Tengo una pregunta» | Sí | La Unidad de Atención puede reclasificar (COMP-CD 6.3) |
+| 6 | ¿Qué pasó? | Texto libre | Sí | Ayuda: «Cuéntalo con tus palabras. No necesitas usar términos legales.» |
+| 7 | ¿Quién o quiénes lo hicieron? | Texto | No | Ayuda: «Si no sabes el nombre, describe su puesto o área.» |
+| 8 | ¿Cuándo y dónde? | Fecha aproximada, ¿sigue pasando? (Sí/No), lugar o medio (en persona, mensajes, llamada, redes) | No | — |
+| 9 | ¿Alguien lo vio o lo sabe? | Texto | No | — |
+| 10 | ¿Tienes pruebas? | Archivos (imagen, audio, PDF, capturas) | No | Límite de tamaño de la plataforma; aviso: «No compartas datos de otras personas que no sean necesarios» |
+| 11 | ¿Te sientes en riesgo ahora? | Sí · No · Prefiero no decir | Sí (solo categoría «Violencia…») | Con Sí, alerta inmediata a la Unidad de Atención para valorar medidas el mismo día (COMP-PR 7.1) |
+| 12 | ¿Quieres que te acompañe una persona consejera? | Lista de COMPLIANCE_PERSONAS_CONSEJERAS · No por ahora | No (solo categoría «Violencia…» y con 1 = Sí) | La elegida no recibe nada sin autorización de la persona (P18) |
+| 13 | ¿Qué te gustaría que pasara? | Texto | No | Orienta las medidas; no obliga a la Empresa |
+
+**Lo que el formulario no pregunta:** datos de salud, vida sexual, estado civil, vestimenta ni conducta previa de la persona afectada.
+
+#### VII.4.4 Variante para clientes que solo tienen Axia NOMs (Q1)
+
+**Condición:** la Empresa tiene Axia NOMs activa y no tiene Axia Compliance. Se generan COMP-CD y COMP-PR con estas sustituciones; todo lo demás es igual.
+
+| Numeral | Sustitución | Por qué |
+|---|---|---|
+| COMP-CD 4 | «… El canal lo opera, por encargo de la Empresa, una Unidad de Atención independiente de su estructura, que recibe las denuncias, acusa recibo y las clasifica. La atención y la investigación corresponden a la persona que designe la Dirección de la Empresa para cada caso, conforme al protocolo; esa persona solo tiene acceso al expediente del caso que se le asigna…» | Q1: AEXIS recibe y acusa; investiga quien designe la Dirección (usuarios 7.2 (1) y (6)) |
+| COMP-CD 7.2 y 7.3 | «la Unidad de Atención» → «la persona que designe la Dirección» en el análisis y la verificación; la Unidad de Atención solo turna | Ídem |
+| COMP-PR 7.1 | El primer contacto y la valoración de riesgo los hace la Unidad de Atención; desde ahí, la persona designada | La valoración de riesgo no espera a la designación |
+| COMP-PR 7.3 | «Investiga la persona que designe la Dirección de la Empresa, capacitada en violencia laboral y perspectiva de género, sin relación … Si la persona señalada pertenece a la Dirección, la designación la hace el órgano de administración o los socios no involucrados.» Se omite «Por omisión, es la Unidad de Atención» | Sin AEXIS como investigador por omisión |
+| COMP-PR 6 ter.2 y 6 ter.5 | Se instala el subcomité igual. Con menos de 15 personas trabajadoras: «el acta de cierre la emite la persona designada por la Dirección junto con una segunda persona que designe la Dirección, sin relación con el caso» | Sin especialistas externos contratados |
+| COMP-PR 8 | El seguimiento a 30 y 90 días lo hace la persona designada | Ídem |
+| Aviso del canal, 5 | «… y, en su caso, la persona designada para atender e investigar el caso concreto…» | Coherencia con el acceso |
+
+**Riesgos que conviene que el cliente conozca (en la entrega, no en el documento):** la persona que designa la Dirección es de la Empresa, así que la independencia es menor; en casos contra la Dirección depende de que exista un órgano de administración no involucrado. Ofrecer la investigación de AEXIS como servicio adicional resuelve ambos riesgos.
+
+**Encargo:** que la generación elija la variante con LINEA_ESTADO (Axia Compliance no activa y Axia NOMs activa) y que COMPLIANCE_INVESTIGADOR_DESIGNADO sea obligatorio por folio en esta variante.
+
+#### VII.4.5 Preguntas de comprobación de las capacitaciones (para Axia CYA)
+
+Tres preguntas por capacitación, de opción múltiple, con la respuesta correcta marcada (✓). Se generan de la versión vigente del protocolo; si este cambia, Axia CYA las revisa.
+
+**(1) Prevención de las violencias contra las mujeres y del acoso y hostigamiento sexual (todo el personal; LFT, art. 16).**
+1. Un superior hace comentarios de connotación sexual a una persona que depende de él. Es: a) acoso laboral; b) ✓ hostigamiento sexual; c) una broma, si no hay contacto físico.
+2. Si sufres o presencias acoso, puedes denunciarlo: a) solo con tu nombre y ante tu jefatura; b) ✓ por el canal de denuncias, incluso sin identificarte; c) solo si tienes pruebas escritas.
+3. Si denuncias de buena fe y no se comprueban los hechos: a) ✓ no hay consecuencia para ti y la Empresa prohíbe represalias; b) se te sanciona por denuncia falsa; c) se te cambia de área.
+
+**(2) Sensibilización sobre violencia laboral (personas trabajadoras, directivos, gerentes y supervisores; NOM-035, 8.2 g 1).**
+1. La violencia laboral puede consistir en: a) solo agresiones físicas; b) ✓ un solo evento grave o una serie de actos que dañan a la persona; c) solo conductas de superiores.
+2. Si como jefatura te enteras de un caso de acoso, debes: a) investigarlo tú; b) ✓ registrarlo en el canal de denuncias a más tardar al día siguiente, sin investigarlo; c) esperar a que la persona afectada lo denuncie.
+3. Una medida de protección, como cambiar de turno a la persona señalada: a) es una sanción anticipada; b) ✓ no es sanción ni afecta salario y protege a la persona afectada mientras se atiende el caso; c) requiere que primero se compruebe la falta.
+
+**(3) Aplicación del protocolo (persona investigadora designada por la Empresa, persona de enlace, Comité, personas consejeras y padrón del subcomité; NOM-035, 8.2 g 2).**
+1. Quien integra el Comité de Integridad y Disciplina, en un caso del protocolo: a) repite la audiencia; b) ✓ impone la medida con los hechos que el acta de cierre tuvo por acreditados, sin modificarlos; c) puede integrar el subcomité del mismo caso.
+2. El plazo para notificar la medida se cuenta desde: a) que concluye la investigación; b) ✓ que la queja se recibió en el canal; c) que el Comité sesiona.
+3. La persona consejera: a) investiga el caso con la Unidad de Atención; b) vota en el subcomité si conoce a las partes; c) ✓ orienta y acompaña a la persona afectada, sin acceso al expediente.
+
+**(4) Recepción de denuncias sin revictimizar (jefaturas, RH y comisión de seguridad e higiene; buena práctica).**
+1. Si alguien te cuenta un caso de acoso, debes: a) pedirle detalles y pruebas para valorar si es grave; b) ✓ escucharla, explicarle el canal y registrar la queja ese mismo día tal como te la dio, sin conservar copia; c) hablar con la persona señalada para aclarar.
+2. Una pregunta revictimizante es: a) «¿Quieres que te acompañe una persona consejera?»; b) ✓ «¿Qué hiciste para provocarlo?»; c) «¿Te sientes en riesgo ahora?».
+3. Lo que te contó: a) se lo comentas a RH para que esté al tanto; b) ✓ es confidencial y solo se registra en el canal; c) se lo cuentas a tu jefatura.
+
+Respuesta mínima aprobatoria y reintentos: los fija Axia CYA en su catálogo.
+
 ---
 
 ## VIII. Impacto en el sistema
@@ -544,6 +671,10 @@ Los datos no se usan para ninguna otra finalidad.
 | COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS | Configuración propia de Axia Compliance | Entero | 5; ≥ ANIOS_CONSERVACION_DISCIPLINARIOS | COMP-CD 12; aviso del canal, 7; fila de TABLA_CONSERVACION | **Nueva** (5 años confirmados el 13/12/2026) |
 | COMPLIANCE_PROTOCOLO_ACUERDO_FECHA | Configuración propia de Axia Compliance (evento) | Fecha | Obligatoria para generar la versión final; ≤ hoy; la escribe el acta 6.11 del RIT o la constancia del sindicato | COMP-PR 1 | Existe (diccionario v1.22) |
 | COMPLIANCE_PROTOCOLO_VERSION | Configuración propia de Axia Compliance (evento) | Texto | Versión del protocolo que se acuerda | Acta 6.11 del RIT | **Por registrar**: la usa el acta 6.11 y no la encontré en el diccionario |
+| CC_NOMBRE, CC_CARACTER, CC_LUGAR, CC_FECHA, CC_VERSION (corte 7) | Evento (carta compromiso, por persona) | Texto; CC_CARACTER: Persona consejera · Padrón del subcomité; fecha ≤ hoy; versión del texto | Obligatorias; una carta por persona y por versión; sin carta vigente la persona no puede ser elegida | Carta compromiso (VII.4.1); alimenta las fechas de carta de COMPLIANCE_PERSONAS_CONSEJERAS y COMPLIANCE_PADRON_SUBCOMITE | **Nuevas** |
+| COMPLIANCE_FOLIO (corte 7) | Calculada, por folio | Texto | Asignado por el canal | Acta de cierre; equivale a EXP_FOLIO_CANAL del RIT | **Por confirmar** el nombre canónico del folio con Axia Plataforma |
+| ACTA_CIERRE_FECHA, ACTA_CIERRE_HORA_INICIO, ACTA_CIERRE_HORA_CIERRE, ACTA_PERSONA_SENALADA, ACTA_PERSONA_PUESTO, ACTA_INVESTIGADOR, ACTA_INFORME_FECHA, ACTA_RECONOCIMIENTO, ACTA_AMPLIACION, ACTA_AMPLIACION_FECHA, ACTA_AMPLIACION_RECEPCION, ACTA_HECHOS, ACTA_DEFENSA, ACTA_RESULTADO, ACTA_CONDUCTAS, ACTA_NIVEL, ACTA_MEDIDA_PROPUESTA, ACTA_POSIBLE_RESCISION, ACTA_MEDIDAS_PROTECCION, ACTA_MEDIDAS_FIN, ACTA_MEDIDAS_NO_DISCIPLINARIAS, ACTA_VOTACION, ACTA_VOTO_DISIDENTE (corte 7) | Evento (acta de cierre, por folio) | Fechas, horas, texto, Sí/No y listas según VII.4.2 | Reglas de VII.4.2; ACTA_CIERRE_FECHA ≤ COMPLIANCE_FECHA_LIMITE_NOTIFICACION − 3 | Acta de cierre; ACTA_CIERRE_FECHA alimenta EXP_PROTOCOLO_ACTA_CIERRE_FECHA (encargo 13) | **Nuevas**. Propongo registrarlas con prefijo COMPLIANCE_ACTA_ (por ejemplo COMPLIANCE_ACTA_RESULTADO) si Axia Plataforma exige el prefijo de la línea |
+| Campos del formato de queja (corte 7) | Evento (folio) | Los de VII.4.3 | Los de VII.4.3 | Formulario del canal | Los nombra Axia Plataforma |
 | COMPLIANCE_INVESTIGADOR_DESIGNADO | Evento (folio) | Usuario | Requisitos de COMP-PR 7.3; bloqueo si la persona señalada está en la lista de exclusión | Acceso excepcional al expediente | **Nueva**; depende del encargo de excepción a la decisión 37 |
 | SINDICATO / SINDICATO_NOMBRE | Empresa (Axia RH) | Sí/No / texto | Existentes | Condición y nombre en COMP-PR 1 | Existen; sin cambios |
 | Fechas FR y LN del folio | Evento (folio) | Fecha, calculadas | LN = min(FR + 30 naturales; mismo día del mes siguiente) | Alertas y fecha límite en el tablero del enlace | **Nuevas** (sistema) |
@@ -591,6 +722,13 @@ El aviso del canal (VII.3) usa además `PATRON_RAZON_SOCIAL`, `PATRON_DOMICILIO`
 *Para Axia CYA*
 21. Agregar a la fila «Aplicación del protocolo» a las personas consejeras y al padrón del subcomité, antes de actuar.
 
+*Encargos del corte 7*
+23. **Axia Plataforma:** firma de la carta compromiso (VII.4.1) por persona y por versión, con bloqueo para elegir a quien no tenga carta vigente; acta de cierre como documento firmable por los integrantes del subcomité (VII.4.2) con sus reglas; formulario de queja de VII.4.3 con la alerta de riesgo inmediata; variables nuevas de VIII (CC_, ACTA_ y el nombre canónico del folio).
+24. **Axia Plataforma:** generar la variante de VII.4.4 cuando la Empresa tenga Axia NOMs activa y no Axia Compliance; COMPLIANCE_INVESTIGADOR_DESIGNADO obligatorio por folio en esa variante.
+25. **Axia RH:** que la carta compromiso remita a las conductas 21, 55 y 58 del Anexo C sin cambiarlas, y confirmar que la tabla 9.1 no necesita fila nueva.
+26. **Axia CYA:** preguntas de comprobación de VII.4.5 para las cuatro capacitaciones del canal y el protocolo (atiende la parte del catálogo que quedó pendiente).
+27. **Axia NOMs (aviso):** el formato de queja y la variante de VII.4.4 cubren el mecanismo de quejas de la NOM-035 (8.1 b) y el procedimiento de actuación (8.2 g 2) para los clientes que solo tienen Axia NOMs; con eso puede marcarse atendido su encargo del 08/12/2026.
+
 *Para Axia NOMs (aviso)*
 22. El 6.2 de COMP-PO-035 cambia por el subcomité (encargo 12 del corte 4); NOM035-PO no cambia.
 
@@ -622,6 +760,7 @@ El aviso del canal (VII.3) usa además `PATRON_RAZON_SOCIAL`, `PATRON_DOMICILIO`
 | Q6 | Acuse del protocolo por firma en lugar de registro de lectura | **Confirmado** el 13/12/2026 |
 | Q8 | Empresas con menos de 15 personas trabajadoras sin subcomité (P19) | **Confirmado** el 13/12/2026 |
 | Q9 | Tamaño del subcomité: 3 integrantes hasta 100 personas trabajadoras y 5 a partir de 101 (P19) | **Confirmado** el 13/12/2026 |
+| Q10 | Revisión final del usuario de COMP-CD, COMP-PR, aviso del canal y piezas de VII.4 | Pendiente; sin ella no se genera la especificación para programación |
 | Q7 | Verificaciones | **Hechas en el corte 6:** art. 994, fr. VI (corregido su alcance); LGRA, art. 25, fr. IV; Convenio 190 (06/07/2023); NOM-035, 4.12; CNPP, art. 222; art. 3o. Bis (literal, por el modelo oficial); LGAMVLV (nombre y arts. 10, 11 y 13); LFPDPPP, arts. 2, 8 y 9. **Siguen pendientes:** registro digital del criterio sobre investigación y prescripción (ya no condiciona el diseño); art. 1002 de la LFT para la falta del protocolo; rangos de multa solo en fuentes secundarias; reglamento de la LFPDPPP (no encontré publicación) |
 
 ---
