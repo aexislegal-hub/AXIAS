@@ -1,6 +1,8 @@
 # AXIA — Diccionario único de variables (familia Axia)
 
-Versión 1.22 · 13/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+Versión 1.23 · 13/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.23 (13/12/2026, encargo de Axia RH: canal de denuncias en el RIT, cambio 13):** CANAL_DENUNCIAS_PLATAFORMA, DENUNCIAS_ENLACE y DENUNCIAS_ENLACE_SUPLENTE (1); EXP_ORIGEN, EXP_FOLIO_CANAL, EXP_FECHA_RECEPCION_CANAL, EXP_RUTA_PROTOCOLO, EXP_PROTOCOLO_AVISO_FECHA y EXP_PROTOCOLO_AUDIENCIA_FECHA (6; prefijo EXP_ compartido); prefijos FD6_ y PR_ACTA_ de Axia RH (6). Con CANAL_DENUNCIAS_PLATAFORMA = Sí, CANAL_DENUNCIAS y DIAS_ACUSE_DENUNCIA pasan a calculadas.
 
 **Cambios de la v1.22 (13/12/2026, encargos de Axia Compliance):** CANAL_DENUNCIAS es el nombre canónico del canal único, y COMPLIANCE_MEDIO_QUEJAS pasa a ser su equivalencia (7); prefijo COMPLIANCE_ reservado y variables de Axia Compliance (13). CANAL_DENUNCIAS y DIAS_ACUSE_DENUNCIA, que usa el RIT, no cambian de nombre, nivel, tipo ni validación.
 
@@ -176,7 +178,9 @@ Versión 1.22 · 13/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde
 | ANIOS_CONSERVACION_DISCIPLINARIOS | Entero | 5 | RIT |
 | MESES_REINCIDENCIA / MESES_CANCELACION_ANTECEDENTES | Entero | 12 / 12 (≥ reincidencia) | RIT |
 | MINUTOS_LIMPIEZA, HORARIO_LIMPIEZA_GENERAL, PERIODICIDAD_MANTENIMIENTO, MINUTOS_DESCANSO_BIPEDESTACION, HORAS_ENTRE_DESCANSOS_BIPEDESTACION, SIMULACROS_AL_ANIO, UBICACION_PROCEDIMIENTO_PRIMEROS_AUXILIOS | Varios | Valores de RIT 8.2; (03/12/2026) MINUTOS_DESCANSO_BIPEDESTACION ≥ 10 y HORAS_ENTRE_DESCANSOS_BIPEDESTACION > 0 y ≤ 2.5 | RIT |
-| CANAL_DENUNCIAS / DIAS_ACUSE_DENUNCIA | Texto / entero | Opcional / 5. (13/12/2026) CANAL_DENUNCIAS es el nombre canónico del canal único de denuncias, quejas y protocolo (Axia Compliance, D1) | RIT, Axia Compliance, NOM-035 |
+| CANAL_DENUNCIAS / DIAS_ACUSE_DENUNCIA | Texto / entero | Opcional / 5. (13/12/2026) CANAL_DENUNCIAS es el nombre canónico del canal único de denuncias, quejas y protocolo (Axia Compliance, D1). Con CANAL_DENUNCIAS_PLATAFORMA = Sí son calculadas y no se editan | RIT, Axia Compliance, NOM-035 |
+| CANAL_DENUNCIAS_PLATAFORMA (13/12/2026) | Sí/No | Configuración de la plataforma por empresa; la activa Administración AEXIS al contratar el canal | RIT, Axia Compliance |
+| DENUNCIAS_ENLACE / DENUNCIAS_ENLACE_SUPLENTE (13/12/2026) | Persona con relación vigente | Obligatorias con CANAL_DENUNCIAS_PLATAFORMA = Sí; distintas entre sí; las capturan el Administrador de la Empresa o Consultoría; alerta al terminar la relación de una de ellas | RIT, canal de denuncias (usuarios, 7.2) |
 | RIT_ANTERIOR / FECHA_DEPOSITO_RIT_ANTERIOR | Sí/No / fecha | No | RIT |
 | DIAS_EMISION_POLITICAS | Entero | 60 | RIT |
 | COMITE_INTEGRANTES | Catálogo interno | Lo alimenta el documento del Comité (Axia Compliance) | RIT |
@@ -490,6 +494,8 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | TELE_FECHA_REGRESO, TELE_DOMICILIO_NUEVO (09/12/2026) | Evento del módulo 5: fecha de regreso de la modalidad de teletrabajo; nuevo lugar de teletrabajo (MOD-1, cambio definitivo) | Axia RH (módulo 5) | M5, NOM-037 |
 | RT_LUGAR_TIPO, RT_AVISA (09/12/2026) | Evento del INC-1: tipo de lugar del accidente (con «Lugar de teletrabajo» precarga TELE_DOMICILIO y avisa a la comisión); quién avisó (si fue un familiar, RH captura en nombre de la persona) | Axia RH (permisos y licencias) | PER, NOM-037, NOM-019 |
 | NOM035_POLITICA_PUBLICADA (09/12/2026) | Calculada: Sí si la política de prevención de riesgos psicosociales (NOM035-PO) del centro está publicada; activa su fila en el Anexo 3 y su publicación en el portal con acuse de lectura | Axia NOMs | PAQ (Anexo 3), NOM-035 |
+| EXP_ORIGEN, EXP_FOLIO_CANAL, EXP_FECHA_RECEPCION_CANAL, EXP_RUTA_PROTOCOLO, EXP_PROTOCOLO_AVISO_FECHA, EXP_PROTOCOLO_AUDIENCIA_FECHA (13/12/2026) | Calculadas del expediente disciplinario cuando nace del canal: origen, folio y fecha de recepción del canal, si siguió la ruta del protocolo y sus fechas de aviso y audiencia, tomadas del informe de AEXIS. Prefijo EXP_ compartido (EXP_FOLIO es del RIT) | Axia RH (RIT, cambio 13) | RIT, M4 |
+| FD6_* y PR_ACTA_* (13/12/2026) | Prefijos de Axia RH: formato FD-6 (medida preventiva) y acta de acuerdo del protocolo con la Comisión del RIT | Axia RH (RIT, cambio 13) | RIT |
 | LUGAR_TIPO (09/12/2026) | Calculada, por lugar de trabajo: Centro propio (catálogo de centros) · Instalación de cliente (catálogo CLIENTE_INSTALACION_*). En una instalación de cliente aplican solo las obligaciones de la Empresa respecto de su propio personal, que cuenta por su lugar de prestación titular (PERSONA_CENTRO_HISTORIAL) | Plataforma (decisión del usuario del 09/12/2026, N3.1) | Axia NOMs, Axia CYA, USUARIO_CENTROS |
 | RE_AUTORIZA_DESCUENTO (07/12/2026) | Evento del registro de entrega de equipo NOM017-RE: Sí/No, sin valor por omisión. Con Sí, la Persona Trabajadora firmó por separado el bloque «Autorización de descuento» (firma, Nota de Cerebro del 07/12/2026); si no lo firma, el registro se cierra con No | NOM-017 (Axia NOMs) | NOM-017; Axia RH (descuento por equipo de protección) |
 | F2_EMITIDA, F2_FECHA, F2_SENTIDO, F2_SOLICITUD_FECHA (06/12/2026) | Opinión de la Comisión sobre el periodo de prueba o la capacitación inicial: emitida (Sí/No), fecha, sentido (Favorable · Desfavorable · Sin acuerdo) y fecha de la solicitud | CYA | M4 |
@@ -741,5 +747,5 @@ Prefijo reservado: **COMPLIANCE_** (configuración propia y eventos de Axia Comp
 | COMPLIANCE_FECHA_RECEPCION, COMPLIANCE_FECHA_LIMITE_NOTIFICACION | Calculadas, por folio | Fecha que registra el canal; la primera entre recepción + 30 días naturales y el mismo día del mes siguiente (LFT, art. 517, fr. I; decisión Q2) | Tablero de la persona de enlace |
 | COMPLIANCE_POLITICA_ADICCIONES | Configuración propia | La define Axia Compliance cuando especifique la política (la pidió Axia NOMs para la NOM-030) | NOM-030 |
 
-DENUNCIAS_ENLACE (persona de enlace de la Empresa) es variable de empresa: la decide Axia RH (encargo de Axia Compliance del 13/12/2026).
+DENUNCIAS_ENLACE y DENUNCIAS_ENLACE_SUPLENTE (personas de enlace de la Empresa) son variables de empresa de Axia RH, registradas en la sección 1 (13/12/2026).
 

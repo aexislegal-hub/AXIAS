@@ -2,7 +2,7 @@
 
 Versión 1.8 · 13/12/2026 · Responsable: Cerebro de Axia Plataforma
 
-Cambios de la v1.8 (13/12/2026, encargos de Axia Compliance): canal de denuncias en la plataforma (7.2): lo que recibe la Empresa, persona de enlace, persona investigadora designada por excepción, clientes que solo tienen Axia NOMs, seguimiento anónimo y plazos.
+Cambios de la v1.8 (13/12/2026, encargos de Axia Compliance y de Axia RH): canal de denuncias en la plataforma (7.2): lo que recibe la Empresa, persona de enlace, persona investigadora designada por excepción, clientes que solo tienen Axia NOMs, seguimiento anónimo y plazos.
 
 Cambios de la v1.7 (09/12/2026, revisión de la corrida 4):
 - reemplazo del Administrador de la Empresa (8.7; N1.5);
@@ -244,12 +244,15 @@ La decisión 37 sigue en pie: las denuncias llegan a AEXIS, y ni el Administrado
 2. **Entrada:** portal de la Persona Trabajadora, enlace público por empresa y QR del área (componentes de campo, 3.2). El formulario y el enlace público muestran el aviso de privacidad propio del canal, que redacta Axia Compliance, para personas externas y anónimas.
 3. **Fecha de recepción** (COMPLIANCE_FECHA_RECEPCION): la que registra el canal, por cualquier entrada. De ella el sistema calcula la fecha límite de notificación (COMPLIANCE_FECHA_LIMITE_NOTIFICACION): la que ocurra primero entre la fecha de recepción + 30 días naturales y el mismo día del mes siguiente.
 4. **Seguimiento anónimo:** la denuncia anónima recibe un folio y una clave de seguimiento, que se muestran una sola vez al enviar. Con ellos la persona consulta el estado y contesta preguntas por el mismo canal, sin identificarse. La plataforma guarda la huella de la clave, no la clave. Si la persona la pierde, no se recupera: presenta otra denuncia citando el folio.
-5. **Persona de enlace de la Empresa** (DENUNCIAS_ENLACE, variable de empresa que decide Axia RH). Es una función designada sin relación con los hechos; si tiene relación con un folio, se excusa y lo recibe su suplente o el Administrador de la Empresa. Ve un tablero con folio, categoría, estado, fecha de recepción, fecha límite de notificación y las fechas de COMPLIANCE_DIAS_PAQUETE y COMPLIANCE_DIAS_MARGEN_COMITE. No ve nombres ni hechos hasta recibir:
+0. **Activación:** Administración AEXIS activa el canal por empresa al contratarlo (CANAL_DENUNCIAS_PLATAFORMA). Con Sí, CANAL_DENUNCIAS y DIAS_ACUSE_DENUNCIA del RIT son calculadas y no se editan, y DENUNCIAS_ENLACE y DENUNCIAS_ENLACE_SUPLENTE son obligatorias.
+5. **Persona de enlace de la Empresa** (DENUNCIAS_ENLACE y su suplente, DENUNCIAS_ENLACE_SUPLENTE, variables de empresa de Axia RH; las capturan el Administrador o Consultoría). Si la persona de enlace tiene relación con un folio, lo recibe la suplente; si ambas la tienen, el representante legal (encargo de Axia RH del 13/12/2026). Ve un tablero con folio, categoría, estado, fecha de recepción, fecha límite de notificación y las fechas de COMPLIANCE_DIAS_PAQUETE y COMPLIANCE_DIAS_MARGEN_COMITE. No ve nombres ni hechos hasta recibir:
    - **medidas de protección:** qué medida y a qué persona, sin el motivo, en cuanto AEXIS las pide;
    - **informe de conclusión:** folio, categoría, estado, conclusión y medida propuesta del Anexo C;
    - **paquete de hechos** para la ruta disciplinaria: hechos imputados, conducta, persona denunciada, pruebas que se le pueden mostrar para su defensa y fecha de recepción.
 
    Nunca recibe la identidad de quien denuncia sin su consentimiento. Las alertas del tablero no llevan contenido (notificaciones, 5.1).
+   - **Ruta disciplinaria:** el informe trae el botón «Abrir expediente disciplinario», que usa RH. RH ve solo el paquete de hechos; el expediente nace con su origen en el canal (EXP_ORIGEN y demás, RIT, cambio 13).
+   - **AEXIS:** Administración y Consultoría AEXIS ven el expediente de la denuncia completo, incluida la identidad de quien denunció cuando no es anónima (decisión 37).
 6. **Persona investigadora designada por la Empresa (excepción a la decisión 37).** AEXIS investiga por omisión. Si la Empresa designa por excepción a una persona investigadora propia, o si el cliente solo tiene Axia NOMs y la Dirección designa a quien investiga, esa persona (COMPLIANCE_INVESTIGADOR_DESIGNADO, por folio) recibe acceso **solo a ese expediente**. Las reglas del acceso:
    - **Excusa:** no puede ser la persona denunciada, la denunciante, su jefatura directa ni alguien con relación con los hechos. Al aceptar declara que no tiene relación y acepta la confidencialidad (LFPDPPP, art. 20). Si después la tiene, se excusa y pierde el acceso.
    - **Duración:** el acceso dura hasta el cierre del folio o hasta la excusa.
