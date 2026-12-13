@@ -30,7 +30,7 @@ Línea de cumplimiento de la familia Axia (proyecto de claude.ai «AXIA COMPLIAN
 
 ## Reglas que ya están decididas en Axia RH y que estas políticas deben respetar
 
-- Las políticas desarrollan el RIT y no pueden contradecirlo; son obligatorias una vez comunicadas con acuse (RIT, art. 73 y conducta 21; el art. 4 fija la jerarquía de instrumentos).
+- Las políticas desarrollan el RIT y no pueden contradecirlo; son obligatorias una vez comunicadas con acuse (RIT, art. 4, segundo párrafo).
 - La política de trabajo híbrido regula la solicitud, la autorización y el cambio de los días en casa (RIT, art. 22; contrato, módulo H).
 - Pruebas de alcohol y drogas: RH recibe solo el resultado confirmado; el detalle clínico se queda con el servicio médico (RIT, art. 60).
 - Exámenes médicos: resultados confidenciales, solo para verificar la aptitud; el expediente clínico lo conserva el servicio médico que lo genera por el plazo de la norma sanitaria; RH solo recibe el dictamen de aptitud y el resultado confirmado de las pruebas (RIT, arts. 59 y 61; decisión del 30/11/2026).

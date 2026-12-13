@@ -1,8 +1,10 @@
 # Política de prevención de riesgos psicosociales — versión propia de Axia Compliance (COMP-PO-035)
 
-Cerebro de Axia Compliance · 13/12/2026 · Versión 1.1 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final). El hilo del canal de denuncias y protocolo puede ajustar esta versión cuando cierre el procedimiento del canal; si lo hace, lo registra en su corte.
+Cerebro de Axia Compliance · 13/12/2026 · Versión 1.2 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final). El hilo del canal de denuncias y protocolo puede ajustar esta versión cuando cierre el procedimiento del canal; si lo hace, lo registra en su corte.
 
 Decisión que atiende: adopción de la política NOM035-PO de Axia NOMs (encargo del 08/12/2026) con versión propia conforme a su regla F.8, para alinearla con las decisiones D1 y D3 de esta línea (registro, sección 3) y con el RIT, arts. 71 y 85. Aprobado por el usuario el 13/12/2026.
+
+**Cambios de la v1.2 (13/12/2026), Nota de Cerebro:** el 6.2 incorpora el subcomité de atención y seguimiento, por la decisión del usuario del 13/12/2026 (registro, P19; corte 6 del hilo 1, IX, punto 12).
 
 **Cambios de la v1.1 (13/12/2026, aprobado por el usuario):** ruta de entorno organizacional sin efectos disciplinarios y plazo del acuse en el 6.2 (corte 1 del hilo 1, VI.3).
 
@@ -21,12 +23,12 @@ Decisión que atiende: adopción de la política NOM035-PO de Axia NOMs (encargo
 
 **6.2.** La queja se atiende así:
 - se acusa su recibo con un número de folio en un plazo máximo de {{DIAS_ACUSE_DENUNCIA}} días hábiles y se registra de forma confidencial;
-- si se refiere a violencia laboral, discriminación, acoso u hostigamiento sexual, se atiende conforme al protocolo de la Empresa: la investiga una persona investigadora capacitada, sin relación con los hechos ni con las personas involucradas, que puede pedir medidas de protección inmediatas para la persona afectada;
+- si se refiere a violencia laboral, discriminación, acoso u hostigamiento sexual, se atiende conforme al protocolo de la Empresa: la investiga una persona investigadora capacitada, sin relación con los hechos ni con las personas involucradas, que puede pedir medidas de protección inmediatas para la persona afectada; un subcomité de atención y seguimiento, paritario y que se instala para cada caso, resuelve sobre los hechos;
 - las quejas por prácticas opuestas al entorno organizacional favorable que no constituyan una falta se analizan de forma confidencial y se atienden con acciones de prevención y control, sin efectos disciplinarios para nadie; la persona que se quejó recibe respuesta en {{COMPLIANCE_DIAS_RESPUESTA_ENTORNO}} días hábiles;
 - las demás denuncias se atienden conforme al procedimiento del canal de denuncias;
 - se escucha a las personas involucradas y se resuelve con base en lo que se pruebe;
 - las medidas de protección no son sanciones ni afectan el salario;
-- cuando se acrediten los hechos, se aplican las medidas del reglamento interior de trabajo y de la ley. En los casos del protocolo, el Comité de Integridad y Disciplina solo impone la medida que corresponda con base en el resultado de la investigación.
+- cuando se acrediten los hechos, se aplican las medidas del reglamento interior de trabajo y de la ley. En los casos del protocolo, el Comité de Integridad y Disciplina solo impone la medida que corresponda con base en lo que ese subcomité tenga por acreditado.
 
 **9.2, numeral 3.** recibe las quejas que se presenten por escrito ante esa área, las registra el mismo día en el canal de denuncias sin revisarlas y no conserva copia;
 

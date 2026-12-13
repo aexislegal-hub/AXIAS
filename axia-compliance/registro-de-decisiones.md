@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — Registro de decisiones
 
-Versión 1.3 · 13/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.4 · 13/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
 
-**Cambios de la v1.3 (13/12/2026):** Q5 y Q8 decididas (sección 3); versión propia de la política psicosocial v1.1 (sección 1).
+**Cambios de la v1.4 (13/12/2026):** persona consejera, subcomité de atención y seguimiento, Q8 y Q9 del hilo 1 (sección 3); C4 cerrada como error del Cerebro (secciones 2 y 4); ajuste del 6.2 de la versión propia de la política psicosocial por el subcomité (sección 1).
+
+**Cambios de la v1.3 (13/12/2026):** Q5 y el ajuste del 6.2 decididos (sección 3; registrado entonces como «Q8», renumerado Q10 en la v1.4 porque el hilo usa Q8 para otra decisión); versión propia de la política psicosocial v1.1 (sección 1).
 
 **Cambios de la v1.2 (13/12/2026):** decisiones del hilo 1, Q1 a Q6 (sección 3); C5 nueva (sección 4); pendientes del corte 1 (sección 5).
 
@@ -34,7 +36,7 @@ Versión 1.3 · 13/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12
 ## 2. Reglas heredadas que esta línea respeta
 
 **De Axia RH (RIT y registro):**
-- Las políticas desarrollan el RIT y no lo contradicen (art. 4: jerarquía de instrumentos; prevalece lo más favorable a la persona trabajadora). Obligan una vez comunicadas con acuse: así lo dicen el art. 73 (código de ética, regalos y vestimenta) y la conducta 21, que solo procede con acuse. *Nota de Cerebro, 13/12/2026: la v1.0 atribuía la regla del acuse al art. 4, que no la contiene (ver C4).*
+- Las políticas desarrollan el RIT y no lo contradicen (art. 4: jerarquía de instrumentos; prevalece lo más favorable a la persona trabajadora). El art. 4, segundo párrafo, dice además que son obligatorias una vez comunicadas con acuse de recibo, y la conducta 21 solo procede con acuse. *Nota de Cerebro, 13/12/2026: la v1.1 dijo por error que el art. 4 no contenía esta regla (C4, cerrada).*
 - Transitorio quinto: las políticas del art. 4 se emiten y comunican dentro de DIAS_EMISION_POLITICAS (60 días naturales por omisión) desde la vigencia del RIT. Mientras tanto, solo se sanciona lo descrito en el Anexo C.
 - Canal de denuncias del art. 74: cualquier persona, incluso anónima; confidencialidad; prohibición de represalias; acuse en DIAS_ACUSE_DENUNCIA días hábiles (5 por omisión). Variable CANAL_DENUNCIAS.
 - Quejas de violencia y acoso: por el protocolo, no por la ruta disciplinaria ordinaria, salvo para imponer la medida (arts. 71 y 85).
@@ -88,8 +90,14 @@ Corte 1 del 13/12/2026 (`cortes/Corte - Canal de denuncias y protocolo.md` (cort
 | Q3 | **El protocolo se acuerda con las personas trabajadoras en la Comisión del RIT** (con contrato colectivo, con el sindicato titular) | LFT, art. 132, fr. XXXI («en acuerdo con los trabajadores»). Acta de la Comisión (RIT, art. 87) o formato propio (encargo a Axia RH). Sus modificaciones requieren el mismo acuerdo; las del procedimiento del canal, no. COMPLIANCE_PROTOCOLO_ACUERDO_FECHA es obligatoria para la versión final |
 | Q4 | **Aviso de privacidad propio del canal**, para personas externas y anónimas | Lo redacta el hilo 1 en su siguiente corte. Aviso informativo a Axia Plataforma |
 | Q5 | **El expediente de denuncia se conserva 5 años después del cierre; la capacitación se da al ingreso y luego cada año** (decisión del usuario del 13/12/2026) | COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS = 5 por omisión, nunca menor que ANIOS_CONSERVACION_DISCIPLINARIOS; el informe que recibe la Empresa sigue la regla del expediente disciplinario. La capacitación en prevención de las violencias contra las mujeres y del acoso y hostigamiento sexual (LFT, art. 16) se da al ingreso y anualmente. Las demás periodicidades del corte 1, P17 (aplicación del protocolo cada dos años, recepción sin revictimizar anual), quedan como propuesta del hilo hasta la revisión final. Encargos a Axia Plataforma y Axia CYA actualizados |
-| Q8 | **Ajuste de COMP-PO-035, 6.2** (corte 1, VI.3; decisión del usuario del 13/12/2026) | Las quejas por prácticas opuestas al entorno organizacional favorable que no son falta siguen una ruta sin efectos disciplinarios, con acciones de prevención y control y respuesta en COMPLIANCE_DIAS_RESPUESTA_ENTORNO días hábiles; el acuse cita DIAS_ACUSE_DENUNCIA. Aplicado en la versión propia v1.1 (`modelos/`) |
+| Q10 | **Ajuste de COMP-PO-035, 6.2** (corte 1, VI.3; decisión del usuario del 13/12/2026) | Las quejas por prácticas opuestas al entorno organizacional favorable que no son falta siguen una ruta sin efectos disciplinarios, con acciones de prevención y control y respuesta en COMPLIANCE_DIAS_RESPUESTA_ENTORNO días hábiles; el acuse cita DIAS_ACUSE_DENUNCIA. Aplicado en la versión propia v1.1 (`modelos/`) |
 | Q6 | **El protocolo se acusa con firma**, no con registro de lectura | Firma electrónica de Axia Plataforma; respalda la conducta 21 y el conocimiento del procedimiento |
+| P18 | **Persona consejera** (decisión del usuario del 13/12/2026; cortes 4 y 6) | Al menos dos por Empresa, preferentemente de distinto sexo, y al menos una por centro cuando la plantilla lo permita; se designan en el acta de acuerdo del protocolo. Orienta, acompaña, ayuda a registrar la queja en el canal el mismo día y verifica en el centro que se cumplan las medidas de protección. No investiga, no integra el subcomité del caso, no vota ni recibe el expediente; con autorización de la persona afectada ve el estado del folio. Si todas tienen conflicto, cumple la función la Unidad de Atención |
+| P19 | **Subcomité de atención y seguimiento, paritario, que se instala solo para cada caso de la categoría A** (cortes 4 y 6, P19 y P20; decisión del usuario del 13/12/2026, por el riesgo de sesgo de género del Comité) | Padrón aprobado en el acta de acuerdo del protocolo, propuesto por mitades por cada representación, con al menos 40 % de cada sexo, capacitado antes de actuar. La Unidad de Atención lo instala en dos días hábiles con integrantes sin relación con los hechos; no lo integran la persona consejera del caso, la persona investigadora, la persona de enlace, integrantes del Comité ni jefaturas de las partes. Ratifica o ajusta medidas de protección, puede pedir una sola ampliación de la investigación y emite el **acta de cierre**: hechos acreditados o no, medidas no disciplinarias, conducta del Anexo C y medida propuesta, y en su caso recomendación de valorar la rescisión. Resuelve por mayoría y se disuelve con el acta. El Comité de Integridad y Disciplina impone la medida con esa acta, sin modificar los hechos (RIT, art. 85); la rescisión la decide la Empresa (art. 84). **D3 se conserva:** investiga la persona investigadora y el Comité solo impone la medida |
+| Q8 | **Sin subcomité en Empresas con menos de 15 personas trabajadoras** (corte 5) | El acta de cierre la emiten dos personas de la Unidad de Atención, de distinto sexo cuando sea posible, distintas de quien investigó; la persona consejera sigue acompañando |
+| Q9 | **Tamaño del subcomité** (corte 5) | 3 integrantes hasta 100 personas trabajadoras y 5 a partir de 101 |
+
+Encargos derivados (13 a 22 del corte 6, `cortes/Corte - Canal de denuncias y protocolo.md` (corte 6, PR 2)): Axia RH, Axia Plataforma, Axia CYA y aviso a Axia NOMs, escritos el 13/12/2026.
 
 ---
 
@@ -100,7 +108,7 @@ Corte 1 del 13/12/2026 (`cortes/Corte - Canal de denuncias y protocolo.md` (cort
 | C1 | La política de prevención de riesgos psicosociales del usuario atribuye la investigación de quejas a las «Comisiones Mixtas»; el RIT la asigna al Comité de Integridad y Disciplina | **Resuelta** (13/12/2026): NOM035-PO de Axia NOMs ya quitó las comisiones mixtas; adoptada con versión propia (C3) |
 | C2 | Dos nombres para el mismo medio: CANAL_DENUNCIAS (RIT, art. 74) y COMPLIANCE_MEDIO_QUEJAS (nombre provisional de Axia NOMs para el mecanismo de la NOM-035, 8.1 b) | **Resuelta** (D1, 13/12/2026): CANAL_DENUNCIAS canónico; COMPLIANCE_MEDIO_QUEJAS, equivalencia. Registro pedido a Axia Plataforma |
 | C3 | NOM035-PO, 6.2 (Axia NOMs pidió adoptarla sin cambiar el texto): el Comité investiga también la violencia laboral; y 6.1 y 9.2: RH recibe y turna quejas. Choca con el RIT, art. 85, con D1, con D3 y con la decisión 37 de la plataforma | **Resuelta** (13/12/2026, decisión del usuario): versión propia conforme a la regla F.8 de Axia NOMs, que solo sustituye 6.1, 6.2 y 9.2.3. Aviso a Axia NOMs en `encargos-para-axia-noms.md` |
-| C4 | El registro (v1.0, sección 2) y las instrucciones del proyecto atribuyen al art. 4 del RIT la regla de que las políticas obligan una vez comunicadas con acuse; el art. 4 solo fija la jerarquía. La regla está en el art. 73 (tres políticas) y en la conducta 21; la tabla 9.1 del RIT liga la conducta 21 a `ART_4` | Corregida la cita en este registro. Axia RH valora si la tabla 9.1 debe ligar la conducta 21 al art. 4 o al 73 (encargo). Las instrucciones del proyecto se corrigen cuando el usuario las revise |
+| C4 | (v1.1) Se dijo que el art. 4 del RIT no contenía la regla de que las políticas obligan una vez comunicadas con acuse | **Cerrada** (13/12/2026): no había contradicción. El art. 4, segundo párrafo, sí la contiene; el Cerebro leyó solo el primero. Lo confirmó Axia RH (`axia-rh/encargos-para-axia-compliance.md`). Se retira el encargo a Axia RH; las instrucciones del proyecto no cambian |
 | C5 | RIT, art. 81.1, y conducta 43: la jefatura debe reportar las faltas graves «a Recursos Humanos y al Comité» al día siguiente. En casos del protocolo eso expone a la víctima y choca con D1 y con la decisión 37 | Propuesta del hilo 1 (P3): el registro en el canal a más tardar al día siguiente cumple el 81.1 y excluye la conducta 43. Encargo a Axia RH del 13/12/2026. Pendiente de su respuesta |
 
 ---
@@ -111,8 +119,8 @@ Corte 1 del 13/12/2026 (`cortes/Corte - Canal de denuncias y protocolo.md` (cort
 - [ ] Encargos recibidos del mapa, sección 5: ver su columna de estado.
 - [x] Abrir el hilo 1 (canal de denuncias y protocolo). Corte 1 del 13/12/2026.
 - [x] Q5: conservación de 5 años y capacitación al ingreso y anual (13/12/2026).
-- [x] Ajuste de COMP-PO-035, 6.2 (Q8, 13/12/2026), aplicado en `modelos/` v1.1.
+- [x] Ajuste de COMP-PO-035, 6.2 (Q10, 13/12/2026), aplicado en `modelos/` v1.1.
 - [ ] Verificaciones pendientes del corte 1 (Q7): criterio de colegiados sobre investigación y prescripción, art. 994 LFT, LGRA art. 25, Convenio 190, definición de violencia laboral en la NOM-035, CNPP art. 222, cotejo del art. 3o. Bis.
 - [ ] Fusionar el PR 2 (corte del hilo 1), cuando el usuario lo apruebe.
-- [ ] Corregir en las instrucciones del proyecto la cita del art. 4 (C4), cuando el usuario las revise.
+- [x] C4 cerrada sin cambiar las instrucciones del proyecto (13/12/2026).
 - [ ] Contrato de servicios de AEXIS con el cliente: regular el canal de denuncias operado por AEXIS (pendiente de Axia Plataforma, corte de usuarios, sección 4, punto 12, inciso h).
