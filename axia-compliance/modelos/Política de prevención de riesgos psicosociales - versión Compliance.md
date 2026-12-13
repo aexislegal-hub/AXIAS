@@ -1,8 +1,10 @@
 # Política de prevención de riesgos psicosociales — versión propia de Axia Compliance (COMP-PO-035)
 
-Cerebro de Axia Compliance · 13/12/2026 · Versión 1.0 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final). El hilo del canal de denuncias y protocolo puede ajustar esta versión cuando cierre el procedimiento del canal; si lo hace, lo registra en su corte.
+Cerebro de Axia Compliance · 13/12/2026 · Versión 1.1 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final). El hilo del canal de denuncias y protocolo puede ajustar esta versión cuando cierre el procedimiento del canal; si lo hace, lo registra en su corte.
 
 Decisión que atiende: adopción de la política NOM035-PO de Axia NOMs (encargo del 08/12/2026) con versión propia conforme a su regla F.8, para alinearla con las decisiones D1 y D3 de esta línea (registro, sección 3) y con el RIT, arts. 71 y 85. Aprobado por el usuario el 13/12/2026.
+
+**Cambios de la v1.1 (13/12/2026, aprobado por el usuario):** ruta de entorno organizacional sin efectos disciplinarios y plazo del acuse en el 6.2 (corte 1 del hilo 1, VI.3).
 
 ---
 
@@ -18,9 +20,10 @@ Decisión que atiende: adopción de la política NOM035-PO de Axia NOMs (encargo
 **6.1.** Cualquier persona puede presentar una queja por prácticas contrarias al entorno organizacional favorable o denunciar un acto de violencia laboral por {{CANAL_DENUNCIAS}}, incluso de forma anónima. También puede presentarla por escrito ante Recursos Humanos o ante la comisión de seguridad e higiene. Quien la reciba la registra en ese canal el mismo día, sin revisarla, y no conserva copia.
 
 **6.2.** La queja se atiende así:
-- se acusa su recibo con un número de folio y se registra de forma confidencial;
+- se acusa su recibo con un número de folio en un plazo máximo de {{DIAS_ACUSE_DENUNCIA}} días hábiles y se registra de forma confidencial;
 - si se refiere a violencia laboral, discriminación, acoso u hostigamiento sexual, se atiende conforme al protocolo de la Empresa: la investiga una persona investigadora capacitada, sin relación con los hechos ni con las personas involucradas, que puede pedir medidas de protección inmediatas para la persona afectada;
-- las demás quejas se atienden conforme al procedimiento del canal de denuncias;
+- las quejas por prácticas opuestas al entorno organizacional favorable que no constituyan una falta se analizan de forma confidencial y se atienden con acciones de prevención y control, sin efectos disciplinarios para nadie; la persona que se quejó recibe respuesta en {{COMPLIANCE_DIAS_RESPUESTA_ENTORNO}} días hábiles;
+- las demás denuncias se atienden conforme al procedimiento del canal de denuncias;
 - se escucha a las personas involucradas y se resuelve con base en lo que se pruebe;
 - las medidas de protección no son sanciones ni afectan el salario;
 - cuando se acrediten los hechos, se aplican las medidas del reglamento interior de trabajo y de la ley. En los casos del protocolo, el Comité de Integridad y Disciplina solo impone la medida que corresponda con base en el resultado de la investigación.
@@ -34,6 +37,7 @@ Decisión que atiende: adopción de la política NOM035-PO de Axia NOMs (encargo
 | 6.1 | Tres vías paralelas; RH recibe y conserva quejas que, por la decisión 37 de la plataforma, no debe ver | Un solo canal; las demás vías son puertas de entrada que registran en él y no conservan copia | D1; Axia Plataforma, decisión 37 |
 | 6.2 | El Comité investiga también la violencia laboral, lo que contradice el RIT (art. 85: los casos de acoso y violencia se investigan por el protocolo y el Comité solo impone la medida) | Investiga una persona investigadora capacitada; el Comité solo impone la medida | D3; RIT, arts. 71 y 85 |
 | 6.2 | No distingue las medidas de protección de las disciplinarias | Las medidas de protección no son sanciones ni afectan el salario | RIT, arts. 71 y 82 |
+| 6.2 (v1.1) | Las quejas de entorno organizacional (cargas, reconocimiento, comunicación) no son faltas, pero iban a la misma ruta que las denuncias | Ruta de entorno con acciones de prevención y control, sin efectos disciplinarios, y respuesta en plazo | NOM-035, 8.1 b y 8.4; corte 1 del hilo 1, P2 y VI.3 |
 | 9.2.3 | RH «turna» quejas que conserva | RH registra en el canal y no conserva copia | D1; decisión 37 |
 
 Lo que **no** cambia: la decisión H.1 de Axia NOMs (sin Comité, investiga quien designe la Dirección) sigue rigiendo en NOM035-PO para clientes sin Axia Compliance.
@@ -47,4 +51,4 @@ Lo que **no** cambia: la decisión H.1 de Axia NOMs (sin Comité, investiga quie
 
 ## E. Impacto en el sistema
 
-No crea, cambia ni elimina variables. Usa CANAL_DENUNCIAS (nombre canónico, decisión D1) y las variables de NOM035-PO (NOM035_POLITICA_VERSION, NOM035_POLITICA_FECHA, NOM035_POLITICA_DIFUSION, NOM035_POLITICA_REVISION). La condición de A.3 (Axia Compliance contratado y CANAL_DENUNCIAS no vacío) se evalúa con el acceso por producto contratado de Axia Plataforma.
+No crea, cambia ni elimina variables propias. Usa CANAL_DENUNCIAS (nombre canónico, decisión D1), DIAS_ACUSE_DENUNCIA (Axia RH; 6.2, primer guion), COMPLIANCE_DIAS_RESPUESTA_ENTORNO (configuración propia de Axia Compliance; entero, días hábiles; 20, de 10 a 30; registro pedido a Axia Plataforma el 13/12/2026; 6.2) y las variables de NOM035-PO (NOM035_POLITICA_VERSION, NOM035_POLITICA_FECHA, NOM035_POLITICA_DIFUSION, NOM035_POLITICA_REVISION). La condición de A.3 (Axia Compliance contratado y CANAL_DENUNCIAS no vacío) se evalúa con el acceso por producto contratado de Axia Plataforma.
