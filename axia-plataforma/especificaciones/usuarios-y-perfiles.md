@@ -1,6 +1,10 @@
 # AXIA PLATAFORMA — Usuarios, perfiles y accesos — Especificación funcional para programación
 
-Versión 1.8 · 13/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.9 · 13/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.9 (13/12/2026, reporte de la corrida 5):
+- perfiles limitados por centros en módulos de toda la empresa (perfil configurable);
+- aviso al representante legal en el reemplazo del Administrador (8.7).
 
 Cambios de la v1.8 (13/12/2026, encargos de Axia Compliance y de Axia RH): canal de denuncias en la plataforma (7.2): lo que recibe la Empresa, persona de enlace, persona investigadora designada por excepción, clientes que solo tienen Axia NOMs, seguimiento anónimo y plazos.
 
@@ -104,6 +108,10 @@ El nivel dice quién administra a quién: el nivel 0 crea al 1 y al Administrado
 - **Nunca** da acceso a datos sensibles (aunque la persona esté en DATOS_SENSIBLES_ACCESO por otro perfil, ese acceso no se hereda al configurable).
 - Quien lo arma solo puede otorgar módulos y acciones que él mismo tiene.
 - **(09/12/2026, N1.3 y P3)** Los centros que se pueden elegir incluyen las instalaciones de clientes REPSE (LUGAR_TIPO, decisión del usuario del 09/12/2026). La restricción por centros se aplica en **todas** las consultas y pantallas de todas las líneas (listas, tableros, bandeja, documentos, exportaciones, plan anual, calendario). Mientras no esté así, el campo de centros no se ofrece al configurar un perfil, para que nadie crea que restringe algo que no restringe.
+- **Módulos de toda la empresa** (13/12/2026, reporte de la corrida 5). En el RIT, la PTU, el organigrama, la configuración de la empresa, la comisión mixta de capacitación, la DNC y los planes de Axia CYA, un usuario limitado por centros:
+  - **no captura, autoriza ni descarga**, porque lo que ahí se hace vale para todos los centros. Se confirma lo programado;
+  - **puede ver** lo que no contiene datos de personas: textos, configuración, actas sin datos individuales;
+  - en lo que sí contiene datos de personas (listas de PTU, respuestas de la DNC, personas de un plan) ve solo las de sus centros; si eso no es posible, no ve esa pantalla.
 - Se puede limitar a uno o varios centros del catálogo (USUARIO_CENTROS). Ve las personas cuyo centro de adscripción vigente, según PERSONA_CENTRO_HISTORIAL, es uno de sus centros, y los registros propios de esos centros. La reasignación temporal no cambia el centro. Sin centros asignados, ve todos.
 - Ejemplos de uso: auxiliar de RH, responsable de NOMs, capacitación.
 
@@ -315,6 +323,7 @@ AEXIS restablece el acceso, nunca la contraseña.
 - **Sigue en la Empresa:** Administración AEXIS activa la recuperación; el sistema envía un enlace de un solo uso a su correo y celular registrados; el Administrador crea su contraseña; se cierran todas sus sesiones.
 - **Ya no está o perdió su correo:** el representante legal lo solicita por escrito firmado con su e.firma. **Lo ejecuta solo Administración AEXIS, no Consultoría** (09/12/2026, N1.5). El escrito se carga como adjunto obligatorio. Mientras la plataforma no valide en automático la e.firma de un archivo cargado, quien ejecuta confirma «Verifiqué la firma del escrito», y eso queda en la bitácora con el archivo. Administración AEXIS desactiva al anterior y da de alta al nuevo con enlace de un solo uso. Los usuarios y permisos que otorgó el anterior siguen vigentes; el nuevo recibe el pendiente «Revisar usuarios y permisos vigentes».
 - En ambos casos: bitácora de quién lo pidió, quién de AEXIS lo ejecutó y cuándo, y aviso al representante legal.
+- **Dónde se avisa al representante legal (13/12/2026, reporte de la corrida 5):** a su usuario, si tiene uno; si no, a REP_CORREO (encargo a Axia RH del 13/12/2026). Mientras no exista REP_CORREO, quien ejecuta el reemplazo captura en el formulario el correo del representante que consta en el escrito (obligatorio), y el aviso va ahí. **Nunca** va solo a un correo genérico de la empresa ni al Administrador que se está reemplazando, porque el aviso existe precisamente para que el representante detecte un reemplazo que no pidió.
 
 ### 8.8 Estados del usuario por empresa (USUARIO_ESTADO)
 

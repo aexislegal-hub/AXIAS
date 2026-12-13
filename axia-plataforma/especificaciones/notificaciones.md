@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Notificaciones y tareas programadas
 
-Especificación para programación · versión 1.1 · 09/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+Especificación para programación · versión 1.2 · 13/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.2 (13/12/2026, reporte de la corrida 5):** cómo se cuentan los días hábiles (7.2).
 
 **Cambios de la v1.1 (09/12/2026, revisión de la corrida 4):** ejemplos de la regla de mes calendario (7.2; A1.1); qué avisos de la firma y de la NOM-035 salen de inmediato y cuáles pasan por la cola del turno (3; P4).
 
@@ -147,7 +149,11 @@ Para una periodicidad de N meses con ancla en una fecha del mes M:
 - **Día exacto:** la misma fecha del mes M + N (o el último día del mes si esa fecha no existe). Ese día sale el aviso «Vence hoy contado por días», que advierte que, contado por días, el plazo se excede al día siguiente.
 - **Ejemplos:** ancla 15/03/2026 y N = 12: vence el 31/03/2027 y el aviso del día exacto sale el 15/03/2027. Ancla 31/01/2026 y N = 1: vence el 28/02/2026, y ese mismo día es el día exacto, porque el 31/02 no existe. Ancla 31/01/2026 y N = 12: vence el 31/01/2027 y el día exacto es el mismo.
 
-Los **plazos en días** (de la norma, de la ley o internos) se cuentan en días naturales, salvo que la línea diga hábiles. Para días hábiles se usa el calendario de días inhábiles: el de la Empresa o el de la autoridad, según el plazo (diccionario, sección 5).
+Los **plazos en días** (de la norma, de la ley o internos) se cuentan en días naturales, salvo que la línea diga hábiles. Para días hábiles se usa el calendario de días inhábiles (diccionario, sección 5). **Corrección del 13/12/2026:** el cálculo **siempre** descuenta los fines de semana y los días de descanso obligatorio del calendario global. Además:
+- en un plazo ante la autoridad, descuenta los días inhábiles de la autoridad;
+- en un plazo interno de la Empresa, descuenta los días de descanso que marque la Empresa.
+
+No basta con descontar solo la capa de la autoridad: así se calcula hoy, y un plazo que cruza un día de descanso obligatorio vence un día antes de lo que debe.
 
 Cada tabla de plazos lleva su unidad de cómputo; el motor no la supone.
 
