@@ -2,6 +2,8 @@
 
 **Especificación para programación v1.0** · 08/12/2026 · Conversación NOM-037 · **Aprobada por el usuario el 08/12/2026** (provisional hasta la revisión final de la línea).
 
+> **Nota de Cerebro (13/12/2026; revisión de la corrida 5, `axia-noms/revision-corrida-5.md`, sección 1).** Rige hasta la siguiente versión: (1) 5.3: la fecha no posterior a la elaboración es solo para AV-1 y AV-3; el AV-2 acepta la fecha del cambio, futura o pasada. (2) Son fijos los valores de los modelos (NOM037_LUGAR_TIPO, tipo de bien, catálogos del aviso, riesgos de NOM037-IR); NOM037_PM_ACTIVIDADES, NOM037_LV_OPCIONES_RAPIDAS y NOM037_MEDIDAS_SUGERIDAS son tablas globales en borrador hasta que AEXIS las apruebe. (3) EXP-037 en ZIP de los PDF guardados. (4) El acuerdo de adopción se inserta en el acta de sesión de la NOM-019 y al firmarse registra NOM037_LV_ADOPCION. (5) N037-16 y N037-19, captura manual con evidencia hasta que existan el dato de la convocatoria de la NOM-019 y RIT_TELETRABAJO_DEPOSITADO de Axia RH.
+
 **Estado del modelo** (aprobado por el usuario, provisional hasta la revisión final de la línea):
 - diseño, P1 a P14, C-037-1 (C27 del mapa) y D1 a D5, el 07/12/2026;
 - NOM037-LV, NOM037-VL y la política NOM037-PT, el 07/12/2026;

@@ -41,6 +41,8 @@
 
 > **Nota de Cerebro (09/12/2026; revisión de la corrida 4, `axia-noms/revision-corrida-4.md`).** **A3.7:** NOM035_PROGRAMA_ALCANCE deja de ser texto libre: «Todo el centro» o lista de áreas del centro, más una descripción opcional. Solo se eligen por separado las áreas con al menos NOM035_GRUPO_MIN respuestas (caso 13). Las personas de CAP-035-01 son las de las áreas elegidas, o todo el centro, a la fecha de la asignación. **A3.6:** el valor de una dimensión en NOM035_RESULTADOS_DNC es NOM035_DIMENSIONES_PCT (10.2), sin nivel. **A3.8:** las evidencias cargadas antes en N035-16 no se migran; el software no opera con clientes.
 
+> **Nota de Cerebro (13/12/2026; revisión de la corrida 5, `axia-noms/revision-corrida-5.md`, sección 2).** Correo de NOM035_ENVIOS: el texto aprobado está en la revisión; sin nombre, nivel ni resultados en asunto o cuerpo, con enlace y sin adjunto. N035-14: con Axia Compliance lee CANAL_DENUNCIAS; sin ella, la variante de Compliance para clientes que solo tienen Axia NOMs (VII.4.3 y VII.4.4); manual solo para un mecanismo propio del cliente.
+
 **Cambios respecto de la v1.1** (06 y 08/12/2026):
 
 | Sección | Cambio |
