@@ -1,5 +1,7 @@
 # Arranque del proyecto «AXIA COMPLIANCE» y de su Cerebro
 
+> **Hecho el 12/12/2026** por el Cerebro de Axia Plataforma, a petición del usuario. El proyecto «Axia compliance» es de tipo coordinador con hilos: el coordinador es el Cerebro y cada documento se trabaja en un hilo. Las instrucciones (desde la sección 1) están en su configuración, y el repositorio aexislegal-hub/AXIAS está en su entorno. Se le envió el primer mensaje de la sección B. Este tipo de proyecto no tiene conocimiento cargado: los hilos leen del repositorio, y los cortes van a `axia-compliance/cortes/`.
+
 Preparado por el Cerebro de Axia Plataforma el 08/12/2026, a petición del usuario.
 
 ## A. Configurar el proyecto en claude.ai
