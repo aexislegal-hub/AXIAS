@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.3 · 13/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.4 · 13/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.4 (13/12/2026):** corte 6 del hilo 1 integrado (2); C4 cerrada (6).
 
 **Cambios de la v1.2 (13/12/2026):** avance del hilo 1 (2); encargo de capacitación de Axia CYA en parte atendido (5); C5 (6); fuentes verificadas por el hilo 1 (7).
 
@@ -28,7 +30,7 @@ Versión 1.3 · 13/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026
 Al 13/12/2026:
 - Adoptadas: política de teletrabajo NOM037-PT (sin cambios) y política de prevención de riesgos psicosociales NOM035-PO con versión propia (`modelos/Política de prevención de riesgos psicosociales - versión Compliance.md`).
 - Los demás documentos del registro, sección 1, están **por diseñar**. No hay especificaciones ni cortes.
-- Hilo 1 (canal de denuncias y protocolo): corte 1 del 13/12/2026 en el PR 2, con Q1 a Q6 y Q8 decididas (registro, sección 3). El corte 2 agregó el aviso de privacidad del canal. Siguiente: texto final y preguntas de comprobación.
+- Hilo 1 (canal de denuncias y protocolo): corte 1 del 13/12/2026 en el PR 2, corte 6 del 13/12/2026 en el PR 2 (sin fusionar). Decididas Q1 a Q6, Q8, Q9, Q10, persona consejera (P18) y subcomité de atención y seguimiento por caso (P19) (registro, sección 3). Encargos 13 a 22 escritos el 13/12/2026. Siguiente: respuestas de Axia RH y Axia Plataforma, texto final y preguntas de comprobación.
 
 En el software existe ya una pestaña de Compliance con la gráfica «Cumplimiento por categoría» (Axia NOMs, corrida 1, punto 11). Su contenido se revisa cuando esta línea defina su tablero.
 
@@ -74,7 +76,7 @@ En el software existe ya una pestaña de Compliance con la gráfica «Cumplimien
 
 ## 6. Contradicciones
 
-Registro, sección 4: C1 y C2 resueltas; C3 resuelta con la versión propia de la política psicosocial; C4 (cita del art. 4 del RIT) corregida en el registro, con encargo a Axia RH; C5 (art. 81.1 del RIT en casos del protocolo), con encargo a Axia RH.
+Registro, sección 4: C1 y C2 resueltas; C3 resuelta con la versión propia de la política psicosocial; C4 cerrada (no había contradicción: el art. 4 del RIT sí contiene la regla del acuse); C5 (art. 81.1 del RIT en casos del protocolo), con encargo a Axia RH.
 
 ---
 
