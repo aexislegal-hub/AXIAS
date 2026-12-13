@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Registro de decisiones
 
-Versión 1.4 · 13/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.5 · 13/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.5 (13/12/2026):** corte 7 del hilo 1 (piezas complementarias del protocolo; encargos 23 a 27).
 
 **Cambios de la v1.4 (13/12/2026):** persona consejera, subcomité de atención y seguimiento, Q8 y Q9 del hilo 1 (sección 3); C4 cerrada como error del Cerebro (secciones 2 y 4); ajuste del 6.2 de la versión propia de la política psicosocial por el subcomité (sección 1).
 
@@ -98,6 +100,8 @@ Corte 1 del 13/12/2026 (`cortes/Corte - Canal de denuncias y protocolo.md` (cort
 | Q9 | **Tamaño del subcomité** (corte 5) | 3 integrantes hasta 100 personas trabajadoras y 5 a partir de 101 |
 
 Encargos derivados (13 a 22 del corte 6, `cortes/Corte - Canal de denuncias y protocolo.md` (corte 6, PR 2)): Axia RH, Axia Plataforma, Axia CYA y aviso a Axia NOMs, escritos el 13/12/2026.
+
+Corte 7 (13/12/2026, PR 2): piezas complementarias del protocolo, sin decisiones nuevas del usuario: carta compromiso de personas consejeras y del padrón, acta de cierre del subcomité, formato de queja, variante para clientes que solo tienen Axia NOMs y preguntas de comprobación de las capacitaciones. Encargos 23 a 27 escritos el 13/12/2026. Nombres: el folio usa EXP_FOLIO_CANAL y la plantilla PLANTILLA_NUM, que ya existen en el diccionario; las variables de la carta y del acta se piden con el prefijo COMPLIANCE_.
 
 ---
 
