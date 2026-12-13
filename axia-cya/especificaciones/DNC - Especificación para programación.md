@@ -1,5 +1,7 @@
 # AXIA CYA — Diagnóstico de necesidades de capacitación (DNC) — Especificación para programación
 
+> **Nota de Cerebro (13/12/2026), corrida 5.** Rigen las respuestas A4.5 (corrige la respuesta de la corrida 4) y DNC-1, sección III de `axia-cya/revision-corrida-5.md`.
+
 > **Nota de Cerebro (09/12/2026), corrida 4.** Rigen las respuestas A4.5, A4.6, A4.7 y N4.5 de `axia-cya/revision-corrida-4.md`, que prevalecen sobre esta especificación donde difieran.
 
 Versión 1.0 · 06/12/2026 · Fuente: «Modelo - DNC» (cerrado y aprobado por el usuario en revisión final el 06/12/2026) y «Corte - DNC» de la misma fecha. Si este documento y el modelo difieren en el texto que se imprime, manda el modelo; si difieren en una regla del sistema, manda esta especificación y la diferencia se reporta al Cerebro.

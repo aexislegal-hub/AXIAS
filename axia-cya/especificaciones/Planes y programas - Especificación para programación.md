@@ -1,5 +1,7 @@
 # AXIA CYA — Planes y programas de capacitación, adiestramiento y productividad — Especificación para programación
 
+> **Nota de Cerebro (13/12/2026), corrida 5.** Rigen las respuestas §4 contra el caso 37 de `axia-cya/revision-corrida-5.md`.
+
 > **Nota de Cerebro (09/12/2026), corrida 4.** Rigen las respuestas A4.8 (caso 37), A4.13 y N4.6 de `axia-cya/revision-corrida-4.md`, que prevalecen sobre esta especificación donde difieran.
 
 Versión 1.3 · 07/12/2026 · Fuente: «Modelo - Planes y programas» v3.3 (v3.2 aprobada por el usuario el 06/12/2026; v3.3 con la decisión E10, aprobada por el usuario el 07/12/2026) y «Corte - Planes y programas» del 07/12/2026. Si este documento y el modelo difieren en el texto que se imprime, manda el modelo; si difieren en una regla del sistema, manda esta especificación y la diferencia se reporta al Cerebro.
