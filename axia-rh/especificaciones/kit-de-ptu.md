@@ -11,6 +11,8 @@ Fuente: «Kit maestro – Procedimiento de PTU» (Claude Docs, rev. 97; retroali
 
 > **Nota de Cerebro (03/12/2026, primera corrida de los módulos 6 a 11; decisión del usuario, registro 4.15).** Cambia dónde se muestran las pantallas, no la lógica. El registro y la validación del pago (sección 7 y módulo 6) son la última fase de la pantalla «Ejercicio PTU»: tablero de obligaciones de PTU, zona para soltar los XML de los CFDI (o un ZIP) con el resultado del cotejo antes de confirmar, observadas, ex trabajadores y PTU no cobrada. Ya no hay una pantalla aparte de pagos.
 
+> **Nota de Cerebro (13/12/2026, revisión de la corrida 5, A4.4; aplica la decisión del 02/11/2026: jornada común con boleta separada por comisión).** D-01 y D-02 cubren una o varias comisiones (`COMISIONES_ELECCION`: PTU · Capacitación · Reglamento Interior de Trabajo). Cada comisión se vota por separado, con su propio cómputo y sus propias personas electas; una persona puede ser electa en más de una. La participación y la validez se calculan por jornada, con un solo padrón. Las personas electas de cada comisión alimentan su propia acta: D-03 (PTU), acta de integración de la Comisión de capacitación (Axia CYA) y acta de la CMRIT (RIT, 6.9). Ninguna comisión toma los votos de otra: se sustituye la precarga provisional de la corrida 5, que usaba los votos de PTU para la Comisión de capacitación.
+
 ## Cambios respecto de las versiones 1.0 a 1.2
 
 Si la 1.0 ya se cargó, basta aplicar esta tabla (5 a 7 son de la 1.2; 8 a 20, de la 1.3, por el corrido en el software del 01/12/2026). Ante cualquier duda, rige el texto completo.
@@ -436,11 +438,11 @@ Se genera una vez y se repite solo al renovar la Comisión completa. Por omisió
 
 **AVISO A LAS PERSONAS TRABAJADORAS DE {{RAZON_SOCIAL}}**
 
-**Jornada de elección de representantes de las personas trabajadoras en la Comisión Mixta de Participación de los Trabajadores en las Utilidades**
+**Jornada de elección de representantes de las personas trabajadoras en {{COMISIONES_ELECCION_TEXTO}}**
 
-Se convoca a las personas trabajadoras de {{RAZON_SOCIAL}} a elegir a sus representantes en la Comisión Mixta de Participación de los Trabajadores en las Utilidades.
+Se convoca a las personas trabajadoras de {{RAZON_SOCIAL}} a elegir a sus representantes en {{COMISIONES_ELECCION_TEXTO}}.[SI NUM_COMISIONES_ELECCION > 1] Cada comisión se vota por separado, con su propio registro de candidaturas y su propio cómputo. Una misma persona puede postularse y ser electa en más de una comisión.[FIN SI]
 
-1. **Qué se elige.** {{NUM_REPRESENTANTES_POR_PARTE}} representantes propietarios [SI REPRESENTANTES_SUPLENTES = Sí] y {{NUM_REPRESENTANTES_POR_PARTE}} suplentes [FIN SI]. Serán propietarios quienes obtengan más votos, [SI REPRESENTANTES_SUPLENTES = Sí] y suplentes quienes les sigan [FIN SI].
+1. **Qué se elige.** [SI NUM_COMISIONES_ELECCION > 1]Por cada comisión, [FIN SI]{{NUM_REPRESENTANTES_POR_PARTE}} representantes propietarios [SI REPRESENTANTES_SUPLENTES = Sí] y {{NUM_REPRESENTANTES_POR_PARTE}} suplentes [FIN SI]. Serán propietarios quienes obtengan más votos, [SI REPRESENTANTES_SUPLENTES = Sí] y suplentes quienes les sigan [FIN SI].
 2. **Quién puede postularse.** Quien preste servicios en alguno de los centros de trabajo, no ocupe un puesto de confianza y no forme parte de la representación de la Empresa. El registro se hace ante {{CONTACTO_REGISTRO}} hasta el {{FECHA_LIMITE_REGISTRO}}, o ante la mesa antes de iniciar la votación.
 3. **Quién vota.** Todas las personas trabajadoras que aparezcan en el padrón, incluido el personal de confianza. El padrón se publica junto con este aviso y puede corregirse ante la mesa el día de la elección.
 4. **Cuándo y dónde.** Una mesa por turno o centro: {{TABLA_MESAS}} (turno o centro, fecha, horario y lugar).
@@ -483,19 +485,19 @@ En {{MUNICIPIO_ESTADO}}, el {{FECHA_ELECCION}}, se celebró la jornada de elecci
 
 **SEGUNDO. Participación.** Votaron {{NUM_VOTANTES}} de las {{NUM_PADRON}} personas del padrón ({{PORC_PARTICIPACION}} %). [SI PORC_PARTICIPACION > 50] La elección es válida. [FIN SI] [SI PORC_PARTICIPACION <= 50 Y JORNADA = Primera] No se alcanzó la participación mínima; se convoca a segunda jornada para el {{FECHA_SEGUNDA_JORNADA}}. [FIN SI] [SI JORNADA = Segunda] La elección es válida por tratarse de la segunda jornada. [FIN SI]
 
-**TERCERO. Resultados.** El cómputo fue el siguiente:
+**TERCERO. Resultados.** [SI NUM_COMISIONES_ELECCION > 1]Cada comisión se votó por separado. [FIN SI]El cómputo fue el siguiente:
 
-| Candidatura | Votos |
-| --- | --- |
-| {{CANDIDATURA}} | {{VOTOS}} |
+| Comisión | Candidatura | Votos |
+| --- | --- | --- |
+| {{COMISION_ELECCION}} | {{CANDIDATURA}} | {{VOTOS}} |
 
 Votos nulos: {{VOTOS_NULOS}}. [SI EMPATE = Sí] El empate entre {{CANDIDATURAS_EMPATADAS}} se resolvió mediante {{MECANISMO_DESEMPATE}}, acordado por la mesa antes del cómputo. [FIN SI]
 
 **CUARTO. Personas electas.**
 
-| Propietarios | Suplentes, en orden de prelación |
-| --- | --- |
-| {{REP_TRAB_PROPIETARIOS}} | [SI REPRESENTANTES_SUPLENTES = Sí] {{REP_TRAB_SUPLENTES}} [FIN SI] |
+| Comisión | Propietarios | Suplentes, en orden de prelación |
+| --- | --- | --- |
+| {{COMISION_ELECCION}} | {{REP_TRAB_PROPIETARIOS}} | [SI REPRESENTANTES_SUPLENTES = Sí] {{REP_TRAB_SUPLENTES}} [FIN SI] |
 
 La mesa verificó que ninguna persona electa ocupa un puesto de confianza ni forma parte de la representación de la Empresa.
 
@@ -1017,6 +1019,9 @@ Extraídas del texto de D-01 a D-14 (incluye las que solo aparecen en condicione
 | AJUSTES | S | Sí/No | Sí si algún AJUSTE cambia un monto | D-10 |
 | ASUNTO_SESION | S | Texto | Según el paso: entrega de la declaración, formulación del proyecto, resolución de observaciones o sesión extraordinaria | D-04 |
 | CANDIDATURA | V | Texto | — | D-02 |
+| COMISIONES_ELECCION (13/12/2026) | V | Selección múltiple: Participación de los Trabajadores en las Utilidades · Capacitación, Adiestramiento y Productividad · Reglamento Interior de Trabajo | Al menos una; solo comisiones sin sindicato y con DESIGNACION_OBRERA = Elección | D-01, D-02 |
+| COMISIONES_ELECCION_TEXTO / NUM_COMISIONES_ELECCION (13/12/2026) | S | Texto / entero | «la Comisión Mixta de …» con una; «las comisiones mixtas de …, de … y de …» con varias | D-01 |
+| COMISION_ELECCION (13/12/2026) | V | Fila: una comisión de COMISIONES_ELECCION | Cada fila de cómputo y de personas electas pertenece a una comisión; cada comisión tiene su cómputo, sus votos nulos y su desempate | D-02, actas de cada comisión |
 | CANDIDATURAS_EMPATADAS | V | Texto | — | D-02 |
 | CARGO_VACANTE | S | Texto | Coordinador o Secretario, según la persona que sale | D-13 |
 | CAUSA_VACANTE | S/V | Lista (regla de D-13) | Lista (regla de D-13); se precarga con la baja o el cambio a confianza que dispara la alerta | D-13 |
@@ -1189,7 +1194,7 @@ Extraídas del texto de D-01 a D-14 (incluye las que solo aparecen en condicione
 | UUID_CFDI | Módulo 6 | Texto | De la obligación en Pagada | D-14 |
 | VIA_CALCULO | V | Automático / Importación / Captura | Obligatoria con RESULTADO = B | R-1, R-2, R-4; D-07, D-08 |
 | VOTOS | V | Texto | — | D-02 |
-| VOTOS_NULOS | V | Texto | — | D-02 |
+| VOTOS_NULOS | V | Texto | Uno por comisión (13/12/2026) | D-02 |
 
 ### 10.2 Variables del motor y de otros niveles
 
@@ -1257,7 +1262,7 @@ Extraídas del texto de D-01 a D-14 (incluye las que solo aparecen en condicione
 | Módulo 6 | Estado de cada obligación, `UUID_CFDI`, `FECHA_PAGO`, `FORMA_PAGO`, `REFERENCIA_DISPERSION`, `D14_FIRMADO`; fechas de inicio y fin de pago; Anexo 1 de D-11 Parte 2 | Obligaciones «PTU» y «PTU adicional» con el neto validado y `FORMA_PAGO` por persona; `FECHA_LIMITE_PAGO` y `FECHA_LIMITE_PAGO_ADICIONAL` |
 | Parámetros (X) | Carga inicial aprobada de `PORCENTAJE_PTU` (Anexo B) | — |
 | Firma electrónica | Sello `FIRMA_SELLO_TRAB`, bitácora y cláusula común | D-14 para firma |
-| Axia CYA | Usa D-01 y D-02 para la elección conjunta (boleta separada por comisión) | — |
+| Axia CYA | Usa D-01 y D-02 para la elección conjunta (boleta separada por comisión) | (13/12/2026) Personas electas de la fila «Capacitación, Adiestramiento y Productividad» de D-02, para su acta de integración; nunca los votos de PTU |
 
 ### 11.2 Pendientes que no bloquean la programación
 
