@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Registro de decisiones
 
-Versión 1.0 · 08/12/2026 · Preparado por el Cerebro de Axia Plataforma para arrancar la línea (decisión del usuario del 08/12/2026). Desde que exista el Cerebro de Axia Compliance, solo él escribe en este archivo.
+Versión 1.1 · 13/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.1 (13/12/2026):** decisiones de arranque D1 a D5 (sección 3); adopción de NOM037-PT y de NOM035-PO con versión propia (sección 1); C1 y C2 resueltas y C3 y C4 nuevas (sección 4); cita del art. 4 corregida (sección 2).
 
 ---
 
@@ -8,18 +10,19 @@ Versión 1.0 · 08/12/2026 · Preparado por el Cerebro de Axia Plataforma para a
 
 | Documento | Qué resuelve | Quién lo necesita | Estado |
 |---|---|---|---|
-| **Canal de denuncias** (procedimiento de recepción, acuse, investigación, medidas y cierre) | RIT, art. 74; protocolo; NOM-035, 8.1 b (mecanismo de quejas) | Axia RH (CANAL_DENUNCIAS), Axia NOMs (N035-14 y versión para el personal), Axia Plataforma (expedientes solo para AEXIS) | Por diseñar |
-| **Protocolo para prevenir, atender y erradicar la discriminación, la violencia y el acoso u hostigamiento sexual** | LFT, art. 132, fr. XXXI; NOM-035, 8.2 g; NOM-037, 5.2 g | Axia RH (RIT, arts. 71 y 85), Axia NOMs | Por diseñar |
-| **Política de prevención de riesgos psicosociales** | NOM-035, 5.1 (y difusión, 5.7) | Axia NOMs (N035-01 y N035-08; EXP-035), RIT, art. 72 | Por diseñar; existe una política del usuario con la contradicción C1 |
-| **Documento del Comité de Integridad y Disciplina** | RIT, art. 79 (salió del RIT el 13/11/2026; sesión válida con dos integrantes) | Axia RH (COMITE_INTEGRANTES) | Por diseñar |
+| **Canal de denuncias** (procedimiento de recepción, acuse, investigación, medidas y cierre) | RIT, art. 74; protocolo; NOM-035, 8.1 b (mecanismo de quejas) | Axia RH (CANAL_DENUNCIAS), Axia NOMs (N035-14 y versión para el personal), Axia Plataforma (expedientes solo para AEXIS) | Por diseñar; hilo 1, con D1 a D3 resueltas. Un solo canal para el RIT, la NOM-035 y el protocolo (D1) |
+| **Protocolo para prevenir, atender y erradicar la discriminación, la violencia y el acoso u hostigamiento sexual** (con el lineamiento contra la discriminación, NOM-035, 8.2 a 2) | LFT, art. 132, fr. XXXI; NOM-035, 8.2 g; NOM-037, 5.2 g | Axia RH (RIT, arts. 71 y 85), Axia NOMs (también para clientes que solo tienen Axia NOMs) | Por diseñar; hilo 1. Investiga una persona investigadora capacitada y el Comité solo impone la medida (D3) |
+| **Política de prevención de riesgos psicosociales** | NOM-035, 5.1 (y difusión, 5.7) | Axia NOMs (N035-01 y N035-08; EXP-035), RIT, art. 72 | **Adoptada** el 13/12/2026: NOM035-PO de Axia NOMs, con versión propia para las empresas con Axia Compliance y canal activo (`axia-compliance/modelos/Política de prevención de riesgos psicosociales - versión Compliance.md`, regla F.8 de Axia NOMs). Provisional |
+| **Documento del Comité de Integridad y Disciplina** | RIT, art. 79 (salió del RIT el 13/11/2026; sesión válida con dos integrantes) | Axia RH (COMITE_INTEGRANTES) | Por diseñar; hilo 2 (D5) |
 | **Código de ética** (con misión, visión y valores) | RIT, art. 73 | Axia CYA (DNC, banco de valores) | Por diseñar |
 | **Política anticorrupción; regalos, atenciones y conflictos de interés** | RIT, art. 73 y conducta 41 | — | Por diseñar |
 | **Política de uso de tecnologías de la información y protección de datos** | RIT, art. 51 y conductas 8, 9 y 38; NOM-037, 6.6 | Axia RH (carta responsiva, aviso de privacidad) | Por diseñar; urgente: sin ella, la revisión del correo institucional es impugnable |
 | **Política de trabajo híbrido y jornada flexible** | RIT, art. 22 (DIAS_RESPUESTA_DIAS_EN_CASA, TELE_AVISO_DIAS) | Axia RH (contrato, módulo H) | Por diseñar; congruente con la de teletrabajo |
-| **Política de teletrabajo** | NOM-037 (5.2, 5.6, 5.10, 5.13) | Axia NOMs | La redacta la conversación de la NOM-037 de Axia NOMs; esta línea la adopta y administra (decisión del usuario, NOMs D1, 07/12/2026) |
+| **Política de teletrabajo** | NOM-037 (5.2, 5.6, 5.10, 5.13) | Axia NOMs | **Adoptada sin cambios** el 13/12/2026: NOM037-PT (`axia-noms/especificaciones/anexos/nom-037/NOM-037 - Modelo de política de teletrabajo.md`). Esta línea la administra; la exposición a Axia NOMs de versión, vigencia y acuses por centro (N037-03) se resuelve con el catálogo de políticas |
 | **Políticas de exámenes médicos y de alcohol y drogas** | RIT, arts. 59 a 61; NOM-030, 5.4 | Axia NOMs (COMPLIANCE_POLITICA_ADICCIONES) | Por diseñar |
 | **Política de registro de jornada** | Módulo 9 de Axia RH: la jornada cuenta desde la marca de entrada (RIT, art. 9) | Axia RH | Por diseñar |
 | **Políticas organizacionales** (vestimenta, vehículos, prevención de la fatiga, ergonomía y pausas activas, viáticos y traslados) | RIT, arts. 11, 49, 50 y 73 | Axia RH | Por diseñar |
+| **Cláusula del contrato con contratistas** (NOM-017: portar el equipo, recibir NOM017-CT, lista de su personal, impedir el ingreso o suspender la actividad) | NOM-017, 5.8 y 5.10 b) | Axia NOMs | Por diseñar; anexo breve (D4). El expediente de subcontratación va al módulo REPSE de la plataforma |
 | **Registro de políticas vigentes y sus acuses** | RIT, art. 4 y transitorio quinto | Axia RH (alerta de DIAS_EMISION_POLITICAS; conducta 21) | Lo lleva Axia RH; esta línea entrega el catálogo |
 
 ---
@@ -27,7 +30,7 @@ Versión 1.0 · 08/12/2026 · Preparado por el Cerebro de Axia Plataforma para a
 ## 2. Reglas heredadas que esta línea respeta
 
 **De Axia RH (RIT y registro):**
-- Las políticas desarrollan el RIT, no lo contradicen y obligan una vez comunicadas con acuse (art. 4). La conducta 21 solo procede con acuse.
+- Las políticas desarrollan el RIT y no lo contradicen (art. 4: jerarquía de instrumentos; prevalece lo más favorable a la persona trabajadora). Obligan una vez comunicadas con acuse: así lo dicen el art. 73 (código de ética, regalos y vestimenta) y la conducta 21, que solo procede con acuse. *Nota de Cerebro, 13/12/2026: la v1.0 atribuía la regla del acuse al art. 4, que no la contiene (ver C4).*
 - Transitorio quinto: las políticas del art. 4 se emiten y comunican dentro de DIAS_EMISION_POLITICAS (60 días naturales por omisión) desde la vigencia del RIT. Mientras tanto, solo se sanciona lo descrito en el Anexo C.
 - Canal de denuncias del art. 74: cualquier persona, incluso anónima; confidencialidad; prohibición de represalias; acuse en DIAS_ACUSE_DENUNCIA días hábiles (5 por omisión). Variable CANAL_DENUNCIAS.
 - Quejas de violencia y acoso: por el protocolo, no por la ruta disciplinaria ordinaria, salvo para imponer la medida (arts. 71 y 85).
@@ -59,7 +62,15 @@ Versión 1.0 · 08/12/2026 · Preparado por el Cerebro de Axia Plataforma para a
 
 ## 3. Decisiones de la línea
 
-(Ninguna todavía. Las primeras están en el mapa, sección 4.)
+Decisiones del usuario del 13/12/2026 (provisionales hasta la revisión final). Análisis: Claude Doc «Axia Compliance: decisiones de arranque D1 a D5».
+
+| # | Decisión | Consecuencias que se registran |
+|---|---|---|
+| D1 | **Un solo canal de denuncias, con categorías**, para el RIT (art. 74), el mecanismo de quejas de la NOM-035 (8.1 b) y el protocolo | CANAL_DENUNCIAS es el nombre canónico; COMPLIANCE_MEDIO_QUEJAS pasa a equivalencia (resuelve C2). La categoría decide la ruta (protocolo u ordinaria) y AEXIS puede reclasificar. Las demás puertas (escrito ante RH, comisión de seguridad e higiene) registran la queja en el canal el mismo día, sin revisarla, y no conservan copia. CANAL_DENUNCIAS deja de ser texto libre cuando la Empresa tiene el canal de la plataforma (encargos a Axia RH y Axia Plataforma) |
+| D2 | **AEXIS reporta a la Empresa el mínimo más un paquete de hechos** | Mínimo: folio, categoría, estado, medidas de protección que pide aplicar, conclusión y medida propuesta del Anexo C. Paquete de hechos: hechos imputados, conducta del Anexo C, persona denunciada, pruebas que se le pueden mostrar para su defensa y fecha de recepción, para el FD-1 y la audiencia (RIT, art. 81). Nunca la identidad de quien denuncia sin su consentimiento ni datos sensibles innecesarios. Dos momentos: medidas de protección en cuanto se piden (qué medida y a quién, no por qué; se ejecutan con el art. 82) e informe de conclusión con plazo que deje margen al art. 83 y a la LFT. Lo recibe una persona de enlace de la Empresa sin relación con los hechos (variable nueva de empresa, encargo a Axia RH). La Empresa decide e impone la medida |
+| D3 | **Investiga el acoso y el hostigamiento sexual una persona investigadora capacitada; el Comité solo impone la medida** (RIT, arts. 71 y 85) | AEXIS investiga por omisión. La Empresa puede designar a una persona por excepción, con acceso caso por caso y bitácora (excepción a la decisión 37, encargo a Axia Plataforma). La audiencia de la persona denunciada ocurre en la investigación del protocolo. Formación con perspectiva de género (fuente por verificar en el hilo 1). El 6.2 de NOM035-PO se sustituye con la versión propia (C3) |
+| D4 | **La cláusula con contratistas de la NOM-017 entra a Axia Compliance; el expediente de subcontratación va al módulo REPSE** | Anexo breve de seguridad para contratistas. El informativo de Axia CYA sobre subcontratación queda atendido remitiendo al módulo REPSE (Axia Plataforma, decisión 41) |
+| D5 | **Orden del mapa con tres ajustes** | (1) Canal y protocolo, con el mecanismo de quejas y el lineamiento contra la discriminación, también para clientes que solo tienen Axia NOMs; (2) documento del Comité; (3) tecnologías de la información; las políticas psicosocial y de teletrabajo se adoptan sin hilo propio. Mapa, sección 8 |
 
 ---
 
@@ -67,13 +78,17 @@ Versión 1.0 · 08/12/2026 · Preparado por el Cerebro de Axia Plataforma para a
 
 | # | Contradicción | Estado |
 |---|---|---|
-| C1 | La política de prevención de riesgos psicosociales del usuario atribuye la investigación de quejas a las «Comisiones Mixtas»; el RIT la asigna al Comité de Integridad y Disciplina | Resuelta en el diseño por Axia NOMs (C4, 02/12/2026: investiga el Comité). Falta ajustar el texto de la política cuando se trabaje aquí |
-| C2 | Dos nombres para el mismo medio: CANAL_DENUNCIAS (RIT, art. 74) y COMPLIANCE_MEDIO_QUEJAS (nombre provisional de Axia NOMs para el mecanismo de la NOM-035, 8.1 b) | Por decidir (mapa, D1) |
+| C1 | La política de prevención de riesgos psicosociales del usuario atribuye la investigación de quejas a las «Comisiones Mixtas»; el RIT la asigna al Comité de Integridad y Disciplina | **Resuelta** (13/12/2026): NOM035-PO de Axia NOMs ya quitó las comisiones mixtas; adoptada con versión propia (C3) |
+| C2 | Dos nombres para el mismo medio: CANAL_DENUNCIAS (RIT, art. 74) y COMPLIANCE_MEDIO_QUEJAS (nombre provisional de Axia NOMs para el mecanismo de la NOM-035, 8.1 b) | **Resuelta** (D1, 13/12/2026): CANAL_DENUNCIAS canónico; COMPLIANCE_MEDIO_QUEJAS, equivalencia. Registro pedido a Axia Plataforma |
+| C3 | NOM035-PO, 6.2 (Axia NOMs pidió adoptarla sin cambiar el texto): el Comité investiga también la violencia laboral; y 6.1 y 9.2: RH recibe y turna quejas. Choca con el RIT, art. 85, con D1, con D3 y con la decisión 37 de la plataforma | **Resuelta** (13/12/2026, decisión del usuario): versión propia conforme a la regla F.8 de Axia NOMs, que solo sustituye 6.1, 6.2 y 9.2.3. Aviso a Axia NOMs en `encargos-para-axia-noms.md` |
+| C4 | El registro (v1.0, sección 2) y las instrucciones del proyecto atribuyen al art. 4 del RIT la regla de que las políticas obligan una vez comunicadas con acuse; el art. 4 solo fija la jerarquía. La regla está en el art. 73 (tres políticas) y en la conducta 21; la tabla 9.1 del RIT liga la conducta 21 a `ART_4` | Corregida la cita en este registro. Axia RH valora si la tabla 9.1 debe ligar la conducta 21 al art. 4 o al 73 (encargo). Las instrucciones del proyecto se corrigen cuando el usuario las revise |
 
 ---
 
 ## 5. Pendientes
 
-- [ ] Decisiones de arranque del mapa, sección 4.
-- [ ] Encargos recibidos del mapa, sección 5.
+- [x] Decisiones de arranque del mapa, sección 4 (13/12/2026; sección 3).
+- [ ] Encargos recibidos del mapa, sección 5: ver su columna de estado.
+- [ ] Abrir el hilo 1 (canal de denuncias y protocolo).
+- [ ] Corregir en las instrucciones del proyecto la cita del art. 4 (C4), cuando el usuario las revise.
 - [ ] Contrato de servicios de AEXIS con el cliente: regular el canal de denuncias operado por AEXIS (pendiente de Axia Plataforma, corte de usuarios, sección 4, punto 12, inciso h).

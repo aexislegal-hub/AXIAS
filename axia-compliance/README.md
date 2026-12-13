@@ -11,6 +11,8 @@ Línea de cumplimiento de la familia Axia (proyecto de claude.ai «AXIA COMPLIAN
 | `registro-de-decisiones.md` | Catálogo de documentos, reglas heredadas, decisiones, contradicciones y pendientes | Ídem |
 | `mapa.md` | Alcance, avance, dependencias, decisiones de arranque, encargos recibidos y orden de trabajo | Ídem |
 | `encargos-para-axia-rh.md` · `encargos-para-axia-plataforma.md` · `encargos-para-axia-noms.md` · `encargos-para-axia-cya.md` | Lo que esta línea pide a cada una | Cerebro de Axia Compliance; la otra línea solo marca los atendidos |
+| `modelos/` | Modelos y versiones propias de políticas de la línea | Solo el Cerebro de Axia Compliance |
+| `cortes/` | «Corte - [documento].md» de cada hilo | Cada hilo, el suyo |
 | `especificaciones/` | Especificaciones para programación de los documentos cerrados (cuando existan) | Solo el Cerebro de Axia Compliance |
 
 ## Alcance (decisión del usuario, 15/11/2026)
@@ -28,16 +30,22 @@ Línea de cumplimiento de la familia Axia (proyecto de claude.ai «AXIA COMPLIAN
 
 ## Reglas que ya están decididas en Axia RH y que estas políticas deben respetar
 
-- Las políticas desarrollan el RIT y no pueden contradecirlo; son obligatorias una vez comunicadas con acuse (RIT, art. 4).
+- Las políticas desarrollan el RIT y no pueden contradecirlo; son obligatorias una vez comunicadas con acuse (RIT, art. 73 y conducta 21; el art. 4 fija la jerarquía de instrumentos).
 - La política de trabajo híbrido regula la solicitud, la autorización y el cambio de los días en casa (RIT, art. 22; contrato, módulo H).
 - Pruebas de alcohol y drogas: RH recibe solo el resultado confirmado; el detalle clínico se queda con el servicio médico (RIT, art. 60).
 - Exámenes médicos: resultados confidenciales, solo para verificar la aptitud; el expediente clínico lo conserva el servicio médico que lo genera por el plazo de la norma sanitaria; RH solo recibe el dictamen de aptitud y el resultado confirmado de las pruebas (RIT, arts. 59 y 61; decisión del 30/11/2026).
 - Quejas de violencia y acoso: se tramitan por el protocolo, no por la ruta disciplinaria ordinaria, salvo para imponer la medida (RIT, arts. 71 y 85).
 - Sin la política de TIC, la revisión del correo institucional que prevén la carta responsiva y el aviso de privacidad es impugnable (registro de Axia RH, pendientes).
 
-## Contradicción conocida
+## Contradicciones
 
-- La política de prevención de riesgos psicosociales del usuario atribuye la investigación de quejas a las «Comisiones Mixtas»; el RIT la asigna al Comité de Integridad y Disciplina (corte de la NOM-035).
+Ver el registro, sección 4 (C1 y C2 resueltas el 13/12/2026).
+
+## Estado al 13/12/2026
+
+- Decisiones de arranque D1 a D5 resueltas (registro, sección 3).
+- Adoptadas: política de teletrabajo NOM037-PT y política de prevención de riesgos psicosociales NOM035-PO con versión propia (`modelos/`).
+- Siguiente: hilo 1, canal de denuncias y protocolo.
 
 ## Estado al 08/12/2026
 
