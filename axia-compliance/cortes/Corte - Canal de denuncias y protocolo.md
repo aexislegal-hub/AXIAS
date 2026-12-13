@@ -1,6 +1,8 @@
 # Corte — Canal de denuncias y protocolo
 
-Hilo 1 de Axia Compliance · Corte 1 · 13/12/2026 · Estado: **primer corte, provisional** (las aprobaciones del usuario son provisionales hasta la revisión final del documento).
+Hilo 1 de Axia Compliance · Corte 2 · 13/12/2026 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta la revisión final del documento).
+
+**Cambios del corte 2 (13/12/2026):** el usuario confirmó Q1 (clientes solo de Axia NOMs), Q2 (plazo desde la recepción en el canal), Q3 (acuerdo en la Comisión del RIT o con el sindicato), Q4 (aviso de privacidad propio del canal) y Q6 (firma del protocolo). Nuevo apartado VII.3 con el aviso de privacidad del canal. `RAZON_SOCIAL` sustituida por el nombre canónico `PATRON_RAZON_SOCIAL`. Q5 sigue abierta.
 
 Base: registro de decisiones v1.1 (D1 a D5), mapa v1.1, `base-comun/`, RIT v1.9 (arts. 4, 9, 11, 22, 49 a 51, 59 a 61, 70 a 86, transitorio quinto, Anexo C y tablas 9 y 9.1), versión propia de la política psicosocial (COMP-PO-035), especificación NOM-035 v1.2 (secciones 10, 11, 14 y caso 43) y Axia Plataforma (decisión 37; notificaciones 5.1; bitácora 2.4; componentes de campo 3.2).
 
@@ -122,6 +124,7 @@ La persona que denuncia elige la categoría; la Unidad de Atención la reclasifi
   - **Protocolo (A):** el informe de conclusión se entrega a más tardar en LN − COMPLIANCE_DIAS_MARGEN_COMITE (7 días naturales), para que el Comité emita y notifique el FD-3 dentro de LN.
   - **Si la investigación no puede concluir a tiempo** (persona denunciada incapacitada, testigos no localizables, hechos complejos): la Unidad de Atención entrega en la fecha límite un informe en el estado en que esté, con la conclusión que permitan las pruebas. Si no hay elementos para acreditar la falta, lo dice. La Empresa conserva las medidas que no son disciplinarias (reorganización sin perjuicio, capacitación, medidas de no repetición), que no prescriben con el art. 517.
 - **Encargo para Axia RH:** que el expediente disciplinario acepte origen «Canal de denuncias», con `EXP_FECHA_CONOCIMIENTO` = FR y el límite de notificación calculado desde FR; que el art. 83 diga «… o desde que la denuncia se recibió en el canal, lo que ocurra primero».
+- **Decisión del usuario (13/12/2026, Q2):** se cuenta desde la recepción en el canal.
 - **Riesgo residual:** el mes es corto para investigaciones complejas de acoso. Es un límite legal, no de diseño. Lo explico una vez y no vuelvo a plantearlo salvo hecho nuevo.
 
 ### P5. Audiencia en la investigación del protocolo; el Comité no la repite [OBL, RIT arts. 76, 81 y 85]
@@ -185,14 +188,14 @@ La persona que denuncia elige la categoría; la Unidad de Atención la reclasifi
 - Debe decirse con claridad: el protocolo no puede sancionar al patrón persona física.
 
 ### P15. Acuerdo con las personas trabajadoras (art. 132, fr. XXXI) [OBL]
-- **[S1]** El acuerdo se acredita con un acta de la Comisión del RIT (RIT, art. 87; módulo CMR de Axia RH), que ya tiene representación de las personas trabajadoras. Con contrato colectivo, con el sindicato titular.
+- **Confirmado por el usuario (13/12/2026, Q3).** El acuerdo se acredita con un acta de la Comisión del RIT (RIT, art. 87; módulo CMR de Axia RH), que ya tiene representación de las personas trabajadoras. Con contrato colectivo, con el sindicato titular.
 - Las modificaciones posteriores al protocolo requieren el mismo acuerdo; los ajustes del procedimiento del canal (COMP-CD) no.
 - **Alternativa:** consulta abierta con constancia de comentarios. Más débil: «acuerdo» no es «consulta».
 - **Por verificar con Axia RH:** que el acta de la Comisión del RIT pueda incluir este punto, o si se necesita un formato propio.
 
 ### P16. Datos personales y conservación [OBL]
 - Acceso mínimo: solo la Unidad de Atención y, por excepción, la persona investigadora designada en su caso (encargo ya pedido a Axia Plataforma). Bitácora de cada consulta.
-- **Aviso de privacidad del canal:** las personas externas y las anónimas no están cubiertas por el aviso de personas trabajadoras. El aviso de reportes por QR (Axia RH) cubre a externos, pero solo en reportes del área. **[S2]** Propongo un aviso propio del canal, que redactaría este hilo en el siguiente corte.
+- **Aviso de privacidad del canal:** las personas externas y las anónimas no están cubiertas por el aviso de personas trabajadoras. El aviso de reportes por QR (Axia RH) cubre a externos, pero solo en reportes del área. **Confirmado por el usuario (13/12/2026, Q4):** aviso propio del canal, en el apartado VII.3.
 - **Conservación [S3]:** el expediente de denuncia se conserva COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS (5) años desde el cierre, y el paquete o informe que recibe la Empresa sigue la regla del expediente disciplinario (ANIOS_CONSERVACION_DISCIPLINARIOS). Fila para la tabla de conservación de Axia Plataforma.
 
 ### P17. Capacitación (encargo de Axia CYA) [OBL]
@@ -264,7 +267,7 @@ Convenciones: Arial; «la Empresa»; «las personas trabajadoras»; sin marca AE
 
 **PROCEDIMIENTO DEL CANAL DE DENUNCIAS**
 
-**1. Objeto.** Este procedimiento regula cómo se presentan, reciben, clasifican y atienden las denuncias y quejas que prevé el artículo 74 del Reglamento Interior de Trabajo de {{RAZON_SOCIAL}} (la «Empresa») y el mecanismo para recibir quejas y denuncias de su política de prevención de riesgos psicosociales. Desarrolla el Reglamento y no lo modifica; en caso de duda, rige el Reglamento.
+**1. Objeto.** Este procedimiento regula cómo se presentan, reciben, clasifican y atienden las denuncias y quejas que prevé el artículo 74 del Reglamento Interior de Trabajo de {{PATRON_RAZON_SOCIAL}} (la «Empresa») y el mecanismo para recibir quejas y denuncias de su política de prevención de riesgos psicosociales. Desarrolla el Reglamento y no lo modifica; en caso de duda, rige el Reglamento.
 
 **2. Quién puede denunciar y qué.** Cualquier persona, sea o no trabajadora de la Empresa, puede denunciar:
 a) conductas contrarias al Reglamento Interior de Trabajo, a las políticas de la Empresa o a la ley;
@@ -298,7 +301,7 @@ También puede hacer consultas sobre las políticas de la Empresa.
 
 **11. Información a quien denunció.** Al concluir, la persona que denunció recibe información sobre si los hechos se acreditaron y si se adoptaron medidas, sin el detalle de la medida impuesta a otra persona.
 
-**12. Datos personales.** Los datos personales de las denuncias se tratan solo para atenderlas, conforme al aviso de privacidad del canal de denuncias, y se conservan durante {{COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS}} años después del cierre.
+**12. Datos personales.** Los datos personales de las denuncias se tratan solo para atenderlas, conforme al aviso de privacidad del canal de denuncias, disponible en {{CANAL_DENUNCIAS}}, y se conservan durante {{COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS}} años después del cierre.
 
 **13. Difusión.** Este procedimiento se da a conocer a las personas trabajadoras con acuse y está disponible para cualquier persona en {{CANAL_DENUNCIAS}}.
 
@@ -306,7 +309,7 @@ También puede hacer consultas sobre las políticas de la Empresa.
 
 **PROTOCOLO PARA PREVENIR LA DISCRIMINACIÓN Y ATENDER LA VIOLENCIA LABORAL, EL ACOSO Y EL HOSTIGAMIENTO SEXUAL**
 
-**1. Objeto y fundamento.** Este protocolo da cumplimiento al artículo 132, fracción XXXI, de la Ley Federal del Trabajo y desarrolla los artículos 70, 71 y 85 del Reglamento Interior de Trabajo de {{RAZON_SOCIAL}} (la «Empresa»). Es también el procedimiento de actuación y seguimiento ante la violencia laboral y el lineamiento contra la discriminación de la política de prevención de riesgos psicosociales de la Empresa. Fue acordado con las personas trabajadoras el {{COMPLIANCE_PROTOCOLO_ACUERDO_FECHA}}[SI SINDICATO = Sí] con {{SINDICATO_NOMBRE}}, titular del contrato colectivo,[FIN SI][SI SINDICATO = No] en la Comisión prevista en el Reglamento Interior de Trabajo[FIN SI].
+**1. Objeto y fundamento.** Este protocolo da cumplimiento al artículo 132, fracción XXXI, de la Ley Federal del Trabajo y desarrolla los artículos 70, 71 y 85 del Reglamento Interior de Trabajo de {{PATRON_RAZON_SOCIAL}} (la «Empresa»). Es también el procedimiento de actuación y seguimiento ante la violencia laboral y el lineamiento contra la discriminación de la política de prevención de riesgos psicosociales de la Empresa. Fue acordado con las personas trabajadoras el {{COMPLIANCE_PROTOCOLO_ACUERDO_FECHA}}[SI SINDICATO = Sí] con {{SINDICATO_NOMBRE}}, titular del contrato colectivo,[FIN SI][SI SINDICATO = No] en la Comisión prevista en el Reglamento Interior de Trabajo[FIN SI].
 
 **2. Alcance.** Aplica a todas las personas trabajadoras, cualquiera que sea su puesto o modalidad, incluido el teletrabajo, y a los hechos ocurridos en el centro de trabajo, en comisiones, en traslados por motivo del trabajo, en eventos organizados por la Empresa y por medios digitales. También aplica, en lo que corresponda, a hechos en los que intervengan personas externas: contratistas, proveedores, clientes o visitantes.
 
@@ -357,7 +360,57 @@ e) nunca revela quién denunció sin su consentimiento.
 
 **10. Revisión.** Este protocolo se revisa al menos una vez al año y cuando cambie la ley. Sus modificaciones se acuerdan con las personas trabajadoras en los mismos términos que el texto original y se difunden con acuse.
 
-*[Nota de redacción: la difusión del numeral 10 y del 13 de COMP-CD usa el acuse de Axia Plataforma: aviso con registro de lectura (reglas generales, 4.8). Para el protocolo propongo **firma**, porque la conducta 21 y las conductas 52 a 55 se apoyan en él; por confirmar.]*
+*[Nota de redacción: la difusión del numeral 10 y del 13 de COMP-CD usa el acuse de Axia Plataforma: aviso con registro de lectura (reglas generales, 4.8). El procedimiento del canal (COMP-CD) se acusa con registro de lectura. El protocolo se acusa con **firma** (decisión del usuario, 13/12/2026, Q6), porque las conductas 52 a 55 y el derecho de defensa se apoyan en que la persona lo conocía.]*
+
+### VII.3 Aviso de privacidad del canal de denuncias
+
+**Por qué existe.** El canal lo puede usar cualquier persona (art. 74 del RIT; COMP-CD 2). El aviso de personas trabajadoras no cubre a externos ni explica el tratamiento de denuncias, y el aviso de reportes por QR (Axia RH) solo cubre reportes de seguridad y salud. Las denuncias contienen datos sensibles (vida sexual, salud, origen, otras categorías de discriminación) de quien denuncia y de terceros.
+
+**Base del tratamiento [PV con la LFPDPPP de 2025 y su reglamento].** No se pide consentimiento: el tratamiento es necesario para cumplir obligaciones legales de la Empresa (LFT, art. 132, fr. XXXI, y art. 133, fr. XIII; NOM-035, 8.1 b). Los datos sensibles de la persona que denuncia los aporta ella misma. Si al publicarse el reglamento se exige consentimiento expreso para datos sensibles aun en este supuesto, se añade una casilla al formulario. Responsable: la Empresa. La Unidad de Atención (AEXIS en el sistema) actúa como encargada, por cuenta de la Empresa (contrato AEXIS–cliente, encargo ya pedido a Axia Plataforma). El aviso no nombra a la encargada, para no llevar marca.
+
+**Variables:** `PATRON_RAZON_SOCIAL`, `PATRON_DOMICILIO` y `AVISO_CORREO_DATOS` (empresa), `CANAL_DENUNCIAS` y `COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS`. Sin variables nuevas.
+
+**Punto delicado (P8).** El correo de datos personales (`AVISO_CORREO_DATOS`) suele atenderlo RH. Una solicitud de acceso sobre una denuncia no puede llegar a RH. El aviso dirige esas solicitudes al propio canal, con el folio.
+
+#### VII.3.1 Aviso simplificado (en el formulario, antes de «Enviar»)
+
+**Aviso de privacidad.** {{PATRON_RAZON_SOCIAL}} es responsable de los datos de esta denuncia. Los usa solo para recibirla, investigarla, adoptar las medidas que correspondan y dar seguimiento, en cumplimiento de sus obligaciones legales. Puede denunciar sin identificarse. Su identidad no se revela a la persona denunciada ni a la Empresa sin su consentimiento. Incluya solo los datos de otras personas que sean necesarios para entender los hechos. Consulte el aviso de privacidad integral aquí [enlace].
+
+#### VII.3.2 Aviso integral (página del enlace)
+
+**Aviso de privacidad integral del canal de denuncias**
+
+**1. Responsable.** {{PATRON_RAZON_SOCIAL}} (la «Empresa»), con domicilio en {{PATRON_DOMICILIO}}, es responsable del tratamiento de los datos personales que se recaben por su canal de denuncias, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares. El canal lo opera, por cuenta de la Empresa, una Unidad de Atención independiente de su estructura, obligada a tratar los datos solo para este fin y a guardar confidencialidad.
+
+**2. Datos que se tratan.**
+a) El contenido de la denuncia: hechos, fechas, lugares, personas involucradas y las pruebas que se acompañen.
+b) Si usted decide identificarse: su nombre, su medio de contacto y su relación con la Empresa.
+c) Los datos de las personas denunciadas, afectadas y testigos que se mencionen o se obtengan en la investigación, en la medida en que sean necesarios para atenderla.
+d) Datos personales sensibles, cuando formen parte de los hechos denunciados, como los relativos a la vida sexual, la salud, el origen étnico, las creencias o cualquier otro motivo de discriminación.
+e) Datos técnicos del envío: fecha y hora, y un identificador técnico que se usa únicamente para evitar envíos abusivos y no para identificar a quien denuncia sin identificarse.
+
+**3. Finalidades.** Los datos se tratan para las finalidades siguientes, todas necesarias para cumplir las obligaciones legales de la Empresa en materia de prevención y atención de la violencia, el acoso, el hostigamiento sexual y la discriminación, de entorno organizacional y de cumplimiento de su reglamento interior de trabajo y sus políticas:
+a) recibir la denuncia, acusar recibo y clasificarla;
+b) investigar los hechos y escuchar a las personas involucradas;
+c) adoptar medidas de protección y, en su caso, las medidas que procedan conforme al reglamento interior de trabajo y a la ley;
+d) dar seguimiento y verificar que no haya represalias;
+e) documentar la atención como evidencia ante las autoridades del trabajo o jurisdiccionales;
+f) elaborar estadísticas sin datos que identifiquen a nadie.
+Los datos no se usan para ninguna otra finalidad.
+
+**4. Denuncias sin identificarse.** Puede denunciar sin dar su nombre. Al enviar, recibe un folio y una clave para consultar el estado de su denuncia y aportar información sin identificarse. No se intentará identificar a quien denuncia sin identificarse.
+
+**5. Confidencialidad y acceso.** Solo la Unidad de Atención y, en su caso, la persona designada para investigar el caso concreto, tienen acceso a las denuncias. Cada consulta queda registrada. La identidad de quien denuncia no se revela a la persona denunciada ni a la Empresa sin su consentimiento expreso. La Empresa recibe solo la información indispensable para aplicar las medidas que correspondan.
+
+**6. Comunicación de datos.** Los datos solo se comunican, sin requerir su consentimiento, en los supuestos de excepción que prevé la Ley, entre ellos cuando sea necesario para cumplir una obligación legal, para atender un requerimiento de autoridad competente, o para reconocer, ejercer o defender un derecho en un procedimiento. A la persona denunciada se le dan a conocer los hechos y las pruebas necesarios para su defensa, sin revelar la identidad de quien denunció. La plataforma del canal la provee un tercero que trata los datos por cuenta de la Empresa, con obligación de confidencialidad.
+
+**7. Conservación.** Los expedientes de denuncia se conservan durante {{COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS}} años después de su cierre y, después, se suprimen. La información que forme parte de un expediente disciplinario se conserva conforme al reglamento interior de trabajo.
+
+**8. Derechos.** Puede ejercer sus derechos de acceso, rectificación, cancelación y oposición respecto de una denuncia mediante el propio canal de denuncias, en {{CANAL_DENUNCIAS}}, indicando el folio. Para cualquier otro asunto sobre sus datos puede escribir a {{AVISO_CORREO_DATOS}}. El acceso no comprende los datos de otras personas ni la identidad de quien denunció. La cancelación de datos que deban conservarse como evidencia se sujeta al apartado 7. Si es persona trabajadora de la Empresa, rige además su aviso de privacidad para personas trabajadoras. Si considera vulnerado su derecho a la protección de datos personales, puede acudir ante la autoridad competente en la materia.
+
+**9. Cambios.** Los cambios a este aviso se publican en esta misma página.
+
+*[Notas de redacción, no se imprimen: (1) El aviso de QR menciona a la Secretaría Anticorrupción y Buen Gobierno como autoridad; aquí se usa «autoridad competente en la materia» para no fijar en el texto un dato que cambió con la reforma de 2025 y puede volver a cambiar [PV]. Si el usuario prefiere nombrarla, se alinea con el aviso de QR. (2) El acceso a datos de la persona denunciada sobre su propio expediente se limita para proteger a quien denunció y a testigos [PV con el régimen de excepciones de la LFPDPPP de 2025].]*
 
 ---
 
@@ -371,13 +424,13 @@ e) nunca revela quién denunció sin su consentimiento.
 | COMPLIANCE_DIAS_PAQUETE | Configuración propia de Axia Compliance | Entero, días hábiles | 3; de 1 a 5 | Plazo interno de la ruta ordinaria; no se imprime | **Nueva** |
 | COMPLIANCE_DIAS_MARGEN_COMITE | Configuración propia de Axia Compliance | Entero, días naturales | 7; de 5 a 10 | Fecha límite del informe = LN − margen; no se imprime | **Nueva** |
 | COMPLIANCE_DIAS_RESPUESTA_ENTORNO | Configuración propia de Axia Compliance | Entero, días hábiles | 20; de 10 a 30 | COMP-CD 7.2; COMP-PO-035, 6.2 | **Nueva** |
-| COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS | Configuración propia de Axia Compliance | Entero | 5; ≥ ANIOS_CONSERVACION_DISCIPLINARIOS | COMP-CD 12; fila de TABLA_CONSERVACION | **Nueva** [S3] |
+| COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS | Configuración propia de Axia Compliance | Entero | 5; ≥ ANIOS_CONSERVACION_DISCIPLINARIOS | COMP-CD 12; aviso del canal, 7; fila de TABLA_CONSERVACION | **Nueva** [S3] |
 | COMPLIANCE_PROTOCOLO_ACUERDO_FECHA | Configuración propia de Axia Compliance (evento) | Fecha | Obligatoria para generar la versión final; ≤ hoy | COMP-PR 1 | **Nueva** |
 | COMPLIANCE_INVESTIGADOR_DESIGNADO | Evento (folio) | Usuario | Requisitos de COMP-PR 7.3; bloqueo si la persona señalada está en la lista de exclusión | Acceso excepcional al expediente | **Nueva**; depende del encargo de excepción a la decisión 37 |
 | SINDICATO / SINDICATO_NOMBRE | Empresa (Axia RH) | Sí/No / texto | Existentes | Condición y nombre en COMP-PR 1 | Existen; sin cambios |
 | Fechas FR y LN del folio | Evento (folio) | Fecha, calculadas | LN = min(FR + 30 naturales; mismo día del mes siguiente) | Alertas y fecha límite en el tablero del enlace | **Nuevas** (sistema) |
 
-Todos los nombres COMPLIANCE_ son propuestas: se registran en el diccionario por conducto de Axia Plataforma.
+El aviso del canal (VII.3) usa además `PATRON_RAZON_SOCIAL`, `PATRON_DOMICILIO` y `AVISO_CORREO_DATOS`, que ya existen. Todos los nombres COMPLIANCE_ son propuestas: se registran en el diccionario por conducto de Axia Plataforma.
 
 ---
 
@@ -395,7 +448,7 @@ Todos los nombres COMPLIANCE_ son propuestas: se registran en el diccionario por
 7. Tablero de la persona de enlace con FR, LN y fecha límite del informe; reglas de cálculo (P4, P11).
 8. Registro en el diccionario de las variables COMPLIANCE_ nuevas (VIII).
 9. Fila de conservación de expedientes de denuncia (P16).
-10. Aviso de privacidad del canal para personas externas y anónimas: confirmar si lo redacta esta línea (P16).
+10. Aviso de privacidad del canal (VII.3): mostrar el simplificado en el formulario antes de «Enviar», sin casilla; el integral en página pública por empresa; el identificador técnico del envío solo para limitar abusos; en el enlace de seguimiento con folio y clave, mismo aviso.
 
 **Para Axia CYA**
 11. Filas de capacitación de P17, en especial la obligación del art. 16 de la LFT desde el 16/01/2026.
@@ -410,11 +463,11 @@ Todos los nombres COMPLIANCE_ son propuestas: se registran en el diccionario por
 | # | Tema | Qué falta |
 |---|---|---|
 | Q1 | Clientes que solo tienen Axia NOMs | **Resuelta por el usuario el 13/12/2026 (opción recomendada):** AEXIS recibe y acusa (decisión 37 intacta) y la investigación la hace quien designe la Dirección (H.1 de NOM035-PO), con acceso caso por caso; AEXIS investiga solo si se contrata. Requiere que el acceso excepcional de la persona investigadora (encargo a Axia Plataforma) cubra también a estos clientes. En esa versión, COMP-PR 7.3 dice «la persona que designe la Dirección» y COMP-CD 4 conserva la Unidad de Atención |
-| Q2 | Cómputo del plazo desde FR (P4) | Confirmar el enfoque conservador |
-| Q3 | Acuerdo del protocolo en la Comisión del RIT (S1) | Confirmar |
-| Q4 | Aviso de privacidad propio del canal (S2) | Confirmar que lo redacta este hilo |
-| Q5 | Conservación de 5 años (S3) y periodicidades de capacitación (S4) | Confirmar |
-| Q6 | Acuse del protocolo por firma en lugar de registro de lectura | Confirmar |
+| Q2 | Cómputo del plazo desde FR (P4) | **Confirmado** por el usuario el 13/12/2026 |
+| Q3 | Acuerdo del protocolo en la Comisión del RIT o con el sindicato | **Confirmado** el 13/12/2026. Falta que Axia RH diga si basta el acta de la Comisión o se requiere formato propio (encargo 4) |
+| Q4 | Aviso de privacidad propio del canal | **Confirmado** el 13/12/2026; redactado en VII.3 |
+| Q5 | Conservación de 5 años (S3) y periodicidades de capacitación (S4) | Pendiente; no se planteó todavía al usuario |
+| Q6 | Acuse del protocolo por firma en lugar de registro de lectura | **Confirmado** el 13/12/2026 |
 | Q7 | Verificaciones pendientes [PV] | Registro digital del criterio sobre investigación y prescripción; art. 994 LFT; LGRA, art. 25; Convenio 190; numeral de la definición de violencia laboral en la NOM-035; CNPP, art. 222; cotejo literal del art. 3o. Bis |
 
 ---
