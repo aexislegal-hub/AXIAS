@@ -1,6 +1,8 @@
 # AXIA — Diccionario único de variables (familia Axia)
 
-Versión 1.21 · 09/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+Versión 1.22 · 13/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.22 (13/12/2026, encargos de Axia Compliance):** CANAL_DENUNCIAS es el nombre canónico del canal único, y COMPLIANCE_MEDIO_QUEJAS pasa a ser su equivalencia (7); prefijo COMPLIANCE_ reservado y variables de Axia Compliance (13). CANAL_DENUNCIAS y DIAS_ACUSE_DENUNCIA, que usa el RIT, no cambian de nombre, nivel, tipo ni validación.
 
 **Cambios de la v1.21 (09/12/2026, encargos de Axia RH y Axia NOMs):** variables de la corrida 5 de Axia RH (2.1, 4 y 6); tablas NOM037_CANALIZACION_BASE y LFT_LACTANCIA (5). Ninguna variable existente que use un documento de Axia RH cambia de nombre.
 
@@ -174,7 +176,7 @@ Versión 1.21 · 09/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde
 | ANIOS_CONSERVACION_DISCIPLINARIOS | Entero | 5 | RIT |
 | MESES_REINCIDENCIA / MESES_CANCELACION_ANTECEDENTES | Entero | 12 / 12 (≥ reincidencia) | RIT |
 | MINUTOS_LIMPIEZA, HORARIO_LIMPIEZA_GENERAL, PERIODICIDAD_MANTENIMIENTO, MINUTOS_DESCANSO_BIPEDESTACION, HORAS_ENTRE_DESCANSOS_BIPEDESTACION, SIMULACROS_AL_ANIO, UBICACION_PROCEDIMIENTO_PRIMEROS_AUXILIOS | Varios | Valores de RIT 8.2; (03/12/2026) MINUTOS_DESCANSO_BIPEDESTACION ≥ 10 y HORAS_ENTRE_DESCANSOS_BIPEDESTACION > 0 y ≤ 2.5 | RIT |
-| CANAL_DENUNCIAS / DIAS_ACUSE_DENUNCIA | Texto / entero | Opcional / 5 | RIT |
+| CANAL_DENUNCIAS / DIAS_ACUSE_DENUNCIA | Texto / entero | Opcional / 5. (13/12/2026) CANAL_DENUNCIAS es el nombre canónico del canal único de denuncias, quejas y protocolo (Axia Compliance, D1) | RIT, Axia Compliance, NOM-035 |
 | RIT_ANTERIOR / FECHA_DEPOSITO_RIT_ANTERIOR | Sí/No / fecha | No | RIT |
 | DIAS_EMISION_POLITICAS | Entero | 60 | RIT |
 | COMITE_INTEGRANTES | Catálogo interno | Lo alimenta el documento del Comité (Axia Compliance) | RIT |
@@ -544,6 +546,7 @@ El motor de plantillas resuelve el nombre de la izquierda al campo de la derecha
 | EXPEDIENTE_CAPACITACION (06/12/2026) | Comisión mixta de capacitación (CYA) | CAPACITACION_EVIDENCIA |
 | MATRIZ_MES_REGULARIZACION (07/12/2026) | Axia NOMs (instancia de la matriz) | PAC_MES |
 | CSH_CAL_MODO (07/12/2026) | NOM-019 | CAL_EXTERNO_MODO |
+| COMPLIANCE_MEDIO_QUEJAS (13/12/2026) | NOM-035 (nombre provisional de Axia NOMs) | CANAL_DENUNCIAS |
 | CSH_CAL_RESPUESTA (07/12/2026) | NOM-019 | CAL_RESPUESTA |
 
 Nombres que el módulo 4 pidió verificar: TRAB_RFC (confirmado, 4.1), PRIMA_VACACIONAL_PCT (confirmado, 1.7), BENEFICIARIOS (confirmado, 4.3); JORNADA_RESUMEN y CARTA_RESPONSIVA son textos o documentos del propio módulo 4, no datos de captura.
@@ -720,4 +723,23 @@ Registradas por encargo de Axia CYA (`axia-cya/encargos-para-axia-plataforma.md`
 | F2_FIRMANTE_RH, PLAN_FOLIO_N, PLAN_ALCANCE_N, INICIO_PLAN_N, FIN_PLAN_N, ETAPA_ACTUAL_N, TOTAL_ETAPAS_N | Comisión v1.1: datos de cada plan cuando hay varios (n = 1, 2, …). F2_FIRMANTE_RH: usuario de RH que elige la Empresa para firmar el F-2 cuando la Comisión no emitió opinión; firma aunque no esté en FIRMANTES_EMPRESA (C5 resuelta, 07/12/2026) |
 
 Las variables que Axia CYA lee de otras líneas (FECHA_INICIO, PRUEBA_OPCION, PERIODO_FIN, AREA, PERSONA_JEFATURA, CT_DOMICILIO, PLANTILLA_NUM, PUESTO_DIRECCION_TECNICO, MOD_PRUEBA, CLASIFICACION, SINDICATO, DESIGNACION_OBRERA, NUM_REPRESENTANTES_POR_PARTE, REPRESENTANTES_SUPLENTES) conservan su nombre canónico; su columna «La usan» incluye CYA.
+
+---
+
+## 13. Variables de Axia Compliance (13/12/2026)
+
+Prefijo reservado: **COMPLIANCE_** (configuración propia y eventos de Axia Compliance). Lo propone Axia Compliance y lo registra Axia Plataforma.
+
+| Variable | Nivel | Tipo y validación | La usan |
+|---|---|---|---|
+| COMPLIANCE_DIAS_PAQUETE | Configuración propia | Entero, días hábiles; 3 por omisión, de 1 a 5. Plazo para entregar el paquete de hechos de la ruta ordinaria, desde la fecha de recepción | Canal de denuncias (usuarios, 7.2) |
+| COMPLIANCE_DIAS_MARGEN_COMITE | Configuración propia | Entero, días naturales; 7 por omisión, de 5 a 10. El informe del protocolo se entrega a más tardar en la fecha límite de notificación menos este margen | Canal de denuncias |
+| COMPLIANCE_DIAS_RESPUESTA_ENTORNO | Configuración propia | Entero, días hábiles; 20 por omisión, de 10 a 30 | Axia Compliance (política psicosocial) |
+| COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS | Configuración propia | Entero; 5 por omisión (decisión del usuario del 13/12/2026); nunca menor que ANIOS_CONSERVACION_DISCIPLINARIOS | Conservación (TABLA_CONSERVACION) |
+| COMPLIANCE_PROTOCOLO_ACUERDO_FECHA | Evento | Fecha ≤ hoy; obligatoria para la versión final del protocolo (acuerdo con las personas trabajadoras, LFT 132, fr. XXXI) | Protocolo |
+| COMPLIANCE_INVESTIGADOR_DESIGNADO | Evento, por folio | Usuario designado por la Empresa por excepción (o por la Dirección en clientes que solo tienen Axia NOMs); acceso solo a ese expediente, con excusa y bitácora | Canal de denuncias (usuarios, 7.2) |
+| COMPLIANCE_FECHA_RECEPCION, COMPLIANCE_FECHA_LIMITE_NOTIFICACION | Calculadas, por folio | Fecha que registra el canal; la primera entre recepción + 30 días naturales y el mismo día del mes siguiente (LFT, art. 517, fr. I; decisión Q2) | Tablero de la persona de enlace |
+| COMPLIANCE_POLITICA_ADICCIONES | Configuración propia | La define Axia Compliance cuando especifique la política (la pidió Axia NOMs para la NOM-030) | NOM-030 |
+
+DENUNCIAS_ENLACE (persona de enlace de la Empresa) es variable de empresa: la decide Axia RH (encargo de Axia Compliance del 13/12/2026).
 
