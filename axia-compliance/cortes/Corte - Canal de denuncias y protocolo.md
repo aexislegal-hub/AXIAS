@@ -1,6 +1,8 @@
 # Corte — Canal de denuncias y protocolo
 
-Hilo 1 de Axia Compliance · Corte 3 · 13/12/2026 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta la revisión final del documento).
+Hilo 1 de Axia Compliance · Corte 4 · 13/12/2026 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta la revisión final del documento).
+
+**Cambios del corte 4 (13/12/2026):** decisión del usuario: coexisten con el Comité de Integridad y Disciplina una **persona consejera** y un **subcomité paritario** que se instala solo para cada caso del protocolo, no es permanente y cuyos integrantes cambian (P18 a P20). Cotejo con el texto oficial del Modelo de Protocolo de la STPS (marzo de 2020), que el usuario cargó (P21). Corregida la definición de hostigamiento sexual: es la de la LGAMVLV que adopta el modelo, no la del art. 3o. Bis de la LFT. Nueva definición de acoso laboral. Plazos de P4 reajustados para que quepa la sesión del subcomité. Aviso de privacidad, 5, ajustado.
 
 **Cambios del corte 3 (13/12/2026):** el usuario confirmó Q5 (conservación de 5 años después del cierre; capacitación de todo el personal al ingreso y cada año) y aprobó el ajuste de COMP-PO-035, 6.2 (ruta de entorno organizacional sin efectos disciplinarios). No quedan preguntas abiertas al usuario en este corte; siguen las verificaciones [PV] de Q7.
 
@@ -40,12 +42,12 @@ Marcas: **[S#]** supuesto mío, por confirmar · **[V]** fuente verificada en es
 | LFT, art. 47, fr. VIII; art. 51, fr. II | Rescisión por hostigamiento o acoso sexual (de la persona trabajadora o del patrón y sus representantes) | [OBL] | [V] |
 | LFT, art. 517, fr. I | La acción para despedir y para disciplinar prescribe en un mes, desde el día siguiente a que el patrón conoce la causa o la falta | [OBL] | [V] |
 | Criterio de tribunales colegiados: «Prescripción de un mes para sancionar a los trabajadores, si el patrón debe realizar una investigación administrativa. Iniciará al día siguiente de que el patrón conozca la falta, y no hasta que la investigación concluya» | Que la investigación no suspende el plazo | Criterio judicial | [PV] solo vi el rubro en una base privada; falta registro digital y tribunal. No es jurisprudencia obligatoria hasta confirmarlo, pero es el escenario conservador |
-| LFT, art. 994 | Multa por incumplir las obligaciones del protocolo | Sanción | [PV] fracción y rango. Una fuente periodística de 2026 indica 250 a 5,000 UMA; no fijo cifras en el texto |
+| LFT, art. 994, fr. VI | Multa por incumplir las obligaciones del protocolo | Sanción | Fracción [V] por el modelo oficial de la STPS, que la cita; rango [PV]. No se fijan cifras en el texto |
 | NOM-035-STPS-2018, 5.7 a a d | Difundir la política, las medidas contra prácticas opuestas al entorno favorable y la violencia laboral, y los mecanismos para quejas y denuncias | [OBL] | [V] |
 | NOM-035, 8.1 b | Disponer de **mecanismos seguros y confidenciales** para recibir quejas por prácticas opuestas al entorno organizacional favorable y para denunciar actos de violencia laboral | [OBL] | [V] |
 | NOM-035, 8.2 a 2 | Lineamientos para prohibir la discriminación y fomentar la equidad y el respeto | [OBL] | [V] |
 | NOM-035, 8.2 g 1 a 3 | Sensibilizar sobre la violencia laboral; **procedimientos de actuación y seguimiento y capacitar a quien los aplica**; informar cómo denunciar | [OBL] | [V] |
-| Modelo de Protocolo de la STPS (2020) | Principios (dignidad, confidencialidad, debida diligencia, no revictimización), persona consejera o comité según tamaño, carta compromiso, medidas de protección, acta de cierre | Modelo orientativo | [V] por fuentes secundarias; el PDF oficial no abrió desde este entorno. No es obligatorio seguir su estructura, pero es el referente de una inspección |
+| Modelo de Protocolo de la STPS (marzo de 2020) | Principios (dignidad, ambiente saludable, igualdad de oportunidades, confidencialidad, debida diligencia, no revictimización); persona consejera (3.6); Comité de Atención y Seguimiento según tamaño, con al menos 40 % de un mismo sexo (3.7); derecho de la presunta víctima a elegir la vía (3.8); medidas de protección (3.9) y de modificación de conducta (3.10); acta de cierre (3.11) | Modelo que propone la STPS «para facilitar» el cumplimiento del art. 132, fr. XXXI (cap. 2); no es norma obligatoria | [V] texto oficial cargado por el usuario el 13/12/2026. Cotejo en P21. Cita como fundamento el art. 994, fr. VI, de la LFT |
 | Convenio 190 de la OIT | Violencia y acoso en el trabajo, incluidos terceros | Tratado | [PV] fecha de entrada en vigor para México |
 | RIT, arts. 70, 71, 74, 79, 81 a 85 y Anexo C (conductas 27, 28, 42, 52 a 55) | Igualdad; protocolo; canal con acuse en DIAS_ACUSE_DENUNCIA; Comité; ruta grave; medidas provisionales con goce; plazo de 30 días naturales; el Comité solo impone la medida en casos del protocolo | Instrumento interno | [V] |
 | LGRA, art. 25 (política de integridad de personas morales) | Sistemas adecuados de denuncia hacia el interior y hacia las autoridades, y procesos disciplinarios con consecuencias concretas | Atenuante en responsabilidad administrativa por faltas graves de particulares; no es obligación general | [PV] fracción exacta |
@@ -78,7 +80,8 @@ No hay texto previo del usuario para este documento; la depuración se aplica a 
 
 | Contenido habitual en protocolos | Decisión | Por qué |
 |---|---|---|
-| Comité de atención paritario al estilo del modelo STPS (coordinador, secretario, representantes, 40 % del mismo sexo) | **No se incluye** | Ya existe el Comité de Integridad y Disciplina (RIT, art. 79) y D3 asigna la investigación a una persona investigadora. Un tercer órgano duplicaría funciones y abriría conflictos de competencia. La persona consejera del modelo se sustituye por la Unidad de Atención |
+| Comité de Atención y Seguimiento paritario del modelo STPS | **Se incluye, ajustado** (decisión del usuario, 13/12/2026; corte 1 lo excluía) | Como subcomité que se instala para cada caso, con integrantes tomados de un padrón y sin funciones que dupliquen a la persona investigadora (investiga) ni al Comité de Integridad y Disciplina (impone la medida disciplinaria). Ver P19 y P20 |
+| Persona consejera del modelo STPS | **Se incluye** (decisión del usuario, 13/12/2026) | Primer contacto y acompañamiento dentro del centro de trabajo, con el tacto que una unidad externa no tiene. No investiga ni resuelve. Ver P18 |
 | Declaraciones de «cero tolerancia» sin consecuencia | **No se incluye** | Promesa sin mecanismo; si no se cumple, se usa en contra de la Empresa. Se sustituye por la consecuencia concreta: conductas 52 a 55 del Anexo C y rescisión cuando proceda |
 | Definiciones de cada tipo de violencia de la LGAMVLV | **Solo las que operan** | Se usan las del art. 3o. Bis de la LFT y una definición funcional de violencia laboral y discriminación. Las demás no cambian la ruta ni la medida |
 | Sanciones propias del protocolo | **No se incluye** | Las sanciones solo salen del Anexo C (RIT, art. 77). El protocolo remite |
@@ -123,7 +126,7 @@ La persona que denuncia elige la categoría; la Unidad de Atención la reclasifi
   - **Acuse:** automático con folio en el momento de la recepción; acuse de admisión con categoría y siguiente paso dentro de DIAS_ACUSE_DENUNCIA días hábiles (art. 74).
   - **Clasificación y valoración de riesgo:** a más tardar el día hábil siguiente a FR. Si hay riesgo para una persona, la Unidad de Atención pide medidas de protección ese mismo día.
   - **Ruta ordinaria (C y D):** paquete de hechos a la persona de enlace dentro de COMPLIANCE_DIAS_PAQUETE (3 días hábiles) desde FR. Si la denuncia necesita verificación preliminar, el plazo no puede rebasar LN − 15 días naturales, para que quepan FD-1, audiencia y FD-3.
-  - **Protocolo (A):** el informe de conclusión se entrega a más tardar en LN − COMPLIANCE_DIAS_MARGEN_COMITE (7 días naturales), para que el Comité emita y notifique el FD-3 dentro de LN.
+  - **Protocolo (A) (ajustado en el corte 4):** el informe de la persona investigadora se entrega al subcomité a más tardar en LN − COMPLIANCE_DIAS_MARGEN_CIERRE (10 días naturales). El subcomité emite el acta de cierre dentro de COMPLIANCE_DIAS_SUBCOMITE (3 días hábiles), y el Comité emite y notifica el FD-3 dentro de LN. En la práctica, la investigación dispone de unos 20 días naturales.
   - **Si la investigación no puede concluir a tiempo** (persona denunciada incapacitada, testigos no localizables, hechos complejos): la Unidad de Atención entrega en la fecha límite un informe en el estado en que esté, con la conclusión que permitan las pruebas. Si no hay elementos para acreditar la falta, lo dice. La Empresa conserva las medidas que no son disciplinarias (reorganización sin perjuicio, capacitación, medidas de no repetición), que no prescriben con el art. 517.
 - **Encargo para Axia RH:** que el expediente disciplinario acepte origen «Canal de denuncias», con `EXP_FECHA_CONOCIMIENTO` = FR y el límite de notificación calculado desde FR; que el art. 83 diga «… o desde que la denuncia se recibió en el canal, lo que ocurra primero».
 - **Decisión del usuario (13/12/2026, Q2):** se cuenta desde la recepción en el canal.
@@ -131,7 +134,7 @@ La persona que denuncia elige la categoría; la Unidad de Atención la reclasifi
 
 ### P5. Audiencia en la investigación del protocolo; el Comité no la repite [OBL, RIT arts. 76, 81 y 85]
 - **Problema:** el art. 81 exige FD-1 y audiencia ante el Comité en faltas graves; el art. 85 dice que en casos del protocolo el Comité solo impone la medida. Si el Comité repite la audiencia, revictimiza y consume el plazo; si nadie da audiencia, la medida es impugnable (art. 76: ninguna medida sin escuchar antes).
-- **Cambio:** la persona investigadora entrega a la persona denunciada un **aviso de hechos del protocolo** (equivalente al FD-1: hechos, conductas que podrían actualizarse, pruebas que se le pueden mostrar, fecha de audiencia entre 1 y 5 días naturales, derecho a pruebas, testigos y a acompañarse de una persona trabajadora de su confianza) y levanta el **acta de audiencia del protocolo** (equivalente al FD-2). El Comité emite el FD-3 con base en el informe de conclusión.
+- **Cambio:** la persona investigadora entrega a la persona denunciada un **aviso de hechos del protocolo** (equivalente al FD-1: hechos, conductas que podrían actualizarse, pruebas que se le pueden mostrar, fecha de audiencia entre 1 y 5 días naturales, derecho a pruebas, testigos y a acompañarse de una persona trabajadora de su confianza) y levanta el **acta de audiencia del protocolo** (equivalente al FD-2). El Comité emite el FD-3 con base en el acta de cierre del subcomité (P19).
 - **Encargo para Axia RH:** confirmar que en casos del protocolo el FD-3 se genera sin FD-1 ni FD-2 propios, con referencia al folio del canal, y que el art. 81 lo prevea.
 
 ### P6. Persona investigadora [OBL en cuanto a capacitación; D3]
@@ -210,6 +213,65 @@ La persona que denuncia elige la categoría; la Unidad de Atención la reclasifi
 
 Las periodicidades de las otras tres filas siguen como propuesta [S4]; Axia CYA puede ajustarlas en su catálogo. Preguntas de comprobación: las propone el siguiente corte, cuando el usuario apruebe el texto.
 
+### P18. Persona consejera [decisión del usuario, 13/12/2026; modelo STPS 3.6]
+- **Por qué:** la Unidad de Atención es externa e independiente, pero no está en el centro de trabajo. La persona afectada necesita a alguien cercano, con tacto y conocimiento del lugar, que la oriente y la acompañe. El modelo de la STPS la prevé como «actor estratégico».
+- **Designación:** al menos dos por Empresa, preferentemente de distinto sexo, y al menos una por centro de trabajo cuando la plantilla lo permita. Se nombran en el acta de acuerdo del protocolo (P15) y se pueden sustituir de la misma forma. Perfil del modelo (3.6.1): capacitación en igualdad, no discriminación y atención de violencia laboral; escucha activa; sin antecedentes de las conductas del protocolo. Firman carta compromiso (Anexo 1 del modelo, adaptado).
+- **Funciones:**
+  - primer contacto y orientación sobre las vías: el protocolo, la Procuraduría Federal de la Defensa del Trabajo, los Centros de Conciliación, los tribunales laborales y las vías penal y civil (modelo 3.8);
+  - ayudar a la persona afectada a registrar su queja en el canal, o registrarla ella misma el mismo día si la persona se lo pide, sin conservar copia (D1). Esto sustituye el plazo de cinco días hábiles del modelo, 3.6.2 g: es más estricto;
+  - acompañar a la persona afectada, si esta lo pide, en su entrevista y en las comunicaciones con la Unidad de Atención;
+  - verificar en el centro de trabajo que se cumplan las medidas de protección y avisar a la Unidad de Atención de cualquier incumplimiento o represalia.
+- **Lo que no hace:** no investiga, no integra el subcomité del caso en que acompaña, no vota y no recibe el expediente. Solo conoce lo que la persona afectada le comparte y, con su autorización, el estado del folio.
+- **Conflicto de interés:** la persona afectada elige a otra persona consejera. Si todas tienen conflicto, o la persona señalada es su superior jerárquico (escenario que advierte el modelo, 3.6.2), la Unidad de Atención cumple esa función.
+- **Clasificación:** [BP] respaldada por el modelo de la STPS; [EST] por decisión del usuario.
+
+### P19. Subcomité de Atención y Seguimiento [decisión del usuario, 13/12/2026; modelo STPS 3.7 y 3.11]
+- **Por qué:** el usuario advierte que el Comité de Integridad y Disciplina puede tener un sesgo de género. Un órgano paritario y con equilibrio de sexos, que se instala solo para cada caso, reduce ese riesgo y acerca el protocolo al modelo de la STPS, que es el referente de una inspección.
+- **Padrón:** en el acta de acuerdo del protocolo (P15) se aprueba un padrón de personas capacitadas. La mitad la propone la representación de las personas trabajadoras y la otra mitad la Empresa, con al menos 40 % de cada sexo (modelo 3.7.1). El padrón se renueva cuando se renueve el acuerdo y se puede ampliar en cualquier momento por la misma vía. Quienes integran el padrón firman la carta compromiso y reciben la capacitación del 8.2 g 2 de la NOM-035 antes de actuar.
+- **Instalación por caso:** al admitir una queja de la categoría A, la Unidad de Atención instala el subcomité dentro de los dos días hábiles siguientes, con integrantes del padrón sin relación con los hechos ni con las personas involucradas:
+  - 3 integrantes en Empresas de hasta 100 personas trabajadoras y 5 en las de más de 100 (simplificación del modelo, que fija la integración por centro de trabajo);
+  - con representación de las personas trabajadoras y de la Empresa y, cuando el padrón lo permita, con integrantes de ambos sexos;
+  - no pueden integrarlo: la persona consejera que acompaña el caso, la persona investigadora, la persona de enlace del canal, quienes integran el Comité de Integridad y Disciplina, ni la jefatura de cualquiera de las partes;
+  - se disuelve al emitir el acta de cierre. Cada caso puede tener integrantes distintos.
+- **Funciones (las del modelo que no duplican a otros órganos):**
+  1. ratificar, modificar o levantar las medidas de protección que la Unidad de Atención pidió de urgencia, y proponer otras (modelo 3.9). La Unidad de Atención las sigue pidiendo de inmediato, sin esperar al subcomité;
+  2. recibir el informe de la persona investigadora y, si lo considera necesario, pedir una sola vez que se amplíe, por ejemplo con más testigos (modelo, diagrama 2, «mayor información»), sin rebasar los plazos de P4;
+  3. emitir el **acta de cierre** (modelo 3.11): hechos que se tienen o no por acreditados y sus razones; medidas de modificación de conducta que no son disciplinarias (cursos de sensibilización, reubicación o cambio de horario sin perjuicio salarial) y medidas de clima organizacional para el área (modelo 3.10.2); la conducta del Anexo C que se actualiza y la medida disciplinaria que propone dentro de su rango; y, si procede, la recomendación de que la Empresa valore la rescisión (RIT, art. 84).
+- **Reglas de funcionamiento:** la Unidad de Atención es la secretaría técnica (convoca, levanta el acta y la resguarda). Sesiona con todos sus integrantes; si alguien se excusa o falta, la Unidad de Atención lo sustituye con otra persona del padrón ese mismo día hábil. Resuelve por mayoría y el voto disidente se asienta en el acta. No entrevista a la persona afectada ni la confronta con la señalada (no revictimización, modelo 3.8 y diagrama 2).
+- **Acceso a la información:** solo el informe de investigación, el acta de audiencia y las pruebas que pueden mostrarse a la persona señalada, en la plataforma, con bitácora y sin descarga. Nunca la identidad de un tercero que denunció sin su consentimiento. Es una **excepción a la decisión 37** que necesita encargo a Axia Plataforma.
+- **Empresas con menos de 15 personas trabajadoras [S6]:** el modelo no exige comité en ese caso (3.7.1). Con plantillas tan pequeñas, un subcomité interno expone a todas las partes. Propongo que el acta de cierre la emitan dos personas de la Unidad de Atención, de distinto sexo cuando sea posible, distintas de quien investigó, y que la persona consejera siga acompañando. Por confirmar con el usuario.
+
+### P20. Cómo encaja con D3 y con los arts. 71, 79 y 85 del RIT (reparto de funciones)
+| Función | Quién | Fundamento |
+|---|---|---|
+| Primer contacto, orientación y acompañamiento | Persona consejera | P18; modelo 3.6 |
+| Recepción, acuse, valoración de riesgo, medidas urgentes, secretaría técnica | Unidad de Atención | D1; decisión 37; RIT, art. 74 |
+| Investigación y audiencia de la persona señalada | Persona investigadora (AEXIS por omisión) | D3; RIT, arts. 71 y 76 |
+| Hechos acreditados, medidas no disciplinarias, propuesta de medida disciplinaria | Subcomité de Atención y Seguimiento | P19; modelo 3.11 |
+| Imposición de la medida disciplinaria del Anexo C (FD-3) | Comité de Integridad y Disciplina, sin revisar los hechos | RIT, arts. 79 y 85 |
+| Rescisión | La Empresa | RIT, arts. 77.4 y 84 |
+| Ejecución de medidas de protección y no disciplinarias | La Empresa, por la persona de enlace | D2; RIT, art. 82 |
+
+- **D3 se conserva:** sigue investigando una persona investigadora capacitada y el Comité de Integridad y Disciplina solo impone la medida. El subcomité se coloca entre ambos: valora lo investigado, pero no investiga ni sanciona.
+- **Art. 85 del RIT:** dice que el Comité impone la medida «con base en el resultado de esa investigación». El resultado pasa a ser el acta de cierre del subcomité. El texto del RIT admite esa lectura sin reforma; conviene que Axia RH lo confirme (encargo).
+- **Art. 79 del RIT:** la regla de excusa del Comité se mantiene. Además, nadie del Comité integra el subcomité, para que la misma persona no valore los hechos y después imponga la medida.
+- **Diferencia con el modelo que se conserva:** en el modelo, el comité decide también la terminación de la relación (3.10.2 e) y sus decisiones son «definitivas y obligatorias» (3.3 y 3.11). Aquí la medida disciplinaria sale solo del Anexo C y la impone el Comité (RIT, art. 77), y la rescisión la decide la Empresa (art. 84). El subcomité propone; no puede imponer sanciones que el RIT no prevé. Lo mismo aplica al «apercibimiento privado» del modelo (3.10.2 f): equivale a una amonestación, así que solo procede como medida del Anexo C.
+
+### P21. Cotejo con el texto oficial del modelo de la STPS
+| Punto del modelo | Corte 3 | Ajuste del corte 4 |
+|---|---|---|
+| Definición de hostigamiento sexual: la de la LGAMVLV, con «connotación lasciva», porque la del art. 3o. Bis de la LFT no lo limita a lo sexual (cap. 1, B) | Atribuía la definición al art. 3o. Bis | Se cita la LGAMVLV. [PV] número de artículo y nombre vigente de la ley tras la reforma de 2026 |
+| Definición de acoso laboral con base en el amparo directo 47/2013 de la Primera Sala (cap. 1, B, y 3.5) | No existía | Se agrega |
+| Alcance: incluye a proveedores, contratistas o clientes como sujetos activos (3.2) | Ya previsto (P12) | Sin cambio |
+| Derecho de la presunta víctima a elegir la vía y a acudir a PROFEDET, Centros de Conciliación o tribunales (3.8) | Solo se mencionaba la vía penal | Se agrega a la orientación de la persona consejera y a COMP-PR 7.1 |
+| Canalización a la institución de seguridad social si hay daño físico o psicológico (diagrama 2) | Previsto como medida | Se agrega como paso de la atención |
+| Persona señalada que reconoce su responsabilidad (3.8, después del diagrama) | No previsto | Se agrega: el subcomité puede emitir el acta de cierre sin esperar a que concluya la investigación |
+| Medidas de protección, incluido cambiar a la presunta víctima si lo pide, y conminar a la persona señalada (3.9) | Previsto, salvo conminar | Se agrega conminar a abstenerse |
+| Medidas de modificación de conducta y de clima organizacional (3.10) | Solo «medidas de no repetición» | Se desarrollan en el acta de cierre (P19) |
+| Plan de trabajo de sensibilización y capacitación (Anexo 2) | P17 | Sin cambio; lo concreta Axia CYA |
+| Guías de entrevista y formato de queja (Anexos 3 y 4) | No previsto | Insumo para la persona investigadora y para el formulario del canal (Axia Plataforma); no se imprimen en el protocolo |
+| El comité «emite y adopta» el protocolo (3.7.2) | No aplica | No se adopta: el protocolo se acuerda en la Comisión del RIT o con el sindicato (Q3). Un subcomité por caso no puede emitirlo |
+
 ---
 
 ## V. Escenarios (Etapa 4)
@@ -220,6 +282,9 @@ Las periodicidades de las otras tres filas siguen como propuesta [S4]; Axia CYA 
 | Denuncia falsa a sabiendas | Folio nuevo categoría C; conducta 42; no acreditado no es falso | P9 |
 | Persona denunciada es jefatura | Medida de protección sobre la línea de reporte; investigación por AEXIS si es de Dirección | P6, P7 |
 | Persona denunciada integra el Comité | Se excusa (art. 79); investiga AEXIS | P6 |
+| Integrante del padrón del subcomité involucrado o con relación con las partes | No se le convoca; se sustituye con otra persona del padrón el mismo día hábil | P19 |
+| Persona consejera con conflicto o subordinada a la persona señalada | La persona afectada elige otra; si no hay, la Unidad de Atención cumple esa función | P18 |
+| Persona señalada reconoce los hechos | Acta de cierre anticipada | P21; COMP-PR 7.4 |
 | Persona involucrada es de AEXIS | Otra persona de AEXIS; retiro de acceso (decisión 37) | P6 |
 | Persona denunciada es la cúspide | Órgano de administración o información de derechos | P14 |
 | Represalias | Folio vinculado con prioridad; seguimiento a 30 y 90 días | P10 |
@@ -316,12 +381,15 @@ También puede hacer consultas sobre las políticas de la Empresa.
 **2. Alcance.** Aplica a todas las personas trabajadoras, cualquiera que sea su puesto o modalidad, incluido el teletrabajo, y a los hechos ocurridos en el centro de trabajo, en comisiones, en traslados por motivo del trabajo, en eventos organizados por la Empresa y por medios digitales. También aplica, en lo que corresponda, a hechos en los que intervengan personas externas: contratistas, proveedores, clientes o visitantes.
 
 **3. Definiciones.**
-a) *Hostigamiento sexual:* el ejercicio del poder en una relación de subordinación real de la víctima frente a la persona agresora en el ámbito laboral, que se expresa en conductas verbales, físicas o ambas, relacionadas con la sexualidad de connotación lasciva.
+a) *Hostigamiento sexual:* el ejercicio del poder, en una relación de subordinación real de la víctima frente a la persona agresora en el ámbito laboral, que se expresa en conductas verbales, físicas o ambas, relacionadas con la sexualidad de connotación lasciva.
 b) *Acoso sexual:* una forma de violencia en la que, si bien no existe la subordinación, hay un ejercicio abusivo del poder que conlleva a un estado de indefensión y de riesgo para la víctima, independientemente de que se realice en uno o varios eventos.
-c) *Violencia laboral:* actos de hostigamiento, acoso o malos tratos contra una persona trabajadora, que pueden dañar su integridad o salud, incluido el acoso laboral.
+c) *Violencia laboral:* la que ejercen las personas que tienen un vínculo laboral, independientemente de la relación jerárquica, consistente en un acto o una omisión en abuso de poder que daña la autoestima, salud, integridad, libertad y seguridad de la víctima, e impide su desarrollo y atenta contra la igualdad. Puede consistir en un solo evento dañino o en una serie de eventos cuya suma produce el daño. Incluye el acoso laboral, el hostigamiento sexual y el acoso sexual.
+c bis) *Acoso laboral:* forma de violencia que se presenta en una serie de eventos que tienen como objetivo intimidar, excluir, opacar, aplanar, amedrentar o consumir emocional o intelectualmente a la víctima, causando un daño físico, psicológico, económico y laboral-profesional. Puede presentarse entre compañeros, de superiores hacia subordinados o de subordinados hacia superiores, en el centro de trabajo o fuera de él siempre que esté vinculado a la relación laboral.
 d) *Discriminación:* toda distinción, exclusión o restricción que, por cualquiera de los motivos que prohíbe la ley, tenga por efecto impedir o anular el reconocimiento o el ejercicio de los derechos y la igualdad real de oportunidades.
 e) *Persona afectada, persona señalada y persona investigadora:* quien presuntamente sufrió los hechos, a quien se le atribuyen y quien investiga, respectivamente.
-*[Nota de redacción, no se imprime: a) y b) reproducen el art. 3o. Bis de la LFT; antes de la versión final se cotejan literalmente con el texto del DOF. c) sigue la NOM-035, 4.21 [PV numeral].]*
+f) *Persona consejera:* persona designada conforme al numeral 6 bis que orienta y acompaña a la persona afectada, si esta lo decide.
+g) *Subcomité:* el Subcomité de Atención y Seguimiento que se instala para cada caso conforme al numeral 6 ter.
+*[Nota de redacción, no se imprime (corregida en el corte 4): a) es la definición de la LGAMVLV que adopta el modelo de la STPS, porque la del art. 3o. Bis, inciso a), de la LFT no se limita a lo sexual; b) reproduce el art. 3o. Bis, inciso b), de la LFT; c) es la de la LGAMVLV que cita el modelo; c bis) es la del modelo, con base en el amparo directo 47/2013 de la Primera Sala. [PV] artículos y nombre vigente de la LGAMVLV tras la reforma de 2026, y cotejo literal con el DOF.]*
 
 **4. Principios.** La atención se rige por la dignidad, la confidencialidad, la debida diligencia, la presunción de inocencia, la imparcialidad, la no revictimización y la perspectiva de género. A la persona afectada no se le pide relatar los hechos más veces de las indispensables, no se le confronta con la persona señalada y no se cuestiona su vida privada.
 
@@ -334,14 +402,28 @@ e) *Persona afectada, persona señalada y persona investigadora:* quien presunta
 
 **6. Presentación de la queja.** La queja se presenta por {{CANAL_DENUNCIAS}}, incluso de forma anónima, o por los demás medios del procedimiento del canal de denuncias, que la registran en el canal el mismo día. La puede presentar la persona afectada o cualquier persona que conozca los hechos. No hay plazo para presentarla, sin perjuicio de los plazos que la ley fija a la Empresa para imponer medidas disciplinarias.
 
+**6 bis. Personas consejeras.**
+6 bis.1. La Empresa cuenta con al menos dos personas consejeras, preferentemente de distinto sexo, designadas en el mismo acuerdo que aprobó este protocolo: {{COMPLIANCE_PERSONAS_CONSEJERAS}}. Tienen conocimientos o capacitación en igualdad, no discriminación y atención de la violencia laboral; no tienen antecedentes de las conductas que regula este protocolo, y firman una carta compromiso de confidencialidad y apego a sus principios.
+6 bis.2. La persona consejera: a) da el primer contacto y orienta a la persona afectada sobre las vías para atender su caso; b) le ayuda a registrar su queja en el canal de denuncias o, si la persona se lo pide, la registra ella misma el mismo día, sin conservar copia; c) la acompaña, si así lo pide, durante la atención de su caso; d) verifica que se cumplan las medidas de protección y avisa a la Unidad de Atención de cualquier incumplimiento o represalia.
+6 bis.3. La persona consejera no investiga, no resuelve y no tiene acceso al expediente. Solo conoce lo que la persona afectada decide compartirle. La persona afectada puede elegir a cualquiera de las personas consejeras; si todas tienen un conflicto con el caso, la Unidad de Atención cumple sus funciones.
+
+**6 ter. Subcomité de Atención y Seguimiento.**
+6 ter.1. En el acuerdo que aprobó este protocolo se integra un padrón de personas capacitadas para formar subcomités, propuestas por partes iguales por las personas trabajadoras y por la Empresa, con al menos 40 % de personas de cada sexo.
+6 ter.2. Para cada queja que se atienda conforme a este protocolo, la Unidad de Atención instala dentro de los dos días hábiles siguientes a su admisión un Subcomité de Atención y Seguimiento de [SI COMPLIANCE_PLANTILLA_TOTAL ≤ 100]tres[FIN SI][SI COMPLIANCE_PLANTILLA_TOTAL > 100]cinco[FIN SI] integrantes del padrón, con representación de las personas trabajadoras y de la Empresa y, en lo posible, de ambos sexos. No lo integran quienes tengan relación con los hechos o con las personas involucradas, la persona consejera que acompaña el caso, la persona investigadora, la persona de enlace del canal, quienes integran el Comité de Integridad y Disciplina, ni la jefatura de cualquiera de las partes. El Subcomité se disuelve al emitir su acta de cierre.
+6 ter.3. El Subcomité: a) ratifica, modifica o levanta las medidas de protección y puede proponer otras; b) recibe el informe de la persona investigadora y puede pedir, por una sola vez, que se amplíe; c) emite el acta de cierre conforme al numeral 7.6.
+6 ter.4. El Subcomité resuelve por mayoría y asienta en el acta los votos disidentes. Solo conoce el informe de investigación, el acta de audiencia y las pruebas que pueden mostrarse a la persona señalada. No entrevista a la persona afectada ni la confronta con la persona señalada. Sus integrantes firman una carta compromiso de confidencialidad. La Unidad de Atención convoca, levanta el acta y la resguarda, y sustituye el mismo día hábil a quien se excuse o falte.
+[SI COMPLIANCE_PLANTILLA_TOTAL < 15]6 ter.5. Mientras la Empresa tenga menos de quince personas trabajadoras, no se instala Subcomité: el acta de cierre la emiten dos personas de la Unidad de Atención distintas de la persona investigadora, de distinto sexo cuando sea posible.[FIN SI]
+
 **7. Atención.**
-7.1. *Primer contacto.* La Unidad de Atención del canal de denuncias acusa recibo, informa a la persona afectada sus derechos y opciones, y valora el riesgo a más tardar el día hábil siguiente a la recepción.
+7.1. *Primer contacto.* La Unidad de Atención del canal de denuncias acusa recibo, informa a la persona afectada sus derechos y opciones, le ofrece el acompañamiento de una persona consejera y valora el riesgo a más tardar el día hábil siguiente a la recepción. La persona afectada puede elegir no seguir este protocolo y acudir directamente a la Procuraduría Federal de la Defensa del Trabajo, a los Centros de Conciliación, a los tribunales laborales o a las vías civil o penal; seguir este protocolo no limita esos derechos. Si la persona afectada presenta un daño físico o psicológico, se le canaliza a la institución de seguridad social o al servicio de atención que corresponda.
 7.2. *Medidas de protección.* Si hay riesgo, o lo pide la persona afectada, la Unidad de Atención pide a la Empresa las medidas de protección que correspondan, que la Empresa aplica dentro del día hábil siguiente. Las medidas:
 a) se consultan con la persona afectada y no le causan desventaja; cuando se requiera cambiar a una persona de área, turno o supervisión, se cambia preferentemente a la persona señalada, salvo que la afectada pida otra cosa;
 b) no son sanciones ni prejuzgan sobre los hechos;
 c) no afectan salario, categoría ni prestaciones de nadie;
 d) pueden consistir en la reasignación temporal de área, turno, funciones o supervisión; la restricción de contacto o de comunicaciones; la separación del centro de trabajo con goce de salario; el trabajo a distancia temporal, si el puesto lo permite y la persona lo acepta; la restricción de acceso de una persona externa, y el acompañamiento a servicios de atención médica o psicológica;
-e) se revisan cuando cambian las circunstancias y concluyen con el cierre, salvo que la resolución disponga otra cosa.
+e) se revisan cuando cambian las circunstancias y concluyen con el cierre, salvo que el acta de cierre disponga otra cosa;
+f) pueden incluir que se conmine a la persona señalada a abstenerse de las conductas denunciadas y acciones de sensibilización en el área.
+El Subcomité ratifica, modifica o levanta las medidas que se hayan pedido antes de su instalación.
 7.3. *Persona investigadora.* Investiga una persona capacitada en violencia laboral y perspectiva de género, sin relación jerárquica, personal ni de interés con las personas involucradas. Por omisión, es la Unidad de Atención. La Empresa puede designar a otra persona que cumpla estos requisitos, salvo que la persona señalada pertenezca a la dirección o a los órganos de administración de la Empresa, sea integrante del Comité de Integridad y Disciplina o sea la persona que la Empresa designó como enlace del canal. Quien tenga un conflicto se excusa y es sustituida el mismo día hábil, sin que se reinicien los plazos.
 7.4. *Investigación.* La persona investigadora:
 a) entrevista a la persona afectada, si acepta, una sola vez y en privado, salvo que sea indispensable ampliar;
@@ -349,12 +431,13 @@ b) recaba las pruebas disponibles: testimonios, documentos, mensajes, registros 
 c) entrega a la persona señalada un aviso con los hechos que se le atribuyen, las conductas del Anexo C del Reglamento que podrían actualizarse, las pruebas que pueden mostrársele y la fecha de su audiencia, entre 1 y 5 días naturales después, con su derecho a presentar pruebas y testigos y a acompañarse de una persona trabajadora de su confianza;
 d) escucha a la persona señalada en la audiencia y levanta un acta que firman los asistentes; si alguien se niega a firmar, se hace constar con dos testigos; si la persona señalada no asiste sin causa justificada, la investigación continúa con lo que obre en el expediente;
 e) nunca revela quién denunció sin su consentimiento.
-7.5. *Plazo.* El informe de conclusión se entrega a la Empresa con la anticipación necesaria para que el Comité de Integridad y Disciplina notifique la medida dentro del plazo del artículo 83 del Reglamento, contado desde que la queja se recibió en el canal. Si la investigación no puede concluir en ese plazo, la persona investigadora entrega el informe en el estado en que se encuentre, con la conclusión que permitan las pruebas reunidas.
-7.6. *Informe de conclusión.* El informe señala los hechos que se tuvieron o no por acreditados, las pruebas y razones, la conducta del Anexo C que se actualiza, la medida que se propone dentro del rango del Reglamento y las medidas de no repetición que se recomiendan. Si los hechos no se acreditan, lo dice expresamente y precisa que ello no implica que la queja sea falsa.
-7.7. *Imposición de la medida.* El Comité de Integridad y Disciplina impone la medida que corresponda con base en el informe, sin repetir la audiencia ni la investigación, y la notifica en los términos del Reglamento. Si la conducta puede ser causa de rescisión, la Empresa decide conforme al artículo 84 del Reglamento. Quien integre el Comité y tenga relación con los hechos o con las personas involucradas se excusa.
+Si la persona señalada reconoce los hechos, se asienta en el acta de audiencia y la persona investigadora entrega de inmediato su informe al Subcomité.
+7.5. *Plazo.* La persona investigadora entrega su informe al Subcomité con la anticipación necesaria para que este emita el acta de cierre y el Comité de Integridad y Disciplina notifique la medida dentro del plazo del artículo 83 del Reglamento, contado desde que la queja se recibió en el canal. El Subcomité emite el acta de cierre dentro de los {{COMPLIANCE_DIAS_SUBCOMITE}} días hábiles siguientes a la recepción del informe. Si la investigación no puede concluir en ese plazo, la persona investigadora entrega el informe en el estado en que se encuentre, con la conclusión que permitan las pruebas reunidas.
+7.6. *Informe y acta de cierre.* El informe de la persona investigadora expone las pruebas, los hechos que a su juicio se acreditan y la conducta del Anexo C que podría actualizarse. Con base en él, el Subcomité emite un acta de cierre que señala: a) los hechos que se tienen o no por acreditados, con las pruebas y razones; b) las medidas de protección que subsisten; c) las medidas de modificación de conducta que no son disciplinarias, como cursos de sensibilización para la persona señalada o su reubicación o cambio de horario sin afectar su salario; d) las medidas para el área afectada, como acciones de sensibilización y difusión del protocolo; e) la conducta del Anexo C que se actualiza y la medida disciplinaria que propone dentro de su rango, y f) en su caso, que la conducta puede ser causa de rescisión. Si los hechos no se acreditan, el acta lo dice expresamente y precisa que ello no implica que la queja sea falsa.
+7.7. *Imposición de la medida.* El Comité de Integridad y Disciplina impone la medida disciplinaria que corresponda con base en los hechos que el acta de cierre tuvo por acreditados, sin repetir la audiencia ni la investigación y sin modificar esos hechos, y la notifica en los términos del Reglamento. La Empresa aplica las demás medidas del acta de cierre. Si la conducta puede ser causa de rescisión, la Empresa decide conforme al artículo 84 del Reglamento. Quien integre el Comité y tenga relación con los hechos o con las personas involucradas se excusa.
 7.8. *Hechos posiblemente delictivos.* Si los hechos pueden constituir un delito, se informa a la persona afectada de su derecho a denunciarlos ante el Ministerio Público y de las instituciones que pueden apoyarla. La atención conforme a este protocolo no depende de esa denuncia.
 7.9. *Persona señalada externa.* Si la persona señalada no es trabajadora de la Empresa, la Empresa adopta las medidas a su alcance: restringir su acceso o su contacto con la persona afectada, informar a su empleador o contratante y ejercer los derechos que le den los contratos.
-7.10. *Persona señalada en la dirección.* Si la persona señalada tiene el control de la Empresa, el informe se dirige a su órgano de administración o a sus socios no involucrados. Si no los hay, se aplican las medidas de protección posibles y se informa a la persona afectada de los derechos que le da la ley.
+7.10. *Persona señalada en la dirección.* Si la persona señalada tiene el control de la Empresa, no se instala Subcomité y el informe se dirige a su órgano de administración o a sus socios no involucrados. Si no los hay, se aplican las medidas de protección posibles y se informa a la persona afectada de los derechos que le da la ley.
 
 **8. Cierre y seguimiento.** Al cierre, la persona afectada y la persona señalada reciben información sobre si los hechos se acreditaron y si se adoptaron medidas, sin el detalle de las medidas impuestas a otra persona. La Unidad de Atención contacta a la persona afectada a los 30 y a los 90 días del cierre para verificar que no hay represalias ni repetición.
 
@@ -402,7 +485,7 @@ Los datos no se usan para ninguna otra finalidad.
 
 **4. Denuncias sin identificarse.** Puede denunciar sin dar su nombre. Al enviar, recibe un folio y una clave para consultar el estado de su denuncia y aportar información sin identificarse. No se intentará identificar a quien denuncia sin identificarse.
 
-**5. Confidencialidad y acceso.** Solo la Unidad de Atención y, en su caso, la persona designada para investigar el caso concreto, tienen acceso a las denuncias. Cada consulta queda registrada. La identidad de quien denuncia no se revela a la persona denunciada ni a la Empresa sin su consentimiento expreso. La Empresa recibe solo la información indispensable para aplicar las medidas que correspondan.
+**5. Confidencialidad y acceso.** Solo la Unidad de Atención y, en su caso, la persona designada para investigar el caso concreto, tienen acceso a las denuncias. En las quejas de violencia, acoso, hostigamiento sexual o discriminación, quienes integran el subcomité que se instala para resolver el caso conocen solo el informe de investigación y las pruebas que pueden mostrarse a la persona denunciada, y la persona consejera solo lo que la persona afectada decida compartirle. Cada consulta queda registrada. La identidad de quien denuncia no se revela a la persona denunciada ni a la Empresa sin su consentimiento expreso. La Empresa recibe solo la información indispensable para aplicar las medidas que correspondan.
 
 **6. Comunicación de datos.** Los datos solo se comunican, sin requerir su consentimiento, en los supuestos de excepción que prevé la Ley, entre ellos cuando sea necesario para cumplir una obligación legal, para atender un requerimiento de autoridad competente, o para reconocer, ejercer o defender un derecho en un procedimiento. A la persona denunciada se le dan a conocer los hechos y las pruebas necesarios para su defensa, sin revelar la identidad de quien denunció. La plataforma del canal la provee un tercero que trata los datos por cuenta de la Empresa, con obligación de confidencialidad.
 
@@ -424,7 +507,12 @@ Los datos no se usan para ninguna otra finalidad.
 | DIAS_ACUSE_DENUNCIA | Empresa (Axia RH) | Entero | 5; de 1 a 10 [S5] | COMP-CD 6.2; COMP-PO-035, 6.2 | Existe |
 | Persona de enlace (nombre provisional DENUNCIAS_ENLACE) | Empresa (Axia RH) | Usuario de la Empresa | Sin relación con los hechos; sustituto si la tiene | Destinatario de medidas e informes; no se imprime | Ya pedida a Axia RH |
 | COMPLIANCE_DIAS_PAQUETE | Configuración propia de Axia Compliance | Entero, días hábiles | 3; de 1 a 5 | Plazo interno de la ruta ordinaria; no se imprime | **Nueva** |
-| COMPLIANCE_DIAS_MARGEN_COMITE | Configuración propia de Axia Compliance | Entero, días naturales | 7; de 5 a 10 | Fecha límite del informe = LN − margen; no se imprime | **Nueva** |
+| COMPLIANCE_DIAS_MARGEN_CIERRE (sustituye a COMPLIANCE_DIAS_MARGEN_COMITE del corte 1, que no llegó a registrarse) | Configuración propia de Axia Compliance | Entero, días naturales | 10; de 8 a 14 | Fecha límite del informe al subcomité = LN − margen; no se imprime | **Nueva** |
+| COMPLIANCE_DIAS_SUBCOMITE | Configuración propia de Axia Compliance | Entero, días hábiles | 3; de 1 a 5; además, acta ≤ LN − 3 días naturales | COMP-PR 7.5 | **Nueva** |
+| COMPLIANCE_PERSONAS_CONSEJERAS | Configuración propia de Axia Compliance (empresa) | Lista de personas (nombre, centro, sexo, medio de contacto, fecha de carta compromiso, fecha de capacitación) | Al menos 2; sin conflicto registrado; aviso si son todas del mismo sexo | COMP-PR 6 bis.1 (se imprimen nombre y medio de contacto) | **Nueva** |
+| COMPLIANCE_PADRON_SUBCOMITE | Configuración propia de Axia Compliance (empresa) | Lista de personas (nombre, sexo, propuesta por personas trabajadoras o por la Empresa, fecha de carta compromiso, fecha de capacitación) | Paridad de origen; ≥ 40 % de cada sexo (alerta, no bloqueo, si la plantilla no lo permite); solo actúa quien tenga carta y capacitación | COMP-PR 6 ter.1; no se imprime | **Nueva** |
+| COMPLIANCE_SUBCOMITE_INTEGRANTES | Evento (folio) | Lista tomada del padrón | 3 o 5 según la plantilla; exclusiones de 6 ter.2; mezcla de origen | Acceso al informe del folio, con bitácora | **Nueva** |
+| COMPLIANCE_PLANTILLA_TOTAL | Derivada | Entero | Personas activas de la Empresa (Axia RH o carga de plantilla de Axia NOMs); [PV] si ya existe una variable de plantilla total de la empresa en el diccionario | Condiciones de 6 ter.2 y 6 ter.5 | **Por confirmar** con Axia Plataforma; si existe una equivalente, se usa esa |
 | COMPLIANCE_DIAS_RESPUESTA_ENTORNO | Configuración propia de Axia Compliance | Entero, días hábiles | 20; de 10 a 30 | COMP-CD 7.2; COMP-PO-035, 6.2 | **Nueva** |
 | COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS | Configuración propia de Axia Compliance | Entero | 5; ≥ ANIOS_CONSERVACION_DISCIPLINARIOS | COMP-CD 12; aviso del canal, 7; fila de TABLA_CONSERVACION | **Nueva** (5 años confirmados el 13/12/2026) |
 | COMPLIANCE_PROTOCOLO_ACUERDO_FECHA | Configuración propia de Axia Compliance (evento) | Fecha | Obligatoria para generar la versión final; ≤ hoy | COMP-PR 1 | **Nueva** |
@@ -442,7 +530,8 @@ El aviso del canal (VII.3) usa además `PATRON_RAZON_SOCIAL`, `PATRON_DOMICILIO`
 1. C5: art. 81.1 y conducta 43 en casos del protocolo (P3).
 2. Expediente con origen «Canal de denuncias»: fecha de conocimiento = FR; ajuste del art. 83 (P4).
 3. FD-3 sin FD-1 ni FD-2 propios en casos del protocolo, con aviso y acta de audiencia del protocolo como equivalentes (P5).
-4. Que el acta de la Comisión del RIT pueda acreditar el acuerdo del protocolo, o un formato propio (P15).
+4. Que el acta de la Comisión del RIT pueda acreditar el acuerdo del protocolo, o un formato propio (P15). El acta también designa a las personas consejeras y aprueba el padrón del subcomité (P18 y P19).
+4 bis. Art. 85: confirmar que el «resultado de esa investigación» es el acta de cierre del subcomité, y que el FD-3 de los casos del protocolo se genera con los hechos que esa acta tiene por acreditados (P20).
 
 **Para Axia Plataforma**
 5. Clientes solo de Axia NOMs (Q1): el canal de la plataforma también para ellos, operado por AEXIS para recepción y acuse; investigación por la persona que designe la Dirección con el acceso excepcional caso por caso.
@@ -450,13 +539,15 @@ El aviso del canal (VII.3) usa además `PATRON_RAZON_SOCIAL`, `PATRON_DOMICILIO`
 7. Tablero de la persona de enlace con FR, LN y fecha límite del informe; reglas de cálculo (P4, P11).
 8. Registro en el diccionario de las variables COMPLIANCE_ nuevas (VIII).
 9. Fila de conservación de expedientes de denuncia (P16).
+10 bis. Excepción a la decisión 37 para el subcomité: acceso de sus integrantes al informe, al acta de audiencia y a las pruebas que pueden mostrarse, solo del folio para el que se instaló, en pantalla y sin descarga, con bitácora y aceptación previa de confidencialidad (como la del contacto externo de la NOM-035, sección 11); el acceso termina con el acta de cierre. La persona consejera no tiene acceso al expediente; si la persona afectada lo autoriza, ve el estado del folio (P18 y P19).
+10 ter. Formulario de queja y guías de entrevista: tomar como insumo los Anexos 3 y 4 del modelo de la STPS (P21).
 10. Aviso de privacidad del canal (VII.3): mostrar el simplificado en el formulario antes de «Enviar», sin casilla; el integral en página pública por empresa; el identificador técnico del envío solo para limitar abusos; en el enlace de seguimiento con folio y clave, mismo aviso.
 
 **Para Axia CYA**
-11. Filas de capacitación de P17, en especial la obligación del art. 16 de la LFT desde el 16/01/2026.
+11. Filas de capacitación de P17, en especial la obligación del art. 16 de la LFT desde el 16/01/2026. Se agregan las personas consejeras y el padrón del subcomité como destinatarios de la capacitación para aplicar el protocolo (NOM-035, 8.2 g 2), antes de actuar.
 
 **Para el registro de Axia Compliance**
-12. C5 nueva. Ajuste de COMP-PO-035, 6.2 (VI.3), aprobado por el usuario el 13/12/2026. Las fuentes [V] de II.1 para la sección 7 del mapa (vigilancia normativa).
+12. C5 nueva. Ajuste de COMP-PO-035, 6.2 (VI.3), aprobado por el usuario el 13/12/2026. **Ajuste adicional por el corte 4:** en el segundo guion del 6.2, después de «… que puede pedir medidas de protección inmediatas para la persona afectada», agregar «; un subcomité de atención y seguimiento, paritario y que se instala para cada caso, resuelve sobre los hechos». En el último guion, cambiar «con base en el resultado de la investigación» por «con base en lo que ese subcomité tenga por acreditado». Las fuentes [V] de II.1 para la sección 7 del mapa (vigilancia normativa).
 
 ---
 
@@ -470,7 +561,9 @@ El aviso del canal (VII.3) usa además `PATRON_RAZON_SOCIAL`, `PATRON_DOMICILIO`
 | Q4 | Aviso de privacidad propio del canal | **Confirmado** el 13/12/2026; redactado en VII.3 |
 | Q5 | Conservación de 5 años y capacitación de todo el personal al ingreso y cada año | **Confirmado** el 13/12/2026. Las periodicidades de las demás capacitaciones (P17) quedan como propuesta para Axia CYA |
 | Q6 | Acuse del protocolo por firma en lugar de registro de lectura | **Confirmado** el 13/12/2026 |
-| Q7 | Verificaciones pendientes [PV] | Registro digital del criterio sobre investigación y prescripción; art. 994 LFT; LGRA, art. 25; Convenio 190; numeral de la definición de violencia laboral en la NOM-035; CNPP, art. 222; cotejo literal del art. 3o. Bis |
+| Q8 | Empresas con menos de 15 personas trabajadoras sin subcomité (S6, P19) | Por confirmar con el usuario |
+| Q9 | Tamaño del subcomité: 3 integrantes hasta 100 personas trabajadoras y 5 a partir de 101 (P19) | Por confirmar; simplifica el modelo, que lo fija por centro de trabajo |
+| Q7 | Verificaciones pendientes [PV] | Registro digital del criterio sobre investigación y prescripción; art. 994 LFT; LGRA, art. 25; Convenio 190; numeral de la definición de violencia laboral en la NOM-035; CNPP, art. 222; cotejo literal del art. 3o. Bis; artículos y nombre vigente de la LGAMVLV |
 
 ---
 
