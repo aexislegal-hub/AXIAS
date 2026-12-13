@@ -59,7 +59,7 @@ Marcas: **[S#]** supuesto mío, por confirmar · **[V]** fuente verificada en es
 - **Existencia y validez del protocolo:** acuerdo con las personas trabajadoras (P15), difusión con acuse (RIT, art. 73 por analogía y conducta 21), capacitación de quien lo aplica (NOM-035, 8.2 g 2).
 - **Eficacia:** plazos que quepan en el mes del art. 517 (P4); audiencia de la persona denunciada dentro de la investigación, para que el Comité no tenga que repetirla (P5).
 - **Seguridad y confidencialidad del mecanismo:** acceso solo de la Unidad de Atención y bitácora (decisión 37; bitácora 2.4); seguimiento de denuncias anónimas sin revelar identidad (P8).
-- **Prueba en juicio o inspección:** acuse con folio y fecha, acta de audiencia firmada, informe de conclusión motivado, constancia de medidas de protección, constancia de difusión y estadística anual.
+- **Prueba en juicio o inspección:** acuse con folio y fecha, acta de audiencia firmada, informe de investigación y acta de cierre motivados, constancia de medidas de protección, constancia de difusión y estadística anual.
 
 ### II.3 Diferencias entre lo que declaran los instrumentos y lo que debe ejecutarse
 
@@ -171,7 +171,7 @@ La persona que denuncia elige la categoría; la Unidad de Atención la reclasifi
 - **Momento 1, medidas de protección:** qué medida, a quién, desde cuándo y hasta cuándo se revisa.
 - **Momento 2, cierre:**
   - ruta ordinaria: paquete de hechos (hechos imputados, conducta del Anexo C, persona denunciada, pruebas que se le pueden mostrar, FR);
-  - protocolo: informe de conclusión con hechos acreditados o no, pruebas, conducta del Anexo C, medida propuesta dentro del rango, medidas de no repetición y la fecha límite LN.
+  - protocolo: acta de cierre del subcomité (P19) con hechos acreditados o no, pruebas, conducta del Anexo C, medida propuesta dentro del rango, medidas de no repetición y la fecha límite LN.
 - **Nunca:** identidad de quien denuncia sin su consentimiento; datos sensibles innecesarios (salud, vida sexual) más allá de lo que exige describir la conducta.
 - **Informe anual agregado [BP]** a la Dirección: número de folios por categoría, tiempos, medidas, sin datos que identifiquen. Sirve como evidencia de N035-14, del tablero de cumplimiento y de una política de integridad (LGRA, art. 25 [PV]).
 - **A quien denunció:** acuse, admisión, y al cierre si los hechos se acreditaron o no y si se adoptaron medidas, sin el detalle de la sanción (protección de datos de la persona sancionada).
@@ -309,7 +309,7 @@ Las periodicidades de las otras tres filas siguen como propuesta [S4]; Axia CYA 
 | COMP-CD | Toda denuncia: puertas, categorías, confidencialidad, anonimato, represalias, ruta ordinaria y de entorno | Nuevo |
 | COMP-PR | Prevención, lineamiento contra la discriminación, atención de la categoría A, investigación, medidas y cierre | Nuevo; requiere acuerdo con las personas trabajadoras |
 | COMP-PO-035 | Política psicosocial | Ajuste de 6.2 (VI.3) |
-| Documento del Comité (hilo 2) | Integración, excusa, sesión válida con dos | Debe prever la imposición de la medida con el informe de conclusión, sin nueva audiencia (P5) |
+| Documento del Comité (hilo 2) | Integración, excusa, sesión válida con dos | Debe prever la imposición de la medida con el acta de cierre del subcomité, sin nueva audiencia ni revisión de los hechos (P5, P20) |
 | Política de TIC (hilo 3) | Supervisión del correo y cuentas | La investigación puede pedir información de cuentas institucionales solo conforme a esa política |
 | Cláusula con contratistas (D4) | Contratistas | Retiro de la persona externa denunciada (P12) |
 | Axia CYA | Capacitación | P17 |
