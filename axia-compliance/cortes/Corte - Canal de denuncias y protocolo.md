@@ -1,6 +1,8 @@
 # Corte — Canal de denuncias y protocolo
 
-Hilo 1 de Axia Compliance · Corte 4 · 13/12/2026 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta la revisión final del documento).
+Hilo 1 de Axia Compliance · Corte 5 · 13/12/2026 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta la revisión final del documento).
+
+**Cambios del corte 5 (13/12/2026):** el usuario confirmó Q8 (en Empresas con menos de 15 personas trabajadoras no hay subcomité y cierran el caso dos personas de la Unidad de Atención, distintas de quien investigó) y Q9 (subcomité de 3 integrantes hasta 100 personas trabajadoras y de 5 a partir de 101).
 
 **Cambios del corte 4 (13/12/2026):** decisión del usuario: coexisten con el Comité de Integridad y Disciplina una **persona consejera** y un **subcomité paritario** que se instala solo para cada caso del protocolo, no es permanente y cuyos integrantes cambian (P18 a P20). Cotejo con el texto oficial del Modelo de Protocolo de la STPS (marzo de 2020), que el usuario cargó (P21). Corregida la definición de hostigamiento sexual: es la de la LGAMVLV que adopta el modelo, no la del art. 3o. Bis de la LFT. Nueva definición de acoso laboral. Plazos de P4 reajustados para que quepa la sesión del subcomité. Aviso de privacidad, 5, ajustado.
 
@@ -229,7 +231,7 @@ Las periodicidades de las otras tres filas siguen como propuesta [S4]; Axia CYA 
 - **Por qué:** el usuario advierte que el Comité de Integridad y Disciplina puede tener un sesgo de género. Un órgano paritario y con equilibrio de sexos, que se instala solo para cada caso, reduce ese riesgo y acerca el protocolo al modelo de la STPS, que es el referente de una inspección.
 - **Padrón:** en el acta de acuerdo del protocolo (P15) se aprueba un padrón de personas capacitadas. La mitad la propone la representación de las personas trabajadoras y la otra mitad la Empresa, con al menos 40 % de cada sexo (modelo 3.7.1). El padrón se renueva cuando se renueve el acuerdo y se puede ampliar en cualquier momento por la misma vía. Quienes integran el padrón firman la carta compromiso y reciben la capacitación del 8.2 g 2 de la NOM-035 antes de actuar.
 - **Instalación por caso:** al admitir una queja de la categoría A, la Unidad de Atención instala el subcomité dentro de los dos días hábiles siguientes, con integrantes del padrón sin relación con los hechos ni con las personas involucradas:
-  - 3 integrantes en Empresas de hasta 100 personas trabajadoras y 5 en las de más de 100 (simplificación del modelo, que fija la integración por centro de trabajo);
+  - 3 integrantes en Empresas de hasta 100 personas trabajadoras y 5 en las de más de 100 (confirmado por el usuario el 13/12/2026, Q9; simplifica el modelo, que fija la integración por centro de trabajo);
   - con representación de las personas trabajadoras y de la Empresa y, cuando el padrón lo permita, con integrantes de ambos sexos;
   - no pueden integrarlo: la persona consejera que acompaña el caso, la persona investigadora, la persona de enlace del canal, quienes integran el Comité de Integridad y Disciplina, ni la jefatura de cualquiera de las partes;
   - se disuelve al emitir el acta de cierre. Cada caso puede tener integrantes distintos.
@@ -239,7 +241,7 @@ Las periodicidades de las otras tres filas siguen como propuesta [S4]; Axia CYA 
   3. emitir el **acta de cierre** (modelo 3.11): hechos que se tienen o no por acreditados y sus razones; medidas de modificación de conducta que no son disciplinarias (cursos de sensibilización, reubicación o cambio de horario sin perjuicio salarial) y medidas de clima organizacional para el área (modelo 3.10.2); la conducta del Anexo C que se actualiza y la medida disciplinaria que propone dentro de su rango; y, si procede, la recomendación de que la Empresa valore la rescisión (RIT, art. 84).
 - **Reglas de funcionamiento:** la Unidad de Atención es la secretaría técnica (convoca, levanta el acta y la resguarda). Sesiona con todos sus integrantes; si alguien se excusa o falta, la Unidad de Atención lo sustituye con otra persona del padrón ese mismo día hábil. Resuelve por mayoría y el voto disidente se asienta en el acta. No entrevista a la persona afectada ni la confronta con la señalada (no revictimización, modelo 3.8 y diagrama 2).
 - **Acceso a la información:** solo el informe de investigación, el acta de audiencia y las pruebas que pueden mostrarse a la persona señalada, en la plataforma, con bitácora y sin descarga. Nunca la identidad de un tercero que denunció sin su consentimiento. Es una **excepción a la decisión 37** que necesita encargo a Axia Plataforma.
-- **Empresas con menos de 15 personas trabajadoras [S6]:** el modelo no exige comité en ese caso (3.7.1). Con plantillas tan pequeñas, un subcomité interno expone a todas las partes. Propongo que el acta de cierre la emitan dos personas de la Unidad de Atención, de distinto sexo cuando sea posible, distintas de quien investigó, y que la persona consejera siga acompañando. Por confirmar con el usuario.
+- **Empresas con menos de 15 personas trabajadoras (confirmado por el usuario el 13/12/2026, Q8):** el modelo no exige comité en ese caso (3.7.1). Con plantillas tan pequeñas, un subcomité interno expone a todas las partes. Propongo que el acta de cierre la emitan dos personas de la Unidad de Atención, de distinto sexo cuando sea posible, distintas de quien investigó, y que la persona consejera siga acompañando. 
 
 ### P20. Cómo encaja con D3 y con los arts. 71, 79 y 85 del RIT (reparto de funciones)
 | Función | Quién | Fundamento |
@@ -561,8 +563,8 @@ El aviso del canal (VII.3) usa además `PATRON_RAZON_SOCIAL`, `PATRON_DOMICILIO`
 | Q4 | Aviso de privacidad propio del canal | **Confirmado** el 13/12/2026; redactado en VII.3 |
 | Q5 | Conservación de 5 años y capacitación de todo el personal al ingreso y cada año | **Confirmado** el 13/12/2026. Las periodicidades de las demás capacitaciones (P17) quedan como propuesta para Axia CYA |
 | Q6 | Acuse del protocolo por firma en lugar de registro de lectura | **Confirmado** el 13/12/2026 |
-| Q8 | Empresas con menos de 15 personas trabajadoras sin subcomité (S6, P19) | Por confirmar con el usuario |
-| Q9 | Tamaño del subcomité: 3 integrantes hasta 100 personas trabajadoras y 5 a partir de 101 (P19) | Por confirmar; simplifica el modelo, que lo fija por centro de trabajo |
+| Q8 | Empresas con menos de 15 personas trabajadoras sin subcomité (P19) | **Confirmado** el 13/12/2026 |
+| Q9 | Tamaño del subcomité: 3 integrantes hasta 100 personas trabajadoras y 5 a partir de 101 (P19) | **Confirmado** el 13/12/2026 |
 | Q7 | Verificaciones pendientes [PV] | Registro digital del criterio sobre investigación y prescripción; art. 994 LFT; LGRA, art. 25; Convenio 190; numeral de la definición de violencia laboral en la NOM-035; CNPP, art. 222; cotejo literal del art. 3o. Bis; artículos y nombre vigente de la LGAMVLV |
 
 ---
