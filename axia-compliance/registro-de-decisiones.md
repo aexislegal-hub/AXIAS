@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Registro de decisiones
 
-Versión 1.2 · 13/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.3 · 13/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.3 (13/12/2026):** Q5 y Q8 decididas (sección 3); versión propia de la política psicosocial v1.1 (sección 1).
 
 **Cambios de la v1.2 (13/12/2026):** decisiones del hilo 1, Q1 a Q6 (sección 3); C5 nueva (sección 4); pendientes del corte 1 (sección 5).
 
@@ -14,7 +16,7 @@ Versión 1.2 · 13/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12
 |---|---|---|---|
 | **Canal de denuncias** (procedimiento de recepción, acuse, investigación, medidas y cierre) | RIT, art. 74; protocolo; NOM-035, 8.1 b (mecanismo de quejas) | Axia RH (CANAL_DENUNCIAS), Axia NOMs (N035-14 y versión para el personal), Axia Plataforma (expedientes solo para AEXIS) | En diseño; hilo 1, corte 1 del 13/12/2026 (`cortes/Corte - Canal de denuncias y protocolo.md` (corte 1, PR 2)). Documento para el cliente: procedimiento del canal de denuncias (COMP-CD). Un solo canal para el RIT, la NOM-035 y el protocolo (D1) |
 | **Protocolo para prevenir, atender y erradicar la discriminación, la violencia y el acoso u hostigamiento sexual** (con el lineamiento contra la discriminación, NOM-035, 8.2 a 2) | LFT, art. 132, fr. XXXI; NOM-035, 8.2 g; NOM-037, 5.2 g | Axia RH (RIT, arts. 71 y 85), Axia NOMs (también para clientes que solo tienen Axia NOMs) | En diseño; hilo 1, corte 1 (COMP-PR). Investiga una persona investigadora capacitada y el Comité solo impone la medida (D3). Se acuerda con las personas trabajadoras en la Comisión del RIT y se acusa con firma (Q3 y Q6) |
-| **Política de prevención de riesgos psicosociales** | NOM-035, 5.1 (y difusión, 5.7) | Axia NOMs (N035-01 y N035-08; EXP-035), RIT, art. 72 | **Adoptada** el 13/12/2026: NOM035-PO de Axia NOMs, con versión propia para las empresas con Axia Compliance y canal activo (`axia-compliance/modelos/Política de prevención de riesgos psicosociales - versión Compliance.md`, regla F.8 de Axia NOMs). Provisional |
+| **Política de prevención de riesgos psicosociales** | NOM-035, 5.1 (y difusión, 5.7) | Axia NOMs (N035-01 y N035-08; EXP-035), RIT, art. 72 | **Adoptada** el 13/12/2026: NOM035-PO de Axia NOMs, con versión propia para las empresas con Axia Compliance y canal activo (`axia-compliance/modelos/Política de prevención de riesgos psicosociales - versión Compliance.md`, v1.1, regla F.8 de Axia NOMs). Provisional |
 | **Documento del Comité de Integridad y Disciplina** | RIT, art. 79 (salió del RIT el 13/11/2026; sesión válida con dos integrantes) | Axia RH (COMITE_INTEGRANTES) | Por diseñar; hilo 2 (D5) |
 | **Código de ética** (con misión, visión y valores) | RIT, art. 73 | Axia CYA (DNC, banco de valores) | Por diseñar |
 | **Política anticorrupción; regalos, atenciones y conflictos de interés** | RIT, art. 73 y conducta 41 | — | Por diseñar |
@@ -85,7 +87,8 @@ Corte 1 del 13/12/2026 (`cortes/Corte - Canal de denuncias y protocolo.md` (cort
 | Q2 | **El plazo para disciplinar se cuenta desde la recepción en el canal** (enfoque conservador) | Fecha de recepción (FR) = la que registra el canal, sea cual sea la puerta. Límite de notificación (LN) = el menor entre FR + 30 días naturales y el mismo día del mes siguiente. Todo el procedimiento cabe en el mes del art. 517, fr. I, de la LFT. Si la investigación no concluye a tiempo, se entrega el informe en el estado en que esté. Encargos a Axia RH (art. 83, origen «Canal de denuncias») y a Axia Plataforma (tablero y reglas de plazo) |
 | Q3 | **El protocolo se acuerda con las personas trabajadoras en la Comisión del RIT** (con contrato colectivo, con el sindicato titular) | LFT, art. 132, fr. XXXI («en acuerdo con los trabajadores»). Acta de la Comisión (RIT, art. 87) o formato propio (encargo a Axia RH). Sus modificaciones requieren el mismo acuerdo; las del procedimiento del canal, no. COMPLIANCE_PROTOCOLO_ACUERDO_FECHA es obligatoria para la versión final |
 | Q4 | **Aviso de privacidad propio del canal**, para personas externas y anónimas | Lo redacta el hilo 1 en su siguiente corte. Aviso informativo a Axia Plataforma |
-| Q5 | Conservación del expediente de denuncia (propuesta: 5 años desde el cierre) y periodicidades de capacitación (propuesta: al ingreso y anual; aplicación del protocolo cada dos años; recepción sin revictimizar, anual) | **Pendiente de confirmar por el usuario**: no formó parte de las cuatro confirmaciones del 13/12/2026. Los encargos a Axia Plataforma y Axia CYA lo dicen así |
+| Q5 | **El expediente de denuncia se conserva 5 años después del cierre; la capacitación se da al ingreso y luego cada año** (decisión del usuario del 13/12/2026) | COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS = 5 por omisión, nunca menor que ANIOS_CONSERVACION_DISCIPLINARIOS; el informe que recibe la Empresa sigue la regla del expediente disciplinario. La capacitación en prevención de las violencias contra las mujeres y del acoso y hostigamiento sexual (LFT, art. 16) se da al ingreso y anualmente. Las demás periodicidades del corte 1, P17 (aplicación del protocolo cada dos años, recepción sin revictimizar anual), quedan como propuesta del hilo hasta la revisión final. Encargos a Axia Plataforma y Axia CYA actualizados |
+| Q8 | **Ajuste de COMP-PO-035, 6.2** (corte 1, VI.3; decisión del usuario del 13/12/2026) | Las quejas por prácticas opuestas al entorno organizacional favorable que no son falta siguen una ruta sin efectos disciplinarios, con acciones de prevención y control y respuesta en COMPLIANCE_DIAS_RESPUESTA_ENTORNO días hábiles; el acuse cita DIAS_ACUSE_DENUNCIA. Aplicado en la versión propia v1.1 (`modelos/`) |
 | Q6 | **El protocolo se acusa con firma**, no con registro de lectura | Firma electrónica de Axia Plataforma; respalda la conducta 21 y el conocimiento del procedimiento |
 
 ---
@@ -107,8 +110,8 @@ Corte 1 del 13/12/2026 (`cortes/Corte - Canal de denuncias y protocolo.md` (cort
 - [x] Decisiones de arranque del mapa, sección 4 (13/12/2026; sección 3).
 - [ ] Encargos recibidos del mapa, sección 5: ver su columna de estado.
 - [x] Abrir el hilo 1 (canal de denuncias y protocolo). Corte 1 del 13/12/2026.
-- [ ] Q5: conservación y periodicidades de capacitación, por confirmar con el usuario.
-- [ ] Ajuste de COMP-PO-035, 6.2 (corte 1, VI.3: ruta de entorno organizacional sin efectos disciplinarios), por aprobar por el usuario; si lo aprueba, el Cerebro lo aplica en `modelos/`.
+- [x] Q5: conservación de 5 años y capacitación al ingreso y anual (13/12/2026).
+- [x] Ajuste de COMP-PO-035, 6.2 (Q8, 13/12/2026), aplicado en `modelos/` v1.1.
 - [ ] Verificaciones pendientes del corte 1 (Q7): criterio de colegiados sobre investigación y prescripción, art. 994 LFT, LGRA art. 25, Convenio 190, definición de violencia laboral en la NOM-035, CNPP art. 222, cotejo del art. 3o. Bis.
 - [ ] Fusionar el PR 2 (corte del hilo 1), cuando el usuario lo apruebe.
 - [ ] Corregir en las instrucciones del proyecto la cita del art. 4 (C4), cuando el usuario las revise.
