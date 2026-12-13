@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.1 · 13/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.2 · 13/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.2 (13/12/2026):** avance del hilo 1 (2); encargo de capacitación de Axia CYA en parte atendido (5); C5 (6); fuentes verificadas por el hilo 1 (7).
 
 **Cambios de la v1.1 (13/12/2026):** D1 a D5 resueltas (sección 4); estado de los encargos recibidos (5); contradicciones (6); orden de trabajo ajustado por D5 (8).
 
@@ -26,7 +28,7 @@ Versión 1.1 · 13/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026
 Al 13/12/2026:
 - Adoptadas: política de teletrabajo NOM037-PT (sin cambios) y política de prevención de riesgos psicosociales NOM035-PO con versión propia (`modelos/Política de prevención de riesgos psicosociales - versión Compliance.md`).
 - Los demás documentos del registro, sección 1, están **por diseñar**. No hay especificaciones ni cortes.
-- Siguiente paso: abrir el hilo 1 (canal de denuncias y protocolo).
+- Hilo 1 (canal de denuncias y protocolo): corte 1 del 13/12/2026 en el PR 2, con Q1 a Q4 y Q6 decididas y Q5 pendiente (registro, sección 3). Siguiente corte: texto final, aviso de privacidad del canal y preguntas de comprobación.
 
 En el software existe ya una pestaña de Compliance con la gráfica «Cumplimiento por categoría» (Axia NOMs, corrida 1, punto 11). Su contenido se revisa cuando esta línea defina su tablero.
 
@@ -61,7 +63,7 @@ En el software existe ya una pestaña de Compliance con la gráfica «Cumplimien
 
 | Línea · fecha | Encargo | Dónde está |
 |---|---|---|
-| Axia CYA · 06/12/2026 | Catálogo de capacitaciones por política: destinatarios, periodicidad, si deriva de una obligación legal y preguntas de comprobación | `axia-cya/encargos-para-axia-compliance.md`. Pendiente: hilo 7 (catálogo); cada hilo deja en su corte la capacitación que exige su política |
+| Axia CYA · 06/12/2026 | Catálogo de capacitaciones por política: destinatarios, periodicidad, si deriva de una obligación legal y preguntas de comprobación | `axia-cya/encargos-para-axia-compliance.md`. Pendiente: hilo 7 (catálogo); cada hilo deja en su corte la capacitación que exige su política. Primera parte (canal y protocolo) enviada el 13/12/2026 en `encargos-para-axia-cya.md` |
 | Axia CYA · 06/12/2026 | Informativo: una inspección de capacitación revisa subcontratación; valorar un expediente disponible en el momento | **Atendido** 13/12/2026 (D4: módulo REPSE) |
 | Axia CYA · 06/12/2026 | Misión, visión y valores: nombres de variable para que la DNC los lea | **Atendido** 13/12/2026: EMPRESA_MISION, EMPRESA_VISION, EMPRESA_VALORES (diccionario, 1.1) |
 | Axia NOMs · 02 a 07/12/2026 | (1) Nombre canónico del medio de quejas (provisional COMPLIANCE_MEDIO_QUEJAS) · (2) exponer COMPLIANCE_POLITICA_ADICCIONES · (3) política de prevención de riesgos psicosociales con C4 resuelta · (4) recibir las canalizaciones de la comisión · (5) adoptar la política de teletrabajo de la NOM-037 cuando el usuario la apruebe | Desde el 08/12/2026, `axia-noms/encargos-para-axia-compliance.md`. (1) Atendido por D1; (3) atendido con versión propia; (5) adoptada; (2) y (4), pendientes de los hilos 4 y 1; el encargo del 08/12/2026 sobre mecanismo, protocolo y lineamiento para clientes solo de Axia NOMs, hilo 1 |
@@ -72,13 +74,17 @@ En el software existe ya una pestaña de Compliance con la gráfica «Cumplimien
 
 ## 6. Contradicciones
 
-Registro, sección 4: C1 y C2 resueltas; C3 resuelta con la versión propia de la política psicosocial; C4 (cita del art. 4 del RIT) corregida en el registro, con encargo a Axia RH.
+Registro, sección 4: C1 y C2 resueltas; C3 resuelta con la versión propia de la política psicosocial; C4 (cita del art. 4 del RIT) corregida en el registro, con encargo a Axia RH; C5 (art. 81.1 del RIT en casos del protocolo), con encargo a Axia RH.
 
 ---
 
 ## 7. Vigilancia normativa
 
-Lista de la sección 13 de las instrucciones del proyecto. Ninguna fuente se ha verificado todavía en esta línea.
+Lista de la sección 13 de las instrucciones del proyecto.
+
+Verificadas por el hilo 1 el 13/12/2026 (corte 1, II.1): LFT vigente, última reforma DOF 14/05/2026 (arts. 3o. Bis, 47 fr. VIII, 51 fr. II, 132 fr. XXXI, 133 fr. XII y XIII, 517 fr. I); reforma de igualdad sustantiva, DOF 15/01/2026 (arts. 2, 3, 16 y 56; vigente desde el 16/01/2026; el art. 16 obliga a capacitar para prevenir las violencias contra las mujeres); NOM-035-STPS-2018, 5.7, 8.1 b, 8.2 a 2 y 8.2 g. Modelo de protocolo de la STPS (2020), solo por fuentes secundarias.
+
+Por verificar: criterio de colegiados sobre investigación y prescripción; art. 994 LFT; LGRA, art. 25; Convenio 190; LFPDPPP 2025 y su reglamento; CNPP, art. 222.
 
 ---
 
