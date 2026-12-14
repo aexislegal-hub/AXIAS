@@ -1,6 +1,6 @@
 # Carta compromiso (COMP-CC)
 
-Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.0 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final).
+Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.1 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final).
 
 **Origen:** corte 7 del hilo 1, sección VII.4.1 (`axia-compliance/cortes/Corte - Canal de denuncias y protocolo.md`, PR 2). Se publica en main por el encargo de Axia Plataforma del 14/12/2026 para que la plataforma genere el documento. El análisis, los escenarios y el impacto en el sistema siguen en el corte.
 
@@ -8,9 +8,13 @@ Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización de
 
 **Convenciones:** Arial; «la Empresa»; «las personas trabajadoras»; sin marca AEXIS ni AXIA en lo que recibe la Empresa. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]` y las notas entre corchetes en cursiva no se imprimen.
 
+**Cambios de la v1.1 (14/12/2026, aprobados por el usuario):** formas de firma (electrónica de la plataforma con código, autógrafa o e.firma), folio COMP-CC y conservación (encargos de Axia Plataforma del 14/12/2026).
+
 ---
 
-**Por qué.** El modelo de la STPS (3.6.1 y Anexo 1) la pide a la persona consejera y a quienes integran el comité. La del modelo solo enumera principios. Esta añade lo que hace exigible el compromiso: confidencialidad que sobrevive al cargo, deber de excusa, prohibición de copias y consecuencia por incumplir. **Firma:** autógrafa o electrónica avanzada, según la firma electrónica de Axia Plataforma; una vez por persona y de nuevo con cada versión del texto. Sin ella, la persona no puede actuar (VIII: fechas en COMPLIANCE_PERSONAS_CONSEJERAS y COMPLIANCE_PADRON_SUBCOMITE).
+**Por qué.** El modelo de la STPS (3.6.1 y Anexo 1) la pide a la persona consejera y a quienes integran el comité. La del modelo solo enumera principios. Esta añade lo que hace exigible el compromiso: confidencialidad que sobrevive al cargo, deber de excusa, prohibición de copias y consecuencia por incumplir. **Firma:** electrónica de la plataforma con código de un solo uso, o autógrafa; la e.firma solo si la persona la tiene y quiere usarla (firma electrónica de Axia Plataforma, Nota de Cerebro del 14/12/2026); una vez por persona y de nuevo con cada versión del texto. Sin ella, la persona no puede actuar (VIII: fechas en COMPLIANCE_PERSONAS_CONSEJERAS y COMPLIANCE_PADRON_SUBCOMITE).
+
+**Folio:** tipo COMP-CC. **Conservación:** mientras la persona tenga la función y COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS años más (bitácora y conservación v1.4, 4.3).
 
 > **CARTA COMPROMISO**
 >
