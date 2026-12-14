@@ -1,0 +1,27 @@
+# Variante para clientes que solo tienen Axia NOMs
+
+Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.0 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final).
+
+**Origen:** corte 7 del hilo 1, sección VII.4.4 (`axia-compliance/cortes/Corte - Canal de denuncias y protocolo.md`, PR 2). Se publica en main por el encargo de Axia Plataforma del 14/12/2026 para que la plataforma genere el documento. El análisis, los escenarios y el impacto en el sistema siguen en el corte.
+
+**Nombres de variables:** los del diccionario v1.24 (encargo de Axia Plataforma del 14/12/2026): COMPLIANCE_FOLIO → EXP_FOLIO_CANAL; CC_* → COMPLIANCE_CC_*; ACTA_* → COMPLIANCE_ACTA_*; COMPLIANCE_PLANTILLA_TOTAL → PLANTILLA_NUM. REF_ART_84 se sustituyó por el número fijo del artículo del RIT (84). Las referencias internas a P, Q y numerales remiten al corte.
+
+**Convenciones:** Arial; «la Empresa»; «las personas trabajadoras»; sin marca AEXIS ni AXIA en lo que recibe la Empresa. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]` y las notas entre corchetes en cursiva no se imprimen.
+
+---
+
+**Condición:** la Empresa tiene Axia NOMs activa y no tiene Axia Compliance. Se generan COMP-CD y COMP-PR con estas sustituciones; todo lo demás es igual.
+
+| Numeral | Sustitución | Por qué |
+|---|---|---|
+| COMP-CD 4 | «… El canal lo opera, por encargo de la Empresa, una Unidad de Atención independiente de su estructura, que recibe las denuncias, acusa recibo y las clasifica. La atención y la investigación corresponden a la persona que designe la Dirección de la Empresa para cada caso, conforme al protocolo; esa persona solo tiene acceso al expediente del caso que se le asigna…» | Q1: AEXIS recibe y acusa; investiga quien designe la Dirección (usuarios 7.2 (1) y (6)) |
+| COMP-CD 7.2 y 7.3 | «la Unidad de Atención» → «la persona que designe la Dirección» en el análisis y la verificación; la Unidad de Atención solo turna | Ídem |
+| COMP-PR 7.1 | El primer contacto y la valoración de riesgo los hace la Unidad de Atención; desde ahí, la persona designada | La valoración de riesgo no espera a la designación |
+| COMP-PR 7.3 | «Investiga la persona que designe la Dirección de la Empresa, capacitada en violencia laboral y perspectiva de género, sin relación … Si la persona señalada pertenece a la Dirección, la designación la hace el órgano de administración o los socios no involucrados.» Se omite «Por omisión, es la Unidad de Atención» | Sin AEXIS como investigador por omisión |
+| COMP-PR 6 ter.2 y 6 ter.5 | Se instala el subcomité igual. Con menos de 15 personas trabajadoras: «el acta de cierre la emite la persona designada por la Dirección junto con una segunda persona que designe la Dirección, sin relación con el caso» | Sin especialistas externos contratados |
+| COMP-PR 8 | El seguimiento a 30 y 90 días lo hace la persona designada | Ídem |
+| Aviso del canal, 5 | «… y, en su caso, la persona designada para atender e investigar el caso concreto…» | Coherencia con el acceso |
+
+**Riesgos que conviene que el cliente conozca (en la entrega, no en el documento):** la persona que designa la Dirección es de la Empresa, así que la independencia es menor; en casos contra la Dirección depende de que exista un órgano de administración no involucrado. Ofrecer la investigación de AEXIS como servicio adicional resuelve ambos riesgos.
+
+**Encargo:** que la generación elija la variante con LINEA_ESTADO (Axia Compliance no activa y Axia NOMs activa) y que COMPLIANCE_INVESTIGADOR_DESIGNADO sea obligatorio por folio en esta variante.
