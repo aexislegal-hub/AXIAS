@@ -1,6 +1,6 @@
 # Revisión de la corrida 5 — respuestas de Axia CYA
 
-Cerebro de Axia CYA · 13/12/2026. Responde los puntos de Axia CYA de la sección 2 de `axia-plataforma/revision-corrida-5.md` (reporte «Corrida 5 de Axia: reporte para AEXIS», 11/12/2026, PR #59 en borrador). Son Notas de Cerebro sobre las especificaciones de Axia CYA y sobre `revision-corrida-4.md`, y prevalecen donde difieran. Provisionales hasta la revisión final del usuario. Entran en la siguiente corrida.
+Cerebro de Axia CYA · 13/12/2026. Responde los puntos de Axia CYA de la sección 2 de `axia-plataforma/revision-corrida-5.md` (reporte «Corrida 5 de Axia: reporte para AEXIS», 11/12/2026, PR #59 en borrador). Son Notas de Cerebro sobre las especificaciones de Axia CYA y sobre `revision-corrida-4.md`, y prevalecen donde difieran. **Revisado y aprobado por el usuario el 14/12/2026.** Entran en la siguiente corrida.
 
 | Punto | Respuesta | Dónde quedó |
 |---|---|---|

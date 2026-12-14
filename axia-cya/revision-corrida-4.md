@@ -1,6 +1,6 @@
 # Revisión de la corrida 4 — respuestas de Axia CYA
 
-Cerebro de Axia CYA · 09/12/2026. Responde al paquete 4 del documento «Corrida 4: puntos por revisar» del programador (09/12/2026), con las claves del programador. Las reglas comunes que ya resolvió Axia Plataforma (`axia-plataforma/revision-corrida-4.md`) no se repiten. Estas respuestas son Notas de Cerebro sobre las especificaciones de Axia CYA y prevalecen sobre su texto donde difieran. Son provisionales hasta la revisión final del usuario.
+Cerebro de Axia CYA · 09/12/2026. Responde al paquete 4 del documento «Corrida 4: puntos por revisar» del programador (09/12/2026), con las claves del programador. Las reglas comunes que ya resolvió Axia Plataforma (`axia-plataforma/revision-corrida-4.md`) no se repiten. Estas respuestas son Notas de Cerebro sobre las especificaciones de Axia CYA y prevalecen sobre su texto donde difieran. **Revisado y aprobado por el usuario el 14/12/2026.**
 
 ---
 
