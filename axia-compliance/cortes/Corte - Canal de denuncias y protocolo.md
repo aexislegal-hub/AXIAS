@@ -1,6 +1,8 @@
 # Corte — Canal de denuncias y protocolo
 
-Hilo 1 de Axia Compliance · Corte 7 · 13/12/2026 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta la revisión final del documento).
+Hilo 1 de Axia Compliance · Corte 8 · 14/12/2026 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta la revisión final del documento).
+
+**Cambios del corte 8 (14/12/2026):** los textos de VII se publicaron en main como modelos (`axia-compliance/modelos/`, PR 7 y PR 8), con autorización del Cerebro y a petición del usuario. En VII se aplican los nombres del diccionario v1.24 (EXP_FOLIO_CANAL, COMPLIANCE_CC_*, COMPLIANCE_ACTA_*, PLANTILLA_NUM; el art. 84 del RIT con número fijo). Respuestas a los encargos de Axia Plataforma del 14/12/2026, aprobadas por el usuario: COMP-PR 6 ter.6 (padrón insuficiente: primero se pide ampliarlo y, si no se amplía a tiempo, cierran dos personas de la Unidad de Atención de distinto sexo); carta compromiso con firma electrónica de la plataforma con código, autógrafa o e.firma, folio COMP-CC y conservación mientras dure la función y COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS años más; acta de cierre con folio COMP-AC; variante solo Axia NOMs para la Empresa sin el RIT de Axia RH; instalación del subcomité en dos días hábiles fijos (COMPLIANCE_DIAS_SUBCOMITE es el plazo del acta). Las secciones VIII y IX conservan los nombres con que se pidieron.
 
 **Cambios del corte 7 (13/12/2026):** piezas que faltaban para cerrar el modelo maestro (apartado VII.4): carta compromiso (VII.4.1), acta de cierre del subcomité (VII.4.2), formato de queja (VII.4.3), variante para clientes que solo tienen Axia NOMs (VII.4.4) y preguntas de comprobación de las capacitaciones (VII.4.5). Variables nuevas en VIII y encargos 23 a 27 en IX.
 
@@ -436,10 +438,11 @@ g) *Subcomité:* el Subcomité de Atención y Seguimiento que se instala para ca
 
 **6 ter. Subcomité de Atención y Seguimiento.**
 6 ter.1. En el acuerdo que aprobó este protocolo se integra un padrón de personas capacitadas para formar subcomités, propuestas por partes iguales por las personas trabajadoras y por la Empresa, con al menos 40 % de personas de cada sexo.
-6 ter.2. Para cada queja que se atienda conforme a este protocolo, la Unidad de Atención instala dentro de los dos días hábiles siguientes a su admisión un Subcomité de Atención y Seguimiento de [SI COMPLIANCE_PLANTILLA_TOTAL ≤ 100]tres[FIN SI][SI COMPLIANCE_PLANTILLA_TOTAL > 100]cinco[FIN SI] integrantes del padrón, con representación de las personas trabajadoras y de la Empresa y, en lo posible, de ambos sexos. No lo integran quienes tengan relación con los hechos o con las personas involucradas, la persona consejera que acompaña el caso, la persona investigadora, la persona de enlace del canal, quienes integran el Comité de Integridad y Disciplina, ni la jefatura de cualquiera de las partes. El Subcomité se disuelve al emitir su acta de cierre.
+6 ter.2. Para cada queja que se atienda conforme a este protocolo, la Unidad de Atención instala dentro de los dos días hábiles siguientes a su admisión un Subcomité de Atención y Seguimiento de [SI PLANTILLA_NUM ≤ 100]tres[FIN SI][SI PLANTILLA_NUM > 100]cinco[FIN SI] integrantes del padrón, con representación de las personas trabajadoras y de la Empresa y, en lo posible, de ambos sexos. No lo integran quienes tengan relación con los hechos o con las personas involucradas, la persona consejera que acompaña el caso, la persona investigadora, la persona de enlace del canal, quienes integran el Comité de Integridad y Disciplina, ni la jefatura de cualquiera de las partes. El Subcomité se disuelve al emitir su acta de cierre.
 6 ter.3. El Subcomité: a) ratifica, modifica o levanta las medidas de protección y puede proponer otras; b) recibe el informe de la persona investigadora y puede pedir, por una sola vez, que se amplíe; c) emite el acta de cierre conforme al numeral 7.6.
 6 ter.4. El Subcomité resuelve por mayoría y asienta en el acta los votos disidentes. Solo conoce el informe de investigación, el acta de audiencia y las pruebas que pueden mostrarse a la persona señalada. No entrevista a la persona afectada ni la confronta con la persona señalada. Sus integrantes firman una carta compromiso de confidencialidad. La Unidad de Atención convoca, levanta el acta y la resguarda, y sustituye el mismo día hábil a quien se excuse o falte.
-[SI COMPLIANCE_PLANTILLA_TOTAL < 15]6 ter.5. Mientras la Empresa tenga menos de quince personas trabajadoras, no se instala Subcomité: el acta de cierre la emiten dos personas de la Unidad de Atención distintas de la persona investigadora, de distinto sexo cuando sea posible.[FIN SI]
+[SI PLANTILLA_NUM < 15]6 ter.5. Mientras la Empresa tenga menos de quince personas trabajadoras, no se instala Subcomité: el acta de cierre la emiten dos personas de la Unidad de Atención distintas de la persona investigadora, de distinto sexo cuando sea posible.[FIN SI]
+[SI PLANTILLA_NUM ≥ 15]6 ter.6. Si, después de las exclusiones del numeral 6 ter.2, el padrón no alcanza para integrar el Subcomité o no queda al menos una persona propuesta por las personas trabajadoras y una propuesta por la Empresa, la Unidad de Atención pide a la Empresa, el mismo día hábil, que amplíe el padrón conforme al numeral 6 ter.1 dentro del plazo que le señale, que no puede comprometer el plazo del numeral 7.5. Si el padrón no se amplía a tiempo, el acta de cierre la emiten dos personas de la Unidad de Atención distintas de la persona investigadora y de distinto sexo, que dejan constancia de la causa.[FIN SI]
 
 **7. Atención.**
 7.1. *Primer contacto.* La Unidad de Atención del canal de denuncias acusa recibo, informa a la persona afectada sus derechos y opciones, le ofrece el acompañamiento de una persona consejera y valora el riesgo a más tardar el día hábil siguiente a la recepción. La persona afectada puede elegir no seguir este protocolo y acudir directamente a la Procuraduría Federal de la Defensa del Trabajo, a los Centros de Conciliación, a los tribunales laborales o a las vías civil o penal; seguir este protocolo no limita esos derechos. Si la persona afectada presenta un daño físico o psicológico, se le canaliza a la institución de seguridad social o al servicio de atención que corresponda.
@@ -530,11 +533,13 @@ Son anexos del protocolo o formatos de la plataforma. Siguen las convenciones de
 
 #### VII.4.1 Carta compromiso (Anexo 1 del protocolo)
 
-**Por qué.** El modelo de la STPS (3.6.1 y Anexo 1) la pide a la persona consejera y a quienes integran el comité. La del modelo solo enumera principios. Esta añade lo que hace exigible el compromiso: confidencialidad que sobrevive al cargo, deber de excusa, prohibición de copias y consecuencia por incumplir. **Firma:** autógrafa o electrónica avanzada, según la firma electrónica de Axia Plataforma; una vez por persona y de nuevo con cada versión del texto. Sin ella, la persona no puede actuar (VIII: fechas en COMPLIANCE_PERSONAS_CONSEJERAS y COMPLIANCE_PADRON_SUBCOMITE).
+**Por qué.** El modelo de la STPS (3.6.1 y Anexo 1) la pide a la persona consejera y a quienes integran el comité. La del modelo solo enumera principios. Esta añade lo que hace exigible el compromiso: confidencialidad que sobrevive al cargo, deber de excusa, prohibición de copias y consecuencia por incumplir. **Firma:** electrónica de la plataforma con código de un solo uso, o autógrafa; la e.firma solo si la persona la tiene y quiere usarla (firma electrónica de Axia Plataforma, Nota de Cerebro del 14/12/2026); una vez por persona y de nuevo con cada versión del texto. Sin ella, la persona no puede actuar (VIII: fechas en COMPLIANCE_PERSONAS_CONSEJERAS y COMPLIANCE_PADRON_SUBCOMITE).
+
+**Folio:** tipo COMP-CC. **Conservación:** mientras la persona tenga la función y COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS años más (bitácora y conservación v1.4, 4.3).
 
 > **CARTA COMPROMISO**
 >
-> {{CC_NOMBRE}}, [SI CC_CARACTER = Persona consejera]designada persona consejera[FIN SI][SI CC_CARACTER = Padrón del subcomité]incorporada al padrón para integrar los subcomités de atención y seguimiento[FIN SI] del protocolo para prevenir la discriminación y atender la violencia laboral, el acoso y el hostigamiento sexual de {{PATRON_RAZON_SOCIAL}} (la «Empresa»), me comprometo a:
+> {{COMPLIANCE_CC_NOMBRE}}, [SI COMPLIANCE_CC_CARACTER = Persona consejera]designada persona consejera[FIN SI][SI COMPLIANCE_CC_CARACTER = Padrón del subcomité]incorporada al padrón para integrar los subcomités de atención y seguimiento[FIN SI] del protocolo para prevenir la discriminación y atender la violencia laboral, el acoso y el hostigamiento sexual de {{PATRON_RAZON_SOCIAL}} (la «Empresa»), me comprometo a:
 >
 > 1. Actuar con dignidad, respeto, imparcialidad, confidencialidad, debida diligencia y perspectiva de género, y sin revictimizar a nadie.
 > 2. Guardar absoluta reserva sobre las personas y los hechos que conozca con motivo de esta función, incluida la identidad de quien presente una queja. Solo comunicaré esa información a quien el protocolo autorice. Esta obligación continúa después de concluir el caso y de dejar la función o la Empresa.
@@ -546,7 +551,7 @@ Son anexos del protocolo o formatos de la plataforma. Siguen las convenciones de
 >
 > Sé que incumplir este compromiso puede constituir una falta conforme al Anexo C del Reglamento Interior de Trabajo y dar lugar a la responsabilidad que establezca la ley en materia de protección de datos personales. También sé que dejaré de ejercer esta función.
 >
-> {{CC_LUGAR}}, a {{CC_FECHA}}. Versión del texto: {{CC_VERSION}}.
+> {{COMPLIANCE_CC_LUGAR}}, a {{COMPLIANCE_CC_FECHA}}. Versión del texto: {{COMPLIANCE_CC_VERSION}}.
 >
 > Firma: ______________________
 
@@ -554,34 +559,36 @@ Son anexos del protocolo o formatos de la plataforma. Siguen las convenciones de
 
 #### VII.4.2 Acta de cierre del subcomité
 
-**Por qué.** Es el documento con el que el Comité impone la medida (P20) y el que se ofrecerá en juicio (P22). Por eso debe motivar cada hecho con su prueba y dejar constancia de la audiencia. **Firma:** autógrafa o electrónica de quienes integran el subcomité; la Unidad de Atención la resguarda. A la Empresa llega por el tablero de la persona de enlace, sin el nombre de quien denunció.
+**Por qué.** Es el documento con el que el Comité impone la medida (P20) y el que se ofrecerá en juicio (P22). Por eso debe motivar cada hecho con su prueba y dejar constancia de la audiencia. **Firma:** autógrafa o electrónica de quienes integran el subcomité; la Unidad de Atención la resguarda. A la Empresa llega por el tablero de la persona de enlace, sin el nombre de quien denunció. **Folio:** tipo COMP-AC.
 
 > **ACTA DE CIERRE DEL SUBCOMITÉ DE ATENCIÓN Y SEGUIMIENTO**
 >
-> | Folio | {{COMPLIANCE_FOLIO}} |
+> | Folio | {{EXP_FOLIO_CANAL}} |
 > | Fecha de recepción de la queja | {{COMPLIANCE_FECHA_RECEPCION}} |
 > | Fecha límite de notificación | {{COMPLIANCE_FECHA_LIMITE_NOTIFICACION}} |
-> | Sesión | {{ACTA_CIERRE_FECHA}}, de {{ACTA_CIERRE_HORA_INICIO}} a {{ACTA_CIERRE_HORA_CIERRE}} horas |
+> | Sesión | {{COMPLIANCE_ACTA_CIERRE_FECHA}}, de {{COMPLIANCE_ACTA_CIERRE_HORA_INICIO}} a {{COMPLIANCE_ACTA_CIERRE_HORA_CIERRE}} horas |
 > | Integrantes | {{COMPLIANCE_SUBCOMITE_INTEGRANTES}} |
-> | Persona señalada | {{ACTA_PERSONA_SENALADA}}, {{ACTA_PERSONA_PUESTO}} |
+> | Persona señalada | {{COMPLIANCE_ACTA_PERSONA_SENALADA}}, {{COMPLIANCE_ACTA_PERSONA_PUESTO}} |
 >
-> 1. **Antecedentes.** La queja se recibió por el canal de denuncias de la Empresa el {{COMPLIANCE_FECHA_RECEPCION}}. La investigó {{ACTA_INVESTIGADOR}}, que entregó a la persona señalada el aviso de hechos el {{EXP_PROTOCOLO_AVISO_FECHA}} y la escuchó en audiencia el {{EXP_PROTOCOLO_AUDIENCIA_FECHA}}[SI ACTA_RECONOCIMIENTO = Sí], en la que reconoció los hechos[FIN SI]. El informe de investigación se recibió el {{ACTA_INFORME_FECHA}}.[SI ACTA_AMPLIACION = Sí] El subcomité pidió ampliar la investigación el {{ACTA_AMPLIACION_FECHA}} y recibió la ampliación el {{ACTA_AMPLIACION_RECEPCION}}.[FIN SI]
-> 2. **Hechos.** Para cada hecho imputado se asienta: el hecho; si se tiene o no por acreditado; las pruebas en que se apoya, y las razones. {{ACTA_HECHOS}}
-> 3. **Defensa.** Lo que manifestó la persona señalada y las pruebas que ofreció, y por qué se acogen o no. {{ACTA_DEFENSA}}
-> 4. **Conclusión.** [SI ACTA_RESULTADO = Acreditado]Los hechos acreditados actualizan la conducta {{ACTA_CONDUCTAS}} del Anexo C del Reglamento Interior de Trabajo, clasificada como falta {{ACTA_NIVEL}}. El subcomité propone al Comité de Integridad y Disciplina la medida {{ACTA_MEDIDA_PROPUESTA}}, dentro del rango del Reglamento.[SI ACTA_POSIBLE_RESCISION = Sí] La conducta puede constituir causa de rescisión; la Empresa lo valorará conforme al artículo {{REF_ART_84}} del Reglamento.[FIN SI][FIN SI][SI ACTA_RESULTADO = No acreditado]Con las pruebas que pueden mostrarse a la persona señalada, los hechos no se tienen por acreditados. Esto no significa que la queja sea falsa.[FIN SI][SI ACTA_RESULTADO = Acreditado en parte]Se acreditan solo los hechos señalados en el punto 2, que actualizan la conducta {{ACTA_CONDUCTAS}} del Anexo C, clasificada como falta {{ACTA_NIVEL}}; se propone la medida {{ACTA_MEDIDA_PROPUESTA}}.[FIN SI]
-> 5. **Medidas de protección.** {{ACTA_MEDIDAS_PROTECCION}} (subsisten hasta {{ACTA_MEDIDAS_FIN}} o se levantan con esta acta).
-> 6. **Medidas de modificación de conducta y para el área.** Sin efectos disciplinarios ni salariales: {{ACTA_MEDIDAS_NO_DISCIPLINARIAS}}.
-> 7. **Votación.** {{ACTA_VOTACION}}[SI ACTA_VOTO_DISIDENTE ≠ vacío] Voto disidente: {{ACTA_VOTO_DISIDENTE}}.[FIN SI]
+> 1. **Antecedentes.** La queja se recibió por el canal de denuncias de la Empresa el {{COMPLIANCE_FECHA_RECEPCION}}. La investigó {{COMPLIANCE_ACTA_INVESTIGADOR}}, que entregó a la persona señalada el aviso de hechos el {{EXP_PROTOCOLO_AVISO_FECHA}} y la escuchó en audiencia el {{EXP_PROTOCOLO_AUDIENCIA_FECHA}}[SI COMPLIANCE_ACTA_RECONOCIMIENTO = Sí], en la que reconoció los hechos[FIN SI]. El informe de investigación se recibió el {{COMPLIANCE_ACTA_INFORME_FECHA}}.[SI COMPLIANCE_ACTA_AMPLIACION = Sí] El subcomité pidió ampliar la investigación el {{COMPLIANCE_ACTA_AMPLIACION_FECHA}} y recibió la ampliación el {{COMPLIANCE_ACTA_AMPLIACION_RECEPCION}}.[FIN SI]
+> 2. **Hechos.** Para cada hecho imputado se asienta: el hecho; si se tiene o no por acreditado; las pruebas en que se apoya, y las razones. {{COMPLIANCE_ACTA_HECHOS}}
+> 3. **Defensa.** Lo que manifestó la persona señalada y las pruebas que ofreció, y por qué se acogen o no. {{COMPLIANCE_ACTA_DEFENSA}}
+> 4. **Conclusión.** [SI COMPLIANCE_ACTA_RESULTADO = Acreditado]Los hechos acreditados actualizan la conducta {{COMPLIANCE_ACTA_CONDUCTAS}} del Anexo C del Reglamento Interior de Trabajo, clasificada como falta {{COMPLIANCE_ACTA_NIVEL}}. El subcomité propone al Comité de Integridad y Disciplina la medida {{COMPLIANCE_ACTA_MEDIDA_PROPUESTA}}, dentro del rango del Reglamento.[SI COMPLIANCE_ACTA_POSIBLE_RESCISION = Sí] La conducta puede constituir causa de rescisión; la Empresa lo valorará conforme al artículo 84 del Reglamento.[FIN SI][FIN SI][SI COMPLIANCE_ACTA_RESULTADO = No acreditado]Con las pruebas que pueden mostrarse a la persona señalada, los hechos no se tienen por acreditados. Esto no significa que la queja sea falsa.[FIN SI][SI COMPLIANCE_ACTA_RESULTADO = Acreditado en parte]Se acreditan solo los hechos señalados en el punto 2, que actualizan la conducta {{COMPLIANCE_ACTA_CONDUCTAS}} del Anexo C, clasificada como falta {{COMPLIANCE_ACTA_NIVEL}}; se propone la medida {{COMPLIANCE_ACTA_MEDIDA_PROPUESTA}}.[FIN SI]
+> 5. **Medidas de protección.** {{COMPLIANCE_ACTA_MEDIDAS_PROTECCION}} (subsisten hasta {{COMPLIANCE_ACTA_MEDIDAS_FIN}} o se levantan con esta acta).
+> 6. **Medidas de modificación de conducta y para el área.** Sin efectos disciplinarios ni salariales: {{COMPLIANCE_ACTA_MEDIDAS_NO_DISCIPLINARIAS}}.
+> 7. **Votación.** {{COMPLIANCE_ACTA_VOTACION}}[SI COMPLIANCE_ACTA_VOTO_DISIDENTE ≠ vacío] Voto disidente: {{COMPLIANCE_ACTA_VOTO_DISIDENTE}}.[FIN SI]
 >
 > Firman quienes integran el subcomité. Levantó el acta la Unidad de Atención del canal de denuncias.
 
 **Reglas del sistema.**
-- ACTA_RESULTADO: Acreditado · Acreditado en parte · No acreditado. Con «No acreditado» no se ofrecen ACTA_CONDUCTAS, ACTA_NIVEL ni ACTA_MEDIDA_PROPUESTA.
-- ACTA_NIVEL se deriva de la conducta más grave, con la misma regla del RIT, 4.2; ACTA_MEDIDA_PROPUESTA solo ofrece las medidas de ese nivel (RIT, 4.4), y la reincidencia la calcula Axia RH al abrir el expediente.
-- ACTA_POSIBLE_RESCISION se marca sola con la tabla 9 del RIT; el subcomité puede desmarcarla.
+- COMPLIANCE_ACTA_RESULTADO: Acreditado · Acreditado en parte · No acreditado. Con «No acreditado» no se ofrecen COMPLIANCE_ACTA_CONDUCTAS, COMPLIANCE_ACTA_NIVEL ni COMPLIANCE_ACTA_MEDIDA_PROPUESTA.
+- COMPLIANCE_ACTA_NIVEL se deriva de la conducta más grave, con la misma regla del RIT, 4.2; COMPLIANCE_ACTA_MEDIDA_PROPUESTA solo ofrece las medidas de ese nivel (RIT, 4.4), y la reincidencia la calcula Axia RH al abrir el expediente.
+- COMPLIANCE_ACTA_POSIBLE_RESCISION se marca sola con la tabla 9 del RIT; el subcomité puede desmarcarla.
 - Bloqueo: el acta no se firma después de COMPLIANCE_FECHA_LIMITE_NOTIFICACION − 3 días naturales sin confirmación de la Unidad de Atención, que deja constancia de la causa.
 - Con la firma, el tablero de la persona de enlace recibe el contenido mínimo de P11 y el botón «Abrir expediente disciplinario» (RIT, cambio 13). Los puntos 2 y 3 viajan como `EXP_HECHOS`; las pruebas, solo las que pueden mostrarse.
 - En Empresas con menos de 15 personas trabajadoras, el encabezado dice «Acta de cierre» y firman las dos personas de la Unidad de Atención (COMP-PR 6 ter.5).
+- Con padrón insuficiente (COMP-PR 6 ter.6), el encabezado dice «Acta de cierre», firman las dos personas de la Unidad de Atención y los antecedentes asientan la causa.
+- Si la Empresa no tiene el Reglamento de Axia RH, el acta sigue la variante para clientes que solo tienen Axia NOMs: conducta y medida en texto, sin Anexo C, nivel ni posible rescisión.
 
 #### VII.4.3 Formato de queja (formulario del canal)
 
@@ -615,7 +622,8 @@ Son anexos del protocolo o formatos de la plataforma. Siguen las convenciones de
 | COMP-CD 7.2 y 7.3 | «la Unidad de Atención» → «la persona que designe la Dirección» en el análisis y la verificación; la Unidad de Atención solo turna | Ídem |
 | COMP-PR 7.1 | El primer contacto y la valoración de riesgo los hace la Unidad de Atención; desde ahí, la persona designada | La valoración de riesgo no espera a la designación |
 | COMP-PR 7.3 | «Investiga la persona que designe la Dirección de la Empresa, capacitada en violencia laboral y perspectiva de género, sin relación … Si la persona señalada pertenece a la Dirección, la designación la hace el órgano de administración o los socios no involucrados.» Se omite «Por omisión, es la Unidad de Atención» | Sin AEXIS como investigador por omisión |
-| COMP-PR 6 ter.2 y 6 ter.5 | Se instala el subcomité igual. Con menos de 15 personas trabajadoras: «el acta de cierre la emite la persona designada por la Dirección junto con una segunda persona que designe la Dirección, sin relación con el caso» | Sin especialistas externos contratados |
+| COMP-PR 6 ter.2 y 6 ter.5 | Se instala el subcomité igual. Con menos de 15 personas trabajadoras: «el acta de cierre la emite la persona designada por la Dirección junto con una segunda persona que designe la Dirección, sin relación con el caso». Con padrón insuficiente (6 ter.6), igual, con personas de distinto sexo | Sin especialistas externos contratados |
+| Referencias al Anexo C (COMP-CD; COMP-PR 7.4 y 7.6; acta de cierre) [SI Axia RH no activa] | «las conductas del Anexo C del Reglamento Interior de Trabajo» → «las conductas del reglamento interior de trabajo de la Empresa». En el acta, la conducta (con su artículo) y la medida propuesta se capturan en texto conforme a ese reglamento, y se omiten COMPLIANCE_ACTA_NIVEL y COMPLIANCE_ACTA_POSIBLE_RESCISION | Sin el RIT de Axia RH no hay catálogo, nivel ni tabla de rescisión que citar (usuarios 7.2 (14)) |
 | COMP-PR 8 | El seguimiento a 30 y 90 días lo hace la persona designada | Ídem |
 | Aviso del canal, 5 | «… y, en su caso, la persona designada para atender e investigar el caso concreto…» | Coherencia con el acceso |
 
