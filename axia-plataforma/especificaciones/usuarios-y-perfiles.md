@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Usuarios, perfiles y accesos — Especificación funcional para programación
 
-Versión 1.9 · 13/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.10 · 14/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.10 (14/12/2026, encargos de Axia Compliance del 13/12/2026, cortes 6 y 7 del canal de denuncias y protocolo): formulario de queja (7.2, 9); persona consejera (10); carta compromiso (11); padrón e instalación del subcomité de atención y seguimiento (12); acceso del subcomité, segunda excepción a la decisión 37 (13); acta de cierre (14); variante para clientes que solo tienen Axia NOMs (15); en la ruta del protocolo el Comité impone la medida con el acta de cierre (6); entrega de pruebas para la defensa de la Empresa (8).
 
 Cambios de la v1.9 (13/12/2026, reporte de la corrida 5):
 - perfiles limitados por centros en módulos de toda la empresa (perfil configurable);
@@ -248,11 +250,11 @@ El procedimiento vive en la plataforma, no en una línea, porque los datos de un
 
 La decisión 37 sigue en pie: las denuncias llegan a AEXIS, y ni el Administrador de la Empresa ni RH ven los expedientes por su perfil. Esta sección dice qué pone la plataforma para que funcione el procedimiento de Axia Compliance.
 
+0. **Activación:** Administración AEXIS activa el canal por empresa al contratarlo (CANAL_DENUNCIAS_PLATAFORMA). Con Sí, CANAL_DENUNCIAS y DIAS_ACUSE_DENUNCIA del RIT son calculadas y no se editan, y DENUNCIAS_ENLACE y DENUNCIAS_ENLACE_SUPLENTE son obligatorias.
 1. **Un solo canal** (CANAL_DENUNCIAS) para el RIT (art. 74), el mecanismo de quejas de la NOM-035 (8.1 b) y el protocolo, con categorías. Lo tienen también los clientes que solo contratan Axia NOMs: AEXIS recibe y acusa.
 2. **Entrada:** portal de la Persona Trabajadora, enlace público por empresa y QR del área (componentes de campo, 3.2). El formulario y el enlace público muestran el aviso de privacidad propio del canal, que redacta Axia Compliance, para personas externas y anónimas.
 3. **Fecha de recepción** (COMPLIANCE_FECHA_RECEPCION): la que registra el canal, por cualquier entrada. De ella el sistema calcula la fecha límite de notificación (COMPLIANCE_FECHA_LIMITE_NOTIFICACION): la que ocurra primero entre la fecha de recepción + 30 días naturales y el mismo día del mes siguiente.
 4. **Seguimiento anónimo:** la denuncia anónima recibe un folio y una clave de seguimiento, que se muestran una sola vez al enviar. Con ellos la persona consulta el estado y contesta preguntas por el mismo canal, sin identificarse. La plataforma guarda la huella de la clave, no la clave. Si la persona la pierde, no se recupera: presenta otra denuncia citando el folio.
-0. **Activación:** Administración AEXIS activa el canal por empresa al contratarlo (CANAL_DENUNCIAS_PLATAFORMA). Con Sí, CANAL_DENUNCIAS y DIAS_ACUSE_DENUNCIA del RIT son calculadas y no se editan, y DENUNCIAS_ENLACE y DENUNCIAS_ENLACE_SUPLENTE son obligatorias.
 5. **Persona de enlace de la Empresa** (DENUNCIAS_ENLACE y su suplente, DENUNCIAS_ENLACE_SUPLENTE, variables de empresa de Axia RH; las capturan el Administrador o Consultoría). Si la persona de enlace tiene relación con un folio, lo recibe la suplente; si ambas la tienen, el representante legal (encargo de Axia RH del 13/12/2026). Ve un tablero con folio, categoría, estado, fecha de recepción, fecha límite de notificación y las fechas de COMPLIANCE_DIAS_PAQUETE y COMPLIANCE_DIAS_MARGEN_COMITE. No ve nombres ni hechos hasta recibir:
    - **medidas de protección:** qué medida y a qué persona, sin el motivo, en cuanto AEXIS las pide;
    - **informe de conclusión:** folio, categoría, estado, conclusión y medida propuesta del Anexo C;
@@ -266,9 +268,76 @@ La decisión 37 sigue en pie: las denuncias llegan a AEXIS, y ni el Administrado
    - **Duración:** el acceso dura hasta el cierre del folio o hasta la excusa.
    - **Bitácora:** cada consulta queda registrada, y la bitácora del expediente la ven AEXIS y esa persona.
    - **No se hereda:** el cargo de la persona designada (aunque sea de RH o el Administrador de la Empresa) no le da acceso a otros expedientes.
-   - **Comité:** el Comité de Integridad y Disciplina no accede al expediente; impone la medida con el informe de conclusión.
+   - **Comité:** el Comité de Integridad y Disciplina no accede al expediente. En la ruta del protocolo impone la medida con el acta de cierre (14); en la ruta ordinaria, con el informe de conclusión. No modifica los hechos que el acta tiene por acreditados (14/12/2026).
 7. **Bitácora y conservación:** el expediente se conserva COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS años desde el cierre, nunca menos que ANIOS_CONSERVACION_DISCIPLINARIOS. El informe y el paquete que recibe la Empresa siguen la fila del expediente disciplinario de Axia RH (bitácora y conservación, 4.3).
 8. **Contrato de servicios de AEXIS:** debe prever que AEXIS recibe y, por omisión, investiga; lo que reporta a la Empresa; el acceso excepcional de la persona designada; y que la obligación de implementar el protocolo y atender los casos sigue siendo de la Empresa. Es un pendiente fuera del proyecto (corte de usuarios, sección 4, punto 12).
+   - **Entrega de pruebas para la defensa** (14/12/2026; P22 de Axia Compliance). Cuando la Empresa deba defender una medida disciplinaria o una rescisión derivadas de una denuncia, la Unidad de Atención entrega a quien la Empresa designe para su defensa, o a la autoridad que lo requiera, las constancias y pruebas indispensables: aviso de hechos, acta de audiencia, informe de investigación, acta de cierre y pruebas que se mostraron a la persona señalada. La identidad de quien denunció y la de testigos que no consintieron se entregan solo con su consentimiento o por orden de autoridad. En la plataforma, AEXIS arma la entrega desde el expediente como paquete exportable, con las huellas de cada documento (bitácora y conservación, 3); la bitácora registra qué se entregó, a quién y cuándo. Lo entregado no se integra al expediente laboral más allá de lo que exija el juicio. Debe constar en el contrato.
+
+9. **Formulario de queja** (14/12/2026; corte 7 de Axia Compliance, VII.4.3, tomado del Anexo 4 del modelo de protocolo de la STPS). Es el mismo en todas las entradas de (2). Antes de «Enviar» se muestra el aviso de privacidad simplificado del canal, sin casilla.
+
+   | # | Variable | Pregunta | Tipo | Obligatoria | Regla |
+   |---|---|---|---|---|---|
+   | 1 | COMPLIANCE_QUEJA_IDENTIFICA | ¿Quieres identificarte? | Sí/No, sin valor por omisión | Sí | Con No se ocultan 2 y 3; al enviar se muestran folio y clave una sola vez (4) |
+   | 2 | COMPLIANCE_QUEJA_CONTACTO | Nombre y medio de contacto | Texto | Con 1 = Sí | Desde el portal se precarga y se puede borrar |
+   | 3 | COMPLIANCE_QUEJA_RELACION | Tu relación con la Empresa | Persona trabajadora · Contratista · Proveedor · Cliente · Visitante · Otra | Con 1 = Sí | — |
+   | 4 | COMPLIANCE_QUEJA_AFECTADA | ¿Los hechos te ocurrieron a ti? | Sí · No, los presencié · No, me los contaron | Sí | Con No se pregunta COMPLIANCE_QUEJA_AFECTADA_SABE: ¿la persona afectada sabe que presentas la queja? (Sí · No · No sé) |
+   | 5 | COMPLIANCE_QUEJA_CATEGORIA | ¿Qué quieres reportar? | Violencia, acoso, hostigamiento sexual o discriminación · Algo del ambiente de trabajo que te afecta · Incumplimiento de reglas o de la ley · Corrupción, regalos o conflictos de interés · Represalia por haber denunciado · Tengo una pregunta | Sí | La Unidad de Atención puede reclasificar, con motivo en la bitácora |
+   | 6 | COMPLIANCE_QUEJA_HECHOS | ¿Qué pasó? | Texto libre | Sí | Ayuda: «Cuéntalo con tus palabras. No necesitas usar términos legales.» |
+   | 7 | COMPLIANCE_QUEJA_SENALADOS | ¿Quién o quiénes lo hicieron? | Texto | No | Ayuda: «Si no sabes el nombre, describe su puesto o área.» |
+   | 8 | COMPLIANCE_QUEJA_CUANDO | ¿Cuándo y dónde? | Fecha aproximada; ¿sigue pasando? (Sí/No); lugar o medio (en persona · mensajes · llamada · redes · otro) | No | — |
+   | 9 | COMPLIANCE_QUEJA_TESTIGOS | ¿Alguien lo vio o lo sabe? | Texto | No | — |
+   | 10 | COMPLIANCE_QUEJA_PRUEBAS | ¿Tienes pruebas? | Archivos: imagen, audio, PDF | No | Límite de tamaño de la plataforma; aviso: «No compartas datos de otras personas que no sean necesarios» |
+   | 11 | COMPLIANCE_QUEJA_RIESGO | ¿Te sientes en riesgo ahora? | Sí · No · Prefiero no decir | Solo con la primera categoría | Con Sí, alerta inmediata a la Unidad de Atención, sin contenido (notificaciones, 3: es de los avisos inmediatos, como el riesgo grave) |
+   | 12 | COMPLIANCE_QUEJA_CONSEJERA | ¿Quieres que te acompañe una persona consejera? | Lista de personas consejeras que pueden actuar (10) · No por ahora | No; solo con la primera categoría y 1 = Sí | La plataforma avisa a la Unidad de Atención, no a la persona consejera (10) |
+   | 13 | COMPLIANCE_QUEJA_EXPECTATIVA | ¿Qué te gustaría que pasara? | Texto | No | Orienta las medidas; no obliga a la Empresa |
+
+   - **No pregunta:** datos de salud, vida sexual, estado civil, vestimenta ni conducta previa de la persona afectada.
+   - **Después de enviar:** quien se identificó desde el portal ve ahí su folio y su estado, no el texto; quien no, consulta con folio y clave (4). La queja no deja rastro en el historial general del portal, como «Apoyo confidencial» (12).
+   - **Guías de entrevista** (Anexo 3 del modelo): son de la persona investigadora; no son pantalla de la plataforma. Si Axia Compliance las publica como documento de consulta, se muestran a COMPLIANCE_INVESTIGADOR_DESIGNADO dentro de su expediente.
+
+10. **Persona consejera** (14/12/2026; COMPLIANCE_PERSONAS_CONSEJERAS; P18 de Axia Compliance).
+   - **Quién:** Persona Trabajadora con relación vigente, designada en el acta de acuerdo del protocolo (Axia RH, acta 6.11, o constancia del sindicato) o en su modificación. La lista la escribe el acta al firmarse; si el acuerdo consta fuera de Axia RH, la capturan Consultoría o el Administrador con el documento cargado. Al menos dos; alerta si todas son del mismo sexo. La baja de la persona o el fin de la designación la sacan de la lista (8.5).
+   - **Para actuar** necesita carta compromiso vigente (11) y capacitación registrada (la fecha la da Axia CYA si la Empresa la tiene; si no, se captura con evidencia). Sin ambas, no aparece en el formulario.
+   - **Sin acceso al expediente.** En su portal, sección «Acompañamiento», ve solo los folios en que la persona afectada la autorizó (COMPLIANCE_CONSEJERA_AUTORIZADA): folio, categoría y estado. La persona afectada autoriza al presentar la queja o después, en el seguimiento, y puede revocar en cualquier momento; ambas cosas quedan en la bitácora. En un folio anónimo no hay autorización.
+   - **Puerta de entrada:** puede registrar la queja de la persona afectada, el mismo día en que se lo pide, desde «Registrar queja de otra persona». La fecha de recepción es la de ese registro y el folio queda marcado «Registrada por persona consejera». Al enviar no le queda copia ni historial.
+   - **Elección en el formulario:** el aviso va a la Unidad de Atención, que las pone en contacto. Ninguna notificación automática lleva el nombre de la persona afectada.
+   - **Conflicto:** si la persona consejera tiene relación con los hechos, la Unidad de Atención lo registra y la persona afectada elige a otra; si todas la tienen, la Unidad de Atención cumple esa función.
+
+11. **Carta compromiso** (14/12/2026; COMPLIANCE_CC_*; corte 7 de Axia Compliance, VII.4.1). La firman las personas consejeras y quienes integran el padrón del subcomité, una por persona y por versión del texto (COMPLIANCE_CC_VERSION), con las formas de firma de la Persona Trabajadora (firma, Nota de Cerebro del 14/12/2026). Llega a su portal como pendiente. Con una versión nueva del texto, la carta anterior deja de estar vigente para casos nuevos: la persona conserva los casos en curso, pero no puede ser elegida otra vez hasta firmar la nueva. La fecha de la carta vigente se escribe en su fila de COMPLIANCE_PERSONAS_CONSEJERAS o COMPLIANCE_PADRON_SUBCOMITE. No se pide a la persona investigadora de AEXIS (la obliga el contrato) ni a COMPLIANCE_INVESTIGADOR_DESIGNADO (aceptación de confidencialidad de 6).
+
+12. **Padrón e instalación del subcomité de atención y seguimiento** (14/12/2026; P19 de Axia Compliance; decisiones Q8 y Q9 del usuario).
+   - **Padrón** (COMPLIANCE_PADRON_SUBCOMITE): lo escribe el acta de acuerdo del protocolo o su modificación, como en (10). Cada fila: persona, sexo, origen (propuesta por las personas trabajadoras o por la Empresa), fecha de carta vigente y fecha de capacitación. Mitades por origen: bloqueo. Al menos 40 % de cada sexo: alerta, no bloqueo. Solo Personas Trabajadoras con relación vigente.
+   - **Partes del folio** (COMPLIANCE_FOLIO_PARTES): la Unidad de Atención registra a la persona afectada, la persona señalada y los testigos, ligados a su alta cuando son Personas Trabajadoras. Solo las ve AEXIS; sirven para las exclusiones.
+   - **Cuándo:** al admitir una queja de la categoría «Violencia, acoso, hostigamiento sexual o discriminación», dentro de COMPLIANCE_DIAS_SUBCOMITE días hábiles de la Empresa desde la admisión (notificaciones, 7.2). El tablero de AEXIS muestra esa fecha límite.
+   - **Tamaño** con PLANTILLA_NUM a la fecha de admisión: menos de 15, sin subcomité (14, último punto); de 15 a 100, 3 integrantes; 101 o más, 5.
+   - **Pantalla «Instalar subcomité»** (solo la Unidad de Atención). Muestra el padrón ya filtrado. El sistema excluye sin intervención: a quien no tenga carta vigente o capacitación; las partes del folio; la persona consejera del caso; la persona investigadora; DENUNCIAS_ENLACE y DENUNCIAS_ENLACE_SUPLENTE; COMITE_INTEGRANTES; y la jefatura directa de cualquiera de las partes según el organigrama. La Unidad de Atención excluye además a quien sepa que tiene relación, con el motivo en la bitácora. La integración exige al menos una persona de cada origen y, si el padrón filtrado lo permite, de ambos sexos; si no lo permite, alerta y constancia.
+   - **Aceptación:** antes de su primer acceso, cada integrante declara que no tiene relación con las personas ni con los hechos y acepta la confidencialidad, como en (6). Si no acepta, se excusa o falta, la Unidad de Atención la sustituye con otra persona del padrón ese mismo día hábil.
+   - **Padrón insuficiente** (escenario; provisional, lo confirma Axia Compliance): si después de las exclusiones no alcanza el número o no hay una persona de cada origen, la Unidad de Atención pide a la persona de enlace ampliar el padrón. Si no se amplía a tiempo para cumplir la fecha del acta (14), el acta la emiten dos personas de la Unidad de Atención, como con menos de 15, con la causa en la bitácora.
+   - **Disolución:** con la firma del acta de cierre. COMPLIANCE_SUBCOMITE_INTEGRANTES guarda por folio la integración, las sustituciones y las fechas.
+
+13. **Acceso del subcomité (segunda excepción a la decisión 37; decisión del usuario, P19 de Axia Compliance).** Sus integrantes ven, solo del folio para el que se instalaron:
+   - el informe de investigación, el acta de audiencia y las pruebas que pueden mostrarse a la persona señalada. La Unidad de Atención los marca «Visible para el subcomité», y el conjunto es el mismo que se mostró a la persona señalada;
+   - nunca la identidad de un tercero que denunció ni la de testigos que no consintieron: la Unidad de Atención sube la versión testada;
+   - en pantalla, sin descarga, impresión ni copia de texto, con marca de agua con su nombre, fecha y hora;
+   - entran por su portal de Persona Trabajadora (sección «Subcomité») o por su usuario, si lo tienen;
+   - cada consulta queda en la bitácora del expediente, que ve AEXIS;
+   - pueden pedir una sola vez que se amplíe la investigación (botón «Pedir ampliación», con motivo; registra COMPLIANCE_ACTA_AMPLIACION y su fecha). Las fechas límite no se mueven;
+   - el acceso termina con la firma del acta de cierre o con la sustitución de la persona. El cargo no da acceso a otros folios.
+
+14. **Acta de cierre** (14/12/2026; COMPLIANCE_ACTA_*; corte 7 de Axia Compliance, VII.4.2). La levanta la Unidad de Atención en la plataforma, en la sesión del subcomité.
+   - **Resultado** (COMPLIANCE_ACTA_RESULTADO): Acreditado · Acreditado en parte · No acreditado. Con «No acreditado» no se ofrecen conductas, nivel ni medida.
+   - **Con el RIT de Axia RH:** conductas del Anexo C; el nivel se deriva de la conducta más grave (RIT, 4.2); la medida solo se elige entre las de ese nivel (RIT, 4.4); la posible rescisión se marca sola con la tabla 9 del RIT y el subcomité puede desmarcarla. **Sin el RIT de Axia RH** (cliente sin Axia RH): conducta y medida en texto, conforme al reglamento del cliente, sin cálculo de nivel ni de rescisión y sin botón de expediente disciplinario (provisional; Axia Compliance ajusta el texto de su variante).
+   - **Fecha:** COMPLIANCE_ACTA_CIERRE_FECHA no puede ser posterior a COMPLIANCE_FECHA_LIMITE_NOTIFICACION menos 3 días naturales, salvo confirmación de la Unidad de Atención, con la causa en la bitácora.
+   - **Votación:** por mayoría; el voto disidente se asienta (COMPLIANCE_ACTA_VOTO_DISIDENTE).
+   - **Firma:** quienes integran el subcomité o, sin subcomité, COMPLIANCE_ACTA_FIRMANTES. Mientras la firma con varios firmantes no esté programada, la Unidad de Atención imprime el acta, recaba las firmas autógrafas y carga el escaneo; el acta queda «Firmada (autógrafa)».
+   - **Al quedar firmada:** la persona de enlace recibe en su tablero el contenido mínimo (folio, categoría, estado, resultado, conducta, medida propuesta, medidas de protección y medidas no disciplinarias) y el paquete de hechos (puntos 2 y 3 del acta como EXP_HECHOS, con solo las pruebas que pueden mostrarse), sin el nombre de quien denunció. RH tiene el botón «Abrir expediente disciplinario» (5). EXP_PROTOCOLO_ACTA_CIERRE_FECHA toma la fecha del acta. Termina el acceso del subcomité.
+   - **Conservación:** el acta forma parte del expediente de la denuncia (7).
+   - **Menos de 15 personas trabajadoras:** el encabezado dice «Acta de cierre» y la firman dos personas de la Unidad de Atención (COMPLIANCE_ACTA_FIRMANTES), distintas de quien investigó y de distinto sexo cuando sea posible.
+
+15. **Variante para clientes que solo tienen Axia NOMs** (14/12/2026; decisión Q1 del usuario; corte 7 de Axia Compliance, VII.4.4). Los documentos del canal y del protocolo se generan en su variante cuando LINEA_ESTADO de Axia NOMs es Activa y la de Axia Compliance no lo es. En esa variante:
+   - **COMPLIANCE_INVESTIGADOR_DESIGNADO es obligatorio por folio.** Al admitirse un folio, el tablero de la persona de enlace pide registrar a la persona designada, con el escrito de designación de la Dirección cargado. La Unidad de Atención verifica las exclusiones, porque conoce a las partes, y rechaza la designación de una persona excluida con el motivo «Tiene relación con el folio». Si la persona señalada pertenece a la Dirección, la Unidad de Atención pide la designación a quien corresponda conforme al protocolo, fuera del tablero.
+   - **Sin subcomité** (menos de 15): COMPLIANCE_ACTA_FIRMANTES son la persona designada y una segunda persona que designe la Dirección, sin relación con el caso. La segunda recibe el acceso de (13).
+   - Todo lo demás es igual.
 
 ---
 
@@ -583,6 +652,14 @@ La bitácora la ven Administración AEXIS, Consultoría y el Administrador de la
 | USUARIO_TEMPORAL_NOM035 | Configuración de la plataforma, por persona externa designada en la NOM-035 | Registro: empresa, función, fecha de vencimiento, aceptación de confidencialidad con fecha y hora | Vencimiento obligatorio; sin aceptación no accede | Usuario de solo lectura limitado a los datos de la NOM-035 (11) |
 | ARCO_SOLICITUD | Evento, por solicitud | Tipo, persona (CURP), fecha de recepción, medio, lo pedido, estado, respuesta y fechas | Fecha límite de la tabla ARCO_PLAZOS | Bandeja y bitácora (7.1) |
 | Versión de plantilla | Sistema | Versión, vigencia, motivo, revisión de origen, quién la cargó | Solo Administración AEXIS | Cada documento guarda la suya (2.1) |
+| COMPLIANCE_QUEJA_* (14/12/2026; 13 campos y COMPLIANCE_QUEJA_AFECTADA_SABE) | Evento, por folio | Los de 7.2 (9) | Los de 7.2 (9) | Formulario del canal; con COMPLIANCE_QUEJA_RIESGO = Sí, alerta inmediata |
+| COMPLIANCE_PERSONAS_CONSEJERAS (14/12/2026) | Configuración de Axia Compliance, por empresa | Lista: persona, centro, sexo, medio de contacto, fecha de carta vigente, fecha de capacitación | Al menos 2; Personas Trabajadoras con relación vigente; alerta si todas son del mismo sexo; solo actúa quien tiene carta y capacitación | Formulario (campo 12) y sección «Acompañamiento» (7.2, 10) |
+| COMPLIANCE_CONSEJERA_AUTORIZADA (14/12/2026) | Evento, por folio | Persona consejera, fecha de autorización y de revocación | Solo la persona afectada identificada | Estado del folio en «Acompañamiento» |
+| COMPLIANCE_CC_NOMBRE, _CARACTER, _LUGAR, _FECHA, _VERSION (14/12/2026) | Evento, por persona y versión | Texto; carácter: Persona consejera · Padrón del subcomité; fecha ≤ hoy | Una por persona y versión | Carta compromiso; habilita ser elegida (7.2, 11) |
+| COMPLIANCE_PADRON_SUBCOMITE (14/12/2026) | Configuración de Axia Compliance, por empresa | Lista: persona, sexo, origen, fecha de carta, fecha de capacitación | Mitades por origen (bloqueo); al menos 40 % de cada sexo (alerta) | Instalación del subcomité (7.2, 12) |
+| COMPLIANCE_FOLIO_PARTES (14/12/2026) | Evento, por folio; solo AEXIS | Lista: persona y papel (afectada · señalada · testigo) | Ligada al alta cuando es Persona Trabajadora | Exclusiones del subcomité y de la persona designada |
+| COMPLIANCE_SUBCOMITE_INTEGRANTES (14/12/2026) | Evento, por folio | Lista tomada del padrón, con fechas de instalación, sustitución y disolución | 3 o 5 según PLANTILLA_NUM; exclusiones de 7.2 (12); una persona de cada origen | Acceso del subcomité (7.2, 13) |
+| COMPLIANCE_ACTA_* (14/12/2026) y COMPLIANCE_ACTA_FIRMANTES | Evento, por folio | Los del acta de cierre (diccionario, 13) | 7.2 (14); fecha ≤ fecha límite de notificación − 3 días naturales | Acta de cierre; tablero de la persona de enlace; EXP_PROTOCOLO_ACTA_CIERRE_FECHA |
 
 Las variables de la v1.0 ya están en el diccionario único (v1.7, sección 11). PORTAL_ACCESO_MODO y USUARIO_TEMPORAL_NOM035 se piden a Axia RH por encargo del 05/12/2026.
 
@@ -593,7 +670,7 @@ Las variables de la v1.0 ya están en el diccionario único (v1.7, sección 11).
 - Contrato de servicios AEXIS–cliente (registro, 7.8): autorización de acceso de AEXIS, suspensión, exportación y devolución, denuncias, alcance de la validación de Consultoría.
 - Firma electrónica: forma de firma de los externos por enlace (11) y prueba de integridad sin copia en poder de la Persona Trabajadora (12).
 - Axia NOMs ajusta su matriz de permisos de la NOM-035 al catálogo de esta especificación (contradicción C2 del mapa).
-- Axia Compliance: procedimiento de denuncias y lo que se reporta a la Empresa.
+- Axia Compliance: textos del canal y del protocolo (COMP-CD, COMP-PR, carta compromiso, acta de cierre, aviso de privacidad del canal) publicados en `axia-compliance/modelos/`; confirmar el escenario de padrón insuficiente (7.2, 12) y el acta sin RIT de Axia RH (7.2, 14).
 - Cada línea: tipos de pendiente de la bandeja, campos sensibles y preguntas de la entrevista inicial.
 - Notificaciones, bitácora general y mecanismo de conservación (funciones por diseñar).
 - Acceso del cliente beneficiario de servicios REPSE: módulo REPSE (41).

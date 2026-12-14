@@ -1,6 +1,6 @@
 # AXIA PLATAFORMA — Mapa
 
-Creado el 02/12/2026 por el Cerebro de Axia RH como arranque del proyecto. **Desde esta fecha lo escribe solo el Cerebro de Axia Plataforma.** Es el documento «AXIA PLATAFORMA - Mapa»; el proyecto lo lee del repositorio (sin copia aparte). Última actualización: 07/12/2026 (encargos de Axia CYA, Axia NOMs y Axia RH; diccionario v1.12; usuarios v1.4; reglas generales v1.3; contradicción C5).
+Creado el 02/12/2026 por el Cerebro de Axia RH como arranque del proyecto. **Desde esta fecha lo escribe solo el Cerebro de Axia Plataforma.** Es el documento «AXIA PLATAFORMA - Mapa»; el proyecto lo lee del repositorio (sin copia aparte). Última actualización: 14/12/2026 (corrida 6: canal de denuncias con subcomité, correcciones de la corrida 5; usuarios v1.10; diccionario v1.24; notificaciones v1.3; bitácora v1.4; plan anual v1.4).
 
 Prioridad: **A** = sin esto alguna línea no funciona o queda expuesta en una inspección o un juicio · **B** = necesario para el PMV · **C** = puede esperar.
 
@@ -24,6 +24,8 @@ Prioridad: **A** = sin esto alguna línea no funciona o queda expuesta en una in
 | Bitácora general y conservación | **Especificación v1.1** (07/12/2026, `especificaciones/bitacora-y-conservacion.md`) | Reglamento de la LFPDPPP 2025 | B |
 | Funciones comunes que proponen las líneas | Aprobadas por el usuario al encargarlas (criterio del 05/12/2026); gráfica, ruta, asistente, panel general y membretes ya en la especificación de reglas generales | Ninguna especificación pendiente | B |
 | Componentes de campo | **Especificación v1.1** (07/12/2026, `especificaciones/componentes-de-campo.md`) | Firma con trazo en tableta en el kiosco (conversación «Firma electrónica»); lenguas con borrador automático (AEXIS) | B |
+| Canal de denuncias (Axia Compliance) | Usuarios v1.10, 7.2 (puntos 0 a 15, 13 y 14/12/2026): formulario, seguimiento anónimo, persona de enlace, persona investigadora designada, persona consejera, carta compromiso, padrón y subcomité, acta de cierre, variante para clientes que solo tienen Axia NOMs, entrega de pruebas para la defensa | Textos de Axia Compliance en main; acta 6.11 de Axia RH con consejeras y padrón; firma con varios firmantes para el acta de cierre; contrato AEXIS–cliente | A |
+| Corrida 6 de la plataforma | Preparada (14/12/2026, `especificaciones/corrida-6-funciones-de-plataforma.md`; prompt en `prompt-corridas-6.md`) | Que el usuario la corra y el programador reporte | A |
 | Corrida 4 de la plataforma | Preparada (07/12/2026, `especificaciones/corrida-4-funciones-de-plataforma.md`) | Que el usuario la corra y el programador reporte | A |
 | Calendario común | **Especificación v1.0** (07/12/2026, `especificaciones/calendario-comun.md`) | Cada línea registra sus tipos de evento; fase 3 (Google y Microsoft 365) después; canales en «Notificaciones» | B |
 | Plan anual de cumplimiento | **Especificación v1.2** (07/12/2026, `especificaciones/plan-anual-de-cumplimiento.md`), con resumen para juntas | Axia CYA ya definió (ocho obligaciones); Axia RH define qué entra (encargo del 07/12/2026); Axia Compliance cuando tenga tablero; canales en «Notificaciones» | B |
@@ -125,6 +127,7 @@ Ver la sección 13 de las instrucciones del proyecto. Verificado en el corte de 
 
 ## 8. Orden de trabajo
 
+- (14/12/2026) Corrida 6 preparada con las respuestas de las tres líneas al reporte de la corrida 5 y el canal de denuncias completo. Encargos nuevos a Axia Compliance (`encargos-para-axia-compliance.md`) y a Axia NOMs (correo de NOM035_ENVIOS).
 - (09/12/2026) Revisión de la corrida 4: respuestas de la plataforma en `revision-corrida-4.md`; las claves de cada línea las responde su Cerebro; la corrida 5 se arma con todas las respuestas. sugerido (05/12/2026)
 
 1. ~~Especificaciones de usuarios (v1.2) y de reglas generales (v1.1)~~: entregadas el 05/12/2026, todas sus reglas decididas.

@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Notificaciones y tareas programadas
 
-Especificación para programación · versión 1.2 · 13/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+Especificación para programación · versión 1.3 · 14/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.3 (14/12/2026, encargos de Axia Compliance y revisión de la corrida 5 de Axia NOMs):** la alerta de riesgo del formulario de queja es inmediata (3); dirección para reportar un correo recibido por error, NOTIF_CORREO_REPORTES (5.1 y 9).
 
 **Cambios de la v1.2 (13/12/2026, reporte de la corrida 5):** cómo se cuentan los días hábiles (7.2).
 
@@ -75,7 +77,7 @@ Cada línea registra sus tipos. Por cada tipo:
 | Plantilla | Texto por medio, con variables permitidas (sección 5) |
 | Anticipaciones | Para avisos de vencimiento (sección 7) |
 
-**Qué es inmediato y qué no (09/12/2026, P4):** solo son inmediatos los códigos que la persona pidió en ese momento (firma, entrada al portal) y los avisos de riesgo grave e inminente. «Tienes un documento por firmar», los recordatorios de firma y las invitaciones y recordatorios de los cuestionarios de la NOM-035 son **dentro del turno** y pasan por la cola del motor. Ninguna línea ni función envía por su cuenta: todo envío pasa por el motor.
+**Qué es inmediato y qué no (09/12/2026, P4):** solo son inmediatos los códigos que la persona pidió en ese momento (firma, entrada al portal), los avisos de riesgo grave e inminente y la alerta a la Unidad de Atención cuando quien presenta una queja dice que está en riesgo (COMPLIANCE_QUEJA_RIESGO = Sí; usuarios, 7.2, 9; sin contenido, 14/12/2026). «Tienes un documento por firmar», los recordatorios de firma y las invitaciones y recordatorios de los cuestionarios de la NOM-035 son **dentro del turno** y pasan por la cola del motor. Ninguna línea ni función envía por su cuenta: todo envío pasa por el motor.
 
 Lo informativo va a la campana y, si el tipo lo pide, al correo. Lo que hay que hacer va a la bandeja (reglas 4.7). Un aviso no duplica un pendiente: lo enlaza.
 
@@ -98,7 +100,7 @@ Lo informativo va a la campana y, si el tipo lo pide, al correo. Lo que hay que 
 2. **Nunca:** salarios o montos (salvo el correo del contador, decidido por el usuario), datos de salud, resultados de la NOM-035, contenido de investigaciones o denuncias, motivo de una baja o de una sanción, ni el documento.
 3. **El enlace pide iniciar sesión,** salvo los enlaces y códigos de un solo uso que la especificación ya prevé (activación 72 horas, recuperación 1 hora, externos, contador), que vencen y quedan en bitácora (usuarios, 20).
 4. **Lenguaje:** el de las pantallas (reglas 2.1), en español. Si la persona tiene TRAB_IDIOMA y existe plantilla validada en su lengua (componentes de campo, 8), se usa esa.
-5. **Sin marcas:** sin AEXIS ni Axia en el remitente ni en el texto.
+5. **Sin marcas:** sin AEXIS ni Axia en el remitente ni en el texto. Si un correo pide reportar un envío recibido por error, la dirección es NOTIF_CORREO_REPORTES, del dominio neutro; el nombre de la Empresa en el texto es NOTIF_REMITENTE_NOMBRE, que ya resuelve nombre comercial o razón social (14/12/2026).
 6. Las plantillas las mantiene Administración AEXIS, con versión. Cada envío guarda la versión usada.
 
 ### 5.2 Plantillas de la plataforma
@@ -262,6 +264,7 @@ Cada línea registra sus tipos de aviso en el catálogo NOTIF_TIPO cuando progra
 | NOTIF_CONTACTO_INVALIDO | Sistema, por correo o teléfono | Sí / No, con fecha y motivo | Se limpia al corregir el dato | Pendiente a RH; sin reintentos |
 | NOTIF_DOMINIO | Configuración de la plataforma (AEXIS) | Dominio de envío | Neutro: sin AEXIS ni Axia | Remitente |
 | NOTIF_REMITENTE_NOMBRE | Empresa | Texto | Por omisión, el nombre comercial o la razón social | Nombre visible del remitente |
+| NOTIF_CORREO_REPORTES (14/12/2026) | Configuración de la plataforma (AEXIS) | Correo | En NOTIF_DOMINIO; sin AEXIS ni Axia; lo atiende Administración AEXIS | Texto «si lo recibió por error, avise a…» (5.1) |
 | NOTIF_MODO_PRUEBA, NOTIF_LISTA_PRUEBA | Configuración de la plataforma (AEXIS) | Sí / No; lista de correos y teléfonos | Con Sí, no se habilita la firma con clientes | Envíos de prueba |
 | NOTIF_REINTENTO_HORAS | Configuración de la plataforma (AEXIS) | Horas | 1 a 24; 2 por omisión | Reintentos |
 | NOTIF_LIMITE_CODIGOS | Configuración de la plataforma (AEXIS) | Número por persona y hora | 3 a 20; 5 por omisión | Protección contra abuso |

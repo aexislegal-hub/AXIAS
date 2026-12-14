@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Plan anual de cumplimiento
 
-Especificación para programación · versión 1.3 · 09/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+Especificación para programación · versión 1.4 · 14/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.4 (14/12/2026, revisión de la corrida 5, A4.27 de Axia CYA):** el paso a «No aplica» guarda su motivo en la bitácora, en todas las líneas (1, regla 4).
 
 **Cambios de la v1.3 (09/12/2026, revisión de la corrida 4):**
 - responsables de los avisos (5; A1.3);
@@ -35,7 +37,7 @@ El plan anual es una herramienta **interna de gestión**: el cliente decide en q
 1. **Mes libre.** El cliente elige libremente el mes de regularización de cada pendiente (PAC_MES). Solo se pueden elegir el mes en curso y los siguientes, hasta diciembre del año siguiente: el pasado no se planea.
 2. **Advertencia sin bloqueo.** Si el mes elegido rebasa la referencia que fija la línea para esa obligación (sección 3), el sistema advierte en ámbar y deja guardar.
 3. **El plan no cambia el estado.** La obligación conserva su estado y su color del semáforo; sus avisos de vencimiento siguen saliendo como si el plan no existiera.
-4. **Solo con evidencia.** La obligación sale del plan cuando pasa a «Cumple» con evidencia vigente, o a «No aplica».
+4. **Solo con evidencia.** La obligación sale del plan cuando pasa a «Cumple» con evidencia vigente, o a «No aplica». Todo paso a «No aplica», manual o por un evento, queda en la bitácora ligado a la fila: PAC_ID, fecha, usuario o evento, y motivo (14/12/2026).
 5. **Interno.** No entra a expedientes, reportes para la autoridad ni documentos de ninguna línea. La única salida impresa o descargable es el «Resumen para juntas» (4.5), de uso interno (decisión del usuario del 07/12/2026).
 6. **Cada línea decide qué entra y su referencia** (sección 2 y 3). La plataforma decide la vista, los avisos y los permisos.
 
