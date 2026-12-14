@@ -1,6 +1,6 @@
 # Acta de cierre del subcomité (COMP-AC)
 
-Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.0 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final).
+Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.1 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final).
 
 **Origen:** corte 7 del hilo 1, sección VII.4.2 (`axia-compliance/cortes/Corte - Canal de denuncias y protocolo.md`, PR 2). Se publica en main por el encargo de Axia Plataforma del 14/12/2026 para que la plataforma genere el documento. El análisis, los escenarios y el impacto en el sistema siguen en el corte.
 
@@ -8,9 +8,11 @@ Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización de
 
 **Convenciones:** Arial; «la Empresa»; «las personas trabajadoras»; sin marca AEXIS ni AXIA en lo que recibe la Empresa. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]` y las notas entre corchetes en cursiva no se imprimen.
 
+**Cambios de la v1.1 (14/12/2026, aprobados por el usuario):** folio COMP-AC; cierre con padrón insuficiente (COMP-PR 6 ter.6) y Empresa sin el Reglamento de Axia RH (encargos de Axia Plataforma del 14/12/2026).
+
 ---
 
-**Por qué.** Es el documento con el que el Comité impone la medida (P20) y el que se ofrecerá en juicio (P22). Por eso debe motivar cada hecho con su prueba y dejar constancia de la audiencia. **Firma:** autógrafa o electrónica de quienes integran el subcomité; la Unidad de Atención la resguarda. A la Empresa llega por el tablero de la persona de enlace, sin el nombre de quien denunció.
+**Por qué.** Es el documento con el que el Comité impone la medida (P20) y el que se ofrecerá en juicio (P22). Por eso debe motivar cada hecho con su prueba y dejar constancia de la audiencia. **Firma:** autógrafa o electrónica de quienes integran el subcomité; la Unidad de Atención la resguarda. A la Empresa llega por el tablero de la persona de enlace, sin el nombre de quien denunció. **Folio:** tipo COMP-AC.
 
 > **ACTA DE CIERRE DEL SUBCOMITÉ DE ATENCIÓN Y SEGUIMIENTO**
 >
@@ -38,3 +40,5 @@ Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización de
 - Bloqueo: el acta no se firma después de COMPLIANCE_FECHA_LIMITE_NOTIFICACION − 3 días naturales sin confirmación de la Unidad de Atención, que deja constancia de la causa.
 - Con la firma, el tablero de la persona de enlace recibe el contenido mínimo de P11 y el botón «Abrir expediente disciplinario» (RIT, cambio 13). Los puntos 2 y 3 viajan como `EXP_HECHOS`; las pruebas, solo las que pueden mostrarse.
 - En Empresas con menos de 15 personas trabajadoras, el encabezado dice «Acta de cierre» y firman las dos personas de la Unidad de Atención (COMP-PR 6 ter.5).
+- Con padrón insuficiente (COMP-PR 6 ter.6), el encabezado dice «Acta de cierre», firman las dos personas de la Unidad de Atención y los antecedentes asientan la causa.
+- Si la Empresa no tiene el Reglamento de Axia RH, el acta sigue la variante para clientes que solo tienen Axia NOMs: conducta y medida en texto, sin Anexo C, nivel ni posible rescisión.

@@ -1,12 +1,14 @@
 # Variante para clientes que solo tienen Axia NOMs
 
-Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.0 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final).
+Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.1 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final).
 
 **Origen:** corte 7 del hilo 1, sección VII.4.4 (`axia-compliance/cortes/Corte - Canal de denuncias y protocolo.md`, PR 2). Se publica en main por el encargo de Axia Plataforma del 14/12/2026 para que la plataforma genere el documento. El análisis, los escenarios y el impacto en el sistema siguen en el corte.
 
 **Nombres de variables:** los del diccionario v1.24 (encargo de Axia Plataforma del 14/12/2026): COMPLIANCE_FOLIO → EXP_FOLIO_CANAL; CC_* → COMPLIANCE_CC_*; ACTA_* → COMPLIANCE_ACTA_*; COMPLIANCE_PLANTILLA_TOTAL → PLANTILLA_NUM. REF_ART_84 se sustituyó por el número fijo del artículo del RIT (84). Las referencias internas a P, Q y numerales remiten al corte.
 
 **Convenciones:** Arial; «la Empresa»; «las personas trabajadoras»; sin marca AEXIS ni AXIA en lo que recibe la Empresa. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]` y las notas entre corchetes en cursiva no se imprimen.
+
+**Cambios de la v1.1 (14/12/2026, aprobados por el usuario):** padrón insuficiente y Empresa sin el Reglamento de Axia RH (encargo de Axia Plataforma del 14/12/2026).
 
 ---
 
@@ -18,7 +20,8 @@ Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización de
 | COMP-CD 7.2 y 7.3 | «la Unidad de Atención» → «la persona que designe la Dirección» en el análisis y la verificación; la Unidad de Atención solo turna | Ídem |
 | COMP-PR 7.1 | El primer contacto y la valoración de riesgo los hace la Unidad de Atención; desde ahí, la persona designada | La valoración de riesgo no espera a la designación |
 | COMP-PR 7.3 | «Investiga la persona que designe la Dirección de la Empresa, capacitada en violencia laboral y perspectiva de género, sin relación … Si la persona señalada pertenece a la Dirección, la designación la hace el órgano de administración o los socios no involucrados.» Se omite «Por omisión, es la Unidad de Atención» | Sin AEXIS como investigador por omisión |
-| COMP-PR 6 ter.2 y 6 ter.5 | Se instala el subcomité igual. Con menos de 15 personas trabajadoras: «el acta de cierre la emite la persona designada por la Dirección junto con una segunda persona que designe la Dirección, sin relación con el caso» | Sin especialistas externos contratados |
+| COMP-PR 6 ter.2 y 6 ter.5 | Se instala el subcomité igual. Con menos de 15 personas trabajadoras: «el acta de cierre la emite la persona designada por la Dirección junto con una segunda persona que designe la Dirección, sin relación con el caso». Con padrón insuficiente (6 ter.6), igual, con personas de distinto sexo | Sin especialistas externos contratados |
+| Referencias al Anexo C (COMP-CD; COMP-PR 7.4 y 7.6; acta de cierre) [SI Axia RH no activa] | «las conductas del Anexo C del Reglamento Interior de Trabajo» → «las conductas del reglamento interior de trabajo de la Empresa». En el acta, la conducta (con su artículo) y la medida propuesta se capturan en texto conforme a ese reglamento, y se omiten COMPLIANCE_ACTA_NIVEL y COMPLIANCE_ACTA_POSIBLE_RESCISION | Sin el RIT de Axia RH no hay catálogo, nivel ni tabla de rescisión que citar (usuarios 7.2 (14)) |
 | COMP-PR 8 | El seguimiento a 30 y 90 días lo hace la persona designada | Ídem |
 | Aviso del canal, 5 | «… y, en su caso, la persona designada para atender e investigar el caso concreto…» | Coherencia con el acceso |
 

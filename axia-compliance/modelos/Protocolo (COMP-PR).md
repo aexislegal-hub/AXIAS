@@ -1,12 +1,14 @@
 # Protocolo (COMP-PR)
 
-Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.0 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final).
+Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.1 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final).
 
 **Origen:** corte 7 del hilo 1, sección VII.2 (`axia-compliance/cortes/Corte - Canal de denuncias y protocolo.md`, PR 2). Se publica en main por el encargo de Axia Plataforma del 14/12/2026 para que la plataforma genere el documento. El análisis, los escenarios y el impacto en el sistema siguen en el corte.
 
 **Nombres de variables:** los del diccionario v1.24 (encargo de Axia Plataforma del 14/12/2026): COMPLIANCE_FOLIO → EXP_FOLIO_CANAL; CC_* → COMPLIANCE_CC_*; ACTA_* → COMPLIANCE_ACTA_*; COMPLIANCE_PLANTILLA_TOTAL → PLANTILLA_NUM. REF_ART_84 se sustituyó por el número fijo del artículo del RIT (84). Las referencias internas a P, Q y numerales remiten al corte.
 
 **Convenciones:** Arial; «la Empresa»; «las personas trabajadoras»; sin marca AEXIS ni AXIA en lo que recibe la Empresa. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]` y las notas entre corchetes en cursiva no se imprimen.
+
+**Cambios de la v1.1 (14/12/2026, aprobados por el usuario):** nuevo 6 ter.6, padrón insuficiente (encargo de Axia Plataforma del 14/12/2026; usuarios 7.2 (12)): primero se pide ampliar el padrón y, si no se amplía a tiempo, cierran dos personas de la Unidad de Atención de distinto sexo. La instalación del subcomité sigue en dos días hábiles fijos (6 ter.2); COMPLIANCE_DIAS_SUBCOMITE es el plazo del acta (7.5 y 7.6).
 
 ---
 
@@ -49,6 +51,7 @@ g) *Subcomité:* el Subcomité de Atención y Seguimiento que se instala para ca
 6 ter.3. El Subcomité: a) ratifica, modifica o levanta las medidas de protección y puede proponer otras; b) recibe el informe de la persona investigadora y puede pedir, por una sola vez, que se amplíe; c) emite el acta de cierre conforme al numeral 7.6.
 6 ter.4. El Subcomité resuelve por mayoría y asienta en el acta los votos disidentes. Solo conoce el informe de investigación, el acta de audiencia y las pruebas que pueden mostrarse a la persona señalada. No entrevista a la persona afectada ni la confronta con la persona señalada. Sus integrantes firman una carta compromiso de confidencialidad. La Unidad de Atención convoca, levanta el acta y la resguarda, y sustituye el mismo día hábil a quien se excuse o falte.
 [SI PLANTILLA_NUM < 15]6 ter.5. Mientras la Empresa tenga menos de quince personas trabajadoras, no se instala Subcomité: el acta de cierre la emiten dos personas de la Unidad de Atención distintas de la persona investigadora, de distinto sexo cuando sea posible.[FIN SI]
+[SI PLANTILLA_NUM ≥ 15]6 ter.6. Si, después de las exclusiones del numeral 6 ter.2, el padrón no alcanza para integrar el Subcomité o no queda al menos una persona propuesta por las personas trabajadoras y una propuesta por la Empresa, la Unidad de Atención pide a la Empresa, el mismo día hábil, que amplíe el padrón conforme al numeral 6 ter.1 dentro del plazo que le señale, que no puede comprometer el plazo del numeral 7.5. Si el padrón no se amplía a tiempo, el acta de cierre la emiten dos personas de la Unidad de Atención distintas de la persona investigadora y de distinto sexo, que dejan constancia de la causa.[FIN SI]
 
 **7. Atención.**
 7.1. *Primer contacto.* La Unidad de Atención del canal de denuncias acusa recibo, informa a la persona afectada sus derechos y opciones, le ofrece el acompañamiento de una persona consejera y valora el riesgo a más tardar el día hábil siguiente a la recepción. La persona afectada puede elegir no seguir este protocolo y acudir directamente a la Procuraduría Federal de la Defensa del Trabajo, a los Centros de Conciliación, a los tribunales laborales o a las vías civil o penal; seguir este protocolo no limita esos derechos. Si la persona afectada presenta un daño físico o psicológico, se le canaliza a la institución de seguridad social o al servicio de atención que corresponda.
