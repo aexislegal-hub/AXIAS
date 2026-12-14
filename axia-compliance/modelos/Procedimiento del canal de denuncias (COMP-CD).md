@@ -1,0 +1,53 @@
+# Procedimiento del canal de denuncias (COMP-CD)
+
+Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.0 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final).
+
+**Origen:** corte 7 del hilo 1, sección VII.1 (`axia-compliance/cortes/Corte - Canal de denuncias y protocolo.md`, PR 2). Se publica en main por el encargo de Axia Plataforma del 14/12/2026 para que la plataforma genere el documento. El análisis, los escenarios y el impacto en el sistema siguen en el corte.
+
+**Nombres de variables:** los del diccionario v1.24 (encargo de Axia Plataforma del 14/12/2026): COMPLIANCE_FOLIO → EXP_FOLIO_CANAL; CC_* → COMPLIANCE_CC_*; ACTA_* → COMPLIANCE_ACTA_*; COMPLIANCE_PLANTILLA_TOTAL → PLANTILLA_NUM. REF_ART_84 se sustituyó por el número fijo del artículo del RIT (84). Las referencias internas a P, Q y numerales remiten al corte.
+
+**Convenciones:** Arial; «la Empresa»; «las personas trabajadoras»; sin marca AEXIS ni AXIA en lo que recibe la Empresa. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]` y las notas entre corchetes en cursiva no se imprimen.
+
+---
+
+**PROCEDIMIENTO DEL CANAL DE DENUNCIAS**
+
+**1. Objeto.** Este procedimiento regula cómo se presentan, reciben, clasifican y atienden las denuncias y quejas que prevé el artículo 74 del Reglamento Interior de Trabajo de {{PATRON_RAZON_SOCIAL}} (la «Empresa») y el mecanismo para recibir quejas y denuncias de su política de prevención de riesgos psicosociales. Desarrolla el Reglamento y no lo modifica; en caso de duda, rige el Reglamento.
+
+**2. Quién puede denunciar y qué.** Cualquier persona, sea o no trabajadora de la Empresa, puede denunciar:
+a) conductas contrarias al Reglamento Interior de Trabajo, a las políticas de la Empresa o a la ley;
+b) actos de violencia laboral, acoso, hostigamiento sexual o discriminación, que se atienden conforme al protocolo de la Empresa;
+c) prácticas contrarias a un entorno organizacional favorable;
+d) represalias contra quien denunció o colaboró en una investigación.
+También puede hacer consultas sobre las políticas de la Empresa.
+
+**3. Medios.** Las denuncias se presentan por {{CANAL_DENUNCIAS}}, que está disponible en todo momento. También pueden presentarse por escrito ante Recursos Humanos, ante la comisión de seguridad e higiene o ante cualquier jefatura. Quien reciba una denuncia por estos medios la registra en el canal ese mismo día, tal como la recibió, sin revisarla ni investigarla, y no conserva copia. Cuando se trate de hechos de los que atiende el protocolo, el registro en el canal sustituye cualquier otro reporte.
+
+**4. Unidad de Atención.** El canal lo opera, por encargo de la Empresa, una Unidad de Atención independiente de su estructura (la «Unidad de Atención»). Solo la Unidad de Atención tiene acceso a las denuncias y a sus expedientes; ninguna persona de la Empresa los consulta, salvo la persona investigadora que se designe en un caso concreto conforme al protocolo. Cada consulta queda registrada. La Empresa conserva la obligación de atender las denuncias y de aplicar las medidas que procedan.
+
+**5. Denuncia anónima.** La denuncia puede presentarse sin identificarse. El canal entrega un folio y una clave con los que la persona puede consultar el estado de su denuncia, aportar información y responder preguntas sin revelar su identidad. La clave se muestra una sola vez y no puede recuperarse; si se pierde, la persona puede presentar otra denuncia citando el folio. La Unidad de Atención no intentará identificar a quien denunció de forma anónima.
+
+**6. Acuse y clasificación.**
+6.1. Al presentar la denuncia, el canal entrega en ese momento un folio con la fecha y hora de recepción.
+6.2. Dentro de los {{DIAS_ACUSE_DENUNCIA}} días hábiles siguientes, la Unidad de Atención acusa recibo e informa a la persona la categoría asignada y el siguiente paso.
+6.3. La Unidad de Atención clasifica la denuncia a más tardar el día hábil siguiente a su recepción y valora si hay riesgo para alguna persona. Puede cambiar la categoría que eligió quien denunció, dejando constancia del motivo. Si una denuncia contiene hechos de distinta naturaleza, se separan en folios vinculados.
+
+**7. Rutas.**
+7.1. *Violencia, acoso, hostigamiento sexual y discriminación:* conforme al protocolo de la Empresa.
+7.2. *Entorno organizacional:* la Unidad de Atención analiza la queja de forma confidencial y propone a la Empresa acciones de prevención o control, sin identificar a quien se quejó. Estas quejas no tienen efectos disciplinarios para ninguna persona. La persona que se quejó recibe respuesta dentro de los {{COMPLIANCE_DIAS_RESPUESTA_ENTORNO}} días hábiles siguientes a la recepción. Si de la queja resulta una conducta sancionable, se atiende por la ruta que corresponda.
+7.3. *Incumplimientos del Reglamento, de las políticas o de la ley:* la Unidad de Atención verifica los hechos indispensables y entrega a la persona que la Empresa designe como enlace un informe con los hechos imputados, la conducta del Anexo C que podría actualizarse, la persona señalada, las pruebas que pueden mostrársele y la fecha de recepción, para que la Empresa siga el procedimiento del Capítulo XII del Reglamento. El informe se entrega en un plazo que permita notificar la medida dentro del plazo del artículo 83 del Reglamento, contado desde la recepción de la denuncia en el canal.
+7.4. *Represalias:* se atienden con prioridad, vinculadas al folio de origen, y por la ruta que corresponda a este.
+
+**8. Confidencialidad.** La identidad de quien denuncia, de la persona afectada y de los testigos, y el contenido de las denuncias, son confidenciales. La identidad de quien denuncia no se revela a la persona señalada ni a la Empresa sin su consentimiento expreso. Los avisos que envíe el canal nunca contienen información de la denuncia. Quienes intervengan en la atención de una denuncia guardan reserva aun después de concluida.
+
+**9. Derecho de defensa.** La persona señalada conoce los hechos que se le imputan y las pruebas en que se basan, y es escuchada antes de que se le imponga cualquier medida disciplinaria. Si los hechos no pueden darse a conocer sin revelar la identidad de quien denunció y esta persona no consiente, la denuncia se resuelve con las demás pruebas disponibles.
+
+**10. Prohibición de represalias.** Está prohibida cualquier represalia contra quien denuncie de buena fe, contra la persona afectada o contra quien colabore en una investigación, incluidos el despido, la reducción de funciones o de salario, el cambio de condiciones, la exclusión o el trato hostil. La represalia es una falta muy grave conforme al Anexo C del Reglamento. Una denuncia que no llega a acreditarse no es, por ese solo hecho, una denuncia falsa; solo es falta la denuncia falsa presentada a sabiendas.
+
+**11. Información a quien denunció.** Al concluir, la persona que denunció recibe información sobre si los hechos se acreditaron y si se adoptaron medidas, sin el detalle de la medida impuesta a otra persona.
+
+**11 bis. Defensa de las medidas.** Si una medida derivada de una denuncia se impugna, la Unidad de Atención entrega a quien la Empresa designe para su defensa, o a la autoridad que lo requiera, las constancias y pruebas indispensables. La identidad de quien denunció o de testigos solo se revela si es indispensable, con su consentimiento o por orden de autoridad.
+
+**12. Datos personales.** Los datos personales de las denuncias se tratan solo para atenderlas, conforme al aviso de privacidad del canal de denuncias, disponible en {{CANAL_DENUNCIAS}}, y se conservan durante {{COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS}} años después del cierre.
+
+**13. Difusión.** Este procedimiento se da a conocer a las personas trabajadoras con acuse y está disponible para cualquier persona en {{CANAL_DENUNCIAS}}.

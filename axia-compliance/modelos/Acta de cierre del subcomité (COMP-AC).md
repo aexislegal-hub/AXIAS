@@ -1,0 +1,40 @@
+# Acta de cierre del subcomité (COMP-AC)
+
+Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.0 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final).
+
+**Origen:** corte 7 del hilo 1, sección VII.4.2 (`axia-compliance/cortes/Corte - Canal de denuncias y protocolo.md`, PR 2). Se publica en main por el encargo de Axia Plataforma del 14/12/2026 para que la plataforma genere el documento. El análisis, los escenarios y el impacto en el sistema siguen en el corte.
+
+**Nombres de variables:** los del diccionario v1.24 (encargo de Axia Plataforma del 14/12/2026): COMPLIANCE_FOLIO → EXP_FOLIO_CANAL; CC_* → COMPLIANCE_CC_*; ACTA_* → COMPLIANCE_ACTA_*; COMPLIANCE_PLANTILLA_TOTAL → PLANTILLA_NUM. REF_ART_84 se sustituyó por el número fijo del artículo del RIT (84). Las referencias internas a P, Q y numerales remiten al corte.
+
+**Convenciones:** Arial; «la Empresa»; «las personas trabajadoras»; sin marca AEXIS ni AXIA en lo que recibe la Empresa. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]` y las notas entre corchetes en cursiva no se imprimen.
+
+---
+
+**Por qué.** Es el documento con el que el Comité impone la medida (P20) y el que se ofrecerá en juicio (P22). Por eso debe motivar cada hecho con su prueba y dejar constancia de la audiencia. **Firma:** autógrafa o electrónica de quienes integran el subcomité; la Unidad de Atención la resguarda. A la Empresa llega por el tablero de la persona de enlace, sin el nombre de quien denunció.
+
+> **ACTA DE CIERRE DEL SUBCOMITÉ DE ATENCIÓN Y SEGUIMIENTO**
+>
+> | Folio | {{EXP_FOLIO_CANAL}} |
+> | Fecha de recepción de la queja | {{COMPLIANCE_FECHA_RECEPCION}} |
+> | Fecha límite de notificación | {{COMPLIANCE_FECHA_LIMITE_NOTIFICACION}} |
+> | Sesión | {{COMPLIANCE_ACTA_CIERRE_FECHA}}, de {{COMPLIANCE_ACTA_CIERRE_HORA_INICIO}} a {{COMPLIANCE_ACTA_CIERRE_HORA_CIERRE}} horas |
+> | Integrantes | {{COMPLIANCE_SUBCOMITE_INTEGRANTES}} |
+> | Persona señalada | {{COMPLIANCE_ACTA_PERSONA_SENALADA}}, {{COMPLIANCE_ACTA_PERSONA_PUESTO}} |
+>
+> 1. **Antecedentes.** La queja se recibió por el canal de denuncias de la Empresa el {{COMPLIANCE_FECHA_RECEPCION}}. La investigó {{COMPLIANCE_ACTA_INVESTIGADOR}}, que entregó a la persona señalada el aviso de hechos el {{EXP_PROTOCOLO_AVISO_FECHA}} y la escuchó en audiencia el {{EXP_PROTOCOLO_AUDIENCIA_FECHA}}[SI COMPLIANCE_ACTA_RECONOCIMIENTO = Sí], en la que reconoció los hechos[FIN SI]. El informe de investigación se recibió el {{COMPLIANCE_ACTA_INFORME_FECHA}}.[SI COMPLIANCE_ACTA_AMPLIACION = Sí] El subcomité pidió ampliar la investigación el {{COMPLIANCE_ACTA_AMPLIACION_FECHA}} y recibió la ampliación el {{COMPLIANCE_ACTA_AMPLIACION_RECEPCION}}.[FIN SI]
+> 2. **Hechos.** Para cada hecho imputado se asienta: el hecho; si se tiene o no por acreditado; las pruebas en que se apoya, y las razones. {{COMPLIANCE_ACTA_HECHOS}}
+> 3. **Defensa.** Lo que manifestó la persona señalada y las pruebas que ofreció, y por qué se acogen o no. {{COMPLIANCE_ACTA_DEFENSA}}
+> 4. **Conclusión.** [SI COMPLIANCE_ACTA_RESULTADO = Acreditado]Los hechos acreditados actualizan la conducta {{COMPLIANCE_ACTA_CONDUCTAS}} del Anexo C del Reglamento Interior de Trabajo, clasificada como falta {{COMPLIANCE_ACTA_NIVEL}}. El subcomité propone al Comité de Integridad y Disciplina la medida {{COMPLIANCE_ACTA_MEDIDA_PROPUESTA}}, dentro del rango del Reglamento.[SI COMPLIANCE_ACTA_POSIBLE_RESCISION = Sí] La conducta puede constituir causa de rescisión; la Empresa lo valorará conforme al artículo 84 del Reglamento.[FIN SI][FIN SI][SI COMPLIANCE_ACTA_RESULTADO = No acreditado]Con las pruebas que pueden mostrarse a la persona señalada, los hechos no se tienen por acreditados. Esto no significa que la queja sea falsa.[FIN SI][SI COMPLIANCE_ACTA_RESULTADO = Acreditado en parte]Se acreditan solo los hechos señalados en el punto 2, que actualizan la conducta {{COMPLIANCE_ACTA_CONDUCTAS}} del Anexo C, clasificada como falta {{COMPLIANCE_ACTA_NIVEL}}; se propone la medida {{COMPLIANCE_ACTA_MEDIDA_PROPUESTA}}.[FIN SI]
+> 5. **Medidas de protección.** {{COMPLIANCE_ACTA_MEDIDAS_PROTECCION}} (subsisten hasta {{COMPLIANCE_ACTA_MEDIDAS_FIN}} o se levantan con esta acta).
+> 6. **Medidas de modificación de conducta y para el área.** Sin efectos disciplinarios ni salariales: {{COMPLIANCE_ACTA_MEDIDAS_NO_DISCIPLINARIAS}}.
+> 7. **Votación.** {{COMPLIANCE_ACTA_VOTACION}}[SI COMPLIANCE_ACTA_VOTO_DISIDENTE ≠ vacío] Voto disidente: {{COMPLIANCE_ACTA_VOTO_DISIDENTE}}.[FIN SI]
+>
+> Firman quienes integran el subcomité. Levantó el acta la Unidad de Atención del canal de denuncias.
+
+**Reglas del sistema.**
+- COMPLIANCE_ACTA_RESULTADO: Acreditado · Acreditado en parte · No acreditado. Con «No acreditado» no se ofrecen COMPLIANCE_ACTA_CONDUCTAS, COMPLIANCE_ACTA_NIVEL ni COMPLIANCE_ACTA_MEDIDA_PROPUESTA.
+- COMPLIANCE_ACTA_NIVEL se deriva de la conducta más grave, con la misma regla del RIT, 4.2; COMPLIANCE_ACTA_MEDIDA_PROPUESTA solo ofrece las medidas de ese nivel (RIT, 4.4), y la reincidencia la calcula Axia RH al abrir el expediente.
+- COMPLIANCE_ACTA_POSIBLE_RESCISION se marca sola con la tabla 9 del RIT; el subcomité puede desmarcarla.
+- Bloqueo: el acta no se firma después de COMPLIANCE_FECHA_LIMITE_NOTIFICACION − 3 días naturales sin confirmación de la Unidad de Atención, que deja constancia de la causa.
+- Con la firma, el tablero de la persona de enlace recibe el contenido mínimo de P11 y el botón «Abrir expediente disciplinario» (RIT, cambio 13). Los puntos 2 y 3 viajan como `EXP_HECHOS`; las pruebas, solo las que pueden mostrarse.
+- En Empresas con menos de 15 personas trabajadoras, el encabezado dice «Acta de cierre» y firman las dos personas de la Unidad de Atención (COMP-PR 6 ter.5).
