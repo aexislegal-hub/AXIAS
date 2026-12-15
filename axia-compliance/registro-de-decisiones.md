@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Registro de decisiones
 
-Versión 1.6 · 15/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.7 · 15/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.7 (15/12/2026, cierre del hilo 3 hecho por el hilo con autorización del Cerebro):** política de uso de tecnologías de la información cerrada (sección 1); decisiones T1 a T5 (sección 3); C6 (sección 4); Nota de Cerebro en COMP-CC (v1.3); encargos a Axia RH (RH-6 a RH-9), Axia Plataforma (PL-5 y PL-6) y Axia CYA (CYA-2) del 15/12/2026.
 
 **Cambios de la v1.6 (15/12/2026, cierre del hilo 2 hecho por el hilo con autorización del Cerebro):** documento del Comité cerrado (sección 1); decisiones K1 a K8 (sección 3); Notas de Cerebro en COMP-PR 7.7 (v1.2) y COMP-CC (v1.2); encargos a Axia RH (5), Axia Plataforma (4) y Axia CYA (1) del 15/12/2026.
 
@@ -26,7 +28,7 @@ Versión 1.6 · 15/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12
 | **Documento del Comité de Integridad y Disciplina** | RIT, art. 79 (salió del RIT el 13/11/2026; sesión válida con dos integrantes) | Axia RH (COMITE_INTEGRANTES) | **Cerrado** el 15/12/2026 (revisión final del usuario): lineamientos COMP-CI (`modelos/Lineamientos del Comité de Integridad y Disciplina (COMP-CI).md`, v1.0), corte 2 del hilo 2 (`cortes/Corte - Comité de Integridad y Disciplina.md`, PR 11). Documento de organización, no se deposita (LFT, art. 423, fr. X). Especificación para programación: pendiente |
 | **Código de ética** (con misión, visión y valores) | RIT, art. 73 | Axia CYA (DNC, banco de valores) | Por diseñar |
 | **Política anticorrupción; regalos, atenciones y conflictos de interés** | RIT, art. 73 y conducta 41 | — | Por diseñar |
-| **Política de uso de tecnologías de la información y protección de datos** | RIT, art. 51 y conductas 8, 9 y 38; NOM-037, 6.6 | Axia RH (carta responsiva, aviso de privacidad) | Por diseñar; urgente: sin ella, la revisión del correo institucional es impugnable |
+| **Política de uso de tecnologías de la información y protección de datos** | RIT, art. 51 y conductas 8, 9 y 38; NOM-037, 6.6 | Axia RH (carta responsiva, aviso de privacidad) | **Cerrada** el 15/12/2026 (revisión final del usuario): política COMP-TI y formatos COMP-TR (orden y constancia de revisión o preservación) y COMP-TD (autorización de dispositivo personal), v1.0 en `modelos/`; corte 3 del hilo 3 (`cortes/Corte - Política de tecnologías de la información.md`, PR 13). Acuse con firma. Especificación para programación: pendiente |
 | **Política de trabajo híbrido y jornada flexible** | RIT, art. 22 (DIAS_RESPUESTA_DIAS_EN_CASA, TELE_AVISO_DIAS) | Axia RH (contrato, módulo H) | Por diseñar; congruente con la de teletrabajo |
 | **Política de teletrabajo** | NOM-037 (5.2, 5.6, 5.10, 5.13) | Axia NOMs | **Adoptada sin cambios** el 13/12/2026: NOM037-PT (`axia-noms/especificaciones/anexos/nom-037/NOM-037 - Modelo de política de teletrabajo.md`). Esta línea la administra; la exposición a Axia NOMs de versión, vigencia y acuses por centro (N037-03) se resuelve con el catálogo de políticas |
 | **Políticas de exámenes médicos y de alcohol y drogas** | RIT, arts. 59 a 61; NOM-030, 5.4 | Axia NOMs (COMPLIANCE_POLITICA_ADICCIONES) | Por diseñar |
@@ -122,6 +124,20 @@ Corte 2, versión final (`cortes/Corte - Comité de Integridad y Disciplina.md`,
 
 Encargos del 15/12/2026: Axia RH (RH-1 a RH-5), Axia Plataforma (PL-1 a PL-4) y Axia CYA (CYA-1), en los archivos `encargos-para-*.md`.
 
+### Decisiones del hilo 3: política de tecnologías de la información
+
+Corte 3, versión final (`cortes/Corte - Política de tecnologías de la información.md`, PR 13). Decisiones del usuario del 15/12/2026, todas con la recomendación del hilo; revisión final del texto aprobada el mismo día.
+
+| # | Decisión | Consecuencias que se registran |
+|---|---|---|
+| T1 | **Uso personal incidental** del equipo e internet, con límites; el correo y la mensajería institucionales, siempre solo de trabajo | COMP-TI 3.2; COMPLIANCE_TIC_USO_PERSONAL = Incidental por omisión. Resuelve C6. Encargo RH-6 (carta responsiva, cuarta b) |
+| T2 | **Dispositivos personales** solo con autorización escrita y perfil de trabajo; por omisión «No se permiten» hasta que la Empresa confirme la herramienta de gestión | COMP-TI 7; formato COMP-TD. Encargos RH-7 (aviso de privacidad, 2 i) y PL-5 |
+| T3 | **Revisiones que nacen del canal:** AEXIS pide, la Empresa ejecuta sin conocer los hechos y entrega directo a AEXIS | COMP-TI 10.9; COMP-TR. Decisión 37 intacta. Carácter nuevo en COMP-CC v1.3 (Nota de Cerebro). Encargo PL-5 |
+| T4 | **Acuse con firma**, versión por versión | Sostiene el art. 51 del RIT y las conductas 8, 9 y 21. Sin acuse firmado, solo preservación (bloqueo en PL-5). Encargo RH-9 |
+| T5 | **Capacitación al ingreso, anual y con cambios relevantes** | Encargo CYA-2 |
+
+Fundamento principal: SCJN, 2a./J. 17/2025 (11a.), registro 2030393 (comunicaciones en herramientas de trabajo relacionadas con el objeto de la empresa no son comunicaciones privadas); cotejo literal en el Semanario pendiente (corte, XI).
+
 ---
 
 ## 4. Contradicciones conocidas
@@ -132,6 +148,7 @@ Encargos del 15/12/2026: Axia RH (RH-1 a RH-5), Axia Plataforma (PL-1 a PL-4) y 
 | C2 | Dos nombres para el mismo medio: CANAL_DENUNCIAS (RIT, art. 74) y COMPLIANCE_MEDIO_QUEJAS (nombre provisional de Axia NOMs para el mecanismo de la NOM-035, 8.1 b) | **Resuelta** (D1, 13/12/2026): CANAL_DENUNCIAS canónico; COMPLIANCE_MEDIO_QUEJAS, equivalencia. Registro pedido a Axia Plataforma |
 | C3 | NOM035-PO, 6.2 (Axia NOMs pidió adoptarla sin cambiar el texto): el Comité investiga también la violencia laboral; y 6.1 y 9.2: RH recibe y turna quejas. Choca con el RIT, art. 85, con D1, con D3 y con la decisión 37 de la plataforma | **Resuelta** (13/12/2026, decisión del usuario): versión propia conforme a la regla F.8 de Axia NOMs, que solo sustituye 6.1, 6.2 y 9.2.3. Aviso a Axia NOMs en `encargos-para-axia-noms.md` |
 | C4 | (v1.1) Se dijo que el art. 4 del RIT no contenía la regla de que las políticas obligan una vez comunicadas con acuse | **Cerrada** (13/12/2026): no había contradicción. El art. 4, segundo párrafo, sí la contiene; el Cerebro leyó solo el primero. Lo confirmó Axia RH (`axia-rh/encargos-para-axia-compliance.md`). Se retira el encargo a Axia RH; las instrucciones del proyecto no cambian |
+| C6 | Carta responsiva, cuarta b): prohíbe todo uso personal de las herramientas; Anexo C del RIT, conducta 9: solo sanciona el uso personal «en exceso» | **Resuelta en esta línea** (T1, 15/12/2026): COMP-TI permite el uso personal incidental del equipo e internet y mantiene el correo y la mensajería solo de trabajo. Encargo RH-6 para ajustar la carta. Pendiente de Axia RH |
 | C5 | RIT, art. 81.1, y conducta 43: la jefatura debe reportar las faltas graves «a Recursos Humanos y al Comité» al día siguiente. En casos del protocolo eso expone a la víctima y choca con D1 y con la decisión 37 | Propuesta del hilo 1 (P3): el registro en el canal a más tardar al día siguiente cumple el 81.1 y excluye la conducta 43. Encargo a Axia RH del 13/12/2026. Pendiente de su respuesta |
 
 ---
@@ -147,4 +164,6 @@ Encargos del 15/12/2026: Axia RH (RH-1 a RH-5), Axia Plataforma (PL-1 a PL-4) y 
 - [ ] Fusionar el PR 2 (corte del hilo 1), cuando el usuario lo apruebe.
 - [x] C4 cerrada sin cambiar las instrucciones del proyecto (13/12/2026).
 - [x] Hilo 2, documento del Comité: cerrado el 15/12/2026 (PR 11 y PR de cierre). Siguiente: especificación para programación del Comité, cuando el usuario la pida, o hilo 3 (tecnologías de la información).
+- [x] Hilo 3, política de tecnologías de la información: cerrada el 15/12/2026 (PR 13 y PR de cierre). Siguiente: especificación para programación (del Comité o de esta política) o hilo 4, cuando el usuario lo pida.
+- [ ] Cláusula de confidencialidad y encargo de datos para proveedores de TI y contratistas con acceso a información (corte del hilo 3, VI): para el catálogo (hilo 7) o el módulo de contratistas.
 - [ ] Contrato de servicios de AEXIS con el cliente: regular el canal de denuncias operado por AEXIS (pendiente de Axia Plataforma, corte de usuarios, sección 4, punto 12, inciso h).
