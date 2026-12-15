@@ -1,0 +1,619 @@
+# AXIA COMPLIANCE — CANAL DE DENUNCIAS Y PROTOCOLO
+
+**Especificación para programación v1.0** · 15/12/2026 · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
+
+**Estado.** El usuario aprobó en revisión final el modelo maestro (corte 8, 15/12/2026). Esta especificación sale de ese modelo. Como toda aprobación, es provisional hasta que el usuario revise este documento. La redacta el hilo en `axia-compliance/cortes/`; el Cerebro de Axia Compliance la integra en `axia-compliance/especificaciones/`.
+
+**Qué cubre y qué no.**
+- **Cubre** lo que es propio de Axia Compliance:
+  - la generación de los documentos del canal y del protocolo, su acuerdo, su difusión y su revisión;
+  - el ciclo de vida del folio por ruta: estados, plazos, validaciones y avisos;
+  - el tablero de cumplimiento de la categoría «Canal y protocolo»;
+  - las integraciones con Axia RH, Axia NOMs y Axia CYA.
+- **No repite** lo que Axia Plataforma ya especificó en `axia-plataforma/especificaciones/usuarios-y-perfiles.md` v1.10, 7.2, puntos 0 a 15:
+  - activación, entradas, folio y clave, persona de enlace y su tablero;
+  - persona investigadora designada, formulario de queja, persona consejera, carta compromiso;
+  - padrón, instalación y acceso del subcomité, acta de cierre y variante.
+  Esta especificación remite a esos puntos como «7.2 (n)».
+- **Precedencia.**
+  - Accesos, perfiles, bitácora y componentes: manda la especificación de Axia Plataforma.
+  - Procedimiento, plazos, estados del folio y textos: manda esta.
+  - Si chocan, el programador no elige: reporta a AEXIS (corrida 6, encabezado). Los choques que ya se conocen están en la sección 15.
+
+**Fuente normativa** (verificada en el corte; [PV] = por verificar).
+- LFT:
+  - art. 3o. Bis;
+  - art. 16 (reforma DOF 15/01/2026: capacitación para prevenir la violencia contra las mujeres);
+  - art. 47, fr. VIII; art. 51, fr. II;
+  - art. 132, fr. XXXI (protocolo «en acuerdo con los trabajadores»); art. 133, frs. XII y XIII;
+  - art. 517, fr. I (un mes para disciplinar);
+  - art. 994, fr. VI.
+- NOM-035-STPS-2018: 5.7; 8.1 b); 8.2 a) 2; 8.2 g).
+- Modelo de Protocolo para Prevenir, Atender y Erradicar la Violencia Laboral en los Centros de Trabajo (STPS, 2020): persona consejera (3.6), comité de atención (3.7), Anexos 1, 3 y 4.
+- Ley General de Acceso de las Mujeres a una Vida Libre de Violencias (reforma DOF 15/01/2026): arts. 10 y 13.
+- Convenio 190 de la OIT, vigente para México desde el 06/07/2023.
+- LFPDPPP (DOF 20/03/2025, última reforma 14/11/2025): arts. 8, 9 y 20. Su reglamento no se ha publicado [PV].
+- LGRA, art. 25, fr. IV (política de integridad: sistema de denuncia).
+- RIT de Axia RH: arts. 4, 70, 71, 74, 79 a 85, Anexo C, FD-1, FD-3, FD-6 y acta 6.11 (cambio 13).
+
+**Documentos de diseño.** Explican el porqué; en el detalle, **manda esta especificación**.
+
+| Documento | Dónde |
+|---|---|
+| Corte del canal de denuncias y protocolo (corte 8, versión final) | `axia-compliance/cortes/Corte - Canal de denuncias y protocolo.md` |
+| Procedimiento del canal de denuncias (COMP-CD) | `axia-compliance/modelos/Procedimiento del canal de denuncias (COMP-CD).md` |
+| Protocolo (COMP-PR) | `axia-compliance/modelos/Protocolo (COMP-PR).md` |
+| Aviso de privacidad del canal de denuncias | `axia-compliance/modelos/Aviso de privacidad del canal de denuncias.md` |
+| Carta compromiso (COMP-CC) | `axia-compliance/modelos/Carta compromiso (COMP-CC).md` |
+| Acta de cierre del subcomité (COMP-AC) | `axia-compliance/modelos/Acta de cierre del subcomité (COMP-AC).md` |
+| Variante para clientes que solo tienen Axia NOMs | `axia-compliance/modelos/Variante para clientes que solo tienen Axia NOMs.md` |
+| Política de prevención de riesgos psicosociales, versión Compliance (COMP-PO-035) | `axia-compliance/modelos/Política de prevención de riesgos psicosociales - versión Compliance.md` |
+| Canal de denuncias en la plataforma | `axia-plataforma/especificaciones/usuarios-y-perfiles.md` v1.10, 7.2 |
+
+---
+
+## 0. Convenciones
+
+- **Variables.**
+  - Se usan los nombres canónicos del diccionario único v1.24.
+  - Los textos usan `{{VARIABLE}}` y `[SI …] … [FIN SI]`. Las marcas y las notas en cursiva entre corchetes de los modelos nunca se imprimen.
+  - Las variables nuevas de esta especificación (sección 12.3) se piden a Axia Plataforma. Mientras no se registren, se programan con el nombre propuesto y el motor resuelve el alias.
+- **Días.**
+  - «Días hábiles» son los de la Empresa: descuentan fines de semana, descansos obligatorios del calendario global y días inhábiles de la Empresa (notificaciones v1.2, 7.2; corrida 6, 0.1).
+  - «Días naturales» no descuentan nada.
+  - Toda fecha límite que caiga en día inhábil **no se recorre**, salvo que esta especificación diga lo contrario: el plazo legal del art. 517 de la LFT no se recorre.
+- **Unidad de Atención.** Es el término de los textos para el equipo de AEXIS que opera el canal (Administración y Consultoría AEXIS con función en el canal, 7.2 (5)). Ningún documento que recibe la Empresa lleva marca AEXIS ni Axia.
+- **FR y LN.** FR es COMPLIANCE_FECHA_RECEPCION y LN es COMPLIANCE_FECHA_LIMITE_NOTIFICACION (7.2 (3)).
+- **Admisión.** La «admisión» de COMP-PR 6 ter.2 y de 7.2 (12) es la clasificación del folio (COMPLIANCE_FECHA_CLASIFICACION).
+- **Arial** en todos los documentos generados.
+
+---
+
+## 1. Arquitectura
+
+### 1.1 Activación y variante
+
+| Condición | Qué se genera | Texto |
+|---|---|---|
+| LINEA_ESTADO de Axia Compliance = Activa y CANAL_DENUNCIAS_PLATAFORMA = Sí | COMP-CD, COMP-PR, aviso del canal, COMP-CC, COMP-AC y COMP-PO-035 | Modelos sin sustituciones |
+| LINEA_ESTADO de Axia Compliance ≠ Activa, la de Axia NOMs = Activa y CANAL_DENUNCIAS_PLATAFORMA = Sí | Los mismos, salvo COMP-PO-035 (la política la genera Axia NOMs con NOM035-PO) | Variante para clientes que solo tienen Axia NOMs (sustituciones de su tabla) |
+| Además, LINEA_ESTADO de Axia RH ≠ Activa | — | Se aplica también la fila «Referencias al Anexo C» de la variante: el texto remite al reglamento interior de trabajo de la Empresa, el acta captura conducta y medida en texto y no hay botón «Abrir expediente disciplinario» |
+| CANAL_DENUNCIAS_PLATAFORMA = No | Nada de este bloque | Los modelos suponen la Unidad de Atención. La Empresa que tiene un canal propio fuera de la plataforma queda fuera de esta versión (pendiente 13.1) |
+
+La variante se decide **al generar cada documento** y queda fija en su versión. Si una línea cambia de estado, el sistema avisa a Consultoría AEXIS que hay que generar una versión nueva. No la genera solo, porque el protocolo nuevo exige un acuerdo nuevo (2.1, paso 3).
+
+### 1.2 Bloques
+
+1. **Implantación** (por empresa, una vez y en cada revisión): documentos, acuerdo, personas consejeras, padrón, cartas, difusión y capacitación (sección 2.1 y pantalla 3.1).
+2. **Atención** (por folio): recepción, clasificación, ruta, plazos, cierre y seguimiento (sección 2.2 y pantalla 3.2).
+3. **Cumplimiento**: tablero de la categoría y plan anual (sección 8).
+
+### 1.3 Dependencias
+
+| Necesita | De | Si no está |
+|---|---|---|
+| Canal, formulario, folio, clave, tablero del enlace, accesos y bitácora | Axia Plataforma, 7.2 | No se programa este bloque |
+| Acta 6.11 (acuerdo del protocolo, personas consejeras y padrón) | Axia RH, RIT, cambio 13 | Captura manual con el documento del acuerdo cargado (7.2 (10) y (12)) |
+| Expediente disciplinario con origen en el canal (EXP_ORIGEN y demás) | Axia RH, RIT, cambio 13 | El acta de cierre se entrega, pero sin el botón de expediente |
+| Registro de capacitación de las personas consejeras, del padrón y del personal | Axia CYA | Captura de la fecha con evidencia (7.2 (10)) |
+| Firma con varios firmantes | Axia Plataforma | El acta se firma en papel y se carga el escaneo (corrida 6, sección 3) |
+
+---
+
+## 2. Procesos
+
+### 2.1 Implantación (por empresa)
+
+| Paso | Qué pasa | Quién | Evidencia |
+|---|---|---|---|
+| 1 | Consultoría AEXIS activa el canal (7.2 (0)) y verifica DENUNCIAS_ENLACE y DENUNCIAS_ENLACE_SUPLENTE | Administración o Consultoría AEXIS | Bitácora |
+| 2 | Se genera el **borrador** de COMP-PR con la variante que corresponda (1.1), con las personas consejeras y el padrón propuestos | Consultoría AEXIS | Borrador con versión (COMPLIANCE_PROTOCOLO_VERSION) |
+| 3 | **Acuerdo con las personas trabajadoras** (LFT, art. 132, fr. XXXI): con SINDICATO = Sí, constancia del sindicato titular; con SINDICATO = No, acta 6.11 de la Comisión del RIT. El acuerdo aprueba el texto, designa a las personas consejeras e integra el padrón | Empresa y representación de las personas trabajadoras | Acta 6.11 firmada o constancia del sindicato cargada; escribe COMPLIANCE_PROTOCOLO_ACUERDO_FECHA, COMPLIANCE_PERSONAS_CONSEJERAS y COMPLIANCE_PADRON_SUBCOMITE |
+| 4 | **Cartas compromiso** (COMP-CC) de las personas consejeras y del padrón | Cada persona, en su portal | Carta firmada por persona y versión (7.2 (11)) |
+| 5 | **Versión final** de COMP-PR (exige el paso 3) y de COMP-CD (no exige acuerdo) | Sistema | PDF con versión y fecha |
+| 6 | **Difusión con acuse:** COMP-CD con registro de lectura (reglas de pantallas y documentos, 4.8); COMP-PR con **firma** de cada Persona Trabajadora (decisión del usuario del 13/12/2026) | Sistema; Personas Trabajadoras | Acuses por persona y versión |
+| 7 | **Publicación** de COMP-CD, COMP-PR (sin las listas internas) y del aviso integral en la página pública del canal | Sistema | Fecha de publicación |
+| 8 | **Capacitación:** todo el personal al ingreso y cada año; personas consejeras, padrón, persona de enlace e investigadora designada antes de actuar (sección 9.3) | Axia CYA o la Empresa | Constancias |
+
+**Altas posteriores.** Cada alta nueva recibe COMP-CD (registro de lectura) y COMP-PR (firma) en su portal como pendientes, dentro del paquete de bienvenida. Es un encargo a Axia RH (sección 14, encargo 6).
+
+**Revisión** (COMP-PR 10). Hay una revisión al menos cada año desde COMPLIANCE_PROTOCOLO_ACUERDO_FECHA y otra cuando cambia la ley (aviso de cambio normativo de Consultoría AEXIS).
+- **Si se modifica el texto de COMP-PR:** se repiten los pasos 2 a 7.
+- **Si no se modifica:** se registra la revisión sin cambios (COMPLIANCE_PROTOCOLO_REVISION_FECHA) y no se pide nuevo acuse.
+- **Si se modifica solo COMP-CD:** se repiten los pasos 5 a 7, sin acuerdo.
+
+**Cambio de personas consejeras o del padrón.** Se modifica con el mismo acuerdo del paso 3 (COMP-PR 6 bis.1 y 6 ter.1), sin cambiar la versión del texto del protocolo. Las listas impresas en COMP-PR se actualizan en una reimpresión de la misma versión, con la fecha del acuerdo de modificación.
+
+### 2.2 Atención (por folio)
+
+**Categorías y rutas** (COMP-CD 7; la categoría es COMPLIANCE_QUEJA_CATEGORIA, 7.2 (9)):
+
+| Categoría del formulario | Ruta (COMPLIANCE_RUTA) | Termina en |
+|---|---|---|
+| Violencia, acoso, hostigamiento sexual o discriminación | Protocolo | Acta de cierre (COMP-AC); el Comité impone la medida (COMP-PR 7.7) |
+| Algo del ambiente de trabajo que te afecta | Entorno | Respuesta motivada y propuesta de acciones; **nunca** efectos disciplinarios (COMP-CD 7.2) |
+| Incumplimiento de reglas o de la ley | Ordinaria | Paquete de hechos a la persona de enlace (COMP-CD 7.3) |
+| Corrupción, regalos o conflictos de interés | Ordinaria, con verificación preliminar | Paquete de hechos (COMP-CD 7.3) |
+| Represalia por haber denunciado | La del folio de origen, con prioridad | Vinculada al folio de origen (COMP-CD 7.4) |
+| Tengo una pregunta | Consulta | Respuesta y cierre |
+
+- **Reclasificación:** la Unidad de Atención puede reclasificar, con motivo en la bitácora (COMP-CD 6.3). Al cambiar la categoría cambia la ruta, pero FR y LN no cambian.
+- **División:** si una denuncia tiene hechos de dos categorías, la Unidad de Atención crea folios vinculados (COMPLIANCE_FOLIOS_VINCULADOS). Cada folio hijo conserva la FR del original.
+- **Represalia:** su folio se vincula al de origen. Tiene FR y LN propias (la represalia es un hecho nuevo) y bandera de prioridad en el tablero de AEXIS.
+
+**Secuencia común** (todas las rutas):
+1. **Recepción.** Folio y fecha en el momento (7.2 (3) y (4); COMP-CD 6.1). La recepción por otra puerta (RH, comisión, jefatura, persona consejera) se registra en el canal el mismo día, con la fecha de ese registro como FR (COMP-CD 3).
+2. **Clasificación y valoración de riesgo** a más tardar el día hábil siguiente a FR (COMP-CD 6.3; COMP-PR 7.1). Registra COMPLIANCE_FECHA_CLASIFICACION y la ruta. Si hay riesgo, la Unidad de Atención pide medidas de protección ese mismo día (2.4).
+3. **Acuse de admisión** a quien denunció, con la categoría y el siguiente paso, dentro de DIAS_ACUSE_DENUNCIA días hábiles desde FR (COMP-CD 6.2). Va por el portal o por folio y clave, nunca por correo con contenido. Registra COMPLIANCE_FECHA_ACUSE.
+4. **Ruta** (2.3).
+5. **Cierre** e información a quien denunció y, en el protocolo, también a la persona señalada: si los hechos se acreditaron y si se adoptaron medidas, sin el detalle de la medida impuesta a otra persona (COMP-CD 11; COMP-PR 8). Registra COMPLIANCE_FECHA_CIERRE.
+6. **Seguimiento** (solo protocolo): contacto con la persona afectada a los 30 y 90 días naturales del cierre (COMP-PR 8). En un folio anónimo, la pregunta se deja en el seguimiento por folio y clave.
+
+### 2.3 Rutas
+
+**Protocolo** (COMP-PR 7):
+
+| # | Paso | Plazo | Registro |
+|---|---|---|---|
+| P1 | Primer contacto: derechos, opciones (incluidas las vías externas), oferta de persona consejera, canalización si hay daño | Día hábil siguiente a FR | Bitácora del folio |
+| P2 | Persona investigadora: AEXIS por omisión, o persona designada por la Empresa (7.2 (6)); en la variante, persona designada por la Dirección (7.2 (15)) | Al clasificar | COMPLIANCE_INVESTIGADOR_DESIGNADO, si aplica |
+| P3 | Partes del folio | Al clasificar | COMPLIANCE_FOLIO_PARTES (7.2 (12)) |
+| P4 | Instalación del subcomité (o registro de que no procede: plantilla menor de 15 o persona señalada en la Dirección) | **2 días hábiles** desde la clasificación (COMP-PR 6 ter.2; plazo fijo, sección 15.1) | COMPLIANCE_SUBCOMITE_INTEGRANTES |
+| P5 | El subcomité ratifica, modifica o levanta las medidas de protección pedidas antes de su instalación | En su primera sesión | Bitácora; FD-6 si cambian |
+| P6 | Entrevista a la persona afectada (una vez, si acepta) y pruebas | — | Expediente |
+| P7 | Aviso de hechos a la persona señalada | Antes de la audiencia | EXP_PROTOCOLO_AVISO_FECHA |
+| P8 | Audiencia y acta de audiencia | 1 a 5 días naturales después del aviso (COMP-PR 7.4 c) | EXP_PROTOCOLO_AUDIENCIA_FECHA |
+| P9 | Informe de investigación al subcomité, marcado «Visible para el subcomité» | A más tardar LN − COMPLIANCE_DIAS_MARGEN_COMITE días naturales; de inmediato si la persona señalada reconoce los hechos | COMPLIANCE_ACTA_INFORME_FECHA |
+| P10 | Ampliación (una vez, a petición del subcomité) | No mueve las fechas límite | COMPLIANCE_ACTA_AMPLIACION y fechas |
+| P11 | Acta de cierre (COMP-AC) | Dentro de COMPLIANCE_DIAS_SUBCOMITE días hábiles desde el informe y nunca después de LN − 3 días naturales (7.2 (14)) | COMPLIANCE_ACTA_* |
+| P12 | Entrega a la persona de enlace (contenido mínimo y paquete de hechos) y botón «Abrir expediente disciplinario» | Con la firma del acta | EXP_PROTOCOLO_ACTA_CIERRE_FECHA |
+| P13 | El Comité impone y notifica la medida (FD-3) sin modificar los hechos | Dentro de LN | Axia RH |
+| P14 | Cierre, información a las partes y seguimiento a 30 y 90 días | — | 2.2, pasos 5 y 6 |
+
+**Casos especiales del protocolo:**
+- **Persona señalada en la Dirección** (COMP-PR 7.3 y 7.10; COMPLIANCE_SENALADA_DIRECCION = Sí, lo marca la Unidad de Atención):
+  - investiga siempre AEXIS; se bloquea COMPLIANCE_INVESTIGADOR_DESIGNADO;
+  - no se instala subcomité;
+  - el informe no va al tablero del enlace: la Unidad de Atención lo dirige al órgano de administración o a los socios no involucrados, fuera del tablero, y registra en la bitácora la entrega y a quién se hizo;
+  - si no hay órgano independiente, el folio se cierra con las medidas de protección posibles y la información de derechos a la persona afectada;
+  - en la variante (solo Axia NOMs), quien designa a la persona investigadora es el órgano de administración o los socios no involucrados (7.2 (15)).
+- **Persona señalada externa** (COMP-PR 7.9): el subcomité sí se instala. El acta no propone conducta del Anexo C ni medida disciplinaria; propone medidas al alcance de la Empresa (restricción de acceso o contacto, aviso a su empleador o contratante, derechos del contrato). No hay botón de expediente.
+- **Baja de la persona señalada durante el folio:** la investigación sigue hasta el acta para decidir medidas de no repetición. El botón de expediente no se ofrece y el acta lo hace constar.
+- **Persona afectada que no quiere seguir el protocolo** (COMP-PR 7.1): se registra su decisión. El folio se cierra salvo que haya riesgo para otras personas o hechos que la Empresa deba atender de oficio. En ese caso sigue, sin entrevistarla, y la Unidad de Atención deja constancia del motivo.
+- **Hechos posiblemente delictivos** (COMP-PR 7.8): casilla en la clasificación. Agrega a la información a la persona afectada el texto de sus derechos ante el Ministerio Público. No detiene el folio.
+
+**Entorno** (COMP-CD 7.2):
+- Análisis confidencial y propuesta de acciones de prevención o control a la persona de enlace, sin datos que identifiquen a quien se quejó.
+- Respuesta a quien se quejó dentro de COMPLIANCE_DIAS_RESPUESTA_ENTORNO días hábiles desde FR.
+- **Bloqueo:** un folio de esta ruta no puede generar paquete de hechos ni botón de expediente. Si de la queja resulta una conducta sancionable, la Unidad de Atención reclasifica (2.2), con motivo, y el folio pasa a la ruta que corresponda con su FR original.
+- Si la Empresa tiene Axia NOMs, la propuesta de acciones puede cargarse como acción del programa de la NOM-035 del centro. La carga la hace la Empresa, sin datos del folio (pendiente 13.3).
+
+**Ordinaria** (COMP-CD 7.3):
+- La Unidad de Atención verifica los hechos indispensables y entrega a la persona de enlace el paquete de hechos (7.2 (5)) dentro de COMPLIANCE_DIAS_PAQUETE días hábiles desde FR.
+- Con verificación preliminar (corrupción, o cuando la Unidad de Atención la marque), el plazo se extiende, pero nunca después de LN − 15 días naturales, para que quepan el FD-1, la audiencia y el FD-3.
+- Con el paquete entregado, RH abre el expediente disciplinario con origen en el canal. El folio se cierra cuando la Empresa registra el resultado (FD-3 notificado, o la decisión de no sancionar). Si no lo registra en LN + 5 días naturales, la Unidad de Atención cierra con «Entregado a la Empresa, sin resultado registrado».
+- **Corrupción, regalos o conflictos de interés:** si los hechos pueden generar responsabilidad de la persona moral, la Unidad de Atención lo marca y el paquete lo dice. Si la persona señalada está en la Dirección, rige lo dicho para el protocolo: la entrega va fuera del tablero.
+
+**Consulta:** la Unidad de Atención responde por el mismo canal y cierra. No hay acuse de admisión distinto de la respuesta, si la respuesta sale dentro de DIAS_ACUSE_DENUNCIA.
+
+### 2.4 Medidas de protección (todas las rutas; COMP-PR 7.2)
+
+- La Unidad de Atención las pide a la persona de enlace: qué medida, a qué persona, desde cuándo y hasta cuándo, sin el motivo (7.2 (5)). La pide en cuanto hay riesgo o la persona afectada la solicita.
+- **Catálogo** (COMP-PR 7.2 d y f):
+  - reasignación temporal de área, turno, funciones o supervisión;
+  - restricción de contacto o de comunicaciones;
+  - separación del centro con goce de salario;
+  - trabajo a distancia temporal;
+  - restricción de acceso de una persona externa;
+  - acompañamiento a servicios de atención;
+  - conminación a abstenerse;
+  - sensibilización del área;
+  - otra, en texto.
+- **Validaciones:**
+  - toda medida que cambie las condiciones de la persona afectada o de quien denunció exige su conformidad (FD6_CONFORMIDAD = Sí);
+  - el trabajo a distancia exige además la aceptación de la persona a quien se aplica;
+  - las medidas no afectan salario, categoría ni prestaciones: el formulario no ofrece campos de descuento ni de cambio de categoría.
+- **Ejecución:** la Empresa la aplica dentro del día hábil siguiente y lo confirma en el tablero. Sin confirmación, se avisa a la persona de enlace, a su suplente y a la Unidad de Atención (7.3).
+- **Persona consejera:** si la persona afectada la autorizó, ve el estado «Medida aplicada / no aplicada», sin el detalle (7.2 (10)). Puede reportar un incumplimiento o una represalia desde «Acompañamiento»; eso crea una nota en el folio con alerta a la Unidad de Atención.
+- **Fin:** las medidas concluyen con el cierre, salvo que el acta de cierre diga otra cosa (COMPLIANCE_ACTA_MEDIDAS_FIN).
+
+---
+
+## 3. Pantallas
+
+Solo las que no están en 7.2. Todas siguen las reglas de pantallas y documentos v1.5.
+
+### 3.1 «Canal y protocolo» (ruta de implantación; Consultoría y Administración AEXIS; el Administrador de la Empresa ve el avance)
+
+Lista de pasos de 2.1 con semáforo (reglas de pantallas, 3). Cada paso muestra:
+- su estado;
+- la evidencia, o el botón que la produce (generar borrador, cargar acuerdo, enviar cartas, publicar, difundir);
+- el porcentaje de acuses por centro, sin nombres para el Administrador de la Empresa y con nombres para RH, igual que el resto de los acuses de políticas.
+
+Bloques:
+- **Documentos:** versión vigente, fecha de acuerdo, fecha de publicación y última revisión de COMP-CD, COMP-PR y aviso del canal. Botón «Nueva versión» y «Registrar revisión sin cambios».
+- **Personas consejeras y padrón:** las listas de 7.2 (10) y (12), con alertas de carta vencida por versión, capacitación faltante, menos de dos personas consejeras, padrón sin paridad de origen y menos de 40 % de un sexo.
+- **Preparación del padrón:** con PLANTILLA_NUM ≥ 15, el sistema calcula cuántas personas necesita el padrón para integrar al menos un subcomité después de las exclusiones típicas (sección 5.5) y alerta si no las tiene.
+
+### 3.2 Expediente del folio (solo la Unidad de Atención; persona investigadora designada y subcomité con los accesos de 7.2 (6) y (13))
+
+Pestañas:
+1. **Resumen:**
+   - folio, categoría, ruta y estado;
+   - FR, LN y las fechas límite calculadas (sección 5), con semáforo;
+   - folios vinculados;
+   - banderas: prioridad, anónimo, señalada en la Dirección, señalada externa, posible delito, registrada por persona consejera.
+2. **Queja:** respuestas del formulario (7.2 (9)) y documentos aportados. Solo lectura; las notas posteriores van en «Actuaciones».
+3. **Partes:** COMPLIANCE_FOLIO_PARTES.
+4. **Medidas:** 2.4.
+5. **Actuaciones:**
+   - primer contacto, entrevista, pruebas, aviso de hechos, acta de audiencia, informe y ampliación;
+   - cada documento con la marca «Visible para el subcomité» y «Puede mostrarse a la persona señalada»;
+   - versión testada cuando proceda (7.2 (13)).
+6. **Subcomité:** instalación (7.2 (12)), sesiones y acta de cierre (7.2 (14)).
+7. **Comunicaciones:** mensajes con quien denunció (portal o folio y clave), sin copia por correo.
+8. **Cierre y seguimiento:** información a las partes y seguimiento a 30 y 90 días, con resultado («Sin represalia ni repetición», «Reporta represalia», que abre un folio vinculado, o «Sin contacto»).
+9. **Bitácora:** 7.2 (6) y (7).
+
+### 3.3 Tablero de AEXIS «Folios»
+
+- **Lista** por empresa y en conjunto, ordenada por la fecha límite más próxima. Columnas: folio, empresa, categoría, ruta, estado, siguiente fecha límite y días restantes.
+- **Filtros:** ruta, estado, «vence en 3 días o menos», prioridad.
+- **Sin contenido** de la queja en la lista.
+
+---
+
+## 4. Estados
+
+### 4.1 Folio (COMPLIANCE_FOLIO_ESTADO)
+
+| Estado | Entra cuando | Sale a |
+|---|---|---|
+| Recibido | Se envía el formulario o se registra por otra puerta | Clasificado |
+| Clasificado | La Unidad de Atención asigna categoría y ruta, y valora el riesgo | En atención; Cerrado (consulta) |
+| En atención | Acuse de admisión enviado | En subcomité (protocolo); Entregado a la Empresa (ordinaria); Cerrado (entorno) |
+| En subcomité | Informe entregado al subcomité, o a las dos personas firmantes cuando no hay subcomité | Acta firmada |
+| Acta firmada | Acta de cierre firmada (autógrafa cargada o electrónica) | Cerrado |
+| Entregado a la Empresa | Paquete de hechos o contenido mínimo entregado a la persona de enlace (o, con señalada en la Dirección, al órgano) | Cerrado |
+| Cerrado | Información a las partes enviada; COMPLIANCE_FECHA_CIERRE | En seguimiento (protocolo); Concluido (demás) |
+| En seguimiento | Cierre de un folio del protocolo | Concluido (seguimiento de 90 días registrado) |
+| Concluido | Fin del seguimiento, o cierre en otras rutas | — (cuenta la conservación desde COMPLIANCE_FECHA_CIERRE) |
+
+- **Desistimiento** de la persona afectada (2.3) lleva de cualquier estado a Cerrado, con motivo, salvo que la Unidad de Atención decida seguir de oficio.
+- El tablero del enlace muestra solo los estados, nunca el motivo ni el contenido.
+
+### 4.2 Documentos
+
+| Documento | Estados |
+|---|---|
+| COMP-PR | Borrador → Acordado (con COMPLIANCE_PROTOCOLO_ACUERDO_FECHA) → Publicado → Sustituido (por una versión nueva) |
+| COMP-CD y aviso del canal | Borrador → Publicado → Sustituido |
+| COMP-CC | Pendiente de firma → Vigente → No vigente para casos nuevos (versión nueva del texto) |
+| COMP-AC | Borrador → Firmada (autógrafa) o Firmada (electrónica) |
+
+---
+
+## 5. Reglas de cálculo
+
+### 5.1 Fechas del folio
+
+| Fecha | Regla |
+|---|---|
+| FR | 7.2 (3) |
+| LN | La primera entre FR + 30 días naturales y el mismo día del mes siguiente (si ese día no existe, el último día de ese mes). No se recorre |
+| Acuse de admisión | FR + DIAS_ACUSE_DENUNCIA días hábiles |
+| Clasificación | Día hábil siguiente a FR |
+| Instalación del subcomité | COMPLIANCE_FECHA_CLASIFICACION + 2 días hábiles |
+| Informe (COMPLIANCE_FECHA_LIMITE_INFORME) | LN − COMPLIANCE_DIAS_MARGEN_COMITE días naturales |
+| Acta (COMPLIANCE_FECHA_LIMITE_ACTA) | La primera entre (informe + COMPLIANCE_DIAS_SUBCOMITE días hábiles) y (LN − 3 días naturales) |
+| Paquete de hechos, ruta ordinaria | FR + COMPLIANCE_DIAS_PAQUETE días hábiles; con verificación preliminar, hasta LN − 15 días naturales |
+| Respuesta, ruta de entorno | FR + COMPLIANCE_DIAS_RESPUESTA_ENTORNO días hábiles |
+| Seguimiento | COMPLIANCE_FECHA_CIERRE + 30 y + 90 días naturales |
+
+### 5.2 Ejemplo de control (para la prueba 4)
+
+FR = jueves 07/01/2027.
+- FR + 30 días naturales = sábado 06/02/2027; el mismo día del mes siguiente = domingo 07/02/2027. LN es la primera: **06/02/2027**, sin recorrerse.
+- Informe a más tardar el miércoles 27/01/2027 (LN − 10 días naturales).
+- Si el informe llega el 27/01, tres días hábiles son 28/01, 29/01 y 02/02/2027: el lunes 01/02/2027 es descanso obligatorio (primer lunes de febrero, LFT, art. 74). LN − 3 = 03/02/2027. El acta vence el **02/02/2027**, la primera de las dos.
+
+### 5.3 Tamaño del subcomité
+
+PLANTILLA_NUM a la fecha de clasificación: < 15, sin subcomité; 15 a 100, tres; 101 o más, cinco (7.2 (12)). El número no cambia si la plantilla cambia durante el folio.
+
+### 5.4 Selección de quien firma el acta sin subcomité
+
+- **Plantilla menor de 15:** dos personas de la Unidad de Atención distintas de la persona investigadora, de distinto sexo cuando sea posible (COMP-PR 6 ter.5).
+- **Padrón insuficiente** (COMP-PR 6 ter.6, aprobado por el usuario el 14/12/2026):
+  1. la Unidad de Atención pide a la persona de enlace ampliar el padrón el mismo día hábil en que lo advierte, con una fecha límite que no puede ser posterior a COMPLIANCE_FECHA_LIMITE_INFORME;
+  2. si a esa fecha no hay integración posible, firman dos personas de la Unidad de Atención distintas de la persona investigadora y **de distinto sexo** (obligatorio, a diferencia del caso anterior);
+  3. el sistema bloquea la selección de dos personas del mismo sexo; la causa queda en el acta y en la bitácora.
+- **Variante solo Axia NOMs:** la persona designada por la Dirección y una segunda persona que designe la Dirección, sin relación con el caso. Con padrón insuficiente, además, de distinto sexo (variante v1.1).
+
+### 5.5 Preparación del padrón (alerta de 3.1)
+
+Personas mínimas recomendadas en el padrón = tamaño del subcomité + 4 por cada origen, con al menos 2 de cada sexo. El cálculo es una alerta, no un bloqueo, y su texto dice que es una recomendación. **[BP]**: el 4 es una holgura para las exclusiones típicas (partes, jefaturas, persona consejera); no es requisito legal.
+
+---
+
+## 6. Validaciones
+
+### 6.1 Implantación
+
+| # | Regla | Tipo |
+|---|---|---|
+| V1 | Sin COMPLIANCE_PROTOCOLO_ACUERDO_FECHA (≤ hoy) no hay versión final de COMP-PR | Bloqueo |
+| V2 | Con SINDICATO = Sí, el acuerdo exige la constancia del sindicato titular; con SINDICATO = No, el acta 6.11 firmada | Bloqueo |
+| V3 | Menos de dos personas consejeras con carta vigente y capacitación | Bloqueo de la versión final; alerta después |
+| V4 | Todas las personas consejeras del mismo sexo | Alerta |
+| V5 | Padrón sin mitades por origen (PLANTILLA_NUM ≥ 15) | Bloqueo (7.2 (12)) |
+| V6 | Padrón con menos de 40 % de un sexo | Alerta con constancia |
+| V7 | COMP-PR modificado sin acuerdo nuevo | Bloqueo: la versión nueva no se publica |
+| V8 | Revisión anual vencida (12 meses desde el último acuerdo o la última revisión) | Alerta y fila roja del tablero (8) |
+
+### 6.2 Folio
+
+| # | Regla | Tipo |
+|---|---|---|
+| V9 | Ruta de entorno: no se ofrece paquete de hechos, acta con conducta ni botón de expediente | Bloqueo |
+| V10 | Reclasificación sin motivo | Bloqueo |
+| V11 | Audiencia fuera de 1 a 5 días naturales desde el aviso | Bloqueo, salvo reprogramación registrada (una vez, por incapacidad o causa justificada de la persona señalada) |
+| V12 | Informe después de COMPLIANCE_FECHA_LIMITE_INFORME | Permitido, con alerta roja y causa en la bitácora |
+| V13 | Acta después de LN − 3 | Bloqueo salvo confirmación (7.2 (14)) |
+| V14 | Medida de protección que cambia condiciones de la persona afectada o de quien denunció sin conformidad | Bloqueo |
+| V15 | COMPLIANCE_INVESTIGADOR_DESIGNADO con COMPLIANCE_SENALADA_DIRECCION = Sí | Bloqueo (en la variante, rige 2.3) |
+| V16 | Integrante del Comité de Integridad con relación con los hechos | Alerta a la Unidad de Atención para que pida la excusa (COMP-PR 7.7); la excusa la registra Axia RH |
+| V17 | Información de cierre a quien denunció que contenga la medida impuesta a otra persona | El texto se genera con plantilla cerrada (sección 11.2); no hay campo libre para la medida |
+| V18 | Folio anónimo: ningún campo de identificación de quien denunció en documentos ni en el tablero | Bloqueo |
+
+---
+
+## 7. Plazos y avisos
+
+Todos los avisos siguen notificaciones v1.3: sin contenido del folio, solo «Tienes una acción pendiente en el folio …» y el enlace.
+
+| Aviso | A quién | Cuándo |
+|---|---|---|
+| Folio nuevo | Unidad de Atención | De inmediato; con riesgo = Sí, aviso inmediato (7.2 (9), 11) |
+| Clasificación pendiente | Unidad de Atención | A las 9:00 del día hábil siguiente a FR, si sigue en Recibido |
+| Acuse por vencer | Unidad de Atención | Un día hábil antes |
+| Instalación del subcomité | Unidad de Atención | Al clasificar y el día del vencimiento |
+| Informe por vencer | Persona investigadora y Unidad de Atención | 5 y 2 días naturales antes, y el día |
+| Acta por vencer | Unidad de Atención e integrantes del subcomité | 2 días hábiles antes y el día |
+| Medida sin confirmar | Persona de enlace, suplente y Unidad de Atención | Al vencer el día hábil siguiente a la solicitud |
+| LN próxima sin FD-3 registrado | Persona de enlace y Unidad de Atención | 3 días naturales antes de LN |
+| Respuesta de entorno por vencer | Unidad de Atención | 2 días hábiles antes |
+| Seguimiento a 30 y 90 días | Unidad de Atención | El día |
+| Ampliación del padrón | Persona de enlace | Al pedirla y un día hábil antes de su fecha límite |
+| Revisión anual del protocolo | Consultoría AEXIS y Administrador de la Empresa | 30 días naturales antes y al vencer |
+| Carta compromiso pendiente (versión nueva) | Persona consejera o del padrón | Al publicarse la versión y cada 7 días naturales hasta firmar |
+
+---
+
+## 8. Tablero de cumplimiento y plan anual
+
+**Categoría:** «Canal y protocolo» (gráfica de cumplimiento, reglas de pantallas 4.3). Las obligaciones:
+
+| ID | Obligación | Fuente | Cumple con | Regularizable (plan anual) | Referencia del plan |
+|---|---|---|---|---|---|
+| CMP-CP-01 | Protocolo acordado con las personas trabajadoras | LFT, art. 132, fr. XXXI [OBL] | COMP-PR en estado Acordado o Publicado | Sí | 1 mes |
+| CMP-CP-02 | Protocolo difundido con firma | LFT, art. 132, fr. XXXI; RIT, art. 4 [OBL]; firma por decisión del usuario | 100 % de firmas de las Personas Trabajadoras activas; ámbar desde 90 % | Sí | 1 mes |
+| CMP-CP-03 | Procedimiento del canal difundido | RIT, arts. 4 y 74; NOM-035, 8.1 b) [OBL] | 100 % de registros de lectura; ámbar desde 90 % | Sí | 1 mes |
+| CMP-CP-04 | Personas consejeras habilitadas | COMP-PR 6 bis.1 (modelo STPS 3.6) | Al menos 2 con carta vigente y capacitación | Sí | 1 mes |
+| CMP-CP-05 | Padrón del subcomité | COMP-PR 6 ter.1 (decisión del usuario) | Paridad de origen y cartas y capacitación vigentes; solo con PLANTILLA_NUM ≥ 15; si no, «No aplica» | Sí | 1 mes |
+| CMP-CP-06 | Revisión anual del protocolo | COMP-PR 10 | Acuerdo o revisión sin cambios en los últimos 12 meses | Sí | 1 mes |
+| CMP-CP-07 | Capacitación del personal sobre violencia contra las mujeres, acoso y hostigamiento | LFT, art. 16 [OBL]; periodicidad anual por decisión del usuario | Dato de Axia CYA (9.3); sin Axia CYA, constancia cargada | No (la programa el calendario de Axia CYA) | — |
+| CMP-CP-08 | Aviso de privacidad del canal publicado | LFPDPPP [OBL] | Publicado con la versión vigente | No (lo publica el sistema) | — |
+
+- **Los folios no entran** al tablero ni al plan anual: son confidenciales y sus plazos son inmediatos (misma regla que las canalizaciones de la NOM-035).
+- **Matriz de Axia NOMs:** N035-01, N035-08 y N035-14 toman su evidencia de CMP-CP-01 a CMP-CP-03 cuando la Empresa tiene Axia Compliance o el canal de la plataforma (encargo a Axia NOMs, sección 14).
+- **Plan anual de cumplimiento:** con esta tabla se cumple lo que el plan anual v1.4, 2.2, deja «Por definir» para Axia Compliance en esta categoría.
+
+---
+
+## 9. Integraciones
+
+### 9.1 Axia RH
+
+| Dato | Dirección | Uso |
+|---|---|---|
+| Acta 6.11 (acuerdo, personas consejeras, padrón, COMPLIANCE_PROTOCOLO_VERSION) | RH → Compliance | Paso 3 de 2.1 |
+| EXP_ORIGEN, EXP_FOLIO_CANAL, EXP_FECHA_RECEPCION_CANAL, EXP_RUTA_PROTOCOLO, EXP_PROTOCOLO_AVISO_FECHA, EXP_PROTOCOLO_AUDIENCIA_FECHA, EXP_PROTOCOLO_ACTA_CIERRE_FECHA, EXP_HECHOS | Compliance → RH | Botón «Abrir expediente disciplinario» (7.2 (5) y (14)) |
+| FD-6 y FD6_CONFORMIDAD | Compliance → RH | Medidas de protección (2.4) |
+| Resultado del expediente (FD-3 notificado o decisión de no sancionar) | RH → Compliance | Cierre de la ruta ordinaria (2.3) y aviso de LN (7) |
+| COMITE_INTEGRANTES | RH → Compliance | Exclusiones del subcomité y alerta V16 |
+| Registro de políticas y acuses | Compliance → RH | COMP-CD y COMP-PR en el registro, con su tipo de acuse; paquete de bienvenida (encargo 6) |
+| Organigrama | RH → Compliance | Jefaturas directas para exclusiones (7.2 (12)) |
+
+### 9.2 Axia NOMs
+
+- **COMP-PO-035** sustituye 6.1, 6.2 y 9.2 de NOM035-PO cuando CANAL_DENUNCIAS no está vacío (modelo COMP-PO-035, A.3).
+- **N035-14:** con Axia Compliance o canal de la plataforma, lee CANAL_DENUNCIAS (revisión de la corrida 5 de Axia NOMs).
+- **Canalizaciones de la comisión de seguridad e higiene** (NOM-035, P10): la comisión registra en el canal el mismo día y no conserva copia (COMP-CD 3).
+- **Ruta de entorno:** pendiente 13.3.
+
+### 9.3 Axia CYA
+
+| Capacitación | Destinatarios | Periodicidad | Fuente |
+|---|---|---|---|
+| Prevención de las violencias contra las mujeres y del acoso y hostigamiento sexual | Todo el personal | Al ingreso y cada año | LFT, art. 16 [OBL]; periodicidad por decisión del usuario |
+| Sensibilización sobre violencia laboral | Todo el personal, incluidas jefaturas | Con la difusión de la política | NOM-035, 8.2 g) 1 [OBL] |
+| Aplicación del protocolo | Persona investigadora designada, personas consejeras, padrón, persona de enlace, integrantes del Comité | Antes de actuar y cada dos años | NOM-035, 8.2 g) 2 [OBL]; periodicidad propuesta |
+| Recepción de denuncias sin revictimizar | Jefaturas, RH, comisión de seguridad e higiene | Anual | Modelo STPS [BP] |
+
+Las preguntas de comprobación están en el corte 8, VII.4.5. Axia CYA devuelve por persona la fecha de la última constancia de cada curso. Con ella se habilitan las personas consejeras y el padrón (7.2 (10) y (12)) y se calcula CMP-CP-07.
+
+### 9.4 Axia Plataforma
+
+Todo lo de 7.2, más lo siguiente:
+- notificaciones (sección 7);
+- bitácora y conservación v1.4, 4.3, con plazo desde COMPLIANCE_FECHA_CIERRE;
+- firma electrónica (COMP-CC y COMP-AC);
+- folios de documento COMP-CC y COMP-AC (reglas generales 1.11).
+
+---
+
+## 10. Privacidad y accesos
+
+Rige 7.2 sin excepción. Además:
+
+| Perfil | Pantalla 3.1 | Expediente 3.2 | Tablero 3.3 | Documentos publicados |
+|---|---|---|---|---|
+| Administración y Consultoría AEXIS | Edita | Completo | Sí | Sí |
+| Administrador de la Empresa | Ve el avance y los porcentajes, sin nombres | No | No | Sí |
+| RH | Ve los acuses con nombres, como los de las demás políticas | No | No | Sí |
+| Persona de enlace | Ve el avance | No; solo su tablero (7.2 (5)) | No | Sí |
+| COMPLIANCE_INVESTIGADOR_DESIGNADO | No | Solo su folio (7.2 (6)) | No | Sí |
+| Integrante del subcomité | No | Solo lo visible de su folio (7.2 (13)) | No | Sí |
+| Persona consejera | No | No; solo «Acompañamiento» (7.2 (10)) | No | Sí |
+| Persona Trabajadora y público | No | No | No | COMP-CD, COMP-PR sin listas internas y aviso del canal |
+
+- **Listas internas.** La versión publicada de COMP-PR imprime los nombres y medios de contacto de las personas consejeras (6 bis.1), porque las personas trabajadoras necesitan saber a quién acudir. No imprime el padrón: el padrón no se publica.
+- **Lo que no sale:** ninguna exportación del expediente, salvo la entrega para la defensa (7.2 (8)).
+
+---
+
+## 11. Documentos
+
+### 11.1 Catálogo
+
+| Código | Documento | Modelo | Genera | Firma o acuse | Folio | Conservación |
+|---|---|---|---|---|---|---|
+| COMP-CD | Procedimiento del canal de denuncias | `modelos/Procedimiento del canal de denuncias (COMP-CD).md` | Sistema, por empresa y versión | Registro de lectura de cada Persona Trabajadora | No; versión | Mientras esté vigente y el plazo de los expedientes que se atendieron con esa versión |
+| COMP-PR | Protocolo | `modelos/Protocolo (COMP-PR).md` | Sistema, por empresa y versión | Acuerdo (acta 6.11 o constancia del sindicato) y firma de cada Persona Trabajadora | No; versión | Igual que COMP-CD |
+| — | Aviso de privacidad del canal (simplificado e integral) | `modelos/Aviso de privacidad del canal de denuncias.md` | Sistema, por empresa y versión | Ninguna: se muestra antes de «Enviar» y en la página del canal | No; versión | Igual que COMP-CD |
+| COMP-CC | Carta compromiso | `modelos/Carta compromiso (COMP-CC).md` | Sistema, por persona y versión del texto | Firma de la plataforma con código, autógrafa, o e.firma si la persona la tiene | COMP-CC | Mientras la persona tenga la función y COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS años más |
+| COMP-AC | Acta de cierre del subcomité | `modelos/Acta de cierre del subcomité (COMP-AC).md` | Unidad de Atención, por folio | Quienes integran el subcomité, o COMPLIANCE_ACTA_FIRMANTES | COMP-AC | La del expediente del folio (7.2 (7)) |
+| COMP-PO-035 | Política de prevención de riesgos psicosociales, versión Compliance | `modelos/Política de prevención …` | Axia NOMs, con las sustituciones de Compliance | La de NOM035-PO | La de NOM035-PO | La de NOM035-PO |
+
+### 11.2 Textos del sistema (plantillas cerradas)
+
+| Clave | Texto |
+|---|---|
+| TXT-ACUSE | «Recibimos tu denuncia con el folio {{EXP_FOLIO_CANAL}}. La registramos como: {{categoría}}. Siguiente paso: {{siguiente paso}}. Puedes consultar su estado y responder preguntas por este mismo medio.» |
+| TXT-CIERRE-ACRED | «Concluyó la atención del folio {{EXP_FOLIO_CANAL}}. Los hechos se tuvieron por acreditados y la Empresa adoptó medidas. Por respeto a los datos de otras personas, no podemos informarte el detalle de las medidas impuestas a otra persona. Si notas represalias o que los hechos se repiten, puedes informarlo por este mismo medio.» |
+| TXT-CIERRE-PARCIAL | Igual, con «se tuvieron por acreditados en parte» |
+| TXT-CIERRE-NOACRED | «Concluyó la atención del folio {{EXP_FOLIO_CANAL}}. Con las pruebas reunidas no fue posible tener por acreditados los hechos. Esto no significa que tu denuncia sea falsa. Si tienes nueva información o notas represalias, puedes informarlo por este mismo medio.» |
+| TXT-SEGUIMIENTO | «Han pasado {{30 o 90}} días desde que concluyó la atención del folio {{EXP_FOLIO_CANAL}}. ¿Has notado represalias o que los hechos se repitan? Sí · No · Prefiero que me contacten.» |
+| TXT-DELITO | «Los hechos que describes podrían constituir un delito. Tienes derecho a denunciarlos ante el Ministerio Público; seguir este protocolo no depende de esa denuncia. Estas instituciones pueden apoyarte: {{lista de instituciones de la entidad}}.» [PV]: lista por entidad federativa, la mantiene Consultoría AEXIS |
+
+Estos textos son propuestas del hilo para revisión del usuario (pendiente 13.4).
+
+---
+
+## 12. Variables
+
+### 12.1 Reutilizadas (sin cambios)
+
+PATRON_RAZON_SOCIAL, PATRON_DOMICILIO, AVISO_CORREO_DATOS, SINDICATO, SINDICATO_NOMBRE, PLANTILLA_NUM, LINEA_ESTADO, CANAL_DENUNCIAS, CANAL_DENUNCIAS_PLATAFORMA, DIAS_ACUSE_DENUNCIA, DENUNCIAS_ENLACE, DENUNCIAS_ENLACE_SUPLENTE, COMITE_INTEGRANTES, ANIOS_CONSERVACION_DISCIPLINARIOS, FD6_CONFORMIDAD, EXP_* del canal (9.1).
+
+### 12.2 Propias ya registradas (diccionario v1.24)
+
+COMPLIANCE_FECHA_RECEPCION, COMPLIANCE_FECHA_LIMITE_NOTIFICACION, COMPLIANCE_DIAS_PAQUETE (3; 1 a 5), COMPLIANCE_DIAS_MARGEN_COMITE (10; 8 a 14), COMPLIANCE_DIAS_SUBCOMITE (3; 1 a 5; **plazo del acta**, sección 15.1), COMPLIANCE_DIAS_RESPUESTA_ENTORNO (20; 10 a 30), COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS (5), COMPLIANCE_PROTOCOLO_ACUERDO_FECHA, COMPLIANCE_PROTOCOLO_VERSION, COMPLIANCE_PERSONAS_CONSEJERAS, COMPLIANCE_CONSEJERA_AUTORIZADA, COMPLIANCE_PADRON_SUBCOMITE, COMPLIANCE_SUBCOMITE_INTEGRANTES, COMPLIANCE_FOLIO_PARTES, COMPLIANCE_INVESTIGADOR_DESIGNADO, COMPLIANCE_QUEJA_*, COMPLIANCE_CC_*, COMPLIANCE_ACTA_*, COMPLIANCE_ACTA_FIRMANTES.
+
+### 12.3 Nuevas (se piden a Axia Plataforma)
+
+| Variable | Nivel | Tipo | Validación | Qué activa |
+|---|---|---|---|---|
+| COMPLIANCE_FOLIO_ESTADO | Evento (folio) | Catálogo de 4.1 | Transiciones de 4.1 | Tablero del enlace y de AEXIS; avisos |
+| COMPLIANCE_RUTA | Derivada (folio) | Protocolo · Entorno · Ordinaria · Consulta | De la categoría (2.2); cambia con la reclasificación | Plazos, bloqueos V9 y documentos |
+| COMPLIANCE_FECHA_CLASIFICACION | Evento (folio) | Fecha | ≥ FR | Plazo de instalación del subcomité |
+| COMPLIANCE_FECHA_ACUSE | Evento (folio) | Fecha | ≤ FR + DIAS_ACUSE_DENUNCIA días hábiles (alerta si no) | Evidencia del art. 74 del RIT |
+| COMPLIANCE_FECHA_LIMITE_INFORME | Calculada (folio) | Fecha | 5.1 | Avisos y V12 |
+| COMPLIANCE_FECHA_LIMITE_ACTA | Calculada (folio) | Fecha | 5.1 | Avisos y V13 |
+| COMPLIANCE_FECHA_CIERRE | Evento (folio) | Fecha | Al pasar a Cerrado | Seguimiento; inicio de la conservación |
+| COMPLIANCE_FOLIOS_VINCULADOS | Evento (folio) | Lista de folios con motivo (División · Represalia) | Folios de la misma empresa | 2.2 |
+| COMPLIANCE_SENALADA_DIRECCION | Evento (folio) | Sí/No | Solo la Unidad de Atención | 2.3; V15 |
+| COMPLIANCE_SENALADA_EXTERNA | Evento (folio) | Sí/No | Solo la Unidad de Atención | 2.3 |
+| COMPLIANCE_POSIBLE_DELITO | Evento (folio) | Sí/No | Solo la Unidad de Atención | TXT-DELITO |
+| COMPLIANCE_SEGUIMIENTO | Evento (folio) | Lista: fecha prevista, fecha realizada, resultado | Dos filas (30 y 90) | 2.2, paso 6 |
+| COMPLIANCE_PROTOCOLO_REVISION_FECHA | Configuración propia (empresa) | Fecha | ≤ hoy | CMP-CP-06; V8 |
+| COMPLIANCE_CD_VERSION | Configuración propia (empresa) | Texto | Versión publicada de COMP-CD | Acuses de COMP-CD |
+
+### 12.4 Cambio pedido
+
+COMPLIANCE_PLANTILLA_TOTAL: se retira. Los modelos ya usan PLANTILLA_NUM (diccionario v1.24, sección 7).
+
+---
+
+## 13. Pendientes
+
+1. **Canal propio de la Empresa** (CANAL_DENUNCIAS_PLATAFORMA = No): esta versión no genera documentos para ese caso. Si se quiere ofrecer, hace falta un modelo distinto, sin Unidad de Atención.
+2. **Contrato de servicios AEXIS–cliente:** fuera del sistema (7.2 (8)). Debe prever lo que esta especificación supone: recepción, investigación por omisión, Unidad de Atención como firmante sin subcomité, entrega para la defensa.
+3. **Acciones de la ruta de entorno en el programa de la NOM-035:** confirmar con Axia NOMs si la propuesta de acciones puede cargarse como acción del programa sin datos del folio.
+4. **Textos del sistema de 11.2:** los revisa el usuario.
+5. **Lista de instituciones de apoyo por entidad** (TXT-DELITO): la mantiene Consultoría AEXIS [PV].
+6. **Informe anual agregado** a la Dirección (folios por categoría, tiempos, medidas, sin datos que identifiquen). Es buena práctica y evidencia de la política de integridad (LGRA, art. 25, fr. IV). Se propone, pero no se programa hasta que el usuario lo decida.
+
+---
+
+## 14. Encargos que derivan de esta especificación (los escribe el Cerebro)
+
+| # | Para | Encargo |
+|---|---|---|
+| 1 | Axia Plataforma | Registrar las variables de 12.3 y retirar COMPLIANCE_PLANTILLA_TOTAL (12.4) |
+| 2 | Axia Plataforma | Corregir usuarios 7.2 (12), «Cuándo»: la instalación del subcomité es en **2 días hábiles fijos** desde la clasificación. COMPLIANCE_DIAS_SUBCOMITE es el plazo del acta desde el informe (COMP-PR 6 ter.2 y 7.5; respuesta al encargo 3 del 14/12/2026) |
+| 3 | Axia Plataforma | Quitar «provisional» en 7.2 (12), padrón insuficiente, y en 7.2 (14), cliente sin RIT. Agregar en (12) que las dos personas de la Unidad de Atención son **de distinto sexo** con padrón insuficiente, y que la fecha límite para ampliar el padrón no pasa de COMPLIANCE_FECHA_LIMITE_INFORME (aprobado por el usuario el 14/12/2026) |
+| 4 | Axia Plataforma | Notificaciones de la sección 7 y tablero de AEXIS (3.3) |
+| 5 | Axia Plataforma | Gráfica de cumplimiento y plan anual: categoría «Canal y protocolo» con las obligaciones de la sección 8 (plan anual v1.4, secciones 2.2 y 3) |
+| 6 | Axia RH | Paquete de bienvenida: COMP-CD (registro de lectura) y COMP-PR (firma) para cada alta nueva; resultado del expediente disciplinario de origen canal visible para la Unidad de Atención (solo FD-3 notificado o «no se sanciona», con fecha) |
+| 7 | Axia NOMs | N035-01, N035-08 y N035-14 toman evidencia de CMP-CP-01 a CMP-CP-03; confirmar el pendiente 13.3 |
+| 8 | Axia CYA | Cursos y periodicidades de 9.3 y entrega por persona de la fecha de la última constancia |
+
+---
+
+## 15. Choques con lo ya especificado
+
+1. **Plazo de instalación del subcomité.** Usuarios 7.2 (12) lo liga a COMPLIANCE_DIAS_SUBCOMITE. Manda COMP-PR 6 ter.2: 2 días hábiles fijos (encargo 2).
+2. **Padrón insuficiente.** 7.2 (12) dice «como con menos de 15», lo que permitiría dos personas del mismo sexo. Manda COMP-PR 6 ter.6: de distinto sexo, obligatorio (encargo 3).
+3. **Plazo del acta.** 7.2 (14) solo fija el tope de LN − 3. Esta especificación agrega el plazo de COMPLIANCE_DIAS_SUBCOMITE días hábiles desde el informe (COMP-PR 7.5). Se aplican los dos y vale el primero (5.1).
+
+---
+
+## 16. Casos de prueba
+
+| # | Caso | Resultado esperado |
+|---|---|---|
+| 1 | Se intenta publicar COMP-PR sin acuerdo cargado | Bloqueo V1; el paso 3 de 3.1 queda en rojo |
+| 2 | Empresa con SINDICATO = Sí carga un acta 6.11 en lugar de la constancia del sindicato | Bloqueo V2 |
+| 3 | Empresa con Axia NOMs activa, sin Axia Compliance ni Axia RH | Se genera la variante con las referencias al reglamento de la Empresa; el acta captura conducta y medida en texto; no hay botón de expediente |
+| 4 | Queja de violencia con FR jueves 07/01/2027 | LN 06/02/2027; informe a más tardar 27/01/2027; con informe el 27/01, el acta vence el 02/02/2027, porque el 01/02 es descanso obligatorio (5.2) |
+| 5 | Queja recibida el 31/01/2027 | LN 28/02/2027 (no 02/03/2027) |
+| 6 | Queja de violencia clasificada el viernes 18/12/2026 | El subcomité debe instalarse a más tardar el martes 22/12/2026 (2 días hábiles) |
+| 7 | Queja de entorno; la Unidad de Atención intenta generar paquete de hechos | Bloqueo V9 |
+| 8 | La misma queja revela una conducta sancionable y se reclasifica a «Incumplimiento» | Pasa a ruta ordinaria con la FR original; la reclasificación exige motivo |
+| 9 | Denuncia con hechos de acoso y de un regalo indebido | Dos folios vinculados con la misma FR; uno por protocolo y otro por ruta ordinaria |
+| 10 | Represalia reportada en el seguimiento de 30 días | Se abre un folio vinculado, con prioridad, FR propia y la ruta del folio de origen |
+| 11 | Medida de cambio de turno a la persona afectada sin su conformidad | Bloqueo V14 |
+| 12 | Medida sin confirmar al día hábil siguiente | Aviso a la persona de enlace, su suplente y la Unidad de Atención |
+| 13 | Audiencia fijada 7 días naturales después del aviso | Bloqueo V11, salvo reprogramación registrada |
+| 14 | Informe entregado después de la fecha límite | Se acepta con alerta roja y causa en la bitácora |
+| 15 | Padrón insuficiente en empresa de 40 personas; no se amplía a tiempo | Firman dos personas de la Unidad de Atención; el sistema rechaza dos del mismo sexo; la causa queda en el acta |
+| 16 | Persona señalada marcada en la Dirección | No hay subcomité; no se puede designar persona investigadora; el informe no llega al tablero del enlace y la entrega fuera del tablero queda en la bitácora |
+| 17 | Persona señalada externa, hechos acreditados | El acta propone medidas de acceso y contacto, sin conducta del Anexo C ni botón de expediente |
+| 18 | La persona señalada causa baja antes del acta | La investigación sigue; el acta lo hace constar; sin botón de expediente |
+| 19 | Cierre con hechos no acreditados | La persona que denunció recibe TXT-CIERRE-NOACRED, sin la medida ni el nombre de la persona señalada |
+| 20 | Folio anónimo cerrado | Seguimiento a 30 y 90 días visible solo por folio y clave; ningún correo |
+| 21 | Ruta ordinaria sin resultado registrado en LN + 5 | La Unidad de Atención cierra con «Entregado a la Empresa, sin resultado registrado» |
+| 22 | Revisión anual vencida | CMP-CP-06 en rojo; aviso a Consultoría AEXIS y al Administrador de la Empresa |
+| 23 | Alta nueva en una empresa con protocolo publicado | COMP-CD y COMP-PR llegan como pendientes a su portal; CMP-CP-02 baja hasta que firme |
+| 24 | Versión publicada de COMP-PR | Imprime las personas consejeras y su contacto; no imprime el padrón ni marca AEXIS ni Axia |
+| 25 | Integrante del Comité que es jefatura de la persona afectada | Alerta V16 para que la Unidad de Atención pida la excusa |
+| 26 | Persona afectada desiste y no hay riesgo para otras personas | Cerrado con motivo; sin seguimiento obligatorio |
+
+---
+
+## Impacto en el sistema
+
+| Variable | Nivel | Tipo | Validación | Qué texto activa |
+|---|---|---|---|---|
+| COMPLIANCE_FOLIO_ESTADO | Evento (folio) | Catálogo (4.1) | Transiciones de 4.1 | Ninguno impreso; tableros y avisos |
+| COMPLIANCE_RUTA | Derivada (folio) | Catálogo | De la categoría | Bloqueos y plazos; ninguno impreso |
+| COMPLIANCE_FECHA_CLASIFICACION, COMPLIANCE_FECHA_ACUSE, COMPLIANCE_FECHA_CIERRE | Evento (folio) | Fecha | 12.3 | Ninguno impreso; plazos y conservación |
+| COMPLIANCE_FECHA_LIMITE_INFORME, COMPLIANCE_FECHA_LIMITE_ACTA | Calculadas (folio) | Fecha | 5.1 | Avisos; bloqueo de COMP-AC |
+| COMPLIANCE_FOLIOS_VINCULADOS | Evento (folio) | Lista | Misma empresa | Expediente |
+| COMPLIANCE_SENALADA_DIRECCION, COMPLIANCE_SENALADA_EXTERNA, COMPLIANCE_POSIBLE_DELITO | Evento (folio) | Sí/No | Solo la Unidad de Atención | COMP-PR 7.8 a 7.10 en el flujo; TXT-DELITO |
+| COMPLIANCE_SEGUIMIENTO | Evento (folio) | Lista | Dos filas | TXT-SEGUIMIENTO |
+| COMPLIANCE_PROTOCOLO_REVISION_FECHA | Configuración propia (empresa) | Fecha | ≤ hoy | CMP-CP-06 |
+| COMPLIANCE_CD_VERSION | Configuración propia (empresa) | Texto | Versión publicada | Acuses de COMP-CD |
+| COMPLIANCE_PLANTILLA_TOTAL | — | — | Se retira | Sustituida por PLANTILLA_NUM |
