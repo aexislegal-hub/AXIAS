@@ -2,7 +2,7 @@
 
 **Especificación para programación v1.0** · 15/12/2026 · Hilo 3 de Axia Compliance (tecnologías de la información)
 
-**Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 15/12/2026; PR 13 y PR 14). Esta especificación sale de ese modelo y está **pendiente de aprobación del usuario**. La redacta el hilo 3 con autorización del Cerebro.
+**Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 15/12/2026; PR 13 y PR 14). Esta especificación sale de ese modelo. El usuario la aprobó el 15/12/2026, con los cuatro puntos propios de la especificación (5.1, 5.3, alerta de vulneraciones y textos de 11.2). La redactó el hilo 3 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -138,7 +138,7 @@
 2. El responsable de TI registra la contención y cierra la parte técnica.
 3. Con datos personales = Sí o No sé: aviso el mismo día a quien atiende AVISO_CORREO_DATOS (usuario con función «Datos personales» de la Empresa, o el Administrador de la Empresa si no hay).
 4. Esa persona registra la evaluación: ¿afecta de forma significativa los derechos patrimoniales o morales de las personas titulares? (Sí · No), con razones.
-5. Con Sí: registro del aviso a las personas titulares (fecha, medio, número de titulares, texto enviado). Alerta roja si pasan 2 días naturales sin aviso registrado [criterio operativo: la ley dice «de forma inmediata»; el sistema no puede fijar un plazo legal].
+5. Con Sí: registro del aviso a las personas titulares (fecha, medio, número de titulares, texto enviado). Alerta roja si pasan 2 días naturales sin aviso registrado [criterio operativo aprobado por el usuario el 15/12/2026: la ley dice «de forma inmediata»; el sistema no fija un plazo legal].
 6. Si el incidente sugiere un incumplimiento, botón «Solicitar preservación» (abre COMP-TR caso a o d prellenada).
 - **Nunca** se abre expediente disciplinario desde el reporte en sí. El reporte no lleva campo de «responsable» del incidente.
 
@@ -196,7 +196,7 @@
 ## 5. Reglas de cálculo
 
 ### 5.1 Acuse vigente
-COMPLIANCE_TIC_ACUSE_VIGENTE(persona) = Sí si la persona firmó la versión Publicada vigente **o** una versión anterior y la vigente no cambió los apartados 3, 7, 9 o 10. Cada versión nueva guarda qué apartados cambiaron (COMPLIANCE_TIC_APARTADOS_CAMBIADOS), para no exigir firma nueva por un cambio de nombre en 2.2. [Decisión del hilo; confirmar con el usuario: sección 13.]
+COMPLIANCE_TIC_ACUSE_VIGENTE(persona) = Sí si la persona firmó la versión Publicada vigente **o** una versión anterior y la vigente no cambió los apartados 3, 7, 9 o 10. Cada versión nueva guarda qué apartados cambiaron (COMPLIANCE_TIC_APARTADOS_CAMBIADOS), para no exigir firma nueva por un cambio de nombre en 2.2. [Aprobado por el usuario el 15/12/2026.]
 
 ### 5.2 Aviso a la persona revisada (COMP-TI 10.10)
 - Caso b): fecha límite = el día hábil siguiente a COMPLIANCE_TR_EJECUCION_INICIO, si no se avisó antes.
@@ -210,8 +210,8 @@ COMPLIANCE_TIC_ACUSE_VIGENTE(persona) = Sí si la persona firmó la versión Pub
 | COMP-TR con vínculo a expediente disciplinario | ANIOS_CONSERVACION_DISCIPLINARIOS | Cierre del expediente |
 | COMP-TR de caso e) y su resultado | COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS (en el expediente del folio) | COMPLIANCE_FECHA_CIERRE del folio |
 | COMP-TR sin expediente | ANIOS_CONSERVACION_DISCIPLINARIOS | Estado Cerrada |
-| COMP-TD | 1 año [propuesta del corte; confirmar] | Revocada o Retirada |
-| Incidentes y avisos de vulneración | ANIOS_CONSERVACION_DISCIPLINARIOS [propuesta; confirmar] | Cerrado |
+| COMP-TD | 1 año (aprobado por el usuario el 15/12/2026) | Revocada o Retirada |
+| Incidentes y avisos de vulneración | ANIOS_CONSERVACION_DISCIPLINARIOS (aprobado por el usuario el 15/12/2026) | Cerrado |
 
 ---
 
@@ -340,7 +340,7 @@ Los correos nunca llevan el contenido de una orden, un resultado ni un incidente
 | COMP-TD | Autorización de uso de dispositivo personal | `modelos/Autorización de uso de dispositivo personal (COMP-TD).md` | Sistema, por solicitud | Persona Trabajadora y responsable de TI | COMP-TD | 5.3 |
 | COMP-CC | Carta compromiso, carácter «Revisión de herramientas digitales» | `modelos/Carta compromiso (COMP-CC).md` v1.3 | Sistema, por persona y versión | La de COMP-CC | COMP-CC | La de COMP-CC |
 
-### 11.2 Textos del sistema (plantillas cerradas; propuesta, pendientes de aprobación)
+### 11.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 15/12/2026)
 
 | Clave | Texto |
 |---|---|
@@ -381,12 +381,11 @@ TELETRABAJO_EMPRESA (marcador de COMP-TI 1.3 y 8.2) y el uso de TELE_CANALES com
 
 ## 13. Pendientes
 
-1. **5.1, acuse vigente sin firma nueva** cuando una versión solo cambia nombres o la lista de IA: propuesta de esta especificación; confirmar con el usuario.
-2. **Plazos de conservación** de COMP-TD e incidentes (5.3): propuestas; confirmar.
-3. **Alerta de 2 días naturales** para el aviso de vulneraciones: criterio operativo, no legal; revisar cuando se publique el reglamento de la LFPDPPP.
-4. **Textos de 11.2:** pendientes de aprobación.
-5. Cotejo literal de la 2a./J. 17/2025 y de la LFPDPPP (corte, XI).
-6. Cláusula de confidencialidad y encargo de datos para proveedores de TI (registro, pendientes).
+1. Cotejo literal de la 2a./J. 17/2025 y de la LFPDPPP (corte, XI).
+2. Revisar la alerta de vulneraciones (2.5, paso 5) cuando se publique el reglamento de la LFPDPPP.
+3. Cláusula de confidencialidad y encargo de datos para proveedores de TI (registro, pendientes).
+
+Resueltos el 15/12/2026 (aprobación del usuario): acuse vigente sin firma nueva por cambios fuera de los apartados 3, 7, 9 y 10 (5.1); conservación de COMP-TD e incidentes (5.3); alerta de 2 días naturales; textos de 11.2.
 
 ---
 
