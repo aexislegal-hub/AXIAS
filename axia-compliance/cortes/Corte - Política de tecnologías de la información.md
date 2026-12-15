@@ -1,6 +1,8 @@
 # Corte — Política de uso de tecnologías de la información y protección de datos
 
-Hilo 3 de Axia Compliance · Corte 2 · 15/12/2026 · Estado: **T1 a T5 aprobadas por el usuario con la recomendación (15/12/2026)**; falta su revisión final del texto (VII). Las aprobaciones son provisionales hasta esa revisión.
+Hilo 3 de Axia Compliance · Corte 3, versión final · 15/12/2026 · Estado: **aprobado por el usuario en revisión final el 15/12/2026** (T1 a T5 y texto de VII.1 a VII.3).
+
+**Cambios del corte 3 (15/12/2026):** el usuario aprobó en revisión final el texto de COMP-TI, COMP-TR y COMP-TD tal como está en VII.1 a VII.3 («autorizados y aprobados»). Sin cambios de texto.
 
 **Cambios del corte 2 (15/12/2026):** el usuario aprobó T1 a T5 con la recomendación (sección X). El texto de VII ya las recogía y no cambia. Valores por omisión que quedan fijos: COMPLIANCE_TIC_USO_PERSONAL = Incidental; COMPLIANCE_TIC_DISPOSITIVOS_PERSONALES = No se permiten hasta que la Empresa confirme la herramienta de gestión, y entonces Con perfil de trabajo; acuse con firma; capacitación anual. Los encargos de IX quedan firmes para que el Cerebro los escriba.
 
