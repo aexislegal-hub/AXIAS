@@ -1,6 +1,6 @@
 # Corte — Canal de denuncias y protocolo
 
-Hilo 1 de Axia Compliance · Corte 8 · 14/12/2026 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta la revisión final del documento).
+Hilo 1 de Axia Compliance · Corte 8, versión final · 15/12/2026 · Estado: **aprobado por el usuario en revisión final el 15/12/2026**.
 
 **Cambios del corte 8 (14/12/2026):** los textos de VII se publicaron en main como modelos (`axia-compliance/modelos/`, PR 7 y PR 8), con autorización del Cerebro y a petición del usuario. En VII se aplican los nombres del diccionario v1.24 (EXP_FOLIO_CANAL, COMPLIANCE_CC_*, COMPLIANCE_ACTA_*, PLANTILLA_NUM; el art. 84 del RIT con número fijo). Respuestas a los encargos de Axia Plataforma del 14/12/2026, aprobadas por el usuario: COMP-PR 6 ter.6 (padrón insuficiente: primero se pide ampliarlo y, si no se amplía a tiempo, cierran dos personas de la Unidad de Atención de distinto sexo); carta compromiso con firma electrónica de la plataforma con código, autógrafa o e.firma, folio COMP-CC y conservación mientras dure la función y COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS años más; acta de cierre con folio COMP-AC; variante solo Axia NOMs para la Empresa sin el RIT de Axia RH; instalación del subcomité en dos días hábiles fijos (COMPLIANCE_DIAS_SUBCOMITE es el plazo del acta). Las secciones VIII y IX conservan los nombres con que se pidieron.
 
@@ -768,7 +768,7 @@ El aviso del canal (VII.3) usa además `PATRON_RAZON_SOCIAL`, `PATRON_DOMICILIO`
 | Q6 | Acuse del protocolo por firma en lugar de registro de lectura | **Confirmado** el 13/12/2026 |
 | Q8 | Empresas con menos de 15 personas trabajadoras sin subcomité (P19) | **Confirmado** el 13/12/2026 |
 | Q9 | Tamaño del subcomité: 3 integrantes hasta 100 personas trabajadoras y 5 a partir de 101 (P19) | **Confirmado** el 13/12/2026 |
-| Q10 | Revisión final del usuario de COMP-CD, COMP-PR, aviso del canal y piezas de VII.4 | Pendiente; sin ella no se genera la especificación para programación |
+| Q10 | Revisión final del usuario de COMP-CD, COMP-PR, aviso del canal y piezas de VII.4 | Resuelta: aprobada el 15/12/2026. Ya puede generarse la especificación para programación |
 | Q7 | Verificaciones | **Hechas en el corte 6:** art. 994, fr. VI (corregido su alcance); LGRA, art. 25, fr. IV; Convenio 190 (06/07/2023); NOM-035, 4.12; CNPP, art. 222; art. 3o. Bis (literal, por el modelo oficial); LGAMVLV (nombre y arts. 10, 11 y 13); LFPDPPP, arts. 2, 8 y 9. **Siguen pendientes:** registro digital del criterio sobre investigación y prescripción (ya no condiciona el diseño); art. 1002 de la LFT para la falta del protocolo; rangos de multa solo en fuentes secundarias; reglamento de la LFPDPPP (no encontré publicación) |
 
 ---
