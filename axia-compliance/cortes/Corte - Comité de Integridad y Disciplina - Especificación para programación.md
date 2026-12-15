@@ -1,6 +1,6 @@
 # AXIA COMPLIANCE — COMITÉ DE INTEGRIDAD Y DISCIPLINA
 
-**Especificación para programación v1.0** · 15/12/2026 · Hilo 2 de Axia Compliance (Comité de Integridad y Disciplina)
+**Especificación para programación v1.0** · 15/12/2026 (pendiente 13.1 resuelto por el usuario el mismo día) · Hilo 2 de Axia Compliance (Comité de Integridad y Disciplina)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 2, versión final, 15/12/2026; PR 11 y PR 12). Esta especificación sale de ese modelo y está **pendiente de aprobación del usuario**. La redacta el hilo 2 en `axia-compliance/cortes/`; al aprobarse, el Cerebro la integra en `axia-compliance/especificaciones/`.
 
@@ -417,7 +417,7 @@ PATRON_RAZON_SOCIAL, PLANTILLA_NUM, LINEA_ESTADO, CANAL_DENUNCIAS_PLATAFORMA, ME
 
 ## 13. Pendientes
 
-1. **Clientes con Axia RH y sin Axia Compliance (o sin canal de la plataforma).** El art. 79 del RIT remite a un documento del Comité que en esta versión no se genera. Recomendación: ofrecer COMP-CI también a esos clientes, con 3.4, 4.1 e) y 6.3 sin las referencias al canal, al subcomité y a las personas consejeras, y la sección 7 remitiendo al protocolo de la Empresa. Requiere decisión del usuario y una variante de texto.
+1. **Clientes con Axia RH y sin Axia Compliance (o sin canal de la plataforma).** Decisión del usuario del 15/12/2026: **no hay variante** de COMP-CI para ellos. Se queda como dice 1.1: `COMITE_INTEGRANTES` se captura en Axia RH sin documento generado, y el documento propio al que remite el art. 79 del RIT queda a cargo de la Empresa.
 2. **Quién captura `COMITE_INTEGRANTES`** cuando están Axia RH y Axia Compliance: propuesta del corte, Compliance (RH-1, pendiente de respuesta).
 3. **Textos de 11.2:** pendientes de aprobación del usuario.
 4. **Nombres de las variables de Axia RH** (12.3): los define Axia RH al atender RH-2 a RH-5.
