@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — CANAL DE DENUNCIAS Y PROTOCOLO
 
-**Especificación para programación v1.0** · 15/12/2026 · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
+**Especificación para programación v1.1** · 15/12/2026 · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 8, 15/12/2026). Esta especificación sale de ese modelo. Como toda aprobación, es provisional hasta que el usuario revise este documento. La redacta el hilo en `axia-compliance/cortes/`; el Cerebro de Axia Compliance la integra en `axia-compliance/especificaciones/`.
+
+**Cambios de la v1.1 (15/12/2026, aprobados por el usuario):** textos del sistema de 11.2 aprobados; informe anual agregado a la Dirección incorporado (3.4); los dos choques con usuarios 7.2 se resuelven como dice la sección 15 (encargos 2 y 3).
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -261,6 +263,22 @@ Pestañas:
 - **Filtros:** ruta, estado, «vence en 3 días o menos», prioridad.
 - **Sin contenido** de la queja en la lista.
 
+### 3.4 Informe anual agregado a la Dirección (aprobado por el usuario el 15/12/2026)
+
+- **Qué es:** un informe por empresa y por año calendario que la Unidad de Atención emite en enero (a más tardar el último día hábil de enero) y que llega al Administrador de la Empresa y a la persona de enlace. Es buena práctica y evidencia del sistema de denuncia de la política de integridad (LGRA, art. 25, fr. IV) y de N035-14.
+- **Contenido:**
+  - folios recibidos por categoría y por ruta;
+  - folios cerrados y en curso;
+  - tiempo promedio de clasificación, de acuse y de cierre;
+  - porcentaje de acuses dentro de DIAS_ACUSE_DENUNCIA;
+  - medidas de protección pedidas y confirmadas a tiempo;
+  - resultado del protocolo (acreditado, en parte, no acreditado);
+  - represalias reportadas en el seguimiento;
+  - avance de CMP-CP-01 a CMP-CP-07.
+- **Regla de no identificación:** sin nombres, centros, puestos ni fechas de folios. Toda cifra entre 1 y 4 se muestra como «menos de 5», y si la empresa tuvo menos de 5 folios en total, solo se informa el total como «menos de 5» y los indicadores de cumplimiento.
+- **Documento:** COMP-IA, con folio de documento; no lleva marca AEXIS ni Axia; se conserva COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS años.
+- **Aviso:** a Consultoría AEXIS el 2 de enero y el día del vencimiento.
+
 ---
 
 ## 4. Estados
@@ -449,7 +467,7 @@ Todo lo de 7.2, más lo siguiente:
 - notificaciones (sección 7);
 - bitácora y conservación v1.4, 4.3, con plazo desde COMPLIANCE_FECHA_CIERRE;
 - firma electrónica (COMP-CC y COMP-AC);
-- folios de documento COMP-CC y COMP-AC (reglas generales 1.11).
+- folios de documento COMP-CC, COMP-AC y COMP-IA (reglas generales 1.11; COMP-IA es nuevo y se registra en DOC_FOLIO_TIPO).
 
 ---
 
@@ -484,6 +502,7 @@ Rige 7.2 sin excepción. Además:
 | — | Aviso de privacidad del canal (simplificado e integral) | `modelos/Aviso de privacidad del canal de denuncias.md` | Sistema, por empresa y versión | Ninguna: se muestra antes de «Enviar» y en la página del canal | No; versión | Igual que COMP-CD |
 | COMP-CC | Carta compromiso | `modelos/Carta compromiso (COMP-CC).md` | Sistema, por persona y versión del texto | Firma de la plataforma con código, autógrafa, o e.firma si la persona la tiene | COMP-CC | Mientras la persona tenga la función y COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS años más |
 | COMP-AC | Acta de cierre del subcomité | `modelos/Acta de cierre del subcomité (COMP-AC).md` | Unidad de Atención, por folio | Quienes integran el subcomité, o COMPLIANCE_ACTA_FIRMANTES | COMP-AC | La del expediente del folio (7.2 (7)) |
+| COMP-IA | Informe anual agregado a la Dirección | Sin modelo de texto: estructura de 3.4 | Unidad de Atención, por empresa y año | Ninguna | COMP-IA | COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS años |
 | COMP-PO-035 | Política de prevención de riesgos psicosociales, versión Compliance | `modelos/Política de prevención …` | Axia NOMs, con las sustituciones de Compliance | La de NOM035-PO | La de NOM035-PO | La de NOM035-PO |
 
 ### 11.2 Textos del sistema (plantillas cerradas)
@@ -497,7 +516,7 @@ Rige 7.2 sin excepción. Además:
 | TXT-SEGUIMIENTO | «Han pasado {{30 o 90}} días desde que concluyó la atención del folio {{EXP_FOLIO_CANAL}}. ¿Has notado represalias o que los hechos se repitan? Sí · No · Prefiero que me contacten.» |
 | TXT-DELITO | «Los hechos que describes podrían constituir un delito. Tienes derecho a denunciarlos ante el Ministerio Público; seguir este protocolo no depende de esa denuncia. Estas instituciones pueden apoyarte: {{lista de instituciones de la entidad}}.» [PV]: lista por entidad federativa, la mantiene Consultoría AEXIS |
 
-Estos textos son propuestas del hilo para revisión del usuario (pendiente 13.4).
+Textos aprobados por el usuario el 15/12/2026.
 
 ---
 
@@ -541,9 +560,9 @@ COMPLIANCE_PLANTILLA_TOTAL: se retira. Los modelos ya usan PLANTILLA_NUM (diccio
 1. **Canal propio de la Empresa** (CANAL_DENUNCIAS_PLATAFORMA = No): esta versión no genera documentos para ese caso. Si se quiere ofrecer, hace falta un modelo distinto, sin Unidad de Atención.
 2. **Contrato de servicios AEXIS–cliente:** fuera del sistema (7.2 (8)). Debe prever lo que esta especificación supone: recepción, investigación por omisión, Unidad de Atención como firmante sin subcomité, entrega para la defensa.
 3. **Acciones de la ruta de entorno en el programa de la NOM-035:** confirmar con Axia NOMs si la propuesta de acciones puede cargarse como acción del programa sin datos del folio.
-4. **Textos del sistema de 11.2:** los revisa el usuario.
+4. **Textos del sistema de 11.2:** aprobados el 15/12/2026.
 5. **Lista de instituciones de apoyo por entidad** (TXT-DELITO): la mantiene Consultoría AEXIS [PV].
-6. **Informe anual agregado** a la Dirección (folios por categoría, tiempos, medidas, sin datos que identifiquen). Es buena práctica y evidencia de la política de integridad (LGRA, art. 25, fr. IV). Se propone, pero no se programa hasta que el usuario lo decida.
+6. **Informe anual agregado:** aprobado el 15/12/2026; se programa conforme a 3.4.
 
 ---
 
@@ -551,7 +570,7 @@ COMPLIANCE_PLANTILLA_TOTAL: se retira. Los modelos ya usan PLANTILLA_NUM (diccio
 
 | # | Para | Encargo |
 |---|---|---|
-| 1 | Axia Plataforma | Registrar las variables de 12.3 y retirar COMPLIANCE_PLANTILLA_TOTAL (12.4) |
+| 1 | Axia Plataforma | Registrar las variables de 12.3, retirar COMPLIANCE_PLANTILLA_TOTAL (12.4) y registrar el tipo de folio COMP-IA (3.4) |
 | 2 | Axia Plataforma | Corregir usuarios 7.2 (12), «Cuándo»: la instalación del subcomité es en **2 días hábiles fijos** desde la clasificación. COMPLIANCE_DIAS_SUBCOMITE es el plazo del acta desde el informe (COMP-PR 6 ter.2 y 7.5; respuesta al encargo 3 del 14/12/2026) |
 | 3 | Axia Plataforma | Quitar «provisional» en 7.2 (12), padrón insuficiente, y en 7.2 (14), cliente sin RIT. Agregar en (12) que las dos personas de la Unidad de Atención son **de distinto sexo** con padrón insuficiente, y que la fecha límite para ampliar el padrón no pasa de COMPLIANCE_FECHA_LIMITE_INFORME (aprobado por el usuario el 14/12/2026) |
 | 4 | Axia Plataforma | Notificaciones de la sección 7 y tablero de AEXIS (3.3) |
@@ -600,6 +619,8 @@ COMPLIANCE_PLANTILLA_TOTAL: se retira. Los modelos ya usan PLANTILLA_NUM (diccio
 | 24 | Versión publicada de COMP-PR | Imprime las personas consejeras y su contacto; no imprime el padrón ni marca AEXIS ni Axia |
 | 25 | Integrante del Comité que es jefatura de la persona afectada | Alerta V16 para que la Unidad de Atención pida la excusa |
 | 26 | Persona afectada desiste y no hay riesgo para otras personas | Cerrado con motivo; sin seguimiento obligatorio |
+| 27 | Informe anual de una empresa con 3 folios en el año | Solo dice «menos de 5» folios y los indicadores de cumplimiento; sin desglose por categoría |
+| 28 | Informe anual con 12 folios, 2 de ellos de represalia | La fila de represalias dice «menos de 5»; el resto con cifras |
 
 ---
 
