@@ -1,6 +1,8 @@
 # Corte — Comité de Integridad y Disciplina
 
-Hilo 2 de Axia Compliance · Corte 1 · 15/12/2026 · Estado: **propuesta**, pendiente de las decisiones del usuario de la sección X (las aprobaciones son provisionales hasta la revisión final).
+Hilo 2 de Axia Compliance · Corte 2 · 15/12/2026 · Estado: **K1 a K8 aprobadas por el usuario** el 15/12/2026; texto de VII pendiente de su revisión final (las aprobaciones son provisionales hasta entonces).
+
+**Cambios del corte 2 (15/12/2026):** el usuario aprobó K1, K3, K4 y K5 expresamente y K2, K6, K7 y K8 con la recomendación (sección X). El texto de VII ya las recogía y no cambia. Se añaden las preguntas de comprobación de la capacitación del Comité (VII.4, encargo CYA-1). Lo que el Cerebro debe aplicar en otros documentos (COMP-PR 7.7 y COMP-CC) queda en VII.2, VII.3 y IX.
 
 **Encargo:** documento que integra y regula el Comité de Integridad y Disciplina al que remite el art. 79 del RIT (Axia RH, registro, 15/11/2026; mapa, orden 2, D5). De él sale `COMITE_INTEGRANTES` para Axia RH. Debe encajar con el protocolo del hilo 1: la persona investigadora investiga, el subcomité resuelve los hechos y el Comité solo impone la medida con el acta de cierre.
 
@@ -319,6 +321,21 @@ Firma: ______________________
 
 En COMP-CC, primer párrafo, añadir: «[SI COMPLIANCE_CC_CARACTER = Integrante del Comité]designada integrante del Comité de Integridad y Disciplina[FIN SI]» y, para ese carácter, sustituir el objeto «del protocolo para prevenir…» por «conforme a sus lineamientos y al Reglamento Interior de Trabajo». En el punto 3, «fuera de la plataforma del canal de denuncias» → «fuera de la plataforma de la Empresa». En el punto 4, para este carácter, remitir a las causas del numeral 4.1 de los lineamientos. El punto 7 (avisar a la Unidad de Atención) se sustituye, para este carácter, por avisar a Recursos Humanos.
 
+### VII.4 Preguntas de comprobación de la capacitación del Comité (para Axia CYA, CYA-1)
+
+Respuesta correcta marcada con ✓. Se aplican al terminar la capacitación inicial y cada dos años.
+
+1. El Comité impone una medida disciplinaria: a) con cualquier sanción que considere justa; b) ✓ solo con las medidas y los rangos del Anexo C del Reglamento; c) con las que proponga Recursos Humanos.
+2. La jefatura de la persona señalada integra el Comité. Debe: a) participar porque conoce mejor el caso; b) ✓ excusarse antes de la audiencia; c) participar pero sin votar.
+3. La persona trabajadora pide al inicio de la audiencia que se aparte una integrante, por enemistad, y señala un hecho verificable: a) se rechaza porque el Reglamento solo prevé la excusa; b) ✓ la integrante se sustituye sin más trámite; c) se suspende la audiencia y se reinician los plazos.
+4. Sesionan dos integrantes y no se ponen de acuerdo: a) decide quien tenga más antigüedad; b) se deja vencer el plazo; c) ✓ se llama ese mismo día a otro integrante y, si no es posible a tiempo, se resuelve lo más favorable a la persona trabajadora.
+5. En un caso del protocolo, el acta de cierre tiene por acreditado un hostigamiento sexual. El Comité: a) puede calificarlo como una conducta leve si lo considera exagerado; b) repite la audiencia para formarse su propia opinión; c) ✓ no modifica los hechos ni la conducta y solo gradúa la medida dentro del rango, motivando si se aparta de la propuesta.
+6. Al revisar una amonestación escrita, el Comité advierte que la falta era más grave: a) la sustituye por una suspensión; b) ✓ no puede agravarla; c) la confirma y agrega una suspensión.
+7. Una denuncia anónima es la única prueba de un hecho: a) basta para acreditarlo; b) ✓ por sí sola no basta; c) obliga a averiguar quién denunció.
+8. En un caso que llegó por el canal de denuncias, el Comité puede: a) preguntar a la persona señalada quién cree que denunció; b) consultar el expediente de la denuncia; c) ✓ pedir aclaraciones a la Unidad de Atención por conducto de la persona de enlace, sin identidades.
+9. Un integrante quiere conservar copia de un expediente para consultarla en casa: a) puede, si la guarda bajo llave; b) ✓ no puede: solo consulta en la plataforma y no hace copias; c) puede, si borra los nombres.
+10. Los hechos acreditados pueden ser causa de rescisión. El Comité: a) rescinde la relación; b) ✓ lo propone y la Empresa decide; c) no puede mencionarlo.
+
 ---
 
 ## VIII. Impacto en el sistema
@@ -354,13 +371,13 @@ En COMP-CC, primer párrafo, añadir: «[SI COMPLIANCE_CC_CARACTER = Integrante 
 - **PL-4.** Diccionario: precisar `COMITE_INTEGRANTES` (VIII), `COMITE_INTEGRACION_FECHA`, opción nueva de `COMPLIANCE_CC_CARACTER` (si K6).
 
 **Encargo a Axia CYA** (`encargos-para-axia-cya.md`):
-- **CYA-1.** Capacitación de integrantes del Comité: antes de actuar y cada dos años; contenidos de CI-12; la parte del protocolo deriva de NOM-035, 8.2 g 2 (obligación legal) y el resto es recomendación. Preguntas de comprobación, en el siguiente corte si el usuario aprueba.
+- **CYA-1.** Capacitación de integrantes del Comité: antes de actuar y cada dos años; contenidos de CI-12; la parte del protocolo deriva de NOM-035, 8.2 g 2 (obligación legal) y el resto es recomendación. Preguntas de comprobación en VII.4.
 
 ---
 
-## X. Decisiones para el usuario
+## X. Decisiones del usuario (15/12/2026, todas con la recomendación)
 
-| # | Decisión | Recomendación |
+| # | Decisión | Aprobada |
 |---|---|---|
 | **K1** | Número de integrantes | 3 titulares y 2 suplentes; 2 y 1 con menos de 15 personas trabajadoras |
 | **K2** | Incompatibilidades | Excluir a la Unidad de Atención, la persona investigadora designada, las personas consejeras y el padrón del subcomité; permitir enlace y RH con excusa por caso |
@@ -378,5 +395,4 @@ En COMP-CC, primer párrafo, añadir: «[SI COMPLIANCE_CC_CARACTER = Integrante 
 - Texto literal del art. 25 de la LGRA en el DOF (aquí, fuente secundaria).
 - Si `COMITE_INTEGRANTES` lo captura Axia RH o Axia Compliance (RH-1).
 - Confirmar con Axia RH que el FD-3 admite que firme solo la mayoría y que el voto en contra quede en el expediente.
-- Capacitación: preguntas de comprobación (siguiente corte).
 - Especificación para programación: hasta que el modelo maestro esté aprobado (instrucciones, 12).
