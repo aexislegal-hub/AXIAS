@@ -1,0 +1,525 @@
+# AXIA COMPLIANCE — POLÍTICA DE EXÁMENES MÉDICOS Y DE PREVENCIÓN DEL CONSUMO DE ALCOHOL Y DROGAS
+
+**Especificación para programación v0.1 (borrador)** · 15/12/2026 · Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas)
+
+**Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 15/12/2026; PR 18 y PR 19). Esta especificación sale de ese modelo. **Pendiente de aprobación del usuario**, con cinco puntos propios de la especificación (sección 13, S1 a S5) y los textos de 11.2. La redactó el hilo 4; cuando el usuario la apruebe, el Cerebro la integra en `axia-compliance/especificaciones/`.
+
+**Qué cubre y qué no.**
+- **Cubre** lo que es propio de Axia Compliance:
+  - la configuración, generación, publicación, firma y revisión periódica de la política COMP-EM;
+  - la programación y el seguimiento de los exámenes médicos y la recepción de la constancia de aptitud (COMP-EA);
+  - las pruebas de alcohol y drogas: sorteo, sospecha razonable (COMP-ES), accidente, resultado, contraanálisis y negativa;
+  - el vínculo con el expediente disciplinario de Axia RH;
+  - el tablero de cumplimiento de la categoría «Salud y aptitud»;
+  - las integraciones con Axia RH, Axia NOMs, Axia CYA y Axia Plataforma.
+- **No cubre:**
+  - el expediente clínico, los resultados de laboratorio, los diagnósticos, los medicamentos declarados y la cadena de custodia: los genera y conserva el servicio médico o el laboratorio **fuera de la plataforma** (RIT, art. 61; NOM-004-SSA3-2012). La plataforma no tiene ningún campo ni carga de archivo para ellos;
+  - el examen de ingreso de candidatos, que pertenece al reclutamiento de Axia RH (el aviso para candidatos ya lo regula); aquí solo se recibe la constancia que llega con el alta;
+  - las acciones de promoción de la salud y prevención de adicciones del programa de la NOM-030 (Axia NOMs, catálogo ACCIONES_AUTORIDAD_SALUD);
+  - el contenido del aviso de privacidad y del art. 60.3 del RIT (encargos RH-10 y RH-11).
+- **Precedencia.**
+  - Accesos, perfiles, firma, folios, bitácora y conservación: mandan las especificaciones de Axia Plataforma.
+  - Procedimiento, estados, plazos, validaciones y textos de esta política: manda esta.
+  - Si chocan, el programador no elige: reporta a AEXIS. Los choques conocidos están en la sección 15.
+
+**Fuente normativa** (verificada en el corte; [PV] = por verificar).
+- LFT: arts. 42, fr. I; 47, fr. XIII; 133, fr. XI y XIV; 134, fr. X y XI; 135, fr. IV y V; 505 y 506; 517, fr. I (última reforma DOF 14/05/2026; cotejo literal de 47, 134 y 135 en la copia oficial: PV).
+- RFSST: arts. 49, fr. IV y V, y 50. NOM-030-STPS-2009: 5.4 y 7.1 b). NOM-004-SSA3-2012: 5.4.
+- LFPDPPP (DOF 20/03/2025, última reforma 14/11/2025): arts. 2, fr. VI; 5; 8; 9, fr. I, IV y VII; 12; 18 y 19. Su reglamento no se ha publicado [PV].
+- RIT de Axia RH: arts. 4, 59 a 63, 77, 78, 80 a 86, transitorio quinto y Anexo C (conductas 21, 25, 33, 34, 49 y 50).
+
+---
+
+## 0. Convenciones
+
+- **Variables.**
+  - Se usan los nombres canónicos del diccionario único v1.24.
+  - Los textos usan `{{VARIABLE}}` y `[SI …] … [FIN SI]`. Las marcas y las notas entre corchetes de los modelos nunca se imprimen.
+  - Las variables del corte se pidieron a Axia Plataforma (encargo PL-7 del 15/12/2026); las nuevas de esta especificación están en 12.3. Mientras no se registren, se programan con el nombre propuesto y el motor resuelve el alias.
+- **Días.** «Días hábiles» son los de la Empresa (notificaciones v1.2, 7.2). «Días naturales» no descuentan nada. Las fechas límite no se recorren, salvo que se diga lo contrario.
+- **Servicio médico.** COMPLIANCE_SERVICIO_MEDICO_NOMBRE del centro. Quien actúa en la plataforma es un usuario con la función calculada «Servicio médico» (sección 10): personal propio de la Empresa o usuario externo del proveedor (usuarios 11).
+- **Laboratorio.** COMPLIANCE_LABORATORIO_NOMBRE. No tiene usuario: su resultado lo carga el servicio médico en COMP-EA (S1).
+- **RH autorizado.** Usuarios de la Empresa con perfil RH incluidos en DATOS_SENSIBLES_ACCESO.
+- **Puesto crítico.** Puesto con PUESTO_CRITICO_SEGURIDAD = Sí en el organigrama **a la fecha del hecho**; el sistema guarda la marca vigente en cada prueba.
+- **Arial** en todos los documentos generados. Ningún documento que recibe la Empresa lleva marca AEXIS ni Axia.
+
+---
+
+## 1. Arquitectura
+
+### 1.1 Activación
+
+| Condición | Qué se genera |
+|---|---|
+| LINEA_ESTADO de Axia Compliance = Activa | COMP-EM; COMP-EA (por examen o prueba); COMP-ES (por sospecha); sorteos solo si PUESTOS_CRITICOS_SEGURIDAD ≠ vacío |
+| LINEA_ESTADO de Axia Compliance ≠ Activa | Nada de este bloque. COMPLIANCE_POLITICA_ADICCIONES = No; el programa de la NOM-030 no imprime la remisión |
+
+### 1.2 Bloques
+
+1. **Implantación** (por empresa, una vez y en cada versión): configuración, generación, publicación, firma y capacitación (2.1; pantalla 3.1).
+2. **Exámenes médicos** (por persona): programación, práctica y constancia (2.2; pantalla 3.2).
+3. **Pruebas de alcohol y drogas** (por prueba): sorteo, sospecha razonable, accidente, resultado, contraanálisis, negativa (2.3 a 2.6; pantalla 3.3).
+4. **Vínculo disciplinario** (por prueba o sospecha): reporte al Comité y expediente de Axia RH (2.7).
+5. **Cumplimiento:** tablero de la categoría y plan anual (sección 8).
+
+### 1.3 Dependencias
+
+| Necesita | De | Si no está |
+|---|---|---|
+| Firma electrónica con código, por versión | Axia Plataforma | Firma autógrafa con escaneo cargado |
+| Registro de políticas y acuses (art. 4) y alerta del transitorio quinto | Axia RH (RH-12) | El tablero calcula el porcentaje de firmas por su cuenta (CMP-EM-02) |
+| PUESTO_CRITICO_SEGURIDAD en el organigrama | Axia RH | Sin puestos críticos: no hay sorteos; 7.1 no se imprime |
+| Evento de fin de incapacidad o de ausencia por salud | Axia RH (permisos, licencias y suspensiones) | Recursos Humanos crea a mano el examen de retorno |
+| Exámenes por puesto exigidos por las NOMs | Axia NOMs (encargo del 15/12/2026) | El servicio médico captura la periodicidad por puesto (COMPLIANCE_EM_PERIODICIDAD) |
+| Responsable de medicina del trabajo del centro | Axia NOMs (CENTRO_MEDICINA_MODALIDAD, equivalencia en PL-7) | Captura de COMPLIANCE_SERVICIO_MEDICO_* |
+| Expediente disciplinario con origen «Prueba de alcohol y drogas» | Axia RH (sección 14) | RH crea el expediente a mano y adjunta COMP-ES y COMP-EA |
+| Curso de sospecha razonable | Axia CYA (CYA-3) | Captura de la fecha con evidencia cargada |
+| Función calculada «Servicio médico» y usuario externo | Axia Plataforma (sección 14) | RH autorizado captura COMP-EA desde la constancia firmada en papel (S1) |
+
+---
+
+## 2. Procesos
+
+### 2.1 Implantación (por empresa)
+
+| Paso | Qué pasa | Quién | Evidencia |
+|---|---|---|---|
+| 1 | Configuración: servicio médico y contacto por centro, laboratorio, periodicidad y proporción del sorteo, días de confirmación y de contraanálisis, egreso, alcohol en eventos, meses de revisión | Consultoría AEXIS con el Administrador de la Empresa | Variables de 12.3 del corte y de esta especificación, con fecha y usuario |
+| 2 | Alta del usuario o usuarios «Servicio médico» (S1) y su carta compromiso COMP-CC con carácter «Servicio médico» (S2) | Administrador de la Empresa; Consultoría AEXIS | Usuario activo; COMP-CC vigente |
+| 3 | Periodicidad de exámenes por puesto | Servicio médico, con la precarga de Axia NOMs | COMPLIANCE_EM_PERIODICIDAD por puesto |
+| 4 | Generación de COMP-EM en Borrador | Sistema | Documento en Borrador |
+| 5 | Revisión y firma de la Empresa (representante legal) | Administrador de la Empresa; firma REP_NOMBRE | Estado Firmada por la Empresa |
+| 6 | Publicación en el portal de cada Persona Trabajadora activa e INTRANET_NOMBRE | Sistema | Estado Publicada; COMPLIANCE_EM_FECHA; COMPLIANCE_POLITICA_ADICCIONES = Sí |
+| 7 | Firma de cada Persona Trabajadora | Persona Trabajadora en su portal | COMPLIANCE_EM_ACUSE por persona y versión |
+| 8 | Capacitación al ingreso; curso de sospecha razonable para jefaturas y RH (CYA-3) | Axia CYA | Constancia por persona |
+
+- **Altas nuevas:** COMP-EM llega como pendiente de firma al portal con el paquete de contratación.
+- **Versión nueva:** cualquier cambio de configuración que cambie el texto impreso genera Borrador de versión nueva (COMPLIANCE_EM_VERSION + 1). El acuse sigue vigente si la versión nueva no cambia los apartados 6, 7, 8, 9 o 10 (5.1).
+- **Primer examen periódico:** al publicar, el sistema calcula la fecha del siguiente periódico de cada persona desde su último examen registrado; si no hay ninguno, lo marca «Sin examen registrado» para que el servicio médico lo programe.
+
+### 2.2 Exámenes médicos
+
+| Tipo | Se crea | Quién lo crea | Estado inicial |
+|---|---|---|---|
+| Periódico | Automático: fecha del último examen + COMPLIANCE_EM_PERIODICIDAD del puesto | Sistema | Por programar, con aviso al servicio médico 30 días antes |
+| De retorno | Automático al registrarse en Axia RH el fin de una incapacidad o de una ausencia por motivo de salud | Sistema | Por valorar: el servicio médico decide «Practicar» o «No requiere examen» (sin motivo visible para RH) |
+| Específico por cambio de puesto o exposición | Automático al registrarse un cambio de puesto a otro con riesgos distintos (distinta COMPLIANCE_EM_PERIODICIDAD o PUESTO_CRITICO_SEGURIDAD) | Sistema | Por programar |
+| Específico por dudas de aptitud | Manual | RH autorizado, con COMPLIANCE_EM_EXAMEN_MOTIVO (obligatorio, V10) | Por programar |
+| De egreso | Al registrarse una baja, si COMPLIANCE_EM_EGRESO = Sí | Sistema ofrece en el portal (TXT-EM-EGRESO) | Ofrecido; pasa a Por programar solo si la persona acepta |
+| De ingreso | Al convertirse el candidato en alta, si trae constancia | Axia RH | Constancia recibida |
+
+Pasos del examen:
+1. El servicio médico programa fecha y hora dentro de la jornada; la persona y su jefatura reciben TXT-EM-CITA (sin tipo ni motivo para la jefatura).
+2. El servicio médico registra «Practicado» o «No se presentó». Si no se presentó, RH registra si hubo causa justificada (incapacidad, permiso); con causa, se reprograma; sin causa, puede registrar negativa (2.6).
+3. El servicio médico captura COMP-EA (aptitud, restricciones funcionales, fecha de revaloración) y la firma. El sistema la deja visible según la sección 10.
+4. Si la constancia es «No apto temporal», se crea un examen de revaloración en la fecha indicada. Si es «No apto para el puesto», aviso a RH autorizado y a Consultoría AEXIS con TXT-EM-NOAPTO (COMP-EM 5.2 d): el sistema **no** propone terminación ni sanción.
+
+### 2.3 Sorteo de pruebas aleatorias (solo con PUESTOS_CRITICOS_SEGURIDAD ≠ vacío)
+
+1. Al iniciar cada periodo de COMPLIANCE_AD_ALEATORIAS_PERIODICIDAD, el sistema fija **al azar y sin mostrarlo** un día hábil del periodo para el sorteo (S3).
+2. Ese día, a la hora de inicio de la jornada del centro, el sistema:
+   - toma el universo: Personas Trabajadoras activas cuyo puesto tiene PUESTO_CRITICO_SEGURIDAD = Sí y que ese día tienen jornada (sin vacaciones, incapacidad ni permiso registrados);
+   - calcula el tamaño: redondeo hacia arriba de (universo × COMPLIANCE_AD_ALEATORIAS_PORCENTAJE / 100) / número de periodos del año; mínimo 1;
+   - selecciona con un generador de azar criptográfico; guarda en COMPLIANCE_AD_SORTEO la fecha, el universo (identificadores), el tamaño, la semilla y el valor de integridad (hash) del resultado;
+   - crea una prueba por persona seleccionada, motivo «Aleatoria», estado Ordenada.
+3. Aviso el mismo día a la persona (TXT-EM-SORTEO), a su jefatura y al servicio médico. Nadie ve la selección antes de ese momento, ni AEXIS.
+4. Si una persona seleccionada no tiene jornada ese día por un hecho no registrado, RH lo registra y la prueba se reprograma para su siguiente día laborable dentro de 5 días hábiles; si no es posible, queda «Sin aplicar, causa justificada» y no se sustituye por otra persona.
+
+### 2.4 Sospecha razonable (COMP-ES)
+
+1. Captura de COMP-ES por un usuario con perfil RH o jefatura con acceso a la plataforma, o captura posterior por RH autorizado desde el formato firmado en papel, con el escaneo cargado (S4).
+2. El sistema valida (V11 a V14) y genera el folio COMP-ES y una prueba con motivo «Sospecha razonable», estado Ordenada, ligada al folio.
+3. Aviso inmediato al servicio médico (sin la descripción de los signos en el correo).
+4. Si se marca retiro por seguridad (COMPLIANCE_ES_RETIRO), el sistema registra en Axia RH el día como «Retiro por seguridad, pago pendiente de resultado» (5.4).
+5. El COMP-ES queda como reporte al Comité (RIT, art. 81.1) con la fecha y hora de captura; el sistema crea o propone el expediente (2.7).
+
+### 2.5 Prueba y resultado
+
+Estados en 4.1. Pasos:
+1. **Ordenada.** Por sorteo, COMP-ES o accidente. Para «Accidente o incidente grave», RH autorizado o la Comisión de Seguridad e Higiene la crea desde el aviso del accidente (INC-1 de Axia NOMs, si existe) seleccionando solo a las personas con intervención directa (COMP-EM 7.3); el sistema pide confirmar «Intervino directamente en el hecho» por cada persona.
+2. **En proceso.** El servicio médico registra la toma (fecha y hora). Desde aquí y hasta el resultado, **todas** las pruebas se ven igual («En proceso»), sea cual sea el preliminar.
+3. **Retiro del día o reasignación.** Si el servicio médico emite COMP-EA «No apto temporal» con revaloración «al recibir el resultado», RH y la jefatura solo ven esa constancia (COMP-EM 9.2 a y b).
+4. **Resultado recibido.** El servicio médico captura en COMP-EA la categoría del resultado confirmado (Negativo o justificado por prescripción médica · Positivo confirmado sin prescripción médica · Sin resultado válido) y la fecha de confirmación. Si la toma tiene más de COMPLIANCE_AD_DIAS_CONFIRMACION días hábiles sin resultado, alerta (sección 7).
+5. **Notificación a la persona.** Con «Positivo confirmado sin prescripción médica», el sistema publica en el portal de la persona TXT-EM-POSITIVO con su derecho al contraanálisis y la fecha límite (5.3). El detalle lo da el servicio médico directamente.
+6. **Contraanálisis** (opcional, 2.5 bis).
+7. **Cerrada.** Con resultado firme; se actualizan el pago del día (5.4), el retiro de funciones críticas (COMP-EM 9.3 a) y el expediente (2.7).
+
+**2.5 bis. Contraanálisis.** La persona lo pide desde su portal (o RH lo registra si lo pide por escrito) hasta la fecha límite de 5.3. Estado «Contraanálisis solicitado»; aviso al servicio médico, que captura el resultado del contraanálisis con la misma categoría. Si no coincide con la confirmación, el sistema toma la categoría más favorable a la persona (Negativo > Sin resultado válido > Positivo). La Empresa paga: el sistema solo registra la solicitud, no cobra nada.
+
+### 2.6 Negativa
+
+1. Quien registra la negativa (en COMP-ES, sección 5, o en la prueba o examen) ve antes TXT-EM-NEGATIVA y debe confirmar que se lo leyó a la persona.
+2. Obligatorios: motivo expresado (puede ser «No expresó motivo») y dos testigos distintos de la persona (V14).
+3. Estado de la prueba o examen: «Negativa registrada». Se propone el expediente por conducta 33 (2.7). Si había signos, también 50.
+4. Solo en exámenes obligatorios y pruebas de COMP-EM 7. En exámenes de egreso o voluntarios no existe la opción.
+
+### 2.7 Vínculo disciplinario (Axia RH)
+
+| Hecho | Qué crea el sistema | Fecha de conocimiento (EXP_FECHA_CONOCIMIENTO) |
+|---|---|---|
+| COMP-ES firmado | Propuesta de expediente con origen «Prueba de alcohol y drogas», conductas sugeridas 50 (y 49 si se marcó «introdujo o consumió»), COMP-ES adjunto | Fecha y hora de la observación (COMPLIANCE_ES_FECHA_HORA) |
+| Negativa registrada | Propuesta con conducta 33 (y 50 si había COMP-ES) | Fecha de la negativa |
+| Resultado «Positivo confirmado sin prescripción médica» en puesto crítico | Propuesta con conducta 34; COMP-EA adjunto | Fecha de confirmación (S5) |
+| Resultado «Positivo…» en puesto no crítico, sin COMP-ES | **Ninguna.** Solo la tarea de valoración de aptitud y el ofrecimiento de canalización (COMP-EM 9.3 b y 9.4) | — |
+| Resultado «Negativo o justificado» o «Sin resultado válido» | Si había propuesta por 34, se descarta; si era por 50, sigue con los hechos de COMP-ES y el resultado adjunto | Sin cambio |
+
+- RH decide si abre el expediente; el sistema no lo abre solo. Abierto, el expediente sigue la ruta del RIT (arts. 81 a 83) en Axia RH; esta línea solo entrega COMP-ES y COMP-EA.
+- El Comité nunca recibe más que COMP-ES y COMP-EA.
+
+### 2.8 Ayuda (COMP-EM 11)
+
+- El portal muestra en «Mi salud en el trabajo» la sección «Pedir ayuda» con TXT-EM-AYUDA y el contacto del servicio médico (COMPLIANCE_SERVICIO_MEDICO_CONTACTO). **La plataforma no recibe la solicitud ni la registra**: el contacto es directo con el servicio médico, para que la declaración no deje rastro en sistemas de la Empresa.
+- Si el servicio médico emite COMP-EA por esa valoración, el tipo es «Específico» sin motivo visible.
+
+### 2.9 Revisión periódica
+
+- Alerta a Consultoría AEXIS y al Administrador de la Empresa 30 días antes de COMPLIANCE_EM_FECHA + COMPLIANCE_EM_REVISION_MESES. Termina con «Sin cambios» (COMPLIANCE_EM_REVISION_FECHA) o con versión nueva.
+- Alertas por cambio: servicio médico, laboratorio o puestos críticos (COMP-EM 14.3); cambio normativo de la tabla de vigilancia de AEXIS (reglamento de la LFPDPPP; respuesta de Axia RH a RH-10).
+
+---
+
+## 3. Pantallas
+
+### 3.1 «Salud y aptitud» (implantación; Consultoría AEXIS y Administrador de la Empresa)
+- Tarjetas por paso de 2.1 con semáforo.
+- Configuración con ayuda: «La plataforma nunca guarda diagnósticos ni resultados de laboratorio. Solo recibe la constancia de aptitud y el resultado en categorías».
+- Porcentaje de firmas de la versión vigente y lista de pendientes (nombre y centro).
+- Calendario de sorteos: solo periodos y estado (Realizado · Pendiente); nunca el día fijado ni las personas antes del sorteo.
+
+### 3.2 «Exámenes» (servicio médico y RH autorizado)
+- Servicio médico: agenda, lista por estado, captura de COMP-EA, periodicidad por puesto.
+- RH autorizado: lista con persona, tipo, fecha, estado y aptitud; sin restricciones de otras personas en exportaciones masivas.
+- Jefatura: en «Mi equipo», solo aptitud vigente y restricciones funcionales de su personal, sin tipo ni fecha del examen.
+
+### 3.3 «Pruebas de alcohol y drogas» (servicio médico y RH autorizado)
+- Lista: folio, motivo, persona, estado, fechas. Las pruebas «En proceso» no muestran preliminar.
+- Ficha con COMP-ES (si existe), COMP-EA, contraanálisis y propuestas de expediente.
+- Botón «Registrar sospecha razonable» (COMP-ES), visible para perfil RH y jefaturas con acceso.
+
+### 3.4 «Mi salud en el trabajo» (portal de la Persona Trabajadora)
+- Mis constancias (COMP-EA propias), próximos exámenes, pruebas con su estado, solicitud de contraanálisis, «Pedir ayuda» (2.8), «Avisar un medicamento» (TXT-EM-MEDICAMENTO: solo el contacto del servicio médico; **sin formulario**).
+
+---
+
+## 4. Estados
+
+### 4.1 Prueba (COMPLIANCE_AD_PRUEBA_ESTADO)
+
+| Estado | Entra cuando | Sale a |
+|---|---|---|
+| Ordenada | Sorteo, COMP-ES o accidente | En proceso; Negativa registrada; Sin aplicar, causa justificada |
+| En proceso | El servicio médico registra la toma | Resultado recibido |
+| Resultado recibido | Se captura la categoría confirmada | Contraanálisis solicitado; Cerrada |
+| Contraanálisis solicitado | La persona lo pide en plazo | Cerrada (con el resultado del contraanálisis) |
+| Cerrada | Vence el plazo de contraanálisis sin solicitud, o se recibe el contraanálisis; también con Negativo o Sin resultado válido al recibirse | — |
+| Negativa registrada | 2.6 | — |
+| Sin aplicar, causa justificada | 2.3, paso 4, o persona lesionada sin autorización médica (COMP-EM 7.3) | — |
+
+### 4.2 Examen (COMPLIANCE_EM_EXAMEN_ESTADO)
+
+Por valorar (solo retorno) → Por programar → Programado → Practicado → Constancia emitida. Salidas laterales: No requiere examen (retorno); No se presentó → Reprogramado o Negativa registrada; Ofrecido → Rechazado (egreso).
+
+### 4.3 Documentos
+
+| Documento | Estados |
+|---|---|
+| COMP-EM | Borrador → Firmada por la Empresa → Publicada → Sustituida |
+| COMP-ES | Capturado → Firmado (dos documentantes) → Vinculado a expediente (opcional) |
+| COMP-EA | Emitida (firma del servicio médico) → Sustituida (por una posterior del mismo tipo) |
+
+---
+
+## 5. Reglas de cálculo
+
+### 5.1 Acuse vigente
+COMPLIANCE_EM_ACUSE_VIGENTE(persona) = Sí si la persona firmó la versión Publicada vigente **o** una anterior y la vigente no cambió los apartados 6, 7, 8, 9 o 10 (COMPLIANCE_EM_APARTADOS_CAMBIADOS). Mismo criterio que COMP-TI 5.1.
+
+### 5.2 Aptitud vigente
+COMPLIANCE_EM_APTITUD_VIGENTE(persona) = la categoría de la COMP-EA más reciente que no esté sustituida y, si es «No apto temporal», cuya fecha de revaloración no haya pasado. Si pasó sin nueva constancia: «Revaloración vencida» (alerta, sección 7). La jefatura ve solo este valor y COMPLIANCE_EA_RESTRICCIONES.
+
+### 5.3 Fecha límite de contraanálisis
+Día hábil número COMPLIANCE_AD_DIAS_CONTRAANALISIS siguiente a la publicación de TXT-EM-POSITIVO en el portal. Si la persona está incapacitada o de vacaciones ese periodo, el plazo empieza al día hábil siguiente a su regreso.
+
+### 5.4 Pago del día de retiro
+- Con resultado «Negativo o justificado» o «Sin resultado válido»: el día se marca **pagado** en Axia RH (RIT, 60.3).
+- Con «Positivo confirmado sin prescripción médica» y signos (COMP-ES): el día queda **sin pago** solo cuando el expediente por 50 se resuelve con la conducta acreditada; mientras tanto, «pendiente» (no se descuenta en la nómina del periodo).
+- Con negativa y signos: «pendiente» hasta la resolución; si no se acredita la 50, pagado (COMP-EM 10.2).
+- Separación por preliminar positivo sin signos en puesto crítico: **siempre pagada** (COMP-EM 9.2 b).
+- Alerta a RH si un día «pendiente» lleva más de 45 días naturales sin resolución.
+
+### 5.5 Conservación (TABLA_CONSERVACION; encargo PL-9)
+| Documento | Plazo | Inicio |
+|---|---|---|
+| COMP-EM y sus acuses | Mientras esté vigente y ANIOS_CONSERVACION_DISCIPLINARIOS años después de sustituida | Fecha de sustitución |
+| COMP-EA, COMP-ES y pruebas sin expediente | Fila 19 de la tabla de Axia RH (relación laboral + 2 años) | BAJA_FECHA |
+| COMP-ES y COMP-EA vinculados a un expediente disciplinario | El mayor entre la fila 19 y ANIOS_CONSERVACION_DISCIPLINARIOS | Cierre del expediente o BAJA_FECHA |
+| COMPLIANCE_AD_SORTEO | Fila 19, contada desde la baja de la última persona del universo; mínimo ANIOS_CONSERVACION_DISCIPLINARIOS desde el sorteo | Sorteo |
+
+---
+
+## 6. Validaciones
+
+### 6.1 Implantación
+| # | Validación |
+|---|---|
+| V1 | No se genera COMP-EM sin COMPLIANCE_SERVICIO_MEDICO_NOMBRE y _CONTACTO en cada centro activo y sin AVISO_CORREO_DATOS |
+| V2 | COMPLIANCE_LABORATORIO_NOMBRE obligatorio si PUESTOS_CRITICOS_SEGURIDAD ≠ vacío; si está vacío, aviso al crear la primera prueba por sospecha o accidente |
+| V3 | No se publica COMP-EM sin firma de la Empresa |
+| V4 | Ningún usuario con función «Servicio médico» puede ser a la vez RH, jefatura de la persona ni integrante del Comité para la misma persona |
+| V5 | COMPLIANCE_AD_ALEATORIAS_PORCENTAJE entre 10 y 100; COMPLIANCE_AD_DIAS_CONFIRMACION entre 1 y 10; COMPLIANCE_AD_DIAS_CONTRAANALISIS entre 1 y 5; COMPLIANCE_EM_REVISION_MESES entre 6 y 24 |
+
+### 6.2 Exámenes
+| # | Validación |
+|---|---|
+| V6 | COMP-EA no admite adjuntos ni campos de texto libre, salvo COMPLIANCE_EA_RESTRICCIONES |
+| V7 | COMPLIANCE_EA_RESTRICCIONES: obligatorio con «Apto con restricciones»; máximo 300 caracteres; el sistema rechaza palabras de un diccionario de términos clínicos y de sustancias (lista que mantiene AEXIS) con TXT-EM-RESTRICCION |
+| V8 | «No apto temporal» exige fecha de revaloración ≥ fecha de la constancia |
+| V9 | COMP-EA solo la firma un usuario con función «Servicio médico», con cédula capturada (COMPLIANCE_EA_CEDULA) |
+| V10 | Examen específico por dudas de aptitud: COMPLIANCE_EM_EXAMEN_MOTIVO obligatorio, mínimo 30 caracteres; visible solo para RH autorizado y el servicio médico |
+| V11 | No existen como tipos de examen ni de análisis: embarazo, VIH, genético, psicométrico (COMP-EM 4). No hay manera de agregarlos |
+
+### 6.3 Pruebas y sospecha
+| # | Validación |
+|---|---|
+| V12 | COMP-ES: dos documentantes distintos entre sí y de la persona; al menos uno con PERSONA_JEFATURA o mando en la línea del organigrama sobre la persona, o con perfil RH; si la persona es jefatura, ninguno puede ser su subordinado; casilla de no conflicto marcada por ambos |
+| V13 | COMP-ES: al menos un signo marcado y COMPLIANCE_ES_DESCRIPCION de al menos 30 caracteres; el sistema advierte si la descripción contiene términos de conclusión («drogado», «borracho», «adicto»): «Describe lo que viste u oíste, sin conclusiones» |
+| V14 | Negativa: dos testigos distintos de la persona; confirmación de lectura de TXT-EM-NEGATIVA; solo en exámenes obligatorios y pruebas |
+| V15 | Prueba aleatoria: solo la crea el sorteo; **no existe** la opción manual de motivo «Aleatoria» |
+| V16 | Prueba por accidente: confirmación por persona de «Intervino directamente»; no se permite seleccionar a todo un turno o área de una vez |
+| V17 | No se puede crear una prueba ni un COMP-ES desde el expediente de un folio del canal de denuncias ni con referencia a él (COMP-EM 7.4) |
+| V18 | Quien toma la muestra no puede ser PERSONA_JEFATURA de la persona (casilla del servicio médico al registrar la toma) |
+
+---
+
+## 7. Plazos y avisos
+
+| Evento | Aviso a | Cuándo | Contenido |
+|---|---|---|---|
+| Examen periódico próximo | Servicio médico | 30 días antes | Lista de personas por centro |
+| Examen periódico vencido | Servicio médico y RH autorizado | Al vencer; después semanal | Alerta ámbar; roja a los 30 días |
+| Fin de incapacidad o ausencia por salud | Servicio médico | Al registrarse | «Valora si se requiere examen de retorno» (sin diagnóstico ni motivo) |
+| Examen programado | Persona (portal y correo personal) y jefatura | Al programar | TXT-EM-CITA (la jefatura no ve el tipo) |
+| Revaloración vencida | Servicio médico y RH autorizado | Al vencer | Alerta roja |
+| «No apto para el puesto» | RH autorizado y Consultoría AEXIS | Al emitirse | TXT-EM-NOAPTO |
+| Sorteo realizado | Persona seleccionada, su jefatura y servicio médico | Al inicio de la jornada del día del sorteo | TXT-EM-SORTEO |
+| COMP-ES firmado | Servicio médico; RH autorizado | Inmediato | «Hay una prueba por sospecha razonable por aplicar» (sin persona ni signos en el correo) |
+| Resultado sin recibir | Servicio médico y RH autorizado | COMPLIANCE_AD_DIAS_CONFIRMACION días hábiles desde la toma; después diario | Alerta roja; RH ve el aviso del art. 83 si hay COMP-ES |
+| Positivo confirmado | Persona (portal) | Al recibirse | TXT-EM-POSITIVO |
+| Contraanálisis por vencer | Persona | 1 día hábil antes de la fecha límite | Recordatorio |
+| Propuesta de expediente | RH autorizado | Al crearse | Con la fecha límite de notificación del RIT, art. 83 |
+| Día de retiro pendiente de pago | RH autorizado | 45 días naturales | 5.4 |
+| Firma pendiente de COMP-EM | Persona Trabajadora | A los 5 y 10 días naturales; después semanal | Recordatorio |
+| Revisión periódica | Consultoría AEXIS y Administrador de la Empresa | 30 días antes | 2.9 |
+
+Los correos nunca llevan aptitud, restricciones, tipo de examen, motivo, signos ni resultado (notificaciones, 5.1). Todo se consulta en la plataforma.
+
+---
+
+## 8. Tablero de cumplimiento y plan anual
+
+**Categoría:** «Salud y aptitud».
+
+| ID | Obligación | Fuente | Cumple con | Regularizable (plan anual) | Referencia del plan |
+|---|---|---|---|---|---|
+| CMP-EM-01 | Política publicada | RIT, arts. 4 y 59 a 61 [OBL para sancionar la 21 y sostener las pruebas]; NOM-030, 5.4 (remisión del programa) | COMP-EM en estado Publicada | Sí | 1 mes |
+| CMP-EM-02 | Política firmada por el personal | RIT, art. 4 [OBL] | 100 % con COMPLIANCE_EM_ACUSE_VIGENTE; ámbar desde 90 % | Sí | 1 mes |
+| CMP-EM-03 | Servicio médico y laboratorio designados | RIT, arts. 59 y 60; RFSST 49 | V1 y V2 cumplidas; COMP-CC del servicio médico vigente | Sí | 1 mes |
+| CMP-EM-04 | Jefaturas capacitadas en sospecha razonable | COMP-EM 14.1 [REC; condición práctica de la conducta 50] | Dato de Axia CYA (CYA-3): % de personas con mando | No (la programa Axia CYA) | — |
+| CMP-EM-05 | Exámenes periódicos al día | RIT, art. 59; LFT 134, fr. X; NOMs del puesto | Ningún periódico vencido con más de 30 días | No (operativa) | — |
+| CMP-EM-06 | Sorteos realizados | COMP-EM 7.1 (solo con puestos críticos) | Un sorteo por periodo configurado | No (automático) | — |
+| CMP-EM-07 | Resultados a tiempo | COMP-EM 8.4; RIT, art. 83 | Ninguna prueba con resultado vencido | No (operativa) | — |
+| CMP-EM-08 | Revisión periódica | COMP-EM 14.3 | Revisión o versión en los últimos COMPLIANCE_EM_REVISION_MESES meses | Sí | 1 mes |
+
+- Exámenes, constancias, pruebas y resultados **no entran** al tablero ni al plan anual más que como conteo de pendientes (CMP-EM-05 y 07).
+- **Axia NOMs:** COMPLIANCE_POLITICA_ADICCIONES = CMP-EM-01 en verde (PL-10).
+
+---
+
+## 9. Integraciones
+
+### 9.1 Axia RH
+- **Registro de políticas (art. 4):** COMP-EM con versión, fecha y acuses; cuenta para el transitorio quinto (RH-12).
+- **Organigrama:** lee PUESTO_CRITICO_SEGURIDAD y PERSONA_JEFATURA; escribe la marca vigente en cada prueba.
+- **Permisos, licencias y suspensiones:** lee el fin de una incapacidad o ausencia por salud para el examen de retorno; lee vacaciones, incapacidades y permisos para el universo del sorteo.
+- **Movimientos:** lee cambios de puesto (examen específico) y bajas (egreso, conservación).
+- **Expediente disciplinario:** propuestas de 2.7 con origen nuevo «Prueba de alcohol y drogas» (EXP_ORIGEN) y adjuntos COMP-ES y COMP-EA.
+- **Asistencia y nómina:** escribe el estado del día de retiro (5.4): pagado · pendiente · sin pago.
+- **Constancia de ingreso:** recibe la COMP-EA que trae el alta, si existe.
+
+### 9.2 Axia NOMs
+- Expone COMPLIANCE_POLITICA_ADICCIONES (PL-10).
+- Lee los exámenes por puesto exigidos por las NOMs y su periodicidad (encargo del 15/12/2026) para precargar COMPLIANCE_EM_PERIODICIDAD.
+- Lee el servicio de medicina del trabajo del centro (equivalencia de PL-7).
+- Lee el aviso de accidente (INC-1) para crear pruebas por accidente.
+
+### 9.3 Axia CYA
+- Curso de COMP-EM al ingreso y en versión nueva con cambios en los apartados 6 a 10; curso de sospecha razonable para personas con mando y RH (CYA-3). Entrega la fecha de la última constancia por persona; el sistema muestra una advertencia (no bloqueo) al capturar COMP-ES si algún documentante no la tiene (S4).
+
+### 9.4 Axia Plataforma
+- Firma electrónica (COMP-EM, COMP-ES, COMP-EA).
+- Folios COMP-ES y COMP-EA (DOC_FOLIO_TIPO).
+- Generador de azar y sello de integridad del sorteo (PL-8).
+- Bitácora: cada acceso a COMP-EA, COMP-ES y pruebas, con usuario y fecha; RH autorizado no ve la bitácora de sus propias consultas como editable.
+- Conservación (5.5). Función calculada «Servicio médico» (sección 10).
+
+---
+
+## 10. Privacidad y accesos
+
+| Quién | Ve | No ve |
+|---|---|---|
+| Servicio médico | Exámenes y pruebas de los centros que atiende; COMP-ES de las pruebas que aplica; captura COMP-EA | Expedientes disciplinarios; aptitud de personas de otros centros |
+| RH autorizado (DATOS_SENSIBLES_ACCESO) | COMP-EA completas; COMP-ES; pruebas con estado y resultado en categoría; motivos de exámenes específicos | Preliminares, diagnósticos, medicamentos, valores (no existen en la plataforma) |
+| RH sin DATOS_SENSIBLES_ACCESO | Estado de la tarea (programado, practicado) para logística | Aptitud, restricciones, resultado, COMP-ES |
+| Jefatura | Aptitud vigente y restricciones de su personal; el COMP-ES que ella firmó | Tipo de examen, motivo, resultado, COMP-ES de otras personas |
+| Comité | COMP-ES y COMP-EA adjuntos al expediente que resuelve | Todo lo demás |
+| Persona Trabajadora | Sus constancias, sus pruebas, su COMP-ES (desde que se adjunta al expediente o lo pide) | Información de otras personas |
+| Administrador de la Empresa | Configuración y conteos del tablero | Constancias, pruebas y COMP-ES, salvo que esté en DATOS_SENSIBLES_ACCESO |
+| Consultoría AEXIS | Configuración, tablero, avisos de «No apto para el puesto» | Constancias y pruebas, salvo que la Empresa lo incluya (DATOS_SENSIBLES_ACCESO) |
+
+- **Función calculada nueva** (encargo a Axia Plataforma): «Servicio médico», por centro; sale de COMPLIANCE_SERVICIO_MEDICO_NOMBRE con usuario propio o externo (usuarios 11). Exige COMP-CC vigente con carácter «Servicio médico» (S2) antes de actuar. Se pierde al cambiar la configuración.
+- **Sin datos clínicos:** la plataforma no acepta adjuntos en COMP-EA ni en las pruebas (V6). Si alguien intenta cargar un archivo por otro módulo con la etiqueta de salud, se rechaza con TXT-EM-SINCLINICO.
+
+---
+
+## 11. Documentos
+
+### 11.1 Catálogo
+
+| Código | Documento | Modelo | Genera | Firma o acuse | Folio | Conservación |
+|---|---|---|---|---|---|---|
+| COMP-EM | Política de exámenes médicos y de prevención del consumo de alcohol y drogas | `modelos/Política de exámenes médicos y de prevención del consumo de alcohol y drogas (COMP-EM).md` | Sistema, por empresa y versión | Firma del representante legal; firma de cada Persona Trabajadora | No; versión | 5.5 |
+| COMP-ES | Registro de sospecha razonable y orden de prueba | `modelos/Registro de sospecha razonable y orden de prueba (COMP-ES).md` | Sistema, por sospecha | Dos documentantes; testigos si hay negativa | COMP-ES | 5.5 |
+| COMP-EA | Constancia de aptitud y de resultado | `modelos/Constancia de aptitud y de resultado (COMP-EA).md` | Sistema, por examen o prueba | Servicio médico | COMP-EA | 5.5 |
+| COMP-CC | Carta compromiso, carácter «Servicio médico» (S2) | `modelos/Carta compromiso (COMP-CC).md` | Sistema, por persona y versión | La de COMP-CC | COMP-CC | La de COMP-CC |
+
+### 11.2 Textos del sistema (plantillas cerradas; pendientes de aprobación del usuario)
+
+| Clave | Texto |
+|---|---|
+| TXT-EM-SORTEO | «Fuiste seleccionado al azar para la prueba de detección de alcohol y drogas de tu puesto. Preséntate hoy con {{COMPLIANCE_SERVICIO_MEDICO_NOMBRE}} a la hora que te indique tu jefatura. La selección la hace el sistema, nadie te eligió. Si tomas algún medicamento con receta, díselo al personal médico antes de la prueba.» |
+| TXT-EM-CITA | «Tienes un examen médico el {{fecha}} a las {{hora}} con {{COMPLIANCE_SERVICIO_MEDICO_NOMBRE}}. Es tiempo de trabajo y no tiene costo para ti.» |
+| TXT-EM-NEGATIVA | «Antes de registrar la negativa, lee esto a la persona: "Negarte sin causa justificada a este examen o prueba es una falta grave conforme al Reglamento Interior de Trabajo. ¿Por qué no deseas presentarlo?"» |
+| TXT-EM-POSITIVO | «El laboratorio confirmó un resultado positivo en tu prueba del {{fecha}}. Puedes pedir que la parte resguardada de tu muestra se analice en otro laboratorio, sin costo para ti, a más tardar el {{fecha_limite}}. El personal médico te explicará el resultado. Si necesitas ayuda, puedes pedirla con confianza.» |
+| TXT-EM-AYUDA | «Si el consumo de alcohol, drogas o medicamentos te está afectando, puedes pedir ayuda directamente a {{COMPLIANCE_SERVICIO_MEDICO_NOMBRE}} en {{COMPLIANCE_SERVICIO_MEDICO_CONTACTO}}. Si lo pides antes de ser seleccionado para una prueba o de que exista una sospecha, no serás sancionado por pedirla. La Empresa solo sabrá si puedes trabajar y con qué restricciones.» |
+| TXT-EM-MEDICAMENTO | «Si tomas un medicamento con receta que pueda afectar tu capacidad para trabajar con seguridad, avísalo antes de iniciar tu jornada a {{COMPLIANCE_SERVICIO_MEDICO_NOMBRE}} en {{COMPLIANCE_SERVICIO_MEDICO_CONTACTO}} y muéstrale la receta. No tienes que decírselo a tu jefatura ni a Recursos Humanos.» |
+| TXT-EM-EGRESO | «La Empresa te ofrece un examen médico de egreso, sin costo. Es voluntario: puedes aceptarlo o no, sin ninguna consecuencia.» |
+| TXT-EM-NOAPTO | «El servicio médico emitió una constancia de "No apto para el puesto". No es una sanción. Antes de cualquier decisión, revisa con asesoría jurídica los ajustes o la reasignación posibles y escucha a la persona (política, 5.2).» |
+| TXT-EM-RESTRICCION | «Describe solo las tareas que la persona no debe realizar, sin diagnóstico, padecimiento ni sustancia.» |
+| TXT-EM-SINCLINICO | «La plataforma no guarda información clínica. El expediente clínico lo conserva el servicio médico.» |
+
+---
+
+## 12. Variables
+
+### 12.1 Reutilizadas (sin cambios)
+PATRON_RAZON_SOCIAL, REP_NOMBRE, REP_CARACTER, FIRMA_SELLO_EMPRESA, LUGAR_FIRMA, FECHA_FIRMA, DOC_FOLIO, DOC_FOLIO_TIPO, TRAB_NOMBRE, PUESTO, PERSONA_JEFATURA, PUESTO_CRITICO_SEGURIDAD, PUESTOS_CRITICOS_SEGURIDAD, INTRANET_NOMBRE, AVISO_CORREO_DATOS, DATOS_SENSIBLES_ACCESO, BAJA_FECHA, EXP_ORIGEN (opción nueva, sección 14), EXP_FECHA_CONOCIMIENTO, ANIOS_CONSERVACION_DISCIPLINARIOS, COMPLIANCE_CC_CARACTER (opción nueva «Servicio médico», S2), LINEA_ESTADO, PLANTILLA_NUM.
+
+### 12.2 Del corte (VIII), ya pedidas en PL-7
+COMPLIANCE_POLITICA_ADICCIONES, COMPLIANCE_EM_VERSION, COMPLIANCE_EM_FECHA, COMPLIANCE_EM_REVISION_MESES, COMPLIANCE_EM_EGRESO, COMPLIANCE_EM_EVENTOS_ALCOHOL, COMPLIANCE_SERVICIO_MEDICO_NOMBRE, COMPLIANCE_SERVICIO_MEDICO_CONTACTO, COMPLIANCE_LABORATORIO_NOMBRE, COMPLIANCE_AD_ALEATORIAS_PERIODICIDAD, COMPLIANCE_AD_ALEATORIAS_PORCENTAJE, COMPLIANCE_AD_DIAS_CONFIRMACION, COMPLIANCE_AD_DIAS_CONTRAANALISIS, COMPLIANCE_AD_SORTEO, COMPLIANCE_ES_*, COMPLIANCE_EA_*.
+
+### 12.3 Nuevas de esta especificación (se piden a Axia Plataforma)
+
+| Variable | Nivel | Tipo | Validación |
+|---|---|---|---|
+| COMPLIANCE_EM_ACUSE | Evento, por persona y versión | Fecha y hora de firma; versión | Una por persona y versión |
+| COMPLIANCE_EM_ACUSE_VIGENTE | Calculada, por persona | Sí/No | 5.1 |
+| COMPLIANCE_EM_APARTADOS_CAMBIADOS | Evento, por versión | Lista de apartados | La llena el sistema al comparar versiones |
+| COMPLIANCE_EM_REVISION_FECHA | Configuración propia (empresa) | Fecha | ≤ hoy |
+| COMPLIANCE_EM_PERIODICIDAD | Configuración propia, por puesto | Meses (entero de 1 a 36) o «Sin examen periódico» | Precarga de Axia NOMs; la captura el servicio médico; sin valor, alerta a Consultoría AEXIS (13, pendiente 4) |
+| COMPLIANCE_EM_EXAMEN_TIPO, _ESTADO, _FECHA_PROGRAMADA, _FECHA_PRACTICA, _MOTIVO | Evento, por examen | Catálogos de 2.2 y 4.2; fechas; texto (solo específico por dudas) | V10 |
+| COMPLIANCE_EM_APTITUD_VIGENTE | Calculada, por persona | Apto · Apto con restricciones · No apto temporal · No apto para el puesto · Revaloración vencida · Sin constancia | 5.2 |
+| COMPLIANCE_AD_PRUEBA_FOLIO, _MOTIVO, _ESTADO, _FECHA_TOMA, _PUESTO_CRITICO, _ES_FOLIO, _SORTEO | Evento, por prueba | Folio; Aleatoria · Sospecha razonable · Accidente o incidente grave; catálogo 4.1; fecha y hora; Sí/No (marca a la fecha); referencias | V15 a V18 |
+| COMPLIANCE_AD_CONTRAANALISIS_FECHA_LIMITE, _SOLICITUD, _RESULTADO | Evento, por prueba | Fecha calculada (5.3); fecha; categoría | 2.5 bis |
+| COMPLIANCE_AD_DIA_RETIRO_PAGO | Evento, por prueba | Pagado · Pendiente · Sin pago | 5.4 |
+
+---
+
+## 13. Puntos propios de la especificación (los decide el usuario)
+
+| # | Punto | Recomendación | Alternativa y consecuencia |
+|---|---|---|---|
+| S1 | ¿Quién captura COMP-EA? | **El servicio médico, con usuario propio o externo** (función «Servicio médico»); el laboratorio no tiene usuario y su resultado lo captura el servicio médico. Respaldo: si no hay usuario, RH autorizado captura las categorías desde la constancia firmada en papel | Que siempre capture RH: más simple, pero RH vería la constancia original del proveedor, que puede traer más datos de los permitidos (art. 61) |
+| S2 | Carta compromiso del servicio médico | **Sí**: carácter nuevo «Servicio médico» en COMP-CC (confidencialidad, sin entrega de datos clínicos a la Empresa, uso de la plataforma). Lo aplica el Cerebro con Nota de Cerebro | Sin carta: depender solo del contrato con el proveedor, que la plataforma no verifica |
+| S3 | Día del sorteo | **Día hábil al azar dentro del periodo, oculto**, notificado al inicio de la jornada | Día fijo (por ejemplo, el primero del mes): previsible, pierde efecto disuasivo |
+| S4 | Captura de COMP-ES | **Jefatura o RH en la plataforma, o RH después desde el papel firmado**; sin bloqueo si un documentante no tiene el curso de CYA-3, solo advertencia | Bloquear sin curso: mejor prueba, pero impide documentar una emergencia real |
+| S5 | Fecha de conocimiento para la conducta 34 (sin signos) | **La fecha de la confirmación**, porque antes la falta no se conoce; con signos, la de la observación | Desde la toma: más conservador frente al art. 517, pero el laboratorio podría consumir buena parte del plazo. Axia RH debe confirmarlo (corte, XI.8) |
+
+Además, aprobar los textos de 11.2.
+
+Otros pendientes (no bloquean):
+1. Cotejo literal de la LFT, arts. 47, 134 y 135 (corte, XI.1).
+2. Respuesta de Axia RH a RH-10 (confirmación de alcohol); al atenderse, versión nueva de COMP-EM con 8.4 ampliado.
+3. Reglamento de la LFPDPPP (C8).
+4. Sin periodicidad capturada para un puesto: el sistema no inventa un valor; alerta a Consultoría AEXIS hasta que se capture.
+
+---
+
+## 14. Encargos que derivan de esta especificación (los escribe el Cerebro)
+
+- **Axia Plataforma:** (a) función calculada «Servicio médico» y usuario externo del proveedor (sección 10); (b) variables nuevas de 12.3; (c) rechazo de adjuntos clínicos (V6, TXT-EM-SINCLINICO) y diccionario de términos de V7 y V13; (d) sorteo de 2.3 con día oculto (S3). Complementa PL-7 a PL-10.
+- **Axia RH:** (a) opción «Prueba de alcohol y drogas» en EXP_ORIGEN y recepción de COMP-ES y COMP-EA como adjuntos; (b) estado del día de retiro en asistencia y nómina (5.4); (c) eventos de fin de incapacidad o ausencia por salud, cambio de puesto y baja hacia esta línea; (d) confirmar S5 (fecha de conocimiento de la conducta 34). Complementa RH-10 a RH-12.
+- **Axia NOMs:** precarga de COMPLIANCE_EM_PERIODICIDAD (complementa el encargo del 15/12/2026) y aviso de accidente INC-1 para crear pruebas por accidente.
+- **Axia CYA:** el curso de COMP-EM se repite en versión nueva solo si COMPLIANCE_EM_APARTADOS_CAMBIADOS incluye 6 a 10; reporte por persona del curso de sospecha razonable.
+- **Esta línea (Nota de Cerebro):** carácter «Servicio médico» en COMP-CC (S2).
+
+---
+
+## 15. Choques con lo ya especificado
+
+| # | Choque | Propuesta |
+|---|---|---|
+| 15.1 | RIT, art. 60.3: confirmación de alcohol solo en laboratorio (C7) | Encargo RH-10. Mientras no se atienda, el servicio médico solo puede capturar la categoría de alcohol con confirmación de laboratorio; el sistema avisa a Consultoría AEXIS al publicar COMP-EM |
+| 15.2 | RIT, art. 60.3: RH recibe el resultado «positivo o negativo»; COMP-EA reporta «Negativo o justificado por prescripción médica» | Más favorable (art. 4); aviso a Axia RH en RH-11 |
+| 15.3 | Aviso de privacidad sin base expresa para datos de salud (C8) | Encargo RH-11. COMP-EA no se emite sin la firma de la persona en la constancia del servicio médico, que el servicio médico confirma con una casilla al registrar la toma o el examen |
+| 15.4 | Usuarios 11: los usuarios externos no tienen hoy un perfil de salud | Función calculada «Servicio médico» (sección 14); confirmar con Axia Plataforma |
+| 15.5 | Tabla de conservación de Axia RH, fila 19: cubre el dictamen y el resultado, no COMP-ES ni el sorteo | Se extiende por 5.5; confirmar con Axia RH al registrar la tabla |
+
+---
+
+## 16. Casos de prueba
+
+| # | Caso | Resultado esperado |
+|---|---|---|
+| 1 | Se intenta generar COMP-EM sin contacto del servicio médico en un centro | Bloqueo V1 |
+| 2 | Empresa sin puestos críticos | No hay sorteos; 7.1 no se imprime; V2 no exige laboratorio hasta la primera prueba |
+| 3 | 40 personas en puestos críticos, sorteo mensual, 25 % | 1 persona por sorteo (40 × 25 / 100 / 12 = 0.83, redondeo hacia arriba); día oculto; aviso al inicio de la jornada |
+| 4 | Persona seleccionada de vacaciones registradas ese día | No entra al universo |
+| 5 | Jefatura intenta crear una prueba «Aleatoria» a mano | No existe la opción (V15) |
+| 6 | COMP-ES con un solo documentante | Bloqueo V12 |
+| 7 | COMP-ES firmado por dos subordinados de la persona señalada, que es jefatura | Bloqueo V12 |
+| 8 | Descripción de COMP-ES: «estaba drogado» | Advertencia V13; no bloquea si hay 30 caracteres y signos marcados |
+| 9 | Toma el lunes 11/01/2027, sin resultado | Alerta roja el lunes 18/01/2027 (5 días hábiles, semana de lunes a viernes) |
+| 10 | Prueba con preliminar positivo en puesto no crítico, sin signos | RH ve «En proceso» y luego la categoría; con positivo, no hay propuesta de expediente; tarea de valoración y TXT-EM-AYUDA en el portal |
+| 11 | Positivo confirmado en puesto crítico, publicado el martes 19/01/2027 | Fecha límite de contraanálisis jueves 21/01/2027; propuesta de expediente por 34 con fecha de conocimiento 19/01/2027 (S5) |
+| 12 | Contraanálisis negativo contra confirmación positiva | Resultado final «Negativo o justificado»; la propuesta por 34 se descarta; retiro de funciones críticas termina |
+| 13 | Positivo con prescripción avisada | RH ve «Negativo o justificado por prescripción médica»; aptitud «Apto con restricciones» si aplica |
+| 14 | Negativa con signos y luego el Comité no acredita la 50 | Día de retiro pasa de Pendiente a Pagado (5.4) |
+| 15 | Separación de un día por preliminar positivo sin signos en puesto crítico | Día Pagado siempre |
+| 16 | Restricción «no operar montacargas por diabetes» | Rechazo V7 con TXT-EM-RESTRICCION |
+| 17 | Intento de adjuntar resultados de laboratorio a COMP-EA | No existe la opción (V6) |
+| 18 | Jefatura consulta a una persona de su equipo | Ve «Apto con restricciones: no trabajar en alturas»; no ve tipo, fecha ni resultado |
+| 19 | Fin de incapacidad registrado en Axia RH | Tarea «Por valorar» al servicio médico; si marca «No requiere examen», RH solo ve «No requiere» |
+| 20 | Baja con COMPLIANCE_EM_EGRESO = Sí | TXT-EM-EGRESO en el portal; si la persona no responde, no pasa nada |
+| 21 | «No apto para el puesto» | Aviso TXT-EM-NOAPTO; ninguna propuesta disciplinaria ni de terminación |
+| 22 | Intento de crear una prueba desde un folio del canal | No existe la opción (V17) |
+| 23 | Accidente con 6 personas en el área, 2 intervinieron | Solo se pueden seleccionar con confirmación individual (V16) |
+| 24 | Versión nueva que solo cambia el nombre del laboratorio | Acuses siguen vigentes (apartado 1, fuera de 6 a 10); se publica la versión |
+| 25 | COMP-EM publicada | COMPLIANCE_POLITICA_ADICCIONES = Sí; el programa de la NOM-030 imprime la remisión; Arial; sin marca AEXIS ni Axia |
+
+---
+
+## Impacto en el sistema
+
+| Variable | Nivel | Tipo | Validación | Qué texto activa |
+|---|---|---|---|---|
+| COMPLIANCE_EM_ACUSE, COMPLIANCE_EM_ACUSE_VIGENTE | Evento / calculada (persona) | Fecha y versión / Sí-No | 5.1 | Ninguno impreso; CMP-EM-02 |
+| COMPLIANCE_EM_APARTADOS_CAMBIADOS | Evento (versión) | Lista | Calculada | Ninguno; 5.1 y Axia CYA |
+| COMPLIANCE_EM_REVISION_FECHA | Configuración propia (empresa) | Fecha | ≤ hoy | CMP-EM-08 |
+| COMPLIANCE_EM_PERIODICIDAD | Configuración propia (puesto) | Meses o «Sin examen periódico» | 1 a 36 | Exámenes periódicos; CMP-EM-05 |
+| COMPLIANCE_EM_EXAMEN_* | Evento (examen) | Catálogos, fechas, motivo | V10 | TXT-EM-CITA, TXT-EM-EGRESO |
+| COMPLIANCE_EM_APTITUD_VIGENTE | Calculada (persona) | Catálogo | 5.2 | Vista de jefatura; alertas |
+| COMPLIANCE_AD_PRUEBA_* | Evento (prueba) | Folio, motivo, estado, fechas, marcas | V15 a V18 | TXT-EM-SORTEO, TXT-EM-POSITIVO; 2.7 |
+| COMPLIANCE_AD_CONTRAANALISIS_* | Evento (prueba) | Fechas, categoría | 5.3 | TXT-EM-POSITIVO |
+| COMPLIANCE_AD_DIA_RETIRO_PAGO | Evento (prueba) | Pagado · Pendiente · Sin pago | 5.4 | Asistencia y nómina de Axia RH |
+| Función «Servicio médico» | Calculada (usuario) | — | COMP-CC vigente (S2) | Accesos de 10 |
