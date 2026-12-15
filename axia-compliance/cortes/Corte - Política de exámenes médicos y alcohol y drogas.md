@@ -1,6 +1,8 @@
 # Corte — Política de exámenes médicos y de pruebas de alcohol y drogas
 
-Hilo 4 de Axia Compliance · Corte 1 · 15/12/2026 · Estado: **propuesta para revisión del usuario**. Decisiones M1 a M6 pendientes (sección X). Nada de este corte está aprobado.
+Hilo 4 de Axia Compliance · Corte 2 · 15/12/2026 · Estado: **decisiones M1 a M6 aprobadas por el usuario con la recomendación (15/12/2026, provisionales)**. Falta la revisión final del texto de VII.1 a VII.3.
+
+**Cambios del corte 2 (15/12/2026):** el usuario aprobó M1 a M6 con la recomendación (sección X). El texto de VII ya las recogía y no cambia. Valores por omisión que quedan fijos: un solo documento (COMP-EM, con COMP-ES y COMP-EA); COMPLIANCE_AD_ALEATORIAS_PERIODICIDAD = mes; COMPLIANCE_AD_ALEATORIAS_PORCENTAJE = 25; COMPLIANCE_AD_DIAS_CONTRAANALISIS = 2, a cargo de la Empresa; autodeclaración sin sanción (11.1); COMPLIANCE_EM_EGRESO = Sí. Por M2, el encargo RH-10 (ajuste del art. 60.3 para confirmar alcohol) queda firme; mientras Axia RH no lo atienda, rige la nota de redacción de 8.4. Los encargos de IX quedan firmes para que el Cerebro los escriba.
 
 **Encargo:** la política a la que remiten el RIT (arts. 59 a 61, conductas 33, 34, 49 y 50 del Anexo C), el aviso de privacidad para personas trabajadoras (datos de salud, finalidad e) y el programa de la NOM-030 de Axia NOMs (apartado 3: «Las medidas de prevención del consumo de alcohol y drogas se rigen por la política de la Empresa en la materia», condicionado a COMPLIANCE_POLITICA_ADICCIONES). Mapa, sección 8, punto 4; registro, sección 1 («Políticas de exámenes médicos y de alcohol y drogas», por diseñar).
 
@@ -550,7 +552,7 @@ Todas son variables nuevas con el prefijo reservado COMPLIANCE_; ninguna repite 
 
 ---
 
-## X. Decisiones que pido al usuario
+## X. Decisiones del usuario (15/12/2026, todas con la recomendación)
 
 | # | Decisión | Recomendación | Consecuencia si se elige otra |
 |---|---|---|---|
@@ -561,7 +563,7 @@ Todas son variables nuevas con el prefijo reservado COMPLIANCE_; ninguna repite 
 | M5 | Autodeclaración sin sanción | **Sí**, en los términos de 11.1 | Sin ella, nadie pide ayuda antes de un incidente; el riesgo de seguridad se queda oculto |
 | M6 | Examen de egreso | **Ofrecerlo, voluntario** (COMPLIANCE_EM_EGRESO = Sí por omisión) | Sin egreso, la Empresa pierde una prueba útil ante reclamos de enfermedad de trabajo posteriores |
 
-Acuse con firma y capacitación al ingreso siguen el precedente de COMP-TI (T4). Las aprobaciones son provisionales hasta la revisión final del texto.
+**Aprobadas por el usuario el 15/12/2026 con la recomendación (M1 a M6).** Acuse con firma y capacitación al ingreso siguen el precedente de COMP-TI (T4). Las aprobaciones son provisionales hasta la revisión final del texto.
 
 ---
 
