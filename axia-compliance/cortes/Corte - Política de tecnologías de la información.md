@@ -1,12 +1,14 @@
 # Corte — Política de uso de tecnologías de la información y protección de datos
 
-Hilo 3 de Axia Compliance · Corte 1 · 15/12/2026 · Estado: **propuesta para decisión del usuario** (T1 a T5, sección X). Nada de este corte está aprobado.
+Hilo 3 de Axia Compliance · Corte 2 · 15/12/2026 · Estado: **T1 a T5 aprobadas por el usuario con la recomendación (15/12/2026)**; falta su revisión final del texto (VII). Las aprobaciones son provisionales hasta esa revisión.
+
+**Cambios del corte 2 (15/12/2026):** el usuario aprobó T1 a T5 con la recomendación (sección X). El texto de VII ya las recogía y no cambia. Valores por omisión que quedan fijos: COMPLIANCE_TIC_USO_PERSONAL = Incidental; COMPLIANCE_TIC_DISPOSITIVOS_PERSONALES = No se permiten hasta que la Empresa confirme la herramienta de gestión, y entonces Con perfil de trabajo; acuse con firma; capacitación anual. Los encargos de IX quedan firmes para que el Cerebro los escriba.
 
 **Encargo:** la política a la que remiten el RIT (art. 51: «La Empresa puede supervisar su uso conforme a la política de tecnologías comunicada previamente»), el contrato (18.3 e), módulo H y 6.7), la carta responsiva (cuarta c) y octava), la asignación de correo institucional (segunda y sexta), el aviso de privacidad para personas trabajadoras (apartado 5) y la política de teletrabajo NOM037-PT (11.2.6 y 14.1). Registro, sección 1: «urgente: sin ella, la revisión del correo institucional es impugnable». Mapa, orden 3 (D5).
 
 **Fuentes leídas:** `mapa.md` v1.6; `registro-de-decisiones.md` v1.6; cortes del hilo 1 (canal y protocolo) y del hilo 2 (COMP-CI); modelos COMP-CD, COMP-PR, COMP-CC, COMP-CI; especificación del canal v1.1; RIT (especificación de Axia RH: arts. 3 a 7, 22, 51, 73 a 75 y Anexo C); paquete de contratación, versión final (contrato 6.7, 18.3, 20.1 y módulo H; aviso de privacidad, Anexo 4; carta responsiva 3.4; asignación de correo 3.5; acta de devolución); registro de Axia RH (4.3 y pendientes del 26/10/2026); NOM037-PT; especificación de la NOM-037 y mapa de Axia NOMs; diccionario v1.24 (secciones 1.4, 1.6, 4.3 y 13); reglas de pantallas de Axia Plataforma (4.8); entrevista inicial de Axia Plataforma (pregunta de CORREO_AUDITORIA).
 
-**Nomenclatura de este corte:** TI-1 a TI-15 son propuestas; T1 a T5, decisiones para el usuario; C6, contradicción nueva que se propone al Cerebro. No se usan P, Q, K ni D.
+**Nomenclatura de este corte:** TI-1 a TI-15 son propuestas; T1 a T5, decisiones del usuario; C6, contradicción nueva que se propone al Cerebro. No se usan P, Q, K ni D.
 
 **Marcas:** [OBL] requisito legal o condición para que el mecanismo valga; [REC] recomendación; [EST] decisión estratégica; [V] verificado hoy en fuente oficial o en el texto de la resolución; [S] fuente secundaria; [PV] por verificar.
 
@@ -590,9 +592,9 @@ Para que los escriba el Cerebro en los archivos de encargos (este hilo no los es
 
 ---
 
-## X. Decisiones para el usuario
+## X. Decisiones del usuario (15/12/2026, todas con la recomendación)
 
-| # | Pregunta | Recomendación | Alternativa y su consecuencia |
+| # | Pregunta | Decisión (aprobada con la recomendación) | Alternativa descartada y su consecuencia |
 |---|---|---|---|
 | T1 | ¿Se permite un uso personal incidental del equipo e internet? | **Sí**, con límites; el correo y la mensajería institucionales, siempre solo de trabajo. Ajuste de la carta responsiva | No: se mantiene la carta, pero la prohibición total choca con la conducta 9 del RIT y es difícil de sancionar con equidad |
 | T2 | ¿Se permiten dispositivos personales? | **Solo con autorización escrita y perfil de trabajo**; por omisión «No se permiten» hasta que la Empresa confirme que tiene la herramienta | Solo navegador (más barato, sin borrado remoto real) o nunca |
