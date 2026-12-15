@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Registro de decisiones
 
-Versión 1.5 · 13/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.6 · 15/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.6 (15/12/2026, cierre del hilo 2 hecho por el hilo con autorización del Cerebro):** documento del Comité cerrado (sección 1); decisiones K1 a K8 (sección 3); Notas de Cerebro en COMP-PR 7.7 (v1.2) y COMP-CC (v1.2); encargos a Axia RH (5), Axia Plataforma (4) y Axia CYA (1) del 15/12/2026.
 
 **Cambios de la v1.5 (13/12/2026):** corte 7 del hilo 1 (piezas complementarias del protocolo; encargos 23 a 27).
 
@@ -21,7 +23,7 @@ Versión 1.5 · 13/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12
 | **Canal de denuncias** (procedimiento de recepción, acuse, investigación, medidas y cierre) | RIT, art. 74; protocolo; NOM-035, 8.1 b (mecanismo de quejas) | Axia RH (CANAL_DENUNCIAS), Axia NOMs (N035-14 y versión para el personal), Axia Plataforma (expedientes solo para AEXIS) | Cerrado; aprobado por el usuario en revisión final el 15/12/2026. Corte 8 (`cortes/Corte - Canal de denuncias y protocolo.md`, PR 2); modelos en `modelos/` (PR 7 y 8); especificación v1.1 (`especificaciones/Canal de denuncias y protocolo - Especificación para programación.md`, PR 9), con sus encargos 1 a 8 del 15/12/2026. Documento para el cliente: procedimiento del canal de denuncias (COMP-CD). Un solo canal para el RIT, la NOM-035 y el protocolo (D1) |
 | **Protocolo para prevenir, atender y erradicar la discriminación, la violencia y el acoso u hostigamiento sexual** (con el lineamiento contra la discriminación, NOM-035, 8.2 a 2) | LFT, art. 132, fr. XXXI; NOM-035, 8.2 g; NOM-037, 5.2 g | Axia RH (RIT, arts. 71 y 85), Axia NOMs (también para clientes que solo tienen Axia NOMs) | En diseño; hilo 1, corte 1 (COMP-PR). Investiga una persona investigadora capacitada y el Comité solo impone la medida (D3). Se acuerda con las personas trabajadoras en la Comisión del RIT y se acusa con firma (Q3 y Q6) |
 | **Política de prevención de riesgos psicosociales** | NOM-035, 5.1 (y difusión, 5.7) | Axia NOMs (N035-01 y N035-08; EXP-035), RIT, art. 72 | **Adoptada** el 13/12/2026: NOM035-PO de Axia NOMs, con versión propia para las empresas con Axia Compliance y canal activo (`axia-compliance/modelos/Política de prevención de riesgos psicosociales - versión Compliance.md`, v1.1, regla F.8 de Axia NOMs). Provisional |
-| **Documento del Comité de Integridad y Disciplina** | RIT, art. 79 (salió del RIT el 13/11/2026; sesión válida con dos integrantes) | Axia RH (COMITE_INTEGRANTES) | Por diseñar; hilo 2 (D5) |
+| **Documento del Comité de Integridad y Disciplina** | RIT, art. 79 (salió del RIT el 13/11/2026; sesión válida con dos integrantes) | Axia RH (COMITE_INTEGRANTES) | **Cerrado** el 15/12/2026 (revisión final del usuario): lineamientos COMP-CI (`modelos/Lineamientos del Comité de Integridad y Disciplina (COMP-CI).md`, v1.0), corte 2 del hilo 2 (`cortes/Corte - Comité de Integridad y Disciplina.md`, PR 11). Documento de organización, no se deposita (LFT, art. 423, fr. X). Especificación para programación: pendiente |
 | **Código de ética** (con misión, visión y valores) | RIT, art. 73 | Axia CYA (DNC, banco de valores) | Por diseñar |
 | **Política anticorrupción; regalos, atenciones y conflictos de interés** | RIT, art. 73 y conducta 41 | — | Por diseñar |
 | **Política de uso de tecnologías de la información y protección de datos** | RIT, art. 51 y conductas 8, 9 y 38; NOM-037, 6.6 | Axia RH (carta responsiva, aviso de privacidad) | Por diseñar; urgente: sin ella, la revisión del correo institucional es impugnable |
@@ -103,6 +105,23 @@ Encargos derivados (13 a 22 del corte 6, `cortes/Corte - Canal de denuncias y pr
 
 Corte 7 (13/12/2026, PR 2): piezas complementarias del protocolo, sin decisiones nuevas del usuario: carta compromiso de personas consejeras y del padrón, acta de cierre del subcomité, formato de queja, variante para clientes que solo tienen Axia NOMs y preguntas de comprobación de las capacitaciones. Encargos 23 a 27 escritos el 13/12/2026. Nombres: el folio usa EXP_FOLIO_CANAL y la plantilla PLANTILLA_NUM, que ya existen en el diccionario; las variables de la carta y del acta se piden con el prefijo COMPLIANCE_.
 
+### Decisiones del hilo 2: Comité de Integridad y Disciplina
+
+Corte 2, versión final (`cortes/Corte - Comité de Integridad y Disciplina.md`, PR 11). Decisiones del usuario del 15/12/2026, todas con la recomendación del hilo; revisión final del texto aprobada el mismo día.
+
+| # | Decisión | Consecuencias que se registran |
+|---|---|---|
+| K1 | **Integración:** 3 titulares y 2 suplentes; 2 y 1 con menos de 15 personas trabajadoras | Designa la Empresa (integración patronal, Axia RH 24/10/2026); requisitos de COMP-CI 3.2; ambos sexos en lo posible (buena práctica). Encargo RH-1 |
+| K2 | **Incompatibilidades:** no integran el Comité la Unidad de Atención, la persona investigadora designada, las personas consejeras ni el padrón del subcomité; enlace y RH pueden, con excusa por caso | COMP-CI 3.4 y 4.1 e). Encargo RH-5 |
+| K3 | **Desempate:** con dos integrantes sin acuerdo se llama a un tercero el mismo día; si no vota antes del plazo, se aplica lo más favorable a la persona trabajadora | Sin voto de calidad. COMP-CI 5.3. Encargo RH-3 |
+| K4 | **Casos del protocolo:** el Comité no modifica los hechos ni la conducta del acta de cierre; solo gradúa la medida y motiva si se aparta de la propuesta; resuelve en 3 días naturales | COMP-CI 7; COMP-PR 7.7 v1.2 (Nota de Cerebro). Encargo RH-4 |
+| K5 | **Revisión de faltas leves:** 5 días naturales; nunca agrava; pendiente o revocada no cuenta como antecedente | COMP-CI 8. Formato nuevo, encargo RH-2 |
+| K6 | **Carta compromiso** de los integrantes: COMP-CC con el carácter «Integrante del Comité» | COMP-CC v1.2 (Nota de Cerebro). Encargo PL-4 |
+| K7 | **Funciones de integridad** (LGRA, art. 25): puerta abierta en COMP-CI 2.1 f); se definen en el hilo 5 | Sin contenido hasta el código de ética y la política anticorrupción |
+| K8 | **Recusación** a petición de la persona trabajadora | COMP-CI 4.3. Encargo RH-3 |
+
+Encargos del 15/12/2026: Axia RH (RH-1 a RH-5), Axia Plataforma (PL-1 a PL-4) y Axia CYA (CYA-1), en los archivos `encargos-para-*.md`.
+
 ---
 
 ## 4. Contradicciones conocidas
@@ -127,4 +146,5 @@ Corte 7 (13/12/2026, PR 2): piezas complementarias del protocolo, sin decisiones
 - [ ] Verificaciones pendientes del corte 1 (Q7): criterio de colegiados sobre investigación y prescripción, art. 994 LFT, LGRA art. 25, Convenio 190, definición de violencia laboral en la NOM-035, CNPP art. 222, cotejo del art. 3o. Bis.
 - [ ] Fusionar el PR 2 (corte del hilo 1), cuando el usuario lo apruebe.
 - [x] C4 cerrada sin cambiar las instrucciones del proyecto (13/12/2026).
+- [x] Hilo 2, documento del Comité: cerrado el 15/12/2026 (PR 11 y PR de cierre). Siguiente: especificación para programación del Comité, cuando el usuario la pida, o hilo 3 (tecnologías de la información).
 - [ ] Contrato de servicios de AEXIS con el cliente: regular el canal de denuncias operado por AEXIS (pendiente de Axia Plataforma, corte de usuarios, sección 4, punto 12, inciso h).
