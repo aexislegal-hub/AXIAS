@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.6 · 15/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.7 · 15/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.7 (15/12/2026):** hilo 3 (política de tecnologías de la información) cerrado (2); C6 (6).
 
 **Cambios de la v1.6 (15/12/2026):** hilo 2 (Comité de Integridad y Disciplina) cerrado (2).
 
@@ -36,6 +38,7 @@ Al 13/12/2026:
 - Los demás documentos del registro, sección 1, están **por diseñar**. No hay especificaciones ni cortes.
 - Hilo 1 (canal de denuncias y protocolo): corte 1 del 13/12/2026 en el PR 2, corte 7 del 13/12/2026 en el PR 2 (sin fusionar), con las piezas complementarias del protocolo. Decididas Q1 a Q6, Q8, Q9, Q10, persona consejera (P18) y subcomité de atención y seguimiento por caso (P19) (registro, sección 3). Encargos 13 a 27 escritos el 13/12/2026. Siguiente: respuestas de Axia RH, Axia Plataforma y Axia CYA, y revisión final del usuario; al fusionar el PR 2 se marca atendido el encargo de Axia NOMs del 08/12/2026 (mecanismo para clientes solo de Axia NOMs).
 - Hilo 2 (Comité de Integridad y Disciplina): **cerrado** el 15/12/2026. Lineamientos COMP-CI v1.0 en `modelos/`; decisiones K1 a K8 (registro, sección 3); encargos a Axia RH, Axia Plataforma y Axia CYA del 15/12/2026. Falta la especificación para programación.
+- Hilo 3 (política de tecnologías de la información): **cerrado** el 15/12/2026. Política COMP-TI y formatos COMP-TR y COMP-TD v1.0 en `modelos/`; decisiones T1 a T5 (registro, sección 3); encargos a Axia RH (RH-6 a RH-9), Axia Plataforma (PL-5 y PL-6) y Axia CYA (CYA-2) del 15/12/2026; Nota de Cerebro en COMP-CC v1.3. Falta la especificación para programación.
 
 En el software existe ya una pestaña de Compliance con la gráfica «Cumplimiento por categoría» (Axia NOMs, corrida 1, punto 11). Su contenido se revisa cuando esta línea defina su tablero.
 
@@ -81,7 +84,7 @@ En el software existe ya una pestaña de Compliance con la gráfica «Cumplimien
 
 ## 6. Contradicciones
 
-Registro, sección 4: C1 y C2 resueltas; C3 resuelta con la versión propia de la política psicosocial; C4 cerrada (no había contradicción: el art. 4 del RIT sí contiene la regla del acuse); C5 (art. 81.1 del RIT en casos del protocolo), con encargo a Axia RH.
+Registro, sección 4: C1 y C2 resueltas; C3 resuelta con la versión propia de la política psicosocial; C4 cerrada (no había contradicción: el art. 4 del RIT sí contiene la regla del acuse); C5 (art. 81.1 del RIT en casos del protocolo), con encargo a Axia RH; C6 (carta responsiva frente a la conducta 9 del RIT), resuelta con T1 y con encargo RH-6.
 
 ---
 
