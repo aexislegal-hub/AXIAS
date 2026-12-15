@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.5 · 13/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.6 · 15/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.6 (15/12/2026):** hilo 2 (Comité de Integridad y Disciplina) cerrado (2).
 
 **Cambios de la v1.5 (13/12/2026):** corte 7 del hilo 1 integrado (2).
 
@@ -33,6 +35,7 @@ Al 13/12/2026:
 - Adoptadas: política de teletrabajo NOM037-PT (sin cambios) y política de prevención de riesgos psicosociales NOM035-PO con versión propia (`modelos/Política de prevención de riesgos psicosociales - versión Compliance.md`).
 - Los demás documentos del registro, sección 1, están **por diseñar**. No hay especificaciones ni cortes.
 - Hilo 1 (canal de denuncias y protocolo): corte 1 del 13/12/2026 en el PR 2, corte 7 del 13/12/2026 en el PR 2 (sin fusionar), con las piezas complementarias del protocolo. Decididas Q1 a Q6, Q8, Q9, Q10, persona consejera (P18) y subcomité de atención y seguimiento por caso (P19) (registro, sección 3). Encargos 13 a 27 escritos el 13/12/2026. Siguiente: respuestas de Axia RH, Axia Plataforma y Axia CYA, y revisión final del usuario; al fusionar el PR 2 se marca atendido el encargo de Axia NOMs del 08/12/2026 (mecanismo para clientes solo de Axia NOMs).
+- Hilo 2 (Comité de Integridad y Disciplina): **cerrado** el 15/12/2026. Lineamientos COMP-CI v1.0 en `modelos/`; decisiones K1 a K8 (registro, sección 3); encargos a Axia RH, Axia Plataforma y Axia CYA del 15/12/2026. Falta la especificación para programación.
 
 En el software existe ya una pestaña de Compliance con la gráfica «Cumplimiento por categoría» (Axia NOMs, corrida 1, punto 11). Su contenido se revisa cuando esta línea defina su tablero.
 

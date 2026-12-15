@@ -1,12 +1,14 @@
 # Carta compromiso (COMP-CC)
 
-Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.1 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final).
+Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.2 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final).
 
 **Origen:** corte 7 del hilo 1, sección VII.4.1 (`axia-compliance/cortes/Corte - Canal de denuncias y protocolo.md`, PR 2). Se publica en main por el encargo de Axia Plataforma del 14/12/2026 para que la plataforma genere el documento. El análisis, los escenarios y el impacto en el sistema siguen en el corte.
 
 **Nombres de variables:** los del diccionario v1.24 (encargo de Axia Plataforma del 14/12/2026): COMPLIANCE_FOLIO → EXP_FOLIO_CANAL; CC_* → COMPLIANCE_CC_*; ACTA_* → COMPLIANCE_ACTA_*; COMPLIANCE_PLANTILLA_TOTAL → PLANTILLA_NUM. REF_ART_84 se sustituyó por el número fijo del artículo del RIT (84). Las referencias internas a P, Q y numerales remiten al corte.
 
 **Convenciones:** Arial; «la Empresa»; «las personas trabajadoras»; sin marca AEXIS ni AXIA en lo que recibe la Empresa. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]` y las notas entre corchetes en cursiva no se imprimen.
+
+**Cambios de la v1.2 (15/12/2026, Nota de Cerebro; decisión K6 del usuario en el hilo 2):** tercer carácter, «Integrante del Comité», para quienes integran el Comité de Integridad y Disciplina (lineamientos COMP-CI 3.2 c) y 10). Cambian el objeto, los puntos 3, 4 y 7 para ese carácter; lo demás es común. Mismo folio COMP-CC y misma regla de firma.
 
 **Cambios de la v1.1 (14/12/2026, aprobados por el usuario):** formas de firma (electrónica de la plataforma con código, autógrafa o e.firma), folio COMP-CC y conservación (encargos de Axia Plataforma del 14/12/2026).
 
@@ -18,15 +20,15 @@ Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización de
 
 > **CARTA COMPROMISO**
 >
-> {{COMPLIANCE_CC_NOMBRE}}, [SI COMPLIANCE_CC_CARACTER = Persona consejera]designada persona consejera[FIN SI][SI COMPLIANCE_CC_CARACTER = Padrón del subcomité]incorporada al padrón para integrar los subcomités de atención y seguimiento[FIN SI] del protocolo para prevenir la discriminación y atender la violencia laboral, el acoso y el hostigamiento sexual de {{PATRON_RAZON_SOCIAL}} (la «Empresa»), me comprometo a:
+> {{COMPLIANCE_CC_NOMBRE}}, [SI COMPLIANCE_CC_CARACTER = Persona consejera]designada persona consejera[FIN SI][SI COMPLIANCE_CC_CARACTER = Padrón del subcomité]incorporada al padrón para integrar los subcomités de atención y seguimiento[FIN SI][SI COMPLIANCE_CC_CARACTER = Integrante del Comité]designada integrante del Comité de Integridad y Disciplina[FIN SI][SI COMPLIANCE_CC_CARACTER ≠ Integrante del Comité] del protocolo para prevenir la discriminación y atender la violencia laboral, el acoso y el hostigamiento sexual[FIN SI][SI COMPLIANCE_CC_CARACTER = Integrante del Comité], conforme a sus lineamientos y al Reglamento Interior de Trabajo,[FIN SI] de {{PATRON_RAZON_SOCIAL}} (la «Empresa»), me comprometo a:
 >
 > 1. Actuar con dignidad, respeto, imparcialidad, confidencialidad, debida diligencia y perspectiva de género, y sin revictimizar a nadie.
 > 2. Guardar absoluta reserva sobre las personas y los hechos que conozca con motivo de esta función, incluida la identidad de quien presente una queja. Solo comunicaré esa información a quien el protocolo autorice. Esta obligación continúa después de concluir el caso y de dejar la función o la Empresa.
-> 3. No hacer copias, fotografías ni anotaciones fuera de la plataforma del canal de denuncias, ni comentar los casos con nadie, ni siquiera de forma anónima.
-> 4. Excusarme de inmediato, en cuanto lo advierta, si tengo relación de parentesco, amistad, enemistad, interés o jerarquía con alguna de las personas involucradas, o si conocí los hechos de otra forma.
+> 3. No hacer copias, fotografías ni anotaciones fuera de la plataforma [SI COMPLIANCE_CC_CARACTER ≠ Integrante del Comité]del canal de denuncias[FIN SI][SI COMPLIANCE_CC_CARACTER = Integrante del Comité]de la Empresa[FIN SI], ni comentar los casos con nadie, ni siquiera de forma anónima.
+> 4. Excusarme de inmediato, en cuanto lo advierta, si tengo relación de parentesco, amistad, enemistad, interés o jerarquía con alguna de las personas involucradas, o si conocí los hechos de otra forma[SI COMPLIANCE_CC_CARACTER = Integrante del Comité], y en los demás casos del numeral 4.1 de los lineamientos del Comité[FIN SI].
 > 5. No tomar ni permitir represalias contra quien presente una queja o colabore en una investigación.
 > 6. Asistir a la capacitación que me corresponda y mantenerla actualizada.
-> 7. Avisar a la Unidad de Atención del canal de denuncias de cualquier acceso o uso indebido de la información.
+> 7. Avisar a [SI COMPLIANCE_CC_CARACTER ≠ Integrante del Comité]la Unidad de Atención del canal de denuncias[FIN SI][SI COMPLIANCE_CC_CARACTER = Integrante del Comité]Recursos Humanos[FIN SI] de cualquier acceso o uso indebido de la información.
 >
 > Sé que incumplir este compromiso puede constituir una falta conforme al Anexo C del Reglamento Interior de Trabajo y dar lugar a la responsabilidad que establezca la ley en materia de protección de datos personales. También sé que dejaré de ejercer esta función.
 >
