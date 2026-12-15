@@ -1,0 +1,452 @@
+# AXIA COMPLIANCE — POLÍTICA DE USO DE TECNOLOGÍAS DE LA INFORMACIÓN Y PROTECCIÓN DE DATOS
+
+**Especificación para programación v1.0** · 15/12/2026 · Hilo 3 de Axia Compliance (tecnologías de la información)
+
+**Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 15/12/2026; PR 13 y PR 14). Esta especificación sale de ese modelo. El usuario la aprobó el 15/12/2026, con los cuatro puntos propios de la especificación (5.1, 5.3, alerta de vulneraciones y textos de 11.2). La redactó el hilo 3 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Qué cubre y qué no.**
+- **Cubre** lo que es propio de Axia Compliance:
+  - la configuración, generación, publicación, firma y revisión periódica de la política COMP-TI;
+  - el flujo de las órdenes de preservación y de revisión (COMP-TR), incluida la ruta que nace del canal de denuncias;
+  - la autorización de dispositivos personales (COMP-TD);
+  - el registro de incidentes de seguridad y del aviso de vulneraciones;
+  - el tablero de cumplimiento de la categoría «Tecnologías de la información»;
+  - las integraciones con Axia RH, Axia NOMs, Axia CYA y Axia Plataforma.
+- **No cubre:**
+  - la ejecución técnica de la revisión o de la preservación en el servicio de correo o de archivos de la Empresa (Google Workspace, Microsoft 365 u otros): la hace el responsable de TI fuera de la plataforma; la plataforma solo guarda la orden, la constancia y el resultado;
+  - la gestión de dispositivos (perfil de trabajo, borrado remoto): la hace la herramienta de la Empresa; la plataforma registra la autorización y crea la tarea;
+  - el contenido de la carta responsiva, la asignación de correo y el aviso de privacidad (Axia RH).
+- **Precedencia.**
+  - Accesos, perfiles, firma, folios, bitácora y conservación: mandan las especificaciones de Axia Plataforma.
+  - Procedimiento, estados, plazos, validaciones y textos de esta política: manda esta.
+  - Si chocan, el programador no elige: reporta a AEXIS. Los choques conocidos están en la sección 15.
+
+**Fuente normativa** (verificada en el corte; [PV] = por verificar).
+- CPEUM, art. 16 (inviolabilidad de las comunicaciones privadas).
+- SCJN, 2a./J. 17/2025 (11a.), registro 2030393: las comunicaciones en herramientas de trabajo relacionadas con el objeto de la empresa no son comunicaciones privadas [cotejo literal en el Semanario: PV]. SCJN, 1a. CLIX/2011 y 1a. CLX/2011 (ADR 1621/2010).
+- LFT: arts. 47, fr. IX; 132, fr. III; 134, fr. VI; 135, fr. IX; 330-E, fr. V; 330-F, fr. IV; 330-I; 517, fr. I (última reforma DOF 14/05/2026).
+- NOM-037-STPS-2023: 5.9 y 6.6.
+- LFPDPPP (DOF 20/03/2025, última reforma 14/11/2025): arts. 5, 9 fr. IV, 12, 18, 19 y 20 [cotejo literal: PV]. Su reglamento no se ha publicado [PV].
+- RIT de Axia RH: arts. 4, 51, 74, 75, 76, 80 a 85, transitorio quinto y Anexo C (conductas 8, 9, 19, 21, 35, 38, 55, 56, 58 y 59).
+
+---
+
+## 0. Convenciones
+
+- **Variables.**
+  - Se usan los nombres canónicos del diccionario único v1.24.
+  - Los textos usan `{{VARIABLE}}` y `[SI …] … [FIN SI]`. Las marcas y las notas entre corchetes de los modelos nunca se imprimen.
+  - Las variables nuevas (sección 12.3) se piden a Axia Plataforma (encargo PL-5 del 15/12/2026). Mientras no se registren, se programan con el nombre propuesto y el motor resuelve el alias.
+- **Días.** «Días hábiles» son los de la Empresa (notificaciones v1.2, 7.2). «Días naturales» no descuentan nada. Las fechas límite de esta especificación no se recorren, salvo que se diga lo contrario.
+- **Unidad de Atención.** El equipo de AEXIS que opera el canal (canal y protocolo, especificación v1.1, sección 0).
+- **Personas facultadas.** Las dos personas de COMP-TI 2.2 (COMPLIANCE_TIC_AUTORIZA_REVISION_NOMBRE y COMPLIANCE_TIC_AUTORIZA_SUPLENTE_NOMBRE) y, solo cuando ambas tienen conflicto, el representante legal (REP_NOMBRE).
+- **Responsable de TI.** COMPLIANCE_TIC_RESPONSABLE. Puede ser una persona trabajadora, un área o un proveedor externo; quien ejecuta en la plataforma es un usuario con la función calculada «Responsable de TI» (sección 10).
+- **Arial** en todos los documentos generados. Ningún documento que recibe la Empresa lleva marca AEXIS ni Axia.
+
+---
+
+## 1. Arquitectura
+
+### 1.1 Activación
+
+| Condición | Qué se genera |
+|---|---|
+| LINEA_ESTADO de Axia Compliance = Activa | COMP-TI; COMP-TR (por orden); COMP-TD (por persona, solo con COMPLIANCE_TIC_DISPOSITIVOS_PERSONALES ≠ No se permiten) |
+| LINEA_ESTADO de Axia Compliance ≠ Activa | Nada de este bloque. Axia RH sigue alertando «La Empresa no tiene la política de uso de tecnologías de la información» (paquete de contratación, módulo H) |
+
+### 1.2 Bloques
+
+1. **Implantación** (por empresa, una vez y en cada versión): configuración, generación, publicación, firma y capacitación (2.1; pantalla 3.1).
+2. **Órdenes** (por caso): preservación y revisión con COMP-TR (2.2 y 2.3; pantalla 3.2).
+3. **Dispositivos personales** (por persona): COMP-TD (2.4).
+4. **Incidentes** (por reporte): registro y aviso de vulneraciones (2.5; pantalla 3.4).
+5. **Cumplimiento:** tablero de la categoría y plan anual (sección 8).
+
+### 1.3 Dependencias
+
+| Necesita | De | Si no está |
+|---|---|---|
+| Firma electrónica con código, por versión | Axia Plataforma (firma electrónica) | Firma autógrafa con escaneo cargado |
+| Registro de políticas y acuses (art. 4) y alerta del transitorio quinto | Axia RH (encargo RH-9) | El tablero de esta línea calcula el porcentaje de firmas por su cuenta (CMP-TI-02) |
+| Carta responsiva cuarta b), aviso 2 i) y asignación de correo, sexta, ajustados | Axia RH (encargos RH-6 a RH-8) | Se publica la política igual; aviso de choque 15.1 a Consultoría AEXIS |
+| Expediente del canal (folio, persona investigadora, Unidad de Atención) | Canal y protocolo, especificación v1.1; usuarios 7.2 | La ruta e) de COMP-TR no se ofrece |
+| Constancias de capacitación | Axia CYA (encargo CYA-2) | Captura de la fecha con evidencia cargada |
+| Funciones calculadas «Responsable de TI» y «Autoriza revisiones de TI» | Axia Plataforma (encargo de la sección 14) | Solo Consultoría AEXIS captura las órdenes en nombre de quien firma, con la firma cargada |
+
+---
+
+## 2. Procesos
+
+### 2.1 Implantación (por empresa)
+
+| Paso | Qué pasa | Quién | Evidencia |
+|---|---|---|---|
+| 1 | Configuración: responsable de TI, personas facultadas, medio de incidentes, uso personal, dispositivos personales, herramientas de IA autorizadas, controles activos y periodicidad de revisión | Consultoría AEXIS con el Administrador de la Empresa | Variables de 12.3, con fecha y usuario |
+| 2 | Generación de COMP-TI en Borrador con la configuración | Sistema | Documento en Borrador |
+| 3 | Revisión y firma de la Empresa (representante legal) | Administrador de la Empresa; firma REP_NOMBRE | Sello de firma; estado Firmada por la Empresa |
+| 4 | Publicación en el portal de cada Persona Trabajadora activa e INTRANET_NOMBRE | Sistema | Estado Publicada; COMPLIANCE_TIC_FECHA |
+| 5 | Firma de cada Persona Trabajadora (decisión T4) | Persona Trabajadora en su portal | Acuse firmado por persona y versión (COMPLIANCE_TIC_ACUSE) |
+| 6 | Carta compromiso COMP-CC con carácter «Revisión de herramientas digitales» de las personas facultadas y del responsable de TI | Cada una | COMP-CC vigente |
+| 7 | Capacitación al ingreso y anual (decisión T5) | Axia CYA | Constancia por persona |
+
+- **Altas nuevas:** COMP-TI llega como pendiente de firma al portal con el paquete de contratación (Anexo 3 de Axia RH, que ya la lista). El acuse del Anexo 3 cuenta como acuse firmado de la versión vigente si FIRMA_MODALIDAD lo firmó.
+- **Versión nueva:** cualquier cambio de las variables del paso 1 que cambie el texto impreso genera Borrador de versión nueva (COMPLIANCE_TIC_VERSION + 1). Los cambios que no cambian el texto (por ejemplo, el nombre de la persona suplente) también generan versión nueva, porque 2.2 imprime nombres; el sistema lo avisa antes de guardar.
+
+### 2.2 Orden de preservación o de revisión (casos a a d)
+
+| Paso | Qué pasa | Quién |
+|---|---|---|
+| 1 | Solicitud (COMP-TR, parte A): tipo, caso, motivo, persona, herramientas, periodo, criterios, a quién se entrega | Cualquier usuario de la Empresa con perfil RH, Administrador o Responsable de TI; o una persona facultada directamente |
+| 2 | El sistema valida (6.2) y asigna a la persona facultada que no tenga conflicto | Sistema |
+| 3 | Orden (parte B): autoriza, autoriza con alcance reducido o no autoriza; declaración de no conflicto | Persona facultada; firma electrónica |
+| 4 | Ejecución fuera de la plataforma | Responsable de TI |
+| 5 | Constancia (parte C): qué se revisó, resultado cargado, valor de integridad, comunicaciones protegidas y personales apartadas | Responsable de TI; firma |
+| 6 | Entrega del resultado a la persona señalada en A | Sistema (solo esa persona y quien ejecutó lo ven) |
+| 7 | Aviso a la persona revisada (5.2) o diferimiento motivado | Persona facultada |
+| 8 | Cierre de la orden; si se usa en un expediente disciplinario, vínculo al expediente de Axia RH | Quien recibió el resultado |
+
+- **Preservación** sigue los pasos 1 a 5 sin lectura: la parte C solo describe qué se preservó, dónde y su valor de integridad. Una preservación puede convertirse en revisión con una orden nueva ligada (COMPLIANCE_TR_ORDEN_ORIGEN), sin repetir la preservación.
+- **Caso c) requerimiento de autoridad:** la parte A la llena el representante legal o quien él indique; se carga el requerimiento.
+- **Caso b) continuidad:** el motivo debe decir qué información de trabajo se busca.
+
+### 2.3 Ruta e): revisión pedida desde el canal de denuncias (decisión T3)
+
+| Paso | Qué pasa | Quién ve qué |
+|---|---|---|
+| 1 | La persona investigadora (o la Unidad de Atención) llena la parte A **dentro del expediente del folio**: persona, herramientas, periodo y criterios. Sin motivo ni hechos | Solo la Unidad de Atención y la persona investigadora |
+| 2 | El sistema crea la orden en la Empresa con: folio EXP_FOLIO_CANAL, persona, herramientas, periodo, criterios, «Entrega: Unidad de Atención» | La persona facultada asignada ve solo esos campos |
+| 3 | Orden (parte B) | Persona facultada |
+| 4 | Ejecución y constancia (parte C); el resultado se carga **directo al expediente del folio** | Responsable de TI carga, pero al guardar pierde el acceso al archivo; el sistema no conserva copia fuera del expediente |
+| 5 | La orden queda en la Empresa en estado «Entregada» sin resultado ni motivo | Persona facultada y Responsable de TI ven solo el estado |
+
+- Si la persona revisada es una persona facultada o el responsable de TI, el sistema excluye a esa persona y asigna a la otra; si no queda nadie, la Unidad de Atención solo puede pedir **preservación** con un tercero que la Empresa contrate (usuario externo con función, usuarios 11), y lo informa a la persona de enlace como «se requiere un tercero para una preservación», sin persona ni folio.
+- Si la persona señalada en el folio es de AEXIS, la parte A la firma otra persona de AEXIS (regla heredada, usuarios 7.2).
+- La bitácora registra la orden sin el motivo (bitácora y conservación, 2.4); el Administrador de la Empresa no ve el vínculo con el folio.
+
+### 2.4 Dispositivos personales (COMP-TD)
+
+1. La Persona Trabajadora solicita en su portal: dispositivo y herramientas.
+2. El responsable de TI autoriza o niega (motivo obligatorio si niega).
+3. Firma la persona y el responsable de TI. Estado Vigente.
+4. La persona revoca en su portal cuando quiera: estado Revocada; tarea para el responsable de TI «Borrar el perfil de trabajo» (o «Cerrar sesiones», con Solo navegador) con plazo de 1 día hábil.
+5. En la baja (Axia RH) o en el reporte de pérdida o robo: la misma tarea, con fecha límite el último día laborado o el día del reporte; queda en el acta de devolución (Axia RH) cuando es por baja.
+6. Si COMPLIANCE_TIC_DISPOSITIVOS_PERSONALES cambia a «No se permiten», todas las autorizaciones vigentes pasan a «Por retirar» y se crean las tareas de borrado con plazo de 10 días naturales y aviso a cada persona.
+
+### 2.5 Incidentes y vulneraciones
+
+1. Reporte: formulario del portal (siempre disponible) además del medio COMPLIANCE_TIC_INCIDENTES_MEDIO. Campos: qué pasó, cuándo, qué herramienta o información, si hay datos personales (Sí · No · No sé).
+2. El responsable de TI registra la contención y cierra la parte técnica.
+3. Con datos personales = Sí o No sé: aviso el mismo día a quien atiende AVISO_CORREO_DATOS (usuario con función «Datos personales» de la Empresa, o el Administrador de la Empresa si no hay).
+4. Esa persona registra la evaluación: ¿afecta de forma significativa los derechos patrimoniales o morales de las personas titulares? (Sí · No), con razones.
+5. Con Sí: registro del aviso a las personas titulares (fecha, medio, número de titulares, texto enviado). Alerta roja si pasan 2 días naturales sin aviso registrado [criterio operativo aprobado por el usuario el 15/12/2026: la ley dice «de forma inmediata»; el sistema no fija un plazo legal].
+6. Si el incidente sugiere un incumplimiento, botón «Solicitar preservación» (abre COMP-TR caso a o d prellenada).
+- **Nunca** se abre expediente disciplinario desde el reporte en sí. El reporte no lleva campo de «responsable» del incidente.
+
+### 2.6 Revisión periódica
+
+- Alerta a Consultoría AEXIS y al Administrador de la Empresa 30 días antes de COMPLIANCE_TIC_FECHA + COMPLIANCE_TIC_REVISION_MESES. La revisión termina con «Sin cambios» (registra fecha) o con versión nueva.
+- Alerta por cambio normativo (tabla de vigilancia de AEXIS): reglamento de la LFPDPPP; reforma de desconexión digital.
+
+---
+
+## 3. Pantallas
+
+### 3.1 «Tecnologías de la información» (implantación; Consultoría AEXIS y Administrador de la Empresa)
+- Tarjetas por paso de 2.1 con semáforo.
+- Configuración (formulario de 12.3) con ayuda: «Marca solo los controles que tu Empresa tiene activos hoy. La política los declara a las personas; declarar uno que no existe debilita la prueba».
+- Si CORREO_AUDITORIA = Sí, «Registro de actividad del correo» aparece marcado y bloqueado; si = No, aparece deshabilitado con la nota «Actívalo primero en la configuración del paquete de contratación».
+- Porcentaje de firmas de la versión vigente y lista de pendientes (sin datos personales más que nombre y centro).
+
+### 3.2 «Órdenes de revisión» (personas facultadas, responsable de TI, representante legal)
+- Lista: folio COMP-TR, tipo, caso, persona revisada, estado, fechas. Las de caso e) muestran «Denuncia» sin folio del canal para el responsable de TI y solo el folio para la persona facultada.
+- Ficha de la orden en tres partes; las partes no propias son de solo lectura.
+- El RH y el Administrador de la Empresa solo ven las órdenes que solicitaron, sin resultado salvo que sean destinatarios.
+
+### 3.3 «Mis dispositivos» (portal de la Persona Trabajadora)
+- Solicitud, estado, revocar. Texto fijo: TXT-TI-DISP.
+
+### 3.4 «Incidentes» (responsable de TI y persona de datos personales)
+- Lista y ficha con las dos secciones de 2.5. El Administrador de la Empresa ve conteo por estado, no el contenido.
+
+---
+
+## 4. Estados
+
+### 4.1 Orden COMP-TR (COMPLIANCE_TR_ESTADO)
+
+| Estado | Entra cuando | Sale a |
+|---|---|---|
+| Solicitada | Se guarda la parte A | Autorizada; No autorizada; Cancelada (por quien solicitó, antes de B) |
+| Autorizada | Firma de la parte B | En ejecución |
+| No autorizada | Firma de la parte B con negativa | — |
+| En ejecución | El responsable de TI la abre | Entregada |
+| Entregada | Firma de la parte C con resultado cargado | Cerrada |
+| Cerrada | Aviso registrado o diferimiento motivado; o vínculo a expediente | — |
+
+### 4.2 Documentos
+
+| Documento | Estados |
+|---|---|
+| COMP-TI | Borrador → Firmada por la Empresa → Publicada → Sustituida |
+| COMP-TD | Solicitada → Vigente / Negada → Revocada / Por retirar → Retirada (tarea de borrado cumplida) |
+| Incidente | Reportado → Contenido → Evaluado (si aplica) → Cerrado |
+
+---
+
+## 5. Reglas de cálculo
+
+### 5.1 Acuse vigente
+COMPLIANCE_TIC_ACUSE_VIGENTE(persona) = Sí si la persona firmó la versión Publicada vigente **o** una versión anterior y la vigente no cambió los apartados 3, 7, 9 o 10. Cada versión nueva guarda qué apartados cambiaron (COMPLIANCE_TIC_APARTADOS_CAMBIADOS), para no exigir firma nueva por un cambio de nombre en 2.2. [Aprobado por el usuario el 15/12/2026.]
+
+### 5.2 Aviso a la persona revisada (COMP-TI 10.10)
+- Caso b): fecha límite = el día hábil siguiente a COMPLIANCE_TR_EJECUCION_INICIO, si no se avisó antes.
+- Casos a), c), d): al cerrar el asunto; el sistema pide registrar el aviso o el diferimiento al pasar a Cerrada.
+- Caso e): no se avisa desde la Empresa; la Unidad de Atención decide en el expediente del folio.
+
+### 5.3 Conservación (TABLA_CONSERVACION; encargo PL-5)
+| Documento | Plazo | Inicio |
+|---|---|---|
+| COMP-TI y sus acuses | Mientras esté vigente y ANIOS_CONSERVACION_DISCIPLINARIOS años después de sustituida | Fecha de sustitución |
+| COMP-TR con vínculo a expediente disciplinario | ANIOS_CONSERVACION_DISCIPLINARIOS | Cierre del expediente |
+| COMP-TR de caso e) y su resultado | COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS (en el expediente del folio) | COMPLIANCE_FECHA_CIERRE del folio |
+| COMP-TR sin expediente | ANIOS_CONSERVACION_DISCIPLINARIOS | Estado Cerrada |
+| COMP-TD | 1 año (aprobado por el usuario el 15/12/2026) | Revocada o Retirada |
+| Incidentes y avisos de vulneración | ANIOS_CONSERVACION_DISCIPLINARIOS (aprobado por el usuario el 15/12/2026) | Cerrado |
+
+---
+
+## 6. Validaciones
+
+### 6.1 Implantación
+| # | Validación |
+|---|---|
+| V1 | No se genera COMP-TI sin COMPLIANCE_TIC_RESPONSABLE, las dos personas facultadas, COMPLIANCE_TIC_INCIDENTES_MEDIO, COMPLIANCE_TIC_CONTROLES con al menos un elemento y AVISO_CORREO_DATOS |
+| V2 | Las dos personas facultadas son distintas, tienen relación vigente y puesto con funciones de dirección o administración; no son integrantes de la Unidad de Atención, personas consejeras ni del padrón del subcomité |
+| V3 | «Registro de actividad del correo» en COMPLIANCE_TIC_CONTROLES ⇔ CORREO_AUDITORIA = Sí |
+| V4 | COMPLIANCE_TIC_DISPOSITIVOS_PERSONALES = Con perfil de trabajo exige marcar «Gestión de dispositivos» en COMPLIANCE_TIC_CONTROLES y la confirmación «La Empresa tiene una herramienta que separa el perfil de trabajo» |
+| V5 | No se publica COMP-TI sin firma de la Empresa |
+| V6 | Alerta (no bloqueo) si INTRANET = Sí en alguna alta y CORREO_INSTITUCIONAL no es del dominio de la Empresa (encargo PL-6) |
+
+### 6.2 Órdenes
+| # | Validación |
+|---|---|
+| V7 | Quien firma la parte B ≠ COMPLIANCE_TR_PERSONA, ≠ su PERSONA_JEFATURA y ≠ quien solicitó |
+| V8 | Si la persona revisada es una persona facultada, solo firma la otra; si ambas están impedidas, solo REP_NOMBRE; si REP_NOMBRE es la persona revisada, solo se permite tipo Preservación o caso c) |
+| V9 | Tipo Revisión con caso b) o d) sobre una persona con COMPLIANCE_TIC_ACUSE_VIGENTE = No: **bloqueo**, con el texto TXT-TI-SINACUSE. Casos a), c) y e): advertencia y confirmación |
+| V10 | Caso e): COMPLIANCE_TR_FOLIO_CANAL obligatorio y existente; COMPLIANCE_TR_MOTIVO vacío; COMPLIANCE_TR_ENTREGA_A = Unidad de Atención |
+| V11 | Casos a) a d): COMPLIANCE_TR_MOTIVO obligatorio, mínimo 30 caracteres |
+| V12 | COMPLIANCE_TR_PERIODO_FIN ≥ COMPLIANCE_TR_PERIODO_INICIO; aviso si el periodo es mayor de 12 meses («¿Es proporcional?») |
+| V13 | Parte C: COMPLIANCE_TR_HASH obligatorio si hay resultado; COMPLIANCE_TR_EXCLUIDOS_PROTEGIDOS y _PERSONALES obligatorios (pueden ser 0) |
+| V14 | Herramientas: solo de la lista de la Empresa (correo institucional, equipos de EQUIPO_DESCRIPCION con tipo TIC, sistemas de PUESTO_SISTEMAS, canales de TELE_CANALES). **No existe opción para dispositivos ni cuentas personales** |
+| V15 | Criterios de búsqueda: el sistema rechaza criterios que contengan EXP_FOLIO_CANAL, «denuncia», «canal», el nombre de la persona consejera o del canal (TXT-TI-PROTEGIDO) |
+| V16 | Ninguna orden puede tener como persona revisada a la persona que denunció en un folio abierto, si el solicitante es la persona señalada en ese folio: el sistema rechaza sin decir por qué («No es posible registrar esta solicitud. Consulta a Consultoría AEXIS») y avisa a la Unidad de Atención |
+
+### 6.3 Dispositivos e incidentes
+| # | Validación |
+|---|---|
+| V17 | Una autorización COMP-TD vigente por dispositivo |
+| V18 | Incidente con datos personales = Sí no se cierra sin la evaluación de 2.5, paso 4 |
+
+---
+
+## 7. Plazos y avisos
+
+| Evento | Aviso a | Cuándo | Contenido |
+|---|---|---|---|
+| Orden Solicitada | Persona facultada asignada | Al guardar | «Tienes una orden de {{tipo}} por autorizar» (sin persona ni motivo en el correo) |
+| Orden sin parte B | Persona facultada y su suplente | 1 día hábil | Recordatorio; en caso e), también a la Unidad de Atención |
+| Orden Autorizada | Responsable de TI | Al firmar | Sin persona ni motivo en el correo |
+| Orden Autorizada sin parte C | Responsable de TI y persona facultada | 2 días hábiles; después, diario | Recordatorio |
+| Preservación por baja de puesto con NIVEL_ACCESO_INFO = Calificado | Personas facultadas | Al registrarse la baja en Axia RH | Sugerencia de preservar (recomendación del corte, TI-10); no se crea la orden sola |
+| Aviso a la persona revisada, caso b) | Persona facultada | Día hábil siguiente a la ejecución | Alerta roja si no se registra |
+| Persona revisada | Persona revisada (correo personal y portal) | Al registrar el aviso | TXT-TI-AVISO |
+| Incidente con datos personales | Persona de AVISO_CORREO_DATOS | Al reportar | Sin contenido en el correo |
+| Vulneración evaluada «Sí» sin aviso a titulares | Persona de AVISO_CORREO_DATOS y Administrador de la Empresa | 2 días naturales | Alerta roja |
+| Firma pendiente de COMP-TI | Persona Trabajadora | A los 5 y 10 días naturales de publicada; después semanal | Recordatorio |
+| Tarea de borrado de perfil | Responsable de TI | Según 2.4 | Alerta roja vencida |
+| Revisión periódica | Consultoría AEXIS y Administrador de la Empresa | 30 días antes | 2.6 |
+
+Los correos nunca llevan el contenido de una orden, un resultado ni un incidente (notificaciones, 5.1).
+
+---
+
+## 8. Tablero de cumplimiento y plan anual
+
+**Categoría:** «Tecnologías de la información».
+
+| ID | Obligación | Fuente | Cumple con | Regularizable (plan anual) | Referencia del plan |
+|---|---|---|---|---|---|
+| CMP-TI-01 | Política publicada | RIT, art. 51 [OBL para supervisar]; NOM-037, 6.6 y LFT 330-E, fr. V si hay teletrabajo [OBL]; LFPDPPP, art. 18 | COMP-TI en estado Publicada | Sí | 1 mes |
+| CMP-TI-02 | Política firmada por el personal | RIT, art. 4 [OBL]; firma por decisión T4 | 100 % de Personas Trabajadoras activas con COMPLIANCE_TIC_ACUSE_VIGENTE; ámbar desde 90 % | Sí | 1 mes |
+| CMP-TI-03 | Cartas compromiso de quienes autorizan y ejecutan | COMP-TI 2.2; COMP-CC v1.3 | COMP-CC vigente de las dos personas facultadas y del responsable de TI (si es persona; si es proveedor, contrato cargado) | Sí | 1 mes |
+| CMP-TI-04 | Capacitación del personal | Decisión T5; NOM-037, 5.9 para teletrabajo [OBL] | Dato de Axia CYA (CYA-2) | No (la programa Axia CYA) | — |
+| CMP-TI-05 | Revisión periódica | COMP-TI 15.3 | Revisión o versión en los últimos COMPLIANCE_TIC_REVISION_MESES meses | Sí | 1 mes |
+| CMP-TI-06 | Órdenes sin constancia | COMP-TI 10.8 | Ninguna orden Autorizada con más de 5 días hábiles sin parte C | No (operativa) | — |
+| CMP-TI-07 | Borrado de perfiles pendiente | COMP-TI 7.2 | Ninguna tarea de borrado vencida | No (operativa) | — |
+
+- Las órdenes, sus motivos, los resultados y los incidentes **no entran** al tablero ni al plan anual más que como conteo de pendientes (CMP-TI-06 y 07).
+- **Matriz de Axia NOMs:** con teletrabajo, la fila de la NOM-037 que verifica el 6.6 toma su evidencia de CMP-TI-01 y CMP-TI-02 (encargo a Axia NOMs, sección 14).
+
+---
+
+## 9. Integraciones
+
+### 9.1 Axia RH
+- **Registro de políticas (art. 4):** COMP-TI con versión, fecha y acuses por persona; cuenta para la alerta del transitorio quinto (RH-9).
+- **Expediente disciplinario:** botón «Vincular a expediente» en una orden Cerrada (casos a, b, d); copia al expediente la orden, la constancia y el resultado para la audiencia (RIT, arts. 80 y 81). En caso e), el resultado llega solo por el informe de AEXIS (canal y protocolo, 9.1).
+- **Baja:** lee la fecha de baja para las tareas de COMP-TD (2.4) y la sugerencia de preservación (7). Escribe en el acta de devolución la línea «Perfil de trabajo borrado el {{fecha}}» cuando hay COMP-TD.
+- **Carta responsiva, aviso de privacidad y asignación de correo:** lee COMPLIANCE_TIC_USO_PERSONAL (texto de la cuarta b, RH-6) y COMPLIANCE_TIC_DISPOSITIVOS_PERSONALES (aviso 2 i, RH-7).
+- **Anexo C:** tabla de correspondencia del corte (VIII, regla 7) como ayuda en el expediente; no impone conducta.
+
+### 9.2 Axia NOMs
+- NOM-037: evidencia del 6.6 (sección 8). La política de teletrabajo NOM037-PT remite a COMP-TI en 11.2.6 y 14.1; no cambia.
+
+### 9.3 Axia CYA
+- Curso «Uso de tecnologías de la información y protección de datos» (CYA-2): al ingreso, anual y en versión nueva con cambios en 3, 7, 9 o 10; módulo adicional para personas facultadas y responsable de TI. Entrega por persona la fecha de la última constancia.
+
+### 9.4 Axia Plataforma
+- Firma electrónica (COMP-TI, COMP-TR partes B y C, COMP-TD).
+- Folios COMP-TR y COMP-TD (DOC_FOLIO_TIPO).
+- Bitácora: cada acceso a una orden y a su resultado; sin motivo para el caso e).
+- Conservación (5.3). Funciones calculadas (sección 10).
+
+---
+
+## 10. Privacidad y accesos
+
+| Quién | Ve | No ve |
+|---|---|---|
+| Persona facultada | Partes A y B de las órdenes que le tocan; estado de la parte C | El resultado, salvo que sea destinataria; en caso e), el motivo |
+| Responsable de TI | Partes A a C de las órdenes autorizadas | En caso e), el folio y el resultado una vez cargado |
+| Destinatario del resultado | Toda la orden y el resultado | — |
+| Administrador de la Empresa y RH | Órdenes que solicitaron; conteos del tablero | Órdenes de caso e); resultados que no les fueron entregados |
+| Unidad de Atención | Órdenes de caso e) de sus folios, completas | Órdenes de otros casos |
+| Persona revisada | Orden y constancia cuando se le avisa o en la audiencia | El resultado de otras personas |
+| Persona de datos personales | Incidentes con datos personales | Órdenes |
+
+- **Funciones calculadas nuevas** (encargo a Axia Plataforma): «Responsable de TI» (sale de COMPLIANCE_TIC_RESPONSABLE cuando es persona; si es proveedor, usuario externo con función, usuarios 11) y «Autoriza revisiones de TI» (sale de las personas facultadas). Se pierden con la baja o el cambio de configuración. Ambas exigen COMP-CC vigente antes de actuar.
+- **Regla de no cruce (V16):** ninguna consulta permite cruzar folios del canal con órdenes, cuentas o personas para quien no sea la Unidad de Atención.
+
+---
+
+## 11. Documentos
+
+### 11.1 Catálogo
+
+| Código | Documento | Modelo | Genera | Firma o acuse | Folio | Conservación |
+|---|---|---|---|---|---|---|
+| COMP-TI | Política de uso de tecnologías de la información y protección de datos | `modelos/Política de uso de tecnologías de la información y protección de datos (COMP-TI).md` | Sistema, por empresa y versión | Firma del representante legal; firma de cada Persona Trabajadora | No; versión | 5.3 |
+| COMP-TR | Orden y constancia de revisión o preservación | `modelos/Orden y constancia de revisión o preservación (COMP-TR).md` | Sistema, por orden | Parte B: persona facultada; parte C: quien ejecuta | COMP-TR | 5.3 |
+| COMP-TD | Autorización de uso de dispositivo personal | `modelos/Autorización de uso de dispositivo personal (COMP-TD).md` | Sistema, por solicitud | Persona Trabajadora y responsable de TI | COMP-TD | 5.3 |
+| COMP-CC | Carta compromiso, carácter «Revisión de herramientas digitales» | `modelos/Carta compromiso (COMP-CC).md` v1.3 | Sistema, por persona y versión | La de COMP-CC | COMP-CC | La de COMP-CC |
+
+### 11.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 15/12/2026)
+
+| Clave | Texto |
+|---|---|
+| TXT-TI-SINACUSE | «Esta persona no ha firmado la versión vigente de la política de uso de tecnologías de la información. Mientras no la firme solo puede ordenarse una preservación, sin leer el contenido.» |
+| TXT-TI-PROTEGIDO | «Los criterios de búsqueda no pueden dirigirse a comunicaciones con el canal de denuncias, la persona consejera, la representación de las personas trabajadoras o su abogado. Ajusta los criterios.» |
+| TXT-TI-AVISO | «Te informamos que el {{fecha}} se revisaron {{herramientas}} por {{caso}}, con la orden {{DOC_FOLIO}}. Puedes consultar la orden y su constancia en tu portal. Si tienes dudas, escribe a {{AVISO_CORREO_DATOS}}.» |
+| TXT-TI-DISP | «Usar tu dispositivo para el trabajo es voluntario. La Empresa solo ve el estado de seguridad del perfil de trabajo, nunca tu información personal ni tu ubicación. Puedes retirar la autorización cuando quieras.» |
+| TXT-TI-INCIDENTE | «Gracias por reportarlo. Reportar un incidente nunca es motivo de sanción. No intentes resolverlo por tu cuenta ni borres nada; el responsable de tecnologías de la información te contactará.» |
+
+---
+
+## 12. Variables
+
+### 12.1 Reutilizadas (sin cambios)
+PATRON_RAZON_SOCIAL, REP_NOMBRE, REP_CARACTER, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_TRAB, LUGAR_FIRMA, FECHA_FIRMA, DOC_FOLIO, DOC_FOLIO_TIPO, TRAB_NOMBRE, PUESTO, PERSONA_JEFATURA, INTRANET, INTRANET_NOMBRE, CORREO_INSTITUCIONAL, CORREO_AUDITORIA, CORREO_RETENCION_MESES, AVISO_CORREO_DATOS, CANAL_DENUNCIAS, EQUIPO_DESCRIPCION, PUESTO_SISTEMAS, NIVEL_ACCESO_INFO, EXP_FOLIO_CANAL, ANIOS_CONSERVACION_DISCIPLINARIOS, COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS, COMPLIANCE_CC_CARACTER (opción nueva, PL-5), PLANTILLA_NUM, LINEA_ESTADO.
+
+### 12.2 Pendientes de definición en Axia Plataforma (PL-5)
+TELETRABAJO_EMPRESA (marcador de COMP-TI 1.3 y 8.2) y el uso de TELE_CANALES como canales institucionales de toda la Empresa (COMP-TI 3.1).
+
+### 12.3 Nuevas (se piden a Axia Plataforma)
+- **Del corte (VIII), ya pedidas en PL-5:** COMPLIANCE_TIC_VERSION, COMPLIANCE_TIC_FECHA, COMPLIANCE_TIC_RESPONSABLE, COMPLIANCE_TIC_AUTORIZA_REVISION_NOMBRE y _PUESTO, COMPLIANCE_TIC_AUTORIZA_SUPLENTE_NOMBRE y _PUESTO, COMPLIANCE_TIC_INCIDENTES_MEDIO, COMPLIANCE_TIC_USO_PERSONAL, COMPLIANCE_TIC_DISPOSITIVOS_PERSONALES, COMPLIANCE_TIC_REGLAS_DISPOSITIVOS, COMPLIANCE_TIC_IA_AUTORIZADAS, COMPLIANCE_TIC_CONTROLES, COMPLIANCE_TIC_REVISION_MESES, COMPLIANCE_TR_*, COMPLIANCE_TD_*, FIRMA_SELLO_EJECUTA.
+- **Nuevas de esta especificación:**
+
+| Variable | Nivel | Tipo | Validación |
+|---|---|---|---|
+| COMPLIANCE_TIC_ACUSE | Evento, por persona y versión | Fecha y hora de firma; versión | Una por persona y versión |
+| COMPLIANCE_TIC_ACUSE_VIGENTE | Calculada, por persona | Sí/No | 5.1 |
+| COMPLIANCE_TIC_APARTADOS_CAMBIADOS | Evento, por versión | Lista de apartados | La llena el sistema al comparar versiones |
+| COMPLIANCE_TIC_REVISION_FECHA | Configuración propia (empresa) | Fecha | ≤ hoy; «Sin cambios» o versión nueva |
+| COMPLIANCE_TR_ESTADO | Evento, por orden | Catálogo 4.1 | Transiciones de 4.1 |
+| COMPLIANCE_TR_TIPO, COMPLIANCE_TR_CASO | Evento, por orden | Preservación · Revisión / a · b · c · d · e | V9 a V11 |
+| COMPLIANCE_TR_ORDEN_ORIGEN | Evento, por orden | Folio COMP-TR | Solo para una revisión que parte de una preservación |
+| COMPLIANCE_TR_EXPEDIENTE | Evento, por orden | Folio del expediente disciplinario | Solo casos a, b, d |
+| COMPLIANCE_TD_ESTADO | Evento, por autorización | Catálogo 4.2 | — |
+| COMPLIANCE_TIC_INCIDENTE_* (FECHA, DESCRIPCION, HERRAMIENTA, DATOS_PERSONALES, CONTENCION, EVALUACION, EVALUACION_RAZONES, AVISO_TITULARES_FECHA, AVISO_TITULARES_MEDIO, AVISO_TITULARES_NUM, ESTADO) | Evento, por incidente | Varios | V18 |
+
+---
+
+## 13. Pendientes
+
+1. Cotejo literal de la 2a./J. 17/2025 y de la LFPDPPP (corte, XI).
+2. Revisar la alerta de vulneraciones (2.5, paso 5) cuando se publique el reglamento de la LFPDPPP.
+3. Cláusula de confidencialidad y encargo de datos para proveedores de TI (registro, pendientes).
+
+Resueltos el 15/12/2026 (aprobación del usuario): acuse vigente sin firma nueva por cambios fuera de los apartados 3, 7, 9 y 10 (5.1); conservación de COMP-TD e incidentes (5.3); alerta de 2 días naturales; textos de 11.2.
+
+---
+
+## 14. Encargos que derivan de esta especificación (los escribe el Cerebro)
+
+- **Axia Plataforma:** (a) funciones calculadas «Responsable de TI» y «Autoriza revisiones de TI» (sección 10); (b) variables nuevas de 12.3; (c) formulario de incidentes en el portal y pantalla 3.4; (d) regla de no cruce (V16) y filtro de criterios (V15); (e) carga del resultado de caso e) directo al expediente del folio con pérdida de acceso de quien carga (2.3, paso 4). Complementa PL-5 y PL-6.
+- **Axia RH:** (a) botón «Vincular a expediente» y recepción de orden, constancia y resultado como pruebas (9.1); (b) línea del acta de devolución sobre el borrado del perfil (9.1); (c) evento de baja hacia esta línea. Complementa RH-6 a RH-9.
+- **Axia NOMs:** la fila de la NOM-037 que verifica el 6.6 toma evidencia de CMP-TI-01 y CMP-TI-02.
+- **Axia CYA:** el curso de CYA-2 se repite en versión nueva solo si COMPLIANCE_TIC_APARTADOS_CAMBIADOS incluye 3, 7, 9 o 10.
+
+---
+
+## 15. Choques con lo ya especificado
+
+| # | Choque | Propuesta |
+|---|---|---|
+| 15.1 | Carta responsiva, cuarta b), prohíbe todo uso personal; COMP-TI 3.2 permite el incidental (C6) | Encargo RH-6. Mientras no se atienda, el sistema avisa a Consultoría AEXIS al publicar COMP-TI con COMPLIANCE_TIC_USO_PERSONAL = Incidental |
+| 15.2 | Usuarios 7.2: el expediente del folio es solo de AEXIS; la ruta e) requiere que el responsable de TI de la Empresa cargue un archivo en él | Carga ciega: el responsable de TI sube el archivo y pierde el acceso al guardar; no ve el expediente (2.3). Confirmar con Axia Plataforma |
+| 15.3 | Paquete de contratación: el Anexo 3 acusa la «política de uso de tecnologías de la información» como documento, sin versión | Axia RH guarda la versión acusada (COMPLIANCE_TIC_ACUSE) para que cuente en 5.1 |
+
+---
+
+## 16. Casos de prueba
+
+| # | Caso | Resultado esperado |
+|---|---|---|
+| 1 | Se intenta generar COMP-TI sin persona suplente | Bloqueo V1 |
+| 2 | CORREO_AUDITORIA = No y se marca «Registro de actividad del correo» | Opción deshabilitada (V3) |
+| 3 | Dispositivos «Con perfil de trabajo» sin «Gestión de dispositivos» | Bloqueo V4 |
+| 4 | RH solicita revisión caso d) del correo de una persona que no ha firmado la política | Bloqueo V9 con TXT-TI-SINACUSE; ofrece preservación |
+| 5 | La jefatura inmediata de la persona intenta firmar la parte B | Bloqueo V7 |
+| 6 | La persona revisada es la persona facultada titular | Solo la suplente puede firmar (V8) |
+| 7 | Ambas personas facultadas están impedidas y el representante legal es la persona revisada | Solo se permite preservación o caso c) |
+| 8 | Orden caso e) desde el expediente del folio | La persona facultada ve folio, persona, herramientas, periodo y criterios; no ve motivo; el resultado se carga al expediente; el responsable de TI pierde el acceso al guardar |
+| 9 | Criterio de búsqueda «canal de denuncias» | Rechazo V15 con TXT-TI-PROTEGIDO |
+| 10 | La persona señalada en un folio abierto solicita revisar el correo de quien denunció | Rechazo V16 sin explicación; aviso a la Unidad de Atención |
+| 11 | Intento de agregar «teléfono personal» como herramienta | No existe la opción (V14) |
+| 12 | Revisión caso b) ejecutada el viernes 18/12/2026 sin aviso | Alerta roja el lunes 21/12/2026 (día hábil siguiente) |
+| 13 | Parte C sin valor de integridad | Bloqueo V13 |
+| 14 | Persona con COMP-TD vigente causa baja con último día laborado el viernes 29/01/2027 | Tarea de borrado con límite 29/01/2027; línea en el acta de devolución al cumplirse |
+| 15 | La Empresa cambia dispositivos a «No se permiten» con 3 autorizaciones vigentes | Las 3 pasan a Por retirar; tareas con 10 días naturales y aviso a cada persona |
+| 16 | Incidente con datos personales «No sé» | Aviso el mismo día a la persona de datos; no se cierra sin evaluación (V18) |
+| 17 | Vulneración evaluada «Sí» sin aviso a titulares en 2 días naturales | Alerta roja a la persona de datos y al Administrador |
+| 18 | Versión nueva que solo cambia el nombre de la persona suplente | Las personas conservan COMPLIANCE_TIC_ACUSE_VIGENTE = Sí; CMP-TI-02 no baja; sí se publica la versión |
+| 19 | Versión nueva que cambia el apartado 9 (control nuevo) | Todas pasan a acuse no vigente; firma nueva; Axia CYA programa el curso |
+| 20 | Alta nueva con FIRMA_MODALIDAD = Electrónica | COMP-TI llega con el paquete; el Anexo 3 firmado cuenta como acuse de la versión vigente |
+| 21 | Baja de una persona con NIVEL_ACCESO_INFO = Calificado | Sugerencia de preservación a las personas facultadas; no se crea la orden sola |
+| 22 | Orden de revisión vinculada a un expediente disciplinario | Orden, constancia y resultado aparecen en el expediente de Axia RH para la audiencia |
+| 23 | El Administrador de la Empresa consulta las órdenes | Ve las que solicitó y conteos; no ve órdenes de caso e) |
+| 24 | COMP-TI publicada | Imprime responsables, controles y herramientas configurados; sin marca AEXIS ni Axia; Arial |
+
+---
+
+## Impacto en el sistema
+
+| Variable | Nivel | Tipo | Validación | Qué texto activa |
+|---|---|---|---|---|
+| COMPLIANCE_TIC_ACUSE, COMPLIANCE_TIC_ACUSE_VIGENTE | Evento / calculada (persona) | Fecha y versión / Sí-No | 5.1 | Ninguno impreso; V9 y CMP-TI-02 |
+| COMPLIANCE_TIC_APARTADOS_CAMBIADOS | Evento (versión) | Lista | Calculada al comparar versiones | Ninguno; 5.1 y Axia CYA |
+| COMPLIANCE_TIC_REVISION_FECHA | Configuración propia (empresa) | Fecha | ≤ hoy | CMP-TI-05 |
+| COMPLIANCE_TR_ESTADO, _TIPO, _CASO, _ORDEN_ORIGEN, _EXPEDIENTE | Evento (orden) | Catálogos / folios | 4.1; V8 a V11 | COMP-TR |
+| COMPLIANCE_TD_ESTADO | Evento (autorización) | Catálogo | 4.2 | COMP-TD; tareas de borrado |
+| COMPLIANCE_TIC_INCIDENTE_* | Evento (incidente) | Varios | V18 | TXT-TI-INCIDENTE; alertas de 7 |
+| Funciones «Responsable de TI» y «Autoriza revisiones de TI» | Calculadas (usuario) | — | COMP-CC vigente | Accesos de 10 |
