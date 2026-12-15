@@ -2,7 +2,7 @@
 
 **Especificación para programación v1.1** · 15/12/2026 · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
 
-**Estado.** El usuario aprobó en revisión final el modelo maestro (corte 8, 15/12/2026). Esta especificación sale de ese modelo. Como toda aprobación, es provisional hasta que el usuario revise este documento. La redacta el hilo en `axia-compliance/cortes/`; el Cerebro de Axia Compliance la integra en `axia-compliance/especificaciones/`.
+**Estado.** El usuario aprobó en revisión final el modelo maestro (corte 8, 15/12/2026). Esta especificación sale de ese modelo. El usuario aprobó la v1.1 y su publicación en main el 15/12/2026. La redactó el hilo 1 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
 
 **Cambios de la v1.1 (15/12/2026, aprobados por el usuario):** textos del sistema de 11.2 aprobados; informe anual agregado a la Dirección incorporado (3.4); los dos choques con usuarios 7.2 se resuelven como dice la sección 15 (encargos 2 y 3).
 
