@@ -1,6 +1,6 @@
 # Corte — Comité de Integridad y Disciplina
 
-Hilo 2 de Axia Compliance · Corte 2 · 15/12/2026 · Estado: **K1 a K8 aprobadas por el usuario** el 15/12/2026; texto de VII pendiente de su revisión final (las aprobaciones son provisionales hasta entonces).
+Hilo 2 de Axia Compliance · Corte 2, versión final · 15/12/2026 · Estado: **aprobado por el usuario en revisión final el 15/12/2026** (K1 a K8 y texto de VII.1).
 
 **Cambios del corte 2 (15/12/2026):** el usuario aprobó K1, K3, K4 y K5 expresamente y K2, K6, K7 y K8 con la recomendación (sección X). El texto de VII ya las recogía y no cambia. Se añaden las preguntas de comprobación de la capacitación del Comité (VII.4, encargo CYA-1). Lo que el Cerebro debe aplicar en otros documentos (COMP-PR 7.7 y COMP-CC) queda en VII.2, VII.3 y IX.
 
