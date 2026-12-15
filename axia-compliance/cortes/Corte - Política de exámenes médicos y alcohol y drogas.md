@@ -1,6 +1,8 @@
 # Corte — Política de exámenes médicos y de pruebas de alcohol y drogas
 
-Hilo 4 de Axia Compliance · Corte 2 · 15/12/2026 · Estado: **decisiones M1 a M6 aprobadas por el usuario con la recomendación (15/12/2026, provisionales)**. Falta la revisión final del texto de VII.1 a VII.3.
+Hilo 4 de Axia Compliance · Corte 3, versión final · 15/12/2026 · Estado: **aprobado por el usuario en revisión final el 15/12/2026** (M1 a M6 y texto de VII.1 a VII.3).
+
+**Cambios del corte 3 (15/12/2026):** el usuario aprobó en revisión final el texto de COMP-EM, COMP-ES y COMP-EA tal como está en VII.1 a VII.3 («aprobados», sobre las versiones en Word de `/mnt/project-files/hilo-4/revision/`). Sin cambios de texto.
 
 **Cambios del corte 2 (15/12/2026):** el usuario aprobó M1 a M6 con la recomendación (sección X). El texto de VII ya las recogía y no cambia. Valores por omisión que quedan fijos: un solo documento (COMP-EM, con COMP-ES y COMP-EA); COMPLIANCE_AD_ALEATORIAS_PERIODICIDAD = mes; COMPLIANCE_AD_ALEATORIAS_PORCENTAJE = 25; COMPLIANCE_AD_DIAS_CONTRAANALISIS = 2, a cargo de la Empresa; autodeclaración sin sanción (11.1); COMPLIANCE_EM_EGRESO = Sí. Por M2, el encargo RH-10 (ajuste del art. 60.3 para confirmar alcohol) queda firme; mientras Axia RH no lo atienda, rige la nota de redacción de 8.4. Los encargos de IX quedan firmes para que el Cerebro los escriba.
 
