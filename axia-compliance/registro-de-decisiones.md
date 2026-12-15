@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Registro de decisiones
 
-Versión 1.8 · 15/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.9 · 15/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.9 (15/12/2026, cierre del hilo 4 hecho por el hilo con autorización del Cerebro):** política de exámenes médicos y de prevención del consumo de alcohol y drogas cerrada (sección 1); decisiones M1 a M6 (sección 3); C7 y C8 (sección 4); encargos a Axia RH (RH-10 a RH-12), Axia Plataforma (PL-7 a PL-10), Axia CYA (CYA-3) y Axia NOMs (2) del 15/12/2026; encargo de Axia NOMs del 02/12/2026 (COMPLIANCE_POLITICA_ADICCIONES) atendido.
 
 **Cambios de la v1.8 (15/12/2026, cierre hecho por el hilo 2 con autorización del Cerebro):** especificaciones para programación del Comité y de la política de TI aprobadas por el usuario y en `especificaciones/` (sección 1); encargos de su sección 14 a Axia Plataforma, Axia RH, Axia NOMs y Axia CYA; sin variante de COMP-CI para clientes sin Axia Compliance (decisión del usuario).
 
@@ -33,7 +35,7 @@ Versión 1.8 · 15/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12
 | **Política de uso de tecnologías de la información y protección de datos** | RIT, art. 51 y conductas 8, 9 y 38; NOM-037, 6.6 | Axia RH (carta responsiva, aviso de privacidad) | **Cerrada** el 15/12/2026 (revisión final del usuario): política COMP-TI y formatos COMP-TR (orden y constancia de revisión o preservación) y COMP-TD (autorización de dispositivo personal), v1.0 en `modelos/`; corte 3 del hilo 3 (`cortes/Corte - Política de tecnologías de la información.md`, PR 13). Acuse con firma. Especificación para programación v1.0 aprobada el 15/12/2026 (`especificaciones/Política de tecnologías de la información - Especificación para programación.md`, PR 15) |
 | **Política de trabajo híbrido y jornada flexible** | RIT, art. 22 (DIAS_RESPUESTA_DIAS_EN_CASA, TELE_AVISO_DIAS) | Axia RH (contrato, módulo H) | Por diseñar; congruente con la de teletrabajo |
 | **Política de teletrabajo** | NOM-037 (5.2, 5.6, 5.10, 5.13) | Axia NOMs | **Adoptada sin cambios** el 13/12/2026: NOM037-PT (`axia-noms/especificaciones/anexos/nom-037/NOM-037 - Modelo de política de teletrabajo.md`). Esta línea la administra; la exposición a Axia NOMs de versión, vigencia y acuses por centro (N037-03) se resuelve con el catálogo de políticas |
-| **Políticas de exámenes médicos y de alcohol y drogas** | RIT, arts. 59 a 61; NOM-030, 5.4 | Axia NOMs (COMPLIANCE_POLITICA_ADICCIONES) | Por diseñar |
+| **Política de exámenes médicos y de prevención del consumo de alcohol y drogas** | RIT, arts. 59 a 61; NOM-030, 5.4 | Axia NOMs (COMPLIANCE_POLITICA_ADICCIONES) | **Cerrada** el 15/12/2026 (revisión final del usuario): política COMP-EM y formatos COMP-ES (registro de sospecha razonable y orden de prueba) y COMP-EA (constancia de aptitud y de resultado), v1.0 en `modelos/`; corte 3 del hilo 4 (`cortes/Corte - Política de exámenes médicos y alcohol y drogas.md`, PR 18). Un solo documento (M1). Sin especificación para programación todavía |
 | **Política de registro de jornada** | Módulo 9 de Axia RH: la jornada cuenta desde la marca de entrada (RIT, art. 9) | Axia RH | Por diseñar |
 | **Políticas organizacionales** (vestimenta, vehículos, prevención de la fatiga, ergonomía y pausas activas, viáticos y traslados) | RIT, arts. 11, 49, 50 y 73 | Axia RH | Por diseñar |
 | **Cláusula del contrato con contratistas** (NOM-017: portar el equipo, recibir NOM017-CT, lista de su personal, impedir el ingreso o suspender la actividad) | NOM-017, 5.8 y 5.10 b) | Axia NOMs | Por diseñar; anexo breve (D4). El expediente de subcontratación va al módulo REPSE de la plataforma |
@@ -140,6 +142,21 @@ Corte 3, versión final (`cortes/Corte - Política de tecnologías de la informa
 
 Fundamento principal: SCJN, 2a./J. 17/2025 (11a.), registro 2030393 (comunicaciones en herramientas de trabajo relacionadas con el objeto de la empresa no son comunicaciones privadas); cotejo literal en el Semanario pendiente (corte, XI).
 
+### Decisiones del hilo 4: exámenes médicos y alcohol y drogas
+
+Corte 3, versión final (`cortes/Corte - Política de exámenes médicos y alcohol y drogas.md`, PR 18). Decisiones del usuario del 15/12/2026, todas con la recomendación del hilo; revisión final del texto aprobada el mismo día.
+
+| # | Decisión | Consecuencias que se registran |
+|---|---|---|
+| M1 | **Un solo documento** para exámenes y pruebas (COMP-EM), con COMP-ES y COMP-EA | COMPLIANCE_POLITICA_ADICCIONES = Sí con COMP-EM vigente. Encargos RH-12 y PL-10 |
+| M2 | **Confirmación de alcohol** por segunda prueba en aire espirado con equipo de precisión o en sangre, previo ajuste del RIT | C7; encargo RH-10. Mientras tanto, confirmación de laboratorio (COMP-EM 8.4) |
+| M3 | **Pruebas aleatorias** solo en puestos críticos, sorteo mensual, cerca del 25 % anual, configurable | COMPLIANCE_AD_ALEATORIAS_*; encargo PL-8 |
+| M4 | **Contraanálisis** de la muestra resguardada, a cargo de la Empresa, pedido dentro de 2 días hábiles | COMP-EM 8.5; COMPLIANCE_AD_DIAS_CONTRAANALISIS |
+| M5 | **Autodeclaración sin sanción** antes de selección o sospecha | COMP-EM 11.1 y 11.2 |
+| M6 | **Examen de egreso** ofrecido y voluntario | COMPLIANCE_EM_EGRESO = Sí por omisión |
+
+Criterio que se registra: fuera de los puestos críticos, un positivo sin signos no es falta; la medida se determina por los hechos (RIT, art. 60.4). La Empresa recibe solo categorías cerradas (COMP-EA); el positivo con prescripción se reporta junto con el negativo.
+
 ---
 
 ## 4. Contradicciones conocidas
@@ -151,6 +168,8 @@ Fundamento principal: SCJN, 2a./J. 17/2025 (11a.), registro 2030393 (comunicacio
 | C3 | NOM035-PO, 6.2 (Axia NOMs pidió adoptarla sin cambiar el texto): el Comité investiga también la violencia laboral; y 6.1 y 9.2: RH recibe y turna quejas. Choca con el RIT, art. 85, con D1, con D3 y con la decisión 37 de la plataforma | **Resuelta** (13/12/2026, decisión del usuario): versión propia conforme a la regla F.8 de Axia NOMs, que solo sustituye 6.1, 6.2 y 9.2.3. Aviso a Axia NOMs en `encargos-para-axia-noms.md` |
 | C4 | (v1.1) Se dijo que el art. 4 del RIT no contenía la regla de que las políticas obligan una vez comunicadas con acuse | **Cerrada** (13/12/2026): no había contradicción. El art. 4, segundo párrafo, sí la contiene; el Cerebro leyó solo el primero. Lo confirmó Axia RH (`axia-rh/encargos-para-axia-compliance.md`). Se retira el encargo a Axia RH; las instrucciones del proyecto no cambian |
 | C6 | Carta responsiva, cuarta b): prohíbe todo uso personal de las herramientas; Anexo C del RIT, conducta 9: solo sanciona el uso personal «en exceso» | **Resuelta en esta línea** (T1, 15/12/2026): COMP-TI permite el uso personal incidental del equipo e internet y mantiene el correo y la mensajería solo de trabajo. Encargo RH-6 para ajustar la carta. Pendiente de Axia RH |
+| C7 | RIT, art. 60.3: exige confirmar en laboratorio todo preliminar positivo, también el de alcohol, que se elimina en horas | **Encargada a Axia RH** (RH-10, 15/12/2026; decisión M2). Mientras tanto, COMP-EM 8.4 aplica la regla del RIT |
+| C8 | Aviso de privacidad para personas trabajadoras: trata los datos de salud de exámenes y pruebas sin consentimiento expreso; la LFPDPPP 2025, art. 8, lo exige para datos sensibles y no es claro que las excepciones del art. 9 los alcancen | **Encargada a Axia RH** (RH-11, 15/12/2026). COMP-EM exige firma por examen y prueba (AD-14) |
 | C5 | RIT, art. 81.1, y conducta 43: la jefatura debe reportar las faltas graves «a Recursos Humanos y al Comité» al día siguiente. En casos del protocolo eso expone a la víctima y choca con D1 y con la decisión 37 | Propuesta del hilo 1 (P3): el registro en el canal a más tardar al día siguiente cumple el 81.1 y excluye la conducta 43. Encargo a Axia RH del 13/12/2026. Pendiente de su respuesta |
 
 ---
