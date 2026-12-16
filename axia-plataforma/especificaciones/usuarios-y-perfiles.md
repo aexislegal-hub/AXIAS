@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Usuarios, perfiles y accesos — Especificación funcional para programación
 
-Versión 1.10 · 14/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.11 · 15/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.11 (15/12/2026, decisión del usuario): Axia REPSE es una línea nueva que se contrata aparte; entra a la matriz de permisos (sección 5) y a LINEA_ESTADO (sección 13) como las demás líneas.
 
 Cambios de la v1.10 (14/12/2026, encargos de Axia Compliance del 13/12/2026, cortes 6 y 7 del canal de denuncias y protocolo): formulario de queja (7.2, 9); persona consejera (10); carta compromiso (11); padrón e instalación del subcomité de atención y seguimiento (12); acceso del subcomité, segunda excepción a la decisión 37 (13); acta de cierre (14); variante para clientes que solo tienen Axia NOMs (15); en la ruta del protocolo el Comité impone la medida con el acta de cierre (6); entrega de pruebas para la defensa de la Empresa (8).
 
@@ -176,7 +178,7 @@ V ver · C capturar · A autorizar o validar · D descargar · — sin acceso. E
 | Análisis de jornada | V | C D | C D | C D | Lo habilitado | «Mis registros» |
 | Permisos y vacaciones | V | C A D | C A D | C A D (paso de RH; resuelve las vencidas) | Lo habilitado | Solicita |
 | Firma electrónica | V | Envía a firma | Envía a firma | Envía a firma | Lo habilitado | Firma |
-| Axia NOMs, Axia CYA, Axia Compliance | V | C A D | C D | C D | Lo habilitado | Lo que defina su línea, sin descarga |
+| Axia NOMs, Axia CYA, Axia Compliance, Axia REPSE (15/12/2026) | V | C A D | C D | C D | Lo habilitado | Lo que defina su línea, sin descarga |
 | NOM-035: respuestas y ficha individual | V | V | — | — | Nunca | Los suyos, sin descarga |
 | NOM-035: resultado de la Guía I y valoración | V | V | — (solo si es contacto de canalización) | — | Nunca | Los suyos, sin descarga |
 | NOM-035: resultados agregados | V | V | V | V | Lo habilitado | — |
@@ -477,7 +479,7 @@ El responsable externo de una NOM y cualquier otro externo con una función (por
 
 ## 13. Líneas por cliente (32 a 35)
 
-LINEA_ESTADO, por empresa y línea:
+Líneas: Axia RH, Axia NOMs, Axia CYA, Axia Compliance y Axia REPSE (15/12/2026). LINEA_ESTADO, por empresa y línea:
 
 | Estado | Quién lo pone | Efectos |
 |---|---|---|
