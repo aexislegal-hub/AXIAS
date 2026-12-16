@@ -2,7 +2,7 @@
 
 **Especificación para programación v0.2 (borrador)** · 16/12/2026 · Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas)
 
-**Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 15/12/2026; PR 18 y PR 19). Esta especificación sale de ese modelo. **Pendiente de aprobación del usuario.** El 16/12/2026 el usuario resolvió S1 a S5 (sección 13; S1, S2 y S3 con ajustes, que esta v0.2 ya aplica). S6 (prueba diaria de alcohol antes de la jornada) se resolvió el mismo día: se pide a Axia RH (RH-13). Faltan los textos de 11.2. La redactó el hilo 4; cuando el usuario la apruebe, el Cerebro la integra en `axia-compliance/especificaciones/`.
+**Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 15/12/2026; PR 18 y PR 19). Esta especificación sale de ese modelo. **Pendiente de aprobación del usuario.** El 16/12/2026 el usuario resolvió S1 a S5 (sección 13; S1, S2 y S3 con ajustes, que esta v0.2 ya aplica). S6 (prueba diaria de alcohol antes de la jornada) se resolvió el mismo día: se pide a Axia RH (RH-14). Faltan los textos de 11.2. La redactó el hilo 4; cuando el usuario la apruebe, el Cerebro la integra en `axia-compliance/especificaciones/`.
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -452,11 +452,11 @@ COMPLIANCE_POLITICA_ADICCIONES, COMPLIANCE_EM_VERSION, COMPLIANCE_EM_FECHA, COMP
 
 ### 13.2 S6, prueba diaria de alcohol antes de la jornada (choferes y puestos similares)
 
-**Resuelto por el usuario el 16/12/2026: se pide a Axia RH el supuesto (encargo RH-13), con la propuesta de abajo.** Hasta que Axia RH lo incorpore, la plataforma no ofrece la prueba diaria.
+**Resuelto por el usuario el 16/12/2026: se pide a Axia RH el supuesto (encargo RH-14), con la propuesta de abajo.** Hasta que Axia RH lo incorpore, la plataforma no ofrece la prueba diaria.
 
 **No está contemplada hoy.** El RIT, art. 60.1, solo permite pruebas en tres casos: aleatorias en puestos críticos, sospecha razonable y después de un accidente. Una prueba diaria a todas las personas de un puesto no es aleatoria, y COMP-EM no puede agregar un supuesto que el RIT no prevé (art. 4). Además, el art. 60.2 exige que la practique personal médico o un laboratorio, algo poco práctico cada mañana.
 
-**Propuesta aprobada:** encargo RH-13 a Axia RH para agregar al art. 60.1 un cuarto supuesto. Diría, en esencia: «(d) antes de iniciar la jornada, solo prueba de alcohol en aire espirado, en los puestos que la Empresa determine por su riesgo, como la conducción de vehículos: {{PUESTOS_PRUEBA_DIARIA_ALCOHOL}}». La aplicaría personal capacitado con un equipo calibrado, aunque no sea personal médico. Si el resultado es positivo, la persona no inicia la jornada y se sigue el art. 60.3 (confirmación y retiro). Diseño en la plataforma: atributo de puesto nuevo en el organigrama (lo decide Axia RH); registro diario solo como «Sin alcohol» o «No inicia jornada», sin cifras. Las cifras quedan con quien aplica la prueba y los positivos siguen la ruta de 2.5. Después, una versión 1.1 de COMP-EM con el apartado correspondiente.
+**Propuesta aprobada:** encargo RH-14 a Axia RH para agregar al art. 60.1 un cuarto supuesto. Diría, en esencia: «(d) antes de iniciar la jornada, solo prueba de alcohol en aire espirado, en los puestos que la Empresa determine por su riesgo, como la conducción de vehículos: {{PUESTOS_PRUEBA_DIARIA_ALCOHOL}}». La aplicaría personal capacitado con un equipo calibrado, aunque no sea personal médico. Si el resultado es positivo, la persona no inicia la jornada y se sigue el art. 60.3 (confirmación y retiro). Diseño en la plataforma: atributo de puesto nuevo en el organigrama (lo decide Axia RH); registro diario solo como «Sin alcohol» o «No inicia jornada», sin cifras. Las cifras quedan con quien aplica la prueba y los positivos siguen la ruta de 2.5. Después, una versión 1.1 de COMP-EM con el apartado correspondiente.
 
 **Por verificar:** para choferes del autotransporte federal pueden existir exámenes propios de la autoridad de transporte (medicina preventiva en el transporte). No lo cotejé; si aplica a algún cliente, se suma y no se sustituye.
 
@@ -473,7 +473,7 @@ Otros pendientes (no bloquean):
 ## 14. Encargos que derivan de esta especificación (los escribe el Cerebro)
 
 - **Axia Plataforma:** (a) generación del formato COMP-EA en blanco con los datos de la persona y carga de su escaneo con la confirmación de V6; (b) variables nuevas de 12.3; (c) rechazo de adjuntos clínicos (V6, TXT-EM-SINCLINICO) y diccionario de términos de V7 y V13; (d) sorteo de 2.3 con aviso del día a RH autorizado y selección oculta hasta ese día (S3). Complementa PL-7 a PL-10.
-- **Axia RH:** (a) opción «Prueba de alcohol y drogas» en EXP_ORIGEN y recepción de COMP-ES y COMP-EA como adjuntos; (b) estado del día de retiro en asistencia y nómina (5.4); (c) eventos de fin de incapacidad o ausencia por salud, cambio de puesto y baja hacia esta línea; (d) confirmar S5 (fecha de conocimiento de la conducta 34); (e) RH-13 (S6, aprobado por el usuario el 16/12/2026): cuarto supuesto del art. 60.1 (prueba diaria de alcohol antes de la jornada en puestos determinados) y atributo de puesto en el organigrama. Complementa RH-10 a RH-12.
+- **Axia RH:** (a) opción «Prueba de alcohol y drogas» en EXP_ORIGEN y recepción de COMP-ES y COMP-EA como adjuntos; (b) estado del día de retiro en asistencia y nómina (5.4); (c) eventos de fin de incapacidad o ausencia por salud, cambio de puesto y baja hacia esta línea; (d) confirmar S5 (fecha de conocimiento de la conducta 34); (e) RH-14 (S6, aprobado por el usuario el 16/12/2026): cuarto supuesto del art. 60.1 (prueba diaria de alcohol antes de la jornada en puestos determinados) y atributo de puesto en el organigrama. Complementa RH-10 a RH-12.
 - **Axia NOMs:** precarga de COMPLIANCE_EM_PERIODICIDAD (complementa el encargo del 15/12/2026) y aviso de accidente INC-1 para crear pruebas por accidente.
 - **Axia CYA:** el curso de COMP-EM se repite en versión nueva solo si COMPLIANCE_EM_APARTADOS_CAMBIADOS incluye 6 a 10; reporte por persona del curso de sospecha razonable.
 - **Esta línea (Nota de Cerebro):** carácter «Servicio médico» en COMP-CC (S2), solo para servicio médico propio o privado: confidencialidad, uso exclusivo del formato COMP-EA y ninguna entrega de datos clínicos a la Empresa.
