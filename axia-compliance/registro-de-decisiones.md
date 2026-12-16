@@ -2,7 +2,7 @@
 
 Versión 1.10 · 16/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
 
-**Cambios de la v1.10 (16/12/2026, cierre hecho por el hilo 4 con autorización del Cerebro):** especificación para programación de la política de exámenes médicos y alcohol y drogas aprobada por el usuario y en `especificaciones/` (sección 1); decisiones S1 a S6 (sección 3); encargos RH-14 y de la sección 14 de la especificación a Axia RH, Axia Plataforma, Axia NOMs y Axia CYA; Nota de Cerebro en COMP-CC (v1.4, carácter «Servicio médico», texto pendiente de revisión final del usuario).
+**Cambios de la v1.10 (16/12/2026, cierre hecho por el hilo 4 con autorización del Cerebro):** especificación para programación de la política de exámenes médicos y alcohol y drogas aprobada por el usuario y en `especificaciones/` (sección 1); decisiones S1 a S6 (sección 3); encargos RH-14 y de la sección 14 de la especificación a Axia RH, Axia Plataforma, Axia NOMs y Axia CYA; Nota de Cerebro en COMP-CC (v1.4, carácter «Servicio médico», aprobado por el usuario el 16/12/2026).
 
 **Cambios de la v1.9 (15/12/2026, cierre del hilo 4 hecho por el hilo con autorización del Cerebro):** política de exámenes médicos y de prevención del consumo de alcohol y drogas cerrada (sección 1); decisiones M1 a M6 (sección 3); C7 y C8 (sección 4); encargos a Axia RH (RH-10 a RH-12), Axia Plataforma (PL-7 a PL-10), Axia CYA (CYA-3) y Axia NOMs (2) del 15/12/2026; encargo de Axia NOMs del 02/12/2026 (COMPLIANCE_POLITICA_ADICCIONES) atendido.
 
@@ -191,6 +191,6 @@ Decisiones de la especificación (16/12/2026): **S1** el servicio médico emite 
 - [x] Hilo 2, documento del Comité: cerrado el 15/12/2026 (PR 11 y PR 12); especificación para programación aprobada el 15/12/2026 (PR 16 y PR de cierre).
 - [x] Hilo 3, política de tecnologías de la información: cerrada el 15/12/2026 (PR 13 y PR 14); especificación para programación aprobada el 15/12/2026 (PR 15).
 - [x] Hilo 4, exámenes médicos y alcohol y drogas: cerrada el 15/12/2026 (PR 18 y PR 19); especificación para programación aprobada el 16/12/2026 (PR 20).
-- [ ] COMP-EM v1.1 cuando Axia RH atienda RH-14 (prueba diaria de alcohol); revisión final del carácter «Servicio médico» de COMP-CC v1.4.
+- [ ] COMP-EM v1.1 cuando Axia RH atienda RH-14 (prueba diaria de alcohol); carácter «Servicio médico» de COMP-CC v1.4 aprobado por el usuario el 16/12/2026.
 - [ ] Cláusula de confidencialidad y encargo de datos para proveedores de TI y contratistas con acceso a información (corte del hilo 3, VI): para el catálogo (hilo 7) o el módulo de contratistas.
 - [ ] Contrato de servicios de AEXIS con el cliente: regular el canal de denuncias operado por AEXIS (pendiente de Axia Plataforma, corte de usuarios, sección 4, punto 12, inciso h).
