@@ -1,6 +1,8 @@
 # Corte — Política de trabajo híbrido y jornada flexible
 
-Hilo 6 de Axia Compliance (punto 4 del mapa, orden D5) · Corte 1 · 16/12/2026 · Estado: **propuesta; pendiente de las decisiones H1 a H6 del usuario y de su revisión final**.
+Hilo 6 de Axia Compliance (punto 4 del mapa, orden D5) · Corte 2 · 16/12/2026 · Estado: **H1 a H6 aprobadas por el usuario el 16/12/2026, con la recomendación; pendiente su revisión final del texto**.
+
+**Cambios del corte 2 (16/12/2026):** el usuario aprobó H1 a H6 con la recomendación (sección X). El texto de VII ya las recogía y no cambia. Se agrega la regla transitoria de C10 (VIII, regla 9), por la pregunta del usuario sobre los retardos mientras Axia RH no atienda el encargo. Los encargos de IX quedan firmes para que el Cerebro los escriba.
 
 **Encargo:** la política a la que remite el RIT, art. 22.1: «La solicitud, la autorización, las obligaciones, el cambio y la revocación de los días en casa y de los horarios flexibles se rigen por la política de trabajo híbrido y jornada flexible de la Empresa. Sin autorización conforme a esa política, no se labora en casa ni con horario distinto al pactado.» Registro, sección 1 («Política de trabajo híbrido y jornada flexible», por diseñar, congruente con la de teletrabajo); mapa, sección 8, punto 4; encargo de Axia NOMs del 07/12/2026 (congruencia con el 6.4 de NOM037-PT); alerta del módulo H del paquete de contratación (5.4: «Alertar si el reglamento interior no regula la solicitud, la autorización y el cambio de los días en casa»).
 
@@ -516,6 +518,7 @@ Emite: {{COMPLIANCE_HIB_RECORDATORIO_EMITE}}
 6. **Revocación por 8.3:** el comunicado del módulo 5 solo se habilita si existe un COMP-HR del mismo tipo de condición dentro de COMPLIANCE_HIB_MESES_RECORDATORIO meses y venció el plazo de explicación; con la causa 8.4, sin COMP-HR, marcada como suspensión inmediata.
 7. **Tablero de RH (HB-15):** por semestre, por área y por sexo (TRAB_SEXO): solicitudes, autorizaciones, negativas por criterio, revocaciones por causa. Sin nombres.
 8. **Conservación:** COMP-HS, COMP-HR y eventos, con el expediente laboral (fila nueva en la tabla de conservación por el plazo del expediente; [PV] confirmar el plazo con Axia Plataforma).
+9. **Regla transitoria de C10 (mientras Axia RH no agregue la capa del horario flexible al módulo 9):** la Plataforma marca en la prenómina a las personas con un acuerdo de horario flexible vigente (COMP-HS C) y sus incidencias de retardo y de registro fuera de horario quedan en «revisión de RH» en lugar de aplicarse. RH las compara con el horario autorizado y descarta las que no lo son antes de cerrar el periodo. Ningún retardo de esas personas cuenta para las conductas 1 y 22 del Anexo C sin esa revisión. Al atenderse el encargo, la regla desaparece y el cálculo es automático.
 
 ---
 
@@ -546,7 +549,9 @@ Los escribe el Cerebro en los archivos de encargos al cerrar el hilo; aquí solo
 
 ---
 
-## X. Decisiones que pido al usuario
+## X. Decisiones del usuario (16/12/2026, todas con la recomendación)
+
+Aprobadas por el usuario el 16/12/2026 («aprobados»), provisionales hasta su revisión final del texto. Valores que quedan fijos: COMPLIANCE_HIB_FLEX para todo el personal cuando la Empresa lo active (H1, con el encargo del art. 8 del RIT); COMPLIANCE_HIB_FLEX_VIGENCIA_MESES = 6, solo escalonado o banda de entrada (H2); COMPLIANCE_HIB_OCASIONALES_MES = 2 (H3); COMPLIANCE_HIB_PERIODO_PRUEBA = Sí (H4); COMPLIANCE_HIB_MESES_RECORDATORIO = 3, con suspensión inmediata por incidente grave (H5); firma de quien usa la modalidad y de las jefaturas, lectura del resto (H6).
 
 | # | Decisión | Opciones | Recomendación |
 |---|---|---|---|
