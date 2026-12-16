@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.10 · 16/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.11 · 16/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.11 (16/12/2026):** hilo 6 (trabajo híbrido y jornada flexible) cerrado (2 y 8); C10 (6).
 
 **Cambios de la v1.10 (16/12/2026):** especificación para programación de la política de exámenes médicos y alcohol y drogas aprobada y en `especificaciones/` (2).
 
@@ -46,6 +48,7 @@ Al 13/12/2026:
 - Hilo 2 (Comité de Integridad y Disciplina): **cerrado** el 15/12/2026. Lineamientos COMP-CI v1.0 en `modelos/`; decisiones K1 a K8 (registro, sección 3); encargos a Axia RH, Axia Plataforma y Axia CYA del 15/12/2026. Especificación para programación v1.0 aprobada el 15/12/2026 (`especificaciones/`), con sus encargos; sin variante para clientes sin Axia Compliance.
 - Hilo 3 (política de tecnologías de la información): **cerrado** el 15/12/2026. Política COMP-TI y formatos COMP-TR y COMP-TD v1.0 en `modelos/`; decisiones T1 a T5 (registro, sección 3); encargos a Axia RH (RH-6 a RH-9), Axia Plataforma (PL-5 y PL-6) y Axia CYA (CYA-2) del 15/12/2026; Nota de Cerebro en COMP-CC v1.3. Especificación para programación v1.0 aprobada el 15/12/2026 (`especificaciones/`), con sus encargos.
 - Hilo 4 (exámenes médicos y alcohol y drogas): **cerrado** el 15/12/2026. Política COMP-EM y formatos COMP-ES y COMP-EA v1.0 en `modelos/`; decisiones M1 a M6 (registro, sección 3); encargos a Axia RH (RH-10 a RH-12), Axia Plataforma (PL-7 a PL-10), Axia CYA (CYA-3) y Axia NOMs del 15/12/2026; corte 3 en `cortes/` (PR 18). Especificación para programación v1.0 aprobada el 16/12/2026 (PR 20); carácter «Servicio médico» de COMP-CC v1.4 aprobado por el usuario el 16/12/2026; pendiente COMP-EM v1.1 tras RH-14.
+- Hilo 6 (trabajo híbrido y jornada flexible): **cerrado** el 16/12/2026. Política COMP-HJ y formatos COMP-HS y COMP-HR v1.0 en `modelos/`; decisiones H1 a H6 (registro, sección 3); C10; encargos a Axia RH (RH-15 a RH-17), Axia Plataforma (PL-12 a PL-14), Axia NOMs (aviso) y Axia CYA (CYA-5) del 16/12/2026; corte 3 en `cortes/` (PR 24). Falta especificación para programación.
 
 En el software existe ya una pestaña de Compliance con la gráfica «Cumplimiento por categoría» (Axia NOMs, corrida 1, punto 11). Su contenido se revisa cuando esta línea defina su tablero.
 
@@ -91,7 +94,7 @@ En el software existe ya una pestaña de Compliance con la gráfica «Cumplimien
 
 ## 6. Contradicciones
 
-Registro, sección 4: C1 y C2 resueltas; C3 resuelta con la versión propia de la política psicosocial; C4 cerrada (no había contradicción: el art. 4 del RIT sí contiene la regla del acuse); C5 (art. 81.1 del RIT en casos del protocolo), con encargo a Axia RH; C6 (carta responsiva frente a la conducta 9 del RIT), resuelta con T1 y con encargo RH-6. C7 (confirmación de alcohol, RIT 60.3) y C8 (base legal de los datos de salud en el aviso de privacidad), encargadas a Axia RH (RH-10 y RH-11, 15/12/2026).
+Registro, sección 4: C1 y C2 resueltas; C3 resuelta con la versión propia de la política psicosocial; C4 cerrada (no había contradicción: el art. 4 del RIT sí contiene la regla del acuse); C5 (art. 81.1 del RIT en casos del protocolo), con encargo a Axia RH; C6 (carta responsiva frente a la conducta 9 del RIT), resuelta con T1 y con encargo RH-6. C7 (confirmación de alcohol, RIT 60.3) y C8 (base legal de los datos de salud en el aviso de privacidad), encargadas a Axia RH (RH-10 y RH-11, 15/12/2026). C10 (horario flexible frente a los módulos 5 y 9 de Axia RH), encargada a Axia RH (RH-16, 16/12/2026), con regla transitoria.
 
 ---
 
@@ -115,7 +118,7 @@ Un hilo por documento (D5, 13/12/2026):
 4. **Políticas con efecto legal inmediato:**
    - exámenes médicos y alcohol y drogas (NOM-030): **cerrado** el 15/12/2026 (hilo 4);
    - registro de jornada;
-   - trabajo híbrido (congruente con el 6.4 de NOM037-PT);
+   - trabajo híbrido y jornada flexible (congruente con el 6.4 de NOM037-PT): **cerrado** el 16/12/2026 (hilo 6);
    - cláusula con contratistas de la NOM-017 (D4); debe incluir negar o suspender el acceso al personal del contratista con signos de intoxicación (corte del hilo 4, E13).
 
    Cada documento del punto 4 lleva su propio hilo (15/12/2026).
