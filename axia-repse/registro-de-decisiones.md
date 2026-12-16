@@ -2,6 +2,8 @@
 
 Creado el 15/12/2026 por el Cerebro de Axia Plataforma, a petición del usuario, como arranque de la línea. **Desde que exista el Cerebro de Axia REPSE, lo escribe solo él.**
 
+Actualizado: 16/12/2026 (Cerebro de Axia REPSE: arranque; decisiones D1 a D7; Protocolo de Inspección en `referencias/`).
+
 Las convenciones de redacción y la arquitectura de variables no se repiten aquí: rigen `base-comun/arquitectura-y-convenciones.md` y el diccionario único `base-comun/diccionario-variables.md`, que mantiene el Cerebro de Axia Plataforma.
 
 ---
@@ -25,4 +27,20 @@ Las convenciones de redacción y la arquitectura de variables no se repiten aqu�
 
 ## 3. Decisiones de la línea
 
-Ninguna todavía. Las pendientes están en el mapa, sección 3.
+Las aprobaciones del usuario son provisionales hasta la revisión final (instrucciones, sección 12). Sin decisiones pendientes al 16/12/2026.
+
+| # | Decisión | Fuente | Dónde quedó aplicada |
+|---|---|---|---|
+| D1 | **Cliente objetivo: la Empresa prestadora de servicios u obras especializadas.** La línea se diseña primero para la prestadora (F1, F2, F4 y F5 desde su posición); la posición de contratante (F3 y la parte de F4 y F5 que le toca) se trabaja después, sin duplicar datos | Usuario, 16/12/2026 | Mapa, secciones 1, 3 y 4 |
+| D2 | **Frontera con el módulo R de Axia RH.** Axia RH conserva los documentos laborales individuales (contrato y sus declaraciones REPSE, oficio de asignación y reasignación), las variables REPSE_ que ya existen y las alertas de vigencia del registro con el bloqueo del módulo R; esta línea no duplica esas alertas. Axia REPSE lleva el trámite de renovación y actualización del registro, los contratos de servicios con cada cliente como entidad propia (varios por cliente, cada uno con sus actividades y vigencia, que el catálogo de clientes REPSE de Axia RH lee), los informes ante el IMSS y el INFONAVIT y el expediente de materialidad por cliente, que absorbe el «expediente por cliente» del módulo R, incluida la acreditación de qué actividad ejecuta cada persona | Usuario, 16/12/2026 | Mapa, F1, F2 y F5; encargo a Axia RH del 16/12/2026 |
+| D3 | **El proveedor no sube nada a la plataforma; la prestadora entrega a sus clientes por correo desde la plataforma.** Se descarta el acceso o enlace de carga para terceros. La documentación periódica que el cliente de la prestadora necesita se arma como paquete por cliente y periodo, y la plataforma lo envía por correo al contacto del cliente, con acuse en bitácora (opción b). El cliente no entra a la plataforma. Atiende la decisión 41 de Axia Plataforma desde la posición de la prestadora | Usuario, 16/12/2026 | Mapa, F4; encargo a Axia Plataforma del 16/12/2026 |
+| D4 | **Validación manual con bitácora** (quién validó y cuándo); automática solo donde el programador confirme que es técnicamente posible (estatus del CFDI, padrón público del registro, opinión de cumplimiento) | Usuario, 16/12/2026 | Mapa, F4; encargo a Axia Plataforma del 16/12/2026 |
+| D5 | **Consecuencias de un incumplimiento de la prestadora.** Bloqueo: no se genera un contrato de servicios ni un oficio de asignación si el registro está vencido o cancelado, o si la actividad del contrato no está registrada. En lo demás (informes ante el IMSS y el INFONAVIT, entregas a clientes, expediente), alerta con semáforo, porque la plataforma no presenta esos trámites | Usuario, 16/12/2026 | Mapa, F2 y F4; encargo a Axia RH del 16/12/2026 (oficio de asignación) |
+| D6 | **Autodiagnóstico público y gratuito, separado de la línea** (opción b), construido sobre la matriz de obligaciones del hilo 1; si el prospecto contrata la línea, sus respuestas pasan sin recaptura | Usuario, 16/12/2026 | Mapa, F7 |
+| D7 | **Catálogo único de proveedores.** Los proveedores de servicios u obras especializadas de la Empresa contratante (razón social, RFC, folio y actividades del registro, verificaciones) viven en un solo catálogo de esta línea (F3). La NOM-017 de Axia NOMs lo lee para el contratista de tipo «Servicios u obras especializadas» y no lleva un catálogo propio. Si la Empresa no contrató Axia REPSE, la NOM-017 captura esos datos en la misma tabla y con los mismos nombres (criterio de las empresas sin Axia RH); al contratar la línea, el catálogo se completa sin recaptura y se agregan las verificaciones. La verificación de fondo del registro y de las actividades es de esta línea, no de Axia Compliance (D4 de Axia Compliance) | Usuario, 16/12/2026, sobre la contradicción C1 del mapa | Mapa (C1 y F3); encargo a Axia NOMs del 16/12/2026 |
+
+## 4. Referencias
+
+| Documento | Ubicación | Notas |
+|---|---|---|
+| Protocolo de Inspección en Materia de Subcontratación, STPS, septiembre de 2025 (76 páginas) | `axia-repse/referencias/STPS - Protocolo de Inspección en Materia de Subcontratación (septiembre de 2025).pdf` | Subido por el usuario el 16/12/2026. Casi todas las páginas son imagen: se leen por página con el lector de PDF, no con extracción de texto. Contenido: aspectos generales y marco jurídico; visitas de constatación REPSE; inspecciones en materia de subcontratación; inspecciones ordinarias y extraordinarias de condiciones generales de trabajo, seguridad e higiene y capacitación con enfoque transversal; entrevistas e interrogatorios; actuaciones posteriores; intercambio de información con el IMSS, el SAT y el INFONAVIT (anexo 6) |
