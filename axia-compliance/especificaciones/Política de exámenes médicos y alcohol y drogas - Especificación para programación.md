@@ -1,8 +1,8 @@
 # AXIA COMPLIANCE — POLÍTICA DE EXÁMENES MÉDICOS Y DE PREVENCIÓN DEL CONSUMO DE ALCOHOL Y DROGAS
 
-**Especificación para programación v0.2 (borrador)** · 16/12/2026 · Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas)
+**Especificación para programación v1.0** · 16/12/2026 · Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas)
 
-**Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 15/12/2026; PR 18 y PR 19). Esta especificación sale de ese modelo. **Pendiente de aprobación del usuario.** El 16/12/2026 el usuario resolvió S1 a S5 (sección 13; S1, S2 y S3 con ajustes, que esta v0.2 ya aplica). S6 (prueba diaria de alcohol antes de la jornada) se resolvió el mismo día: se pide a Axia RH (RH-14). Faltan los textos de 11.2. La redactó el hilo 4; cuando el usuario la apruebe, el Cerebro la integra en `axia-compliance/especificaciones/`.
+**Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 15/12/2026; PR 18 y PR 19). Esta especificación sale de ese modelo. El usuario la aprobó el 16/12/2026: S1 a S5 (S1, S2 y S3 con sus ajustes), S6 (prueba diaria de alcohol, encargo RH-14) y los textos de 11.2. La redactó el hilo 4 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -392,7 +392,7 @@ Los correos nunca llevan aptitud, restricciones, tipo de examen, motivo, signos 
 | COMP-EA | Constancia de aptitud y de resultado | `modelos/Constancia de aptitud y de resultado (COMP-EA).md` | Sistema, por examen o prueba | Servicio médico | COMP-EA | 5.5 |
 | COMP-CC | Carta compromiso, carácter «Servicio médico» (S2; no se pide si el servicio médico es una institución pública) | `modelos/Carta compromiso (COMP-CC).md` | Sistema, por persona y versión | La de COMP-CC | COMP-CC | La de COMP-CC |
 
-### 11.2 Textos del sistema (plantillas cerradas; pendientes de aprobación del usuario)
+### 11.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 16/12/2026)
 
 | Clave | Texto |
 |---|---|
@@ -460,7 +460,7 @@ COMPLIANCE_POLITICA_ADICCIONES, COMPLIANCE_EM_VERSION, COMPLIANCE_EM_FECHA, COMP
 
 **Por verificar:** para choferes del autotransporte federal pueden existir exámenes propios de la autoridad de transporte (medicina preventiva en el transporte). No lo cotejé; si aplica a algún cliente, se suma y no se sustituye.
 
-Además, aprobar los textos de 11.2.
+Textos de 11.2: aprobados por el usuario el 16/12/2026.
 
 Otros pendientes (no bloquean):
 1. Cotejo literal de la LFT, arts. 47, 134 y 135 (corte, XI.1).
