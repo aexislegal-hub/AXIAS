@@ -1,6 +1,8 @@
 # Corte — Política de trabajo híbrido y jornada flexible
 
-Hilo 6 de Axia Compliance (punto 4 del mapa, orden D5) · Corte 2 · 16/12/2026 · Estado: **H1 a H6 aprobadas por el usuario el 16/12/2026, con la recomendación; pendiente su revisión final del texto**.
+Hilo 6 de Axia Compliance (punto 4 del mapa, orden D5) · Corte 3, versión final · 16/12/2026 · Estado: **aprobado por el usuario en revisión final el 16/12/2026** (H1 a H6 y texto de VII.1 a VII.3).
+
+**Cambios del corte 3 (16/12/2026):** el usuario aprobó en revisión final el texto de COMP-HJ, COMP-HS y COMP-HR tal como está en VII.1 a VII.3 («Aprobados», sobre las versiones en Word de `/mnt/project-files/hilo-6/revision/`). Sin cambios de texto.
 
 **Cambios del corte 2 (16/12/2026):** el usuario aprobó H1 a H6 con la recomendación (sección X). El texto de VII ya las recogía y no cambia. Se agrega la regla transitoria de C10 (VIII, regla 9), por la pregunta del usuario sobre los retardos mientras Axia RH no atienda el encargo. Los encargos de IX quedan firmes para que el Cerebro los escriba.
 
