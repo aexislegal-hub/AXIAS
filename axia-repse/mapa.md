@@ -2,7 +2,7 @@
 
 Creado el 15/12/2026 por el Cerebro de Axia Plataforma, a petición del usuario. **Desde que exista el Cerebro de Axia REPSE, lo escribe solo él.**
 
-Actualizado: 16/12/2026 (Cerebro de Axia REPSE: D1, D6 y D7 resueltas, D3 acotada y contradicción C1 resuelta; Protocolo de Inspección cargado).
+Actualizado: 16/12/2026 (Cerebro de Axia REPSE: D1 a D7 resueltas; contradicción C1 resuelta; Protocolo de Inspección cargado; encargo del hilo 1).
 
 Prioridad: **A** = sin esto la Empresa queda expuesta en una inspección o una revisión · **B** = necesario para el producto mínimo · **C** = puede esperar.
 
@@ -14,11 +14,11 @@ Cliente objetivo (D1): la prestadora. F3 y la parte de contratante de F4 y F5 pa
 
 | # | Función | Qué cubre | Prioridad |
 |---|---|---|---|
-| F1 | Registro REPSE de la Empresa prestadora | Folio, vigencia, actividades registradas, renovación, actualizaciones y cancelación; alertas y efectos en el módulo R de Axia RH | A |
-| F2 | Contratos de servicios especializados | Modelo de contrato y sus anexos (contenido mínimo legal, actividades amparadas, número aproximado de personas, entregables, obligaciones de documentación y de seguridad) | A |
+| F1 | Registro REPSE de la Empresa prestadora | Folio, vigencia, actividades registradas, renovación, actualizaciones y cancelación. Las alertas de vigencia y el bloqueo del módulo R siguen en Axia RH (D2); esta línea lleva el trámite | A |
+| F2 | Contratos de servicios especializados | El contrato como entidad de esta línea, varios por cliente, cada uno con sus actividades y vigencia (D2); bloqueo si el registro está vencido o la actividad no está registrada (D5). Modelo de contrato y sus anexos (contenido mínimo legal, actividades amparadas, número aproximado de personas, entregables, obligaciones de documentación y de seguridad) | A |
 | F3 | Verificación de proveedores (contratante; segunda etapa, D1) | Catálogo único de proveedores, que lee la NOM-017 (D7); alta del proveedor, verificación del registro y de las actividades frente al servicio, revisión periódica y efectos de un registro vencido o cancelado | A |
-| F4 | Obligaciones periódicas | Lo que debe hacer o recabar cada parte por periodo: informes ante el IMSS y el INFONAVIT, documentación para deducir y acreditar, vigencia del registro; en el plan anual y el calendario de la plataforma | A |
-| F5 | Expediente de materialidad | Evidencia de que cada servicio existió y tiene razón de negocios, por contrato y periodo, proporcional al monto y al riesgo | A |
+| F4 | Obligaciones periódicas | Lo que debe hacer o recabar cada parte por periodo: informes ante el IMSS y el INFONAVIT, documentación para deducir y acreditar, vigencia del registro; en el plan anual y el calendario de la plataforma. Paquete por cliente y periodo que la plataforma envía por correo con acuse en bitácora (D3); solo alertas, sin bloqueo (D5); validación manual con bitácora (D4) | A |
+| F5 | Expediente de materialidad | Evidencia de que cada servicio existió y tiene razón de negocios, por contrato y periodo, proporcional al monto y al riesgo. Absorbe el «expediente por cliente» del módulo R, incluida la acreditación de qué actividad ejecuta cada persona (D2) | A |
 | F6 | Preparación para inspecciones y revisiones | Expediente exportable para la STPS, el IMSS, el INFONAVIT o el SAT; lo que revisan las inspecciones transversales | B |
 | F7 | Autodiagnóstico | Producto público y gratuito, separado de la línea (D6). Diagnóstico de riesgos no evidentes, basado en el Protocolo de Inspección en Materia de Subcontratación (STPS, septiembre de 2025), como entrada de clientes | C |
 
@@ -29,17 +29,9 @@ Cliente objetivo (D1): la prestadora. F3 y la parte de contratante de F4 y F5 pa
 - **Axia Compliance:** cláusula de contratistas (NOM-017).
 - **Axia Plataforma:** plan anual, calendario, notificaciones, bitácora, conservación, expedientes, firma; entrega de documentación a los clientes de la prestadora (D3).
 
-## 3. Decisiones pendientes del usuario
+## 3. Decisiones del usuario
 
-| # | Decisión | Opciones | Efecto |
-|---|---|---|---|
-| D2 | **Frontera con el módulo R de Axia RH** | Propuesta: Axia RH conserva los documentos laborales individuales (contrato, declaraciones, oficio de asignación); Axia REPSE lleva el registro de la Empresa, los contratos de servicios, las obligaciones periódicas y la materialidad, y lee las variables REPSE_ de Axia RH | Evita duplicar datos y documentos |
-| D3 | **Entrega de documentación de la prestadora a sus clientes** (replanteada el 16/12/2026: el proveedor no sube nada) | (a) La prestadora descarga el paquete por cliente y periodo y lo envía ella; (b) la plataforma lo envía por correo al contacto del cliente, con acuse en bitácora; (c) el cliente lo descarga con un enlace | Decisión 41 de Axia Plataforma; (b) y (c) requieren funciones de la plataforma |
-| D4 | **Validación de documentos** | (a) Manual, por Consultoría o la Empresa, con bitácora; (b) automática donde sea técnicamente posible (padrón público, CFDI, opinión de cumplimiento) | (b) requiere confirmar factibilidad con el programador |
-| D5 | **Consecuencia de un incumplimiento de la prestadora** (replanteada el 16/12/2026) | (a) Solo alerta; (b) alerta y bloqueo de los documentos que genera la plataforma (contrato de servicios, oficio de asignación) cuando el registro está vencido o la actividad no está registrada; (c) alerta y aviso a la dirección | Define si la línea bloquea documentos |
-| D6 | **Autodiagnóstico** | (a) Dentro de la línea, como primera pantalla para prospectos; (b) producto aparte, gratuito | Define F7 |
-
-Resueltas el 16/12/2026: **D1** (la prestadora), **D6** (autodiagnóstico público y gratuito), **D3** en parte (el proveedor no sube nada) y **D7**, catálogo único de proveedores en esta línea (registro, sección 3).
+Todas resueltas el 16/12/2026 (detalle en el registro, sección 3): **D1** la prestadora es el cliente objetivo; **D2** frontera con el módulo R; **D3** el proveedor no sube nada y la prestadora entrega a sus clientes por correo desde la plataforma, con acuse en bitácora; **D4** validación manual con bitácora y automática solo donde el programador confirme factibilidad; **D5** bloqueo de contrato de servicios y oficio de asignación con registro vencido o actividad no registrada, alerta en lo demás; **D6** autodiagnóstico público y gratuito, separado; **D7** catálogo único de proveedores. Sin decisiones pendientes.
 
 ### 3.1 Contradicciones con otras líneas
 
@@ -49,12 +41,20 @@ Resueltas el 16/12/2026: **D1** (la prestadora), **D6** (autodiagnóstico públi
 
 ## 4. Orden de trabajo sugerido
 
-1. El Cerebro presenta D1 a D6 al usuario.
-2. Hilo «Marco normativo y mapa de obligaciones»: verifica las fuentes de la sección 13 de las instrucciones (el Protocolo de Inspección ya está en `axia-repse/referencias/`; el acuerdo de simplificación de la STPS firmado el 29/05/2026 se lee en el SIDOF) y arma la matriz de obligaciones por posición (prestadora, contratante), periodicidad, autoridad, evidencia y consecuencia. De ella salen F1 a F5.
+1. ~~El Cerebro presenta D1 a D6 al usuario.~~ Hecho el 16/12/2026.
+2. Hilo «Marco normativo y mapa de obligaciones» (encargo en 4.1). De su matriz salen F1 a F5.
 3. Hilos por función, desde la posición de la prestadora (D1): F1, F2, F4 y F5; después F6, y en segunda etapa la posición de contratante (F3).
+
+### 4.1 Encargo del hilo 1: «Marco normativo y mapa de obligaciones»
+
+- **Objetivo.** Verificar en la fuente oficial vigente el marco de la sección 13 de las instrucciones y armar la matriz de obligaciones que alimentará F1, F2, F4, F5 y F6, primero desde la posición de la prestadora (D1) y, en una columna aparte, lo que la contratante le exigirá (lo que la prestadora debe entregar, D3).
+- **Fuentes.** LFT (arts. de subcontratación, registro, contrato, responsabilidad solidaria y sanciones, con su última reforma); acuerdo de disposiciones generales del registro y acuerdo de simplificación de la STPS (firmado el 29/05/2026; confirmar fecha de publicación en el DOF, homoclave del trámite, plazos y transitorios en el SIDOF); Protocolo de Inspección en Materia de Subcontratación (`axia-repse/referencias/`, se lee por página); LSS y reglas del IMSS (ICSOE); Ley del INFONAVIT y reglas (SISUB); CFF, LISR, LIVA y Resolución Miscelánea Fiscal vigente; LFPDPPP. No se afirma ningún artículo, plazo ni multa sin verificarlo; lo no confirmado se marca.
+- **Matriz.** Por obligación: posición, fuente exacta, qué se hace o entrega, periodicidad y vencimiento (por mes calendario o días hábiles), autoridad, evidencia que la acredita, nivel (a) ley, (b) requisito fiscal o (c) materialidad, consecuencia del incumplimiento (cifra en tabla con vigencia, no en el texto), y si la plataforma puede validar automáticamente (D4) o bloquear (D5).
+- **Además.** (1) Qué revisa la STPS en una visita de constatación, en una inspección de subcontratación y en una inspección transversal, según el Protocolo (base de F6 y del autodiagnóstico, D6). (2) Cómo denomina y numera la STPS cada actividad registrada (pendiente de Axia RH sobre REPSE_ACT_NUMERO). (3) Escenarios de la sección 3, etapa 4, de las instrucciones. (4) Variables o datos que la matriz exija, sin crearlas: se proponen al Cerebro.
+- **Entregable.** `axia-repse/cortes/Corte - Marco normativo y mapa de obligaciones.md`, con el formato de revisión integral (sección 7 de las instrucciones) y un apartado de pendientes de validación.
 
 ## 5. Encargos
 
 - **Para otras líneas:** `axia-repse/encargos-para-[línea].md`.
-- **Enviados:** Axia NOMs, 16/12/2026 (D7, catálogo único de proveedores).
+- **Enviados (16/12/2026):** Axia NOMs (D7, catálogo único de proveedores); Axia RH (D2 y D5); Axia Plataforma (D3 y D4).
 - **Recibidos:** en los archivos `encargos-para-axia-repse.md` de cada línea. Ninguno al 16/12/2026.
