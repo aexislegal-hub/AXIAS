@@ -1,6 +1,15 @@
 # Corte — Política de registro de jornada
 
-Hilo 5 de Axia Compliance (punto 4 del mapa, orden D5) · Corte 1 · 15/12/2026 · Estado: **propuesta; pendiente de las decisiones J1 a J4 del usuario y de su revisión final**.
+Hilo 5 de Axia Compliance (punto 4 del mapa, orden D5) · Corte 2 · 17/12/2026 · Estado: **J3 y J4 aprobadas; J1, J2 y J5 pendientes; falta la revisión final del usuario**.
+
+**Cambios del corte 2 (17/12/2026):**
+1. **Disposiciones de la STPS publicadas** (DOF 16/12/2026, «Disposiciones de carácter general que determinan el ámbito de aplicación y excepción del Registro Electrónico de la Jornada Laboral»), leídas en dof.gob.mx [V]. Análisis en la sección II.4. No regulan registros anticipados ni ventanas, así que J1 sigue en pie.
+2. **J3 y J4 aprobadas** por el usuario el 16/12/2026.
+3. **J1:** el usuario propone una ventana de 15 minutos antes de la entrada. Se ajusta el texto para que ese tiempo sea **libre**, y no tiempo para «organizarse y prepararse» (II.4, punto 6).
+4. **C10 nueva:** el plazo de aclaración del art. 13.5 del RIT es más corto que los 15 días de la Disposición Sexta.
+5. **J5 nueva:** el personal de confianza y las jefaturas no están obligados a registrar electrónicamente (Disposición Quinta, fr. XV).
+6. La capacitación en el uso del sistema pasa a ser obligatoria (Disposición Décima Primera, fr. III), y se ajustan los encargos RH-13, PL-11 y CYA-4.
+7. Texto de COMP-RJ ajustado: apartados 1.2, 2.6 (nuevo), 3, 5.2, 6.3 (nuevo) y 9.
 
 **Encargo:** la política que pidió el módulo 9 de Axia RH (`axia-rh/especificaciones/modulo-9-jornada-prenomina.md`, sección 15; `axia-rh/mapa-del-pmv.md`, línea 511): «limitar las entradas anticipadas y regular el uso del checador, porque la jornada cuenta desde la marca de entrada (art. 9 del RIT)». El catálogo de `registro-de-decisiones.md` (sección 1) la tiene «Por diseñar».
 
@@ -18,7 +27,7 @@ Hilo 5 de Axia Compliance (punto 4 del mapa, orden D5) · Corte 1 · 15/12/2026 
 
 1. **El problema no es el checador, es el art. 9 del RIT combinado con el método del módulo 9.** El art. 9 dice que «la jornada inicia con el registro de entrada», y el módulo 9 (4.1 y 4.2) cuenta el tiempo desde esa marca «aunque sea anterior a la hora pactada», con método neto y sin redondeo. Resultado: quien marca a las 8:50 para un turno de 9:00 y sale a su hora genera 10 minutos de tiempo extra sin orden (PN-09) **todos los días**. El art. 18 del RIT obliga a pagarlo («el tiempo efectivamente laborado y registrado se paga siempre») salvo que Recursos Humanos lo corrija con soporte. Hoy no existe ese soporte: la Empresa no tiene una regla que diga cuándo se debe marcar ni cómo se acredita que la persona no estaba trabajando.
 
-2. **Desde el 1 de enero de 2027 el registro pesa más en juicio.** La reforma de 40 horas (DOF 01/05/2026) agregó la fr. XXXIV al art. 132 de la LFT: registrar electrónicamente la jornada de cada persona trabajadora, entregarlo a la autoridad cuando lo pida, y el registro hace prueba plena si se acredita que fue acordado [V]. Las disposiciones generales de la STPS entran en vigor el 1/01/2027 (transitorio quinto) [V] y al 14/12/2026 no estaban publicadas [S]. Un registro con marcas anticipadas sin explicación juega contra la Empresa: la prueba plena le servirá a la persona trabajadora para reclamar esos minutos.
+2. **Desde el 1 de enero de 2027 el registro pesa más en juicio.** La reforma de 40 horas (DOF 01/05/2026) agregó la fr. XXXIV al art. 132 de la LFT: registrar electrónicamente la jornada de cada persona trabajadora, entregarlo a la autoridad cuando lo pida, y el registro hace prueba plena si se acredita que fue acordado [V]. Las disposiciones generales de la STPS se publicaron en el DOF el 16/12/2026 y rigen desde el 1/01/2027, con obligatoriedad escalonada por tamaño de empresa [V] (II.4). Un registro con marcas anticipadas sin explicación juega contra la Empresa: la prueba plena le servirá a la persona trabajadora para reclamar esos minutos.
 
 3. **Lo que la política puede y no puede hacer.** Una política no puede contradecir el RIT (art. 4). Mientras el art. 9 diga lo que dice, cualquier marca anticipada es jornada y la política solo puede: (a) fijar cuándo se registra; (b) prohibir iniciar labores antes; (c) dar a Recursos Humanos un soporte legítimo para corregir, y (d) atender por vía disciplinaria la reiteración. Para eliminar de raíz los minutos de cortesía (llegar unos minutos antes, marcar y esperar) hace falta **ajustar el art. 9 del RIT** con una ventana de registro (J1). Es un cambio que corresponde a Axia RH y que se propone por encargo.
 
@@ -39,7 +48,7 @@ Hilo 5 de Axia Compliance (punto 4 del mapa, orden D5) · Corte 1 · 15/12/2026 
 | LFT, art. 58 | Jornada: tiempo a disposición de la Empresa para prestar el trabajo. Fundamento de la ventana de registro | [S] |
 | LFT, art. 132, fr. XXXIV (DOF 01/05/2026) | Registro electrónico de inicio y término de la jornada de cada persona; entrega a la autoridad; prueba plena si se acredita que fue acordado; disposiciones generales de la STPS sobre ámbito y excepciones | [V] |
 | Decreto DOF 01/05/2026, transitorio quinto | Las disposiciones de la STPS entran en vigor el 1/01/2027 | [V] |
-| Disposiciones de la STPS (fr. XXXIV) | No publicadas al 14/12/2026; la prensa anunció su publicación para el 16/12/2026 sin confirmación oficial. Pueden fijar datos mínimos, medio alterno y excepciones | [S] |
+| Disposiciones de la STPS (fr. XXXIV), DOF 16/12/2026 | Datos mínimos, excepciones, aclaración en 15 días, requisitos del sistema, registro alternativo, conservación, biométricos, capacitación, calendario por tamaño de empresa. Ver II.4 | [V] |
 | LFT, arts. 66 a 68 | Tiempo extraordinario solo por circunstancias extraordinarias, con límites; pago doble y triple | [V] |
 | LFT, art. 784, fr. VIII, y art. 804, fr. III | Carga de la Empresa de probar la duración de la jornada y obligación de conservar controles de asistencia cuando se lleven | [PV] (cita de fracción por cotejar) |
 | LFT, art. 33 | Nulidad de la renuncia a salarios devengados: la confirmación de la persona sobre si laboró es una manifestación de hechos, no una renuncia, y nunca impide aclarar después | [S] |
@@ -60,6 +69,25 @@ Hilo 5 de Axia Compliance (punto 4 del mapa, orden D5) · Corte 1 · 15/12/2026 
 La ventana de registro, la confirmación de la persona sobre si laboró, el aviso no disciplinario y el umbral para la conducta 21 son diseño de la Empresa, no requisitos legales. Se proponen porque convierten un costo silencioso (minutos de cortesía pagados como extra o, peor, controvertidos en juicio) en una regla clara y acreditable.
 
 ---
+
+### II.4 Disposiciones de la STPS (DOF 16/12/2026) y su efecto en este documento
+
+Leídas el 17/12/2026 en dof.gob.mx (nota 5807804) [V]. Vigentes desde el 1/01/2027. El registro electrónico es obligatorio por tamaño de empresa: desde el 1/05/2027 con 251 o más personas trabajadoras, desde el 1/01/2029 con 51 a 250 y desde el 1/01/2030 con 11 a 50 (transitorio segundo).
+
+| Disposición | Qué dice (paráfrasis) | Efecto |
+| --- | --- | --- |
+| Cuarta | El registro identifica la fecha, las horas de inicio y de fin, las horas ordinarias y extraordinarias, las incidencias y, en su caso, los descansos; también los datos de la Empresa (razón social, RFC o registro patronal) y de la persona (nombre, CURP, puesto) | Encargo al módulo 9 (RH-13 h). La política no cambia |
+| Quinta | Exceptúa a los centros de 1 a 10 personas, a ciertos trabajos especiales y a los agentes y vendedores que trabajan fuera de la Empresa. La fr. XV dice que el personal de confianza y las jefaturas (dirección, gerencia, jefatura de departamento, supervisión de área) «no están obligados» a registrar electrónicamente, por su autonomía para organizar su tiempo. La excepción no modifica los límites de jornada, los descansos ni el tiempo extra | **J5.** Además, la regla de la política vale aunque el registro no sea electrónico: el RIT y el contrato exigen registrar |
+| Sexta | La persona puede consultar sus registros y pedir aclaración o corrección dentro de los 15 días siguientes a la fecha del registro, conforme al contrato o al RIT | **C10** (VI.3). El apartado 5 de la política se remite al plazo del RIT, que debe ajustarse |
+| Séptima, VI | El registro alternativo debe incorporarse al sistema conservando la fecha y hora en que se generó | Encargo al módulo 9 (RH-13 h). La política solo pide avisar el mismo día |
+| Séptima, II, d) | Los dispositivos móviles son un medio válido de identificación | Confirma J3 (voluntario, con otro medio para quien no lo use) |
+| Octava | Conservación: durante el último año de la relación y un año después | Coincide con `REGISTRO_CONSERVACION_ANIOS` (mínimo 1) del módulo 9 |
+| Novena | Integridad y no repudio: toda modificación queda registrada y es atribuible a quien la hizo | Coincide con RIT 13.4 y módulo 9, 7.3. La corrección con la respuesta de la persona (J2) cumple esta exigencia porque la respuesta queda firmada en la Plataforma |
+| Décima | Los biométricos se usan solo si son estrictamente necesarios, como datos sensibles, con aviso de privacidad previo y sin otros fines | El diseño del paquete (consentimiento expreso y medio alterno) es más protector. Sin cambio |
+| Décima Primera | I: los contratos se adecuan para incorporar el uso del sistema. II: el sistema registra jornada presencial y teletrabajo. III: todas las personas se capacitan para registrar, generar incidencias y consultar | I ya lo cubre la cláusula 6.5. III vuelve **obligatoria** la capacitación (CYA-4) |
+| — | Las disposiciones **no** regulan ventanas, registros anticipados, tolerancias ni la entrega a la autoridad más allá de la Tercera | J1 se decide con base en la LFT (art. 58) y el RIT. La Disposición Sexta remite al RIT, lo que confirma que la regla de la ventana debe vivir en él |
+
+**6. Sobre la propuesta del usuario para J1 (16/12/2026).** El usuario propone que la entrada pueda registrarse hasta 15 minutos antes y que ese tiempo sirva para «organizarse y prepararse». Se acepta la ventana, pero no ese propósito. La jornada es el tiempo en que la persona está a disposición de la Empresa para prestar su trabajo (LFT, art. 58). Si la Empresa destina esos minutos a preparar el trabajo, como encender equipo o revisar pendientes, son jornada y la ventana deja de proteger. El texto los define como tiempo libre: la persona puede esperar, tomar un café o conversar, pero no realiza labores ni preparativos de su puesto. Colocarse el uniforme o el equipo de protección sigue siendo jornada (RIT, art. 9).
 
 ## III. Depuración: lo que no va en la política
 
@@ -145,15 +173,19 @@ Implica modificar y depositar el RIT. Conviene hacerlo en el mismo depósito que
 
 (e) **Conteo para la conducta 21:** con la política acusada, desde el `COMPLIANCE_RJ_REGISTROS_EXPEDIENTE`-ésimo registro fuera de la ventana en 30 días naturales con respuesta «No», expediente sugerido por la conducta 21. Los anteriores generan un aviso no disciplinario a la persona en la Plataforma. Sin acuse de COMP-RJ, nunca expediente.
 
-(f) **C9** (VI.3).
+(f) **C9 y C10** (VI.3).
+
+(h) **Disposiciones de la STPS (módulo 9, sección 16):** (1) agregar a la exportación las horas ordinarias y extraordinarias, las incidencias y el puesto (Disposición Cuarta); (2) exportar en JSON o CSV y en PDF (Séptima, V); (3) al capturar el registro manual del art. 13.3 del RIT, guardar la fecha y hora en que se generó, además de la de captura (Séptima, VI); (4) calendario de obligatoriedad por tamaño de empresa (transitorio segundo), y (5) con J5 = No obligadas, no generar PN-01, PN-02 ni PN-03 para los puestos marcados como de confianza o de jefatura que no registren.
+
+(i) **Puestos exceptuados (J5):** atributo del puesto en el organigrama que indique si está en la fr. XV de la Disposición Quinta. Lo decide Axia RH.
 
 (g) **Registro de políticas:** COMP-RJ con acuse con firma, versión por versión; fecha de acuse en el expediente.
 
 **Para Axia Plataforma (PL-11):** registrar `COMPLIANCE_RJ_VERSION`, `COMPLIANCE_RJ_FECHA`, `COMPLIANCE_RJ_VENTANA_MIN`, `COMPLIANCE_RJ_REGISTROS_EXPEDIENTE` y `RIT_VENTANA_REGISTRO` (este a nombre de Axia RH), y la pregunta de confirmación de (d) en el portal.
 
-**Para Axia CYA (CYA-4):** inducción de 10 minutos para todas las personas (cuándo se registra, qué hacer si llegan antes, olvido y falla) y módulo para jefaturas (no asignar trabajo fuera de ventana sin orden, nunca pedir marcar y seguir, orden previa para inicio anticipado), al ingreso y con cada versión.
+**Para Axia CYA (CYA-4), obligatorio por la Disposición Décima Primera, fr. III:** inducción de 10 minutos para registrar, reportar incidencias y consultar los registros, y además para todas las personas (cuándo se registra, qué hacer si llegan antes, olvido y falla) y módulo para jefaturas (no asignar trabajo fuera de ventana sin orden, nunca pedir marcar y seguir, orden previa para inicio anticipado), al ingreso y con cada versión.
 
-### VI.3 Contradicción C9 (propuesta al Cerebro)
+### VI.3 Contradicciones C9 y C10 (propuestas al Cerebro)
 
 **RIT, art. 10, última frase, contra módulo 9, `CHECADOR_REGISTRA_COMIDA` = No.** El RIT obliga a todas las personas, sin excepción, a registrar la comida y los reposos; el módulo 9 permite a la Empresa no registrarlos y presumir el reposo pactado.
 
@@ -161,9 +193,14 @@ Implica modificar y depositar el RIT. Conviene hacerlo en el mismo depósito que
 - **Propuesta:** condicionar en el RIT la última frase del art. 10: «[SI CHECADOR_REGISTRA_COMIDA = Sí]Todas las personas trabajadoras registran el inicio y el término de estos reposos por los medios que designe la Empresa.[FIN SI]». COMP-RJ ya está redactada así (apartado 2.2).
 - **Alternativa:** dejar el RIT y fijar `CHECADOR_REGISTRA_COMIDA` = Sí para todos. Más carga operativa y más marcas impares (PN-02); no lo recomiendo.
 
+**C10. RIT, art. 13.5, contra la Disposición Sexta de la STPS (nueva, 17/12/2026).** El RIT da `DIAS_ACLARACION_REGISTRO` días hábiles (5 por omisión) desde el cierre del periodo de pago. La Disposición Sexta da 15 días desde la fecha de cada registro.
+
+- **Efecto:** en un periodo semanal, el registro del lunes vence a los 13 días naturales con el RIT, antes que los 15 de la STPS. Una aclaración presentada el día 14 no podría rechazarse por extemporánea, y el «se tiene por conforme» del RIT sería impugnable.
+- **Propuesta:** art. 13.5 del RIT: «dentro de los 15 días naturales siguientes a la fecha del registro o, si vence después, dentro de los {{DIAS_ACLARACION_REGISTRO}} días hábiles siguientes al cierre del periodo de pago». La disposición no dice si los días son naturales o hábiles, y se toman naturales por ser la lectura más segura [PV]. El módulo 9 calcula el vencimiento por registro y no por periodo, y el efecto «conforme» para la nómina se mantiene sin cerrar la aclaración del registro.
+
 ### VI.4 Precisión a COMP-TI (no la modifico; la señalo)
 
-COMP-TI, 7.1, dice que nadie está obligado a usar su teléfono para el trabajo, y 7.2 exige autorización con COMP-TD para acceder a herramientas digitales desde un dispositivo personal. Si el sistema designado es una aplicación móvil (`SISTEMA_REGISTRO_TIPO` = Aplicación móvil), COMP-RJ dice que su uso en el teléfono personal es voluntario y que la Empresa da otro medio a quien no lo use (J3). Queda por decidir si esa aplicación necesita COMP-TD. Recomiendo que **no**: la aplicación de registro solo envía las marcas de la propia persona y no da acceso a información de la Empresa, que es lo que protege 7.2. Si el usuario aprueba J3, el Cerebro puede asentarlo con una Nota de Cerebro en COMP-TI.
+COMP-TI, 7.1, dice que nadie está obligado a usar su teléfono para el trabajo, y 7.2 exige autorización con COMP-TD para acceder a herramientas digitales desde un dispositivo personal. Si el sistema designado es una aplicación móvil (`SISTEMA_REGISTRO_TIPO` = Aplicación móvil), COMP-RJ dice que su uso en el teléfono personal es voluntario y que la Empresa da otro medio a quien no lo use (J3). Queda por decidir si esa aplicación necesita COMP-TD. Recomiendo que **no**: la aplicación de registro solo envía las marcas de la propia persona y no da acceso a información de la Empresa, que es lo que protege 7.2. El usuario aprobó J3 el 16/12/2026, así que el Cerebro puede asentarlo con una Nota de Cerebro en COMP-TI. La Disposición Séptima, fr. II, d), confirma que el dispositivo móvil es un medio válido de identificación.
 
 ---
 
@@ -185,7 +222,7 @@ Versión {{COMPLIANCE_RJ_VERSION}} · Vigente desde el {{COMPLIANCE_RJ_FECHA}}
 
 1.1. Esta política establece cuándo y cómo se registran la entrada, la salida y los demás eventos de la jornada, qué hacen las jefaturas para que el registro refleje el tiempo realmente trabajado y cómo se aclaran los registros que no coinciden con el horario. Desarrolla los artículos del Reglamento Interior de Trabajo sobre inicio y término de la jornada, registro, tolerancia y tiempo extraordinario, y no los contradice.
 
-1.2. Aplica a todas las personas trabajadoras que registran su jornada, en los centros de trabajo, en los lugares donde realicen comisiones, en las instalaciones de clientes y en los días en casa.
+1.2. Aplica a todas las personas trabajadoras que registran su jornada, en los centros de trabajo, en los lugares donde realicen comisiones, en las instalaciones de clientes y en los días en casa.[SI COMPLIANCE_RJ_CONFIANZA_REGISTRA = No] No están obligadas a registrar su jornada las personas de confianza y quienes ocupen los puestos de dirección, gerencia, administración, contraloría, auditoría, subdirección, jefatura o encargo de departamento y supervisión de área, salvo que decidan hacerlo. Respecto de ellas rigen los apartados 4 y 7.2.[FIN SI]
 
 1.3. El registro de jornada es la prueba del tiempo trabajado, para la Empresa y para cada persona. Por eso debe reflejar exactamente cuándo se empieza y cuándo se termina de trabajar: ni tiempo trabajado sin registrar, ni tiempo registrado sin trabajar.
 
@@ -208,12 +245,14 @@ Versión {{COMPLIANCE_RJ_VERSION}} · Vigente desde el {{COMPLIANCE_RJ_FECHA}}
 2.5. Usar el teléfono personal para registrar es voluntario. Quien no quiera o no pueda hacerlo registra su jornada en el dispositivo o por el medio que le asigne la Empresa, sin consecuencia alguna.
 [FIN SI]
 
+2.6. Al ingresar y con cada cambio del sistema, la Empresa capacita a cada persona para registrar su entrada y su salida, reportar incidencias y consultar sus registros.
+
 #### 3. Cuándo se registra
 
 [SI RIT_VENTANA_REGISTRO = Sí]
 3.1. La entrada se registra dentro de los {{COMPLIANCE_RJ_VENTANA_MIN}} minutos anteriores a la hora de entrada del turno y, a más tardar, al terminar la tolerancia. La salida se registra al terminar la jornada y dentro de los {{COMPLIANCE_RJ_VENTANA_MIN}} minutos posteriores a la hora de salida.
 
-3.2. Conforme al Reglamento Interior de Trabajo, el tiempo entre un registro hecho dentro de esos minutos y la hora del turno no es tiempo de trabajo, porque en él no se realizan labores. Si la persona sí laboró ese tiempo, puede aclararlo y se le paga.
+3.2. Conforme al Reglamento Interior de Trabajo, el tiempo entre un registro hecho dentro de esos minutos y la hora del turno no es tiempo de trabajo. Es tiempo libre: la persona puede esperar, tomar alimentos o conversar, pero no realiza labores ni preparativos de su puesto, y nadie puede pedírselo. Si la persona sí laboró ese tiempo, puede aclararlo y se le paga.
 [FIN SI]
 [SI RIT_VENTANA_REGISTRO = No]
 3.1. La entrada se registra a partir de la hora de entrada del turno y, a más tardar, al terminar la tolerancia. La salida se registra al terminar la jornada, a la hora de salida del turno.
@@ -241,7 +280,7 @@ Versión {{COMPLIANCE_RJ_VERSION}} · Vigente desde el {{COMPLIANCE_RJ_FECHA}}
 
 5.1. Cuando un registro de entrada sea anterior[SI RIT_VENTANA_REGISTRO = Sí] a los minutos del apartado 3.1[FIN SI][SI RIT_VENTANA_REGISTRO = No] a la hora de entrada[FIN SI], o uno de salida sea posterior[SI RIT_VENTANA_REGISTRO = Sí] a esos minutos[FIN SI][SI RIT_VENTANA_REGISTRO = No] a la hora de salida[FIN SI], sin orden de tiempo extraordinario, la Plataforma le preguntará a la persona si laboró ese tiempo.
 
-5.2. La persona responde con la verdad, dentro del plazo para aclarar registros que fija el Reglamento Interior de Trabajo.
+5.2. La persona responde con la verdad dentro del plazo para aclarar registros que fija el Reglamento Interior de Trabajo, que nunca es menor de 15 días contados desde el registro.
 - Si laboró, el tiempo se paga. La jefatura explica por qué se laboró sin orden y la falta de orden se atiende respecto de quien la omitió.
 - Si no laboró, Recursos Humanos corrige el registro con su respuesta como soporte, sin borrar la marca original.
 - Si no responde, el tiempo se trata como laborado mientras no exista otro soporte.
@@ -255,6 +294,8 @@ Versión {{COMPLIANCE_RJ_VERSION}} · Vigente desde el {{COMPLIANCE_RJ_FECHA}}
 6.1. Quien olvide registrar un evento avisa a su jefatura el mismo día, por la Plataforma o por el medio que esta tenga. Recursos Humanos corrige el registro con el soporte que corresponda.
 
 6.2. Si el sistema falla o no reconoce a la persona, se usa el medio alterno o el registro manual que prevé el Reglamento Interior de Trabajo.
+
+6.3. Lo registrado por el medio alterno o en el registro manual se incorpora al sistema con la fecha y hora en que se hizo originalmente.
 
 #### 7. Responsabilidades
 
@@ -270,7 +311,7 @@ Los registros, la ubicación de cada registro y los datos biométricos se tratan
 
 #### 9. Revisión
 
-La Empresa revisa esta política cuando cambien la Ley, las disposiciones de la Secretaría del Trabajo y Previsión Social sobre el registro electrónico de la jornada, el Reglamento Interior de Trabajo o el sistema de registro. Cada versión se comunica con acuse.
+La Empresa revisa esta política cuando cambien la Ley, las disposiciones de carácter general de la Secretaría del Trabajo y Previsión Social sobre el registro electrónico de la jornada laboral, el Reglamento Interior de Trabajo o el sistema de registro. Cada versión se comunica con acuse.
 
 ---
 
@@ -286,6 +327,7 @@ La Empresa revisa esta política cuando cambien la Ley, las disposiciones de la 
 | COMPLIANCE_RJ_FECHA | Configuración propia de Axia Compliance | Fecha | Obligatoria | Encabezado |
 | COMPLIANCE_RJ_VENTANA_MIN | Configuración propia de Axia Compliance (la lee el RIT y el módulo 9) | Entero, minutos | 0 a 30; por omisión 15 (J1) | Apartados 3.1, 3.2 y 5.1; párrafo nuevo del art. 9 del RIT; módulo 9, 4.1 |
 | COMPLIANCE_RJ_REGISTROS_EXPEDIENTE | Configuración propia de Axia Compliance | Entero | ≥ 2; por omisión 3 (J2) | Apartado 5.4; expediente sugerido de RH-13 (e) |
+| COMPLIANCE_RJ_CONFIANZA_REGISTRA | Configuración propia de Axia Compliance | Sí/No | Sin valor por omisión (J5) | Apartado 1.2; módulo 9, RH-13 h (5) |
 | RIT_VENTANA_REGISTRO | Sistema (Axia RH) | Sí/No | Sí solo si la versión depositada del RIT contiene el párrafo de RH-13 (a) | Texto condicionado de los apartados 3 y 5.1 |
 | CHECADOR_REGISTRA_COMIDA | Empresa (existente, módulo 9) | Sí/No | Sin cambio | Apartado 2.2 |
 | SISTEMA_REGISTRO_NOMBRE, SISTEMA_REGISTRO_TIPO | Empresa (existentes, paquete) | Texto / lista | Sin cambio | Apartados 2.1 y 2.5 |
@@ -297,7 +339,7 @@ Ningún nombre nuevo coincide con uno existente del diccionario único (búsqued
 
 ## IX. Decisiones que pido al usuario
 
-**J1. Ventana de registro.** ¿Cómo se tratan los minutos entre una marca anticipada y la hora del turno?
+**J1. Ventana de registro.** *(16/12/2026: el usuario se inclina por una ventana de 15 minutos antes de la entrada. Se ajustó el texto para que sea tiempo libre (II.4, punto 6). Falta confirmar si también aplica a la salida, como recomiendo, porque la fila en el checador al salir genera el mismo problema.)* ¿Cómo se tratan los minutos entre una marca anticipada y la hora del turno?
 - (a) **Reformar el art. 9 del RIT** con una ventana de `COMPLIANCE_RJ_VENTANA_MIN` minutos (15 por omisión) a la entrada y a la salida, en la que el tiempo no se computa salvo orden o trabajo acreditado. Requiere depósito del RIT (aprovechar el del art. 54). **Recomendada.**
 - (b) Sin reforma: registrar solo desde la hora del turno. Sin costo legal, pero obliga a esperar junto al checador y hace llegar al puesto unos minutos después de la hora.
 - (c) Sin reforma ni regla: los minutos anticipados se pagan salvo corrección. Es el estado actual.
@@ -305,16 +347,21 @@ Ningún nombre nuevo coincide con uno existente del diccionario único (búsqued
 
 **J2. Registros fuera del horario.** Confirmación de la persona en la Plataforma como soporte de la corrección; sin respuesta, se paga; recordatorio no disciplinario en los dos primeros y conducta 21 desde el tercero en 30 días. **Recomendada.** Alternativa: solo la jefatura y Recursos Humanos corrigen con otro soporte (más débil en juicio, porque es la palabra de la Empresa).
 
-**J3. Teléfono personal.** Registro con la aplicación en el teléfono personal voluntario, otro medio para quien no lo use, y sin COMP-TD para esa aplicación (Nota de Cerebro en COMP-TI). **Recomendada.**
+**J3. Teléfono personal.** **Aprobada el 16/12/2026.** Registro con la aplicación en el teléfono personal voluntario, otro medio para quien no lo use, y sin COMP-TD para esa aplicación (Nota de Cerebro en COMP-TI). **Recomendada.**
 
-**J4. Acuse con firma** versión por versión, como COMP-TI y COMP-EM. **Recomendada.**
+**J4. Acuse con firma** versión por versión, como COMP-TI y COMP-EM. **Aprobada el 16/12/2026.**
+
+**J5. Personal de confianza y jefaturas (Disposición Quinta, fr. XV).** La STPS dice que «no están obligados» a registrar electrónicamente.
+- (a) **No obligadas; pueden registrar si quieren** (`COMPLIANCE_RJ_CONFIANZA_REGISTRA` = No). Es la lectura literal y evita que una sanción por no registrar se impugne con la disposición. **Recomendada.** Riesgo: en un juicio por tiempo extra de una jefatura, la Empresa no tendrá registro. Ese riesgo ya existe hoy, y la LFT limita el tiempo extra del personal de confianza.
+- (b) Mantener la obligación para todos, como dice hoy el art. 13 del RIT. Es mejor prueba, pero la persona podría alegar que la STPS la exceptúa, y la conducta 3 sería discutible.
+- Si se elige (a), el art. 13 del RIT necesita la misma salvedad (encargo RH-13).
 
 ---
 
 ## X. Pendientes de validación
 
-1. Disposiciones generales de la STPS de la fr. XXXIV: revisar al publicarse (posible 16/12/2026) [S]. Pueden afectar 2.1, 6.2 y el medio alterno.
+1. Disposiciones de la STPS: publicadas en el DOF el 16/12/2026 y analizadas (II.4) [V]. Queda por ver si la STPS emite criterios de interpretación (Disposición Décima Segunda), en particular si los «15 días» son naturales o hábiles y si la fr. XV permite a la Empresa exigir el registro.
 2. Cotejo literal de la fr. XXXIV, del transitorio quinto (DOF 01/05/2026) y de los arts. 58, 784 y 804 [V]/[S]/[PV].
 3. Si la ventana de 15 minutos por omisión se ajusta a la operación típica de los clientes (transporte de personal, turnos con fila en el checador).
 4. Que Axia RH acepte la reforma del art. 9 (RH-13) y la resolución de C9.
-5. Revisión final del texto en Word, como en los hilos 3 y 4, una vez decididas J1 a J4.
+5. Revisión final del texto en Word, como en los hilos 3 y 4, una vez decididas J1, J2 y J5.
