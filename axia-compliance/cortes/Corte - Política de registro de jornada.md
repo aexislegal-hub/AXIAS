@@ -354,7 +354,7 @@ Ningún nombre nuevo coincide con uno existente del diccionario único (búsqued
 **J4. Acuse con firma** versión por versión, como COMP-TI y COMP-EM. **Aprobada el 16/12/2026.**
 
 **J5. Personal de confianza y jefaturas (Disposición Quinta, fr. XV).** **Decisión del usuario (17/12/2026): lo decide cada cliente.** Lo más probable es que solo aplique a algunas personas, así que se marca por persona (`REGISTRO_JORNADA_EXENTO`, en el alta), con una comunicación escrita. La pantalla muestra a RH el riesgo de (a) (sin registro en un juicio por tiempo extra) antes de marcar la exención. La STPS dice que «no están obligados» a registrar electrónicamente.
-- (a) **No obligadas; pueden registrar si quieren** (`COMPLIANCE_RJ_CONFIANZA_REGISTRA` = No). Es la lectura literal y evita que una sanción por no registrar se impugne con la disposición. **Recomendada.** Riesgo: en un juicio por tiempo extra de una jefatura, la Empresa no tendrá registro. Ese riesgo ya existe hoy, y la LFT limita el tiempo extra del personal de confianza.
+- (a) **No obligadas; pueden registrar si quieren** (`REGISTRO_JORNADA_EXENTO` = Sí). Es la lectura literal y evita que una sanción por no registrar se impugne con la disposición. **Recomendada.** Riesgo: en un juicio por tiempo extra de una jefatura, la Empresa no tendrá registro. Ese riesgo ya existe hoy, y la LFT limita el tiempo extra del personal de confianza.
 - (b) Mantener la obligación para todos, como dice hoy el art. 13 del RIT. Es mejor prueba, pero la persona podría alegar que la STPS la exceptúa, y la conducta 3 sería discutible.
 - Encargo RH-13: el art. 13 del RIT lleva la misma salvedad condicionada a la variable.
 
