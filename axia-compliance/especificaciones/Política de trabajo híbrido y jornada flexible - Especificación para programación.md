@@ -1,8 +1,8 @@
 # AXIA COMPLIANCE — POLÍTICA DE TRABAJO HÍBRIDO Y JORNADA FLEXIBLE
 
-**Especificación para programación v0.1** · 17/12/2026 · Hilo 6 de Axia Compliance (trabajo híbrido y jornada flexible)
+**Especificación para programación v1.0** · 17/12/2026 · Hilo 6 de Axia Compliance (trabajo híbrido y jornada flexible)
 
-**Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 16/12/2026; PR 24 y PR 25). Esta especificación sale de ese modelo y **está pendiente de la aprobación del usuario**: los puntos propios de la especificación EP1 a EP4 (sección 13) y los textos de 11.2. Cuando se apruebe, el Cerebro la integra en `axia-compliance/especificaciones/`.
+**Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 16/12/2026; PR 24 y PR 25). Esta especificación sale de ese modelo. El usuario la aprobó el 17/12/2026, con los puntos propios EP1 a EP4 (sección 13) y los textos de 11.2, todos con la recomendación. La redactó el hilo 6 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -315,7 +315,7 @@ Por persona y mes: (días en casa pactados esperados en el mes + días ocasional
 | V8 | Negativa: criterio obligatorio de la lista cerrada (COMP-HJ 3.2) y explicación de al menos 50 caracteres; la explicación no puede contener las palabras de la lista de motivos prohibidos de COMP-HJ 3.3 (embarazo, hijos, hija, hijo, casada, edad, discapacidad, sindicato, denuncia, queja); si las contiene, aviso a quien decide con TXT-HJ-CRITERIO y no se guarda |
 | V9 | Una solicitud abierta (Enviada, Escalada, Convenio pendiente o Acuerdo pendiente) por tipo y persona; antes de COMPLIANCE_HIB_NUEVA_SOLICITUD_FECHA, la persona solo puede volver a pedir marcando «Cambiaron mis circunstancias» |
 | V10 | Horario flexible: el horario pedido conserva la duración diaria, el tiempo de comida y reposo, el tipo de jornada (diurna, nocturna o mixta, calculado igual que el catálogo de jornadas) y los días de descanso de la versión de condiciones; si cambia cualquiera, no se ofrece la parte C (2.4) |
-| V11 | Horario flexible para personas con rol (ROL_PERIODO) o descanso rotativo: según EP2 |
+| V11 | Horario flexible para personas con rol (ROL_PERIODO) o descanso rotativo (EP2): solo horario escalonado, expresado como desplazamiento de la entrada y la salida del turno de cada día, que aplica V10 a cada turno; sin banda de entrada |
 | V12 | Motivo: campo opcional de hasta 500 caracteres con TXT-HJ-MOTIVO a la vista |
 
 ### 6.3 Día a día y terminación
@@ -428,7 +428,7 @@ Por área y por sexo (TRAB_SEXO), del semestre cerrado: solicitudes por tipo; au
 | COMP-HS | Solicitud y respuesta de días en casa o de horario flexible | `modelos/Solicitud y respuesta de días en casa o de horario flexible (COMP-HS).md` | Sistema, por solicitud | A: persona; B: quien decide, con visto bueno de RH; C: ambas partes | COMP-HS | 5.6 |
 | COMP-HR | Recordatorio de condiciones de la modalidad | `modelos/Recordatorio de condiciones de la modalidad (COMP-HR).md` | Sistema, por recordatorio | Sin firma de la persona; lo emite quien lo registra | COMP-HR | 5.6 |
 
-### 11.2 Textos del sistema (plantillas cerradas; pendientes de aprobación del usuario)
+### 11.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 17/12/2026)
 
 | Clave | Texto |
 |---|---|
@@ -478,16 +478,16 @@ DIAS_RESPUESTA_DIAS_EN_CASA, COMPLIANCE_HIB_FLEX, _FLEX_TIPOS, _FLEX_BANDA_MIN, 
 
 ---
 
-## 13. Puntos propios de la especificación (pendientes de aprobación del usuario)
+## 13. Puntos propios de la especificación (aprobados por el usuario el 17/12/2026, con la recomendación)
 
-| # | Punto | Opciones | Recomendación |
+| # | Punto | Opciones | Recomendación (aprobada) |
 |---|---|---|---|
 | **EP1** | **¿Cómo sabe el sistema que hay una queja o denuncia entre la persona y su jefatura?** (COMP-HJ 3.1). Los expedientes del canal solo los ve AEXIS (decisión 37) | (a) Casilla de la persona «Prefiero que decida la dirección del área», sin explicación, **más** una marca silenciosa que la Unidad de Atención activa en el folio cuando la persona señalada es la jefatura de quien denuncia, y que solo usa el motor de asignación; (b) solo la casilla | **(a).** La casilla sola deja la carga en la persona, que puede no querer pedirlo. La marca no revela nada: nadie ve por qué decide la dirección. Requiere encargo a Axia Plataforma |
 | **EP2** | **Horario flexible con rol o descanso rotativo** (V11) | (a) Se permite solo el horario escalonado expresado como desplazamiento del turno de cada día («entrar 30 minutos después de lo que marque el rol»); sin banda; (b) no se ofrece: van por convenio | **(a).** Excluirlos por completo deja fuera a quien trabaja por turnos, que suele necesitarlo más. El desplazamiento no cambia la duración y el módulo 9 lo aplica sobre el turno del día |
 | **EP3** | **Conservación** (5.6) | (a) Lo que lleva a un convenio o a una terminación sigue al contrato (fila 6 de Axia RH); lo negado, cancelado o caducado y el día a día, 1 año; (b) todo sigue al contrato | **(a).** Las negativas solo sirven como prueba en una queja por discriminación, que tiene plazos cortos; guardar todo con el contrato multiplica datos personales sin función. El informe agregado se conserva siempre y es la prueba de criterio |
 | **EP4** | **Acuse vigente** (5.1) | (a) Firma o lectura nueva solo si cambian los apartados 3 a 8; (b) en toda versión nueva | **(a).** Mismo criterio de COMP-TI y COMP-EM: un cambio de redacción en difusión o responsabilidades no justifica volver a firmar |
 
-Además: textos de 11.2.
+Además, los textos de 11.2 (aprobados el 17/12/2026).
 
 ---
 
