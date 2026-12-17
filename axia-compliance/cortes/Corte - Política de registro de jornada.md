@@ -1,6 +1,8 @@
 # Corte — Política de registro de jornada
 
-Hilo 5 de Axia Compliance (punto 4 del mapa, orden D5) · Corte 2 · 17/12/2026 · Estado: **J3 y J4 aprobadas; J1, J2 y J5 pendientes; falta la revisión final del usuario**.
+Hilo 5 de Axia Compliance (punto 4 del mapa, orden D5) · Corte 3 · 17/12/2026 · Estado: **J1 a J5 decididas por el usuario; falta su revisión final del texto**.
+
+**Cambios del corte 3 (17/12/2026):** el usuario aprobó J1 con la ventana de 15 minutos también a la salida y J2 con la recomendación. Sobre J5 decidió que lo resuelve cada cliente, así que `COMPLIANCE_RJ_CONFIANZA_REGISTRA` queda como pregunta de configuración por empresa, sin valor por omisión. El texto de VII no cambia porque ya estaba condicionado.
 
 **Cambios del corte 2 (17/12/2026):**
 1. **Disposiciones de la STPS publicadas** (DOF 16/12/2026, «Disposiciones de carácter general que determinan el ámbito de aplicación y excepción del Registro Electrónico de la Jornada Laboral»), leídas en dof.gob.mx [V]. Análisis en la sección II.4. No regulan registros anticipados ni ventanas, así que J1 sigue en pie.
@@ -339,22 +341,22 @@ Ningún nombre nuevo coincide con uno existente del diccionario único (búsqued
 
 ## IX. Decisiones que pido al usuario
 
-**J1. Ventana de registro.** *(16/12/2026: el usuario se inclina por una ventana de 15 minutos antes de la entrada. Se ajustó el texto para que sea tiempo libre (II.4, punto 6). Falta confirmar si también aplica a la salida, como recomiendo, porque la fila en el checador al salir genera el mismo problema.)* ¿Cómo se tratan los minutos entre una marca anticipada y la hora del turno?
+**J1. Ventana de registro.** **Aprobada el 17/12/2026: opción (a), con 15 minutos a la entrada y a la salida; el tiempo previo a la entrada es tiempo libre (II.4, punto 6).** ¿Cómo se tratan los minutos entre una marca anticipada y la hora del turno?
 - (a) **Reformar el art. 9 del RIT** con una ventana de `COMPLIANCE_RJ_VENTANA_MIN` minutos (15 por omisión) a la entrada y a la salida, en la que el tiempo no se computa salvo orden o trabajo acreditado. Requiere depósito del RIT (aprovechar el del art. 54). **Recomendada.**
 - (b) Sin reforma: registrar solo desde la hora del turno. Sin costo legal, pero obliga a esperar junto al checador y hace llegar al puesto unos minutos después de la hora.
 - (c) Sin reforma ni regla: los minutos anticipados se pagan salvo corrección. Es el estado actual.
 - *Riesgo de (a):* si una jefatura permite trabajar en la ventana, el tiempo se debe y la reforma no lo protege; la mitigan las prohibiciones del apartado 4 y la capacitación. Con (a) la política funciona con el texto (b) mientras el RIT reformado no esté depositado.
 
-**J2. Registros fuera del horario.** Confirmación de la persona en la Plataforma como soporte de la corrección; sin respuesta, se paga; recordatorio no disciplinario en los dos primeros y conducta 21 desde el tercero en 30 días. **Recomendada.** Alternativa: solo la jefatura y Recursos Humanos corrigen con otro soporte (más débil en juicio, porque es la palabra de la Empresa).
+**J2. Registros fuera del horario.** **Aprobada el 17/12/2026 con la recomendación.** Confirmación de la persona en la Plataforma como soporte de la corrección; sin respuesta, se paga; recordatorio no disciplinario en los dos primeros y conducta 21 desde el tercero en 30 días. **Recomendada.** Alternativa: solo la jefatura y Recursos Humanos corrigen con otro soporte (más débil en juicio, porque es la palabra de la Empresa).
 
 **J3. Teléfono personal.** **Aprobada el 16/12/2026.** Registro con la aplicación en el teléfono personal voluntario, otro medio para quien no lo use, y sin COMP-TD para esa aplicación (Nota de Cerebro en COMP-TI). **Recomendada.**
 
 **J4. Acuse con firma** versión por versión, como COMP-TI y COMP-EM. **Aprobada el 16/12/2026.**
 
-**J5. Personal de confianza y jefaturas (Disposición Quinta, fr. XV).** La STPS dice que «no están obligados» a registrar electrónicamente.
+**J5. Personal de confianza y jefaturas (Disposición Quinta, fr. XV).** **Decisión del usuario (17/12/2026): lo decide cada cliente.** `COMPLIANCE_RJ_CONFIANZA_REGISTRA` es una pregunta de configuración por empresa, sin valor por omisión, y la pantalla muestra a RH las dos consecuencias que se describen abajo. Con No se activa el párrafo del 1.2 y la salvedad del art. 13 del RIT (RH-13). La STPS dice que «no están obligados» a registrar electrónicamente.
 - (a) **No obligadas; pueden registrar si quieren** (`COMPLIANCE_RJ_CONFIANZA_REGISTRA` = No). Es la lectura literal y evita que una sanción por no registrar se impugne con la disposición. **Recomendada.** Riesgo: en un juicio por tiempo extra de una jefatura, la Empresa no tendrá registro. Ese riesgo ya existe hoy, y la LFT limita el tiempo extra del personal de confianza.
 - (b) Mantener la obligación para todos, como dice hoy el art. 13 del RIT. Es mejor prueba, pero la persona podría alegar que la STPS la exceptúa, y la conducta 3 sería discutible.
-- Si se elige (a), el art. 13 del RIT necesita la misma salvedad (encargo RH-13).
+- Encargo RH-13: el art. 13 del RIT lleva la misma salvedad condicionada a la variable.
 
 ---
 
@@ -364,4 +366,4 @@ Ningún nombre nuevo coincide con uno existente del diccionario único (búsqued
 2. Cotejo literal de la fr. XXXIV, del transitorio quinto (DOF 01/05/2026) y de los arts. 58, 784 y 804 [V]/[S]/[PV].
 3. Si la ventana de 15 minutos por omisión se ajusta a la operación típica de los clientes (transporte de personal, turnos con fila en el checador).
 4. Que Axia RH acepte la reforma del art. 9 (RH-13) y la resolución de C9.
-5. Revisión final del texto en Word, como en los hilos 3 y 4, una vez decididas J1, J2 y J5.
+5. Revisión final del texto en Word, como en los hilos 3 y 4 (`/mnt/project-files/hilo-5/revision/`).
