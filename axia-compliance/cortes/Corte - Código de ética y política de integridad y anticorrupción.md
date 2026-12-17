@@ -1,6 +1,8 @@
 # Corte — Código de ética y política de integridad y anticorrupción
 
-Hilo 8 de Axia Compliance (punto 5 del mapa, orden D5: «código de ética (con misión, visión y valores), anticorrupción, regalos y conflictos de interés») · Corte 1 · 17/12/2026 · Estado: **propuesta de alcance; decisiones B1 a B7 pendientes del usuario**. No hay texto redactado todavía: se redacta cuando el usuario decida el alcance. Aprobaciones provisionales hasta la revisión final del documento.
+Hilo 8 de Axia Compliance (punto 5 del mapa, orden D5: «código de ética (con misión, visión y valores), anticorrupción, regalos y conflictos de interés») · Corte 2 · 17/12/2026 · Estado: **B1 a B7 decididas por el usuario; redacción propuesta (sección X) pendiente de su revisión final**. Aprobaciones provisionales hasta la revisión final del documento.
+
+**Cambios del corte 2 (17/12/2026):** el usuario aprobó B1 a B7 con la recomendación, incluido el umbral de 3 UMA diarias (B4). Se agregan la redacción de COMP-CE, COMP-AN, COMP-DI y COMP-RG (sección X), los escenarios G15 y G16, el cotejo de los arts. 69, 72, 74, 81, 88 y 89 de la LGRA (II.1), el impacto en el sistema definitivo (VIII) y los encargos que propongo al Cerebro (XI). El corte 1 se conserva en el historial del PR 33.
 
 **Encargo:** el coordinador abrió el hilo el 17/12/2026 con la aprobación del usuario («si sigue con lo de ética»). Indicaciones: leer registro, mapa y cortes cerrados; seguir el método de las instrucciones; proponer las decisiones de alcance antes de redactar. El anexo para contratistas quedó descartado por el usuario (17/12/2026) y la materialidad REPSE la lleva Axia REPSE: este corte no los retoma.
 
@@ -15,7 +17,7 @@ Hilo 8 de Axia Compliance (punto 5 del mapa, orden D5: «código de ética (con 
 
 **Fuentes leídas:** `mapa.md` v1.12 y `registro-de-decisiones.md` v1.12; `README.md` de la línea; especificación del canal (2.3 y 3.4); COMP-CI; cortes de los hilos 2, 3 y 7 (este último, descartado); RIT de Axia RH (arts. 4, 38, 39, 69 a 75, Anexo C y tabla de conductas por artículo); diccionario (1.1 y tablas normativas); encargos de Axia CYA a esta línea.
 
-**Nomenclatura de este corte:** B1 a B7, decisiones que pido al usuario; CE-1 a CE-12, propuestas; C12 y C13, observaciones para el Cerebro; G1 a G14, escenarios. No se usan P, Q, K, D, T, M, S, J, H, HB, AD, RJ, X, CN, E, EP ni V. (C11 la propuso el hilo 7.)
+**Nomenclatura de este corte:** B1 a B7, decisiones del usuario (aprobadas el 17/12/2026); CE-1 a CE-12, propuestas; C12 y C13, observaciones para el Cerebro; G1 a G16, escenarios. No se usan P, Q, K, D, T, M, S, J, H, HB, AD, RJ, X, CN, E, EP ni V. (C11 la propuso el hilo 7.)
 
 **Marcas:** [OBL] requisito legal o condición para que el mecanismo valga; [REC] recomendación; [EST] decisión estratégica; [V] verificado hoy en fuente oficial; [S] fuente secundaria o cotejo de otra línea; [PV] por verificar.
 
@@ -46,7 +48,8 @@ Hilo 8 de Axia Compliance (punto 5 del mapa, orden D5: «código de ética (con 
 | Fuente | Qué aporta | Estado |
 |---|---|---|
 | LGRA, arts. 24, 25, 65 a 72 y 81 | Responsabilidad de la persona moral por faltas graves de particulares; política de integridad; soborno (66), tráfico de influencias, información falsa, colusión (70), contratación indebida de exservidores públicos; sanciones a personas morales y valoración de la política de integridad | [V] Diputados, última reforma DOF 15/12/2025. Cotejo literal del art. 25 pendiente para la redacción [PV] |
-| LGRA, art. 88 | Reducción de sanciones por confesión de quien participó en una falta grave | [PV] cotejo literal; relevante para G9 |
+| LGRA, arts. 69, 72 y 74 | Utilización de información falsa y obstrucción (69); contratación indebida de exservidores públicos: dentro del año siguiente a su separación, con información privilegiada y ventaja en el mercado (72); prescripción de siete años para faltas graves y de particulares, desde la comisión o el cese (74) | [V] Diputados, texto al 15/12/2025 (resumen, sin transcripción literal) |
+| LGRA, arts. 81, 88 y 89 | En las sanciones a personas morales, la denuncia, la colaboración y la reparación por sus órganos o socios atenúan, y no denunciar los actos de corrupción que conocen agrava (81); confesión con reducción de 50 % a 70 % para quien sea primero, aporte pruebas suficientes, coopere y suspenda su participación (88 y 89) | [V] Diputados, texto al 15/12/2025 (resumen) |
 | CPF, art. 11 Bis, A, fr. V, VI y XIV; arts. 221, 222 y 222 Bis | Delitos de los que responde la persona jurídica: tráfico de influencia, cohecho y cohecho a servidores públicos extranjeros, lavado | [V] Diputados, última reforma DOF 13/11/2026 (texto del art. 222 no leído completo [PV]) |
 | CNPP, arts. 421 y 422 | Responsabilidad penal autónoma de la persona jurídica condicionada a la falta de debido control; graduación por la magnitud de esa falta | [V] texto consultado (Justia; cotejo con Diputados, última reforma DOF 28/11/2025) [S] |
 | LFT, art. 47, fr. II; art. 134 | Faltas de probidad u honradez como causa de rescisión; obligaciones de las personas trabajadoras | [S] verificada por el hilo 1 (última reforma DOF 14/05/2026) |
@@ -92,7 +95,9 @@ Hilo 8 de Axia Compliance (punto 5 del mapa, orden D5: «código de ética (con 
 
 ---
 
-## IV. Decisiones de alcance que pido al usuario
+## IV. Decisiones de alcance
+
+**Decididas por el usuario el 17/12/2026: B1 a B7, todas con la opción recomendada** (umbral de B4: 3 UMA diarias). Se conservan las tablas para registrar las alternativas descartadas.
 
 ### B1. Arquitectura documental [EST]
 
@@ -159,7 +164,7 @@ El usuario descartó el anexo de contratistas. Esto es distinto y más acotado: 
 
 ---
 
-## V. Estrategia documental (índices tentativos, si se aprueba B1 (a))
+## V. Estrategia documental (índices; texto completo en la sección X)
 
 **COMP-CE · Código de ética** (2 a 4 páginas)
 1. Para qué sirve y a quién aplica (personas trabajadoras; terceros que actúan en nombre de la Empresa, en lo que les toque).
@@ -188,7 +193,7 @@ El usuario descartó el anexo de contratistas. Esto es distinto y más acotado: 
 
 ---
 
-## VI. Escenarios (G1 a G14)
+## VI. Escenarios (G1 a G16)
 
 | # | Escenario | Respuesta propuesta |
 |---|---|---|
@@ -206,10 +211,12 @@ El usuario descartó el anexo de contratistas. Esto es distinto y más acotado: 
 | G12 | Prescripción | Rigen los plazos del canal (Q2); la verificación preliminar nunca rebasa LN − 15 |
 | G13 | Requerimiento de la autoridad sobre el programa | La plataforma entrega: versiones con fecha, acuses, declaraciones, registros, capacitación y el informe anual. Es la prueba del art. 25 y del debido control |
 | G14 | Persona trabajadora denuncia directo ante la autoridad sin pasar por el canal | Es un derecho; prohibida cualquier represalia (conducta 55) |
+| G15 | Un servidor público exige un pago con amenaza a la integridad o la libertad de la persona (por ejemplo, en un retén o una detención) | Lo que entregue para protegerse no es falta; lo reporta en cuanto esté a salvo (COMP-AN 4.3). Sin esta regla, la política exigiría un heroísmo que ninguna autoridad laboral sostendría |
+| G16 | Un proveedor fracciona regalos pequeños a lo largo del año | Los regalos de una misma fuente en doce meses se suman para el umbral (COMP-AN 5.3) |
 
 ---
 
-## VII. Integración con el sistema (sujeta a B1 a B7)
+## VII. Integración con el sistema
 
 - **Axia RH:** C12 (art. 73: la política de regalos es el capítulo 4 de COMP-AN; tabla de conductas: 40 y 41 también con remisión a COMP-AN; 59 ya cubre soborno y registros falsos); marca de puesto expuesto en el organigrama (nivel organigrama, la decide Axia RH); registro de acuses de COMP-CE y COMP-AN.
 - **Axia Plataforma:** formularios COMP-DI y COMP-RG, recordatorio anual de declaración, bloqueo de autorización por quien tiene conflicto, tipos de folio, conservación, registro de las nuevas variables en el diccionario.
@@ -221,24 +228,355 @@ El usuario descartó el anexo de contratistas. Esto es distinto y más acotado: 
 
 ---
 
-## VIII. Impacto en el sistema (tentativo)
+## VIII. Impacto en el sistema
 
-| Variable | Nivel | Tipo | Validación | Qué activa |
+| Variable | Nivel | Tipo | Validación | Qué texto activa |
 |---|---|---|---|---|
-| EMPRESA_MISION, EMPRESA_VISION, EMPRESA_VALORES | Empresa (ya existen; captura Axia Compliance) | Texto / texto / lista | Opcionales | Apartado 2 del código |
-| COMPLIANCE_REGALOS_UMBRAL_UMA | Configuración propia de Axia Compliance | Número (UMA diarias) | > 0; propuesta 3 (B4) | Umbral de registro de COMP-RG; el sistema lo convierte con la tabla de UMA vigente |
-| PUESTO_EXPUESTO_INTEGRIDAD (nombre provisional; buscar en el diccionario y pedir a Axia RH) | Organigrama | Sí/No por puesto | Lo marca la Empresa | Declaración anual, capacitación anual, autorizaciones (B3, B7) |
-| COMPLIANCE_DI_MES_ANUAL | Configuración propia | Mes | 1 a 12; propuesta: enero | Recordatorio de la declaración anual |
-| COMPLIANCE_INTERMEDIARIO_AUTORIZA | Configuración propia | Puesto | Obligatoria si B6 (a) | Autorización previa de intermediarios |
+| EMPRESA_MISION, EMPRESA_VISION, EMPRESA_VALORES | Empresa (existen; diccionario 1.1; captura Axia Compliance) | Texto / texto / lista | Opcionales; cada una se imprime solo si tiene valor | COMP-CE, apartado 2. Si las tres están vacías, el apartado 2 se omite y se renumera |
+| COMPLIANCE_CE_VERSION, COMPLIANCE_CE_FECHA | Configuración propia (por versión) | Texto / fecha | Las asigna el sistema al publicar | Encabezado de COMP-CE (mismo patrón que COMPLIANCE_TIC_VERSION) |
+| COMPLIANCE_AN_VERSION, COMPLIANCE_AN_FECHA | Configuración propia (por versión) | Texto / fecha | Las asigna el sistema al publicar | Encabezado de COMP-AN |
+| COMPLIANCE_REGALOS_UMBRAL_UMA | Configuración propia | Número (UMA diarias) | > 0; 3 por omisión (B4, 17/12/2026) | COMP-AN 5.3 y 5.4; marca de COMP-RG |
+| COMPLIANCE_REGALOS_UMBRAL_PESOS | Calculada | Moneda | Umbral × UMA diaria vigente (tabla UMA con vigencia); se recalcula al cambiar la UMA | Se muestra en COMP-RG y en la plataforma; **no se imprime en la política** (el texto remite a la UMA) |
+| PUESTO_EXPUESTO_INTEGRIDAD (nombre provisional; no existe en el diccionario) | Organigrama (lo decide Axia RH) | Sí/No por puesto | Sin valor por omisión; la plataforma sugiere marcar los puestos con autorización de gasto, compras, ventas a entes públicos, finanzas, RH y quienes tratan con autoridades | COMP-AN 6.2 b) (declaración anual), 13.2 (capacitación anual); lista calculada PUESTOS_EXPUESTOS_INTEGRIDAD para el anexo de COMP-AN |
+| COMPLIANCE_DI_MES_ANUAL | Configuración propia | Mes | 1 a 12; enero por omisión | COMP-AN 6.2 b); recordatorio anual |
+| COMPLIANCE_AUTORIDAD_ATIENDE | Configuración propia | Lista de puestos | Opcional; si está vacía, atiende la jefatura del centro o quien designe la Dirección | COMP-AN 7.1 |
+| COMPLIANCE_INTERMEDIARIO_AUTORIZA_PUESTO | Configuración propia | Puesto | Obligatoria al activar COMP-AN; no puede ser un puesto que contrate al intermediario y lo autorice a la vez (la plataforma avisa) | COMP-AN 8.1 |
+| COMPLIANCE_ORGANO_CONTACTO | Configuración propia | Nombre y correo | Obligatoria al activar COMP-AN, salvo que la Empresa declare que tiene un único socio; no puede ser la Dirección General | COMP-AN 6.5 y 11.3: recibe las declaraciones y los asuntos de integridad de la Dirección |
+| COMPLIANCE_ANIOS_CONSERVACION_INTEGRIDAD | Configuración propia | Número (años) | ≥ 7 por omisión (LGRA, art. 74); nunca menor que ANIOS_CONSERVACION_DISCIPLINARIOS | COMP-AN 13.4; tabla de conservación |
 
-Nombres provisionales: se buscan en `base-comun/diccionario-variables.md` y se piden por encargo a Axia Plataforma al cerrar el hilo.
+**Registros (nivel evento).** COMP-DI (declaración de intereses), COMP-RG (regalos y atenciones), registro de trato con autoridades (COMP-AN 7.3), registro de intermediarios (8.3) y registro de donativos y patrocinios (9.3). Los nombres de sus campos se piden a Axia Plataforma con el prefijo COMPLIANCE_ al cerrar el hilo (XI). Solo los ven RH autorizado y, cuando le corresponde, el Comité; la jefatura ve solo la medida de organización que le toca aplicar.
 
----
+**Bloqueos y avisos de la plataforma.**
+- COMP-RG con «servidor público» = Sí: no se ofrece la opción «conservar»; muestra la instrucción de COMP-AN 5.2 y el enlace al canal.
+- COMP-RG con valor acumulado de la misma fuente en doce meses por encima de COMPLIANCE_REGALOS_UMBRAL_PESOS: exige decisión; por encima del doble, la turna al Comité.
+- COMP-DI con alguna respuesta «Sí»: tarea para RH con plazo de 10 días hábiles; si quien declara es RH o integra el Comité en el asunto, la tarea va al Comité; si es la Dirección o quien controla la Empresa, a COMPLIANCE_ORGANO_CONTACTO; si quien controla la Empresa es su único socio, solo se registra.
+- Declaración anual vencida (puestos expuestos): aviso a la persona y a RH; no bloquea la nómina ni el acceso.
+- Intermediario sin verificación vigente: aviso al autorizar un pago a su nombre.
 
 ## IX. Pendientes de validación
 
-1. Decisiones B1 a B7 (usuario).
-2. Cotejo literal de LGRA arts. 25, 72 y 88 y CPF art. 222 para la redacción [PV].
+1. Revisión final del usuario de COMP-CE, COMP-AN, COMP-DI y COMP-RG (sección X).
+2. Cotejo literal de LGRA art. 25 y CPF art. 222 [PV]; los arts. 69, 72, 74, 81, 88 y 89 se verificaron en resumen el 17/12/2026 [V].
 3. Clasificación de los datos patrimoniales en la LFPDPPP 2025 (C13) [PV].
-4. Valor por omisión del umbral de regalos (B4): lo confirma el usuario.
+4. Plazo de conservación de los registros de integridad: propongo 7 años por la prescripción del art. 74 de la LGRA (VIII).
 5. Si se publica la reforma del oficial de cumplimiento, revisar B5 (c).
+
+---
+
+## X. Redacción propuesta
+
+**Convenciones:** Arial; «la Empresa»; «las personas trabajadoras»; sin marca AEXIS ni AXIA. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]` y las notas entre corchetes en cursiva no se imprimen. **Acuse:** firma de todo el personal, versión por versión (B2). **Capacitación:** B7.
+
+### X.1 COMP-CE · Código de ética
+
+**CÓDIGO DE ÉTICA DE {{PATRON_RAZON_SOCIAL}}**
+
+Versión {{COMPLIANCE_CE_VERSION}} · Vigente desde el {{COMPLIANCE_CE_FECHA}}
+
+#### 1. Para qué sirve y a quién aplica
+
+1.1. Este código expresa cómo trabajamos en la Empresa y las reglas de conducta que todas las personas deben respetar. Es el código de ética al que se refiere el artículo 73 del Reglamento Interior de Trabajo (el «Reglamento») y, para efectos del Reglamento, una política interna comunicada con acuse. Desarrolla el Reglamento y no lo contradice; en caso de duda prevalece lo más favorable a la persona trabajadora.
+
+1.2. Aplica a todas las personas trabajadoras, de cualquier nivel, incluidas la Dirección y las jefaturas. Quienes actúan ante terceros en nombre de la Empresa sin ser personas trabajadoras, como representantes o gestores, deben respetar los apartados 3.3 y 3.4, en los términos de su contrato y de la política de integridad y anticorrupción.
+
+1.3. El apartado 2 orienta: describe lo que la Empresa quiere ser y no es fuente de medidas disciplinarias. El apartado 3 contiene reglas de conducta: cada una indica el documento que la desarrolla. Las consecuencias de incumplirlas son solo las del apartado 5.
+
+[SI EMPRESA_MISION ≠ vacío o EMPRESA_VISION ≠ vacío o EMPRESA_VALORES ≠ vacío]
+#### 2. Misión, visión y valores
+
+[SI EMPRESA_MISION ≠ vacío]**Misión.** {{EMPRESA_MISION}}[FIN SI]
+
+[SI EMPRESA_VISION ≠ vacío]**Visión.** {{EMPRESA_VISION}}[FIN SI]
+
+[SI EMPRESA_VALORES ≠ vacío]**Valores.** {{EMPRESA_VALORES}}[FIN SI]
+[FIN SI]
+
+*[Nota de redacción: si el apartado 2 se omite, los apartados siguientes se renumeran. Los valores se capturan una sola vez para toda la familia Axia (diccionario, 1.1); Axia CYA los lee para la DNC.]*
+
+#### 3. Reglas de conducta
+
+3.1. **Respeto, igualdad y no discriminación.** Tratamos con respeto a compañeros, jefaturas, clientes, proveedores y visitantes. Ninguna decisión de trabajo se basa en un motivo que la ley prohíbe. La discriminación, la violencia, el acoso y el hostigamiento sexual se previenen y atienden conforme al protocolo de la Empresa (Reglamento, artículos 39, 70 y 71).
+
+3.2. **Trabajo seguro y saludable.** Cumplimos las medidas de seguridad y salud, reportamos los riesgos y cuidamos de no poner en peligro a nadie (Reglamento, Capítulo IX; política de prevención de riesgos psicosociales).
+
+3.3. **Integridad en los negocios.** No ofrecemos, prometemos, damos, pedimos ni aceptamos beneficios indebidos de nadie, ni directamente ni a través de otra persona. Los regalos y atenciones solo se dan o reciben conforme a la política de integridad y anticorrupción, y los conflictos de interés se declaran conforme al artículo 69 del Reglamento y a esa política.
+
+3.4. **Trato con autoridades.** Tratamos con las autoridades con veracidad y por los medios oficiales. Nunca ofrecemos ni entregamos nada a un servidor público, aunque lo pida o sea de poco valor, y solo atiende trámites e inspecciones quien la Empresa autorice (política de integridad y anticorrupción).
+
+3.5. **Registros e información veraces.** Los documentos, registros de asistencia, reportes, facturas y registros contables reflejan lo que realmente ocurrió. No se alteran, ocultan ni simulan (Reglamento, Anexo C, conductas 45 y 59).
+
+3.6. **Cuidado de los bienes y la información.** Usamos los bienes y las herramientas de la Empresa para el trabajo, protegemos la información confidencial y los datos personales, y no hablamos a nombre de la Empresa sin autorización (Reglamento, artículos 45 y 75; política de uso de tecnologías de la información).
+
+3.7. **Competencia leal.** Competimos por la calidad de nuestro trabajo. No acordamos con competidores precios, clientes, territorios ni posturas en concursos, ni intercambiamos con ellos información para esos fines. Elegimos a proveedores y clientes con criterios objetivos.
+
+3.8. **Participación política.** Cada persona es libre de participar en política en su vida privada, fuera de la jornada y sin usar recursos, tiempo ni el nombre de la Empresa. La Empresa no hace aportaciones a partidos, candidaturas ni campañas.
+
+3.9. **Hablar a tiempo y sin represalias.** Preguntamos cuando tenemos dudas y reportamos lo que puede ser un incumplimiento. Nadie sufre represalias por denunciar de buena fe o por colaborar en una investigación.
+
+#### 4. Dudas y denuncias
+
+4.1. Las dudas sobre este código se consultan con la jefatura, con Recursos Humanos o por el canal de denuncias como consulta.
+
+4.2. Cualquier persona puede denunciar incumplimientos de este código, del Reglamento, de las políticas o de la ley por {{CANAL_DENUNCIAS}}, incluso de forma anónima. La Empresa garantiza la confidencialidad y emite el acuse dentro de los {{DIAS_ACUSE_DENUNCIA}} días hábiles siguientes (Reglamento, artículo 74).
+
+4.3. Usar el canal no es requisito para acudir a las autoridades. Nadie puede impedir ni castigar una denuncia ante la autoridad competente.
+
+4.4. Las jefaturas que conozcan una falta grave o muy grave la reportan conforme al artículo 81 del Reglamento.
+
+#### 5. Consecuencias
+
+5.1. El incumplimiento de las reglas del apartado 3 solo da lugar a las medidas que prevé el catálogo de conductas del Reglamento (Anexo C), por el procedimiento de su Capítulo XII. Los casos de discriminación, violencia, acoso y hostigamiento sexual se tramitan por el protocolo.
+
+5.2. Reportar a tiempo un error propio y colaborar para aclarar los hechos se toman en cuenta al graduar la medida (Reglamento, artículo 78).
+
+5.3. Denunciar a sabiendas hechos falsos es una falta (Reglamento, Anexo C, conducta 42).
+
+#### 6. Vigencia, acuse y revisión
+
+6.1. Este código obliga desde que cada persona lo recibe y firma su acuse, versión por versión. Se entrega al ingreso y se explica en la capacitación de inducción.
+
+6.2. El Comité de Integridad y Disciplina revisa este código al menos cada dos años y cuando cambie la ley o la operación de la Empresa, y propone a la Dirección los ajustes.
+
+*[Notas de redacción, no se imprimen: (1) 3.7 es buena práctica y orientación; sin conducta propia en el Anexo C, su incumplimiento solo podría sancionarse como conducta 21 y únicamente si es una regla verificable (acordar precios o posturas con un competidor). (2) 3.8: la prohibición legal de aportaciones de personas morales (Ley General de Partidos Políticos, art. 54) no se cita porque la regla vale como decisión interna, con o sin la reforma electoral de 2026 [PV]. (3) 4.4 no repite el plazo ni el destinatario del art. 81.1 mientras esté abierta C5.]*
+
+### X.2 COMP-AN · Política de integridad y anticorrupción
+
+**POLÍTICA DE INTEGRIDAD Y ANTICORRUPCIÓN DE {{PATRON_RAZON_SOCIAL}}**
+
+Versión {{COMPLIANCE_AN_VERSION}} · Vigente desde el {{COMPLIANCE_AN_FECHA}}
+
+#### 1. Objeto, alcance y relación con otros documentos
+
+1.1. Esta política establece las reglas, responsables, registros y controles para prevenir la corrupción en la Empresa: regalos y atenciones, conflictos de interés, trato con autoridades, intermediarios, donativos y patrocinios. Desarrolla los artículos 39, numeral 6, 69 y 73 del Reglamento Interior de Trabajo (el «Reglamento») y las conductas 40, 41 y 59 de su Anexo C, y no los contradice. Su apartado 5 es la política de regalos a la que se refieren el artículo 73 y la conducta 41.
+
+1.2. Aplica a todas las personas trabajadoras. Los apartados 4 y 8 se aplican también, por contrato, a los intermediarios que actúan ante autoridades en nombre de la Empresa.
+
+1.3. Forma parte del código de ética y se interpreta con él. Las denuncias se tramitan por el canal de denuncias y las medidas disciplinarias por el Reglamento: esta política no crea procedimientos distintos.
+
+#### 2. Definiciones
+
+Para esta política:
+- **Servidor público:** toda persona que desempeña un empleo, cargo o comisión en cualquier dependencia, entidad, órgano autónomo, poder, municipio o empresa del Estado, mexicano o extranjero, o en un organismo internacional, incluidos inspectores, verificadores, notificadores y personal de ventanilla.
+- **Beneficio indebido:** dinero, bienes, servicios, descuentos, empleo, viajes, invitaciones, donativos, favores o cualquier otra ventaja, de cualquier valor, sin una causa legítima y comprobable.
+- **Regalo:** cualquier bien o beneficio que se da o recibe sin pago a valor de mercado. **Atención:** comidas, bebidas, eventos, entretenimiento, viajes u hospedaje.
+- **Intermediario ante autoridad:** persona física o moral que no es persona trabajadora y que tramita, gestiona o representa a la Empresa ante una autoridad, como gestores, agentes aduanales, despachos de trámites o consultores que obtienen permisos o licencias.
+- **Puesto expuesto:** el que la Empresa marca así en su organigrama por su exposición a riesgos de integridad. Los puestos expuestos vigentes se enlistan en el anexo de esta política.
+- **Parientes:** cónyuge, concubina o concubinario, pareja, y parientes por consanguinidad hasta el cuarto grado o por afinidad hasta el segundo.
+
+#### 3. Responsables
+
+3.1. **Recursos Humanos** recibe las declaraciones de intereses y los registros de regalos, aplica con la jefatura las medidas de organización del artículo 69 del Reglamento, autoriza regalos y atenciones hasta el doble del umbral del apartado 5, lleva los registros de esta política y apoya al Comité.
+
+3.2. **El Comité de Integridad y Disciplina** ejerce las funciones del apartado 11, conforme a sus lineamientos.
+
+3.3. **{{COMPLIANCE_INTERMEDIARIO_AUTORIZA_PUESTO}}** autoriza la contratación de intermediarios ante autoridad (apartado 8).
+
+3.4. **Las jefaturas** aplican las medidas de organización que les corresponden, verifican que su equipo conozca esta política y reportan lo que conozcan conforme al artículo 81 del Reglamento.
+
+3.5. **La Dirección** aprueba esta política y sus cambios, asigna los recursos para aplicarla y recibe el informe anual del apartado 11.
+
+#### 4. Prohibiciones absolutas
+
+4.1. Nadie puede, directamente ni a través de otra persona:
+a) prometer, ofrecer o entregar un beneficio indebido a un servidor público, o a otra persona por indicación suya, para que haga o deje de hacer algo relacionado con sus funciones o con las de otro servidor público, aunque no se acepte, sea de poco valor o lo pida el propio servidor público. Esto incluye los pagos para «agilizar» o «facilitar» un trámite;
+b) usar su influencia, poder económico o político, real o ficticio, sobre un servidor público para obtener un beneficio o ventaja para la Empresa o para otra persona;
+c) presentar a una autoridad documentos o información falsos o alterados, o simular el cumplimiento de requisitos;
+d) acordar con competidores u otras personas posturas, precios o el reparto de contratos en procedimientos de contratación pública o privada;
+e) ofrecer o aceptar un beneficio indebido de clientes, proveedores o cualquier particular a cambio de una decisión de negocios, y
+f) registrar operaciones inexistentes, ocultar operaciones o llevar cuentas fuera de los registros de la Empresa.
+
+4.2. Los pagos a autoridades solo pueden ser derechos, contribuciones, multas o aprovechamientos, por los medios oficiales, a nombre de la Empresa y con comprobante oficial. Nunca se entrega efectivo a una persona.
+
+4.3. Si un servidor público exige un pago bajo amenaza a la integridad física, la salud o la libertad de una persona, lo que esta entregue para protegerse no es falta. Lo reporta por el canal o a Recursos Humanos en cuanto esté a salvo.
+
+4.4. Las conductas de este apartado son faltas de probidad u honradez (Reglamento, Anexo C, conducta 59) y pueden constituir faltas administrativas o delitos que la Empresa puede denunciar.
+
+#### 5. Regalos y atenciones
+
+5.1. **Principio.** Solo se dan o reciben regalos y atenciones ocasionales, de valor razonable, abiertos y sin que se espere nada a cambio.
+
+5.2. **Siempre prohibido**, sin importar el valor:
+a) dar u ofrecer a servidores públicos cualquier regalo o atención, incluidas comidas, viajes y hospedaje. Solo se permite ofrecer agua o café en las instalaciones de la Empresa durante una diligencia;
+b) dar o recibir efectivo o equivalentes, como tarjetas de regalo, vales, monederos electrónicos o transferencias;
+c) dar o recibir regalos o atenciones de quien participa en una negociación, concurso, auditoría, inspección o decisión en curso con la Empresa en la que interviene la persona;
+d) pedir regalos o atenciones, y
+e) dar o recibir cualquier cosa a cambio de una decisión o un trato preferente.
+
+Si alguien recibe un regalo de este tipo, lo devuelve y lo registra en el formato COMP-RG dentro de los tres días hábiles siguientes. Si viene de un servidor público o se dio a cambio de algo, también lo reporta por el canal.
+
+5.3. **Umbral.** Con particulares, se pueden dar o recibir sin trámite regalos y atenciones cuyo valor estimado no exceda {{COMPLIANCE_REGALOS_UMBRAL_UMA}} veces el valor diario de la Unidad de Medida y Actualización vigente, por regalo o por persona en cada atención. Los regalos de una misma fuente en doce meses se suman.
+
+5.4. **Por encima del umbral**, quien recibe:
+a) lo registra en COMP-RG dentro de los tres días hábiles siguientes y lo entrega o resguarda hasta que se decida;
+b) Recursos Humanos decide, dentro de los cinco días hábiles siguientes, si se devuelve con una carta de agradecimiento, se comparte en el área, se dona con constancia o, de forma excepcional y motivada, se conserva. Si el valor excede el doble del umbral, decide el Comité, y
+c) los viajes y el hospedaje pagados por terceros requieren autorización previa de Recursos Humanos, o del Comité si exceden el doble del umbral.
+
+5.5. **Dar regalos y atenciones** a clientes y otros particulares solo se hace con cargo a la Empresa, dentro del presupuesto que autorice y con las mismas reglas de valor y registro.
+
+5.6. Dar, recibir u ofrecer regalos o atenciones en contra de este apartado es la conducta 41 del Anexo C del Reglamento. Registrar a tiempo excluye la falta cuando la persona actuó de buena fe y no se trata de un caso del numeral 5.2.
+
+#### 6. Conflictos de interés
+
+6.1. **Qué se declara.** Conforme al artículo 69 del Reglamento, se declaran:
+a) las relaciones de pareja o de parentesco con otra persona de la Empresa con quien exista relación jerárquica directa o supervisión, y
+b) los intereses económicos o personales, propios o de parientes, en clientes, proveedores o competidores de la Empresa, como participar en su capital, ocupar en ellos un cargo o empleo, asesorarlos o tener con ellos un negocio o un crédito fuera de condiciones de mercado.
+También se informan, sin que su omisión sea falta por sí misma, haber sido servidor público en los doce meses anteriores al ingreso y tener parientes que sean servidores públicos con intervención en trámites de la Empresa. No se declara nada más de la vida privada. No se piden montos, saldos ni patrimonio.
+
+6.2. **Cuándo.** La declaración se presenta en el formato COMP-DI:
+a) al ingreso, todas las personas;
+b) cada año, en {{COMPLIANCE_DI_MES_ANUAL}}, quienes ocupen un puesto expuesto, y
+c) dentro de los cinco días hábiles siguientes a que surja la situación o la persona la advierta y, en todo caso, antes de intervenir en la decisión afectada.
+
+6.3. **Abstención.** Mientras se resuelve, la persona no interviene en la decisión afectada. A su jefatura solo le informa que tiene un impedimento, sin detalle.
+
+6.4. **Resolución.** Recursos Humanos, con la jefatura, adopta dentro de los diez días hábiles siguientes la medida de organización que corresponda, como reasignar la supervisión, excluir a la persona de ciertas decisiones o exigir una segunda autorización. La medida no afecta el salario ni la categoría (Reglamento, artículo 69) y se comunica por escrito a la persona.
+
+6.5. **Quién resuelve en casos especiales.** Resuelve el Comité cuando la persona que declara es de Recursos Humanos, cuando Recursos Humanos tiene interés en el asunto o cuando no resolvió en plazo. Si quien declara es la Dirección o quien controla la Empresa, la declaración se dirige a {{COMPLIANCE_ORGANO_CONTACTO}}, en representación del órgano de administración o de los socios no involucrados.
+
+6.6. **Confidencialidad.** La declaración solo la consultan Recursos Humanos autorizado y, cuando le corresponde, el Comité o la persona del numeral 6.5. La jefatura conoce solo la medida que debe aplicar.
+
+6.7. **Consecuencias.** Declarar un conflicto nunca es falta. Omitir la declaración es la conducta 40 del Anexo C; declarar hechos falsos puede ser la conducta 59.
+
+6.8. **Ingreso.** Para los puestos expuestos, Recursos Humanos revisa la declaración y las referencias laborales antes del alta. Un conflicto declarado no impide la contratación si puede administrarse con una medida de organización. La Empresa no pide antecedentes penales salvo que una ley lo exija para el puesto, y ningún criterio de esta política autoriza una distinción discriminatoria.
+
+#### 7. Trato con autoridades
+
+7.1. Solo atienden inspecciones, verificaciones, visitas y trámites ante autoridades [SI COMPLIANCE_AUTORIDAD_ATIENDE ≠ vacío]quienes ocupen los puestos de {{COMPLIANCE_AUTORIDAD_ATIENDE}}, o quien la Dirección designe por escrito para un caso[FIN SI][SI COMPLIANCE_AUTORIDAD_ATIENDE = vacío]la jefatura del centro de trabajo o quien la Dirección designe por escrito[FIN SI].
+
+7.2. Quien atiende:
+a) identifica al servidor público y la orden o el fundamento de la diligencia;
+b) no ofrece ni negocia nada fuera de lo que establece la ley;
+c) procura que otra persona de la Empresa esté presente en las reuniones con servidores públicos que decidan un trámite de la Empresa, salvo en diligencias que la ley prevé con una sola persona, y
+d) si un servidor público pide un beneficio, lo rechaza, no negocia, termina la conversación si puede hacerlo y lo reporta ese mismo día por el canal.
+
+7.3. Cada inspección, visita, reunión o trámite presencial se registra en la plataforma dentro del día hábil siguiente: fecha, autoridad, objeto, asistentes y resultado. El registro del expediente de inspección cumple este requisito cuando la visita ya consta en él.
+
+7.4. La Empresa decide, con su asesoría, si denuncia ante la autoridad competente lo reportado conforme al numeral 7.2 d). Esto no impide que la persona lo denuncie directamente.
+
+7.5. **Exservidores públicos.** Quien haya sido servidor público en los doce meses anteriores a su ingreso no atiende trámites ante la institución en la que trabajó durante ese plazo ni usa información a la que tuvo acceso por su cargo y que no sea pública.
+
+#### 8. Intermediarios ante autoridad
+
+8.1. Antes de contratar a un intermediario ante autoridad, el área que lo necesita obtiene la autorización de {{COMPLIANCE_INTERMEDIARIO_AUTORIZA_PUESTO}}, que verifica y deja constancia de:
+a) su identidad y, si es persona moral, su constitución y su representante;
+b) su declaración de que no es ni ha sido en los doce meses anteriores servidor público de la autoridad ante la que actuará, ni pariente de quien decide el trámite;
+c) que sus honorarios son razonables para el servicio y que distingue los honorarios de los derechos o pagos oficiales, y
+d) que el contrato o la orden de compra incluye la cláusula del numeral 8.4.
+
+8.2. Los derechos y pagos oficiales los paga la Empresa directamente cuando sea posible. Los pagos al intermediario se hacen por transferencia a una cuenta a su nombre, contra factura y comprobante del servicio. No se pagan «gastos de gestión» sin comprobante.
+
+8.3. Recursos Humanos o el área que designe la Dirección lleva el registro de intermediarios autorizados con la fecha de su verificación, que se renueva cada año mientras la relación esté vigente. Si aparece una señal de alerta, como honorarios desproporcionados, pagos en efectivo, resultados garantizados, recomendación del intermediario por el propio servidor público o pagos a terceros, se suspenden los pagos y se consulta al Comité.
+
+8.4. **Cláusula anticorrupción para el contrato o la orden de compra:**
+
+> «El Prestador declara que conoce la política de integridad y anticorrupción de {{PATRON_RAZON_SOCIAL}} en lo que se refiere al trato con autoridades. Se obliga a no prometer, ofrecer ni entregar, directamente ni por otra persona, beneficio indebido alguno a servidores públicos con motivo de los servicios, y a no presentar documentos o información falsos. Declara que no es ni ha sido en los doce meses anteriores servidor público de la autoridad ante la que actuará, ni pariente de quien decide el trámite. Distinguirá en sus facturas los honorarios de los derechos o pagos oficiales y conservará los comprobantes de estos. El incumplimiento de esta cláusula es causa de rescisión inmediata sin responsabilidad para {{PATRON_RAZON_SOCIAL}}, que podrá retener los pagos relacionados con el acto irregular y denunciar los hechos.»
+
+#### 9. Donativos, patrocinios y aportaciones
+
+9.1. La Empresa no hace aportaciones, en dinero o en especie, a partidos políticos, candidaturas, campañas ni organizaciones vinculadas a ellos.
+
+9.2. Los donativos y patrocinios requieren aprobación previa del Comité. Se hacen solo a organizaciones con existencia legal verificada, por transferencia a su nombre y con comprobante. No se hacen a petición de un servidor público que tenga un trámite pendiente de la Empresa, salvo que se trate de un programa público oficial con comprobante a nombre de la institución.
+
+9.3. Recursos Humanos o el área que designe la Dirección lleva el registro de donativos y patrocinios.
+
+#### 10. Registros veraces
+
+Toda operación se registra con su soporte y por su valor real. Nadie puede emitir, aceptar ni registrar comprobantes que no amparen operaciones reales.
+
+#### 11. Funciones de integridad del Comité
+
+11.1. Además de sus funciones disciplinarias, el Comité de Integridad y Disciplina:
+a) resuelve los conflictos de interés en los casos del numeral 6.5;
+b) decide sobre los regalos y atenciones que exceden el doble del umbral y autoriza los viajes y el hospedaje en esos casos (numeral 5.4);
+c) autoriza, por escrito y con motivo, las excepciones a esta política que no se refieran a sus prohibiciones absolutas ni al numeral 5.2;
+d) aprueba los donativos y patrocinios (numeral 9.2);
+e) resuelve las consultas sobre intermediarios con señales de alerta (numeral 8.3), y
+f) revisa cada año la aplicación de esta política y del código de ética y entrega a la Dirección un informe con: número de declaraciones, registros, autorizaciones y excepciones; cumplimiento de la capacitación; intermediarios vigentes; los datos agregados del informe anual del canal de denuncias sobre corrupción, regalos y conflictos de interés; cambios en la ley, y propuestas de mejora.
+
+11.2. El Comité resuelve las consultas de los incisos a) a e) dentro de los cinco días hábiles siguientes, conforme a sus lineamientos. Quien tenga interés en el asunto se excusa. Quien resolvió una consulta no interviene en el procedimiento disciplinario que derive de los mismos hechos.
+
+11.3. El Comité no investiga denuncias: las que reciba las registra en el canal. Si el asunto involucra a la Dirección o a quien controla la Empresa, lo turna a {{COMPLIANCE_ORGANO_CONTACTO}}.
+
+#### 12. Denuncia, investigación y consecuencias
+
+12.1. Las personas que conozcan un incumplimiento de esta política pueden reportarlo por {{CANAL_DENUNCIAS}}, incluso de forma anónima, o ante la autoridad competente. Las denuncias se investigan conforme al procedimiento del canal de denuncias.
+
+12.2. Las medidas disciplinarias solo son las del Anexo C del Reglamento: conductas 40, 41 y 59 y, cuando la conducta no esté prevista en otro punto, la 21. Las represalias contra quien denuncie o colabore son la conducta 55. La Empresa decide, conforme a la Ley Federal del Trabajo, si los hechos justifican rescindir la relación.
+
+12.3. Si los hechos pueden generar responsabilidad de la Empresa, la Dirección valora con su asesoría denunciarlos y colaborar con la autoridad.
+
+#### 13. Acuse, capacitación, vigencia y conservación
+
+13.1. Esta política obliga desde que cada persona firma su acuse. Los cambios en los apartados 4 a 9 requieren un nuevo acuse con firma; los demás se comunican con aviso.
+
+13.2. Todas las personas reciben al ingreso la capacitación sobre el código de ética y las reglas básicas de regalos y conflictos de interés. Quienes ocupan puestos expuestos reciben cada año la capacitación sobre esta política completa.
+
+13.3. El Comité revisa esta política cada año conforme al numeral 11.1 f).
+
+13.4. Las declaraciones, los registros, las autorizaciones y sus constancias se conservan durante la relación de trabajo y {{COMPLIANCE_ANIOS_CONSERVACION_INTEGRIDAD}} años después de la última actuación del registro, con acceso restringido.
+
+**Anexo. Puestos expuestos vigentes.** {{PUESTOS_EXPUESTOS_INTEGRIDAD}}
+
+*[Notas de redacción, no se imprimen: (1) 4.1 sigue las conductas de los arts. 66 a 70 de la LGRA en lenguaje llano, sin citarlos para no fijar numeración en el texto. (2) 4.3 es decisión del hilo (G15): sin ella la política exigiría lo inexigible. (3) 5.2 a) permite agua o café durante una diligencia: no es un beneficio con valor y negarlo es impráctico; si el usuario prefiere cero absoluto literal, se quita. (4) 5.6, segunda frase: protege a quien registra de buena fe; sin ella la conducta 41 castigaría el registro tardío de un regalo que el proveedor dejó sin aviso. (5) 7.5 desarrolla el art. 72 de la LGRA con una medida de organización, no con una prohibición de contratar. (6) 13.4: plazo de siete años por la prescripción del art. 74 de la LGRA para faltas de particulares (pendiente 4).]*
+
+### X.3 COMP-DI · Declaración de intereses
+
+**DECLARACIÓN DE INTERESES**
+
+Folio {{DOC_FOLIO}} · Tipo: [ ] Ingreso [ ] Anual [ ] Situación nueva · Fecha: {{COMPLIANCE_DI_FECHA}}
+
+Persona que declara: {{TRAB_NOMBRE}} · Puesto: {{PUESTO}} · Área: {{AREA}}
+
+Conforme al artículo 69 del Reglamento Interior de Trabajo y al apartado 6 de la política de integridad y anticorrupción, declaro lo siguiente. No se piden montos, saldos ni patrimonio.
+
+| # | Pregunta | Sí / No | Si es «Sí»: con quién, qué relación o interés, desde cuándo y en qué decisiones podría influir |
+|---|---|---|---|
+| 1 | ¿Tiene una relación de pareja o de parentesco con otra persona de la Empresa con quien exista relación jerárquica directa o que le supervise o a quien supervise? | | |
+| 2 | ¿Usted o algún pariente participa en el capital, ocupa un cargo o empleo, asesora o tiene un negocio o crédito fuera de condiciones de mercado con un cliente, proveedor o competidor de la Empresa? | | |
+| 3 | ¿Tiene otro empleo o actividad remunerada para un cliente, proveedor o competidor de la Empresa? | | |
+| 4 | ¿Fue servidor público en los doce meses anteriores a su ingreso? ¿Dónde? *(solo en la declaración de ingreso)* | | |
+| 5 | ¿Algún pariente es servidor público con intervención en trámites de la Empresa? | | |
+| 6 | ¿Existe otra situación que pueda influir en sus decisiones de trabajo? | | |
+
+Declaro que la información es verdadera y completa y que avisaré cualquier cambio dentro de los cinco días hábiles siguientes. Los datos se tratan conforme al aviso de privacidad para personas trabajadoras.
+
+Firma: ______________________
+
+**Para Recursos Humanos (no lo ve la jefatura):** fecha de recepción · quién resuelve (Recursos Humanos, Comité o {{COMPLIANCE_ORGANO_CONTACTO}}) · medida de organización · fecha de comunicación a la persona y a la jefatura (solo la medida) · seguimiento.
+
+### X.4 COMP-RG · Registro de regalos y atenciones
+
+**REGISTRO DE REGALOS Y ATENCIONES**
+
+Folio {{DOC_FOLIO}} · Fecha del registro: {{COMPLIANCE_RG_FECHA}}
+
+| Campo | Dato |
+|---|---|
+| Persona que registra | {{TRAB_NOMBRE}}, {{PUESTO}} |
+| Recibido o dado | [ ] Recibido [ ] Dado |
+| Fecha en que se recibió o se dio | |
+| De quién o para quién (persona y organización) | |
+| ¿Es servidor público? | [ ] Sí [ ] No |
+| Relación con la Empresa | [ ] Cliente [ ] Proveedor [ ] Otro: ____ |
+| ¿Hay una negociación, concurso, auditoría, inspección o decisión en curso con esa persona u organización en la que usted interviene? | [ ] Sí [ ] No |
+| Descripción y ocasión | |
+| Valor estimado | $ ____ (umbral vigente: {{COMPLIANCE_REGALOS_UMBRAL_PESOS}}) |
+| ¿Dónde está ahora? | [ ] Entregado a Recursos Humanos [ ] Lo resguardo yo [ ] Ya se devolvió |
+
+**Decisión** (Recursos Humanos hasta el doble del umbral; Comité por encima): [ ] Devolver [ ] Compartir en el área [ ] Donar a ____ [ ] Conservar (motivo: ____) · Quién decidió · Fecha · Constancia (carta de devolución o recibo de donación).
+
+**Carta de devolución (texto modelo):** «Agradecemos su atención. Conforme a nuestra política de integridad y anticorrupción, no podemos aceptar este obsequio y se lo devolvemos con aprecio. Esto no afecta en nada nuestra relación.»
+
+*[Nota de redacción: con «servidor público» = Sí o «decisión en curso» = Sí, la plataforma no ofrece «Conservar» ni «Compartir» y muestra la regla del numeral 5.2 de COMP-AN.]*
+
+---
+
+## XI. Encargos que propongo al Cerebro (al cerrar el hilo)
+
+| Línea | Encargo |
+|---|---|
+| Axia RH | (1) C12: el art. 73 del RIT dice «política de regalos»; propongo «la política de integridad y anticorrupción, que incluye la de regalos», y en la tabla de conductas por artículo, la 40 y la 41 también con COMP-AN. (2) PUESTO_EXPUESTO_INTEGRIDAD en el organigrama, con la lista calculada PUESTOS_EXPUESTOS_INTEGRIDAD. (3) C13: el aviso de privacidad para personas trabajadoras debe cubrir COMP-DI (datos de parientes; sin datos patrimoniales). (4) Registro de políticas: COMP-CE y COMP-AN con acuse firmado. (5) COMP-DI de ingreso en la lista de documentos del alta |
+| Axia Plataforma | Formularios COMP-DI y COMP-RG con folio; registros de trato con autoridades, intermediarios y donativos; recordatorio anual; bloqueos y avisos de la sección VIII; COMPLIANCE_REGALOS_UMBRAL_PESOS calculada con la tabla de UMA; filas de conservación (COMPLIANCE_ANIOS_CONSERVACION_INTEGRIDAD); registro en el diccionario de las variables de VIII y de los campos de los registros |
+| Axia CYA | Capacitación (B7): al ingreso para todo el personal (código y reglas básicas) y anual para puestos expuestos (COMP-AN completa), con preguntas de comprobación que el hilo entrega en el corte final |
+| COMP-CI (Nota de Cerebro) | 2.1 f): remitir a la lista cerrada de COMP-AN 11.1; 4.1 e): agregar como causa de excusa haber resuelto una consulta de integridad sobre los mismos hechos |
+| Especificación del canal (Nota de Cerebro) | Criterio de la marca «posible responsabilidad de la persona moral»: hechos de COMP-AN 4.1 cometidos en nombre o en beneficio de la Empresa |
