@@ -1,6 +1,10 @@
 # Corte - F2 Contratos
 
-Fecha: 17/12/2026 · Hilo de F2 de Axia REPSE: «Contratos de servicios especializados» · Estado: **entregado con diez decisiones pendientes del usuario (F2-1 a F2-10, sección IV.1).** La sección VI contiene reglas y textos **propuestos**: pasan a decididos con la aprobación del usuario (provisional hasta la revisión final, instrucciones, sección 12). No contiene la especificación para programación ni el modelo completo del contrato: se redactan cuando la función esté decidida. Los nombres de datos son propuestas al Cerebro; no se crean variables.
+Fecha: 17/12/2026 · Hilo de F2 de Axia REPSE: «Contratos de servicios especializados» · Estado: **función decidida: el usuario aprobó F2-1 a F2-10 el 17/12/2026, F2-4 con cambio (provisionales hasta la revisión final, instrucciones, sección 12).** La sección VI contiene las reglas y los textos decididos: base de la especificación para programación y del modelo completo del contrato, que se redactan cuando el Cerebro integre este corte y el usuario los pida. Los nombres de datos son propuestas al Cerebro; no se crean variables.
+
+**Decisiones del usuario (17/12/2026).** F2-1 dos vías: modelo de la Empresa o contrato del cliente con Anexo REPSE y lista de revisión · F2-2 «Vigente» = firmado por ambas partes, cliente verificado y dentro de sus fechas; sin Vigente no hay oficio de asignación; «Con faltante de contenido mínimo» sí permite oficios, con rojo y decisión del responsable · F2-3 verificación del objeto y la actividad preponderante del cliente con fuente, declaración y análisis del responsable en bitácora · **F2-4 con cambio del usuario: si un tercero ejecutaría el mismo servicio, no se bloquea el contrato; solo sale una alerta en el tablero general de compliance** · F2-5 aviso pactado de cancelación, negativa o baja de actividad en cinco días hábiles, con suspensión y terminación sin pena · F2-6 término obligatorio y prórroga solo por convenio, alerta 60 días antes · F2-7 número aproximado por lugar, margen de 20 % y Anexo B actualizado firmado · F2-8 entregas legales siempre y contractuales solo marcadas; correo con acuse como entrega; el cliente informa la fecha de pago · F2-9 una sola captura del cliente y del contrato en F2; encargo a Axia RH · F2-10 firma autógrafa por omisión o e.firma por enlace. Las recomendaciones R1 a R7 se integran a las reglas. Los plazos contractuales quedan fijos en el texto (VI.5).
+
+**Riesgo de F2-4 explicado al usuario (17/12/2026; instrucciones, sección 11).** Que un tercero ejecute con su personal el mismo servicio es subcontratación de personal (LFT 12 y 13, interpretación ◐) y causa de cancelación del registro (Décimo Quinto); además, el contrato generado declara que la Empresa presta los servicios con personal propio (VI.5, cláusula 3), lo que deja de ser exacto. Alternativa lícita: que el cliente contrate directamente al tercero. El usuario mantiene la alerta sin bloqueo; no se vuelve a plantear salvo hecho nuevo.
 
 **Convenciones de este corte** (las mismas de los cortes del hilo 1 y de F1).
 
@@ -131,14 +135,14 @@ Fecha: 17/12/2026 · Hilo de F2 de Axia REPSE: «Contratos de servicios especial
 
 ## IV. Matriz de propuestas y escenarios
 
-### IV.1 Decisiones para el usuario
+### IV.1 Decisiones del usuario (aprobadas el 17/12/2026; F2-4 con cambio)
 
 | # | Problema | Riesgo | Cambio propuesto | Carácter | Recomendación |
 |---|---|---|---|---|---|
 | **F2-1** [E] | Muchos clientes imponen su contrato | Contratos reales fuera del control; contenido mínimo incompleto observado en la visita | **Dos vías:** (a) modelo de la Empresa generado por la plataforma; (b) contrato del cliente cargado, con lista de revisión del contenido mínimo (D4) y **Anexo REPSE** generado por la plataforma para cubrir lo que falte. Contratos anteriores a la contratación de la línea entran por la vía (b) | Obligatorio | Sí, las dos vías |
 | **F2-2** [E] | «Vigente» no está definido y decide el bloqueo del oficio de asignación | Asignar personal con un contrato sin firma o vencido: la inspección observa contrato sin firma o sin vigencia | **Vigente** = ejemplar firmado por ambas partes, verificación del cliente registrada (F2-3), fecha de inicio llegada y término no vencido. Sin «Vigente», Axia RH no genera oficio de asignación; con lugar Empresa, la asignación sin oficio (P2) queda con alerta roja | Obligatorio | Sí |
 | **F2-3** [E] | El sistema no puede decidir si el servicio forma parte del objeto o de la actividad preponderante del cliente | Causa de cancelación del registro (Décimo Quinto, b) | Verificación por contrato: constancia de situación fiscal y objeto social del cliente con fecha, declaración del cliente en el contrato y análisis del responsable en bitácora. Si el responsable concluye que forma parte, el contrato no puede pasar a Vigente. Se repite en cada prórroga y cuando el cliente avise un cambio | Obligatorio | Sí |
-| **F2-4** [E] | Subcontratación en cadena (F1-7) | Subcontratación de personal; causa de cancelación | Pregunta por contrato: «¿Intervendrán en la ejecución personas que no son trabajadoras de la Empresa?» No · Sí, para un servicio distinto (el tercero entra al catálogo de proveedores, D7; su verificación es de F3) · Sí, para el mismo servicio: **no se genera el contrato** (bloqueo nuevo, que amplía D5) | Obligatorio | Sí, con bloqueo en el tercer caso |
+| **F2-4** [E] | Subcontratación en cadena (F1-7) | Subcontratación de personal; causa de cancelación | Pregunta por contrato: «¿Intervendrán en la ejecución personas que no son trabajadoras de la Empresa?» No · Sí, para un servicio distinto (el tercero entra al catálogo de proveedores, D7; su verificación es de F3) · Sí, para el mismo servicio: se propuso que **no se generara el contrato** | Obligatorio | **Decidido con cambio:** con «mismo servicio» no hay bloqueo; alerta roja en el tablero general de compliance, que permanece mientras la respuesta no cambie |
 | **F2-5** [E] | F1-6 dejó a F2 si el contrato obliga a avisar la cancelación | Reclamo del cliente por efectos fiscales perdidos; multa a ambos si se sigue prestando | El modelo y el Anexo REPSE obligan a avisar la **cancelación, la negativa de la renovación o la baja de una actividad del contrato** en cinco días hábiles desde la notificación, con suspensión de los servicios afectados desde esa fecha y terminación sin pena. No se avisa el inicio del procedimiento. La plataforma prepara el correo; el responsable lo confirma (F1-6) | Estratégico | Sí |
 | **F2-6** [E] | Contratos sin término o con prórroga automática | Inspección con contrato sin término o vencido en el papel | Término obligatorio; prórroga solo por convenio que genera la plataforma; alerta 60 días naturales antes del término (plazo interno en REPSE_TABLA_PLAZOS) | Recomendable | Sí |
 | **F2-7** [E] | El número aproximado se desactualiza | Incongruencia contrato-ICSOE-SISUB-SUA que dispara visitas (P4) | Número total y por lugar de prestación (Anexo B). Cuando las personas asignadas (P2, F5) se apartan más de un margen que fija la Empresa (20 % por omisión), alerta y Anexo B actualizado, firmado por ambas partes | Recomendable | Sí, margen 20 % |
@@ -171,7 +175,7 @@ Fecha: 17/12/2026 · Hilo de F2 de Axia REPSE: «Contratos de servicios especial
 | E7 | Una actualización elimina una actividad del contrato | Prestar una actividad no registrada (Décimo Quinto, a) | Suspensión de los servicios de esa actividad; aviso F2-5; si el contrato no tiene otra actividad, «Suspendido por registro» |
 | E8 | El contrato necesita una actividad no registrada | D5 | No se genera; ruta a F1 para actualizar el registro (corte F1, E7) |
 | E9 | El cliente modifica su objeto social o cambia su actividad preponderante | Puede volver ilícito el servicio | El aviso del cliente (cláusula 2) abre una nueva verificación F2-3; si el responsable concluye que forma parte, suspensión y terminación |
-| E10 | La Empresa quiere apoyarse en otra prestadora para el mismo servicio por un pico de demanda | Subcontratación en cadena (II.4) | Bloqueo F2-4; salida lícita: que el cliente contrate directamente a la otra prestadora, o que la Empresa contrate personal propio |
+| E10 | La Empresa quiere apoyarse en otra prestadora para el mismo servicio por un pico de demanda | Subcontratación en cadena (II.4) | Alerta roja en el tablero general de compliance (F2-4, sin bloqueo); la alerta propone la salida lícita: que el cliente contrate directamente a la otra prestadora, o que la Empresa contrate personal propio |
 | E11 | El personal asignado excede el número aproximado | Incongruencia con ICSOE, SISUB y SUA (P4) | Alerta al superar el margen; Anexo B actualizado firmado (F2-7) |
 | E12 | Inspección o revisión del SAT pide el contrato | Se revisan las tres capas y la operación real | Expediente del contrato con versiones, convenios, Anexo B vigente, acuses de entregas y verificación del cliente, exportable (F6) |
 | E13 | Persona trabajadora reclama al cliente | Responsabilidad solidaria del cliente (LFT 14) | Cláusula de responsabilidad laboral de la Empresa; expediente por persona y contrato (F5) |
@@ -198,7 +202,7 @@ Fecha: 17/12/2026 · Hilo de F2 de Axia REPSE: «Contratos de servicios especial
 
 ---
 
-## VI. Reglas propuestas (pasan a decididas con F2-1 a F2-10)
+## VI. Reglas decididas (base de la especificación)
 
 ### VI.1 El contrato como entidad
 
@@ -217,13 +221,13 @@ Por contrato: cliente (del catálogo); número y fecha; vía (modelo de la Empre
 | Vencido | Término sin prórroga | Sin oficios nuevos; tarea de reasignar (R6) |
 | Terminado | Terminación anticipada documentada | Ídem |
 
-**Por decidir del usuario dentro de F2-2:** si «Con faltante de contenido mínimo» permite oficios de asignación. Recomendación: sí, con el rojo y la decisión del responsable, porque el faltante es del documento y no del registro; bloquear dejaría a la Empresa sin poder operar contratos que el cliente se niega a corregir.
+**Decidido con F2-2:** «Con faltante de contenido mínimo» permite oficios de asignación, con el rojo y la decisión del responsable, porque el faltante es del documento y no del registro.
 
 ### VI.3 Validaciones, bloqueos y alertas
 
-- **Bloqueos de generación del contrato** (vía a) y del Anexo REPSE (vía b): REPSE_ESTADO Vencido o Cancelado (D5; no aplica con «Vencido con renovación en trámite», D8); actividad del contrato fuera de las actividades del aviso vigente (D5); respuesta «Sí, para el mismo servicio» en F2-4.
+- **Bloqueos de generación del contrato** (vía a) y del Anexo REPSE (vía b): REPSE_ESTADO Vencido o Cancelado (D5; no aplica con «Vencido con renovación en trámite», D8); actividad del contrato fuera de las actividades del aviso vigente (D5). La respuesta «Sí, para el mismo servicio» en F2-4 **no bloquea** (decisión del usuario): genera la alerta roja del tablero general de compliance.
 - **Requisitos para Vigente:** ejemplar firmado por ambas partes (autógrafa cargada o e.firma por enlace, F2-10); verificación F2-3 registrada (fuente con fecha, declaración, análisis, quién); término capturado.
-- **Alertas:** fecha de inicio sin firmas (rojo); 60 días antes del término (amarillo) y 30 días (rojo); asignación fuera del margen del Anexo B (amarillo; rojo si dura más de un mes); verificación del cliente con más de un año sin repetirse (amarillo); aviso F2-5 pendiente con cuenta regresiva en días hábiles (rojo).
+- **Alertas:** tercero que ejecuta el mismo servicio (rojo, en el tablero general de compliance, mientras REPSE_CONTRATO_TERCERO = «Sí, mismo servicio»); fecha de inicio sin firmas (rojo); 60 días antes del término (amarillo) y 30 días (rojo); asignación fuera del margen del Anexo B (amarillo; rojo si dura más de un mes); verificación del cliente con más de un año sin repetirse (amarillo); aviso F2-5 pendiente con cuenta regresiva en días hábiles (rojo).
 - **Lista de revisión de la vía (b)** (manual, D4; resultado por renglón): objeto · número aproximado de personas · registro y folio (Folio REPSE, número y fecha del aviso, actividad) · cliente · domicilios · vigencia con inicio y término · todos los objetos · firma de ambas partes · declaración del cliente sobre su objeto y actividad preponderante · entregas documentales · datos personales · aviso de cancelación. Los primeros ocho son de ley, disposiciones o inspección; si faltan, el Anexo REPSE los cubre.
 
 ### VI.4 Estructura del modelo y del Anexo REPSE
@@ -255,7 +259,7 @@ El modelo es genérico (sin giros), en Arial, sin marca AEXIS ni AXIA. El Anexo 
 | Anexo C | Entregas documentales | Calendario y lista marcada | F2-8 | b | A |
 | Anexo D | Reglas de seguridad del cliente | Las entrega el cliente | R7 | a | — |
 
-### VI.5 Redacción propuesta de las cláusulas REPSE
+### VI.5 Redacción decidida de las cláusulas REPSE
 
 Se redactan aquí las cláusulas que ejecutan las decisiones; las demás se redactan con el modelo completo, cuando F2 esté decidida.
 
@@ -310,7 +314,7 @@ Los plazos de cinco días hábiles (6.4 y 10), diez días hábiles (2) y treinta
 | REPSE_CONTRATO_LUGARES | Del contrato | Lista: instalación del catálogo (CLIENTE_INSTALACION_*) o centro de la Empresa, con número aproximado de personas | Al menos uno | Anexo B; congruencia (F2-7, F5) |
 | REPSE_CONTRATO_PERSONAS | Calculada | Entero: suma de REPSE_CONTRATO_LUGARES | Mayor que cero | Cláusula 4; ICSOE, SISUB; congruencia |
 | REPSE_CONTRATO_MONTO | Del contrato | Moneda o texto (forma de cálculo) | Obligatoria | Cláusula 8; SISUB ◐ |
-| REPSE_CONTRATO_TERCERO | Del contrato | No · Sí, servicio distinto · Sí, mismo servicio | Obligatoria, sin valor por omisión | Bloqueo con «mismo servicio» (F2-4); texto condicional de la cláusula 4; alta del tercero en el catálogo de proveedores (D7) |
+| REPSE_CONTRATO_TERCERO | Del contrato | No · Sí, servicio distinto · Sí, mismo servicio | Obligatoria, sin valor por omisión | Alerta roja en el tablero general de compliance con «mismo servicio», sin bloqueo (F2-4); texto condicional de la cláusula 4; alta del tercero en el catálogo de proveedores (D7) |
 | REPSE_CONTRATO_VERIFICACION | Evento del contrato | Registro: fuente (constancia, objeto social) con archivo y fecha, conclusión (No forma parte · Forma parte), análisis si hay coincidencia, quién y cuándo | Obligatoria para Vigente; se repite en prórroga y con aviso del cliente | Estado (F2-2, F2-3) |
 | REPSE_CONTRATO_ENTREGAS | Del contrato | Lista: legales (fijas) y contractuales (marcadas una por una) | — | Cláusula 10; Anexo C; paquete de F4 (F2-8) |
 | REPSE_CONTRATO_EVIDENCIA | Del contrato | Lista: órdenes de servicio · reportes periódicos · actas de entrega-recepción · otro (texto) | Al menos uno | Cláusula 9; F5 |
@@ -341,7 +345,8 @@ Los plazos de cinco días hábiles (6.4 y 10), diez días hábiles (2) y treinta
 1. **LFPDPPP 2025** (hilo 1, VII.9): artículo que exime del consentimiento la transferencia por obligación legal; base de la cláusula 11. Lo cierra F4.
 2. **SISUB:** datos del contrato que exigen las reglas (monto, número, tipo, registro patronal) y si el contrato se carga completo; confirma REPSE_CONTRATO_MONTO como obligatoria. Lo cierra F4.
 3. **ICSOE:** si los convenios de prórroga o modificación se informan como contrato nuevo o como cambio del informado (hilo 1, VII.8). Lo cierra F4.
-4. **Subcontratación en cadena (II.4):** criterio oficial de la STPS o del Protocolo sobre la prestadora que contrata a otra prestadora para el mismo servicio; mientras tanto, la interpretación ◐ sostiene el bloqueo de F2-4.
+4. **Subcontratación en cadena (II.4):** criterio oficial de la STPS o del Protocolo sobre la prestadora que contrata a otra prestadora para el mismo servicio; mientras tanto, la interpretación ◐ sostiene la alerta de F2-4. Si aparece un criterio que confirme la prohibición, es hecho nuevo para replantear el bloqueo (instrucciones, sección 11).
 5. **Actividad económica preponderante del cliente (II.3):** criterio para determinarla (porcentaje en la constancia de situación fiscal o clasificación del IMSS); mientras tanto, se registran ambas fuentes si existen y decide el análisis del responsable.
 6. **Firma electrónica del contrato mercantil:** confirmar con la conversación «Firma electrónica» de Axia Plataforma que el firmante externo por enlace con e.firma sirve para un contrato entre empresas (F2-10).
 7. **Plazos de conservación del contrato y de sus versiones** (hilo 1, VII.12): F6 con la conservación de la plataforma.
+8. **Tablero general de compliance (F2-4):** el Cerebro confirma con Axia Plataforma dónde vive ese tablero y cómo recibe alertas de esta línea.
