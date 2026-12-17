@@ -1,13 +1,15 @@
 # Corte — Condiciones de seguridad, salud y conducta para contratistas
 
-Hilo 7 de Axia Compliance (punto 4 del mapa, orden D5; «cláusula con contratistas», D4; no es el «hilo 7» del catálogo de políticas que mencionan el corte del hilo 3 y el registro, que corresponde al punto 7 del mapa) · Corte 1 · 17/12/2026 · Estado: **propuesta para decisión del usuario** (X1 a X5). Aprobaciones provisionales hasta la revisión final del documento.
+Hilo 7 de Axia Compliance (punto 4 del mapa, orden D5; «cláusula con contratistas», D4; no es el «hilo 7» del catálogo de políticas que mencionan el corte del hilo 3 y el registro, que corresponde al punto 7 del mapa) · Corte 2 · 17/12/2026 · Estado: **X1 decidida por el usuario; X2 a X5 pendientes**. Aprobaciones provisionales hasta la revisión final del documento.
+
+**Cambios del corte 2 (17/12/2026):** el usuario decidió X1 con la opción (a), «solo seguridad y conducta». Sale el módulo de confidencialidad y encargo de datos (antes CN-11 y apartado 10 del anexo), con sus variables y escenarios; los apartados 11 a 14 del anexo pasan a 10 a 13. La cláusula de confidencialidad y encargo de datos para proveedores de TI y contratistas con acceso a información sigue pendiente (registro, sección 5), fuera de este documento. Los datos del personal del contratista (apartado 9) y su aviso de privacidad se quedan: son parte de «seguridad y conducta».
 
 **Encargo:** el anexo breve que decidió D4 (13/12/2026): «la cláusula con contratistas de la NOM-017 entra a esta línea; el expediente de subcontratación va al módulo REPSE». Lo piden, con contenido concreto:
 - **Axia NOMs** (07/12/2026, `axia-noms/encargos-para-axia-compliance.md`): cláusula del contrato de servicios que obligue a portar el equipo de protección, a recibir la comunicación NOM017-CT y a entregar la lista del personal, y que permita impedir el ingreso o suspender la actividad de quien no porte el equipo (NOM-017, 5.8 y 5.10 b).
 - **Axia NOMs, aviso de privacidad de visitantes** (NOM-017, punto 4): los datos del personal de contratistas «los entrega su patrón con la CT, y ese tratamiento lo cubre el contrato de servicios (encargo a Axia Compliance)».
 - **Hilo 1** (corte, P12; COMP-PR 7.9): el contrato debe prever retirar a la persona externa señalada en una denuncia.
 - **Hilo 4** (corte, E13; mapa, sección 8): negar o suspender el acceso al personal del contratista con signos de intoxicación, sin hacerle pruebas.
-- **Hilo 3** (corte, VI; registro, sección 5): cláusula de confidencialidad y encargo de datos para proveedores de TI y contratistas con acceso a información, «para el catálogo (hilo 7) o el módulo de contratistas».
+- **Hilo 3** (corte, VI; registro, sección 5): cláusula de confidencialidad y encargo de datos para proveedores de TI y contratistas con acceso a información. **Fuera de este anexo por X1** (corte 2); sigue pendiente.
 - **Axia REPSE** (corte del hilo 1, V): «el anexo de F2 remite a esa cláusula; no se duplica».
 
 **Alcance (qué no repite).**
@@ -15,10 +17,11 @@ Hilo 7 de Axia Compliance (punto 4 del mapa, orden D5; «cláusula con contratis
 - La **verificación del registro REPSE**, las actividades registradas, la documentación por pago, la responsabilidad solidaria y el catálogo de proveedores son de **Axia REPSE** (D4 de esta línea; D7 de Axia REPSE). El anexo no los toca.
 - El **RIT no aplica** al personal de contratistas (registro de Axia RH, 24/10/2026). Por eso el anexo no remite al catálogo de conductas ni a la conducta 21: todo lo que exige al contratista se sostiene en el contrato y en la ley.
 - Integridad y anticorrupción frente a contratistas: **reservado** para cuando existan el código de ética y la política anticorrupción (X1).
+- Confidencialidad y encargo de datos de proveedores con acceso a información: **fuera** (X1, corte 2).
 
 **Fuentes leídas:** `mapa.md` v1.11 y `registro-de-decisiones.md` v1.11 (secciones 1 a 5); `README.md` de la línea; cortes de los hilos 1, 3, 4 y 6; modelos COMP-CD, COMP-PR y COMP-EM; NOM-017 de Axia NOMs (especificación v1.1, diagnóstico, modelos CT-SV-EXP y aviso de privacidad de visitantes); NOM-030 (diagnóstico, N030-25; modelo de respuesta inmediata); `axia-noms/encargos-para-axia-compliance.md`; Axia REPSE (instrucciones, mapa, registro D1 a D7, corte del hilo 1 y `encargos-para-axia-compliance.md`, sin encargos); registro de Axia RH (24/10/2026) y aviso de reportes por QR; diccionario v1.25 (secciones 1.4, 2 y 13).
 
-**Nomenclatura de este corte:** CN-1 a CN-14 son propuestas; X1 a X5, decisiones que pido al usuario; C11, contradicción u observación que propongo al Cerebro; E1 a E18, escenarios. No se usan P, Q, K, D, T, M, S, J, H, HB, AD ni RJ. (C9 la propuso el hilo 5 y C10 el hilo 6.)
+**Nomenclatura de este corte:** CN-1 a CN-14 son propuestas (CN-11 retirada en el corte 2); X1 a X5, decisiones que pido al usuario; C11, contradicción u observación que propongo al Cerebro; E1 a E18, escenarios (E15 y E16 retirados en el corte 2). No se usan P, Q, K, D, T, M, S, J, H, HB, AD ni RJ. (C9 la propuso el hilo 5 y C10 el hilo 6.)
 
 **Documentos de este corte:**
 - **COMP-CN** «Condiciones de seguridad, salud y conducta para contratistas» (anexo del contrato), con su cláusula de incorporación.
@@ -40,7 +43,7 @@ Hilo 7 de Axia Compliance (punto 4 del mapa, orden D5; «cláusula con contratis
 
 5. **La forma importa más que el texto.** Muchas Empresas no redactan el contrato: firman el del contratista o ni siquiera firman (trabajos menores, órdenes de compra). Si el anexo solo vive «agregado al contrato», en la práctica faltará en la mitad de los casos. Propongo dos vías equivalentes: anexo firmado con el contrato, o **aceptación electrónica en el mismo enlace de un solo uso de la NOM017-CT**, antes del acuse de la comunicación (X2). Así el anexo llega siempre que llega la CT, sin crear un flujo nuevo.
 
-6. **La cláusula de datos de TI cabe aquí como módulo, no como documento aparte.** El hilo 3 dejó pendiente la confidencialidad y el encargo de datos para proveedores con acceso a información. La LFPDPPP 2025 ya **no** contiene la regla expresa de formalizar por contrato la relación con la persona encargada que tenía el reglamento de 2011 (la ley solo la define, art. 2, fr. XII, y la hace responsable, art. 53) [V]; el reglamento nuevo no se ha publicado [PV]. La cláusula sigue siendo necesaria para **acreditar** el deber de seguridad (art. 18) y el de confidencialidad (art. 20) frente a un tercero que trata datos por cuenta de la Empresa. Un módulo condicional del mismo anexo resuelve el pendiente sin un documento más (X1).
+6. **La cláusula de datos de TI queda fuera (X1, corte 2).** El usuario decidió que el anexo cubra solo seguridad y conducta. La confidencialidad y el encargo de datos de proveedores con acceso a información siguen pendientes (registro, sección 5). Nota para cuando se retome: la LFPDPPP 2025 no contiene la regla expresa de formalizar por contrato la relación con la persona encargada que tenía el reglamento de 2011 (solo la define, art. 2, fr. XII, y la hace responsable, art. 53) [V]; el reglamento nuevo no se ha publicado [PV]. La cláusula seguiría siendo necesaria para acreditar los deberes de seguridad (art. 18) y de confidencialidad (art. 20).
 
 ---
 
@@ -143,10 +146,8 @@ El contratista entrega solo lo necesario, informa a su personal y le entrega el 
 ### CN-10. Aviso de privacidad para el personal de contratistas [OBL]
 Simplificado en el enlace y en el acceso; integral en una página sin cuenta, como el de reportes por QR. Breve, sin marca AEXIS ni AXIA.
 
-### CN-11. Módulo de confidencialidad y encargo de datos (X1) [OBL para acreditar arts. 18 y 20 LFPDPPP; EST su alcance]
-- Se activa con COMPLIANCE_CN_MODULO_DATOS = Sí (contratistas o proveedores con acceso a información de la Empresa, entren o no al centro). Con COMPLIANCE_CN_ENCARGO = Sí, agrega las reglas de encargo (tratar datos por cuenta de la Empresa).
-- Contenido: uso solo para el servicio, acceso mínimo, medidas de seguridad, sin copias ni subencargo sin autorización, aviso de vulneraciones en COMPLIANCE_CN_HORAS_VULNERACION horas, apoyo con derechos de las personas titulares, devolución o supresión al terminar, evidencia a petición, subsistencia de la confidencialidad.
-- **Cierra el pendiente del hilo 3** (registro, sección 5).
+### CN-11. Módulo de confidencialidad y encargo de datos — **retirada** (X1 = a, corte 2)
+El pendiente del hilo 3 sigue abierto en el registro, sección 5.
 
 ### CN-12. Subcontratación y documentación para la autoridad [REC; OBL la colaboración en la inspección]
 Sin subcontratar trabajos dentro del centro sin autorización escrita; el subcontratista queda sujeto al anexo y el contratista responde por él. Entrega de la documentación de su personal relativa a los trabajos en el centro dentro de COMPLIANCE_CN_DIAS_DOCUMENTOS días hábiles si una autoridad la requiere. (Los límites de la subcontratación en servicios especializados los vigila Axia REPSE, P12 de su corte.)
@@ -155,7 +156,7 @@ Sin subcontratar trabajos dentro del centro sin autorización escrita; el subcon
 Corrección inmediata → aviso escrito con plazo → retiro de la persona → suspensión de los trabajos → rescisión por causas graves listadas. El contratista responde de los daños que cause por incumplir. Sin pena convencional por omisión.
 
 ### CN-14. Versión y vigencia [REC]
-El anexo rige durante el contrato y sus renovaciones; la versión nueva aplica desde su aceptación; la confidencialidad subsiste COMPLIANCE_CN_ANIOS_CONFIDENCIALIDAD años.
+El anexo rige durante el contrato y sus renovaciones; la versión nueva aplica desde su aceptación.
 
 ---
 
@@ -177,8 +178,8 @@ El anexo rige durante el contrato y sus renovaciones; la versión nueva aplica d
 | E12 | Violencia física flagrante de una persona del contratista | Retiro inmediato del centro como medida de seguridad (CN-6), sin esperar la investigación; luego, canal |
 | E13 | La persona señalada del contratista ya no trabaja ahí | La investigación sigue con lo disponible (P13 del hilo 1); la restricción de acceso se mantiene si el contratista la vuelve a asignar |
 | E14 | Inspección de la STPS que pide constancias del personal del contratista | Se muestran las cargadas en el enlace; lo que falte, el contratista lo entrega en COMPLIANCE_CN_DIAS_DOCUMENTOS días hábiles |
-| E15 | Proveedor de TI con acceso remoto al correo, sin entrar al centro | Solo el módulo de datos (X1). La CT no aplica (no trabaja dentro del centro) |
-| E16 | Vulneración de datos en el proveedor | Aviso en COMPLIANCE_CN_HORAS_VULNERACION horas; la Empresa evalúa y, en su caso, notifica a las personas titulares (LFPDPPP, art. 19) |
+| E15 | (Retirado en el corte 2: proveedor de TI sin ingreso al centro; fuera del anexo por X1) | — |
+| E16 | (Retirado en el corte 2: vulneración de datos en el proveedor; fuera del anexo por X1) | — |
 | E17 | El contratista subcontrata sin autorización | Se impide el ingreso del personal del subcontratista; aviso escrito; si se repite o hay riesgo, rescisión |
 | E18 | La Empresa es la contratista en instalaciones de un cliente | COMP-CN no aplica: es el cliente quien comunica riesgos (su propio 5.8). C11 |
 
@@ -230,9 +231,7 @@ Contratista: {{CT_CONTRATISTA_RAZON_SOCIAL}}[SI CT_TIPO = Servicios u obras espe
 Trabajos: {{CT_TRABAJOS}} · Centro de trabajo: {{CENTRO_NOMBRE}}
 Versión: {{COMPLIANCE_CN_VERSION}}
 
-**1. Objeto y a quién aplica.**
-1.1. Estas condiciones regulan cómo ingresa y trabaja en el centro de trabajo de la Empresa el personal del Contratista y de los subcontratistas que la Empresa autorice, y cómo se atienden los incumplimientos.
-1.2. [SI COMPLIANCE_CN_MODULO_DATOS = Sí]El apartado 10 aplica además a todo acceso del Contratista a información de la Empresa, aunque no ingrese al centro de trabajo.[FIN SI]
+**1. Objeto y a quién aplica.** Estas condiciones regulan cómo ingresa y trabaja en el centro de trabajo de la Empresa el personal del Contratista y de los subcontratistas que la Empresa autorice, y cómo se atienden los incumplimientos.
 
 **2. Relación con el contrato y con la ley.**
 2.1. El Contratista es el patrón de su personal. Le corresponden su dirección, su supervisión laboral, su capacitación, el equipo de protección personal que requieran sus trabajos y las medidas disciplinarias que procedan conforme a sus propias reglas y a la ley. La Empresa no dirige ni sanciona al personal del Contratista.
@@ -281,36 +280,20 @@ g) lo exija una medida de protección conforme al apartado 8.
 9.1. El Contratista entrega solo los datos de su personal necesarios para estas condiciones: nombre, empresa, actividad, constancias de capacitación y los que exijan las autorizaciones especiales. Antes de entregarlos, informa a su personal que los comunicará a la Empresa para su acceso y su seguridad, y le pone a disposición el aviso de privacidad de la Empresa para el personal de contratistas, disponible en {{COMPLIANCE_CN_AVISO_URL}}.
 9.2. La Empresa trata esos datos y los registros de acceso, supervisión e incidentes solo para controlar el acceso, cuidar la seguridad y la salud en el centro de trabajo, atender incidentes y requerimientos de autoridad y defender sus derechos, y los conserva por el plazo de su tabla de conservación.
 
-[SI COMPLIANCE_CN_MODULO_DATOS = Sí]
-**10. Confidencialidad e información de la Empresa.**
-10.1. Es información confidencial toda la que el Contratista conozca con motivo de los trabajos, incluidos los datos personales de personas trabajadoras, clientes y terceros, salvo la que sea pública sin que el Contratista haya incumplido.
-10.2. El Contratista usa la información solo para prestar los servicios; limita su acceso a las personas que lo necesitan, que quedan obligadas a la misma reserva; aplica medidas de seguridad administrativas, técnicas y físicas al menos equivalentes a las que usa para su propia información; no la copia, conserva ni envía fuera de los medios que autorice la Empresa, y avisa a la Empresa dentro de las {{COMPLIANCE_CN_HORAS_VULNERACION}} horas siguientes a que conozca cualquier pérdida, acceso o uso no autorizado.
-[SI COMPLIANCE_CN_ENCARGO = Sí]
-10.3. Cuando el Contratista trate datos personales por cuenta de la Empresa:
-a) los trata solo conforme a las instrucciones escritas de la Empresa y para los fines del servicio;
-b) no los comunica a terceros ni encarga su tratamiento a otra persona sin autorización escrita de la Empresa; quien reciba esa autorización queda sujeto a las mismas obligaciones y el Contratista responde por ella;
-c) ayuda a la Empresa a atender las solicitudes de las personas titulares dentro de los plazos legales;
-d) al terminar el servicio, o antes si la Empresa lo pide, devuelve o suprime los datos y lo confirma por escrito, salvo que la ley le obligue a conservarlos;
-e) entrega a la Empresa, cuando la pida, la evidencia razonable de que cumple este apartado.
-[FIN SI]
-10.4. Estas obligaciones subsisten durante {{COMPLIANCE_CN_ANIOS_CONFIDENCIALIDAD}} años después de terminar el contrato, y sin plazo respecto de datos personales.
-[FIN SI]
+**10. Subcontratación.** El Contratista no subcontrata trabajos que se realicen en el centro de trabajo sin autorización escrita previa de la Empresa. El subcontratista autorizado queda sujeto a estas condiciones y el Contratista responde de su cumplimiento.
 
-**11. Subcontratación.** El Contratista no subcontrata trabajos que se realicen en el centro de trabajo sin autorización escrita previa de la Empresa. El subcontratista autorizado queda sujeto a estas condiciones y el Contratista responde de su cumplimiento.
+**11. Documentación e inspecciones.** El Contratista conserva la documentación de su personal relativa a los trabajos en el centro de trabajo y, si una autoridad la requiere a la Empresa, la entrega dentro de los {{COMPLIANCE_CN_DIAS_DOCUMENTOS}} días hábiles siguientes a la solicitud, o antes si el plazo de la autoridad lo exige. Colabora en las visitas de inspección en lo que toque a sus trabajos.
 
-**12. Documentación e inspecciones.** El Contratista conserva la documentación de su personal relativa a los trabajos en el centro de trabajo y, si una autoridad la requiere a la Empresa, la entrega dentro de los {{COMPLIANCE_CN_DIAS_DOCUMENTOS}} días hábiles siguientes a la solicitud, o antes si el plazo de la autoridad lo exige. Colabora en las visitas de inspección en lo que toque a sus trabajos.
-
-**13. Incumplimiento.**
-13.1. Ante un incumplimiento, la Empresa puede, según su gravedad: pedir su corrección inmediata; avisar por escrito con un plazo para corregir; impedir que la persona que incumplió vuelva a ingresar; o suspender los trabajos hasta que se corrija, con los efectos del apartado 6.3.
-13.2. Son incumplimientos graves, que permiten a la Empresa rescindir el contrato sin responsabilidad, previo aviso escrito con la causa:
+**12. Incumplimiento.**
+12.1. Ante un incumplimiento, la Empresa puede, según su gravedad: pedir su corrección inmediata; avisar por escrito con un plazo para corregir; impedir que la persona que incumplió vuelva a ingresar; o suspender los trabajos hasta que se corrija, con los efectos del apartado 6.3.
+12.2. Son incumplimientos graves, que permiten a la Empresa rescindir el contrato sin responsabilidad, previo aviso escrito con la causa:
 a) el que ponga en riesgo grave la vida o la salud de las personas;
 b) la repetición de un incumplimiento ya avisado por escrito, dentro de {{COMPLIANCE_CN_MESES_REITERACION}} meses;
 c) una represalia contra quien denunció o colaboró en una investigación;
-d) [SI COMPLIANCE_CN_MODULO_DATOS = Sí]el uso o la comunicación no autorizados de información confidencial o datos personales, o no avisar a tiempo de su pérdida o acceso no autorizado;[FIN SI]
-e) ingresar personal de un subcontratista no autorizado después de un aviso escrito.
-13.3. El Contratista responde de los daños que cause a la Empresa o a terceros por incumplir estas condiciones.
+d) ingresar personal de un subcontratista no autorizado después de un aviso escrito.
+12.3. El Contratista responde de los daños que cause a la Empresa o a terceros por incumplir estas condiciones.
 
-**14. Vigencia y versiones.** Estas condiciones rigen durante el contrato y sus renovaciones. Si la Empresa las actualiza, la nueva versión aplica desde que el Contratista la acepta; mientras tanto rige la anterior y las reglas del centro de trabajo vigentes.
+**13. Vigencia y versiones.** Estas condiciones rigen durante el contrato y sus renovaciones. Si la Empresa las actualiza, la nueva versión aplica desde que el Contratista la acepta; mientras tanto rige la anterior y las reglas del centro de trabajo vigentes.
 
 [SI COMPLIANCE_CN_ACEPTACION = Contrato]Firman al calce del contrato del que forma parte este anexo.[FIN SI]
 [SI COMPLIANCE_CN_ACEPTACION = Enlace]**Aceptación.** {{COMPLIANCE_CN_ACEPTA_NOMBRE}}, con facultades para obligar a {{CT_CONTRATISTA_RAZON_SOCIAL}}, acepta estas condiciones. Fecha y hora: {{COMPLIANCE_CN_ACEPTACION_FECHA}}.[FIN SI]
@@ -340,29 +323,25 @@ e) ingresar personal de un subcontratista no autorizado después de un aviso esc
 
 | Variable | Nivel | Tipo y validación | Qué texto activa |
 |---|---|---|---|
-| COMPLIANCE_CN_VERSION | Configuración propia de Axia Compliance (versión del modelo) | Texto; la asigna la plataforma | VII.1; encabezado; apartado 14 |
+| COMPLIANCE_CN_VERSION | Configuración propia de Axia Compliance (versión del modelo) | Texto; la asigna la plataforma | VII.1; encabezado; apartado 13 |
 | COMPLIANCE_CN_ACEPTACION | Evento, por contratista y centro (ligado a NOM017_CT) | Contrato · Enlace · Sin aceptar; por omisión Sin aceptar | Cierre de firma; pendiente «sin condiciones aceptadas» (E1) |
 | COMPLIANCE_CN_ACEPTA_NOMBRE, COMPLIANCE_CN_ACEPTACION_FECHA | Evento | Texto obligatorio con Enlace, con la declaración de facultades marcada; fecha y hora del enlace, en bitácora | Aceptación |
 | COMPLIANCE_CN_RESPONSABLE | Evento, por contratista y centro | Nombre y medio de contacto; obligatorio para aceptar; el contratista puede cambiarlo por el enlace | 2.2; avisos de 5.2 y 6.2; evidencia de N030-25 («responsable») |
-| COMPLIANCE_CN_MODULO_DATOS | Evento, por contratista | Sí/No; sin valor por omisión: quien contrata debe responder «¿tendrá acceso a información de la Empresa?». Sí también sin CT (proveedor sin ingreso, E15) | 1.2; apartado 10; 13.2 d) |
-| COMPLIANCE_CN_ENCARGO | Evento, por contratista | Sí/No; solo con COMPLIANCE_CN_MODULO_DATOS = Sí; pregunta: «¿tratará datos personales por cuenta de la Empresa?» | 10.3 |
-| COMPLIANCE_CN_HORAS_VULNERACION | Configuración propia, por empresa | Entero; 24 por omisión, de 12 a 72 | 10.2 |
-| COMPLIANCE_CN_ANIOS_CONFIDENCIALIDAD | Configuración propia, por empresa | Entero; 5 por omisión, de 2 a 10 | 10.4 |
-| COMPLIANCE_CN_DIAS_DOCUMENTOS | Configuración propia, por empresa | Entero, días hábiles; 2 por omisión, de 1 a 5 | 12 |
-| COMPLIANCE_CN_MESES_REITERACION | Configuración propia, por empresa | Entero; 6 por omisión, de 3 a 12 | 13.2 b) |
+| COMPLIANCE_CN_DIAS_DOCUMENTOS | Configuración propia, por empresa | Entero, días hábiles; 2 por omisión, de 1 a 5 | 11 |
+| COMPLIANCE_CN_MESES_REITERACION | Configuración propia, por empresa | Entero; 6 por omisión, de 3 a 12 | 12.2 b) |
 | COMPLIANCE_CN_AVISO_URL | Plataforma, por empresa | Página sin cuenta con el aviso integral (VII.3) | 9.1; aviso simplificado |
-| COMPLIANCE_CN_MEDIDA | Evento, por medida (ligado a contratista, centro y persona si se identifica) | Fecha y hora; causa de lista cerrada (a a g del 6.1); quién la aplicó; con causa c) o f), dos personas y descripción de lo observado; hora del aviso al responsable; hora de fin | 6.2; 5.2; escalamiento de 13.1 |
-| COMPLIANCE_CN_AVISO_ESCRITO | Evento | Fecha, causa, plazo para corregir; cuenta para 13.2 b) | 13.1 y 13.2 |
+| COMPLIANCE_CN_MEDIDA | Evento, por medida (ligado a contratista, centro y persona si se identifica) | Fecha y hora; causa de lista cerrada (a a g del 6.1); quién la aplicó; con causa c) o f), dos personas y descripción de lo observado; hora del aviso al responsable; hora de fin | 6.2; 5.2; escalamiento de 12.1 |
+| COMPLIANCE_CN_AVISO_ESCRITO | Evento | Fecha, causa, plazo para corregir; cuenta para 12.2 b) | 12.1 y 12.2 |
 
 **Reutilizadas:** PATRON_RAZON_SOCIAL, PATRON_DOMICILIO, AVISO_CORREO_DATOS, CENTRO_NOMBRE, CANAL_DENUNCIAS; de la NOM-017: CT_TIPO, CT_CONTRATISTA_RAZON_SOCIAL, CT_REPSE_FOLIO, CT_TRABAJOS, NOM017_CT, NOM017_CT_ENLACE, CENTRO_RECIBE_CONTRATISTAS; de la NOM-030: NOM030_RI_PUESTOS_AUTORIZADOS. Cuando Axia REPSE fije el catálogo único de proveedores (D7), CT_CONTRATISTA_RAZON_SOCIAL y CT_REPSE_FOLIO se leen de ahí sin cambio en este texto.
 
-**Condiciones del texto:** [SI CT_TIPO = Servicios u obras especializadas] (encabezado y 2.4); [SI COMPLIANCE_CN_MODULO_DATOS = Sí] (1.2, 10 y 13.2 d); [SI COMPLIANCE_CN_ENCARGO = Sí] (10.3); [SI COMPLIANCE_CN_ACEPTACION = Contrato / Enlace] (cierre).
+**Condiciones del texto:** [SI CT_TIPO = Servicios u obras especializadas] (encabezado y 2.4); [SI COMPLIANCE_CN_ACEPTACION = Contrato / Enlace] (cierre).
 
 **Reglas:**
 1. **Flujo en el enlace de la NOM017-CT (X2):** paso 0 nuevo, «Condiciones para contratistas»: el aviso simplificado, el texto de COMP-CN y la aceptación con declaración de facultades. Después, el acuse de la CT como hoy. Si el contratista no acepta, puede acusar la CT igual; queda COMPLIANCE_CN_ACEPTACION = Sin aceptar y pendiente en ámbar a quien contrata.
-2. **Sin CT (E15):** COMP-CN con solo los apartados 1, 2, 10 y 13 a 14 se envía por un enlace propio de un solo uso.
+2. **Sin CT:** no hay COMP-CN sin CT; el anexo es para contratistas cuyo personal trabaja dentro del centro (X1).
 3. **Control de acceso y supervisión:** desde la ronda NOM017-SV y desde la pantalla del supervisor de contratistas, botón «Impedir ingreso o suspender» que crea COMPLIANCE_CN_MEDIDA y avisa al responsable. Con causa g), la crea solo la persona de enlace por indicación de la Unidad de Atención, sin hechos (D2 y decisión 37 intactas).
-4. **Escalamiento:** dos avisos escritos dentro de COMPLIANCE_CN_MESES_REITERACION muestran a quien contrata la opción de rescisión (13.2 b); la plataforma no rescinde.
+4. **Escalamiento:** dos avisos escritos dentro de COMPLIANCE_CN_MESES_REITERACION muestran a quien contrata la opción de rescisión (12.2 b); la plataforma no rescinde.
 5. **Acceso a COMPLIANCE_CN_MEDIDA:** RH, quien contrata y el supervisor del área; la descripción de lo observado con causa c) solo RH. Nunca se comparte con el contratista más que la causa y la hora.
 6. **Conservación:** registros de acceso, medidas y aceptaciones, con la evidencia de seguridad y salud (mínimo un año, 9.5 de la NOM-017) y la vigencia del contrato más el plazo de prescripción civil que fije la tabla [PV: plazo]. Fila nueva en la tabla de conservación (encargo a Axia Plataforma).
 7. **Sin marca AEXIS ni AXIA** en COMP-CN ni en el aviso; DOC_MEMBRETE = Empresa.
@@ -375,15 +354,15 @@ e) ingresar personal de un subcontratista no autorizado después de un aviso esc
 - **Axia NOMs:** aviso de que el punto 5 de NOM017-CT puede remitir a COMP-CN y de que el enlace tendrá el paso 0; N030-25 puede tomar COMPLIANCE_CN_RESPONSABLE como evidencia del «responsable».
 - **Axia REPSE:** C11 (VI.2). No hay archivo `encargos-para-axia-repse.md` en esta línea: propongo crearlo.
 - **Axia CYA:** capacitación breve para supervisores de contratistas y quien contrata (cómo aplicar el apartado 6 sin dirigir al personal ajeno; registro con dos personas); sin capacitación para el contratista, que recibe la CT.
-- **Registro:** COMP-CN en el catálogo (sección 1); cerrar el pendiente del hilo 3 si se aprueba X1 con el módulo de datos.
+- **Registro:** COMP-CN en el catálogo (sección 1); X1 en la sección 3; el pendiente del hilo 3 (confidencialidad y encargo de datos) sigue abierto.
 
 ---
 
-## X. Decisiones que pido al usuario
+## X. Decisiones del usuario (X1 decidida; X2 a X5 pendientes)
 
 | # | Decisión | Opciones | Recomendación |
 |---|---|---|---|
-| X1 | **Alcance del anexo** | (a) Seguridad y conducta (NOM-017, E13, canal y protocolo, datos del personal); (b) lo anterior más el módulo de confidencialidad y encargo de datos, que sirve también a proveedores sin ingreso; (c) además integridad y anticorrupción ya | **(b).** Cierra el pendiente del hilo 3 sin otro documento. La anticorrupción espera a su política para no fijar reglas que luego se contradigan; queda reservado un apartado |
+| X1 | **Alcance del anexo** | (a) Seguridad y conducta; (b) más módulo de datos; (c) más anticorrupción | **Decidida por el usuario el 17/12/2026: (a), «solo seguridad y conducta»** (la recomendación era b). Anticorrupción reservada; confidencialidad y encargo de datos, pendiente fuera del anexo |
 | X2 | **Forma de aceptación** | (a) Solo anexo firmado con el contrato; (b) anexo firmado o aceptación electrónica en el enlace de la NOM017-CT, sin bloquear la CT | **(b).** Llega siempre que llega la CT; no frena la comunicación de riesgos, que es obligación de la Empresa |
 | X3 | **Consecuencias del incumplimiento** | (a) Escalonadas, sin pena convencional; (b) escalonadas con pena convencional opcional por empresa | **(a).** El remedio que previene es detener la actividad sin pago del tiempo; la pena rara vez se cobra y complica la negociación. Si la Empresa la quiere en un contrato concreto, la pacta en el contrato principal |
 | X4 | **Dirección del anexo** | (a) Solo la Empresa como receptora de contratistas; F2 de Axia REPSE redacta su propia cláusula (C11); (b) anexo recíproco que sirva en los dos sentidos | **(a).** Un texto recíproco obliga a la Empresa, como prestadora, a aceptar contra sí la suspensión sin pago y la rescisión que redactó para protegerse como cliente |
@@ -398,4 +377,4 @@ e) ingresar personal de un subcontratista no autorizado después de un aviso esc
 3. **[PV]** Si la descripción de signos (5.2) es dato sensible de salud. El texto lo minimiza (conducta observada, sin diagnóstico); conviene validarlo con C8 (aviso de privacidad de personas trabajadoras, encargado a Axia RH).
 4. **[PV]** Cotejo literal del CCF, art. 1803, y del Código de Comercio, arts. 89 y siguientes, para la aceptación electrónica.
 5. **[PV]** Plazo de conservación de aceptaciones y medidas (prescripción civil o mercantil aplicable).
-6. Revisión del texto por el usuario: tono de 6.3 (tiempo no pagado) y de 13.2 (causas de rescisión) frente a contratistas con poder de negociación.
+6. Revisión del texto por el usuario: tono de 6.3 (tiempo no pagado) y de 12.2 (causas de rescisión) frente a contratistas con poder de negociación.
