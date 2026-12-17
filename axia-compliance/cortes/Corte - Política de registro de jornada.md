@@ -2,7 +2,7 @@
 
 Hilo 5 de Axia Compliance (punto 4 del mapa, orden D5) · Corte 3 · 17/12/2026 · Estado: **J1 a J5 decididas por el usuario; falta su revisión final del texto**.
 
-**Cambios del corte 3 (17/12/2026):** el usuario aprobó J1 con la ventana de 15 minutos también a la salida y J2 con la recomendación. Sobre J5 decidió que lo resuelve cada cliente, así que `COMPLIANCE_RJ_CONFIANZA_REGISTRA` queda como pregunta de configuración por empresa, sin valor por omisión. El texto de VII no cambia porque ya estaba condicionado.
+**Cambios del corte 3 (17/12/2026):** el usuario aprobó J1 con la ventana de 15 minutos también a la salida y J2 con la recomendación. Sobre J5 decidió que lo resuelve cada cliente y que lo más probable es que aplique solo a algunas personas. Por eso la exención se marca **por persona** (`REGISTRO_JORNADA_EXENTO`, nivel alta, que decide Axia RH) y no por empresa. Se elimina `COMPLIANCE_RJ_CONFIANZA_REGISTRA` y se ajusta el apartado 1.2 de COMP-RJ.
 
 **Cambios del corte 2 (17/12/2026):**
 1. **Disposiciones de la STPS publicadas** (DOF 16/12/2026, «Disposiciones de carácter general que determinan el ámbito de aplicación y excepción del Registro Electrónico de la Jornada Laboral»), leídas en dof.gob.mx [V]. Análisis en la sección II.4. No regulan registros anticipados ni ventanas, así que J1 sigue en pie.
@@ -177,9 +177,9 @@ Implica modificar y depositar el RIT. Conviene hacerlo en el mismo depósito que
 
 (f) **C9 y C10** (VI.3).
 
-(h) **Disposiciones de la STPS (módulo 9, sección 16):** (1) agregar a la exportación las horas ordinarias y extraordinarias, las incidencias y el puesto (Disposición Cuarta); (2) exportar en JSON o CSV y en PDF (Séptima, V); (3) al capturar el registro manual del art. 13.3 del RIT, guardar la fecha y hora en que se generó, además de la de captura (Séptima, VI); (4) calendario de obligatoriedad por tamaño de empresa (transitorio segundo), y (5) con J5 = No obligadas, no generar PN-01, PN-02 ni PN-03 para los puestos marcados como de confianza o de jefatura que no registren.
+(h) **Disposiciones de la STPS (módulo 9, sección 16):** (1) agregar a la exportación las horas ordinarias y extraordinarias, las incidencias y el puesto (Disposición Cuarta); (2) exportar en JSON o CSV y en PDF (Séptima, V); (3) al capturar el registro manual del art. 13.3 del RIT, guardar la fecha y hora en que se generó, además de la de captura (Séptima, VI); (4) calendario de obligatoriedad por tamaño de empresa (transitorio segundo), y (5) para las personas con `REGISTRO_JORNADA_EXENTO` = Sí, no generar PN-01, PN-02 ni PN-03 por falta de registro.
 
-(i) **Puestos exceptuados (J5):** atributo del puesto en el organigrama que indique si está en la fr. XV de la Disposición Quinta. Lo decide Axia RH.
+(i) **Personas exentas (J5):** `REGISTRO_JORNADA_EXENTO` en el alta, que la Empresa marca solo para personas de confianza o con puestos de la fr. XV de la Disposición Quinta (la pantalla lo valida con el puesto), con una comunicación escrita a la persona con acuse. Art. 13 del RIT, salvedad: «salvo las personas a quienes la Empresa exima por escrito conforme a las disposiciones de la Secretaría del Trabajo y Previsión Social».
 
 (g) **Registro de políticas:** COMP-RJ con acuse con firma, versión por versión; fecha de acuse en el expediente.
 
@@ -224,7 +224,7 @@ Versión {{COMPLIANCE_RJ_VERSION}} · Vigente desde el {{COMPLIANCE_RJ_FECHA}}
 
 1.1. Esta política establece cuándo y cómo se registran la entrada, la salida y los demás eventos de la jornada, qué hacen las jefaturas para que el registro refleje el tiempo realmente trabajado y cómo se aclaran los registros que no coinciden con el horario. Desarrolla los artículos del Reglamento Interior de Trabajo sobre inicio y término de la jornada, registro, tolerancia y tiempo extraordinario, y no los contradice.
 
-1.2. Aplica a todas las personas trabajadoras que registran su jornada, en los centros de trabajo, en los lugares donde realicen comisiones, en las instalaciones de clientes y en los días en casa.[SI COMPLIANCE_RJ_CONFIANZA_REGISTRA = No] No están obligadas a registrar su jornada las personas de confianza y quienes ocupen los puestos de dirección, gerencia, administración, contraloría, auditoría, subdirección, jefatura o encargo de departamento y supervisión de área, salvo que decidan hacerlo. Respecto de ellas rigen los apartados 4 y 7.2.[FIN SI]
+1.2. Aplica a todas las personas trabajadoras que registran su jornada, en los centros de trabajo, en los lugares donde realicen comisiones, en las instalaciones de clientes y en los días en casa.[SI alguna persona de la Empresa tiene REGISTRO_JORNADA_EXENTO = Sí] No están obligadas a registrar su jornada las personas de confianza o con puestos de dirección, gerencia, jefatura o supervisión a quienes la Empresa se lo comunique por escrito, salvo que decidan hacerlo. Respecto de ellas rigen los apartados 4 y 7.2.[FIN SI]
 
 1.3. El registro de jornada es la prueba del tiempo trabajado, para la Empresa y para cada persona. Por eso debe reflejar exactamente cuándo se empieza y cuándo se termina de trabajar: ni tiempo trabajado sin registrar, ni tiempo registrado sin trabajar.
 
@@ -329,7 +329,7 @@ La Empresa revisa esta política cuando cambien la Ley, las disposiciones de car
 | COMPLIANCE_RJ_FECHA | Configuración propia de Axia Compliance | Fecha | Obligatoria | Encabezado |
 | COMPLIANCE_RJ_VENTANA_MIN | Configuración propia de Axia Compliance (la lee el RIT y el módulo 9) | Entero, minutos | 0 a 30; por omisión 15 (J1) | Apartados 3.1, 3.2 y 5.1; párrafo nuevo del art. 9 del RIT; módulo 9, 4.1 |
 | COMPLIANCE_RJ_REGISTROS_EXPEDIENTE | Configuración propia de Axia Compliance | Entero | ≥ 2; por omisión 3 (J2) | Apartado 5.4; expediente sugerido de RH-13 (e) |
-| COMPLIANCE_RJ_CONFIANZA_REGISTRA | Configuración propia de Axia Compliance | Sí/No | Sin valor por omisión (J5) | Apartado 1.2; módulo 9, RH-13 h (5) |
+| REGISTRO_JORNADA_EXENTO | Alta (lo decide Axia RH) | Sí/No, con fecha | Sin valor por omisión; con Sí, solo si el puesto es de confianza o de los de la Disposición Quinta, fr. XV; genera la comunicación escrita a la persona con acuse | Apartado 1.2; art. 13 del RIT; módulo 9, RH-13 h (5) |
 | RIT_VENTANA_REGISTRO | Sistema (Axia RH) | Sí/No | Sí solo si la versión depositada del RIT contiene el párrafo de RH-13 (a) | Texto condicionado de los apartados 3 y 5.1 |
 | CHECADOR_REGISTRA_COMIDA | Empresa (existente, módulo 9) | Sí/No | Sin cambio | Apartado 2.2 |
 | SISTEMA_REGISTRO_NOMBRE, SISTEMA_REGISTRO_TIPO | Empresa (existentes, paquete) | Texto / lista | Sin cambio | Apartados 2.1 y 2.5 |
@@ -353,7 +353,7 @@ Ningún nombre nuevo coincide con uno existente del diccionario único (búsqued
 
 **J4. Acuse con firma** versión por versión, como COMP-TI y COMP-EM. **Aprobada el 16/12/2026.**
 
-**J5. Personal de confianza y jefaturas (Disposición Quinta, fr. XV).** **Decisión del usuario (17/12/2026): lo decide cada cliente.** `COMPLIANCE_RJ_CONFIANZA_REGISTRA` es una pregunta de configuración por empresa, sin valor por omisión, y la pantalla muestra a RH las dos consecuencias que se describen abajo. Con No se activa el párrafo del 1.2 y la salvedad del art. 13 del RIT (RH-13). La STPS dice que «no están obligados» a registrar electrónicamente.
+**J5. Personal de confianza y jefaturas (Disposición Quinta, fr. XV).** **Decisión del usuario (17/12/2026): lo decide cada cliente.** Lo más probable es que solo aplique a algunas personas, así que se marca por persona (`REGISTRO_JORNADA_EXENTO`, en el alta), con una comunicación escrita. La pantalla muestra a RH el riesgo de (a) (sin registro en un juicio por tiempo extra) antes de marcar la exención. La STPS dice que «no están obligados» a registrar electrónicamente.
 - (a) **No obligadas; pueden registrar si quieren** (`COMPLIANCE_RJ_CONFIANZA_REGISTRA` = No). Es la lectura literal y evita que una sanción por no registrar se impugne con la disposición. **Recomendada.** Riesgo: en un juicio por tiempo extra de una jefatura, la Empresa no tendrá registro. Ese riesgo ya existe hoy, y la LFT limita el tiempo extra del personal de confianza.
 - (b) Mantener la obligación para todos, como dice hoy el art. 13 del RIT. Es mejor prueba, pero la persona podría alegar que la STPS la exceptúa, y la conducta 3 sería discutible.
 - Encargo RH-13: el art. 13 del RIT lleva la misma salvedad condicionada a la variable.
