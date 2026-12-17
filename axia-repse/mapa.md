@@ -2,7 +2,7 @@
 
 Creado el 15/12/2026 por el Cerebro de Axia Plataforma, a petición del usuario. **Desde que exista el Cerebro de Axia REPSE, lo escribe solo él.**
 
-Actualizado: 16/12/2026 (Cerebro de Axia REPSE: D1 a D7 resueltas; contradicción C1 resuelta; Protocolo de Inspección cargado; hilo 1 cerrado e integrado; D8 pendiente).
+Actualizado: 16/12/2026 (Cerebro de Axia REPSE: D1 a D7 resueltas; contradicción C1 resuelta; Protocolo de Inspección cargado; hilo 1 cerrado e integrado). 17/12/2026: D8 resuelta.
 
 Prioridad: **A** = sin esto la Empresa queda expuesta en una inspección o una revisión · **B** = necesario para el producto mínimo · **C** = puede esperar.
 
@@ -14,7 +14,7 @@ Cliente objetivo (D1): la prestadora. F3 y la parte de contratante de F4 y F5 pa
 
 | # | Función | Qué cubre | Prioridad |
 |---|---|---|---|
-| F1 | Registro REPSE de la Empresa prestadora | Folio, vigencia, actividades registradas, renovación, actualizaciones y cancelación. Las alertas de vigencia y el bloqueo del módulo R siguen en Axia RH (D2); esta línea lleva el trámite con estados: ventana, presentación, folio de ingreso, resolución, afirmativa ficta y aviso de la renovación a los clientes (O1 a O8; P5, P6, P7, P12, P13; D8) | A |
+| F1 | Registro REPSE de la Empresa prestadora | Folio, vigencia, actividades registradas, renovación, actualizaciones y cancelación. Las alertas de vigencia y el bloqueo del módulo R siguen en Axia RH (D2); esta línea lleva el trámite con estados: ventana, presentación, folio de ingreso, resolución, afirmativa ficta y aviso de la renovación a los clientes (O1 a O8; P5, P6, P7, P12, P13); con renovación en trámite al vencer, sin bloqueo y con alerta roja (D8) | A |
 | F2 | Contratos de servicios especializados | El contrato como entidad de esta línea, varios por cliente, cada uno con sus actividades y vigencia (D2); bloqueo si el registro está vencido o la actividad no está registrada (D5). Contenido que revisa la inspección y firma de ambas partes (O9, P9); constancia de que el servicio no es objeto social ni actividad preponderante del cliente (O10). Modelo de contrato y sus anexos (contenido mínimo legal, actividades amparadas, número aproximado de personas, entregables, obligaciones de documentación y de seguridad) | A |
 | F3 | Verificación de proveedores (contratante; segunda etapa, D1) | Catálogo único de proveedores, que lee la NOM-017 (D7); alta del proveedor, verificación del registro y de las actividades frente al servicio, revisión periódica y efectos de un registro vencido o cancelado | A |
 | F4 | Obligaciones periódicas | Lo que debe hacer o recabar cada parte por periodo: informes ante el IMSS y el INFONAVIT, documentación para deducir y acreditar, vigencia del registro; en el plan anual y el calendario de la plataforma. Paquete por cliente y periodo que la plataforma envía por correo con acuse en bitácora (D3), con lo legal separado de lo contractual (P10); fecha de cobro de cada CFDI para el plazo del IVA (P3); ICSOE y SISUB cuatrimestrales (O14 a O17); solo alertas, sin bloqueo (D5); validación manual con bitácora (D4) | A |
@@ -31,11 +31,7 @@ Cliente objetivo (D1): la prestadora. F3 y la parte de contratante de F4 y F5 pa
 
 ## 3. Decisiones del usuario
 
-Resueltas el 16/12/2026 (detalle en el registro, sección 3): **D1** la prestadora es el cliente objetivo; **D2** frontera con el módulo R; **D3** el proveedor no sube nada y la prestadora entrega a sus clientes por correo desde la plataforma, con acuse en bitácora; **D4** validación manual con bitácora y automática solo donde el programador confirme factibilidad; **D5** bloqueo de contrato de servicios y oficio de asignación con registro vencido o actividad no registrada, alerta en lo demás; **D6** autodiagnóstico público y gratuito, separado; **D7** catálogo único de proveedores. Sin otras pendientes.
-
-| # | Decisión pendiente | Opciones | Efecto |
-|---|---|---|---|
-| D8 | **Registro que vence con la renovación presentada en la ventana y sin resolver** (corte del hilo 1, E2 y VII.3) | (a) No aplicar el bloqueo de D5 mientras haya folio de ingreso presentado en la ventana, con alerta roja y tarea de requerir la afirmativa ficta al vencer el plazo de resolución (recomendada por el hilo 1); (b) bloquear desde el vencimiento hasta que llegue la resolución | Define si D5 tiene una excepción; F1 |
+Resueltas el 16/12/2026 (detalle en el registro, sección 3): **D1** la prestadora es el cliente objetivo; **D2** frontera con el módulo R; **D3** el proveedor no sube nada y la prestadora entrega a sus clientes por correo desde la plataforma, con acuse en bitácora; **D4** validación manual con bitácora y automática solo donde el programador confirme factibilidad; **D5** bloqueo de contrato de servicios y oficio de asignación con registro vencido o actividad no registrada, alerta en lo demás; **D6** autodiagnóstico público y gratuito, separado; **D7** catálogo único de proveedores. **D8** (17/12/2026): con la renovación presentada en la ventana y sin resolver, no se bloquea; alerta roja y tarea de requerir la afirmativa ficta. Sin decisiones pendientes.
 
 ### 3.1 Contradicciones con otras líneas
 
@@ -47,7 +43,7 @@ Resueltas el 16/12/2026 (detalle en el registro, sección 3): **D1** la prestado
 
 1. ~~El Cerebro presenta D1 a D6 al usuario.~~ Hecho el 16/12/2026.
 2. ~~Hilo «Marco normativo y mapa de obligaciones» (encargo en 4.1).~~ Cerrado el 16/12/2026; corte integrado (registro, sección 4).
-3. Hilos por función, desde la posición de la prestadora (D1): **F1** (siguiente; necesita D8), F2, F4 y F5; después F6 y el autodiagnóstico, y en segunda etapa la posición de contratante (F3). Cada hilo parte de la matriz del corte del hilo 1 y cierra los pendientes de validación que le tocan (4.2).
+3. Hilos por función, desde la posición de la prestadora (D1): **F1** (siguiente), F2, F4 y F5; después F6 y el autodiagnóstico, y en segunda etapa la posición de contratante (F3). Cada hilo parte de la matriz del corte del hilo 1 y cierra los pendientes de validación que le tocan (4.2).
 
 ### 4.1 Encargo del hilo 1: «Marco normativo y mapa de obligaciones»
 
@@ -63,7 +59,7 @@ Resueltas el 16/12/2026 (detalle en el registro, sección 3): **D1** la prestado
 |---|---|
 | 1. Acuerdo de 09/06/2026 (modalidades, plazo para más de diez, ventana de renovación) · 2. Acuerdos modificatorios de 2023 y 2024 · 4. Formato del número de registro y del folio de actividad (con un aviso de registro real, sin datos de la Empresa) · 11. Umbral de diez personas | F1 |
 | 5. RMF 2026 · 6. SISUB (sanción y reforma de 2025) · 7. LSS 15-A literal · 8. ICSOE (contratos iniciados o vigentes) · 9. LFPDPPP 2025 (excepción al consentimiento; ajuste al aviso de privacidad de Axia RH, que se encargará entonces) · 13. Reforma al CFF de 07/11/2025 | F4 |
-| 3. Registro con renovación en trámite | D8 (usuario) y F1 |
+| 3. Registro con renovación en trámite | Decidido (D8); F1 confirma el criterio jurídico |
 | 10. Anexo 6 del Protocolo (no viene en el archivo) | F6, si se consigue |
 | 12. Plazos de conservación por documento | F6, con la conservación de la plataforma |
 
