@@ -1,6 +1,8 @@
 # Corte - F1 Registro
 
-Fecha: 17/12/2026 · Hilo de F1 de Axia REPSE: «Registro REPSE de la Empresa prestadora» · Estado: **revisión integral entregada; decisiones F1-1 a F1-7 pendientes del usuario.** Sin especificación para programación hasta que la función esté decidida (instrucciones, sección 12). Los nombres de datos son propuestas al Cerebro; no se crean variables.
+Fecha: 17/12/2026 · Hilo de F1 de Axia REPSE: «Registro REPSE de la Empresa prestadora» · Estado: **función decidida: el usuario aprobó F1-1 a F1-7 el 17/12/2026 (provisionales hasta la revisión final, instrucciones, sección 12).** La sección VI contiene las reglas decididas; la especificación para programación se redacta a partir de ellas cuando el Cerebro integre este corte. Los nombres de datos son propuestas al Cerebro; no se crean variables.
+
+**Decisiones del usuario (17/12/2026).** F1-1 una sola captura en F1, que actualiza los datos de Axia RH · F1-2 encargo a Axia RH para que no bloquee el módulo R con la renovación en trámite (C2) · F1-3 renovar en el primer mes de la ventana; desde el segundo mes, semáforo rojo · F1-4 revisión mensual con bitácora (padrón, opiniones de cumplimiento, notificaciones de la STPS) · F1-5 aviso de la renovación a los clientes en cinco días hábiles, preparado por la plataforma y confirmado por el responsable · F1-6 sin aviso automático a los clientes si se cancela el registro; la Empresa decide · F1-7 la pregunta sobre subcontratar a un tercero pasa a F2. El usuario aportó además una captura del padrón público de un tercero (II.8).
 
 **Convenciones de este corte** (las mismas del corte del hilo 1).
 
@@ -26,7 +28,7 @@ Fecha: 17/12/2026 · Hilo de F1 de Axia REPSE: «Registro REPSE de la Empresa pr
 4. **[E] Hay dos capturas posibles de los mismos datos.** Cada renovación o actualización cambia el número de registro, la vigencia o las actividades, que hoy se capturan en el perfil de empresa de Axia RH. Si F1 registra la resolución y RH vuelve a capturarla, habrá doble captura y riesgo de datos distintos (F1-1).
 5. **[H] El registro se pierde por más causas que el vencimiento,** y la mayoría se detecta solo vigilando: créditos firmes, dejar de cumplir requisitos, datos que no coinciden en una visita, personas no inscritas en el IMSS (Décimo Quinto, incisos a a k, mod. 2023) ◐. Una revisión mensual corta, con bitácora, cubre la mayoría (F1-4).
 6. **[H] La actualización tiene su propio plazo y su propia afirmativa ficta,** no cambia la vigencia del registro y exige que la actividad nueva esté en el objeto social o en la constancia de situación fiscal (Décimo Quinto-B y C, mod. 2023 ◐; Décimo Tercero ✔). Mientras se resuelve, D5 bloquea el contrato con la actividad nueva.
-7. **[H] El formato del número de registro y del folio de actividad sigue sin confirmarse** (VII.4). Se capturan como texto, tal como aparecen en el aviso.
+7. **[H] El padrón público no usa los nombres de las disposiciones** (II.8). Muestra un «Folio REPSE» numérico, un número de aviso de registro con año (que cambia con cada aviso) y la vigencia; las actividades aparecen numeradas, sin folio propio. **[E]** El encargo P1 a Axia RH del 16/12/2026 debe corregirse (V).
 
 ---
 
@@ -78,9 +80,21 @@ Fecha: 17/12/2026 · Hilo de F1 de Axia REPSE: «Registro REPSE de la Empresa pr
 - **[H]** Renovado el registro, la prestadora «deberá de informar a sus beneficiarios» (Décimo Octavo, segundo párrafo, 2024) ✔. Sin plazo ni forma.
 - **[R]** Beneficiarios: los clientes con contrato de servicios vigente a la fecha de la renovación (F2; antes de F2, el catálogo de clientes REPSE de Axia RH). Medio: el envío con acuse de D3. Plazo interno: cinco días hábiles desde que se carga el aviso renovado (F1-5).
 
-### II.8 Identificadores (pendiente VII.4)
+### II.8 Identificadores (pendiente VII.4 del hilo 1)
 
-- **[H]** Número de registro y folio por actividad (Décimo Segundo) ✔; folio de ingreso del trámite (Noveno) ✔. Formato no confirmado ✘: sigue haciendo falta un aviso de registro real con los datos tachados, o una consulta al padrón público. Mientras tanto, texto libre sin máscara y verificación manual en el padrón con bitácora (D4).
+- **[H] Lo que dicen las disposiciones.** El aviso de registro contiene el número de registro y un folio por cada servicio u obra (Décimo Segundo) ✔; el trámite tiene folio de ingreso (Noveno) ✔; el contrato debe indicar «el registro y folio vigente» de la actividad (Décimo Octavo) ✔.
+- **[H] Lo que muestra el padrón público** (captura de pantalla de la ficha de un tercero, aportada por el usuario el 17/12/2026; no se transcriben sus datos personales):
+
+| Campo del padrón | Ejemplo de formato | Lectura |
+|---|---|---|
+| Folio REPSE | Número de cinco dígitos | Identificador del contratista en el padrón. Es probable que sea el «número de registro» de las disposiciones y que no cambie al renovar ◐ |
+| Aviso de registro N. / Fecha de aviso de registro | `ARR-nnnnn/aaaa` (siglas, número y año) | Número del aviso vigente; el año es el de su emisión. Cambia con cada aviso (inscripción, renovación, actualización) ◐. Qué significan las siglas no está confirmado ✘ |
+| Vigencia del registro | Fecha `d/m/aaaa` | Fecha de vencimiento. Confirma que REPSE_VIGENCIA es la fecha de vencimiento (P1, punto 3) ✔ |
+| Servicios | Lista numerada de descripciones | El padrón no muestra un folio por actividad ✔ |
+
+- **[H] Vigencia renovada.** En el ejemplo, un aviso emitido en 2024 da vigencia hasta 2027, consistente con tres años contados desde el vencimiento anterior y no desde la resolución; es un solo caso ◐ (VII.4).
+- **[R] Captura.** Folio REPSE (texto; aviso si no son solo dígitos, sin bloqueo); número del aviso vigente (texto tal como aparece; aviso si no sigue el patrón siglas-número/año, sin bloqueo); vigencia (fecha); actividades: descripción obligatoria y folio de actividad opcional, solo si el aviso lo trae. La validación de fondo es la consulta manual al padrón con bitácora (D4), comparando los cuatro campos.
+- **[R] Contrato de servicios (F2).** Para cumplir el Décimo Octavo con lo que se puede acreditar, el contrato cita el Folio REPSE, el número y la fecha del aviso vigente y la actividad tal como aparece en el aviso, con su folio cuando exista.
 
 ---
 
@@ -137,7 +151,7 @@ Fecha: 17/12/2026 · Hilo de F1 de Axia REPSE: «Registro REPSE de la Empresa pr
 
 | Línea | Qué toma o pide F1 | Ajuste propuesto |
 |---|---|---|
-| **Axia RH** | REPSE_FOLIO, REPSE_VIGENCIA, REPSE_ACTIVIDADES, REPSE_EMPRESA, PLANTILLA_NUM, catálogo de clientes REPSE | **Contradicción C2 (nueva):** D8 frente al bloqueo del módulo R y al cálculo de REPSE_EMPRESA; solución F1-2. Encargo F1-1 (única captura con Axia REPSE). Observación: sin Axia REPSE, las alertas de RH (90, 60 y 30 días) no miran la ventana; conviene que RH alerte al abrir la ventana y un mes antes de que cierre. P1 sigue pendiente en RH y F1 lo necesita (fecha de vencimiento confirmada) |
+| **Axia RH** | REPSE_FOLIO, REPSE_VIGENCIA, REPSE_ACTIVIDADES, REPSE_EMPRESA, PLANTILLA_NUM, catálogo de clientes REPSE | **Contradicción C2 (nueva):** D8 frente al bloqueo del módulo R y al cálculo de REPSE_EMPRESA; solución F1-2 (aprobada). Encargo F1-1 (aprobado): única captura con Axia REPSE. **Corrección del encargo P1 (16/12/2026), por II.8:** (1) REPSE_FOLIO es el «Folio REPSE» del padrón público, no el número del aviso; (2) el número del aviso vigente (`ARR-nnnnn/aaaa`) es un dato distinto, que cambia con cada aviso: lo lleva F1 (REPSE_AVISO_NUMERO, VI.5) y el contrato individual puede leerlo si RH lo quiere en la declaración; (3) REPSE_ACT_NUMERO pasa a opcional, porque el padrón no muestra folio por actividad; (4) REPSE_VIGENCIA es la fecha de vencimiento: no hace falta la fecha de otorgamiento. Observación: sin Axia REPSE, las alertas de RH (90, 60 y 30 días) no miran la ventana; conviene que RH alerte al abrir la ventana y un mes antes de que cierre |
 | **Axia Plataforma** | Plan anual y calendario (ventana, revisión mensual, plazos en días hábiles), notificaciones, bitácora, envío con acuse (D3), conservación de avisos y acuses | Nombres de las tablas con vigencia: REPSE_TABLA_PLAZOS y REPSE_TABLA_REQUISITOS (VI.4), para el encargo ya enviado; días inhábiles (encargo ya enviado) |
 | **F2** | Lee el aviso vigente: número de registro y folios de actividad que el contrato debe citar (Décimo Octavo) | P12 pasa a F2 (F1-7); F2 decide si el contrato obliga a avisar la cancelación (F1-6) |
 | **F4** | Las opiniones de la revisión mensual | El paquete al cliente las reutiliza si el contrato las pide; no se piden dos veces |
@@ -146,7 +160,7 @@ Fecha: 17/12/2026 · Hilo de F1 de Axia REPSE: «Registro REPSE de la Empresa pr
 
 ---
 
-## VI. Reglas propuestas (sujetas a F1-1 a F1-7; no es la especificación)
+## VI. Reglas decididas (base de la especificación)
 
 ### VI.1 Pantalla del registro
 
@@ -157,7 +171,7 @@ Un panel con: estado del registro (VI.3), número de registro, vencimiento, vent
 - **Tipos:** inscripción · renovación · actualización · cancelación voluntaria.
 - **Estados:** En preparación → Presentado (folio de ingreso y acuse obligatorios) → Con requerimiento de información (opcional) → Plazo de resolución vencido (tarea de requerir) → Requerido (fecha y acuse del requerimiento) → Resuelto: favorable (carga del aviso), negado (fecha de notificación) o por afirmativa ficta.
 - **Validaciones:** la renovación solo puede marcarse como presentada con fecha dentro de la ventana; si la fecha cae fuera, el sistema no la acepta como renovación y ofrece la nueva inscripción. Fecha límite de resolución = presentación más el plazo de la tabla según PLANTILLA_NUM a esa fecha, en días hábiles.
-- **Al cargar un aviso:** captura de número de registro, vencimiento y actividades con folio, tal como aparecen; verificación manual en el padrón con bitácora (D4); con F1-1, actualización de las variables de Axia RH; con renovación, aviso a clientes (F1-5).
+- **Al cargar un aviso:** archivo del aviso (obligatorio); Folio REPSE, número y fecha del aviso, vigencia y actividades (descripción y, si existe, folio), tal como aparecen (II.8); verificación manual en el padrón con bitácora (D4); con F1-1, actualización de REPSE_FOLIO, REPSE_VIGENCIA y REPSE_ACTIVIDADES de Axia RH; con renovación, aviso a clientes (F1-5).
 
 ### VI.3 Estado del registro y consecuencias
 
@@ -178,7 +192,8 @@ Un panel con: estado del registro (VI.3), número de registro, vencimiento, vent
 
 | Dato | Nivel | Tipo | Validación | Qué activa |
 |---|---|---|---|---|
-| REPSE_AVISOS | Configuración propia de Axia REPSE (historial) | Lista: tipo, fecha de emisión, número de registro, vencimiento, actividades con folio, archivo, verificación en padrón (quién y cuándo) | Archivo y número de registro obligatorios | Con F1-1, actualiza REPSE_FOLIO, REPSE_VIGENCIA y REPSE_ACTIVIDADES |
+| REPSE_AVISOS | Configuración propia de Axia REPSE (historial) | Lista: tipo, archivo, Folio REPSE, número y fecha del aviso, vigencia, actividades (descripción y folio opcional), verificación en padrón (quién, cuándo y resultado) | Archivo, Folio REPSE, número del aviso, vigencia y al menos una actividad obligatorios; formatos de II.8 como aviso, sin bloqueo | Con F1-1, actualiza REPSE_FOLIO, REPSE_VIGENCIA y REPSE_ACTIVIDADES |
+| REPSE_AVISO_NUMERO, REPSE_AVISO_FECHA | Calculadas (del aviso vigente de REPSE_AVISOS) | Texto y fecha | — | Contrato de servicios (F2, Décimo Octavo); declaración del contrato individual si Axia RH la quiere |
 | REPSE_TRAMITES | Evento | Registro con estados (VI.2) | Folio de ingreso y acuse para «Presentado»; fecha dentro de la ventana para renovación | Estado del registro, D8, tareas |
 | REPSE_NOTIFICACIONES | Evento | Tipo, fecha de notificación, plazo en días hábiles, vencimiento, respuesta y acuse | Fecha de notificación obligatoria | F1-9; expediente F5 y F6 |
 | REPSE_REVISIONES | Evento mensual | Padrón, opiniones SAT, IMSS e INFONAVIT (resultado, fecha, archivo), notificaciones; quién y cuándo | Resultado por renglón obligatorio | F1-4; semáforo |
@@ -191,13 +206,13 @@ Un panel con: estado del registro (VI.3), número de registro, vencimiento, vent
 
 ## VII. Pendientes de validación
 
-1. **Formato del número de registro y del folio de actividad** (hilo 1, VII.4): sigue abierto; basta un aviso real con los datos tachados.
+1. **Formato** (hilo 1, VII.4): cerrado en lo que muestra el padrón (II.8). Queda por confirmar, con un aviso real con datos tachados, si el aviso trae folio por actividad y qué significan las siglas del número de aviso ✘.
 2. **Plazo de resolución para más de diez personas** (15 o 20 días hábiles) y si el de 5 días alcanza a la actualización (acuerdo de 2026, art. Quinto) ◐. La tabla usa el más largo mientras tanto.
 3. **Texto oficial del acuerdo de 03/02/2023** (incisos h a k, Décimo Quinto-A a C): leído en reproducción de un despacho ◐.
-4. **Desde cuándo corre la vigencia renovada** y vigencia con afirmativa ficta ✘.
+4. **Desde cuándo corre la vigencia renovada:** un caso del padrón apunta al vencimiento anterior (II.8) ◐; vigencia con afirmativa ficta ✘.
 5. **Medio de notificación de la STPS** (plataforma, correo o domicilio) ✘, para la revisión mensual.
 6. **Si la nueva inscripción puede presentarse antes del vencimiento** cuando se perdió la ventana ✘.
 7. **Días de la afirmativa ficta** (tres días hábiles o naturales) ◐.
 8. Cerrados en este hilo: hilo 1, VII.1 (modalidades: la actualización está dentro del trámite; la ventana no cambió), VII.3 (criterio de D8, II.3) y VII.11 (umbral: toda la plantilla, II.6). VII.2 queda en parte (punto 3).
 
-**Fuentes consultadas:** SIDOF, docFuente 5619148, 5717562 y 5790015; nota de PKF sobre el acuerdo de 03/02/2023; notas de ECIJA e IDC sobre el acuerdo de 2026.
+**Fuentes consultadas:** SIDOF, docFuente 5619148, 5717562 y 5790015; nota de PKF sobre el acuerdo de 03/02/2023; notas de ECIJA e IDC sobre el acuerdo de 2026; captura del padrón público aportada por el usuario (17/12/2026).
