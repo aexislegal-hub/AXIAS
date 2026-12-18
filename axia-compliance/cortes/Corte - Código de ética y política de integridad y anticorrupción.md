@@ -1,6 +1,8 @@
 # Corte — Código de ética y política de integridad y anticorrupción
 
-Hilo 8 de Axia Compliance (punto 5 del mapa, orden D5: «código de ética (con misión, visión y valores), anticorrupción, regalos y conflictos de interés») · Corte 2 · 17/12/2026 · Estado: **B1 a B7 decididas por el usuario; redacción propuesta (sección X) pendiente de su revisión final**. Aprobaciones provisionales hasta la revisión final del documento.
+Hilo 8 de Axia Compliance (punto 5 del mapa, orden D5: «código de ética (con misión, visión y valores), anticorrupción, regalos y conflictos de interés») · Corte 3, versión final · 18/12/2026 · Estado: **aprobado por el usuario en revisión final el 18/12/2026** (COMP-CE, COMP-AN, COMP-DI, COMP-RG y cuestionario X.5).
+
+**Cambios del corte 3 (18/12/2026):** revisión final aprobada por el usuario con el texto de la sección X tal como está. Quedan aprobados con él: la regla de la amenaza (COMP-AN 4.3), agua o café en diligencias (5.2 a), conservación de 7 años (13.4), la mención genérica del RIT en COMP-CE 4.2 y 5.1, las remisiones al RIT de COMP-AN (el usuario solo pidió quitarlas del código), COMPLIANCE_ORGANO_CONTACTO y el cuestionario CE-1 a CE-10. Siguiente: cierre del Cerebro (modelos, registro, mapa y encargos de la sección XI) y especificación para programación.
 
 **Cuestionario de personalización (18/12/2026, a propuesta del usuario):** X.5; textos condicionales nuevos en COMP-CE (mensaje de la Dirección, 1.3, 3.3, 3.4, 3.5, 3.10, 3.11, 4.1 y 6.1). 1.3 ya no dice que cada regla indica su documento, porque el usuario quitó las referencias.
 
@@ -265,10 +267,10 @@ El usuario descartó el anexo de contratistas. Esto es distinto y más acotado: 
 
 ## IX. Pendientes de validación
 
-1. Revisión final del usuario de COMP-CE, COMP-AN, COMP-DI y COMP-RG (sección X).
+1. ~~Revisión final del usuario~~: aprobada el 18/12/2026.
 2. Cotejo literal de LGRA art. 25 y CPF art. 222 [PV]; los arts. 69, 72, 74, 81, 88 y 89 se verificaron en resumen el 17/12/2026 [V].
 3. Clasificación de los datos patrimoniales en la LFPDPPP 2025 (C13) [PV].
-4. Plazo de conservación de los registros de integridad: propongo 7 años por la prescripción del art. 74 de la LGRA (VIII).
+4. ~~Plazo de conservación~~: 7 años, aprobado con la revisión final (18/12/2026).
 5. Si se publica la reforma del oficial de cumplimiento, revisar B5 (c).
 
 ---
