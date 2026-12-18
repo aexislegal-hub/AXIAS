@@ -276,6 +276,7 @@ Los nombres son descriptivos y provisionales; el hilo de cada función fija los 
 | T6 | Causas de negativa o cancelación del registro | Disp. Décimo Cuarto y Décimo Quinto | Negativa o cancelación; baja del padrón | 25/05/2021 y modificaciones | ✔ |
 | T7 | CFDI que no ampara una operación real; simulación | CFF (reforma DOF 07/11/2025) y art. 108 | Desconocimiento de efectos del CFDI; responsabilidad penal | 2026 | ◐ |
 | T8 | Para el cliente: falta de documentación | LISR 27 fr. V; LIVA 5o. fr. II | No deducible; IVA no acreditable | 01/08/2021 | ✔ |
+| T9 | CFDI que no ampara una operación real (emisor) | CFF 29-A fr. IX y 49 Bis (DOF 07/11/2025) | Suspensión de la emisión de CFDI desde la notificación; resolución en un máximo de veinticuatro días hábiles; publicación con efectos generales; vista penal (113 Bis). *Nota de Cerebro (18/12/2026), por el corte F5 (VI.8); sustituye a T7 en lo que se refiere al emisor; texto literal por transcribir (corte F5, VII.2)* | 01/01/2026 | ✔ |
 
 ---
 
