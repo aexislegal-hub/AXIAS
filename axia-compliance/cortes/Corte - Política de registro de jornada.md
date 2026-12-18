@@ -2,6 +2,8 @@
 
 Hilo 5 de Axia Compliance (punto 4 del mapa, orden D5) · Corte 3 · 17/12/2026 · Estado: **J1 a J5 decididas por el usuario; falta su revisión final del texto**.
 
+**Revisión final (18/12/2026):** el usuario eliminó el apartado 2.5 (teléfono personal voluntario); el 2.6 pasa a ser 2.5.
+
 **Cambios del corte 3 (17/12/2026):** el usuario aprobó J1 con la ventana de 15 minutos también a la salida y J2 con la recomendación. Sobre J5 decidió que lo resuelve cada cliente y que lo más probable es que aplique solo a algunas personas. Por eso la exención se marca **por persona** (`REGISTRO_JORNADA_EXENTO`, nivel alta, que decide Axia RH) y no por empresa. Se elimina `COMPLIANCE_RJ_CONFIANZA_REGISTRA` y se ajusta el apartado 1.2 de COMP-RJ.
 
 **Cambios del corte 2 (17/12/2026):**
@@ -243,11 +245,7 @@ Versión {{COMPLIANCE_RJ_VERSION}} · Vigente desde el {{COMPLIANCE_RJ_FECHA}}
 
 2.4. Quien inicie o termine su jornada fuera del centro de trabajo, en una comisión, en la instalación de un cliente o en su domicilio, la registra en el lugar y por el medio que corresponden a ese caso según el Reglamento Interior de Trabajo y su contrato.
 
-[SI SISTEMA_REGISTRO_TIPO = Aplicación móvil]
-2.5. Usar el teléfono personal para registrar es voluntario. Quien no quiera o no pueda hacerlo registra su jornada en el dispositivo o por el medio que le asigne la Empresa, sin consecuencia alguna.
-[FIN SI]
-
-2.6. Al ingresar y con cada cambio del sistema, la Empresa capacita a cada persona para registrar su entrada y su salida, reportar incidencias y consultar sus registros.
+2.5. Al ingresar y con cada cambio del sistema, la Empresa capacita a cada persona para registrar su entrada y su salida, reportar incidencias y consultar sus registros.
 
 #### 3. Cuándo se registra
 
@@ -332,7 +330,7 @@ La Empresa revisa esta política cuando cambien la Ley, las disposiciones de car
 | REGISTRO_JORNADA_EXENTO | Alta (lo decide Axia RH) | Sí/No, con fecha | Sin valor por omisión; con Sí, solo si el puesto es de confianza o de los de la Disposición Quinta, fr. XV; genera la comunicación escrita a la persona con acuse | Apartado 1.2; art. 13 del RIT; módulo 9, RH-13 h (5) |
 | RIT_VENTANA_REGISTRO | Sistema (Axia RH) | Sí/No | Sí solo si la versión depositada del RIT contiene el párrafo de RH-13 (a) | Texto condicionado de los apartados 3 y 5.1 |
 | CHECADOR_REGISTRA_COMIDA | Empresa (existente, módulo 9) | Sí/No | Sin cambio | Apartado 2.2 |
-| SISTEMA_REGISTRO_NOMBRE, SISTEMA_REGISTRO_TIPO | Empresa (existentes, paquete) | Texto / lista | Sin cambio | Apartados 2.1 y 2.5 |
+| SISTEMA_REGISTRO_NOMBRE, SISTEMA_REGISTRO_TIPO | Empresa (existentes, paquete) | Texto / lista | Sin cambio | Apartado 2.1 |
 | CANAL_DENUNCIAS, PATRON_RAZON_SOCIAL | Existentes | Texto | Sin cambio | Apartado 4.5; título |
 
 Ningún nombre nuevo coincide con uno existente del diccionario único (búsqueda del 15/12/2026). `CHECADOR_VENTANA_HORAS` (módulo 9) es otra cosa: la ventana para asignar marcas a un turno.
@@ -349,7 +347,7 @@ Ningún nombre nuevo coincide con uno existente del diccionario único (búsqued
 
 **J2. Registros fuera del horario.** **Aprobada el 17/12/2026 con la recomendación.** Confirmación de la persona en la Plataforma como soporte de la corrección; sin respuesta, se paga; recordatorio no disciplinario en los dos primeros y conducta 21 desde el tercero en 30 días. **Recomendada.** Alternativa: solo la jefatura y Recursos Humanos corrigen con otro soporte (más débil en juicio, porque es la palabra de la Empresa).
 
-**J3. Teléfono personal.** **Aprobada el 16/12/2026.** Registro con la aplicación en el teléfono personal voluntario, otro medio para quien no lo use, y sin COMP-TD para esa aplicación (Nota de Cerebro en COMP-TI). **Recomendada.**
+**J3. Teléfono personal.** **Aprobada el 16/12/2026. En la revisión final (18/12/2026) el usuario eliminó el apartado 2.5 de COMP-RJ: la voluntariedad del teléfono personal queda solo en COMP-TI, 7.1, que ya la prevé para todas las herramientas de trabajo.** Registro con la aplicación en el teléfono personal voluntario, otro medio para quien no lo use, y sin COMP-TD para esa aplicación (Nota de Cerebro en COMP-TI). **Recomendada.**
 
 **J4. Acuse con firma** versión por versión, como COMP-TI y COMP-EM. **Aprobada el 16/12/2026.**
 
