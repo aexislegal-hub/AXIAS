@@ -289,6 +289,10 @@ Se redactan aquí las cláusulas que ejecutan las decisiones; las demás se reda
 >
 > **6.4 Cancelación o negativa.** Si la Secretaría cancela el registro de la Empresa, niega su renovación o elimina del registro una actividad del Anexo A, la Empresa lo comunicará al Cliente dentro de los cinco días hábiles siguientes a aquel en que le sea notificado. Desde la fecha de notificación quedará suspendida la prestación de los servicios afectados, sin responsabilidad para ninguna de las partes; el Cliente pagará los servicios prestados hasta esa fecha. Si dentro de los treinta días naturales siguientes la Empresa no acredita un registro vigente que ampare esos servicios, cualquiera de las partes podrá dar por terminado el contrato respecto de ellos, sin pena convencional ni indemnización.
 
+**9. Evidencia del servicio.** *Nota de Cerebro (18/12/2026): redacción decidida en F5 (corte F5, VI.7; R11 aprobada por el usuario el 18/12/2026), aplicada aquí por el Cerebro.*
+
+> **9. Evidencia del servicio.** [SI REPSE_CONTRATO_EVIDENCIA incluye «órdenes de servicio»]El Cliente solicitará los servicios mediante órdenes de servicio por escrito dirigidas a {{REPSE_CONTRATO_COORDINADOR}}, coordinador designado por la Empresa, o a quien la Empresa designe por escrito.[FIN SI] La Empresa documentará los servicios prestados en cada mes calendario mediante {{REPSE_CONTRATO_EVIDENCIA}}, que entregará al Cliente a más tardar el quinto día hábil del mes siguiente. El Cliente, por conducto de {{REPSE_CONTRATO_CONTACTO}}, manifestará por escrito su conformidad o sus observaciones dentro de los diez días hábiles siguientes a su recepción; si no lo hace, se tendrán por aceptados para efectos de facturación y pago. Las observaciones se atenderán conforme a este contrato y no suspenderán el pago de los servicios no observados. Cada parte conservará esa documentación durante el plazo que exijan las disposiciones fiscales.
+
 **10. Documentación periódica** (cláusula 7 del Anexo REPSE).
 
 > La Empresa entregará al Cliente la documentación que exigen las disposiciones fiscales para la deducción y el acreditamiento de los pagos por estos servicios, en los plazos que esas disposiciones establecen, [SI REPSE_CONTRATO_ENTREGAS incluye alguna contractual]así como la documentación adicional que se indica en el Anexo C, con la periodicidad que ahí se señala,[FIN SI] mediante correo electrónico dirigido a {{CLIENTE_CORREO_ENTREGAS}} o a la dirección que el Cliente designe por escrito. El registro del envío hará prueba de la entrega. El Cliente informará a la Empresa la fecha de cada pago dentro de los cinco días hábiles siguientes a que lo realice, o le enviará el comprobante.
@@ -297,7 +301,7 @@ Se redactan aquí las cláusulas que ejecutan las decisiones; las demás se reda
 
 > La documentación que la Empresa entregue contiene datos personales de sus personas trabajadoras. El Cliente los tratará únicamente para verificar el cumplimiento de las obligaciones fiscales, laborales y de seguridad social relacionadas con este contrato y para atender requerimientos de autoridad; los conservará solo durante el plazo que exijan las disposiciones aplicables; no los transferirá salvo a autoridades competentes, y aplicará medidas de seguridad que impidan su uso no autorizado.
 
-Los plazos de cinco días hábiles (6.4 y 10), diez días hábiles (2) y treinta días naturales (6.4) son contractuales, no de autoridad: pueden quedar fijos en el texto. Si el usuario quiere que la Empresa los ajuste por contrato, pasan a variables (VI.6).
+Los plazos de cinco días hábiles (6.4, 9 y 10), diez días hábiles (2 y 9) y treinta días naturales (6.4) son contractuales, no de autoridad: pueden quedar fijos en el texto. Si el usuario quiere que la Empresa los ajuste por contrato, pasan a variables (VI.6).
 
 ### VI.6 Impacto en el sistema (nombres propuestos al Cerebro; verificados contra el diccionario v1.25: ninguno existe)
 
@@ -319,6 +323,8 @@ Los plazos de cinco días hábiles (6.4 y 10), diez días hábiles (2) y treinta
 | REPSE_CONTRATO_ENTREGAS | Del contrato | Lista: legales (fijas) y contractuales (marcadas una por una) | — | Cláusula 10; Anexo C; paquete de F4 (F2-8) |
 | REPSE_CONTRATO_EVIDENCIA | Del contrato | Lista: órdenes de servicio · reportes periódicos · actas de entrega-recepción · otro (texto) | Al menos uno | Cláusula 9; F5 |
 | REPSE_CONTRATO_NO_CONTRATACION | Del contrato | Sí/No | Por omisión Sí | Cláusula 14 |
+| REPSE_CONTRATO_COORDINADOR | Del contrato (nota de Cerebro, 18/12/2026, por F5 R10) | Persona trabajadora de la Empresa | Persona activa con REPSE_APLICA = Sí | Cláusulas 4 y 9; modelos de orden de servicio (F5) |
+| REPSE_CONTRATO_CONTACTO | Del contrato (nota de Cerebro, 18/12/2026, por F5 R10) | Nombre, cargo y correo del representante del Cliente para el contrato | Correo con formato | Cláusula 9; solicitudes de confirmación (F5) |
 | REPSE_CONTRATO_REVISION | Evento del contrato | Lista de revisión de la vía (b), con resultado por renglón, quién y cuándo | Obligatoria con vía (b) | Estado «Con faltante de contenido mínimo»; Anexo REPSE |
 | REPSE_CONTRATO_DOCUMENTOS | Del contrato (historial) | Ejemplares firmados, Anexo REPSE, convenios de prórroga y modificación, Anexo B actualizado, terminación; con versión y forma de firma | Ejemplar firmado obligatorio para Vigente | Estado; expediente F6 |
 | REPSE_CONTRATO_ESTADO | Calculada | Estados de VI.2 | — | Oficio de asignación (Axia RH); F1-5; F2-5; F4; F5 |

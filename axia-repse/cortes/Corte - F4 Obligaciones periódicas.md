@@ -233,7 +233,7 @@ Responsables: R3. Tipos de evento nuevos del calendario: «Informe cuatrimestral
 
 ### VI.8 Sin asignación (mientras Axia RH no atienda P2)
 
-Si una persona con REPSE_APLICA = Sí tiene XML de nómina en el mes y no tiene asignación a ningún contrato, el sistema pide al responsable, una vez por persona y periodo, a qué contrato o contratos se asignó; queda en bitácora y alimenta informes, paquetes y F5. Cuando Axia RH atienda P2, la asignación llega sola y esta pantalla desaparece.
+Si una persona con REPSE_APLICA = Sí tiene XML de nómina en el mes y no tiene asignación a ningún contrato, el sistema pide al responsable, una vez por persona y periodo, a qué contrato o contratos se asignó; queda en bitácora y alimenta informes, paquetes y F5. Cuando Axia RH atienda P2, la asignación llega sola y esta pantalla desaparece. *Nota de Cerebro (18/12/2026), por el corte F5 (R5): si el contrato tiene más de una actividad, la asignación provisional pide también qué actividad registrada ejecutó la persona; con una sola, se toma sola.*
 
 ### VI.9 Impacto en el sistema (nombres propuestos al Cerebro; verificados contra el diccionario v1.25: ninguno existe)
 
