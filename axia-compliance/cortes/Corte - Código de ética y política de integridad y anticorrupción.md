@@ -2,6 +2,8 @@
 
 Hilo 8 de Axia Compliance (punto 5 del mapa, orden D5: «código de ética (con misión, visión y valores), anticorrupción, regalos y conflictos de interés») · Corte 3, versión final · 18/12/2026 · Estado: **aprobado por el usuario en revisión final el 18/12/2026** (COMP-CE, COMP-AN, COMP-DI, COMP-RG y cuestionario X.5).
 
+**Ajuste posterior a la aprobación (18/12/2026):** por la preferencia del usuario de no citar artículos exactos del RIT (hilo «Quitar citas de artículos del RIT»), COMP-AN y COMP-DI dejan de citar artículos y conductas del RIT, con la correspondencia en la nota (7) de COMP-AN.
+
 **Cambios del corte 3 (18/12/2026):** revisión final aprobada por el usuario con el texto de la sección X tal como está. Quedan aprobados con él: la regla de la amenaza (COMP-AN 4.3), agua o café en diligencias (5.2 a), conservación de 7 años (13.4), la mención genérica del RIT en COMP-CE 4.2 y 5.1, las remisiones al RIT de COMP-AN (el usuario solo pidió quitarlas del código), COMPLIANCE_ORGANO_CONTACTO y el cuestionario CE-1 a CE-10. Siguiente: cierre del Cerebro (modelos, registro, mapa y encargos de la sección XI) y especificación para programación.
 
 **Cuestionario de personalización (18/12/2026, a propuesta del usuario):** X.5; textos condicionales nuevos en COMP-CE (mensaje de la Dirección, 1.3, 3.3, 3.4, 3.5, 3.10, 3.11, 4.1 y 6.1). 1.3 ya no dice que cada regla indica su documento, porque el usuario quitó las referencias.
@@ -377,7 +379,7 @@ Versión {{COMPLIANCE_AN_VERSION}} · Vigente desde el {{COMPLIANCE_AN_FECHA}}
 
 #### 1. Objeto, alcance y relación con otros documentos
 
-1.1. Esta política establece las reglas, responsables, registros y controles para prevenir la corrupción en la Empresa: regalos y atenciones, conflictos de interés, trato con autoridades, intermediarios, donativos y patrocinios. Desarrolla los artículos 39, numeral 6, 69 y 73 del Reglamento Interior de Trabajo (el «Reglamento») y las conductas 40, 41 y 59 de su Anexo C, y no los contradice. Su apartado 5 es la política de regalos a la que se refieren el artículo 73 y la conducta 41.
+1.1. Esta política establece las reglas, responsables, registros y controles para prevenir la corrupción en la Empresa: regalos y atenciones, conflictos de interés, trato con autoridades, intermediarios, donativos y patrocinios. Desarrolla el Reglamento Interior de Trabajo (el «Reglamento») en materia de integridad, regalos y conflictos de interés, y no lo contradice. Su apartado 5 es la política de regalos a la que se refiere el Reglamento.
 
 1.2. Aplica a todas las personas trabajadoras. Los apartados 4 y 8 se aplican también, por contrato, a los intermediarios que actúan ante autoridades en nombre de la Empresa.
 
@@ -395,13 +397,13 @@ Para esta política:
 
 #### 3. Responsables
 
-3.1. **Recursos Humanos** recibe las declaraciones de intereses y los registros de regalos, aplica con la jefatura las medidas de organización del artículo 69 del Reglamento, autoriza regalos y atenciones hasta el doble del umbral del apartado 5, lleva los registros de esta política y apoya al Comité.
+3.1. **Recursos Humanos** recibe las declaraciones de intereses y los registros de regalos, aplica con la jefatura las medidas de organización que prevé el Reglamento, autoriza regalos y atenciones hasta el doble del umbral del apartado 5, lleva los registros de esta política y apoya al Comité.
 
 3.2. **El Comité de Integridad y Disciplina** ejerce las funciones del apartado 11, conforme a sus lineamientos.
 
 3.3. **{{COMPLIANCE_INTERMEDIARIO_AUTORIZA_PUESTO}}** autoriza la contratación de intermediarios ante autoridad (apartado 8).
 
-3.4. **Las jefaturas** aplican las medidas de organización que les corresponden, verifican que su equipo conozca esta política y reportan lo que conozcan conforme al artículo 81 del Reglamento.
+3.4. **Las jefaturas** aplican las medidas de organización que les corresponden, verifican que su equipo conozca esta política y reportan lo que conozcan conforme al Reglamento.
 
 3.5. **La Dirección** aprueba esta política y sus cambios, asigna los recursos para aplicarla y recibe el informe anual del apartado 11.
 
@@ -419,7 +421,7 @@ f) registrar operaciones inexistentes, ocultar operaciones o llevar cuentas fuer
 
 4.3. Si un servidor público exige un pago bajo amenaza a la integridad física, la salud o la libertad de una persona, lo que esta entregue para protegerse no es falta. Lo reporta por el canal o a Recursos Humanos en cuanto esté a salvo.
 
-4.4. Las conductas de este apartado son faltas de probidad u honradez (Reglamento, Anexo C, conducta 59) y pueden constituir faltas administrativas o delitos que la Empresa puede denunciar.
+4.4. Las conductas de este apartado son faltas de probidad u honradez conforme al Reglamento y pueden constituir faltas administrativas o delitos que la Empresa puede denunciar.
 
 #### 5. Regalos y atenciones
 
@@ -443,11 +445,11 @@ c) los viajes y el hospedaje pagados por terceros requieren autorización previa
 
 5.5. **Dar regalos y atenciones** a clientes y otros particulares solo se hace con cargo a la Empresa, dentro del presupuesto que autorice y con las mismas reglas de valor y registro.
 
-5.6. Dar, recibir u ofrecer regalos o atenciones en contra de este apartado es la conducta 41 del Anexo C del Reglamento. Registrar a tiempo excluye la falta cuando la persona actuó de buena fe y no se trata de un caso del numeral 5.2.
+5.6. Dar, recibir u ofrecer regalos o atenciones en contra de este apartado es la falta que el Reglamento prevé para los regalos y atenciones contrarios a esta política. Registrar a tiempo excluye la falta cuando la persona actuó de buena fe y no se trata de un caso del numeral 5.2.
 
 #### 6. Conflictos de interés
 
-6.1. **Qué se declara.** Conforme al artículo 69 del Reglamento, se declaran:
+6.1. **Qué se declara.** Conforme al Reglamento, se declaran:
 a) las relaciones de pareja o de parentesco con otra persona de la Empresa con quien exista relación jerárquica directa o supervisión, y
 b) los intereses económicos o personales, propios o de parientes, en clientes, proveedores o competidores de la Empresa, como participar en su capital, ocupar en ellos un cargo o empleo, asesorarlos o tener con ellos un negocio o un crédito fuera de condiciones de mercado.
 También se informan, sin que su omisión sea falta por sí misma, haber sido servidor público en los doce meses anteriores al ingreso y tener parientes que sean servidores públicos con intervención en trámites de la Empresa. No se declara nada más de la vida privada. No se piden montos, saldos ni patrimonio.
@@ -459,13 +461,13 @@ c) dentro de los cinco días hábiles siguientes a que surja la situación o la 
 
 6.3. **Abstención.** Mientras se resuelve, la persona no interviene en la decisión afectada. A su jefatura solo le informa que tiene un impedimento, sin detalle.
 
-6.4. **Resolución.** Recursos Humanos, con la jefatura, adopta dentro de los diez días hábiles siguientes la medida de organización que corresponda, como reasignar la supervisión, excluir a la persona de ciertas decisiones o exigir una segunda autorización. La medida no afecta el salario ni la categoría (Reglamento, artículo 69) y se comunica por escrito a la persona.
+6.4. **Resolución.** Recursos Humanos, con la jefatura, adopta dentro de los diez días hábiles siguientes la medida de organización que corresponda, como reasignar la supervisión, excluir a la persona de ciertas decisiones o exigir una segunda autorización. La medida no afecta el salario ni la categoría y se comunica por escrito a la persona.
 
 6.5. **Quién resuelve en casos especiales.** Resuelve el Comité cuando la persona que declara es de Recursos Humanos, cuando Recursos Humanos tiene interés en el asunto o cuando no resolvió en plazo. Si quien declara es la Dirección o quien controla la Empresa, la declaración se dirige a {{COMPLIANCE_ORGANO_CONTACTO}}, en representación del órgano de administración o de los socios no involucrados.
 
 6.6. **Confidencialidad.** La declaración solo la consultan Recursos Humanos autorizado y, cuando le corresponde, el Comité o la persona del numeral 6.5. La jefatura conoce solo la medida que debe aplicar.
 
-6.7. **Consecuencias.** Declarar un conflicto nunca es falta. Omitir la declaración es la conducta 40 del Anexo C; declarar hechos falsos puede ser la conducta 59.
+6.7. **Consecuencias.** Declarar un conflicto nunca es falta. Omitir la declaración es una falta conforme al Reglamento; declarar hechos falsos puede ser una falta de probidad u honradez.
 
 6.8. **Ingreso.** Para los puestos expuestos, Recursos Humanos revisa la declaración y las referencias laborales antes del alta. Un conflicto declarado no impide la contratación si puede administrarse con una medida de organización. La Empresa no pide antecedentes penales salvo que una ley lo exija para el puesto, y ningún criterio de esta política autoriza una distinción discriminatoria.
 
@@ -531,7 +533,7 @@ f) revisa cada año la aplicación de esta política y del código de ética y e
 
 12.1. Las personas que conozcan un incumplimiento de esta política pueden reportarlo por {{CANAL_DENUNCIAS}}, incluso de forma anónima, o ante la autoridad competente. Las denuncias se investigan conforme al procedimiento del canal de denuncias.
 
-12.2. Las medidas disciplinarias solo son las del Anexo C del Reglamento: conductas 40, 41 y 59 y, cuando la conducta no esté prevista en otro punto, la 21. Las represalias contra quien denuncie o colabore son la conducta 55. La Empresa decide, conforme a la Ley Federal del Trabajo, si los hechos justifican rescindir la relación.
+12.2. Las medidas disciplinarias solo son las que prevé el Reglamento, por su procedimiento. Las represalias contra quien denuncie o colabore son una falta. La Empresa decide, conforme a la Ley Federal del Trabajo, si los hechos justifican rescindir la relación.
 
 12.3. Si los hechos pueden generar responsabilidad de la Empresa, la Dirección valora con su asesoría denunciarlos y colaborar con la autoridad.
 
@@ -547,7 +549,7 @@ f) revisa cada año la aplicación de esta política y del código de ética y e
 
 **Anexo. Puestos expuestos vigentes.** {{PUESTOS_EXPUESTOS_INTEGRIDAD}}
 
-*[Notas de redacción, no se imprimen: (1) 4.1 sigue las conductas de los arts. 66 a 70 de la LGRA en lenguaje llano, sin citarlos para no fijar numeración en el texto. (2) 4.3 es decisión del hilo (G15): sin ella la política exigiría lo inexigible. (3) 5.2 a) permite agua o café durante una diligencia: no es un beneficio con valor y negarlo es impráctico; si el usuario prefiere cero absoluto literal, se quita. (4) 5.6, segunda frase: protege a quien registra de buena fe; sin ella la conducta 41 castigaría el registro tardío de un regalo que el proveedor dejó sin aviso. (5) 7.5 desarrolla el art. 72 de la LGRA con una medida de organización, no con una prohibición de contratar. (6) 13.4: plazo de siete años por la prescripción del art. 74 de la LGRA para faltas de particulares (pendiente 4).]*
+*[Notas de redacción, no se imprimen: (1) 4.1 sigue las conductas de los arts. 66 a 70 de la LGRA en lenguaje llano, sin citarlos para no fijar numeración en el texto. (2) 4.3 es decisión del hilo (G15): sin ella la política exigiría lo inexigible. (3) 5.2 a) permite agua o café durante una diligencia: no es un beneficio con valor y negarlo es impráctico; si el usuario prefiere cero absoluto literal, se quita. (4) 5.6, segunda frase: protege a quien registra de buena fe; sin ella la conducta 41 castigaría el registro tardío de un regalo que el proveedor dejó sin aviso. (5) 7.5 desarrolla el art. 72 de la LGRA con una medida de organización, no con una prohibición de contratar. (6) 13.4: plazo de siete años por la prescripción del art. 74 de la LGRA para faltas de particulares (pendiente 4). (7) Correspondencia con el RIT, eliminada del texto impreso el 18/12/2026 por preferencia del usuario (sin citas exactas al RIT en los documentos): 1.1, arts. 39.6, 69 y 73 y conductas 40, 41 y 59; 3.1 y 6.4, art. 69; 3.4, art. 81 y conducta 43; 4.4, conducta 59; 5.6, conducta 41; 6.1, art. 69; 6.7, conductas 40 y 59; 12.2, conductas 21, 40, 41, 55 y 59 y cap. XII. COMP-DI: art. 69.]*
 
 ### X.3 COMP-DI · Declaración de intereses
 
@@ -557,7 +559,7 @@ Folio {{DOC_FOLIO}} · Tipo: [ ] Ingreso [ ] Anual [ ] Situación nueva · Fecha
 
 Persona que declara: {{TRAB_NOMBRE}} · Puesto: {{PUESTO}} · Área: {{AREA}}
 
-Conforme al artículo 69 del Reglamento Interior de Trabajo y al apartado 6 de la política de integridad y anticorrupción, declaro lo siguiente. No se piden montos, saldos ni patrimonio.
+Conforme al Reglamento Interior de Trabajo y al apartado 6 de la política de integridad y anticorrupción, declaro lo siguiente. No se piden montos, saldos ni patrimonio.
 
 | # | Pregunta | Sí / No | Si es «Sí»: con quién, qué relación o interés, desde cuándo y en qué decisiones podría influir |
 |---|---|---|---|

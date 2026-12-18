@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.13 · 18/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.14 · 18/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.14 (18/12/2026):** hilo 8 (código de ética y anticorrupción) cerrado (2 y 8); C12 y C13 (6); LGRA, CPF y CNPP verificados (7).
 
 **Cambios de la v1.13 (18/12/2026):** hilo 5 (registro de jornada) cerrado (2 y 8); C9 y C11 (6); disposiciones de la STPS del registro electrónico publicadas (DOF 16/12/2026) (7).
 
@@ -52,6 +54,7 @@ Al 13/12/2026:
 - Hilo 2 (Comité de Integridad y Disciplina): **cerrado** el 15/12/2026. Lineamientos COMP-CI v1.0 en `modelos/`; decisiones K1 a K8 (registro, sección 3); encargos a Axia RH, Axia Plataforma y Axia CYA del 15/12/2026. Especificación para programación v1.0 aprobada el 15/12/2026 (`especificaciones/`), con sus encargos; sin variante para clientes sin Axia Compliance.
 - Hilo 3 (política de tecnologías de la información): **cerrado** el 15/12/2026. Política COMP-TI y formatos COMP-TR y COMP-TD v1.0 en `modelos/`; decisiones T1 a T5 (registro, sección 3); encargos a Axia RH (RH-6 a RH-9), Axia Plataforma (PL-5 y PL-6) y Axia CYA (CYA-2) del 15/12/2026; Nota de Cerebro en COMP-CC v1.3. Especificación para programación v1.0 aprobada el 15/12/2026 (`especificaciones/`), con sus encargos.
 - Hilo 4 (exámenes médicos y alcohol y drogas): **cerrado** el 15/12/2026. Política COMP-EM y formatos COMP-ES y COMP-EA v1.0 en `modelos/`; decisiones M1 a M6 (registro, sección 3); encargos a Axia RH (RH-10 a RH-12), Axia Plataforma (PL-7 a PL-10), Axia CYA (CYA-3) y Axia NOMs del 15/12/2026; corte 3 en `cortes/` (PR 18). Especificación para programación v1.0 aprobada el 16/12/2026 (PR 20); carácter «Servicio médico» de COMP-CC v1.4 aprobado por el usuario el 16/12/2026; pendiente COMP-EM v1.1 tras RH-14.
+- Hilo 8 (código de ética y anticorrupción): **cerrado** el 18/12/2026. COMP-CE, COMP-AN y formatos COMP-DI y COMP-RG v1.0, y cuestionario de personalización del código, en `modelos/`; decisiones B1 a B7 (registro, sección 3); C12 y C13; encargos a Axia RH (RH-18), Axia Plataforma (PL-15 y PL-16) y Axia CYA (CYA-6) del 18/12/2026; Nota de Cerebro en COMP-CI v1.1. Sin especificación para programación todavía.
 - Hilo 5 (registro de jornada): **cerrado** el 18/12/2026. Política COMP-RJ v1.0 en `modelos/`; decisiones J1 a J5 (registro, sección 3); C9 y C11; encargos a Axia RH (RH-13), Axia Plataforma (PL-11) y Axia CYA (CYA-4) del 18/12/2026. Sin especificación para programación todavía.
 - Hilo 6 (trabajo híbrido y jornada flexible): **cerrado** el 16/12/2026. Política COMP-HJ y formatos COMP-HS y COMP-HR v1.0 en `modelos/`; decisiones H1 a H6 (registro, sección 3); C10; encargos a Axia RH (RH-15 a RH-17), Axia Plataforma (PL-12 a PL-14), Axia NOMs (aviso) y Axia CYA (CYA-5) del 16/12/2026; corte 3 en `cortes/` (PR 24). Especificación para programación v1.0 aprobada el 17/12/2026 (PR 29).
 
@@ -99,7 +102,7 @@ En el software existe ya una pestaña de Compliance con la gráfica «Cumplimien
 
 ## 6. Contradicciones
 
-Registro, sección 4: C1 y C2 resueltas; C3 resuelta con la versión propia de la política psicosocial; C4 cerrada (no había contradicción: el art. 4 del RIT sí contiene la regla del acuse); C5 (art. 81.1 del RIT en casos del protocolo), con encargo a Axia RH; C6 (carta responsiva frente a la conducta 9 del RIT), resuelta con T1 y con encargo RH-6. C7 (confirmación de alcohol, RIT 60.3) y C8 (base legal de los datos de salud en el aviso de privacidad), encargadas a Axia RH (RH-10 y RH-11, 15/12/2026). C10 (horario flexible frente a los módulos 5 y 9 de Axia RH), encargada a Axia RH (RH-16, 16/12/2026), con regla transitoria; C9 (art. 10 del RIT frente al registro de la comida del módulo 9) y C11 (plazo de aclaración del art. 13.5 frente a la Disposición Sexta de la STPS), encargadas a Axia RH (RH-13).
+Registro, sección 4: C1 y C2 resueltas; C3 resuelta con la versión propia de la política psicosocial; C4 cerrada (no había contradicción: el art. 4 del RIT sí contiene la regla del acuse); C5 (art. 81.1 del RIT en casos del protocolo), con encargo a Axia RH; C6 (carta responsiva frente a la conducta 9 del RIT), resuelta con T1 y con encargo RH-6. C7 (confirmación de alcohol, RIT 60.3) y C8 (base legal de los datos de salud en el aviso de privacidad), encargadas a Axia RH (RH-10 y RH-11, 15/12/2026). C10 (horario flexible frente a los módulos 5 y 9 de Axia RH), encargada a Axia RH (RH-16, 16/12/2026), con regla transitoria; C9 (art. 10 del RIT frente al registro de la comida del módulo 9) y C11 (plazo de aclaración del art. 13.5 frente a la Disposición Sexta de la STPS), encargadas a Axia RH (RH-13). C12 (art. 73 del RIT y la política de regalos) y C13 (aviso de privacidad y declaración de intereses), encargadas a Axia RH (RH-18, 18/12/2026).
 
 ---
 
@@ -111,7 +114,9 @@ Verificadas por el hilo 1 el 13/12/2026 (corte 1, II.1): LFT vigente, última re
 
 Verificadas por el hilo 5 el 17/12/2026 en dof.gob.mx: disposiciones de carácter general del registro electrónico de la jornada laboral (DOF 16/12/2026; vigentes desde el 1/01/2027; obligatorias desde el 1/05/2027 con 251 o más personas, 1/01/2029 con 51 a 250 y 1/01/2030 con 11 a 50; centros de 1 a 10 exceptuados).
 
-Por verificar: criterio de colegiados sobre investigación y prescripción; art. 994 LFT; LGRA, art. 25; Convenio 190; LFPDPPP 2025 y su reglamento; CNPP, art. 222.
+Verificadas por el hilo 8 el 17 y 18/12/2026 (Cámara de Diputados): LGRA, última reforma DOF 15/12/2025 (arts. 24, 25, 66 a 72, 74, 81, 88 y 89; la reforma del «oficial de cumplimiento» del art. 25 no está publicada); CPF, última reforma DOF 13/11/2026 (art. 11 Bis); CNPP, arts. 421 y 422.
+
+Por verificar: criterio de colegiados sobre investigación y prescripción; art. 994 LFT; cotejo literal del art. 25 de la LGRA; Convenio 190; LFPDPPP 2025 y su reglamento; CNPP, art. 222; CPF, art. 222.
 
 ---
 
@@ -131,7 +136,7 @@ Un hilo por documento (D5, 13/12/2026):
    Cada documento del punto 4 lleva su propio hilo (15/12/2026).
 
 Sin hilo propio (hechas por el Cerebro el 13/12/2026): adopción de la política psicosocial con versión propia y de la de teletrabajo.
-5. **Código de ética** (con misión, visión y valores), anticorrupción, regalos y conflictos de interés.
+5. **Código de ética** (con misión, visión y valores), anticorrupción, regalos y conflictos de interés: **cerrado** el 18/12/2026 (hilo 8).
 6. **Políticas organizacionales:** vestimenta, vehículos, fatiga, ergonomía, viáticos.
 7. **Catálogo de políticas** para el registro de acuses de Axia RH, el catálogo de capacitaciones de Axia CYA, las obligaciones del plan anual y los plazos de conservación.
 

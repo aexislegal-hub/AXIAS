@@ -1,6 +1,8 @@
 # Lineamientos del Comité de Integridad y Disciplina (COMP-CI)
 
-Hilo 2 de Axia Compliance (Comité de Integridad y Disciplina), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.0 · Estado: **aprobado por el usuario en revisión final el 15/12/2026**.
+Hilo 2 de Axia Compliance (Comité de Integridad y Disciplina), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.1 (18/12/2026, Nota de Cerebro) · Estado: **aprobado por el usuario en revisión final el 15/12/2026**.
+
+**Nota de Cerebro (18/12/2026, cierre del hilo 8, decisión B5 del usuario):** 2.1 f) remite a las funciones de integridad que fija la política de integridad y anticorrupción (COMP-AN, apartado 11) y 4.1 e) agrega como causa de excusa haber resuelto una consulta de integridad sobre los mismos hechos. Sin otros cambios.
 
 **Origen:** corte 2, versión final, del hilo 2, sección VII.1 (`axia-compliance/cortes/Corte - Comité de Integridad y Disciplina.md`, PR 11). El análisis, los escenarios, el impacto en el sistema y las decisiones K1 a K8 siguen en el corte.
 
@@ -21,7 +23,7 @@ b) revisa, a petición de la persona trabajadora, las medidas impuestas por falt
 c) determina si hubo negligencia en la pérdida o el daño de bienes, en los casos que el Reglamento le turna;
 d) impone la medida que corresponda en los casos que se atienden conforme al protocolo para prevenir la discriminación y atender la violencia laboral, el acoso y el hostigamiento sexual (el «protocolo»), conforme al artículo 85 del Reglamento y al numeral 7 de estos lineamientos;
 e) propone a la Empresa que valore la rescisión de la relación de trabajo cuando los hechos acreditados puedan constituir una causa legal;
-f) ejerce las demás funciones que le asignen expresamente el código de ética y las políticas de la Empresa comunicadas con acuse.
+f) ejerce las funciones de integridad que le asigna la política de integridad y anticorrupción y las demás que le asignen expresamente el código de ética y las políticas de la Empresa comunicadas con acuse.
 2.2. El Comité no investiga las denuncias que se reciben por el canal de denuncias, no conoce la identidad de quien denunció ni consulta el expediente de la denuncia, no modifica los hechos ni la conducta que el acta de cierre del protocolo tuvo por acreditados y no decide la rescisión, que corresponde a la Empresa conforme al artículo 84 del Reglamento. Las medidas provisionales del artículo 82 del Reglamento las aplica la Empresa.
 
 **3. Integración.**
@@ -42,7 +44,7 @@ a) sea la persona señalada o la afectada, haya reportado los hechos, sea testig
 b) sea jefatura directa o superior en la línea de mando de la persona señalada o de la afectada, o dependa jerárquicamente de cualquiera de ellas;
 c) tenga con alguna de ellas parentesco por consanguinidad hasta el cuarto grado o por afinidad hasta el segundo, matrimonio, concubinato o una relación sentimental;
 d) tenga con alguna de ellas amistad estrecha o enemistad manifiesta, o un interés personal, familiar o económico en el resultado;
-e) haya intervenido en el caso como persona investigadora, persona consejera o integrante del Subcomité de Atención y Seguimiento, haya recibido o tramitado una medida de protección del mismo caso, o haya impuesto o registrado la medida por falta leve que se revisa, o
+e) haya intervenido en el caso como persona investigadora, persona consejera o integrante del Subcomité de Atención y Seguimiento, haya recibido o tramitado una medida de protección del mismo caso, haya impuesto o registrado la medida por falta leve que se revisa, o haya resuelto una consulta de integridad sobre los mismos hechos, o
 f) exista cualquier otra circunstancia que afecte su imparcialidad.
 4.2. El integrante se excusa en cuanto advierta la causa y, a más tardar, antes de la audiencia o de deliberar. Recursos Humanos llama a un suplente o a otro titular sin causa de excusa ese mismo día.
 4.3. La persona trabajadora puede pedir que un integrante se aparte del asunto desde que recibe el aviso de hechos, al inicio de la audiencia o en cuanto conozca la causa. Si invoca una causa del numeral 4.1 con un hecho verificable, el integrante se sustituye sin más trámite. Si no, los demás integrantes la resuelven en el acto y asientan su decisión y sus razones en el acta. La petición no suspende los plazos del Reglamento.
