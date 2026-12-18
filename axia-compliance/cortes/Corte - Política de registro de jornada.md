@@ -1,6 +1,6 @@
 # Corte — Política de registro de jornada
 
-Hilo 5 de Axia Compliance (punto 4 del mapa, orden D5) · Corte 3 · 17/12/2026 · Estado: **J1 a J5 decididas por el usuario; falta su revisión final del texto**.
+Hilo 5 de Axia Compliance (punto 4 del mapa, orden D5) · Corte 4, versión final · 18/12/2026 · Estado: **aprobado por el usuario en revisión final el 18/12/2026** (J1 a J5 y texto de VII.1, sin el apartado 2.5 eliminado en la revisión).
 
 **Revisión final (18/12/2026):** el usuario eliminó el apartado 2.5 (teléfono personal voluntario); el 2.6 pasa a ser 2.5.
 
