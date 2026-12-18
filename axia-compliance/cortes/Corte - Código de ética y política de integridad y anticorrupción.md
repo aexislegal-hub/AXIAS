@@ -2,6 +2,8 @@
 
 Hilo 8 de Axia Compliance (punto 5 del mapa, orden D5: «código de ética (con misión, visión y valores), anticorrupción, regalos y conflictos de interés») · Corte 2 · 17/12/2026 · Estado: **B1 a B7 decididas por el usuario; redacción propuesta (sección X) pendiente de su revisión final**. Aprobaciones provisionales hasta la revisión final del documento.
 
+**Cuestionario de personalización (18/12/2026, a propuesta del usuario):** X.5; textos condicionales nuevos en COMP-CE (mensaje de la Dirección, 1.3, 3.3, 3.4, 3.5, 3.10, 3.11, 4.1 y 6.1). 1.3 ya no dice que cada regla indica su documento, porque el usuario quitó las referencias.
+
 **Ajustes del 18/12/2026 (usuario):** COMP-CE 1.1 queda en su primera oración; se eliminan del código las referencias cruzadas a artículos, capítulos y conductas del RIT. Solo se nombra el RIT en 4.2 (qué se puede denunciar) y 5.1 (las medidas solo salen del RIT), sin citar artículos. La correspondencia de cada regla con el RIT queda en la nota (4) de COMP-CE para la especificación.
 
 **Cambios del corte 2 (17/12/2026):** el usuario aprobó B1 a B7 con la recomendación, incluido el umbral de 3 UMA diarias (B4). Se agregan la redacción de COMP-CE, COMP-AN, COMP-DI y COMP-RG (sección X), los escenarios G15 y G16, el cotejo de los arts. 69, 72, 74, 81, 88 y 89 de la LGRA (II.1), el impacto en el sistema definitivo (VIII) y los encargos que propongo al Cerebro (XI). El corte 1 se conserva en el historial del PR 33.
@@ -245,6 +247,12 @@ El usuario descartó el anexo de contratistas. Esto es distinto y más acotado: 
 | COMPLIANCE_INTERMEDIARIO_AUTORIZA_PUESTO | Configuración propia | Puesto | Obligatoria al activar COMP-AN; no puede ser un puesto que contrate al intermediario y lo autorice a la vez (la plataforma avisa) | COMP-AN 8.1 |
 | COMPLIANCE_ORGANO_CONTACTO | Configuración propia | Nombre y correo | Obligatoria al activar COMP-AN, salvo que la Empresa declare que tiene un único socio; no puede ser la Dirección General | COMP-AN 6.5 y 11.3: recibe las declaraciones y los asuntos de integridad de la Dirección |
 | COMPLIANCE_ANIOS_CONSERVACION_INTEGRIDAD | Configuración propia | Número (años) | ≥ 7 por omisión (LGRA, art. 74); nunca menor que ANIOS_CONSERVACION_DISCIPLINARIOS | COMP-AN 13.4; tabla de conservación |
+| EMPRESA_VALORES_DESCRIPCION (provisional) | Empresa | Texto corto por valor | Opcional; máximo una frase | COMP-CE, apartado 2 (CE-2) |
+| COMPLIANCE_CE_MENSAJE, COMPLIANCE_CE_MENSAJE_FIRMA | Configuración propia | Texto largo (80 a 200 palabras) / nombre y puesto | Opcionales; la firma es obligatoria si hay mensaje | Mensaje de la Dirección y frase de 1.3 (CE-3) |
+| COMPLIANCE_CE_GOBIERNO, COMPLIANCE_CE_EXTRANJERO, COMPLIANCE_CE_CONSUMIDORES, COMPLIANCE_CE_GRUPO | Configuración propia | Sí/No | Obligatorias al activar el código; sin valor por omisión | 3.4, 3.3, 3.10 y 3.5 (CE-4 a CE-7) |
+| COMPLIANCE_CE_LAVADO, COMPLIANCE_CE_LAVADO_RESPONSABLE | Configuración propia | Sí/No/No sé; nombre y puesto | Responsable obligatorio con Sí; «No sé» deja pendiente | 3.11 (CE-8) |
+| COMPLIANCE_CE_CONSULTAS | Configuración propia | Puesto o área | Opcional; Recursos Humanos si está vacía | 4.1 (CE-9) |
+| COMPLIANCE_CE_FORMATOS | Configuración propia | Lista con detalle | Opcional | 6.1 (CE-10) |
 
 **Registros (nivel evento).** COMP-DI (declaración de intereses), COMP-RG (regalos y atenciones), registro de trato con autoridades (COMP-AN 7.3), registro de intermediarios (8.3) y registro de donativos y patrocinios (9.3). Los nombres de sus campos se piden a Axia Plataforma con el prefijo COMPLIANCE_ al cerrar el hilo (XI). Solo los ven RH autorizado y, cuando le corresponde, el Comité; la jefatura ve solo la medida de organización que le toca aplicar.
 
@@ -275,13 +283,21 @@ El usuario descartó el anexo de contratistas. Esto es distinto y más acotado: 
 
 Versión {{COMPLIANCE_CE_VERSION}} · Vigente desde el {{COMPLIANCE_CE_FECHA}}
 
+[SI COMPLIANCE_CE_MENSAJE ≠ vacío]
+#### Mensaje de la Dirección
+
+{{COMPLIANCE_CE_MENSAJE}}
+
+{{COMPLIANCE_CE_MENSAJE_FIRMA}}
+[FIN SI]
+
 #### 1. Para qué sirve y a quién aplica
 
 1.1. Este código expresa cómo trabajamos en la Empresa y las reglas de conducta que todas las personas deben respetar.
 
 1.2. Aplica a todas las personas trabajadoras, de cualquier nivel, incluidas la Dirección y las jefaturas. Quienes actúan ante terceros en nombre de la Empresa sin ser personas trabajadoras, como representantes o gestores, deben respetar los apartados 3.3 y 3.4, en los términos de su contrato y de la política de integridad y anticorrupción.
 
-1.3. El apartado 2 orienta: describe lo que la Empresa quiere ser y no es fuente de medidas disciplinarias. El apartado 3 contiene reglas de conducta: cada una indica el documento que la desarrolla. Las consecuencias de incumplirlas son solo las del apartado 5.
+1.3. El apartado 2 orienta: describe lo que la Empresa quiere ser y no es fuente de medidas disciplinarias. [SI COMPLIANCE_CE_MENSAJE ≠ vacío]El mensaje de la Dirección tampoco crea derechos ni obligaciones. [FIN SI]El apartado 3 contiene reglas de conducta. Las consecuencias de incumplirlas son solo las del apartado 5.
 
 [SI EMPRESA_MISION ≠ vacío o EMPRESA_VISION ≠ vacío o EMPRESA_VALORES ≠ vacío]
 #### 2. Misión, visión y valores
@@ -291,6 +307,8 @@ Versión {{COMPLIANCE_CE_VERSION}} · Vigente desde el {{COMPLIANCE_CE_FECHA}}
 [SI EMPRESA_VISION ≠ vacío]**Visión.** {{EMPRESA_VISION}}[FIN SI]
 
 [SI EMPRESA_VALORES ≠ vacío]**Valores.** {{EMPRESA_VALORES}}[FIN SI]
+
+*[Nota de redacción: cada valor se imprime en su propia línea, con su descripción («cómo se vive en el trabajo diario») cuando la Empresa la capturó (cuestionario, CE-2).]*
 [FIN SI]
 
 *[Nota de redacción: si el apartado 2 se omite, los apartados siguientes se renumeran. Los valores se capturan una sola vez para toda la familia Axia (diccionario, 1.1); Axia CYA los lee para la DNC.]*
@@ -301,11 +319,11 @@ Versión {{COMPLIANCE_CE_VERSION}} · Vigente desde el {{COMPLIANCE_CE_FECHA}}
 
 3.2. **Trabajo seguro y saludable.** Cumplimos las medidas de seguridad y salud, reportamos los riesgos y cuidamos de no poner en peligro a nadie (política de prevención de riesgos psicosociales).
 
-3.3. **Integridad en los negocios.** No ofrecemos, prometemos, damos, pedimos ni aceptamos beneficios indebidos de nadie, ni directamente ni a través de otra persona. Los regalos y atenciones solo se dan o reciben conforme a la política de integridad y anticorrupción, y los conflictos de interés se declaran conforme a esa política.
+3.3. **Integridad en los negocios.** No ofrecemos, prometemos, damos, pedimos ni aceptamos beneficios indebidos de nadie, ni directamente ni a través de otra persona.[SI COMPLIANCE_CE_EXTRANJERO = Sí] Esta regla vale también frente a servidores públicos de otros países y de organismos internacionales, y en las operaciones fuera de México cumplimos además las leyes del lugar.[FIN SI] Los regalos y atenciones solo se dan o reciben conforme a la política de integridad y anticorrupción, y los conflictos de interés se declaran conforme a esa política.
 
-3.4. **Trato con autoridades.** Tratamos con las autoridades con veracidad y por los medios oficiales. Nunca ofrecemos ni entregamos nada a un servidor público, aunque lo pida o sea de poco valor, y solo atiende trámites e inspecciones quien la Empresa autorice (política de integridad y anticorrupción).
+3.4. **Trato con autoridades.** Tratamos con las autoridades con veracidad y por los medios oficiales. Nunca ofrecemos ni entregamos nada a un servidor público, aunque lo pida o sea de poco valor, y solo atiende trámites e inspecciones quien la Empresa autorice (política de integridad y anticorrupción).[SI COMPLIANCE_CE_GOBIERNO = Sí] Cuando la Empresa participa en concursos, licitaciones o contratos con entes públicos, se comunica con ellos solo por los medios y en los plazos del procedimiento, no busca información que no sea pública, no se pone de acuerdo con otros participantes y no ofrece empleo ni negocios a quienes intervienen en la decisión.[FIN SI]
 
-3.5. **Registros e información veraces.** Los documentos, registros de asistencia, reportes, facturas y registros contables reflejan lo que realmente ocurrió. No se alteran, ocultan ni simulan.
+3.5. **Registros e información veraces.** Los documentos, registros de asistencia, reportes, facturas y registros contables reflejan lo que realmente ocurrió. No se alteran, ocultan ni simulan.[SI COMPLIANCE_CE_GRUPO = Sí] Las operaciones con empresas del mismo grupo o de los mismos accionistas se pactan por escrito y en condiciones de mercado.[FIN SI]
 
 3.6. **Cuidado de los bienes y la información.** Usamos los bienes y las herramientas de la Empresa para el trabajo, protegemos la información confidencial y los datos personales, y no hablamos a nombre de la Empresa sin autorización (política de uso de tecnologías de la información).
 
@@ -315,9 +333,17 @@ Versión {{COMPLIANCE_CE_VERSION}} · Vigente desde el {{COMPLIANCE_CE_FECHA}}
 
 3.9. **Hablar a tiempo y sin represalias.** Preguntamos cuando tenemos dudas y reportamos lo que puede ser un incumplimiento. Nadie sufre represalias por denunciar de buena fe o por colaborar en una investigación.
 
+[SI COMPLIANCE_CE_CONSUMIDORES = Sí]
+3.10. **Trato justo a quienes nos compran.** Damos información veraz y suficiente sobre precios, condiciones y garantías, cumplimos lo que ofrecemos y atendemos las quejas con respeto y en plazo.
+[FIN SI]
+
+[SI COMPLIANCE_CE_LAVADO = Sí]
+3.11. **Prevención de operaciones con recursos de procedencia ilícita.** En las actividades que la ley considera vulnerables, identificamos a clientes y operaciones conforme a los procedimientos de la Empresa, no aceptamos pagos en efectivo por encima de los límites legales ni fraccionamos operaciones para evitarlos, y reportamos de inmediato a {{COMPLIANCE_CE_LAVADO_RESPONSABLE}} cualquier operación inusual.
+[FIN SI]
+
 #### 4. Dudas y denuncias
 
-4.1. Las dudas sobre este código se consultan con la jefatura, con Recursos Humanos o por el canal de denuncias como consulta.
+4.1. Las dudas sobre este código se consultan con la jefatura, con [SI COMPLIANCE_CE_CONSULTAS ≠ vacío]{{COMPLIANCE_CE_CONSULTAS}}[FIN SI][SI COMPLIANCE_CE_CONSULTAS = vacío]Recursos Humanos[FIN SI] o por el canal de denuncias como consulta.
 
 4.2. Cualquier persona puede denunciar incumplimientos de este código, del Reglamento Interior de Trabajo, de las políticas o de la ley por {{CANAL_DENUNCIAS}}, incluso de forma anónima. La Empresa garantiza la confidencialidad y emite el acuse dentro de los {{DIAS_ACUSE_DENUNCIA}} días hábiles siguientes.
 
@@ -335,7 +361,7 @@ Versión {{COMPLIANCE_CE_VERSION}} · Vigente desde el {{COMPLIANCE_CE_FECHA}}
 
 #### 6. Vigencia, acuse y revisión
 
-6.1. Este código obliga desde que cada persona lo recibe y firma su acuse, versión por versión. Se entrega al ingreso y se explica en la capacitación de inducción.
+6.1. Este código obliga desde que cada persona lo recibe y firma su acuse, versión por versión. Se entrega al ingreso y se explica en la capacitación de inducción. La Empresa explica su contenido de forma oral a quien lo solicite[SI COMPLIANCE_CE_FORMATOS ≠ vacío] y lo pone a disposición también en {{COMPLIANCE_CE_FORMATOS}}[FIN SI].
 
 6.2. El Comité de Integridad y Disciplina revisa este código al menos cada dos años y cuando cambie la ley o la operación de la Empresa, y propone a la Dirección los ajustes.
 
@@ -571,6 +597,32 @@ Folio {{DOC_FOLIO}} · Fecha del registro: {{COMPLIANCE_RG_FECHA}}
 
 *[Nota de redacción: con «servidor público» = Sí o «decisión en curso» = Sí, la plataforma no ofrece «Conservar» ni «Compartir» y muestra la regla del numeral 5.2 de COMP-AN.]*
 
+### X.5 Cuestionario de personalización del código de ética (propuesta del 18/12/2026)
+
+**Para qué sirve.** Lo contesta la Empresa (Dirección o RH) al activar el código y cuando cambie su operación. Cada respuesta **agrega** texto o datos al código; ninguna quita las reglas mínimas del apartado 3, las consecuencias ni el canal. Las preguntas se refieren a riesgos de la operación, no a giros, para que el modelo siga siendo genérico. Lo que ya saben otras líneas no se pregunta (razón social, plantilla, sindicato, canal, puestos expuestos del organigrama).
+
+**Reglas del cuestionario.**
+- Nivel: configuración propia de Axia Compliance, por empresa.
+- Cambiar una respuesta genera una nueva versión de COMP-CE. Si cambia el texto del apartado 3, pide firma nueva; si solo cambian el mensaje, la misión, la visión, los valores, las consultas o los formatos, basta un aviso con registro de lectura (mismo criterio que COMP-AN 13.1).
+- «No sé» en CE-8 muestra la lista de actividades vulnerables en lenguaje llano y deja la respuesta pendiente; el código se emite sin 3.11 hasta que se conteste.
+
+| # | Pregunta (como la ve la Empresa) | Respuesta | Variable | Qué activa en COMP-CE |
+|---|---|---|---|---|
+| CE-1 | ¿Cuál es la misión de la Empresa? ¿Y su visión? | Texto, opcional | EMPRESA_MISION, EMPRESA_VISION (existen) | Apartado 2 |
+| CE-2 | ¿Cuáles son sus valores (hasta 7)? Para cada uno, en una frase: ¿cómo se nota en el trabajo diario? | Lista; descripción opcional por valor | EMPRESA_VALORES (existe) y descripción nueva por valor (EMPRESA_VALORES_DESCRIPCION, provisional) | Apartado 2: un valor por línea con su descripción. La plataforma puede sugerir valores frecuentes como ayuda, nunca como valor por omisión |
+| CE-3 | ¿Quiere incluir un mensaje de la Dirección? ¿Quién lo firma? | Texto de 80 a 200 palabras, opcional; nombre y puesto | COMPLIANCE_CE_MENSAJE, COMPLIANCE_CE_MENSAJE_FIRMA | «Mensaje de la Dirección» antes del apartado 1 y frase en 1.3. Aviso al capturar: el mensaje no debe prometer beneficios, anunciar sanciones ni contradecir el código |
+| CE-4 | ¿La Empresa vende, presta servicios o participa en licitaciones o concursos con entes públicos? | Sí/No | COMPLIANCE_CE_GOBIERNO | Párrafo de contratación pública en 3.4 |
+| CE-5 | ¿La Empresa opera, vende o compra fuera de México, o trata con servidores públicos de otros países? | Sí/No | COMPLIANCE_CE_EXTRANJERO | Frase de servidores públicos extranjeros y leyes del lugar en 3.3 |
+| CE-6 | ¿La Empresa vende o presta servicios directamente a consumidores finales? | Sí/No | COMPLIANCE_CE_CONSUMIDORES | 3.10 |
+| CE-7 | ¿La Empresa forma parte de un grupo de empresas u opera con empresas de los mismos accionistas? | Sí/No | COMPLIANCE_CE_GRUPO | Frase de operaciones entre relacionadas en 3.5 |
+| CE-8 | ¿La Empresa realiza alguna actividad que la ley contra el lavado de dinero considera vulnerable? Si sí, ¿quién recibe los reportes de operaciones inusuales? | Sí/No/No sé; nombre y puesto con Sí | COMPLIANCE_CE_LAVADO, COMPLIANCE_CE_LAVADO_RESPONSABLE | 3.11 |
+| CE-9 | ¿Con quién, además de la jefatura, pueden consultar las personas sus dudas sobre el código? | Puesto o área, opcional; Recursos Humanos por omisión | COMPLIANCE_CE_CONSULTAS | 4.1 |
+| CE-10 | ¿Hay personas que necesiten el código en otra lengua o en un formato accesible? ¿Cuál? | Lista, opcional: lengua indígena (cuál), lectura fácil, audio, braille, otra | COMPLIANCE_CE_FORMATOS | 6.1. La Empresa se encarga de la versión; la plataforma solo registra que existe y su fecha |
+
+**Fundamento y límites.** CE-3 responde a la buena práctica del compromiso visible de la Dirección (art. 25 LGRA, fr. II, «socializado») [REC]. CE-8 remite a la LFPIORPI sin citar artículos: reformada el 16/07/2025 y su reglamento el 27/03/2026 [S]; el código no sustituye el manual de cumplimiento que esa ley exige a quien realiza actividades vulnerables. CE-10 favorece la comprensión real del código (no discriminación y «aplicación real») [REC]. CE-6 desarrolla deberes de la Ley Federal de Protección al Consumidor sin citarlos [S].
+
+**Fuera del cuestionario a propósito.** Prohibiciones absolutas, umbral de regalos (está en COMP-AN y su configuración), consecuencias, canal y acuse: no son personalizables. Los puestos expuestos se marcan en el organigrama, no aquí.
+
 ---
 
 ## XI. Encargos que propongo al Cerebro (al cerrar el hilo)
@@ -579,6 +631,7 @@ Folio {{DOC_FOLIO}} · Fecha del registro: {{COMPLIANCE_RG_FECHA}}
 |---|---|
 | Axia RH | (1) C12: el art. 73 del RIT dice «política de regalos»; propongo «la política de integridad y anticorrupción, que incluye la de regalos», y en la tabla de conductas por artículo, la 40 y la 41 también con COMP-AN. (2) PUESTO_EXPUESTO_INTEGRIDAD en el organigrama, con la lista calculada PUESTOS_EXPUESTOS_INTEGRIDAD. (3) C13: el aviso de privacidad para personas trabajadoras debe cubrir COMP-DI (datos de parientes; sin datos patrimoniales). (4) Registro de políticas: COMP-CE y COMP-AN con acuse firmado. (5) COMP-DI de ingreso en la lista de documentos del alta |
 | Axia Plataforma | Formularios COMP-DI y COMP-RG con folio; registros de trato con autoridades, intermediarios y donativos; recordatorio anual; bloqueos y avisos de la sección VIII; COMPLIANCE_REGALOS_UMBRAL_PESOS calculada con la tabla de UMA; filas de conservación (COMPLIANCE_ANIOS_CONSERVACION_INTEGRIDAD); registro en el diccionario de las variables de VIII y de los campos de los registros |
+| Axia Plataforma (cuestionario) | Pantalla del cuestionario X.5 en la activación de Axia Compliance; variables COMPLIANCE_CE_* de X.5; descripción por valor en EMPRESA_VALORES (Axia CYA sigue leyendo solo el nombre); versión nueva de COMP-CE con firma o lectura según X.5 |
 | Axia CYA | Capacitación (B7): al ingreso para todo el personal (código y reglas básicas) y anual para puestos expuestos (COMP-AN completa), con preguntas de comprobación que el hilo entrega en el corte final |
 | COMP-CI (Nota de Cerebro) | 2.1 f): remitir a la lista cerrada de COMP-AN 11.1; 4.1 e): agregar como causa de excusa haber resuelto una consulta de integridad sobre los mismos hechos |
 | Especificación del canal (Nota de Cerebro) | Criterio de la marca «posible responsabilidad de la persona moral»: hechos de COMP-AN 4.1 cometidos en nombre o en beneficio de la Empresa |
