@@ -1,6 +1,8 @@
 # Corte - F4 Obligaciones periódicas
 
-Fecha: 18/12/2026 · Hilo de F4 de Axia REPSE: «Obligaciones periódicas» · Estado: **entregado con decisiones F4-1 a F4-6 pendientes del usuario.** Las reglas de la sección VI están propuestas con la opción recomendada de cada decisión; se ajustan cuando el usuario decida. Las aprobaciones son provisionales hasta la revisión final (instrucciones, sección 12). Los nombres de datos son propuestas al Cerebro; no se crean variables.
+Fecha: 18/12/2026 · Hilo de F4 de Axia REPSE: «Obligaciones periódicas» · Estado: **función decidida: el usuario aprobó F4-1 a F4-6 el 18/12/2026, todas como se recomendaron («todas»), provisionales hasta la revisión final (instrucciones, sección 12).** La sección VI contiene las reglas decididas: base de la especificación para programación, que se redacta cuando el Cerebro integre este corte y el usuario la pida. Los nombres de datos son propuestas al Cerebro; no se crean variables.
+
+**Decisiones del usuario (18/12/2026).** F4-1 carga mensual única de los documentos del mes · F4-2 un paquete por cliente y mes de cobro, con vencimiento el último día del mes siguiente para el IVA y el ISR · F4-3 fecha de cobro desde el XML (CFDI de una exhibición o complemento de pago), manual con bitácora si no hay XML · F4-4 paquete incompleto: se envía a tiempo lo que existe, con la lista de faltantes, y se completa después · F4-5 la plataforma prepara los paquetes y el responsable los confirma en lote; nunca envío automático · F4-6 hoja de preparación del ICSOE y del SISUB por periodo; archivos en formato oficial solo si el programador confirma factibilidad. Las recomendaciones R1 a R8 se integran a las reglas.
 
 **Convenciones de este corte** (las mismas de los cortes del hilo 1, F1 y F2).
 
@@ -105,7 +107,7 @@ Fecha: 18/12/2026 · Hilo de F4 de Axia REPSE: «Obligaciones periódicas» · E
 
 ## IV. Matriz de propuestas y escenarios
 
-### IV.1 Decisiones del usuario (pendientes)
+### IV.1 Decisiones del usuario (aprobadas el 18/12/2026, todas como se recomendaron)
 
 | # | Problema | Riesgo | Cambio propuesto | Carácter | Recomendación |
 |---|---|---|---|---|---|
@@ -167,7 +169,7 @@ Fecha: 18/12/2026 · Hilo de F4 de Axia REPSE: «Obligaciones periódicas» · E
 
 ---
 
-## VI. Reglas propuestas (con la opción recomendada de cada decisión)
+## VI. Reglas decididas (base de la especificación)
 
 ### VI.1 Pantalla de obligaciones periódicas
 
