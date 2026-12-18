@@ -2,7 +2,7 @@
 
 Hilo 8 de Axia Compliance (punto 5 del mapa, orden D5: «código de ética (con misión, visión y valores), anticorrupción, regalos y conflictos de interés») · Corte 2 · 17/12/2026 · Estado: **B1 a B7 decididas por el usuario; redacción propuesta (sección X) pendiente de su revisión final**. Aprobaciones provisionales hasta la revisión final del documento.
 
-**Ajuste del 18/12/2026 (usuario):** COMP-CE 1.1 queda en su primera oración; la definición de «Reglamento» pasa a 3.1.
+**Ajustes del 18/12/2026 (usuario):** COMP-CE 1.1 queda en su primera oración; se eliminan del código las referencias cruzadas a artículos, capítulos y conductas del RIT. Solo se nombra el RIT en 4.2 (qué se puede denunciar) y 5.1 (las medidas solo salen del RIT), sin citar artículos. La correspondencia de cada regla con el RIT queda en la nota (4) de COMP-CE para la especificación.
 
 **Cambios del corte 2 (17/12/2026):** el usuario aprobó B1 a B7 con la recomendación, incluido el umbral de 3 UMA diarias (B4). Se agregan la redacción de COMP-CE, COMP-AN, COMP-DI y COMP-RG (sección X), los escenarios G15 y G16, el cotejo de los arts. 69, 72, 74, 81, 88 y 89 de la LGRA (II.1), el impacto en el sistema definitivo (VIII) y los encargos que propongo al Cerebro (XI). El corte 1 se conserva en el historial del PR 33.
 
@@ -297,17 +297,17 @@ Versión {{COMPLIANCE_CE_VERSION}} · Vigente desde el {{COMPLIANCE_CE_FECHA}}
 
 #### 3. Reglas de conducta
 
-3.1. **Respeto, igualdad y no discriminación.** Tratamos con respeto a compañeros, jefaturas, clientes, proveedores y visitantes. Ninguna decisión de trabajo se basa en un motivo que la ley prohíbe. La discriminación, la violencia, el acoso y el hostigamiento sexual se previenen y atienden conforme al protocolo de la Empresa (Reglamento Interior de Trabajo, el «Reglamento», artículos 39, 70 y 71).
+3.1. **Respeto, igualdad y no discriminación.** Tratamos con respeto a compañeros, jefaturas, clientes, proveedores y visitantes. Ninguna decisión de trabajo se basa en un motivo que la ley prohíbe. La discriminación, la violencia, el acoso y el hostigamiento sexual se previenen y atienden conforme al protocolo de la Empresa.
 
-3.2. **Trabajo seguro y saludable.** Cumplimos las medidas de seguridad y salud, reportamos los riesgos y cuidamos de no poner en peligro a nadie (Reglamento, Capítulo IX; política de prevención de riesgos psicosociales).
+3.2. **Trabajo seguro y saludable.** Cumplimos las medidas de seguridad y salud, reportamos los riesgos y cuidamos de no poner en peligro a nadie (política de prevención de riesgos psicosociales).
 
-3.3. **Integridad en los negocios.** No ofrecemos, prometemos, damos, pedimos ni aceptamos beneficios indebidos de nadie, ni directamente ni a través de otra persona. Los regalos y atenciones solo se dan o reciben conforme a la política de integridad y anticorrupción, y los conflictos de interés se declaran conforme al artículo 69 del Reglamento y a esa política.
+3.3. **Integridad en los negocios.** No ofrecemos, prometemos, damos, pedimos ni aceptamos beneficios indebidos de nadie, ni directamente ni a través de otra persona. Los regalos y atenciones solo se dan o reciben conforme a la política de integridad y anticorrupción, y los conflictos de interés se declaran conforme a esa política.
 
 3.4. **Trato con autoridades.** Tratamos con las autoridades con veracidad y por los medios oficiales. Nunca ofrecemos ni entregamos nada a un servidor público, aunque lo pida o sea de poco valor, y solo atiende trámites e inspecciones quien la Empresa autorice (política de integridad y anticorrupción).
 
-3.5. **Registros e información veraces.** Los documentos, registros de asistencia, reportes, facturas y registros contables reflejan lo que realmente ocurrió. No se alteran, ocultan ni simulan (Reglamento, Anexo C, conductas 45 y 59).
+3.5. **Registros e información veraces.** Los documentos, registros de asistencia, reportes, facturas y registros contables reflejan lo que realmente ocurrió. No se alteran, ocultan ni simulan.
 
-3.6. **Cuidado de los bienes y la información.** Usamos los bienes y las herramientas de la Empresa para el trabajo, protegemos la información confidencial y los datos personales, y no hablamos a nombre de la Empresa sin autorización (Reglamento, artículos 45 y 75; política de uso de tecnologías de la información).
+3.6. **Cuidado de los bienes y la información.** Usamos los bienes y las herramientas de la Empresa para el trabajo, protegemos la información confidencial y los datos personales, y no hablamos a nombre de la Empresa sin autorización (política de uso de tecnologías de la información).
 
 3.7. **Competencia leal.** Competimos por la calidad de nuestro trabajo. No acordamos con competidores precios, clientes, territorios ni posturas en concursos, ni intercambiamos con ellos información para esos fines. Elegimos a proveedores y clientes con criterios objetivos.
 
@@ -319,19 +319,19 @@ Versión {{COMPLIANCE_CE_VERSION}} · Vigente desde el {{COMPLIANCE_CE_FECHA}}
 
 4.1. Las dudas sobre este código se consultan con la jefatura, con Recursos Humanos o por el canal de denuncias como consulta.
 
-4.2. Cualquier persona puede denunciar incumplimientos de este código, del Reglamento, de las políticas o de la ley por {{CANAL_DENUNCIAS}}, incluso de forma anónima. La Empresa garantiza la confidencialidad y emite el acuse dentro de los {{DIAS_ACUSE_DENUNCIA}} días hábiles siguientes (Reglamento, artículo 74).
+4.2. Cualquier persona puede denunciar incumplimientos de este código, del Reglamento Interior de Trabajo, de las políticas o de la ley por {{CANAL_DENUNCIAS}}, incluso de forma anónima. La Empresa garantiza la confidencialidad y emite el acuse dentro de los {{DIAS_ACUSE_DENUNCIA}} días hábiles siguientes.
 
 4.3. Usar el canal no es requisito para acudir a las autoridades. Nadie puede impedir ni castigar una denuncia ante la autoridad competente.
 
-4.4. Las jefaturas que conozcan una falta grave o muy grave la reportan conforme al artículo 81 del Reglamento.
+4.4. Las jefaturas que conozcan una falta grave o muy grave la reportan de inmediato.
 
 #### 5. Consecuencias
 
-5.1. El incumplimiento de las reglas del apartado 3 solo da lugar a las medidas que prevé el catálogo de conductas del Reglamento (Anexo C), por el procedimiento de su Capítulo XII. Los casos de discriminación, violencia, acoso y hostigamiento sexual se tramitan por el protocolo.
+5.1. El incumplimiento de las reglas del apartado 3 solo da lugar a las medidas disciplinarias que prevé el Reglamento Interior de Trabajo, por el procedimiento que este establece. Los casos de discriminación, violencia, acoso y hostigamiento sexual se tramitan por el protocolo.
 
-5.2. Reportar a tiempo un error propio y colaborar para aclarar los hechos se toman en cuenta al graduar la medida (Reglamento, artículo 78).
+5.2. Reportar a tiempo un error propio y colaborar para aclarar los hechos se toman en cuenta al graduar la medida.
 
-5.3. Denunciar a sabiendas hechos falsos es una falta (Reglamento, Anexo C, conducta 42).
+5.3. Denunciar a sabiendas hechos falsos es una falta.
 
 #### 6. Vigencia, acuse y revisión
 
@@ -339,7 +339,7 @@ Versión {{COMPLIANCE_CE_VERSION}} · Vigente desde el {{COMPLIANCE_CE_FECHA}}
 
 6.2. El Comité de Integridad y Disciplina revisa este código al menos cada dos años y cuando cambie la ley o la operación de la Empresa, y propone a la Dirección los ajustes.
 
-*[Notas de redacción, no se imprimen: (1) 3.7 es buena práctica y orientación, sin conducta propia en el Anexo C. (1 bis) 1.1: el usuario eliminó el 18/12/2026 la remisión al art. 73 del RIT, la calificación como política interna y la regla de lo más favorable; el art. 73 del RIT ya hace obligatorio el código con acuse y el art. 4 ya fija la regla de lo más favorable, y las reglas del apartado 3 se sancionan por sus conductas propias del Anexo C. (2) 3.8: la prohibición legal de aportaciones de personas morales (Ley General de Partidos Políticos, art. 54) no se cita porque la regla vale como decisión interna, con o sin la reforma electoral de 2026 [PV]. (3) 4.4 no repite el plazo ni el destinatario del art. 81.1 mientras esté abierta C5.]*
+*[Notas de redacción, no se imprimen: (1) 3.7 es buena práctica y orientación, sin conducta propia en el Anexo C. (1 bis) 1.1: el usuario eliminó el 18/12/2026 la remisión al art. 73 del RIT, la calificación como política interna y la regla de lo más favorable; el art. 73 del RIT ya hace obligatorio el código con acuse y el art. 4 ya fija la regla de lo más favorable, y las reglas del apartado 3 se sancionan por sus conductas propias del Anexo C. (2) 3.8: la prohibición legal de aportaciones de personas morales (Ley General de Partidos Políticos, art. 54) no se cita porque la regla vale como decisión interna, con o sin la reforma electoral de 2026 [PV]. (3) 4.4 no repite el plazo ni el destinatario del art. 81.1 mientras esté abierta C5. (4) Correspondencia con el RIT, eliminada del texto por el usuario el 18/12/2026: 3.1, arts. 39, 70 y 71; 3.2, cap. IX; 3.3, art. 69 y conductas 40, 41 y 59; 3.5, conductas 45 y 59; 3.6, arts. 45 y 75; 4.2, art. 74; 4.4, art. 81 y conducta 43; 5.1, Anexo C y cap. XII; 5.2, art. 78; 5.3, conducta 42.]*
 
 ### X.2 COMP-AN · Política de integridad y anticorrupción
 
