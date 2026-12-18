@@ -1,6 +1,8 @@
 # Corte - F5 Materialidad
 
-Fecha: 18/12/2026 · Hilo de F5 de Axia REPSE: «Expediente de materialidad» · Estado: **propuesta entregada; decisiones F5-1 a F5-5 pendientes del usuario.** Las reglas de la sección VI se escriben como propuesta y pasan a decididas cuando el usuario apruebe las decisiones; son provisionales hasta la revisión final (instrucciones, sección 12). Los nombres de datos son propuestas al Cerebro; no se crean variables.
+Fecha: 18/12/2026 · Hilo de F5 de Axia REPSE: «Expediente de materialidad» · Estado: **función decidida: el usuario aprobó F5-1 a F5-5 el 18/12/2026, todas como se recomendaron («Todas»), provisionales hasta la revisión final (instrucciones, sección 12).** La sección VI contiene las reglas decididas: base de la especificación para programación, que se redacta cuando el Cerebro integre este corte y el usuario la pida. Los nombres de datos son propuestas al Cerebro; no se crean variables.
+
+**Decisiones del usuario (18/12/2026).** F5-1 expediente por contrato y mes calendario · F5-2 niveles Base y Reforzado (participación de al menos el 10 % de la facturación de doce meses, ajustable, o factor de riesgo) · F5-3 confirmación del Cliente cada mes: tácita en Base, expresa en Reforzado · F5-4 modelos de orden de servicio, reporte y acta fechados al generarse, sin fecha anterior, con firma del Cliente por enlace · F5-5 versión del expediente para el Cliente, sin nómina, NSS, CURP ni salario, con confirmación del responsable. Las recomendaciones R1 a R11 se integran a las reglas. Observación del usuario al aprobar: con el expediente mensual, el riesgo abierto se limita al mes en curso, y el Cliente probablemente conserva su parte de la evidencia (órdenes, accesos, actas), que el nivel Reforzado pide como evidencia de origen Cliente.
 
 **Convenciones de este corte** (las mismas de los cortes del hilo 1, F1, F2 y F4).
 
@@ -93,7 +95,7 @@ Fecha: 18/12/2026 · Hilo de F5 de Axia REPSE: «Expediente de materialidad» ·
 
 ## IV. Matriz de propuestas y escenarios
 
-### IV.1 Decisiones del usuario (pendientes)
+### IV.1 Decisiones del usuario (aprobadas el 18/12/2026, todas como se recomendaron)
 
 | # | Problema | Riesgo | Cambio propuesto | Carácter | Recomendación |
 |---|---|---|---|---|---|
@@ -157,7 +159,7 @@ Fecha: 18/12/2026 · Hilo de F5 de Axia REPSE: «Expediente de materialidad» ·
 
 ---
 
-## VI. Reglas propuestas (pasan a decididas con F5-1 a F5-5)
+## VI. Reglas decididas (base de la especificación)
 
 ### VI.1 Pantalla del expediente
 
