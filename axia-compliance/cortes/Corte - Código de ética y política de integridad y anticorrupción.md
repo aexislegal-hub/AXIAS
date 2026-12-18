@@ -2,6 +2,8 @@
 
 Hilo 8 de Axia Compliance (punto 5 del mapa, orden D5: «código de ética (con misión, visión y valores), anticorrupción, regalos y conflictos de interés») · Corte 2 · 17/12/2026 · Estado: **B1 a B7 decididas por el usuario; redacción propuesta (sección X) pendiente de su revisión final**. Aprobaciones provisionales hasta la revisión final del documento.
 
+**Ajuste del 18/12/2026 (usuario):** COMP-CE 1.1 queda en su primera oración; la definición de «Reglamento» pasa a 3.1.
+
 **Cambios del corte 2 (17/12/2026):** el usuario aprobó B1 a B7 con la recomendación, incluido el umbral de 3 UMA diarias (B4). Se agregan la redacción de COMP-CE, COMP-AN, COMP-DI y COMP-RG (sección X), los escenarios G15 y G16, el cotejo de los arts. 69, 72, 74, 81, 88 y 89 de la LGRA (II.1), el impacto en el sistema definitivo (VIII) y los encargos que propongo al Cerebro (XI). El corte 1 se conserva en el historial del PR 33.
 
 **Encargo:** el coordinador abrió el hilo el 17/12/2026 con la aprobación del usuario («si sigue con lo de ética»). Indicaciones: leer registro, mapa y cortes cerrados; seguir el método de las instrucciones; proponer las decisiones de alcance antes de redactar. El anexo para contratistas quedó descartado por el usuario (17/12/2026) y la materialidad REPSE la lleva Axia REPSE: este corte no los retoma.
@@ -275,7 +277,7 @@ Versión {{COMPLIANCE_CE_VERSION}} · Vigente desde el {{COMPLIANCE_CE_FECHA}}
 
 #### 1. Para qué sirve y a quién aplica
 
-1.1. Este código expresa cómo trabajamos en la Empresa y las reglas de conducta que todas las personas deben respetar. Es el código de ética al que se refiere el artículo 73 del Reglamento Interior de Trabajo (el «Reglamento») y, para efectos del Reglamento, una política interna comunicada con acuse. Desarrolla el Reglamento y no lo contradice; en caso de duda prevalece lo más favorable a la persona trabajadora.
+1.1. Este código expresa cómo trabajamos en la Empresa y las reglas de conducta que todas las personas deben respetar.
 
 1.2. Aplica a todas las personas trabajadoras, de cualquier nivel, incluidas la Dirección y las jefaturas. Quienes actúan ante terceros en nombre de la Empresa sin ser personas trabajadoras, como representantes o gestores, deben respetar los apartados 3.3 y 3.4, en los términos de su contrato y de la política de integridad y anticorrupción.
 
@@ -295,7 +297,7 @@ Versión {{COMPLIANCE_CE_VERSION}} · Vigente desde el {{COMPLIANCE_CE_FECHA}}
 
 #### 3. Reglas de conducta
 
-3.1. **Respeto, igualdad y no discriminación.** Tratamos con respeto a compañeros, jefaturas, clientes, proveedores y visitantes. Ninguna decisión de trabajo se basa en un motivo que la ley prohíbe. La discriminación, la violencia, el acoso y el hostigamiento sexual se previenen y atienden conforme al protocolo de la Empresa (Reglamento, artículos 39, 70 y 71).
+3.1. **Respeto, igualdad y no discriminación.** Tratamos con respeto a compañeros, jefaturas, clientes, proveedores y visitantes. Ninguna decisión de trabajo se basa en un motivo que la ley prohíbe. La discriminación, la violencia, el acoso y el hostigamiento sexual se previenen y atienden conforme al protocolo de la Empresa (Reglamento Interior de Trabajo, el «Reglamento», artículos 39, 70 y 71).
 
 3.2. **Trabajo seguro y saludable.** Cumplimos las medidas de seguridad y salud, reportamos los riesgos y cuidamos de no poner en peligro a nadie (Reglamento, Capítulo IX; política de prevención de riesgos psicosociales).
 
@@ -337,7 +339,7 @@ Versión {{COMPLIANCE_CE_VERSION}} · Vigente desde el {{COMPLIANCE_CE_FECHA}}
 
 6.2. El Comité de Integridad y Disciplina revisa este código al menos cada dos años y cuando cambie la ley o la operación de la Empresa, y propone a la Dirección los ajustes.
 
-*[Notas de redacción, no se imprimen: (1) 3.7 es buena práctica y orientación; sin conducta propia en el Anexo C, su incumplimiento solo podría sancionarse como conducta 21 y únicamente si es una regla verificable (acordar precios o posturas con un competidor). (2) 3.8: la prohibición legal de aportaciones de personas morales (Ley General de Partidos Políticos, art. 54) no se cita porque la regla vale como decisión interna, con o sin la reforma electoral de 2026 [PV]. (3) 4.4 no repite el plazo ni el destinatario del art. 81.1 mientras esté abierta C5.]*
+*[Notas de redacción, no se imprimen: (1) 3.7 es buena práctica y orientación, sin conducta propia en el Anexo C. (1 bis) 1.1: el usuario eliminó el 18/12/2026 la remisión al art. 73 del RIT, la calificación como política interna y la regla de lo más favorable; el art. 73 del RIT ya hace obligatorio el código con acuse y el art. 4 ya fija la regla de lo más favorable, y las reglas del apartado 3 se sancionan por sus conductas propias del Anexo C. (2) 3.8: la prohibición legal de aportaciones de personas morales (Ley General de Partidos Políticos, art. 54) no se cita porque la regla vale como decisión interna, con o sin la reforma electoral de 2026 [PV]. (3) 4.4 no repite el plazo ni el destinatario del art. 81.1 mientras esté abierta C5.]*
 
 ### X.2 COMP-AN · Política de integridad y anticorrupción
 
