@@ -2,7 +2,7 @@
 
 Versión 1.14 · 18/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
 
-**Cambios de la v1.14 (18/12/2026, cierre del hilo 8 hecho por el hilo con autorización del Cerebro):** código de ética y política de integridad y anticorrupción cerrados (sección 1); decisiones B1 a B7 y cuestionario (sección 3); C12 y C13 (sección 4); Nota de Cerebro en COMP-CI (v1.1, 2.1 f y 4.1 e) y en la especificación del canal (2.3); encargos a Axia RH (RH-18), Axia Plataforma (PL-15 y PL-16) y Axia CYA (CYA-6) del 18/12/2026; LGRA, CPF y CNPP verificados.
+**Cambios de la v1.14 (18/12/2026, cierre del hilo 8 hecho por el hilo con autorización del Cerebro):** código de ética y política de integridad y anticorrupción cerrados (sección 1); decisiones B1 a B7 y cuestionario (sección 3); C12 y C13 (sección 4); Nota de Cerebro en COMP-CI (v1.2, 2.1 f y 4.1 e) y en la especificación del canal (2.3); encargos a Axia RH (RH-18), Axia Plataforma (PL-15 y PL-16) y Axia CYA (CYA-6) del 18/12/2026; LGRA, CPF y CNPP verificados.
 
 **Cambios de la v1.13 (18/12/2026, cierre del hilo 5 hecho por el hilo con autorización del Cerebro):** política de registro de jornada cerrada (sección 1); decisiones J1 a J5 (sección 3); C9 y C11 (sección 4); encargos a Axia RH (RH-13), Axia Plataforma (PL-11) y Axia CYA (CYA-4) del 18/12/2026; disposiciones de la STPS del registro electrónico (DOF 16/12/2026) verificadas.
 
@@ -210,7 +210,7 @@ Corte 3, versión final (`cortes/Corte - Código de ética y política de integr
 | B2 | **Acuse con firma** de ambos por todo el personal, versión por versión | COMP-CE: firma nueva solo si cambia el apartado 3; COMP-AN: si cambian los apartados 4 a 9. RH-18 d |
 | B3 | **Declaración de intereses** al ingreso (todas las personas), anual (puestos expuestos) y cuando surja | PUESTO_EXPUESTO_INTEGRIDAD en el organigrama (RH-18 b); COMPLIANCE_DI_MES_ANUAL; sin montos ni patrimonio |
 | B4 | **Regalos:** cero con servidores públicos (solo agua o café en diligencias), prohibiciones absolutas y, con particulares, umbral de 3 UMA diarias con registro; regalos de la misma fuente se suman en 12 meses | COMPLIANCE_REGALOS_UMBRAL_UMA = 3; COMPLIANCE_REGALOS_UMBRAL_PESOS calculada con la tabla de UMA (PL-15) |
-| B5 | **RH opera y el Comité resuelve** lo que RH no debe: conflictos de RH, regalos por encima del doble del umbral, excepciones, donativos, intermediarios con alertas e informe anual del programa (K7) | COMP-AN 11; Nota de Cerebro en COMP-CI 2.1 f) y 4.1 e) (v1.1). Asuntos de la Dirección a COMPLIANCE_ORGANO_CONTACTO |
+| B5 | **RH opera y el Comité resuelve** lo que RH no debe: conflictos de RH, regalos por encima del doble del umbral, excepciones, donativos, intermediarios con alertas e informe anual del programa (K7) | COMP-AN 11; Nota de Cerebro en COMP-CI 2.1 f) y 4.1 e) (v1.2). Asuntos de la Dirección a COMPLIANCE_ORGANO_CONTACTO |
 | B6 | **Intermediarios ante autoridad:** autorización previa, verificación básica y cláusula anticorrupción | COMP-AN 8; no es el anexo de contratistas (descartado) ni toca REPSE |
 | B7 | **Capacitación** al ingreso para todo el personal y anual para puestos expuestos | CYA-6 |
 

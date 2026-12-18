@@ -1,12 +1,14 @@
 # Carta compromiso (COMP-CC)
 
-Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.4 (16/12/2026) · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final).
+Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.5 (18/12/2026) · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final).
 
 **Origen:** corte 7 del hilo 1, sección VII.4.1 (`axia-compliance/cortes/Corte - Canal de denuncias y protocolo.md`, PR 2). Se publica en main por el encargo de Axia Plataforma del 14/12/2026 para que la plataforma genere el documento. El análisis, los escenarios y el impacto en el sistema siguen en el corte.
 
-**Nombres de variables:** los del diccionario v1.24 (encargo de Axia Plataforma del 14/12/2026): COMPLIANCE_FOLIO → EXP_FOLIO_CANAL; CC_* → COMPLIANCE_CC_*; ACTA_* → COMPLIANCE_ACTA_*; COMPLIANCE_PLANTILLA_TOTAL → PLANTILLA_NUM. REF_ART_84 se sustituyó por el número fijo del artículo del RIT (84). Las referencias internas a P, Q y numerales remiten al corte.
+**Nombres de variables:** los del diccionario v1.24 (encargo de Axia Plataforma del 14/12/2026): COMPLIANCE_FOLIO → EXP_FOLIO_CANAL; CC_* → COMPLIANCE_CC_*; ACTA_* → COMPLIANCE_ACTA_*; COMPLIANCE_PLANTILLA_TOTAL → PLANTILLA_NUM. REF_ART_84 se sustituyó por el número fijo del artículo del RIT (84); desde el 18/12/2026 el texto ya no cita números de artículo del RIT. Las referencias internas a P, Q y numerales remiten al corte.
 
 **Convenciones:** Arial; «la Empresa»; «las personas trabajadoras»; sin marca AEXIS ni AXIA en lo que recibe la Empresa. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]` y las notas entre corchetes en cursiva no se imprimen.
+
+**Cambios de la v1.5 (18/12/2026, a petición del usuario: sin referencias cruzadas a artículos, capítulos ni anexos del RIT, mismo criterio que COMP-CE):** consecuencias, «conforme al Anexo C del Reglamento Interior de Trabajo» → «conforme al Reglamento Interior de Trabajo» (Anexo C). La correspondencia con el RIT se conserva en esta nota y en la especificación, no en el texto que se imprime.
 
 **Cambios de la v1.4 (16/12/2026, Nota de Cerebro; especificación de la política de exámenes médicos y alcohol y drogas, hilo 4, decisión S2 del usuario):** quinto carácter, «Servicio médico», para el médico responsable del servicio médico propio o privado que practica los exámenes y pruebas de COMP-EM; no se pide cuando el servicio médico es una institución pública. Cambian el objeto y los puntos 2, 3, 4 y 7 para ese carácter, y el párrafo de consecuencias, porque quien firma puede no ser persona trabajadora de la Empresa. El servicio médico no tiene acceso a la plataforma. **Texto de este carácter aprobado por el usuario en revisión final el 16/12/2026.**
 
@@ -34,7 +36,7 @@ Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización de
 > 6. Asistir a la capacitación que me corresponda y mantenerla actualizada.
 > 7. Avisar a [SI COMPLIANCE_CC_CARACTER = Persona consejera o Padrón del subcomité]la Unidad de Atención del canal de denuncias[FIN SI][SI COMPLIANCE_CC_CARACTER = Integrante del Comité]Recursos Humanos[FIN SI][SI COMPLIANCE_CC_CARACTER = Revisión de herramientas digitales]la persona que autoriza las revisiones o, si se trata de una revisión pedida desde el canal de denuncias, a la Unidad de Atención[FIN SI][SI COMPLIANCE_CC_CARACTER = Servicio médico]Recursos Humanos, sin datos de salud,[FIN SI] de cualquier acceso o uso indebido de la información.
 >
-> [SI COMPLIANCE_CC_CARACTER ≠ Servicio médico]Sé que incumplir este compromiso puede constituir una falta conforme al Anexo C del Reglamento Interior de Trabajo y dar lugar a la responsabilidad que establezca la ley en materia de protección de datos personales. También sé que dejaré de ejercer esta función.[FIN SI][SI COMPLIANCE_CC_CARACTER = Servicio médico]Sé que incumplir este compromiso puede dar lugar a la terminación de los servicios y a la responsabilidad que establezcan el contrato y la ley en materia de protección de datos personales y de secreto profesional.[FIN SI]
+> [SI COMPLIANCE_CC_CARACTER ≠ Servicio médico]Sé que incumplir este compromiso puede constituir una falta conforme al Reglamento Interior de Trabajo y dar lugar a la responsabilidad que establezca la ley en materia de protección de datos personales. También sé que dejaré de ejercer esta función.[FIN SI][SI COMPLIANCE_CC_CARACTER = Servicio médico]Sé que incumplir este compromiso puede dar lugar a la terminación de los servicios y a la responsabilidad que establezcan el contrato y la ley en materia de protección de datos personales y de secreto profesional.[FIN SI]
 >
 > {{COMPLIANCE_CC_LUGAR}}, a {{COMPLIANCE_CC_FECHA}}. Versión del texto: {{COMPLIANCE_CC_VERSION}}.
 >

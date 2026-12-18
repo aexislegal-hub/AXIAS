@@ -1,10 +1,12 @@
 # Procedimiento del canal de denuncias (COMP-CD)
 
-Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.0 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final).
+Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.1 (18/12/2026) · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final).
 
 **Origen:** corte 7 del hilo 1, sección VII.1 (`axia-compliance/cortes/Corte - Canal de denuncias y protocolo.md`, PR 2). Se publica en main por el encargo de Axia Plataforma del 14/12/2026 para que la plataforma genere el documento. El análisis, los escenarios y el impacto en el sistema siguen en el corte.
 
-**Nombres de variables:** los del diccionario v1.24 (encargo de Axia Plataforma del 14/12/2026): COMPLIANCE_FOLIO → EXP_FOLIO_CANAL; CC_* → COMPLIANCE_CC_*; ACTA_* → COMPLIANCE_ACTA_*; COMPLIANCE_PLANTILLA_TOTAL → PLANTILLA_NUM. REF_ART_84 se sustituyó por el número fijo del artículo del RIT (84). Las referencias internas a P, Q y numerales remiten al corte.
+**Nombres de variables:** los del diccionario v1.24 (encargo de Axia Plataforma del 14/12/2026): COMPLIANCE_FOLIO → EXP_FOLIO_CANAL; CC_* → COMPLIANCE_CC_*; ACTA_* → COMPLIANCE_ACTA_*; COMPLIANCE_PLANTILLA_TOTAL → PLANTILLA_NUM. REF_ART_84 se sustituyó por el número fijo del artículo del RIT (84); desde el 18/12/2026 el texto ya no cita números de artículo del RIT. Las referencias internas a P, Q y numerales remiten al corte.
+
+**Cambios de la v1.1 (18/12/2026, a petición del usuario: sin referencias cruzadas a artículos, capítulos ni anexos del RIT, mismo criterio que COMP-CE):** 1, «el artículo 74 del Reglamento» → «el Reglamento» (art. 74); 7.3, «la conducta del Anexo C» → «la conducta del catálogo del Reglamento», «el procedimiento del Capítulo XII» → «el procedimiento disciplinario» (arts. 76 a 86) y «el plazo del artículo 83» → «el plazo que fija el Reglamento» (art. 83); 10, «conforme al Anexo C» → «conforme al catálogo de conductas» (Anexo C). La correspondencia con el RIT se conserva en esta nota y en la especificación, no en el texto que se imprime.
 
 **Convenciones:** Arial; «la Empresa»; «las personas trabajadoras»; sin marca AEXIS ni AXIA en lo que recibe la Empresa. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]` y las notas entre corchetes en cursiva no se imprimen.
 
@@ -12,7 +14,7 @@ Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización de
 
 **PROCEDIMIENTO DEL CANAL DE DENUNCIAS**
 
-**1. Objeto.** Este procedimiento regula cómo se presentan, reciben, clasifican y atienden las denuncias y quejas que prevé el artículo 74 del Reglamento Interior de Trabajo de {{PATRON_RAZON_SOCIAL}} (la «Empresa») y el mecanismo para recibir quejas y denuncias de su política de prevención de riesgos psicosociales. Desarrolla el Reglamento y no lo modifica; en caso de duda, rige el Reglamento.
+**1. Objeto.** Este procedimiento regula cómo se presentan, reciben, clasifican y atienden las denuncias y quejas que prevé el Reglamento Interior de Trabajo de {{PATRON_RAZON_SOCIAL}} (la «Empresa») y el mecanismo para recibir quejas y denuncias de su política de prevención de riesgos psicosociales. Desarrolla el Reglamento y no lo modifica; en caso de duda, rige el Reglamento.
 
 **2. Quién puede denunciar y qué.** Cualquier persona, sea o no trabajadora de la Empresa, puede denunciar:
 a) conductas contrarias al Reglamento Interior de Trabajo, a las políticas de la Empresa o a la ley;
@@ -35,14 +37,14 @@ También puede hacer consultas sobre las políticas de la Empresa.
 **7. Rutas.**
 7.1. *Violencia, acoso, hostigamiento sexual y discriminación:* conforme al protocolo de la Empresa.
 7.2. *Entorno organizacional:* la Unidad de Atención analiza la queja de forma confidencial y propone a la Empresa acciones de prevención o control, sin identificar a quien se quejó. Estas quejas no tienen efectos disciplinarios para ninguna persona. La persona que se quejó recibe respuesta dentro de los {{COMPLIANCE_DIAS_RESPUESTA_ENTORNO}} días hábiles siguientes a la recepción. Si de la queja resulta una conducta sancionable, se atiende por la ruta que corresponda.
-7.3. *Incumplimientos del Reglamento, de las políticas o de la ley:* la Unidad de Atención verifica los hechos indispensables y entrega a la persona que la Empresa designe como enlace un informe con los hechos imputados, la conducta del Anexo C que podría actualizarse, la persona señalada, las pruebas que pueden mostrársele y la fecha de recepción, para que la Empresa siga el procedimiento del Capítulo XII del Reglamento. El informe se entrega en un plazo que permita notificar la medida dentro del plazo del artículo 83 del Reglamento, contado desde la recepción de la denuncia en el canal.
+7.3. *Incumplimientos del Reglamento, de las políticas o de la ley:* la Unidad de Atención verifica los hechos indispensables y entrega a la persona que la Empresa designe como enlace un informe con los hechos imputados, la conducta del catálogo del Reglamento que podría actualizarse, la persona señalada, las pruebas que pueden mostrársele y la fecha de recepción, para que la Empresa siga el procedimiento disciplinario del Reglamento. El informe se entrega en un plazo que permita notificar la medida dentro del plazo que fija el Reglamento, contado desde la recepción de la denuncia en el canal.
 7.4. *Represalias:* se atienden con prioridad, vinculadas al folio de origen, y por la ruta que corresponda a este.
 
 **8. Confidencialidad.** La identidad de quien denuncia, de la persona afectada y de los testigos, y el contenido de las denuncias, son confidenciales. La identidad de quien denuncia no se revela a la persona señalada ni a la Empresa sin su consentimiento expreso. Los avisos que envíe el canal nunca contienen información de la denuncia. Quienes intervengan en la atención de una denuncia guardan reserva aun después de concluida.
 
 **9. Derecho de defensa.** La persona señalada conoce los hechos que se le imputan y las pruebas en que se basan, y es escuchada antes de que se le imponga cualquier medida disciplinaria. Si los hechos no pueden darse a conocer sin revelar la identidad de quien denunció y esta persona no consiente, la denuncia se resuelve con las demás pruebas disponibles.
 
-**10. Prohibición de represalias.** Está prohibida cualquier represalia contra quien denuncie de buena fe, contra la persona afectada o contra quien colabore en una investigación, incluidos el despido, la reducción de funciones o de salario, el cambio de condiciones, la exclusión o el trato hostil. La represalia es una falta muy grave conforme al Anexo C del Reglamento. Una denuncia que no llega a acreditarse no es, por ese solo hecho, una denuncia falsa; solo es falta la denuncia falsa presentada a sabiendas.
+**10. Prohibición de represalias.** Está prohibida cualquier represalia contra quien denuncie de buena fe, contra la persona afectada o contra quien colabore en una investigación, incluidos el despido, la reducción de funciones o de salario, el cambio de condiciones, la exclusión o el trato hostil. La represalia es una falta muy grave conforme al catálogo de conductas del Reglamento. Una denuncia que no llega a acreditarse no es, por ese solo hecho, una denuncia falsa; solo es falta la denuncia falsa presentada a sabiendas.
 
 **11. Información a quien denunció.** Al concluir, la persona que denunció recibe información sobre si los hechos se acreditaron y si se adoptaron medidas, sin el detalle de la medida impuesta a otra persona.
 
