@@ -2,6 +2,8 @@
 
 Hilo 5 de Axia Compliance (punto 4 del mapa, orden D5) · Corte 4, versión final · 18/12/2026 · Estado: **aprobado por el usuario en revisión final el 18/12/2026** (J1 a J5 y texto de VII.1, sin el apartado 2.5 eliminado en la revisión).
 
+**Nota de cierre (18/12/2026):** la contradicción que este corte numeró C10 se registró como **C11**, porque el hilo 6 ya usaba C10; aquí se renombró.
+
 **Revisión final (18/12/2026):** el usuario eliminó el apartado 2.5 (teléfono personal voluntario); el 2.6 pasa a ser 2.5.
 
 **Cambios del corte 3 (17/12/2026):** el usuario aprobó J1 con la ventana de 15 minutos también a la salida y J2 con la recomendación. Sobre J5 decidió que lo resuelve cada cliente y que lo más probable es que aplique solo a algunas personas. Por eso la exención se marca **por persona** (`REGISTRO_JORNADA_EXENTO`, nivel alta, que decide Axia RH) y no por empresa. Se elimina `COMPLIANCE_RJ_CONFIANZA_REGISTRA` y se ajusta el apartado 1.2 de COMP-RJ.
@@ -10,7 +12,7 @@ Hilo 5 de Axia Compliance (punto 4 del mapa, orden D5) · Corte 4, versión fina
 1. **Disposiciones de la STPS publicadas** (DOF 16/12/2026, «Disposiciones de carácter general que determinan el ámbito de aplicación y excepción del Registro Electrónico de la Jornada Laboral»), leídas en dof.gob.mx [V]. Análisis en la sección II.4. No regulan registros anticipados ni ventanas, así que J1 sigue en pie.
 2. **J3 y J4 aprobadas** por el usuario el 16/12/2026.
 3. **J1:** el usuario propone una ventana de 15 minutos antes de la entrada. Se ajusta el texto para que ese tiempo sea **libre**, y no tiempo para «organizarse y prepararse» (II.4, punto 6).
-4. **C10 nueva:** el plazo de aclaración del art. 13.5 del RIT es más corto que los 15 días de la Disposición Sexta.
+4. **C11 nueva:** el plazo de aclaración del art. 13.5 del RIT es más corto que los 15 días de la Disposición Sexta.
 5. **J5 nueva:** el personal de confianza y las jefaturas no están obligados a registrar electrónicamente (Disposición Quinta, fr. XV).
 6. La capacitación en el uso del sistema pasa a ser obligatoria (Disposición Décima Primera, fr. III), y se ajustan los encargos RH-13, PL-11 y CYA-4.
 7. Texto de COMP-RJ ajustado: apartados 1.2, 2.6 (nuevo), 3, 5.2, 6.3 (nuevo) y 9.
@@ -82,7 +84,7 @@ Leídas el 17/12/2026 en dof.gob.mx (nota 5807804) [V]. Vigentes desde el 1/01/2
 | --- | --- | --- |
 | Cuarta | El registro identifica la fecha, las horas de inicio y de fin, las horas ordinarias y extraordinarias, las incidencias y, en su caso, los descansos; también los datos de la Empresa (razón social, RFC o registro patronal) y de la persona (nombre, CURP, puesto) | Encargo al módulo 9 (RH-13 h). La política no cambia |
 | Quinta | Exceptúa a los centros de 1 a 10 personas, a ciertos trabajos especiales y a los agentes y vendedores que trabajan fuera de la Empresa. La fr. XV dice que el personal de confianza y las jefaturas (dirección, gerencia, jefatura de departamento, supervisión de área) «no están obligados» a registrar electrónicamente, por su autonomía para organizar su tiempo. La excepción no modifica los límites de jornada, los descansos ni el tiempo extra | **J5.** Además, la regla de la política vale aunque el registro no sea electrónico: el RIT y el contrato exigen registrar |
-| Sexta | La persona puede consultar sus registros y pedir aclaración o corrección dentro de los 15 días siguientes a la fecha del registro, conforme al contrato o al RIT | **C10** (VI.3). El apartado 5 de la política se remite al plazo del RIT, que debe ajustarse |
+| Sexta | La persona puede consultar sus registros y pedir aclaración o corrección dentro de los 15 días siguientes a la fecha del registro, conforme al contrato o al RIT | **C11** (VI.3). El apartado 5 de la política se remite al plazo del RIT, que debe ajustarse |
 | Séptima, VI | El registro alternativo debe incorporarse al sistema conservando la fecha y hora en que se generó | Encargo al módulo 9 (RH-13 h). La política solo pide avisar el mismo día |
 | Séptima, II, d) | Los dispositivos móviles son un medio válido de identificación | Confirma J3 (voluntario, con otro medio para quien no lo use) |
 | Octava | Conservación: durante el último año de la relación y un año después | Coincide con `REGISTRO_CONSERVACION_ANIOS` (mínimo 1) del módulo 9 |
@@ -177,7 +179,7 @@ Implica modificar y depositar el RIT. Conviene hacerlo en el mismo depósito que
 
 (e) **Conteo para la conducta 21:** con la política acusada, desde el `COMPLIANCE_RJ_REGISTROS_EXPEDIENTE`-ésimo registro fuera de la ventana en 30 días naturales con respuesta «No», expediente sugerido por la conducta 21. Los anteriores generan un aviso no disciplinario a la persona en la Plataforma. Sin acuse de COMP-RJ, nunca expediente.
 
-(f) **C9 y C10** (VI.3).
+(f) **C9 y C11** (VI.3).
 
 (h) **Disposiciones de la STPS (módulo 9, sección 16):** (1) agregar a la exportación las horas ordinarias y extraordinarias, las incidencias y el puesto (Disposición Cuarta); (2) exportar en JSON o CSV y en PDF (Séptima, V); (3) al capturar el registro manual del art. 13.3 del RIT, guardar la fecha y hora en que se generó, además de la de captura (Séptima, VI); (4) calendario de obligatoriedad por tamaño de empresa (transitorio segundo), y (5) para las personas con `REGISTRO_JORNADA_EXENTO` = Sí, no generar PN-01, PN-02 ni PN-03 por falta de registro.
 
@@ -189,7 +191,7 @@ Implica modificar y depositar el RIT. Conviene hacerlo en el mismo depósito que
 
 **Para Axia CYA (CYA-4), obligatorio por la Disposición Décima Primera, fr. III:** inducción de 10 minutos para registrar, reportar incidencias y consultar los registros, y además para todas las personas (cuándo se registra, qué hacer si llegan antes, olvido y falla) y módulo para jefaturas (no asignar trabajo fuera de ventana sin orden, nunca pedir marcar y seguir, orden previa para inicio anticipado), al ingreso y con cada versión.
 
-### VI.3 Contradicciones C9 y C10 (propuestas al Cerebro)
+### VI.3 Contradicciones C9 y C11 (propuestas al Cerebro)
 
 **RIT, art. 10, última frase, contra módulo 9, `CHECADOR_REGISTRA_COMIDA` = No.** El RIT obliga a todas las personas, sin excepción, a registrar la comida y los reposos; el módulo 9 permite a la Empresa no registrarlos y presumir el reposo pactado.
 
@@ -197,7 +199,7 @@ Implica modificar y depositar el RIT. Conviene hacerlo en el mismo depósito que
 - **Propuesta:** condicionar en el RIT la última frase del art. 10: «[SI CHECADOR_REGISTRA_COMIDA = Sí]Todas las personas trabajadoras registran el inicio y el término de estos reposos por los medios que designe la Empresa.[FIN SI]». COMP-RJ ya está redactada así (apartado 2.2).
 - **Alternativa:** dejar el RIT y fijar `CHECADOR_REGISTRA_COMIDA` = Sí para todos. Más carga operativa y más marcas impares (PN-02); no lo recomiendo.
 
-**C10. RIT, art. 13.5, contra la Disposición Sexta de la STPS (nueva, 17/12/2026).** El RIT da `DIAS_ACLARACION_REGISTRO` días hábiles (5 por omisión) desde el cierre del periodo de pago. La Disposición Sexta da 15 días desde la fecha de cada registro.
+**C11. RIT, art. 13.5, contra la Disposición Sexta de la STPS (nueva, 17/12/2026).** El RIT da `DIAS_ACLARACION_REGISTRO` días hábiles (5 por omisión) desde el cierre del periodo de pago. La Disposición Sexta da 15 días desde la fecha de cada registro.
 
 - **Efecto:** en un periodo semanal, el registro del lunes vence a los 13 días naturales con el RIT, antes que los 15 de la STPS. Una aclaración presentada el día 14 no podría rechazarse por extemporánea, y el «se tiene por conforme» del RIT sería impugnable.
 - **Propuesta:** art. 13.5 del RIT: «dentro de los 15 días naturales siguientes a la fecha del registro o, si vence después, dentro de los {{DIAS_ACLARACION_REGISTRO}} días hábiles siguientes al cierre del periodo de pago». La disposición no dice si los días son naturales o hábiles, y se toman naturales por ser la lectura más segura [PV]. El módulo 9 calcula el vencimiento por registro y no por periodo, y el efecto «conforme» para la nómina se mantiene sin cerrar la aclaración del registro.
