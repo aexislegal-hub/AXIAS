@@ -1,0 +1,75 @@
+# AXIA REPSE — Mapa
+
+Creado el 15/12/2026 por el Cerebro de Axia Plataforma, a petición del usuario. **Desde que exista el Cerebro de Axia REPSE, lo escribe solo él.**
+
+Actualizado: 17/12/2026 (Cerebro de Axia REPSE: D8 resuelta; F1 y F2 decididas e integradas; contradicción C2 resuelta). Antes, 16/12/2026: D1 a D7 resueltas; contradicción C1 resuelta; Protocolo de Inspección cargado; hilo 1 cerrado e integrado.
+
+Prioridad: **A** = sin esto la Empresa queda expuesta en una inspección o una revisión · **B** = necesario para el producto mínimo · **C** = puede esperar.
+
+---
+
+## 1. Funciones de la línea (propuesta inicial, por confirmar)
+
+Cliente objetivo (D1): la prestadora. F3 y la parte de contratante de F4 y F5 pasan a una segunda etapa.
+
+| # | Función | Qué cubre | Prioridad |
+|---|---|---|---|
+| F1 | Registro REPSE de la Empresa prestadora | **Decidida el 17/12/2026** (F1-1 a F1-7; corte F1). Única captura del registro, que actualiza los datos de Axia RH (F1-1); trámite con estados (inscripción, renovación, actualización, cancelación), folio de ingreso, resolución y afirmativa ficta; ventana con plazo interno en su primer mes (F1-3); revisión mensual con bitácora (F1-4); aviso de la renovación a clientes (F1-5); con renovación en trámite al vencer, sin bloqueo y con alerta roja (D8, F1-2). Las alertas de vigencia de Axia RH siguen allá (D2). Pendiente: especificación para programación | A |
+| F2 | Contratos de servicios especializados | **Decidida el 17/12/2026** (F2-1 a F2-10 y R1 a R7; corte F2). Contrato como entidad de esta línea, varios por cliente, con dos vías: modelo de la Empresa o contrato del cliente con Anexo REPSE y lista de revisión (F2-1); estados con «Vigente» como condición del oficio de asignación (F2-2); verificación del objeto y la actividad preponderante del cliente (F2-3); tercero en la ejecución, solo alerta en el tablero general de compliance (F2-4); aviso pactado de cancelación (F2-5); término y prórroga por convenio (F2-6); número aproximado por lugar con margen (F2-7); entregas legales y contractuales (F2-8); única captura del cliente y del contrato (F2-9); firma autógrafa o e.firma por enlace (F2-10). Cita el Folio REPSE, el número y la fecha del aviso vigente y cada actividad con su folio si existe. Pendiente: especificación para programación y modelo completo | A |
+| F3 | Verificación de proveedores (contratante; segunda etapa, D1) | Catálogo único de proveedores, que lee la NOM-017 (D7); alta del proveedor, verificación del registro y de las actividades frente al servicio, revisión periódica y efectos de un registro vencido o cancelado | A |
+| F4 | Obligaciones periódicas | Lo que debe hacer o recabar cada parte por periodo: informes ante el IMSS y el INFONAVIT, documentación para deducir y acreditar, vigencia del registro; en el plan anual y el calendario de la plataforma. Paquete por cliente y periodo que la plataforma envía por correo con acuse en bitácora (D3), con lo legal separado de lo contractual (P10); fecha de cobro de cada CFDI para el plazo del IVA (P3); ICSOE y SISUB cuatrimestrales (O14 a O17); solo alertas, sin bloqueo (D5); validación manual con bitácora (D4) | A |
+| F5 | Expediente de materialidad | Evidencia de que cada servicio existió y tiene razón de negocios, por contrato y periodo, proporcional al monto y al riesgo. Absorbe el «expediente por cliente» del módulo R, incluida la acreditación de qué actividad ejecuta cada persona (D2). Asignación persona-contrato-periodo (P2, encargo a Axia RH) y congruencia del número de personas entre contrato, ICSOE, SISUB, SUA y nómina (P4) | A |
+| F6 | Preparación para inspecciones y revisiones | Expediente exportable para la STPS, el IMSS, el INFONAVIT o el SAT; lo que revisan la visita de constatación, la inspección de subcontratación y las transversales (corte del hilo 1, VI.3; P8) | B |
+| F7 | Autodiagnóstico | Producto público y gratuito, separado de la línea (D6). Diagnóstico de riesgos no evidentes, basado en el Protocolo de Inspección en Materia de Subcontratación (STPS, septiembre de 2025), como entrada de clientes | C |
+
+## 2. Dependencias
+
+- **Axia RH:** módulo R y sus variables (registro, sección 2); personas trabajadoras asignadas y su historial (PERSONA_CENTRO_HISTORIAL).
+- **Axia NOMs:** instalaciones de clientes como lugar de trabajo.
+- **Axia Compliance:** cláusula de contratistas (NOM-017).
+- **Axia Plataforma:** plan anual, calendario, notificaciones, bitácora, conservación, expedientes, firma; entrega de documentación a los clientes de la prestadora (D3).
+
+## 3. Decisiones del usuario
+
+Resueltas el 16/12/2026 (detalle en el registro, sección 3): **D1** la prestadora es el cliente objetivo; **D2** frontera con el módulo R; **D3** el proveedor no sube nada y la prestadora entrega a sus clientes por correo desde la plataforma, con acuse en bitácora; **D4** validación manual con bitácora y automática solo donde el programador confirme factibilidad; **D5** bloqueo de contrato de servicios y oficio de asignación con registro vencido o actividad no registrada, alerta en lo demás; **D6** autodiagnóstico público y gratuito, separado; **D7** catálogo único de proveedores. **D8** (17/12/2026): con la renovación presentada en la ventana y sin resolver, no se bloquea; alerta roja y tarea de requerir la afirmativa ficta. Sin decisiones pendientes.
+
+### 3.1 Contradicciones con otras líneas
+
+| # | Contradicción | Solución | Estado |
+|---|---|---|---|
+| C2 | Axia RH bloquea el módulo R y pone REPSE_EMPRESA en «No» al vencer REPSE_VIGENCIA, aunque haya renovación en trámite; contradice D8 | F1-2: con Axia REPSE contratada, el módulo R y REPSE_EMPRESA leen REPSE_ESTADO | Resuelta por el usuario el 17/12/2026; encargo a Axia RH |
+| C1 | La NOM-017 de Axia NOMs (especificación y diagnóstico) dice que la verificación de fondo del contratista REPSE es de Axia Compliance y captura su folio (CT_REPSE_FOLIO); la D4 de Axia Compliance manda el expediente de subcontratación a esta línea. Riesgo de dos catálogos de proveedores | D7: catálogo único en esta línea, que la NOM-017 lee | Resuelta por el usuario el 16/12/2026; encargo a Axia NOMs |
+
+## 4. Orden de trabajo sugerido
+
+1. ~~El Cerebro presenta D1 a D6 al usuario.~~ Hecho el 16/12/2026.
+2. ~~Hilo «Marco normativo y mapa de obligaciones» (encargo en 4.1).~~ Cerrado el 16/12/2026; corte integrado (registro, sección 4).
+3. Hilos por función, desde la posición de la prestadora (D1): ~~F1~~ y ~~F2~~ (decididas el 17/12/2026), **F4** (siguiente) y F5; después F6 y el autodiagnóstico, y en segunda etapa la posición de contratante (F3). Cada hilo parte de la matriz del corte del hilo 1 y cierra los pendientes de validación que le tocan (4.2).
+
+### 4.1 Encargo del hilo 1: «Marco normativo y mapa de obligaciones»
+
+- **Objetivo.** Verificar en la fuente oficial vigente el marco de la sección 13 de las instrucciones y armar la matriz de obligaciones que alimentará F1, F2, F4, F5 y F6, primero desde la posición de la prestadora (D1) y, en una columna aparte, lo que la contratante le exigirá (lo que la prestadora debe entregar, D3).
+- **Fuentes.** LFT (arts. de subcontratación, registro, contrato, responsabilidad solidaria y sanciones, con su última reforma); acuerdo de disposiciones generales del registro y acuerdo de simplificación de la STPS (firmado el 29/05/2026; confirmar fecha de publicación en el DOF, homoclave del trámite, plazos y transitorios en el SIDOF); Protocolo de Inspección en Materia de Subcontratación (`axia-repse/referencias/`, se lee por página); LSS y reglas del IMSS (ICSOE); Ley del INFONAVIT y reglas (SISUB); CFF, LISR, LIVA y Resolución Miscelánea Fiscal vigente; LFPDPPP. No se afirma ningún artículo, plazo ni multa sin verificarlo; lo no confirmado se marca.
+- **Matriz.** Por obligación: posición, fuente exacta, qué se hace o entrega, periodicidad y vencimiento (por mes calendario o días hábiles), autoridad, evidencia que la acredita, nivel (a) ley, (b) requisito fiscal o (c) materialidad, consecuencia del incumplimiento (cifra en tabla con vigencia, no en el texto), y si la plataforma puede validar automáticamente (D4) o bloquear (D5).
+- **Además.** (1) Qué revisa la STPS en una visita de constatación, en una inspección de subcontratación y en una inspección transversal, según el Protocolo (base de F6 y del autodiagnóstico, D6). (2) Cómo denomina y numera la STPS cada actividad registrada (pendiente de Axia RH sobre REPSE_ACT_NUMERO). (3) Escenarios de la sección 3, etapa 4, de las instrucciones. (4) Variables o datos que la matriz exija, sin crearlas: se proponen al Cerebro.
+- **Entregable.** `axia-repse/cortes/Corte - Marco normativo y mapa de obligaciones.md`, con el formato de revisión integral (sección 7 de las instrucciones) y un apartado de pendientes de validación.
+
+### 4.2 Pendientes de validación, por función
+
+| Pendiente | Hilo que lo cierra |
+|---|---|
+| Hilo 1, VII.1, VII.3 y VII.11 | Cerrados por el hilo F1 (17/12/2026) |
+| Hilo 1, VII.2 y VII.4 · corte F1, VII.1 a VII.7: texto oficial del acuerdo de 03/02/2023; plazo de resolución para más de diez personas; desde cuándo corre la vigencia renovada; medio de notificación de la STPS; nueva inscripción antes del vencimiento; días de la afirmativa ficta; si el aviso trae folio por actividad y qué significan las siglas del número de aviso (con un aviso real, si aparece) | Especificación de F1; mientras tanto, las tablas usan el plazo más largo |
+| Corte F2, VII.4 y VII.5: criterio oficial sobre la subcontratación en cadena (si confirma la prohibición, es hecho nuevo para replantear F2-4); criterio para la actividad preponderante del cliente | Especificación de F2 |
+| Corte F2, VII.6: e.firma por enlace para un contrato entre empresas · VII.8: dónde vive el tablero general de compliance y cómo recibe alertas de esta línea | Axia Plataforma (encargo del 17/12/2026) |
+| Corte F2, VII.1 a VII.3 (LFPDPPP, SISUB, ICSOE y convenios) | F4 |
+| Corte F2, VII.7 (conservación del contrato y sus versiones) | F6 |
+| Hilo 1, VII.5 a VII.9 y VII.13: RMF 2026, SISUB, LSS 15-A literal, ICSOE (contratos iniciados o vigentes), LFPDPPP 2025 (ajuste al aviso de privacidad de Axia RH), reforma al CFF de 07/11/2025 | F4 |
+| Hilo 1, VII.10: anexo 6 del Protocolo | F6, si se consigue |
+| Hilo 1, VII.12: plazos de conservación por documento | F6, con la conservación de la plataforma |
+
+## 5. Encargos
+
+- **Para otras líneas:** `axia-repse/encargos-para-[línea].md`.
+- **Enviados (16/12/2026):** Axia NOMs (D7, catálogo único de proveedores); Axia RH (D2 y D5; identificadores del registro y asignación por contrato, del hilo 1; F1-1 y F1-2, 17/12/2026; F2-9 y F2-2, 17/12/2026); Axia Plataforma (D3 y D4; calendario de días inhábiles y tablas con vigencia, del hilo 1; nombres de F1 y F2 para el diccionario, tablero general de compliance y firma externa, 17/12/2026); Axia CYA (constancias por actividad registrada, del hilo 1).
+- **Recibidos:** en los archivos `encargos-para-axia-repse.md` de cada línea. Ninguno al 16/12/2026.

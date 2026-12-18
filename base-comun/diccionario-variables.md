@@ -1,6 +1,8 @@
 # AXIA — Diccionario único de variables (familia Axia)
 
-Versión 1.24 · 14/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+Versión 1.25 · 15/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.25 (15/12/2026, decisión del usuario: línea Axia REPSE):** el prefijo REPSE_ pasa a ser compartido entre Axia RH, dueña de las variables que ya existen, y Axia REPSE, que registra aquí las nuevas sin repetir nombres (12.1); LINEA_ESTADO incluye Axia REPSE (11). Ninguna variable existente cambia.
 
 **Cambios de la v1.24 (14/12/2026, encargos de Axia Compliance —cortes 6 y 7 del canal y protocolo— y de Axia RH —votación por comisión en D-01 y D-02—, y revisión de la corrida 5 de Axia NOMs):** variables del formulario de queja, persona consejera, carta compromiso, padrón y subcomité, partes del folio y acta de cierre, y COMPLIANCE_DIAS_MARGEN_COMITE pasa a 10, de 8 a 14 (13); EXP_PROTOCOLO_ACTA_CIERRE_FECHA, COMISIONES_ELECCION, COMISIONES_ELECCION_TEXTO, NUM_COMISIONES_ELECCION, COMISION_ELECCION y VOTOS_NULOS por comisión (6); equivalencias CC_*, ACTA_*, COMPLIANCE_FOLIO y COMPLIANCE_PLANTILLA_TOTAL (7); NOTIF_CORREO_REPORTES (11). Ninguna variable existente que use un documento de Axia RH cambia de nombre, nivel ni validación.
 
@@ -641,7 +643,7 @@ Registradas el 05/12/2026 (v1.7 a v1.9). Las decide y las mantiene Axia Platafor
 | USUARIO_CENTROS | Plataforma | Centros a los que se limita un perfil configurable (sin centros, ve todos) | Todas |
 | USUARIO_CURP | Plataforma | Liga el usuario con su alta; bloquea que tramite lo suyo (frente a TRAB_CURP) | PAQ, M5 y toda pantalla de trámite |
 | USUARIO_ESTADO | Plataforma | Estado del usuario (activo, suspendido, desactivado); la baja del módulo 4 lo desactiva | Todas |
-| LINEA_ESTADO | Plataforma, por cliente y línea | Activa · Suspendida · Cancelada | Todas |
+| LINEA_ESTADO | Plataforma, por cliente y línea (Axia RH, Axia NOMs, Axia CYA, Axia Compliance, Axia REPSE) | Activa · Suspendida · Cancelada | Todas |
 | LINEA_EXPORTACION_DIAS | Plataforma | Días de exportación completa al cancelar una línea; 15 | Todas |
 | ACCESO_PERICIAL | Plataforma | Usuario temporal de solo lectura para peritos, limitado a los documentos ofrecidos, con vencimiento | Todas |
 | DOC_PUESTA_DISPOSICION | Sistema, por documento | Fecha, hora y hash de la puesta a disposición en el portal y confirmación de la persona | PAQ (22.4) y todo documento firmado |
@@ -709,6 +711,7 @@ Registradas por encargo de Axia CYA (`axia-cya/encargos-para-axia-plataforma.md`
 | DC3_, SIRCE_, CERT_ | Constancias y SIRCE | Especificación de constancias y SIRCE, §10 |
 | GC_ | Gestión de cursos | Especificación de gestión de cursos, §10 |
 | F2_ | Opinión de la Comisión sobre el periodo (F-2) | Sección 6 de este diccionario |
+| REPSE_ (compartido, 15/12/2026) | No es de Axia CYA: Axia RH (REPSE_FOLIO, REPSE_VIGENCIA, REPSE_ACTIVIDADES, REPSE_ACT_*, REPSE_EMPRESA, REPSE_APLICA, REPSE_LUGAR_TIPO) y Axia REPSE (las nuevas) | Las que ya existen siguen siendo de Axia RH. Axia REPSE pide las suyas por encargo al Cerebro de Axia Plataforma, que verifica que no repitan un nombre |
 
 ### 12.2 Variables nombradas en los encargos
 
