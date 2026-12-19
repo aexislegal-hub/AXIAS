@@ -382,6 +382,7 @@ Personas mínimas recomendadas en el padrón = tamaño del subcomité + 4 por ca
 | V15 | COMPLIANCE_INVESTIGADOR_DESIGNADO con COMPLIANCE_SENALADA_DIRECCION = Sí | Bloqueo (en la variante, rige 2.3) |
 | V16 | Integrante del Comité de Integridad con relación con los hechos | Alerta a la Unidad de Atención para que pida la excusa (COMP-PR 7.7); la excusa la registra Axia RH |
 | V17 | Información de cierre a quien denunció que contenga la medida impuesta a otra persona | El texto se genera con plantilla cerrada (sección 11.2); no hay campo libre para la medida |
+| V18 | COMPLIANCE_INVESTIGADOR_DESIGNADO sin CP-3 Vigente o Por vencer (9.3, Nota de Cerebro del 19/12/2026) | Bloqueo: sigue investigando la Unidad de Atención. En la variante para clientes que solo tienen Axia NOMs, aviso que no bloquea (decisión Y1 del usuario, 19/12/2026) |
 | V18 | Folio anónimo: ningún campo de identificación de quien denunció en documentos ni en el tablero | Bloqueo |
 
 ---
@@ -460,6 +461,13 @@ Todos los avisos siguen notificaciones v1.3: sin contenido del folio, solo «Tie
 | Recepción de denuncias sin revictimizar | Jefaturas, RH, comisión de seguridad e higiene | Anual | Modelo STPS [BP] |
 
 Las preguntas de comprobación están en el corte 8, VII.4.5. Axia CYA devuelve por persona la fecha de la última constancia de cada curso. Con ella se habilitan las personas consejeras y el padrón (7.2 (10) y (12)) y se calcula CMP-CP-07.
+
+**Nota de Cerebro (19/12/2026, encargo de Axia CYA del 19/12/2026; corte `axia-compliance/cortes/Corte - Encargo de Axia CYA sobre el catálogo de capacitaciones.md`):**
+- **Versión nueva de los cursos (CA1).** En cada versión de COMP-CD y de COMP-PR el sistema guarda qué apartados cambiaron: COMPLIANCE_CD_APARTADOS_CAMBIADOS y COMPLIANCE_PR_APARTADOS_CAMBIADOS (en COMP-PR, con el subnumeral; un cambio en 7.2 cuenta también como cambio en 7). El curso se repite en versión nueva solo si cambian: CP-1 y CP-2, COMP-PR 3, 4, 5, 6 o 9, o COMP-CD 2, 3, 5, 8 o 10; CP-3, COMP-PR 4, 6 bis, 6 ter, 7 u 8, o COMP-CD 4, 6, 7, 8, 9 u 11 bis; CP-4, COMP-PR 4, 5, 6, 7.1 o 7.2, o COMP-CD 3, 8 o 10.
+- **Sensibilización también al ingreso (CA4).** La sensibilización sobre violencia laboral se imparte con la difusión y, además, a cada alta nueva.
+- **Eventos hacia Axia CYA (CA2).** «Designación en una función de Compliance» y «Fin de una función de Compliance» (persona, fecha y función) al agregar o quitar a una persona de COMPLIANCE_PERSONAS_CONSEJERAS, COMPLIANCE_PADRON_SUBCOMITE, DENUNCIAS_ENLACE o DENUNCIAS_ENLACE_SUPLENTE. **Nunca** por COMPLIANCE_INVESTIGADOR_DESIGNADO, que es por folio (decisión Y1 del usuario, 19/12/2026): publicarlo revelaría a RH la existencia del caso.
+- **Persona investigadora designada (Y1).** Al registrarla, el sistema exige el curso de aplicación del protocolo (CP-3) vigente: validación V18. La Empresa que quiera investigadores propios los capacita antes, como necesidad que RH captura en Axia CYA sin ligarla a ningún folio.
+- Lectura de constancias (CA6): Axia CYA entrega por persona y POLCAP_ID POLCAP_ULTIMA_CONSTANCIA, POLCAP_VIGENCIA_ESTADO y la versión del curso (POLCAP v1.0, 1.6). Donde esta especificación usa «la fecha de la última constancia» para habilitar, advertir o calcular un indicador, se lee POLCAP_VIGENCIA_ESTADO: Vigente o Por vencer = con capacitación; Vencida o sin registro = sin capacitación. Sin Axia CYA, vale la fecha que capture la Empresa con evidencia cargada.
 
 ### 9.4 Axia Plataforma
 

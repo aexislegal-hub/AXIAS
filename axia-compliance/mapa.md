@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.16 · 19/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.17 · 19/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.17 (19/12/2026):** encargos de Axia CYA sobre el catálogo de capacitaciones por política atendidos (5).
 
 **Cambios de la v1.16 (19/12/2026):** especificación para programación de la política de registro de jornada aprobada y en `especificaciones/` (2).
 
@@ -95,7 +97,8 @@ En el software existe ya una pestaña de Compliance con la gráfica «Cumplimien
 
 | Línea · fecha | Encargo | Dónde está |
 |---|---|---|
-| Axia CYA · 06/12/2026 | Catálogo de capacitaciones por política: destinatarios, periodicidad, si deriva de una obligación legal y preguntas de comprobación | `axia-cya/encargos-para-axia-compliance.md`. Pendiente: hilo 7 (catálogo); cada hilo deja en su corte la capacitación que exige su política. Primera parte (canal y protocolo) enviada el 13/12/2026 en `encargos-para-axia-cya.md` |
+| Axia CYA · 06/12/2026 | Catálogo de capacitaciones por política: destinatarios, periodicidad, si deriva de una obligación legal y preguntas de comprobación | **Atendido** 19/12/2026: encargos del 13/12 al 19/12/2026 en `encargos-para-axia-cya.md`, integrados por Axia CYA en su catálogo POLCAP v1.0 |
+| Axia CYA · 19/12/2026 | Catálogo de capacitaciones por política: lo que falta para operarlo (apartados de versión nueva, eventos, preguntas, ajustes de filas, TI-2 y entrega de constancias) | **Atendido** 19/12/2026: `cortes/Corte - Encargo de Axia CYA sobre el catálogo de capacitaciones.md` (PR 50), decisión Y1; encargos a Axia CYA y Axia Plataforma del 19/12/2026 |
 | Axia CYA · 06/12/2026 | Informativo: una inspección de capacitación revisa subcontratación; valorar un expediente disponible en el momento | **Atendido** 13/12/2026 (D4: módulo REPSE) |
 | Axia CYA · 06/12/2026 | Misión, visión y valores: nombres de variable para que la DNC los lea | **Atendido** 13/12/2026: EMPRESA_MISION, EMPRESA_VISION, EMPRESA_VALORES (diccionario, 1.1) |
 | Axia NOMs · 02 a 07/12/2026 | (1) Nombre canónico del medio de quejas (provisional COMPLIANCE_MEDIO_QUEJAS) · (2) exponer COMPLIANCE_POLITICA_ADICCIONES · (3) política de prevención de riesgos psicosociales con C4 resuelta · (4) recibir las canalizaciones de la comisión · (5) adoptar la política de teletrabajo de la NOM-037 cuando el usuario la apruebe | Desde el 08/12/2026, `axia-noms/encargos-para-axia-compliance.md`. (1) Atendido por D1; (3) atendido con versión propia; (5) adoptada; (2) y (4), pendientes de los hilos 4 y 1; el encargo del 08/12/2026 sobre mecanismo, protocolo y lineamiento para clientes solo de Axia NOMs, hilo 1 |

@@ -303,6 +303,10 @@ Los correos nunca llevan el contenido de una orden, un resultado ni un incidente
 
 ### 9.3 Axia CYA
 - Curso «Uso de tecnologías de la información y protección de datos» (CYA-2): al ingreso, anual y en versión nueva con cambios en 3, 7, 9 o 10; módulo adicional para personas facultadas y responsable de TI. Entrega por persona la fecha de la última constancia.
+- **Nota de Cerebro (19/12/2026, encargo de Axia CYA del 19/12/2026; corte `axia-compliance/cortes/Corte - Encargo de Axia CYA sobre el catálogo de capacitaciones.md`):**
+  - **Eventos hacia Axia CYA (CA2).** «Designación en una función de Compliance» y «Fin de una función de Compliance» (persona, fecha y función «TI») al agregar o quitar a una persona de COMPLIANCE_TIC_RESPONSABLE, COMPLIANCE_TIC_AUTORIZA_REVISION_NOMBRE, COMPLIANCE_TIC_AUTORIZA_SUPLENTE_NOMBRE o de las personas del apartado 2.2 de COMP-TI.
+  - **Módulo de revisiones (TI-2), recomendado y no obligatorio (CA5; decisión del usuario del 19/12/2026 en Axia CYA).** Al autorizar o ejecutar una COMP-TR, si la persona no tiene TI-2 Vigente o Por vencer, la pantalla muestra un aviso que no bloquea: «Esta persona no tiene vigente el módulo de capacitación para revisiones. Puedes continuar.» El aviso queda en la bitácora de la orden.
+  - Lectura de constancias (CA6): Axia CYA entrega por persona y POLCAP_ID POLCAP_ULTIMA_CONSTANCIA, POLCAP_VIGENCIA_ESTADO y la versión del curso (POLCAP v1.0, 1.6). Donde esta especificación usa «la fecha de la última constancia» para habilitar, advertir o calcular un indicador, se lee POLCAP_VIGENCIA_ESTADO: Vigente o Por vencer = con capacitación; Vencida o sin registro = sin capacitación. Sin Axia CYA, vale la fecha que capture la Empresa con evidencia cargada.
 
 ### 9.4 Axia Plataforma
 - Firma electrónica (COMP-TI, COMP-TR partes B y C, COMP-TD).

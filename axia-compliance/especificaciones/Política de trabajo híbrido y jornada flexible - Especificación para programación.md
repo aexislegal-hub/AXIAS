@@ -393,6 +393,9 @@ Por área y por sexo (TRAB_SEXO), del semestre cerrado: solicitudes por tipo; au
 
 ### 9.3 Axia CYA
 - CYA-5: curso de jefaturas (al asumir la jefatura y anual) y curso de inicio de la modalidad (al quedar Vigente la primera solicitud de la persona). Versión nueva del curso solo si COMPLIANCE_HIB_APARTADOS_CAMBIADOS incluye 3, 5, 6, 7 u 8. Entrega por persona la fecha de la última constancia.
+- **Nota de Cerebro (19/12/2026, encargo de Axia CYA del 19/12/2026; corte `axia-compliance/cortes/Corte - Encargo de Axia CYA sobre el catálogo de capacitaciones.md`):**
+  - **Evento «Inicio de modalidad híbrida» (CA2).** Persona, fecha y modalidad (días en casa u horario flexible). Se publica cuando queda Vigente la primera COMP-HS de la persona **de cada modalidad**, para que Axia CYA le dé el contenido y las preguntas de esa modalidad. Sustituye, para el curso de inicio, la regla «al quedar Vigente la primera solicitud de la persona».
+  - Lectura de constancias (CA6): Axia CYA entrega por persona y POLCAP_ID POLCAP_ULTIMA_CONSTANCIA, POLCAP_VIGENCIA_ESTADO y la versión del curso (POLCAP v1.0, 1.6). Donde esta especificación usa «la fecha de la última constancia» para habilitar, advertir o calcular un indicador, se lee POLCAP_VIGENCIA_ESTADO: Vigente o Por vencer = con capacitación; Vencida o sin registro = sin capacitación. Sin Axia CYA, vale la fecha que capture la Empresa con evidencia cargada.
 
 ### 9.4 Axia Plataforma
 - Firma electrónica (COMP-HJ, COMP-HS partes A y C, acuses).

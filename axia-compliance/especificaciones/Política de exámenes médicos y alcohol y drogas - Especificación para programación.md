@@ -354,6 +354,9 @@ Los correos nunca llevan aptitud, restricciones, tipo de examen, motivo, signos 
 
 ### 9.3 Axia CYA
 - Curso de COMP-EM al ingreso y en versión nueva con cambios en los apartados 6 a 10; curso de sospecha razonable para personas con mando y RH (CYA-3). Entrega la fecha de la última constancia por persona; el sistema muestra una advertencia (no bloqueo) al capturar COMP-ES si algún documentante no la tiene (S4).
+- **Nota de Cerebro (19/12/2026, encargo de Axia CYA del 19/12/2026; corte `axia-compliance/cortes/Corte - Encargo de Axia CYA sobre el catálogo de capacitaciones.md`):**
+  - **Curso de sospecha razonable (EM-2) sin vencimiento (CA4):** se repite solo en versión nueva por cambios en los apartados 6 a 10. La advertencia de S4 se calcula con POLCAP_VIGENCIA_ESTADO de EM-2.
+  - Lectura de constancias (CA6): Axia CYA entrega por persona y POLCAP_ID POLCAP_ULTIMA_CONSTANCIA, POLCAP_VIGENCIA_ESTADO y la versión del curso (POLCAP v1.0, 1.6). Donde esta especificación usa «la fecha de la última constancia» para habilitar, advertir o calcular un indicador, se lee POLCAP_VIGENCIA_ESTADO: Vigente o Por vencer = con capacitación; Vencida o sin registro = sin capacitación. Sin Axia CYA, vale la fecha que capture la Empresa con evidencia cargada.
 
 ### 9.4 Axia Plataforma
 - Firma electrónica (COMP-EM, COMP-ES, COMP-EA).

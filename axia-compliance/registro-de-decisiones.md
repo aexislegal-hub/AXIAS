@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Registro de decisiones
 
-Versión 1.16 · 19/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.17 · 19/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.17 (19/12/2026, cierre hecho por el hilo «Atender encargo de Axia CYA» con autorización del Cerebro):** respuesta al encargo de Axia CYA del 19/12/2026 sobre el catálogo de capacitaciones por política (POLCAP): decisión Y1 del usuario (sección 3); Notas de Cerebro en las especificaciones del canal y protocolo, Comité, TI, EM, RJ, HJ y CE/AN; encargos a Axia CYA y Axia Plataforma; los dos encargos de Axia CYA pendientes, marcados como atendidos.
 
 **Cambios de la v1.16 (19/12/2026, cierre hecho por el hilo 5 con autorización del Cerebro):** especificación para programación de la política de registro de jornada aprobada por el usuario y en `especificaciones/` (sección 1); decisiones ER1 a ER6 (sección 3); encargos de su sección 14 a Axia Plataforma, Axia RH y Axia CYA.
 
@@ -225,6 +227,13 @@ Criterios que se registran: el programa responde al art. 25 de la LGRA (siete el
 Decisiones de la especificación (18/12/2026, todas con la recomendación; textos de 11.2 aprobados): **EI1** declaración de ingreso de los puestos expuestos en el paquete de contratación, antes del contrato, con aviso si falta y sin bloqueo; los demás, dentro de 10 días hábiles desde FECHA_INICIO; **EI2** el valor «No sé» de un regalo se trata como sobre umbral y lo decide RH; **EI3** el registro de trato con autoridades cubre solo diligencias presenciales y liga las ya registradas en Axia NOMs o CYA; **EI4** el informe anual del programa se genera al aniversario de la publicación de COMP-AN.
 
 ---
+### Decisiones del encargo de Axia CYA sobre el catálogo de capacitaciones
+
+Corte 2 (`cortes/Corte - Encargo de Axia CYA sobre el catálogo de capacitaciones.md`, PR 50). Los demás puntos del encargo (CA1 a CA6) aplican encargos ya aprobados y no contradicen decisiones de esta línea.
+
+| # | Decisión | Consecuencias que se registran |
+|---|---|---|
+| Y1 | **La designación de la persona investigadora por folio no se avisa a Axia CYA; se exige que ya tenga vigente el curso del protocolo (CP-3)** (decisión del usuario del 19/12/2026, opción recomendada) | Protege la confidencialidad del canal (decisión 37) y los plazos del protocolo (COMP-PR 7.3). Validación V18 del canal: bloqueo, y sigue investigando la Unidad de Atención; aviso en la variante solo NOMs. Encargos a Axia CYA y Axia Plataforma del 19/12/2026 |
 
 ## 4. Contradicciones conocidas
 
@@ -263,4 +272,5 @@ Decisiones de la especificación (18/12/2026, todas con la recomendación; texto
 - [ ] COMP-EM v1.1 cuando Axia RH atienda RH-14 (prueba diaria de alcohol); carácter «Servicio médico» de COMP-CC v1.4 aprobado por el usuario el 16/12/2026.
 - [ ] Cláusula de confidencialidad y encargo de datos para proveedores de TI y contratistas con acceso a información (corte del hilo 3, VI): para el catálogo (hilo 7) o el módulo de contratistas.
 - [x] Hilo 8, código de ética y política de integridad y anticorrupción: cerrado el 18/12/2026 (PR 33, con el cierre); especificación para programación aprobada el 18/12/2026 (PR 41).
+- [x] Encargo de Axia CYA del 19/12/2026 (catálogo POLCAP): atendido el 19/12/2026 (Y1; PR 50).
 - [ ] Contrato de servicios de AEXIS con el cliente: regular el canal de denuncias operado por AEXIS (pendiente de Axia Plataforma, corte de usuarios, sección 4, punto 12, inciso h).
