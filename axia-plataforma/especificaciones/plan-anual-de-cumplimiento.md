@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Plan anual de cumplimiento
 
-Especificación para programación · versión 1.4 · 14/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+Especificación para programación · versión 1.5 · 19/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.5 (19/12/2026, encargos de Axia Compliance y Axia REPSE):** lo que entra de Axia Compliance y de Axia REPSE (2.2).
 
 **Cambios de la v1.4 (14/12/2026, revisión de la corrida 5, A4.27 de Axia CYA):** el paso a «No aplica» guarda su motivo en la bitácora, en todas las líneas (1, regla 4).
 
@@ -54,7 +56,8 @@ Entra toda obligación que una línea declare **regularizable** y que esté en u
 | Línea | Entra | No entra | Estado |
 |---|---|---|---|
 | Axia NOMs | Filas de la instancia de la matriz de cada centro (de cualquier NOM) en los estados de 2.1; ajustes por cambio de tramo (TRAMO030, TRAMO504, TRAMO019, cambio de tramo de la NOM-035 y los que creen las demás NOMs) | Periodicidades que se cumplen a tiempo (recorridos, seguimiento y capacitación se programan en el calendario); acciones de los programas (se reprograman en su programa o en el informe anual); canalizaciones y valoraciones de la NOM-035 (inmediatas, datos sensibles); filas estratégicas, opcionales y de buena práctica | Definido (NOM-030 §7, NOM-019 §7, NOM-035 §8, NOM-017 §7) |
-| Axia Compliance | Las obligaciones de su tablero que declare regularizables (usa la misma gráfica de cumplimiento, reglas 4.3) | Lo que la línea excluya | Por definir. Mientras tanto no entra nada. Las filas de la matriz de NOMs que resuelve Compliance (N035-01, 08, 14) ya entran por Axia NOMs |
+| Axia Compliance (19/12/2026) | Categoría «Canal y protocolo»: CMP-CP-01 a CMP-CP-08 (especificación del canal v1.1, sección 8). Categoría «Comité de Integridad»: CMP-CI-01 a CMP-CI-04 (especificación del Comité, sección 8). Política de TI: revisión cada COMPLIANCE_TIC_REVISION_MESES meses y capacitación anual. Las demás políticas, con las filas de la sección 8 de su especificación. Todas con su evidencia, su referencia y la misma gráfica de cumplimiento (reglas 4.3) | Los folios del canal y los expedientes | Definido. Las filas de la matriz de NOMs que resuelve Compliance (N035-01, 08, 14) siguen entrando por Axia NOMs |
+| Axia REPSE (19/12/2026) | REPSE-ICSOE, REPSE-SISUB, REPSE-ICSOEACT, corrección a requerimiento y REPSE-PAQ (corte F4, VI.7); revisión mensual del registro y ventana de renovación (corte F1). Cada fila con PAC_ID y la referencia «plazo normativo» o «plazo interno» | Lo que la línea excluya | Definido |
 | Axia RH | Lo que la línea declare | — | Por definir (encargo a Axia RH del 07/12/2026). Mientras tanto no entra nada |
 | Axia CYA | Ocho obligaciones: integrar la Comisión, firmar el DC-1, aprobar el primer plan del centro, aprobar el plan sucesor, incluir puestos sin cursos, entregar constancias DC-3, presentar en el SIRCE y aprobar la DNC (esta última solo si la empresa no tiene Axia NOMs, porque ahí ya entra como N035-16) | Periodicidades a tiempo (sesiones, cursos, recordatorios), controles internos sin fuente legal (F-5, alertas de cursos, faltas), capacitación por NOM vencida de una persona | **Definido** (`axia-cya/especificaciones/Plan anual y conservación - Axia CYA.md`, sección 1, aprobado por el usuario el 07/12/2026) |
 
