@@ -52,7 +52,7 @@ Participa en las reuniones, los recorridos y las investigaciones. Identifica en 
 Integra el programa anual de recorridos y el de capacitación, y entrega las actas a la Empresa. Participa en los recorridos, las investigaciones y el seguimiento de las medidas.
 [FIN SI]
 
-**3. Lo que le corresponde.** Desempeña estas funciones dentro de su jornada de trabajo y sin descuento de salario. Tiene acceso a las áreas del centro para los recorridos y a la información que requiera la comisión. Recibe un curso de inducción y capacitación anual. Opera en la plataforma de la Empresa con el equipo que esta le proporcione.
+**3. Lo que le corresponde.** Desempeña estas funciones dentro de su jornada de trabajo y sin descuento de salario. Tiene acceso a las áreas del centro para los recorridos y a la información que requiera la comisión. Recibe un curso de inducción y capacitación anual. Opera en la plataforma de la Empresa.
 
 **4. Lo que le pedimos.** Participar en los recorridos y las reuniones programados; tratar con confidencialidad la información personal a la que acceda; y canalizar sin demora al mecanismo que la Empresa tiene establecido cualquier reporte de violencia laboral o de un acontecimiento traumático severo que reciba.
 
@@ -104,7 +104,7 @@ Participa en las reuniones, los recorridos y las investigaciones. Identifica en 
 Convoca a los recorridos, recaba las firmas y custodia el expediente de la comisión. Participa en los recorridos, las investigaciones y el seguimiento de las medidas.
 [FIN SI]
 
-**3. Lo que la Empresa le garantiza.** Desempeña estas funciones dentro de su jornada de trabajo y sin descuento de salario. Tiene acceso a las áreas del centro para los recorridos y a la información que requiera la comisión. Recibe un curso de inducción y capacitación anual. Opera en la plataforma de la Empresa con el equipo que esta le proporcione, sin obligación de usar un dispositivo propio. Su participación en la comisión, sus opiniones y sus propuestas no serán motivo de represalia, sanción ni trato diferenciado.
+**3. Lo que la Empresa le garantiza.** Desempeña estas funciones dentro de su jornada de trabajo y sin descuento de salario. Tiene acceso a las áreas del centro para los recorridos y a la información que requiera la comisión. Recibe un curso de inducción y capacitación anual. Opera en la plataforma de la Empresa. Su participación en la comisión, sus opiniones y sus propuestas no serán motivo de represalia, sanción ni trato diferenciado.
 
 **4. Confidencialidad y reportes.** La información personal a la que acceda en la comisión es confidencial. Si recibe un reporte de violencia laboral o de un acontecimiento traumático severo, canalícelo sin demora al mecanismo que la Empresa tiene establecido para ese efecto.
 

@@ -1,6 +1,8 @@
 # NOM-019 — Modelos de operación de la comisión de seguridad e higiene
 
-Conversación NOM-019 · 02/12/2026 · Estado: **aprobado por el usuario (02/12/2026, provisional)**. No es la versión final para programación.
+Conversación NOM-019 · 02/12/2026 · Ajustado el 18/12/2026 para la especificación v1.2 · Estado: CSH-4 a CSH-9 y EXP-019 **aprobados por el usuario (02/12/2026, provisional)**; CSH-11 es nuevo y fue aprobado por el usuario el 18/12/2026 (provisional).
+
+**Ajustes del 18/12/2026 (especificación v1.2):** CSH-11 nuevo (acta de sesión, con los acuerdos que piden otras NOMs, con ordinal); CSH-5 toma la plantilla de CSH_PLANTILLA_CENTRO; CSH-6 imprime el lugar de los accidentes en teletrabajo o en instalaciones de clientes sin domicilio particular; EXP-019 con los puntos 11 y 12. El texto de CSH-4 a CSH-9 no cambia.
 
 | Modelo | Documento | Numerales | Sustituye |
 |---|---|---|---|
@@ -10,6 +12,7 @@ Conversación NOM-019 · 02/12/2026 · Estado: **aprobado por el usuario (02/12/
 | CSH-7 | Programa anual de capacitación de la comisión | 5.13, 8.2 m), 8.3 k), 8.4 h), 10.1 a 10.3 | Programa de capacitación del usuario |
 | CSH-8 | Avisos de difusión (integrantes; resultados de investigaciones; medidas de los recorridos) | 5.12 | Nuevo |
 | CSH-9 | Respuesta de la Empresa a las medidas propuestas | 5.11, 9.11 | Nuevo |
+| CSH-11 | Acta de sesión de la comisión (18/12/2026) | LFT 509; acuerdos que piden otras NOMs (primero: NOM-037, 4.17, 5.4 y 5.5.1) | Nuevo |
 | EXP-019 | Índice del expediente de inspección | 5.14, 12.3, 12.4 | Constancia de recorridos del usuario (eliminada) |
 
 Reglas comunes:
@@ -355,6 +358,48 @@ Coordinador
 
 ---
 
+## CSH-11. Acta de sesión de la comisión
+
+(Nuevo, 18/12/2026; aprobado por el usuario el mismo día, provisional.) Acta para los acuerdos que otras NOMs piden a la comisión y para los que la comisión quiera tomar fuera de un recorrido (especificación v1.2, 3.16). La sesión no se programa ni genera alertas.
+
+**ACTA DE SESIÓN DE LA COMISIÓN DE SEGURIDAD E HIGIENE**
+
+Folio: {{CSH_SES_FOLIO}}
+
+| Dato | |
+|---|---|
+| Nombre, denominación o razón social | {{PATRON_RAZON_SOCIAL}} |
+| Centro de trabajo | {{CENTRO_NOMBRE}} |
+| Domicilio | {{CENTRO_DOMICILIO}}, {{CENTRO_MUNICIPIO_ESTADO}} |
+| Fecha y hora | {{CSH_SES_FECHA}}, de las {{CSH_SES_INICIO}} a las {{CSH_SES_TERMINO}} horas |
+| Lugar | [SI CSH_SES_MODALIDAD = Presencial]{{CSH_SES_LUGAR}}[FIN SI][SI CSH_SES_MODALIDAD = Por videollamada]Por videollamada[FIN SI][SI CSH_SES_MODALIDAD = Mixta]{{CSH_SES_LUGAR}} y por videollamada[FIN SI] |
+
+**1. Participantes.**
+
+| Persona | Cargo | Representación | Participó |
+|---|---|---|---|
+| {{CSH_SES_PART_NOMBRE}} | {{CSH_SES_PART_CARGO}} | {{CSH_SES_PART_REPRESENTACION}} | {{CSH_SES_PART_FORMA}} |
+
+[SI CSH_SES_ASESOR = Sí]Asistió como asesor, sin voto, {{CSH_ASESOR_PERSONA}}, de {{CSH_ASESOR_RAZON_SOCIAL}}.[FIN SI]
+
+**2. Acuerdos.** La comisión acordó por consenso lo siguiente:
+
+**{{CSH_ACU_ORDINAL}}.** [SI CSH_ACU_RESULTADO = Se aprueba]{{CSH_ACU_TEXTO}}[FIN SI][SI CSH_ACU_RESULTADO = Se pospone]La comisión pospone para una sesión posterior el asunto «{{CSH_ACU_ASUNTO}}». Motivo: {{CSH_ACU_NOTA}}.[FIN SI]
+
+(Un párrafo por acuerdo, en el orden de la especificación v1.2, 3.16: primero los que piden otras NOMs, en el orden en que llegaron; después los propios de la comisión.)
+
+[SI CSH_SES_ANEXOS]Anexos: {{CSH_SES_ANEXOS}}.[FIN SI]
+
+{{CSH_SES_LUGAR_CIERRE}}, a {{CSH_SES_FECHA}}.
+
+Firman quienes participaron en la sesión:
+
+______________________________
+{{CSH_SES_PART_NOMBRE}}
+{{CSH_SES_PART_CARGO}}
+
+---
+
 ## EXP-019. Índice del expediente de inspección
 
 Lo genera la plataforma al pedir el expediente. Lleva el índice, seguido de los documentos en este orden. No se firma.
@@ -374,6 +419,8 @@ Lo genera la plataforma al pedir el expediente. Lleva el índice, seguido de los
 | 8 | Avisos de difusión publicados | {{EXP_DIFUSIONES}} | 5.12 |
 | 9 | Programa anual de capacitación, constancias e inducciones | {{EXP_CAPACITACION}} | 5.13, 10 |
 | 10 | Facilidades a la comisión (acta de constitución, acuerdo SÉPTIMO) | {{CSH_ACTA_FECHA}} | 5.7, 5.10 |
+| 11 | Actas de sesión de la comisión | {{EXP_SESIONES}} | LFT 509 |
+| 12 | Actas de hechos sobre la representación de las personas trabajadoras, si las hay | {{EXP_HECHOS}} | 5.3, 7.2 |
 
 **Relación de recorridos del periodo**
 
@@ -400,6 +447,7 @@ Lo genera la plataforma al pedir el expediente. Lleva el índice, seguido de los
 7. **CSH-9 y la regla de P6.** La respuesta «No procedente» no se ofrece para una medida cuyo CSH_MED_FUNDAMENTO cite una obligación del RFSST, de una NOM, de la LFT o de las disposiciones de bipedestación. El motivo es obligatorio para «Alternativa equivalente» y «No procedente». CSH-9 la firma el representante o la persona que la Empresa designe para responder (CSH_RESP_FIRMA_NOMBRE).
 8. **CSH-7 imprime los ocho temas del 10.2 siempre,** aunque la duración, la modalidad y quién imparte varíen. El tema e) lleva la lista de NOMs activas del centro, que sale del motor de aplicabilidad (CSH_CAP_NOMS_CENTRO). Lo aprueba la Empresa, porque la obligación de capacitar es suya (5.13).
 9. **EXP-019 sustituye a la constancia de recorridos** que el usuario eliminó: la relación de recorridos se genera del registro, con el folio y el acuse de entrega de cada acta, en el orden de revisión del 12.3.
+10. **CSH-11 (18/12/2026).** La NOM-019-STPS-2011 no establece sesiones periódicas: la comisión opera con recorridos y sus actas. Pero otras NOMs le piden acuerdos (la NOM-037, que adopte la lista de verificación) que no deben esperar al siguiente recorrido. CSH-11 da un lugar fijo a esos acuerdos, con ordinal, sin crear una obligación de sesionar: no hay calendario ni alertas. El fundamento impreso se limita a lo que trae cada acuerdo.
 
 ---
 
@@ -412,7 +460,7 @@ Lo genera la plataforma al pedir el expediente. Lleva el índice, seguido de los
 | CSH_PROG_AREA, CSH_PROG_PRIORIDAD, CSH_PROG_MOTIVO | Evento (filas) | Áreas del centro; Alta / Media / Baja; texto sugerido por el sistema y editable | CSH-4 |
 | CSH_PROG_NUM, CSH_PROG_TRIMESTRE, CSH_PROG_FECHA_REC, CSH_PROG_AREAS_REC, CSH_PROG_TURNO | Evento (filas) | Regla de periodicidad (C16): entre un recorrido ordinario y el siguiente no pasan más de tres meses calendario; el primero, a más tardar tres meses calendario después del mes de constitución. El sistema no deja presentar el programa si un intervalo la excede. CSH_PROG_TRIMESTRE es solo informativo | CSH-4 |
 | CSH_PROG_ACUSE_FECHA, CSH_PROG_RECIBE_NOMBRE | Evento | Acuse de la Empresa | CSH-4 (8.2 d) |
-| CSH_REC_FOLIO, CSH_REC_TIPO, CSH_REC_MOTIVO, CSH_REC_INICIO, CSH_REC_TERMINO, CSH_REC_AREAS, CSH_REC_PLANTILLA | Evento (CSH_RECORRIDO) | Folio consecutivo; Ordinario / Extraordinario; el motivo sale del disparador (P7); plantilla = CENTRO_PLANTILLA_NUM a la fecha | CSH-5 |
+| CSH_REC_FOLIO, CSH_REC_TIPO, CSH_REC_MOTIVO, CSH_REC_INICIO, CSH_REC_TERMINO, CSH_REC_AREAS, CSH_REC_PLANTILLA | Evento (CSH_RECORRIDO) | Folio consecutivo; Ordinario / Extraordinario; el motivo sale del disparador (P7); plantilla = CSH_PLANTILLA_CENTRO a la fecha (18/12/2026; antes CENTRO_PLANTILLA_NUM) | CSH-5 |
 | CSH_REC_PART_* | Evento (filas) | Integrantes presentes; al menos uno de cada representación | CSH-5 |
 | CSH_REC_ASESOR, CSH_ASESOR_PERSONA | Evento | Sí/No; persona física del asesor | CSH-5 |
 | CSH_HAL_* (NUM, AREA, TIPO, DESCRIPCION, FOTO_REF) | Evento (filas) | Tipo: agente / condición peligrosa / condición insegura / acto inseguro | CSH-5, CSH-8 c |
@@ -421,7 +469,7 @@ Lo genera la plataforma al pedir el expediente. Lleva el índice, seguido de los
 | CSH_SEG_* (ACTA, RECOMENDACION, RESPUESTA, ESTADO, AVANCE) | Derivadas | Del registro CSH_MEDIDA, para todas las medidas no concluidas | CSH-5 (9.12 k) |
 | CSH_REC_ORIENTACION, CSH_REC_ORIENTACION_AREAS | Evento | Sí/No; áreas | CSH-5 (9.10) |
 | CSH_REC_PROXIMO, CSH_REC_LUGAR_CIERRE, CSH_REC_FECHA_CIERRE, CSH_REC_ACUSE_FECHA, CSH_REC_RECIBE_NOMBRE | Evento / derivada | El próximo recorrido sale de CSH_PROGRAMA | CSH-5 |
-| CSH_INV_* (FOLIO, TIPO, ORIGEN, APERTURA, INTEGRANTES, PERSONA, PUESTO, AREA_PERSONA, TURNO, ANTIGUEDAD_PUESTO, LUGAR, FECHA_EVENTO, HORA_EVENTO, JORNADA, ACTIVIDAD, DESCRIPCION, CONSECUENCIA, DIAS_INCAPACIDAD, DANOS, AREA) | Evento (CSH_INVESTIGACION) | Tipo: Accidente / Enfermedad / Incidente; consecuencia: Sin lesión / Sin incapacidad / Incapacidad temporal / Incapacidad permanente / Defunción; datos de la persona derivados del alta e INC-1, sin datos sensibles | CSH-6 |
+| CSH_INV_* (FOLIO, TIPO, ORIGEN, APERTURA, INTEGRANTES, PERSONA, PUESTO, AREA_PERSONA, TURNO, ANTIGUEDAD_PUESTO, LUGAR, FECHA_EVENTO, HORA_EVENTO, JORNADA, ACTIVIDAD, DESCRIPCION, CONSECUENCIA, DIAS_INCAPACIDAD, DANOS, AREA) | Evento (CSH_INVESTIGACION) | Tipo: Accidente / Enfermedad / Incidente; consecuencia: Sin lesión / Sin incapacidad / Incapacidad temporal / Incapacidad permanente / Defunción; datos de la persona derivados del alta e INC-1, sin datos sensibles. CSH_INV_LUGAR (18/12/2026): con RT_LUGAR_TIPO = «Lugar de teletrabajo» imprime «Lugar de teletrabajo», nunca el domicilio; en una instalación de cliente, el nombre de la instalación | CSH-6 |
 | CSH_INV_INFO_*_FECHA, CSH_INV_HDS | Evento | Fechas de entrega de la Empresa; HDS: Aplica / No aplica | CSH-6 (5.9) |
 | CSH_INV_ENTREVISTADOS, CSH_INV_ENTREVISTA_AFECTADA, CSH_INV_ENTREVISTA_MOTIVO, CSH_INV_TESTIMONIOS_RESUMEN | Evento | Texto; Sí/No | CSH-6 |
 | CSH_INV_CLASIF_CATEGORIA, CSH_INV_CLASIF_DESCRIPCION | Evento | Catálogo de plataforma basado en las categorías de la Guía de referencia I (4.2 y 4.4) | CSH-6 |
@@ -436,6 +484,13 @@ Lo genera la plataforma al pedir el expediente. Lleva el índice, seguido de los
 | CSH_QR_REPORTE | Sistema | Código QR al formulario de reportes del centro | CSH-8 a y c |
 | CSH_RESP_ORIGEN, CSH_RESP_RECEPCION, CSH_RESP_FIRMA_NOMBRE, CSH_RESP_ACUSE_FECHA | Evento | Recorrido / Investigación / Reporte (falla de asiento o de área de descanso; v1.1 de la especificación, 04/12/2026); plazo de respuesta CSH_DIAS_RESPUESTA_MEDIDAS desde la recepción | CSH-9 |
 | EXP_* | Sistema | Fechas y folios tomados de los eventos del centro dentro del periodo de conservación | EXP-019 |
+| CSH_SES_FOLIO, CSH_SES_FECHA, CSH_SES_INICIO, CSH_SES_TERMINO, CSH_SES_LUGAR, CSH_SES_LUGAR_CIERRE (18/12/2026) | Evento (CSH_SESION) | Folio consecutivo por comisión; fecha y horas; texto | CSH-11 |
+| CSH_SES_MODALIDAD (18/12/2026) | Evento | Presencial / Por videollamada / Mixta | CSH-11 |
+| CSH_SES_PART_* (NOMBRE, CARGO, REPRESENTACION, FORMA) (18/12/2026) | Evento (filas) | Integrantes presentes; al menos uno de cada representación; forma: Presencial / Videollamada | CSH-11 |
+| CSH_SES_ASESOR (18/12/2026) | Evento | Sí/No | CSH-11 |
+| CSH_ACUERDOS_PENDIENTES (18/12/2026) | Por comisión (tabla) | Una fila por acuerdo que deposita otra NOM: NOM de origen, clave, asunto, texto de su modelo con las variables resueltas (sin el encabezado «ACUERDO [ORDINAL].», que pone CSH-11), versión, anexo y registro que se hace al firmarse. Carga inicial: adopción de la lista de verificación de la NOM-037 (modelo LV, apartado 2; registra NOM037_LV_ADOPCION) | CSH-11; pendiente «Celebra una sesión» |
+| CSH_ACU_* (ORDINAL, ORIGEN, ASUNTO, TEXTO, RESULTADO, NOTA) (18/12/2026) | Evento (filas) | Ordinal calculado por el orden (PRIMERO, SEGUNDO…); origen: la NOM o «Comisión»; resultado: Se aprueba / Se pospone (solo los de otras NOMs se posponen); nota obligatoria al posponer; los de otras NOMs no se editan | CSH-11 |
+| CSH_SES_ANEXOS (18/12/2026) | Derivada | Anexos de los acuerdos aprobados (por ejemplo, la lista de verificación, versión X) | CSH-11 |
 
 Variables existentes que se usan sin cambios: PATRON_RAZON_SOCIAL, CENTRO_NOMBRE, CENTRO_DOMICILIO, CENTRO_MUNICIPIO_ESTADO, LUGARES_PUBLICACION, REP_NOMBRE, NOM030_DIAG_FECHA, CSH_ACTA_FECHA, CSH_COORDINADOR_NOMBRE, CSH_SECRETARIO_NOMBRE, CSH_ASESOR_RAZON_SOCIAL, CSH_INT_*, TRAMO019, LUGAR_FIRMA y FECHA_FIRMA.
 
@@ -449,4 +504,6 @@ Reglas que activan la matriz:
 - **N019-16.** CSH-8 publicado tras cada cambio de integración, investigación concluida y acta de recorrido.
 - **N019-17 y N019-18.** CSH-7 aprobado y constancias de cada integrante.
 
-Encargo a firma electrónica: tipos CSH-4, CSH-5, CSH-6, CSH-7 y CSH-9, con varios firmantes y acuse de recepción (Empresa o comisión).
+- **N037-05 de la NOM-037** (18/12/2026). CSH-11 firmada con el acuerdo de adopción aprobado registra NOM037_LV_ADOPCION (versión y fecha) y la fila pasa a «Cumple».
+
+Encargo a firma electrónica: tipos CSH-4, CSH-5, CSH-6, CSH-7 y CSH-9, con varios firmantes y acuse de recepción (Empresa o comisión); CSH-11 (18/12/2026), con varios firmantes y sin acuse.

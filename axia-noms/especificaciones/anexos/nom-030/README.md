@@ -1,4 +1,4 @@
-# Anexos de textos — NOM-030 (especificación v1.1, sección 16; los textos no cambian con la v1.1)
+# Anexos de textos — NOM-030 (especificación v1.2, sección 16; los textos no cambian con la v1.1 ni con la v1.2)
 
 | Archivo | Documentos que contiene | Estado |
 |---|---|---|
