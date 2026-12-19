@@ -311,3 +311,22 @@ Fuente: corte de la conversación «Expediente único para inspección» del 06/
 - Gestión de cursos (efecto 3), constancias (efectos 4 y 6) y DNC (efecto 7): aplicados por el Cerebro con Notas de Cerebro.
 - Encargos a Axia RH y Axia Plataforma: mensaje adicional del 07/12/2026.
 
+---
+
+## 11. Capacitaciones que piden otras líneas
+
+Fuente: encargos de Axia Compliance (13/12/2026 a 18/12/2026) y de Axia REPSE (16/12/2026). El usuario autorizó atenderlos el 19/12/2026. Documento: `especificaciones/Capacitaciones que piden otras líneas - Axia CYA.md`.
+
+**Verificación normativa**
+- Disposiciones de la STPS sobre el registro electrónico de la jornada (DOF, nota 5807804; firmadas el 08/12/2026 y publicadas el 16/12/2026): la Décima Primera, fr. III, obliga a capacitar a todas las personas trabajadoras en el uso del sistema (registrar, generar incidencias, consultar). Vigentes desde el 1/01/2027; exigibilidad escalonada por tamaño (transitorio segundo). Leído en el DOF el 19/12/2026.
+- Protocolo de Inspección de septiembre de 2025 (constancias acordes a la actividad), citado por Axia REPSE: no verificado por Axia CYA.
+
+**Decisiones** (provisionales; las marcadas como propuesta esperan aprobación, mapa, punto 29)
+- **K1. Catálogo POLCAP** con identificador estable, como CAP_ID de Axia NOMs; contenido de Axia Compliance; vigencia, aprobación y prioridad de Axia CYA. Provisional.
+- **K2. Sin módulo nuevo:** las capacitaciones de políticas usan la DNC, planes y programas, gestión de cursos y constancias; tres eventos nuevos en la DNC-5. Provisional.
+- **K3. Versión nueva del curso** solo si cambian los apartados que fija Axia Compliance por fila. Provisional.
+- **K4. Entrega a Axia Compliance:** por persona y POLCAP_ID, solo fecha de la última constancia, estado de vigencia y versión. Provisional.
+- **K5. Prioridad:** regla §7.4 de la DNC; RJ-1 es A solo si la empresa ya está obligada al registro electrónico o lo opera; TI-1 es B. Provisional.
+- **K6. Reglas ⚑, ajustes a filas y preguntas de comprobación** de Axia CYA: propuesta.
+- **K7. Axia REPSE:** GC_REPSE_ACTIVIDADES opcional por curso, no impreso en la DC-3; consulta por actividad. Propuesta.
+- **K8. EXP-3 ↔ COMPLIANCE_TA_REGISTRO:** enlace y precarga; Axia CYA no lee la casilla del pago. Provisional.
