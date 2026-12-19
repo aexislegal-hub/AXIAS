@@ -1,6 +1,8 @@
 # Corte - F6 Inspecciones
 
-Fecha: 18/12/2026 · Hilo de F6 de Axia REPSE: «Preparación para inspecciones y revisiones» · Estado: **entregado con decisiones F6-1 a F6-5 pendientes del usuario.** Las reglas de la sección VI se redactan con la opción recomendada y pasan a decididas cuando el usuario las apruebe (provisionales hasta la revisión final, instrucciones, sección 12). Los nombres de datos son propuestas al Cerebro; no se crean variables.
+Fecha: 18/12/2026 · Hilo de F6 de Axia REPSE: «Preparación para inspecciones y revisiones» · Estado: **función decidida: el usuario aprobó F6-1 a F6-5 el 19/12/2026, todas como se recomendaron («Todas, como se recomiendan»), provisionales hasta la revisión final (instrucciones, sección 12).** La sección VI contiene las reglas decididas: base de la especificación para programación, que se redacta cuando el Cerebro integre este corte y el usuario la pida.
+
+**Decisiones del usuario (19/12/2026).** F6-1 cuatro variantes del expediente (constatación, inspección de subcontratación, inspección en un lugar, revisión fiscal o de seguridad social) · F6-2 tablero de preparación interno, nunca en el exhibible, sin tarea periódica · F6-3 diligencia como tipo de REPSE_NOTIFICACIONES, con retención propuesta y confirmada y contratos a Reforzado · F6-4 carpeta para la inspección del Cliente a petición, con NSS solo si informa una inspección · F6-5 filas de conservación C1 a C8. Las recomendaciones R1 a R10 se integran a las reglas. Los nombres de datos son propuestas al Cerebro; no se crean variables.
 
 **Convenciones de este corte** (las mismas de los cortes del hilo 1, F1, F2, F4 y F5).
 
@@ -34,7 +36,7 @@ Fecha: 18/12/2026 · Hilo de F6 de Axia REPSE: «Preparación para inspecciones 
 5. **[H] El Cliente inspeccionado depende de la Empresa.** El anexo 3 le pide enlistar a las personas puestas a disposición con nombre, puesto, actividad, persona empleadora y «número de seguridad social y/o fecha de nacimiento», el contrato con registro y folio, y la inscripción de esas personas al IMSS ✔. Es la situación más frecuente en que la Empresa tiene que responder en horas, y la que más datos personales mueve (F6-4).
 6. **[H] Las entrevistas prueban lo que los documentos afirman.** Las veintiuna preguntas del anexo 5 cruzan pago, recibos, razón social, contratos sucesivos, instrucciones, capacitación, utilidades, accidentes, equipo, lugar y jornada ✔. El sistema ya conoce casi todas esas respuestas en los registros: puede mostrar dónde sus propios datos contradicen lo que una persona declararía. **[R]** Lo hace como revisión interna, nunca como guion para el personal (III).
 7. **[H] Las revisiones fiscales y de seguridad social piden el expediente por contrato y periodo,** no por visita: el procedimiento del CFF 49 Bis da cinco días hábiles y suspende la emisión de CFDI ✔ (corte F5); el IMSS y el INFONAVIT requieren corrección o aclaración de informes (corte F4). Cada requerimiento fija su propio plazo.
-8. **[E] Faltan cinco decisiones:** cuántos expedientes y para qué acción (F6-1); el tablero de preparación (F6-2); el registro de la diligencia y sus efectos (F6-3); la carpeta para la inspección del Cliente con NSS (F6-4); y los plazos de conservación de la línea (F6-5).
+8. **[E] Cinco decisiones, aprobadas el 19/12/2026:** cuántos expedientes y para qué acción (F6-1); el tablero de preparación (F6-2); el registro de la diligencia y sus efectos (F6-3); la carpeta para la inspección del Cliente con NSS (F6-4); y los plazos de conservación de la línea (F6-5).
 9. **[H] Contradicción con Axia CYA (C3).** El expediente único de capacitación atribuye a Axia Compliance los rubros de subcontratación y contrato de servicios especializados; desde la D4 de Axia Compliance y la decisión 41 de Axia Plataforma son de esta línea (V).
 
 ---
@@ -132,7 +134,7 @@ Fecha: 18/12/2026 · Hilo de F6 de Axia REPSE: «Preparación para inspecciones 
 
 ## IV. Matriz de propuestas y escenarios
 
-### IV.1 Decisiones del usuario (pendientes)
+### IV.1 Decisiones del usuario (aprobadas el 19/12/2026, todas como se recomendaron)
 
 | # | Problema | Riesgo | Cambio propuesto | Carácter | Recomendación |
 |---|---|---|---|---|---|
@@ -196,7 +198,7 @@ Fecha: 18/12/2026 · Hilo de F6 de Axia REPSE: «Preparación para inspecciones 
 
 ---
 
-## VI. Reglas propuestas (base de la especificación; con la opción recomendada)
+## VI. Reglas decididas (base de la especificación)
 
 ### VI.1 Pantalla «Inspecciones»
 
@@ -274,7 +276,7 @@ Por lugar: personas asignadas a la fecha de corte y muestra estimada con la tabl
 - **Contenido:** aviso vigente con QR; contrato y Anexo B vigente; lista de las personas asignadas al lugar con nombre, puesto, actividad y persona empleadora, **y NSS solo si se informó la inspección**; constancias de alta y SUA pagado del último mes **de esas personas**; credenciales (cuando existan, P11). Sin salario, CURP ni fecha de nacimiento.
 - **Envío:** correo al contacto del contrato con acuse (D3), solo con la confirmación del responsable; nunca automático. La emisión queda en REPSE_EMISIONES con destino Cliente.
 
-### VI.7 Conservación (F6-5; filas propuestas para TABLA_CONSERVACION)
+### VI.7 Conservación (F6-5; filas para TABLA_CONSERVACION)
 
 | # | Axia REPSE · documento o dato | Plazo | Evento de inicio | Fuente | Acción al cumplirse |
 |---|---|---|---|---|---|
