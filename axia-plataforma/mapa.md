@@ -1,6 +1,6 @@
 # AXIA PLATAFORMA — Mapa
 
-Creado el 02/12/2026 por el Cerebro de Axia RH como arranque del proyecto. **Desde esta fecha lo escribe solo el Cerebro de Axia Plataforma.** Es el documento «AXIA PLATAFORMA - Mapa»; el proyecto lo lee del repositorio (sin copia aparte). Última actualización: 14/12/2026 (corrida 6: canal de denuncias con subcomité, correcciones de la corrida 5; usuarios v1.10; diccionario v1.24; notificaciones v1.3; bitácora v1.4; plan anual v1.4).
+Creado el 02/12/2026 por el Cerebro de Axia RH como arranque del proyecto. **Desde esta fecha lo escribe solo el Cerebro de Axia Plataforma.** Es el documento «AXIA PLATAFORMA - Mapa»; el proyecto lo lee del repositorio (sin copia aparte). Última actualización: 19/12/2026 (42 encargos atendidos; diccionario v1.26; usuarios v1.12; notificaciones v1.4; calendario v1.1; plan anual v1.5; reglas v1.6; bitácora v1.5; componentes v1.3; corrida 7 preparada).
 
 Prioridad: **A** = sin esto alguna línea no funciona o queda expuesta en una inspección o un juicio · **B** = necesario para el PMV · **C** = puede esperar.
 
@@ -25,6 +25,8 @@ Prioridad: **A** = sin esto alguna línea no funciona o queda expuesta en una in
 | Funciones comunes que proponen las líneas | Aprobadas por el usuario al encargarlas (criterio del 05/12/2026); gráfica, ruta, asistente, panel general y membretes ya en la especificación de reglas generales | Ninguna especificación pendiente | B |
 | Componentes de campo | **Especificación v1.1** (07/12/2026, `especificaciones/componentes-de-campo.md`) | Firma con trazo en tableta en el kiosco (conversación «Firma electrónica»); lenguas con borrador automático (AEXIS) | B |
 | Canal de denuncias (Axia Compliance) | Usuarios v1.10, 7.2 (puntos 0 a 15, 13 y 14/12/2026): formulario, seguimiento anónimo, persona de enlace, persona investigadora designada, persona consejera, carta compromiso, padrón y subcomité, acta de cierre, variante para clientes que solo tienen Axia NOMs, entrega de pruebas para la defensa | Textos de Axia Compliance en main; acta 6.11 de Axia RH con consejeras y padrón; firma con varios firmantes para el acta de cierre; contrato AEXIS–cliente | A |
+| Corrida 7 de la plataforma | Preparada sin prompt (19/12/2026, `especificaciones/corrida-7-funciones-de-plataforma.md`) | Reporte de la corrida 6 para completar su sección 0 y armar el prompt | A |
+| Firma con varios firmantes | Pendiente de la conversación «Firma electrónica»; la esperan Axia RH, NOMs, CYA, Compliance y REPSE | Que el usuario abra esa conversación | A |
 | Línea Axia REPSE | Creada el 15/12/2026 (`axia-repse/`): instrucciones, arranque, registro y mapa; en la matriz de permisos y en LINEA_ESTADO | Configurar el proyecto en claude.ai; que su Cerebro resuelva D1 a D6 con el usuario | B |
 | Corrida 6 de la plataforma | Preparada (14/12/2026, `especificaciones/corrida-6-funciones-de-plataforma.md`; prompt en `prompt-corridas-6.md`) | Que el usuario la corra y el programador reporte | A |
 | Corrida 4 de la plataforma | Preparada (07/12/2026, `especificaciones/corrida-4-funciones-de-plataforma.md`) | Que el usuario la corra y el programador reporte | A |
@@ -128,6 +130,7 @@ Ver la sección 13 de las instrucciones del proyecto. Verificado en el corte de 
 
 ## 8. Orden de trabajo
 
+- (19/12/2026) 42 encargos atendidos; corrida 7 preparada; pendiente el reporte de la corrida 6 y la conversación de firma.
 - (15/12/2026) Línea Axia REPSE creada; su Cerebro presenta D1 a D6 al usuario.
 - (14/12/2026) Corrida 6 preparada con las respuestas de las tres líneas al reporte de la corrida 5 y el canal de denuncias completo. Encargos nuevos a Axia Compliance (`encargos-para-axia-compliance.md`) y a Axia NOMs (correo de NOM035_ENVIOS).
 - (09/12/2026) Revisión de la corrida 4: respuestas de la plataforma en `revision-corrida-4.md`; las claves de cada línea las responde su Cerebro; la corrida 5 se arma con todas las respuestas. sugerido (05/12/2026)

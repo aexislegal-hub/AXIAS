@@ -1,6 +1,10 @@
 # AXIA PLATAFORMA — Reglas generales de pantallas y documentos — Especificación funcional para programación
 
-Versión 1.5 · 09/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.6 · 19/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.6 (19/12/2026, encargos de Axia REPSE y Axia Compliance):
+- alertas de una línea en el panel general (4.3 bis; F2-4 de Axia REPSE);
+- modelos de evidencia con fecha de generación no editable y tipos de folio de Axia Compliance (1.11).
 
 Cambios de la v1.5 (09/12/2026, revisión de la corrida 4):
 - cuándo toma folio un documento (1.11; A4.20);
@@ -84,6 +88,8 @@ Ningún documento que genera el sistema, exhibible o interno, lleva «AXIA», «
 - **Cuándo toma folio (09/12/2026, A4.20):** al generarse el documento (su primera emisión), no al imprimirse. Imprimir o descargar otra vez el mismo documento conserva el folio.
 - Un folio nunca se reutiliza. Un documento anulado conserva su folio y su estado. Regenerar un documento antes de firmarlo conserva el folio (la versión queda en la bitácora); una reexpedición después de firmado lleva folio nuevo y la referencia al anterior (por ejemplo, DC3_REEXPIDE_FOLIO).
 - Los folios propios de evento que ya existen (EXP_FOLIO, MOD_FOLIO, DESIGNACION_FOLIO, etc.) siguen igual: identifican el expediente o el evento; DOC_FOLIO identifica cada documento.
+- **Tipos de Axia Compliance** (19/12/2026): COMP-IA, COMP-CI, COMP-TR, COMP-TD, COMP-DI, COMP-RG, COMP-RX, COMP-CC y COMP-AC (diccionario, 13.8).
+- **Fecha de generación** (19/12/2026, encargo de Axia REPSE, F5): todo documento guarda la fecha y hora en que el sistema lo generó, que nadie puede editar; la fecha que el usuario captura (la del hecho) se guarda aparte. En los modelos de evidencia de Axia REPSE (orden de servicio, reporte del periodo, acta de entrega-recepción) se imprimen las dos.
 
 ### 1.12 Expedientes para inspección [Decidida, encargo de Axia NOMs del 06/12/2026 (EXP-017); aplica a EXP-019, EXP-030, EXP-035 y al expediente único de Axia CYA]
 - Cada línea define qué contiene su expediente y en qué orden. La plataforma lo entrega en dos formas, a elegir al generarlo:
@@ -212,6 +218,9 @@ Toda tarea que genera un documento se hace en un asistente de pocos pasos:
 
 ### 4.6 Primeros pasos [Decidida, encargo de Axia NOMs del 05/12/2026]
 Mientras una línea o un centro tenga su configuración básica incompleta, su tablero muestra arriba la tarjeta «Primeros pasos»: una lista de casillas que se marcan solas, cada una con su asistente. Lo que el cliente ya contestó en la entrevista inicial (especificación de usuarios, 18) llega precargado y su casilla aparece marcada. Al completar todas, la tarjeta desaparece.
+
+### 4.3 bis Alertas de una línea en el panel general [Decidida, 19/12/2026, encargo de Axia REPSE, F2-4]
+El «tablero general de compliance» es el **panel general** de la plataforma (la primera pantalla de la Empresa), no una pantalla nueva. Cualquier línea puede publicar ahí una alerta de cumplimiento con prioridad (roja o amarilla), un texto cerrado de su especificación, el enlace al registro y quién debe atenderla; también aparece en el tablero de la línea. La ven el Administrador de la Empresa, RH, quien tenga la línea en su perfil configurable y Consultoría AEXIS. **No bloquea** nada, salvo que la línea lo diga. Primer caso: Axia REPSE, contrato en que un tercero ejecutaría el mismo servicio (REPSE_CONTRATO_TERCERO = «Sí, mismo servicio»), alerta roja. Axia REPSE usa también la gráfica de cumplimiento (4.3) con sus categorías.
 
 ### 4.7 Bandeja dentro de los tableros [Decidida, 04/12/2026; forma del encargo de Axia NOMs del 05/12/2026]
 Es la misma bandeja de la plataforma (especificación de usuarios, 17), mostrada también dentro del tablero de cada línea, filtrada por línea y centro. Cada pendiente muestra el ícono de la línea o de su categoría, título con verbo, centro, fecha límite con cuenta regresiva y color del semáforo, y el botón **«Resolver»**, que abre el paso exacto. Orden: primero los rojos, después por fecha límite. Los avisos solo informativos van a notificaciones, no a la bandeja.

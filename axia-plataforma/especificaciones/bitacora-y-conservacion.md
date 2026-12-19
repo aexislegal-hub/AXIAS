@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Bitácora general y conservación de documentos
 
-Especificación para programación · versión 1.4 · 14/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+Especificación para programación · versión 1.5 · 19/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.5 (19/12/2026):** filas de las políticas de Axia Compliance; filas de Axia REPSE; autodiagnósticos de AEXIS para prospectos (4.3).
 
 **Cambios de la v1.4 (14/12/2026):** acta de cierre, entrega para la defensa y carta compromiso en la fila de Axia Compliance (4.3).
 
@@ -151,7 +153,9 @@ Una tabla global con vigencia (diccionario, sección 5), TABLA_CONSERVACION, que
 | Axia RH | **23 filas** en `axia-rh/especificaciones/parametros/conservacion-axia-rh.md`, sección 3 (regímenes laboral, nómina y fiscal con cierre fiscal, y probatorio) | Se cargan sin cambio (encargo de Axia RH del 07/12/2026, atendido) |
 | Axia NOMs | CONSERVACION_CSH, CONSERVACION_NOM030, NOM035_CONSERVACION_ANOS, CONSERVACION_NOM017, CONSERVACION_NOM017_VISITANTES, CONSERVACION_NOM017_ENTREGA_CAP y las columnas «Conservación» de sus catálogos de documentos | Se cargan de sus especificaciones; no requiere encargo |
 | Axia CYA | **15 filas** en `axia-cya/especificaciones/Plan anual y conservación - Axia CYA.md`, sección 2.3 (aprobadas por el usuario el 07/12/2026) | Se cargan sin cambio. CMCAP_ANIOS_CONSERVACION queda como alias de CMPCA_ANIOS_CONSERVACION |
-| Axia Compliance | Expediente de denuncia: COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS años desde el cierre (5 por omisión, decisión del usuario del 13/12/2026), nunca menos que ANIOS_CONSERVACION_DISCIPLINARIOS; acceso mínimo y bitácora de cada consulta. El informe y el paquete que recibe la Empresa siguen la fila del expediente disciplinario de Axia RH. El acta de cierre del subcomité y la constancia de la entrega de pruebas para la defensa forman parte del expediente de denuncia (14/12/2026). Carta compromiso: mientras la persona tenga la función y COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS años más, porque acredita la obligación de reserva de quien conoció cada caso (provisional; lo confirma Axia Compliance) | Las filas de sus políticas, cuando las especifique |
+| Axia Compliance | Expediente de denuncia: COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS años desde el cierre (5 por omisión, decisión del usuario del 13/12/2026), nunca menos que ANIOS_CONSERVACION_DISCIPLINARIOS; acceso mínimo y bitácora de cada consulta. El informe y el paquete que recibe la Empresa siguen la fila del expediente disciplinario de Axia RH. El acta de cierre del subcomité y la constancia de la entrega de pruebas para la defensa forman parte del expediente de denuncia (14/12/2026). Carta compromiso: mientras la persona tenga la función y COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS años más, porque acredita la obligación de reserva de quien conoció cada caso (provisional; lo confirma Axia Compliance) | **19/12/2026:** se cargan las filas de conservación de cada especificación de Axia Compliance: TI (corte, VIII, regla 8), exámenes y alcohol y drogas (COMP-ES y COMP-EA con la fila 19 de Axia RH, o con el expediente disciplinario si se integran a él), trabajo híbrido (COMP-HS, COMP-HR y sus eventos con el expediente laboral de Axia RH, 5.6), integridad y anticorrupción (sus cinco registros, COMPLIANCE_ANIOS_CONSERVACION_INTEGRIDAD, mínimo 7 años y nunca menos que ANIOS_CONSERVACION_DISCIPLINARIOS) y registro de jornada (5.5) |
+| Axia REPSE (19/12/2026) | Sus plazos en los cortes F1 a F5 (evidencias que no se editan ni se borran, paquetes enviados con NOTIF_ENVIO_EXTERNO) | Que la línea entregue su tabla de conservación con su especificación |
+| AEXIS: autodiagnósticos para prospectos (19/12/2026) | CONSERVACION_AUTODIAG_PROSPECTO: 12 meses desde el envío del informe, con supresión automática | No son datos de un cliente; los conserva AEXIS como responsable |
 
 ---
 

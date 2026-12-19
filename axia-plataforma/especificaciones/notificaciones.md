@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Notificaciones y tareas programadas
 
-Especificación para programación · versión 1.3 · 14/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+Especificación para programación · versión 1.4 · 19/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.4 (19/12/2026, encargos de Axia REPSE, Axia RH, Axia Compliance y Axia NOMs):** días inhábiles por autoridad y recorrido al siguiente día hábil (7.2); correos y enlaces para personas sin usuario, envíos de documentos a externos y envíos en lote con confirmación (8.5); Axia REPSE y los avisos nuevos de Compliance y NOMs en la integración (10).
 
 **Cambios de la v1.3 (14/12/2026, encargos de Axia Compliance y revisión de la corrida 5 de Axia NOMs):** la alerta de riesgo del formulario de queja es inmediata (3); dirección para reportar un correo recibido por error, NOTIF_CORREO_REPORTES (5.1 y 9).
 
@@ -152,7 +154,7 @@ Para una periodicidad de N meses con ancla en una fecha del mes M:
 - **Ejemplos:** ancla 15/03/2026 y N = 12: vence el 31/03/2027 y el aviso del día exacto sale el 15/03/2027. Ancla 31/01/2026 y N = 1: vence el 28/02/2026, y ese mismo día es el día exacto, porque el 31/02 no existe. Ancla 31/01/2026 y N = 12: vence el 31/01/2027 y el día exacto es el mismo.
 
 Los **plazos en días** (de la norma, de la ley o internos) se cuentan en días naturales, salvo que la línea diga hábiles. Para días hábiles se usa el calendario de días inhábiles (diccionario, sección 5). **Corrección del 13/12/2026:** el cálculo **siempre** descuenta los fines de semana y los días de descanso obligatorio del calendario global. Además:
-- en un plazo ante la autoridad, descuenta los días inhábiles de la autoridad;
+- en un plazo ante la autoridad, descuenta los días inhábiles **de esa autoridad** (CAL_INHABILES_AUTORIDAD: STPS, IMSS, INFONAVIT o SAT; 19/12/2026). Cada renglón de la tabla de plazos de la línea dice ante qué autoridad corre y si un vencimiento que cae en día inhábil **se recorre al siguiente día hábil** (por ejemplo, los informes cuatrimestrales del día 17); el motor no lo supone;
 - en un plazo interno de la Empresa, descuenta los días de descanso que marque la Empresa.
 
 No basta con descontar solo la capa de la autoridad: así se calcula hoy, y un plazo que cruza un día de descanso obligatorio vence un día antes de lo que debe.
@@ -204,6 +206,18 @@ No se guarda el contenido de códigos ni de enlaces de un solo uso. Es inalterab
 
 ---
 
+### 8.5 Correos a personas sin usuario (19/12/2026)
+
+Lo usan el contador (usuarios, 10), el órgano de administración (Axia Compliance), los externos con función y los contactos de los clientes de la prestadora REPSE (usuarios, 11).
+
+1. **Sin adjuntos con datos de personas.** El correo lleva un enlace; lo que contiene datos de personas trabajadoras se consulta o descarga desde él. Un adjunto no se puede retirar; un enlace sí.
+2. **Enlace:** aleatorio, ligado al destinatario, al contenido y a su versión. Vence a los NOTIF_ENLACE_DIAS días, al cambiar la versión de lo enviado o al cambiar el correo del destinatario. Si pide respuesta, sirve una sola vez para responder; puede seguir abierto para consulta hasta que venza.
+3. **Página de respuesta:** muestra el resumen de lo que se aprueba, confirma u observa y pide confirmar. El texto es obligatorio donde la línea lo diga. Después muestra la constancia de la respuesta.
+4. **Bitácora** (NOTIF_ENVIO_EXTERNO): destinatario, contenido con la huella de cada documento, fecha y hora de envío, entrega o rebote, aperturas, descargas y respuesta. Va al expediente del asunto y al paquete probatorio.
+5. **Envío en lote:** la plataforma prepara la lista (destinatario, contenido, faltantes); el responsable la revisa, quita o corrige y confirma una vez. Nunca hay envío automático a un externo.
+6. **Rebote:** pendiente para el responsable de corregir el correo y reenviar; el enlace anterior se anula.
+7. **Remitente:** el dominio neutro y NOTIF_REMITENTE_NOMBRE; sin marca AEXIS ni Axia. Excepción: los productos de AEXIS para prospectos (autodiagnósticos) salen a nombre de AEXIS con AEXIS_RAZON_SOCIAL.
+
 ## 9. Escenarios
 
 | Escenario | Qué pasa |
@@ -225,9 +239,10 @@ No se guarda el contenido de códigos ni de enlaces de un solo uso. Es inalterab
 | Línea | Qué toma | Qué decide la línea |
 |---|---|---|
 | Axia RH | Motor, plantillas de la plataforma, preferencias, bitácora. Vacaciones N-1 a N-6 con VAC_NOTIFICACION_CANALES | Sus tipos de aviso, textos de sus avisos y anticipaciones |
-| Axia NOMs | Cálculo diario, regla de mes calendario, «vence hoy», anticipaciones, avisos inmediatos de riesgo grave | Sus tipos, destinatarios y anticipaciones (NOM-035, 7.9; NOM-019, 6.3; las demás) |
+| Axia NOMs (19/12/2026: el aviso de valoración clínica de la NOM-035 va a AEXIS **por perfil**, nunca a una dirección fija) | Cálculo diario, regla de mes calendario, «vence hoy», anticipaciones, avisos inmediatos de riesgo grave | Sus tipos, destinatarios y anticipaciones (NOM-035, 7.9; NOM-019, 6.3; las demás) |
 | Axia CYA | Recordatorios de sesiones (calendario), avisos con registro de lectura (reglas 4.8) | Sus tipos y anticipaciones |
-| Axia Compliance | Motor y plantillas | Sus tipos. Las denuncias nunca generan avisos con contenido |
+| Axia Compliance | Motor y plantillas | Sus tipos. Las denuncias nunca generan avisos con contenido. Registra como NOTIF_TIPO los avisos de la sección 7 de sus especificaciones (canal y protocolo; Comité: asignación, empate, límites, revisión solicitada, integración bajo el mínimo, capacitación por vencer, cese, cruce de PLANTILLA_NUM en 15, revisión anual; trabajo híbrido: respuesta al 60 % del plazo y vencida, vencimiento del horario flexible, tope del 40 %, mismo día tres semanas, registro remoto sin autorización), todos sin contenido del expediente (19/12/2026) |
+| Axia REPSE (19/12/2026) | Cálculo diario, días inhábiles por autoridad, recorrido al siguiente día hábil, correos a externos y envíos en lote (8.5) | Sus tipos, anticipaciones y plazos (REPSE_TABLA_PLAZOS) |
 | Aviso de privacidad (Axia RH) | Avisos a correo y celular personales; mensajería solo si la persona la activa | Encargo del 07/12/2026: verificar que el aviso contemple estos medios |
 
 Cada línea registra sus tipos de aviso en el catálogo NOTIF_TIPO cuando programe. Mientras no lo haga, sus avisos actuales siguen funcionando con el envío que ya tienen. Al migrar, se respetan sus textos.

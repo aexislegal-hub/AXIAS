@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Componentes de campo
 
-Especificación para programación · versión 1.2 · 09/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+Especificación para programación · versión 1.3 · 19/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.3 (19/12/2026, encargos de Axia Compliance PL-8 y del 16/12/2026):** sorteo verificable (8 ter).
 
 **Cambios de la v1.2 (09/12/2026, revisión de la corrida 4):** en la versión web, qué se hace cuando no se puede impedir una foto de la galería (2; N1.8 y P2).
 
@@ -185,6 +187,18 @@ Tableta compartida en el almacén para entregar equipo (NOM-017, 3.9).
 - **Acceso:** el mismo que las fotografías del lugar (2.1).
 
 ---
+
+## 8 ter. Sorteo verificable (19/12/2026; encargos de Axia Compliance PL-8 y del 16/12/2026)
+
+Para elegir al azar a quién se aplica algo (primer caso: pruebas aleatorias de alcohol y drogas, COMPLIANCE_AD_SORTEO) de modo que nadie elija y que después se pueda comprobar.
+
+1. **Universo:** lo define la línea. En el primer caso, las personas con relación vigente y PUESTO_CRITICO_SEGURIDAD = Sí a la fecha del sorteo. Se congela al sortear y se guarda su huella.
+2. **Semilla:** la genera el sistema con un generador criptográfico en el momento del sorteo; nadie la captura ni la elige. Se guarda con la fecha y la hora, y la huella del registro entra en la huella diaria de la bitácora.
+3. **Método fijo y publicado:** cada persona recibe un valor calculado con la semilla y su identificador; se ordenan y se toman las primeras N. N lo da la regla de la línea (COMPLIANCE_AD_ALEATORIAS_PORCENTAJE y su periodicidad).
+4. **Nadie elige:** no se puede agregar, quitar ni sustituir a mano. El sorteo de un periodo se hace una sola vez; si falla por una causa técnica, se repite y quedan los dos intentos en el registro.
+5. **Selección oculta:** RH autorizado recibe COMPLIANCE_AD_DIAS_AVISO_SORTEO días antes el aviso del día, sin nombres. La selección se revela ese día y a cada persona se le notifica el mismo día.
+6. **Persona no disponible** ese día (vacaciones, incapacidad): lo resuelve la regla de la línea; la plataforma registra el motivo y nunca la sustituye a mano.
+7. **Registro inmutable** (SORTEO_REGISTRO): universo con su huella, semilla, método, fecha y hora, seleccionadas y fecha de revelación. «Verificar sorteo» exporta lo necesario para recalcular el resultado fuera de la plataforma.
 
 ## 9. Escenarios
 
