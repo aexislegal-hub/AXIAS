@@ -366,6 +366,9 @@ Ningún aviso lleva el contenido de una declaración, un regalo o un asunto (not
 
 ### 9.3 Axia CYA
 - CYA-6: curso de ingreso (todas) y curso anual (puestos expuestos). Versión nueva del curso de ingreso si cambia el apartado 3 de COMP-CE o los apartados 4 a 6 de COMP-AN; del anual, si cambian los apartados 4 a 9. Entrega por persona la fecha de la última constancia.
+- **Nota de Cerebro (19/12/2026, encargo de Axia CYA del 19/12/2026; corte `axia-compliance/cortes/Corte - Encargo de Axia CYA sobre el catálogo de capacitaciones.md`):**
+  - **Curso de puestos expuestos (AN-2) también al ocupar el puesto (CA4):** la primera vez al ocupar un puesto con PUESTO_EXPUESTO_INTEGRIDAD = Sí y después cada año. No cambia el texto de COMP-AN 13.2.
+  - Lectura de constancias (CA6): Axia CYA entrega por persona y POLCAP_ID POLCAP_ULTIMA_CONSTANCIA, POLCAP_VIGENCIA_ESTADO y la versión del curso (POLCAP v1.0, 1.6). Donde esta especificación usa «la fecha de la última constancia» para habilitar, advertir o calcular un indicador, se lee POLCAP_VIGENCIA_ESTADO: Vigente o Por vencer = con capacitación; Vencida o sin registro = sin capacitación. Sin Axia CYA, vale la fecha que capture la Empresa con evidencia cargada.
 - EMPRESA_VALORES: Axia CYA lee solo el nombre; la descripción es de Axia Compliance (PL-16).
 - Expediente de inspección (EXP-3): se liga al registro de autoridades (2.5).
 

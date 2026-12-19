@@ -1,6 +1,8 @@
 # Corte — Encargo de Axia CYA sobre el catálogo de capacitaciones por política
 
-Hilo «Atender encargo de Axia CYA» de Axia Compliance · Corte 2 · 19/12/2026 · Estado: **Y1 decidida por el usuario el 19/12/2026 (opción A)**. Falta la autorización del Cerebro para el cierre (Notas de Cerebro, marcas de atendido y encargos).
+Hilo «Atender encargo de Axia CYA» de Axia Compliance · Corte 3, versión final · 19/12/2026 · Estado: **cerrado**. Y1 decidida por el usuario el 19/12/2026 (opción A). Cierre hecho por el hilo el mismo día con autorización del Cerebro: Notas de Cerebro, encargos, marcas de atendido, registro v1.17 y mapa v1.17.
+
+**Cambios del corte 3 (19/12/2026):** cierre de la sección V aplicado. G1 no se corrige aquí: el Cerebro la recibe aparte.
 
 **Cambios del corte 2 (19/12/2026):** el usuario eligió la opción A de Y1: la designación de la persona investigadora por folio no se avisa a Axia CYA y se exige que la persona ya tenga vigente el curso del protocolo (CP-3) al designarla.
 
@@ -151,7 +153,7 @@ Es una decisión del usuario del 19/12/2026 y **no contradice** nada de esta lí
 | Encargo de Axia CYA | Marca |
 |---|---|
 | 06/12/2026, catálogo de capacitaciones por política | «Atendido 19/12/2026: encargos de Axia Compliance del 13/12 al 19/12/2026 (`axia-compliance/encargos-para-axia-cya.md`), integrados por Axia CYA en POLCAP v1.0; complemento en `axia-compliance/cortes/Corte - Encargo de Axia CYA sobre el catálogo de capacitaciones.md`» |
-| 19/12/2026, lo que falta para operarlo | «Atendido [fecha del cierre]: corte citado, CA1 a CA6 y Y1; encargo a Axia CYA del [fecha]» |
+| 19/12/2026, lo que falta para operarlo | «Atendido 19/12/2026: corte citado, CA1 a CA6 y Y1; encargo a Axia CYA del 19/12/2026; registro v1.17, sección 3» |
 
 ---
 
@@ -174,5 +176,4 @@ Variables que se leen de otras líneas y no se crean aquí: POLCAP_ULTIMA_CONSTA
 
 ## VIII. Pendientes de validación
 
-1. Autorización del Cerebro para el cierre de la sección V.
-2. Las aprobaciones del usuario son provisionales hasta su revisión final.
+1. Las aprobaciones del usuario son provisionales hasta su revisión final.

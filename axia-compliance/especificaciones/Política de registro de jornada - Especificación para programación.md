@@ -260,6 +260,9 @@ Los correos nunca llevan fechas, horas, respuestas ni explicaciones (notificacio
 
 ### 9.2 Axia CYA
 - CYA-4: curso para todas las personas que registran (al ingreso y con cada versión nueva que cambie los apartados 2, 3, 5 o 6, o con cambio de SISTEMA_REGISTRO_NOMBRE) y módulo de jefaturas (al asumir la jefatura). Entrega por persona la fecha de la última constancia para CMP-RJ-03.
+- **Nota de Cerebro (19/12/2026, encargo de Axia CYA del 19/12/2026; corte `axia-compliance/cortes/Corte - Encargo de Axia CYA sobre el catálogo de capacitaciones.md`):**
+  - **Módulo de jefaturas (RJ-2), versión nueva (CA1):** se repite solo si COMPLIANCE_RJ_APARTADOS_CAMBIADOS incluye los apartados 3, 4, 5 o 7.
+  - Lectura de constancias (CA6): Axia CYA entrega por persona y POLCAP_ID POLCAP_ULTIMA_CONSTANCIA, POLCAP_VIGENCIA_ESTADO y la versión del curso (POLCAP v1.0, 1.6). Donde esta especificación usa «la fecha de la última constancia» para habilitar, advertir o calcular un indicador, se lee POLCAP_VIGENCIA_ESTADO: Vigente o Por vencer = con capacitación; Vencida o sin registro = sin capacitación. Sin Axia CYA, vale la fecha que capture la Empresa con evidencia cargada.
 
 ### 9.3 Axia Plataforma
 - Firma electrónica de COMP-RJ, de COMP-RX y de cada respuesta de confirmación (con código).
