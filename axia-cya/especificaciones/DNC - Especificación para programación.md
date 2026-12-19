@@ -1,5 +1,7 @@
 # AXIA CYA — Diagnóstico de necesidades de capacitación (DNC) — Especificación para programación
 
+> **Nota de Cerebro (19/12/2026), capacitaciones que piden otras líneas.** Rige `axia-cya/especificaciones/Capacitaciones que piden otras líneas - Axia CYA.md` (propuesta; reglas ⚑ por aprobar, mapa, punto 29). (1) **§10.5 y sección E:** el catálogo de Axia Compliance llega como filas POLCAP con identificador estable POLCAP_ID, que es el tema de la sección E y de las necesidades. (2) **§8.4:** eventos automáticos nuevos «Designación en una función de Compliance» (prioridad A, salvo constancia vigente), «Inicio de modalidad híbrida» y «Cambio del sistema de registro»; el evento «cambio en el catálogo de Compliance» genera necesidades por versión nueva solo si cambian los apartados de la fila (sección 2.3 de ese documento). (3) **§5.2:** las preguntas del catálogo admiten el formato Sí/No con explicación; no les aplica la regla de dos respuestas incorrectas. (4) **§7.4:** RJ-1 es A solo cuando la empresa ya está obligada al registro electrónico de la jornada o lo opera; TI-1 es B.
+
 > **Nota de Cerebro (13/12/2026), corrida 5.** Rigen las respuestas A4.5 (corrige la respuesta de la corrida 4) y DNC-1, sección III de `axia-cya/revision-corrida-5.md`.
 
 > **Nota de Cerebro (09/12/2026), corrida 4.** Rigen las respuestas A4.5, A4.6, A4.7 y N4.5 de `axia-cya/revision-corrida-4.md`, que prevalecen sobre esta especificación donde difieran.

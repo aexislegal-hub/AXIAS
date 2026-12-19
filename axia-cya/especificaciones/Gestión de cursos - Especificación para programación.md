@@ -1,5 +1,7 @@
 # AXIA CYA — Gestión de cursos — Especificación para programación
 
+> **Nota de Cerebro (19/12/2026), capacitaciones que piden otras líneas.** Rige `axia-cya/especificaciones/Capacitaciones que piden otras líneas - Axia CYA.md` (propuesta; reglas ⚑ por aprobar, mapa, punto 29). (1) **§4.1, punto 4:** GC_TEMAS admite POLCAP_ID; GC_VIGENCIA_MESES del curso = POLCAP_VIGENCIA_MESES. (2) **§4.8:** las preguntas de la fila son el instrumento por omisión; aprobación con POLCAP_APROBACION_PCT y POLCAP_REINTENTOS. (3) **§4.11:** el historial conserva la versión del curso; se entrega a Axia Compliance, por persona y POLCAP_ID, solo POLCAP_ULTIMA_CONSTANCIA, POLCAP_VIGENCIA_ESTADO y la versión. (4) **GC-1:** campo opcional GC_REPSE_ACTIVIDADES (solo con REPSE_EMPRESA = Sí), heredado al historial, que no se imprime en la DC-3, y consulta por actividad para Axia REPSE.
+
 > **Nota de Cerebro (09/12/2026), corrida 4.** Rigen las respuestas A4.16 y N4.7 de `axia-cya/revision-corrida-4.md`, que prevalecen sobre esta especificación donde difieran.
 
 Versión 1.1 · 07/12/2026 · Fuente: «Modelo - Gestión de cursos» v1.1 (v1.0 aprobada por el usuario en revisión final el 06/12/2026; v1.1 del 07/12/2026 con G10; decisiones G1 a G10) y su corte de la misma fecha. Boceto de pantallas: https://claude.ai/artifact/VDRa84JjjsPDwhLk7aUidK. Si este documento y el modelo difieren en el texto que se imprime, manda el modelo; si difieren en una regla del sistema, manda esta especificación y la diferencia se reporta al Cerebro.
