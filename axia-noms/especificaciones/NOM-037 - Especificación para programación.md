@@ -47,6 +47,8 @@ En el repositorio, los modelos y los dos documentos de diseño están en `anexos
 
 ---
 
+> **Nota de Cerebro (19/12/2026, respuesta de Axia Plataforma).** NOM037_DIAS_RESPUESTA_FLEX y NOM037_TELETRABAJO_DE_HECHO no estaban en el diccionario y Axia Compliance los usa (COMP-HJ). Se pidió su registro a Axia Plataforma (encargo del 19/12/2026), con la definición de esta especificación (secciones 1, 3.3, 6.1 y 14.2). Nada más cambia.
+
 ## 0. Convenciones
 
 - **Variables:** nombres canónicos del diccionario único. Los textos usan `{{VARIABLE}}` y `[SI …] … [FIN SI]`; las marcas nunca se imprimen.
