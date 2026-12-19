@@ -1,8 +1,8 @@
 # AXIA COMPLIANCE — CÓDIGO DE ÉTICA Y POLÍTICA DE INTEGRIDAD Y ANTICORRUPCIÓN
 
-**Especificación para programación v1.0 (propuesta)** · 18/12/2026 · Hilo 8 de Axia Compliance (código de ética y anticorrupción)
+**Especificación para programación v1.0** · 18/12/2026 · Hilo 8 de Axia Compliance (código de ética y anticorrupción)
 
-**Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 18/12/2026; PR 33, fusionado). Esta especificación sale de ese modelo. **Pendiente de aprobación del usuario:** los puntos propios EI1 a EI4 (sección 13) y los textos de 11.2. Al aprobarse, el Cerebro la mueve a `especificaciones/` y escribe los encargos de la sección 14.
+**Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 18/12/2026; PR 33, fusionado). Esta especificación sale de ese modelo. El usuario la aprobó el 18/12/2026, con los puntos propios EI1 a EI4 (sección 13) y los textos de 11.2, todos con la recomendación. La redactó el hilo 8 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -407,7 +407,7 @@ Ningún aviso lleva el contenido de una declaración, un regalo o un asunto (not
 | COMP-RG | Registro de regalos y atenciones | `modelos/Registro de regalos y atenciones (COMP-RG).md` | Sistema, por registro | Sin firma; decisión firmada por RH o el Comité | COMP-RG | 5.6 |
 | — | Informe anual de integridad | Sin modelo de texto: estructura de 2.9 | Sistema, por empresa y año | Integrantes del Comité que lo emiten | No | 5.6 |
 
-### 11.2 Textos del sistema (plantillas cerradas; pendientes de aprobación)
+### 11.2 Textos del sistema (plantillas cerradas; aprobados el 18/12/2026)
 
 | Clave | Texto |
 |---|---|
@@ -453,16 +453,16 @@ COMPLIANCE_CE_VERSION, _FECHA, COMPLIANCE_AN_VERSION, _FECHA, COMPLIANCE_REGALOS
 
 ---
 
-## 13. Puntos propios de la especificación (pendientes de aprobación del usuario)
+## 13. Puntos propios de la especificación (aprobados por el usuario el 18/12/2026, con la recomendación)
 
-| # | Punto | Opciones | Recomendación |
+| # | Punto | Opciones | Decisión |
 |---|---|---|---|
 | **EI1** | **¿Cuándo se presenta la declaración de ingreso?** (COMP-AN 6.2 a y 6.8) | (a) Puestos expuestos: en el paquete de contratación, antes de firmar el contrato, con aviso si falta (no bloqueo); los demás, dentro de 10 días hábiles desde FECHA_INICIO; (b) todos dentro de 10 días hábiles; (c) todos antes del contrato | **(a).** COMP-AN 6.8 pide revisar la de puestos expuestos antes del alta; bloquear el contrato no sirve porque la relación existe aunque falte un papel, y para los demás basta un plazo corto |
 | **EI2** | **Regalo de valor desconocido** (5.4) | (a) «No sé» se trata como sobre umbral y decide RH; (b) la persona debe capturar un valor | **(a).** Obligar a inventar un valor produce datos falsos; tratarlo como sobre umbral es la lectura conservadora |
 | **EI3** | **Qué se registra en trato con autoridades** (COMP-AN 7.3) | (a) Solo diligencias presenciales (inspecciones, visitas, reuniones, trámites en ventanilla), ligando las que ya existen en Axia NOMs o CYA; (b) también trámites en línea | **(a).** Los trámites en línea dejan su propio acuse oficial; registrarlos duplica sin agregar control |
 | **EI4** | **Fecha del informe anual** (2.9) | (a) Aniversario de la publicación de COMP-AN; (b) mes fijo configurable | **(a).** Evita otra variable y coincide con la revisión anual de la política (13.3) |
 
-Además, los textos de 11.2.
+Los textos de 11.2 se aprobaron sin cambios.
 
 ---
 
