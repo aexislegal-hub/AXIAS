@@ -327,6 +327,6 @@ Fuente: encargos de Axia Compliance (13/12/2026 a 18/12/2026) y de Axia REPSE (1
 - **K3. Versión nueva del curso** solo si cambian los apartados que fija Axia Compliance por fila. Provisional.
 - **K4. Entrega a Axia Compliance:** por persona y POLCAP_ID, solo fecha de la última constancia, estado de vigencia y versión. Provisional.
 - **K5. Prioridad:** regla §7.4 de la DNC; RJ-1 es A solo si la empresa ya está obligada al registro electrónico o lo opera; TI-1 es B. Provisional.
-- **K6. Reglas ⚑, ajustes a filas y preguntas de comprobación** de Axia CYA: propuesta.
-- **K7. Axia REPSE:** GC_REPSE_ACTIVIDADES opcional por curso, no impreso en la DC-3; consulta por actividad. Propuesta.
+- **K6. Reglas operativas, ajustes a filas y preguntas de comprobación** de Axia CYA: **aprobadas** por el usuario el 19/12/2026 (grupo en 10 días hábiles para «antes de actuar»; 80 % de aciertos y 2 reintentos; CP-2 al ingreso, EM-2 sin vencimiento, AN-2 al ocupar el puesto expuesto; preguntas de la sección 4, sujetas a validación de Axia Compliance).
+- **K7. Axia REPSE:** GC_REPSE_ACTIVIDADES opcional por curso, no impreso en la DC-3; consulta por actividad. Propuesta (⚑ para la revisión final, junto con los destinatarios jefaturas y RH y TI-2 antes de actuar).
 - **K8. EXP-3 ↔ COMPLIANCE_TA_REGISTRO:** enlace y precarga; Axia CYA no lee la casilla del pago. Provisional.
