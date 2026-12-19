@@ -184,6 +184,7 @@ Fuente vigente: «Corte - Módulo NOM-019», act. 13 (18/12/2026; copia en `cort
 | 18/12/2026 | **Instalaciones de clientes REPSE** (aplica N3.1): sin comisión, filas, tarjeta ni recorridos en la instalación; CSH_PLANTILLA_CENTRO suma al personal adscrito que trabaja en instalaciones de clientes (TRAMO019 y mayoría); sus reportes se transmiten como medida «Gestionar con el cliente»; sus accidentes los investiga la comisión de adscripción; esas medidas no van al programa de la NOM-030; el riesgo grave en la instalación avisa a RH sin el procedimiento RI. **Ese personal vota o firma, pero no puede ser candidato** (7.2; mismo criterio que C27) | Aprobada (provisional); candidatura: decisión del usuario |
 | 18/12/2026 | Ruta de siete pasos y tipos de pendiente con la forma de la corrida 1; filas CAP-019-01 y CAP-019-02 sin cambios | Aprobada (provisional) |
 | 18/12/2026 | **Especificación para programación v1.2** (corte act. 13), con los anexos de integración (CSH-12 nuevo) y de operación (CSH-11 nuevo) del 18/12/2026 | **Aprobada** (usuario, provisional) |
+| 19/12/2026 | **C34:** el criterio «lo operativo no se programa» no rige en toda la línea; se decide por NOM. La NOM-019 lleva toda la gestión de la comisión en la plataforma, así que conserva sus plazos internos con alerta (CSH_DIAS_RESPUESTA_MEDIDAS, CSH_DIAS_SUSTITUCION, CSH_DIAS_INVESTIGACION, CSH_HORAS_CANALIZACION y el aviso del reporte sin transmitir); la v1.2 no cambia | Decisión del usuario |
 | 19/12/2026 | Las copias del repositorio de CSH-3 (acuerdo SÉPTIMO d) y de CSH-10 (punto 3 de las variantes A y B) conservaban frases sobre el equipo y el «dispositivo propio» que el usuario mandó quitar el 02/12/2026. Se sustituyen por las del proyecto | Corregido (Cerebro) |
 
 ### 3.3 NOM-030-STPS-2009 (servicios preventivos)
@@ -364,6 +365,7 @@ Fuente: encargos de Axia CYA del 06/12/2026 (`axia-cya/encargos-para-axia-noms.m
 - (27/11/2026; aprobada el 19/12/2026, provisional) Autodiagnóstico: cada respuesta se guarda con la versión del banco (R15).
 - (18/12/2026, aplica N3.1) **Conteo por centro de adscripción:** NOM035_TRAMO, TRAMO019 (CSH_PLANTILLA_CENTRO) y TRAMO030 suman al personal adscrito al centro (CT_DOMICILIO) que presta servicios en instalaciones de clientes REPSE, aunque CENTRO_PLANTILLA_NUM del diccionario lo cuente en la instalación. Cada módulo lo calcula mientras Axia Plataforma no tenga un conteo común (propuesta del 19/12/2026). BIPEDESTACION_CENTRO no suma a ese personal.
 - (18/12/2026, usuario) NOM030_EM_PERIODICIDAD_PUESTO es la periodicidad más corta de las filas de obligación de MATRIZ_EXAMENES_NOM; las de buena práctica solo se muestran. Ninguna fila de MATRIZ_EXAMENES_NOM se carga sin cotejo de su NOM.
+- (19/12/2026, usuario; C34) El criterio «lo operativo no se programa» no es regla de la línea: cada NOM decide en su diseño si sus plazos internos operativos llevan alerta. La NOM-037 no los programa; la NOM-019 sí, porque toda la gestión de la comisión va en la plataforma.
 - (18/12/2026, usuario) Los acuerdos que otras NOMs piden a la comisión de seguridad e higiene se tratan en el acta de sesión CSH-11, con ordinal; se aprueban o se posponen, no se editan; sin calendario ni alertas.
 
 ---
@@ -459,7 +461,7 @@ Detalle de tipo, validación y uso: en el corte de cada módulo. Nombres compart
 - [ ] Ficha de cumplimiento de trabajo de pie: diseño y especificación antes del 03/03/2027 (mapa, apartado 6). Ya resueltos los puntos 1, 4 (destino) y 5 y el estado del RIT.
 - [ ] Tabla de conservación de documentos (transversal).
 - [x] (19/12/2026) Especificaciones NOM-035 v1.3, NOM-030 v1.2, NOM-019 v1.2, NOM-017 v1.2 y NOM-037 v1.1, con sus anexos, en `especificaciones/`; cortes en `cortes/`; pantallas, informe y aviso del autodiagnóstico en `autodiagnostico/`. Copias de CSH-3 y CSH-10 sin el «dispositivo propio».
-- [ ] Decisión del usuario: ¿el criterio «lo operativo no se programa» (registrado para la NOM-037) rige en toda la línea? Si sí, la NOM-019 revisa CSH_DIAS_RESPUESTA_MEDIDAS, CSH_DIAS_SUSTITUCION, CSH_DIAS_INVESTIGACION, CSH_HORAS_CANALIZACION y el aviso del reporte sin transmitir (mapa, C34).
+- [x] (19/12/2026) C34: «lo operativo no se programa» se decide por NOM, no para toda la línea; la NOM-019 conserva sus plazos internos con alerta (decisión del usuario).
 - [ ] Filas de MATRIZ_EXAMENES_NOM de las NOMs de los grupos B y C, cotejadas en cada conversación; confirmación literal por AEXIS de EXN-009-01, EXN-011-01, EXN-011-02 y EXN-036-01 antes de producción.
 - [ ] Nombres canónicos del catálogo único de proveedores (Axia REPSE, F3) para CT_CONTRATISTA_RAZON_SOCIAL y CT_REPSE_FOLIO.
 - [ ] Autodiagnóstico: especificación para programación; exportar el banco v1.1 al repositorio.
