@@ -216,7 +216,7 @@ Lo usan el contador (usuarios, 10), el órgano de administración (Axia Complian
 4. **Bitácora** (NOTIF_ENVIO_EXTERNO): destinatario, contenido con la huella de cada documento, fecha y hora de envío, entrega o rebote, aperturas, descargas y respuesta. Va al expediente del asunto y al paquete probatorio.
 5. **Envío en lote:** la plataforma prepara la lista (destinatario, contenido, faltantes); el responsable la revisa, quita o corrige y confirma una vez. Nunca hay envío automático a un externo.
 6. **Rebote:** pendiente para el responsable de corregir el correo y reenviar; el enlace anterior se anula.
-7. **Remitente:** el dominio neutro y NOTIF_REMITENTE_NOMBRE; sin marca AEXIS ni Axia. Excepción: los productos de AEXIS para prospectos (autodiagnósticos) salen a nombre de AEXIS con AEXIS_RAZON_SOCIAL.
+7. **Remitente:** el dominio neutro y NOTIF_REMITENTE_NOMBRE; sin marca AEXIS ni Axia. Excepción: los productos de AEXIS para prospectos (autodiagnósticos) salen a nombre de AEXIS con AEXIS_RAZON_SOCIAL, desde el dominio de AEXIS y con AEXIS_CORREO_RESPUESTAS como dirección de respuesta, para que «responda este correo» llegue a AEXIS (19/12/2026, encargo de Axia NOMs).
 
 ## 9. Escenarios
 

@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Usuarios, perfiles y accesos — Especificación funcional para programación
 
-Versión 1.12 · 19/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.13 · 19/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.13 (19/12/2026, tarde, encargo de Axia RH): REP_CORREO ya existe; el aviso al representante legal va a su usuario y también a REP_CORREO, y por SMS a REP_CELULAR si lo tiene (8.7).
 
 Cambios de la v1.12 (19/12/2026, encargos de Axia Compliance, Axia RH y Axia REPSE del 15 al 19/12/2026): permiso «Integridad» de RH (2.4); funciones calculadas del Comité de Integridad y de TI (4); subcomité: instalación en 2 días hábiles fijos, padrón insuficiente y cliente sin RIT definitivos (7.2, 12 y 14); aclaraciones del Comité al canal (7.2, 16); marca de conflicto con la jefatura (7.2, 17); validación del contador por correo sin cifras por persona (10); órgano de administración, clientes de la prestadora REPSE e integrantes externos del Comité (11).
 
@@ -408,7 +410,7 @@ AEXIS restablece el acceso, nunca la contraseña.
 - **Sigue en la Empresa:** Administración AEXIS activa la recuperación; el sistema envía un enlace de un solo uso a su correo y celular registrados; el Administrador crea su contraseña; se cierran todas sus sesiones.
 - **Ya no está o perdió su correo:** el representante legal lo solicita por escrito firmado con su e.firma. **Lo ejecuta solo Administración AEXIS, no Consultoría** (09/12/2026, N1.5). El escrito se carga como adjunto obligatorio. Mientras la plataforma no valide en automático la e.firma de un archivo cargado, quien ejecuta confirma «Verifiqué la firma del escrito», y eso queda en la bitácora con el archivo. Administración AEXIS desactiva al anterior y da de alta al nuevo con enlace de un solo uso. Los usuarios y permisos que otorgó el anterior siguen vigentes; el nuevo recibe el pendiente «Revisar usuarios y permisos vigentes».
 - En ambos casos: bitácora de quién lo pidió, quién de AEXIS lo ejecutó y cuándo, y aviso al representante legal.
-- **Dónde se avisa al representante legal (13/12/2026, reporte de la corrida 5):** a su usuario, si tiene uno; si no, a REP_CORREO (encargo a Axia RH del 13/12/2026). Mientras no exista REP_CORREO, quien ejecuta el reemplazo captura en el formulario el correo del representante que consta en el escrito (obligatorio), y el aviso va ahí. **Nunca** va solo a un correo genérico de la empresa ni al Administrador que se está reemplazando, porque el aviso existe precisamente para que el representante detecte un reemplazo que no pidió.
+- **Dónde se avisa al representante legal** (13/12/2026; cambia el 19/12/2026 con REP_CORREO de Axia RH): a su usuario, si tiene uno, **y también** a REP_CORREO, y por SMS a REP_CELULAR si lo tiene. Si REP_CORREO no está confirmado (REP_CORREO_CONFIRMADO = No), quien ejecuta el reemplazo captura en el formulario el correo del representante que consta en el escrito (obligatorio) y el aviso va también ahí. Un cambio de REP_CORREO avisa al correo anterior. **Nunca** va solo a un correo genérico de la Empresa ni al Administrador que se reemplaza.
 
 ### 8.8 Estados del usuario por empresa (USUARIO_ESTADO)
 
