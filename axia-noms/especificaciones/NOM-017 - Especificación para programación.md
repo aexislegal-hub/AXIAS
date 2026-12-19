@@ -1,20 +1,30 @@
 # AXIA NOMs — MÓDULO NOM-017: EQUIPO DE PROTECCIÓN PERSONAL
 
-**Especificación para programación v1.1** · 06/12/2026 · Conversación NOM-017 · Aprobada por el usuario el 06/12/2026 (provisional hasta la revisión final de la línea).
+**Especificación para programación v1.2** · 18/12/2026 · Conversación NOM-017 · Sus decisiones de fondo están aprobadas por el usuario (las reglas de la instalación de cliente, el 19/12/2026), provisional hasta la revisión final de la línea. Lista para que Cerebro la registre.
 
-Versión anterior: v1.0 (06/12/2026), aprobada, no registrada en el repositorio. **Cerebro registra directamente la v1.1.**
+Versión anterior: v1.1 (06/12/2026), aprobada, en el repositorio con notas de Cerebro del 06/12, 07/12 y 09/12/2026. **La v1.2 incorpora esas notas a su texto**; al registrarla, ya no hacen falta.
 
-> Nota de Cerebro (06/12/2026): la v1.0 sí llegó a subirse al repositorio (commit aab3e7b); queda en el historial y esta v1.1 la sustituye.
+**Cambios de la v1.2** (encargos del mapa del 07/12 y del 09/12/2026, y de Axia REPSE del 16/12/2026):
 
-> **Nota de Cerebro (09/12/2026; revisión de la corrida 4, `axia-noms/revision-corrida-4.md`).** Rige sobre el texto de esta v1.1 hasta que la conversación de la NOM-017 emita la v1.2:
-> - **A3.1 (3.1 y caso 2).** La fila «Por confirmar si te aplican» depende de que falten preguntas del paso 2, no de NOM017_REQUIERE. Con todas respondidas y P20 activa, la tarjeta va a la fila normal con «Analiza los riesgos», aunque NOM017_REQUIERE siga en «Por determinar». Caso 2: «P21 = "No sé" y las demás respondidas → Por determinar; fila normal con "Analiza los riesgos"». Caso 2 bis: «P21 = "No sé" con preguntas sin responder → "Por confirmar si te aplican"».
-> - **A3.3 (3.9 y 5.5).** Con NOM017_PU_REMITE_RIT = Sí, el valor de reposición es obligatorio solo en equipo reutilizable; en desechables no se pide ni se imprime en el RE.
-> - **A3.5 (3.1, paso 8, y 3.12).** «Opera» se abre con la selección firmada (paso 4 c). En la ronda, las personas con NOM017_APTA_EXPUESTA = No aparecen aparte («Todavía no pueden hacer tareas que requieren equipo de protección», con «Completar») y no se marcan solas como excepción; el supervisor las marca solo si las ve en una tarea expuesta. La NOM sigue pasando a «Operación» al completar los pasos 1 a 7.
-> - **N3.6 (3.13, 3.14 y 14).** Sin cápsulas: «Mi equipo» muestra como repaso las fichas del PU y la «Inspección hoy» no ofrece cápsula de repaso.
-> - **N3.1 (caso 34).** Instalación de cliente REPSE (lugar de tipo «Instalación de cliente»): aplica todo lo que es por persona; no aplican señalización, visitantes ni contratistas (pasos 6 y 7). Ver la revisión, sección 3.
-> - A3.2 y A3.4: se confirma lo que hace el sistema.
+| Sección | Cambio | Origen |
+|---|---|---|
+| 0 y 12.5 (nueva) | Instalación de cliente: solo lo que es por persona; sin pasos 6 y 7; filas que no aplican | N3.1 de la corrida 4 (decisión del usuario del 09/12/2026) |
+| 12.5 b) y c) | Instalación de cliente: responsable y comisión del centro de adscripción; información de riesgos del cliente en lugar del diagnóstico de la NOM-030; uso transitorio con solicitud escrita al cliente | Decisión del usuario del 19/12/2026 |
+| 3.1 | Tablero: la fila «Por confirmar si te aplican» depende de que falten preguntas del paso 2, no de NOM017_REQUIERE | A3.1 |
+| 3.1 y 3.12 | «Opera» se abre con la selección firmada (paso 4 c). En la ronda, las personas que todavía no pueden hacer tareas expuestas van aparte y no se marcan solas como excepción | A3.5 |
+| 3.1, 3.2, 3.8 bis y 11 | Sin Axia CYA activa, RH carga la DC-3 en «Tomó su curso»; se registra, no se valida (NOM017_CONSTANCIA_EXTERNA) | Corrida 4 de Axia NOMs, sección 2; registro, 07/12/2026 |
+| 3.9, 5.5, 9.1, 9.3, 11 y 13 | Autorización de descuento en el NOM017-RE: bloque con firma propia, RE_AUTORIZA_DESCUENTO, pantalla aparte en el kiosco | Encargo de Axia RH del 07/12/2026 (decisión del usuario) |
+| 3.9 y 5.5 | Valor de reposición obligatorio solo en equipo reutilizable; en desechables no se pide ni se imprime | A3.3 |
+| 3.11, 5.6, 8, 13 y 14 | Contratista de servicios u obras especializadas: razón social y folio REPSE del catálogo único de proveedores de Axia REPSE; la verificación de fondo es de Axia REPSE | Encargo de Axia REPSE del 16/12/2026 (D7) |
+| 3.13, 3.14 y 14 | Sin cápsulas: «Mi equipo» muestra como repaso las fichas del procedimiento | N3.6 |
+| 13.5 (nueva) | Definición de las variables nuevas | — |
+| 15 | Pendiente de numeración resuelto (C25 y C26); pendientes nuevos | Nota de Cerebro del 06/12/2026 |
+| 16 | Anexos ajustados: NOM017-RE, NOM017-AR (propuesta), CT-SV-EXP y experiencia | — |
+| 17 | Caso 2 corregido; casos 2 bis y 34 (reescrito); casos 45 a 57 | — |
 
-**Cambios de la v1.1** (revisión de sencillez y flujo aprobada por el usuario el 06/12/2026; detalle en «NOM-017 - Revisión de sencillez y flujo»):
+A3.2 y A3.4 de la corrida 4 confirmaron lo que ya hace el sistema: no cambian el texto.
+
+**Cambios de la v1.1** (historial; revisión de sencillez y flujo aprobada por el usuario el 06/12/2026; detalle en «NOM-017 - Revisión de sencillez y flujo»):
 
 | Sección | Cambio |
 |---|---|
@@ -37,11 +47,14 @@ Estado del modelo: aprobado por el usuario entre el 04 y el 06/12/2026, provisio
 - diseño, propuestas P1 a P12 y decisiones del 04/12/2026;
 - NOM017-AR, NOM017-SE y la experiencia en la plataforma (05/12/2026);
 - NOM017-PU, NOM017-CR y NOM017-RE (06/12/2026);
-- NOM017-CT, NOM017-SV y EXP-017 (06/12/2026).
+- NOM017-CT, NOM017-SV y EXP-017 (06/12/2026);
+- autorización de descuento en el NOM017-RE (07/12/2026) y respuestas de la corrida 4 (09/12/2026);
+- v1.2 (18/12/2026): reglas 12.5 b) y c) aprobadas por el usuario el 19/12/2026.
 
 Incluye:
 - el encargo del mapa de Axia NOMs del 05/12/2026 (ruta de implementación y tipos de pendiente para la bandeja, con la forma de la corrida 1 de experiencia);
-- el encargo de la NOM-030 v1.1 sobre calzado y trabajo de pie.
+- el encargo de la NOM-030 v1.1 sobre calzado y trabajo de pie;
+- (v1.2) los encargos del mapa del 07/12/2026 (autorización de descuento) y del 09/12/2026 (corrida 4), y el de Axia REPSE del 16/12/2026 (catálogo único de proveedores).
 
 Fuente normativa (cotejada literalmente sobre los PDF del usuario):
 - NOM-017-STPS-2024 (DOF 28/03/2025; vigor 28/09/2025; sustituyó a la NOM-017-STPS-2008), completa;
@@ -63,7 +76,7 @@ Documentos de diseño (en caso de duda sobre el porqué; **la especificación ma
 - **Cifras.** Ningún plazo, periodicidad, frecuencia ni muestra va en el código ni en los textos. Viven en la tabla de plazos con vigencia (6.1) y en NOM017_MUESTREO_ENTREVISTAS.
 - **PDF.** Rige la regla general de Axia Plataforma: impresión del navegador sin encabezado ni pie, con vista previa y «Descargar todos». Arial 12, carta.
 - **Membrete.** DOC_MEMBRETE = Empresa en todos los documentos del módulo. Sin EMPRESA_MEMBRETE cargado, salen sin membrete. Ninguno lleva la marca AEXIS ni Axia (C15). AEXIS solo aparece con el nombre de la persona que realizó el análisis o la selección, porque el 5.1 g) exige su firma.
-- **Unidad de cumplimiento:** el centro de trabajo, incluidas las instalaciones del catálogo de clientes REPSE donde la Empresa presta servicios. El análisis es por puesto y por área.
+- **Unidad de cumplimiento:** el centro de trabajo, incluidas las instalaciones del catálogo de clientes REPSE donde la Empresa presta servicios. El análisis es por puesto y por área. En una instalación de cliente (LUGAR_TIPO = Instalación de cliente) solo aplica lo que es por persona del propio personal (12.5).
 - **Configuración propia:** dentro de la ruta de la NOM (paso 1, «Configura»), por centro. La configuración general de Axia NOMs solo guarda lo de toda la Empresa (catálogo de responsables y plazos internos).
 - **Experiencia.** Rigen las reglas de la corrida 1 (sección 2 de ese documento): semáforo único, siguiente paso en cada estado, asistentes con vista previa y faltantes, títulos con verbo, «¿Por qué?», «Obligaciones» en lugar de «matriz», celular, sin recaptura.
 - **Clientes sin Axia RH (modalidad 2):** personas, puestos, áreas y centros vienen de la carga de plantilla con los mismos nombres de variable. FIRMA_MODALIDAD y el idioma se capturan en la capa de datos de Axia RH (C8).
@@ -149,17 +162,18 @@ La forma de cada pantalla está en «NOM-017 - Experiencia en la plataforma». A
 |---|---|---|---|---|
 | 1 | Configura | Confirma lo precargado: quién analiza (responsable de la NOM-030), quién entrega (RH que configura) y un supervisor para todo el centro. Lavado de ropa contaminada, solo si aplica. «Más opciones», cerradas | Configuración completa | — |
 | 2 | ¿Te aplica? | P21 y P06 a P15 sin respuesta, una por pantalla | Respuestas completas | — |
-| 3 | Analiza los riesgos | Asistente del análisis; visita de confirmación; firma | NOM017-AR firmado. Si NOM017_REQUIERE = No, la NOM pasa a «No aplica» y la ruta termina | Paso 1; NOM-030: diagnóstico firmado o visita registrada (paso 4 de su ruta) |
-| 4 | Elige el equipo | Subpasos: a) carga el equipo al catálogo; b) compara y elige, con envío a recomendación; c) firma la selección; d) revisa y firma el procedimiento (generado solo) | NOM017-SE firmada y NOM017-PU firmado en todas las lenguas requeridas | Paso 3; NOM-030: responsable designado (paso 2). La comisión no bloquea |
-| 5 | Prepara a cada persona | Una lista por persona expuesta con tres casillas: «Conoce sus riesgos» (CR firmada), «Tomó su curso» (constancia) y «Tiene su equipo» (RE). Cada casilla abre su acción | Personas expuestas con las tres casillas completas | Paso 4 |
-| 6 | Señaliza y prepara visitantes y emergencias | Fotografías por área; existencias | Evidencia por área; existencias en el mínimo o arriba | Pasos 3 y 4; plan de emergencias (NOM-002) para las de emergencia, cuando exista |
-| 7 | Contratistas | NOM017-CT por enlace antes del inicio | Contratistas activos con CT acusada | Paso 3; solo se muestra con CENTRO_RECIBE_CONTRATISTAS = Sí |
-| 8 | Opera | Ronda semanal, reposiciones, reportes, refuerzos, revalidación, revisión anual | Recurrente | Paso 5 |
+| 3 | Analiza los riesgos | Asistente del análisis; visita de confirmación; firma | NOM017-AR firmado. Si NOM017_REQUIERE = No, la NOM pasa a «No aplica» y la ruta termina | Paso 1; NOM-030: diagnóstico firmado o visita registrada (paso 4 de su ruta). En instalación de cliente, la información de riesgos del cliente (12.5) |
+| 4 | Elige el equipo | Subpasos: a) carga el equipo al catálogo; b) compara y elige, con envío a recomendación; c) firma la selección; d) revisa y firma el procedimiento (generado solo) | NOM017-SE firmada y NOM017-PU firmado en todas las lenguas requeridas | Paso 3; NOM-030: responsable designado (paso 2); en instalación de cliente, el del centro de adscripción de la instalación (12.5). La comisión no bloquea |
+| 5 | Prepara a cada persona | Una lista por persona expuesta con tres casillas: «Conoce sus riesgos» (CR firmada), «Tomó su curso» (constancia de Axia CYA o DC-3 cargada por RH; 3.8 bis) y «Tiene su equipo» (RE). Cada casilla abre su acción | Personas expuestas con las tres casillas completas | Paso 4 |
+| 6 | Señaliza y prepara visitantes y emergencias | Fotografías por área; existencias | Evidencia por área; existencias en el mínimo o arriba | Pasos 3 y 4; plan de emergencias (NOM-002) para las de emergencia, cuando exista. No se muestra en una instalación de cliente (12.5) |
+| 7 | Contratistas | NOM017-CT por enlace antes del inicio | Contratistas activos con CT acusada | Paso 3; solo se muestra con CENTRO_RECIBE_CONTRATISTAS = Sí y nunca en una instalación de cliente (12.5) |
+| 8 | Opera | Ronda semanal, reposiciones, reportes, refuerzos, revalidación, revisión anual | Recurrente | Paso 4 c (selección firmada) |
 
-- **Al completar los pasos 1 a 7,** la NOM pasa a «Operación».
+- **Al completar los pasos 1 a 7** (en una instalación de cliente, los pasos 1 a 5), la NOM pasa a «Operación». El paso 8 se abre antes, con la selección firmada, para que la ronda, las reposiciones y los reportes funcionen mientras se completa el paso 5.
 - **Contador ámbar** en la ruta: «N personas todavía no pueden hacer tareas que requieren equipo de protección», con «Completar» (abre el paso 5 filtrado).
 - **Tarjeta del tablero:** «Equipo de protección personal · NOM-017».
-  - Con NOM017_REQUIERE = Por determinar, aparece en «Por confirmar si te aplican», con «Responder N preguntas».
+  - Mientras falte alguna pregunta del paso 2, aparece en «Por confirmar si te aplican», con «Responder N preguntas».
+  - Con todas respondidas y P20 activa, pasa a la fila normal con «Analiza los riesgos», aunque NOM017_REQUIERE siga en «Por determinar» hasta firmar el análisis.
   - Con «No aplica», sale del tablero.
 
 ### 3.2 Tipos de pendiente para la bandeja
@@ -174,7 +188,7 @@ La forma de cada pantalla está en «NOM-017 - Experiencia en la plataforma». A
 | Firmar la elección del equipo; firmar el procedimiento | Quien realizó la selección; representante | Documento firmado |
 | Validar la traducción del procedimiento | RH | Traducción validada |
 | Conoce los riesgos de tu puesto y tu equipo | Persona Trabajadora | CR firmada (o negativa con testigos) |
-| Toma tu curso de equipo de protección (o su refuerzo) | Persona Trabajadora (Axia CYA) | Constancia registrada |
+| Toma tu curso de equipo de protección (o su refuerzo) | Persona Trabajadora (Axia CYA); sin Axia CYA activa, RH | Constancia registrada (de Axia CYA o DC-3 cargada por RH) |
 | Entregar equipo a una persona nueva o que cambió de puesto; reponer equipo que cumple su vida útil | Responsable de entrega | RE firmado |
 | Firma que recibiste tu equipo | Persona Trabajadora | Firma registrada (o negativa con testigos) |
 | Atender un reporte de equipo que ya no protege | Responsable de entrega | Reposición o reparación registrada |
@@ -268,6 +282,11 @@ Asistente de la experiencia, sección 7.
 - **Negativa a firmar:** puesta a disposición en el portal (DOC_PUESTA_DISPOSICION), aviso al correo sin el documento y dos testigos.
 - Con capacitación pendiente, imprime la fecha programada (Axia CYA).
 
+### 3.8 bis Prepara a cada persona (paso 5): curso
+- Con Axia CYA activa, la constancia de habilidades laborales (DC-3) llega sola y marca «Tomó su curso».
+- **Sin Axia CYA activa,** la casilla «Tomó su curso» acepta que RH cargue la DC-3 de la persona y del tipo de equipo (NOM017_CONSTANCIA_EXTERNA). Se registra, no se valida, igual que la DNC hecha por otro medio en la NOM-035. N017-14 y N017-15 la toman como evidencia y el refuerzo se cuenta desde su fecha de emisión.
+- Si después se activa Axia CYA, las DC-3 cargadas se conservan y no se recapturan.
+
 ### 3.9 Prepara a cada persona (paso 5): entrega
 
 **Modo kiosco:**
@@ -275,14 +294,17 @@ Asistente de la experiencia, sección 7.
 2. El sistema muestra su equipo y su talla anterior.
 3. Motivo y cantidad. El motivo se sugiere: vida útil cumplida → «Caducidad»; viene de un reporte → «Daño»; cambio en la selección → «Cambio de modelo». Se puede cambiar.
 4. **Verificación (talla, compatibilidad y ajuste):** solo en la primera entrega de ese equipo, en un cambio de modelo o de talla, o cuando hay un ajuste. En las demás reposiciones se tienen por confirmadas con la entrega anterior y el RE lo dice así (v1.1).
-5. Firma: trazo en tableta con los candados de 9.3, código de un solo uso o papel.
-6. Se genera el RE.
+5. Firma de recibido: trazo en tableta con los candados de 9.3, código de un solo uso o papel.
+6. **Autorización de descuento:** solo en Entrega o Reposición de equipo reutilizable con valor de reposición. Pantalla aparte, después de la firma de recibido, con el texto del bloque y dos botones del mismo peso: «Firmar la autorización» y «No firmar». No hay opción marcada de antemano. Con «No firmar», RE_AUTORIZA_DESCUENTO = No y el equipo se entrega igual.
+7. Se genera el RE.
 
 **Reposición:** se registra además el equipo anterior. Su destino se sugiere «Desecho» para desechables y «Revisión» para reutilizables.
 
 **Desechables:** se ofrece la entrega semanal o por turno (dotación periódica).
 
-**Valor de reposición:** se precarga de EPP_VALOR_REPOSICION y es editable. Es obligatorio en entrega y reposición cuando NOM017_PU_REMITE_RIT = Sí. En la pantalla que ve la persona se muestra con la leyenda «Valor del equipo para inventario. No se le cobra por desgaste normal».
+**Valor de reposición:** se precarga de EPP_VALOR_REPOSICION y es editable. Es obligatorio en entrega y reposición de equipo reutilizable cuando NOM017_PU_REMITE_RIT = Sí. En equipo desechable no se pide ni se imprime en el RE: no hay descuento posible por él y pedirlo en cada dotación sería captura sin efecto. EPP_VALOR_REPOSICION puede seguir en el catálogo para inventario. En la pantalla que ve la persona se muestra con la leyenda «Valor del equipo para inventario. No se le cobra por desgaste normal».
+
+**Autorización de descuento fuera del kiosco:** con firma electrónica es un segundo acto de firma, aparte del de recibido, según FIRMA_MODALIDAD; en papel, firma propia junto al bloque. El pendiente «Firma que recibiste tu equipo» muestra los dos actos, con «No firmar» del mismo peso en el segundo.
 
 **Dentro del alta y del cambio de puesto (Axia RH):** bloque «Equipo de protección» con CR y RE en el mismo paquete de firma.
 - Sin análisis firmado, el bloque dice «Todavía no aplica» y abre el pendiente del análisis, **sin detener el alta**.
@@ -298,7 +320,12 @@ Asistente de la experiencia, sección 7.
   - Sin registro, el préstamo se anota sin datos personales; el equipo se presta igual.
 
 ### 3.11 Contratistas (paso 7)
-- **Captura de la Empresa:** contratista, tipo, folio REPSE si aplica, trabajos, áreas, fechas, medidas adicionales y documentos (por omisión: PU con fichas, RIT de seguridad si existe y plan de emergencias si existe).
+- **Captura de la Empresa:** contratista, tipo, trabajos, áreas, fechas, medidas adicionales y documentos (por omisión: PU con fichas, RIT de seguridad si existe y plan de emergencias si existe).
+- **Contratista de servicios u obras especializadas (CT_TIPO):** la razón social y el folio REPSE (CT_CONTRATISTA_RAZON_SOCIAL y CT_REPSE_FOLIO) se eligen del catálogo único de proveedores de Axia REPSE; este módulo no lleva catálogo propio.
+  - Si la Empresa no tiene Axia REPSE, se capturan aquí, en la misma tabla del catálogo y con los mismos nombres, sin verificación. Al contratar Axia REPSE, el catálogo se completa sin recaptura.
+  - La verificación de fondo del registro y de las actividades es de Axia REPSE, no de esta NOM.
+  - Los nombres canónicos del catálogo los fija Axia REPSE y se registran en el diccionario; mientras tanto rigen las variables CT_* de esta especificación.
+  - El «Otro contratista» se captura como hasta ahora.
 - **Enlace de un solo uso** al representante del contratista, en dos momentos (v1.1):
   1. **Acuse:** consulta la comunicación, marca los riesgos de sus trabajos y el equipo que da a su personal **en una lista de casillas** (los riesgos y tipos de TIPOS_EPP, con «Otro» para escribir) y acusa.
   2. **Después del acuse,** en el mismo enlace, que sigue activo hasta CT_INICIO: sube la lista de su personal y sus constancias.
@@ -309,6 +336,7 @@ Asistente de la experiencia, sección 7.
 ### 3.12 Opera (paso 8)
 - **Ronda semanal:**
   - lista del turno con su silueta esperada;
+  - las personas con NOM017_APTA_EXPUESTA = No van en un bloque aparte, «Todavía no pueden hacer tareas que requieren equipo de protección», con «Completar». **No se marcan solas como excepción:** el supervisor marca a una de ellas solo si la ve haciendo una tarea expuesta, y SV_CAUSA se calcula como siempre. Una excepción automática dejaría escrito un incumplimiento que pudo no ocurrir;
   - botón **«Todos con su equipo completo»**; solo se marcan las excepciones, persona por persona o por contratista (v1.1);
   - cálculo de SV_CAUSA en cada excepción;
   - con «Persona», se ofrece a RH abrir el procedimiento del RIT en Axia RH;
@@ -324,7 +352,7 @@ Asistente de la experiencia, sección 7.
 Visor sin descarga. Contiene:
 - su silueta;
 - su hoja de riesgos;
-- sus fichas y cápsulas;
+- sus fichas del procedimiento, como repaso (sin cápsulas);
 - la revisión antes del turno (si está activa);
 - «Mi equipo ya no protege»;
 - «Mis entregas»;
@@ -337,7 +365,7 @@ Bandeja mínima: «Conoce los riesgos de tu puesto y tu equipo» y «Firma que r
 - Descarga como PDF único con carátula e índice, o como ZIP.
 - Lista de revisión física (5.3, 5.5, 5.10 y 5.11).
 - Muestra de entrevistas según NOM017_MUESTREO_ENTREVISTAS.
-- Cápsula de repaso a todas las personas expuestas.
+- Sin cápsula de repaso: las personas repasan sus fichas en «Mi equipo».
 
 ---
 
@@ -377,7 +405,8 @@ Borrador → Pendiente de firma → Firmado → Entregado (acuses) → No vigent
 ### 5.1 Análisis
 - Todos los puestos y áreas del centro en el documento.
 - Filas con AR_REQUIERE = Sí: región, tipo de equipo, uso y consecuencia obligatorios.
-- Uso T: acción del programa ligada y vigente.
+- Uso T: acción del programa ligada y vigente; en instalación de cliente, la medida pedida al cliente y la fecha de la solicitud escrita (12.5 c).
+- En instalación de cliente, NOM017_AR_INFO_CLIENTE capturada para firmar (12.5 b).
 - Uso C o R: medida existente.
 - Firma solo con visita registrada.
 - AR_TIPO_RIESGO = Otro exige descripción.
@@ -403,15 +432,15 @@ Borrador → Pendiente de firma → Firmado → Entregado (acuses) → No vigent
 - Talla obligatoria en entrega y reposición de equipo con tallas.
 - Desechables: solo Entrega y Reposición.
 - RE_ANTERIOR_MOTIVO obligatorio si no se recibió el equipo anterior.
-- **Ningún campo de cargo a la persona.**
+- **Ningún campo de cargo a la persona.** La autorización de descuento no es un cargo.
+- RE_VALOR_REPOSICION obligatorio en Entrega y Reposición de equipo reutilizable con NOM017_PU_REMITE_RIT = Sí. En desechables no se pide.
+- RE_AUTORIZA_DESCUENTO: Sí/No, sin valor por omisión; solo en Entrega o Reposición de equipo reutilizable con RE_VALOR_REPOSICION; firma propia de la Persona Trabajadora, aparte de la de recibido. Si no la firma, se registra No, el equipo se entrega igual y no hay descuento posible por ese registro. El descuento lo tramita Axia RH solo por pérdida o daño por dolo o negligencia establecidos conforme al RIT (FD-3 ofrece su bloque de descuento solo con Sí).
 - CENTRO_DOMICILIO_COMPLETO con todos sus componentes.
 - La negativa exige dos testigos.
 
-> **Nota de Cerebro (07/12/2026; encargo de Axia RH, decisión del usuario del 07/12/2026).** **Autorización de descuento.** En Entrega o Reposición de equipo no desechable con RE_VALOR_REPOSICION, el RE ofrece el bloque «Autorización de descuento» (texto literal en el anexo «NOM-017 - Modelos de hoja de riesgos y registro de entrega», modelo NOM017-RE) con firma propia de la Persona Trabajadora, aparte de la de recibido. RE_AUTORIZA_DESCUENTO: Sí/No, sin valor por omisión; si no firma, se registra No y el equipo se entrega igual. La regla «ningún campo de cargo a la persona» se mantiene: la autorización no es un cargo; el descuento lo tramita Axia RH solo por pérdida o daño por dolo o negligencia establecidos conforme al RIT. En el kiosco, la autorización va en una pantalla aparte, después de la firma de recibido, con «Firmar la autorización» y «No firmar».
-
 ### 5.6 Contratistas
 - CT_INICIO no anterior a la emisión.
-- Folio REPSE obligatorio con «Servicios u obras especializadas».
+- Con «Servicios u obras especializadas», contratista del catálogo único de proveedores (o capturado en él sin Axia REPSE) con folio REPSE.
 - El contratista marca al menos un riesgo de sus trabajos, o «sin riesgos que requieran equipo», para poder acusar. La lista de personal y las constancias no se exigen para el acuse (v1.1).
 
 ### 5.7 Supervisión
@@ -496,8 +525,11 @@ Rigen las reglas de la especificación de la NOM-030, sección 7.1.
 | Axia RH | Puestos, áreas, actividades, PUESTO_BIPEDESTACION, personas y centros, FIRMA_MODALIDAD, idioma (encargo), eventos de alta, reingreso, cambio y baja; RIT | Bloque «Equipo de protección» en el alta y el cambio; BIEN_* de EPP_REGISTRO para FD-5; equipo con EPP_REQUIERE_DEVOLUCION para el acta de devolución de la baja |
 | Axia CYA | Constancias y fechas programadas | Asignación de cursos por tipo de equipo; refuerzo por vencimiento o cambio de modelo |
 | Axia Compliance | Cláusula del contrato con contratistas | — |
+| Axia REPSE | Catálogo único de proveedores: razón social y folio REPSE del contratista de servicios u obras especializadas, con sus verificaciones | Nada; sin Axia REPSE, la NOM-017 captura esos datos en la misma tabla |
 | Autodiagnóstico | Respuestas de P06 a P15 y P21 | Preguntas I-017-1 a I-017-4 alineadas |
 | Axia Plataforma | Bandeja, firmas, figuras, membrete, portal | Tipos de pendiente (3.2), figuras (10) |
+
+En una instalación de cliente no hay intercambio con la NOM-030 ni con la NOM-019 sobre la instalación (12.5).
 
 ---
 
@@ -511,7 +543,7 @@ Rigen las reglas de la especificación de la NOM-030, sección 7.1.
 | NOM017-SE | Selección del EPP | 5.3, 5.4 | Quien la realizó; representante | Empresa |
 | NOM017-PU | Procedimiento con fichas por modelo | 5.6; cap. 7 | Representante | Empresa |
 | NOM017-CR | Hoja de riesgos y EPP del puesto | 5.7 | Persona Trabajadora | Empresa |
-| NOM017-RE | Registro de equipo de protección personal | 5.12; RIT 44 | Persona Trabajadora; responsable de entrega | Empresa |
+| NOM017-RE | Registro de equipo de protección personal | 5.12; RIT 44 | Persona Trabajadora (recibido y, en su caso, autorización de descuento); responsable de entrega | Empresa |
 | NOM017-CT | Comunicación a contratista | 5.8; RFSST 7 XX | Emisor por la Empresa; acuse del contratista | Empresa |
 | NOM017-SV | Registro de supervisión | 5.10; RFSST 51 VIII y XI | Supervisor | Empresa |
 | EXP-017 | Carátula e índice del expediente | 9.3 | Sin firma | Empresa |
@@ -525,6 +557,7 @@ Rigen las reglas de la especificación de la NOM-030, sección 7.1.
 - **Representante:** e.firma o según la especificación de firma.
 - **Responsable de entrega y supervisor:** FES institucional o su FES de Persona Trabajadora.
 - **Contratista:** acuse por enlace de un solo uso (externos sin usuario).
+- **Autorización de descuento (NOM017-RE):** segunda firma de la Persona Trabajadora, aparte de la de recibido; son dos actos distintos en la hoja de evidencias. Con firma electrónica sigue FIRMA_MODALIDAD; en papel o con trazo en tableta, firma propia junto al bloque. Axia Plataforma ya la tiene en su especificación de firma (nota del 07/12/2026).
 - **Hoja de riesgos (NOM017-CR):** código de un solo uso (FES), e.firma o papel impreso, según FIRMA_MODALIDAD y TIPO_FIRMA; sin trazo (decisión del usuario, 06/12/2026).
 - **Encargo nuevo:** firma con trazo en tableta para la Persona Trabajadora **solo en NOM017-RE** (decisión del usuario, 06/12/2026), con candados de atribución: identificación previa (QR o número de empleado); presencia y firma de quien entrega en el mismo acto; fecha y hora del servidor, hash y bitácora; puesta a disposición en el portal con confirmación. No se captura la presión ni la velocidad del trazo (no hay datos biométricos). Mientras no exista, FES o papel.
 
@@ -566,7 +599,7 @@ Rigen las reglas de la especificación de la NOM-030, sección 7.1.
 | N017-11 | 5.6; 7.1; 7.2; RFSST 51 VI | Obligación | NOM017_REQUIERE = Sí | Por cambio | NOM017-PU vigente en las lenguas requeridas |
 | N017-12 | 5.7; RFSST 51 IX | Obligación | Igual | Alta, cambio, nueva versión | NOM017-CR firmadas |
 | N017-13 | 5.8; RFSST 7 XX | Obligación | CENTRO_RECIBE_CONTRATISTAS = Sí | Por contrato | NOM017-CT acusada |
-| N017-14 | 5.9 b) | Obligación | Persona expuesta | Antes de iniciar | Constancia |
+| N017-14 | 5.9 b) | Obligación | Persona expuesta | Antes de iniciar | Constancia (de Axia CYA o DC-3 cargada por RH) |
 | N017-15 | 5.9 c), d); RFSST 51 X | Obligación | Igual | 24 meses o por cambio | Registro y constancia de habilidades laborales (DC-3), que es la evidencia aceptable (decisión del usuario, 06/12/2026) |
 | N017-16 | 5.10 a); RFSST 51 VIII y XI | Obligación | NOM017_REQUIERE = Sí | Semanal por área (interno) | NOM017-SV |
 | N017-17 | 5.10 b) | Obligación | CENTRO_RECIBE_CONTRATISTAS = Sí | Durante los trabajos | NOM017-SV |
@@ -574,8 +607,10 @@ Rigen las reglas de la especificación de la NOM-030, sección 7.1.
 | N017-19 | 5.12; RFSST 51 XI | Obligación | NOM017_REQUIERE = Sí | Por evento | NOM017-RE firmados |
 | N017-20 | 9.5 | Obligación | Igual | 12 meses mínimo | Tabla de conservación |
 | N017-21 | 8.1 a 8.4 | Estratégica | Si el cliente lo decide | 24 meses | Dictamen |
-| N017-22 | LFT 132 III; RFSST 7 X | Obligación (LFT) | Igual | Continua | Equipo sin costo; descuento solo por el RIT 46 |
+| N017-22 | LFT 132 III; RFSST 7 X | Obligación (LFT) | Igual | Continua | Equipo sin costo; descuento solo con RE_AUTORIZA_DESCUENTO = Sí y por el RIT 46 |
 | N017-23 | 6.4; LFT 490 IV | Buena práctica | Igual | Por evento | Reporte y reposición registrados |
+
+**Instalación de cliente (12.5):** N017-09, N017-10, N017-13, N017-17 y N017-18 quedan en «No aplica»: la señalización, los visitantes, los contratistas y el plan de emergencias son del cliente. Las existencias para emergencias se pueden registrar si la Empresa quiere, sin fila. Las demás filas aplican como en cualquier centro.
 
 ---
 
@@ -600,7 +635,26 @@ Pone el análisis «Por revisar» cualquiera de estos eventos:
 - certificado vencido sin reemplazo.
 
 ### 12.4 Puntos de verificación para los recorridos (CSH_PUNTOS_VERIFICACION)
-PV-017-01 a PV-017-10 de «NOM-017 - Diagnóstico y diseño», 4.5. Entran solo en centros con NOM017_REQUIERE = Sí, y los de áreas, solo en áreas de uso obligatorio.
+PV-017-01 a PV-017-10 de «NOM-017 - Diagnóstico y diseño», 4.5. Entran solo en centros con NOM017_REQUIERE = Sí, y los de áreas, solo en áreas de uso obligatorio. No se generan para una instalación de cliente (12.5).
+
+### 12.5 Instalación de cliente
+Lugar de trabajo con LUGAR_TIPO = Instalación de cliente (catálogo de clientes REPSE). Principio del usuario (09/12/2026): la instalación no es de la Empresa; ahí la Empresa responde solo por su propio personal y todo lo del lugar es del cliente.
+
+**a) Lo decidido (N3.1, decisión del usuario del 09/12/2026):**
+- Aplica todo lo que es por persona: análisis de las actividades del personal en la instalación, selección, procedimiento, hoja de riesgos, entrega, capacitación y supervisión del uso por la propia Empresa.
+- No aplican la señalización de áreas, los visitantes ni los contratistas: los pasos 6 y 7 no se muestran y sus filas quedan en «No aplica» (11). Las existencias para emergencias son opcionales.
+- Cuestionario de la instalación: P21 y P06 a P15, sobre lo que hace el personal ahí. Lo responde la Empresa.
+- Personas expuestas: las que tienen la instalación como lugar de prestación titular (PERSONA_CENTRO_HISTORIAL).
+- Los riesgos del lugar se toman de la información que dé el cliente.
+- La NOM-019 y la NOM-030 no aplican en la instalación: no hay puntos PV-017, aspectos con DX_ORIGEN «Análisis de EPP», lectura de NOM017_CALZADO_PUESTO ni evidencia para N030-25 de la instalación.
+
+**b) Responsable, comisión e información del cliente (decisión del usuario del 19/12/2026):**
+- Quien realiza el análisis y la selección se precarga con el responsable de la NOM-030 del centro de adscripción de la instalación (CLIENTE_INSTALACION_CENTRO). El paso 4 espera a ese responsable.
+- La recomendación del 5.3 a) 4 va a ese responsable y a la comisión de ese centro, a la que pertenece el personal de la instalación (N3.1). Sin comisión constituida, rige el caso 9.
+- El paso 3 no espera el diagnóstico de la NOM-030, que no existe para la instalación. Espera NOM017_AR_INFO_CLIENTE: el archivo con la información de riesgos que entregó el cliente o, si no la entregó, la constancia de que se le pidió por escrito, con su fecha. La visita de confirmación sigue siendo necesaria para firmar.
+- El método del AR imprime esa fuente como inciso h) (anexo del modelo AR).
+
+**c) Uso transitorio (decisión del usuario del 19/12/2026):** la medida definitiva le corresponde al cliente, porque el lugar es suyo. Una fila con AR_USO = T no se liga a una acción del programa de la NOM-030: se registra la medida que se pidió al cliente (AR_MEDIDA_DEFINITIVA) y la fecha de la solicitud escrita (AR_T_SOLICITUD_FECHA). El apartado 5 del AR imprime el texto alterno del anexo. Sin esa fecha, no se firma.
 
 ---
 
@@ -614,6 +668,8 @@ PATRON_RAZON_SOCIAL, CENTRO_NOMBRE, CENTRO_DOMICILIO, CENTRO_PLANTILLA_NUM, PERS
 - NOM030_RESPONSABLE, NOM030_VISITA, NOM030_DIAG_VERSION, NOM030_DIAG_FECHA, DX_*, AG_*, ACC_*, CENTRO_RECIBE_CONTRATISTAS y BIP_* (NOM-030).
 - CSH_INTEGRANTES y CSH_PUNTOS_VERIFICACION (NOM-019).
 - BANCO_AUTODIAGNOSTICO y AUTODIAG_RESPUESTAS (autodiagnóstico).
+- LUGAR_TIPO (plataforma), CLIENTE_RAZON_SOCIAL y CLIENTE_INSTALACION_CENTRO (catálogo de clientes REPSE de Axia RH), para la instalación de cliente (12.5).
+- Catálogo único de proveedores (Axia REPSE), para CT_CONTRATISTA_RAZON_SOCIAL y CT_REPSE_FOLIO.
 
 ### 13.3 Del módulo
 
@@ -628,9 +684,11 @@ Definición completa (nivel, tipo, validación y qué activa) en el apartado «I
 | Selección | NOM017_SE_*, SE_*, SE_REC_* | Modelo SE, 5 |
 | Procedimiento | NOM017_PU_*, FICHA_ID, FICHA_PUESTOS_AREAS | Modelo PU, 6 |
 | Hoja de riesgos | NOM017_CR_*, CR_* | Modelo CR-RE, 9 |
-| Registro | EPP_REGISTRO con RE_* (incluida RE_AUTORIZA_DESCUENTO, nota de Cerebro del 07/12/2026); EPP_AJUSTE_PERSONA (EPP_AJUSTE, EPP_AJUSTE_DESCRIPCION); CENTRO_DOMICILIO_COMPLETO | Modelo CR-RE, 9 |
+| Registro | EPP_REGISTRO con RE_* (incluida RE_AUTORIZA_DESCUENTO); EPP_AJUSTE_PERSONA (EPP_AJUSTE, EPP_AJUSTE_DESCRIPCION); CENTRO_DOMICILIO_COMPLETO | Modelo CR-RE, 9 |
 | Existencias y visitantes | NOM017_EXISTENCIAS, NOM017_VISITANTE | Diseño, 8.1; experiencia, 15 |
-| Contratistas | NOM017_CT, CT_*, NOM017_CT_ENLACE, NOM017_CONTRATISTA_PERSONAL | Modelo CT-SV-EXP, 9; experiencia, 15 |
+| Contratistas | NOM017_CT, CT_*, NOM017_CT_ENLACE, NOM017_CONTRATISTA_PERSONAL. Con CT_TIPO = Servicios u obras especializadas, CT_CONTRATISTA_RAZON_SOCIAL y CT_REPSE_FOLIO se leen del catálogo único de proveedores de Axia REPSE (3.11) | Modelo CT-SV-EXP, 9; experiencia, 15 |
+| Capacitación sin Axia CYA | NOM017_CONSTANCIA_EXTERNA | 13.5 |
+| Instalación de cliente | NOM017_AR_INFO_CLIENTE, NOM017_AR_INFO_CLIENTE_FECHA, NOM017_AR_INFO_CLIENTE_ARCHIVO, AR_T_SOLICITUD_FECHA | 13.5; modelo AR |
 | Supervisión y reportes | NOM017_SV, SV_*, NOM017_REPORTE, NOM017_CHECK_PRETURNO | Modelo CT-SV-EXP, 9; experiencia, 15 |
 | Expediente | EXP017_*, EXP_* | Modelo CT-SV-EXP, 9 |
 | Plazos y tablas | Sección 6.1 | Esta especificación |
@@ -640,6 +698,18 @@ Definición completa (nivel, tipo, validación y qué activa) en el apartado «I
 - SUGERENCIAS_APENDICE_I: la sustituye TIPOS_EPP.
 - «Portal del contratista» como usuario: lo sustituye NOM017_CT_ENLACE.
 - Tallas como dato del alta: se capturan en EPP_REGISTRO.
+- Cápsulas por tipo de equipo (v1.2): no se programan.
+
+### 13.5 Variables nuevas de la v1.2
+
+| Variable | Nivel | Tipo y validación | Qué activa |
+|---|---|---|---|
+| NOM017_CONSTANCIA_EXTERNA | Evento (persona y tipo de equipo) | Archivo PDF o imagen y fecha de emisión, no futura, obligatorias. La carga RH solo sin Axia CYA activa. Se registra, no se valida | Casilla «Tomó su curso»; N017-14 y N017-15; refuerzo contado desde la fecha |
+| RE_AUTORIZA_DESCUENTO | Evento (registro) | Sí / No, sin valor por omisión; solo en Entrega o Reposición de equipo reutilizable con RE_VALOR_REPOSICION; firma propia | Bloque del RE; Axia RH: FD-3 ofrece el descuento solo con Sí |
+| NOM017_AR_INFO_CLIENTE | Evento (análisis de una instalación de cliente) | Recibida · Solicitada sin respuesta; obligatoria para firmar el AR con LUGAR_TIPO = Instalación de cliente | Paso 3; inciso h) del método del AR |
+| NOM017_AR_INFO_CLIENTE_FECHA | Evento | Fecha no futura: de entrega del cliente o de la solicitud escrita | Inciso h) |
+| NOM017_AR_INFO_CLIENTE_ARCHIVO | Evento | Archivo: la información del cliente o la solicitud escrita | Expediente; EXP-017, 5.1 |
+| AR_T_SOLICITUD_FECHA | Evento (fila del AR) | Fecha no futura; obligatoria con AR_USO = T en instalación de cliente, en lugar de AR_ACC_REF y AR_ACC_TERMINO | Apartado 5 alterno del AR |
 
 ---
 
@@ -653,9 +723,10 @@ Definición completa (nivel, tipo, validación y qué activa) en el apartado «I
   - acta de devolución de la baja con el equipo marcado EPP_REQUIERE_DEVOLUCION;
   - EQUIPO_DESCRIPCION sin EPP;
   - PERFIL_RIESGOS ligado al análisis vigente;
+  - FD-3 lee RE_AUTORIZA_DESCUENTO (atendido por Axia RH: RIT, cambio 11; módulo 4, punto 8);
   - **sin cambio de texto del RIT**.
 - **Axia Plataforma:**
-  - códigos de firma (9.3) y firma con trazo en tableta;
+  - códigos de firma (9.3), firma con trazo en tableta y segunda firma de la autorización de descuento (esta, atendida);
   - figuras como funciones calculadas;
   - tipos de pendiente (3.2);
   - componente de silueta;
@@ -667,8 +738,9 @@ Definición completa (nivel, tipo, validación y qué activa) en el apartado «I
   - QR del 6.4;
   - captura móvil sin conexión;
   - EXP-017 como PDF único o ZIP.
-- **Axia CYA:** curso por tipo de equipo con práctica presencial, constancia de habilidades laborales, refuerzo a 24 meses y por cambio de modelo, y cápsulas por equipo.
+- **Axia CYA:** curso por tipo de equipo con práctica presencial, constancia de habilidades laborales, y refuerzo a 24 meses y por cambio de modelo. Sin cápsulas (v1.2); si después se quieren, será un encargo nuevo.
 - **Axia Compliance:** cláusula del contrato con contratistas (equipo, CT, lista de personal, impedir el ingreso o suspender la actividad).
+- **Axia REPSE:** catálogo único de proveedores (D7), con los nombres canónicos de razón social y folio que fije su función F3.
 - **NOM-030:** origen «Análisis de EPP», acción con uso T, lectura de NOM017_CALZADO_PUESTO, evidencia compartida de contratistas (N030-25).
 - **NOM-019:** tarea «Opinión sobre selección de EPP»; filas PV-017.
 - **NOM-002:** plan de emergencias y brigadas para las existencias.
@@ -679,13 +751,15 @@ Definición completa (nivel, tipo, validación y qué activa) en el apartado «I
 ## 15. Pendientes que no bloquean
 
 1. Estado de la NOM-113-STPS-2009 y la NOM-116-STPS-2009 en PLATIICA antes de cargarlas en NOM_PRODUCTO_EPP. La NOM-115-STPS-2009 está vigente.
-2. Numeración definitiva de las contradicciones C-017-1 y C-017-2 (Cerebro; números libres sugeridos: C25 y C26).
-3. Firma con trazo en tableta solo en el RE (decidida el 06/12/2026): pendiente de que Axia Plataforma la incorpore; mientras tanto, FES o papel.
-4. Cotejo literal de los arts. 9, 15 y 16 de la LFPDPPP (DOF 20/03/2025, última reforma 14/11/2025) para el aviso de visitantes. El aviso sigue la estructura del aviso de candidatos de Axia RH, ya en uso.
+2. Firma con trazo en tableta solo en el RE (decidida el 06/12/2026): pendiente de que Axia Plataforma la incorpore; mientras tanto, FES o papel.
+3. Cotejo literal de los arts. 9, 15 y 16 de la LFPDPPP (DOF 20/03/2025, última reforma 14/11/2025) para el aviso de visitantes. El aviso sigue la estructura del aviso de candidatos de Axia RH, ya en uso.
+
+4. Nombres canónicos del catálogo único de proveedores (Axia REPSE, F3): cuando se registren en el diccionario, se sustituyen CT_CONTRATISTA_RAZON_SOCIAL y CT_REPSE_FOLIO si cambian.
+
+Resuelto el 06/12/2026 al integrar el corte: C-017-1 = C25 y C-017-2 = C26 en el mapa.
 
 Resueltos el 06/12/2026: la constancia de habilidades laborales (DC-3) es la evidencia del 5.9; el aviso de privacidad de visitantes está redactado («NOM-017 - Aviso de privacidad de visitantes»).
 
-> Nota de Cerebro (06/12/2026): el punto 2 quedó resuelto al integrar el corte: C-017-1 = C25 y C-017-2 = C26 en el mapa.
 
 ---
 
@@ -706,6 +780,12 @@ Las tablas de depuración, las notas de redacción y los escenarios de esos docu
 
 Para el repositorio: el Cerebro copia esos documentos junto con esta especificación, como anexos de textos.
 
+**Anexos que cambian con la v1.2** (se sustituyen los del repositorio):
+- «NOM-017 - Modelos de hoja de riesgos y registro de entrega»: bloque «Autorización de descuento» y valor de reposición solo en equipo reutilizable, como texto propio del modelo (sustituye las notas de Cerebro del 07/12/2026);
+- «NOM-017 - Modelo de análisis de riesgos y determinación del EPP»: inciso h) del método y apartado 5 alterno para la instalación de cliente (aprobados el 19/12/2026);
+- «NOM-017 - Modelos de contratistas, supervisión y expediente de inspección»: catálogo de Axia REPSE y sin cápsula de repaso;
+- «NOM-017 - Experiencia en la plataforma» (documento de diseño): sin cápsulas.
+
 ---
 
 ## 17. Casos de prueba
@@ -713,7 +793,8 @@ Para el repositorio: el Cerebro copia esos documentos junto con esta especificac
 | # | Caso | Resultado esperado |
 |---|---|---|
 | 1 | Centro de oficinas con P21 = No y P06 a P15 = No | P20 inactiva; la NOM no aparece en el tablero |
-| 2 | Centro con P21 = «No sé» | NOM017_REQUIERE = Por determinar; tarjeta en «Por confirmar si te aplican» |
+| 2 | Centro con P21 = «No sé» y las demás preguntas respondidas | NOM017_REQUIERE = Por determinar; tarjeta en la fila normal con «Analiza los riesgos» |
+| 2 bis | P21 = «No sé» con preguntas sin responder | Tarjeta en «Por confirmar si te aplican», con «Responder N preguntas» |
 | 3 | Análisis firmado sin ninguna fila con equipo | NOM017_REQUIERE = No; filas N017 en «No aplica» con el AR como evidencia; la tarjeta sale del tablero |
 | 4 | Intento de firmar el análisis sin visita | Bloqueado; «Preliminar» |
 | 5 | Fila con uso T sin acción del programa | Firma desactivada; faltante pulsable |
@@ -745,7 +826,7 @@ Para el repositorio: el Cerebro copia esos documentos junto con esta especificac
 | 31 | Generar EXP-017 con una fila sin evidencia | El índice la muestra «Sin evidencia»; no se oculta |
 | 32 | Persona con ajuste de equipo | La jefatura y el supervisor no ven la descripción; el pendiente dice «Entregar equipo con ajuste» |
 | 33 | Empresa sin membrete cargado | Documentos sin membrete; ninguno con AEXIS |
-| 34 | Empresa en la instalación de un cliente REPSE | La instalación es un centro con su propio análisis; los riesgos del lugar se toman de la información del cliente |
+| 34 | Empresa en la instalación de un cliente REPSE | La instalación tiene su propio análisis de lo que hace el personal ahí; los riesgos del lugar se toman de la información del cliente; sin pasos 6 y 7 (12.5) |
 | 35 | (v1.1) Configuración de un centro nuevo | Quien analiza, quien entrega y un supervisor para todo el centro ya precargados; la persona solo confirma; «Más opciones» cerradas |
 | 36 | (v1.1) Se elige «guantes contra cortes» para un riesgo | La silueta marca «extremidades superiores» sin que nadie la toque |
 | 37 | (v1.1) Respuesta «Sí, se va a instalar; el equipo es mientras tanto» | AR_USO = T; se abre la creación de la acción del programa |
@@ -756,3 +837,16 @@ Para el repositorio: el Cerebro copia esos documentos junto con esta especificac
 | 42 | (v1.1) Contratista sin su lista de personal a la mano | Puede acusar; la lista queda pendiente en el mismo enlace hasta el inicio |
 | 43 | (v1.1) Ronda en un área de veinte personas, todas con su equipo | Un toque: «Todos con su equipo completo» |
 | 44 | (v1.1) Persona sin curso vista por su jefatura | «Todavía no puede hacer tareas que requieren equipo de protección», sin detalle |
+| 45 | (v1.2) Entrega de un arnés con valor de reposición; la persona firma la autorización | RE con el bloque y su firma propia, aparte de la de recibido; RE_AUTORIZA_DESCUENTO = Sí; FD-3 de Axia RH puede ofrecer el descuento si luego se establece dolo o negligencia |
+| 46 | (v1.2) La misma entrega; la persona pulsa «No firmar» | Equipo entregado; el RE imprime «La Persona Trabajadora no firmó la autorización de descuento»; RE_AUTORIZA_DESCUENTO = No |
+| 47 | (v1.2) Kiosco: se intenta cerrar sin elegir en la pantalla de autorización | No se cierra; no hay opción marcada de antemano |
+| 48 | (v1.2) Dotación semanal de guantes desechables con NOM017_PU_REMITE_RIT = Sí | No se pide valor de reposición; el RE no lo imprime ni ofrece la autorización |
+| 49 | (v1.2) Selección firmada y nadie con su paquete completo | «Opera» disponible; en la ronda todas aparecen en el bloque «Todavía no pueden…»; ninguna excepción automática |
+| 50 | (v1.2) En la ronda, el supervisor ve a una persona de ese bloque en una tarea expuesta y la marca | Excepción con SV_CAUSA = Empresa; pendiente de la causa; no se ofrece el RIT |
+| 51 | (v1.2) Empresa sin Axia CYA; RH carga la DC-3 de una persona | «Tomó su curso» marcada; N017-14 en «Cumple» si lo demás está completo; refuerzo contado desde la fecha de emisión |
+| 52 | (v1.2) Contratista de servicios especializados con Axia REPSE activa | Razón social y folio se eligen del catálogo de proveedores; no se recapturan ni se verifican en este módulo |
+| 53 | (v1.2) El mismo contratista sin Axia REPSE | Se capturan en la tabla del catálogo; al contratar Axia REPSE, no se recapturan |
+| 54 | (v1.2) «Mi equipo» e «Inspección hoy» | Fichas del procedimiento como repaso; ninguna cápsula |
+| 55 | (v1.2) Ruta de una instalación de cliente | Pasos 1 a 5 y 8; sin 6 y 7; N017-09, 10, 13, 17 y 18 en «No aplica»; sin PV-017; «Operación» al completar los pasos 1 a 5 |
+| 56 | (v1.2) Instalación de cliente sin la información de riesgos del cliente | Firma del AR bloqueada hasta capturar NOM017_AR_INFO_CLIENTE; con «Solicitada sin respuesta», el inciso h) lo dice así |
+| 57 | (v1.2) Instalación de cliente con una fila de uso T | Se piden la medida solicitada al cliente y la fecha de la solicitud, sin acción del programa; apartado 5 con el texto alterno |

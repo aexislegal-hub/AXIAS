@@ -1,34 +1,40 @@
 # AXIA NOMs — MÓDULO NOM-019: COMISIÓN DE SEGURIDAD E HIGIENE
 
-**Especificación para programación v1.1** · 04/12/2026 · Conversación NOM-019
+**Especificación para programación v1.2** · 18/12/2026 · Conversación NOM-019 · Aprobada por el usuario el 18/12/2026 (provisional hasta la revisión final de la línea)
 
-Estado: modelo aprobado por el usuario (02/12/2026, provisional hasta la revisión final de la línea). Incluye el encargo del mapa de Axia NOMs del 02/12/2026 para la NOM-019:
-- se mantiene el plazo propio de ajuste de tramo (C18);
-- se preparan los pendientes para el plan anual de cumplimiento;
-- las periodicidades se cuentan por mes calendario, con aviso el día exacto (C16); los plazos que la norma fija en días se quedan en días naturales (decisión del usuario, 02/12/2026).
+Estado: modelo aprobado por el usuario (02/12/2026, provisional hasta la revisión final de la línea). La v1.2 aplica los encargos del mapa de Axia NOMs del 06/12/2026 al 13/12/2026 para la NOM-019 (detalle en la tabla de cambios). Las decisiones nuevas de esta versión (CSH-11, CSH-12 y la candidatura en instalaciones de clientes) las aprobó el usuario el 18/12/2026, provisionales hasta la revisión final de la línea.
 
-Fuente normativa: NOM-019-STPS-2011 (DOF 13/04/2011; confirmada en la revisión sistemática del 13/05/2026); RFSST, arts. 7, 8, 45, 47 y 115 a 117; LFT, arts. 11, 132, fr. V, 183, 509 y 510; Disposiciones sobre trabajo en bipedestación (DOF 03/12/2026; vigor 03/03/2027), Quinta, frs. II, VII y X, y Sexta, inciso c), cotejadas el 04/12/2026 sobre el DOF.
+Fuente normativa: NOM-019-STPS-2011 (DOF 13/04/2011; confirmada en la revisión sistemática del 13/05/2026); RFSST, arts. 7, 8, 45, 47 y 115 a 117; LFT, arts. 11, 132, fr. V, 183, 509 y 510; Disposiciones sobre trabajo en bipedestación (DOF 03/12/2026; vigor 03/03/2027), Quinta, frs. II, VII y X, y Sexta, inciso c), cotejadas el 04/12/2026 sobre el DOF. Para las interfaces de esta versión se toman los numerales tal como los cotejaron las conversaciones de cada NOM: NOM-017-STPS-2024, 5.3 a) 4 y los del 4.5 de su diagnóstico; NOM-037-STPS-2023, 4.17, 4.27, 5.3, 5.4, 5.5, 5.12 y 5.14. Esta conversación no volvió a cotejarlos.
 
 Documentos de diseño (en caso de duda sobre el porqué; **la especificación manda** en el detalle):
 - «NOM-019 - Diagnóstico y diseño»;
 - «NOM-019 - Depuración de los documentos del usuario»;
 - «NOM-019 - Comisión en la plataforma»;
-- «NOM-019 - Modelos de integración de la comisión»;
+- «NOM-019 - Modelos de integración de la comisión» (ajustado el 18/12/2026);
 - «NOM-019 - Modelo de nombramiento y constancia de integrante»;
-- «NOM-019 - Modelos de operación de la comisión»;
+- «NOM-019 - Modelos de operación de la comisión» (ajustado el 18/12/2026);
 - «Corte - Módulo NOM-019».
 
-Versión anterior: v1.0 (02/12/2026, aprobada como definitiva).
+Versiones anteriores: v1.0 (02/12/2026, aprobada como definitiva); v1.1 (04/12/2026, trabajo de pie; visto bueno del usuario el 05/12/2026).
 
-### Cambios respecto de la v1.0 (encargo del mapa del 03/12/2026, trabajo de pie)
+### Cambios respecto de la v1.1
 
-1. Tipo de reporte nuevo «Falla de asiento o de área de descanso» (secciones 2, 3.11 y 3.13). Las disposiciones de bipedestación ordenan que las personas trabajadoras informen esas fallas a la Empresa **a través de la comisión** (Sexta, c). La comisión solo transmite: el reporte se convierte en una medida (CSH_MEDIDA) con origen «Reporte» y la Empresa responde con CSH-9.
-2. Puntos de verificación de trabajo de pie (BIP-1 a BIP-4) en CSH_PUNTOS_VERIFICACION, solo en centros con HAY_BIPEDESTACION = Sí (sección 3.13).
-3. La comisión no fija la frecuencia ni la duración de los descansos: viven en el RIT (art. 54 y Anexo D, Axia RH) y en las tablas de Axia RH. Ninguna pantalla de este módulo los edita.
-4. CSH-9 admite el origen «Reporte» (texto en «NOM-019 - Modelos de operación de la comisión»).
-5. Datos que este módulo entrega a la ficha de trabajo de pie (sección 3.13.4).
-6. El acta de recorrido (CSH-5) no cambia: las disposiciones no piden asentar el trabajo de pie en las actas de la comisión.
-7. Casos de prueba 21 a 24.
+Si la v1.1 ya está cargada, basta aplicar esta tabla. Lo que la corrida 2 (sección 5) y la corrida 4 (sección 4.4) ya mandaron programar queda aquí sin cambios de fondo.
+
+| # | Encargo (mapa, apartado 6) | Cambio | Secciones |
+|---|---|---|---|
+| 1 | 06/12/2026, corrida 2, sección 5 | **La Empresa no justifica a sus representantes.** Se elimina CSH_EMP_FUNCIONES y su validación. En CSH-3, acuerdo PRIMERO, la columna «Funciones que motivan la designación» pasa a «Cargo en la comisión» (o «Integrante» con menos de 15) y el texto remite a las funciones del acuerdo TERCERO (5.2) | 3.1, 5.1, 16.4; anexo de integración |
+| 2 | 07/12/2026, corrida 4, 4.4 | **Fotografía de la publicación opcional y recomendada** (CSH_FOTO_PUBLICACION). La variante B se acredita con la constancia firmada por quien publicó y dos testigos; la constancia solo dice «Se adjunta fotografía» si se subió | 5.1.5, 3.14; anexo de integración |
+| 3 | 07/12/2026, corrida 4, 4.4 | **Validaciones de fechas de la convocatoria** (cierre de candidaturas, inicio de firmas o asamblea, fin de firmas, publicación y retiro) | 5.1.7 |
+| 4 | 07/12/2026, de la NOM-037 (C27) | **Validación 4 escrita como PORC_TIEMPO_DOMICILIO = 100.** Con menos, la persona es elegible | 5.1.4 |
+| 5 | 07/12/2026, de la NOM-037 (5.14), y 13/12/2026, corrida 5 | **Convocatorias que llegan al personal que no trabaja físicamente en el centro** (teletrabajo; también instalaciones de clientes, cambio 9): CSH-1 B registra el medio y la fecha de envío (CSH_PUB_DISTANCIA_MEDIO y CSH_PUB_DISTANCIA_FECHA); con eso se lee sola la fila N037-16. Participación por videollamada en la asamblea y en las sesiones (facilidades del 5.14, C27) | 3.14, 5.1.8; anexo de integración |
+| 6 | 07/12/2026 y 08/12/2026, de la NOM-037 | **Tareas de teletrabajo en la bandeja de la comisión:** «Revisa el lugar de teletrabajo de [persona]» (sin fecha límite, un solo recordatorio; firma al menos un integrante de cada representación), acuse de NOM037-IR por un integrante de cualquier representación, recepción de AV-1 (el de hecho grave, sin descripción) y AV-3, y acceso de los integrantes del centro a lo del 5.12. Las pantallas siguen siendo las de la especificación de la NOM-037 | 3.15, 9, 14 |
+| 7 | 07/12/2026 (4.17) y 13/12/2026, corrida 5 | **Acta de sesión de la comisión (CSH-11)** con los acuerdos que mandan otras NOMs, con ordinal; el primero, la adopción de la lista de verificación de la NOM-037. Sin calendario ni alertas: lo operativo no se programa (aprobada por el usuario el 18/12/2026, provisional) | 2, 3.16, 13; anexo de operación |
+| 8 | 06/12/2026, de la NOM-017 | **Tarea «Opinión sobre selección de EPP»** (5.3 a) 4 de la NOM-017) y **puntos PV-017-01 a PV-017-10** en CSH_PUNTOS_VERIFICACION. Las medidas sobre EPP llevan marca (CSH_MED_EPP) para que la NOM-017 revalide su análisis | 3.17, 8 |
+| 9 | 09/12/2026, N3.1 | **Instalación de cliente REPSE:** sin comisión ni filas N019 en la instalación. El personal pertenece a la comisión de su centro de adscripción (CT_DOMICILIO) y cuenta ahí para el tramo (CSH_PLANTILLA_CENTRO); esa comisión investiga sus accidentes y recibe sus reportes, sin recorridos en la instalación | 1, 3.18, 9 |
+| 10 | Hueco detectado al aplicar los encargos | **Acta de hechos sobre la representación de las personas trabajadoras (CSH-12)**, que el diagnóstico ya preveía para «nadie acepta», «solo personal de confianza» y que la NOM-037 cita para el centro con todo el personal en teletrabajo total. Estado nuevo de la comisión «Sin representación posible» (aprobada por el usuario el 18/12/2026, provisional) | 4.1, 5.9; anexo de integración |
+| 11 | 05/12/2026 y 06/12/2026, todas las NOM | **Ruta de implementación, tipos de pendiente y filas de MATRIZ_CAPACITACION_NOM** en la forma de la corrida 1 (3.3 y 4.3), con los pasos y tareas nuevos | 3.0, 3.4, 11 |
+| 12 | — | Casos de prueba 25 a 44 | 20 |
 
 ---
 
@@ -55,13 +61,17 @@ Versión anterior: v1.0 (02/12/2026, aprobada como definitiva).
 | Periodo | Comisión | CSH_PERIODO_NUM, CSH_PERIODO_INICIO y CSH_PERIODO_FIN; cambia con cada renovación |
 | Eventos | Comisión | Los de la sección 2. Cada uno genera su documento y su evidencia |
 | Medidas | Comisión | CSH_MEDIDA: registro único de medidas propuestas en actas e investigaciones, con la respuesta de la Empresa y su seguimiento |
-| Matriz | Centro | Instancia de las filas N019-01 a N019-27 (sección 15), con estado y evidencia, como en la NOM-030 |
+| Matriz | Centro | Instancia de las filas N019-01 a N019-27 (sección 15), con estado y evidencia, como en la NOM-030. Solo en lugares con LUGAR_TIPO = «Centro propio» (3.18) |
+| Sesiones | Comisión | CSH_SESION: acta CSH-11 con los acuerdos que mandan otras NOMs (3.16) |
 
 Cálculos de sistema por centro:
-- **TRAMO019** = «<15» o «≥15». Sale de CENTRO_PLANTILLA_NUM, que cuenta las relaciones vigentes con las suspendidas incluidas, por lugar de prestación. El umbral se lee de UMBRALES_NOM. Se recalcula con cada evento de alta, baja o cambio de centro (PERSONA_CENTRO_HISTORIAL).
+- **CSH_PLANTILLA_CENTRO** (v1.2) = CENTRO_PLANTILLA_NUM del centro, más las personas cuyo lugar de prestación titular es una instalación de cliente (LUGAR_TIPO = «Instalación de cliente») y cuyo centro de adscripción (CT_DOMICILIO) es este centro. Mismo criterio de relación vigente, con las suspendidas incluidas. Es la excepción de la línea a la regla de conteo por lugar de prestación (N3.1, decisión del usuario del 09/12/2026). Si Axia Plataforma crea un conteo común para la NOM-019, la NOM-030 y la NOM-035, lo sustituye.
+- **TRAMO019** = «<15» o «≥15». Sale de CSH_PLANTILLA_CENTRO. El umbral se lee de UMBRALES_NOM. Se recalcula con cada evento de alta, baja o cambio de centro o de lugar de prestación (PERSONA_CENTRO_HISTORIAL).
 - **CSH_CARGO_OBRERO** = «Secretario» si CSH_PERIODO_NUM es impar y «Coordinador» si es par (9.1, alternancia).
 
 Clientes sin Axia RH (modalidad 2): las personas vienen de la carga de plantilla, con los mismos nombres de variable. El contacto de cada integrante se captura en CSH_INTEGRANTE_CONTACTO.
+
+**Instalaciones de clientes REPSE** (LUGAR_TIPO = «Instalación de cliente»): el módulo no crea comisión, filas de la matriz, tarjeta ni ruta en ellas (3.18).
 
 ---
 
@@ -69,23 +79,46 @@ Clientes sin Axia RH (modalidad 2): las personas vienen de la carga de plantilla
 
 | Evento | Lo abre | Disparador | Documento | Firma |
 |---|---|---|---|---|
-| CSH_SOLICITUD | RH o AEXIS | Centro sin comisión; renovación; vacante obrera; cambio de tramo | CSH-1 A (sindicato) o B (convocatoria con constancia de publicación) | A: representante. B: representante; constancia: quien publica y dos testigos |
+| CSH_SOLICITUD | RH o AEXIS | Centro sin comisión; renovación; vacante obrera; cambio de tramo | CSH-1 A (sindicato) o B (convocatoria con constancia de publicación) | A: representante. B: representante; constancia: quien publica y dos testigos (fotografía opcional) |
 | CSH_DESIGNACION | La mesa de la asamblea o quien reúne firmas (con usuario temporal; ver 3.10) | Cierre de la asamblea o del periodo de firmas | CSH-2 A (asamblea) o B (firmas); con sindicato, carga del oficio sindical | Mesa o recabadores y personas designadas. **La Empresa no firma** |
 | CSH_ACTA | RH o AEXIS | Designación obrera registrada | CSH-3 (constitución, actualización o renovación) | Representante, todos los integrantes y, con sindicato, su representante |
 | CSH_CONSTANCIA | Sistema | CSH-3 firmada | CSH-10 A (representación de la Empresa) o B (representación obrera), en hoja membretada | Representante; acuse de la persona integrante |
 | CSH_PROGRAMA | Coordinador | Constitución, renovación o inicio del año | CSH-4 (se genera del calendario) | Coordinador y secretario; acuse de la Empresa |
 | CSH_RECORRIDO | Coordinador o sistema (extraordinario) | Fecha del programa o disparador del 9.9 | CSH-5 | Integrantes que participaron; acuse de la Empresa |
-| CSH_INVESTIGACION | Sistema (INC-1), coordinador o reporte calificado | Accidente, enfermedad o incidente | CSH-6 | Integrantes que investigaron; acuse de la Empresa; acuse de la comisión por la información recibida |
+| CSH_INVESTIGACION | Sistema (INC-1, también con lugar de teletrabajo o instalación de cliente), coordinador o reporte calificado | Accidente, enfermedad o incidente | CSH-6 | Integrantes que investigaron; acuse de la Empresa; acuse de la comisión por la información recibida |
 | CSH_MEDIDA | Sistema | Cierre de CSH-5 o CSH-6, o transmisión de un reporte de falla de asiento o de área de descanso (3.13.1) | CSH-9 (respuesta de la Empresa) | Representante o persona designada (CSH_RESP_FIRMA_NOMBRE); acuse del coordinador |
 | CSH_CAPACITACION | Secretario (programa); sistema (inducción) | Inicio de año; alta de integrante | CSH-7; constancias de Axia CYA | Secretario, coordinador y representante |
 | CSH_DIFUSION | Sistema | Cambio de integración, investigación concluida, acta de recorrido | CSH-8 a, b o c | Sin firma; registro de publicación |
 | CSH_REPORTE | Persona trabajadora (QR, sin cuenta) o integrante | Reporte de condición insegura (RFSST 8, fr. III) o de falla de asiento o de área de descanso (disposiciones de bipedestación, Sexta, c) | Sin documento; puede abrir un extraordinario. La falla de asiento crea una CSH_MEDIDA con origen «Reporte» (3.13) | — |
 | CSH_CANALIZACION | Integrante | Reporte de violencia laboral o acontecimiento traumático severo | Sin documento; solo folio y fecha | — |
+| CSH_SESION (v1.2) | Secretario o coordinador (con <15, la representación de las personas trabajadoras) | Hay al menos un acuerdo pendiente de otra NOM (CSH_ACUERDOS_PENDIENTES) o la comisión decide sesionar | CSH-11 (acta de sesión) | Integrantes presentes, al menos uno de cada representación |
+| CSH_HECHOS (v1.2) | RH o AEXIS | No hay quien pueda integrar la representación de las personas trabajadoras (5.9) | CSH-12 (acta de hechos) | Representante y dos testigos |
+| CSH_OPINION_EPP (v1.2) | Sistema (NOM-017) | Envío a recomendación de una selección de EPP (NOM-017, 3.6) | Sin documento de este módulo; la respuesta se imprime en NOM017-SE | Cada integrante que responde |
 | CSH_SUSTITUCION | Sistema o coordinador | Baja, cambio de centro, cambio a confianza, más de dos inasistencias consecutivas injustificadas o petición de quien designó | Abre CSH_SOLICITUD (vacante obrera) o CSH_ACTA (actualización) | — |
 
 ---
 
 ## 3. Pantallas
+
+La forma de todas las pantallas la fijan las corridas 1 y 2 de experiencia de Axia NOMs (tablero, ruta guiada, un paso por pantalla, asistentes). Esta sección fija el fondo.
+
+### 3.0 Ruta de implementación (v1.2; forma de la corrida 1, 4.1)
+
+Tarjeta del tablero: «Comisión de seguridad e higiene · NOM-019». Aparece en todo centro con LUGAR_TIPO = «Centro propio»; nunca en una instalación de cliente (3.18).
+
+| # | Paso | Qué hace la persona | Se completa con | Bloqueado por |
+|---|---|---|---|---|
+| 1 | Configura | Representantes por parte, asesor, responsable de la capacitación (3.1) | Configuración completa | — |
+| 2 | Pide la designación | Oficio al sindicato (CSH-1 A) o convocatoria con su constancia de publicación y el registro del envío al personal que trabaja a distancia (CSH-1 B) | Acuse del sindicato o constancia firmada | Paso 1 |
+| 3 | Las personas trabajadoras designan | Acceso temporal para la mesa o para quien reúne firmas (CSH-2), o carga del oficio sindical | Designación registrada. Si no hay quien pueda representar, el paso queda en ámbar con el acta de hechos firmada (CSH-12) y el botón «Repetir la convocatoria» | Paso 2 |
+| 4 | Constituye la comisión | Acta CSH-3 y constancias CSH-10 | Acta firmada por todas las personas integrantes | Paso 3 |
+| 5 | Capacita | Inducción y programa anual (CSH-7) | Constancias de inducción | Paso 4 |
+| 6 | Programa los recorridos | Calendario visual (CSH-4) | Programa con acuse de la Empresa | Paso 4 |
+| 7 | Opera | Recorridos guiados, medidas y respuestas, investigaciones, reportes, difusión, sesiones (CSH-11) y tareas que mandan otras NOMs (opinión sobre el EPP, lugares de teletrabajo) | Recurrente | Paso 6 |
+
+Reglas:
+- Los pasos 5 a 7 muestran «Todavía no aplica: primero constituye la comisión» mientras el paso 4 no esté completo (corrida 1, sección 5).
+- Las rutas de otras NOMs que dependen de la comisión muestran el candado con el botón al paso 4 de esta ruta: NOM-030 paso 6 (Comunica), NOM-037 paso 4 (La comisión revisa la lista). La NOM-017 no se bloquea: sin comisión envía la selección solo al responsable (NOM-017, 3.6).
 
 ### 3.1 Configuración de la comisión (centro)
 
@@ -113,22 +146,49 @@ Por centro:
 - medidas sin respuesta y medidas abiertas;
 - investigaciones abiertas;
 - documentos pendientes de firma o acuse;
+- acuerdos de otras NOMs pendientes de sesión (3.16) y tareas de otras NOMs abiertas (lugares de teletrabajo por revisar, opiniones sobre EPP), solo con su estado;
 - botón «Expediente de inspección» (EXP-019).
 
 La Empresa responde aquí las medidas (CSH-9).
 
-### 3.4 Bandeja del integrante (perfil INTEGRANTE_CSH)
+### 3.4 Bandeja: tipos de pendiente (v1.2; forma de la corrida 1, 3.3)
 
-Tareas con vencimiento y cuenta regresiva:
-- próximo recorrido;
-- extraordinario abierto;
-- acta por revisar o firmar;
-- investigación asignada;
-- reporte por calificar;
-- curso pendiente;
-- medidas por verificar en el seguimiento.
+Cada pendiente sale de un aviso o de una tarea ya especificados. Lo puramente informativo va a notificaciones, no a la bandeja. La fecha límite sale de la tabla de plazos (6.1) o de la configuración; «—» significa que no tiene fecha límite.
 
-El coordinador ve, además, el estado de toda la comisión. Las tareas y notificaciones solo se envían dentro del turno de la persona (JORNADA_ID).
+| Pendiente | Para quién | Se cierra cuando | Fecha límite |
+|---|---|---|---|
+| Configura la comisión | RH, AEXIS | Configuración completa | — |
+| Firma la solicitud de designación (oficio o convocatoria) | Representante | CSH-1 firmado | Centro nuevo: la referencia de N019-01 (sección 7.2 de esta especificación) |
+| Registra la publicación de la convocatoria y su envío al personal a distancia | Quien publica (RH) | Constancia firmada por quien publicó y dos testigos | Cierre de candidaturas |
+| Captura la designación | Mesa o quien reúne firmas (acceso temporal) | CSH-2 firmado | Fecha de la asamblea o fin de firmas |
+| Firma el acta de la comisión | Representante, integrantes y, con sindicato, su representante | CSH-3 firmada | — |
+| Firma el acta de hechos | Representante y testigos | CSH-12 firmada | — |
+| Acusa tu nombramiento o tu constancia | Persona integrante | Acuse de CSH-10 | — |
+| Toma tu curso de inducción o el anual | Persona integrante (Axia CYA) | Constancia registrada | Inducción: inmediata (10.3). Anual: 6.2 |
+| Integra el programa de recorridos | Coordinador, secretario | CSH-4 con acuse de la Empresa | PLAZO_CSH_PROGRAMA_CONSTITUCION o PLAZO_CSH_PROGRAMA_ANUAL |
+| Haz el recorrido del [fecha] | Integrantes convocados | CSH-5 firmada y entregada | Vencimiento por mes calendario (6.2) |
+| Haz el recorrido extraordinario | Todos los integrantes | CSH-5 extraordinaria firmada y entregada | Disparador + PLAZO_CSH_EXTRAORDINARIO |
+| Firma el acta del recorrido | Integrantes que participaron | Firmas completas | — |
+| Responde las medidas de la comisión | Dirección o CSH_RESP_FIRMA_NOMBRE | CSH-9 firmada | CSH_DIAS_RESPUESTA_MEDIDAS |
+| Da seguimiento a las medidas | Coordinador, secretario | Seguimiento registrado | Vencimiento por mes calendario (6.2) |
+| Investiga el accidente de [mes] | Integrantes asignados | CSH-6 cerrada y entregada | CSH_DIAS_INVESTIGACION |
+| Entrega la información para la investigación | RH | Entrega registrada con acuse de la comisión | — |
+| Revisa el reporte recibido | Integrantes | Transmitido, calificado o descartado con motivo | Falla de asiento: CSH_ALERTA_DIAS |
+| Canaliza un reporte | Integrante que lo recibió | CSH_CANALIZACION registrada | CSH_HORAS_CANALIZACION |
+| Publica el aviso de difusión | RH | CSH_DIFUSION registrada | — |
+| Cubre la vacante o ajusta la integración | RH | Acta de actualización firmada | CSH_DIAS_SUSTITUCION o CSH_DIAS_AJUSTE_TRAMO |
+| Renueva la comisión | RH | Acta de renovación firmada | CSH_PERIODO_FIN |
+| **Celebra una sesión para: [acuerdos pendientes]** (v1.2) | Secretario y coordinador; con <15, la representación de las personas trabajadoras | CSH-11 firmada con esos acuerdos | — (sin recordatorio: lo operativo no se programa) |
+| **Acusa la hoja de riesgos del teletrabajo** (v1.2) | Integrantes de la comisión del centro | Primer acuse de cualquier integrante (NOM037_IR_ACUSE_CSH_FECHA) | — |
+| **Revisa el lugar de teletrabajo de [persona]** (v1.2) | Integrantes de la comisión del centro, nunca la persona evaluada | Validación firmada por un integrante de cada representación | **Sin fecha límite**; un solo recordatorio, al recibir la lista |
+| **Confirma la revisión de [persona]** (v1.2) | Integrante de la otra representación | «Estoy de acuerdo» o «Tengo observaciones» | — |
+| **Da tu opinión sobre el equipo de protección elegido** (v1.2) | Integrantes vigentes de la comisión del centro | Respuesta propia, o vence NOM017_DIAS_RECOMENDACION | La que fija la NOM-017 (NOM017_DIAS_RECOMENDACION) |
+
+Reglas:
+- Las tareas y notificaciones a las personas integrantes solo se envían dentro de su turno (JORNADA_ID; LFT 510).
+- El coordinador ve, además, el estado de toda la comisión.
+- Los pendientes de teletrabajo y de EPP se resuelven en las pantallas de la NOM-037 (3.6 y 3.7) y de la NOM-017 (3.6); el botón «Resolver» abre esa pantalla. Este módulo solo aporta quién los recibe y cuándo se cierran.
+- Los avisos AV-1 y AV-3 de la NOM-037 llegan como notificación, no como pendiente (3.15).
 
 ### 3.5 Calendario
 
@@ -179,6 +239,10 @@ Siete pasos:
 
 Genera CSH-6 completo y la versión de difusión (CSH-8 b).
 
+**Accidentes fuera del centro (v1.2):**
+- **Lugar de teletrabajo** (INC-1 con RT_LUGAR_TIPO = «Lugar de teletrabajo», o AV-3 de la NOM-037): la investigación se hace a distancia, con la información de la persona, la lista de verificación y las fotografías ya validadas (5.12 de la NOM-037). La comisión solo visita el lugar con la autorización escrita de la persona, con el mismo formulario del portal que usa la NOM-037 para las visitas. CSH-6 imprime como lugar «Lugar de teletrabajo», sin el domicilio.
+- **Instalación de cliente** (3.18): la investigación la hace la comisión del centro de adscripción. La información del 5.9 que esté en poder del cliente la pide RH al cliente; si no la obtiene, la entrega se registra como «No proporcionada por el cliente», con fecha. CSH-6 imprime como lugar el nombre de la instalación.
+
 ### 3.8 Medidas
 
 Registro CSH_MEDIDA, con filtros por centro, estado, prioridad y origen. La Empresa responde con CSH-9 (regla de la sección 5.6). El seguimiento lo registran los integrantes en cada recorrido, o como tarea aparte cuando vence la periodicidad de seguimiento (6.2).
@@ -196,14 +260,16 @@ Pantalla para la mesa de la asamblea o para quienes reúnen firmas, con acceso t
 
 **Captura:**
 - mesa y asistencia (o firmas de conformidad);
-- candidaturas, ya filtradas por lugar de prestación y CLASIFICACION = Base;
+- candidaturas, ya filtradas con la validación 5.1.4;
 - votos y cargo obrero.
 
 **Lo que ve la Empresa:** únicamente la relación de personas del centro y el resultado final, sin intervenir.
 
+**Relación de personas del centro (v1.2):** las de CSH_PLANTILLA_CENTRO a la fecha, incluidas las que trabajan en teletrabajo y en instalaciones de clientes; todas pueden votar o firmar. Con la variante de asamblea, la mesa puede registrar la asistencia por videollamada (CSH_ASAMBLEA_ENLACE); quien asiste así cuenta como presente y firma la lista en la plataforma.
+
 ### 3.11 Reportes (público por QR)
 
-- Formulario sin cuenta, con opción anónima.
+- Formulario sin cuenta, con opción anónima. Las personas que trabajan a distancia (teletrabajo o instalaciones de clientes) lo encuentran en su portal, con su centro de adscripción ya elegido.
 - Tipos: condición insegura, propuesta, violencia laboral o acontecimiento traumático severo, riesgo grave e inminente y, solo en centros con HAY_BIPEDESTACION = Sí, falla de asiento o de área de descanso (flujo en 3.13).
 - **Riesgo grave e inminente:** dispara el procedimiento RI de la NOM-030 y avisa de inmediato a NOM030_RI_PUESTOS_AVISO, sin esperar a la comisión.
 - **Violencia laboral o acontecimiento traumático severo:** se canaliza (sección 12) y no se guarda el contenido en la comisión.
@@ -255,6 +321,88 @@ Un «No cumple» genera una recomendación con el flujo normal del recorrido (co
 
 La ficha los muestra como evidencia de su punto 5, sin captura doble.
 
+### 3.14 Convocatoria y su publicación (CSH-1 B) (v1.2)
+
+1. **Captura.** Asistente de un paso por pantalla. Las fechas se validan al capturarlas (5.1.6 y 5.1.7).
+2. **Personal que trabaja a distancia.** Si en el centro hay personas con TELETRABAJO_ACTIVO = Sí o personas adscritas al centro que trabajan en una instalación de cliente (3.18), la convocatoria les llega por un medio a distancia y queda registrado:
+   - CSH_PUB_DISTANCIA_MEDIO: Portal / Correo / Portal y correo;
+   - CSH_PUB_DISTANCIA_FECHA: con «Portal», la pone el sistema al publicar en el portal de cada persona; con «Correo», se captura.
+   - La constancia de publicación lo imprime (texto en el anexo de integración).
+3. **Fotografía de la colocación** (CSH_FOTO_PUBLICACION): opcional y recomendada. Si falta, aviso en ámbar: «Sin fotografía, la publicación se acredita con la firma de quien publicó y de dos testigos. La fotografía la refuerza; puedes subirla después.» El botón «Registrar la publicación» sigue activo. Si se sube después, la constancia se vuelve a generar con la frase «Se adjunta fotografía de su colocación».
+4. **Fila N037-16 de la NOM-037** (5.14): en un centro con NOM037_REQUIERE = Sí, se lee de aquí. Está en «Cumple» si la última convocatoria CSH-1 B del centro tiene CSH_PUB_DISTANCIA_MEDIO y CSH_PUB_DISTANCIA_FECHA dentro del periodo de candidaturas. Con sindicato (CSH-1 A) la convocatoria es del sindicato y la fila sigue con captura manual, como hoy. La parte de la comisión mixta de capacitación es de Axia CYA.
+
+### 3.15 Teletrabajo: lo que hace la comisión (v1.2; solo con NOM037_REQUIERE = Sí)
+
+Las pantallas son las de la especificación de la NOM-037 (3.6 y 3.7). Este módulo aporta las personas integrantes, sus permisos, sus pendientes y el acta donde se adopta la lista.
+
+| Tarea | Regla |
+|---|---|
+| Adoptar la lista de verificación (NOM-037, 4.17) | Acuerdo en el acta de sesión CSH-11 (3.16). Al firmarse el acta se registra NOM037_LV_ADOPCION (versión y fecha) y la fila N037-05 pasa a «Cumple» |
+| Acusar la hoja de riesgos (NOM037-IR) | La firma un integrante de cualquier representación; el primer acuse cierra el pendiente de todos (NOM037_IR_ACUSE_CSH_FECHA) |
+| Revisar el lugar de teletrabajo de cada persona | Resultado Apto / Apto con medidas / No apto («Listo para teletrabajar», «Listo, con ajustes», «No se puede teletrabajar ahí»). Firma al menos un integrante de cada representación; nunca la persona evaluada. **Sin fecha límite, sin vencimiento ni escalamiento; un solo recordatorio, al recibir la lista** |
+| Recibir los avisos AV-1 y AV-3 | Notificación a las personas integrantes del centro. El AV-1 de hecho grave llega sin tipo ni descripción: «Se recibió un aviso que atiende otra área» (lo atiende el responsable de la NOM-035). El AV-3 abre INC-1 en Axia RH y, con él, la investigación (3.7). La comisión no canaliza estos avisos: la NOM-037 los dirige |
+| Consultar lo del 5.12 | Listas, fotografías, validaciones y T1 de las personas en teletrabajo adscritas al centro, en pantalla, con bitácora de accesos. No se descargan ni se integran a EXP-019 |
+
+Reglas:
+- **Facilidades del 5.14 (C27).** Las personas integrantes que trabajan parte de su jornada en teletrabajo participan por videollamada en las sesiones (CSH-11) y, con la variante de asamblea, en la designación. Los recorridos son presenciales y dentro de su jornada.
+- **Sin puntos de verificación de teletrabajo** en los recorridos (mapa, apartado 4).
+- **Centro sin representación de las personas trabajadoras** porque todo el personal está en teletrabajo total (CSH-12 con ese motivo): la lista la adopta el representante de la Empresa con constancia y la Empresa valida los lugares (NOM-037, 3.6). Este módulo solo aporta el acta de hechos.
+
+### 3.16 Acta de sesión de la comisión (CSH-11) (v1.2; aprobada por el usuario el 18/12/2026, provisional)
+
+La NOM-019 vigente no establece sesiones periódicas: la comisión opera con recorridos. Pero otras NOMs le piden acuerdos que no pueden esperar al siguiente recorrido. CSH-11 es el acta para esos acuerdos.
+
+1. **Acuerdos pendientes** (CSH_ACUERDOS_PENDIENTES, por comisión). Cada NOM que necesita un acuerdo deposita uno con: NOM de origen, clave, texto del acuerdo tomado de su modelo (con las variables resueltas), anexo si lo hay y el registro que se hace al firmarse. Carga inicial: «Adoptar la lista de verificación de teletrabajo, versión X» (NOM-037, modelo LV, apartado 2; registra NOM037_LV_ADOPCION).
+2. **Pendiente** «Celebra una sesión para: [acuerdos]» al secretario y al coordinador (con <15, a la representación de las personas trabajadoras). **Sin fecha límite, sin recordatorio y sin alerta**: lo operativo no se programa (criterio del usuario, 07 y 08/12/2026). La sesión puede celebrarse el mismo día que un recorrido, con su propia acta.
+3. **Asistente:** fecha, hora, lugar o «por videollamada»; personas presentes (al menos una de cada representación); asesor, si asiste (sin voto).
+4. **Acuerdos:** primero los de otras NOMs, en el orden en que llegaron; después, si la comisión quiere, acuerdos propios en texto libre. El ordinal (PRIMERO, SEGUNDO…) lo pone el sistema según el orden.
+5. **Por cada acuerdo de otra NOM:** «Se aprueba» o «Se pospone» (con nota). Si la comisión quiere cambiar el contenido (por ejemplo, reactivos de la lista), el cambio se hace en la NOM de origen, que genera una versión nueva y sustituye el acuerdo pendiente. Lo pospuesto sigue en CSH_ACUERDOS_PENDIENTES.
+6. **Firma:** las personas presentes. Al quedar firmada, cada acuerdo aprobado hace su registro en la NOM de origen y sale de la lista de pendientes. La Empresa recibe copia por notificación; no hace falta su acuse.
+
+### 3.17 Equipo de protección personal (v1.2; solo con NOM017_REQUIERE = Sí)
+
+**Opinión sobre la selección del EPP** (NOM-017-STPS-2024, 5.3 a) 4; NOM-017, especificación v1.1, 3.6):
+- La NOM-017 envía la selección a la persona titular de NOM030_RESPONSABLE y a los integrantes vigentes de CSH_INTEGRANTES del centro. Este módulo le da la lista de destinatarios y el pendiente «Da tu opinión sobre el equipo de protección elegido».
+- Cada integrante responde por su cuenta en la pantalla de la NOM-017: «Sin observaciones» / «Recomiendo con cambios» / «No recomiendo», con texto si no es «Sin observaciones». Si la comisión quiere una postura común, puede acordarla en sesión (CSH-11) y cada integrante la responde igual; no es obligatorio.
+- Para opinar, la persona integrante ve en modo de consulta el análisis de riesgos (NOM017-AR) y la propuesta de selección de su centro.
+- Destinatarios según el estado de la comisión (4.1): con «Vigente», «Integración incompleta», «Integración por ajustar» o «Periodo vencido», las personas integrantes vigentes; con «Sin comisión», «En integración» o «Sin representación posible», nadie de la comisión, y la NOM-017 deja la constancia «sin comisión constituida».
+- El plazo (NOM017_DIAS_RECOMENDACION) y sus avisos los fija la NOM-017. La falta de respuesta no bloquea la firma de la selección.
+
+**Puntos de verificación PV-017** (CSH_PUNTOS_VERIFICACION; texto y fundamento de «NOM-017 - Diagnóstico y diseño», 4.5):
+
+| Clave | Punto (lenguaje sencillo) | Fundamento (NOM-017-STPS-2024) | Se incluye en |
+|---|---|---|---|
+| PV-017-01 | Las personas del área usan el equipo de protección que corresponde a su puesto | 5.10 a) | Todas las áreas del centro |
+| PV-017-02 | El equipo está en buen estado: sin daños, sin desgaste excesivo, no caducado | 5.3 b); 7.1 e) | Todas las áreas del centro |
+| PV-017-03 | Guantes, calzado, mascarillas, tapones y ropa de protección no se comparten | 5.3 d) | Todas las áreas del centro |
+| PV-017-04 | Las áreas donde el equipo es obligatorio están señalizadas | 5.11 | Áreas con NOM017_AREA_USO_OBLIGATORIO = Sí |
+| PV-017-05 | Hay equipo disponible para visitantes en el acceso a esas áreas | 5.5 a) | Áreas con NOM017_AREA_USO_OBLIGATORIO = Sí |
+| PV-017-06 | Las personas de contratistas portan su equipo | 5.10 b) | Todas las áreas del centro |
+| PV-017-07 | El equipo se guarda en el lugar y la forma indicados | 7.1 m) | Todas las áreas del centro |
+| PV-017-08 | Hay contenedores para el equipo contaminado o desechado | 7.1 n), p) | Todas las áreas del centro |
+| PV-017-09 | La ropa de protección contaminada no se lleva a casa | 7.1 o) | Todas las áreas del centro |
+| PV-017-10 | El procedimiento del equipo está disponible para consulta en el área | 7.2 | Todas las áreas del centro |
+
+- Solo en centros con NOM017_REQUIERE = Sí. Cada punto admite «No aplica» (por ejemplo, PV-017-06 en un área sin contratistas).
+- Un «No cumple» sigue el flujo normal del recorrido (consenso, CSH-5, CSH_MEDIDA y CSH-9). Como el fundamento es una NOM, la Empresa no ve «No procedente» (5.6).
+- Los recorridos no sustituyen la supervisión de uso de la NOM-017 (NOM017_FRECUENCIA_SUPERVISION).
+
+**Medidas sobre EPP** (CSH_MED_EPP, Sí/No): vale Sí, sin edición, si la medida sale de un punto PV-017; en las demás medidas, la comisión la puede marcar. Cuando la Empresa responde «Aceptada» o «Alternativa equivalente» a una medida con CSH_MED_EPP = Sí, la NOM-017 recibe el evento de revalidación de su análisis («NOM-017 - Diagnóstico y diseño», 4.2, paso 9, y 6).
+
+### 3.18 Instalaciones de clientes REPSE (v1.2; N3.1, decisión del usuario del 09/12/2026)
+
+Las instalaciones de los clientes no son de la Empresa: ahí la Empresa solo responde por su propio personal.
+
+- **En la instalación no hay** comisión, filas N019, tarjeta, ruta, carteles con QR, recorridos ni puntos BIP o PV-017 de este módulo. La comisión del cliente es la que recorre su instalación.
+- **El personal que trabaja ahí** pertenece a la comisión de su centro de adscripción (CT_DOMICILIO):
+  - cuenta ahí para el tramo (CSH_PLANTILLA_CENTRO, sección 1) y en la base de la mayoría (CSH_PLANTILLA_FECHA);
+  - recibe la convocatoria por el medio a distancia (3.14) y puede votar o firmar;
+  - no puede ser candidato a la representación de las personas trabajadoras, porque no labora en el centro (7.2; mismo criterio que el teletrabajo total, C27). Aprobado por el usuario el 18/12/2026 (provisional).
+- **Reportes:** los envía desde su portal (3.11). Un reporte de condición insegura en la instalación no se califica para recorrido, porque la comisión no recorre ahí: un integrante lo transmite como CSH_MEDIDA con origen «Reporte», CSH_MED_LUGAR = la instalación y la recomendación precargada «Gestionar con el cliente beneficiario la corrección de la condición reportada», editable. La Empresa responde con CSH-9.
+- **Riesgo grave e inminente en la instalación:** aviso inmediato a RH para que la Empresa proteja a su personal y lo gestione con el cliente. No dispara el procedimiento RI de la NOM-030, que no aplica en la instalación.
+- **Accidentes:** los investiga la comisión del centro de adscripción (3.7).
+- **Medidas** con CSH_MED_LUGAR = instalación: se siguen solo en CSH_MEDIDA. No crean acción en el programa de la NOM-030, que no aplica en la instalación.
+
 ---
 
 ## 4. Estados
@@ -269,6 +417,9 @@ La ficha los muestra como evidencia de su punto 5, sin captura doble.
 | Integración incompleta | Vacante sin cubrir (baja, cambio de centro o a confianza) o paridad rota |
 | Integración por ajustar | TRAMO019 cambió de «<15» a «≥15» y la integración no corresponde (sección 7.2) |
 | Periodo vencido | CSH_PERIODO_FIN pasado sin acta de renovación |
+| Sin representación posible (v1.2) | CSH-12 firmada y vigente: no hay quien pueda integrar la representación de las personas trabajadoras (5.9) |
+
+Con «Sin representación posible», las filas N019-01 y N019-06 no pasan a «Cumple»: el acta documenta el intento y la causa, no resuelve el incumplimiento. El estado se revisa con cada alta, baja o cambio de clasificación o de modalidad en el centro; en cuanto hay al menos una persona elegible (5.1.4), RH recibe el aviso «Ya hay personas que pueden representar: repite la convocatoria» y el estado vuelve a «Sin comisión» o a «Integración incompleta».
 
 ### 4.2 Medidas
 
@@ -278,7 +429,7 @@ Una medida solo llega a «Concluida» con evidencia adjunta. Las medidas aceptad
 
 ### 4.3 Documentos
 
-Borrador → Pendiente de firma → Firmado → Entregado (acuse) → No vigente (solo CSH-10 y versiones superadas de CSH-4).
+Borrador → Pendiente de firma → Firmado → Entregado (acuse) → No vigente (solo CSH-10, versiones superadas de CSH-4 y CSH-12 cuando se integra la comisión). CSH-11 no lleva acuse de la Empresa: termina en «Firmado».
 
 ### 4.4 Filas de la matriz
 
@@ -290,14 +441,30 @@ Se usan los estados comunes de la NOM-030: No aplica · Por determinar · Pendie
 
 ### 5.1 Integración
 
-1. **Paridad.** El acta no se emite con distinto número de integrantes por parte (LFT 509).
+1. **Paridad.** El acta no se emite con distinto número de integrantes por parte (LFT 509). La Empresa solo elige a sus representantes y, con ≥15, su cargo: no captura funciones ni justificación (v1.2; 5.2 de la NOM-019, cuyas «funciones por desempeñar» son las del acuerdo TERCERO de CSH-3).
 2. **Cargos con ≥15.** Debe haber un coordinador y un secretario, uno de cada representación según CSH_CARGO_OBRERO.
 3. **Cargos con <15.** Un integrante por parte, sin cargos.
-4. **Representación obrera.** Solo personas con lugar de prestación en el centro y CLASIFICACION = Base. Con TELETRABAJO al 100 %, la persona no puede ser candidata.
+4. **Representación obrera** (v1.2). Puede ser candidata la persona que cumple las tres condiciones:
+   - su lugar de prestación titular es el centro (PERSONA_CENTRO_HISTORIAL); no lo es quien trabaja en una instalación de cliente (3.18);
+   - CLASIFICACION = Base;
+   - PORC_TIEMPO_DOMICILIO < 100 (C27). Con PORC_TIEMPO_DOMICILIO = 100 no puede ser candidata; con menos, sí, y recibe las facilidades del 3.15.
+
+   Quien no cumple puede votar o firmar.
 5. **Requisitos previos de CSH-3:**
-   - CSH_SOLICITUD con acuse (variante A) o con constancia de publicación y fotografía (variante B);
+   - CSH_SOLICITUD con acuse (variante A) o con la constancia de publicación firmada por quien publicó y dos testigos (variante B). La fotografía no es requisito (v1.2);
    - CSH_DESIGNACION u oficio sindical cargado.
 6. **Convocatoria.** La fecha de la asamblea o del inicio de firmas no puede ser anterior a CSH_FECHA_PUBLICACION más CSH_DIAS_PUBLICACION_CONVOCATORIA.
+7. **Fechas de la convocatoria** (v1.2; corrida 4, 4.4):
+
+   | Regla | Cuándo se revisa | Si no se cumple |
+   |---|---|---|
+   | CSH_FECHA_CIERRE_CANDIDATURAS no anterior a la fecha de firma de CSH-1 | Al firmar la solicitud | No deja firmar: «El cierre de candidaturas ya pasó. Cambia la fecha.» |
+   | Inicio de firmas (CSH_FIRMAS_INICIO) o fecha de la asamblea no anterior a CSH_FECHA_CIERRE_CANDIDATURAS | Al capturar la solicitud | No deja continuar: «Primero se registran las candidaturas y después se vota o se firma.» |
+   | CSH_FIRMAS_FIN no anterior a CSH_FIRMAS_INICIO | Al capturar la solicitud | No deja continuar |
+   | CSH_FECHA_PUBLICACION no posterior a CSH_FECHA_CIERRE_CANDIDATURAS | Al registrar la publicación | Aviso: «Publicaste después de que cerraban las candidaturas. Cambia las fechas de la convocatoria y vuelve a firmarla.» Botón principal «Cambiar fechas», que crea una nueva versión de la solicitud para firma |
+   | CSH_FECHA_RETIRO no anterior a CSH_FECHA_CIERRE_CANDIDATURAS | Al registrar la publicación | No deja registrar: «La convocatoria debe seguir publicada al menos hasta que cierren las candidaturas.» |
+
+8. **Envío a distancia** (v1.2). Si el centro tiene personas en teletrabajo o personas adscritas que trabajan en instalaciones de clientes, «Registrar la publicación» pide CSH_PUB_DISTANCIA_MEDIO y CSH_PUB_DISTANCIA_FECHA. CSH_PUB_DISTANCIA_FECHA no puede ser posterior a CSH_FECHA_CIERRE_CANDIDATURAS (mismo mensaje que la publicación tardía).
 
 ### 5.2 Mayoría (P4)
 
@@ -336,6 +503,22 @@ Se usan los estados comunes de la NOM-030: No aplica · Por determinar · Pendie
 
 - El programa incluye siempre los ocho temas del 10.2 e integra a todas las personas integrantes vigentes.
 - Si una persona va a participar en un recorrido sin haber concluido la inducción, el sistema avisa (sin bloquear).
+
+### 5.8 Acta de sesión (CSH-11) (v1.2)
+
+- Al menos una persona presente de cada representación.
+- Al menos un acuerdo.
+- Un acuerdo de otra NOM no se edita en la sesión: se aprueba o se pospone (3.16).
+- No se firma con un acuerdo cuya versión ya no es la vigente en la NOM de origen: el sistema lo sustituye por la versión nueva y pide revisarlo.
+
+### 5.9 Acta de hechos sobre la representación (CSH-12) (v1.2; aprobada por el usuario el 18/12/2026, provisional)
+
+Se ofrece en tres casos, con su motivo (CSH_HECHOS_MOTIVO):
+- **Convocatoria sin resultado:** una convocatoria (CSH-1 B) terminó sin candidaturas, sin asistencia a la asamblea o, en la variante de firmas, sin persona que supere la mitad (CSH_HECHOS_CAUSA). Se adjunta la convocatoria con su constancia.
+- **Solo personal de confianza:** ninguna persona del centro tiene CLASIFICACION = Base (LFT 183).
+- **Nadie trabaja en el centro:** todas las personas de CSH_PLANTILLA_CENTRO tienen PORC_TIEMPO_DOMICILIO = 100 o trabajan en instalaciones de clientes (7.2; C27).
+
+El sistema verifica el motivo con los datos (solo deja elegir el que se cumple). La firman el representante y dos testigos. No sustituye a la comisión ni cambia el estado de las filas N019 (4.1).
 
 ---
 
@@ -398,6 +581,12 @@ Anclas:
 | Difusión | Si un evento que exige aviso no tiene CSH_DIFUSION en CSH_ALERTA_DIAS | RH |
 | Constancia sin acuse | CSH_ALERTA_DIAS después de emitida | Persona integrante |
 | Reporte de falla de asiento sin transmitir | CSH_ALERTA_DIAS después de recibido | Coordinador, secretario |
+| Lugar de teletrabajo por revisar (v1.2) | **Una vez**, al recibir la lista; sin vencimiento ni escalamiento | Integrantes de la comisión del centro, salvo la persona evaluada |
+| Aviso AV-1 o AV-3 de una persona en teletrabajo (v1.2) | Inmediato; el AV-1 de hecho grave, sin tipo ni descripción | Integrantes de la comisión del centro |
+| Ya hay personas que pueden representar (v1.2) | Al aparecer la primera persona elegible en un centro con «Sin representación posible» | RH, AEXIS |
+| Opinión sobre el EPP (v1.2) | Los que fija la NOM-017 (a la mitad de NOM017_DIAS_RECOMENDACION y al vencer) | Integrantes que no han respondido |
+
+Sin aviso (lo operativo no se programa): los acuerdos pendientes de sesión (3.16) y la publicación sin fotografía (solo el aviso en ámbar de la pantalla, 3.14).
 
 Los avisos a personas trabajadoras se envían dentro de su turno. Los avisos a RH, Dirección y AEXIS siguen la regla general de notificaciones de Axia Plataforma.
 
@@ -434,12 +623,16 @@ El plan es común a todo el software y lo diseña Axia Plataforma. Esta sección
 | N019-21, N019-19 | Facilidades no acreditadas | Vigente; cualquier mes genera la advertencia |
 | N019-25 | Dictamen de unidad de verificación vencido (opcional) | No genera advertencia: es estratégico |
 
+Con «Sin representación posible» (4.1), N019-01 sigue en el plan con su advertencia; la pantalla del plan muestra la fecha del acta de hechos y su motivo. Las instalaciones de clientes no aportan pendientes (3.18).
+
 ---
 
 ## 8. Medidas y conexión con la NOM-030
 
-- Cada recomendación confirmada en CSH-5, cada medida de CSH-6 y cada reporte de falla de asiento o de área de descanso transmitido (3.13.1) crea una fila de CSH_MEDIDA.
-- La respuesta «Aceptada» o «Alternativa» crea una acción en el programa de la NOM-030 (filas ACC_*), con origen «Comisión» (encargo a la NOM-030). La acción y la medida comparten responsable, fechas, evidencia y estado.
+- Cada recomendación confirmada en CSH-5, cada medida de CSH-6, cada reporte de falla de asiento o de área de descanso transmitido (3.13.1) y cada reporte de una instalación de cliente transmitido (3.18) crea una fila de CSH_MEDIDA.
+- Campos nuevos de CSH_MEDIDA (v1.2): CSH_MED_EPP (3.17) y CSH_MED_LUGAR (centro, por omisión, o la instalación de cliente; 3.18).
+- La respuesta «Aceptada» o «Alternativa» crea una acción en el programa de la NOM-030 (filas ACC_*), con origen «Comisión» (encargo a la NOM-030). La acción y la medida comparten responsable, fechas, evidencia y estado. Excepción: las medidas con CSH_MED_LUGAR = instalación de cliente se siguen solo en CSH_MEDIDA (3.18).
+- Con CSH_MED_EPP = Sí, la respuesta «Aceptada» o «Alternativa» manda además el evento de revalidación a la NOM-017 (3.17).
 - Los hallazgos de cada acta quedan disponibles como insumo del inciso a) de la siguiente versión del diagnóstico de la NOM-030.
 - El acuse de recepción del diagnóstico y del programa de la NOM-030 por la comisión lo genera la NOM-030 (bloque de acuses). Este módulo solo aporta CSH_INTEGRANTES, de donde se derivan CSH_INTEGRANTE_NOMBRE y CSH_INTEGRANTE_REPRESENTACION.
 
@@ -451,6 +644,7 @@ El plan es común a todo el software y lo diseña Axia Plataforma. Esta sección
 - **Recorrido extraordinario automático.** El evento de resultado del riesgo de trabajo (encargo a Axia RH) con incapacidad permanente o defunción abre un recorrido extraordinario.
 - **Información de la Empresa (5.9).** La solicitud llega a RH como tarea. La entrega se registra con fecha y acuse de la comisión.
 - **Sin Axia RH.** La investigación se abre a mano. El sistema pide los mismos datos mínimos.
+- **Lugar del evento** (v1.2). Con RT_LUGAR_TIPO = «Lugar de teletrabajo» (INC-1, o AV-3 de la NOM-037) o con el evento en una instalación de cliente, la investigación la abre la comisión del centro de adscripción (CT_DOMICILIO) y sigue las reglas de 3.7. El domicilio del lugar de teletrabajo no se copia.
 
 ---
 
@@ -462,7 +656,7 @@ El plan es común a todo el software y lo diseña Axia Plataforma. Esta sección
 | CSH-8 b | Al cerrar una investigación | Versión sin identificación de la persona |
 | CSH-8 c | Al cerrar un recorrido con medidas | Medidas propuestas |
 
-- Se publican en la plataforma y como PDF para LUGARES_PUBLICACION, con registro de publicación: fecha, lugares y fotografía opcional.
+- Se publican en la plataforma y como PDF para LUGARES_PUBLICACION, con registro de publicación: fecha, lugares y fotografía opcional. Las personas que trabajan a distancia los reciben en su portal (v1.2).
 - Todos llevan CSH_QR_REPORTE.
 
 ---
@@ -473,6 +667,14 @@ El plan es común a todo el software y lo diseña Axia Plataforma. Esta sección
 - **Programa anual (CSH-7).** Asigna el curso anual (10.2 a a h).
 - **Temas e) y f).** Los imparte AEXIS con contenido derivado de las NOMs activas del centro (CSH_CAP_NOMS_CENTRO). Se registran como sesión en el calendario.
 - **Evidencia.** Las constancias son la evidencia de N019-17 y N019-18. La DC-3 es opcional y la decide Axia CYA.
+- **Filas de MATRIZ_CAPACITACION_NOM** (v1.2; ya cargadas en la interfaz con Axia CYA v1.4, sin cambios):
+
+| CAP_ID | Fuente | Tema | Para quién | Ingreso | Periodicidad | Evidencia | Fila |
+|---|---|---|---|---|---|---|---|
+| CAP-019-01 | NOM-019, sección 11 de esta especificación | Inducción de integrantes de la comisión de seguridad e higiene (10.2 a a d) | Alta en CSH_INTEGRANTES | Sí, al ser designado | — | Constancia de Axia CYA (DC-3 opcional) | N019-18 |
+| CAP-019-02 | NOM-019, 5.13 | Capacitación anual de integrantes (10.2 a a h; e y f, AEXIS con las NOMs del centro) | Integrantes vigentes de CSH_INTEGRANTES | No | PERIODICIDAD_CSH_CAPACITACION | Constancias de Axia CYA (DC-3 opcional) | N019-17 |
+
+  Los temas de teletrabajo y de EPP no generan filas de este módulo: son de la NOM-037 (CAP-037) y de la NOM-017 (CAP-017).
 
 ---
 
@@ -501,6 +703,8 @@ El plan es común a todo el software y lo diseña Axia Plataforma. Esta sección
 | CSH-8 | Avisos de difusión | a / b / c | Difusión | No | CONSERVACION_CSH |
 | CSH-9 | Respuesta a medidas | Por origen | Medidas | No | CONSERVACION_CSH |
 | CSH-10 | Nombramiento / constancia de integración | A Empresa / B personas trabajadoras | CSH-3 firmada | **EMPRESA_MEMBRETE** | Mientras esté vigente y CONSERVACION_CSH después |
+| CSH-11 (v1.2) | Acta de sesión de la comisión | — | CSH_SESION | No | CONSERVACION_CSH, y mientras esté vigente lo que adoptó (por ejemplo, la versión de la lista de teletrabajo) |
+| CSH-12 (v1.2) | Acta de hechos sobre la representación de las personas trabajadoras | Por CSH_HECHOS_MOTIVO | CSH_HECHOS | No | CONSERVACION_CSH desde que se integra la comisión |
 | EXP-019 | Índice del expediente | — | A petición | No | No se conserva; se genera cada vez |
 
 La conservación es mínima. El sistema no borra automáticamente: marca como «Conservación cumplida» y deja la depuración a decisión de la Empresa.
@@ -517,6 +721,10 @@ La conservación es mínima. El sistema no borra automáticamente: marca como «
 8. CSH-8.
 9. CSH-7 y constancias.
 10. Facilidades (acuerdo SÉPTIMO de CSH-3).
+11. Actas de sesión CSH-11 (v1.2).
+12. Actas de hechos CSH-12, si las hay (v1.2).
+
+Las validaciones de lugares de teletrabajo, sus fotografías y las opiniones sobre EPP no entran a EXP-019: viven en EXP-037 y EXP-017.
 
 El periodo por omisión es el ejercicio en curso y el anterior (8.3 i), y se puede ampliar.
 
@@ -528,6 +736,8 @@ El periodo por omisión es el ejercicio en curso y el anterior (8.3 i), y se pue
 - **Varios firmantes por documento,** en cualquier orden.
 - **Si el representante también es integrante,** firma una sola vez.
 - **CSH-2 nunca pide firma de la Empresa.**
+- **CSH-11** (v1.2): las personas integrantes presentes, con FES; sin acuse de la Empresa.
+- **CSH-12** (v1.2): el representante de la Empresa y dos testigos.
 
 ---
 
@@ -541,11 +751,12 @@ El periodo por omisión es el ejercicio en curso y el anterior (8.3 i), y se pue
 | INTEGRANTE_CSH — coordinador | Expediente de su comisión; NOMs del centro; diagnóstico y programa de la NOM-030; medidas; investigaciones (versión completa) | Programa, abre recorridos e investigaciones, entrega actas, propone capacitación, canaliza |
 | INTEGRANTE_CSH — secretario | Igual | Convoca, integra actas y capacitación, recaba firmas, custodia el expediente, canaliza |
 | INTEGRANTE_CSH — vocal / integrante (<15) | Igual | Captura hallazgos, revisa actas, participa en investigaciones, canaliza |
+| INTEGRANTE_CSH — cualquier cargo (v1.2) | Con NOM037_REQUIERE = Sí: listas, fotografías, validaciones y T1 de las personas en teletrabajo adscritas al centro (5.12 de la NOM-037), en pantalla y con bitácora; avisos AV-1 y AV-3 (el de hecho grave, sin tipo ni descripción). Con NOM017_REQUIERE = Sí: análisis de riesgos y propuesta de selección del EPP, solo consulta | Adopta la lista (en sesión), acusa NOM037-IR, valida lugares (nunca el propio), opina sobre el EPP |
 | ASESOR_CSH | Todo el expediente de la comisión | Comenta; sin firma ni voto |
 | Mesa de designación (temporal) | Solo el evento de designación y la relación de personas del centro | Captura asistencia, firmas, votos y resultado |
 | Persona trabajadora (QR) | Solo el formulario | Envía reportes |
 
-**Ningún perfil de la comisión ve:** salarios, expediente laboral, datos clínicos, resultados individuales de la NOM-035, contenido de las canalizaciones ni información de otros centros. Los accesos a investigaciones quedan en bitácora.
+**Ningún perfil de la comisión ve:** salarios, expediente laboral, datos clínicos, resultados individuales de la NOM-035, contenido de las canalizaciones, descripción de los hechos graves de la NOM-037, domicilios de teletrabajo fuera de la pantalla de validación ni información de otros centros. T1 se ve solo en lo que toca al equipo de teletrabajo. Los accesos a investigaciones y a lo del 5.12 quedan en bitácora.
 
 ---
 
@@ -563,19 +774,26 @@ Las filas N019-01 a N019-27 son las de «NOM-019 - Diagnóstico y diseño», apa
 
 Las filas N019-02, N019-10 y N019-12 conservan su cómputo en días naturales (6.1). Ver también la sección 7 para su entrada al plan anual.
 
+Cambios de la v1.2:
+- Las filas se instancian solo en lugares con LUGAR_TIPO = «Centro propio». En una instalación de cliente no hay filas N019 (3.18).
+- N019-04 (solicitud): con la variante B, su evidencia es la constancia firmada por quien publicó y dos testigos; la fotografía es opcional.
+- Las filas N019 no leen nada de las tareas de teletrabajo ni de EPP: esas evidencias alimentan filas de la NOM-037 (N037-04, N037-05, N037-16) y de la NOM-017 (N017-04).
+
 ---
 
 ## 16. Diccionario de variables
 
 ### 16.1 Reutilizadas (Axia RH y base común)
 
-PATRON_RAZON_SOCIAL, PATRON_RFC, PATRON_ACTIVIDAD, REP_NOMBRE, HAY_BIPEDESTACION, PUESTO_BIPEDESTACION, PUESTO_ASIENTO_EN_PUESTO, CENTRO_DESCANSO_BIPEDESTACION, CENTRO_DESCANSO_UBICACION (Axia RH, 03/12/2026), CENTRO_NOMBRE, CENTRO_DOMICILIO, CENTRO_ESTADO, CENTRO_MUNICIPIO_ESTADO, CENTRO_REGISTRO_PATRONAL, CENTRO_PLANTILLA_NUM, PERSONA_CENTRO_HISTORIAL, LUGARES_PUBLICACION, SINDICATO, SINDICATO_NOMBRE, SINDICATO_REPRESENTANTE, DESIGNACION_OBRERA, CLASIFICACION, PUESTO, AREA, JORNADA_ID, TRAB_NOMBRE, TRAB_EMAIL, TRAB_TELEFONO, TELETRABAJO, INC-1, LUGAR_FIRMA, FECHA_FIRMA.
+PATRON_RAZON_SOCIAL, PATRON_RFC, PATRON_ACTIVIDAD, REP_NOMBRE, HAY_BIPEDESTACION, PUESTO_BIPEDESTACION, PUESTO_ASIENTO_EN_PUESTO, CENTRO_DESCANSO_BIPEDESTACION, CENTRO_DESCANSO_UBICACION (Axia RH, 03/12/2026), CENTRO_NOMBRE, CENTRO_DOMICILIO, CENTRO_ESTADO, CENTRO_MUNICIPIO_ESTADO, CENTRO_REGISTRO_PATRONAL, CENTRO_PLANTILLA_NUM, PERSONA_CENTRO_HISTORIAL, LUGARES_PUBLICACION, SINDICATO, SINDICATO_NOMBRE, SINDICATO_REPRESENTANTE, DESIGNACION_OBRERA, CLASIFICACION, PUESTO, AREA, JORNADA_ID, TRAB_NOMBRE, TRAB_EMAIL, TRAB_TELEFONO, TELETRABAJO_ACTIVO y PORC_TIEMPO_DOMICILIO (sustituyen a TELETRABAJO, v1.2), CT_DOMICILIO, RT_LUGAR_TIPO, INC-1, LUGAR_FIRMA, FECHA_FIRMA. De Axia Plataforma: LUGAR_TIPO (v1.2).
 
 Ninguna variable de este módulo usa AUTORIDAD_INSPECCION ni NUM_REPRESENTANTES_POR_PARTE ni REPRESENTANTES_SUPLENTES.
 
 ### 16.2 De otras líneas de Axia NOMs
 
-NOM030_DIAG_FECHA, RESPONSABLES_NOMS, NOM030_RI_PUESTOS_AVISO, programa de la NOM-030 (filas ACC_*), COMPLIANCE_MEDIO_QUEJAS (Axia Compliance, provisional), responsable de la NOM-035, UMBRALES_NOM, MATRIZ_OBLIGACIONES, motor de aplicabilidad (NOMs activas del centro).
+NOM030_DIAG_FECHA, NOM030_RESPONSABLE, RESPONSABLES_NOMS, NOM030_RI_PUESTOS_AVISO, programa de la NOM-030 (filas ACC_*), COMPLIANCE_MEDIO_QUEJAS (Axia Compliance, provisional; nombre canónico CANAL_DENUNCIAS desde el 13/12/2026), responsable de la NOM-035, UMBRALES_NOM, MATRIZ_OBLIGACIONES, MATRIZ_CAPACITACION_NOM, motor de aplicabilidad (NOMs activas del centro).
+
+De la NOM-037 (v1.2): NOM037_REQUIERE, NOM037_LV_ADOPCION, NOM037_LV_VERSION, NOM037_IR_ACUSE_CSH_FECHA, NOM037_VL (y sus campos), NOM037_AVISO, fila N037-16. De la NOM-017 (v1.2): NOM017_REQUIERE, NOM017_AREA_USO_OBLIGATORIO, NOM017_SE_RECOMENDACION, NOM017_DIAS_RECOMENDACION, fila N017-04.
 
 ### 16.3 Del módulo
 
@@ -591,6 +809,10 @@ Definición completa (nivel, tipo y validación) en el apartado «Impacto en el 
 | Calendario | CSH_REC_HORA_PROG, CSH_REC_DURACION_EST, CSH_REC_CONVOCADOS, CSH_PROG_BITACORA, CSH_PROG_VERSION, CSH_CAL_RESPUESTA | Comisión en la plataforma (9) |
 | Catálogos de plataforma | CSH_PUNTOS_VERIFICACION, CSH_INV_CLASIF_CATEGORIA (categorías de la Guía de referencia I), CSH_CAUSAS_NO_ADMITIDAS (nuevo; textos de culpa individual), catálogo de fundamentos obligatorios para P6 (marca en MATRIZ_OBLIGACIONES) | Modelos de operación; esta especificación |
 | Tabla de plazos | Claves de la sección 6.1 | Esta especificación |
+| Convocatoria (v1.2) | CSH_FOTO_PUBLICACION (evento; archivo opcional), CSH_PUB_DISTANCIA_MEDIO (evento; Portal / Correo / Portal y correo; obligatoria si hay personal a distancia), CSH_PUB_DISTANCIA_FECHA (evento; fecha), CSH_ASAMBLEA_ENLACE (evento; texto o enlace; opcional) | Modelos de integración, «Impacto en el sistema» |
+| Conteo (v1.2) | CSH_PLANTILLA_CENTRO (sistema, por centro; sección 1). CSH_PLANTILLA_FECHA y CSH_REC_PLANTILLA pasan a leerla | Esta especificación |
+| Sesiones y hechos (v1.2) | CSH_SESION y CSH_HECHOS (eventos); CSH_ACUERDOS_PENDIENTES (por comisión); CSH_SES_* y CSH_ACU_* (acta de sesión); CSH_HECHOS_* (acta de hechos) | Modelos de operación (CSH-11); Modelos de integración (CSH-12) |
+| Otras NOMs (v1.2) | CSH_OPINION_EPP (evento; lo crea la NOM-017); CSH_MED_EPP (Sí/No) y CSH_MED_LUGAR (centro o instalación) en CSH_MEDIDA; filas PV-017-01 a PV-017-10 del catálogo | Esta especificación (3.17 y 3.18) |
 | Trabajo de pie (v1.1) | CSH_REP_TIPO (tipos de 3.11; incluye «Falla de asiento o de área de descanso»), CSH_REP_FALLA (tipo de falla, catálogo de 3.13.1), CSH_REP_DESCARTE_MOTIVO, CSH_MED_ORIGEN (Recorrido / Investigación / Reporte), CSH_RESP_ORIGEN (valor nuevo «Reporte»); derivadas CSH_BIP_FALLAS_ABIERTAS, CSH_BIP_ULTIMA_VERIFICACION y CSH_BIP_HALLAZGOS; filas BIP-1 a BIP-4 del catálogo | Esta especificación (3.13); Modelos de operación (CSH-9) |
 
 ### 16.4 Eliminadas (no programar)
@@ -598,6 +820,8 @@ Definición completa (nivel, tipo y validación) en el apartado «Impacto en el 
 - CSH_DISPOSITIVO: sustituida por CSH_MODO_CAPTURA.
 - NOMS_DIAS_AJUSTE_TRAMO: descartada por C18.
 - Captura provisional de CSH_* en la configuración NOMs del centro: sustituida por CSH_INTEGRANTES.
+- CSH_EMP_FUNCIONES y su validación (v1.2): la Empresa no justifica a sus representantes (corrida 2, sección 5).
+- TELETRABAJO como condición de la validación 5.1.4 (v1.2): sustituida por PORC_TIEMPO_DOMICILIO (C27).
 
 ---
 
@@ -606,8 +830,10 @@ Definición completa (nivel, tipo y validación) en el apartado «Impacto en el 
 | Destino | Encargo | Bloquea |
 |---|---|---|
 | Axia RH | CENTRO_FECHA_INICIO_OPERACIONES; CENTRO_NUM_TURNOS; evento de cambio de CLASIFICACION; evento de resultado del riesgo de trabajo ligado a INC-1; SINDICATO por centro (si aplica); RIT, art. 11 (el 54.2 quedó resuelto en el RIT v1.9); nota del criterio de comisiones (C3); EMPRESA_MEMBRETE | No. Mientras tanto, captura provisional en la configuración NOMs y apertura manual del extraordinario |
-| Axia Plataforma | Firma de CSH-1 a CSH-10 con varios firmantes y acuse; calendario común; perfiles INTEGRANTE_CSH y ASESOR_CSH; notificaciones dentro del turno; captura móvil sin conexión; QR; asistente con IA; hoja membretada; plan anual de cumplimiento | Firma y perfiles: sí, para operar en la plataforma (sin ellos, solo papel). Los demás no |
-| NOM-030 | Origen «Comisión» en ACC_*; derivación de CSH_* | No |
+| Axia Plataforma | Firma de CSH-1 a CSH-12 con varios firmantes y acuse (CSH-11 y CSH-12 son nuevos en la v1.2); calendario común; perfiles INTEGRANTE_CSH y ASESOR_CSH; notificaciones dentro del turno; captura móvil sin conexión; QR; asistente con IA; hoja membretada; plan anual de cumplimiento. Si crea un conteo común por centro de adscripción para la NOM-019, la NOM-030 y la NOM-035, sustituye a CSH_PLANTILLA_CENTRO | Firma y perfiles: sí, para operar en la plataforma (sin ellos, solo papel). Los demás no |
+| NOM-030 | Origen «Comisión» en ACC_*; derivación de CSH_*. Sin acción en su programa para medidas de instalaciones de clientes (3.18) | No |
+| NOM-037 | Pantallas de 3.6 y 3.7; deposita el acuerdo de adopción en CSH_ACUERDOS_PENDIENTES y recibe NOM037_LV_ADOPCION al firmarse CSH-11; lee CSH_PUB_DISTANCIA_* para N037-16; adopta en su siguiente versión el nombre «acta de sesión (CSH-11)» y «acta de hechos (CSH-12)» donde hoy cita «acta de sesión» y «acta de hechos de la NOM-019» | No (hasta que exista CSH-11, la adopción se programa como en la NOM-037 v1.0) |
+| NOM-017 | Pantalla de 3.6 (opinión); lee CSH_INTEGRANTES y el estado de la comisión; recibe el evento de revalidación de las medidas con CSH_MED_EPP = Sí | No |
 | NOM-035 | Recepción de canalizaciones del 6.5; redacción de D02 | No |
 | Axia Compliance | Recepción de canalizaciones del 6.4 en COMPLIANCE_MEDIO_QUEJAS | No (sin él, la canalización va a RH con aviso) |
 | Axia CYA | Cursos de inducción y anual; cápsulas | No (sin ellos, CSH-7 se imparte presencial y se cargan constancias) |
@@ -620,6 +846,8 @@ Definición completa (nivel, tipo y validación) en el apartado «Impacto en el 
 
 1. No verificado: vigencia y dirección de las herramientas informáticas de la STPS del 9.7 y 9.8. Ningún texto las cita.
 2. Fase 3 del calendario (conexión de cuenta) y asistente con IA: se programan después.
+3. CSH-11 (3.16), CSH-12 (5.9) y la regla de candidatura del personal de instalaciones de clientes (3.18) quedaron aprobadas el 18/12/2026, provisionales. Mientras tanto se programa como está escrito.
+4. Instalaciones de clientes: la entrega de información del 5.9 y el acceso para investigar dependen del contrato de la Empresa con su cliente (Axia REPSE). Sin él, la entrega se registra como «No proporcionada por el cliente» (3.7).
 
 ---
 
@@ -629,11 +857,11 @@ Se programan **literalmente** desde los modelos aprobados, sin corregir la redac
 
 | Documentos | Fuente |
 |---|---|
-| CSH-1, CSH-2, CSH-3 | «NOM-019 - Modelos de integración de la comisión» |
-| CSH-4 a CSH-9, EXP-019 | «NOM-019 - Modelos de operación de la comisión» |
+| CSH-1, CSH-2, CSH-3, CSH-12 | «NOM-019 - Modelos de integración de la comisión» (ajustado el 18/12/2026: CSH-1 B con fotografía opcional y envío a distancia; CSH-3 sin justificación de la representación de la Empresa y con la facilidad del 5.14; CSH-12 nuevo) |
+| CSH-4 a CSH-9, CSH-11, EXP-019 | «NOM-019 - Modelos de operación de la comisión» (ajustado el 18/12/2026: CSH-11 nuevo; CSH-5 y CSH-6 con el conteo y el lugar del evento; EXP-019 con los puntos 11 y 12) |
 | CSH-10 | «NOM-019 - Modelo de nombramiento y constancia de integrante» |
 
-Para el repositorio: el Cerebro copia esos tres documentos junto con esta especificación, como anexos de textos.
+Para el repositorio: el Cerebro copia esos tres documentos junto con esta especificación, como anexos de textos. **Aviso:** las copias del repositorio de «Modelos de integración» (CSH-3, acuerdo SÉPTIMO d) y de «Modelo de nombramiento y constancia» (CSH-10 A y B, punto 3) conservan frases sobre el «dispositivo propio» que el usuario mandó quitar el 02/12/2026. Rigen las del proyecto: la de integración, en su versión del 18/12/2026; la de CSH-10, sin cambios en la v1.2.
 
 ---
 
@@ -665,3 +893,23 @@ Para el repositorio: el Cerebro copia esos tres documentos junto con esta especi
 | 22 | Persona trabajadora reporta por QR una silla con el respaldo roto | Llega a la bandeja; un integrante lo confirma; se crea CSH_MEDIDA con origen «Reporte», prioridad Alta y fundamento obligatorio; la Empresa no ve «No procedente» en CSH-9 |
 | 23 | Reporte de falla sin confirmar después de CSH_ALERTA_DIAS | Aviso al coordinador y al secretario |
 | 24 | Recorrido el 15/02/2027 en un centro con puestos de pie sin asiento en el puesto | La lista trae BIP-2 y BIP-3, pero no BIP-4 (vigente desde el 03/03/2027); si el puesto tiene asiento, trae BIP-1 |
+| 25 | Constituir la comisión con la Empresa representada por una persona (v1.2) | No se piden funciones ni justificación; el acuerdo PRIMERO imprime «Cargo en la comisión» (o «Integrante» con <15) |
+| 26 | Registrar la publicación de la convocatoria sin fotografía | Se registra; aviso en ámbar; la constancia no dice «Se adjunta fotografía»; CSH-3 se puede emitir |
+| 27 | Subir la fotografía después | La constancia se regenera con «Se adjunta fotografía de su colocación» |
+| 28 | Firmar una solicitud con el cierre de candidaturas en el pasado | Bloqueado: «El cierre de candidaturas ya pasó. Cambia la fecha.» |
+| 29 | Registrar una publicación posterior al cierre de candidaturas | Aviso y botón «Cambiar fechas»; nueva versión de la solicitud para firma |
+| 30 | Firmas del 10/12 al 09/12 | No deja continuar |
+| 31 | Candidatura de una persona con PORC_TIEMPO_DOMICILIO = 60 | Elegible; si queda designada, puede sesionar por videollamada |
+| 32 | Candidatura de una persona con PORC_TIEMPO_DOMICILIO = 100 | No aparece como candidata; sí puede votar o firmar |
+| 33 | Centro con personas en teletrabajo: registrar la publicación sin el medio a distancia | No deja registrar; con «Portal», la fecha se llena sola y N037-16 pasa a «Cumple» |
+| 34 | La NOM-037 deposita la adopción de la lista versión 1 | Pendiente «Celebra una sesión para: adoptar la lista de verificación de teletrabajo, versión 1» al secretario y al coordinador, sin fecha límite ni recordatorio |
+| 35 | Sesión con dos acuerdos: la adopción y uno propio | CSH-11 imprime PRIMERO (adopción, con la lista anexa) y SEGUNDO (propio); al firmarse, NOM037_LV_ADOPCION queda con versión y fecha y N037-05 pasa a «Cumple» |
+| 36 | La comisión pospone la adopción | CSH-11 la registra como pospuesta; el acuerdo sigue pendiente; N037-05 sigue «Pendiente» |
+| 37 | Llega la lista de una persona en teletrabajo | Un solo recordatorio a los integrantes del centro, salvo la persona evaluada; sin vencimiento; la validación se cierra con la firma de un integrante de cada representación |
+| 38 | AV-1 de hecho grave | Los integrantes reciben «Se recibió un aviso que atiende otra área», sin tipo ni descripción |
+| 39 | AV-3 de accidente en el lugar de teletrabajo | INC-1 con «Lugar de teletrabajo»; investigación abierta en la comisión del centro de adscripción; CSH-6 imprime «Lugar de teletrabajo» sin domicilio; la visita solo con autorización escrita |
+| 40 | La NOM-017 envía una selección de EPP; la comisión está «Vigente» con cuatro integrantes | Cuatro pendientes «Da tu opinión…»; cada uno se cierra con la respuesta de su titular; al vencer NOM017_DIAS_RECOMENDACION se cierran los que falten |
+| 41 | Recorrido en un centro con NOM017_REQUIERE = Sí; un área sin uso obligatorio | La lista trae PV-017-01 a 03 y 06 a 10, sin PV-017-04 y 05; un «No cumple» crea una medida con CSH_MED_EPP = Sí y la Empresa no ve «No procedente» |
+| 42 | La Empresa acepta una medida con CSH_MED_EPP = Sí | Acción en el programa de la NOM-030 y evento de revalidación en la NOM-017 |
+| 43 | Centro con 10 personas propias y 8 adscritas que trabajan en instalaciones de clientes | CSH_PLANTILLA_CENTRO = 18; TRAMO019 = ≥15; las 8 votan o firman y no pueden ser candidatas; la instalación no tiene tarjeta, filas N019 ni recorridos |
+| 44 | Centro cuyo personal está todo en teletrabajo total | Solo se ofrece CSH-12 con el motivo «Nadie trabaja en el centro»; estado «Sin representación posible»; N019-01 no pasa a «Cumple»; cuando entra una persona elegible, aviso «Ya hay personas que pueden representar» |
