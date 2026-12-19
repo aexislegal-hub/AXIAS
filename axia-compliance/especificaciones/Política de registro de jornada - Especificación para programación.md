@@ -2,7 +2,7 @@
 
 **Especificación para programación v1.0** · 19/12/2026 · Hilo 5 de Axia Compliance (registro de jornada)
 
-**Estado.** El usuario aprobó en revisión final el modelo maestro (corte 4, 18/12/2026; PR 21 y PR 36): `modelos/Política de registro de jornada (COMP-RJ).md` v1.0. Esta especificación sale de ese modelo. El usuario la aprobó el 19/12/2026, con los puntos propios ER1 a ER6 (sección 13) y los textos de 11.2 y 11.3, todos con la recomendación. Falta que el Cerebro la integre en `especificaciones/`.
+**Estado.** El usuario aprobó en revisión final el modelo maestro (corte 4, 18/12/2026; PR 21 y PR 36): `modelos/Política de registro de jornada (COMP-RJ).md` v1.0. Esta especificación sale de ese modelo. El usuario la aprobó el 19/12/2026, con los puntos propios ER1 a ER6 (sección 13) y los textos de 11.2 y 11.3, todos con la recomendación. La redactó el hilo 5 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -358,9 +358,9 @@ Además, los textos de 11.2 y 11.3 (aprobados el 19/12/2026).
 
 ## 14. Encargos que derivan de esta especificación (los escribe el Cerebro)
 
-- **Axia Plataforma:** (a) variables de 12.3; (b) firma con código de cada respuesta (no repudio); (c) pantallas 3.1, 3.3 y 3.4, y sección de 3.2; (d) folio COMP-RX; (e) filas de conservación de 5.5. Complementa PL-11.
-- **Axia RH:** (a) excluir de la pregunta los casos de V7 y anular confirmaciones según 4.1; (b) atributo de puesto de V4 y alerta de cambio de puesto; (c) agrupar las preguntas por periodo (ER3) y exponer COMPLIANCE_RJ_CONFIRMACION en la corrección de 7.3 del módulo 9. Complementa RH-13.
-- **Axia CYA:** disparadores de 9.2. Complementa CYA-4.
+- **Axia Plataforma:** (a) variables de 12.3; (b) firma con código de cada respuesta (no repudio); (c) pantallas 3.1, 3.3 y 3.4, y sección de 3.2; (d) folio COMP-RX; (e) filas de conservación de 5.5. Complementa PL-11 (encargo del 19/12/2026).
+- **Axia RH:** (a) excluir de la pregunta los casos de V7 y anular confirmaciones según 4.1; (b) atributo de puesto de V4 y alerta de cambio de puesto; (c) agrupar las preguntas por periodo (ER3) y exponer COMPLIANCE_RJ_CONFIRMACION en la corrección de 7.3 del módulo 9. Complementa RH-13 (encargo del 19/12/2026).
+- **Axia CYA:** disparadores de 9.2. Complementa CYA-4 (encargo del 19/12/2026).
 
 ---
 

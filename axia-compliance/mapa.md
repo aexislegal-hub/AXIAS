@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.15 · 18/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.16 · 19/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.16 (19/12/2026):** especificación para programación de la política de registro de jornada aprobada y en `especificaciones/` (2).
 
 **Cambios de la v1.15 (18/12/2026):** especificación para programación del código de ética y la política de integridad y anticorrupción aprobada y en `especificaciones/` (2).
 
@@ -57,7 +59,7 @@ Al 13/12/2026:
 - Hilo 3 (política de tecnologías de la información): **cerrado** el 15/12/2026. Política COMP-TI y formatos COMP-TR y COMP-TD v1.0 en `modelos/`; decisiones T1 a T5 (registro, sección 3); encargos a Axia RH (RH-6 a RH-9), Axia Plataforma (PL-5 y PL-6) y Axia CYA (CYA-2) del 15/12/2026; Nota de Cerebro en COMP-CC v1.3. Especificación para programación v1.0 aprobada el 15/12/2026 (`especificaciones/`), con sus encargos.
 - Hilo 4 (exámenes médicos y alcohol y drogas): **cerrado** el 15/12/2026. Política COMP-EM y formatos COMP-ES y COMP-EA v1.0 en `modelos/`; decisiones M1 a M6 (registro, sección 3); encargos a Axia RH (RH-10 a RH-12), Axia Plataforma (PL-7 a PL-10), Axia CYA (CYA-3) y Axia NOMs del 15/12/2026; corte 3 en `cortes/` (PR 18). Especificación para programación v1.0 aprobada el 16/12/2026 (PR 20); carácter «Servicio médico» de COMP-CC v1.4 aprobado por el usuario el 16/12/2026; pendiente COMP-EM v1.1 tras RH-14.
 - Hilo 8 (código de ética y anticorrupción): **cerrado** el 18/12/2026. COMP-CE, COMP-AN y formatos COMP-DI y COMP-RG v1.0, y cuestionario de personalización del código, en `modelos/`; decisiones B1 a B7 (registro, sección 3); C12 y C13; encargos a Axia RH (RH-18), Axia Plataforma (PL-15 y PL-16) y Axia CYA (CYA-6) del 18/12/2026; Nota de Cerebro en COMP-CI v1.2. Especificación para programación v1.0 aprobada el 18/12/2026 (PR 41).
-- Hilo 5 (registro de jornada): **cerrado** el 18/12/2026. Política COMP-RJ v1.0 en `modelos/`; decisiones J1 a J5 (registro, sección 3); C9 y C11; encargos a Axia RH (RH-13), Axia Plataforma (PL-11) y Axia CYA (CYA-4) del 18/12/2026. Sin especificación para programación todavía.
+- Hilo 5 (registro de jornada): **cerrado** el 18/12/2026. Política COMP-RJ v1.0 en `modelos/`; decisiones J1 a J5 (registro, sección 3); C9 y C11; encargos a Axia RH (RH-13), Axia Plataforma (PL-11) y Axia CYA (CYA-4) del 18/12/2026. Especificación para programación v1.0 aprobada el 19/12/2026 (PR 44), con encargos complementarios del mismo día.
 - Hilo 6 (trabajo híbrido y jornada flexible): **cerrado** el 16/12/2026. Política COMP-HJ y formatos COMP-HS y COMP-HR v1.0 en `modelos/`; decisiones H1 a H6 (registro, sección 3); C10; encargos a Axia RH (RH-15 a RH-17), Axia Plataforma (PL-12 a PL-14), Axia NOMs (aviso) y Axia CYA (CYA-5) del 16/12/2026; corte 3 en `cortes/` (PR 24). Especificación para programación v1.0 aprobada el 17/12/2026 (PR 29).
 
 En el software existe ya una pestaña de Compliance con la gráfica «Cumplimiento por categoría» (Axia NOMs, corrida 1, punto 11). Su contenido se revisa cuando esta línea defina su tablero.
