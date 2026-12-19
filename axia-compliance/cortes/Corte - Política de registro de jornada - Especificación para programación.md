@@ -1,8 +1,8 @@
 # AXIA COMPLIANCE — POLÍTICA DE REGISTRO DE JORNADA
 
-**Especificación para programación v0.1 (propuesta)** · 19/12/2026 · Hilo 5 de Axia Compliance (registro de jornada)
+**Especificación para programación v1.0** · 19/12/2026 · Hilo 5 de Axia Compliance (registro de jornada)
 
-**Estado.** El usuario aprobó en revisión final el modelo maestro (corte 4, 18/12/2026; PR 21 y PR 36): `modelos/Política de registro de jornada (COMP-RJ).md` v1.0. Esta especificación sale de ese modelo. **Falta que el usuario apruebe los puntos propios ER1 a ER6 (sección 13) y los textos de 11.2.** Al aprobarse, el Cerebro la pasa a `especificaciones/` como v1.0.
+**Estado.** El usuario aprobó en revisión final el modelo maestro (corte 4, 18/12/2026; PR 21 y PR 36): `modelos/Política de registro de jornada (COMP-RJ).md` v1.0. Esta especificación sale de ese modelo. El usuario la aprobó el 19/12/2026, con los puntos propios ER1 a ER6 (sección 13) y los textos de 11.2 y 11.3, todos con la recomendación. Falta que el Cerebro la integre en `especificaciones/`.
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -291,7 +291,7 @@ Los correos nunca llevan fechas, horas, respuestas ni explicaciones (notificacio
 | COMP-RJ | Política de registro de jornada | `modelos/Política de registro de jornada (COMP-RJ).md` | Sistema, por empresa y versión | Representante legal; firma de todas las personas activas | No; versión | 5.5 |
 | COMP-RX | Comunicación de exención del registro de jornada (y su revocación) | Texto de 11.3 (ER2) | Sistema, por persona | Firma de la persona; con negativa, dos testigos | COMP-RX | 5.5 |
 
-### 11.2 Textos del sistema (plantillas cerradas; **por aprobar**)
+### 11.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 19/12/2026)
 
 | Clave | Texto |
 |---|---|
@@ -302,7 +302,7 @@ Los correos nunca llevan fechas, horas, respuestas ni explicaciones (notificacio
 | TXT-RJ-EXENTA | «La Empresa te eximió de registrar tu jornada. Puedes registrarla si lo deseas.» |
 | TXT-RJ-EXENCION-RIESGO | «Si eximes a esta persona, la Empresa no tendrá registro de su jornada para defenderse de un reclamo de tiempo extra. La exención no cambia sus límites de jornada, descansos ni tiempo extra. ¿Continuar?» |
 
-### 11.3 Texto de COMP-RX (ER2; por aprobar)
+### 11.3 Texto de COMP-RX (ER2; aprobado por el usuario el 19/12/2026)
 
 > **COMUNICACIÓN DE EXENCIÓN DEL REGISTRO DE JORNADA**
 >
@@ -341,9 +341,9 @@ COMPLIANCE_RJ_VERSION, COMPLIANCE_RJ_FECHA, COMPLIANCE_RJ_VENTANA_MIN, COMPLIANC
 
 ---
 
-## 13. Puntos propios de la especificación (por aprobar)
+## 13. Puntos propios de la especificación (aprobados por el usuario el 19/12/2026, con la recomendación)
 
-| # | Punto | Opciones | Recomendación |
+| # | Punto | Opciones | Recomendación (aprobada) |
 |---|---|---|---|
 | **ER1** | **Acuse vigente** (5.1) | (a) Firma nueva solo si cambian los apartados 3, 4 o 5; (b) en toda versión nueva | **(a).** Mismo criterio que COMP-TI, COMP-EM y COMP-HJ: un cambio de redacción no justifica volver a firmar |
 | **ER2** | **Forma de la exención** (2.3) | (a) Comunicación COMP-RX con firma de la persona, con efectos desde la firma; (b) solo aviso en el portal con registro de lectura | **(a).** La firma prueba que la persona sabía que no tenía que registrar; sin ella, la falta de registro puede leerse como omisión de la Empresa |
@@ -352,7 +352,7 @@ COMPLIANCE_RJ_VERSION, COMPLIANCE_RJ_FECHA, COMPLIANCE_RJ_VENTANA_MIN, COMPLIANC
 | **ER5** | **Conteo tras un expediente sugerido** (5.2) | (a) Vuelve a cero; (b) sigue la ventana móvil | **(a).** Con la ventana móvil, el siguiente registro del mes volvería a generar otro expediente por los mismos hechos |
 | **ER6** | **Umbral de alerta por equipo** (5.4) | (a) 10 % de los días trabajados, configurable; (b) sin alerta | **(a).** COMP-RJ 7.3 obliga a RH a avisar a la dirección cuando se repitan en un equipo; sin umbral la regla no se puede ejecutar |
 
-Además, los textos de 11.2 y 11.3.
+Además, los textos de 11.2 y 11.3 (aprobados el 19/12/2026).
 
 ---
 
