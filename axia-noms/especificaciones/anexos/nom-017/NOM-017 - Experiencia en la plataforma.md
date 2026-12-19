@@ -2,6 +2,8 @@
 
 Conversación NOM-017 · 04/12/2026, act. 06/12/2026 · Estado: **revisada por el usuario el 05/12/2026 (provisional); actualizada con la revisión de sencillez y flujo aprobada el 06/12/2026**.
 
+**Cambios del 18/12/2026 (especificación v1.2):** tablero «Por confirmar» por preguntas pendientes; «Opera» con la selección firmada; ronda con las personas no aptas aparte; autorización de descuento en el kiosco; valor de reposición solo en reutilizables; sin cápsulas; instalación de cliente sin pasos 6 y 7. Donde este documento difiera, manda la especificación v1.2.
+
 **Cambios del 06/12/2026 (revisión de sencillez y flujo):**
 - ruta de ocho pasos;
 - precargas en Configura y un supervisor por centro por omisión;
@@ -46,7 +48,7 @@ Rigen las diez reglas de experiencia de la línea (corrida 1, sección 2): ningu
 - **Nombre:** «Equipo de protección personal · NOM-017».
 - **Anillo de avance** de la ruta y porcentaje de cumplimiento de sus filas obligatorias.
 - **Botón con el siguiente paso** («Analiza los riesgos», «Elige el equipo», «Entrega el equipo a 4 personas»).
-- **Por confirmar si te aplica.** Mientras NOM017_REQUIERE = Por determinar, la tarjeta aparece en la fila «Por confirmar si te aplican» con «Responder N preguntas» (P21 y las de P06 a P15 sin respuesta). Si las respuestas la activan, pasa a la fila normal con el paso «Analiza los riesgos».
+- **Por confirmar si te aplica.** Mientras falte alguna pregunta del paso 2 (v1.2; antes decía «mientras NOM017_REQUIERE = Por determinar»), la tarjeta aparece en la fila «Por confirmar si te aplican» con «Responder N preguntas» (P21 y las de P06 a P15 sin respuesta). Si las respuestas la activan, pasa a la fila normal con el paso «Analiza los riesgos».
 - **No aplica.** Con un análisis firmado que no requiere equipo, la tarjeta sale del tablero y se consulta en «Ver obligaciones», con el análisis como evidencia.
 
 ---
@@ -209,6 +211,7 @@ La persona responsable de entrega puede ser la misma que la supervisora; el sist
 ## 11. Entrega
 
 > v1.1: las verificaciones solo se preguntan en la primera entrega, en un cambio de modelo o talla, o con ajuste; el motivo y el destino se sugieren; el valor de reposición lleva la leyenda de que no se cobra por desgaste normal (especificación, 3.9).
+> v1.2: el valor de reposición solo se pide en equipo reutilizable; después de la firma de recibido, pantalla aparte de autorización de descuento con «Firmar la autorización» y «No firmar» (especificación, 3.9).
 
 
 **Modo kiosco en el almacén:**
@@ -231,6 +234,7 @@ La persona responsable de entrega puede ser la misma que la supervisora; el sist
 ## 12. «Mi equipo», supervisión, tablero e inspección
 
 > v1.1: en la ronda, «Todos con su equipo completo» y solo se marcan las excepciones; en el portal, «Conoce los riesgos de tu puesto y tu equipo» (especificación, 3.12 y 3.13).
+> v1.2: «Opera» se abre con la selección firmada; en la ronda, las personas que todavía no pueden hacer tareas expuestas van aparte y no se marcan solas como excepción; sin cápsulas (especificación, 3.1, 3.12 a 3.14).
 
 
 **«Mi equipo»** (portal de la Persona Trabajadora, visor sin descarga):
@@ -248,7 +252,7 @@ La persona responsable de entrega puede ser la misma que la supervisora; el sist
   - si existen, ofrece abrir el procedimiento del RIT;
   - si falta algo, la causa es de la Empresa: crea el pendiente para resolverla y no sanciona.
 
-**Inspección hoy** (botón común de la línea): EXP-017 del centro en el orden del 9.3; lista de lo que falta, con botón; lista de verificación física; muestra de personas según la Tabla 1 de la norma, con una cápsula de repaso en «Mi equipo» (BP).
+**Inspección hoy** (botón común de la línea): EXP-017 del centro en el orden del 9.3; lista de lo que falta, con botón; lista de verificación física; muestra de personas según la Tabla 1 de la norma. Sin cápsula de repaso (v1.2).
 
 ---
 
@@ -304,4 +308,4 @@ Ningún documento de la NOM-017 lleva el membrete de AEXIS.
 - figuras de la sección 6 como funciones calculadas;
 - códigos de firma NOM017-AR, SE, PU, CR, RE y CT.
 
-**Encargo a Axia CYA:** cápsulas por tipo de equipo, enlazables desde las fichas y desde «Mi equipo».
+**Axia CYA:** sin cápsulas (v1.2; N3.6 de la corrida 4). «Mi equipo» muestra como repaso las fichas del procedimiento.

@@ -1,14 +1,21 @@
 # NOM-019 — Modelos de integración de la comisión de seguridad e higiene
 
-Conversación NOM-019 · 02/12/2026 · Estado: **borrador para revisión**. No es la versión final para programación.
+Conversación NOM-019 · 02/12/2026 · Ajustado el 18/12/2026 para la especificación v1.2 · Estado: CSH-1 a CSH-3 aprobados por el usuario (02/12/2026, provisionales); los ajustes del 18/12/2026 aplican encargos del mapa; CSH-12 es nuevo y fue aprobado por el usuario el 18/12/2026 (provisional).
 
-Tres modelos, que sustituyen la convocatoria, la constancia de publicación y el acta de integración del usuario (ver «NOM-019 - Depuración de los documentos del usuario»):
+**Ajustes del 18/12/2026 (especificación v1.2):**
+- CSH-1 B: fotografía de la colocación opcional (la frase de la constancia queda condicionada); envío de la convocatoria al personal que trabaja a distancia y su registro en la constancia (NOM-037, 5.14; fila N037-16); requisitos de la candidatura con el criterio de C27 y el de las instalaciones de clientes; participación por videollamada en la asamblea.
+- CSH-2 A: asistencia por videollamada.
+- CSH-3: el acuerdo PRIMERO ya no pide las funciones que motivan cada designación de la Empresa (corrida 2, sección 5); acuerdo SÉPTIMO con la facilidad del 5.14 de la NOM-037.
+- CSH-12 nuevo: acta de hechos sobre la representación de las personas trabajadoras.
+
+Cuatro modelos. Los tres primeros sustituyen la convocatoria, la constancia de publicación y el acta de integración del usuario (ver «NOM-019 - Depuración de los documentos del usuario»):
 
 | Modelo | Documento | Fundamento | Evidencia que acredita |
 |---|---|---|---|
 | CSH-1 | Solicitud de designación: oficio al sindicato o convocatoria a las personas trabajadoras con su constancia de publicación | NOM-019, 5.3; RFSST 45, fr. III | 5.3 (el 12.3 pide evidencia documental de la solicitud) |
 | CSH-2 | Acta de designación de la representación de las personas trabajadoras (por elección en asamblea o por firmas de conformidad) | 6.2 b), 7.2, 9.1; LFT 183, 509 | Validez de la representación obrera; mayoría del centro (P4) |
 | CSH-3 | Acta de constitución, de actualización o de renovación de la comisión | 5.1, 5.2, 5.4, 5.7, 5.10, 7.1 a 7.4, 9.1, 9.2, 9.13; LFT 509, 510 | 5.1, 5.4 y 7 |
+| CSH-12 | Acta de hechos sobre la representación de las personas trabajadoras | 5.1, 5.3, 7.2; LFT 183 | Documenta por qué no se pudo integrar la representación obrera; no acredita el 5.1 |
 
 Reglas comunes:
 - Un juego de documentos por comisión y por centro.
@@ -80,10 +87,10 @@ Domicilio: {{CENTRO_DOMICILIO}}
 **3. Cuántas personas se designan.** [SI CSH_MOTIVO_SOLICITUD = Vacante]Una persona.[FIN SI][SI NO CSH_MOTIVO_SOLICITUD = Vacante]{{CSH_REPRESENTANTES_POR_PARTE}} [SI CSH_REPRESENTANTES_POR_PARTE = 1]persona[FIN SI][SI CSH_REPRESENTANTES_POR_PARTE > 1]personas[FIN SI].[FIN SI][SI TRAMO019 = ≥15] Entre ellas, la propia representación elegirá a quien ocupe el cargo de [SI CSH_CARGO_OBRERO = Secretario]secretario[FIN SI][SI CSH_CARGO_OBRERO = Coordinador]coordinador[FIN SI] de la comisión; las demás serán vocales.[FIN SI]
 
 **4. Quién puede ser representante.** Cualquier persona trabajadora que:
-a) Desempeñe sus labores directamente en este centro de trabajo.
+a) Desempeñe sus labores directamente en este centro de trabajo.[SI CSH_PERSONAL_TELETRABAJO = Sí] Puede serlo quien realiza parte de su tiempo de trabajo en teletrabajo, pero no quien lo realiza todo en teletrabajo.[FIN SI][SI CSH_PERSONAL_INSTALACION = Sí] No puede serlo quien presta sus servicios en instalaciones de clientes.[FIN SI]
 b) No ocupe un puesto de confianza.
 
-Se recomienda que tenga conocimientos o experiencia en seguridad y salud en el trabajo. Todas las personas trabajadoras del centro, incluido el personal de confianza, pueden participar en la designación.
+Se recomienda que tenga conocimientos o experiencia en seguridad y salud en el trabajo. Todas las personas trabajadoras del centro, incluido el personal de confianza, pueden participar en la designación.[SI CSH_PERSONAL_TELETRABAJO = Sí o CSH_PERSONAL_INSTALACION = Sí] Las personas trabajadoras de este centro que trabajan a distancia, en teletrabajo o en instalaciones de clientes, reciben esta convocatoria por medios electrónicos y pueden participar en la designación[SI DESIGNACION_OBRERA = Elección][SI CSH_ASAMBLEA_ENLACE] por videollamada, en {{CSH_ASAMBLEA_ENLACE}}[FIN SI][FIN SI][SI DESIGNACION_OBRERA = Designación][SI CSH_PLATAFORMA = Sí] con su firma en la plataforma[FIN SI][FIN SI].[FIN SI]
 
 **5. Registro de candidaturas.** Quien desee ser representante puede registrarse hasta el {{CSH_FECHA_CIERRE_CANDIDATURAS}}[SI CSH_PLATAFORMA = Sí] en la plataforma o[FIN SI] ante {{CSH_RECEPTOR_CANDIDATURAS}}. Las candidaturas registradas se publican en los mismos lugares que esta convocatoria. La Empresa solo verifica los requisitos del punto 4.
 
@@ -96,7 +103,7 @@ Se recomienda que tenga conocimientos o experiencia en seguridad y salud en el t
 - La asamblea se celebrará en una sesión por turno, en el horario de cada uno: {{CSH_ASAMBLEA_SESIONES}}. Los votos de todas las sesiones se suman.
 [FIN SI]
 
-La asamblea se celebra dentro de la jornada de trabajo. Se instala con la asistencia de más de la mitad de las personas trabajadoras del centro. Las personas asistentes eligen a quienes dirigen la asamblea y cuentan los votos. La Empresa proporciona el lugar y la relación de las personas trabajadoras del centro para verificar la asistencia, y no participa en la votación.
+La asamblea se celebra dentro de la jornada de trabajo. Se instala con la asistencia de más de la mitad de las personas trabajadoras del centro.[SI CSH_ASAMBLEA_ENLACE] Quien asiste por videollamada cuenta como presente.[FIN SI] Las personas asistentes eligen a quienes dirigen la asamblea y cuentan los votos. La Empresa proporciona el lugar y la relación de las personas trabajadoras del centro para verificar la asistencia, y no participa en la votación.
 [FIN SI]
 
 [SI DESIGNACION_OBRERA = Designación]
@@ -115,7 +122,7 @@ Por {{PATRON_RAZON_SOCIAL}}
 
 **CONSTANCIA DE PUBLICACIÓN**
 
-Hacemos constar que esta convocatoria se publicó el {{CSH_FECHA_PUBLICACION}} en {{LUGARES_PUBLICACION}}[SI CSH_PLATAFORMA = Sí] y en la plataforma, donde la pudieron consultar todas las personas trabajadoras del centro[FIN SI], y que permaneció publicada hasta el {{CSH_FECHA_RETIRO}}. Se adjunta fotografía de su colocación.
+Hacemos constar que esta convocatoria se publicó el {{CSH_FECHA_PUBLICACION}} en {{LUGARES_PUBLICACION}}[SI CSH_PLATAFORMA = Sí] y en la plataforma, donde la pudieron consultar todas las personas trabajadoras del centro[FIN SI], y que permaneció publicada hasta el {{CSH_FECHA_RETIRO}}.[SI CSH_PUB_DISTANCIA_MEDIO] El {{CSH_PUB_DISTANCIA_FECHA}} se envió [SI CSH_PUB_DISTANCIA_MEDIO = Portal]al portal[FIN SI][SI CSH_PUB_DISTANCIA_MEDIO = Correo]por correo electrónico[FIN SI][SI CSH_PUB_DISTANCIA_MEDIO = Portal y correo]al portal y por correo electrónico[FIN SI] de las personas trabajadoras del centro que trabajan a distancia.[FIN SI][SI CSH_FOTO_PUBLICACION] Se adjunta fotografía de su colocación.[FIN SI]
 
 ______________________________          ______________________________          ______________________________
 {{CSH_PUBLICA_NOMBRE}}                        {{CSH_TESTIGO1_NOMBRE}}                         {{CSH_TESTIGO2_NOMBRE}}
@@ -135,7 +142,7 @@ Centro de trabajo: {{CENTRO_NOMBRE}}
 Domicilio: {{CENTRO_DOMICILIO}}
 Empresa: {{PATRON_RAZON_SOCIAL}}
 
-En {{CSH_ASAMBLEA_LUGAR}}, el {{CSH_ASAMBLEA_FECHA}}, a las {{CSH_ASAMBLEA_HORA}} horas, se reunieron las personas trabajadoras del centro de trabajo, en atención a la convocatoria publicada el {{CSH_FECHA_PUBLICACION}}, para designar a sus representantes en la comisión de seguridad e higiene.[SI CSH_ASAMBLEA_POR_TURNO = Sí] La asamblea se celebró en una sesión por turno, como se detalla en el Anexo 1.[FIN SI]
+En {{CSH_ASAMBLEA_LUGAR}}, el {{CSH_ASAMBLEA_FECHA}}, a las {{CSH_ASAMBLEA_HORA}} horas, se reunieron las personas trabajadoras del centro de trabajo, en atención a la convocatoria publicada el {{CSH_FECHA_PUBLICACION}}, para designar a sus representantes en la comisión de seguridad e higiene.[SI CSH_ASAMBLEA_POR_TURNO = Sí] La asamblea se celebró en una sesión por turno, como se detalla en el Anexo 1.[FIN SI][SI CSH_ASAMBLEA_REMOTOS > 0] {{CSH_ASAMBLEA_REMOTOS}} personas asistieron por videollamada y firmaron la lista en la plataforma.[FIN SI]
 
 **1. Mesa.** Las personas asistentes eligieron para dirigir la asamblea a {{CSH_MESA_PRESIDENCIA}}, como presidente, y a {{CSH_MESA_SECRETARIA}}, como secretario, y para contar los votos a {{CSH_MESA_ESCRUTADORES}}.
 
@@ -268,11 +275,11 @@ En {{CSH_ACTA_LUGAR}}, el {{CSH_ACTA_FECHA}}, se reunieron en sesión las person
 
 **Acuerdos**
 
-**PRIMERO. Representación de la Empresa.** La Empresa, por conducto de {{REP_NOMBRE}}, designa como sus representantes, con base en las funciones que desempeñan, a las personas siguientes:
+**PRIMERO. Representación de la Empresa.** La Empresa, por conducto de {{REP_NOMBRE}}, designa como sus representantes, con base en las funciones por desempeñar en la comisión que se describen en el acuerdo TERCERO, a las personas siguientes:
 
-| Persona | Puesto | Área | Turno | Funciones que motivan la designación |
+| Persona | Puesto | Área | Turno | Cargo en la comisión |
 |---|---|---|---|---|
-| {{CSH_EMP_NOMBRE}} | {{CSH_EMP_PUESTO}} | {{CSH_EMP_AREA}} | {{CSH_EMP_TURNO}} | {{CSH_EMP_FUNCIONES}} |
+| {{CSH_EMP_NOMBRE}} | {{CSH_EMP_PUESTO}} | {{CSH_EMP_AREA}} | {{CSH_EMP_TURNO}} | [SI TRAMO019 = ≥15]{{CSH_EMP_CARGO}}[FIN SI][SI TRAMO019 = <15]Integrante[FIN SI] |
 
 **SEGUNDO. Representación de las personas trabajadoras.** Integran la representación de las personas trabajadoras las personas designadas conforme a los antecedentes:
 
@@ -305,7 +312,10 @@ El coordinador preside la comisión, integra el programa anual de recorridos y e
 a) Tiempo para desempeñar sus funciones dentro de la jornada de trabajo, sin descuento de salario.
 b) Acceso a las áreas del centro para los recorridos de verificación.
 c) El diagnóstico de seguridad y salud en el trabajo del centro y la información que requieran para investigar los accidentes y enfermedades de trabajo.
-d) Equipo y conexión para usar la plataforma en la que opera la comisión y las herramientas informáticas de la autoridad del trabajo. Ninguna persona integrante está obligada a usar un dispositivo propio.
+d) Equipo y conexión para usar la plataforma en la que opera la comisión y las herramientas informáticas de la autoridad del trabajo.
+[SI CSH_INT_TELETRABAJO = Sí]
+e) A las personas integrantes que realizan parte de su tiempo de trabajo en teletrabajo, la posibilidad de participar por videollamada en las sesiones de la comisión. Los recorridos de verificación se realizan en el centro, dentro de su jornada.
+[FIN SI]
 
 **OCTAVO. Operación en la plataforma.** La comisión programa sus recorridos, levanta sus actas, realiza sus investigaciones y recibe su capacitación en la plataforma de la Empresa. Las personas integrantes firman los documentos de la comisión por medios electrónicos o, si así lo prefieren, en papel. El expediente de la comisión se conserva en la plataforma, con acceso del secretario[SI TRAMO019 = <15] o de la representación de las personas trabajadoras[FIN SI].
 
@@ -349,18 +359,65 @@ Anexos: [SI SINDICATO = Sí]oficio de designación del sindicato[FIN SI][SI SIND
 
 ---
 
+## CSH-12. Acta de hechos sobre la representación de las personas trabajadoras
+
+(Nuevo, 18/12/2026; aprobado por el usuario el mismo día, provisional.) Se emite solo en los casos de la especificación v1.2, 5.9, y el sistema solo ofrece el motivo que se cumple con los datos. No sustituye a la comisión ni acredita el 5.1.
+
+**ACTA DE HECHOS SOBRE LA REPRESENTACIÓN DE LAS PERSONAS TRABAJADORAS EN LA COMISIÓN DE SEGURIDAD E HIGIENE**
+
+| Dato | |
+|---|---|
+| Nombre, denominación o razón social | {{PATRON_RAZON_SOCIAL}} |
+| Centro de trabajo | {{CENTRO_NOMBRE}} |
+| Domicilio | {{CENTRO_DOMICILIO}}, {{CENTRO_MUNICIPIO_ESTADO}} |
+| Número de personas trabajadoras | {{CSH_PLANTILLA_FECHA}} |
+
+En {{CSH_HECHOS_LUGAR}}, el {{CSH_HECHOS_FECHA}}, {{REP_NOMBRE}}, en representación de la Empresa, ante las personas que firman como testigos, hace constar los hechos siguientes:
+
+**1. Hechos.**
+
+[SI CSH_HECHOS_MOTIVO = Convocatoria sin resultado]
+La Empresa convocó a las personas trabajadoras del centro de trabajo a designar a sus representantes en la comisión de seguridad e higiene, mediante convocatoria del {{CSH_SOLICITUD_FECHA}}, publicada del {{CSH_FECHA_PUBLICACION}} al {{CSH_FECHA_RETIRO}}, que se adjunta con su constancia de publicación. [SI CSH_HECHOS_CAUSA = Sin candidaturas]Al cierre de candidaturas, el {{CSH_FECHA_CIERRE_CANDIDATURAS}}, ninguna persona se registró como candidata.[FIN SI][SI CSH_HECHOS_CAUSA = Sin asistencia a la asamblea]El {{CSH_ASAMBLEA_FECHA}}, a la hora y en el lugar señalados en la convocatoria, no se presentó ninguna persona trabajadora a la asamblea.[FIN SI][SI CSH_HECHOS_CAUSA = Sin mayoría de firmas]Al terminar el periodo de firmas, el {{CSH_FIRMAS_FIN}}, ninguna de las personas registradas reunió la firma de más de la mitad de las personas trabajadoras del centro.[FIN SI]
+[FIN SI]
+
+[SI CSH_HECHOS_MOTIVO = Solo personal de confianza]
+A esta fecha, todas las personas trabajadoras del centro de trabajo ocupan puestos de confianza, según la relación que se adjunta. Conforme al artículo 183 de la Ley Federal del Trabajo, no pueden ser representantes de las personas trabajadoras en la comisión.
+[FIN SI]
+
+[SI CSH_HECHOS_MOTIVO = Nadie trabaja en el centro]
+A esta fecha, ninguna de las personas trabajadoras adscritas al centro de trabajo desempeña sus labores en sus instalaciones: [SI CSH_HECHOS_TELETRABAJO_NUM > 0]{{CSH_HECHOS_TELETRABAJO_NUM}} realizan todo su tiempo de trabajo en teletrabajo[FIN SI][SI CSH_HECHOS_TELETRABAJO_NUM > 0 y CSH_HECHOS_INSTALACION_NUM > 0] y [FIN SI][SI CSH_HECHOS_INSTALACION_NUM > 0]{{CSH_HECHOS_INSTALACION_NUM}} prestan sus servicios en instalaciones de clientes[FIN SI], según la relación que se adjunta. Conforme al numeral 7.2 de la Norma Oficial Mexicana NOM-019-STPS-2011, la representación de las personas trabajadoras se integra con personas que laboran en el centro de trabajo, por lo que no hay quien pueda integrarla.
+[FIN SI]
+
+**2. Efectos.** La Empresa deja constancia de estos hechos. Esta acta no sustituye la integración de la comisión de seguridad e higiene. La Empresa volverá a convocar a la designación [SI CSH_HECHOS_MOTIVO = Convocatoria sin resultado]mediante una nueva convocatoria[FIN SI][SI NO CSH_HECHOS_MOTIVO = Convocatoria sin resultado]en cuanto en el centro haya personas trabajadoras que puedan ser representantes[FIN SI].
+
+{{CSH_HECHOS_LUGAR}}, a {{CSH_HECHOS_FECHA}}.
+
+______________________________
+{{REP_NOMBRE}}
+Por {{PATRON_RAZON_SOCIAL}}
+
+______________________________          ______________________________
+{{CSH_HECHOS_TESTIGO1_NOMBRE}}                  {{CSH_HECHOS_TESTIGO2_NOMBRE}}
+Testigo                                         Testigo
+
+Anexos: [SI CSH_HECHOS_MOTIVO = Convocatoria sin resultado]convocatoria con su constancia de publicación[SI CSH_HECHOS_CAUSA = Sin mayoría de firmas] y acta de quienes reunieron las firmas[FIN SI][FIN SI][SI NO CSH_HECHOS_MOTIVO = Convocatoria sin resultado]relación de las personas trabajadoras del centro, con nombre, puesto y [SI CSH_HECHOS_MOTIVO = Solo personal de confianza]clasificación[FIN SI][SI CSH_HECHOS_MOTIVO = Nadie trabaja en el centro]lugar donde trabajan (teletrabajo o instalación de cliente, sin domicilios)[FIN SI][FIN SI].
+
+---
+
 ## Notas de redacción
 
 1. **La Empresa no firma CSH-2.** Es un acto de las personas trabajadoras, y que no lo firme la Empresa refuerza que no intervino (decisión del usuario, 02/12/2026). La plataforma lo arma y lo resguarda, pero lo firman la mesa, quienes reunieron las firmas y las personas designadas.
 2. **«Sin mayoría acreditada» no se imprime** (P4). La variante A deja constancia objetiva de los números (plantilla y asistencia); la marca y la alerta viven en el sistema (CSH_MAYORIA = No). Con la variante B, el sistema solo permite registrar como designadas a las personas que superan la mitad de firmas. Si nadie la supera, no hay designación y se emite una nueva convocatoria.
 3. **Personal de confianza.** Puede votar o firmar, pero no ser candidato (RIT, art. 41; LFT 183). La plataforma filtra las candidaturas con CLASIFICACION y el lugar de prestación.
-4. **Representación patronal.** La designa la Empresa en el acuerdo PRIMERO, con las funciones que motivan cada designación (5.2; P5). No hay documento aparte ni votación.
+4. **Representación patronal.** La designa la Empresa en el acuerdo PRIMERO (5.2; P5). Las «funciones por desempeñar» del 5.2 son las de la comisión, que describe el acuerdo TERCERO, así que la Empresa no escribe una justificación: elige a sus representantes y, con 15 o más personas, su cargo (corrida 2, sección 5; ajuste del 18/12/2026). No hay documento aparte ni votación.
 5. **Cargo obrero alterno.** CSH_CARGO_OBRERO vale «Secretario» en el primer periodo y se alterna en cada renovación (9.1; P2). La plataforma lo calcula con CSH_PERIODO_NUM.
 6. **Fechas en lugar de plazos.** El texto nunca dice «dos años», «30 días» ni «15 días»: imprime CSH_PERIODO_FIN, CSH_FECHA_LIMITE_DESIGNACION y las fechas de publicación, calculadas con la tabla de plazos y con CSH_DIAS_PUBLICACION_CONVOCATORIA.
 7. **Fundamento.** Solo LFT 509 y NOM-019-STPS-2011. Se eliminaron la Constitución y el art. 343-D de los documentos anteriores (depuración, G1 y G2).
 8. **El acuerdo DÉCIMO** cumple P10 sin nombrar la NOM-035 ni el mecanismo por su nombre comercial; el sistema dirige la canalización a COMPLIANCE_MEDIO_QUEJAS o al responsable de la NOM-035.
 9. **Acta de actualización.** Usa el mismo modelo, con CSH_TIPO_ACTA = Actualización. Las tablas muestran la integración completa vigente, no solo a la persona que entra, para que cada acta sea autosuficiente ante la inspección (7.4).
 10. **CENTRO_FECHA_INICIO_OPERACIONES y CENTRO_NUM_TURNOS** dependen de encargos a Axia RH. Mientras no existan, se capturan en la configuración NOMs del centro.
+11. **Fotografía de la publicación (18/12/2026).** La NOM-019 no la exige: la publicación se acredita con la constancia firmada por quien publicó y dos testigos. La fotografía es recomendable porque refuerza la prueba; por eso la frase solo se imprime si se subió.
+12. **Personal a distancia (18/12/2026).** El 5.14 de la NOM-037 pide facilitar que las personas en teletrabajo participen en las comisiones; el usuario decidió (C27) que pueden ser representantes si no trabajan todo su tiempo en teletrabajo, y que las facilidades son la videollamada y el tiempo dentro de la jornada. El personal que presta servicios en instalaciones de clientes pertenece a la comisión de su centro de adscripción (N3.1): participa en la designación, pero no puede ser representante porque no labora en el centro (7.2). El usuario aprobó esta última regla el 18/12/2026 (provisional).
 
 ---
 
@@ -379,26 +436,36 @@ Anexos: [SI SINDICATO = Sí]oficio de designación del sindicato[FIN SI][SI SIND
 | CSH_ASAMBLEA_FECHA, CSH_ASAMBLEA_HORA, CSH_ASAMBLEA_LUGAR, CSH_ASAMBLEA_HORA_CIERRE | Evento | Fecha, hora, texto; la fecha no puede ser anterior a CSH_FECHA_PUBLICACION más CSH_DIAS_PUBLICACION_CONVOCATORIA | CSH-1 B, CSH-2 A |
 | CSH_ASAMBLEA_POR_TURNO, CSH_ASAMBLEA_SESIONES | Evento | Sí/No (solo con CENTRO_NUM_TURNOS > 1); tabla de sesiones | CSH-1 B, CSH-2 A |
 | CSH_FIRMAS_INICIO, CSH_FIRMAS_FIN | Evento | Fechas | CSH-1 B, CSH-2 B |
-| CSH_FECHA_PUBLICACION, CSH_FECHA_RETIRO, CSH_PUBLICA_NOMBRE, CSH_TESTIGO1_NOMBRE, CSH_TESTIGO2_NOMBRE | Evento | Fechas y texto; fotografía obligatoria | Constancia de publicación |
-| CSH_PLANTILLA_FECHA | Derivada | CENTRO_PLANTILLA_NUM a la fecha de la asamblea, del cierre de firmas o del acta | CSH-2, CSH-3 |
+| CSH_FECHA_PUBLICACION, CSH_FECHA_RETIRO, CSH_PUBLICA_NOMBRE, CSH_TESTIGO1_NOMBRE, CSH_TESTIGO2_NOMBRE | Evento | Fechas y texto; validaciones de fechas de la especificación v1.2, 5.1.7 | Constancia de publicación |
+| CSH_FOTO_PUBLICACION (18/12/2026) | Evento | Archivo opcional; si falta, aviso en ámbar sin bloqueo | Constancia de publicación (frase condicionada) |
+| CSH_PUB_DISTANCIA_MEDIO, CSH_PUB_DISTANCIA_FECHA (18/12/2026) | Evento | Portal / Correo / Portal y correo; fecha no posterior a CSH_FECHA_CIERRE_CANDIDATURAS. Obligatorias si CSH_PERSONAL_TELETRABAJO o CSH_PERSONAL_INSTALACION = Sí. Con «Portal», la fecha la pone el sistema | Constancia de publicación; fila N037-16 de la NOM-037 |
+| CSH_PERSONAL_TELETRABAJO, CSH_PERSONAL_INSTALACION (18/12/2026) | Derivadas (centro) | Sí si alguna persona de CSH_PLANTILLA_CENTRO tiene TELETRABAJO_ACTIVO = Sí / trabaja en una instalación de cliente (LUGAR_TIPO) | CSH-1 B |
+| CSH_ASAMBLEA_ENLACE (18/12/2026) | Evento | Texto o enlace; opcional | CSH-1 B |
+| CSH_ASAMBLEA_REMOTOS (18/12/2026) | Evento | Entero; personas que asistieron por videollamada; se suman a CSH_PRESENTES | CSH-2 A |
+| CSH_PLANTILLA_FECHA | Derivada | CSH_PLANTILLA_CENTRO (especificación v1.2, sección 1) a la fecha de la asamblea, del cierre de firmas o del acta | CSH-2, CSH-3, CSH-12 |
 | CSH_MESA_PRESIDENCIA, CSH_MESA_SECRETARIA, CSH_MESA_ESCRUTADORES | Evento (CSH_DESIGNACION) | Texto; los captura la mesa | CSH-2 A |
 | CSH_PRESENTES | Evento | Entero; igual al número de firmas del Anexo 1 | CSH-2 A |
 | CSH_MAYORIA | Sistema | Sí si CSH_PRESENTES (A) o las firmas de cada persona designada (B) superan la mitad de CSH_PLANTILLA_FECHA | Marca y alerta de P4 (no se imprime en B) |
-| CSH_CAND_* (NOMBRE, PUESTO, AREA, TURNO, VOTOS), CSH_VOTOS_NULOS, CSH_VOTOS_TOTAL | Evento (filas) | Candidaturas validadas: lugar de prestación en el centro y CLASIFICACION = Base | CSH-2 A |
+| CSH_CAND_* (NOMBRE, PUESTO, AREA, TURNO, VOTOS), CSH_VOTOS_NULOS, CSH_VOTOS_TOTAL | Evento (filas) | Candidaturas validadas: lugar de prestación titular en el centro, CLASIFICACION = Base y PORC_TIEMPO_DOMICILIO < 100 (especificación v1.2, 5.1.4) | CSH-2 A |
 | CSH_ELECTO_* (NOMBRE, PUESTO, AREA, TURNO, FIRMAS), CSH_CARGO_OBRERO_NOMBRE | Evento (filas) | Número de personas designadas = CSH_REPRESENTANTES_POR_PARTE (o 1 con Vacante) | CSH-2; alimenta CSH_INTEGRANTES |
 | CSH_RECABA_NOMBRE | Evento | Texto | CSH-2 B |
 | CSH_TIPO_ACTA | Evento (CSH_ACTA) | Constitución / Actualización / Renovación | CSH-3 |
 | CSH_ACTA_FECHA, CSH_ACTA_LUGAR, CSH_ACTA_ANTERIOR_FECHA, CSH_MOTIVO_ACTUALIZACION | Evento (CSH_ACTA) | Fecha y texto | CSH-2 B, CSH-3 |
 | CSH_SOLICITUD_FECHA, CSH_DESIGNACION_FECHA | Derivadas | De CSH_SOLICITUD y CSH_DESIGNACION | CSH-3 |
-| CSH_EMP_*, CSH_TRAB_* (NOMBRE, PUESTO, AREA, TURNO, CARGO), CSH_EMP_FUNCIONES | Derivadas de CSH_INTEGRANTES | Del alta (TRAB_NOMBRE, PUESTO, AREA, JORNADA_ID); funciones capturadas por la Empresa | CSH-3 |
+| CSH_EMP_*, CSH_TRAB_* (NOMBRE, PUESTO, AREA, TURNO, CARGO) | Derivadas de CSH_INTEGRANTES | Del alta (TRAB_NOMBRE, PUESTO, AREA, JORNADA_ID). **CSH_EMP_FUNCIONES se elimina** (18/12/2026): no se captura ni se valida | CSH-3 |
+| CSH_INT_TELETRABAJO (18/12/2026) | Derivada | Sí si alguna persona integrante tiene TELETRABAJO_ACTIVO = Sí | CSH-3 (acuerdo SÉPTIMO e) |
 | CSH_COORDINADOR_*, CSH_SECRETARIO_*, CSH_VOCAL_* | Derivadas de CSH_INTEGRANTES | Paridad obligatoria; validación de cargos | CSH-3 |
 | CSH_ASESOR_RAZON_SOCIAL | Derivada | De RESPONSABLES_NOMS vía CSH_ASESOR_EXTERNO | CSH-3 |
+| CSH_HECHOS_MOTIVO (18/12/2026) | Evento (CSH_HECHOS) | Convocatoria sin resultado / Solo personal de confianza / Nadie trabaja en el centro; solo se ofrece el que se cumple con los datos | CSH-12; estado «Sin representación posible» |
+| CSH_HECHOS_CAUSA (18/12/2026) | Evento | Sin candidaturas / Sin asistencia a la asamblea / Sin mayoría de firmas; obligatoria con «Convocatoria sin resultado» | CSH-12 |
+| CSH_HECHOS_LUGAR, CSH_HECHOS_FECHA, CSH_HECHOS_TESTIGO1_NOMBRE, CSH_HECHOS_TESTIGO2_NOMBRE (18/12/2026) | Evento | Texto y fecha | CSH-12 |
+| CSH_HECHOS_TELETRABAJO_NUM, CSH_HECHOS_INSTALACION_NUM (18/12/2026) | Derivadas | Personas de CSH_PLANTILLA_CENTRO con PORC_TIEMPO_DOMICILIO = 100 / en instalaciones de clientes, a la fecha del acta | CSH-12 |
 
-Variables existentes que se usan sin cambios: PATRON_RAZON_SOCIAL, PATRON_RFC, PATRON_ACTIVIDAD, REP_NOMBRE, CENTRO_NOMBRE, CENTRO_DOMICILIO, CENTRO_MUNICIPIO_ESTADO, CENTRO_REGISTRO_PATRONAL, LUGARES_PUBLICACION, SINDICATO, SINDICATO_NOMBRE, SINDICATO_REPRESENTANTE, DESIGNACION_OBRERA, TRAMO019, CSH_REPRESENTANTES_POR_PARTE, CSH_ASESOR_EXTERNO, LUGAR_FIRMA, FECHA_FIRMA. Por encargo a Axia RH: CENTRO_FECHA_INICIO_OPERACIONES y CENTRO_NUM_TURNOS.
+Variables existentes que se usan sin cambios: TELETRABAJO_ACTIVO, PORC_TIEMPO_DOMICILIO, CT_DOMICILIO, LUGAR_TIPO (18/12/2026), PATRON_RAZON_SOCIAL, PATRON_RFC, PATRON_ACTIVIDAD, REP_NOMBRE, CENTRO_NOMBRE, CENTRO_DOMICILIO, CENTRO_MUNICIPIO_ESTADO, CENTRO_REGISTRO_PATRONAL, LUGARES_PUBLICACION, SINDICATO, SINDICATO_NOMBRE, SINDICATO_REPRESENTANTE, DESIGNACION_OBRERA, TRAMO019, CSH_REPRESENTANTES_POR_PARTE, CSH_ASESOR_EXTERNO, LUGAR_FIRMA, FECHA_FIRMA. Por encargo a Axia RH: CENTRO_FECHA_INICIO_OPERACIONES y CENTRO_NUM_TURNOS.
 
 Reglas:
 - CSH-3 no se emite sin CSH_SOLICITUD con acuse o constancia de publicación (N019-04) ni sin CSH_DESIGNACION o el oficio sindical.
-- N019-01 y N019-06 pasan a «Cumple» solo con CSH-3 firmada por todas las personas integrantes.
+- N019-01 y N019-06 pasan a «Cumple» solo con CSH-3 firmada por todas las personas integrantes. CSH-12 no las cumple (18/12/2026).
 - Al firmarse CSH-3 se activan: los usuarios INTEGRANTE_CSH, la tarea de inducción de cada persona nueva (N019-18), el aviso de difusión de la relación de integrantes (N019-16) y, en la constitución y la renovación, el plazo del programa de recorridos (N019-10).
 
 Dependencia de firma electrónica (encargo, con el 8 pendiente de varios firmantes):
@@ -406,3 +473,4 @@ Dependencia de firma electrónica (encargo, con el 8 pendiente de varios firmant
 - La constancia de publicación de CSH-1 B la firman quien publica y dos testigos.
 - CSH-2 la firman la mesa y las personas designadas (variante A), o quienes reunieron las firmas y las personas designadas (variante B). En ambos casos las firmas son FES o autógrafas y la Empresa no firma.
 - CSH-3 la firman el representante de la Empresa (e.firma o FES institucional), todas las personas integrantes y, con sindicato, su representante. Si el representante es además integrante, firma una sola vez en ambos bloques.
+- CSH-12 (18/12/2026) la firman el representante de la Empresa y dos testigos.

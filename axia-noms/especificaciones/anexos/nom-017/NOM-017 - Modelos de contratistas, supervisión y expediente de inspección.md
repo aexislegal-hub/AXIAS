@@ -1,6 +1,6 @@
 # NOM-017 — Modelos de comunicación a contratistas (NOM017-CT), registro de supervisión (NOM017-SV) y expediente de inspección (EXP-017)
 
-Conversación NOM-017 · 06/12/2026 · Estado: **aprobado por el usuario el 06/12/2026 (provisional)**. No es la versión final para programación.
+Conversación NOM-017 · 06/12/2026; actualizado el 18/12/2026 con la especificación v1.2 (catálogo único de proveedores de Axia REPSE; sin cápsula de repaso) · Estado: **aprobado por el usuario el 06/12/2026 (provisional)**. No es la versión final para programación.
 
 Base: NOM-017-STPS-2024, 5.8, 5.10, 9.3 (tabla de evaluación), 9.4 (Tabla 1) y 9.5 (cotejados literalmente el 04/12/2026); RFSST, arts. 7, fr. XX, y 51, fr. VIII y XI; LFT, arts. 47, fr. XII, y 489. Decisiones aplicadas:
 - P8: expediente único de contratistas, compartido con N030-25.
@@ -16,7 +16,7 @@ Base: NOM-017-STPS-2024, 5.8, 5.10, 9.3 (tabla de evaluación), 9.4 (Tabla 1) y 
 1. **A quién.**
    - **A todo contratista cuyo personal trabaje dentro del centro** (RFSST 7, fr. XX).
    - **Contratista de servicios u obras especializadas** (REPSE): la comunicación cumple además el 5.8 de la NOM.
-   - **CT_TIPO** distingue los dos casos: con «Servicios u obras especializadas» se pide el folio REPSE (CT_REPSE_FOLIO) y se ofrece el enlace al autodiagnóstico REPSE. Su verificación de fondo es materia de Axia Compliance, no de esta NOM.
+   - **CT_TIPO** distingue los dos casos: con «Servicios u obras especializadas», la razón social y el folio REPSE (CT_CONTRATISTA_RAZON_SOCIAL y CT_REPSE_FOLIO) se leen del catálogo único de proveedores de Axia REPSE (D7 de Axia REPSE, 16/12/2026) y se ofrece el enlace al autodiagnóstico REPSE. Si la Empresa no tiene Axia REPSE, se capturan en la misma tabla del catálogo y con los mismos nombres, sin verificación; al contratarla, no se recapturan. La verificación de fondo del registro y de las actividades es de Axia REPSE, no de esta NOM.
 2. **Antes del inicio.** Se emite antes de la fecha de inicio de los trabajos. Si los trabajos empiezan sin acuse, el pendiente pasa a rojo y la supervisión del área lo marca.
 3. **Qué comunica la Empresa (5.8):**
    - los riesgos de **las áreas** donde trabajará el personal del contratista, tomados del análisis firmado (apartado 4);
@@ -171,7 +171,7 @@ Supervisión del uso del equipo de protección personal
 2. **No es un documento nuevo.** Reúne los documentos y registros vigentes. Solo la carátula y el índice se generan, y no se firman.
 3. **Lista de faltantes.** Antes de descargar, la pantalla muestra lo que falta por numeral con su botón «Resolver». Si se descarga incompleto, el índice marca «Sin evidencia» en la fila: no se oculta.
 4. **Revisión física.** Para lo que la autoridad comprueba en forma física (5.3, 5.5, 5.10 y 5.11), el expediente agrega una lista de verificación que el responsable recorre antes o durante la visita. No es evidencia en sí misma: prepara el recorrido.
-5. **Entrevistas (9.4).** El sistema calcula la muestra de la Tabla 1 con el número de personas del centro. Las cifras viven en NOM017_MUESTREO_ENTREVISTAS, con vigencia. Ofrece una cápsula de repaso a todas las personas expuestas, no solo a una muestra, porque el inspector elige al azar (BP).
+5. **Entrevistas (9.4).** El sistema calcula la muestra de la Tabla 1 con el número de personas del centro. Las cifras viven en NOM017_MUESTREO_ENTREVISTAS, con vigencia. Sin cápsula de repaso (v1.2): las personas repasan sus fichas en «Mi equipo».
 6. **Periodo.** Por omisión, la evidencia vigente y la del último año (conservación mínima del 9.5). Se puede ampliar.
 
 ## 6. Modelo EXP-017 — carátula e índice
@@ -235,7 +235,7 @@ Generado el: {{EXP017_FECHA}} · Periodo: del {{EXP017_DESDE}} al {{EXP017_HASTA
 | Variable | Nivel | Tipo y validación | Qué activa |
 |---|---|---|---|
 | CT_TIPO | Evento (NOM017_CT) | Servicios u obras especializadas / Otro contratista | 5.8 o RFSST 7 XX; CT_REPSE_FOLIO |
-| CT_CONTRATISTA_RAZON_SOCIAL, CT_REPSE_FOLIO | Evento | Texto; folio obligatorio con «Servicios u obras especializadas» | Encabezado; enlace con el autodiagnóstico REPSE |
+| CT_CONTRATISTA_RAZON_SOCIAL, CT_REPSE_FOLIO | Evento; con «Servicios u obras especializadas», lectura del catálogo único de proveedores de Axia REPSE (o captura en esa tabla sin Axia REPSE) | Texto; folio obligatorio con «Servicios u obras especializadas». Los nombres canónicos los fija Axia REPSE; mientras tanto rigen estos | Encabezado; enlace con el autodiagnóstico REPSE |
 | CT_TRABAJOS, CT_AREAS, CT_INICIO, CT_FIN | Evento | Texto; áreas del centro; fechas; CT_INICIO ≥ fecha de emisión | Riesgos del apartado 2; pendiente de acuse antes del inicio |
 | CT_FOLIO, CT_FECHA | Evento | Consecutivo por centro / fecha | Encabezado |
 | CT_FICHA_REF | Derivada | FICHA_ID del modelo seleccionado para el área | Apartado 2 |
@@ -264,5 +264,6 @@ Generado el: {{EXP017_FECHA}} · Periodo: del {{EXP017_DESDE}} al {{EXP017_HASTA
 - Conservación: la de P11; los registros de supervisión, al menos un año (9.5).
 
 **Encargos que salen de este documento:**
+- **Axia REPSE:** catálogo único de proveedores para el contratista de servicios u obras especializadas (D7, 16/12/2026).
 - **Axia Compliance:** cláusula en el contrato de servicios con contratistas que obligue a portar el equipo, a recibir la CT y a dar la lista de su personal, y que permita impedir el ingreso o suspender la actividad de quien no lo porte.
 - **Axia Plataforma:** firma de NOM017-SV por el supervisor; descarga de EXP-017 como PDF único con índice o como ZIP («Descargar todos»).

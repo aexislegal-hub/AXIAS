@@ -1,6 +1,6 @@
 # NOM-017 — Modelo de análisis de riesgos y determinación del equipo de protección personal (NOM017-AR)
 
-Conversación NOM-017 · 04/12/2026 · Estado: **revisado por el usuario el 05/12/2026 (aprobado, provisional)**. No es la versión final para programación. Membrete: DOC_MEMBRETE = Empresa.
+Conversación NOM-017 · 04/12/2026; actualizado el 18/12/2026 con la especificación v1.2 · Estado: **revisado por el usuario el 05/12/2026 (aprobado, provisional)**. Textos de instalación de cliente (inciso h del método y apartado 5 alterno): aprobados por el usuario el 19/12/2026 (especificación v1.2, 12.5 b y c), provisional. No es la versión final para programación. Membrete: DOC_MEMBRETE = Empresa.
 
 Base: NOM-017-STPS-2024, 5.1 y 5.2 (cotejados literalmente el 04/12/2026); RFSST, art. 51, fr. I y II, y art. 7, fr. X. Decisiones aplicadas: P1, P2, P3, P11 y P12 (aprobadas el 04/12/2026, provisionales) y la respuesta al encargo de la NOM-030 sobre trabajo de pie.
 
@@ -98,6 +98,8 @@ b) La visita de confirmación al centro del {{NOM017_AR_VISITA_FECHA}}, en la qu
 [SI NOM017_AR_FUENTE_HDS]e) Las hojas de datos de seguridad y las etiquetas de las sustancias químicas peligrosas que se manejan en el centro.[FIN SI]
 [SI NOM017_AR_FUENTE_ESTUDIOS]f) Los estudios y evaluaciones de terceros siguientes: {{NOM017_AR_FUENTE_ESTUDIOS}}.[FIN SI]
 [SI NOM017_AR_FUENTE_ACCIDENTES]g) Los accidentes e incidentes de trabajo ocurridos en el centro desde el análisis anterior, considerados solo por área y tipo de lesión.[FIN SI]
+[SI LUGAR_TIPO = Instalación de cliente y NOM017_AR_INFO_CLIENTE = Recibida]h) La información sobre los riesgos de la instalación que entregó {{CLIENTE_RAZON_SOCIAL}}, beneficiario de los servicios, el {{NOM017_AR_INFO_CLIENTE_FECHA}}.[FIN SI]
+[SI LUGAR_TIPO = Instalación de cliente y NOM017_AR_INFO_CLIENTE = Solicitada sin respuesta]h) La Empresa solicitó por escrito a {{CLIENTE_RAZON_SOCIAL}}, beneficiario de los servicios, el {{NOM017_AR_INFO_CLIENTE_FECHA}}, la información sobre los riesgos de la instalación, sin haberla recibido a la fecha de este análisis; los riesgos del lugar se identificaron con lo observado en la visita.[FIN SI]
 
 Como referencia se consultaron las tablas de identificación y selección de equipo del apéndice no normativo de la norma. Las conclusiones dependen de la veracidad y suficiencia de la información recibida y de lo observado en la visita.
 
@@ -127,12 +129,20 @@ Actividades: {{AR_ACTIVIDADES}}
 
 Claves de la columna «Uso»: **T**, medida transitoria mientras se aplica otra medida de control; **C**, complemento de otras medidas que resultan insuficientes; **R**, respaldo ante la falla de otras medidas o protección mayor que la que estas brindan.
 
-[SI hay filas con AR_USO = T]
+[SI hay filas con AR_USO = T y LUGAR_TIPO = Centro propio]
 **5. Medidas definitivas pendientes.** El equipo marcado como medida transitoria se usará mientras se aplican las medidas siguientes, incluidas en el programa de seguridad y salud en el trabajo:
 
 | N.º | Medida de control que se aplicará | Acción del programa | Fecha de término prevista |
 |---|---|---|---|
 | {{AR_ID}} | {{AR_MEDIDA_DEFINITIVA}} | {{AR_ACC_REF}} | {{AR_ACC_TERMINO}} |
+[FIN SI]
+
+[SI hay filas con AR_USO = T y LUGAR_TIPO = Instalación de cliente]
+**5. Medidas definitivas pendientes.** Las condiciones de la instalación corresponden a {{CLIENTE_RAZON_SOCIAL}}, beneficiario de los servicios. El equipo marcado como medida transitoria se usará mientras se aplican las medidas de control siguientes, que la Empresa le solicitó por escrito:
+
+| N.º | Medida de control solicitada | Fecha de la solicitud |
+|---|---|---|
+| {{AR_ID}} | {{AR_MEDIDA_DEFINITIVA}} | {{AR_T_SOLICITUD_FECHA}} |
 [FIN SI]
 
 [SI hay filas con AR_USO = C o R]
@@ -197,7 +207,8 @@ Realizó el análisis
 | Nuevo proceso o maquinaria | El análisis pasa a «Por revisar»; mientras tanto, la versión firmada sigue vigente para lo que no cambió |
 | Persona de nuevo ingreso en un puesto con EPP | No se reimprime el análisis; el paquete de P12 genera CR, RE y la capacitación |
 | Contratista REPSE en el centro | No entra al apartado 6 (no es personal de la Empresa); el equipo del área sí le es obligatorio y se le comunica con NOM017-CT (5.8) |
-| La Empresa en la instalación de un cliente REPSE | La instalación es un centro de la Empresa con su propio análisis; los riesgos del lugar se toman de la información que entregue el cliente (método, inciso a) |
+| La Empresa en la instalación de un cliente REPSE | La instalación tiene su propio análisis de lo que hace el personal ahí; los riesgos del lugar se toman de la información que entregue el cliente (método, inciso h; v1.2). El análisis no espera el diagnóstico de la NOM-030, que no aplica ahí |
+| (v1.2) Fila con T en una instalación de cliente | Se imprime el apartado 5 alterno: la medida definitiva es del cliente y se anota la fecha de la solicitud escrita; no se liga acción del programa |
 
 ---
 
@@ -224,7 +235,10 @@ Realizó el análisis
 | AR_REQUIERE | Evento | Sí/No | NOM017_REQUIERE; tareas de selección, CR, RE y capacitación |
 | AR_EPP_TIPO | Evento | Uno o más de TIPOS_EPP; obligatorio con AR_REQUIERE = Sí | Selección (NOM017-SE); N017-02 |
 | AR_USO | Evento | T / C / R; obligatorio con AR_REQUIERE = Sí | Apartado 5; acción del programa con T |
-| AR_MEDIDA_DEFINITIVA, AR_ACC_REF, AR_ACC_TERMINO | Evento / derivadas del programa | Obligatorias con T; AR_ACC_REF apunta a una acción ACC_* vigente | Apartado 5; N017-02 |
+| AR_MEDIDA_DEFINITIVA, AR_ACC_REF, AR_ACC_TERMINO | Evento / derivadas del programa | Obligatorias con T; AR_ACC_REF apunta a una acción ACC_* vigente. En instalación de cliente, solo AR_MEDIDA_DEFINITIVA (v1.2) | Apartado 5; N017-02 |
+| AR_T_SOLICITUD_FECHA (v1.2) | Evento (fila) | Fecha no futura; obligatoria con T en instalación de cliente | Apartado 5 alterno |
+| NOM017_AR_INFO_CLIENTE, NOM017_AR_INFO_CLIENTE_FECHA, NOM017_AR_INFO_CLIENTE_ARCHIVO (v1.2) | Evento (análisis de una instalación de cliente) | Recibida · Solicitada sin respuesta; fecha no futura; archivo de la información o de la solicitud. Obligatorias para firmar con LUGAR_TIPO = Instalación de cliente | Inciso h) del método; paso 3 |
+| Reutilizadas (v1.2) | — | LUGAR_TIPO, CLIENTE_RAZON_SOCIAL | — |
 | AR_MEDIDA_EXISTENTE | Evento | Texto; obligatorio con C o R | Tabla de medidas existentes |
 | AR_EPP_PERSONA | Derivada | Unión de los tipos de equipo del puesto y del área de la persona | Apartado 6; CR y RE |
 | NOM017_AREA_USO_OBLIGATORIO | Derivada (área) | Sí si el área tiene filas en el apartado 4 con EPP | 5.11; 5.5 a); PV-017-04 y 05 |
