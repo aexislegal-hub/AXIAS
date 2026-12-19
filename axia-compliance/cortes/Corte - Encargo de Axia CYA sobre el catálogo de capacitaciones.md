@@ -1,6 +1,8 @@
 # Corte — Encargo de Axia CYA sobre el catálogo de capacitaciones por política
 
-Hilo «Atender encargo de Axia CYA» de Axia Compliance · Corte 1 · 19/12/2026 · Estado: **propuesta**. Falta la decisión Y1 del usuario y la autorización del Cerebro para el cierre (Notas de Cerebro, marcas de atendido y encargos).
+Hilo «Atender encargo de Axia CYA» de Axia Compliance · Corte 2 · 19/12/2026 · Estado: **Y1 decidida por el usuario el 19/12/2026 (opción A)**. Falta la autorización del Cerebro para el cierre (Notas de Cerebro, marcas de atendido y encargos).
+
+**Cambios del corte 2 (19/12/2026):** el usuario eligió la opción A de Y1: la designación de la persona investigadora por folio no se avisa a Axia CYA y se exige que la persona ya tenga vigente el curso del protocolo (CP-3) al designarla.
 
 **Encargo que se atiende:** `axia-cya/encargos-para-axia-compliance.md`, fila del 19/12/2026, «Catálogo de capacitaciones por política: lo que falta para operarlo», puntos (1) a (6). Remite a `axia-cya/especificaciones/Capacitaciones que piden otras líneas - Axia CYA.md` v1.0 (en adelante, «POLCAP»), secciones 1.3, 1.6, 2.2, 2.3, 4 y 6.
 
@@ -16,7 +18,7 @@ Hilo «Atender encargo de Axia CYA» de Axia Compliance · Corte 1 · 19/12/2026
 
 1. **Encargos de Axia CYA sin atender: dos.**
    - **06/12/2026, catálogo de capacitaciones por política.** Ya está cubierto: esta línea entregó las capacitaciones de cada política (encargos del 13/12 al 19/12/2026) y Axia CYA las cargó en POLCAP v1.0. Se propone marcarlo como atendido (sección VI).
-   - **19/12/2026, lo que falta para operar el catálogo.** Seis puntos. Cinco se atienden sin consultar al usuario. Uno, el evento de designación aplicado a la **persona investigadora designada por folio**, choca con la confidencialidad del canal (decisión 37) y con los plazos del protocolo: es la decisión **Y1**.
+   - **19/12/2026, lo que falta para operar el catálogo.** Seis puntos. Cinco se atienden sin consultar al usuario. Uno, el evento de designación aplicado a la **persona investigadora designada por folio**, chocaba con la confidencialidad del canal (decisión 37) y con los plazos del protocolo: es la decisión **Y1**, que el usuario resolvió el 19/12/2026 con la opción A (no se avisa; capacitación previa exigida).
 2. **Lo que cambia en documentos de esta línea:** solo especificaciones, nunca el texto impreso de una política. Variables nuevas de «apartados cambiados» para COMP-CD, COMP-PR y COMP-CI; apartados de versión nueva para RJ-2; dos eventos hacia Axia CYA; un aviso en COMP-TR; y la lectura del estado de vigencia en lugar de la sola fecha. Todo entra por Nota de Cerebro (sección V).
 3. **Preguntas de Axia CYA:** son correctas en lo sustancial. Ocho necesitan un ajuste (condiciones que faltan o una precisión) y se proponen tres preguntas más para cubrir contenidos que esta línea pidió y que no se evalúan (CA3).
 
@@ -51,7 +53,7 @@ Hilo «Atender encargo de Axia CYA» de Axia Compliance · Corte 1 · 19/12/2026
 - **Listas que lo disparan:** COMPLIANCE_PERSONAS_CONSEJERAS, COMPLIANCE_PADRON_SUBCOMITE, COMITE_INTEGRANTES, DENUNCIAS_ENLACE y DENUNCIAS_ENLACE_SUPLENTE (variables de empresa de Axia RH; POLCAP 1.2 cita «la persona de enlace del canal», que en el diccionario tiene estos dos nombres), COMPLIANCE_TIC_RESPONSABLE, COMPLIANCE_TIC_AUTORIZA_REVISION_NOMBRE, COMPLIANCE_TIC_AUTORIZA_SUPLENTE_NOMBRE y las personas del 2.2 de COMP-TI.
 - **Evento de baja [REC]:** cuando una persona sale de la lista, se publica «Fin de una función de Compliance» (persona, fecha, función), para que Axia CYA cierre la necesidad abierta y no siga marcándola como «Bloquea una función de Compliance».
 
-**Persona investigadora designada (COMPLIANCE_INVESTIGADOR_DESIGNADO): no se publica. Decisión Y1.**
+**Persona investigadora designada (COMPLIANCE_INVESTIGADOR_DESIGNADO): no se publica (decisión Y1 del usuario, opción A, 19/12/2026).**
 
 **Inicio de modalidad híbrida.** Se acepta, con una precisión [REC]: el evento lleva la **modalidad** (días en casa u horario flexible) y se publica con la primera COMP-HS Vigente **de cada modalidad**. Sin ese dato, Axia CYA haría a quien solo tiene horario flexible preguntas sobre días en casa, y a quien empieza días en casa después de un horario flexible no le daría nunca el contenido de los días en casa (HJ-2 no vence). Cómo lo modela Axia CYA (una fila con preguntas por modalidad o una necesidad por modalidad) le corresponde a esa línea.
 
@@ -101,7 +103,7 @@ Es una decisión del usuario del 19/12/2026 y **no contradice** nada de esta lí
 
 ---
 
-## III. Decisión que se pide al usuario
+## III. Decisión del usuario
 
 ### Y1. Persona investigadora designada por folio: ¿se publica su designación a Axia CYA?
 
@@ -114,7 +116,7 @@ Es una decisión del usuario del 19/12/2026 y **no contradice** nada de esta lí
 
 | | Qué pasa | Riesgo |
 |---|---|---|
-| **A (recomendada)** | No se publica evento para la persona investigadora. Al designarla, Axia Compliance consulta POLCAP_VIGENCIA_ESTADO de CP-3: sin constancia Vigente o Por vencer, la designación se rechaza y sigue investigando AEXIS, que es la regla por omisión. En la variante para clientes que solo tienen Axia NOMs, donde AEXIS no investiga, es un aviso que no bloquea. La Empresa que quiera investigadores propios los capacita antes, como necesidad organizacional que RH captura a mano (POLCAP 1.2), sin ligarla a ningún folio | Ninguno relevante: la capacitación previa ya la exige COMP-PR 7.3 |
+| **A (recomendada; elegida por el usuario el 19/12/2026)** | No se publica evento para la persona investigadora. Al designarla, Axia Compliance consulta POLCAP_VIGENCIA_ESTADO de CP-3: sin constancia Vigente o Por vencer, la designación se rechaza y sigue investigando AEXIS, que es la regla por omisión. En la variante para clientes que solo tienen Axia NOMs, donde AEXIS no investiga, es un aviso que no bloquea. La Empresa que quiera investigadores propios los capacita antes, como necesidad organizacional que RH captura a mano (POLCAP 1.2), sin ligarla a ningún folio | Ninguno relevante: la capacitación previa ya la exige COMP-PR 7.3 |
 | B | Se publica el evento como lo propone Axia CYA | RH conoce la existencia del caso y a su investigador; la capacitación llega después de que la persona ya investiga |
 
 **Qué cambia con A.** Especificación del canal: nueva validación al registrar COMPLIANCE_INVESTIGADOR_DESIGNADO (bloqueo con Axia Compliance activa; aviso en la variante). POLCAP 1.2 y 1.3: Axia CYA quita a la persona investigadora de la lista de destinatarios por evento; sigue siendo destinataria de CP-3 cuando RH la captura a mano. Se comunica a Axia CYA como un encargo, porque es su documento.
@@ -172,6 +174,5 @@ Variables que se leen de otras líneas y no se crean aquí: POLCAP_ULTIMA_CONSTA
 
 ## VIII. Pendientes de validación
 
-1. **Y1**, decisión del usuario.
-2. Autorización del Cerebro para el cierre de la sección V.
-3. Las aprobaciones del usuario son provisionales hasta su revisión final.
+1. Autorización del Cerebro para el cierre de la sección V.
+2. Las aprobaciones del usuario son provisionales hasta su revisión final.
