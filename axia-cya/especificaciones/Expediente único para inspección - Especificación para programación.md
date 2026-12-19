@@ -1,5 +1,7 @@
 # AXIA CYA — Expediente único para inspección — Especificación para programación
 
+> **Nota de Cerebro (19/12/2026), trato con autoridades.** Rige la sección 3.2 de `axia-cya/especificaciones/Capacitaciones que piden otras líneas - Axia CYA.md` (propuesta por aprobar, mapa, punto 29). Con Axia Compliance activa, cada visita del EXP-3 se liga a COMPLIANCE_TA_REGISTRO y precarga sus datos (COMP-AN 7.3). Axia CYA no muestra ni lee la casilla «Me pidieron un pago o un favor». Si la visita ya existe en Axia Compliance, el EXP-3 ofrece ligarla.
+
 > **Nota de Cerebro (13/12/2026), corrida 5.** Rigen las respuestas A4.22 de `axia-cya/revision-corrida-5.md`.
 
 > **Nota de Cerebro (09/12/2026), corrida 4.** Rigen las respuestas A4.22 de `axia-cya/revision-corrida-4.md`, que prevalecen sobre esta especificación donde difieran.
