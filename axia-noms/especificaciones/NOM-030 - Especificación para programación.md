@@ -91,6 +91,8 @@ Los textos de los modelos no cambian.
 
 ---
 
+> **Nota de Cerebro (19/12/2026, respuesta de Axia Plataforma).** Existe el conteo común **PLANTILLA_CENTRO_ADSCRIPCION** (diccionario v1.26, 6). TRAMO030 lo leerá en lugar de calcularlo, una vez que Axia Plataforma confirme que su definición coincide con la de esta especificación: relación vigente con las suspendidas incluidas; por lugar de prestación titular, y por centro de adscripción (CT_DOMICILIO) solo para quien presta servicios en una instalación de cliente. Tal como está escrita en el diccionario, cuenta a todas las personas por CT_DOMICILIO y no dice si incluye a las suspendidas (C38 del mapa; encargo a Axia Plataforma del 19/12/2026). Mientras no lo confirme, el módulo lo sigue calculando. TRAMO504 no cambia. Nada más cambia.
+
 ## 0. Convenciones
 
 - **Variables.** Nombres canónicos del diccionario único. Los textos usan `{{VARIABLE}}` y `[SI …] … [FIN SI]`; las marcas nunca se imprimen.
