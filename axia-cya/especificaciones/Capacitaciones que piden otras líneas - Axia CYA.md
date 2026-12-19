@@ -2,7 +2,7 @@
 
 Versión 1.0 · 19/12/2026 · Cerebro de Axia CYA. Atiende los encargos de Axia Compliance del 13/12/2026 al 18/12/2026 (`axia-compliance/encargos-para-axia-cya.md`, 14 filas) y el de Axia REPSE del 16/12/2026 (`axia-repse/encargos-para-axia-cya.md`).
 
-**Estado:** el usuario autorizó el 19/12/2026 atender los encargos y, el mismo día, **aprobó** (mapa, sección 4, punto 29): las reglas operativas de 1.4 y 1.5 (grupo en 10 días hábiles para «antes de actuar», 80 % de aciertos, 2 reintentos), los tres ajustes de 2.2 (CP-2 al ingreso, EM-2 sin vencimiento, AN-2 al ocupar el puesto) y las preguntas de comprobación de la sección 4, que se envían a Axia Compliance para validación. Quedan como ⚑ por confirmar en la revisión final: los destinatarios «jefaturas» y «Recursos Humanos» (1.2), TI-2 antes de actuar y GC_REPSE_ACTIVIDADES (3.1). Lo demás traslada lo que ya decidió Axia Compliance o aplica reglas aprobadas de la línea. Las aprobaciones del usuario son provisionales hasta su revisión final.
+**Estado:** el usuario autorizó el 19/12/2026 atender los encargos y, el mismo día, **aprobó** (mapa, sección 4, punto 29): las reglas operativas de 1.4 y 1.5 (grupo en 10 días hábiles para «antes de actuar», 80 % de aciertos, 2 reintentos), los tres ajustes de 2.2 (CP-2 al ingreso, EM-2 sin vencimiento, AN-2 al ocupar el puesto) y las preguntas de comprobación de la sección 4, que se envían a Axia Compliance para validación. Los destinatarios «jefaturas» y «Recursos Humanos» los define cada empresa (decisión del usuario del 19/12/2026, 1.2). Quedan como ⚑ por confirmar en la revisión final: TI-2 antes de actuar y GC_REPSE_ACTIVIDADES (3.1). Lo demás traslada lo que ya decidió Axia Compliance o aplica reglas aprobadas de la línea. Las aprobaciones del usuario son provisionales hasta su revisión final.
 
 Este documento no crea un módulo. Define cómo entran a los módulos que ya existen (DNC, planes y programas, gestión de cursos y constancias) las capacitaciones que exigen las políticas de Axia Compliance, y dos enlaces: con Axia REPSE (actividades registradas) y con el registro de trato con autoridades de Axia Compliance (EXP-3). Las especificaciones de la DNC, de gestión de cursos y del expediente único remiten aquí con una Nota de Cerebro del 19/12/2026.
 
@@ -27,8 +27,8 @@ Axia Compliance es dueña del contenido de cada fila: destinatarios, periodicida
 | Destinatario (como lo nombra la política) | Cómo lo calcula el sistema | Fuente |
 |---|---|---|
 | Todo el personal / todas las personas trabajadoras | Personas con relación vigente | Axia RH |
-| Jefaturas, personas con mando | ⚑ La persona figura como PERSONA_JEFATURA de al menos una persona con relación vigente | Organigrama de Axia RH |
-| Recursos Humanos | ⚑ Personas con función de RH en Axia Plataforma | Axia Plataforma |
+| Jefaturas, personas con mando | Los puestos que la Empresa marca en POLCAP_PUESTOS_JEFATURA (decisión del usuario del 19/12/2026: se define por empresa). Al configurar, el sistema sugiere los puestos que figuran como PERSONA_JEFATURA de alguna persona con relación vigente; RH confirma, quita o agrega | Configuración de la Empresa, sobre el catálogo de puestos de Axia RH |
+| Recursos Humanos | Los puestos que la Empresa marca en POLCAP_PUESTOS_RH (decisión del usuario del 19/12/2026: se define por empresa). El sistema sugiere los puestos de las personas con función de RH en Axia Plataforma | Configuración de la Empresa |
 | Comisión de seguridad e higiene | Integrantes vigentes de la comisión | Axia NOMs |
 | Puestos expuestos | PUESTO_EXPUESTO_INTEGRIDAD = Sí del puesto de la persona | Axia RH (encargo RH-18 b de Axia Compliance; nombre pendiente de alta en el diccionario) |
 | Personas consejeras; padrón del subcomité | COMPLIANCE_PERSONAS_CONSEJERAS; COMPLIANCE_PADRON_SUBCOMITE | Axia Compliance |
@@ -49,7 +49,7 @@ Ningún disparador crea un mecanismo nuevo. Cada uno usa un evento de la DNC que
 | Al ingreso | Alta (existe) | Necesidad individual con el POLCAP_ID para la persona |
 | Periódica (anual, cada dos años) | Vencimiento de capacitación (existe; gestión de cursos lo propone con GC_VIGENTE_HASTA) | Necesidad individual cuando la constancia vence. GC_VIGENCIA_MESES del curso = POLCAP_VIGENCIA_MESES |
 | Antes de actuar (designación) | **Nuevo:** «Designación en una función de Compliance». Axia Compliance lo publica cuando agrega a una persona a una de las listas de 1.2 | Necesidad individual con prioridad A, salvo que la persona ya tenga una constancia vigente de ese POLCAP_ID |
-| Al asumir una jefatura | Cambio de puesto (existe) | Si con el cambio la persona pasa a ser jefatura (1.2), necesidad individual de las filas de jefaturas que no tenga vigentes |
+| Al asumir una jefatura | Cambio de puesto (existe) | Si el nuevo puesto está en POLCAP_PUESTOS_JEFATURA (o en POLCAP_PUESTOS_RH, para las filas de RH), necesidad individual de las filas de jefaturas que no tenga vigentes |
 | Al iniciar la modalidad híbrida | **Nuevo:** «Inicio de modalidad híbrida». Axia Compliance lo publica cuando la primera COMP-HS de la persona queda Vigente | Necesidad individual de HJ-2 |
 | Con la difusión de la política, o con una versión nueva relevante | Nueva política o cambio en el catálogo de Compliance (existe) | Ver 2.3 |
 | Cambio del sistema de registro de jornada | **Nuevo:** «Cambio del sistema de registro». Axia RH lo publica cuando cambia SISTEMA_REGISTRO_NOMBRE (encargo, sección 6) | Necesidad de RJ-1 para todas las personas que registran |
@@ -256,7 +256,7 @@ Axia Compliance no entregó preguntas para EM-1, EM-2, RJ-1, RJ-2, HJ-1, HJ-2, A
 | 1 | Alta de una persona; la empresa tiene Axia Compliance con las seis políticas vigentes | Necesidades A de CP-1 y CP-2; B de TI-1, EM-1, AN-1; RJ-1 con A o B según 2.4 |
 | 2 | Axia Compliance agrega a una persona como consejera; no tiene CP-3 vigente | Evento «Designación…»; necesidad A de CP-3; propuesta de grupo en 10 días hábiles; tablero «Bloquea una función de Compliance» |
 | 3 | La misma persona ya tenía CP-3 vigente como integrante del Comité | Sin necesidad nueva |
-| 4 | Cambio de puesto a uno con personas a cargo | Necesidades de CP-4, EM-2, RJ-2, HJ-1 que no tenga vigentes |
+| 4 | Cambio a un puesto incluido en POLCAP_PUESTOS_JEFATURA | Necesidades de CP-4, EM-2, RJ-2, HJ-1 que no tenga vigentes |
 | 5 | COMP-TI versión nueva con COMPLIANCE_TIC_APARTADOS_CAMBIADOS = {4} | Sin necesidades; aviso a RH para revisar preguntas |
 | 6 | COMP-TI versión nueva con {7} | Necesidad «Versión nueva del curso» de TI-1 y TI-2 para quienes tienen la versión anterior |
 | 7 | Persona reprueba la evaluación de AN-1 tres veces | «No acredita», sin DC-3; la necesidad sigue abierta; Axia Compliance no recibe fecha nueva |
@@ -290,8 +290,10 @@ Escritos el 19/12/2026 en los archivos de encargos de Axia CYA:
 | POLCAP_APARTADOS_VERSION | Configuración propia de Axia CYA | Lista de apartados | De Axia Compliance | Versión nueva del curso (2.3) |
 | POLCAP_PREGUNTAS | Configuración propia de Axia CYA | Lista de preguntas con respuesta correcta y explicación | Al menos una correcta por pregunta | Evaluación del curso y sección E de la DNC (1.5) |
 | POLCAP_SUSTITUIDA_POR | Configuración propia de Axia CYA | Referencia a POLCAP_ID | — | Historial de la fila anterior |
-| POLCAP_APROBACION_PCT ⚑ | Configuración propia de Axia CYA, por empresa | Entero (%) | 60 a 100; 80 por omisión | Resultado del curso |
-| POLCAP_REINTENTOS ⚑ | Configuración propia de Axia CYA, por empresa | Entero | 0 a 5; 2 por omisión | Intentos de la evaluación |
+| POLCAP_PUESTOS_JEFATURA | Configuración propia de Axia CYA, por empresa | Lista de puestos del catálogo de Axia RH | Puestos vigentes; sugerencia calculada con PERSONA_JEFATURA | Destinatario «jefaturas» (1.2) |
+| POLCAP_PUESTOS_RH | Configuración propia de Axia CYA, por empresa | Lista de puestos del catálogo de Axia RH | Puestos vigentes | Destinatario «Recursos Humanos» (1.2) |
+| POLCAP_APROBACION_PCT | Configuración propia de Axia CYA, por empresa | Entero (%) | 60 a 100; 80 por omisión | Resultado del curso |
+| POLCAP_REINTENTOS | Configuración propia de Axia CYA, por empresa | Entero | 0 a 5; 2 por omisión | Intentos de la evaluación |
 | POLCAP_ULTIMA_CONSTANCIA | Evento, por persona y POLCAP_ID | Fecha calculada | — | Entrega a Axia Compliance (1.6) |
 | POLCAP_VIGENCIA_ESTADO | Evento, por persona y POLCAP_ID | Lista calculada (la de GC_VIGENCIA_ESTADO) | — | Entrega a Axia Compliance (1.6) |
 | GC_REPSE_ACTIVIDADES ⚑ | Configuración propia de Axia CYA, por curso | Lista de REPSE_ACT_NUMERO | Solo con REPSE_EMPRESA = Sí; valores de REPSE_ACTIVIDADES | Consulta para Axia REPSE (3.1); no se imprime |
