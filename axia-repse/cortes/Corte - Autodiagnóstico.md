@@ -369,7 +369,7 @@ No se crean variables de empresa, organigrama ni alta: RP03 a RP05 son datos del
 ## VII. Pendientes de validación
 
 1. **LFPDPPP 2025:** si los datos patrimoniales o financieros de una persona física requieren consentimiento expreso (la ley anterior lo exigía). Mientras tanto rige la casilla de VI.1 (II.4).
-2. **Portal del REPSE (IDC, 23/07/2026):** la validación de afiliación al Instituto FONACOT la confirmó el usuario (19/12/2026) y ya está en el banco (A7); falta cotejar el literal de la LFT 132 fr. XXVI. Cancelación en línea, historial de trámites y aclaración de no adeudos por correo siguen ◐. Es hecho nuevo para F1 (requisitos y revisión mensual F1-4): lo decide el Cerebro.
+2. **Portal del REPSE (IDC, 23/07/2026):** la validación de afiliación al Instituto FONACOT la confirmó el usuario (19/12/2026) y ya está en el banco (A7); falta cotejar el literal de la LFT 132 fr. XXVI. Cancelación en línea, historial de trámites y aclaración de no adeudos por correo siguen ◐. Es hecho nuevo para F1 (requisitos y revisión mensual F1-4): lo decide el Cerebro. *Nota de Cerebro (20/12/2026): decidido en C-2 (registro, sección 3). F1 suma la afiliación a los requisitos del trámite, la verifica con FONACOT_AFILIACION_ESTADO de Axia RH antes de presentar un trámite (alerta roja y tarea, sin bloqueo) y la agrega a la revisión mensual (F1-4); nota de Cerebro en el corte F1, VI.4. A7 se mantiene en el banco como está.*
 3. **CFF 82 fr. XLI (T5):** monto actualizado vigente, antes de mostrar su cifra.
 4. **LSS 304-A fr. XXII y 304-B fr. V (T3) y sanción del SISUB (T4):** literal y monto (hilo 1, VII.6 y VII.7; corte F4, VII).
 5. **LFT 992 frente al 1004-C:** si la multa se impone por cada persona afectada. Hasta confirmarlo, el informe no lo advierte (II.3).
