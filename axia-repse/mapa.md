@@ -2,7 +2,7 @@
 
 Creado el 15/12/2026 por el Cerebro de Axia Plataforma, a petición del usuario. **Desde que exista el Cerebro de Axia REPSE, lo escribe solo él.**
 
-Actualizado: 18/12/2026 (Cerebro de Axia REPSE: F4 y F5 decididas e integradas). Antes, 17/12/2026: D8 resuelta; F1 y F2 decididas e integradas; contradicción C2 resuelta. 16/12/2026: D1 a D7 resueltas; contradicción C1 resuelta; Protocolo de Inspección cargado; hilo 1 cerrado e integrado.
+Actualizado: 19/12/2026 (Cerebro de Axia REPSE: F6 decidida e integrada; contradicción C3 con Axia CYA resuelta; encargos recibidos de Axia NOMs y Axia Plataforma). Antes, 18/12/2026: F4 y F5 decididas e integradas. 17/12/2026: D8 resuelta; F1 y F2 decididas; contradicción C2 resuelta. 16/12/2026: D1 a D7; contradicción C1; Protocolo de Inspección; hilo 1.
 
 Prioridad: **A** = sin esto la Empresa queda expuesta en una inspección o una revisión · **B** = necesario para el producto mínimo · **C** = puede esperar.
 
@@ -16,10 +16,10 @@ Cliente objetivo (D1): la prestadora. F3 y la parte de contratante de F4 y F5 pa
 |---|---|---|---|
 | F1 | Registro REPSE de la Empresa prestadora | **Decidida el 17/12/2026** (F1-1 a F1-7; corte F1). Única captura del registro, que actualiza los datos de Axia RH (F1-1); trámite con estados (inscripción, renovación, actualización, cancelación), folio de ingreso, resolución y afirmativa ficta; ventana con plazo interno en su primer mes (F1-3); revisión mensual con bitácora (F1-4); aviso de la renovación a clientes (F1-5); con renovación en trámite al vencer, sin bloqueo y con alerta roja (D8, F1-2). Las alertas de vigencia de Axia RH siguen allá (D2). Pendiente: especificación para programación | A |
 | F2 | Contratos de servicios especializados | **Decidida el 17/12/2026** (F2-1 a F2-10 y R1 a R7; corte F2). Contrato como entidad de esta línea, varios por cliente, con dos vías: modelo de la Empresa o contrato del cliente con Anexo REPSE y lista de revisión (F2-1); estados con «Vigente» como condición del oficio de asignación (F2-2); verificación del objeto y la actividad preponderante del cliente (F2-3); tercero en la ejecución, solo alerta en el tablero general de compliance (F2-4); aviso pactado de cancelación (F2-5); término y prórroga por convenio (F2-6); número aproximado por lugar con margen (F2-7); entregas legales y contractuales (F2-8); única captura del cliente y del contrato (F2-9); firma autógrafa o e.firma por enlace (F2-10). Cita el Folio REPSE, el número y la fecha del aviso vigente y cada actividad con su folio si existe. Pendiente: especificación para programación y modelo completo | A |
-| F3 | Verificación de proveedores (contratante; segunda etapa, D1) | Catálogo único de proveedores, que lee la NOM-017 (D7); alta del proveedor, verificación del registro y de las actividades frente al servicio, revisión periódica y efectos de un registro vencido o cancelado | A |
+| F3 | Verificación de proveedores (contratante; segunda etapa, D1) | Catálogo único de proveedores, que lee la NOM-017 (D7); al fijar sus nombres, avisar a Axia NOMs (encargo recibido del 19/12/2026); usa la cláusula de contratistas de Axia Compliance (NOM-017); alta del proveedor, verificación del registro y de las actividades frente al servicio, revisión periódica y efectos de un registro vencido o cancelado | A |
 | F4 | Obligaciones periódicas | **Decidida el 18/12/2026** (F4-1 a F4-6 y R1 a R8; corte F4). Carga mensual única (F4-1); paquete por cliente y mes de cobro con vencimiento el último día del mes siguiente (F4-2), fecha de cobro desde el XML (F4-3), envío a tiempo de lo que existe con faltantes (F4-4) y confirmación en lote, nunca automático (F4-5); hoja de preparación del ICSOE y del SISUB con acuse (F4-6); sin bloqueos (R8). Depende de la asignación persona-contrato de Axia RH (P2); mientras tanto, asignación provisional (corte F4, VI.8). Pendiente: especificación para programación | A |
 | F5 | Expediente de materialidad | **Decidida el 18/12/2026** (F5-1 a F5-5 y R1 a R11; corte F5). Expediente por contrato y mes calendario (F5-1); niveles Base y Reforzado por participación o factor de riesgo (F5-2); confirmación mensual del Cliente, tácita en Base y expresa en Reforzado (F5-3); modelos de evidencia fechados al generarse (F5-4); versión para el Cliente sin datos de nómina (F5-5); la plataforma registra, nunca genera ni fecha hacia atrás (R1). Absorbe el «expediente por cliente» del módulo R (D2) con la asignación con actividad (R5, encargo a Axia RH). Pendiente: especificación para programación | A |
-| F6 | Preparación para inspecciones y revisiones | Expediente exportable para la STPS, el IMSS, el INFONAVIT o el SAT; lo que revisan la visita de constatación, la inspección de subcontratación y las transversales (corte del hilo 1, VI.3; P8) | B |
+| F6 | Preparación para inspecciones y revisiones | **Decidida el 19/12/2026** (F6-1 a F6-5 y R1 a R10; corte F6). Cuatro variantes del expediente generadas de lo que existe (F6-1); tablero interno de preparación con los indicadores del Protocolo (F6-2); diligencias en REPSE_NOTIFICACIONES con retención y contratos a Reforzado (F6-3); carpeta para la inspección del Cliente, con NSS solo si informa una inspección (F6-4); conservación C1 a C8 (F6-5). Pendiente: especificación para programación | B |
 | F7 | Autodiagnóstico | Producto público y gratuito, separado de la línea (D6). Diagnóstico de riesgos no evidentes, basado en el Protocolo de Inspección en Materia de Subcontratación (STPS, septiembre de 2025), como entrada de clientes | C |
 
 ## 2. Dependencias
@@ -38,13 +38,14 @@ Resueltas el 16/12/2026 (detalle en el registro, sección 3): **D1** la prestado
 | # | Contradicción | Solución | Estado |
 |---|---|---|---|
 | C2 | Axia RH bloquea el módulo R y pone REPSE_EMPRESA en «No» al vencer REPSE_VIGENCIA, aunque haya renovación en trámite; contradice D8 | F1-2: con Axia REPSE contratada, el módulo R y REPSE_EMPRESA leen REPSE_ESTADO | Resuelta por el usuario el 17/12/2026; encargo a Axia RH |
+| C3 | El expediente único para inspección de Axia CYA atribuye a Axia Compliance los rubros 2 («Subcontratación») y 3 («Contrato de servicios especializados»); son de Axia REPSE (D4 de Axia Compliance; decisión 41 de Axia Plataforma) | Encargo a Axia CYA: remitir esos rubros a Axia REPSE y, con la línea contratada, leer el resultado del tablero de F6 | Resuelta por el Cerebro el 19/12/2026 (F6-R, R10); encargo a Axia CYA |
 | C1 | La NOM-017 de Axia NOMs (especificación y diagnóstico) dice que la verificación de fondo del contratista REPSE es de Axia Compliance y captura su folio (CT_REPSE_FOLIO); la D4 de Axia Compliance manda el expediente de subcontratación a esta línea. Riesgo de dos catálogos de proveedores | D7: catálogo único en esta línea, que la NOM-017 lee | Resuelta por el usuario el 16/12/2026; encargo a Axia NOMs |
 
 ## 4. Orden de trabajo sugerido
 
 1. ~~El Cerebro presenta D1 a D6 al usuario.~~ Hecho el 16/12/2026.
 2. ~~Hilo «Marco normativo y mapa de obligaciones» (encargo en 4.1).~~ Cerrado el 16/12/2026; corte integrado (registro, sección 4).
-3. Hilos por función, desde la posición de la prestadora (D1): ~~F1~~ y ~~F2~~ (decididas el 17/12/2026), ~~F4~~ y ~~F5~~ (decididas el 18/12/2026); **F6** (siguiente) y el autodiagnóstico, y en segunda etapa la posición de contratante (F3). Cada hilo parte de la matriz del corte del hilo 1 y cierra los pendientes de validación que le tocan (4.2).
+3. Hilos por función, desde la posición de la prestadora (D1): ~~F1~~ y ~~F2~~ (decididas el 17/12/2026), ~~F4~~ y ~~F5~~ (decididas el 18/12/2026); ~~F6~~ (decidida el 19/12/2026); **el autodiagnóstico** (siguiente, D6), y en segunda etapa la posición de contratante (F3). Cada hilo parte de la matriz del corte del hilo 1 y cierra los pendientes de validación que le tocan (4.2).
 
 ### 4.1 Encargo del hilo 1: «Marco normativo y mapa de obligaciones»
 
@@ -63,18 +64,18 @@ Resueltas el 16/12/2026 (detalle en el registro, sección 3): **D1** la prestado
 | Corte F2, VII.4 y VII.5: criterio oficial sobre la subcontratación en cadena (si confirma la prohibición, es hecho nuevo para replantear F2-4); criterio para la actividad preponderante del cliente | Especificación de F2 |
 | Corte F2, VII.6: e.firma por enlace para un contrato entre empresas · VII.8: dónde vive el tablero general de compliance y cómo recibe alertas de esta línea | Axia Plataforma (encargo del 17/12/2026) |
 | Corte F2, VII.1 y VII.3 | Cerrados por F4 (18/12/2026) |
-| Corte F2, VII.7 (conservación del contrato y sus versiones) | F6 |
+| Corte F2, VII.7 · corte F5, VII.5 · hilo 1, VII.12 (conservación) | Cerrados por F6 (19/12/2026), con fuentes ◐ en corte F6, VII.3 y VII.4 |
 | Hilo 1, VII.8 y VII.9 | Cerrados por F4 (18/12/2026) |
 | Corte F4, VII.1 a VII.7 (absorben hilo 1, VII.5, VII.6, VII.7 y VII.13, y corte F2, VII.2): RMF 2026 y 2027; guía oficial del SISUB y su sanción; LSS 15-A literal; reglamento de la LFPDPPP; publicación del acuerdo del IMSS; contenido de los acuses y de la cédula del SUA; multa del CFF 82 fr. XLI y reforma de 07/11/2025 | Especificación de F4 |
 | Corte F4, VII.8: factibilidad técnica (XML, layouts del SISUB, estatus del CFDI) | Axia Plataforma (encargo del 18/12/2026) |
 | Corte F5, VII.1 a VII.4: jurisprudencia 2a./J. 78/2019 y VIII-P-SS-649; texto literal del CFF 29-A fr. IX y 49 Bis (T9); CFF 69-B y RCFF 33 A; aceptación tácita como prueba ante el SAT (si se descarta, es hecho nuevo para F5-3) | Especificación de F5 |
 | Corte F5, VII.6: número de operación del complemento de pago, firma de actas recurrentes, modelos con fecha no editable | Axia Plataforma (encargo del 18/12/2026) |
-| Corte F5, VII.5: conservación del expediente | F6 |
-| Hilo 1, VII.10: anexo 6 del Protocolo | F6, si se consigue |
-| Hilo 1, VII.12: plazos de conservación por documento | F6, con la conservación de la plataforma |
+| Hilo 1, VII.10 (corte F6, VII.1): anexo 6 del Protocolo | Abierto; si se consigue · corte F6, VII.2 a VII.8: RGITAS 36, CFF 30 y LSS 15 literales, Código de Comercio 49, plazos de revisión, constatación, documentos de la entrevista inicial, reglamento de la LFPDPPP | Especificación de F6 |
+| Respuestas de Axia Plataforma del 19/12/2026 que condicionan las especificaciones: el contrato con dos firmantes va en papel con carga del escaneo mientras no exista la firma con varios firmantes (F2-10, autógrafa por omisión); envíos al cliente por enlace de descarga, no adjunto (D3); REPSE_TABLA_PLAZOS indica por renglón la capa de días inhábiles de la autoridad; factibilidad en la corrida 7 (F-1 a F-5) | Especificaciones de F1 a F6 |
 
 ## 5. Encargos
 
 - **Para otras líneas:** `axia-repse/encargos-para-[línea].md`.
 - **Enviados (16/12/2026):** Axia NOMs (D7, catálogo único de proveedores); Axia RH (D2 y D5; identificadores del registro y asignación por contrato, del hilo 1; F1-1 y F1-2, 17/12/2026; F2-9 y F2-2, 17/12/2026; prioridad de P2 y aviso de privacidad, 18/12/2026; actividad en la asignación, 18/12/2026); Axia Plataforma (D3 y D4; calendario de días inhábiles y tablas con vigencia, del hilo 1; nombres de F1 y F2 para el diccionario, tablero general de compliance y firma externa, 17/12/2026; nombres y funciones de F4 y F5, 18/12/2026); Axia CYA (constancias por actividad registrada, del hilo 1).
-- **Recibidos:** en los archivos `encargos-para-axia-repse.md` de cada línea. Ninguno al 16/12/2026.
+- **Recibidos:** en los archivos `encargos-para-axia-repse.md` de cada línea. 19/12/2026: Axia NOMs (cláusula de accidentes en instalaciones del cliente, atendido en el corte F2; nombres del catálogo de proveedores, pendiente hasta F3) y Axia Plataforma (respuestas a los encargos del 16 al 18/12/2026, atendido).
+- **Enviados (19/12/2026):** Axia CYA (contradicción C3); Axia Plataforma (F6).
