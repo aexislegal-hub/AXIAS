@@ -193,7 +193,7 @@ Fecha: 17/12/2026 · Hilo de F2 de Axia REPSE: «Contratos de servicios especial
 | **Axia Compliance** | Nada | — | **Corrección, no contradicción:** el corte del hilo 1 (V) decía que «el anexo de F2 remite» a la cláusula de contratistas (NOM-017) de Axia Compliance. Esa cláusula la impone una contratante; en F2 la Empresa es contratista y acepta las reglas del cliente (R7). La cláusula de Compliance se usa en F3. El Cerebro decide si lo anota |
 | **Axia CYA** | Nada | — | Sin ajuste |
 | **F1** | — | REPSE_ESTADO, REPSE_AVISO_NUMERO, REPSE_AVISO_FECHA, REPSE_ACTIVIDADES, trámite de renovación (fecha y folio de ingreso) | F1-5 y F2-5 leen la lista de contratos vigentes de F2; un contrato con actividad no registrada abre una actualización en F1 (E8) |
-| **F3** | La respuesta «servicio distinto» de F2-4 | — | El tercero entra al catálogo único de proveedores (D7) con razón social y RFC; su verificación espera a F3 |
+| **F3** | La respuesta «servicio distinto» de F2-4 | — | El tercero entra al catálogo único de proveedores (D7) con razón social y RFC; su verificación espera a F3 *Nota de Cerebro (20/12/2026, F3): F3 decidida: el tercero de «servicio distinto» se da de alta en el catálogo único y su contrato se crea en posición Contratante (corte F3, V).* |
 | **F4** | Lista de entregas por contrato (F2-8) | — | El paquete por cliente y periodo sale de esa lista; la fecha de pago informada por el cliente alimenta P3; ICSOE y SISUB leen objeto, inicio, fin, monto, número aproximado y el PDF del contrato |
 | **F5** | Mecanismo de evidencia (R4) y número aproximado (F2-7) | Asignación persona-contrato-periodo (P2) | Congruencia entre asignación y Anexo B (P4); nivel de evidencia por monto y riesgo |
 | **F6** | — | — | Expediente del contrato exportable (E12) |
@@ -313,7 +313,7 @@ Los plazos de cinco días hábiles (6.4, 9 y 10), diez días hábiles (2 y 9) y 
 
 | Variable | Nivel | Tipo | Validación | Qué activa |
 |---|---|---|---|---|
-| REPSE_CONTRATOS | Configuración propia de Axia REPSE (entidad) | Lista de contratos con los datos de VI.1 | Cliente del catálogo obligatorio | Todo F2; F1-5; F4; F5; oficio de asignación de Axia RH |
+| REPSE_CONTRATOS | Configuración propia de Axia REPSE (entidad) | Lista de contratos con los datos de VI.1 | Cliente del catálogo obligatorio | Todo F2; F1-5; F4; F5; oficio de asignación de Axia RH *Nota de Cerebro (20/12/2026, F3): la entidad suma REPSE_CONTRATO_POSICION (Prestadora · Contratante; Prestadora por omisión), REPSE_CONTRATO_PROVEEDOR, REPSE_CONTRATO_PERSONAL_PROVEEDOR y REPSE_CONTRATO_AREA_USUARIA (corte F3, R1 y VI.9). En posición Contratante, la verificación de F2-3 es de la propia Empresa, las actividades salen del aviso del Proveedor y no aplican los datos propios de la prestadora (entregas, coordinador, no contratación, tercero).* |
 | REPSE_CONTRATO_NUMERO | Del contrato | Texto | Único por Empresa; consecutivo propuesto, editable | Contrato; SERVICIO_CONTRATO_FECHA (Axia RH) |
 | REPSE_CONTRATO_FECHA | Del contrato | Fecha | Fecha de la última firma | Contrato; SERVICIO_CONTRATO_FECHA y CLIENTE_DECLARACION_FECHA (Axia RH) |
 | REPSE_CONTRATO_VIA | Del contrato | Modelo de la Empresa · Contrato del cliente con Anexo REPSE · Contrato del cliente sin anexo | Obligatoria | Generación del modelo o del anexo; lista de revisión (F2-1) |

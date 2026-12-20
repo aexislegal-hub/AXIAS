@@ -252,7 +252,7 @@ Un renglón por indicador; resultado **Cuenta · No cuenta · Manifestación** (
 | 16 | No realiza actividades del objeto o la actividad preponderante del Cliente (IS, IT) | Verificación de F2-3 registrada y vigente en todo contrato | Contrato sin verificación o con cambio avisado sin repetirla |
 | 17 | Identificación del personal (IS, IT) | Credencial entregada a toda persona con lugar Cliente (P11) | Personas sin credencial. Mientras Axia RH no atienda P11: Fuera de Axia REPSE · Axia RH |
 | 18 | Proceso productivo, recipientes y sustancias (IS) | — | Fuera de Axia REPSE · Axia NOMs |
-| 19 | Prestadoras que la Empresa contrata (IS) | — | Fuera de Axia REPSE hasta F3; lee el catálogo único (D7) si tiene datos |
+| 19 | Prestadoras que la Empresa contrata (IS) | — | Fuera de Axia REPSE hasta F3; lee el catálogo único (D7) si tiene datos *Nota de Cerebro (20/12/2026, F3): calculado: «Cuenta» si todo contrato en posición Contratante está Vigente, con verificación del mes y sin documentación vencida (corte F3, R10).* |
 
 **Lo que dicen los registros** (debajo, por contrato): cada pregunta del anexo 5 con el dato que la contrasta (II.4) y el resultado **Coincide · Revisar · Sin dato**. Ejemplos de «Revisar»: persona con más de un contrato determinado en doce meses; lugar del registro de jornada distinto del asignado; contrato sin coordinador designado; persona sin PTU pagada con antigüedad suficiente. Es informativo: no genera alertas propias.
 
@@ -287,7 +287,7 @@ Por lugar: personas asignadas a la fecha de corte y muestra estimada con la tabl
 | C5 | Expediente de materialidad: evidencias, confirmaciones y cierres (F5) | RF | Cierre fiscal del ejercicio del mes | CFF 30 ◐ (soporte de la operación facturada) | Revisar y eliminar |
 | C6 | Diligencias: registro, minuta o acta, escritos, acuses y resolución (F6) | 5 años | Conclusión de la diligencia o resolución firme | Criterio probatorio; CFF 30 para las del SAT ◐ | Revisar y eliminar |
 | C7 | Emisiones de F6 exhibidas o enviadas (a la autoridad o al Cliente) | Igual que la diligencia o, sin ella, que C4 | — | Prueba de lo entregado | Revisar y eliminar |
-| C8 | Emisiones de F6 que no se exhibieron ni se enviaron | 1 año | Fecha de emisión | Minimización (LFPDPPP): son copias de documentos que se conservan en su origen | Eliminar |
+| C8 | Emisiones de F6 que no se exhibieron ni se enviaron | 1 año | Fecha de emisión | Minimización (LFPDPPP): son copias de documentos que se conservan en su origen | Eliminar *Nota de Cerebro (20/12/2026, F3): se agregan C9 (verificaciones de proveedores y de la Empresa en posición Contratante, RF desde el cierre fiscal del ejercicio del último pago), C10 (CFDI recibidos, pagos, visto bueno, documentación y solicitudes, RF desde el cierre fiscal del ejercicio del pago) y C11 (carpetas del beneficiario emitidas, como C7 y C8), según el corte F3, VI.8. La carpeta del beneficiario por centro (anexo 3) es una variante más de F6-1 (corte F3, VI.7).* |
 
 Las evidencias de cada documento lo siguen (plataforma 4.2, regla 2). Los documentos de Axia RH, Axia CYA y Axia NOMs que entran a un expediente siguen su propia fila. Mientras haya una diligencia o una notificación abierta, la retención confirmada detiene todo lo que abarca.
 
