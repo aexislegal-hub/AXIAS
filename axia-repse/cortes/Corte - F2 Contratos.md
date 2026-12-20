@@ -247,7 +247,7 @@ El modelo es genérico (sin giros), en Arial, sin marca AEXIS ni AXIA. El Anexo 
 | 9 | Evidencia del servicio | Órdenes de servicio, reportes, actas de entrega-recepción; plazo de confirmación del cliente | R4; F5 | c | A |
 | 10 | Documentación periódica | Entregas legales y contractuales marcadas; correo con acuse (VI.5, 7) | LISR 27 fr. V; LIVA 5o. fr. II; F2-8 | b | A |
 | 11 | Datos personales | Finalidad, confidencialidad, conservación, no transferencia (VI.5, 8) | LFPDPPP 2025 ✘ | a | A |
-| 12 | Seguridad y salud | Reglas del cliente por escrito (Anexo D); equipo de protección de la Empresa | R7 | a | — |
+| 12 | Seguridad y salud | Reglas del cliente por escrito (Anexo D); equipo de protección de la Empresa; acceso para investigar accidentes del personal de la Empresa en las instalaciones del Cliente e información del Cliente (VI.5, 12; nota de Cerebro del 19/12/2026) | R7; NOM-019 (encargo de Axia NOMs del 19/12/2026) | a | A |
 | 13 | Responsabilidad laboral | La Empresa es la única patrona; responde por su personal; sin perjuicio de LFT 14 | LFT 14 | a | — |
 | 14 | No contratación del personal | Opcional | R5 | — | — |
 | 15 | Confidencialidad | Información del cliente y de la Empresa | Comercial | — | — |
@@ -292,6 +292,10 @@ Se redactan aquí las cláusulas que ejecutan las decisiones; las demás se reda
 **9. Evidencia del servicio.** *Nota de Cerebro (18/12/2026): redacción decidida en F5 (corte F5, VI.7; R11 aprobada por el usuario el 18/12/2026), aplicada aquí por el Cerebro.*
 
 > **9. Evidencia del servicio.** [SI REPSE_CONTRATO_EVIDENCIA incluye «órdenes de servicio»]El Cliente solicitará los servicios mediante órdenes de servicio por escrito dirigidas a {{REPSE_CONTRATO_COORDINADOR}}, coordinador designado por la Empresa, o a quien la Empresa designe por escrito.[FIN SI] La Empresa documentará los servicios prestados en cada mes calendario mediante {{REPSE_CONTRATO_EVIDENCIA}}, que entregará al Cliente a más tardar el quinto día hábil del mes siguiente. El Cliente, por conducto de {{REPSE_CONTRATO_CONTACTO}}, manifestará por escrito su conformidad o sus observaciones dentro de los diez días hábiles siguientes a su recepción; si no lo hace, se tendrán por aceptados para efectos de facturación y pago. Las observaciones se atenderán conforme a este contrato y no suspenderán el pago de los servicios no observados. Cada parte conservará esa documentación durante el plazo que exijan las disposiciones fiscales.
+
+**12. Seguridad y salud: accidentes en las instalaciones del Cliente.** *Nota de Cerebro (19/12/2026): redactada por el Cerebro para atender el encargo de Axia NOMs del 19/12/2026 (NOM-019 v1.2: los accidentes del personal propio en la instalación del cliente los investiga la comisión del centro de adscripción). Va también en el Anexo REPSE. Provisional hasta la revisión final del modelo.*
+
+> **12.[n] Accidentes de trabajo.** Si una persona trabajadora de la Empresa sufre un accidente en las instalaciones del Cliente, el Cliente lo comunicará de inmediato al coordinador designado por la Empresa; permitirá el acceso al lugar de los hechos, en el horario que acuerden las partes y con las medidas de seguridad del Cliente, a la comisión de seguridad e higiene del centro de trabajo de adscripción de esa persona o a quien la Empresa designe por escrito, para investigar el accidente, y entregará a la Empresa, dentro de los cinco días hábiles siguientes a su solicitud, la información relacionada con el accidente que obre en su poder y que la norma oficial mexicana aplicable exija para su investigación y registro. La investigación no sustituye las obligaciones que correspondan al Cliente respecto de sus propias instalaciones.
 
 **10. Documentación periódica** (cláusula 7 del Anexo REPSE).
 
