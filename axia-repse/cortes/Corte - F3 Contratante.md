@@ -1,6 +1,6 @@
 # Corte - F3 Contratante
 
-Fecha: 20/12/2026 · Hilo de F3 de Axia REPSE: «Verificación de proveedores (posición de contratante)» · Estado: **decisiones F3-1 a F3-7 planteadas al usuario el 20/12/2026; pendientes de aprobación.** La sección VI contiene las reglas propuestas: base de la especificación para programación, que no se redacta hasta que la función esté decidida (instrucciones, sección 12). Los nombres de datos son propuestas al Cerebro; no se crean variables.
+Fecha: 20/12/2026 · Hilo de F3 de Axia REPSE: «Verificación de proveedores (posición de contratante)» · Estado: **función decidida: el usuario aprobó F3-1 a F3-7 el 20/12/2026 («Todas, como se recomiendan»; provisionales hasta la revisión final, instrucciones, sección 12).** Las recomendaciones R1 a R11 se integran a las reglas. La sección VI contiene las reglas decididas: base de la especificación para programación, que se redacta cuando el Cerebro integre este corte y el usuario la pida. Los nombres de datos son propuestas al Cerebro; no se crean variables.
 
 **Convenciones de este corte** (las mismas de los cortes anteriores).
 
@@ -130,7 +130,7 @@ Fecha: 20/12/2026 · Hilo de F3 de Axia REPSE: «Verificación de proveedores (p
 
 ## IV. Matriz de propuestas y escenarios
 
-### IV.1 Decisiones del usuario (planteadas el 20/12/2026)
+### IV.1 Decisiones del usuario (aprobadas el 20/12/2026, todas como se recomendaron)
 
 | # | Problema | Riesgo | Cambio propuesto | Carácter | Recomendación |
 |---|---|---|---|---|---|
@@ -197,7 +197,7 @@ Fecha: 20/12/2026 · Hilo de F3 de Axia REPSE: «Verificación de proveedores (p
 
 ---
 
-## VI. Reglas propuestas (base de la especificación, sujetas a la aprobación de F3-1 a F3-7)
+## VI. Reglas decididas (base de la especificación)
 
 ### VI.1 Pantalla «Proveedores»
 
