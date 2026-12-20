@@ -2,7 +2,7 @@
 
 Creado el 15/12/2026 por el Cerebro de Axia Plataforma, a petición del usuario, como arranque de la línea. **Desde que exista el Cerebro de Axia REPSE, lo escribe solo él.**
 
-Actualizado: 19/12/2026 (Cerebro de Axia REPSE: función F6 decidida e integrada; contradicción C3 con Axia CYA; encargos recibidos de Axia NOMs y Axia Plataforma). Antes, 18/12/2026: funciones F4 y F5 decididas e integradas; REPSE_NOTIFICACIONES suma la autoridad; cláusula 9 del contrato. 17/12/2026: D8; funciones F1 y F2; contradicción C2. 16/12/2026: arranque; D1 a D7; Protocolo de Inspección; corte del hilo 1.
+Actualizado: 20/12/2026 (Cerebro de Axia REPSE: afiliación al Instituto FONACOT en F1, C-2). Antes, 19/12/2026 (Cerebro de Axia REPSE: función F6 decidida e integrada; contradicción C3 con Axia CYA; encargos recibidos de Axia NOMs y Axia Plataforma). Antes, 18/12/2026: funciones F4 y F5 decididas e integradas; REPSE_NOTIFICACIONES suma la autoridad; cláusula 9 del contrato. 17/12/2026: D8; funciones F1 y F2; contradicción C2. 16/12/2026: arranque; D1 a D7; Protocolo de Inspección; corte del hilo 1.
 
 Las convenciones de redacción y la arquitectura de variables no se repiten aquí: rigen `base-comun/arquitectura-y-convenciones.md` y el diccionario único `base-comun/diccionario-variables.md`, que mantiene el Cerebro de Axia Plataforma.
 
@@ -77,6 +77,7 @@ Las aprobaciones del usuario son provisionales hasta la revisión final (instruc
 | F6-5 | **Filas de conservación C1 a C8:** registro, mientras exista la Empresa; contratos, diez años desde su término; informes, paquetes, CFDI, carga y materialidad, régimen RF de Axia RH; diligencias, cinco años desde su conclusión; emisiones exhibidas, como la diligencia; emisiones no exhibidas, un año. Se entregan a Axia Plataforma con la especificación (bitácora y conservación v1.5, 4.3) | Usuario, 19/12/2026 | Corte F6, VI.7 |
 | F6-R | **Recomendaciones R1 a R10 del corte F6** integradas a las reglas: orden del Protocolo (R1); hoja interna de la diligencia, sin razones redactadas de antemano (R2); persona designada y suplente por domicilio (R3); guía para verificar la orden (R4); envío a la autoridad con acuse (R5); muestra de entrevistas estimada (R6); ficha de datos generales (R7); aviso con QR y verificación del mes (R8); ficha de la persona entrevistada (R9); contradicción C3 con Axia CYA (R10) | Usuario, 19/12/2026 («Todas, como se recomiendan») | Corte F6, IV.2; encargo a Axia CYA del 19/12/2026 |
 | C-1 | **REPSE_NOTIFICACIONES (F1) recibe las notificaciones de todas las autoridades:** suma el campo «autoridad» (STPS · IMSS · INFONAVIT · SAT) y el tipo «Requerimiento de corrección de informe». Un solo registro y un solo semáforo para todo plazo de autoridad | Cerebro, 18/12/2026, a propuesta del corte F4 (R6) | Nota de Cerebro en el corte F1, VI.5; encargo de diccionario a Axia Plataforma |
+| C-2 | **Afiliación al Instituto FONACOT en F1.** El usuario confirmó (20/12/2026) que el portal del REPSE valida la afiliación de la Empresa al Instituto FONACOT. F1 la suma a los requisitos del trámite, la verifica con FONACOT_AFILIACION_ESTADO de Axia RH antes de presentar un trámite (alerta roja y tarea, sin bloqueo) y la agrega a la revisión mensual (F1-4) | Usuario, 20/12/2026 (hecho); Cerebro, 20/12/2026 (aplicación) | Nota de Cerebro en el corte F1, VI.4 |
 
 ## 4. Cortes integrados
 

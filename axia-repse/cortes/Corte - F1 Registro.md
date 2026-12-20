@@ -188,6 +188,8 @@ Un panel con: estado del registro (VI.3), número de registro, vencimiento, vent
 - **REPSE_TABLA_PLAZOS:** meses de la ventana (3), plazo de resolución por tamaño (5 y 15 o 20 días hábiles ◐), plazo para emitir tras el requerimiento (3 días ◐), audiencia de cancelación (5 días hábiles), aviso a clientes (5 días hábiles, interno).
 - **REPSE_TABLA_REQUISITOS:** requisitos del trámite por modalidad y tamaño (II.6).
 
+*Nota de Cerebro (20/12/2026): el usuario confirmó que el portal del REPSE valida la afiliación de la Empresa al Instituto FONACOT (dato de IDC, 23/07/2026, señalado por el corte del autodiagnóstico, I.8 y VII.2; instrumento oficial no identificado). Efectos en F1: (1) REPSE_TABLA_REQUISITOS suma, para toda modalidad y tamaño, «Afiliación al Instituto FONACOT»; (2) antes de marcar como presentado un trámite de inscripción, renovación o actualización, F1 lee FONACOT_AFILIACION_ESTADO de Axia RH: con «Afiliada» sigue; con cualquier otro valor o sin valor, alerta roja «El portal del REPSE valida la afiliación al Instituto FONACOT» y tarea para el responsable, sin bloqueo (D5 solo bloquea por registro o actividad); (3) la revisión mensual (F1-4, REPSE_REVISIONES) agrega el renglón «Afiliación al Instituto FONACOT», leído de Axia RH; si la Empresa no tiene Axia RH, se captura en la misma variable (criterio de las empresas sin Axia RH). Los demás cambios del portal que menciona la misma nota (cancelación en línea, historial de trámites, aclaración de no adeudos por correo) quedan por verificar en la especificación de F1.*
+
 ### VI.5 Impacto en el sistema (nombres propuestos al Cerebro; verificados contra el diccionario v1.25: ninguno existe)
 
 | Dato | Nivel | Tipo | Validación | Qué activa |

@@ -2,7 +2,7 @@
 
 Creado el 15/12/2026 por el Cerebro de Axia Plataforma, a petición del usuario. **Desde que exista el Cerebro de Axia REPSE, lo escribe solo él.**
 
-Actualizado: 19/12/2026 (Cerebro de Axia REPSE: F6 decidida e integrada; contradicción C3 con Axia CYA resuelta; encargos recibidos de Axia NOMs y Axia Plataforma). Antes, 18/12/2026: F4 y F5 decididas e integradas. 17/12/2026: D8 resuelta; F1 y F2 decididas; contradicción C2 resuelta. 16/12/2026: D1 a D7; contradicción C1; Protocolo de Inspección; hilo 1.
+Actualizado: 20/12/2026 (Cerebro de Axia REPSE: afiliación al Instituto FONACOT en F1). Antes, 19/12/2026 (Cerebro de Axia REPSE: F6 decidida e integrada; contradicción C3 con Axia CYA resuelta; encargos recibidos de Axia NOMs y Axia Plataforma). Antes, 18/12/2026: F4 y F5 decididas e integradas. 17/12/2026: D8 resuelta; F1 y F2 decididas; contradicción C2 resuelta. 16/12/2026: D1 a D7; contradicción C1; Protocolo de Inspección; hilo 1.
 
 Prioridad: **A** = sin esto la Empresa queda expuesta en una inspección o una revisión · **B** = necesario para el producto mínimo · **C** = puede esperar.
 
@@ -60,6 +60,7 @@ Resueltas el 16/12/2026 (detalle en el registro, sección 3): **D1** la prestado
 | Pendiente | Hilo que lo cierra |
 |---|---|
 | Hilo 1, VII.1, VII.3 y VII.11 | Cerrados por el hilo F1 (17/12/2026) |
+| Autodiagnóstico, VII.2: cambios del portal del REPSE según IDC (23/07/2026). Afiliación al Instituto FONACOT confirmada por el usuario el 20/12/2026 (C-2); quedan por verificar la cancelación en línea, el historial de trámites y la aclaración de no adeudos por correo | Especificación de F1 |
 | Hilo 1, VII.2 y VII.4 · corte F1, VII.1 a VII.7: texto oficial del acuerdo de 03/02/2023; plazo de resolución para más de diez personas; desde cuándo corre la vigencia renovada; medio de notificación de la STPS; nueva inscripción antes del vencimiento; días de la afirmativa ficta; si el aviso trae folio por actividad y qué significan las siglas del número de aviso (con un aviso real, si aparece) | Especificación de F1; mientras tanto, las tablas usan el plazo más largo |
 | Corte F2, VII.4 y VII.5: criterio oficial sobre la subcontratación en cadena (si confirma la prohibición, es hecho nuevo para replantear F2-4); criterio para la actividad preponderante del cliente | Especificación de F2 |
 | Corte F2, VII.6: e.firma por enlace para un contrato entre empresas · VII.8: dónde vive el tablero general de compliance y cómo recibe alertas de esta línea | Axia Plataforma (encargo del 17/12/2026) |
