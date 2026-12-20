@@ -1,6 +1,8 @@
 # Corte - Autodiagnóstico
 
-Fecha: 19/12/2026 · Hilo del autodiagnóstico de Axia REPSE (F7; decisión D6: público y gratuito, separado de la línea) · Estado: **entregado para integración del Cerebro; decisiones AD-1 a AD-4 planteadas al usuario, sin respuesta.** Las aprobaciones son provisionales hasta la revisión final (instrucciones, sección 12). Los nombres de datos son propuestas al Cerebro; no se crean variables. No se genera la especificación para programación hasta que el usuario decida.
+Fecha: 19/12/2026 · Hilo del autodiagnóstico de Axia REPSE (F7; decisión D6: público y gratuito, separado de la línea) · Estado: **función decidida: el usuario aprobó AD-1 a AD-4 el 19/12/2026, todas como se recomendaron («Todas, como se recomiendan»), provisionales hasta la revisión final (instrucciones, sección 12).** La sección VI contiene las reglas decididas: base de la especificación para programación, que se redacta cuando el Cerebro integre este corte y el usuario la pida. Los nombres de datos son propuestas al Cerebro; no se crean variables.
+
+**Decisiones del usuario (19/12/2026).** AD-1 tres rutas (prestadora, orientación, contratante) · AD-2 mismo esquema de resultado, informe y aviso que Axia NOMs · AD-3 solo cifras verificadas (1004-C) · AD-4 plan de arranque al contratar; nada entra como «Cuenta». Las recomendaciones R1 a R10 se integran a las reglas. **Hecho confirmado por el usuario (19/12/2026):** el portal del REPSE valida la afiliación de la Empresa al Instituto FONACOT (I.8; pregunta A7).
 
 **Convenciones de este corte** (las mismas de los cortes del hilo 1 y de F1 a F6).
 
@@ -33,8 +35,8 @@ Fecha: 19/12/2026 · Hilo del autodiagnóstico de Axia REPSE (F7; decisión D6: 
 4. **[H] La subcontratación de personal está prohibida aunque exista registro** (LFT 12) ✔. El autodiagnóstico debe detectar las señales (instrucciones del Cliente al personal, tercero que ejecuta el mismo servicio, servicio dentro de la actividad del Cliente) y decirlo sin rodeos, sin sugerir cómo disimularlo.
 5. **[H] Las entrevistas prueban los hechos, no los papeles** (anexo 5; F6, II.4) ✔. El autodiagnóstico pregunta a la Empresa por esos hechos (quién da las instrucciones, de quién es el equipo, dónde trabaja el personal) y nunca entrega respuestas «correctas» para el personal.
 6. **[R] El producto reutiliza el motor, las pantallas, el informe y el aviso del autodiagnóstico de Axia NOMs.** Cambian el banco, las reglas del resultado y los textos. Así no se duplica la captura del prospecto, la conservación ni el envío, y el usuario ya aprobó ese esquema (AD-2).
-7. **[E] Cuatro decisiones para el usuario:** rutas del cuestionario (AD-1); mismo esquema de resultado, informe y aviso que Axia NOMs (AD-2); qué consecuencias y cifras muestra el informe (AD-3); qué pasa con las respuestas al contratar (AD-4).
-8. **[H] Hecho nuevo para F1, fuera de este hilo:** según IDC (23/07/2026, ◐), el portal del REPSE valida la afiliación de la Empresa al Instituto FONACOT, permite la cancelación en línea con escrito libre, muestra el historial de trámites y ya no recibe la aclaración de no adeudos ante el IMSS y el INFONAVIT como adjunto, sino por correo. No está en el repositorio. Se señala al Cerebro (V y VII.2); este hilo no lo convierte en pregunta mientras no se verifique.
+7. **[E] Cuatro decisiones, aprobadas el 19/12/2026:** rutas del cuestionario (AD-1); mismo esquema de resultado, informe y aviso que Axia NOMs (AD-2); qué consecuencias y cifras muestra el informe (AD-3); qué pasa con las respuestas al contratar (AD-4).
+8. **[H] Hecho nuevo para F1, fuera de este hilo:** según IDC (23/07/2026), el portal del REPSE valida la afiliación de la Empresa al Instituto FONACOT, permite la cancelación en línea con escrito libre, muestra el historial de trámites y ya no recibe la aclaración de no adeudos ante el IMSS y el INFONAVIT como adjunto, sino por correo. No está en el repositorio. **La validación del FONACOT la confirmó el usuario el 19/12/2026** por su práctica en el portal: entra al banco como pregunta A7. Los demás cambios siguen ◐. Se señala al Cerebro para F1 (V y VII.2).
 
 ---
 
@@ -48,7 +50,8 @@ Fecha: 19/12/2026 · Hilo del autodiagnóstico de Axia REPSE (F7; decisión D6: 
 | LFT, art. 15 (mismo decreto) | Resolución en 20 días; requerimiento y tres días; afirmativa ficta | ✔ (ya en F1) |
 | Hilo 1, VI.1 a VI.6; cortes F1 a F6 | Matriz O1 a O25, entregas al Cliente, qué revisa cada acción, escenarios, tabla de consecuencias, indicadores y entrevistas | Según cada corte |
 | Autodiagnóstico de Axia NOMs (`axia-noms/autodiagnostico/`; corte, actualización 3) | Esquema de opciones, resultado, informe, aviso del prospecto y conservación | Aprobado por el usuario (provisional) |
-| IDC, «Actualización en portal REPSE» (23/07/2026) | Validación de afiliación al Instituto FONACOT y otros cambios del portal | ◐ (fuente secundaria; sin instrumento identificado) |
+| IDC, «Actualización en portal REPSE» (23/07/2026) | Validación de afiliación al Instituto FONACOT y otros cambios del portal | Validación del FONACOT confirmada por el usuario (19/12/2026); lo demás ◐ (fuente secundaria; sin instrumento identificado) |
+| LFT, art. 132, fr. XXVI | Obligación de afiliar el centro de trabajo al Instituto FONACOT | ◐ (fuentes secundarias; literal por cotejar, VII.2) |
 | IDC, «Renovación REPSE se simplifica para empresas de hasta 10 trabajadores» (11/09/2026) | Coincide con el acuerdo de 09/06/2026 (un trámite, 5 días hábiles, datos de SAT, IMSS e INFONAVIT) | ◐; no aporta un instrumento nuevo |
 
 ### II.2 Qué puede afirmar un autodiagnóstico
@@ -95,20 +98,19 @@ Lo que el autodiagnóstico **no** pide, y por qué:
 | Número exacto de contratos y de clientes | Basta un rango para la prioridad del informe |
 | Preguntas a las personas trabajadoras | El autodiagnóstico pregunta a la Empresa por hechos; nunca produce un guion para el personal (F6, III) |
 | Umbral de diez personas para requisitos del trámite | El criterio de conteo no está cerrado (hilo 1, VII.11); no se usa en ninguna regla |
-| Afiliación al Instituto FONACOT | Hallazgo ◐ (I.8); entra al banco solo si F1 lo verifica |
 
 ---
 
 ## IV. Decisiones y recomendaciones
 
-### IV.1 Decisiones para el usuario
+### IV.1 Decisiones del usuario (aprobadas el 19/12/2026, todas como se recomendaron)
 
 | # | Problema | Opciones | Recomendación |
 |---|---|---|---|
-| **AD-1** | **Quién puede responder.** Llegan al mismo enlace prestadoras con registro, empresas que no saben si lo necesitan y contratantes (las que envían los enlaces de Axia NOMs) | (a) Solo prestadoras con registro; las demás ven un mensaje de salida. (b) **Tres rutas desde la primera pregunta:** prestadora (cuestionario completo, unas 30 preguntas), «no sé si necesito registro» (5 preguntas de orientación) y contratante (8 preguntas sobre sus proveedores); «ambas» responde la de prestadora y la de contratante. (c) Las tres rutas completas, con la de contratante del tamaño de la de prestadora | **(b).** Por qué: cubre a quien ya llega por Axia NOMs sin adelantar F3; la ruta de contratante solo pregunta obligaciones legales verificadas. Riesgo de (a): se pierde al prospecto que más busca este diagnóstico (el que quiere deducir). Riesgo de (c): diseñar ahora la verificación de proveedores sin que F3 esté decidida. Obligatorio: no; estratégico |
-| **AD-2** | **Resultado, informe y aviso.** Axia NOMs ya tiene un esquema aprobado | (a) **El mismo esquema de Axia NOMs:** resultado gratuito con color general y conteo de áreas por color, sin datos; informe en PDF por correo con membrete de AEXIS, hallazgos y lo que pediría el inspector; AEXIS responsable del aviso; finalidad comercial que se puede rechazar; conservación de 12 meses. (b) Mostrar el informe completo en pantalla, sin pedir datos | **(a).** Un solo motor y una sola experiencia para los dos autodiagnósticos; el informe es el motivo para dejar datos. Diferencias propias: casilla de aceptación expresa para persona física (II.4) y la ventana de renovación en el informe. Recomendable |
-| **AD-3** | **Qué consecuencias muestra el informe.** Las multas de subcontratación son altas, pero solo una está verificada con su monto | (a) **Solo cifras verificadas:** rango en UMA y en pesos del 1004-C (T1); cancelación del registro (T6) y pérdida de la deducción y el acreditamiento del Cliente (T8) sin cifra; T5, T3 y T4 sin cifra hasta verificarlas; sin advertencia de multa por persona. (b) Mostrar todas las cifras de la tabla semilla con la leyenda «por confirmar». (c) No mostrar cifras | **(a).** Regla de la línea: nada ◐ o ✘ pasa a un texto (convenciones). La pérdida de la deducción del Cliente pesa más en la decisión del prospecto que una multa que rara vez se impone en su máximo. Obligatorio, en lo que hace a no publicar cifras no verificadas |
-| **AD-4** | **Qué pasa con las respuestas al contratar** (D6 decidió que pasan sin recaptura; falta decir cómo) | (a) **Plan de arranque:** cada respuesta distinta de «Sí, y lo puedo mostrar» se vuelve un pendiente inicial de la función que corresponda (F1, F2, F4, F5, F6), con estado «Declarado sin evidencia» o «Por revisar»; nada entra como «Cuenta» ni cambia un semáforo de la línea, que se calcula con los datos reales. El perfil (personas, lugar, clientes, mes de vencimiento) se muestra como dato sugerido en la captura inicial y se sustituye por el aviso, los contratos y el alta de Axia RH. (b) Solo se conserva el informe como antecedente, sin efectos en la línea | **(a).** Cumple D6 sin dar por acreditado lo que solo se declaró (mismo criterio que Axia NOMs, R13). Las respuestas de la ruta de contratante se guardan y pasan a F3 cuando exista. Si el prospecto contrata después de los 12 meses de conservación, sus respuestas ya se suprimieron y no pasa nada. Recomendable |
+| **AD-1** ✔ aprobada | **Quién puede responder.** Llegan al mismo enlace prestadoras con registro, empresas que no saben si lo necesitan y contratantes (las que envían los enlaces de Axia NOMs) | (a) Solo prestadoras con registro; las demás ven un mensaje de salida. (b) **Tres rutas desde la primera pregunta:** prestadora (cuestionario completo, unas 30 preguntas), «no sé si necesito registro» (5 preguntas de orientación) y contratante (8 preguntas sobre sus proveedores); «ambas» responde la de prestadora y la de contratante. (c) Las tres rutas completas, con la de contratante del tamaño de la de prestadora | **(b).** Por qué: cubre a quien ya llega por Axia NOMs sin adelantar F3; la ruta de contratante solo pregunta obligaciones legales verificadas. Riesgo de (a): se pierde al prospecto que más busca este diagnóstico (el que quiere deducir). Riesgo de (c): diseñar ahora la verificación de proveedores sin que F3 esté decidida. Obligatorio: no; estratégico |
+| **AD-2** ✔ aprobada | **Resultado, informe y aviso.** Axia NOMs ya tiene un esquema aprobado | (a) **El mismo esquema de Axia NOMs:** resultado gratuito con color general y conteo de áreas por color, sin datos; informe en PDF por correo con membrete de AEXIS, hallazgos y lo que pediría el inspector; AEXIS responsable del aviso; finalidad comercial que se puede rechazar; conservación de 12 meses. (b) Mostrar el informe completo en pantalla, sin pedir datos | **(a).** Un solo motor y una sola experiencia para los dos autodiagnósticos; el informe es el motivo para dejar datos. Diferencias propias: casilla de aceptación expresa para persona física (II.4) y la ventana de renovación en el informe. Recomendable |
+| **AD-3** ✔ aprobada | **Qué consecuencias muestra el informe.** Las multas de subcontratación son altas, pero solo una está verificada con su monto | (a) **Solo cifras verificadas:** rango en UMA y en pesos del 1004-C (T1); cancelación del registro (T6) y pérdida de la deducción y el acreditamiento del Cliente (T8) sin cifra; T5, T3 y T4 sin cifra hasta verificarlas; sin advertencia de multa por persona. (b) Mostrar todas las cifras de la tabla semilla con la leyenda «por confirmar». (c) No mostrar cifras | **(a).** Regla de la línea: nada ◐ o ✘ pasa a un texto (convenciones). La pérdida de la deducción del Cliente pesa más en la decisión del prospecto que una multa que rara vez se impone en su máximo. Obligatorio, en lo que hace a no publicar cifras no verificadas |
+| **AD-4** ✔ aprobada | **Qué pasa con las respuestas al contratar** (D6 decidió que pasan sin recaptura; falta decir cómo) | (a) **Plan de arranque:** cada respuesta distinta de «Sí, y lo puedo mostrar» se vuelve un pendiente inicial de la función que corresponda (F1, F2, F4, F5, F6), con estado «Declarado sin evidencia» o «Por revisar»; nada entra como «Cuenta» ni cambia un semáforo de la línea, que se calcula con los datos reales. El perfil (personas, lugar, clientes, mes de vencimiento) se muestra como dato sugerido en la captura inicial y se sustituye por el aviso, los contratos y el alta de Axia RH. (b) Solo se conserva el informe como antecedente, sin efectos en la línea | **(a).** Cumple D6 sin dar por acreditado lo que solo se declaró (mismo criterio que Axia NOMs, R13). Las respuestas de la ruta de contratante se guardan y pasan a F3 cuando exista. Si el prospecto contrata después de los 12 meses de conservación, sus respuestas ya se suprimieron y no pasa nada. Recomendable |
 
 ### IV.2 Recomendaciones que no requieren decisión
 
@@ -129,17 +131,17 @@ Lo que el autodiagnóstico **no** pide, y por qué:
 
 | # | Escenario | Qué hace el autodiagnóstico |
 |---|---|---|
-| A1 | El prospecto responde «Sí, y lo puedo mostrar» a todo | Verde, con el texto fijo «lo que no se ve sin revisión»; al contratar, nada entra como «Cuenta» (AD-4) |
-| A2 | Registro vencido sin renovación presentada | Rojo general; primer hallazgo: «Hoy presta sin registro»; T1 y T8 en el informe |
-| A3 | Registro vencido con la renovación presentada en la ventana | No es rojo por eso: ámbar con la explicación de D8 (requerir la resolución al vencer su plazo) |
-| A4 | Prospecto que no sabe si necesita registro y ya presta el servicio | Ruta de orientación; si las respuestas apuntan a registro necesario, rojo: «Probablemente presta hoy un servicio que requiere registro» |
-| A5 | Prospecto cuyo personal recibe instrucciones del Cliente | Rojo; el informe explica la subcontratación de personal y la salida lícita (R7) |
-| A6 | Contratante que no obtiene la documentación de cada pago | Rojo en la ruta de contratante: pierde la deducción y el acreditamiento (T8) |
-| A7 | Persona física con actividad empresarial | Casilla de aceptación expresa antes de enviar el informe (II.4) |
-| A8 | Grupo con varias razones sociales | Un cuestionario por cada una (R1); el informe lo recuerda |
-| A9 | Cambia una tabla (plazos, UMA, consecuencias) o el banco | Los informes ya enviados no cambian (R9); los nuevos usan la versión vigente |
-| A10 | El prospecto contrata a los 14 meses | Sus datos ya se suprimieron (12 meses); la línea empieza sin plan de arranque |
-| A11 | El prospecto pide que no se le contacte después de recibir el informe | AUTODIAG_CONTACTO_COMERCIAL pasa a «No»; el informe y la conservación siguen |
+| EA1 | El prospecto responde «Sí, y lo puedo mostrar» a todo | Verde, con el texto fijo «lo que no se ve sin revisión»; al contratar, nada entra como «Cuenta» (AD-4) |
+| EA2 | Registro vencido sin renovación presentada | Rojo general; primer hallazgo: «Hoy presta sin registro»; T1 y T8 en el informe |
+| EA3 | Registro vencido con la renovación presentada en la ventana | No es rojo por eso: ámbar con la explicación de D8 (requerir la resolución al vencer su plazo) |
+| EA4 | Prospecto que no sabe si necesita registro y ya presta el servicio | Ruta de orientación; si las respuestas apuntan a registro necesario, rojo: «Probablemente presta hoy un servicio que requiere registro» |
+| EA5 | Prospecto cuyo personal recibe instrucciones del Cliente | Rojo; el informe explica la subcontratación de personal y la salida lícita (R7) |
+| EA6 | Contratante que no obtiene la documentación de cada pago | Rojo en la ruta de contratante: pierde la deducción y el acreditamiento (T8) |
+| EA7 | Persona física con actividad empresarial | Casilla de aceptación expresa antes de enviar el informe (II.4) |
+| EA8 | Grupo con varias razones sociales | Un cuestionario por cada una (R1); el informe lo recuerda |
+| EA9 | Cambia una tabla (plazos, UMA, consecuencias) o el banco | Los informes ya enviados no cambian (R9); los nuevos usan la versión vigente |
+| EA10 | El prospecto contrata a los 14 meses | Sus datos ya se suprimieron (12 meses); la línea empieza sin plan de arranque |
+| EA11 | El prospecto pide que no se le contacte después de recibir el informe | AUTODIAG_CONTACTO_COMERCIAL pasa a «No»; el informe y la conservación siguen |
 
 ---
 
@@ -158,7 +160,7 @@ Contradicciones con otras líneas: **ninguna.** La diferencia con Axia NOMs en l
 
 ---
 
-## VI. Documento propuesto (sujeto a AD-1 a AD-4)
+## VI. Reglas decididas (base de la especificación)
 
 ### VI.1 Flujo y pantallas
 
@@ -227,6 +229,7 @@ Columnas: clave · texto para el prospecto · opciones · se muestra si · peso 
 | A3 | ¿Las actividades registradas están en su objeto social vigente (o en su constancia de situación fiscal, si es persona física)? | OE | RP08 = Sí, vigente | 2 | Octavo, numeral 3 (mod. 2024) ✔ | Acta y reformas; constancia | Sus actividades registradas no constan en su objeto social | F1 |
 | A4 | ¿Hoy sus opiniones de cumplimiento ante el SAT, el IMSS y el INFONAVIT son positivas? | Sí, las tres, y las puedo mostrar · Alguna no es positiva · No las he revisado este mes · No sé | RP08 ≠ No | 3 | LFT 15; Octavo 2 y Décimo Quinto ✔ | Opiniones con fecha | Una opinión negativa impide renovar y, con créditos firmes, es causa de cancelación | F1 (F1-4) |
 | A5 | ¿Ya presentó la renovación y tiene su folio de ingreso? | OE | La ventana calculada con RP09 está abierta o RP08 = Venció, pero presenté… | 3 | Décimo Sexto (mod. 2024) ✔; D8 | Folio de ingreso | Su ventana de renovación está abierta y no ha presentado: si vence sin presentar, el registro se cancela | F1 |
+| A7 | ¿Su empresa está afiliada al Instituto FONACOT y puede mostrar la constancia? | OE | RP08 ≠ No | 3 | Validación del portal del REPSE, confirmada por el usuario (19/12/2026); LFT 132 fr. XXVI ◐ | Constancia de afiliación | Sin afiliación al Instituto FONACOT, el portal del REPSE no deja avanzar el trámite | F1 |
 | A6 | Cuando renovó su registro, ¿avisó a sus clientes y puede probarlo? | OE; «Todavía no he renovado» | RP08 = Sí, vigente | 1 | Décimo Octavo, segundo párrafo (mod. 2024) ✔ | Correo o constancia de entrega | No puede probar que avisó a sus clientes la renovación | F1 (F1-5) |
 
 *Área B · Contratos (F2)*
@@ -366,12 +369,12 @@ No se crean variables de empresa, organigrama ni alta: RP03 a RP05 son datos del
 ## VII. Pendientes de validación
 
 1. **LFPDPPP 2025:** si los datos patrimoniales o financieros de una persona física requieren consentimiento expreso (la ley anterior lo exigía). Mientras tanto rige la casilla de VI.1 (II.4).
-2. **Portal del REPSE (IDC, 23/07/2026, ◐):** validación de afiliación al Instituto FONACOT, cancelación en línea, historial de trámites y aclaración de no adeudos por correo. Verificar en fuente oficial; si se confirma, es hecho nuevo para F1 (requisitos y revisión mensual F1-4) y entra al banco como pregunta del área A. Lo decide el Cerebro.
+2. **Portal del REPSE (IDC, 23/07/2026):** la validación de afiliación al Instituto FONACOT la confirmó el usuario (19/12/2026) y ya está en el banco (A7); falta cotejar el literal de la LFT 132 fr. XXVI. Cancelación en línea, historial de trámites y aclaración de no adeudos por correo siguen ◐. Es hecho nuevo para F1 (requisitos y revisión mensual F1-4): lo decide el Cerebro.
 3. **CFF 82 fr. XLI (T5):** monto actualizado vigente, antes de mostrar su cifra.
 4. **LSS 304-A fr. XXII y 304-B fr. V (T3) y sanción del SISUB (T4):** literal y monto (hilo 1, VII.6 y VII.7; corte F4, VII).
 5. **LFT 992 frente al 1004-C:** si la multa se impone por cada persona afectada. Hasta confirmarlo, el informe no lo advierte (II.3).
 6. **Frecuencia de la verificación del registro por la contratante (K2):** si alguna disposición o criterio la fija; hoy es buena práctica.
-7. **Textos definitivos del informe** (secciones 1, 9 y 10) y del aviso integral completo: se redactan con la especificación, una vez decididas AD-1 a AD-4.
+7. **Textos definitivos del informe** (secciones 1, 9 y 10) y del aviso integral completo: se redactan con la especificación, con la especificación para programación.
 
 ---
 
