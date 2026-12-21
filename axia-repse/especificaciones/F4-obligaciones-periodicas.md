@@ -66,7 +66,7 @@ El día se recorre al siguiente hábil con la capa de la autoridad (IMSS para el
 |---|---|---|---|---|
 | ICSOE | REPSE_CONTRATO_FECHA dentro del periodo | Objeto, actividades, inicio, fin | NSS, CURP, salario base de cotización (del XML) | «Sin información» |
 | SISUB | Celebrados en el periodo y vigentes de periodos anteriores, marcados por separado **[DEPENDE corte F4, VII.2]** | Además, PDF del contrato vigente y del aviso de registro | Salario base de aportación; aportaciones y amortizaciones del periodo | «Sin actividad» |
-| Aviso de actualización | Convenios CS-3 del cuatrimestre anterior que cambian objeto, servicio o fechas (lista automática, R2) | Contrato, convenio, qué cambió | — | No hay obligación |
+| Aviso de actualización | Convenios CS-3 y CS-6 del cuatrimestre anterior que cambian objeto, servicio o fechas (lista automática, R2) | Contrato, convenio, qué cambió | — | No hay obligación |
 
 - **Descarga:** PDF y hoja de cálculo. **Archivos en el formato oficial** del SISUB solo si el programador confirma factibilidad. **[DEPENDE PLATAFORMA F-5]**
 - **Cruce previo (R7, reglas de F5):** antes de descargar, alerta amarilla si las personas por contrato se apartan del Anexo B más de REPSE_MARGEN_PERSONAS, si una persona asignada del periodo no está en la hoja de su contrato, o si el total de personas asignadas no coincide con la cédula del SUA del último mes del periodo (si se cargó).
