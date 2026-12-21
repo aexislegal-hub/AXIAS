@@ -1,12 +1,14 @@
 # AXIA REPSE — F2. Contratos de servicios especializados
 
-Especificación para programación · versión 1.2 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE; la mantiene el Cerebro (C-3). **Aprobaciones del usuario provisionales hasta su revisión final.**
+Especificación para programación · versión 1.3 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE; la mantiene el Cerebro (C-3). **Aprobaciones del usuario provisionales hasta su revisión final.**
 
 **Fuentes:** corte F2 (`axia-repse/cortes/Corte - F2 Contratos.md`, VI, con las notas de Cerebro del 18, 19 y 20/12/2026); registro, D2, D5, D7, D8, F2-1 a F2-10 y F2-R (R1 a R7); F3-R (R1); respuestas de Axia Plataforma del 19/12/2026 (firma con dos firmantes). **Lee primero** `00-base-comun-axia-repse.md` y `F1-registro.md` (REPSE_ESTADO).
 
 **Nota de Cerebro (21/12/2026, C-4), versión 1.1:** el modelo CS-1 se sustituye por el contrato base del usuario, adaptado y aprobado por él el 21/12/2026 (versión 4; correcciones aprobadas el mismo día, versión 5). Cambian las secciones 1.1, 1.2, 1.4, 3.1 a 3.3, 4 a 8 y 10 a 13 y el Impacto; las reglas, los estados y las decisiones F2-1 a F2-10 no cambian.
 
-**Alcance:** el contrato de servicios u obras especializadas como **entidad única de la línea** (REPSE_CONTRATOS), en sus dos posiciones; las reglas de la posición Prestadora; el modelo de la Empresa y el Anexo REPSE de la prestadora (textos, sección 10). Las reglas propias de la posición Contratante (verificación del Proveedor, Anexo REPSE del contratante, visto bueno) están en `F3-contratante.md`, que usa esta misma entidad.
+**Nota de Cerebro (21/12/2026, C-5), versión 1.3:** el usuario eliminó el Anexo REPSE de la prestadora (CS-2). El contrato que impone un Cliente se carga y se revisa, sin anexo; lo que le falte queda como faltante de contenido mínimo. Cambian 1.1, 1.3, 3 a 6, 8, 10.2, 10.3, los casos de prueba y el Impacto.
+
+**Alcance:** el contrato de servicios u obras especializadas como **entidad única de la línea** (REPSE_CONTRATOS), en sus dos posiciones; las reglas de la posición Prestadora; el modelo de la Empresa y sus convenios (textos, sección 10). Las reglas propias de la posición Contratante (verificación del Proveedor, Anexo REPSE del contratante, visto bueno) están en `F3-contratante.md`, que usa esta misma entidad.
 
 ---
 
@@ -20,21 +22,21 @@ Especificación para programación · versión 1.2 · 21/12/2026 · Hilo «Redac
 | Contraparte | Cliente del catálogo de clientes REPSE (Prestadora) o REPSE_CONTRATO_PROVEEDOR del catálogo de proveedores (Contratante) | Selección | Obligatoria |
 | Número | REPSE_CONTRATO_NUMERO | Texto | Único por Empresa; consecutivo propuesto (REPSE-aaaa-nnn), editable |
 | Fecha | REPSE_CONTRATO_FECHA | Fecha | S: fecha de la última firma del ejemplar vigente |
-| Vía | REPSE_CONTRATO_VIA | Modelo de la Empresa · Contrato de la contraparte con Anexo REPSE · Contrato de la contraparte sin anexo | Obligatoria |
+| Vía | REPSE_CONTRATO_VIA | Prestadora: Modelo de la Empresa · Contrato de la contraparte. Contratante (F3): además, Contrato de la contraparte con Anexo REPSE del contratante | Obligatoria |
 | Inicio y término | REPSE_CONTRATO_INICIO, REPSE_CONTRATO_FIN | Fecha | Ambas obligatorias; término posterior al inicio. Sin término no hay contrato (F2-6) |
-| Objeto | REPSE_CONTRATO_OBJETO | Texto breve: en qué consisten los servicios | Obligatorio para generar CS-1, CS-2 o CC-1 |
+| Objeto | REPSE_CONTRATO_OBJETO | Texto breve: en qué consisten los servicios | Obligatorio para generar CS-1 o CC-1 |
 | Actividades y servicios | REPSE_CONTRATO_ACTIVIDADES | Lista, por servicio: descripción (REPSE_CONTRATO_SERVICIO_DESCRIPCION), actividad del aviso de la parte prestadora que lo ampara (REPSE_CONTRATO_SERVICIO_ACTIVIDAD) y precio (REPSE_CONTRATO_SERVICIO_PRECIO: importe y unidad, por ejemplo mensual, por evento o por hora) | Al menos una; el precio, obligatorio por servicio para generar CS-1 o CC-1. Prestadora: de REPSE_ACTIVIDADES del aviso vigente. Contratante: ligada a REPSE_PROVEEDOR_ACTIVIDADES (F3) |
 | Lugares | REPSE_CONTRATO_LUGARES | Lista, por lugar: nombre (REPSE_CONTRATO_LUGAR_NOMBRE), tipo (REPSE_CONTRATO_LUGAR_TIPO: Instalación del Cliente · Centro del Prestador), domicilio (REPSE_CONTRATO_LUGAR_DOMICILIO, S: de CLIENTE_INSTALACION_* o del centro, sin recaptura) y número aproximado de personas (REPSE_CONTRATO_LUGAR_PERSONAS) | Al menos uno; número entero ≥ 0 por lugar |
 | Personas | REPSE_CONTRATO_PERSONAS | S: suma de los lugares | > 0 |
 | Modalidad de pago | REPSE_CONTRATO_MODALIDAD_PAGO | Por evento · Iguala · Mixto | Obligatoria, sin valor por omisión |
 | Monto | REPSE_CONTRATO_MONTO | Moneda ($1,000.00) o texto con la forma de cálculo | **Obligatorio solo con Iguala o Mixto.** Con Por evento no se pide: la carátula dice «Conforme a los servicios efectivamente prestados en el mes» |
 | Concepto de facturación | REPSE_CONTRATO_CONCEPTO_FACTURA | Texto | Obligatorio para generar CS-1 o CC-1 |
-| Lugar de firma | REPSE_CONTRATO_LUGAR_FIRMA | Texto: ciudad y entidad | Obligatorio para generar CS-1, CS-2 o CC-1 |
+| Lugar de firma | REPSE_CONTRATO_LUGAR_FIRMA | Texto: ciudad y entidad | Obligatorio para generar CS-1 o CC-1 |
 | Fecha del Anexo B | REPSE_CONTRATO_ANEXO_B_FECHA | Fecha | Obligatoria al generar el Anexo B; cada Anexo B actualizado (CS-4) lleva la suya |
 | Cotización | REPSE_CONTRATO_COTIZACION | Archivo PDF | Opcional; se agrega al Anexo B, que prevalece si se contradicen |
 | Verificación del objeto | REPSE_CONTRATO_VERIFICACION | Evento (sección 4) | Obligatoria para Vigente |
 | Lista de revisión | REPSE_CONTRATO_REVISION | Evento (sección 5) | Obligatoria con vía de la contraparte |
-| Documentos | REPSE_CONTRATO_DOCUMENTOS | Historial: ejemplares firmados por versión, Anexo REPSE, convenios, cada versión del Anexo B, terminación (convenio o aviso con su constancia de entrega); cada uno con forma de firma y fecha | Ejemplar firmado por ambas partes para Vigente |
+| Documentos | REPSE_CONTRATO_DOCUMENTOS | Historial: ejemplares firmados por versión, convenios, cada versión del Anexo B, terminación (convenio o aviso con su constancia de entrega); cada uno con forma de firma y fecha | Ejemplar firmado por ambas partes para Vigente |
 | Mecanismo de evidencia | REPSE_CONTRATO_EVIDENCIA | Lista: órdenes de servicio · reportes periódicos · actas de entrega-recepción · otro (texto) | Al menos uno |
 | Factores de riesgo | REPSE_CONTRATO_FACTORES | Ver F5 | Al dar de alta el contrato |
 | Origen del servicio | REPSE_CONTRATO_ORIGEN | Archivo y fecha | Obligatorio en Reforzado (F5) |
@@ -58,7 +60,7 @@ Especificación para programación · versión 1.2 · 21/12/2026 · Hilo «Redac
 | Aviso cuyas actividades se citan | El de la Empresa (F1) | El del Proveedor (F3) |
 | Verificación del objeto (F2-3) | Del Cliente | De la propia Empresa |
 | Bloqueo por registro | REPSE_ESTADO de la Empresa (D5, D8) | REPSE_PROVEEDOR_ESTADO (F3-2) |
-| Anexo REPSE | De la prestadora (10.3) | Del contratante (F3) |
+| Anexo REPSE | No existe (C-5) | Del contratante (F3) |
 | Campos de 1.2 | Aplican | No aplican; en su lugar REPSE_CONTRATO_PROVEEDOR, REPSE_CONTRATO_PERSONAL_PROVEEDOR y REPSE_CONTRATO_AREA_USUARIA |
 | Oficio de asignación (Axia RH) | Lee el contrato | No aplica |
 
@@ -98,7 +100,7 @@ Con Axia REPSE contratada, el Cliente se captura una sola vez en F2, dentro del 
 | En firma | Generado (vía a) o cargado (vía b) sin las firmas de ambas partes | Sin oficio de asignación; rojo «El servicio empieza sin contrato firmado» si llega el inicio |
 | Firmado, por iniciar | Firmado por ambas partes y verificado, antes del inicio | Se puede generar el oficio con fecha de inicio igual o posterior al inicio del contrato |
 | **Vigente** | Firmado por ambas partes; verificación F2-3 «No forma parte»; inicio llegado; término no vencido; contenido mínimo completo | Oficio de asignación permitido (con D5 y D8) |
-| Con faltante de contenido mínimo | Vía de la contraparte sin anexo, a la que le falta un renglón de ley o de disposiciones de la lista de revisión | Como Vigente, con rojo permanente y decisión del responsable en bitácora (F2-2) |
+| Con faltante de contenido mínimo | Vía de la contraparte, a la que le falta un renglón de ley o de disposiciones de la lista de revisión | Como Vigente, con rojo permanente y decisión del responsable en bitácora (F2-2) |
 | Suspendido por registro | REPSE_ESTADO Vencido o Cancelado, o actividad del contrato dada de baja del registro | Sin oficios nuevos; tarea F2-5 |
 | Vencido | Término sin prórroga | Sin oficios nuevos; tarea a Axia RH de reasignar (R6) |
 | Terminado | Terminación anticipada documentada | Ídem |
@@ -113,7 +115,7 @@ Con Axia REPSE contratada, el Cliente se captura una sola vez en F2, dentro del 
 
 ### 3.1 Bloqueos de generación (posición Prestadora)
 
-No se genera el contrato (vía a) ni el Anexo REPSE (vía b), ni pasa a Vigente un contrato cargado, si:
+No se genera el contrato (modelo de la Empresa), ni pasa a Vigente un contrato cargado (contrato de la contraparte), si:
 
 | Causa | Mensaje |
 |---|---|
@@ -127,13 +129,13 @@ No se genera el contrato (vía a) ni el Anexo REPSE (vía b), ni pasa a Vigente 
 
 ### 3.2 Requisitos para Vigente
 
-Ejemplar firmado por ambas partes (sección 7) · verificación F2-3 registrada (sección 4) · término capturado · inicio llegado · lista de revisión sin faltantes de ley o disposiciones (vía de la contraparte sin anexo) o, con faltantes, decisión del responsable que lleva a «Con faltante de contenido mínimo».
+Ejemplar firmado por ambas partes (sección 7) · verificación F2-3 registrada (sección 4) · término capturado · inicio llegado · lista de revisión sin faltantes de ley o disposiciones (vía de la contraparte) o, con faltantes, decisión del responsable que lleva a «Con faltante de contenido mínimo».
 
 ### 3.3 Texto de la alerta de tercero (F2-4)
 
 > Indicaste que personas que no son trabajadoras de tu empresa ejecutarán el mismo servicio de este contrato. La ley prohíbe la subcontratación de personal (LFT 12 y 13) y prestar servicios con personal de otra empresa puede ser causa de cancelación del registro. Además, la cláusula de personal propio del contrato deja de ser exacta. La salida lícita es que el Cliente contrate directamente a esa otra empresa, o que tu empresa preste el servicio con personal propio. Esta alerta permanecerá en el panel general mientras la respuesta no cambie.
 
-Con «Sí, servicio distinto»: el tercero se da de alta en el catálogo de proveedores (F3) y se crea su contrato en posición Contratante en «En preparación»; el contrato incluye la cláusula 3.7 (CS-1) o 2.5 (CS-2).
+Con «Sí, servicio distinto»: el tercero se da de alta en el catálogo de proveedores (F3) y se crea su contrato en posición Contratante en «En preparación»; el contrato incluye la cláusula 3.7 (CS-1).
 
 ### 3.4 Alertas
 
@@ -157,13 +159,13 @@ Evento REPSE_CONTRATO_VERIFICACION, uno o más por contrato.
 | Campo | Tipo | Validación |
 |---|---|---|
 | Fuente | Constancia de situación fiscal del Cliente (actividades y porcentajes) y objeto social (acta), cada una con archivo y fecha | Al menos una con archivo y fecha |
-| Declaración del Cliente | S: declaraciones I.5 y I.6 de CS-1, o I.1 y I.2 del Anexo REPSE | — |
+| Declaración del Cliente | S: declaraciones I.5 y I.6 de CS-1. Con contrato de la contraparte, la que ese contrato contenga (sección 5, renglón 9) | — |
 | Coincidencia | ¿Alguna actividad del contrato aparece en el objeto o en las actividades del Cliente? Sí · No | Obligatoria |
 | Análisis | Texto del responsable | Obligatorio si hay coincidencia |
 | Conclusión | No forma parte · Forma parte | Obligatoria |
 | Quién y cuándo | B | — |
 
-- **Se repite** en cada prórroga y cuando el Cliente avise un cambio de objeto o de actividad (declaración I.6 de CS-1 o I.2 del Anexo REPSE). El convenio de prórroga no se genera sin una verificación nueva.
+- **Se repite** en cada prórroga y cuando el Cliente avise un cambio de objeto o de actividad (declaración I.6 de CS-1). El convenio de prórroga no se genera sin una verificación nueva.
 - **Con «Forma parte»** el contrato no pasa a Vigente; si estaba Vigente, tarea «Suspende y termina el contrato» (E9 del corte) y estado Terminado al cargar la terminación.
 - **[DEPENDE corte F2, VII.5]** El sistema no calcula la actividad preponderante: registra ambas fuentes y decide el análisis del responsable.
 
@@ -175,20 +177,20 @@ Manual (D4), con resultado por renglón (Cumple · No cumple · No aplica), qui�
 
 | # | Renglón | Capa | Si no cumple |
 |---|---|---|---|
-| 1 | Objeto de los servicios | Ley | Lo cubre el Anexo REPSE |
+| 1 | Objeto de los servicios | Ley | Faltante de contenido mínimo |
 | 2 | Número aproximado de personas | Ley | Ídem |
 | 3 | Registro: Folio REPSE, número y fecha del aviso, actividad | Disposiciones | Ídem |
 | 4 | Identificación del Cliente | Inspección | Ídem |
 | 5 | Domicilios de prestación | Inspección | Ídem |
 | 6 | Vigencia con inicio y término | Inspección | Ídem |
 | 7 | Todos los objetos del contrato con su actividad | Inspección | Ídem |
-| 8 | Firma de ambas partes | Inspección | No se cubre con el anexo: sin firma no hay Vigente |
-| 9 | Declaración del Cliente sobre su objeto y actividad preponderante | Recomendable | Lo cubre el Anexo REPSE |
+| 8 | Firma de ambas partes | Inspección | Sin firma no hay Vigente |
+| 9 | Declaración del Cliente sobre su objeto y actividad preponderante | Recomendable | Observación en el contrato; no cambia su estado |
 | 10 | Entregas documentales | Recomendable | Ídem |
 | 11 | Datos personales | Recomendable | Ídem |
 | 12 | Aviso de cancelación | Recomendable | Ídem |
 
-Con vía «con Anexo REPSE», el anexo se genera siempre completo; la lista sirve para documentar el contrato del Cliente. Con vía «sin anexo», un «No cumple» en los renglones 1 a 7 obliga al responsable a decidir: firmar el Anexo REPSE (cambia la vía) o continuar en «Con faltante de contenido mínimo», con nota en bitácora.
+Un «No cumple» en los renglones 1 a 7 obliga al responsable a decidir, con nota en bitácora: pedir al Cliente que complete su contrato antes de iniciar, o continuar en «Con faltante de contenido mínimo». El contrato sale de ese estado cuando se carga el contrato corregido, o el convenio que agrega lo que faltaba, y el renglón pasa a «Cumple».
 
 **Contratos anteriores a la contratación de la línea** entran por la vía de la contraparte (F2-1): se cargan el ejemplar firmado y sus convenios, y se aplica la lista.
 
@@ -204,13 +206,13 @@ Con vía «con Anexo REPSE», el anexo se genera siempre completo; la lista sirv
 | CS-4 Anexo B actualizado | Alerta de personas fuera del margen, o a petición | Sustituye al Anexo B anterior desde su firma |
 | CS-5 Convenio de terminación | Terminación anticipada convenida por las partes. La terminación por aviso de una sola parte no lo necesita (10.2) | Estado Terminado; tarea de reasignar (R6) |
 
-La prórroga automática no existe: la continuación del servicio después del término deja el contrato Vencido (cláusula 9.3 de CS-1; 4.2 del Anexo REPSE).
+La prórroga automática no existe: la continuación del servicio después del término deja el contrato Vencido (cláusula 9.3 de CS-1).
 
 ### 6.2 Aviso pactado de cancelación, negativa o baja de actividad (F2-5)
 
 - **Disparador:** REPSE_ESTADO pasa a Cancelado (por negativa o cancelación notificada), o se resuelve una actualización que da de baja una actividad del contrato.
 - **Plazo:** AVISO_CANCELACION_CONTRAPARTE desde la fecha de notificación (contractual).
-- **Lista:** contratos en posición Prestadora no Vencidos ni Terminados cuyo texto obliga al aviso (cláusula 11.4 de CS-1; 3.4 del Anexo REPSE). Los de vía sin anexo aparecen marcados «Sin obligación pactada»: el responsable decide (F1-6).
+- **Lista:** contratos en posición Prestadora no Vencidos ni Terminados cuyo texto obliga al aviso (cláusula 11.4 de CS-1, o contrato de la contraparte con «Cumple» en el renglón 12 de la sección 5). Los demás aparecen marcados «Sin obligación pactada»: el responsable decide (F1-6).
 - **Envío:** correo preparado a CLIENTE_CORREO_ENTREGAS; el responsable confirma; acuse en bitácora. Nunca automático.
 - **No se avisa el inicio del procedimiento de cancelación.**
 
@@ -218,13 +220,13 @@ Texto del correo (sin marca):
 
 > Asunto: Aviso conforme a la cláusula de registro del contrato {{REPSE_CONTRATO_NUMERO}}
 >
-> Conforme a la cláusula [SI vía = Modelo de la Empresa]11.4 de nuestro contrato[FIN SI][SI vía = Contrato de la contraparte con Anexo REPSE]3.4 del Anexo REPSE de nuestro contrato[FIN SI] {{REPSE_CONTRATO_NUMERO}}, le informamos que el {{fecha de notificación}} la Secretaría del Trabajo y Previsión Social nos notificó [SI cancelación]la cancelación de nuestro registro[FIN SI][SI negativa]la negativa de la renovación de nuestro registro[FIN SI][SI baja]la baja de la actividad «{{actividad}}» de nuestro registro[FIN SI]. Desde esa fecha queda suspendida la prestación de [SI baja]los servicios correspondientes a esa actividad[FIN SI][SI no baja]los servicios[FIN SI], en los términos del contrato. Le informaremos cualquier cambio.
+> [SI vía = Modelo de la Empresa]Conforme a la cláusula 11.4 de nuestro contrato[FIN SI][SI vía = Contrato de la contraparte]En relación con nuestro contrato[FIN SI] {{REPSE_CONTRATO_NUMERO}}, le informamos que el {{fecha de notificación}} la Secretaría del Trabajo y Previsión Social nos notificó [SI cancelación]la cancelación de nuestro registro[FIN SI][SI negativa]la negativa de la renovación de nuestro registro[FIN SI][SI baja]la baja de la actividad «{{actividad}}» de nuestro registro[FIN SI]. Desde esa fecha queda suspendida la prestación de [SI baja]los servicios correspondientes a esa actividad[FIN SI][SI no baja]los servicios[FIN SI], en los términos del contrato. Le informaremos cualquier cambio.
 >
 > {{PATRON_RAZON_SOCIAL}}
 
 ### 6.3 Aviso del Cliente sobre su objeto
 
-Cuando el Cliente avisa un cambio (declaración I.6 de CS-1 o I.2 del Anexo REPSE), el responsable lo registra en el contrato (fecha y archivo) y se abre una verificación F2-3 nueva.
+Cuando el Cliente avisa un cambio (declaración I.6 de CS-1, o por cualquier medio si el contrato es de la contraparte), el responsable lo registra en el contrato (fecha y archivo) y se abre una verificación F2-3 nueva.
 
 ---
 
@@ -249,7 +251,7 @@ Cuando el Cliente avisa un cambio (declaración I.6 de CS-1 o I.2 del Anexo REPS
 | F4 | Contratos, fechas, actividades, personas, monto, entregas, correo; convenios del cuatrimestre para el aviso de actualización |
 | F5 | Contrato, evidencia pactada, coordinador, contacto, factores, nivel |
 | F6 | Contratos, versiones, Anexo B vigente, verificación (indicadores 4, 10, 14, 16) |
-| Axia NOMs | Reglas de seguridad del Cliente (Anexo D) para la NOM-019 y la NOM-017 en instalaciones de clientes; accidentes: cláusula 12.1.8 de CS-1 y 7.1.2 del Anexo REPSE |
+| Axia NOMs | Reglas de seguridad del Cliente (Anexo D) para la NOM-019 y la NOM-017 en instalaciones de clientes; accidentes: cláusula 12.1.8 de CS-1 |
 
 ---
 
@@ -261,7 +263,7 @@ El contrato no contiene datos de personas trabajadoras salvo el nombre del coord
 
 ## 10. Textos
 
-*Nota de Cerebro (21/12/2026, C-4): el usuario desechó el CS-1 de la versión 1.0 y aprobó como modelo de la prestadora su propio contrato base adaptado (versión 4, 21/12/2026). 10.1 lo transcribe completo. El mismo día aprobó tres correcciones: 5.1.3 remite a la CARÁTULA, 32.1 (y el párrafo final) admite la firma electrónica avanzada y se corrigen erratas en II.1, 5.1.3, 8.2, 9.2 y 23.1. El archivo de origen es `axia-repse/Contrato de servicios especializados v5 - limpio.docx` de los archivos del proyecto. 10.2 y 10.3 se ajustan a él. El texto anterior queda en el historial del repositorio.*
+*Nota de Cerebro (21/12/2026, C-4): el usuario desechó el CS-1 de la versión 1.0 y aprobó como modelo de la prestadora su propio contrato base adaptado (versión 4, 21/12/2026). 10.1 lo transcribe completo. El mismo día aprobó tres correcciones: 5.1.3 remite a la CARÁTULA, 32.1 (y el párrafo final) admite la firma electrónica avanzada y se corrigen erratas en II.1, 5.1.3, 8.2, 9.2 y 23.1. El archivo de origen es `axia-repse/Contrato de servicios especializados v5 - limpio.docx` de los archivos del proyecto. 10.2 se ajusta a él; 10.3 se eliminó (C-5). El texto anterior queda en el historial del repositorio.*
 
 Arial; sin marca AEXIS ni AXIA; genéricos, sin giros. Los plazos contractuales son del contrato y quedan fijos en el texto. En los textos de esta sección, «EL PRESTADOR» es la Empresa y «EL CLIENTE» es el Cliente: es la denominación del contrato del usuario y se conserva.
 
@@ -700,7 +702,7 @@ Se cargan como archivo y se insertan. Mientras no se entreguen, el anexo dice: �
 
 ### 10.2 Convenios
 
-Usan la carátula del contrato para identificar a LAS PARTES y su bloque de firmas. «Vía» es REPSE_CONTRATO_VIA: las remisiones cambian según el contrato sea CS-1 o lleve el Anexo REPSE (tabla de 10.3).
+Usan la carátula del contrato para identificar a LAS PARTES y su bloque de firmas. Las remisiones a cláusulas son de CS-1; con un contrato de la contraparte se sustituyen por «conforme a lo pactado en el CONTRATO».
 
 > **CS-3 Convenio de [SI prórroga]prórroga[FIN SI][SI modificación]modificación[FIN SI] del contrato {{REPSE_CONTRATO_NUMERO}}.** LAS PARTES del contrato de prestación de servicios especializados número {{REPSE_CONTRATO_NUMERO}}, de fecha {{REPSE_CONTRATO_FECHA}}, convienen:
 >
@@ -716,50 +718,9 @@ Usan la carátula del contrato para identificar a LAS PARTES y su bloque de firm
 
 **Terminación por aviso de una de las partes** (cláusulas 9.2 y 18.1 de CS-1, treinta días hábiles de anticipación): no necesita CS-5. El responsable carga el aviso con su constancia de entrega y la fecha en que surte efectos; ese día el contrato pasa a Terminado y se abre la tarea de reasignar (R6).
 
-### 10.3 CS-2 Anexo REPSE (vía de la contraparte con anexo)
+### 10.3 CS-2 Anexo REPSE de la prestadora (eliminado)
 
-Se arma con las cláusulas de CS-1, en su mismo estilo y sin redactarlas de nuevo. El programador toma cada texto de 10.1 y solo cambia el número y las remisiones que indica la tabla.
-
-> **ANEXO REPSE** al contrato {{referencia del contrato del Cliente}}, de fecha {{fecha}}, celebrado entre {{CLIENTE_RAZON_SOCIAL}} y {{PATRON_RAZON_SOCIAL}}, que en este anexo se denomina, junto con él, «el CONTRATO».
-
-**Carátula.** Los bloques «Prestador», «Registro REPSE del Prestador» y «Cliente» de CS-1, sin datos constitutivos, datos del poder, datos bancarios, CURP ni teléfono. Del bloque «Del contrato»: objeto, personal estimado, lugares, coordinador, responsable del servicio por el CLIENTE, soporte del informe mensual, vigencia, fecha y lugar de firma. No lleva conceptos de facturación ni honorarios: los rige el contrato del Cliente.
-
-| Número en CS-2 | Rubro | Texto de CS-1 | Ajuste |
-|---|---|---|---|
-| Declaraciones I.1 y I.2 | Manifiesta EL CLIENTE | I.5 y I.6 | — |
-| Declaraciones II.1 a II.3 | Manifiesta EL PRESTADOR | II.1, II.3 y II.4 | — |
-| PRIMERA, 1.1 | Objeto del anexo | Texto propio: «LAS PARTES agregan este anexo al contrato citado para cumplir las disposiciones sobre servicios especializados. En las materias que regula, este anexo prevalece sobre lo que disponga el contrato.» | — |
-| SEGUNDA, 2.1 a 2.5 | Servicios y personal | 3.2, 3.4, 3.5, 3.6 y 3.7 | 3.7 con su condición |
-| TERCERA, 3.1.1 a 3.1.3 | Registro y obligaciones del PRESTADOR | 11.1 (entrada), 11.1.8, 11.1.9 y 11.1.10 | — |
-| TERCERA, 3.2 a 3.4 | Sustitución del aviso; renovación en trámite; cancelación o negativa | 11.2, 11.3 y 11.4 | En 3.2, «Cláusula Vigésima» pasa a «Cláusula Décima» |
-| CUARTA, 4.1 y 4.2 | Vigencia | 9.1 y 9.3 | — |
-| QUINTA, 5.1 y 5.2 | Documentación periódica | 6.3 y 6.4 | — |
-| SEXTA, 6.1 a 6.3 | Informe mensual | 10.1, 10.3 y 10.4 | — |
-| SÉPTIMA, 7.1.1 y 7.1.2 | Seguridad y salud | 12 (entrada), 12.1.7 y 12.1.8 | — |
-| OCTAVA, 8.1 | Terminación | 19.4 | «declaración I.6» pasa a «declaración I.2» |
-| NOVENA, 9.1 | Datos personales | 24.4 | — |
-| DÉCIMA, 10.1 | Notificaciones | 20.1 | — |
-
-**Anexos:** los de 10.1 con estos cambios. A: «cláusula 11.2» pasa a «cláusula 3.2». B: sin la columna de contraprestación ni el párrafo que la sigue; «cláusulas 3.5 o 11.1.9» pasa a «cláusulas 2.3 o 3.1.2». C, si hay entregas contractuales: «cláusula 6.3» pasa a «cláusula 5.1». D: «cláusula 12.1.7» pasa a «cláusula 7.1.1».
-
-No incluye honorarios, responsabilidad laboral (17.2), no contratación (15.2), confidencialidad general ni jurisdicción: los rige el contrato del Cliente. Se firma con el bloque de firmas de CS-1.
-
-**Remisiones de la línea a las dos versiones**
-
-| Tema | CS-1 | CS-2 |
-|---|---|---|
-| Declaración del objeto y aviso de cambios (F2-3) | I.5 y I.6 | I.1 y I.2 |
-| Personas y Anexo B actualizado (F2-7) | 3.5 | 2.3 |
-| Tercero, servicio distinto (F2-4) | 3.7 | 2.5 |
-| Documentación periódica (F2-8, F4) | 6.3 | 5.1 |
-| Aviso de la fecha de pago (F4-3) | 6.4 | 5.2 |
-| Término y prórroga (F2-6) | 9.1 y 9.3 | 4.1 y 4.2 |
-| Informe mensual y conformidad tácita (F5-3) | 10.3 y 10.4 | 6.2 y 6.3 |
-| Sustitución del aviso (F1-5) | 11.2 | 3.2 |
-| Cancelación, negativa o baja de actividad (F2-5) | 11.4 | 3.4 |
-| Reglas de seguridad y accidentes (NOM-017, NOM-019) | 11.1.10, 12.1.7 y 12.1.8 | 3.1.3, 7.1.1 y 7.1.2 |
-| Terminación por el objeto del Cliente (E9) | 19.4 | 8.1 |
-| Datos personales | 24.4 | 9.1 |
+*Eliminado por decisión del usuario del 21/12/2026 (C-5). La plataforma no genera ningún anexo para el contrato del Cliente: se carga y se revisa (sección 5). El número CS-2 no se reutiliza; el texto anterior queda en el historial del repositorio.*
 
 ---
 
@@ -799,16 +760,16 @@ Las de 1.1, 1.2 y 1.4 con su tipo y validación. Además:
 |---|---|---|
 | 1 | Contrato con una actividad que no está en el aviso vigente | Bloqueo con botón a F1 «Solicita la actualización» |
 | 2 | REPSE_ESTADO = Vencido con renovación en trámite; generar contrato | Se genera; carátula con la vigencia concluida, la fecha y el folio de ingreso; Anexo A con el aviso y el acuse de la renovación |
-| 3 | REPSE_ESTADO = Vencido; generar Anexo REPSE | Bloqueo |
+| 3 | REPSE_ESTADO = Vencido; generar contrato o pasar a Vigente uno cargado | Bloqueo |
 | 4 | Tercero «Sí, mismo servicio» | Sin bloqueo; texto de 3.3 con casilla; REPSE-PG-01 en el panel general |
 | 5 | Tercero «Sí, servicio distinto» | Cláusula 3.7 impresa; alta en el catálogo de proveedores y contrato en posición Contratante en preparación |
 | 6 | Contrato firmado sin verificación F2-3 | No pasa a Vigente; mensaje con el requisito |
 | 7 | Verificación con coincidencia y sin análisis | No se guarda |
-| 8 | Vía sin anexo con «No cumple» en número de personas | Decisión: firmar Anexo REPSE o «Con faltante de contenido mínimo» con rojo permanente; los oficios se permiten |
+| 8 | Contrato de la contraparte con «No cumple» en número de personas | Decisión: pedir al Cliente que lo complete o «Con faltante de contenido mínimo» con rojo permanente; los oficios se permiten |
 | 9 | Hoy = término − 60 días sin prórroga | Amarillo; a 30, rojo; al vencer, Vencido y tarea a Axia RH de reasignar |
 | 10 | Prórroga sin verificación nueva | CS-3 no se genera |
 | 11 | 12 personas asignadas a un lugar con 8 en el Anexo B, margen 20 % | Amarillo y propuesta de CS-4; rojo al mes |
-| 12 | Cancelación notificada con 2 contratos CS-1, 1 con Anexo REPSE y 1 sin anexo | 3 correos preparados con plazo de 5 días hábiles, dos citan la cláusula 11.4 y uno la 3.4 del Anexo REPSE; 1 marcado «Sin obligación pactada»; contratos «Suspendido por registro» |
+| 12 | Cancelación notificada con 2 contratos CS-1 y 2 de la contraparte, uno con aviso de cancelación pactado y otro sin él | 3 correos preparados con plazo de 5 días hábiles, dos citan la cláusula 11.4 y uno «nuestro contrato» sin cláusula; 1 marcado «Sin obligación pactada»; contratos «Suspendido por registro» |
 | 13 | Baja de una de dos actividades del contrato | Contrato Vigente con la actividad suspendida; aviso F2-5 con el texto de baja |
 | 14 | Generar CS-1 con REPSE_CONTRATO_NO_CONTRATACION = No | Sin cláusula 15.2; las demás conservan su número |
 | 15 | Modalidad Por evento sin monto | Se genera; solo se imprime 5.1.1; la carátula dice «Conforme a los servicios efectivamente prestados en el mes»; Anexo B con precio por servicio |
@@ -817,7 +778,7 @@ Las de 1.1, 1.2 y 1.4 con su tipo y validación. Además:
 | 18 | Generar CS-1 sin archivo del aviso en Registro | Bloqueo «Falta el aviso de registro. Cárgalo en Registro.» |
 | 19 | Entregas: opiniones y «otra» con periodicidad bimestral | Anexo C con dos renglones; 2.2 y 6.3 lo mencionan |
 | 20 | Sin entregas contractuales | Sin Anexo C ni sus menciones; el Anexo D conserva su letra |
-| 21 | Generar CS-2 | Sin honorarios ni columna de contraprestación; numeración y remisiones de la tabla de 10.3 |
+| 21 | Contrato de la contraparte en posición Prestadora | La plataforma no ofrece generar ningún anexo; pide el ejemplar firmado y la lista de revisión |
 | 22 | Aviso de terminación de una parte cargado con fecha de efectos | Vigente hasta esa fecha; después, Terminado y tarea de reasignar, sin CS-5 |
 | 23 | Generar CS-1 con firma autógrafa | 32.1 dice «firma autógrafa» y el cierre «en 2 originales»; no se imprime el texto de firma electrónica |
 
@@ -829,22 +790,23 @@ Las de 1.1, 1.2 y 1.4 con su tipo y validación. Además:
 
 | Variable | Nivel | Tipo | Validación | Qué activa |
 |---|---|---|---|---|
-| REPSE_CONTRATO_OBJETO | Del contrato | Texto breve | Obligatoria para generar CS-1, CS-2 o CC-1 | Carátula; cláusula 3.1 |
+| REPSE_CONTRATO_OBJETO | Del contrato | Texto breve | Obligatoria para generar CS-1 o CC-1 | Carátula; cláusula 3.1 |
 | REPSE_CONTRATO_CONCEPTO_FACTURA | Del contrato | Texto | Obligatoria para generar CS-1 o CC-1 | Carátula; cláusula 6.1 |
 | REPSE_CONTRATO_MODALIDAD_PAGO | Del contrato | Por evento · Iguala · Mixto | Obligatoria, sin valor por omisión | Un solo inciso de 5.1; monto en la carátula y en el Anexo B; validación de REPSE_CONTRATO_MONTO |
-| REPSE_CONTRATO_LUGAR_FIRMA | Del contrato | Texto: ciudad y entidad | Obligatoria para generar CS-1, CS-2 o CC-1 | Carátula, último renglón |
+| REPSE_CONTRATO_LUGAR_FIRMA | Del contrato | Texto: ciudad y entidad | Obligatoria para generar CS-1 o CC-1 | Carátula, último renglón |
 | REPSE_CONTRATO_ANEXO_B_FECHA | Del contrato, por versión del Anexo B | Fecha | Obligatoria en cada Anexo B | Anexo B; CS-4; REPSE_CONTRATO_DOCUMENTOS |
 | REPSE_CONTRATO_SERVICIO_PRECIO | Del contrato, por servicio de REPSE_CONTRATO_ACTIVIDADES | Texto: importe y unidad | Obligatoria por servicio para generar CS-1 o CC-1 | Anexo B, tabla de servicios |
 | REPSE_CONTRATO_COTIZACION | Del contrato | Archivo PDF | Opcional | Anexo B, punto 3 |
 | REPSE_CONTRATO_ENTREGA_OTRA_PERIODICIDAD | Del contrato, por cada «otra» de REPSE_CONTRATO_ENTREGAS | Texto | Obligatoria si se marcó «otra» | Anexo C |
-| REPSE_AVISO_ARCHIVO | S, de REPSE_AVISOS (F1) | Archivo PDF del aviso vigente | Sin archivo no se genera CS-1 ni CS-2 | Anexo A |
+| REPSE_AVISO_ARCHIVO | S, de REPSE_AVISOS (F1) | Archivo PDF del aviso vigente | Sin archivo no se genera CS-1 | Anexo A |
 | REPSE_RENOVACION_ACUSE | S, de REPSE_TRAMITES (F1) | Archivo del acuse de la renovación | Obligatoria con «Vencido con renovación en trámite» | Anexo A |
 
 - **Campos con nombre de listas que ya existen** (no son variables nuevas): REPSE_CONTRATO_SERVICIO_DESCRIPCION y REPSE_CONTRATO_SERVICIO_ACTIVIDAD (de REPSE_CONTRATO_ACTIVIDADES); REPSE_CONTRATO_LUGAR_NOMBRE, _LUGAR_TIPO, _LUGAR_DOMICILIO y _LUGAR_PERSONAS (de REPSE_CONTRATO_LUGARES); REPSE_CONTRATO_ENTREGA_OTRA (de REPSE_CONTRATO_ENTREGAS).
 - **Cambia una validación:** REPSE_CONTRATO_MONTO es obligatoria solo con Iguala o Mixto.
+- **Cambian los valores de REPSE_CONTRATO_VIA (C-5):** en posición Prestadora, Modelo de la Empresa · Contrato de la contraparte. El valor «con Anexo REPSE» queda solo para la posición Contratante (F3).
 - **Variables nuevas que decide Axia RH** (encargo del 21/12/2026): PATRON_ACTA_DATOS, REP_PODER_DATOS, PATRON_CUENTA_COBRO, CLIENTE_ACTA_DATOS, CLIENTE_REP_PODER_DATOS, CLIENTE_CURP y CLIENTE_TELEFONO (1.4).
 - **Se precisan:** REPSE_CONTRATO_POSICION, REPSE_CONTRATO_PROVEEDOR, REPSE_CONTRATO_PERSONAL_PROVEEDOR y REPSE_CONTRATO_AREA_USUARIA (de F3) son campos de esta entidad; REPSE_RENOVACION_FECHA y REPSE_RENOVACION_FOLIO se calculan en F1.
-- **Documentos nuevos para el catálogo de la plataforma:** CS-1 Contrato (Prestadora), CS-2 Anexo REPSE, CS-3 Convenio de prórroga o modificación, CS-4 Anexo B actualizado, CS-5 Convenio de terminación (encargo a Axia Plataforma: tipos de documento y firma).
+- **Documentos nuevos para el catálogo de la plataforma:** CS-1 Contrato (Prestadora), CS-3 Convenio de prórroga o modificación, CS-4 Anexo B actualizado, CS-5 Convenio de terminación (encargo a Axia Plataforma: tipos de documento y firma).
 - **Variables de Axia RH que se leen de otro origen con Axia REPSE** (encargo del 17/12/2026): SERVICIO_CONTRATO_FECHA, CLIENTE_ACTIVIDAD_REPSE, CLIENTE_DECLARACION_FECHA.
 - **Variables nuevas del catálogo de clientes REPSE, de Axia RH** (encargo del 17/12/2026): CLIENTE_TIPO_PERSONA, CLIENTE_DOMICILIO_FISCAL, CLIENTE_REP_NOMBRE, CLIENTE_REP_CARACTER, CLIENTE_CORREO_ENTREGAS, CLIENTE_OBJETO_SOCIAL, CLIENTE_ACTIVIDAD_PREPONDERANTE.
-- **Textos:** CS-1 aprobado por el usuario el 21/12/2026 (C-4). Quedan para su revisión final CS-2, que ahora se arma con las cláusulas de CS-1 y los convenios CS-3 a CS-5.
+- **Textos:** CS-1 aprobado por el usuario el 21/12/2026 (C-4). CS-2 eliminado por el usuario el mismo día (C-5). Quedan para su revisión final los convenios CS-3 a CS-5.

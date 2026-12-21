@@ -1,6 +1,6 @@
 # AXIA REPSE — F7. Autodiagnóstico de servicios u obras especializados
 
-Especificación para programación · versión 1.0 · 20/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
+Especificación para programación · versión 1.1 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
 
 **Fuentes:** corte del autodiagnóstico (`axia-repse/cortes/Corte - Autodiagnóstico.md`, VI, con la nota de Cerebro del 20/12/2026); registro, D6, AD-1 a AD-4, AD-R (R1 a R10), C-2, F3-R (R9); especificación del autodiagnóstico de Axia NOMs (`axia-noms/autodiagnostico/Autodiagnóstico NOMs - Pantallas, informe y aviso de privacidad.md`), cuyo motor se reutiliza. **Lee primero** esa especificación de Axia NOMs y, de esta línea, `00-base-comun-axia-repse.md` (tablas).
 
@@ -105,7 +105,7 @@ Columnas: clave · texto para el prospecto · opciones · se muestra si · peso 
 | Clave | Pregunta | Opciones | Se muestra si | Peso | Fundamento | Evidencia que pediría | Hallazgo si falta | Pasa a |
 |---|---|---|---|---|---|---|---|---|
 | B1 | ¿Tiene contrato de servicios por escrito, firmado por las dos partes, con cada cliente al que presta servicios hoy? | OE | Prestadora, Ambas | 3 | LFT 14 ✔; Protocolo ✔ | Contratos firmados | Presta servicios sin contrato firmado con algún cliente | F2 |
-| B2 | ¿Sus contratos dicen el objeto, el número aproximado de personas, los domicilios donde se presta el servicio, el inicio y el término, y su registro con el folio de cada actividad? | OE | B1 ≠ No | 3 | LFT 14; Décimo Octavo ✔; Protocolo, anexos 1, 2 y 4 ✔ | Contrato con esos datos | A sus contratos les falta contenido que revisa la inspección | F2 (vía b, Anexo REPSE) |
+| B2 | ¿Sus contratos dicen el objeto, el número aproximado de personas, los domicilios donde se presta el servicio, el inicio y el término, y su registro con el folio de cada actividad? | OE | B1 ≠ No | 3 | LFT 14; Décimo Octavo ✔; Protocolo, anexos 1, 2 y 4 ✔ | Contrato con esos datos | A sus contratos les falta contenido que revisa la inspección | F2 (modelo de la Empresa o lista de revisión) |
 | B3 | Al firmar cada contrato, ¿dejó constancia de que revisó que el servicio no forma parte del objeto social ni de la actividad principal del cliente? | OE | B1 ≠ No | 2 | LFT 13 ✔; Décimo Quinto ✔ | Constancia de situación fiscal u objeto social del cliente, con fecha | No puede probar que revisó la actividad de su cliente | F2 (F2-3) |
 | B4 | ¿El número de personas que hoy atiende a cada cliente se parece al que dice su contrato? | Sí · En algún contrato no · No sé | B1 ≠ No | 2 | LFT 14 ✔; Protocolo (número aproximado) ✔ | Asignación frente al contrato | El personal asignado no coincide con el contrato | F2 (F2-7) |
 | B5 | ¿Todos los contratos en los que sigue prestando el servicio están vigentes o prorrogados por escrito? | Sí · Alguno venció · No sé | B1 ≠ No | 2 | LFT 14 ✔ (contrato por escrito) | Contrato o convenio de prórroga | Presta servicios con contratos vencidos | F2 (F2-6) |

@@ -1,6 +1,6 @@
 # AXIA REPSE — Base común de la línea
 
-Especificación para programación · versión 1.1 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final** (instrucciones del proyecto, sección 12).
+Especificación para programación · versión 1.2 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final** (instrucciones del proyecto, sección 12).
 
 **Fuentes:** registro de decisiones de Axia REPSE (D1 a D8, C-1, C-2 y las decisiones de cada función); cortes F1 a F6, F3 y del autodiagnóstico (sección VI de cada uno, con sus notas de Cerebro); respuestas de Axia Plataforma del 19/12/2026 (`axia-plataforma/encargos-para-axia-repse.md`); especificaciones de Axia Plataforma vigentes (usuarios y perfiles v1.13, notificaciones v1.4, reglas de pantallas y documentos v1.6, calendario común v1.1, plan anual v1.6, bitácora y conservación v1.5); diccionario único v1.27, sección 14.
 
@@ -35,7 +35,7 @@ Especificación para programación · versión 1.1 · 21/12/2026 · Hilo «Redac
 | Función | Especificación | Prioridad | Posición | Qué decide |
 |---|---|---|---|---|
 | F1 | `F1-registro.md` | A | Prestadora | Registro de la Empresa: trámites, avisos, estado (REPSE_ESTADO), notificaciones de autoridad, revisión mensual |
-| F2 | `F2-contratos.md` | A | Ambas (entidad única) | Contrato de servicios como entidad, estados, verificación del objeto, Anexo REPSE de la prestadora, modelo |
+| F2 | `F2-contratos.md` | A | Ambas (entidad única) | Contrato de servicios como entidad, estados, verificación del objeto, modelo y convenios de la prestadora |
 | F3 | `F3-contratante.md` | A (segunda etapa, D1) | Contratante | Catálogo único de proveedores, verificación, visto bueno de pago, documentación de cada pago, estado del riesgo, Anexo REPSE del contratante |
 | F4 | `F4-obligaciones-periodicas.md` | A | Prestadora | Carga mensual, ICSOE y SISUB, paquete por Cliente y mes de cobro |
 | F5 | `F5-materialidad.md` | A | Ambas | Expediente por contrato y mes, niveles Base y Reforzado, evidencia, confirmación, congruencia |
@@ -162,7 +162,7 @@ Columnas: clave · plazo · unidad · capa de días inhábiles (STPS · IMSS · 
 | EMISION_TRAS_REQUERIMIENTO | 3 | Días hábiles | STPS | Normativo | LFT 15 ✔; hábiles ◐ (se usa el más largo) | F1 |
 | AUDIENCIA_CANCELACION | 5 | Días hábiles | STPS | Normativo | Décimo Quinto ✔ | F1 |
 | AVISO_RENOVACION_CLIENTES | 5 | Días hábiles desde la carga del aviso | Empresa | Interno | F1-5 | F1 |
-| AVISO_CANCELACION_CONTRAPARTE | 5 | Días hábiles desde la notificación | Empresa | Contractual | CS-1, 11.4; Anexo REPSE, 3.4 (F2-5); CC-1, 11.4; Anexo del contratante, A7 | F2, F3 |
+| AVISO_CANCELACION_CONTRAPARTE | 5 | Días hábiles desde la notificación | Empresa | Contractual | CS-1, 11.4 (F2-5); CC-1, 11.4; Anexo del contratante, A7 | F2, F3 |
 | TERMINO_AMARILLO | 60 | Días naturales antes del término | — | Interno | F2-6 | F2 |
 | TERMINO_ROJO | 30 | Días naturales antes del término | — | Interno | F2-6 | F2 |
 | VERIFICACION_CLIENTE_MESES | 12 | Meses sin repetir la verificación del objeto | — | Interno | Corte F2, VI.3 | F2 |
@@ -178,9 +178,9 @@ Columnas: clave · plazo · unidad · capa de días inhábiles (STPS · IMSS · 
 | PAQUETE_PROPUESTA | 18 | Día del mes siguiente al cobro | — | Interno | F4 | F4 |
 | PAQUETE_ROJO | 5 | Días hábiles antes del vencimiento | Empresa | Interno | F4 | F4 |
 | SIN_COBRO | 30 | Días naturales desde la emisión del CFDI | — | Interno | F4-3 | F4 |
-| EVIDENCIA_ENTREGA | 5 | Día hábil del mes siguiente | Empresa | Contractual | CS-1, 10.3; Anexo REPSE, 6.2 | F5 |
+| EVIDENCIA_ENTREGA | 5 | Día hábil del mes siguiente | Empresa | Contractual | CS-1, 10.3 | F5 |
 | CONFIRMACION_SOLICITUD | 1 a 5 | Días del mes siguiente | — | Interno | F5 | F3, F5 |
-| CONFIRMACION_TACITA | 10 | Días hábiles desde la recepción | Empresa | Contractual | CS-1, 10.4; Anexo REPSE, 6.3; CC-1, 10.4; Anexo del contratante, A9 | F3, F5 |
+| CONFIRMACION_TACITA | 10 | Días hábiles desde la recepción | Empresa | Contractual | CS-1, 10.4; CC-1, 10.4; Anexo del contratante, A9 | F3, F5 |
 | CIERRE_MES | Último día | Del mes siguiente | — | Interno | F5, R8 | F5 |
 | SIN_FACTURAR_MESES | 2 | Meses seguidos | — | Interno | F5, R4 | F5 |
 | PERDIDA_MESES | 3 | Meses seguidos | — | Interno | Corte F5, VI.5 | F5 |
