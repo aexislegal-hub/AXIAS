@@ -95,7 +95,7 @@ Fuentes adicionales de la v1.3 (cotejo del 18/12/2026, solo lectura del reposito
 
 ---
 
-> **Nota de Cerebro (19/12/2026, respuesta de Axia Plataforma).** Existe el conteo común **PLANTILLA_CENTRO_ADSCRIPCION** (diccionario v1.26, 6). NOM035_TRAMO lo leerá en lugar de calcularlo, una vez que Axia Plataforma confirme que su definición coincide con la de esta especificación: relación vigente con las suspendidas incluidas; por lugar de prestación titular, y por centro de adscripción (CT_DOMICILIO) solo para quien presta servicios en una instalación de cliente. Tal como está escrita en el diccionario, cuenta a todas las personas por CT_DOMICILIO y no dice si incluye a las suspendidas (C38 del mapa; encargo a Axia Plataforma del 19/12/2026). Mientras no lo confirme, el módulo lo sigue calculando. La lista de personas del universo (quién se evalúa) sigue la regla de la sección 0; el conteo común solo da el número. Nada más cambia.
+> **Nota de Cerebro (21/12/2026; sustituye a la del 19/12/2026).** NOM035_TRAMO **lee PLANTILLA_CENTRO_ADSCRIPCION** (diccionario v1.27, 6) y ya no se calcula en el módulo. Axia Plataforma confirmó que su definición es la de esta especificación: CENTRO_PLANTILLA_NUM del centro, con las suspendidas incluidas, más las personas adscritas al centro (CT_DOMICILIO) que prestan servicios en una instalación de cliente (C38 del mapa, resuelta). La lista de personas del universo (quién se evalúa) sigue la regla de la sección 0; el conteo común solo da el número. Nada más cambia.
 
 ## 0. Convenciones
 

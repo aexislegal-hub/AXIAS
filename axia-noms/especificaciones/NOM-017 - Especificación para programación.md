@@ -1,10 +1,21 @@
 # AXIA NOMs — MÓDULO NOM-017: EQUIPO DE PROTECCIÓN PERSONAL
 
-**Especificación para programación v1.2** · 18/12/2026 · Conversación NOM-017 · Sus decisiones de fondo están aprobadas por el usuario (las reglas de la instalación de cliente, el 19/12/2026), provisional hasta la revisión final de la línea. Lista para que Cerebro la registre.
+**Especificación para programación v1.3** · 21/12/2026 · Cerebro de Axia NOMs · Sustituye a la v1.2 (18/12/2026, aprobada por el usuario, provisional). Aplica encargos de otras líneas; no cambia obligaciones ni decisiones del usuario. Provisional hasta la revisión final de la línea.
 
-Versión anterior: v1.1 (06/12/2026), aprobada, en el repositorio con notas de Cerebro del 06/12, 07/12 y 09/12/2026. **La v1.2 incorpora esas notas a su texto**; al registrarla, ya no hacen falta.
+**Cambios de la v1.3** (encargos de Axia REPSE del 20/12/2026 y confirmaciones que pedían la NOM-030 v1.2 y la NOM-019 v1.2):
 
-**Cambios de la v1.2** (encargos del mapa del 07/12 y del 09/12/2026, y de Axia REPSE del 16/12/2026):
+| Sección | Cambio | Origen |
+|---|---|---|
+| 3.11, 5.6, 8, 13.2, 13.3, 14 y 15 | Nombres canónicos del catálogo único de proveedores (REPSE_PROVEEDORES). Con «Servicios u obras especializadas»: REPSE_PROVEEDOR_RAZON_SOCIAL y REPSE_PROVEEDOR_FOLIO. Sin Axia REPSE se captura también REPSE_PROVEEDOR_RFC. CT_REPSE_FOLIO se elimina; CT_CONTRATISTA_RAZON_SOCIAL queda solo para «Otro contratista» | Axia REPSE, 20/12/2026 (F3) |
+| 3.11 y 3.12 | Se muestra REPSE_PROVEEDOR_ESTADO junto al contratista, solo como información: no bloquea la CT ni el ingreso y no se imprime | Axia REPSE, 20/12/2026 (propuesta de F3); criterio de Cerebro, provisional |
+| 3.11 y 8 | El enlace al autodiagnóstico REPSE abre la ruta de contratante, preseleccionada | Axia REPSE, 20/12/2026 (R8 y R10) |
+| 3.1 | El paso 3 lee NOM030_DX_DISPONIBLE | NOM-030 v1.2 |
+| 3.4, 5.1, 6.3 y 8 | La acción en línea del uso T se crea en el borrador del programa con ACC_EPP_REF; la NOM-017 recibe el aviso de acción concluida o vencida | NOM-030 v1.2 |
+| 8 y 12.3 | Evento de revalidación con las medidas de la comisión que llevan CSH_MED_EPP = Sí | NOM-019 v1.2 |
+| 16 | Anexos ajustados: contratistas, supervisión y expediente; experiencia | — |
+| 17 | Casos 52 y 53 ajustados; casos 58 a 63 | — |
+
+**Cambios de la v1.2** (historial; 18/12/2026; encargos del mapa del 07/12 y del 09/12/2026, y de Axia REPSE del 16/12/2026):
 
 | Sección | Cambio | Origen |
 |---|---|---|
@@ -54,7 +65,8 @@ Estado del modelo: aprobado por el usuario entre el 04 y el 06/12/2026, provisio
 Incluye:
 - el encargo del mapa de Axia NOMs del 05/12/2026 (ruta de implementación y tipos de pendiente para la bandeja, con la forma de la corrida 1 de experiencia);
 - el encargo de la NOM-030 v1.1 sobre calzado y trabajo de pie;
-- (v1.2) los encargos del mapa del 07/12/2026 (autorización de descuento) y del 09/12/2026 (corrida 4), y el de Axia REPSE del 16/12/2026 (catálogo único de proveedores).
+- (v1.2) los encargos del mapa del 07/12/2026 (autorización de descuento) y del 09/12/2026 (corrida 4), y el de Axia REPSE del 16/12/2026 (catálogo único de proveedores);
+- (v1.3) los de Axia REPSE del 20/12/2026 (nombres canónicos del catálogo y enlace a la ruta de contratante).
 
 Fuente normativa (cotejada literalmente sobre los PDF del usuario):
 - NOM-017-STPS-2024 (DOF 28/03/2025; vigor 28/09/2025; sustituyó a la NOM-017-STPS-2008), completa;
@@ -162,7 +174,7 @@ La forma de cada pantalla está en «NOM-017 - Experiencia en la plataforma». A
 |---|---|---|---|---|
 | 1 | Configura | Confirma lo precargado: quién analiza (responsable de la NOM-030), quién entrega (RH que configura) y un supervisor para todo el centro. Lavado de ropa contaminada, solo si aplica. «Más opciones», cerradas | Configuración completa | — |
 | 2 | ¿Te aplica? | P21 y P06 a P15 sin respuesta, una por pantalla | Respuestas completas | — |
-| 3 | Analiza los riesgos | Asistente del análisis; visita de confirmación; firma | NOM017-AR firmado. Si NOM017_REQUIERE = No, la NOM pasa a «No aplica» y la ruta termina | Paso 1; NOM-030: diagnóstico firmado o visita registrada (paso 4 de su ruta). En instalación de cliente, la información de riesgos del cliente (12.5) |
+| 3 | Analiza los riesgos | Asistente del análisis; visita de confirmación; firma | NOM017-AR firmado. Si NOM017_REQUIERE = No, la NOM pasa a «No aplica» y la ruta termina | Paso 1; NOM-030: NOM030_DX_DISPONIBLE = Sí (diagnóstico firmado vigente o visita cerrada); se lee por área y cada área se analiza cuando está disponible. En instalación de cliente, la información de riesgos del cliente (12.5) |
 | 4 | Elige el equipo | Subpasos: a) carga el equipo al catálogo; b) compara y elige, con envío a recomendación; c) firma la selección; d) revisa y firma el procedimiento (generado solo) | NOM017-SE firmada y NOM017-PU firmado en todas las lenguas requeridas | Paso 3; NOM-030: responsable designado (paso 2); en instalación de cliente, el del centro de adscripción de la instalación (12.5). La comisión no bloquea |
 | 5 | Prepara a cada persona | Una lista por persona expuesta con tres casillas: «Conoce sus riesgos» (CR firmada), «Tomó su curso» (constancia de Axia CYA o DC-3 cargada por RH; 3.8 bis) y «Tiene su equipo» (RE). Cada casilla abre su acción | Personas expuestas con las tres casillas completas | Paso 4 |
 | 6 | Señaliza y prepara visitantes y emergencias | Fotografías por área; existencias | Evidencia por área; existencias en el mínimo o arriba | Pasos 3 y 4; plan de emergencias (NOM-002) para las de emergencia, cuando exista. No se muestra en una instalación de cliente (12.5) |
@@ -233,7 +245,10 @@ Asistente de la experiencia, sección 7.
     - «Sí, ya existe; el equipo es por si falla» = R.
   - **Medida existente (C o R):** se proponen las del diagnóstico del área; texto libre solo si no está.
   - **Consecuencia (AR_CONSECUENCIA):** ya escrita, con «Editar»; no se imprime en el AR.
-- **Con T:** creación en línea de la acción del programa de la NOM-030 (ACC_ORIGEN = «Diagnóstico», con el aspecto «Análisis de EPP»).
+- **Con T:** creación en línea de la acción del programa de la NOM-030, sin salir del análisis (v1.3, según la NOM-030, 3.7):
+  - se guarda en el borrador de la siguiente versión del programa, con ACC_ORIGEN = Diagnóstico, ACC_DX_REF = el aspecto «Análisis de EPP» de ese riesgo, que se liga al firmarse el análisis, y ACC_EPP_REF = la fila del análisis;
+  - AR_ACC_REF y AR_ACC_TERMINO se leen de esa acción;
+  - al concluir la acción, el análisis queda «Por revisar»: quien lo realiza cambia el uso T a C o R, o quita el equipo si ya no se requiere. Si la acción vence, llega el aviso (6.3). Mientras tanto, el equipo sigue siendo obligatorio.
 - **Áreas:** al final de cada área, una sola pregunta: «¿Hay algo en esta área que obligue a cualquiera que entre a usar equipo, aunque no trabaje ahí?». Con Sí, se capturan riesgo y equipo; el área queda como de uso obligatorio y se crean las tareas de señalización y existencias.
 - **Visita de confirmación** en el teléfono, sin conexión. Sin visita, «Preliminar».
 - **Al firmar:**
@@ -321,17 +336,19 @@ Asistente de la experiencia, sección 7.
 
 ### 3.11 Contratistas (paso 7)
 - **Captura de la Empresa:** contratista, tipo, trabajos, áreas, fechas, medidas adicionales y documentos (por omisión: PU con fichas, RIT de seguridad si existe y plan de emergencias si existe).
-- **Contratista de servicios u obras especializadas (CT_TIPO):** la razón social y el folio REPSE (CT_CONTRATISTA_RAZON_SOCIAL y CT_REPSE_FOLIO) se eligen del catálogo único de proveedores de Axia REPSE; este módulo no lleva catálogo propio.
-  - Si la Empresa no tiene Axia REPSE, se capturan aquí, en la misma tabla del catálogo y con los mismos nombres, sin verificación. Al contratar Axia REPSE, el catálogo se completa sin recaptura.
+- **Contratista de servicios u obras especializadas (CT_TIPO):** se elige del catálogo único de proveedores de Axia REPSE (REPSE_PROVEEDORES), del que se leen REPSE_PROVEEDOR_RAZON_SOCIAL y REPSE_PROVEEDOR_FOLIO; este módulo no lleva catálogo propio (v1.3).
+  - **Si la Empresa no tiene Axia REPSE,** se capturan aquí, en esa misma tabla, REPSE_PROVEEDOR_RAZON_SOCIAL, REPSE_PROVEEDOR_RFC y REPSE_PROVEEDOR_FOLIO, sin verificación. Con un RFC que ya existe no se crea otro proveedor: se ofrece usar el que está. Al contratar Axia REPSE, el catálogo se completa sin recaptura.
+  - **Contratistas ya capturados con la v1.2:** su razón social y su folio pasan al catálogo; el RFC se pide la siguiente vez que se abra el contratista. Las CT ya firmadas no cambian.
+  - **Estado del registro (REPSE_PROVEEDOR_ESTADO), solo con Axia REPSE:** Verificado · Verificación pendiente · Vencido con renovación en trámite · Sin registro vigente. Se muestra junto al contratista al elegirlo, en la lista del paso 7 y en la ronda. Es informativo: **no bloquea la CT, el acuse ni el ingreso**, porque el registro no es requisito de la NOM-017; el bloqueo del contrato y del pago es de Axia REPSE. Con «Sin registro vigente» se avisa a quien contrata y a RH: «Este contratista no tiene registro REPSE vigente. Revisa su situación en Axia REPSE antes de que empiece». El estado no se imprime en la CT. Sin Axia REPSE, no se muestra ningún estado.
   - La verificación de fondo del registro y de las actividades es de Axia REPSE, no de esta NOM.
-  - Los nombres canónicos del catálogo los fija Axia REPSE y se registran en el diccionario; mientras tanto rigen las variables CT_* de esta especificación.
-  - El «Otro contratista» se captura como hasta ahora.
+  - **Enlace al autodiagnóstico REPSE:** abre la ruta de contratante, preseleccionada (en su primera pregunta, RP01 = «Contrata servicios u obras especializados de otras empresas»).
+  - El «Otro contratista» se captura como hasta ahora (CT_CONTRATISTA_RAZON_SOCIAL) y no entra al catálogo.
 - **Enlace de un solo uso** al representante del contratista, en dos momentos (v1.1):
   1. **Acuse:** consulta la comunicación, marca los riesgos de sus trabajos y el equipo que da a su personal **en una lista de casillas** (los riesgos y tipos de TIPOS_EPP, con «Otro» para escribir) y acusa.
   2. **Después del acuse,** en el mismo enlace, que sigue activo hasta CT_INICIO: sube la lista de su personal y sus constancias.
 
   Todo queda en la bitácora.
-- **Antes del inicio,** el supervisor ve el estado del acuse y la lista con constancias. Las constancias se registran, no se validan.
+- **Antes del inicio,** el supervisor ve el estado del acuse y la lista con constancias. Las constancias se registran, no se validan. Axia REPSE lee esa lista (NOM017_CONTRATISTA_PERSONAL) para su expediente del Proveedor por centro.
 
 ### 3.12 Opera (paso 8)
 - **Ronda semanal:**
@@ -405,7 +422,7 @@ Borrador → Pendiente de firma → Firmado → Entregado (acuses) → No vigent
 ### 5.1 Análisis
 - Todos los puestos y áreas del centro en el documento.
 - Filas con AR_REQUIERE = Sí: región, tipo de equipo, uso y consecuencia obligatorios.
-- Uso T: acción del programa ligada y vigente; en instalación de cliente, la medida pedida al cliente y la fecha de la solicitud escrita (12.5 c).
+- Uso T: acción del programa ligada (ACC_EPP_REF) y vigente; en instalación de cliente, la medida pedida al cliente y la fecha de la solicitud escrita (12.5 c).
 - En instalación de cliente, NOM017_AR_INFO_CLIENTE capturada para firmar (12.5 b).
 - Uso C o R: medida existente.
 - Firma solo con visita registrada.
@@ -440,7 +457,8 @@ Borrador → Pendiente de firma → Firmado → Entregado (acuses) → No vigent
 
 ### 5.6 Contratistas
 - CT_INICIO no anterior a la emisión.
-- Con «Servicios u obras especializadas», contratista del catálogo único de proveedores (o capturado en él sin Axia REPSE) con folio REPSE.
+- Con «Servicios u obras especializadas», contratista de REPSE_PROVEEDORES con REPSE_PROVEEDOR_FOLIO. Sin Axia REPSE, además REPSE_PROVEEDOR_RFC, obligatorio, con formato de RFC y único en el catálogo.
+- REPSE_PROVEEDOR_ESTADO no valida ni bloquea nada en este módulo (3.11).
 - El contratista marca al menos un riesgo de sus trabajos, o «sin riesgos que requieran equipo», para poder acusar. La lista de personal y las constancias no se exigen para el acuse (v1.1).
 
 ### 5.7 Supervisión
@@ -479,6 +497,8 @@ La misma de la NOM-030 (especificación, 6.2): aviso el día exacto del aniversa
 | NOM-017 por confirmar | Al activarse P20 | RH, AEXIS |
 | Análisis Preliminar sin visita | Al completar la captura; cada semana | AEXIS, RH |
 | Análisis «Por revisar» | Inmediato | Quien realiza el análisis, AEXIS |
+| Acción definitiva del uso T concluida o vencida (ACC_EPP_REF; v1.3) | Al concluir; al vencer y cada semana mientras siga vencida (lo manda la NOM-030, 6.3) | Quien realiza el análisis |
+| Contratista «Sin registro vigente» en Axia REPSE (informativo; v1.3) | Al cambiar a ese estado con trabajos vigentes o por iniciar | Quien contrata; RH |
 | Revisión anual del análisis (BP) | NOM017_ALERTA_DIAS antes; día exacto | Quien realiza el análisis, AEXIS |
 | Certificado por vencer o vencido | NOM017_ALERTA_DIAS antes; al vencer | RH |
 | Recomendación sin respuesta | A la mitad de NOM017_DIAS_RECOMENDACION; al vencer | Destinatarios; quien realiza la selección |
@@ -517,15 +537,15 @@ Rigen las reglas de la especificación de la NOM-030, sección 7.1.
 
 | Con | Qué recibe | Qué entrega |
 |---|---|---|
-| NOM-030 | Diagnóstico del área (DX_*, AG_*) para precargar; visita (NOM030_VISITA); responsable (NOM030_RESPONSABLE); bloqueo de los pasos 3 y 4 | Aspectos con DX_ORIGEN «Análisis de EPP»; acciones con uso T; NOM017_CALZADO_PUESTO para BIP_CALZADO; NOM017_CT y NOM017_SV para N030-25 |
-| NOM-019 | CSH_INTEGRANTES; hallazgos de recorridos; medidas aceptadas sobre EPP (revalidación) | Tarea «Opinión sobre selección de EPP»; filas PV-017-01 a 10 en CSH_PUNTOS_VERIFICACION |
+| NOM-030 | Diagnóstico del área (DX_*, AG_*) para precargar; visita (NOM030_VISITA); responsable (NOM030_RESPONSABLE; bloquea el paso 4); NOM030_DX_DISPONIBLE, por centro y área (bloquea el paso 3); aviso de acción concluida o vencida con ACC_EPP_REF | Aspectos con DX_ORIGEN «Análisis de EPP»; acciones del uso T en el borrador del programa, con ACC_EPP_REF; NOM017_CALZADO_PUESTO para BIP_CALZADO; NOM017_CT y NOM017_SV para N030-25 |
+| NOM-019 | CSH_INTEGRANTES; hallazgos de recorridos; evento de revalidación cuando la Empresa responde «Aceptada» o «Alternativa equivalente» a una medida con CSH_MED_EPP = Sí | Tarea «Opinión sobre selección de EPP»; filas PV-017-01 a 10 en CSH_PUNTOS_VERIFICACION |
 | NOM-002 (cuando exista) | Plan de emergencias y brigadas | Existencias de emergencia (5.5 b) |
 | NOM-018 (cuando exista) | Hojas de datos de seguridad | SE_C3 |
 | NOM-026 (cuando exista) | Reglas de señalización | Áreas de uso obligatorio |
 | Axia RH | Puestos, áreas, actividades, PUESTO_BIPEDESTACION, personas y centros, FIRMA_MODALIDAD, idioma (encargo), eventos de alta, reingreso, cambio y baja; RIT | Bloque «Equipo de protección» en el alta y el cambio; BIEN_* de EPP_REGISTRO para FD-5; equipo con EPP_REQUIERE_DEVOLUCION para el acta de devolución de la baja |
 | Axia CYA | Constancias y fechas programadas | Asignación de cursos por tipo de equipo; refuerzo por vencimiento o cambio de modelo |
 | Axia Compliance | Cláusula del contrato con contratistas | — |
-| Axia REPSE | Catálogo único de proveedores: razón social y folio REPSE del contratista de servicios u obras especializadas, con sus verificaciones | Nada; sin Axia REPSE, la NOM-017 captura esos datos en la misma tabla |
+| Axia REPSE | REPSE_PROVEEDORES: REPSE_PROVEEDOR_RAZON_SOCIAL, REPSE_PROVEEDOR_FOLIO y REPSE_PROVEEDOR_ESTADO (informativo) del contratista de servicios u obras especializadas | NOM017_CONTRATISTA_PERSONAL (lista de personas por centro, para F3). Sin Axia REPSE, la NOM-017 captura en la misma tabla razón social, RFC y folio. Enlace al autodiagnóstico REPSE con la ruta de contratante |
 | Autodiagnóstico | Respuestas de P06 a P15 y P21 | Preguntas I-017-1 a I-017-4 alineadas |
 | Axia Plataforma | Bandeja, firmas, figuras, membrete, portal | Tipos de pendiente (3.2), figuras (10) |
 
@@ -630,7 +650,8 @@ Pone el análisis «Por revisar» cualquiera de estos eventos:
 - cambio de respuesta del motor sobre procesos, maquinaria o sustancias;
 - alta o cambio de un puesto o un área del centro;
 - INC-1 en el centro;
-- medida aceptada de la comisión sobre EPP;
+- medida de la comisión con CSH_MED_EPP = Sí que la Empresa responde «Aceptada» o «Alternativa equivalente» (NOM-019, 3.17);
+- acción definitiva del uso T concluida (ACC_EPP_REF; NOM-030);
 - cambio de tipo de equipo;
 - certificado vencido sin reemplazo.
 
@@ -665,11 +686,11 @@ PATRON_RAZON_SOCIAL, CENTRO_NOMBRE, CENTRO_DOMICILIO, CENTRO_PLANTILLA_NUM, PERS
 
 ### 13.2 De otras líneas y módulos
 - RESPONSABLES_NOMS, MATRIZ_OBLIGACIONES y MATRIZ_MES_REGULARIZACION (comunes).
-- NOM030_RESPONSABLE, NOM030_VISITA, NOM030_DIAG_VERSION, NOM030_DIAG_FECHA, DX_*, AG_*, ACC_*, CENTRO_RECIBE_CONTRATISTAS y BIP_* (NOM-030).
-- CSH_INTEGRANTES y CSH_PUNTOS_VERIFICACION (NOM-019).
+- NOM030_RESPONSABLE, NOM030_VISITA, NOM030_DX_DISPONIBLE, NOM030_DIAG_VERSION, NOM030_DIAG_FECHA, DX_*, AG_*, ACC_* (con ACC_EPP_REF), CENTRO_RECIBE_CONTRATISTAS y BIP_* (NOM-030).
+- CSH_INTEGRANTES, CSH_PUNTOS_VERIFICACION y CSH_MED_EPP (NOM-019).
 - BANCO_AUTODIAGNOSTICO y AUTODIAG_RESPUESTAS (autodiagnóstico).
 - LUGAR_TIPO (plataforma), CLIENTE_RAZON_SOCIAL y CLIENTE_INSTALACION_CENTRO (catálogo de clientes REPSE de Axia RH), para la instalación de cliente (12.5).
-- Catálogo único de proveedores (Axia REPSE), para CT_CONTRATISTA_RAZON_SOCIAL y CT_REPSE_FOLIO.
+- REPSE_PROVEEDORES, REPSE_PROVEEDOR_RAZON_SOCIAL, REPSE_PROVEEDOR_RFC, REPSE_PROVEEDOR_FOLIO y REPSE_PROVEEDOR_ESTADO (catálogo único de proveedores de Axia REPSE, F3; su registro en el diccionario lo pidió Axia REPSE el 20/12/2026).
 
 ### 13.3 Del módulo
 
@@ -686,7 +707,7 @@ Definición completa (nivel, tipo, validación y qué activa) en el apartado «I
 | Hoja de riesgos | NOM017_CR_*, CR_* | Modelo CR-RE, 9 |
 | Registro | EPP_REGISTRO con RE_* (incluida RE_AUTORIZA_DESCUENTO); EPP_AJUSTE_PERSONA (EPP_AJUSTE, EPP_AJUSTE_DESCRIPCION); CENTRO_DOMICILIO_COMPLETO | Modelo CR-RE, 9 |
 | Existencias y visitantes | NOM017_EXISTENCIAS, NOM017_VISITANTE | Diseño, 8.1; experiencia, 15 |
-| Contratistas | NOM017_CT, CT_*, NOM017_CT_ENLACE, NOM017_CONTRATISTA_PERSONAL. Con CT_TIPO = Servicios u obras especializadas, CT_CONTRATISTA_RAZON_SOCIAL y CT_REPSE_FOLIO se leen del catálogo único de proveedores de Axia REPSE (3.11) | Modelo CT-SV-EXP, 9; experiencia, 15 |
+| Contratistas | NOM017_CT, CT_*, NOM017_CT_ENLACE, NOM017_CONTRATISTA_PERSONAL. CT_CONTRATISTA_RAZON_SOCIAL, solo con CT_TIPO = Otro contratista; con Servicios u obras especializadas se lee REPSE_PROVEEDOR_* (13.2 y 3.11). CT_REPSE_FOLIO se elimina (v1.3) | Modelo CT-SV-EXP, 9; experiencia, 15 |
 | Capacitación sin Axia CYA | NOM017_CONSTANCIA_EXTERNA | 13.5 |
 | Instalación de cliente | NOM017_AR_INFO_CLIENTE, NOM017_AR_INFO_CLIENTE_FECHA, NOM017_AR_INFO_CLIENTE_ARCHIVO, AR_T_SOLICITUD_FECHA | 13.5; modelo AR |
 | Supervisión y reportes | NOM017_SV, SV_*, NOM017_REPORTE, NOM017_CHECK_PRETURNO | Modelo CT-SV-EXP, 9; experiencia, 15 |
@@ -740,9 +761,9 @@ Definición completa (nivel, tipo, validación y qué activa) en el apartado «I
   - EXP-017 como PDF único o ZIP.
 - **Axia CYA:** curso por tipo de equipo con práctica presencial, constancia de habilidades laborales, y refuerzo a 24 meses y por cambio de modelo. Sin cápsulas (v1.2); si después se quieren, será un encargo nuevo.
 - **Axia Compliance:** cláusula del contrato con contratistas (equipo, CT, lista de personal, impedir el ingreso o suspender la actividad).
-- **Axia REPSE:** catálogo único de proveedores (D7), con los nombres canónicos de razón social y folio que fije su función F3.
-- **NOM-030:** origen «Análisis de EPP», acción con uso T, lectura de NOM017_CALZADO_PUESTO, evidencia compartida de contratistas (N030-25).
-- **NOM-019:** tarea «Opinión sobre selección de EPP»; filas PV-017.
+- **Axia REPSE:** catálogo único de proveedores (D7) con sus nombres canónicos (F3, 20/12/2026): atendido. Aviso a la NOM-017 cuando un proveedor pasa a «Sin registro vigente» (F3, 3.2).
+- **NOM-030** (v1.2, confirmado): origen «Análisis de EPP», acción con uso T y ACC_EPP_REF, NOM030_DX_DISPONIBLE, lectura de NOM017_CALZADO_PUESTO, evidencia compartida de contratistas (N030-25).
+- **NOM-019** (v1.2, confirmado): tarea «Opinión sobre selección de EPP»; filas PV-017; CSH_MED_EPP.
 - **NOM-002:** plan de emergencias y brigadas para las existencias.
 - **Autodiagnóstico:** banco con P21 e I-017-1 a I-017-4.
 
@@ -753,8 +774,7 @@ Definición completa (nivel, tipo, validación y qué activa) en el apartado «I
 1. Estado de la NOM-113-STPS-2009 y la NOM-116-STPS-2009 en PLATIICA antes de cargarlas en NOM_PRODUCTO_EPP. La NOM-115-STPS-2009 está vigente.
 2. Firma con trazo en tableta solo en el RE (decidida el 06/12/2026): pendiente de que Axia Plataforma la incorpore; mientras tanto, FES o papel.
 3. Cotejo literal de los arts. 9, 15 y 16 de la LFPDPPP (DOF 20/03/2025, última reforma 14/11/2025) para el aviso de visitantes. El aviso sigue la estructura del aviso de candidatos de Axia RH, ya en uso.
-
-4. Nombres canónicos del catálogo único de proveedores (Axia REPSE, F3): cuando se registren en el diccionario, se sustituyen CT_CONTRATISTA_RAZON_SOCIAL y CT_REPSE_FOLIO si cambian.
+4. Registro de REPSE_PROVEEDORES y sus campos en el diccionario: lo pidió Axia REPSE a Axia Plataforma el 20/12/2026. Los nombres ya son los definitivos.
 
 Resuelto el 06/12/2026 al integrar el corte: C-017-1 = C25 y C-017-2 = C26 en el mapa.
 
@@ -780,7 +800,11 @@ Las tablas de depuración, las notas de redacción y los escenarios de esos docu
 
 Para el repositorio: el Cerebro copia esos documentos junto con esta especificación, como anexos de textos.
 
-**Anexos que cambian con la v1.2** (se sustituyen los del repositorio):
+**Anexos que cambian con la v1.3:**
+- «NOM-017 - Modelos de contratistas, supervisión y expediente de inspección»: variables del contratista según CT_TIPO; el texto impreso no cambia;
+- «NOM-017 - Experiencia en la plataforma» (documento de diseño): enlace al autodiagnóstico REPSE y estado del registro.
+
+**Anexos que cambiaron con la v1.2:**
 - «NOM-017 - Modelos de hoja de riesgos y registro de entrega»: bloque «Autorización de descuento» y valor de reposición solo en equipo reutilizable, como texto propio del modelo (sustituye las notas de Cerebro del 07/12/2026);
 - «NOM-017 - Modelo de análisis de riesgos y determinación del EPP»: inciso h) del método y apartado 5 alterno para la instalación de cliente (aprobados el 19/12/2026);
 - «NOM-017 - Modelos de contratistas, supervisión y expediente de inspección»: catálogo de Axia REPSE y sin cápsula de repaso;
@@ -844,9 +868,15 @@ Para el repositorio: el Cerebro copia esos documentos junto con esta especificac
 | 49 | (v1.2) Selección firmada y nadie con su paquete completo | «Opera» disponible; en la ronda todas aparecen en el bloque «Todavía no pueden…»; ninguna excepción automática |
 | 50 | (v1.2) En la ronda, el supervisor ve a una persona de ese bloque en una tarea expuesta y la marca | Excepción con SV_CAUSA = Empresa; pendiente de la causa; no se ofrece el RIT |
 | 51 | (v1.2) Empresa sin Axia CYA; RH carga la DC-3 de una persona | «Tomó su curso» marcada; N017-14 en «Cumple» si lo demás está completo; refuerzo contado desde la fecha de emisión |
-| 52 | (v1.2) Contratista de servicios especializados con Axia REPSE activa | Razón social y folio se eligen del catálogo de proveedores; no se recapturan ni se verifican en este módulo |
-| 53 | (v1.2) El mismo contratista sin Axia REPSE | Se capturan en la tabla del catálogo; al contratar Axia REPSE, no se recapturan |
+| 52 | (v1.3) Contratista de servicios especializados con Axia REPSE activa | Se elige de REPSE_PROVEEDORES; razón social y folio no se recapturan ni se verifican en este módulo; se muestra REPSE_PROVEEDOR_ESTADO |
+| 53 | (v1.3) El mismo contratista sin Axia REPSE | Se capturan razón social, RFC y folio en la tabla del catálogo, sin estado; al contratar Axia REPSE, no se recapturan |
 | 54 | (v1.2) «Mi equipo» e «Inspección hoy» | Fichas del procedimiento como repaso; ninguna cápsula |
 | 55 | (v1.2) Ruta de una instalación de cliente | Pasos 1 a 5 y 8; sin 6 y 7; N017-09, 10, 13, 17 y 18 en «No aplica»; sin PV-017; «Operación» al completar los pasos 1 a 5 |
 | 56 | (v1.2) Instalación de cliente sin la información de riesgos del cliente | Firma del AR bloqueada hasta capturar NOM017_AR_INFO_CLIENTE; con «Solicitada sin respuesta», el inciso h) lo dice así |
 | 57 | (v1.2) Instalación de cliente con una fila de uso T | Se piden la medida solicitada al cliente y la fecha de la solicitud, sin acción del programa; apartado 5 con el texto alterno |
+| 58 | (v1.3) Contratista especializado en «Sin registro vigente» | La CT se emite y se acusa igual; aviso a quien contrata y a RH; el estado no se imprime |
+| 59 | (v1.3) Sin Axia REPSE, se captura un RFC que ya está en el catálogo | No se crea otro proveedor; se ofrece usar el existente |
+| 60 | (v1.3) «Otro contratista» | CT_CONTRATISTA_RAZON_SOCIAL, sin folio, RFC ni estado; no entra a REPSE_PROVEEDORES |
+| 61 | (v1.3) Enlace al autodiagnóstico REPSE desde el contratista | Abre la ruta de contratante con RP01 ya contestada |
+| 62 | (v1.3) Concluye en la NOM-030 la acción definitiva de un uso T | Aviso a quien realiza el análisis; análisis «Por revisar»; el equipo sigue siendo obligatorio hasta la nueva versión firmada |
+| 63 | (v1.3) La Empresa responde «Alternativa equivalente» a una medida con CSH_MED_EPP = Sí | Análisis «Por revisar» |

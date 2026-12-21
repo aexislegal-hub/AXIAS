@@ -1,6 +1,6 @@
 # NOM-017 — Modelos de comunicación a contratistas (NOM017-CT), registro de supervisión (NOM017-SV) y expediente de inspección (EXP-017)
 
-Conversación NOM-017 · 06/12/2026; actualizado el 18/12/2026 con la especificación v1.2 (catálogo único de proveedores de Axia REPSE; sin cápsula de repaso) · Estado: **aprobado por el usuario el 06/12/2026 (provisional)**. No es la versión final para programación.
+Conversación NOM-017 · 06/12/2026; actualizado el 18/12/2026 con la especificación v1.2 (catálogo único de proveedores de Axia REPSE; sin cápsula de repaso) y el 21/12/2026 con la v1.3 (nombres canónicos del catálogo; el texto impreso no cambia) · Estado: **aprobado por el usuario el 06/12/2026 (provisional)**. No es la versión final para programación.
 
 Base: NOM-017-STPS-2024, 5.8, 5.10, 9.3 (tabla de evaluación), 9.4 (Tabla 1) y 9.5 (cotejados literalmente el 04/12/2026); RFSST, arts. 7, fr. XX, y 51, fr. VIII y XI; LFT, arts. 47, fr. XII, y 489. Decisiones aplicadas:
 - P8: expediente único de contratistas, compartido con N030-25.
@@ -16,7 +16,7 @@ Base: NOM-017-STPS-2024, 5.8, 5.10, 9.3 (tabla de evaluación), 9.4 (Tabla 1) y 
 1. **A quién.**
    - **A todo contratista cuyo personal trabaje dentro del centro** (RFSST 7, fr. XX).
    - **Contratista de servicios u obras especializadas** (REPSE): la comunicación cumple además el 5.8 de la NOM.
-   - **CT_TIPO** distingue los dos casos: con «Servicios u obras especializadas», la razón social y el folio REPSE (CT_CONTRATISTA_RAZON_SOCIAL y CT_REPSE_FOLIO) se leen del catálogo único de proveedores de Axia REPSE (D7 de Axia REPSE, 16/12/2026) y se ofrece el enlace al autodiagnóstico REPSE. Si la Empresa no tiene Axia REPSE, se capturan en la misma tabla del catálogo y con los mismos nombres, sin verificación; al contratarla, no se recapturan. La verificación de fondo del registro y de las actividades es de Axia REPSE, no de esta NOM.
+   - **CT_TIPO** distingue los dos casos: con «Servicios u obras especializadas», la razón social y el folio REPSE (REPSE_PROVEEDOR_RAZON_SOCIAL y REPSE_PROVEEDOR_FOLIO) se leen del catálogo único de proveedores de Axia REPSE (D7 de Axia REPSE, 16/12/2026; nombres canónicos de F3, 20/12/2026) y se ofrece el enlace al autodiagnóstico REPSE, con la ruta de contratante preseleccionada. Si la Empresa no tiene Axia REPSE, se capturan en esa misma tabla, junto con REPSE_PROVEEDOR_RFC, sin verificación; al contratarla, no se recapturan. La verificación de fondo del registro y de las actividades es de Axia REPSE, no de esta NOM.
 2. **Antes del inicio.** Se emite antes de la fecha de inicio de los trabajos. Si los trabajos empiezan sin acuse, el pendiente pasa a rojo y la supervisión del área lo marca.
 3. **Qué comunica la Empresa (5.8):**
    - los riesgos de **las áreas** donde trabajará el personal del contratista, tomados del análisis firmado (apartado 4);
@@ -46,13 +46,13 @@ Base: NOM-017-STPS-2024, 5.8, 5.10, 9.3 (tabla de evaluación), 9.4 (Tabla 1) y 
 
 Empresa: {{PATRON_RAZON_SOCIAL}}
 Centro de trabajo: {{CENTRO_NOMBRE}} · Domicilio: {{CENTRO_DOMICILIO}}
-Contratista: {{CT_CONTRATISTA_RAZON_SOCIAL}} [SI CT_TIPO = Servicios u obras especializadas]· Registro: {{CT_REPSE_FOLIO}}[FIN SI]
+Contratista: [SI CT_TIPO = Servicios u obras especializadas]{{REPSE_PROVEEDOR_RAZON_SOCIAL}}[FIN SI][SI CT_TIPO = Otro contratista]{{CT_CONTRATISTA_RAZON_SOCIAL}}[FIN SI] [SI CT_TIPO = Servicios u obras especializadas]· Registro: {{REPSE_PROVEEDOR_FOLIO}}[FIN SI]
 Trabajos: {{CT_TRABAJOS}}
 Áreas donde se realizarán: {{CT_AREAS}}
 Periodo: del {{CT_INICIO}} al {{CT_FIN}}
 Folio: {{CT_FOLIO}} · Fecha: {{CT_FECHA}}
 
-**1. Objeto.** La Empresa da a conocer a {{CT_CONTRATISTA_RAZON_SOCIAL}} los riesgos de las áreas del centro de trabajo donde su personal realizará los trabajos, las medidas de seguridad del centro y el equipo de protección personal obligatorio en esas áreas, para que los atienda su personal, conforme a la Norma Oficial Mexicana NOM-017-STPS-2024 y al Reglamento Federal de Seguridad y Salud en el Trabajo.
+**1. Objeto.** La Empresa da a conocer a [SI CT_TIPO = Servicios u obras especializadas]{{REPSE_PROVEEDOR_RAZON_SOCIAL}}[FIN SI][SI CT_TIPO = Otro contratista]{{CT_CONTRATISTA_RAZON_SOCIAL}}[FIN SI] los riesgos de las áreas del centro de trabajo donde su personal realizará los trabajos, las medidas de seguridad del centro y el equipo de protección personal obligatorio en esas áreas, para que los atienda su personal, conforme a la Norma Oficial Mexicana NOM-017-STPS-2024 y al Reglamento Federal de Seguridad y Salud en el Trabajo.
 
 **2. Riesgos de las áreas y equipo obligatorio.**
 
@@ -93,7 +93,7 @@ Por {{PATRON_RAZON_SOCIAL}}
 
 ______________________________
 {{CT_REPRESENTANTE_NOMBRE}}
-Por {{CT_CONTRATISTA_RAZON_SOCIAL}}
+Por [SI CT_TIPO = Servicios u obras especializadas]{{REPSE_PROVEEDOR_RAZON_SOCIAL}}[FIN SI][SI CT_TIPO = Otro contratista]{{CT_CONTRATISTA_RAZON_SOCIAL}}[FIN SI]
 Fecha y hora del acuse: {{CT_ACUSE_FECHA}}
 
 [SI CT_PERSONAL]
@@ -146,7 +146,7 @@ Folio: {{SV_FOLIO}}
 
 | Contratista | Personas observadas | Equipo obligatorio del área | Resultado | Observación |
 |---|---|---|---|---|
-| {{CT_CONTRATISTA_RAZON_SOCIAL}} | {{SV_CT_PERSONAS}} | {{AR_EPP_TIPO}} | {{SV_CT_RESULTADO}} | {{SV_CT_OBSERVACION}} |
+| [SI CT_TIPO = Servicios u obras especializadas]{{REPSE_PROVEEDOR_RAZON_SOCIAL}}[FIN SI][SI CT_TIPO = Otro contratista]{{CT_CONTRATISTA_RAZON_SOCIAL}}[FIN SI] | {{SV_CT_PERSONAS}} | {{AR_EPP_TIPO}} | {{SV_CT_RESULTADO}} | {{SV_CT_OBSERVACION}} |
 [FIN SI]
 
 [SI hay incumplimientos]
@@ -234,8 +234,9 @@ Generado el: {{EXP017_FECHA}} · Periodo: del {{EXP017_DESDE}} al {{EXP017_HASTA
 
 | Variable | Nivel | Tipo y validación | Qué activa |
 |---|---|---|---|
-| CT_TIPO | Evento (NOM017_CT) | Servicios u obras especializadas / Otro contratista | 5.8 o RFSST 7 XX; CT_REPSE_FOLIO |
-| CT_CONTRATISTA_RAZON_SOCIAL, CT_REPSE_FOLIO | Evento; con «Servicios u obras especializadas», lectura del catálogo único de proveedores de Axia REPSE (o captura en esa tabla sin Axia REPSE) | Texto; folio obligatorio con «Servicios u obras especializadas». Los nombres canónicos los fija Axia REPSE; mientras tanto rigen estos | Encabezado; enlace con el autodiagnóstico REPSE |
+| CT_TIPO | Evento (NOM017_CT) | Servicios u obras especializadas / Otro contratista | 5.8 o RFSST 7 XX; qué variables identifican al contratista |
+| REPSE_PROVEEDOR_RAZON_SOCIAL, REPSE_PROVEEDOR_FOLIO | Con «Servicios u obras especializadas»: lectura de REPSE_PROVEEDORES (Axia REPSE), o captura en esa tabla, con REPSE_PROVEEDOR_RFC, sin Axia REPSE | Texto; folio obligatorio. RFC con formato y único | Encabezado; enlace con el autodiagnóstico REPSE (ruta de contratante). REPSE_PROVEEDOR_ESTADO se muestra en pantalla y no se imprime |
+| CT_CONTRATISTA_RAZON_SOCIAL | Evento; solo con «Otro contratista» | Texto obligatorio | Encabezado |
 | CT_TRABAJOS, CT_AREAS, CT_INICIO, CT_FIN | Evento | Texto; áreas del centro; fechas; CT_INICIO ≥ fecha de emisión | Riesgos del apartado 2; pendiente de acuse antes del inicio |
 | CT_FOLIO, CT_FECHA | Evento | Consecutivo por centro / fecha | Encabezado |
 | CT_FICHA_REF | Derivada | FICHA_ID del modelo seleccionado para el área | Apartado 2 |

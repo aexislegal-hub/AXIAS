@@ -16,8 +16,8 @@ Línea de normas oficiales mexicanas de seguridad y salud en el trabajo. Usa la 
 | `cortes/` | Último corte de cada conversación de NOM y del autodiagnóstico, tal como lo guardó en el proyecto (el de cada módulo sustituye al anterior) | Solo el Cerebro de Axia NOMs |
 | `autodiagnostico/` | Pantallas, informe y aviso de privacidad del prospecto del autodiagnóstico | Solo el Cerebro de Axia NOMs |
 
-## Estado al 19/12/2026
+## Estado al 21/12/2026
 
-- **Especificaciones para programación aprobadas** (provisional hasta la revisión final de la línea): NOM-035 v1.3, NOM-030 v1.2, NOM-019 v1.2, NOM-017 v1.2 y NOM-037 v1.1, con sus anexos de textos (`especificaciones/`).
+- **Especificaciones para programación aprobadas** (provisional hasta la revisión final de la línea): NOM-035 v1.3, NOM-030 v1.2, NOM-019 v1.2, con sus anexos de textos (`especificaciones/`). La NOM-017 v1.3 y la NOM-037 v1.2 (21/12/2026) aplican encargos de otras líneas sobre versiones aprobadas por el usuario; provisionales.
 - **Autodiagnóstico NOMs:** banco v1.1, reglas R01 a R16, pantallas, informe y aviso del prospecto aprobados (provisional). Falta su especificación para programación.
 - **Siguiente:** ficha de trabajo de pie (antes del 03/03/2027) y NOM-002 (`mapa.md`, apartados 6 y 7).

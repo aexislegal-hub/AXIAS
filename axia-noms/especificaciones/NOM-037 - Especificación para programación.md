@@ -1,8 +1,18 @@
 # AXIA NOMs — MÓDULO NOM-037: TELETRABAJO
 
-**Especificación para programación v1.1** · 18/12/2026 · Conversación NOM-037 · Sustituye a la v1.0 (aprobada por el usuario el 08/12/2026) y a la nota de Cerebro del 13/12/2026 que el repositorio puso al inicio de la v1.0. **Aprobada por el usuario el 18/12/2026** (provisional hasta la revisión final de la línea).
+**Especificación para programación v1.2** · 21/12/2026 · Cerebro de Axia NOMs · Sustituye a la v1.1 (aprobada por el usuario el 18/12/2026, provisional) y a la nota de Cerebro del 19/12/2026. Conecta el módulo con fuentes que ya existen en otras líneas; no cambia obligaciones, modelos ni decisiones del usuario. Provisional hasta la revisión final de la línea.
 
-### Cambios de la v1.1
+### Cambios de la v1.2
+
+| # | Origen | Qué cambia | Dónde |
+|---|---|---|---|
+| 1 | Axia RH, 21/12/2026 | N037-19 se lee de RIT_TELETRABAJO_DEPOSITADO si el cliente tiene el RIT en Axia RH; sin él, sigue la captura manual | 8; 11 y 11.1; 14.1; 15; 16; casos 44 y 50 |
+| 2 | Axia RH, 21/12/2026 (RH-16) | NOM037_TELETRABAJO_DE_HECHO lee el tipo de día de la consulta mensual del módulo 9. Se retira el cálculo provisional sin tipo de día | 1; 8; 15; 16; caso 51 |
+| 3 | NOM-019 v1.2 | N037-16 se lee de CSH_PUB_DISTANCIA_MEDIO y CSH_PUB_DISTANCIA_FECHA. Con sindicato y en la parte de la comisión mixta de capacitación, sigue manual | 8; 11 y 11.1; 14.1; 15; 16; casos 43 y 52 |
+| 4 | NOM-019 v1.2 | La adopción de la lista va en el acta de sesión (CSH-11) por medio de CSH_ACUERDOS_PENDIENTES. En el centro sin representación se cita el acta de hechos (CSH-12). Se retira el transitorio «Cargar acta firmada» | 2; 3.6; 8; 11; 14.1; 15; casos 41 y 42 |
+| 5 | Axia Plataforma, 19/12/2026 | NOM037_DIAS_RESPUESTA_FLEX y NOM037_TELETRABAJO_DE_HECHO ya están en el diccionario único (v1.27) | Sin cambio en el módulo |
+
+### Cambios de la v1.1 (historial)
 
 | # | Encargo que atiende | Qué cambia | Dónde |
 |---|---|---|---|
@@ -46,8 +56,6 @@ Sin cambios de fondo en los modelos aprobados: los textos de la sección 17 sigu
 En el repositorio, los modelos y los dos documentos de diseño están en `anexos/nom-037/` (nota de Cerebro del 08/12/2026).
 
 ---
-
-> **Nota de Cerebro (19/12/2026, respuesta de Axia Plataforma).** NOM037_DIAS_RESPUESTA_FLEX y NOM037_TELETRABAJO_DE_HECHO no estaban en el diccionario y Axia Compliance los usa (COMP-HJ). Se pidió su registro a Axia Plataforma (encargo del 19/12/2026), con la definición de esta especificación (secciones 1, 3.3, 6.1 y 14.2). Nada más cambia.
 
 ## 0. Convenciones
 
@@ -116,7 +124,8 @@ En el repositorio, los modelos y los dos documentos de diseño están en `anexos
   - **Numerador:** días en casa que el módulo 9 de Axia RH entrega por su tipo (RH-16): días pactados (TELE_DIAS), días ocasionales autorizados, días que pasan a casa por intercambio y registros remotos sin autorización (V16 de COMP-HJ).
   - **No cuentan:** los días de una medida de la Empresa por causa ajena (COMP-HJ 2.7), igual que en el tope del 40 % de COMP-HJ (5.5) (**decisión del usuario del 18/12/2026**); los días presenciales por regreso urgente o suspensión; los días en una instalación de cliente.
   - **Denominador:** días laborables esperados del mes según el módulo 9 (sin descansos, días de descanso obligatorio, vacaciones, permisos ni incapacidades).
-  - Mientras el módulo 9 no entregue el tipo de día (RH-16 pendiente), el cálculo usa los días con registro remoto, como en la v1.0, y el pendiente lo dice: «puede incluir días por medida de la Empresa».
+  - **Fuente (v1.2):** la consulta mensual del módulo 9 de Axia RH, que entrega cada día con su tipo (Axia RH, 21/12/2026). Un registro remoto que llegue sin tipo cuenta como día en casa, igual que hasta ahora, para no ocultar un teletrabajo de hecho; el desglose de la alerta lo muestra como «sin tipo».
+  - Cliente sin el módulo 9 de Axia RH: no hay consulta y no se calcula; no se genera la alerta.
 - **NOM037_PROXIMA_COMPROBACION** (persona y lugar): mes calendario de la última validación más PERIODICIDAD_NOM037_COMPROBACION (C16).
 - **NOM037_RUTA_PASO** (centro): estado de cada paso de la ruta (3.1).
 
@@ -129,7 +138,7 @@ En el repositorio, los modelos y los dos documentos de diseño están en `anexos
 | Activación | Sistema | Primera persona del centro con TELETRABAJO_ACTIVO = Sí | — | — |
 | NOM037_POLITICA | RH; AEXIS | Activación sin política vigente; revisión (NOM037_POLITICA_REVISION_MESES); reforma de la LFT, capítulo XII Bis, o de la NOM-037 | NOM037-PT | Representante; acuse de cada persona de los centros con NOM037_REQUIERE = Sí |
 | NOM037_IR | RH; AEXIS | Activación sin versión vigente; cambio de texto | NOM037-IR | Acuse de la persona; acuse de la comisión del centro |
-| NOM037_LV_ADOPCION | Sistema (deja el punto en la siguiente sesión de la comisión del centro); se registra al firmarse el acta | Activación en el centro; nueva versión del catálogo | Acuerdo con ordinal en el acta de sesión ordinaria o extraordinaria (NOM-019); en centro solo con teletrabajo total, constancia del representante | Integrantes, en el acta; o el representante en la constancia |
+| NOM037_LV_ADOPCION | Sistema (deja el punto en la siguiente sesión de la comisión del centro); se registra al firmarse el acta | Activación en el centro; nueva versión del catálogo | Acuerdo con ordinal en el acta de sesión de la comisión (CSH-11 de la NOM-019); en centro solo con teletrabajo total, constancia del representante con remisión al acta de hechos (CSH-12) | Integrantes, en el acta; o el representante en la constancia |
 | NOM037_LV sección I | Sistema | Alta con módulo T (como aspirante); MOD-1 a teletrabajo; cambio de domicilio (AV-2); lugar adicional | NOM037-LV | La persona |
 | NOM037_LV sección II | Sistema | NOM037_PROXIMA_COMPROBACION; AV-1 de alteración que no impide trabajar | NOM037-LV | La persona |
 | NOM037_VL | Comisión | Lista recibida | NOM037-VL y NOM037-NR | Al menos un integrante de cada representación |
@@ -231,13 +240,13 @@ Al terminar: «Listo. Siguiente: confirma quién teletrabaja».
 ### 3.6 La comisión revisa la lista y la hoja de riesgos (paso 4)
 
 - **Acuerdo de adopción dentro del acta** (corrida 5). No es un documento aparte. Flujo:
-  1. Al activarse la NOM en el centro, o al publicarse una versión nueva de NOM037_LV_CATALOGO, la NOM-037 deja en la siguiente sesión de la comisión del centro, ordinaria o extraordinaria, el punto «Adoptar la lista de verificación de teletrabajo, versión {{NOM037_LV_VERSION}}».
-  2. El acta de la NOM-019 imprime el acuerdo con su ordinal y el texto literal del modelo LV, apartado 2, entre los acuerdos que mandan otras NOMs (encargo a la NOM-019 de la corrida 5).
-  3. Al firmarse el acta conforme a la NOM-019, se registra NOM037_LV_ADOPCION con la versión y NOM037_LV_ADOPCION_FECHA = fecha de la firma del acta, y la fila N037-05 pasa a «Cumple».
-  4. Si el acta se firma sin ese acuerdo (la comisión no lo trató), el punto pasa a la siguiente sesión. Mientras no haya acta firmada con el acuerdo, el paso 4 sigue abierto y no se envían listas (5.1).
-  5. Mientras la NOM-019 no tenga el lugar para acuerdos de otras NOMs en el acta, el paso 4 se resuelve con «Cargar acta firmada» (PDF del acta con el acuerdo), que registra la adopción con la fecha del acta.
+  1. Al activarse la NOM en el centro, o al publicarse una versión nueva de NOM037_LV_CATALOGO, la NOM-037 deposita en los acuerdos pendientes de la comisión del centro (CSH_ACUERDOS_PENDIENTES; NOM-019, 3.16) el punto «Adoptar la lista de verificación de teletrabajo, versión {{NOM037_LV_VERSION}}».
+  2. El acta de sesión (CSH-11) imprime el acuerdo con su ordinal y el texto literal del modelo LV, apartado 2, entre los acuerdos que mandan otras NOMs.
+  3. Al firmarse CSH-11, se registra NOM037_LV_ADOPCION con la versión y NOM037_LV_ADOPCION_FECHA = fecha de la firma del acta, y la fila N037-05 pasa a «Cumple».
+  4. Si la comisión pospone el punto o el acta se firma sin tratarlo, sigue en los acuerdos pendientes para la siguiente sesión. Mientras no haya acta firmada con el acuerdo, el paso 4 sigue abierto y no se envían listas (5.1).
+  5. CSH-11 se firma en papel con escaneo mientras la plataforma no tenga la firma con varios firmantes (NOM-019). La adopción se registra igual, con la fecha de la firma del acta.
 - En la misma pantalla, el acuse de NOM037-IR, que firma un integrante de cualquier representación.
-- **Centro sin representación de los trabajadores** (todo el personal en teletrabajo total, NOM-019 7.2): adopta la lista el representante de la Empresa con constancia firmada (modelo LV, apartado 2, regla 3), que registra NOM037_LV_ADOPCION con la fecha de la firma, y la validación la hace la Empresa. Es interpretación por analogía de las observaciones del 5.4 y del 5.5 (diagnóstico, apartado 6).
+- **Centro sin representación de los trabajadores** (todo el personal en teletrabajo total, NOM-019 7.2): adopta la lista el representante de la Empresa con constancia firmada que remite al acta de hechos (CSH-12 de la NOM-019; modelo LV, apartado 2, regla 3) y registra NOM037_LV_ADOPCION con la fecha de la firma, y la validación la hace la Empresa. Es interpretación por analogía de las observaciones del 5.4 y del 5.5 (diagnóstico, apartado 6).
 
 ### 3.7 Prepara a cada persona (paso 5)
 
@@ -473,8 +482,8 @@ La NOM-037 no tiene tramos: no hay ajuste por cambio de tramo.
 
 | Con | Qué recibe | Qué entrega |
 |---|---|---|
-| Axia RH | TELETRABAJO_ACTIVO, PORC_TIEMPO_DOMICILIO, TELE_DOMICILIO, TELE_AVISO_DIAS, datos del 5.1, T1 y carta responsiva (EQUIPO_DESCRIPCION con tipo de bien), MOD-1 y módulo T, módulo 9 (días en casa por tipo, RH-16), LUGAR_TIPO, RIT_TELETRABAJO_DEPOSITADO (pendiente), INC-1, eventos de alta, cambio y baja, organigrama | NOM037_PUEDE_INICIAR para TELE_FECHA_INICIO; Anexo T2 = LV + VL; pendiente de MOD-1 por cambio de domicilio o teletrabajo de hecho; INC-1 con «Lugar de teletrabajo» |
-| NOM-019 | CSH_INTEGRANTES por centro y representación; actas de sesión (firma del acta con el acuerdo de adopción); dato de CSH-1 B sobre el personal en teletrabajo (pendiente, v1.2) | Tarea «Validar lugar de teletrabajo» (sin plazo; un recordatorio); punto de adopción para la siguiente sesión, con el texto del acuerdo (3.6); acuse de IR; avisos AV-1 y AV-3 (AV-1 de hecho grave, sin descripción); acceso del 5.12 |
+| Axia RH | TELETRABAJO_ACTIVO, PORC_TIEMPO_DOMICILIO, TELE_DOMICILIO, TELE_AVISO_DIAS, datos del 5.1, T1 y carta responsiva (EQUIPO_DESCRIPCION con tipo de bien), MOD-1 y módulo T, consulta mensual del módulo 9 (días en casa por tipo, RH-16), LUGAR_TIPO, RIT_TELETRABAJO_DEPOSITADO, INC-1, eventos de alta, cambio y baja, organigrama | NOM037_PUEDE_INICIAR para TELE_FECHA_INICIO; Anexo T2 = LV + VL; pendiente de MOD-1 por cambio de domicilio o teletrabajo de hecho; INC-1 con «Lugar de teletrabajo» |
+| NOM-019 | CSH_INTEGRANTES por centro y representación; actas de sesión (firma de CSH-11 con el acuerdo de adopción); actas de hechos (CSH-12); CSH_PUB_DISTANCIA_MEDIO y CSH_PUB_DISTANCIA_FECHA de la convocatoria CSH-1 B (N037-16) | Tarea «Validar lugar de teletrabajo» (sin plazo; un recordatorio); punto de adopción en CSH_ACUERDOS_PENDIENTES, con el texto del acuerdo (3.6); acuse de IR; avisos AV-1 y AV-3 (AV-1 de hecho grave, sin descripción); acceso del 5.12 |
 | NOM-030 | NOM030_RESPONSABLE (precarga); programa (exámenes) | Fila «Teletrabajo» en el diagnóstico (6.1) cuando NOM037_REQUIERE = Sí |
 | NOM-035 | Responsable de la NOM-035; proceso «Guía I individual» | AV-1 de hecho grave, como CSH_CANALIZACION de ese tipo |
 | Axia CYA | Constancias | Filas CAP-037-01 y CAP-037-02 (sección 13); asignación por persona |
@@ -539,7 +548,7 @@ La NOM-037 no tiene tramos: no hay ajuste por cambio de tramo.
 | N037-02 | 5.1.1; 5.1.2 | Obligación | Igual | Por lugar | Validación con conectividad y condiciones |
 | N037-03 | 5.2 | Obligación | Igual | Por versión | Política vigente y acuses del personal del centro |
 | N037-04 | 5.3 | Obligación | Igual | Al iniciar la modalidad; por versión | NOM037-IR con acuses de las personas y de la comisión |
-| N037-05 | 5.4; 4.17; cap. 7 | Obligación | Igual | Por versión | Acuerdo de adopción en el acta firmada de la comisión (NOM037_LV_ADOPCION), o constancia del representante en centro solo con teletrabajo total |
+| N037-05 | 5.4; 4.17; cap. 7 | Obligación | Igual | Por versión | Acuerdo de adopción en el acta de sesión firmada (CSH-11; NOM037_LV_ADOPCION), o constancia del representante en centro solo con teletrabajo total |
 | N037-06 | 5.5 | Obligación | Igual | Antes de iniciar; por lugar | NOM037-VL Apto o Apto con medidas |
 | N037-07 | 5.5.1 | Obligación | Igual | PERIODICIDAD_NOM037_COMPROBACION o por evento | Sección II validada |
 | N037-08 | 5.6 | Obligación | Igual | Por versión | Capítulo 4 de la política |
@@ -550,19 +559,20 @@ La NOM-037 no tiene tramos: no hay ajuste por cambio de tramo.
 | N037-13 | 5.11 | Obligación | Igual | Por evento | AV-3 con INC-1 y su cierre; exámenes del programa de la NOM-030 |
 | N037-14 | 5.12 | Obligación | Igual | Continua | Acceso de la comisión (bitácora) |
 | N037-15 | 5.13 | Obligación | Igual | Por versión | Política (13) y configuración del apoyo confidencial |
-| N037-16 | 5.14 | Obligación | Igual | Por convocatoria | Convocatorias de la NOM-019 y de la mixta de capacitación que llegaron al personal en teletrabajo. **Hoy: captura manual con evidencia** (11.1) |
+| N037-16 | 5.14 | Obligación | Igual | Por convocatoria | Convocatorias de la NOM-019 y de la mixta de capacitación que llegaron al personal en teletrabajo. Lectura de la NOM-019; captura manual con sindicato y en la comisión mixta (11.1) |
 | N037-17 | 10.4 | Obligación | Igual | CONSERVACION_NOM037 | Tabla de conservación |
 | N037-18 | LFT 330-B; 330-E III | Obligación (LFT) | Igual | Por persona | Módulo T o MOD-1 firmado (lectura de Axia RH) |
-| N037-19 | LFT 330-D | Obligación (LFT) | SINDICATO = No (con sindicato, «No aplica») | Por versión del RIT | RIT vigente con el artículo de teletrabajo, depositado. **Hoy: captura manual con evidencia** (11.1) |
+| N037-19 | LFT 330-D | Obligación (LFT) | SINDICATO = No (con sindicato, «No aplica») | Por versión del RIT | RIT vigente con el artículo de teletrabajo, depositado. Lectura de RIT_TELETRABAJO_DEPOSITADO; captura manual sin el RIT en Axia RH (11.1) |
 | N037-20 | 9 | Estratégica | Si el cliente lo decide | VIGENCIA_NOM037_DICTAMEN_UI | Dictamen cargado a mano con su vigencia; no entra al plan ni avisa (se confirma en la corrida 5) |
 | N037-21 | 6.6; LFT 330-E, fr. V | Obligación (LFT); el 6.6 es obligación de la persona | Igual | Por versión de la política que se lea | Con Axia Compliance: CMP-TI-01 en «Cumple» y COMPLIANCE_TIC_ACUSE_VIGENTE = Sí de cada persona con TELETRABAJO_ACTIVO = Sí del centro. Sin Axia Compliance: NOM037-PT vigente (capítulo 14 y 11.2, punto 6) con el acuse de esas mismas personas (11.1) |
 
-### 11.1 Filas con fuente externa (corrida 5 y Axia Compliance)
+### 11.1 Filas con fuente externa
 
-| Fila | Hoy | Cuando exista la fuente |
+| Fila | Con la fuente | Sin la fuente |
 |---|---|---|
-| N037-16 | Captura manual con evidencia: la Empresa carga la convocatoria de la comisión de seguridad e higiene (y de la mixta de capacitación, si el centro la tiene) con la constancia de que llegó al personal en teletrabajo (portal o correo) | Se lee sola del dato de la convocatoria CSH-1 B que defina la NOM-019 en su v1.2 («la publicación llegó al personal en teletrabajo»). «Cumple» si la última convocatoria de la comisión del centro lo registra. Mientras Axia CYA no registre el dato equivalente para la comisión mixta, esa parte sigue manual |
-| N037-19 | Captura manual con evidencia (RIT depositado con el artículo de teletrabajo). RIT_DEPOSITADO no basta, porque no dice si la versión depositada lo trae | Se lee de RIT_TELETRABAJO_DEPOSITADO (Axia RH, calculada, Sí/No) si el cliente tiene el RIT en Axia RH; si no, sigue manual. Con SINDICATO = Sí, «No aplica» |
+| N037-16, comisión de seguridad e higiene | Sin sindicato (CSH-1 B): «Cumple» si la última convocatoria del centro tiene CSH_PUB_DISTANCIA_MEDIO y CSH_PUB_DISTANCIA_FECHA dentro del periodo de candidaturas (NOM-019, 3.14) | Con sindicato (CSH-1 A), la convocatoria es del sindicato: captura manual de la convocatoria con la constancia de que llegó al personal en teletrabajo. También es manual para las convocatorias anteriores a la NOM-019 v1.2 |
+| N037-16, comisión mixta de capacitación | Axia CYA todavía no registra ese dato | Si el centro tiene comisión mixta, captura manual de su convocatoria o integración con la misma constancia. La fila está en «Cumple» solo con las dos partes |
+| N037-19 | Cliente con el RIT en Axia RH: «Cumple» con RIT_TELETRABAJO_DEPOSITADO = Sí; con No, «Pendiente», con enlace al RIT en Axia RH. RIT_DEPOSITADO no basta, porque no dice si la versión depositada trae el artículo | Sin el RIT en Axia RH, captura manual del RIT depositado con el artículo de teletrabajo. Con SINDICATO = Sí, «No aplica» en los dos casos |
 | N037-21 | Con Axia Compliance: lectura de CMP-TI-01 y de COMPLIANCE_TIC_ACUSE_VIGENTE por persona. Se leen los acuses de las personas en teletrabajo y no el porcentaje de CMP-TI-02, que mide a todo el personal | Sin cambio |
 | N037-21 sin Axia Compliance | NOM037-PT vigente (cap. 14) con acuses de las personas en teletrabajo; no se genera un documento adicional. Si el cliente tiene una política propia de TIC o de protección de datos, puede cargarla como evidencia adicional | Sin cambio |
 
@@ -615,10 +625,10 @@ La carga manual sigue la regla general de la matriz: «Cumple» solo con archivo
   - PATRON_RAZON_SOCIAL, REP_NOMBRE, SINDICATO, CLASIFICACION, PLANTILLA_NUM;
   - EQUIPO_DESCRIPCION, INC-1, FECHA_INICIO, MOD_FECHA_EFECTOS;
   - FIRMA_MODALIDAD, FIRMA_SELLO_TRAB, FIRMA_SELLO_EMPRESA, LUGAR_FIRMA, FECHA_FIRMA, DOC_MEMBRETE.
-- **Axia RH, nuevas lecturas de la v1.1:** LUGAR_TIPO («Instalación de cliente»; diccionario v1.20); días del módulo 9 por tipo (RH-16); RIT_TELETRABAJO_DEPOSITADO (encargo de Cerebro del 13/12/2026, pendiente).
+- **Axia RH, nuevas lecturas de las v1.1 y v1.2:** LUGAR_TIPO («Instalación de cliente»; diccionario v1.20); días del módulo 9 por tipo (RH-16); RIT_TELETRABAJO_DEPOSITADO (especificación del RIT, 8.2; Axia RH, 21/12/2026).
 - **Axia Compliance:** CMP-TI-01 y COMPLIANCE_TIC_ACUSE_VIGENTE (N037-21).
 - **Comunes:** RESPONSABLES_NOMS, UMBRALES_NOM, MATRIZ_OBLIGACIONES, MATRIZ_CAPACITACION_NOM.
-- **NOM-019:** CSH_INTEGRANTES y actas de sesión.
+- **NOM-019:** CSH_INTEGRANTES, CSH_ACUERDOS_PENDIENTES, CSH_PUB_DISTANCIA_MEDIO, CSH_PUB_DISTANCIA_FECHA, CSH-11 y CSH-12.
 - **NOM-030:** NOM030_RESPONSABLE.
 
 ### 14.2 Del módulo (definición completa en el «Impacto en el sistema» de cada documento)
@@ -657,7 +667,7 @@ NOM037_DIAS_VALIDACION, NOM037_DIAS_MEDIDAS, NOM037_DIAS_ATENCION_AVISO, NOM037_
 4. Regla de T1: con TELETRABAJO_ACTIVO = Sí, silla o negativa firmada con motivos.
 5. TELE_FECHA_INICIO y TELE_FECHA_REGRESO. El inicio queda condicionado a NOM037_PUEDE_INICIAR, sin bloquear el alta ni la firma.
 6. INC-1 con «Lugar de teletrabajo» y aviso a la comisión. El aviso de un familiar lo captura RH.
-7. Módulo 9: días en casa por persona y mes, **con su tipo** (pactado, ocasional, intercambio, medida de la Empresa, regreso urgente o suspensión, registro remoto sin autorización). Lo cubre RH-16, que pidió Axia Compliance; aquí solo se confirma que la consulta de la NOM-037 lo lee (1, NOM037_TELETRABAJO_DE_HECHO).
+7. Módulo 9: días en casa por persona y mes, **con su tipo** (pactado, ocasional, intercambio, medida de la Empresa, regreso urgente o suspensión, registro remoto sin autorización). Atendido por Axia RH (21/12/2026; RH-16).
 8. Aviso de privacidad (Anexo 4):
    - datos del lugar, respuestas de la lista y fotografías como requisito;
    - su comunicación a la comisión (5.12).
@@ -665,17 +675,17 @@ NOM037_DIAS_VALIDACION, NOM037_DIAS_MEDIDAS, NOM037_DIAS_ATENCION_AVISO, NOM037_
 10. Capa C8: columnas del 5.1 en la plantilla de carga.
 11. EQUIPO_DESCRIPCION con tipo de bien: TIC / Mobiliario / Otro.
 12. MOD-1 de cambio de domicilio del lugar, a partir de AV-2 validado.
-13. RIT_TELETRABAJO_DEPOSITADO (calculada, Sí/No), ya pedida por Cerebro el 13/12/2026; la lee N037-19 (11.1).
+13. RIT_TELETRABAJO_DEPOSITADO (calculada, Sí/No), atendida por Axia RH (21/12/2026); la lee N037-19 (11.1). Su registro en el diccionario lo pidió Axia RH a Axia Plataforma el mismo día.
 14. LUGAR_TIPO = «Instalación de cliente» no se ofrece como lugar de teletrabajo en el módulo T ni en MOD-1.
 
-**NOM-019** (especificación v1.2, ya prevista en el mapa):
+**NOM-019** (atendido en su especificación v1.2):
 - tarea «Validar lugar de teletrabajo», **sin plazo, con un recordatorio**, firmada por al menos un integrante de cada representación;
-- acuerdo de adopción en el acta;
+- acuerdo de adopción en el acta de sesión (CSH-11);
 - validación 4 escrita como PORC_TIEMPO_DOMICILIO = 100 (C27);
 - convocatorias con las personas en teletrabajo elegibles;
 - recepción de AV-1 (hecho grave sin descripción) y AV-3.
 
-**NOM-019, de la corrida 5:** en el acta de sesión, lugar para los acuerdos que mandan otras NOMs, con ordinal (el primero, la adopción de la lista: 3.6); en la convocatoria CSH-1 B, el dato de si la publicación llegó al personal en teletrabajo (N037-16).
+**NOM-019, de la corrida 5** (atendido en su v1.2): acuerdos que mandan otras NOMs en CSH-11, con ordinal (el primero, la adopción de la lista: 3.6); CSH_PUB_DISTANCIA_MEDIO y CSH_PUB_DISTANCIA_FECHA en la convocatoria CSH-1 B (N037-16).
 
 **NOM-030:** fila «Teletrabajo» en el diagnóstico; los exámenes del programa incluyen a las personas en teletrabajo.
 
@@ -708,8 +718,8 @@ NOM037_DIAS_VALIDACION, NOM037_DIAS_MEDIDAS, NOM037_DIAS_ATENCION_AVISO, NOM037_
 
 1. Cerrado (08/12/2026): la STPS no ha publicado criterios ni guías de aplicación de la NOM-037 posteriores a 2023 (confirmado por el usuario).
 2. Axia Compliance adoptó la política (07/12/2026); falta que exponga versión, vigencia y acuses.
-4. Lectura automática de N037-16 y N037-19: depende de la NOM-019 v1.2 y de RIT_TELETRABAJO_DEPOSITADO (11.1).
-5. Tipo de día del módulo 9 (RH-16): mientras no exista, NOM037_TELETRABAJO_DE_HECHO usa los registros remotos sin distinguir (1).
+4. N037-16: el dato equivalente de la comisión mixta de capacitación (Axia CYA); mientras tanto, captura manual (11.1).
+5. Copias del repositorio de Axia RH: al 21/12/2026, la especificación del RIT y la del módulo 9 en `axia-rh/especificaciones/` todavía no muestran RIT_TELETRABAJO_DEPOSITADO ni el tipo de día, aunque Axia RH ya los dio por listos. Antes de programar estas dos lecturas, se toma el texto vigente de Axia RH.
 3. Resuelto (08/12/2026, usuario): no hay catálogo por estado. NOM037_CANALIZACION_VF se precarga con NOM037_CANALIZACION_BASE (contactos nacionales) y la Empresa puede agregar instituciones locales.
 
 ---
@@ -772,12 +782,15 @@ Los criterios, mapas de cumplimiento, notas y decisiones de esos documentos no s
 | 38 | Persona marca «No» en un reactivo con NOM037_LV_OPCIONES_RAPIDAS en borrador | Solo aparece «Otro» con texto de hasta 200 caracteres; la lista se envía |
 | 39 | AEXIS aprueba NOM037_MEDIDAS_SUGERIDAS con segunda aprobación | Desde su vigencia, «Listo, con ajustes» propone la medida; las validaciones anteriores no cambian |
 | 40 | «Inspección hoy» con descarga en ZIP y un documento faltante | El ZIP trae la carátula e índice y los PDF guardados en el orden del índice; el faltante aparece marcado en el índice; no entran fotografías |
-| 41 | Se activa la NOM en el centro con comisión constituida | El punto «Adoptar la lista de verificación de teletrabajo, versión 1» queda en la siguiente sesión; al firmarse el acta con el acuerdo, NOM037_LV_ADOPCION se registra con la fecha del acta y N037-05 pasa a «Cumple» |
-| 42 | Se firma el acta sin tratar el punto de adopción | No se registra la adopción; el punto pasa a la siguiente sesión; no se envían listas |
-| 43 | N037-16 antes de la NOM-019 v1.2 | Captura manual: sin archivo, «Declarada sin evidencia»; con la convocatoria y su constancia, «Cumple» |
-| 44 | Cliente con sindicato | N037-19 «No aplica». Sin sindicato y sin RIT_TELETRABAJO_DEPOSITADO, captura manual |
+| 41 | Se activa la NOM en el centro con comisión constituida | El punto «Adoptar la lista de verificación de teletrabajo, versión 1» queda en CSH_ACUERDOS_PENDIENTES; al firmarse CSH-11 con el acuerdo, NOM037_LV_ADOPCION se registra con la fecha del acta y N037-05 pasa a «Cumple» |
+| 42 | La comisión pospone el punto de adopción o firma CSH-11 sin tratarlo | No se registra la adopción; el punto pasa a la siguiente sesión; no se envían listas |
+| 43 | N037-16 en un centro con sindicato | Captura manual: sin archivo, «Declarada sin evidencia»; con la convocatoria y su constancia, «Cumple» |
+| 44 | Cliente con sindicato | N037-19 «No aplica». Sin sindicato y sin el RIT en Axia RH, captura manual |
 | 45 | Persona del centro que presta servicio todo el mes en una instalación de cliente REPSE | No activa la NOM; esos días no cuentan como días en casa; la instalación no se ofrece como lugar de teletrabajo |
 | 46 | Cliente con Axia Compliance: COMP-TI publicada, una persona en teletrabajo sin acuse vigente | N037-21 «Pendiente» aunque CMP-TI-02 esté en ámbar por encima del 90 %; «Cumple» cuando esa persona firma |
 | 47 | Cliente sin Axia Compliance | N037-21 «Cumple» con NOM037-PT vigente y el acuse de todas las personas en teletrabajo; no se genera otro documento |
 | 48 | Persona sin teletrabajo con 4 días pactados, 2 ocasionales y una medida de la Empresa de 10 días en un mes de 20 días laborables | 6/20 = 30 %, sin alerta: la medida de la Empresa no cuenta (decisión del usuario del 18/12/2026) |
 | 49 | Persona en teletrabajo pide horario flexible desde COMP-HJ | Va a NOM037_FLEX_SOLICITUD (6.4 de NOM037-PT); no se crea COMP-HS |
+| 50 | (v1.2) Cliente con el RIT en Axia RH; la versión depositada no trae el artículo de teletrabajo | RIT_TELETRABAJO_DEPOSITADO = No; N037-19 «Pendiente» con enlace al RIT; pasa a «Cumple» al depositarse una versión que lo traiga |
+| 51 | (v1.2) Persona sin teletrabajo, mes de 20 días laborables: 6 pactados, 2 ocasionales, 1 intercambio a casa y 3 por medida de la Empresa por causa ajena | 9/20 = 45 %: alerta. Los 3 de la medida no cuentan |
+| 52 | (v1.2) Centro sin sindicato, con personas en teletrabajo y sin comisión mixta de capacitación; última CSH-1 B enviada por portal dentro del periodo de candidaturas | N037-16 «Cumple» sin captura |

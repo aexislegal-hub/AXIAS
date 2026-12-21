@@ -1,6 +1,8 @@
-# Corte - Módulo NOM-030 (16/11/2026, actualización 18/12/2026)
+# Corte - Módulo NOM-030 (16/11/2026, actualización 21/12/2026)
 
 Este corte sustituye al del 04/12/2026. Atiende los encargos pendientes de la NOM-030 (revisión de encargos al 18/12/2026, sección D) y emite la especificación v1.2, **aprobada por el usuario el 18/12/2026** (provisional). La v1.1 está en el repositorio; Cerebro la sustituye.
+
+**Actualización del 21/12/2026 (Cerebro):** TRAMO030 lee PLANTILLA_CENTRO_ADSCRIPCION (diccionario v1.27, 6), que Axia Plataforma ajustó a la regla de esta línea (C38 resuelta); ya no se calcula en el módulo. TRAMO504 no cambia. La NOM-017 v1.3 confirmó ACC_EPP_REF, el aviso de acción concluida o vencida y NOM030_DX_DISPONIBLE. La especificación sigue en v1.2, con Nota de Cerebro. Lo demás, igual que en la actualización del 18/12/2026.
 
 1. DOCUMENTO
 Módulo NOM-030-STPS-2009 (servicios preventivos de seguridad y salud: responsable, diagnóstico, programa, seguimiento, respuesta inmediata, informe y comunicación), con los componentes transversales de la línea: matriz de obligaciones, motor de aplicabilidad y, desde la v1.2, la matriz de exámenes médicos por NOM.
@@ -97,7 +99,7 @@ Anteriores (02/12 y 04/12/2026): sin cambios, según la sección 13 de la especi
 - **Axia Plataforma:** registrar las variables nuevas; catálogo MATRIZ_EXAMENES_NOM con su carga inicial y su administración por AEXIS; equivalencia de PL-7 con los nombres de 3.1; aviso a Compliance cuando cambie una precarga. Siguen los encargos anteriores (firmas, perfiles, calendario, membrete, plan anual, captura móvil sin conexión).
 - **Axia Compliance:** leer MATRIZ_EXAMENES_PUESTO y NOM030_EM_PERIODICIDAD_PUESTO; leer INC-1 de Axia RH; (opcional) exponer el avance de sus exámenes periódicos por puesto, sin nombres; considerar la advertencia de periodicidad más larga.
 - **Axia RH:** la parte de INC-1 del encargo de Compliance del 16/12/2026 (exponer el aviso a Axia Compliance). Cerebro la redirige.
-- **NOM-017 (su v1.2):** confirmar la acción en línea con ACC_EPP_REF en el borrador del programa, el aviso de acción concluida o vencida y la lectura de NOM030_DX_DISPONIBLE.
+- **NOM-017 (confirmado en su v1.3, 21/12/2026):** la acción en línea con ACC_EPP_REF en el borrador del programa, el aviso de acción concluida o vencida y la lectura de NOM030_DX_DISPONIBLE.
 - **NOM-037:** sin encargos nuevos; la fila N037-13 remite a las acciones de exámenes de la NOM-030.
 - **Conversaciones de NOM de los grupos B y C:** entregar sus filas de MATRIZ_EXAMENES_NOM cotejadas (NOM-010, NOM-012, NOM-013, NOM-014, NOM-015, NOM-024 y las demás).
 - Siguen igual: ficha de trabajo de pie (lee NOM030_BIPEDESTACION_DX_PR y NOM030_DESTINO_CANALIZACION; coteja el Anexo Único); NOM-002 (plan de emergencias, directorio y acciones EM_*); Axia CYA (CAP-030-01); contrato AEXIS–cliente (6.5 de «Diagnóstico y diseño» y NOM030_EJECUCION_EXTERNO).
