@@ -1,6 +1,6 @@
 # AXIA NOMs — MÓDULO NOM-037: TELETRABAJO
 
-**Especificación para programación v1.2** · 21/12/2026 · Cerebro de Axia NOMs · Sustituye a la v1.1 (aprobada por el usuario el 18/12/2026, provisional) y a la nota de Cerebro del 19/12/2026. Conecta el módulo con fuentes que ya existen en otras líneas; no cambia obligaciones, modelos ni decisiones del usuario. **Aprobada por el usuario el 21/12/2026** (provisional hasta la revisión final de la línea).
+**Especificación para programación v1.2** · 21/12/2026 · Cerebro de Axia NOMs · Sustituye a la v1.1 (aprobada por el usuario el 18/12/2026, provisional) y a la nota de Cerebro del 19/12/2026. Conecta el módulo con fuentes que ya existen en otras líneas; no cambia obligaciones, modelos ni decisiones del usuario. **Aprobada por el usuario el 21/12/2026; aprobación final el mismo día** (las marcas «provisional» junto a una aprobación o decisión son históricas, salvo las tablas de sugerencias de 6.4, que siguen en borrador hasta que AEXIS las apruebe en la plataforma).
 
 ### Cambios de la v1.2
 
@@ -28,12 +28,12 @@
 
 Sin cambios de fondo en los modelos aprobados: los textos de la sección 17 siguen iguales.
 
-**Estado del modelo** (aprobado por el usuario, provisional hasta la revisión final de la línea):
+**Estado del modelo** (aprobado por el usuario; aprobación final el 21/12/2026):
 - diseño, P1 a P14, C-037-1 (C27 del mapa) y D1 a D5, el 07/12/2026;
 - NOM037-LV, NOM037-VL y la política NOM037-PT, el 07/12/2026;
 - NOM037-IR, NOM037-AV, NOM037-PM y EXP-037, el 08/12/2026;
 - revisión de sencillez y flujo, el 08/12/2026, con el ajuste de que la validación tiene solo un recordatorio;
-- respuestas de Cerebro a la corrida 5, el 13/12/2026 (provisionales de Cerebro), incorporadas en esta v1.1.
+- respuestas de Cerebro a la corrida 5, el 13/12/2026 (de Cerebro), incorporadas en la v1.1 y comprendidas en la aprobación final.
 
 **Incluye:**
 - el encargo del mapa para la NOM-037: ruta y pendientes con la forma de la corrida 1 y las reglas de la corrida 2;

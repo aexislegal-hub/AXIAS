@@ -1,6 +1,6 @@
 # NOM-017 — Modelo de selección del equipo de protección personal (NOM017-SE)
 
-Conversación NOM-017 · 04/12/2026 · Estado: **revisado por el usuario el 05/12/2026 (aprobado, provisional)**. No es la versión final para programación. Membrete: DOC_MEMBRETE = Empresa.
+Conversación NOM-017 · 04/12/2026 · Estado: **aprobación final del usuario el 21/12/2026** (las marcas «provisional» junto a una aprobación o decisión son históricas). Antes: **revisado por el usuario el 05/12/2026 (aprobado, provisional)**. Membrete: DOC_MEMBRETE = Empresa.
 
 Base: NOM-017-STPS-2024, 5.3 y 5.4 (cotejados literalmente el 04/12/2026); RFSST, art. 51, fr. III. Decisiones aplicadas: P4 (recomendación del responsable y la comisión, sin veto), P5 (catálogo con certificado o ficha) y C15 (sin marca).
 

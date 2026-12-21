@@ -2,7 +2,7 @@
 
 **Especificación para programación v1.3** · 18/12/2026 · Conversación NOM-035
 
-**Estado.** Modelo aprobado por el usuario como definitivo (02/12/2026). La v1.3 atiende los encargos pendientes al 18/12/2026 (revisión «Encargos de Axia NOMs al 18/12/2026», sección D) y sustituye a la v1.2, que queda en el historial. Integra en el texto las notas de Cerebro del 08, 09 y 13/12/2026, que ya no se repiten como notas. Todo sigue provisional hasta la revisión final del usuario.
+**Estado.** Modelo aprobado por el usuario como definitivo (02/12/2026). La v1.3 atiende los encargos pendientes al 18/12/2026 (revisión «Encargos de Axia NOMs al 18/12/2026», sección D) y sustituye a la v1.2, que queda en el historial. Integra en el texto las notas de Cerebro del 08, 09 y 13/12/2026, que ya no se repiten como notas. La v1.3 la aprobó el usuario el 18/12/2026; **aprobación final el 21/12/2026**.
 
 **Cambios respecto de la v1.2** (18/12/2026):
 

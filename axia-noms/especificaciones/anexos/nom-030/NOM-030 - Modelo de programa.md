@@ -1,6 +1,6 @@
 # NOM-030 — Modelo de programa de seguridad y salud en el trabajo
 
-Conversación NOM-030 · 27/11/2026 · Estado: **borrador para revisión**. No es la versión final para programación.
+Conversación NOM-030 · 27/11/2026 · Estado: aprobado por el usuario el 02/12/2026; **aprobación final del usuario el 21/12/2026** (las marcas «provisional» junto a una aprobación o decisión son históricas).
 
 Un solo modelo para todos los centros (decisión P3). Sustituye el programa y la relación de acciones anteriores del usuario.
 

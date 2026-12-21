@@ -1,6 +1,8 @@
-# Corte - Módulo NOM-017 (21/12/2026, actualización 17)
+# Corte - Módulo NOM-017 (21/12/2026, actualización 18)
 
-Sustituye a la actualización 16 del 19/12/2026. La 17 registra la especificación v1.3, emitida por Cerebro con los encargos de Axia REPSE del 20/12/2026 y las confirmaciones que pedían la NOM-030 v1.2 y la NOM-019 v1.2.
+**Actualización 18 (21/12/2026, Cerebro):** El usuario dio la **aprobación final** a la especificación v1.3, a los modelos y a las decisiones de este módulo. Las marcas «provisional» junto a una aprobación o decisión de este corte son históricas. No cambia ningún contenido.
+
+La actualización 17 sustituyó a la 16 del 19/12/2026. La 17 registra la especificación v1.3, emitida por Cerebro con los encargos de Axia REPSE del 20/12/2026 y las confirmaciones que pedían la NOM-030 v1.2 y la NOM-019 v1.2.
 
 Historial: la 16 sustituyó a la actualización 15 del 18/12/2026 (y esta a la 14 del 06/12/2026). La 16 registra la aprobación de las reglas 12.5 b) y c) por el usuario el 19/12/2026. Atiende los encargos de la revisión del 18/12/2026 (sección D): autorización de descuento (07/12/2026), nota de la corrida 4 (09/12/2026) y catálogo único de proveedores de Axia REPSE (16/12/2026).
 
@@ -29,7 +31,7 @@ Documentos del proyecto:
 - «NOM-017 - Revisión de sencillez y flujo» (aprobada, provisional; aplicada en la v1.1).
 
 2. ESTADO
-- **Especificación v1.3 emitida y aprobada por el usuario el 21/12/2026** (provisional). No cambia obligaciones ni documentos impresos.
+- **Especificación v1.3 emitida y aprobada por el usuario el 21/12/2026; aprobación final el mismo día.** No cambia obligaciones ni documentos impresos.
 - Especificación v1.2 emitida el 18/12/2026; sus reglas nuevas, aprobadas por el usuario el 19/12/2026 (provisional); registrada el 19/12/2026. Incorporó:
   - la autorización de descuento en el NOM017-RE (decisión del usuario del 07/12/2026, encargo de Axia RH);
   - las respuestas de Cerebro a la corrida 4 (09/12/2026): A3.1, A3.3, A3.5, N3.6 y N3.1;
@@ -336,7 +338,7 @@ Anteriores, sin cambio salvo lo dicho arriba:
 - Firma con trazo en tableta en NOM017-RE (Axia Plataforma; mientras tanto, FES o papel).
 - Cotejo literal de los arts. 9, 15 y 16 de la LFPDPPP 2025 (no bloquea).
 - Estado de la NOM-113 y la NOM-116 en PLATIICA.
-- Revisión final de la línea.
+- ~~Revisión final de la línea~~: aprobación final del usuario el 21/12/2026.
 
 8. CONTRADICCIONES
 - C-017-1 y C-017-2: resueltas y numeradas C25 y C26 por Cerebro.

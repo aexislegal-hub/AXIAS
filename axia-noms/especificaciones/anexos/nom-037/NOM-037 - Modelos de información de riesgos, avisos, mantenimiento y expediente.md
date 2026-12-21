@@ -1,6 +1,6 @@
 # NOM-037 — Modelos de información de riesgos, avisos, mantenimiento y expediente
 
-Conversación NOM-037 · 07/12/2026 · Estado: **aprobados por el usuario (08/12/2026, provisionales)**, con los ajustes del apartado 6.
+Conversación NOM-037 · 07/12/2026 · Estado: **aprobación final del usuario el 21/12/2026** (las marcas «provisional» junto a una aprobación o decisión son históricas). Antes: **aprobados por el usuario (08/12/2026, provisionales)**, con los ajustes del apartado 6.
 
 Contiene:
 - **NOM037-IR**, Información de riesgos del teletrabajo, con acuse de la persona y de la comisión (5.3);

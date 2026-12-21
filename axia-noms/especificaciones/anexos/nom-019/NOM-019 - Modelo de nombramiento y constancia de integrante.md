@@ -1,6 +1,6 @@
 # NOM-019 — Modelo CSH-10: nombramiento y constancia de integrante de la comisión
 
-Conversación NOM-019 · 02/12/2026 · Estado: **borrador para revisión**. No es la versión final para programación.
+Conversación NOM-019 · 02/12/2026 · Estado: aprobado por el usuario el 02/12/2026; **aprobación final del usuario el 21/12/2026** (las marcas «provisional» junto a una aprobación o decisión son históricas).
 
 **Origen.** Decisión del usuario (02/12/2026, provisional): entregar a cada integrante un documento personal de su designación, en hoja membretada de la Empresa. Es una **buena práctica**: la NOM-019 no lo exige. La integración se acredita con el acta CSH-3.
 

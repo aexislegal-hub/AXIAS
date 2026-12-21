@@ -1,5 +1,7 @@
 # Anexos — NOM-017 (especificación v1.3, sección 16)
 
+**Aprobación final (21/12/2026).** El usuario dio la aprobación final a la especificación y a estos anexos. Las marcas «provisional» o «borrador» que acompañen a una aprobación, a una decisión o al propio documento son históricas.
+
 Textos que se programan literalmente. Las tablas de depuración, las notas de redacción y los escenarios no se programan.
 
 | Archivo | Documentos que contiene | Estado |

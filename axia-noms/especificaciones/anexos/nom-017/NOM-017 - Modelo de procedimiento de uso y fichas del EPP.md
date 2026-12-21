@@ -1,6 +1,6 @@
 # NOM-017 — Modelo de procedimiento de uso, revisión, reposición, limpieza, limitaciones, mantenimiento, resguardo y disposición final del EPP (NOM017-PU) y fichas por modelo
 
-Conversación NOM-017 · 05/12/2026 · Estado: **aprobado por el usuario el 06/12/2026 (provisional)**. No es la versión final para programación.
+Conversación NOM-017 · 05/12/2026 · Estado: **aprobación final del usuario el 21/12/2026** (las marcas «provisional» junto a una aprobación o decisión son históricas). Antes: **aprobado por el usuario el 06/12/2026 (provisional)**.
 
 Base: NOM-017-STPS-2024, 5.6, 6.1 a 6.4 y capítulo 7 (cotejados literalmente el 04/12/2026); RFSST, art. 51, fr. VI; LFT, art. 132, fr. III. Decisiones aplicadas: P6 (procedimiento general y fichas por modelo, en el idioma de la persona), P7 (registro único que hace de resguardo), P9 (reporte con respuesta en NOM017_DIAS_REPORTE) y la decisión del 04/12/2026 de plazos cortos.
 

@@ -1,6 +1,6 @@
 # NOM-017 — Revisión de sencillez y flujo
 
-Conversación NOM-017 · 06/12/2026 · Estado: **aprobada por el usuario el 06/12/2026 (provisional)**. Aplicada en la especificación v1.1 y en «Experiencia en la plataforma».
+Conversación NOM-017 · 06/12/2026 · Estado: **aprobación final del usuario el 21/12/2026** (las marcas «provisional» junto a una aprobación o decisión son históricas). Antes: **aprobada por el usuario el 06/12/2026 (provisional)**. Aplicada en la especificación v1.1 y en «Experiencia en la plataforma».
 
 Pregunta del usuario: ¿se revisó que no se pida información innecesaria o difícil de entender, y que todo el flujo sea amigable?
 

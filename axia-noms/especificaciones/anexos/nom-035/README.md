@@ -1,5 +1,7 @@
 # Anexos de textos — NOM-035 (especificación v1.3, sección 12)
 
+**Aprobación final (21/12/2026).** El usuario dio la aprobación final a la especificación y a estos anexos. Las marcas «provisional» o «borrador» que acompañen a una aprobación, a una decisión o al propio documento son históricas.
+
 Exportados de sus documentos y hojas de Claude y subidos por el usuario el 02/12/2026. Los archivos conservan el nombre de la exportación.
 
 | Archivo | Uso en la especificación |

@@ -1,6 +1,6 @@
 # NOM-017 — Modelos de comunicación a contratistas (NOM017-CT), registro de supervisión (NOM017-SV) y expediente de inspección (EXP-017)
 
-Conversación NOM-017 · 06/12/2026; actualizado el 18/12/2026 con la especificación v1.2 (catálogo único de proveedores de Axia REPSE; sin cápsula de repaso) y el 21/12/2026 con la v1.3 (nombres canónicos del catálogo; el texto impreso no cambia) · Estado: **aprobado por el usuario el 06/12/2026 (provisional)**. No es la versión final para programación.
+Conversación NOM-017 · 06/12/2026; actualizado el 18/12/2026 con la especificación v1.2 (catálogo único de proveedores de Axia REPSE; sin cápsula de repaso) y el 21/12/2026 con la v1.3 (nombres canónicos del catálogo; el texto impreso no cambia) · Estado: **aprobación final del usuario el 21/12/2026** (las marcas «provisional» junto a una aprobación o decisión son históricas). Antes: **aprobado por el usuario el 06/12/2026 (provisional)**.
 
 Base: NOM-017-STPS-2024, 5.8, 5.10, 9.3 (tabla de evaluación), 9.4 (Tabla 1) y 9.5 (cotejados literalmente el 04/12/2026); RFSST, arts. 7, fr. XX, y 51, fr. VIII y XI; LFT, arts. 47, fr. XII, y 489. Decisiones aplicadas:
 - P8: expediente único de contratistas, compartido con N030-25.

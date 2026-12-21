@@ -1,6 +1,6 @@
 # NOM-030-STPS-2009 — Diagnóstico y diseño del módulo, matriz de obligaciones y motor de aplicabilidad
 
-Conversación NOM-030 · 16/11/2026, act. 17/11/2026 · Estado: **propuestas P1 a P7 aprobadas por el usuario (provisionales)**, más dos variables de responsable con catálogo común (apartado 7) y captura digital del cliente confirmada con visita de AEXIS (6.5).
+Conversación NOM-030 · 16/11/2026, act. 17/11/2026 · Estado: **aprobación final del usuario el 21/12/2026** (las marcas «provisional» junto a una aprobación o decisión son históricas). Antes: **propuestas P1 a P7 aprobadas por el usuario (provisionales)**, más dos variables de responsable con catálogo común (apartado 7) y captura digital del cliente confirmada con visita de AEXIS (6.5).
 
 Encargo atendido: mapa, apartado 6 (NOM-030), y contradicción C5.
 

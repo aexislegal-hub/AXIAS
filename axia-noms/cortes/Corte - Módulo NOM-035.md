@@ -1,4 +1,6 @@
-# Corte - Módulo NOM-035 (21/12/2026, act. 25)
+# Corte - Módulo NOM-035 (21/12/2026, act. 26)
+
+**Act. 26 (21/12/2026, Cerebro):** El usuario dio la **aprobación final** a la especificación v1.3, a los modelos y a las decisiones de este módulo. Las marcas «provisional» junto a una aprobación o decisión de este corte son históricas. No cambia ningún contenido.
 
 Este corte sustituye al del 18/12/2026 (act. 23). Act. 23: atención de los encargos pendientes al 18/12/2026 (revisión «Encargos de Axia NOMs al 18/12/2026», sección D) y especificación v1.3. Act. 24: el usuario resuelve P-1 con la opción recomendada; la v1.3 queda sin pendientes propios.
 
@@ -11,7 +13,7 @@ Documentos de diseño: sin cambios respecto del corte act. 22 (política NOM035-
 La v1.3 manda sobre el «Flujo de la evaluación y textos del sistema» en dos puntos: el aviso de T9 a AEXIS va por perfil (AEXIS_CORREO_ALERTAS no existe) y NOM035_REMITENTE lee NOTIF_REMITENTE_NOMBRE.
 
 2. ESTADO
-Modelo definitivo (02/12/2026). Especificación v1.3 emitida el 18/12/2026 con los seis encargos que le tocaban. Especificación v1.3 y este corte **aprobados por el usuario el 18/12/2026**, de forma provisional hasta la revisión final. **Sin pendientes propios** (P-1 resuelta por el usuario el 18/12/2026).
+Modelo definitivo (02/12/2026). Especificación v1.3 emitida el 18/12/2026 con los seis encargos que le tocaban. Especificación v1.3 y este corte **aprobados por el usuario el 18/12/2026; aprobación final el 21/12/2026**. **Sin pendientes propios** (P-1 resuelta por el usuario el 18/12/2026).
 Fuentes del 18/12/2026 (lectura del repositorio en d4065c4, sin escribir): mapa de Axia NOMs, sección 6; `revision-corrida-4.md` (A3.6 a A3.8 y sección 3); `revision-corrida-5.md`, sección 2; encargos de Axia Plataforma (14/12/2026) y de Axia Compliance (13 y 15/12/2026) para Axia NOMs; especificación del canal y protocolo de Axia Compliance (1.1, 2.2, 6, 9.2) y su variante para clientes que solo tienen Axia NOMs; notificaciones de Axia Plataforma v1.3, 5.1; diccionario único v1.24; especificación y modelos de avisos de la NOM-037 (AV-1). No se volvió a cotejar el DOF: la v1.3 no cita numerales nuevos.
 
 3. DECISIONES NUEVAS
