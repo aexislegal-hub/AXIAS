@@ -223,11 +223,12 @@ Todas son de plataforma o de evento del prospecto; ninguna es de empresa, organi
 | AUTODIAG_NOMS_CON_PRUEBA, _ROJO, _AMBAR, _VERDE, _REVISION | Sistema | Enteros | Pantalla 1.5 e informe, 2 |
 | AUTODIAG_PREGUNTAS_NO_EVALUADAS | Sistema | Lista de las preguntas de peso 1 que quitó R11 | Informe, 6 |
 | AUTODIAG_AVISO_VERSION, AUTODIAG_AVISO_URL | Plataforma | Consecutivo y fecha; URL pública | Aviso simplificado e integral |
-| AEXIS_RAZON_SOCIAL, AEXIS_DOMICILIO, AEXIS_CORREO_DATOS | Plataforma (datos de AEXIS) | Texto; correo | Aviso integral. **Encargo a Axia Plataforma** por conducto del Cerebro (no existen). *Nota de Cerebro (19/12/2026): ya existen (diccionario v1.26, 11). El informe sale a nombre de AEXIS con AEXIS_RAZON_SOCIAL (notificaciones de Axia Plataforma, 8.5, regla 7)* |
+| AEXIS_RAZON_SOCIAL, AEXIS_DOMICILIO, AEXIS_CORREO_DATOS | Plataforma (datos de AEXIS) | Texto; correo | Aviso integral. Ya existen (diccionario, 11). El informe sale a nombre de AEXIS con AEXIS_RAZON_SOCIAL; las respuestas a ese correo llegan a AEXIS_CORREO_RESPUESTAS (notificaciones de Axia Plataforma, 8.5, regla 7) |
 | CONSERVACION_AUTODIAG_PROSPECTO → AUTODIAG_PLAZO_CONSERVACION | Tabla de plazos con vigencia → derivada | Mes calendario; propuesta 12 | Supresión automática con constancia en la bitácora; aviso, 7 |
 | MULTA_994_V_MIN_UMA, MULTA_994_V_MAX_UMA, UMA_FECHA y sus valores en pesos | Tabla de cifras con vigencia de la base común (encargo ya vigente a Axia RH) | Números | Informe, 8 |
 
 **Reglas:**
+- **Enlace al autodiagnóstico REPSE (21/12/2026).** Con P05 en Sí o No sé, I-T-1 y su hallazgo en el informe ofrecen «Revise también si sus proveedores tienen su registro REPSE en orden», que abre el autodiagnóstico REPSE con la ruta de contratante preseleccionada (en su primera pregunta, RP01 = «Contrata servicios u obras especializados de otras empresas»). No pasa respuestas ni datos del prospecto de un autodiagnóstico al otro. A la inversa, el informe REPSE remite a este autodiagnóstico cuando el personal trabaja en instalaciones de clientes; de ahí se entra por el inicio (1.1), sin preselección.
 - El botón «Enviar informe» exige los cuatro campos y que se haya mostrado el aviso simplificado.
 - La supresión al vencer CONSERVACION_AUTODIAG_PROSPECTO no alcanza a las respuestas que ya pasaron a PERFIL_SST_CENTRO porque la empresa contrató (R13).
 - El informe se guarda como PDF con su huella; no se regenera con una versión nueva del banco.

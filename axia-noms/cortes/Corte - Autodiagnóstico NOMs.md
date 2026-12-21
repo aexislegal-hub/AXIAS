@@ -1,4 +1,4 @@
-# Corte - Autodiagnóstico NOMs (19/12/2026, actualización 3)
+# Corte - Autodiagnóstico NOMs (21/12/2026, actualización 4)
 
 1. DOCUMENTO
 Autodiagnóstico de cumplimiento de NOMs de seguridad y salud en el trabajo de Axia NOMs. Pregunta que responde: «si hoy llega un inspector a este centro, ¿qué no podrías acreditar?». No compite con el ASINOM de la STPS (que solo identifica NOMs aplicables): pregunta por evidencia.
@@ -21,6 +21,7 @@ Tomados de otras conversaciones: NOM-035, 5.2, 5.3, 5.5 y 7.9 (especificación v
 - (Usuario, 19/12/2026, provisional) R03, R04, R09, R10 y R11 como estaban propuestas. R05 con dos aclaraciones: «las demás de peso 3» incluye las «Declarado sin evidencia»; si no se juntan tres hallazgos, se completan con preguntas de peso 2 que no sean Acreditable y, si aun así no hay, el informe dice que no se encontraron hallazgos graves. R15, con el banco en v1.1 desde los cambios del 18/12/2026.
 - (Usuario, 19/12/2026, provisional) R07: el informe conserva el rango por infracción sin calcular nada y advierte que, si una misma omisión afecta a varias personas trabajadoras, la ley prevé una sanción por cada una (LFT 992).
 - Pantallas, informe y aviso (aprobados por el usuario el 19/12/2026, provisional): el resultado gratuito muestra solo el color general y el conteo por color; responsable del aviso del prospecto es AEXIS; ofrecer servicios de AEXIS es finalidad que se puede rechazar con una casilla sin marcar; conservación de los datos del prospecto 12 meses desde el envío del informe.
+- (Cerebro, 21/12/2026; encargo de Axia REPSE del 20/12/2026, R8 y R10) El enlace de I-T-1 abre el autodiagnóstico REPSE con la ruta de contratante preseleccionada, sin pasar datos de uno a otro. El informe REPSE remite a este autodiagnóstico cuando el personal trabaja en instalaciones de clientes. Va en «Pantallas, informe y aviso», 4, y en la hoja (Perfil, P05). La versión del banco no cambia: no cambia ninguna pregunta ni regla.
 
 4. DECISIONES QUE CAMBIAN EL REGISTRO
 - Catálogo de Axia NOMs: autodiagnóstico público como puerta de entrada; alimenta PERFIL_SST_CENTRO.
@@ -39,7 +40,8 @@ Tomados de otras conversaciones: NOM-035, 5.2, 5.3, 5.5 y 7.9 (especificación v
 - AUTODIAG_CONTACTO_COMERCIAL · evento · Sí/No · excluye del contacto comercial.
 - AUTODIAG_SEMAFORO · sistema · por NOM y general (R02 a R04). AUTODIAG_NOMS_CON_PRUEBA, _ROJO, _AMBAR, _VERDE, _REVISION y AUTODIAG_PREGUNTAS_NO_EVALUADAS · sistema · pantalla de resultado e informe.
 - AUTODIAG_AVISO_VERSION y AUTODIAG_AVISO_URL · plataforma · aviso del prospecto.
-- AEXIS_RAZON_SOCIAL, AEXIS_DOMICILIO, AEXIS_CORREO_DATOS · plataforma · aviso integral · no existen: encargo a Axia Plataforma por conducto del Cerebro.
+- AEXIS_RAZON_SOCIAL, AEXIS_DOMICILIO, AEXIS_CORREO_DATOS · plataforma · aviso integral · ya existen (diccionario, 11).
+- AEXIS_CORREO_RESPUESTAS · plataforma · recibe las respuestas al correo del informe (confirmado por Axia Plataforma, 19/12/2026).
 - CONSERVACION_AUTODIAG_PROSPECTO · tabla de plazos con vigencia · propuesta 12 meses · supresión automática.
 - Rango de multa: tabla de cifras de la base común (UMA y LFT 994, fr. V), con vigencia; encargo ya vigente a Axia RH.
 No se crean variables de empresa, organigrama ni alta: P01 y P02 son datos del prospecto; al contratar, el conteo sale del alta de Axia RH y los sustituye.
@@ -48,10 +50,10 @@ No se crean variables de empresa, organigrama ni alta: P01 y P02 son datos del p
 - NOM-030: motor de aplicabilidad, matriz, estados de fila y visita de confirmación.
 - NOM-017, NOM-019, NOM-035 y NOM-037: criterios de sus preguntas, ya alineados al 18/12/2026.
 - Ficha de trabajo de pie (por abrir; antes del 03/03/2027): define las preguntas de bipedestación del autodiagnóstico (punto 7 de su encargo).
-- Autodiagnóstico REPSE: enlace desde I-T-1 (contratistas).
+- Autodiagnóstico REPSE: enlace desde I-T-1 (contratistas) a su ruta de contratante; su informe remite a este.
 - Axia Compliance: mecanismo de quejas (S-5).
 - Axia CYA: constancias DC-3 y DC-4 (I-T-2).
-- Axia Plataforma: datos de AEXIS para el aviso; correo de envío del informe.
+- Axia Plataforma: datos de AEXIS para el aviso y correo del informe (atendidos).
 - Base común (Axia RH): tabla de cifras de UMA y multas con vigencia.
 
 7. PENDIENTES

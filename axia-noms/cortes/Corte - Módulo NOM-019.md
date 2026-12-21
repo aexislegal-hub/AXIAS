@@ -1,4 +1,6 @@
-# Corte - Módulo NOM-019 (18/12/2026, actualización 13)
+# Corte - Módulo NOM-019 (21/12/2026, actualización 14)
+
+**Actualización 14 (21/12/2026, Cerebro):** CSH_PLANTILLA_CENTRO lee PLANTILLA_CENTRO_ADSCRIPCION (diccionario v1.27, 6), que Axia Plataforma ajustó a la regla de esta línea (C38 resuelta); ya no se calcula en el módulo. La NOM-017 v1.3 y la NOM-037 v1.2 ya usan CSH_MED_EPP, CSH_PUB_DISTANCIA_*, CSH-11 y CSH-12. La especificación sigue en v1.2, con Nota de Cerebro. Lo demás, igual que en la actualización 13.
 
 1. DOCUMENTO: Diseño del módulo NOM-019-STPS-2011 (constitución, integración, organización y funcionamiento de la comisión de seguridad e higiene): diagnóstico por numeral, depuración, propuestas, ciclo de vida, documentos, filas de la matriz, escenarios e impacto en el sistema. Documentos de trabajo: «NOM-019 - Diagnóstico y diseño», «NOM-019 - Depuración de los documentos del usuario», «NOM-019 - Comisión en la plataforma», «NOM-019 - Modelos de integración de la comisión» (ajustado el 18/12/2026), «NOM-019 - Modelo de nombramiento y constancia de integrante», «NOM-019 - Modelos de operación de la comisión» (ajustado el 18/12/2026) y «NOM-019 - Especificación para programación» (**v1.2, 18/12/2026**), documentos del proyecto.
 
@@ -118,7 +120,7 @@ Anteriores:
 Nuevas en la v1.2:
 - NOM-037: pantallas de 3.6 y 3.7; deposita la adopción en CSH_ACUERDOS_PENDIENTES; recibe NOM037_LV_ADOPCION; lee CSH_PUB_DISTANCIA_*; ajusta sus citas a CSH-11 y CSH-12.
 - NOM-017: pantalla de opinión; lee CSH_INTEGRANTES y el estado de la comisión; recibe el evento de revalidación.
-- Axia Plataforma: tipos de firma CSH-11 (varios firmantes, sin acuse) y CSH-12 (representante y dos testigos); posible conteo común por centro de adscripción.
+- Axia Plataforma: tipos de firma CSH-11 (varios firmantes, sin acuse) y CSH-12 (representante y dos testigos); conteo común por centro de adscripción (atendido).
 - Axia REPSE (por conducto de Cerebro): acceso para investigar accidentes en instalaciones de clientes e información del 5.9 en poder del cliente, en el contrato de la Empresa con su cliente.
 Anteriores:
 - Axia RH (encargos propuestos): (1) CENTRO_FECHA_INICIO_OPERACIONES en el catálogo de centros (7.4 a) 6; RFSST 47); (2) derivada CENTRO_NUM_TURNOS (7.4 a) 8); (3) evento de cambio de CLASIFICACION; (4) evento del resultado del riesgo de trabajo ligado a INC-1 (9.9 a); (5) SINDICATO por centro si la titularidad varía; (6) RIT, art. 11 (el 54.2 ya lo resolvió el RIT v1.9); (7) nota al criterio común de comisiones (C3); (8) EMPRESA_MEMBRETE en la configuración de la empresa. Estado al 04/12/2026: todos pendientes; el usuario decidió (03/12/2026) que Axia RH los atienda después de la segunda corrida de los módulos 6 a 11. Mientras tanto rige la captura provisional de la especificación (sección 17).

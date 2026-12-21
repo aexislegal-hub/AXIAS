@@ -199,7 +199,7 @@ La persona responsable de entrega puede ser la misma que la supervisora; el sist
 - **Enlace de un solo uso.** Se envía al correo del representante del contratista, ligado a su correo y al documento, con vencimiento. Ahí consulta, acusa y sube las constancias de capacitación de su personal. Las constancias se registran, no se certifican.
 - **Bitácora.** Cada apertura y acción queda registrada.
 - **Antes del inicio,** el supervisor ve si el CT está acusado y la lista de personas del contratista con constancia cargada.
-- Se conecta con el autodiagnóstico REPSE.
+- Con «Servicios u obras especializadas», enlace al autodiagnóstico REPSE con la ruta de contratante preseleccionada y, con Axia REPSE, el estado del registro del contratista a la vista, solo como información (v1.3).
 
 **Visitantes (opcional por centro, apagado por omisión).**
 - Pantalla en el acceso, sin usuario, con el equipo obligatorio del área a la que van, préstamo y devolución con firma en la tableta.

@@ -1,6 +1,8 @@
-# Corte - Módulo NOM-035 (18/12/2026, act. 24)
+# Corte - Módulo NOM-035 (21/12/2026, act. 25)
 
 Este corte sustituye al del 18/12/2026 (act. 23). Act. 23: atención de los encargos pendientes al 18/12/2026 (revisión «Encargos de Axia NOMs al 18/12/2026», sección D) y especificación v1.3. Act. 24: el usuario resuelve P-1 con la opción recomendada; la v1.3 queda sin pendientes propios.
+
+**Act. 25 (21/12/2026, Cerebro):** NOM035_TRAMO lee PLANTILLA_CENTRO_ADSCRIPCION (diccionario v1.27, 6), que Axia Plataforma ajustó a la regla de esta línea (C38 resuelta); ya no se calcula en el módulo. Quién se evalúa sigue la regla de la sección 0 de la especificación. La especificación sigue en v1.3, con Nota de Cerebro. Lo demás, igual que en la act. 24.
 
 1. DOCUMENTO
 Módulo de la NOM-035-STPS-2018 en Axia NOMs: aplicación en línea de las Guías I, II o III y V, calificación, análisis individual y por centro de trabajo, programa de intervención, informe y difusión, con acompañamiento de AEXIS. Funciona con clientes de Axia RH (modalidad 1) y con clientes que solo contratan NOMs (modalidad 2, plantilla entregada por el cliente).
@@ -59,7 +61,7 @@ Hechos:
 8. CONTRADICCIONES
 - **N035-01 frente al encargo de Axia Compliance del 15/12/2026:** pedía tomar la evidencia de N035-01 de CMP-CP-01 a 03. La NOM-035 la deja con la política (NOM035-PO o COMP-PO-035) y lleva CMP-CP-01 a N035-04, con fundamento en el 5.1 frente al 8.2 g). Para que Cerebro lo comunique a Axia Compliance.
 - **AEXIS_CORREO_ALERTAS:** figuraba en la lista de variables de plataforma del registro de Axia NOMs y en el «Flujo» (T9); Axia Plataforma dice que no existe. Resuelta en la v1.3 (aviso por perfil); falta quitarla del registro.
-- **CENTRO_PLANTILLA_NUM** (diccionario) cuenta al personal en la instalación de cliente; la NOM-035, la NOM-019 y la NOM-030 lo cuentan en su centro de adscripción. Resuelta en la NOM-035 con su propio conteo; propuesta de conteo común a Axia Plataforma.
+- **CENTRO_PLANTILLA_NUM** (diccionario) cuenta al personal en la instalación de cliente; la NOM-035, la NOM-019 y la NOM-030 lo cuentan en su centro de adscripción. Resuelta con el conteo común PLANTILLA_CENTRO_ADSCRIPCION (21/12/2026).
 - C1 de Axia Compliance (quién investiga): atendida en NOM035-PO; Compliance emitió COMP-PO-035 con su propio criterio (persona investigadora capacitada; art. 85 del RIT), que rige solo con Axia Compliance activa.
 - C2 de Axia Compliance (dos nombres para el canal): resuelta, CANAL_DENUNCIAS.
 - Dimensiones por área en la interfaz con Axia CYA: resuelta (interfaz v1.4).

@@ -1,6 +1,8 @@
-# Corte - Módulo NOM-017 (19/12/2026, actualización 16)
+# Corte - Módulo NOM-017 (21/12/2026, actualización 17)
 
-Sustituye a la actualización 15 del 18/12/2026 (y esta a la 14 del 06/12/2026). La 16 registra la aprobación de las reglas 12.5 b) y c) por el usuario el 19/12/2026. Atiende los encargos de la revisión del 18/12/2026 (sección D): autorización de descuento (07/12/2026), nota de la corrida 4 (09/12/2026) y catálogo único de proveedores de Axia REPSE (16/12/2026).
+Sustituye a la actualización 16 del 19/12/2026. La 17 registra la especificación v1.3, emitida por Cerebro con los encargos de Axia REPSE del 20/12/2026 y las confirmaciones que pedían la NOM-030 v1.2 y la NOM-019 v1.2.
+
+Historial: la 16 sustituyó a la actualización 15 del 18/12/2026 (y esta a la 14 del 06/12/2026). La 16 registra la aprobación de las reglas 12.5 b) y c) por el usuario el 19/12/2026. Atiende los encargos de la revisión del 18/12/2026 (sección D): autorización de descuento (07/12/2026), nota de la corrida 4 (09/12/2026) y catálogo único de proveedores de Axia REPSE (16/12/2026).
 
 1. DOCUMENTO
 Módulo NOM-017-STPS-2024: equipo de protección personal. Cubre:
@@ -22,12 +24,13 @@ Documentos del proyecto:
 - «NOM-017 - Modelo de procedimiento de uso y fichas del EPP» (NOM017-PU; aprobado, provisional);
 - «NOM-017 - Modelos de hoja de riesgos y registro de entrega» (NOM017-CR y NOM017-RE; aprobados, provisional; **18/12/2026: autorización de descuento y valor de reposición solo en reutilizables, como texto propio**);
 - «NOM-017 - Modelos de contratistas, supervisión y expediente de inspección» (NOM017-CT, NOM017-SV y EXP-017; aprobados, provisional; **18/12/2026: catálogo de Axia REPSE y sin cápsula**);
-- **«NOM-017 - Especificación para programación» v1.2 (18/12/2026; reglas nuevas aprobadas el 19/12/2026)**. Sustituye a la v1.1 (aprobada el 06/12/2026, provisional) e incorpora sus notas de Cerebro del 06/12, 07/12 y 09/12/2026;
+- **«NOM-017 - Especificación para programación» v1.3 (21/12/2026)**. Sustituye a la v1.2 (18/12/2026; reglas nuevas aprobadas el 19/12/2026), que sustituyó a la v1.1 (aprobada el 06/12/2026, provisional) e incorpora sus notas de Cerebro del 06/12, 07/12 y 09/12/2026;
 - «NOM-017 - Aviso de privacidad de visitantes» (aprobado, provisional; ajustado a la estructura del aviso de candidatos de Axia RH);
 - «NOM-017 - Revisión de sencillez y flujo» (aprobada, provisional; aplicada en la v1.1).
 
 2. ESTADO
-- **Especificación v1.2 emitida el 18/12/2026; sus reglas nuevas, aprobadas por el usuario el 19/12/2026 (provisional). Lista para que Cerebro la registre.** Incorpora:
+- **Especificación v1.3 emitida y aprobada por el usuario el 21/12/2026** (provisional). No cambia obligaciones ni documentos impresos.
+- Especificación v1.2 emitida el 18/12/2026; sus reglas nuevas, aprobadas por el usuario el 19/12/2026 (provisional); registrada el 19/12/2026. Incorporó:
   - la autorización de descuento en el NOM017-RE (decisión del usuario del 07/12/2026, encargo de Axia RH);
   - las respuestas de Cerebro a la corrida 4 (09/12/2026): A3.1, A3.3, A3.5, N3.6 y N3.1;
   - la carga de la DC-3 por RH sin Axia CYA (corrida 4, sección 2; registro, 07/12/2026);
@@ -51,6 +54,13 @@ Fuentes cotejadas literalmente sobre los PDF del usuario:
 Publicación en el DOF: 28/03/2025, según PLATIICA y SIDOF. Vigor: 28/09/2025.
 
 3. DECISIONES NUEVAS
+De la v1.3 (21/12/2026; aprobadas por el usuario, provisionales):
+- **Nombres canónicos del catálogo único de proveedores.** Con «Servicios u obras especializadas» se leen REPSE_PROVEEDOR_RAZON_SOCIAL y REPSE_PROVEEDOR_FOLIO; sin Axia REPSE se captura también REPSE_PROVEEDOR_RFC (obligatorio y único). CT_REPSE_FOLIO se elimina; CT_CONTRATISTA_RAZON_SOCIAL queda solo para «Otro contratista».
+- **Estado del registro (REPSE_PROVEEDOR_ESTADO): se muestra y avisa, no bloquea (decisión del usuario, 21/12/2026).** No es requisito de la NOM-017; el bloqueo del contrato y del pago es de Axia REPSE. No se imprime en la CT.
+- **Enlace al autodiagnóstico REPSE** con la ruta de contratante preseleccionada.
+- **Confirmado con la NOM-030 v1.2:** la acción definitiva del uso T se crea en línea en el borrador del programa con ACC_EPP_REF; al concluir, el análisis queda «Por revisar»; al vencer, llega el aviso; el paso 3 lee NOM030_DX_DISPONIBLE por área.
+- **Confirmado con la NOM-019 v1.2:** la revalidación se dispara con las medidas CSH_MED_EPP = Sí respondidas «Aceptada» o «Alternativa equivalente».
+
 Aplicadas en la v1.2 (decisiones ya tomadas por el usuario o respuestas de Cerebro; no hacen falta decisiones nuevas para ellas):
 - **Autorización de descuento (usuario, 07/12/2026).** En Entrega o Reposición de equipo reutilizable con valor de reposición, el RE ofrece el bloque con firma propia de la Persona Trabajadora, aparte de la de recibido. RE_AUTORIZA_DESCUENTO, Sí/No sin valor por omisión. Sin firma, el equipo se entrega igual y no hay descuento posible por ese registro. En el kiosco, pantalla aparte con «Firmar la autorización» y «No firmar», del mismo peso. El texto del bloque pasa a ser texto propio del modelo NOM017-RE.
 - **A3.1.** La fila «Por confirmar si te aplican» depende de que falten preguntas del paso 2. Caso 2 corregido y caso 2 bis.
@@ -179,6 +189,9 @@ Propuestas de NOM017-CR y NOM017-RE (aprobadas el 06/12/2026):
 - en el alta, si el puesto no tiene análisis firmado, el bloque queda en «Todavía no aplica» y no detiene el alta.
 
 4. DECISIONES QUE CAMBIAN EL REGISTRO
+De la v1.3: sección 1 (módulo NOM-017 con v1.3), 3.3 ter y 5; mapa, apartados 3, 4 y 6. Encargos de Axia REPSE del 20/12/2026, atendidos. Aplicado en el repositorio el 21/12/2026.
+
+De la v1.2 (ya registradas):
 - Sección 1: módulo NOM-017 «Especificación v1.2 (18/12/2026), aprobada (provisional)».
 - Sección 3.3 ter: 19/12/2026, reglas 12.5 b) y c) de instalación de cliente (decisión del usuario).
 - Sección 3.3 ter: entradas nuevas con las decisiones aplicadas de la sección 3 de este corte (A3.1, A3.3, A3.5, N3.6, N3.1, DC-3 y Axia REPSE). La 3.3 ter bis (autorización de descuento) queda incorporada a la especificación y al modelo.
@@ -188,6 +201,8 @@ Propuestas de NOM017-CR y NOM017-RE (aprobadas el 06/12/2026):
 - Mapa, dependencias de la NOM-017 con Axia CYA: sin cápsulas.
 
 5. VARIABLES
+De la v1.3 (sin variables nuevas del módulo): lee REPSE_PROVEEDORES, REPSE_PROVEEDOR_RAZON_SOCIAL, REPSE_PROVEEDOR_RFC, REPSE_PROVEEDOR_FOLIO, REPSE_PROVEEDOR_ESTADO, NOM030_DX_DISPONIBLE, ACC_EPP_REF y CSH_MED_EPP. Se elimina CT_REPSE_FOLIO. Axia REPSE lee NOM017_CONTRATISTA_PERSONAL.
+
 Nuevas de la v1.2 (definición en la especificación, 13.5):
 - NOM017_CONSTANCIA_EXTERNA (evento, por persona y tipo de equipo);
 - RE_AUTORIZA_DESCUENTO (evento del registro; ya pedida a Axia Plataforma por Cerebro el 07/12/2026);
@@ -257,7 +272,7 @@ De la v1.1 (06/12/2026): NOM017_SUPERVISOR_MODO (configuración NOMs, centro; Ce
 Del aviso de visitantes (06/12/2026): NOM017_VIS_PLAZO_CONSERVACION (derivada), NOM017_AVISO_VIS_VERSION, NOM017_AVISO_VIS_FECHA, NOM017_AVISO_VIS_CONSULTA, campos nuevos de NOM017_VISITANTE (AVISO_VERSION, REGISTRADO) y CONSERVACION_NOM017_VISITANTES (propuesta: 12 meses). Reutiliza PATRON_DOMICILIO, AVISO_CORREO_DATOS y AVISO_URL.
 
 De CT, SV y EXP-017 (06/12/2026):
-- CT_TIPO, CT_CONTRATISTA_RAZON_SOCIAL, CT_REPSE_FOLIO, CT_TRABAJOS, CT_AREAS, CT_INICIO, CT_FIN, CT_FOLIO, CT_FECHA, CT_FICHA_REF, CT_MEDIDAS_ADICIONALES, CT_RIESGO_CONTRATISTA, CT_EPP_CONTRATISTA, CT_DOC_NOMBRE, CT_DOC_VERSION, CT_EMISOR_NOMBRE, CT_REPRESENTANTE_NOMBRE, CT_ACUSE_FECHA, CT_PERSONAL, CT_PERSONA_NOMBRE y CT_PERSONA_CONSTANCIA;
+- CT_TIPO, CT_CONTRATISTA_RAZON_SOCIAL (solo «Otro contratista», v1.3), CT_TRABAJOS, CT_AREAS, CT_INICIO, CT_FIN, CT_FOLIO, CT_FECHA, CT_FICHA_REF, CT_MEDIDAS_ADICIONALES, CT_RIESGO_CONTRATISTA, CT_EPP_CONTRATISTA, CT_DOC_NOMBRE, CT_DOC_VERSION, CT_EMISOR_NOMBRE, CT_REPRESENTANTE_NOMBRE, CT_ACUSE_FECHA, CT_PERSONAL, CT_PERSONA_NOMBRE y CT_PERSONA_CONSTANCIA;
 - SV_FOLIO, SV_FECHA, SV_INICIO, SV_TERMINO, SV_AREA, SV_TURNO, SV_RESULTADO, SV_OBSERVACION, SV_CAUSA, SV_CONTRATISTAS, SV_CT_*, SV_ACC_* y SV_SUPERVISOR_NOMBRE;
 - EXP017_FECHA, EXP017_DESDE, EXP017_HASTA, EXP_* y los conteos EXP_EXPUESTOS_N, EXP_CR_N y EXP_CAP_N;
 - tabla NOM017_MUESTREO_ENTREVISTAS (Tabla 1 del 9.4, con vigencia).
@@ -278,7 +293,7 @@ Reutilizadas: PUESTO, AREA, ACTIVIDADES_PRINCIPALES, PUESTO_BIPEDESTACION, CENTR
 6. DEPENDENCIAS (encargos, por conducto del Cerebro)
 Cambios de la v1.2:
 - **Axia CYA:** se retiran las cápsulas.
-- **Axia REPSE (nueva):** catálogo único de proveedores con los nombres canónicos que fije su función F3.
+- **Axia REPSE:** catálogo único de proveedores con los nombres canónicos de F3 (atendido, 20/12/2026).
 - **Axia Plataforma:** la segunda firma de la autorización de descuento ya está en su especificación de firma (nota del 07/12/2026). Sigue pendiente la firma con trazo en tableta.
 - **Axia RH:** FD-3 ya lee RE_AUTORIZA_DESCUENTO (RIT, cambio 11; módulo 4, punto 8). Sin encargos nuevos.
 - **NOM-030 y NOM-019:** sin encargos nuevos. Por la regla 12.5 b), la NOM-017 lee NOM030_RESPONSABLE y CSH_INTEGRANTES del centro de adscripción de la instalación, sin cambio en esos módulos.
@@ -317,7 +332,7 @@ Anteriores, sin cambio salvo lo dicho arriba:
 - **Autodiagnóstico:** aplicar en la hoja del banco los cambios aprobados.
 
 7. PENDIENTES
-- Nombres canónicos del catálogo único de proveedores (Axia REPSE, F3).
+- Registro de REPSE_PROVEEDORES en el diccionario (lo pidió Axia REPSE a Axia Plataforma el 20/12/2026).
 - Firma con trazo en tableta en NOM017-RE (Axia Plataforma; mientras tanto, FES o papel).
 - Cotejo literal de los arts. 9, 15 y 16 de la LFPDPPP 2025 (no bloquea).
 - Estado de la NOM-113 y la NOM-116 en PLATIICA.
@@ -325,4 +340,4 @@ Anteriores, sin cambio salvo lo dicho arriba:
 
 8. CONTRADICCIONES
 - C-017-1 y C-017-2: resueltas y numeradas C25 y C26 por Cerebro.
-- Sin contradicciones nuevas. Verificado el 18/12/2026 contra el repositorio (rama main, commit d4065c4): mapa y registro de Axia NOMs, revisiones de las corridas 4 y 5, encargos de Axia RH y Axia REPSE para Axia NOMs, registro y mapa de Axia REPSE, especificación de firma electrónica y usuarios de Axia Plataforma y diccionario de variables (LUGAR_TIPO, CLIENTE_INSTALACION_CENTRO).
+- Sin contradicciones nuevas en la v1.3 (verificado el 21/12/2026, commit 72711a2). Verificado el 18/12/2026 contra el repositorio (rama main, commit d4065c4): mapa y registro de Axia NOMs, revisiones de las corridas 4 y 5, encargos de Axia RH y Axia REPSE para Axia NOMs, registro y mapa de Axia REPSE, especificación de firma electrónica y usuarios de Axia Plataforma y diccionario de variables (LUGAR_TIPO, CLIENTE_INSTALACION_CENTRO).

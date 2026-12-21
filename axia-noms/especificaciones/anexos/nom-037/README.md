@@ -1,4 +1,4 @@
-# Anexos — NOM-037 (especificación v1.1, sección 17; los textos no cambian con la v1.1)
+# Anexos — NOM-037 (especificación v1.2, sección 17; los textos no cambian con las v1.1 y v1.2)
 
 Copiados por Cerebro el 08/12/2026 desde los documentos del proyecto. Se programan literalmente los apartados que indica la sección 17 de la especificación; los criterios, mapas de cumplimiento, notas y decisiones no se programan.
 

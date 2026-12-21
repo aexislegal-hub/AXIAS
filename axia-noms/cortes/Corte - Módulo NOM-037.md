@@ -1,4 +1,4 @@
-# Corte - Módulo NOM-037 (18/12/2026, actualización 7)
+# Corte - Módulo NOM-037 (21/12/2026, actualización 8)
 
 1. DOCUMENTO
 Módulo NOM-037-STPS-2023 (teletrabajo: condiciones de seguridad y salud en el trabajo) de Axia NOMs.
@@ -9,10 +9,11 @@ Documentos del proyecto:
 - «NOM-037 - Modelos de información de riesgos, avisos, mantenimiento y expediente» (08/12/2026): NOM037-IR, NOM037-AV (AV-1 a AV-3), NOM037-PM y EXP-037;
 - «NOM-037 - Revisión de sencillez y flujo» (08/12/2026);
 - «NOM-037 - Especificación para programación» v1.0 (08/12/2026), sustituida por
-- **«NOM-037 - Especificación para programación» v1.1 (18/12/2026)**, con tabla de cambios al inicio. Atiende los encargos de la revisión del 18/12/2026 (sección D): corrida 5 (13/12), instalaciones de clientes REPSE (09/12) y Axia Compliance (15, 16 y 17/12).
+- **«NOM-037 - Especificación para programación» v1.2 (21/12/2026)**, emitida por Cerebro: conecta el módulo con fuentes que ya existen en Axia RH, la NOM-019 y Axia Plataforma. Sustituye a la v1.1 (18/12/2026), con tabla de cambios al inicio. Atiende los encargos de la revisión del 18/12/2026 (sección D): corrida 5 (13/12), instalaciones de clientes REPSE (09/12) y Axia Compliance (15, 16 y 17/12).
 Orden de trabajo: el usuario adelantó la NOM-037 a la NOM-002 el 07/12/2026 (mapa, apartado 7).
 
 2. ESTADO
+**Especificación v1.2 emitida y aprobada por el usuario el 21/12/2026 (provisional).** No cambia obligaciones, modelos ni decisiones del usuario.
 Diseño aprobado por el usuario el 07/12/2026 (provisional): P1 a P14, C-037-1 y D1 a D5.
 Modelos LV, VL y política (NOM037-PT) aprobados (07/12/2026, provisionales). IR, AV, PM y EXP-037 aprobados (08/12/2026, provisionales). Todos los modelos del módulo están redactados y aprobados. Revisión de sencillez y flujo aprobada (08/12/2026, provisional). Especificación v1.0 aprobada por el usuario el 08/12/2026 (provisional). **Especificación v1.1 aprobada por el usuario el 18/12/2026 (provisional hasta la revisión final de la línea). Módulo cerrado en esta conversación.** Los textos de los modelos no cambian.
 Fuentes cotejadas literalmente el 07/12/2026, sobre los PDF del usuario:
@@ -48,6 +49,13 @@ Fuentes cotejadas literalmente el 07/12/2026, sobre los PDF del usuario:
 - Revisión de sencillez (08/12/2026): ruta de seis pasos; «Prepara a cada persona»; tarjeta «Mi teletrabajo»; lista solo Sí/No, E1 a E3 como «Entendido» y sección II con «Sigue igual» o «Cambió algo»; segundo integrante confirma con un toque; **validación de la comisión sin plazo, con un solo recordatorio** al recibir la lista (ajuste del usuario); fecha de cada medida fijada por la comisión, sin valor por omisión; NOM037_DIAS_REGRESO_URGENTE y NOM037_DIAS_RESPUESTA_FLEX solo como texto de la política, sin alerta. Se eliminan NOM037_DIAS_VALIDACION y NOM037_DIAS_MEDIDAS.
 - Canalización (08/12/2026): sin catálogo por estado. NOM037_CANALIZACION_VF se precarga con contactos nacionales (911 y Línea de las Mujeres, 079 opción 1) de una tabla de la plataforma con vigencia que administra AEXIS; la Empresa puede agregar instituciones locales.
 
+Decisiones de la v1.2 (21/12/2026; Cerebro, aplicación de encargos):
+- N037-19 se lee de RIT_TELETRABAJO_DEPOSITADO si el cliente tiene el RIT en Axia RH (encargo de Axia RH del 21/12/2026); sin él, captura manual; con sindicato, «No aplica».
+- NOM037_TELETRABAJO_DE_HECHO lee el tipo de día de la consulta mensual del módulo 9; se retira el cálculo provisional. Un registro remoto sin tipo cuenta como día en casa.
+- N037-16 se lee de CSH_PUB_DISTANCIA_MEDIO y CSH_PUB_DISTANCIA_FECHA; con sindicato y en la comisión mixta de capacitación sigue manual.
+- La adopción de la lista va en CSH-11 por medio de CSH_ACUERDOS_PENDIENTES; CSH-12 es el acta de hechos del centro sin representación. Se retira «Cargar acta firmada».
+- NOM037_DIAS_RESPUESTA_FLEX y NOM037_TELETRABAJO_DE_HECHO están en el diccionario (v1.27).
+
 Decisiones de la v1.1 (18/12/2026). Aplican respuestas ya tomadas por Cerebro o por el usuario en otras líneas; ninguna cambia un modelo aprobado:
 - Corrida 5 (Cerebro, 13/12/2026), incorporada: 5.3 rige solo AV-1 y AV-3; el AV-2 acepta fecha futura o pasada y con fecha pasada la comisión valida igual. Catálogos fijos (NOM037_LUGAR_TIPO, tipo de bien, catálogos de los avisos, riesgos de IR) frente a tablas de sugerencias en borrador (NOM037_PM_ACTIVIDADES, NOM037_LV_OPCIONES_RAPIDAS, NOM037_MEDIDAS_SUGERIDAS); mientras estén en borrador, la lista solo ofrece «Otro», la comisión escribe la medida y el programa de mantenimiento va en texto libre. EXP-037 en ZIP de los PDF guardados, en el orden del índice. Acuerdo de adopción como punto de la siguiente sesión; el acta lo imprime con ordinal y al firmarse registra NOM037_LV_ADOPCION y cumple N037-05; si el acta se firma sin tratarlo, el punto pasa a la siguiente sesión; transitorio: «Cargar acta firmada» mientras la NOM-019 no tenga el lugar en el acta. N037-16 y N037-19 en captura manual con evidencia hasta tener fuente; N037-20 se confirma.
 - Instalaciones de clientes REPSE (usuario, 09/12/2026): la NOM-037 no aplica; la instalación no activa la NOM, no es lugar de teletrabajo y sus días son presenciales para el teletrabajo de hecho.
@@ -56,6 +64,7 @@ Decisiones de la v1.1 (18/12/2026). Aplican respuestas ya tomadas por Cerebro o 
 - Avisos de Axia Compliance del 16 y 17/12/2026 (COMP-HJ): acuse; sin cambios en NOM037-PT. COMP-HJ lee NOM037_DIAS_RESPUESTA_FLEX y NOM037_CANALIZACION_BASE: un cambio en ellas o en el 6.4 se avisa a Compliance.
 
 4. DECISIONES QUE CAMBIAN EL REGISTRO
+- **v1.2 (21/12/2026):** registro, 1 y 3.3 quater; mapa, apartados 3, 4 y 6. Encargo de Axia RH del 21/12/2026, atendido. Aplicado en el repositorio el 21/12/2026.
 - **v1.1 (18/12/2026):** registro, 3.3 quater: especificación v1.1 aprobada por el usuario (18/12/2026, provisional); fila N037-21; regla de instalación de cliente en la especificación; lectura por tipo de día del módulo 9. Mapa, apartado 3: NOM-037 con v1.1. Mapa, apartado 6: marcar atendidos los encargos a la NOM-037 del 09/12 (REPSE) y del 13/12 (corrida 5). Encargos de Axia Compliance para Axia NOMs: marcar atendidos el del 15/12 (evidencia del 6.6, en la v1.1, 8, 11 y 11.1) y los avisos del 16 y 17/12 (acuse, v1.1, 1 y 15). Repositorio: sustituir la especificación v1.0 y quitar la nota de Cerebro del 13/12, que la v1.1 absorbe.
 - **Para Axia Compliance (v1.1):** pedir que COMPLIANCE_TIC_ACUSE_VIGENTE quede expuesta por persona para N037-21; sigue pendiente exponer versión, vigencia y acuses de NOM037-PT (N037-03).
 - **Para Cerebro (v1.1):** valorar si se pide a Axia CYA el dato de si la comisión mixta de capacitación llegó al personal en teletrabajo (N037-16); la corrida 5 solo lo pidió a la NOM-019.
@@ -85,7 +94,7 @@ Encargo a Axia RH: TELE_FECHA_INICIO y TELE_FECHA_REGRESO.
 De la política (modelo, apartado F): NOM037_POLITICA_VERSION y NOM037_POLITICA_FECHA; en configuración NOMs, NOM037_CONTACTO_VF, NOM037_CONTACTO_VF_SUPLENTE, NOM037_CANALIZACION_VF, NOM037_DIAS_RESPUESTA_FLEX y NOM037_POLITICA_REVISION_MESES; eventos NOM037_LACTANCIA y NOM037_FLEX_SOLICITUD; filas nuevas LFT_LACTANCIA_* en la tabla de cifras de la base común.
 De IR, AV, PM y EXP (modelo, apartado 5): NOM037_IR_*, NOM037_AVISO_* y su registro de atención (sin fecha límite), PM_* y NOM037_MANT_*, NOM037_PM_ACTIVIDADES, EXP037_FECHA.
 Encargo nuevo a Axia RH: tipo de bien «TIC» / «Mobiliario» / «Otro» en EQUIPO_DESCRIPCION.
-De la v1.1 (lecturas, sin variables nuevas del módulo): LUGAR_TIPO; días del módulo 9 por tipo (RH-16); RIT_TELETRABAJO_DEPOSITADO (pendiente en Axia RH); CMP-TI-01 y COMPLIANCE_TIC_ACUSE_VIGENTE (Axia Compliance); dato de CSH-1 B sobre el personal en teletrabajo (NOM-019 v1.2). Fila nueva de la matriz: N037-21.
+De la v1.1 (lecturas, sin variables nuevas del módulo): LUGAR_TIPO; días del módulo 9 por tipo (RH-16); RIT_TELETRABAJO_DEPOSITADO (Axia RH, lista desde el 21/12/2026); CMP-TI-01 y COMPLIANCE_TIC_ACUSE_VIGENTE (Axia Compliance); CSH_PUB_DISTANCIA_* de CSH-1 B (NOM-019 v1.2). Fila nueva de la matriz: N037-21.
 De la revisión de sencillez: se eliminan NOM037_DIAS_VALIDACION y NOM037_DIAS_MEDIDAS; nuevas NOM037_LV_OPCIONES_RAPIDAS y NOM037_LV_CONFIRMACION. De la especificación (cálculos): NOM037_PUEDE_INICIAR, NOM037_PREPARACION, NOM037_RUTA_PASO. Nueva tabla de plataforma: NOM037_CANALIZACION_BASE. Lista completa en la especificación, sección 14.
 
 6. DEPENDENCIAS
@@ -94,13 +103,13 @@ De la revisión de sencillez: se eliminan NOM037_DIAS_VALIDACION y NOM037_DIAS_M
 - Base común: filas LFT_LACTANCIA_* en la tabla de cifras.
 - Axia CYA: CAP-037-01 y CAP-037-02.
 - Axia Plataforma: formularios del portal (avisos, horario flexible, lactancia, sugerencias y comunicación confidencial de violencia familiar); fotografías sin metadatos de ubicación y con acceso restringido; videollamada sin grabación; bloqueo del envío sin fotografías.
-- NOM-019: tarea de validación, acuerdo de adopción y C-037-1; de la corrida 5, lugar en el acta para acuerdos de otras NOMs con ordinal y dato de CSH-1 B sobre el personal en teletrabajo (N037-16).
+- NOM-019: tarea de validación, acuerdo de adopción y C-037-1; de la corrida 5, CSH-11, CSH-12 y CSH_PUB_DISTANCIA_* (atendidos en su v1.2).
 - NOM-030: fila «Teletrabajo» en el diagnóstico; exámenes del programa (5.11).
 - NOM-035: el aviso AV-1 de acontecimiento traumático severo abre el proceso «Guía I individual», igual que la canalización de la comisión de ese tipo.
 
 7. PENDIENTES
 Ninguno del usuario en esta conversación.
-No bloquean: exposición de versión, vigencia y acuses de NOM037-PT por Axia Compliance; lectura automática de N037-16 (NOM-019 v1.2) y N037-19 (RIT_TELETRABAJO_DEPOSITADO); tipo de día del módulo 9 (RH-16).
+No bloquean: exposición de versión, vigencia y acuses de NOM037-PT por Axia Compliance; dato de la comisión mixta de capacitación para N037-16 (Axia CYA); COMPLIANCE_TIC_ACUSE_VIGENTE por persona (Axia Compliance); que las copias del RIT y del módulo 9 en el repositorio de Axia RH muestren RIT_TELETRABAJO_DEPOSITADO y el tipo de día (encargo del 21/12/2026).
 Verificación cerrada (08/12/2026): no hay criterios ni guías de la STPS sobre la NOM-037 posteriores a 2023 (confirmado por el usuario).
 
 8. CONTRADICCIONES
