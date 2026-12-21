@@ -64,9 +64,9 @@ NOMs de producto y NOMs por sector.
 | NOM-030 | **Especificación para programación v1.2 aprobada** (18/12/2026, provisional; NOM-017, NOM-037, instalaciones de clientes y matriz de exámenes), con sus anexos, en el repositorio | 21/12/2026 | Ninguno; lista para programación |
 | Autodiagnóstico NOMs | Diseño, banco v1.1, reglas R01 a R16, pantallas, informe y aviso del prospecto aprobados (19/12/2026, provisional); pantallas en `autodiagnostico/` | 21/12/2026, act. 4 | Especificación para programación; preguntas de trabajo de pie (las define la ficha) |
 | NOM-019 | **Especificación para programación v1.2 aprobada** (18/12/2026, provisional; CSH-11 y CSH-12), con sus anexos, en el repositorio | 21/12/2026, act. 14 | Ninguno; lista para programación |
-| NOM-017 | **Especificación para programación v1.3** (21/12/2026, Cerebro, provisional: nombres del catálogo de proveedores y confirmaciones con la NOM-030 y la NOM-019; la v1.2 está aprobada por el usuario), con sus anexos, en el repositorio | 21/12/2026, act. 17 | Ninguno; lista para programación |
+| NOM-017 | **Especificación para programación v1.3 aprobada** (21/12/2026, provisional; nombres del catálogo de proveedores y confirmaciones con la NOM-030 y la NOM-019), con sus anexos, en el repositorio | 21/12/2026, act. 17 | Ninguno; lista para programación |
 | Ficha de trabajo de pie | Sin iniciar; puntos 1, 4 (destino) y 5 y estado del RIT ya resueltos en la NOM-030, la NOM-019 y Axia RH | — | Conversación propia, en paralelo; fecha límite 03/03/2027 |
-| NOM-037 | **Modelo completo aprobado; especificación para programación v1.2** (21/12/2026, Cerebro, provisional: lecturas de Axia RH y de la NOM-019; la v1.1 está aprobada por el usuario), con sus anexos, en el repositorio | 21/12/2026, act. 8 | Ninguno; lista para programación |
+| NOM-037 | **Modelo completo y especificación para programación v1.2 aprobados** (21/12/2026, provisional; lecturas de Axia RH y de la NOM-019), con sus anexos, en el repositorio | 21/12/2026, act. 8 | Ninguno; lista para programación |
 | NOM-002 | Sin iniciar | — | Después de la NOM-037 |
 | Contrato AEXIS–cliente | Sin iniciar | — | Abrir cuando cierre la NOM-030 (apartado 6) |
 | Resto | Sin iniciar | — | Apartado 7 |
@@ -239,7 +239,7 @@ NOMs de producto y NOMs por sector.
 4. ~~NOM-017~~ — modelo completo y especificación v1.1 (06/12/2026).
 5. ~~NOM-037~~ — modelo completo y especificación v1.0 (08/12/2026); el usuario la adelantó a la NOM-002 el 07/12/2026.
 
-Al 19/12/2026 las cinco NOMs tienen especificación aprobada y registrada (NOM-035 v1.3, NOM-030 v1.2, NOM-019 v1.2, NOM-017 v1.2 y NOM-037 v1.1), con los encargos entre ellas atendidos. El 21/12/2026, Cerebro emitió la NOM-017 v1.3 y la NOM-037 v1.2 (provisionales) con los encargos de Axia REPSE y Axia RH.
+Al 19/12/2026 las cinco NOMs tienen especificación aprobada y registrada (NOM-035 v1.3, NOM-030 v1.2, NOM-019 v1.2, NOM-017 v1.2 y NOM-037 v1.1), con los encargos entre ellas atendidos. El 21/12/2026, Cerebro emitió la NOM-017 v1.3 y la NOM-037 v1.2 (aprobadas por el usuario ese día, provisional) con los encargos de Axia REPSE y Axia RH.
 6. **NOM-002** — siguiente.
 7. NOM-001, NOM-026 y NOM-025.
 8. Grupo B restante y grupo C como filas de la matriz.

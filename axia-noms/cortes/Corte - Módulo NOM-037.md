@@ -13,7 +13,7 @@ Documentos del proyecto:
 Orden de trabajo: el usuario adelantó la NOM-037 a la NOM-002 el 07/12/2026 (mapa, apartado 7).
 
 2. ESTADO
-**Especificación v1.2 emitida el 21/12/2026 (provisional).** No cambia obligaciones, modelos ni decisiones del usuario.
+**Especificación v1.2 emitida y aprobada por el usuario el 21/12/2026 (provisional).** No cambia obligaciones, modelos ni decisiones del usuario.
 Diseño aprobado por el usuario el 07/12/2026 (provisional): P1 a P14, C-037-1 y D1 a D5.
 Modelos LV, VL y política (NOM037-PT) aprobados (07/12/2026, provisionales). IR, AV, PM y EXP-037 aprobados (08/12/2026, provisionales). Todos los modelos del módulo están redactados y aprobados. Revisión de sencillez y flujo aprobada (08/12/2026, provisional). Especificación v1.0 aprobada por el usuario el 08/12/2026 (provisional). **Especificación v1.1 aprobada por el usuario el 18/12/2026 (provisional hasta la revisión final de la línea). Módulo cerrado en esta conversación.** Los textos de los modelos no cambian.
 Fuentes cotejadas literalmente el 07/12/2026, sobre los PDF del usuario:

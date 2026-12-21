@@ -18,6 +18,6 @@ Línea de normas oficiales mexicanas de seguridad y salud en el trabajo. Usa la 
 
 ## Estado al 21/12/2026
 
-- **Especificaciones para programación aprobadas** (provisional hasta la revisión final de la línea): NOM-035 v1.3, NOM-030 v1.2, NOM-019 v1.2, con sus anexos de textos (`especificaciones/`). La NOM-017 v1.3 y la NOM-037 v1.2 (21/12/2026) aplican encargos de otras líneas sobre versiones aprobadas por el usuario; provisionales.
+- **Especificaciones para programación aprobadas** (provisional hasta la revisión final de la línea): NOM-035 v1.3, NOM-030 v1.2, NOM-019 v1.2, NOM-017 v1.3 y NOM-037 v1.2, con sus anexos de textos (`especificaciones/`).
 - **Autodiagnóstico NOMs:** banco v1.1, reglas R01 a R16, pantallas, informe y aviso del prospecto aprobados (provisional). Falta su especificación para programación.
 - **Siguiente:** ficha de trabajo de pie (antes del 03/03/2027) y NOM-002 (`mapa.md`, apartados 6 y 7).

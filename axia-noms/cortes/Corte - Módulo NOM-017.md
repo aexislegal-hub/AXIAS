@@ -29,7 +29,7 @@ Documentos del proyecto:
 - «NOM-017 - Revisión de sencillez y flujo» (aprobada, provisional; aplicada en la v1.1).
 
 2. ESTADO
-- **Especificación v1.3 emitida el 21/12/2026** por Cerebro (provisional). No cambia obligaciones, documentos impresos ni decisiones del usuario. Por ver por el usuario: el estado del registro REPSE del contratista solo informa (sección 3).
+- **Especificación v1.3 emitida y aprobada por el usuario el 21/12/2026** (provisional). No cambia obligaciones ni documentos impresos.
 - Especificación v1.2 emitida el 18/12/2026; sus reglas nuevas, aprobadas por el usuario el 19/12/2026 (provisional); registrada el 19/12/2026. Incorporó:
   - la autorización de descuento en el NOM017-RE (decisión del usuario del 07/12/2026, encargo de Axia RH);
   - las respuestas de Cerebro a la corrida 4 (09/12/2026): A3.1, A3.3, A3.5, N3.6 y N3.1;
@@ -54,9 +54,9 @@ Fuentes cotejadas literalmente sobre los PDF del usuario:
 Publicación en el DOF: 28/03/2025, según PLATIICA y SIDOF. Vigor: 28/09/2025.
 
 3. DECISIONES NUEVAS
-De la v1.3 (21/12/2026; Cerebro, provisionales):
+De la v1.3 (21/12/2026; aprobadas por el usuario, provisionales):
 - **Nombres canónicos del catálogo único de proveedores.** Con «Servicios u obras especializadas» se leen REPSE_PROVEEDOR_RAZON_SOCIAL y REPSE_PROVEEDOR_FOLIO; sin Axia REPSE se captura también REPSE_PROVEEDOR_RFC (obligatorio y único). CT_REPSE_FOLIO se elimina; CT_CONTRATISTA_RAZON_SOCIAL queda solo para «Otro contratista».
-- **Estado del registro (REPSE_PROVEEDOR_ESTADO): se muestra y avisa, no bloquea.** No es requisito de la NOM-017; el bloqueo del contrato y del pago es de Axia REPSE. No se imprime en la CT.
+- **Estado del registro (REPSE_PROVEEDOR_ESTADO): se muestra y avisa, no bloquea (decisión del usuario, 21/12/2026).** No es requisito de la NOM-017; el bloqueo del contrato y del pago es de Axia REPSE. No se imprime en la CT.
 - **Enlace al autodiagnóstico REPSE** con la ruta de contratante preseleccionada.
 - **Confirmado con la NOM-030 v1.2:** la acción definitiva del uso T se crea en línea en el borrador del programa con ACC_EPP_REF; al concluir, el análisis queda «Por revisar»; al vencer, llega el aviso; el paso 3 lee NOM030_DX_DISPONIBLE por área.
 - **Confirmado con la NOM-019 v1.2:** la revalidación se dispara con las medidas CSH_MED_EPP = Sí respondidas «Aceptada» o «Alternativa equivalente».

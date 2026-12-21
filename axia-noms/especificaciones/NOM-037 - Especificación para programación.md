@@ -1,6 +1,6 @@
 # AXIA NOMs — MÓDULO NOM-037: TELETRABAJO
 
-**Especificación para programación v1.2** · 21/12/2026 · Cerebro de Axia NOMs · Sustituye a la v1.1 (aprobada por el usuario el 18/12/2026, provisional) y a la nota de Cerebro del 19/12/2026. Conecta el módulo con fuentes que ya existen en otras líneas; no cambia obligaciones, modelos ni decisiones del usuario. Provisional hasta la revisión final de la línea.
+**Especificación para programación v1.2** · 21/12/2026 · Cerebro de Axia NOMs · Sustituye a la v1.1 (aprobada por el usuario el 18/12/2026, provisional) y a la nota de Cerebro del 19/12/2026. Conecta el módulo con fuentes que ya existen en otras líneas; no cambia obligaciones, modelos ni decisiones del usuario. **Aprobada por el usuario el 21/12/2026** (provisional hasta la revisión final de la línea).
 
 ### Cambios de la v1.2
 

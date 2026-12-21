@@ -1,13 +1,13 @@
 # AXIA NOMs — MÓDULO NOM-017: EQUIPO DE PROTECCIÓN PERSONAL
 
-**Especificación para programación v1.3** · 21/12/2026 · Cerebro de Axia NOMs · Sustituye a la v1.2 (18/12/2026, aprobada por el usuario, provisional). Aplica encargos de otras líneas; no cambia obligaciones ni decisiones del usuario. Provisional hasta la revisión final de la línea.
+**Especificación para programación v1.3** · 21/12/2026 · Cerebro de Axia NOMs · Sustituye a la v1.2 (18/12/2026, aprobada por el usuario, provisional). Aplica encargos de otras líneas; no cambia obligaciones ni decisiones del usuario. **Aprobada por el usuario el 21/12/2026** (provisional hasta la revisión final de la línea).
 
 **Cambios de la v1.3** (encargos de Axia REPSE del 20/12/2026 y confirmaciones que pedían la NOM-030 v1.2 y la NOM-019 v1.2):
 
 | Sección | Cambio | Origen |
 |---|---|---|
 | 3.11, 5.6, 8, 13.2, 13.3, 14 y 15 | Nombres canónicos del catálogo único de proveedores (REPSE_PROVEEDORES). Con «Servicios u obras especializadas»: REPSE_PROVEEDOR_RAZON_SOCIAL y REPSE_PROVEEDOR_FOLIO. Sin Axia REPSE se captura también REPSE_PROVEEDOR_RFC. CT_REPSE_FOLIO se elimina; CT_CONTRATISTA_RAZON_SOCIAL queda solo para «Otro contratista» | Axia REPSE, 20/12/2026 (F3) |
-| 3.11 y 3.12 | Se muestra REPSE_PROVEEDOR_ESTADO junto al contratista, solo como información: no bloquea la CT ni el ingreso y no se imprime | Axia REPSE, 20/12/2026 (propuesta de F3); criterio de Cerebro, provisional |
+| 3.11 y 3.12 | Se muestra REPSE_PROVEEDOR_ESTADO junto al contratista, solo como información: no bloquea la CT ni el ingreso y no se imprime | Axia REPSE, 20/12/2026 (propuesta de F3); decisión del usuario del 21/12/2026: avisa, no bloquea |
 | 3.11 y 8 | El enlace al autodiagnóstico REPSE abre la ruta de contratante, preseleccionada | Axia REPSE, 20/12/2026 (R8 y R10) |
 | 3.1 | El paso 3 lee NOM030_DX_DISPONIBLE | NOM-030 v1.2 |
 | 3.4, 5.1, 6.3 y 8 | La acción en línea del uso T se crea en el borrador del programa con ACC_EPP_REF; la NOM-017 recibe el aviso de acción concluida o vencida | NOM-030 v1.2 |
