@@ -1,6 +1,6 @@
 # AXIA REPSE — F5. Expediente de materialidad
 
-Especificación para programación · versión 1.0 · 20/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
+Especificación para programación · versión 1.1 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
 
 **Fuentes:** corte F5 (`axia-repse/cortes/Corte - F5 Materialidad.md`, VI, con las notas de Cerebro del 19 y 20/12/2026); registro, D2, D5, F5-1 a F5-5, F5-R (R1 a R11), F6-3 (factor 6 ampliado), F3-5 y F3-R (R3, R6); reglas de pantallas v1.6 (fecha de generación). **Lee primero** `00-base-comun-axia-repse.md`, `F2-contratos.md` y `F4-obligaciones-periodicas.md`.
 
@@ -104,7 +104,7 @@ En posición Contratante, el origen «Tercero» de la evidencia se lee como «Pr
 
 Orden de servicio, reporte del periodo y acta de entrega-recepción, sin marca AEXIS ni AXIA, con los datos del contrato, el mes y las personas asignadas precargados. **La fecha del documento es la de su generación y no se edita** (reglas de pantallas 1.11: se imprimen la fecha de generación y, aparte, la del hecho). La firma del Cliente, por enlace o autógrafa cargada, completa la evidencia con origen Cliente. La Empresa puede cargar sus propios formatos.
 
-> **EV-1 Orden de servicio** n.º {{folio}}, generada el {{fecha de generación}}. Contrato {{REPSE_CONTRATO_NUMERO}}. Solicita: {{REPSE_CONTRATO_CONTACTO}}, por {{CLIENTE_RAZON_SOCIAL}}. Dirigida a: {{REPSE_CONTRATO_COORDINADOR}}, coordinador de {{PATRON_RAZON_SOCIAL}}. Servicio solicitado: [descripción] · Actividad registrada: [del Anexo A] · Lugar: [del Anexo B] · Fecha requerida: [fecha]. Firma de quien solicita.
+> **EV-1 Orden de servicio** n.º {{folio}}, generada el {{fecha de generación}}. Contrato {{REPSE_CONTRATO_NUMERO}}. Solicita: {{REPSE_CONTRATO_CONTACTO}}, por {{CLIENTE_RAZON_SOCIAL}}. Dirigida a: {{REPSE_CONTRATO_COORDINADOR}}, coordinador de {{PATRON_RAZON_SOCIAL}}. Servicio solicitado: [descripción] · Actividad registrada: [del Anexo B] · Lugar: [del Anexo B] · Fecha requerida: [fecha]. Firma de quien solicita.
 >
 > **EV-2 Reporte de servicios** de {{mes}}, generado el {{fecha de generación}}. Contrato {{REPSE_CONTRATO_NUMERO}}. Servicios prestados: [descripción por actividad y lugar] · Personas que participaron: [nombre y actividad, de la asignación] · Entregables: [lista] · Observaciones. Firma del coordinador. Recibido por el Cliente: firma o confirmación por enlace.
 >
@@ -120,7 +120,7 @@ Orden de servicio, reporte del periodo y acta de entrega-recepción, sin marca A
 
 - **Solicitud:** en los días CONFIRMACION_SOLICITUD del mes siguiente, la plataforma prepara una solicitud por contrato al REPSE_CONTRATO_CONTACTO, con el reporte o acta del mes; el responsable las confirma en lote. Nunca envío automático.
 - **El Cliente responde por enlace** (confirma o no, con comentario) o por correo; la respuesta por correo la carga el responsable como evidencia de origen Cliente.
-- **Estados:** Solicitada → Confirmada expresamente · Aceptada tácitamente (CONFIRMACION_TACITA días hábiles sin respuesta, cláusula 9) · Con observaciones (hasta que el responsable registre la solución) · Rebotada.
+- **Estados:** Solicitada → Confirmada expresamente · Aceptada tácitamente (CONFIRMACION_TACITA días hábiles sin respuesta, cláusula 10.4 de CS-1 o 6.3 del Anexo REPSE) · Con observaciones (hasta que el responsable registre la solución) · Rebotada.
 - **Base:** la tácita basta. **Reforzado:** la tácita deja el mes en amarillo; se requiere la expresa.
 
 Texto de la solicitud (sin marca):
@@ -129,13 +129,13 @@ Texto de la solicitud (sin marca):
 >
 > {{REPSE_CONTRATO_CONTACTO}}:
 >
-> Conforme a la cláusula de evidencia del servicio de nuestro contrato {{REPSE_CONTRATO_NUMERO}}, le enviamos el reporte de los servicios prestados en {{mes}}. Le pedimos confirmar su conformidad o hacernos sus observaciones en el enlace siguiente: {{enlace}}. Si no recibimos respuesta dentro de los diez días hábiles siguientes, los servicios se tendrán por aceptados en los términos del contrato.
+> Conforme a la cláusula de informe mensual de nuestro contrato {{REPSE_CONTRATO_NUMERO}}, le enviamos el reporte de los servicios prestados en {{mes}}. Le pedimos confirmar su conformidad o hacernos sus observaciones en el enlace siguiente: {{enlace}}. Si no recibimos respuesta dentro de los diez días hábiles siguientes, los servicios se tendrán por aceptados en los términos del contrato.
 >
 > {{PATRON_RAZON_SOCIAL}}
 
 ### 5.2 Posición Contratante (área usuaria)
 
-Tarea interna a REPSE_CONTRATO_AREA_USUARIA en los días CONFIRMACION_SOLICITUD del mes siguiente: «¿Recibiste el servicio de {{REPSE_PROVEEDOR_RAZON_SOCIAL}} en {{mes}}?» Sí · Con observaciones (texto). En Base, tácita a CONFIRMACION_TACITA días hábiles contados desde el último día del mes (cláusula A9 del Anexo del contratante); en Reforzado, expresa con un entregable cargado. Origen «Área usuaria». Su resultado es requisito del visto bueno de pago (F3-3).
+Tarea interna a REPSE_CONTRATO_AREA_USUARIA en los días CONFIRMACION_SOLICITUD del mes siguiente: «¿Recibiste el servicio de {{REPSE_PROVEEDOR_RAZON_SOCIAL}} en {{mes}}?» Sí · Con observaciones (texto). En Base, tácita a CONFIRMACION_TACITA días hábiles contados desde el último día del mes (cláusula 10.4 de CC-1 o A9 del Anexo del contratante); en Reforzado, expresa con un entregable cargado. Origen «Área usuaria». Su resultado es requisito del visto bueno de pago (F3-3).
 
 ---
 

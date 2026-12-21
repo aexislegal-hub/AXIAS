@@ -232,6 +232,8 @@ Por contrato: cliente (del catálogo); número y fecha; vía (modelo de la Empre
 
 ### VI.4 Estructura del modelo y del Anexo REPSE
 
+*Nota de Cerebro (21/12/2026, C-4): la estructura de VI.4 y la redacción de VI.5 quedan sustituidas por el contrato base del usuario (CS-1) y por el Anexo REPSE armado con sus cláusulas (`axia-repse/especificaciones/F2-contratos.md`, 10). El contenido decidido se conserva en otras cláusulas; la tabla de 10.3 da la correspondencia. El Anexo A es ahora el aviso de registro y los servicios pasan al Anexo B.*
+
 El modelo es genérico (sin giros), en Arial, sin marca AEXIS ni AXIA. El Anexo REPSE contiene las cláusulas marcadas «A» y se firma como anexo del contrato del cliente, con prelación en las materias que regula.
 
 | # | Cláusula o anexo | Contenido | Fuente o función | Nivel | Anexo REPSE |
@@ -321,7 +323,7 @@ Los plazos de cinco días hábiles (6.4, 9 y 10), diez días hábiles (2 y 9) y 
 | REPSE_CONTRATO_ACTIVIDADES | Del contrato | Lista: actividad de REPSE_ACTIVIDADES y descripción del servicio pactado | Al menos una; todas en el aviso vigente (D5) | Anexo A; CLIENTE_ACTIVIDAD_REPSE (Axia RH) |
 | REPSE_CONTRATO_LUGARES | Del contrato | Lista: instalación del catálogo (CLIENTE_INSTALACION_*) o centro de la Empresa, con número aproximado de personas | Al menos uno | Anexo B; congruencia (F2-7, F5) |
 | REPSE_CONTRATO_PERSONAS | Calculada | Entero: suma de REPSE_CONTRATO_LUGARES | Mayor que cero | Cláusula 4; ICSOE, SISUB; congruencia |
-| REPSE_CONTRATO_MONTO | Del contrato | Moneda o texto (forma de cálculo) | Obligatoria | Cláusula 8; SISUB ◐ |
+| REPSE_CONTRATO_MONTO | Del contrato | Moneda o texto (forma de cálculo) | Obligatoria *Nota de Cerebro (21/12/2026, C-4): solo con REPSE_CONTRATO_MODALIDAD_PAGO = Iguala o Mixto* | Cláusula 8; SISUB ◐ |
 | REPSE_CONTRATO_TERCERO | Del contrato | No · Sí, servicio distinto · Sí, mismo servicio | Obligatoria, sin valor por omisión | Alerta roja en el tablero general de compliance con «mismo servicio», sin bloqueo (F2-4); texto condicional de la cláusula 4; alta del tercero en el catálogo de proveedores (D7) |
 | REPSE_CONTRATO_VERIFICACION | Evento del contrato | Registro: fuente (constancia, objeto social) con archivo y fecha, conclusión (No forma parte · Forma parte), análisis si hay coincidencia, quién y cuándo | Obligatoria para Vigente; se repite en prórroga y con aviso del cliente | Estado (F2-2, F2-3) |
 | REPSE_CONTRATO_ENTREGAS | Del contrato | Lista: legales (fijas) y contractuales (marcadas una por una) | — | Cláusula 10; Anexo C; paquete de F4 (F2-8) |

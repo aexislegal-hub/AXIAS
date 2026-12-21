@@ -1,6 +1,6 @@
 # AXIA REPSE — Base común de la línea
 
-Especificación para programación · versión 1.0 · 20/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final** (instrucciones del proyecto, sección 12).
+Especificación para programación · versión 1.1 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final** (instrucciones del proyecto, sección 12).
 
 **Fuentes:** registro de decisiones de Axia REPSE (D1 a D8, C-1, C-2 y las decisiones de cada función); cortes F1 a F6, F3 y del autodiagnóstico (sección VI de cada uno, con sus notas de Cerebro); respuestas de Axia Plataforma del 19/12/2026 (`axia-plataforma/encargos-para-axia-repse.md`); especificaciones de Axia Plataforma vigentes (usuarios y perfiles v1.13, notificaciones v1.4, reglas de pantallas y documentos v1.6, calendario común v1.1, plan anual v1.6, bitácora y conservación v1.5); diccionario único v1.27, sección 14.
 
@@ -162,7 +162,7 @@ Columnas: clave · plazo · unidad · capa de días inhábiles (STPS · IMSS · 
 | EMISION_TRAS_REQUERIMIENTO | 3 | Días hábiles | STPS | Normativo | LFT 15 ✔; hábiles ◐ (se usa el más largo) | F1 |
 | AUDIENCIA_CANCELACION | 5 | Días hábiles | STPS | Normativo | Décimo Quinto ✔ | F1 |
 | AVISO_RENOVACION_CLIENTES | 5 | Días hábiles desde la carga del aviso | Empresa | Interno | F1-5 | F1 |
-| AVISO_CANCELACION_CONTRAPARTE | 5 | Días hábiles desde la notificación | Empresa | Contractual | Cláusula 6.4 del modelo (F2-5); cláusula 7 del Anexo del contratante | F2, F3 |
+| AVISO_CANCELACION_CONTRAPARTE | 5 | Días hábiles desde la notificación | Empresa | Contractual | CS-1, 11.4; Anexo REPSE, 3.4 (F2-5); CC-1, 11.4; Anexo del contratante, A7 | F2, F3 |
 | TERMINO_AMARILLO | 60 | Días naturales antes del término | — | Interno | F2-6 | F2 |
 | TERMINO_ROJO | 30 | Días naturales antes del término | — | Interno | F2-6 | F2 |
 | VERIFICACION_CLIENTE_MESES | 12 | Meses sin repetir la verificación del objeto | — | Interno | Corte F2, VI.3 | F2 |
@@ -178,16 +178,16 @@ Columnas: clave · plazo · unidad · capa de días inhábiles (STPS · IMSS · 
 | PAQUETE_PROPUESTA | 18 | Día del mes siguiente al cobro | — | Interno | F4 | F4 |
 | PAQUETE_ROJO | 5 | Días hábiles antes del vencimiento | Empresa | Interno | F4 | F4 |
 | SIN_COBRO | 30 | Días naturales desde la emisión del CFDI | — | Interno | F4-3 | F4 |
-| EVIDENCIA_ENTREGA | 5 | Día hábil del mes siguiente | Empresa | Contractual | Cláusula 9 del modelo | F5 |
+| EVIDENCIA_ENTREGA | 5 | Día hábil del mes siguiente | Empresa | Contractual | CS-1, 10.3; Anexo REPSE, 6.2 | F5 |
 | CONFIRMACION_SOLICITUD | 1 a 5 | Días del mes siguiente | — | Interno | F5 | F3, F5 |
-| CONFIRMACION_TACITA | 10 | Días hábiles desde la recepción | Empresa | Contractual | Cláusula 9 del modelo; cláusula 9 del Anexo del contratante | F3, F5 |
+| CONFIRMACION_TACITA | 10 | Días hábiles desde la recepción | Empresa | Contractual | CS-1, 10.4; Anexo REPSE, 6.3; CC-1, 10.4; Anexo del contratante, A9 | F3, F5 |
 | CIERRE_MES | Último día | Del mes siguiente | — | Interno | F5, R8 | F5 |
 | SIN_FACTURAR_MESES | 2 | Meses seguidos | — | Interno | F5, R4 | F5 |
 | PERDIDA_MESES | 3 | Meses seguidos | — | Interno | Corte F5, VI.5 | F5 |
 | DOCPROV_RECORDATORIO | 10 | Días naturales antes del vencimiento | — | Interno | F3-4 | F3 |
 | DOCPROV_ROJO | 5 | Días hábiles antes del vencimiento | Empresa | Interno | F3-4 | F3 |
 | EXCEPCION_FACTOR_MESES | 6 | Meses | — | Interno | F3-5 | F3 |
-| INFO_INSPECCION_PROVEEDOR | 2 | Días hábiles | Empresa | Contractual | Cláusula 8 del Anexo del contratante | F3 |
+| INFO_INSPECCION_PROVEEDOR | 2 | Días hábiles | Empresa | Contractual | CC-1, 11.5; Anexo del contratante, A8 | F3 |
 | OBSERVACIONES_ACTA | 5 | Días hábiles tras el acta de inspección | STPS | Normativo | RGITAS 36 ✔; hábiles ◐ | F6 |
 | ART_49_BIS | 5 | Días hábiles | SAT | Normativo | CFF 49 Bis ✔ | F6 |
 | CSF_ANTIGUEDAD | 3 | Meses | — | Interno | F6, R7 | F6 |
@@ -315,7 +315,7 @@ Las evidencias de cada documento lo siguen (bitácora y conservación 4.2). Una 
 
 ---
 
-## 12. Dependencias de otras líneas (estado al 20/12/2026)
+## 12. Dependencias de otras líneas (estado al 21/12/2026)
 
 | Línea | Qué necesita la línea | Encargo | Estado | Mientras tanto |
 |---|---|---|---|---|
@@ -323,10 +323,11 @@ Las evidencias de cada documento lo siguen (bitácora y conservación 4.2). Una 
 | Axia RH | Única captura del registro (F1-1) y renovación en trámite en el módulo R (F1-2, C2) | 17/12/2026 | Pendiente | F1 captura y Axia RH sigue con su propia captura y bloqueo; se muestra aviso de doble captura (F1, 9) |
 | Axia RH | Cliente y contrato con una sola captura; oficio de asignación por contrato (F2-9, F2-2); CLIENTE_TIPO_PERSONA, CLIENTE_DOMICILIO_FISCAL, CLIENTE_REP_NOMBRE, CLIENTE_REP_CARACTER, CLIENTE_CORREO_ENTREGAS, CLIENTE_OBJETO_SOCIAL, CLIENTE_ACTIVIDAD_PREPONDERANTE | 17/12/2026 | Pendiente | F2 las captura en la ficha del Cliente con esos nombres, dentro del catálogo de clientes REPSE |
 | Axia RH | PATRON_OBJETO_SOCIAL | 20/12/2026 | Pendiente | F3 pide el acta de la entrevista inicial y el análisis del responsable |
+| Axia RH | Datos del modelo CS-1 (C-4): PATRON_ACTA_DATOS, REP_PODER_DATOS, PATRON_CUENTA_COBRO, CLIENTE_ACTA_DATOS, CLIENTE_REP_PODER_DATOS, CLIENTE_CURP, CLIENTE_TELEFONO | 21/12/2026 | Pendiente | F2 los captura una sola vez con esos nombres: los de la Empresa, al generar el primer contrato; los del Cliente, en su ficha |
 | Axia RH | Credencial del personal (P11) | Hilo 1 | Pendiente | Indicador 17 de F6 «Fuera de Axia REPSE · Axia RH» |
-| Axia Plataforma | Diccionario de F3, F6 y F7; conservación C9 a C11; factibilidad F-1 a F-5; firma con varios firmantes | 19 y 20/12/2026 | Pendiente | Validación manual con bitácora; firma autógrafa |
+| Axia Plataforma | Diccionario de F3, F6 y F7 y nombres de C-4; conservación C9 a C11; factibilidad F-1 a F-5; firma con varios firmantes | 19, 20 y 21/12/2026 | Pendiente | Validación manual con bitácora; firma autógrafa |
 | Axia NOMs | Nombres canónicos del catálogo de proveedores; enlaces a la ruta de contratante del autodiagnóstico | 20/12/2026 | Pendiente | El catálogo usa los nombres REPSE_PROVEEDOR_* desde el inicio |
-| Axia Compliance | Cláusula de seguridad para contratistas (NOM-017) | 20/12/2026 | Pendiente | La cláusula 12 del Anexo del contratante remite a las reglas que la Empresa entregue por escrito |
+| Axia Compliance | Cláusula de seguridad para contratistas (NOM-017) | 20/12/2026 | Pendiente | Las cláusulas 11.1.10 de CC-1 y A12 del Anexo del contratante remiten a las reglas que la Empresa entregue por escrito |
 | Axia CYA | Rubros 2 y 3 de su expediente remiten a Axia REPSE (C3) | 19/12/2026 | Pendiente | Sin efecto en esta línea |
 
 ---

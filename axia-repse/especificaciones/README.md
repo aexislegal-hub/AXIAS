@@ -1,6 +1,8 @@
 # Especificaciones para programación — Axia REPSE
 
-Versión 1.0 de todas las especificaciones · 20/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final** (instrucciones del proyecto, sección 12). Las redacta el hilo a partir de las decisiones integradas por el Cerebro (registro, mapa y cortes de `axia-repse/`); el Cerebro las integra y, desde entonces, las mantiene.
+Versión 1.1 de la base común y F1 a F6 (21/12/2026) y 1.0 de F7 (20/12/2026) · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final** (instrucciones del proyecto, sección 12). Las redacta el hilo a partir de las decisiones integradas por el Cerebro (registro, mapa y cortes de `axia-repse/`); el Cerebro las integra y, desde entonces, las mantiene.
+
+**Nota de Cerebro (21/12/2026, C-4).** El modelo de contrato de la prestadora (CS-1) es ahora el contrato base del usuario, aprobado por él. F2 lo transcribe completo; F3 lo refleja en CC-1, y la base común, F1, F4, F5 y F6 ajustan sus remisiones a cláusulas y anexos. Las decisiones de cada función no cambian.
 
 ## Orden de lectura
 
@@ -13,13 +15,13 @@ Versión 1.0 de todas las especificaciones · 20/12/2026 · Hilo «Redactar espe
 
 | Archivo | Función | Prioridad | Versión | Orden de programación | Depende de |
 |---|---|---|---|---|---|
-| `00-base-comun-axia-repse.md` | Base común de la línea | — | 1.0 | 1 | Axia Plataforma (usuarios, notificaciones, calendario, plan anual, conservación, firma) |
-| `F1-registro.md` | F1. Registro REPSE de la Empresa prestadora | A | 1.0 | 2 | Axia RH (F1-1, F1-2) |
-| `F2-contratos.md` | F2. Contratos de servicios especializados (entidad única, dos posiciones; modelo y Anexo REPSE de la prestadora) | A | 1.0 | 3 | F1; Axia RH (F2-9, F2-2, variables CLIENTE_); catálogo de proveedores de F3 (sección 2) |
-| `F4-obligaciones-periodicas.md` | F4. Carga mensual, ICSOE y SISUB, paquete por Cliente y mes de cobro | A | 1.0 | 4 | F2; Axia RH (P2; mientras tanto, asignación provisional); Axia Plataforma (F-4, F-5) |
-| `F5-materialidad.md` | F5. Expediente por contrato y mes, dos posiciones | A | 1.0 | 5 | F2, F4 |
-| `F6-inspecciones.md` | F6. Variantes del expediente, tablero de preparación, diligencias, carpetas | B | 1.0 | 6 | F1 a F5; Axia CYA, Axia RH (P11), Axia NOMs |
-| `F3-contratante.md` | F3. Verificación de proveedores (posición de contratante; segunda etapa, D1) | A | 1.0 | 7 (el catálogo de proveedores, con F2) | F2, F5; Axia RH (PATRON_OBJETO_SOCIAL); Axia Compliance (cláusula de contratistas) |
+| `00-base-comun-axia-repse.md` | Base común de la línea | — | 1.1 | 1 | Axia Plataforma (usuarios, notificaciones, calendario, plan anual, conservación, firma) |
+| `F1-registro.md` | F1. Registro REPSE de la Empresa prestadora | A | 1.1 | 2 | Axia RH (F1-1, F1-2) |
+| `F2-contratos.md` | F2. Contratos de servicios especializados (entidad única, dos posiciones; modelo y Anexo REPSE de la prestadora) | A | 1.1 | 3 | F1; Axia RH (F2-9, F2-2, variables CLIENTE_); catálogo de proveedores de F3 (sección 2) |
+| `F4-obligaciones-periodicas.md` | F4. Carga mensual, ICSOE y SISUB, paquete por Cliente y mes de cobro | A | 1.1 | 4 | F2; Axia RH (P2; mientras tanto, asignación provisional); Axia Plataforma (F-4, F-5) |
+| `F5-materialidad.md` | F5. Expediente por contrato y mes, dos posiciones | A | 1.1 | 5 | F2, F4 |
+| `F6-inspecciones.md` | F6. Variantes del expediente, tablero de preparación, diligencias, carpetas | B | 1.1 | 6 | F1 a F5; Axia CYA, Axia RH (P11), Axia NOMs |
+| `F3-contratante.md` | F3. Verificación de proveedores (posición de contratante; segunda etapa, D1) | A | 1.1 | 7 (el catálogo de proveedores, con F2) | F2, F5; Axia RH (PATRON_OBJETO_SOCIAL); Axia Compliance (cláusula de contratistas) |
 | `F7-autodiagnostico.md` | F7. Autodiagnóstico público y gratuito (D6) | C | 1.0 | Independiente; reutiliza el motor de Axia NOMs | Axia Plataforma (AUTODIAG_PRODUCTO); Axia NOMs (enlaces) |
 
 ## Marcas
@@ -34,8 +36,8 @@ Ninguna cambia una decisión del registro. Estas precisiones llenan huecos que l
 
 | # | Precisión | Dónde |
 |---|---|---|
-| P-1 | Texto completo del modelo de contrato de la prestadora (carátula, declaraciones y cláusulas 5, 7, 8, 13 a 18), Anexos A a D y convenios CS-3 a CS-5. Plazos contractuales nuevos: seis meses en la no contratación (14), treinta días naturales de pago (8) y quince días naturales de aviso por incumplimiento grave (16 e) | F2, 10 |
-| P-2 | Texto completo del modelo de contrato de la contratante (CC-1) y del Anexo REPSE del contratante (CC-2, cláusulas A1 a A13). Plazos contractuales nuevos: diez días hábiles para pagar lo retenido (A6) y treinta días naturales de pago (14) | F3, 10 |
+| P-1 | *Nota de Cerebro (21/12/2026, C-4): sustituida.* El modelo de la prestadora (CS-1) es el contrato base del usuario adaptado, **aprobado el 21/12/2026** (versión 4), con sus plazos (treinta días hábiles de aviso de terminación, 9.2 y 18.1; treinta días naturales de pago, 8.3; seis meses de no contratación, 15.2). Quedan por revisar: CS-2 armado con las cláusulas de CS-1, los convenios CS-3 a CS-5 y los ajustes propuestos a CS-1 (5.1.3, 32.1 y erratas; F2, 12) | F2, 10 y 12 |
+| P-2 | Modelo de contrato de la contratante (CC-1), desde el 21/12/2026 con la estructura de CS-1 y los ajustes a la posición de contratante (F3, 10.1), y Anexo REPSE del contratante (CC-2, cláusulas A1 a A13). Plazos contractuales nuevos: diez días hábiles para pagar lo retenido (CC-1, 6.4; A6), treinta días naturales de pago (CC-1, 8.3) y quince días naturales de aviso por incumplimiento (CC-1, 19.3) | F3, 10 |
 | P-3 | Variables nuevas REPSE_PROVEEDOR_DOMICILIO, REPSE_PROVEEDOR_REP_NOMBRE y REPSE_PROVEEDOR_REP_CARACTER, sin las cuales no se generan CC-1 ni CC-2 | F3, Impacto |
 | P-4 | En posición Contratante, «Vigente» exige el Proveedor verificado al pasar a Vigente; después, la verificación pendiente del mes solo retiene el visto bueno, sin sacar al contrato de Vigente cada día 1 | F3, 3.2 y 4.2 |
 | P-5 | Un contrato en Reforzado por causa calculada baja a Base el mes siguiente a que la causa desaparezca, salvo que la Empresa lo haya subido manualmente | F5, 2.3 |
@@ -48,4 +50,5 @@ Ninguna cambia una decisión del registro. Estas precisiones llenan huecos que l
 ## Encargos que derivan de estas especificaciones (los escribe el Cerebro)
 
 - **Axia Plataforma:** registrar en el diccionario REPSE_PROVEEDOR_DOMICILIO, REPSE_PROVEEDOR_REP_NOMBRE, REPSE_PROVEEDOR_REP_CARACTER, T1_MIN_PESOS y T1_MAX_PESOS; tipos de documento CS-1 a CS-5, CC-1, CC-2 y EV-1 a EV-3 con su forma de firma; filas C1 a C11 de conservación (base común, 11), que su especificación de bitácora y conservación espera recibir con estas especificaciones; tipos de evento del calendario y PAC_ID de la base común, 10.
+- **Por C-4 (21/12/2026):** a Axia RH, siete variables de la Empresa y del Cliente; a Axia Plataforma, las diez de Axia REPSE, esas siete, los campos con nombre y la inserción de archivos en los anexos.
 - Los encargos ya enviados a Axia RH, Axia NOMs, Axia Compliance, Axia CYA y Axia Plataforma siguen como están (base común, 12).
