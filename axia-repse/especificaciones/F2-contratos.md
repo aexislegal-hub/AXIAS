@@ -1,12 +1,14 @@
 # AXIA REPSE — F2. Contratos de servicios especializados
 
-Especificación para programación · versión 1.3 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE; la mantiene el Cerebro (C-3). **Aprobaciones del usuario provisionales hasta su revisión final.**
+Especificación para programación · versión 1.4 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE; la mantiene el Cerebro (C-3). **Aprobaciones del usuario provisionales hasta su revisión final.**
 
 **Fuentes:** corte F2 (`axia-repse/cortes/Corte - F2 Contratos.md`, VI, con las notas de Cerebro del 18, 19 y 20/12/2026); registro, D2, D5, D7, D8, F2-1 a F2-10 y F2-R (R1 a R7); F3-R (R1); respuestas de Axia Plataforma del 19/12/2026 (firma con dos firmantes). **Lee primero** `00-base-comun-axia-repse.md` y `F1-registro.md` (REPSE_ESTADO).
 
 **Nota de Cerebro (21/12/2026, C-4), versión 1.1:** el modelo CS-1 se sustituye por el contrato base del usuario, adaptado y aprobado por él el 21/12/2026 (versión 4; correcciones aprobadas el mismo día, versión 5). Cambian las secciones 1.1, 1.2, 1.4, 3.1 a 3.3, 4 a 8 y 10 a 13 y el Impacto; las reglas, los estados y las decisiones F2-1 a F2-10 no cambian.
 
 **Nota de Cerebro (21/12/2026, C-5), versión 1.3:** el usuario eliminó el Anexo REPSE de la prestadora (CS-2). El contrato que impone un Cliente se carga y se revisa, sin anexo; lo que le falte queda como faltante de contenido mínimo. Cambian 1.1, 1.3, 3 a 6, 8, 10.2, 10.3, los casos de prueba y el Impacto.
+
+**Nota de Cerebro (21/12/2026, C-6), versión 1.4:** el usuario aprobó los convenios de prórroga (CS-3), modificatorio (CS-6, antes parte de CS-3) y de terminación (CS-5). Cambian 6.1, 10.2, los casos de prueba y el Impacto. Con esto quedan aprobados todos los textos de la prestadora.
 
 **Alcance:** el contrato de servicios u obras especializadas como **entidad única de la línea** (REPSE_CONTRATOS), en sus dos posiciones; las reglas de la posición Prestadora; el modelo de la Empresa y sus convenios (textos, sección 10). Las reglas propias de la posición Contratante (verificación del Proveedor, Anexo REPSE del contratante, visto bueno) están en `F3-contratante.md`, que usa esta misma entidad.
 
@@ -202,7 +204,8 @@ Un «No cumple» en los renglones 1 a 7 obliga al responsable a decidir, con not
 
 | Documento | Cuándo | Efecto |
 |---|---|---|
-| CS-3 Convenio de prórroga o modificación | Antes del término, o para cambiar objeto, servicios, honorarios o lugares | Prórroga: nuevo REPSE_CONTRATO_FIN; exige verificación F2-3 nueva. Entra a la lista del aviso de actualización del ICSOE (F4) |
+| CS-3 Convenio de prórroga | Antes del término | Nuevo REPSE_CONTRATO_FIN; exige verificación F2-3 nueva. Entra a la lista del aviso de actualización del ICSOE (F4) |
+| CS-6 Convenio modificatorio | Para cambiar servicios, precio, lugares o personal durante la vigencia | Valores nuevos desde la fecha en que surte efectos; no cambia el término. Si cambian los servicios, exige verificación F2-3 nueva y entra a la lista del aviso de actualización del ICSOE (F4) |
 | CS-4 Anexo B actualizado | Alerta de personas fuera del margen, o a petición | Sustituye al Anexo B anterior desde su firma |
 | CS-5 Convenio de terminación | Terminación anticipada convenida por las partes. La terminación por aviso de una sola parte no lo necesita (10.2) | Estado Terminado; tarea de reasignar (R6) |
 
@@ -702,19 +705,215 @@ Se cargan como archivo y se insertan. Mientras no se entreguen, el anexo dice: �
 
 ### 10.2 Convenios
 
-Usan la carátula del contrato para identificar a LAS PARTES y su bloque de firmas. Las remisiones a cláusulas son de CS-1; con un contrato de la contraparte se sustituyen por «conforme a lo pactado en el CONTRATO».
+*Nota de Cerebro (21/12/2026, C-6): textos aprobados por el usuario el 21/12/2026. Sustituyen los convenios de una hoja de la versión 1.0. El archivo de origen es `axia-repse/Convenios v2.docx` de los archivos del proyecto.*
 
-> **CS-3 Convenio de [SI prórroga]prórroga[FIN SI][SI modificación]modificación[FIN SI] del contrato {{REPSE_CONTRATO_NUMERO}}.** LAS PARTES del contrato de prestación de servicios especializados número {{REPSE_CONTRATO_NUMERO}}, de fecha {{REPSE_CONTRATO_FECHA}}, convienen:
+Los tres convenios empiezan con el antecedente del contrato original y de sus convenios anteriores, y terminan con el bloque de firmas de la carátula. El de prórroga y el modificatorio repiten completos los servicios, los lugares, el personal y el precio, aunque no cambien (decisión del usuario).
+
+#### CS-3 Convenio de prórroga
+
+> **CONVENIO DE PRÓRROGA DEL CONTRATO DE PRESTACIÓN DE SERVICIOS ESPECIALIZADOS NÚMERO {{REPSE_CONTRATO_NUMERO}}**
 >
-> PRIMERA. [SI prórroga]Prorrogar su vigencia hasta el {{nuevo término}}.[FIN SI][SI modificación]Modificar [lista de lo que cambia: objeto y Anexo B · honorarios · lugares y Anexo B], en los términos que se anexan.[FIN SI]
+> CONVENIO DE PRÓRROGA que celebran, por una parte, EL PRESTADOR, {{PATRON_RAZON_SOCIAL}}[SI PATRON_TIPO_PERSONA = Moral], representada por {{REP_NOMBRE}}, en su carácter de {{REP_CARACTER}}[FIN SI]; y por la otra, EL CLIENTE, {{CLIENTE_RAZON_SOCIAL}}[SI CLIENTE_TIPO_PERSONA = Moral], representada por {{CLIENTE_REP_NOMBRE}}, en su carácter de {{CLIENTE_REP_CARACTER}}[FIN SI], a quienes en su conjunto se les denominará LAS PARTES, conforme a los siguientes:
 >
-> SEGUNDA. EL CLIENTE ratifica, a la fecha de este convenio, su declaración de que los servicios no forman parte de su objeto social ni de su actividad económica preponderante.
+> **ANTECEDENTES**
 >
-> TERCERA. Subsisten las demás estipulaciones del CONTRATO.
+> I. Con fecha {{REPSE_CONTRATO_FECHA}}, LAS PARTES celebraron el contrato de prestación de servicios especializados número {{REPSE_CONTRATO_NUMERO}} (en adelante, el CONTRATO), por el que EL PRESTADOR se obligó a prestar al CLIENTE los servicios especializados consistentes en {{REPSE_CONTRATO_OBJETO}}.
 >
-> **CS-4 Anexo B actualizado del contrato {{REPSE_CONTRATO_NUMERO}}.** Es el Anexo B de 10.1 con los datos vigentes y su propia REPSE_CONTRATO_ANEXO_B_FECHA. Debajo de la fecha agrega: «Sustituye al Anexo B de fecha {{fecha del Anexo B anterior}}.»
+> II. La vigencia del CONTRATO se pactó del {{REPSE_CONTRATO_INICIO}} al {{término pactado originalmente}}.
 >
-> **CS-5 Convenio de terminación del contrato {{REPSE_CONTRATO_NUMERO}}.** LAS PARTES convienen dar por terminado el CONTRATO [SI total]en su totalidad[FIN SI][SI parcial]respecto de los servicios de la actividad «{{actividad}}»[FIN SI] a partir del {{fecha}}, por {{causa: acuerdo de LAS PARTES · cancelación, negativa o baja de la actividad en el registro del PRESTADOR · los servicios forman parte del objeto social o de la actividad económica preponderante del CLIENTE · incumplimiento}}. EL CLIENTE pagará los servicios prestados hasta esa fecha. Subsisten, conforme a su texto, las obligaciones de documentación periódica, responsabilidad laboral, no contratación del personal, confidencialidad y datos personales que el CONTRATO contenga.
+> III. [POR CADA CONVENIO ANTERIOR]Con fecha {{fecha del convenio}}, LAS PARTES celebraron un convenio de {{prórroga o modificación}} del CONTRATO[SI prórroga], por el que su vigencia se extendió hasta el {{término de esa prórroga}}[FIN SI].[FIN POR CADA CONVENIO ANTERIOR]
+>
+> IV. El CONTRATO vence el {{REPSE_CONTRATO_FIN}}. LAS PARTES desean que EL PRESTADOR continúe prestando los servicios y, antes de ese vencimiento, acuerdan prorrogarlo en los términos de este convenio.
+>
+> **DECLARACIONES**
+>
+> I. Manifiesta EL PRESTADOR que:
+>
+> 1. [SI REPSE_ESTADO = Vigente]Mantiene vigente su registro de prestadora de servicios especializados, con Folio REPSE {{REPSE_FOLIO}}, conforme al aviso de registro número {{REPSE_AVISO_NUMERO}}, de fecha {{REPSE_AVISO_FECHA}}, vigente hasta el {{REPSE_VIGENCIA}}.[FIN SI][SI REPSE_ESTADO = Vencido con renovación en trámite]Cuenta con el Folio REPSE {{REPSE_FOLIO}}, cuya vigencia concluyó el {{REPSE_VIGENCIA}}, y presentó en tiempo la solicitud de renovación el {{REPSE_RENOVACION_FECHA}}, con folio de ingreso {{REPSE_RENOVACION_FOLIO}}, que se encuentra en trámite.[FIN SI]
+>
+> 2. Los servicios de este convenio corresponden a las actividades registradas en ese aviso.
+>
+> II. Manifiesta EL CLIENTE que:
+>
+> 1. Los servicios de este convenio no forman parte de [SI CLIENTE_TIPO_PERSONA = Moral]su objeto social[FIN SI][SI CLIENTE_TIPO_PERSONA = Física]las actividades económicas que tiene registradas ante el Servicio de Administración Tributaria[FIN SI] ni de su actividad económica preponderante.
+>
+> III. Manifiestan LAS PARTES que:
+>
+> 1. Se reconocen la personalidad con la que comparecen[SI alguna de LAS PARTES es persona moral] y sus representantes cuentan con facultades suficientes para celebrar este convenio, que no les han sido revocadas ni limitadas[FIN SI].
+>
+> **CLÁUSULAS**
+>
+> **PRIMERA. OBJETO.**
+>
+> 1.1. LAS PARTES prorrogan la vigencia del CONTRATO, para que EL PRESTADOR continúe prestando al CLIENTE los servicios especializados que se describen en la cláusula tercera.
+>
+> **SEGUNDA. DURACIÓN DE LA PRÓRROGA.**
+>
+> 2.1. La prórroga tendrá una duración de {{duración de la prórroga}}, que inicia el {{día siguiente al vencimiento}} y concluye el {{nuevo término}}.
+>
+> 2.2. Al concluir ese plazo, el CONTRATO solo podrá prorrogarse de nuevo mediante otro convenio por escrito firmado por LAS PARTES antes de su término.
+>
+> **TERCERA. SERVICIOS.**
+>
+> 3.1. Durante la prórroga, EL PRESTADOR prestará al CLIENTE los siguientes servicios especializados:
+>
+> | Descripción del servicio | Actividad registrada que lo ampara (Anexo A) | Contraprestación (más IVA) |
+> |---|---|---|
+> | [POR CADA SERVICIO]{{REPSE_CONTRATO_SERVICIO_DESCRIPCION}} | {{REPSE_CONTRATO_SERVICIO_ACTIVIDAD}} | {{REPSE_CONTRATO_SERVICIO_PRECIO}}[FIN POR CADA SERVICIO] |
+>
+> 3.2. Los servicios se prestarán en los lugares y con el número aproximado de personas trabajadoras del PRESTADOR siguientes:
+>
+> | Lugar | Tipo | Domicilio | Personas trabajadoras (aprox.) |
+> |---|---|---|---|
+> | [POR CADA LUGAR]{{REPSE_CONTRATO_LUGAR_NOMBRE}} | {{REPSE_CONTRATO_LUGAR_TIPO}} | {{REPSE_CONTRATO_LUGAR_DOMICILIO}} | {{REPSE_CONTRATO_LUGAR_PERSONAS}}[FIN POR CADA LUGAR] |
+> | Total |  |  | {{REPSE_CONTRATO_PERSONAS}} |
+>
+> 3.3. Lo señalado en esta cláusula sustituye, durante la prórroga, al Anexo B del CONTRATO.
+>
+> **CUARTA. PRECIO Y FORMA DE PAGO.**
+>
+> 4.1. [SI REPSE_CONTRATO_MODALIDAD_PAGO = Iguala]EL CLIENTE pagará al PRESTADOR, por los servicios señalados, una iguala mensual de {{REPSE_CONTRATO_MONTO}}, más el impuesto al valor agregado.[FIN SI][SI REPSE_CONTRATO_MODALIDAD_PAGO = Por evento]EL CLIENTE pagará al PRESTADOR los servicios efectivamente prestados en el mes, conforme a los precios señalados en la cláusula 3.1, más el impuesto al valor agregado.[FIN SI][SI REPSE_CONTRATO_MODALIDAD_PAGO = Mixto]EL CLIENTE pagará al PRESTADOR una iguala mensual de {{REPSE_CONTRATO_MONTO}} y, por separado, los servicios que la excedan, conforme a los precios señalados en la cláusula 3.1, ambos más el impuesto al valor agregado.[FIN SI]
+>
+> 4.2. Este precio rige a partir del inicio de la prórroga. La facturación, el plazo y la forma de pago serán los pactados en el CONTRATO.
+>
+> **QUINTA. SUBSISTENCIA DEL CONTRATO.**
+>
+> 5.1. Este convenio forma parte del CONTRATO y no constituye novación. Subsisten, con toda su fuerza legal, las estipulaciones del CONTRATO y de sus anexos que no se modifican en este convenio.
+>
+> Leído que fue el presente convenio por LAS PARTES y manifestándose sabedoras de sus alcances, lo firman de plena conformidad[SI firma autógrafa] en 2 originales[FIN SI], en {{lugar de firma del convenio}}, el {{fecha de firma del convenio}}.
+
+#### CS-6 Convenio modificatorio
+
+> **CONVENIO MODIFICATORIO DEL CONTRATO DE PRESTACIÓN DE SERVICIOS ESPECIALIZADOS NÚMERO {{REPSE_CONTRATO_NUMERO}}**
+>
+> CONVENIO MODIFICATORIO que celebran, por una parte, EL PRESTADOR, {{PATRON_RAZON_SOCIAL}}[SI PATRON_TIPO_PERSONA = Moral], representada por {{REP_NOMBRE}}, en su carácter de {{REP_CARACTER}}[FIN SI]; y por la otra, EL CLIENTE, {{CLIENTE_RAZON_SOCIAL}}[SI CLIENTE_TIPO_PERSONA = Moral], representada por {{CLIENTE_REP_NOMBRE}}, en su carácter de {{CLIENTE_REP_CARACTER}}[FIN SI], a quienes en su conjunto se les denominará LAS PARTES, conforme a los siguientes:
+>
+> **ANTECEDENTES**
+>
+> I. Con fecha {{REPSE_CONTRATO_FECHA}}, LAS PARTES celebraron el contrato de prestación de servicios especializados número {{REPSE_CONTRATO_NUMERO}} (en adelante, el CONTRATO), por el que EL PRESTADOR se obligó a prestar al CLIENTE los servicios especializados consistentes en {{REPSE_CONTRATO_OBJETO}}.
+>
+> II. La vigencia del CONTRATO se pactó del {{REPSE_CONTRATO_INICIO}} al {{término pactado originalmente}}.
+>
+> III. [POR CADA CONVENIO ANTERIOR]Con fecha {{fecha del convenio}}, LAS PARTES celebraron un convenio de {{prórroga o modificación}} del CONTRATO[SI prórroga], por el que su vigencia se extendió hasta el {{término de esa prórroga}}[FIN SI].[FIN POR CADA CONVENIO ANTERIOR]
+>
+> IV. El CONTRATO está vigente hasta el {{REPSE_CONTRATO_FIN}}. LAS PARTES desean modificarlo en los términos de este convenio.
+>
+> **DECLARACIONES**
+>
+> I. Manifiesta EL PRESTADOR que:
+>
+> 1. [SI REPSE_ESTADO = Vigente]Mantiene vigente su registro de prestadora de servicios especializados, con Folio REPSE {{REPSE_FOLIO}}, conforme al aviso de registro número {{REPSE_AVISO_NUMERO}}, de fecha {{REPSE_AVISO_FECHA}}, vigente hasta el {{REPSE_VIGENCIA}}.[FIN SI][SI REPSE_ESTADO = Vencido con renovación en trámite]Cuenta con el Folio REPSE {{REPSE_FOLIO}}, cuya vigencia concluyó el {{REPSE_VIGENCIA}}, y presentó en tiempo la solicitud de renovación el {{REPSE_RENOVACION_FECHA}}, con folio de ingreso {{REPSE_RENOVACION_FOLIO}}, que se encuentra en trámite.[FIN SI]
+>
+> 2. Los servicios de este convenio corresponden a las actividades registradas en ese aviso.
+>
+> II. Manifiesta EL CLIENTE que:
+>
+> 1. Los servicios de este convenio no forman parte de [SI CLIENTE_TIPO_PERSONA = Moral]su objeto social[FIN SI][SI CLIENTE_TIPO_PERSONA = Física]las actividades económicas que tiene registradas ante el Servicio de Administración Tributaria[FIN SI] ni de su actividad económica preponderante.
+>
+> III. Manifiestan LAS PARTES que:
+>
+> 1. Se reconocen la personalidad con la que comparecen[SI alguna de LAS PARTES es persona moral] y sus representantes cuentan con facultades suficientes para celebrar este convenio, que no les han sido revocadas ni limitadas[FIN SI].
+>
+> **CLÁUSULAS**
+>
+> **PRIMERA. OBJETO.**
+>
+> 1.1. LAS PARTES modifican {{lo que cambia: los servicios, los lugares de prestación, el personal estimado o el precio}} del CONTRATO a partir del {{fecha en que surte efectos}}, para quedar en los términos de las cláusulas siguientes. La vigencia del CONTRATO no cambia.
+>
+> **SEGUNDA. SERVICIOS.**
+>
+> 2.1. A partir de esa fecha, EL PRESTADOR prestará al CLIENTE los siguientes servicios especializados:
+>
+> | Descripción del servicio | Actividad registrada que lo ampara (Anexo A) | Contraprestación (más IVA) |
+> |---|---|---|
+> | [POR CADA SERVICIO]{{REPSE_CONTRATO_SERVICIO_DESCRIPCION}} | {{REPSE_CONTRATO_SERVICIO_ACTIVIDAD}} | {{REPSE_CONTRATO_SERVICIO_PRECIO}}[FIN POR CADA SERVICIO] |
+>
+> 2.2. Los servicios se prestarán en los lugares y con el número aproximado de personas trabajadoras del PRESTADOR siguientes:
+>
+> | Lugar | Tipo | Domicilio | Personas trabajadoras (aprox.) |
+> |---|---|---|---|
+> | [POR CADA LUGAR]{{REPSE_CONTRATO_LUGAR_NOMBRE}} | {{REPSE_CONTRATO_LUGAR_TIPO}} | {{REPSE_CONTRATO_LUGAR_DOMICILIO}} | {{REPSE_CONTRATO_LUGAR_PERSONAS}}[FIN POR CADA LUGAR] |
+> | Total |  |  | {{REPSE_CONTRATO_PERSONAS}} |
+>
+> 2.3. Lo señalado en esta cláusula sustituye al Anexo B del CONTRATO.
+>
+> **TERCERA. PRECIO Y FORMA DE PAGO.**
+>
+> 3.1. [SI REPSE_CONTRATO_MODALIDAD_PAGO = Iguala]EL CLIENTE pagará al PRESTADOR, por los servicios señalados, una iguala mensual de {{REPSE_CONTRATO_MONTO}}, más el impuesto al valor agregado.[FIN SI][SI REPSE_CONTRATO_MODALIDAD_PAGO = Por evento]EL CLIENTE pagará al PRESTADOR los servicios efectivamente prestados en el mes, conforme a los precios señalados en la cláusula 2.1, más el impuesto al valor agregado.[FIN SI][SI REPSE_CONTRATO_MODALIDAD_PAGO = Mixto]EL CLIENTE pagará al PRESTADOR una iguala mensual de {{REPSE_CONTRATO_MONTO}} y, por separado, los servicios que la excedan, conforme a los precios señalados en la cláusula 2.1, ambos más el impuesto al valor agregado.[FIN SI]
+>
+> 3.2. Este precio rige a partir del {{fecha en que surte efectos}}. La facturación, el plazo y la forma de pago serán los pactados en el CONTRATO.
+>
+> **CUARTA. SUBSISTENCIA DEL CONTRATO.**
+>
+> 4.1. Este convenio forma parte del CONTRATO y no constituye novación. Subsisten, con toda su fuerza legal, las estipulaciones del CONTRATO y de sus anexos que no se modifican en este convenio.
+>
+> Leído que fue el presente convenio por LAS PARTES y manifestándose sabedoras de sus alcances, lo firman de plena conformidad[SI firma autógrafa] en 2 originales[FIN SI], en {{lugar de firma del convenio}}, el {{fecha de firma del convenio}}.
+
+#### CS-5 Convenio de terminación
+
+> **CONVENIO DE TERMINACIÓN DEL CONTRATO DE PRESTACIÓN DE SERVICIOS ESPECIALIZADOS NÚMERO {{REPSE_CONTRATO_NUMERO}}**
+>
+> CONVENIO DE TERMINACIÓN que celebran, por una parte, EL PRESTADOR, {{PATRON_RAZON_SOCIAL}}[SI PATRON_TIPO_PERSONA = Moral], representada por {{REP_NOMBRE}}, en su carácter de {{REP_CARACTER}}[FIN SI]; y por la otra, EL CLIENTE, {{CLIENTE_RAZON_SOCIAL}}[SI CLIENTE_TIPO_PERSONA = Moral], representada por {{CLIENTE_REP_NOMBRE}}, en su carácter de {{CLIENTE_REP_CARACTER}}[FIN SI], a quienes en su conjunto se les denominará LAS PARTES, conforme a los siguientes:
+>
+> **ANTECEDENTES**
+>
+> I. Con fecha {{REPSE_CONTRATO_FECHA}}, LAS PARTES celebraron el contrato de prestación de servicios especializados número {{REPSE_CONTRATO_NUMERO}} (en adelante, el CONTRATO), por el que EL PRESTADOR se obligó a prestar al CLIENTE los servicios especializados consistentes en {{REPSE_CONTRATO_OBJETO}}.
+>
+> II. La vigencia del CONTRATO se pactó del {{REPSE_CONTRATO_INICIO}} al {{término pactado originalmente}}.
+>
+> III. [POR CADA CONVENIO ANTERIOR]Con fecha {{fecha del convenio}}, LAS PARTES celebraron un convenio de {{prórroga o modificación}} del CONTRATO[SI prórroga], por el que su vigencia se extendió hasta el {{término de esa prórroga}}[FIN SI].[FIN POR CADA CONVENIO ANTERIOR]
+>
+> IV. El CONTRATO está vigente hasta el {{REPSE_CONTRATO_FIN}}. LAS PARTES desean darlo por terminado de forma anticipada, por [SI acuerdo]así convenir a sus intereses[FIN SI][SI registro]la cancelación del registro del PRESTADOR, la negativa de su renovación o la baja de una actividad registrada[FIN SI][SI objeto del CLIENTE]formar parte los servicios del objeto social o de la actividad económica preponderante del CLIENTE[FIN SI][SI incumplimiento]incumplimiento de {{parte que incumplió}}[FIN SI].
+>
+> **DECLARACIONES**
+>
+> I. Manifiestan LAS PARTES que:
+>
+> 1. Se reconocen la personalidad con la que comparecen[SI alguna de LAS PARTES es persona moral] y sus representantes cuentan con facultades suficientes para celebrar este convenio, que no les han sido revocadas ni limitadas[FIN SI].
+>
+> **CLÁUSULAS**
+>
+> **PRIMERA. OBJETO.**
+>
+> 1.1. LAS PARTES dan por terminado el CONTRATO [SI total]en su totalidad[FIN SI][SI parcial]únicamente respecto de los servicios de la actividad «{{actividad}}»[FIN SI] a partir del {{fecha de terminación}}.
+>
+> **SEGUNDA. PAGO.**
+>
+> 2.1. EL CLIENTE pagará al PRESTADOR los servicios prestados hasta esa fecha, al precio y en el plazo pactados en el CONTRATO.
+>
+> **TERCERA. OBLIGACIONES QUE SUBSISTEN.**
+>
+> 3.1. Subsisten, conforme a su texto, las obligaciones del CONTRATO sobre documentación periódica, responsabilidad laboral, no contratación del personal, confidencialidad y datos personales.[SI parcial] Los demás servicios continúan en los términos del CONTRATO.[FIN SI]
+>
+> Leído que fue el presente convenio por LAS PARTES y manifestándose sabedoras de sus alcances, lo firman de plena conformidad[SI firma autógrafa] en 2 originales[FIN SI], en {{lugar de firma del convenio}}, el {{fecha de firma del convenio}}.
+
+#### CS-4 Anexo B actualizado
+
+Es el Anexo B de 10.1 con los datos vigentes y su propia REPSE_CONTRATO_ANEXO_B_FECHA. Debajo de la fecha agrega: «Sustituye al Anexo B de fecha {{fecha del Anexo B anterior}}.» Se usa cuando solo cambian los lugares o el personal dentro de lo pactado (cláusulas 3.5 y 11.1.9 de CS-1); si cambian los servicios o el precio, se usa CS-6.
+
+#### Datos de los convenios
+
+Se guardan con cada convenio en REPSE_CONTRATO_DOCUMENTOS; no son variables nuevas.
+
+| Dato en el texto | De dónde sale | Validación |
+|---|---|---|
+| Término pactado originalmente | S: término del contrato original, antes de cualquier prórroga | — |
+| Convenios anteriores (fecha, tipo y término de cada prórroga) | S: convenios firmados del contrato, del más antiguo al más reciente. Sin convenios, el antecedente se omite y los demás se recorren | — |
+| Nuevo término | Captura | Posterior a REPSE_CONTRATO_FIN |
+| Día siguiente al vencimiento | S: REPSE_CONTRATO_FIN + 1 día | — |
+| Duración de la prórroga | S: del día siguiente al vencimiento al nuevo término, en meses completos; si no son exactos, en meses y días | — |
+| Lo que cambia (CS-6) | Captura, una o más: los servicios · los lugares de prestación · el personal estimado · el precio | Al menos una |
+| Fecha en que surte efectos (CS-6) y fecha de terminación (CS-5) | Captura | Dentro de la vigencia del contrato |
+| Servicios, lugares, personal, modalidad y precio | Se precargan los vigentes; el responsable los confirma o los cambia. Los campos del contrato toman los valores nuevos al iniciar la prórroga o al surtir efectos el convenio | Las de 1.1 y 3.1 |
+| Total o parcial, actividad, causa y parte que incumplió (CS-5) | Captura | Actividad obligatoria si es parcial; parte, si la causa es incumplimiento |
+| Lugar y fecha de firma del convenio | Captura; la fecha se imprime en blanco y se registra al firmar, como en 10 | Prórroga: última firma no posterior a REPSE_CONTRATO_FIN |
+
+**Reglas**
+
+- **Antecedentes y declaraciones:** la numeración se recorre cuando un renglón se omite; ningún texto remite a ellos por número.
+- **Contrato de la contraparte (sección 5):** los convenios se generan igual. Donde el texto dice «Anexo B del CONTRATO» se imprime «descripción de los servicios del CONTRATO», y la tabla de servicios va sin «(Anexo A)».
+- **Bloqueos:** los de 3.1 aplican a CS-3 y CS-6. CS-5 se genera siempre, también con el registro cancelado o vencido.
+- **Prórroga firmada después del término:** no se registra como prórroga (cláusula 9.3 de CS-1); el contrato queda Vencido y hace falta uno nuevo.
 
 **Terminación por aviso de una de las partes** (cláusulas 9.2 y 18.1 de CS-1, treinta días hábiles de anticipación): no necesita CS-5. El responsable carga el aviso con su constancia de entrega y la fecha en que surte efectos; ese día el contrato pasa a Terminado y se abre la tarea de reasignar (R6).
 
@@ -768,6 +967,8 @@ Las de 1.1, 1.2 y 1.4 con su tipo y validación. Además:
 | 8 | Contrato de la contraparte con «No cumple» en número de personas | Decisión: pedir al Cliente que lo complete o «Con faltante de contenido mínimo» con rojo permanente; los oficios se permiten |
 | 9 | Hoy = término − 60 días sin prórroga | Amarillo; a 30, rojo; al vencer, Vencido y tarea a Axia RH de reasignar |
 | 10 | Prórroga sin verificación nueva | CS-3 no se genera |
+| 10 bis | Segunda prórroga, de seis meses, sin cambios en servicios ni precio | Antecedentes: contrato original, su vigencia, la primera prórroga con su término y el vencimiento; duración «seis meses» con inicio y fin; servicios, lugares, personal y precio impresos completos |
+| 10 ter | Convenio de prórroga con última firma posterior a REPSE_CONTRATO_FIN | No se registra como prórroga; contrato Vencido |
 | 11 | 12 personas asignadas a un lugar con 8 en el Anexo B, margen 20 % | Amarillo y propuesta de CS-4; rojo al mes |
 | 12 | Cancelación notificada con 2 contratos CS-1 y 2 de la contraparte, uno con aviso de cancelación pactado y otro sin él | 3 correos preparados con plazo de 5 días hábiles, dos citan la cláusula 11.4 y uno «nuestro contrato» sin cláusula; 1 marcado «Sin obligación pactada»; contratos «Suspendido por registro» |
 | 13 | Baja de una de dos actividades del contrato | Contrato Vigente con la actividad suspendida; aviso F2-5 con el texto de baja |
@@ -806,7 +1007,7 @@ Las de 1.1, 1.2 y 1.4 con su tipo y validación. Además:
 - **Cambian los valores de REPSE_CONTRATO_VIA (C-5):** en posición Prestadora, Modelo de la Empresa · Contrato de la contraparte. El valor «con Anexo REPSE» queda solo para la posición Contratante (F3).
 - **Variables nuevas que decide Axia RH** (encargo del 21/12/2026): PATRON_ACTA_DATOS, REP_PODER_DATOS, PATRON_CUENTA_COBRO, CLIENTE_ACTA_DATOS, CLIENTE_REP_PODER_DATOS, CLIENTE_CURP y CLIENTE_TELEFONO (1.4).
 - **Se precisan:** REPSE_CONTRATO_POSICION, REPSE_CONTRATO_PROVEEDOR, REPSE_CONTRATO_PERSONAL_PROVEEDOR y REPSE_CONTRATO_AREA_USUARIA (de F3) son campos de esta entidad; REPSE_RENOVACION_FECHA y REPSE_RENOVACION_FOLIO se calculan en F1.
-- **Documentos nuevos para el catálogo de la plataforma:** CS-1 Contrato (Prestadora), CS-3 Convenio de prórroga o modificación, CS-4 Anexo B actualizado, CS-5 Convenio de terminación (encargo a Axia Plataforma: tipos de documento y firma).
+- **Documentos nuevos para el catálogo de la plataforma:** CS-1 Contrato (Prestadora), CS-3 Convenio de prórroga, CS-4 Anexo B actualizado, CS-5 Convenio de terminación, CS-6 Convenio modificatorio (encargo a Axia Plataforma: tipos de documento y firma).
 - **Variables de Axia RH que se leen de otro origen con Axia REPSE** (encargo del 17/12/2026): SERVICIO_CONTRATO_FECHA, CLIENTE_ACTIVIDAD_REPSE, CLIENTE_DECLARACION_FECHA.
 - **Variables nuevas del catálogo de clientes REPSE, de Axia RH** (encargo del 17/12/2026): CLIENTE_TIPO_PERSONA, CLIENTE_DOMICILIO_FISCAL, CLIENTE_REP_NOMBRE, CLIENTE_REP_CARACTER, CLIENTE_CORREO_ENTREGAS, CLIENTE_OBJETO_SOCIAL, CLIENTE_ACTIVIDAD_PREPONDERANTE.
-- **Textos:** CS-1 aprobado por el usuario el 21/12/2026 (C-4). CS-2 eliminado por el usuario el mismo día (C-5). Quedan para su revisión final los convenios CS-3 a CS-5.
+- **Textos:** CS-1 aprobado por el usuario el 21/12/2026 (C-4). CS-2 eliminado por el usuario el mismo día (C-5). CS-3, CS-5 y CS-6 aprobados el mismo día (C-6). No quedan textos de la prestadora por revisar.

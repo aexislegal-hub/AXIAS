@@ -334,7 +334,7 @@ A3, A4 y A13 no necesitan texto propio: los cubren las cláusulas 3.1 a 3.6, 9.1
 
 **Anexos A y B:** los de CC-1, con las denominaciones de este anexo. En el B se omite la contraprestación, que rige el contrato del Proveedor.
 
-Convenios de prórroga, Anexo B actualizado y terminación: los de F2 (CS-3 a CS-5), con el Proveedor como EL PRESTADOR y la Empresa como EL CLIENTE. En CS-3, la cláusula SEGUNDA queda igual: la ratifica la Empresa con su nueva verificación (3.4).
+Convenios de prórroga, Anexo B actualizado y terminación: los de F2 (CS-3 a CS-6), con el Proveedor como EL PRESTADOR y la Empresa como EL CLIENTE. En CS-3 y CS-6, la declaración I la hace el Proveedor con sus datos REPSE_PROVEEDOR_*, y la II, la Empresa con su nueva verificación (3.4).
 
 ---
 
