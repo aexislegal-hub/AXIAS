@@ -1,6 +1,6 @@
 # AXIA REPSE — F4. Obligaciones periódicas de la prestadora
 
-Especificación para programación · versión 1.0 · 20/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
+Especificación para programación · versión 1.1 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
 
 **Fuentes:** corte F4 (`axia-repse/cortes/Corte - F4 Obligaciones periódicas.md`, VI, con la nota de Cerebro del 18/12/2026); registro, D3, D4, D5, F4-1 a F4-6, F4-R (R1 a R8), C-1; corte F5, R5 y VI.5 (congruencia). **Lee primero** `00-base-comun-axia-repse.md` (lector de XML, envíos, tablas) y `F2-contratos.md`.
 
@@ -148,7 +148,7 @@ Con REPSE_ESTADO = Vencido con renovación en trámite, la línea del registro d
 |---|---|
 | CFDI con método PUE | Fecha del CFDI, salvo que el responsable capture otra (bitácora) |
 | CFDI con método PPD | Fecha de cada complemento de pago; cada uno alimenta el paquete de su mes |
-| Sin XML de pago | Captura manual del responsable con su fuente (aviso del Cliente conforme a la cláusula 10, estado de cuenta), en bitácora |
+| Sin XML de pago | Captura manual del responsable con su fuente (aviso del Cliente conforme a la cláusula 6.4 de CS-1 o la 5.2 del Anexo REPSE, estado de cuenta), en bitácora |
 | Sin cobro a SIN_COBRO días naturales de la emisión | Amarillo «¿Ya te pagaron?» |
 
 Un pago parcial genera su propio plazo y su propio paquete del mes en que se cobró.
@@ -209,7 +209,7 @@ REPSE_APLICA (Axia RH) · CLIENTE_RAZON_SOCIAL, CLIENTE_RFC, CLIENTE_CORREO_ENTR
 | Pendiente (corte F4, VII) | Qué se programa mientras tanto |
 |---|---|
 | VII.1 RMF 2026 y 2027: facilidad que sustituya la documentación | Se entrega lo que exigen la LISR y la LIVA |
-| VII.2 Guía del SISUB (datos continuos, sin actividad, monto) | La hoja incluye los contratos vigentes de periodos anteriores, marcados; el monto se muestra |
+| VII.2 Guía del SISUB (datos continuos, sin actividad, monto) | La hoja incluye los contratos vigentes de periodos anteriores, marcados; el monto se muestra. Con REPSE_CONTRATO_MODALIDAD_PAGO = Por evento no hay monto en el contrato (C-4, 21/12/2026): la hoja dice «Por evento» y muestra los precios del Anexo B |
 | VII.3 LSS 15-A literal | Sin efecto en las reglas |
 | VII.6 Contenido de los acuses y de la cédula del SUA | Acuses y cédula como entrega contractual se habilitan cuando se confirme que no muestran otros clientes; mientras tanto, el renglón aparece con la marca «Revisa que no contenga datos de otros clientes» y exige confirmación |
 | VII.7 Multa del CFF 82 fr. XLI | T5 sin cifra |

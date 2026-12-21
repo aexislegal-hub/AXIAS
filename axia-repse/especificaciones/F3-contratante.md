@@ -1,8 +1,10 @@
 # AXIA REPSE — F3. Verificación de proveedores (posición de contratante)
 
-Especificación para programación · versión 1.0 · 20/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final. Segunda etapa del producto (D1):** se programa después de F1, F2, F4, F5 y F6, salvo el catálogo único de proveedores (sección 2), que se programa con F2 porque lo leen F2-4 y la NOM-017.
+Especificación para programación · versión 1.1 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE; la mantiene el Cerebro (C-3). **Aprobaciones del usuario provisionales hasta su revisión final. Segunda etapa del producto (D1):** se programa después de F1, F2, F4, F5 y F6, salvo el catálogo único de proveedores (sección 2), que se programa con F2 porque lo leen F2-4 y la NOM-017.
 
 **Fuentes:** corte F3 (`axia-repse/cortes/Corte - F3 Contratante.md`, VI); registro, D3, D4, D5, D7, D8, F3-1 a F3-7 y F3-R (R1 a R11). **Lee primero** `00-base-comun-axia-repse.md`, `F2-contratos.md` (entidad de contratos) y `F5-materialidad.md` (expediente de las dos posiciones).
+
+**Nota de Cerebro (21/12/2026, C-4), versión 1.1:** CC-1 (10.1) toma la estructura del contrato base del usuario; los Anexos A y B siguen el nuevo formato de F2 (A, aviso de registro; B, servicios, lugares y personal), y CC-2 ajusta sus remisiones a ellos. No cambian las decisiones F3-1 a F3-7.
 
 **Alcance:** «la Empresa» es la contratante (beneficiaria) y **«el Proveedor»** la prestadora que la Empresa contrata. Catálogo único de proveedores, clasificación del contrato, verificación previa con bloqueo, contrato en posición Contratante y su Anexo REPSE, CFDI recibidos y visto bueno de pago, documentación de cada pago, estado del riesgo, reclamaciones. **El Proveedor no entra a la plataforma ni sube nada (D3):** la Empresa carga lo que recibe. **La plataforma no paga:** el pago se ejecuta fuera.
 
@@ -59,6 +61,7 @@ Especificación para programación · versión 1.0 · 20/12/2026 · Hilo «Redac
 | Datos del padrón | Folio REPSE, número y fecha del aviso, vigencia y actividades tal como aparecen |
 | Folio de ingreso de la renovación | Obligatorio con «Vencido con renovación en trámite» (lo da el Proveedor; se carga su acuse) |
 | Archivo de la consulta | Captura o PDF; obligatorio |
+| Aviso de registro entregado por el Proveedor | PDF; opcional. Se inserta en el Anexo A del contrato (10.1 y 10.2) |
 | Quién y origen | B; manual · automática (solo si se confirma F-2) **[DEPENDE PLATAFORMA F-2]** |
 
 Se crea desde la ficha del Proveedor o desde el renglón del Proveedor en la revisión mensual (base común, 4), sin recaptura.
@@ -120,7 +123,7 @@ Los de F2 (sección 2). **Vigente** = ejemplar firmado por ambas partes; Proveed
 
 ### 4.3 Vías y bloqueo de generación
 
-- **(a) Modelo de la Empresa** (CC-1, sección 10.1), con las cláusulas del Anexo integradas.
+- **(a) Modelo de la Empresa** (CC-1, sección 10.1), con la estructura de CS-1 y el contenido de las cláusulas A1 a A13 integrado.
 - **(b) Contrato del Proveedor cargado,** con la lista de revisión de F2 (sección 5) y el **Anexo REPSE del contratante** (CC-2, sección 10.2) para cubrir lo que falte. Con «Con faltante de contenido mínimo», visto bueno solo por excepción.
 - **Bloqueo** de CC-1 y CC-2: Proveedor «Sin registro vigente», actividad no amparada o conclusión «Forma parte».
 
@@ -245,31 +248,67 @@ Arial; sin marca AEXIS ni AXIA; genéricos. Los plazos contractuales quedan fijo
 
 ### 10.1 CC-1 Contrato de prestación de servicios especializados (modelo de la Empresa, posición Contratante)
 
-> CONTRATO DE PRESTACIÓN DE SERVICIOS ESPECIALIZADOS que celebran, por una parte, {{PATRON_RAZON_SOCIAL}}, representada por {{REP_NOMBRE}} en su carácter de {{REP_CARACTER}}, a quien en lo sucesivo se denominará «la Empresa», y por la otra, {{REPSE_PROVEEDOR_RAZON_SOCIAL}}[SI REPSE_PROVEEDOR_TIPO_PERSONA = Moral], representada por {{REPSE_PROVEEDOR_REP_NOMBRE}} en su carácter de {{REPSE_PROVEEDOR_REP_CARACTER}}[FIN SI], a quien en lo sucesivo se denominará «el Proveedor», al tenor de las siguientes declaraciones y cláusulas.
+*Nota de Cerebro (21/12/2026, C-4): CC-1 toma la estructura y el texto de CS-1, el contrato base del usuario (F2, 10.1), en lugar del texto corrido de la versión 1.0. El contenido que protege a la Empresa como contratante (A1 a A13) no cambia: se acomoda en las cláusulas de ese contrato. Pendiente de la revisión final del usuario (P-2).*
 
-Se integra con: las cláusulas A1 a A13 del Anexo (10.2) como cláusulas 1 a 13, y estas:
+**Denominaciones:** «EL CLIENTE» es la Empresa y «EL PRESTADOR» es el Proveedor. **Orden, composición y numeración:** los de CS-1 (F2, 10). Lo que no está en las tablas siguientes se imprime igual que en CS-1.
 
-> **14. Contraprestación y pago.** La Empresa pagará al Proveedor {{REPSE_CONTRATO_MONTO}}, más el impuesto al valor agregado. El Proveedor emitirá un comprobante fiscal digital por cada periodo de servicio, que identificará este contrato y el periodo que ampara. La Empresa pagará cada comprobante dentro de los treinta días naturales siguientes a su recepción, salvo lo previsto en la cláusula 6.
->
-> **15. Confidencialidad.** Cada parte guardará confidencialidad sobre la información de la otra que conozca con motivo de este contrato y solo la usará para cumplirlo. Esta obligación subsistirá después de su terminación, salvo respecto de la información que sea pública o que deba entregarse a una autoridad competente.
->
-> **16. Terminación.** Este contrato termina: a) al llegar su término sin convenio de prórroga; b) por acuerdo de las partes, que conste por escrito; c) respecto de los servicios afectados, en el supuesto de la cláusula 7; d) si la Empresa concluye que los servicios forman parte de su objeto social o de su actividad económica preponderante, mediante aviso por escrito al Proveedor, sin pena convencional ni indemnización, y e) por incumplimiento grave de cualquiera de las partes, mediante aviso por escrito a la otra con quince días naturales de anticipación, si en ese plazo el incumplimiento no se subsana. En todos los casos, la Empresa pagará los servicios recibidos hasta la fecha de terminación, sin perjuicio de la cláusula 6.
->
-> **17. Comunicaciones.** Las comunicaciones se harán por escrito a los domicilios de las declaraciones o por correo electrónico: la Empresa, {{PATRON_CORREO}}; el Proveedor, {{REPSE_PROVEEDOR_CORREO}}. Cualquier cambio surtirá efectos desde que se comunique por escrito.
->
-> **18. Firma.** Este contrato se firma por duplicado [SI firma autógrafa]en forma autógrafa[FIN SI][SI firma electrónica]mediante firma electrónica avanzada, que las partes reconocen con los mismos efectos que la autógrafa[FIN SI], en la fecha de la última firma. Forman parte de él los Anexos A y B.
+**Carátula**
 
-Anexos A (servicios y actividad del aviso del Proveedor que los ampara) y B (lugares y personal estimado), con el formato de F2.
+| Bloque | Contenido |
+|---|---|
+| Datos de identificación del PRESTADOR | Denominación o nombre: {{REPSE_PROVEEDOR_RAZON_SOCIAL}} · [SI REPSE_PROVEEDOR_TIPO_PERSONA = Moral]Representante legal/Apoderado: {{REPSE_PROVEEDOR_REP_NOMBRE}}, {{REPSE_PROVEEDOR_REP_CARACTER}}[FIN SI] · Domicilio fiscal: {{REPSE_PROVEEDOR_DOMICILIO}} · RFC: {{REPSE_PROVEEDOR_RFC}} · Correo electrónico: {{REPSE_PROVEEDOR_CORREO}} |
+| Registro REPSE del PRESTADOR | Folio REPSE: {{REPSE_PROVEEDOR_FOLIO}} · Aviso de registro: {{REPSE_PROVEEDOR_AVISO_NUMERO}}, de fecha {{REPSE_PROVEEDOR_AVISO_FECHA}} · Vigencia del registro: [SI REPSE_PROVEEDOR_ESTADO = Verificado]Hasta el {{REPSE_PROVEEDOR_VIGENCIA}}[FIN SI][SI REPSE_PROVEEDOR_ESTADO = Vencido con renovación en trámite]Concluyó el {{REPSE_PROVEEDOR_VIGENCIA}}; renovación presentada en tiempo, folio de ingreso {{folio de ingreso de la última verificación}}, en trámite[FIN SI] |
+| Datos de identificación del CLIENTE | Los renglones del PRESTADOR de CS-1 con los datos de la Empresa (PATRON_* y REP_*), sin datos bancarios |
+| Del contrato | Los de CS-1, con dos cambios: «Coordinador del PRESTADOR»: «El que EL PRESTADOR designe por escrito» · «Responsable del servicio por el CLIENTE»: {{REPSE_CONTRATO_AREA_USUARIA}} |
+
+No se imprimen los datos constitutivos, el poder, la CURP, la actividad, el teléfono ni la cuenta del Proveedor: el catálogo no los tiene y el contrato no los necesita para producir efectos. La cuenta la indica el Proveedor por escrito (cláusula 8.1).
+
+**Antecedentes, declaraciones y cláusulas que cambian**
+
+En las condiciones de CS-1, CLIENTE_TIPO_PERSONA se lee como PATRON_TIPO_PERSONA y PATRON_TIPO_PERSONA como REPSE_PROVEEDOR_TIPO_PERSONA; el bloque de firmas usa los mismos datos de la carátula.
+
+| Número | Texto en CC-1 | Origen |
+|---|---|---|
+| Antecedente I | Que EL PRESTADOR DE SERVICIOS cuenta con la estructura operativa suficiente para garantizar la ejecución de los servicios en los términos ahora pactados. | CS-1, sin la actividad principal |
+| Declaración I.6 | Se omite: EL CLIENTE es la Empresa y revisa su propio objeto en la plataforma (3.4) | A2 |
+| Declaración II.4 | Se encuentra al corriente en el cumplimiento de sus obligaciones fiscales y de seguridad social, y las personas trabajadoras que presten los servicios son suyas, están inscritas en el Instituto Mexicano del Seguro Social y reciben de él su salario y sus prestaciones. | A1 |
+| 2.2 | Forman parte del presente CONTRATO los siguientes anexos: Anexo A, Aviso de registro REPSE del PRESTADOR; Anexo B, Descripción de los servicios; y Anexo D, Reglas de seguridad y salud del CLIENTE. | CS-1, sin Anexo C |
+| 3.7 | Se omite: REPSE_CONTRATO_TERCERO es de la posición Prestadora | F2, 1.3 |
+| 4.1 | Los servicios especializados contratados mediante el presente CONTRATO se pactan con base en la información compartida por EL CLIENTE al PRESTADOR. Cualquier variación de esas condiciones solo modificará los honorarios o la vigencia mediante convenio por escrito firmado por LAS PARTES. | Ajuste a la posición |
+| 5.2 | EL PRESTADOR solo desarrollará y facturará actividades adicionales a las pactadas cuando EL CLIENTE las haya solicitado por escrito, estén amparadas por su registro y consten en un Anexo B actualizado. | Ajuste a la posición |
+| 6.3 | EL PRESTADOR entregará al CLIENTE, por cada pago que reciba, a más tardar el último día del mes siguiente a aquel en que lo reciba: copia de los comprobantes fiscales por concepto de pago de salarios de las personas trabajadoras que le hayan proporcionado el servicio; el recibo de pago de la declaración de entero de las retenciones de impuestos de esas personas; el pago de las cuotas obrero-patronales al Instituto Mexicano del Seguro Social y de las aportaciones al Instituto del Fondo Nacional de la Vivienda para los Trabajadores, y copia de la declaración del impuesto al valor agregado del periodo en que recibió el pago y del acuse de su pago. La entrega se hará mediante correo electrónico dirigido a la dirección del CLIENTE señalada en la CARÁTULA o a la que este designe por escrito. | A5 |
+| 6.4 | Mientras EL PRESTADOR no entregue la documentación de la cláusula anterior dentro de su plazo, EL CLIENTE podrá retener los pagos pendientes, sin que la retención cause intereses, penas ni otra responsabilidad a su cargo. EL CLIENTE pagará lo retenido dentro de los diez días hábiles siguientes a que reciba la documentación completa. | A6 |
+| 8.2 | Los gastos a terceros, viáticos, transporte u otros conceptos que EL PRESTADOR requiera para la ejecución de los servicios solo correrán a cargo del CLIENTE si este los autorizó previamente y por escrito. | Ajuste a la posición |
+| 8.3 | EL CLIENTE pagará cada comprobante en el plazo que LAS PARTES acuerden por escrito y, a falta de acuerdo, dentro de los treinta días naturales siguientes a su recepción, salvo lo previsto en la cláusula 6.4. | CC-1 v1.0, 14 |
+| 10.4 | EL CLIENTE, por conducto del responsable del servicio que designó en la CARÁTULA, manifestará cada mes su conformidad con los servicios o sus observaciones dentro de los diez días hábiles siguientes al cierre del mes; si no lo hace, se tendrán por recibidos para efectos de pago. Cada parte conservará esa documentación durante el plazo que exijan las disposiciones fiscales. | A9 |
+| 11.1.10 | [SI existe la cláusula de seguridad para contratistas de Axia Compliance]{{texto de la cláusula de Axia Compliance}}[FIN SI][SI no existe]Hacer que su personal cumpla las reglas de seguridad y salud del CLIENTE que integran el Anexo D y proporcionarle el equipo de protección personal que requiera la actividad.[FIN SI] **[DEPENDE AXIA COMPLIANCE]** | A12 |
+| 11.4 | Si la Secretaría del Trabajo y Previsión Social cancela el registro del PRESTADOR, niega su renovación o elimina una actividad del Anexo A, EL PRESTADOR lo comunicará al CLIENTE dentro de los cinco días hábiles siguientes a aquel en que le sea notificado. Desde la fecha de notificación quedará suspendida la prestación de los servicios afectados, sin responsabilidad para EL CLIENTE, que pagará los servicios recibidos hasta esa fecha. Si dentro de los treinta días naturales siguientes EL PRESTADOR no acredita un registro vigente que ampare esos servicios, EL CLIENTE podrá dar por terminado el CONTRATO respecto de ellos, sin pena convencional ni indemnización. | A7 |
+| 11.5 (se agrega) | Si una autoridad inspecciona al CLIENTE o le requiere información sobre estos servicios, EL PRESTADOR le entregará, dentro de los dos días hábiles siguientes a su solicitud, la lista de las personas trabajadoras que prestan los servicios en el lugar de que se trate, con su número de seguridad social, el contrato vigente y la constancia de su inscripción en el Instituto Mexicano del Seguro Social, y le dará la colaboración que la diligencia requiera. | A8 |
+| 12.1.1 | Pagarle al PRESTADOR los honorarios resultantes de los servicios objeto del presente contrato y los gastos que haya autorizado conforme a la cláusula 8.2. | Ajuste a la posición |
+| 12.1.5 | Entregar al PRESTADOR la información y documentación necesaria para la integración de su expediente como cliente. | CS-1, sin el traslado de responsabilidad al CLIENTE |
+| 12.1.8 | Se omite: F3 no decidió esta obligación a cargo de la Empresa; si procede, la fija la cláusula de Axia Compliance | A12 |
+| 14.2 | Cualquier gasto a terceros no previsto en este CONTRATO requiere la autorización previa y por escrito del CLIENTE. | Ajuste a la posición |
+| 15.2 | Se omite: REPSE_CONTRATO_NO_CONTRATACION es de la posición Prestadora | F2, 1.3 |
+| 16.1 | EL PRESTADOR solo podrá usar el nombre del CLIENTE con fines publicitarios si este lo autoriza previamente y por escrito. | Ajuste a la posición |
+| 17.2 | EL PRESTADOR es el único patrón de las personas trabajadoras que presten los servicios y responde por las obligaciones laborales, de seguridad social, de vivienda y fiscales derivadas de esas relaciones de trabajo. Si alguna de esas personas o una autoridad reclama al CLIENTE el cumplimiento de esas obligaciones, EL PRESTADOR lo atenderá a su costa y reembolsará al CLIENTE lo que este pague por ese concepto, incluidos los gastos razonables de su defensa, sin perjuicio de la responsabilidad solidaria que establece el artículo 14 de la Ley Federal del Trabajo. | A10 |
+| 19.2 | EL PRESTADOR podrá suspender la prestación de los servicios por falta de pago de honorarios vencidos, previo aviso por escrito al CLIENTE. La retención prevista en la cláusula 6.4 no es incumplimiento de pago ni da lugar a la suspensión. | Ajuste a la posición |
+| 19.3 | Cualquiera de LAS PARTES podrá dar por terminado el CONTRATO por incumplimiento grave de la otra, mediante aviso por escrito con quince días naturales de anticipación, si en ese plazo el incumplimiento no se subsana. | CC-1 v1.0, 16 e) |
+| 19.4 | Si EL CLIENTE concluye que los servicios forman parte de su objeto social o de su actividad económica preponderante, podrá dar por terminado el CONTRATO mediante aviso por escrito al PRESTADOR, sin pena convencional ni indemnización. EL CLIENTE pagará los servicios recibidos hasta esa fecha, sin perjuicio de la cláusula 6.4. | CC-1 v1.0, 16 d) |
+| 24.4 | La documentación que EL PRESTADOR entregue contiene datos personales de sus personas trabajadoras. EL CLIENTE los tratará únicamente para verificar el cumplimiento de las obligaciones fiscales, laborales y de seguridad social relacionadas con este CONTRATO y para atender requerimientos de autoridad; los conservará solo durante el plazo que exijan las disposiciones aplicables, y no los transferirá salvo a autoridades competentes. | A11 |
+
+A3, A4 y A13 no necesitan texto propio: los cubren las cláusulas 3.1 a 3.6, 9.1, 9.3 y 11.1.9 de CS-1.
+
+**Anexos.** A: el aviso de registro que el Proveedor entregó (3.1); si no lo ha entregado, el archivo de la última consulta del padrón, y el texto dice «la consulta del padrón público del registro» en lugar de «el aviso de registro». B: el de F2, con los servicios del Proveedor. No hay Anexo C. D: las reglas de seguridad y salud de la Empresa o, cuando exista, lo que pida la cláusula de Axia Compliance.
 
 ### 10.2 CC-2 Anexo REPSE del contratante (vía del contrato del Proveedor)
 
 > **ANEXO REPSE al contrato {{referencia del contrato del Proveedor}}, de fecha {{fecha}}, celebrado entre {{PATRON_RAZON_SOCIAL}} («la Empresa») y {{REPSE_PROVEEDOR_RAZON_SOCIAL}} («el Proveedor»).** Las partes agregan este anexo al contrato citado para cumplir las disposiciones sobre servicios especializados. En las materias que regula, este anexo prevalece sobre lo que disponga el contrato.
 
-> **A1. Declaraciones del Proveedor.** El Proveedor declara que [SI REPSE_PROVEEDOR_TIPO_PERSONA = Moral]es una sociedad constituida conforme a las leyes mexicanas, cuyo objeto social comprende los servicios materia de este contrato, y que su representante cuenta con facultades suficientes para obligarla[FIN SI][SI REPSE_PROVEEDOR_TIPO_PERSONA = Física]es una persona física con actividad empresarial cuyas actividades económicas comprenden los servicios materia de este contrato[FIN SI]; que su Registro Federal de Contribuyentes es {{REPSE_PROVEEDOR_RFC}} y su domicilio es {{REPSE_PROVEEDOR_DOMICILIO}}; que está inscrito en el Registro de Prestadoras de Servicios Especializados u Obras Especializadas con el Folio REPSE {{REPSE_PROVEEDOR_FOLIO}}, conforme al aviso de registro número {{REPSE_PROVEEDOR_AVISO_NUMERO}} de fecha {{REPSE_PROVEEDOR_AVISO_FECHA}}[SI REPSE_PROVEEDOR_ESTADO = Verificado], vigente hasta el {{REPSE_PROVEEDOR_VIGENCIA}}[FIN SI][SI REPSE_PROVEEDOR_ESTADO = Vencido con renovación en trámite], cuya vigencia concluyó el {{REPSE_PROVEEDOR_VIGENCIA}}, y que presentó en tiempo la solicitud de renovación con folio de ingreso {{folio de ingreso de la última verificación}}, que se encuentra en trámite[FIN SI]; que los servicios corresponden a las actividades registradas que se identifican en el Anexo A, y que las personas trabajadoras que los presten son suyas, están inscritas en el Instituto Mexicano del Seguro Social y reciben su salario y sus prestaciones de él.
+> **A1. Declaraciones del Proveedor.** El Proveedor declara que [SI REPSE_PROVEEDOR_TIPO_PERSONA = Moral]es una sociedad constituida conforme a las leyes mexicanas, cuyo objeto social comprende los servicios materia de este contrato, y que su representante cuenta con facultades suficientes para obligarla[FIN SI][SI REPSE_PROVEEDOR_TIPO_PERSONA = Física]es una persona física con actividad empresarial cuyas actividades económicas comprenden los servicios materia de este contrato[FIN SI]; que su Registro Federal de Contribuyentes es {{REPSE_PROVEEDOR_RFC}} y su domicilio es {{REPSE_PROVEEDOR_DOMICILIO}}; que está inscrito en el Registro de Prestadoras de Servicios Especializados u Obras Especializadas con el Folio REPSE {{REPSE_PROVEEDOR_FOLIO}}, conforme al aviso de registro número {{REPSE_PROVEEDOR_AVISO_NUMERO}} de fecha {{REPSE_PROVEEDOR_AVISO_FECHA}}[SI REPSE_PROVEEDOR_ESTADO = Verificado], vigente hasta el {{REPSE_PROVEEDOR_VIGENCIA}}[FIN SI][SI REPSE_PROVEEDOR_ESTADO = Vencido con renovación en trámite], cuya vigencia concluyó el {{REPSE_PROVEEDOR_VIGENCIA}}, y que presentó en tiempo la solicitud de renovación con folio de ingreso {{folio de ingreso de la última verificación}}, que se encuentra en trámite[FIN SI]; que los servicios corresponden a las actividades registradas que constan en su aviso de registro, que se agrega como Anexo A, y que las personas trabajadoras que los presten son suyas, están inscritas en el Instituto Mexicano del Seguro Social y reciben su salario y sus prestaciones de él.
 >
 > **A2. Declaración de la Empresa.** La Empresa declara que los servicios contratados no forman parte de su objeto social ni de su actividad económica preponderante.
 >
-> **A3. Objeto y lugares.** El Proveedor prestará a la Empresa los servicios especializados del Anexo A, con personal propio y bajo su exclusiva responsabilidad, en los lugares del Anexo B, con el número aproximado de personas trabajadoras que ahí se indica. Cuando la estimación cambie de forma relevante, las partes firmarán un Anexo B actualizado.
+> **A3. Objeto y lugares.** El Proveedor prestará a la Empresa los servicios especializados descritos en el Anexo B, con personal propio y bajo su exclusiva responsabilidad, en los lugares y con el número aproximado de personas trabajadoras que ahí se indican. El Anexo B identifica la actividad registrada que ampara cada servicio. Cuando la estimación cambie de forma relevante, las partes firmarán un Anexo B actualizado.
 >
 > **A4. Personal del Proveedor.** El personal del Proveedor es contratado, dirigido, supervisado y pagado exclusivamente por él. La Empresa comunicará sus requerimientos por escrito al coordinador que el Proveedor designe y no dará instrucciones directas a ese personal. El Proveedor identificará a su personal en las instalaciones de la Empresa mediante gafete o credencial con su imagen, su nombre y el nombre del Proveedor.
 >
@@ -293,7 +332,9 @@ Anexos A (servicios y actividad del aviso del Proveedor que los ampara) y B (lug
 >
 > Este anexo se firma en la fecha de la última firma. Firmas de ambas partes.
 
-Convenios de prórroga, Anexo B actualizado y terminación: los de F2 (CS-3 a CS-5), con «el Proveedor» en lugar de «el Cliente».
+**Anexos A y B:** los de CC-1, con las denominaciones de este anexo. En el B se omite la contraprestación, que rige el contrato del Proveedor.
+
+Convenios de prórroga, Anexo B actualizado y terminación: los de F2 (CS-3 a CS-5), con el Proveedor como EL PRESTADOR y la Empresa como EL CLIENTE. En CS-3, la cláusula SEGUNDA queda igual: la ratifica la Empresa con su nueva verificación (3.4).
 
 ---
 
@@ -331,6 +372,8 @@ Convenios de prórroga, Anexo B actualizado y terminación: los de F2 (CS-3 a CS
 | 13 | Requerimiento del IMSS a la Empresa como solidaria | Riesgo rojo; tarea de requerir al Proveedor; retención; REPSE-PG-06 |
 | 14 | Anticipo marcado | Visto bueno sin requisito de recepción; el pago siguiente lo exige |
 | 15 | Empresa sin Axia REPSE con contratista en la NOM-017 | Proveedor en REPSE_PROVEEDORES con razón social, RFC y folio, sin verificación |
+| 16 | Generar CC-1 | Estructura de CS-1 con las sustituciones de 10.1; sin 3.7, 12.1.8, 15.2 ni Anexo C; las demás conservan su número |
+| 17 | Generar CC-1 sin aviso entregado por el Proveedor | Anexo A con la última consulta del padrón |
 
 ---
 
@@ -341,8 +384,9 @@ Convenios de prórroga, Anexo B actualizado y terminación: los de F2 (CS-3 a CS
 | REPSE_PROVEEDOR_DOMICILIO (**nueva**) | Del proveedor | Texto por campos | Obligatoria para generar CC-1 o CC-2 | Declaración A1 |
 | REPSE_PROVEEDOR_REP_NOMBRE, REPSE_PROVEEDOR_REP_CARACTER (**nuevas**) | Del proveedor | Texto | Obligatorias con persona moral para generar CC-1 o CC-2 | Carátula y firma |
 
+- **Desde la versión 1.1 (C-4),** CC-1 usa también REPSE_CONTRATO_OBJETO, REPSE_CONTRATO_CONCEPTO_FACTURA, REPSE_CONTRATO_MODALIDAD_PAGO, REPSE_CONTRATO_LUGAR_FIRMA, REPSE_CONTRATO_ANEXO_B_FECHA, REPSE_CONTRATO_SERVICIO_PRECIO y REPSE_CONTRATO_COTIZACION (F2, Impacto) y PATRON_ACTA_DATOS y REP_PODER_DATOS (Axia RH). REPSE_PROVEEDOR_VERIFICACIONES suma el aviso entregado por el Proveedor. Sin variables nuevas del Proveedor.
 - **Por qué:** el corte F3 fijó la estructura del Anexo y del contrato, pero no los datos que necesita su carátula y su firma; sin ellos no se pueden generar. **Pedirlas al diccionario por encargo a Axia Plataforma** (las registra el Cerebro); verificadas contra el diccionario v1.27 y los cortes: no existen.
 - **Las demás variables** son las del corte F3, VI.9, ya propuestas en el encargo a Axia Plataforma del 20/12/2026.
 - **Se precisa:** «Vigente» en posición Contratante exige el Proveedor Verificado al pasar a Vigente; después, la verificación pendiente del mes solo retiene el visto bueno (3.2, 4.2).
 - **Documentos nuevos para el catálogo de la plataforma:** CC-1 Contrato (Contratante) y CC-2 Anexo REPSE del contratante.
-- **Texto nuevo de esta especificación** (para la revisión final del usuario): CC-1 y CC-2 completos; plazos contractuales de diez días hábiles para pagar lo retenido (A6), dos días hábiles para la información de inspección (A8), diez días hábiles de recepción (A9), treinta días naturales de pago (14) y quince días naturales de aviso por incumplimiento (16 e).
+- **Texto nuevo de esta especificación** (para la revisión final del usuario): CC-1 y CC-2 completos; plazos contractuales de diez días hábiles para pagar lo retenido (A6), dos días hábiles para la información de inspección (A8), diez días hábiles de recepción (A9), treinta días naturales de pago (CC-1, 8.3) y quince días naturales de aviso por incumplimiento (CC-1, 19.3). En CC-1, además, los ajustes a la posición de contratante de 10.1.

@@ -1,6 +1,6 @@
 # AXIA REPSE — F1. Registro REPSE de la Empresa prestadora
 
-Especificación para programación · versión 1.0 · 20/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
+Especificación para programación · versión 1.1 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE; la mantiene el Cerebro (C-3). **Aprobaciones del usuario provisionales hasta su revisión final.**
 
 **Fuentes:** corte F1 (`axia-repse/cortes/Corte - F1 Registro.md`, VI, con las notas de Cerebro del 18, 19 y 20/12/2026); registro, D2, D4, D5, D8, F1-1 a F1-7, C-1 y C-2. **Lee primero** `00-base-comun-axia-repse.md` (responsables, notificaciones, revisión mensual, tablas y envíos).
 
@@ -52,7 +52,8 @@ Cada aviso que la STPS emite (inscripción, renovación, actualización) es un r
 | REPSE_VENTANA_INICIO | Día 1 del mes que está VENTANA_MESES meses antes del mes de REPSE_VIGENCIA |
 | REPSE_VENTANA_FIN | Último día del mes anterior al mes de REPSE_VIGENCIA |
 | REPSE_ESTADO | Sección 3 |
-| REPSE_RENOVACION_FECHA, REPSE_RENOVACION_FOLIO | Fecha de presentación y folio de ingreso del trámite de renovación abierto; solo con REPSE_ESTADO = Vencido con renovación en trámite (los lee F2, cláusula 1) |
+| REPSE_RENOVACION_FECHA, REPSE_RENOVACION_FOLIO | Fecha de presentación y folio de ingreso del trámite de renovación abierto; solo con REPSE_ESTADO = Vencido con renovación en trámite (los lee F2: carátula y Anexo A) |
+| REPSE_AVISO_ARCHIVO, REPSE_RENOVACION_ACUSE | Archivo del aviso vigente (1.1) y acuse de presentación del trámite de renovación abierto (1.2). F2 los inserta en el Anexo A del contrato, sin volver a cargarlos. *Nota de Cerebro (21/12/2026, C-4)* |
 
 Ejemplo de ventana: vigencia al 15/06/2027 → ventana del 01/03/2027 al 31/05/2027; plazo interno (F1-3) hasta el 31/03/2027.
 
@@ -137,7 +138,7 @@ Se registran en REPSE_NOTIFICACIONES (base común, 3) con autoridad STPS. Tipos 
 - **Cuándo:** al cargar un aviso de renovación (o registrar una afirmativa ficta con su vigencia), la plataforma prepara un correo por cada Cliente con contrato en posición Prestadora en estado Vigente, Firmado por iniciar o Con faltante de contenido mínimo.
 - **Envío:** el responsable revisa la lista y confirma en lote (base común, 7). Vencimiento interno: AVISO_RENOVACION_CLIENTES. Semáforo: amarillo mientras esté en plazo; rojo vencido.
 - **Destinatario:** CLIENTE_CORREO_ENTREGAS. **Adjunto:** el aviso renovado (no contiene datos de personas trabajadoras; se admite como adjunto o enlace).
-- **Efecto contractual:** con la cláusula 6.2 del modelo, la entrega hace que el nuevo aviso sustituya al citado en el contrato sin convenio (F2).
+- **Efecto contractual:** con la cláusula 11.2 del modelo CS-1 o la 3.2 del Anexo REPSE, la entrega hace que el nuevo aviso sustituya al citado en el contrato sin convenio (F2).
 - El envío de una **actualización** se prepara igual, solo a los Clientes cuyos contratos tienen una actividad modificada.
 
 **Texto del correo (sin marca):**
@@ -148,7 +149,7 @@ Se registran en REPSE_NOTIFICACIONES (base común, 3) con autoridad STPS. Tipos 
 >
 > Le informamos que la Secretaría del Trabajo y Previsión Social renovó el registro de {{PATRON_RAZON_SOCIAL}} como prestadora de servicios especializados u obras especializadas. Folio REPSE: {{REPSE_FOLIO}}. Aviso de registro: {{REPSE_AVISO_NUMERO}}, de fecha {{REPSE_AVISO_FECHA}}. Vigencia: hasta el {{REPSE_VIGENCIA}}. Adjuntamos el aviso.
 >
-> [SI el contrato tiene la cláusula 6.2] Conforme a nuestro contrato, este aviso sustituye al citado en él a partir de esta entrega. [FIN SI]
+> [SI vía = Modelo de la Empresa o Contrato de la contraparte con Anexo REPSE] Conforme a nuestro contrato, este aviso sustituye al citado en él a partir de esta entrega. [FIN SI]
 >
 > Atentamente,
 > {{PATRON_RAZON_SOCIAL}}
@@ -242,6 +243,6 @@ REPSE_FOLIO, REPSE_VIGENCIA, REPSE_ACTIVIDADES (REPSE_ACT_NUMERO opcional, REPSE
 
 ## Impacto en el sistema
 
-- **Sin variables nuevas** respecto del corte F1 y del diccionario v1.27 (sección 14). Se precisan: REPSE_RENOVACION_FECHA y REPSE_RENOVACION_FOLIO se calculan en F1 (antes listadas en F2); REPSE_ESTADO conserva cuatro valores y la ventana se deriva de REPSE_VENTANA_INICIO y REPSE_VENTANA_FIN.
+- **Variables nuevas (C-4, 21/12/2026):** REPSE_AVISO_ARCHIVO y REPSE_RENOVACION_ACUSE, calculadas de REPSE_AVISOS y REPSE_TRAMITES; dan nombre a archivos que F1 ya pide. Las demás son las del corte F1 y del diccionario v1.27 (sección 14). Se precisan: REPSE_RENOVACION_FECHA y REPSE_RENOVACION_FOLIO se calculan en F1 (antes listadas en F2); REPSE_ESTADO conserva cuatro valores y la ventana se deriva de REPSE_VENTANA_INICIO y REPSE_VENTANA_FIN.
 - **Lee de Axia RH:** FONACOT_AFILIACION_ESTADO (C-2), PLANTILLA_NUM. **Escribe en Axia RH** con F1-1: REPSE_FOLIO, REPSE_VIGENCIA, REPSE_ACTIVIDADES. **[DEPENDE AXIA RH]**
 - **Tablas:** renglones de F1 en REPSE_TABLA_PLAZOS (VENTANA_MESES, VENTANA_INTERNO_MESES, RESOLUCION_*, UMBRAL_TAMANO, EMISION_TRAS_REQUERIMIENTO, AUDIENCIA_CANCELACION, AVISO_RENOVACION_CLIENTES) y REPSE_TABLA_REQUISITOS con la afiliación al Instituto FONACOT.

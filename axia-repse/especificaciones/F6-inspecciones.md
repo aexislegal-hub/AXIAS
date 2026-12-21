@@ -1,6 +1,6 @@
 # AXIA REPSE — F6. Preparación para inspecciones y revisiones
 
-Especificación para programación · versión 1.0 · 20/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
+Especificación para programación · versión 1.1 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
 
 **Fuentes:** corte F6 (`axia-repse/cortes/Corte - F6 Inspecciones.md`, VI, con la nota de Cerebro del 20/12/2026); registro, F6-1 a F6-5, F6-R (R1 a R10), F3-7 y F3-R (R10); Protocolo de Inspección en Materia de Subcontratación (STPS, septiembre de 2025; anexos 1 a 5). **Lee primero** `00-base-comun-axia-repse.md` y las especificaciones de F1 a F5.
 
@@ -150,7 +150,7 @@ Constatación: Registrada → En revisión de la autoridad (sin plazo) → Concl
 Variante de F6-1 para una inspección a la Empresa como beneficiaria (anexo 3), **por centro de la Empresa**:
 
 - Proveedores con personal en el centro; contrato Vigente con su contenido; verificación del registro del mes; lista de personas del Proveedor (nombre, puesto, actividad, Proveedor) de NOM017_CONTRATISTA_PERSONAL o de la lista mensual de Reforzado; comprobante de cuotas del último periodo.
-- **NSS solo si se registra una diligencia o un requerimiento** que la abarque (criterio de F6-4). Si la Empresa no tiene el NSS, la carpeta dice «Solicitado al Proveedor el {{fecha}}» en la hoja interna y la plataforma prepara la solicitud al Proveedor conforme a la cláusula 8 del Anexo del contratante (F3).
+- **NSS solo si se registra una diligencia o un requerimiento** que la abarque (criterio de F6-4). Si la Empresa no tiene el NSS, la carpeta dice «Solicitado al Proveedor el {{fecha}}» en la hoja interna y la plataforma prepara la solicitud al Proveedor conforme a la cláusula 11.5 de CC-1 o A8 del Anexo del contratante (F3).
 - Con su folio y huella; conservación C11.
 
 ---
