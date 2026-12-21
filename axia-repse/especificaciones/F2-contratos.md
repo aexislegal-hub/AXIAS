@@ -1,10 +1,10 @@
 # AXIA REPSE — F2. Contratos de servicios especializados
 
-Especificación para programación · versión 1.1 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE; la mantiene el Cerebro (C-3). **Aprobaciones del usuario provisionales hasta su revisión final.**
+Especificación para programación · versión 1.2 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE; la mantiene el Cerebro (C-3). **Aprobaciones del usuario provisionales hasta su revisión final.**
 
 **Fuentes:** corte F2 (`axia-repse/cortes/Corte - F2 Contratos.md`, VI, con las notas de Cerebro del 18, 19 y 20/12/2026); registro, D2, D5, D7, D8, F2-1 a F2-10 y F2-R (R1 a R7); F3-R (R1); respuestas de Axia Plataforma del 19/12/2026 (firma con dos firmantes). **Lee primero** `00-base-comun-axia-repse.md` y `F1-registro.md` (REPSE_ESTADO).
 
-**Nota de Cerebro (21/12/2026, C-4), versión 1.1:** el modelo CS-1 se sustituye por el contrato base del usuario, adaptado y aprobado por él el 21/12/2026 (versión 4). Cambian las secciones 1.1, 1.2, 1.4, 3.1 a 3.3, 4 a 8 y 10 a 13 y el Impacto; las reglas, los estados y las decisiones F2-1 a F2-10 no cambian.
+**Nota de Cerebro (21/12/2026, C-4), versión 1.1:** el modelo CS-1 se sustituye por el contrato base del usuario, adaptado y aprobado por él el 21/12/2026 (versión 4; correcciones aprobadas el mismo día, versión 5). Cambian las secciones 1.1, 1.2, 1.4, 3.1 a 3.3, 4 a 8 y 10 a 13 y el Impacto; las reglas, los estados y las decisiones F2-1 a F2-10 no cambian.
 
 **Alcance:** el contrato de servicios u obras especializadas como **entidad única de la línea** (REPSE_CONTRATOS), en sus dos posiciones; las reglas de la posición Prestadora; el modelo de la Empresa y el Anexo REPSE de la prestadora (textos, sección 10). Las reglas propias de la posición Contratante (verificación del Proveedor, Anexo REPSE del contratante, visto bueno) están en `F3-contratante.md`, que usa esta misma entidad.
 
@@ -232,7 +232,7 @@ Cuando el Cliente avisa un cambio (declaración I.6 de CS-1 o I.2 del Anexo REPS
 
 - **Por omisión, autógrafa:** la Empresa imprime, recaba las firmas y carga el escaneo del ejemplar firmado por ambas partes; marca «Firmado por ambas partes» con la fecha de la última firma.
 - **e.firma por enlace** del firmante externo (F2-10): disponible cuando exista la firma con varios firmantes en la plataforma. **[DEPENDE PLATAFORMA: firma con varios firmantes]** Mientras tanto, el documento con dos firmantes va en papel con carga del escaneo.
-- **La cláusula 32.1 de CS-1 dice «firma autógrafa».** Mientras el texto sea ese, CS-1 solo se firma en papel; al habilitarse la e.firma, primero se ajusta la 32.1 (sección 12).
+- **La cláusula 32.1 y el párrafo final de CS-1 se imprimen según la forma de firma** (la que se registra en REPSE_CONTRATO_DOCUMENTOS). Mientras no exista la firma con varios firmantes, siempre sale el texto de firma autógrafa.
 - La Empresa firma por su representante legal (REP_NOMBRE, REP_CARACTER).
 - Cada versión firmada se conserva en REPSE_CONTRATO_DOCUMENTOS; no se reemplaza.
 
@@ -261,7 +261,7 @@ El contrato no contiene datos de personas trabajadoras salvo el nombre del coord
 
 ## 10. Textos
 
-*Nota de Cerebro (21/12/2026, C-4): el usuario desechó el CS-1 de la versión 1.0 y aprobó como modelo de la prestadora su propio contrato base adaptado (versión 4, 21/12/2026). 10.1 lo transcribe completo; el archivo de origen es `axia-repse/Contrato de servicios especializados v4 - limpio.docx` de los archivos del proyecto. 10.2 y 10.3 se ajustan a él. El texto anterior queda en el historial del repositorio.*
+*Nota de Cerebro (21/12/2026, C-4): el usuario desechó el CS-1 de la versión 1.0 y aprobó como modelo de la prestadora su propio contrato base adaptado (versión 4, 21/12/2026). 10.1 lo transcribe completo. El mismo día aprobó tres correcciones: 5.1.3 remite a la CARÁTULA, 32.1 (y el párrafo final) admite la firma electrónica avanzada y se corrigen erratas en II.1, 5.1.3, 8.2, 9.2 y 23.1. El archivo de origen es `axia-repse/Contrato de servicios especializados v5 - limpio.docx` de los archivos del proyecto. 10.2 y 10.3 se ajustan a él. El texto anterior queda en el historial del repositorio.*
 
 Arial; sin marca AEXIS ni AXIA; genéricos, sin giros. Los plazos contractuales son del contrato y quedan fijos en el texto. En los textos de esta sección, «EL PRESTADOR» es la Empresa y «EL CLIENTE» es el Cliente: es la denominación del contrato del usuario y se conserva.
 
@@ -353,7 +353,7 @@ Vigencia, fecha y lugar de firma son siempre los últimos renglones. Debajo va e
 >
 > II. Manifiesta EL PRESTADOR[SI PATRON_TIPO_PERSONA = Moral], a través de quien le representa,[FIN SI] que:
 >
-> 1. Que es [SI PATRON_TIPO_PERSONA = Moral]una sociedad legalmente constituida, cuyo objeto social comprende los servicios materia de este CONTRATO,[FIN SI][SI PATRON_TIPO_PERSONA = Física]una persona física con actividad empresarial que comprende los servicios materia de este CONTRATO,[FIN SI] que cuenta con elementos propios y suficientes y con la capacidad profesional necesaria para ejecutar y/o cumplir las actividades y servicios especializados objeto del presente contrato, por lo que está en condiciones de obligarse en este contrato para prestar sus servicios al CLIENTE.
+> 1. Es [SI PATRON_TIPO_PERSONA = Moral]una sociedad legalmente constituida, cuyo objeto social comprende los servicios materia de este CONTRATO,[FIN SI][SI PATRON_TIPO_PERSONA = Física]una persona física con actividad empresarial que comprende los servicios materia de este CONTRATO,[FIN SI] que cuenta con elementos propios y suficientes y con la capacidad profesional necesaria para ejecutar y/o cumplir las actividades y servicios especializados objeto del presente contrato, por lo que está en condiciones de obligarse en este contrato para prestar sus servicios al CLIENTE.
 >
 > 2. Se identifica debidamente con los datos de identificación establecidos en el apartado de datos generales del PRESTADOR.
 >
@@ -411,7 +411,7 @@ Vigencia, fecha y lugar de firma son siempre los últimos renglones. Debajo va e
 >
 > [SI REPSE_CONTRATO_MODALIDAD_PAGO = Iguala]5.1.2. IGUALA: LAS PARTES convienen en que EL CLIENTE podrá pagar al PRESTADOR a cambio de sus servicios especializados, una iguala mensual por la cantidad establecida en la carátula del presente contrato, más el Impuesto al Valor Agregado.[FIN SI]
 >
-> [SI REPSE_CONTRATO_MODALIDAD_PAGO = Mixto]5.1.3 MIXTO: Corresponden a esta calidad, los honorarios que sean pagados en modalidad de IGUALA y POR EVENTO, o bien, en caso de que EL CLIENTE este pagando honorarios en calidad IGUALA y con ella no se cubra la totalidad de los servicios brindados mensualmente por EL PRESTADOR, los servicios excedentes serán facturados de manera independiente, mismos que deberá pagar EL CLIENTE, sumado al monto fijado en el párrafo inmediato anterior.[FIN SI]
+> [SI REPSE_CONTRATO_MODALIDAD_PAGO = Mixto]5.1.3 MIXTO: Corresponden a esta calidad, los honorarios que sean pagados en modalidad de IGUALA y POR EVENTO, o bien, en caso de que EL CLIENTE esté pagando honorarios en calidad IGUALA y con ella no se cubra la totalidad de los servicios brindados mensualmente por EL PRESTADOR, los servicios excedentes serán facturados de manera independiente, mismos que deberá pagar EL CLIENTE, sumado al monto señalado en la CARÁTULA.[FIN SI]
 >
 > 5.2. Por lo anterior, aceptan LAS PARTES que, en caso de que EL PRESTADOR desarrolle actividades adicionales a las pactadas en el objeto del presente CONTRATO, las mismas generarán la obligación del CLIENTE de pagar la cantidad que resulte por honorarios de dichos servicios, adicional a la iguala mensual que corresponda los cuales serán facturados de manera extraordinaria.
 >
@@ -433,7 +433,7 @@ Vigencia, fecha y lugar de firma son siempre los últimos renglones. Debajo va e
 >
 > 8.1. EL CLIENTE realizará el pago de los honorarios establecidos, mediante transferencia electrónica personalizada o depósito bancario a nombre del PRESTADOR, en la cuenta que este le indique.
 >
-> 8.2. EL CLIENTE acepta expresamente que los honorarios señalados de honorarios, no contemplan los gastos a terceros, que a manera de ejemplo se mencionan: el pago de derechos gubernamentales, viáticos, transporte u otros conceptos que requiera en la ejecución de sus servicios EL PRESTADOR.
+> 8.2. EL CLIENTE acepta expresamente que los honorarios señalados no contemplan los gastos a terceros, que a manera de ejemplo se mencionan: el pago de derechos gubernamentales, viáticos, transporte u otros conceptos que requiera en la ejecución de sus servicios EL PRESTADOR.
 >
 > 8.3. EL CLIENTE pagará cada comprobante en el plazo que LAS PARTES acuerden por escrito y, a falta de acuerdo, dentro de los treinta días naturales siguientes a su recepción.
 >
@@ -441,7 +441,7 @@ Vigencia, fecha y lugar de firma son siempre los últimos renglones. Debajo va e
 >
 > 9.1. LAS PARTES manifiestan que la vigencia del presente CONTRATO será la señalada en la carátula del presente.
 >
-> 9.2. El presente CONTRATO podrá darse por terminado a voluntad de cualquiera de los contratantes, previo aviso que dé al otro con 30 días hábiles de anticipación, con el propósito de que durante ese lapso exista la posibilidad de que EL PRESTADOR, haga la devolución de los documentos que del EL CLIENTE tenga en su tutela, así como, que EL CLIENTE tenga oportunidad de celebrar un nuevo contrato con otro prestador. Este derecho lo gozará EL CLIENTE una vez concluido el periodo mencionado en esta cláusula.
+> 9.2. El presente CONTRATO podrá darse por terminado a voluntad de cualquiera de los contratantes, previo aviso que dé al otro con 30 días hábiles de anticipación, con el propósito de que durante ese lapso exista la posibilidad de que EL PRESTADOR, haga la devolución de los documentos que del CLIENTE tenga en su tutela, así como, que EL CLIENTE tenga oportunidad de celebrar un nuevo contrato con otro prestador. Este derecho lo gozará EL CLIENTE una vez concluido el periodo mencionado en esta cláusula.
 >
 > 9.3. El presente CONTRATO solo podrá prorrogarse mediante convenio por escrito firmado por LAS PARTES antes de su término. La continuación de los servicios después del término no implica prórroga.
 >
@@ -567,7 +567,7 @@ Vigencia, fecha y lugar de firma son siempre los últimos renglones. Debajo va e
 >
 > **VIGÉSIMA TERCERA. PROPIEDAD INTELECTUAL.**
 >
-> 23.1. LAS PARTES reconocen que los servicios especializados objeto del presente contrato, pueden implicar la aplicación de propiedad intelectual LAS PARTES son titulares respectivamente, razón por la cual LAS PARTES se comprometen a no replicar a través de sí o de terceros las actividades, documentos o servicios que consistan en propiedad intelectual debidamente protegida y compartida en virtud del presente contrato.
+> 23.1. LAS PARTES reconocen que los servicios especializados objeto del presente contrato, pueden implicar la aplicación de propiedad intelectual de la que LAS PARTES son titulares respectivamente, razón por la cual LAS PARTES se comprometen a no replicar a través de sí o de terceros las actividades, documentos o servicios que consistan en propiedad intelectual debidamente protegida y compartida en virtud del presente contrato.
 >
 > 23.2. Por lo anterior se entiende que, de terminar el presente CONTRATO, LAS PARTES no podrán en ningún momento continuar implementando la propiedad intelectual de la contraparte.
 >
@@ -619,11 +619,11 @@ Vigencia, fecha y lugar de firma son siempre los últimos renglones. Debajo va e
 >
 > **TRIGÉSIMA SEGUNDA. FIRMAS Y VALIDEZ DEL CONTRATO.**
 >
-> 32.1. LAS PARTES acuerdan y reconocen expresamente que el presente CONTRATO será suscrito mediante firma autógrafa, lo que producirá plenos efectos jurídicos, probatorios y obligacionales, siendo plenamente válido, exigible y vinculante para ambas PARTES.
+> 32.1. LAS PARTES acuerdan y reconocen expresamente que el presente CONTRATO será suscrito mediante [SI firma autógrafa]firma autógrafa[FIN SI][SI firma electrónica]firma electrónica avanzada, que LAS PARTES reconocen con los mismos efectos que la autógrafa[FIN SI], lo que producirá plenos efectos jurídicos, probatorios y obligacionales, siendo plenamente válido, exigible y vinculante para ambas PARTES.
 >
 > 32.2. LAS PARTES manifiestan que la firma plasmada permite identificar al firmante y expresa de manera inequívoca su consentimiento respecto del contenido del presente CONTRATO, garantizando la integridad de este; por lo que renuncian desde este momento a desconocer su validez, eficacias o fuerza legal.
 >
-> Leído que fue el presente CONTRATO por LAS PARTES que en él intervienen y manifestándose sabedoras de sus fines y alcance legal, lo firman de plena conformidad en 2 originales.
+> Leído que fue el presente CONTRATO por LAS PARTES que en él intervienen y manifestándose sabedoras de sus fines y alcance legal, lo firman de plena conformidad[SI firma autógrafa] en 2 originales[FIN SI].
 
 Bloque de firmas de la carátula.
 
@@ -788,10 +788,7 @@ Las de 1.1, 1.2 y 1.4 con su tipo y validación. Además:
 | Corte F2, VII.5: criterio para la actividad preponderante | Ambas fuentes y análisis del responsable |
 | Firma con varios firmantes | Autógrafa con escaneo |
 | Encargos a Axia RH (F2-9, F2-2, C-4) | Captura de las CLIENTE_ nuevas en la ficha del Cliente y de los tres datos de la Empresa al generar el primer contrato (1.4); oficio de asignación sin lectura del contrato hasta que RH lo programe |
-| **CS-1, 5.1.3 (Mixto):** remite al «monto fijado en el párrafo inmediato anterior», que es el inciso de Iguala y no se imprime con Mixto | Se imprime el texto aprobado. Ajuste propuesto al usuario: «sumado al monto señalado en la CARÁTULA» |
-| **CS-1, 32.1:** solo prevé firma autógrafa; F2-10 admite también e.firma | CS-1 se firma en papel. Ajuste propuesto para cuando exista la firma con varios firmantes: texto condicional según la forma de firma |
 | **CS-1, 19.1 y 19.2:** el Prestador puede suspender el servicio por inactividad o falta de pago; F2 no tiene un estado para esa suspensión | El contrato conserva su estado; el responsable lo anota en el contrato y en el expediente del mes (F5) |
-| **CS-1, erratas del texto aprobado:** II.1 repite «Que» («que: Que es…»); 5.1.3 «este pagando» (esté); 8.2 «los honorarios señalados de honorarios»; 9.2 «que del EL CLIENTE tenga»; 23.1 «propiedad intelectual LAS PARTES son titulares» (falta «de la que») | Se transcriben sin corregir; se proponen al usuario en la revisión final |
 | **SISUB y monto con Por evento** (corte F4, VII.2): no se ha confirmado si el informe exige el monto del contrato | La hoja muestra «Por evento» y los precios del Anexo B (F4, 10) |
 
 ---
@@ -822,6 +819,7 @@ Las de 1.1, 1.2 y 1.4 con su tipo y validación. Además:
 | 20 | Sin entregas contractuales | Sin Anexo C ni sus menciones; el Anexo D conserva su letra |
 | 21 | Generar CS-2 | Sin honorarios ni columna de contraprestación; numeración y remisiones de la tabla de 10.3 |
 | 22 | Aviso de terminación de una parte cargado con fecha de efectos | Vigente hasta esa fecha; después, Terminado y tarea de reasignar, sin CS-5 |
+| 23 | Generar CS-1 con firma autógrafa | 32.1 dice «firma autógrafa» y el cierre «en 2 originales»; no se imprime el texto de firma electrónica |
 
 ---
 
@@ -849,4 +847,4 @@ Las de 1.1, 1.2 y 1.4 con su tipo y validación. Además:
 - **Documentos nuevos para el catálogo de la plataforma:** CS-1 Contrato (Prestadora), CS-2 Anexo REPSE, CS-3 Convenio de prórroga o modificación, CS-4 Anexo B actualizado, CS-5 Convenio de terminación (encargo a Axia Plataforma: tipos de documento y firma).
 - **Variables de Axia RH que se leen de otro origen con Axia REPSE** (encargo del 17/12/2026): SERVICIO_CONTRATO_FECHA, CLIENTE_ACTIVIDAD_REPSE, CLIENTE_DECLARACION_FECHA.
 - **Variables nuevas del catálogo de clientes REPSE, de Axia RH** (encargo del 17/12/2026): CLIENTE_TIPO_PERSONA, CLIENTE_DOMICILIO_FISCAL, CLIENTE_REP_NOMBRE, CLIENTE_REP_CARACTER, CLIENTE_CORREO_ENTREGAS, CLIENTE_OBJETO_SOCIAL, CLIENTE_ACTIVIDAD_PREPONDERANTE.
-- **Textos:** CS-1 aprobado por el usuario el 21/12/2026 (C-4). Quedan para su revisión final CS-2, que ahora se arma con las cláusulas de CS-1, los convenios CS-3 a CS-5 y los ajustes propuestos en la sección 12.
+- **Textos:** CS-1 aprobado por el usuario el 21/12/2026 (C-4). Quedan para su revisión final CS-2, que ahora se arma con las cláusulas de CS-1 y los convenios CS-3 a CS-5.
