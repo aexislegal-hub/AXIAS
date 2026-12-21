@@ -1,6 +1,6 @@
 # AXIA REPSE — F6. Preparación para inspecciones y revisiones
 
-Especificación para programación · versión 1.1 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
+Especificación para programación · versión 1.2 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
 
 **Fuentes:** corte F6 (`axia-repse/cortes/Corte - F6 Inspecciones.md`, VI, con la nota de Cerebro del 20/12/2026); registro, F6-1 a F6-5, F6-R (R1 a R10), F3-7 y F3-R (R10); Protocolo de Inspección en Materia de Subcontratación (STPS, septiembre de 2025; anexos 1 a 5). **Lee primero** `00-base-comun-axia-repse.md` y las especificaciones de F1 a F5.
 
@@ -30,7 +30,7 @@ Además: botón «Carpeta para un Cliente» en la ficha de cada contrato en posi
 |---|---|---|---|---|---|
 | Ficha de datos generales; acta constitutiva; constancia de situación fiscal; comprobante de domicilio | ✔ | ✔, más tarjeta patronal, clase y prima de riesgo, plantilla desglosada | — | Constancia | Entrevista inicial; Axia RH (R7) |
 | Aviso de registro vigente con QR y, si lo hay, trámite en curso con su acuse | ✔ | ✔ | ✔ | ✔ | F1 |
-| Contratos vigentes firmados, con Anexo REPSE, convenios y Anexo B vigente | ✔ todos | ✔ todos | Los que tienen ese lugar | Los del alcance, con sus versiones | F2 |
+| Contratos vigentes firmados, con convenios y Anexo B vigente | ✔ todos | ✔ todos | Los que tienen ese lugar | Los del alcance, con sus versiones | F2 |
 | Últimos tres acuses del ICSOE y del SISUB | ✔ | ✔ | — | Los del periodo | F4 |
 | Cédula del SUA y su pago del último mes; CFDI de cuotas; constancias de alta de las personas asignadas | Cédula | ✔ todo | Constancias de alta de las personas del lugar | Los del periodo | F4; Axia RH |
 | Personas que prestan los servicios, por sexo y por contrato | ✔ | ✔ | Las del lugar, con actividad y credencial | Por contrato y mes | Axia RH (P2) o asignación provisional (F4) |

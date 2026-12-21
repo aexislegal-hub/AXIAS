@@ -1,6 +1,6 @@
 # AXIA REPSE — F1. Registro REPSE de la Empresa prestadora
 
-Especificación para programación · versión 1.1 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE; la mantiene el Cerebro (C-3). **Aprobaciones del usuario provisionales hasta su revisión final.**
+Especificación para programación · versión 1.2 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE; la mantiene el Cerebro (C-3). **Aprobaciones del usuario provisionales hasta su revisión final.**
 
 **Fuentes:** corte F1 (`axia-repse/cortes/Corte - F1 Registro.md`, VI, con las notas de Cerebro del 18, 19 y 20/12/2026); registro, D2, D4, D5, D8, F1-1 a F1-7, C-1 y C-2. **Lee primero** `00-base-comun-axia-repse.md` (responsables, notificaciones, revisión mensual, tablas y envíos).
 
@@ -138,7 +138,7 @@ Se registran en REPSE_NOTIFICACIONES (base común, 3) con autoridad STPS. Tipos 
 - **Cuándo:** al cargar un aviso de renovación (o registrar una afirmativa ficta con su vigencia), la plataforma prepara un correo por cada Cliente con contrato en posición Prestadora en estado Vigente, Firmado por iniciar o Con faltante de contenido mínimo.
 - **Envío:** el responsable revisa la lista y confirma en lote (base común, 7). Vencimiento interno: AVISO_RENOVACION_CLIENTES. Semáforo: amarillo mientras esté en plazo; rojo vencido.
 - **Destinatario:** CLIENTE_CORREO_ENTREGAS. **Adjunto:** el aviso renovado (no contiene datos de personas trabajadoras; se admite como adjunto o enlace).
-- **Efecto contractual:** con la cláusula 11.2 del modelo CS-1 o la 3.2 del Anexo REPSE, la entrega hace que el nuevo aviso sustituya al citado en el contrato sin convenio (F2).
+- **Efecto contractual:** con la cláusula 11.2 del modelo CS-1, la entrega hace que el nuevo aviso sustituya al citado en el contrato sin convenio (F2).
 - El envío de una **actualización** se prepara igual, solo a los Clientes cuyos contratos tienen una actividad modificada.
 
 **Texto del correo (sin marca):**
@@ -149,7 +149,7 @@ Se registran en REPSE_NOTIFICACIONES (base común, 3) con autoridad STPS. Tipos 
 >
 > Le informamos que la Secretaría del Trabajo y Previsión Social renovó el registro de {{PATRON_RAZON_SOCIAL}} como prestadora de servicios especializados u obras especializadas. Folio REPSE: {{REPSE_FOLIO}}. Aviso de registro: {{REPSE_AVISO_NUMERO}}, de fecha {{REPSE_AVISO_FECHA}}. Vigencia: hasta el {{REPSE_VIGENCIA}}. Adjuntamos el aviso.
 >
-> [SI vía = Modelo de la Empresa o Contrato de la contraparte con Anexo REPSE] Conforme a nuestro contrato, este aviso sustituye al citado en él a partir de esta entrega. [FIN SI]
+> [SI vía = Modelo de la Empresa] Conforme a nuestro contrato, este aviso sustituye al citado en él a partir de esta entrega. [FIN SI]
 >
 > Atentamente,
 > {{PATRON_RAZON_SOCIAL}}
@@ -231,7 +231,7 @@ REPSE_FOLIO, REPSE_VIGENCIA, REPSE_ACTIVIDADES (REPSE_ACT_NUMERO opcional, REPSE
 | 3 | Renovación con fecha de presentación 05/06/2027 | Rechazada como renovación; se ofrece «Registrar como inscripción» |
 | 4 | Renovación presentada el 10/03/2027 (plantilla de 8), sin resolución | Fecha límite = 5 días hábiles STPS; al vencer, tarea «Requiere la emisión» para el día hábil siguiente |
 | 5 | Ídem, sin resolución al 16/06/2027 | REPSE_ESTADO = Vencido con renovación en trámite; F2 genera contratos con la declaración condicional; rojo en contratos vigentes; REPSE-PG-02 |
-| 6 | Vencido sin renovación presentada | REPSE_ESTADO = Vencido; F2 bloquea generación de contratos y Anexo REPSE; Axia RH (con F1-2) bloquea oficios |
+| 6 | Vencido sin renovación presentada | REPSE_ESTADO = Vencido; F2 bloquea generación de contratos; Axia RH (con F1-2) bloquea oficios |
 | 7 | Negativa notificada el 20/07/2027 | Cancelado desde el 20/07/2027; contratos «Suspendido por registro»; tareas F1-6, nueva inscripción y reasignación |
 | 8 | Aviso renovado cargado con 4 Clientes con contrato Vigente | 4 correos preparados; confirmación en lote; acuses en bitácora; rojo al sexto día hábil si no se confirmó |
 | 9 | «Presentado» con FONACOT_AFILIACION_ESTADO vacío | Alerta roja y tarea; el estado cambia |

@@ -1,6 +1,6 @@
 # AXIA REPSE — F4. Obligaciones periódicas de la prestadora
 
-Especificación para programación · versión 1.1 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
+Especificación para programación · versión 1.2 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
 
 **Fuentes:** corte F4 (`axia-repse/cortes/Corte - F4 Obligaciones periódicas.md`, VI, con la nota de Cerebro del 18/12/2026); registro, D3, D4, D5, F4-1 a F4-6, F4-R (R1 a R8), C-1; corte F5, R5 y VI.5 (congruencia). **Lee primero** `00-base-comun-axia-repse.md` (lector de XML, envíos, tablas) y `F2-contratos.md`.
 
@@ -148,7 +148,7 @@ Con REPSE_ESTADO = Vencido con renovación en trámite, la línea del registro d
 |---|---|
 | CFDI con método PUE | Fecha del CFDI, salvo que el responsable capture otra (bitácora) |
 | CFDI con método PPD | Fecha de cada complemento de pago; cada uno alimenta el paquete de su mes |
-| Sin XML de pago | Captura manual del responsable con su fuente (aviso del Cliente conforme a la cláusula 6.4 de CS-1 o la 5.2 del Anexo REPSE, estado de cuenta), en bitácora |
+| Sin XML de pago | Captura manual del responsable con su fuente (aviso del Cliente conforme a la cláusula 6.4 de CS-1, estado de cuenta), en bitácora |
 | Sin cobro a SIN_COBRO días naturales de la emisión | Amarillo «¿Ya te pagaron?» |
 
 Un pago parcial genera su propio plazo y su propio paquete del mes en que se cobró.

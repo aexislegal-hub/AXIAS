@@ -1,6 +1,6 @@
 # AXIA REPSE — F5. Expediente de materialidad
 
-Especificación para programación · versión 1.1 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
+Especificación para programación · versión 1.2 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
 
 **Fuentes:** corte F5 (`axia-repse/cortes/Corte - F5 Materialidad.md`, VI, con las notas de Cerebro del 19 y 20/12/2026); registro, D2, D5, F5-1 a F5-5, F5-R (R1 a R11), F6-3 (factor 6 ampliado), F3-5 y F3-R (R3, R6); reglas de pantallas v1.6 (fecha de generación). **Lee primero** `00-base-comun-axia-repse.md`, `F2-contratos.md` y `F4-obligaciones-periodicas.md`.
 
@@ -120,7 +120,7 @@ Orden de servicio, reporte del periodo y acta de entrega-recepción, sin marca A
 
 - **Solicitud:** en los días CONFIRMACION_SOLICITUD del mes siguiente, la plataforma prepara una solicitud por contrato al REPSE_CONTRATO_CONTACTO, con el reporte o acta del mes; el responsable las confirma en lote. Nunca envío automático.
 - **El Cliente responde por enlace** (confirma o no, con comentario) o por correo; la respuesta por correo la carga el responsable como evidencia de origen Cliente.
-- **Estados:** Solicitada → Confirmada expresamente · Aceptada tácitamente (CONFIRMACION_TACITA días hábiles sin respuesta, cláusula 10.4 de CS-1 o 6.3 del Anexo REPSE) · Con observaciones (hasta que el responsable registre la solución) · Rebotada.
+- **Estados:** Solicitada → Confirmada expresamente · Aceptada tácitamente (CONFIRMACION_TACITA días hábiles sin respuesta, cláusula 10.4 de CS-1) · Con observaciones (hasta que el responsable registre la solución) · Rebotada.
 - **Base:** la tácita basta. **Reforzado:** la tácita deja el mes en amarillo; se requiere la expresa.
 
 Texto de la solicitud (sin marca):
