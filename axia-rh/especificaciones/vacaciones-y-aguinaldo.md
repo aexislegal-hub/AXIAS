@@ -834,7 +834,7 @@ Es la bandeja de la especificación de permisos, sección 3.3, con las solicitud
 - **Fraccionamiento (art. 78):** la Ley permite que la persona lo decida; no se encontró criterio judicial. Se mantiene solo a petición de la persona, con constancia (6.4).
 - **Reingreso (3.3):** con ruptura real son dos relaciones distintas (XVI.1o.T.51 L, registro 2017407, aislada). El riesgo persiste si la baja fue simulada.
 - **Base de la prima y el aguinaldo: resuelta (21/12/2026, decisión del usuario).** Se suman las prestaciones fijas diarias (sección 8). Los casos de prueba anteriores no cambian: suponen un puesto sin prestaciones fijas.
-- Cuadro general de antigüedades (art. 158): si entra al PMV, tomará la antigüedad de este módulo.
+- Cuadro general de antigüedades (art. 158): **resuelto (21/12/2026, decisión del usuario)**; especificación propia, `cuadro-general-de-antiguedades.md`. No cambia ningún cálculo de este módulo.
 - Preferencia por antigüedad cuando hay contrato colectivo: sus reglas prevalecen y la tabla de 4.5 debe reflejarlas (confirmado el 21/12/2026: la LFT no fija preferencia y el art. 391 deja las vacaciones al contrato colectivo).
 
 Si cambian, afectan parámetros o textos, no la estructura.

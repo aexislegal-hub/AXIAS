@@ -1,6 +1,6 @@
 # AXIA RH — Plan anual de cumplimiento (filas de Axia RH)
 
-Versión 1.1 · 21/12/2026 (RH-REPSE-REN: la ventana de renovación sustituye a los 90 días y al vencimiento como plazo; origen, Axia REPSE, F1-2) · Versión 1.0 · 19/12/2026 · Cerebro de Axia RH, encargo de Axia Plataforma del 07/12/2026 (especificación del plan anual, secciones 2 y 3).
+Versión 1.2 · 21/12/2026 (RH-CGA: cuadro general de antigüedades, aprobado por el usuario) · Versión 1.1 · 21/12/2026 (RH-REPSE-REN: la ventana de renovación sustituye a los 90 días y al vencimiento como plazo; origen, Axia REPSE, F1-2) · Versión 1.0 · 19/12/2026 · Cerebro de Axia RH, encargo de Axia Plataforma del 07/12/2026 (especificación del plan anual, secciones 2 y 3).
 
 Axia Plataforma carga estas filas en el plan anual sin cambiarlas y sustituye «Por definir» de Axia RH en su sección 2.2. Mismo criterio que Axia CYA (`axia-cya/especificaciones/Plan anual y conservación - Axia CYA.md`, 1.1).
 
@@ -30,8 +30,9 @@ Entran solo las obligaciones de la Empresa que fija la ley o una disposición de
 | RH-PTU-ENT-{ejercicio} | PTU | Toda la empresa | Entrega a las personas trabajadoras la copia de la declaración anual | Ejercicio con FECHA_PRESENTACION capturada y sin D-05 | **Plazo normativo:** FECHA_PRESENTACION + 10 días (art. 121, fr. I, LFT; el kit los cuenta como hábiles, art. 9 del Reglamento de los arts. 121 y 122). Vencido, **Vigente** | Ejercicio de PTU, D-04 y D-05 | RH |
 | RH-PTU-PROY-{ejercicio} | PTU | Toda la empresa | Formula y fija el proyecto de reparto de utilidades | Ejercicio sin D-07 y D-08 firmados a FECHA_PUBLICACION | **Plazo interno:** FECHA_PUBLICACION (FECHA_LIMITE_PAGO menos 45 días hábiles; criterio preventivo del kit, 3). Pasada FECHA_LIMITE_PAGO, **Vigente** | Ejercicio de PTU, D-07 y D-08 | RH |
 | RH-REPSE-REN | REPSE | Toda la empresa | Renueva el registro REPSE de la Empresa | Solo **sin** Axia REPSE contratada (LINEA_ESTADO): desde que abre la ventana de renovación (día 1 del tercer mes anterior al mes de REPSE_VIGENCIA; primera alerta del módulo R), o vencida | **Plazo normativo:** cierre de la ventana, último día del mes anterior al mes de REPSE_VIGENCIA (disposiciones del registro, Décimo Sexto, DOF 21/02/2024; verificado por Axia REPSE, corte F1). Cerrada la ventana, **Vigente**: solo procede una nueva inscripción | Perfil de la empresa, datos REPSE | RH |
+| RH-CGA-{centro} | Antigüedades | Centro | Formula y publica el cuadro general de antigüedades | Centro con personas activas y sin CGA-2 firmado y publicado (CGA_FECHA_PUBLICACION). La actualización de cada año no entra: es periodicidad interna y tiene su propia alerta | **Vigente** (art. 158, LFT; la ley no fija plazo) | Pantalla del cuadro general de antigüedades (`cuadro-general-de-antiguedades.md`, 2) | RH |
 
-- **Salida:** cada fila sale como «Cumplida» solo con el acto que la regulariza: acuse de depósito, versión firmada, FR-2 del centro y ninguna FR-1 pendiente, contratos firmados, D-03, D-05, D-07 y D-08 firmados, o REPSE_VIGENCIA renovada. Sale como «No aplica», con motivo y fecha en la bitácora, cuando la obligación deja de aplicar: centro dado de baja, ejercicio sin obligación de reparto (módulo C del dictamen, excepción legal) o Axia REPSE contratada (en ese caso, RH-REPSE-REN sale y entra la fila de Axia REPSE).
+- **Salida:** cada fila sale como «Cumplida» solo con el acto que la regulariza: acuse de depósito, versión firmada, FR-2 del centro y ninguna FR-1 pendiente, contratos firmados, D-03, D-05, D-07 y D-08 firmados, CGA-2 firmado y publicado, o REPSE_VIGENCIA renovada. Sale como «No aplica», con motivo y fecha en la bitácora, cuando la obligación deja de aplicar: centro dado de baja, ejercicio sin obligación de reparto (módulo C del dictamen, excepción legal) o Axia REPSE contratada (en ese caso, RH-REPSE-REN sale y entra la fila de Axia REPSE).
 - **Texto de la advertencia:** el de la sección 3 de la especificación del plan, según el tipo de referencia. Para RH-PTU-PROY, antes de FECHA_LIMITE_PAGO, el de «Plazo interno».
 - **Responsables:** RH; si la Empresa no tiene perfil RH, el Administrador de la Empresa (regla general del plan).
 - **Las cifras y las fechas no se fijan aquí:** el plazo de las disposiciones de bipedestación y el de depósito salen de la tabla normativa o de la regla de su módulo, y el plan solo los compara con el mes elegido.
@@ -40,6 +41,6 @@ Entran solo las obligaciones de la Empresa que fija la ley o una disposición de
 
 | Variable | Nivel | Tipo | Validación | Qué activa |
 |---|---|---|---|---|
-| PAC_ID de Axia RH (RH-RIT-DEP-{versión}, RH-RIT-ACT, RH-RIT-DIF-{centro}, RH-CONT-{centro}, RH-PTU-COM, RH-PTU-ENT-{ejercicio}, RH-PTU-PROY-{ejercicio}, RH-REPSE-REN) | Sistema (contrato del plan anual) | Texto estable | Único por empresa | Filas de Axia RH en el plan anual |
+| PAC_ID de Axia RH (RH-RIT-DEP-{versión}, RH-RIT-ACT, RH-RIT-DIF-{centro}, RH-CONT-{centro}, RH-PTU-COM, RH-PTU-ENT-{ejercicio}, RH-PTU-PROY-{ejercicio}, RH-REPSE-REN, RH-CGA-{centro}) | Sistema (contrato del plan anual) | Texto estable | Único por empresa | Filas de Axia RH en el plan anual |
 
-No hay variables nuevas: las filas leen variables que ya existen en el RIT, el paquete, el kit de PTU y el módulo R.
+No hay variables nuevas: las filas leen variables que ya existen en el RIT, el paquete, el kit de PTU, el módulo R y el cuadro general de antigüedades.
