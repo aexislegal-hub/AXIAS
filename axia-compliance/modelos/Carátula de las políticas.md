@@ -6,7 +6,7 @@ Hilo «Diseñar carátula de las políticas» de Axia Compliance, con autorizaci
 
 **Qué es:** la única definición de la carátula, el encabezado, el pie y el historial de cambios de las políticas de la línea. Cada modelo solo guarda sus datos (título, clave, versión, vigencia y a quién aplica) en la nota con que empieza su texto. No se copia en cada modelo.
 
-**Dónde va:** COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ, COMP-HJ, COMP-VS, COMP-PF, COMP-VH, COMP-VT, COMP-PR, COMP-CD, COMP-CI (sin su Anexo 1, que se emite y se firma aparte) y COMP-PO-035. (COMP-VH y COMP-VT se agregaron el 22/12/2026, al cerrar los hilos 11 y 12.) **No va** en formatos, constancias, avisos de privacidad, cuestionarios ni en COMP-CN.
+**Dónde va:** COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ, COMP-HJ, COMP-VS, COMP-PF, COMP-VH, COMP-VT, COMP-TF, COMP-PR, COMP-CD, COMP-CI (sin su Anexo 1, que se emite y se firma aparte) y COMP-PO-035. (COMP-VH y COMP-VT se agregaron el 22/12/2026, al cerrar los hilos 11 y 12; COMP-TF, el mismo día, al separarse de COMP-HJ.) **No va** en formatos, constancias, avisos de privacidad, cuestionarios ni en COMP-CN.
 
 **Convenciones:** Arial; sin marca AEXIS ni AXIA. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]`, las repeticiones `[POR CADA …]` y las notas entre corchetes no se imprimen. `COMPLIANCE_xx_…` es el prefijo de cada documento. Los nombres nuevos están pedidos a Axia RH (RH-21) y a Axia Plataforma (PL-19), y pueden cambiar al registrarse.
 

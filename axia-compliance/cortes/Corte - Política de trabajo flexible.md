@@ -1,12 +1,12 @@
 # Corte — Política de trabajo flexible
 
-Hilo «Separar política de trabajo flexible» de Axia Compliance (sale del hilo 6, trabajo híbrido y jornada flexible) · Corte 1 · 22/12/2026 · Estado: **TF1 resuelta por el usuario (opción A, 22/12/2026); TF2, TF3 y el texto, pendientes de su revisión**. COMP-HJ, COMP-HS, COMP-HR y su especificación siguen vigentes sin cambios hasta que apruebe.
+Hilo «Separar política de trabajo flexible» de Axia Compliance (sale del hilo 6, trabajo híbrido y jornada flexible) · Corte 2, versión final · 22/12/2026 · Estado: **aprobado por el usuario el 22/12/2026** (TF1 en tarjeta; TF2, TF3 y el texto, «Si»). Cierre aplicado en el PR 136: modelos, especificación de COMP-HJ v1.3, encargos, registro y mapa.
 
 **Encargo del usuario (22/12/2026):** «El trabajo flexible deriva de la nom 035, considero que sería importante que sea independiente, porque le puede aplicar a todas las empresas». Este corte trae la política nueva, su formato y lo que se retira de COMP-HJ, COMP-HS, COMP-HR y la especificación para no duplicar reglas.
 
 **Fuentes del repositorio leídas:** COMP-HJ, COMP-HS y COMP-HR v1.0; su especificación v1.2 y su corte 3 (H1 a H6, EP1 a EP4, C10); carátula común; COMP-PF; COMP-PO-035; `registro-de-decisiones.md` v1.28 y `mapa.md` v1.27; RIT v2.1 (arts. 4, 5, 8, 13 a 17, 20, 22, 30, 31, 33, 40 y 68); módulo 9 (3.1, puntos 3 y 10 a 12) y módulo 5 v1.6; especificación de la NOM-035 (fila N035-04) y su catálogo de acciones (D12 a D15); NOM037-PT, 6.4; POLCAP de Axia CYA (HJ-1, HJ-2C y HJ-2F); diccionario v1.31 (búsqueda de COMPLIANCE_TF, COMPLIANCE_TS, COMP-TF y COMP-TS: sin uso previo).
 
-**Nomenclatura:** TF1 a TF3, decisiones; TX-1 a TX-9, propuestas; E1 a E15, escenarios; C16, contradicción que propongo al Cerebro.
+**Nomenclatura:** TF1 a TF3, decisiones; TX-1 a TX-9, propuestas; E1 a E15, escenarios; C16, contradicción registrada.
 
 **Documentos de este corte:** política **COMP-TF** («Política de trabajo flexible») y formato **COMP-TS** («Solicitud y acuerdo de horario flexible»). El recordatorio COMP-HR se conserva como formato común de las dos políticas.
 
@@ -151,7 +151,7 @@ Hilo «Separar política de trabajo flexible» de Axia Compliance (sale del hilo
 | COMP-RJ, COMP-PF | Registro; pausas y descanso | Se miden contra el horario autorizado |
 | Programa de la NOM-035 (N035-04; D12, D13) | Acciones y evidencia | COMP-TF aporta evidencia de las dos acciones |
 
-**C16 (propuesta al Cerebro).** Los arts. 8 y 22.1 del RIT remiten a la «política de trabajo híbrido y jornada flexible», que se divide en dos. Propuesta: el modelo del RIT usa los nombres nuevos; para el RIT ya depositado con el nombre anterior, la frase puente de COMP-TF 1.1 y COMP-HJ 1.1 mantiene la remisión sin exigir un depósito solo por el nombre. La frase desaparece en la versión siguiente de la política, después del próximo depósito.
+**C16 (registrada el 22/12/2026).** Los arts. 8 y 22.1 del RIT remiten a la «política de trabajo híbrido y jornada flexible», que se divide en dos. Propuesta: el modelo del RIT usa los nombres nuevos; para el RIT ya depositado con el nombre anterior, la frase puente de COMP-TF 1.1 y COMP-HJ 1.1 mantiene la remisión sin exigir un depósito solo por el nombre. La frase desaparece en la versión siguiente de la política, después del próximo depósito.
 
 ---
 
@@ -402,7 +402,7 @@ La Persona Trabajadora declara que recibió y conoce la política de trabajo fle
 
 ### VII.3 Qué se retira de COMP-HJ, COMP-HS y COMP-HR
 
-Propuesta. Los modelos no se modifican hasta que el usuario apruebe.
+Aprobado y aplicado el 22/12/2026. En COMP-HJ queda una sola condición de horario flexible, la del apartado 7: la remisión no se imprime si la Empresa no lo ofrece.
 
 **COMP-HJ, versión 1.1 propuesta.** Se llama «Política de trabajo híbrido», conserva su clave y su numeración, y solo se genera con DIAS_EN_CASA_EMPRESA = Sí.
 
@@ -445,7 +445,9 @@ Sin cambio: 1.3, 2.1 a 2.3, 3.1, 3.3, 4.2, 4.4, 5, 6, 8.1, 8.2, 8.4, 9.2 y 11.2.
 | Primera línea | «Conforme a la [SI días en casa] política de trabajo híbrido [SI horario flexible] política de trabajo flexible…» |
 | Consecuencia | En horario flexible, «podrá terminar su horario flexible» en lugar de «reducir o dejar sin efecto» |
 
-### VII.4 Qué cambia en la especificación de COMP-HJ (v1.3 propuesta)
+### VII.4 Qué cambia en la especificación de COMP-HJ (v1.3)
+
+Aplicado el 22/12/2026. Las reglas que pasan a COMP-TF se conservan en su Anexo A hasta que exista la especificación de COMP-TF, para que no quede un hueco.
 
 | Sección | Cambio |
 |---|---|
@@ -499,7 +501,7 @@ La especificación de COMP-TF se redacta después de la revisión final del text
 
 ---
 
-## IX. Encargos que se escribirían al aprobar
+## IX. Encargos (escritos el 22/12/2026: RH-26, PL-24, CYA-12 y aviso a Axia NOMs)
 
 | Línea | Encargo |
 |---|---|
@@ -512,11 +514,11 @@ En `axia-compliance/`: modelos COMP-TF y COMP-TS; COMP-HJ, COMP-HS y COMP-HR v1.
 
 ---
 
-## X. Decisiones que pido
+## X. Decisiones (resueltas por el usuario el 22/12/2026, todas con la opción A)
 
 | # | Decisión | Opciones | Recomendación |
 |---|---|---|---|
-| TF1 **(resuelta: A, 22/12/2026)** | ¿El horario flexible es obligatorio para toda empresa cliente? | **A.** La política se genera para todas; cada una decide si ofrece horario flexible · **B.** Todas lo ofrecen · **C.** Solo se genera a quien lo ofrece | **A.** Cubre el 8.2 e) en toda empresa sin prometer horarios que una planta o una tienda no puede dar. B va más allá de la norma y crea compromisos exigibles; C deja sin documento a las demás |
+| TF1 | ¿El horario flexible es obligatorio para toda empresa cliente? | **A.** La política se genera para todas; cada una decide si ofrece horario flexible · **B.** Todas lo ofrecen · **C.** Solo se genera a quien lo ofrece | **A.** Cubre el 8.2 e) en toda empresa sin prometer horarios que una planta o una tienda no puede dar. B va más allá de la norma y crea compromisos exigibles; C deja sin documento a las demás |
 | TF2 | ¿Qué apoyo se da en una emergencia familiar? | **A.** Salida autorizada en el momento, horario temporal hasta por 15 días y comprobación posterior; el pago sigue el permiso del RIT · **B.** Solo remitir a los permisos del RIT | **A.** La norma pide apoyos; los permisos exigen avisar con días de anticipación |
 | TF3 | ¿Consulta anual sobre horarios? | **A.** Consulta anual y antes de cada cambio · **B.** Solo antes de cada cambio | **A.** Da evidencia aunque el año pase sin cambios. Es recomendable, no obligatoria |
 
@@ -524,7 +526,7 @@ En `axia-compliance/`: modelos COMP-TF y COMP-TS; COMP-HJ, COMP-HS y COMP-HR v1.
 
 ## XI. Pendientes de validación
 
-- Revisión final del texto por el usuario (VII.1 a VII.3).
+- Especificación para programación de COMP-TF.
 - La norma pide acuerdo «con los trabajadores» y no dice con quién. La vía de la Comisión del RIT o del sindicato es interpretación nuestra, congruente con el protocolo.
 - Lista de emergencias y definición de familiares: propuesta nuestra; se ajusta al acordarla.
 - Nombre de RIT_POLITICA_NOMBRE_ANTERIOR: lo fija Axia RH.
