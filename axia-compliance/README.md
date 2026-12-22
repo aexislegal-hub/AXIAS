@@ -19,7 +19,7 @@ Línea de cumplimiento de la familia Axia (proyecto de claude.ai «AXIA COMPLIAN
 
 - **Integridad y anticorrupción:** código de ética, política anticorrupción, regalos, atenciones y conflictos de interés, canal de denuncias e investigaciones.
 - **Comité de Integridad y Disciplina:** documento propio de integración y funcionamiento (salió del RIT el 13/11/2026; incluye la sesión válida con dos integrantes). Alimenta COMITE_INTEGRANTES de Axia RH.
-- **Políticas legales:** trabajo híbrido, teletrabajo y jornada flexible; prevención de la discriminación, la violencia, el acoso y el hostigamiento sexual (protocolo); prevención de riesgos psicosociales (en coordinación con la NOM-035 de Axia NOMs).
+- **Políticas legales:** trabajo híbrido, teletrabajo y trabajo flexible; prevención de la discriminación, la violencia, el acoso y el hostigamiento sexual (protocolo); prevención de riesgos psicosociales (en coordinación con la NOM-035 de Axia NOMs).
 - **Políticas organizacionales a las que remite el RIT:** vestimenta, tecnologías de la información, vehículos (solo con VEHICULOS_ASIGNADOS = Sí), exámenes médicos y pruebas de alcohol y drogas, prevención de la fatiga, ergonomía y pausas activas, viáticos y traslados, y el registro de políticas vigentes con sus acuses.
 
 ## Lo que se queda en Axia RH

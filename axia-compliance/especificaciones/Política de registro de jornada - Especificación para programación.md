@@ -36,7 +36,7 @@
   - la importación del checador, la jornada esperada, el cálculo del tiempo laborado y del tiempo extra, las incidencias PN-01 a PN-18, las aclaraciones y correcciones ni la prenómina: los hace el **módulo 9 de Axia RH**. Esta especificación le dice qué reglas aplicar (RH-13 c, d, e, g, h, i) y qué textos mostrar;
   - el sistema designado, la ubicación y los biométricos: los resuelven el contrato (6.5), el Anexo 3 y el aviso de privacidad (Axia RH);
   - el uso del teléfono personal: COMP-TI, 7.1;
-  - el horario flexible: COMP-HJ y su especificación (la ventana se mide contra el horario del día que entrega esa especificación al módulo 9).
+  - el horario flexible: COMP-TF (22/12/2026; antes, COMP-HJ) y, mientras no tenga especificación, el Anexo A de la de COMP-HJ v1.3 (la ventana se mide contra el horario del día que entrega esa especificación al módulo 9).
 - **Precedencia.**
   - Accesos, perfiles, firma, bitácora y conservación: mandan las especificaciones de Axia Plataforma.
   - Cómputo de la jornada, incidencias y prenómina: manda el módulo 9 de Axia RH.
@@ -57,7 +57,7 @@
   - Nombres canónicos del diccionario único. Las del corte (VIII) están pedidas en PL-11 y RH-13; las nuevas de esta especificación, en 12.3. Mientras no se registren, se programan con el nombre propuesto y el motor resuelve el alias.
   - Los textos usan `{{VARIABLE}}` y `[SI …] … [FIN SI]`. Las marcas y las notas entre corchetes de los modelos nunca se imprimen.
 - **Días.** «Días hábiles» son los de la Empresa (notificaciones v1.2, 7.2). «Días naturales» no descuentan nada. Las fechas límite no se recorren, salvo que se diga lo contrario.
-- **Hora de entrada y hora de salida del día.** Las que el módulo 9 tiene como jornada esperada de la persona ese día (módulo 9, 3.1), incluidas la reasignación MOD-5, el rol y el horario flexible vigente (COMP-HJ).
+- **Hora de entrada y hora de salida del día.** Las que el módulo 9 tiene como jornada esperada de la persona ese día (módulo 9, 3.1), incluidas la reasignación MOD-5, el rol y el horario flexible vigente (COMP-TF; antes del 22/12/2026, COMP-HJ).
 - **Ventana.** De la hora de entrada menos COMPLIANCE_RJ_VENTANA_MIN a la hora de entrada; y de la hora de salida a la hora de salida más COMPLIANCE_RJ_VENTANA_MIN. Solo existe con RIT_VENTANA_REGISTRO = Sí; con No, la ventana mide 0 minutos.
 - **Registro fuera del horario.** Marca de entrada anterior al inicio de la ventana, o marca de salida posterior a su fin, sin TE_ORDEN que cubra ese tiempo.
 - **Jefatura.** PERSONA_JEFATURA de la persona en la fecha del registro. **RH:** usuario con perfil de Recursos Humanos de la Empresa.

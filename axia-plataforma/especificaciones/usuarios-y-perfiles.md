@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Usuarios, perfiles y accesos — Especificación funcional para programación
 
-Versión 1.17 · 22/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.18 · 22/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.18 (22/12/2026, encargos PL-17 a PL-21 de Axia Compliance): funciones de vehículos y viáticos (4); viáticos propios (6); motivo y constancia del ajuste de vestimenta como dato sensible (7).
 
 Cambios de la v1.17 (22/12/2026, encargo de Axia RH): tercer producto en la pantalla de prospectos (16 bis).
 
@@ -165,6 +167,8 @@ Solo firman por la Empresa el representante legal y los firmantes designados de 
 | Integrante del Comité de Integridad y Disciplina (19/12/2026, Axia Compliance) | COMITE_INTEGRANTES (Anexo 1 de los lineamientos, firmado por el representante legal); carácter «Para el caso» ligado a un expediente | Fecha de fin, cese, baja o revocación | Ver y firmar solo los expedientes disciplinarios que se le asignan (FD-2, FD-3 y resolución de revisión), previa declaración de no conflicto. **Nunca** el expediente de la denuncia ni la identidad de quien denunció (decisión 37). Un integrante externo recibe un usuario limitado a esta función (11) |
 | Responsable de TI y Autoriza revisiones de TI, con su suplente (19/12/2026, Axia Compliance) | COMPLIANCE_TIC_RESPONSABLE, COMPLIANCE_TIC_AUTORIZA_REVISION_* y COMPLIANCE_TIC_AUTORIZA_SUPLENTE_* | Cambio de la designación, baja o cambio de puesto | Lo que fija la especificación de la política de TI (sección 10). Quien autoriza una revisión ve solo folio, persona, herramientas, periodo y criterios; el resultado va solo al expediente de AEXIS |
 | Funciones de Axia REPSE (21/12/2026): REPSE_RESPONSABLE (y, si se designan, responsables de informes, de paquetes y de proveedores), área usuaria de cada contrato (REPSE_CONTRATO_AREA_USUARIA), autorizador de excepciones (REPSE_AUTORIZADOR_EXCEPCIONES), destinos de pagos y fiscal, y quien atiende visitas (REPSE_ATIENDE_VISITAS) | Configuración de Axia REPSE y cada contrato | Cambio de la designación, baja o cambio de puesto | Lo que fijan las especificaciones de Axia REPSE. **El autorizador de excepciones no puede ser el responsable que pide la excepción** (segregación de funciones): el sistema lo rechaza al designarlo y al autorizar |
+| Responsable de vehículos y puestos que consultan el GPS (22/12/2026, Axia Compliance) | COMPLIANCE_VH_RESPONSABLE y COMPLIANCE_VH_GPS_CONSULTA, por puesto | Cambio de la configuración, baja o cambio de puesto | El responsable: catálogo de vehículos, entregas, revisiones, fallas, multas y alta de un vehículo bloqueado. La consulta del GPS solo la tienen los puestos designados; cada consulta queda en la bitácora de accesos y, fuera de la jornada de la persona, exige escribir el motivo |
+| Responsable de viáticos y puesto que autoriza viajes (22/12/2026, Axia Compliance) | COMPLIANCE_VT_RESPONSABLE y COMPLIANCE_VT_AUTORIZA_PUESTO; no pueden ser el mismo puesto | Igual | Autorizar el viaje, uno; revisar la comprobación y el reembolso, el otro |
 
 Reglas:
 - Ninguna función se asigna a mano: la pantalla de usuarios solo las muestra. Para darla o quitarla se cambia el dato de origen.
@@ -224,6 +228,7 @@ V ver · C capturar · A autorizar o validar · D descargar · — sin acceso. E
 | Capturar o generar un evento de modificación de condiciones | Su propia persona | Igual |
 | Editar el puesto o la línea de jefatura | El puesto que ocupa o uno que tenga su puesto en su línea de jefatura | Igual |
 | Autorizar, validar o resolver un permiso, vacaciones, terminación u otro evento | Su propia persona | El siguiente paso de la cadena o RH; si es RH, el Administrador o Consultoría |
+| Autorizar un viaje, revisar su comprobación o aprobar su reembolso (22/12/2026) | Su propio viaje | El Administrador de la Empresa; si viaja el Administrador, el representante legal o quien este designe |
 | Validar o autorizar | Lo que él mismo capturó | Otro usuario con permiso de autorizar |
 | Firmar por la Empresa | Un documento en el que él es la Persona Trabajadora | Otro firmante o el representante (especificación de firma) |
 
@@ -246,7 +251,7 @@ Mensaje al bloquear: «No puedes realizar esta acción sobre tu propio expedient
 - **Jefatura en la NOM-035** (48): ve los resultados de su área solo si se alcanza el mínimo de respuestas que fija Axia NOMs, y no tiene lista de quién no ha contestado (tampoco en la bandeja).
 - **Expediente de inspección de la NOM-035** (49): sin respuestas ni fichas individuales. La misma regla aplica a la exportación por cancelación (13) y al paquete pericial (14), salvo que el juicio verse sobre esos datos y la Empresa decida ofrecerlos.
 
-**Catálogo de datos sensibles.** Cada línea marca en su especificación qué campos, documentos y evidencias son sensibles. A la fecha: evidencia, SUS-1 y tipo de los eventos D1 y D5 (permisos); causa y soporte de MOD-5 y dictamen de incapacidad parcial (modificación de condiciones); video y resultados de la verificación con INE (firma); expediente clínico; respuestas, fichas individuales, Guía I y NOM035_VALORACION (NOM-035); opinión médica y datos de salud de la NOM-030.
+**Catálogo de datos sensibles.** Cada línea marca en su especificación qué campos, documentos y evidencias son sensibles. A la fecha: evidencia, SUS-1 y tipo de los eventos D1 y D5 (permisos); causa y soporte de MOD-5 y dictamen de incapacidad parcial (modificación de condiciones); video y resultados de la verificación con INE (firma); expediente clínico; respuestas, fichas individuales, Guía I y NOM035_VALORACION (NOM-035); opinión médica y datos de salud de la NOM-030; motivo y constancia médica de la solicitud de ajuste de vestimenta (COMP-VA, 22/12/2026), que pueden revelar salud o creencias: los ven la persona y RH con DATOS_SENSIBLES_ACCESO, y la jefatura solo ve el ajuste autorizado y su vigencia. El aviso de fatiga (COMPLIANCE_PF_AVISO) no lleva datos de salud y no se usa en evaluaciones de desempeño.
 
 **Reglas:**
 - Para quien no tiene acceso, el dato sensible se sustituye por su texto genérico (por ejemplo, «Suspensión» y las fechas) en pantallas, reportes, exportaciones y «Descargar todos»; nunca aparece vacío sin explicación ni se filtra por un reporte general.

@@ -1,6 +1,6 @@
 # Corte — Cambios del cliente a las políticas
 
-Hilo «Permitir que cada cliente modifique sus políticas» de Axia Compliance · Corte 2 · 22/12/2026 · Estado: **MC-1 y MC-2 aprobadas por el usuario el 22/12/2026**; MC-3 a MC-5 se confirman al autorizar la fusión del PR 133.
+Hilo «Permitir que cada cliente modifique sus políticas» de Axia Compliance · Corte 2 · 22/12/2026 · Estado: **MC-1 y MC-2 aprobadas por el usuario el 22/12/2026**; MC-3 a MC-5, confirmadas ese día al autorizar la fusión del PR 133; MC-6, resuelta ese día (se incluye en el servicio).
 
 **Cambios del corte 2 (22/12/2026):** el usuario eligió «Opciones y cambios revisados» (MC-1) y «Decide la Empresa, salvo si es ilegal» (MC-2), las dos con la recomendación. Las reglas pasan a `especificaciones/Cambios del cliente a las políticas - Regla común.md`, que **prevalece sobre las secciones III.1, III.2, IV, V, X y XI** de este corte. Al escribirla se precisó: Consultoría nunca acepta por la Empresa; volver al texto base no requiere revisión; sin tabla de marcas, una política solo admite opciones y reglas agregadas. Encargos PL-22, RH-24, CYA-10 y aviso a Axia NOMs, escritos.
 
@@ -179,9 +179,9 @@ La prueba mostró que **la marca debe poder ponerse en parte de un numeral**: 4.
 | MC-1 | Hasta dónde puede cambiar el texto un cliente | B: opciones, más cambios de texto revisados por AEXIS antes de publicarse | **Aprobada** por el usuario el 22/12/2026 |
 | MC-2 | Qué pasa si el cliente insiste contra la recomendación | Si es solo un riesgo, decide la Empresa y queda constancia firmada. Si es contrario a la ley o al RIT, no se publica | **Aprobada** por el usuario el 22/12/2026 |
 | MC-3 | Quién redacta | El cliente explica lo que necesita y AEXIS redacta | Incluida en la opción aprobada de MC-1 |
-| MC-4 | Qué documentos entran | Tabla III.2 | Se confirma al autorizar la fusión del PR 133 |
-| MC-5 | Qué pasa con los cambios al actualizar el texto base | Se conservan, salvo reforma legal o cambio del RIT (V.3) | Se confirma al autorizar la fusión del PR 133 |
-| MC-6 | Si los cambios de texto se incluyen en el servicio o se cobran aparte | Sin recomendación: es una decisión comercial y no tengo datos de costos. No detiene la programación | Pendiente del usuario; puede esperar |
+| MC-4 | Qué documentos entran | Tabla III.2 | **Confirmada** por el usuario el 22/12/2026, al autorizar la fusión del PR 133 |
+| MC-5 | Qué pasa con los cambios al actualizar el texto base | Se conservan, salvo reforma legal o cambio del RIT (V.3) | **Confirmada** por el usuario el 22/12/2026, al autorizar la fusión del PR 133 |
+| MC-6 | Si los cambios de texto se incluyen en el servicio o se cobran aparte | Sin recomendación: es una decisión comercial y no tengo datos de costos. No detiene la programación | **Resuelta** por el usuario el 22/12/2026: se incluyen en el servicio |
 
 ## IX. Escenarios
 
@@ -244,7 +244,7 @@ Nombres provisionales, pedidos a Axia Plataforma en PL-22 (22/12/2026).
 
 ## XII. Pendientes de validación
 
-1. MC-6 (usuario), cuando quiera. MC-1 y MC-2, aprobadas.
+1. Decisiones del usuario: ninguna pendiente (MC-1 a MC-6 resueltas el 22/12/2026).
 2. Marcas de los numerales de las otras ocho políticas: no se han hecho; van en cada especificación.
 3. Factibilidad técnica de la plantilla por numeral (programador).
 4. Contrato de servicios AEXIS–cliente: el usuario lo dejó en espera el 21/12/2026; no se le vuelve a pedir.
