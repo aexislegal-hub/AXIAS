@@ -50,9 +50,9 @@ Ninguna cambia una decisión del registro. Estas precisiones llenan huecos que l
 | P-4 | *Aprobada por el usuario el 21/12/2026 (C-11).* En posición Contratante, «Vigente» exige el Proveedor verificado al pasar a Vigente; después, la verificación pendiente del mes solo retiene el visto bueno, sin sacar al contrato de Vigente cada día 1 | F3, 3.2 y 4.2 |
 | P-5 | *Aprobada por el usuario el 21/12/2026 (C-11).* Un contrato en Reforzado por causa calculada baja a Base el mes siguiente a que la causa desaparezca, salvo que la Empresa lo haya subido manualmente | F5, 2.3 |
 | P-6 | *Aprobada por el usuario el 21/12/2026 (C-13).* Mientras no exista la firma con varios firmantes en la plataforma, los contratos, anexos, convenios y actas con dos firmantes van en papel con carga del escaneo (condición de Axia Plataforma del 19/12/2026); la e.firma por enlace de F2-10 queda para cuando exista | Base común, 7; F2, 7 |
-| P-7 | Textos de los correos (aviso de renovación, aviso pactado de cancelación, paquete, solicitud de confirmación, solicitud de documentación al Proveedor) y de los modelos de evidencia EV-1 a EV-3 | F1, F2, F3, F4, F5 |
-| P-8 | Textos de las secciones 1, 9 y 10 del informe del autodiagnóstico (pendiente VII.7 de su corte), cinco hallazgos y la nota «Por confirmar» (C-8) y nombres T1_MIN_PESOS y T1_MAX_PESOS | F7, 5 |
-| P-9 | Textos cerrados de las alertas de Axia REPSE en el panel general (REPSE-PG-01 a 08) | Base común, 8 |
+| P-7 | *Aprobada por el usuario el 21/12/2026 (C-14).* Textos de los correos (aviso de renovación, aviso pactado de cancelación, paquete, solicitud de confirmación, solicitud de documentación al Proveedor) y de los modelos de evidencia EV-1 a EV-3 | F1, F2, F3, F4, F5 |
+| P-8 | *Aprobada por el usuario el 21/12/2026 (C-14).* Textos de las secciones 1, 9 y 10 del informe del autodiagnóstico (pendiente VII.7 de su corte), cinco hallazgos y la nota «Por confirmar» (C-8) y nombres T1_MIN_PESOS y T1_MAX_PESOS | F7, 5 |
+| P-9 | *Aprobada por el usuario el 21/12/2026 (C-14).* Textos cerrados de las alertas de Axia REPSE en el panel general (REPSE-PG-01 a 08) | Base común, 8 |
 | P-10 | *Aprobada por el usuario el 21/12/2026 (C-11).* La recepción tácita del área usuaria se cuenta desde el último día del mes, como dice la cláusula A9 del Anexo del contratante | F5, 5.2 |
 
 ## Encargos que derivan de estas especificaciones (los escribe el Cerebro)
