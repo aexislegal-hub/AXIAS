@@ -1,8 +1,10 @@
 # AXIA REPSE — F7. Autodiagnóstico de servicios u obras especializados
 
-Especificación para programación · versión 1.2 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
+Especificación para programación · versión 1.3 · 22/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
 
 **Fuentes:** corte del autodiagnóstico (`axia-repse/cortes/Corte - Autodiagnóstico.md`, VI, con la nota de Cerebro del 20/12/2026); registro, D6, AD-1 a AD-4, AD-R (R1 a R10), C-2, F3-R (R9); especificación del autodiagnóstico de Axia NOMs v1.0 (`axia-noms/especificaciones/Autodiagnóstico NOMs - Especificación para programación.md`), cuyo motor se reutiliza; aviso integral, en `axia-noms/autodiagnostico/Autodiagnóstico NOMs - Pantallas, informe y aviso de privacidad.md`, 3.2. **Lee primero** esa especificación de Axia NOMs y, de esta línea, `00-base-comun-axia-repse.md` (tablas).
+
+**Nota de Cerebro (22/12/2026, C-17), versión 1.3:** atiende el encargo de Axia RH del 22/12/2026. La casilla de aceptación expresa se queda sin condición: la LFPDPPP vigente (art. 7, con la reforma del 14/11/2025) pide consentimiento expreso para datos financieros o patrimoniales, y las preguntas sobre la situación fiscal y de seguridad social de una persona física con actividad empresarial los recogen (6; cierra VII.1). El autodiagnóstico laboral y de capacitación de Axia RH enlaza a este (2.1). La fr. XXVI Bis de A7 ya estaba corregida (C-15).
 
 **Nota de Cerebro (21/12/2026, C-8), versión 1.2:** atiende dos encargos de Axia NOMs: el aviso simplificado lleva el domicilio de AEXIS (6), las citas remiten a la especificación del autodiagnóstico NOMs v1.0 y se adoptan sus mejoras del motor común (1.1). No cambian AD-1 a AD-4 ni el banco de preguntas.
 
@@ -41,6 +43,7 @@ Especificación para programación · versión 1.2 · 21/12/2026 · Hilo «Redac
 - **Texto:** Este autodiagnóstico revisa lo que la autoridad pide a una empresa que presta o contrata servicios u obras especializados y le pregunta, en cada punto, si tiene la evidencia. Le toma unos diez minutos. No necesita crear una cuenta. Al terminar verá, sin dar ningún dato, su resultado general. Si quiere el informe con los hallazgos y lo que pediría la autoridad, se lo enviamos por correo.
 - Responda por **una sola razón social**. Si su grupo tiene varias, evalúe cada una por separado.
 - «No sé» es una respuesta válida. Cuenta como algo que hay que revisar, nunca como cumplimiento.
+- **Entrada desde Axia RH:** el autodiagnóstico laboral y de capacitación (`axia-rh/especificaciones/autodiagnostico-rh-y-cya.md`) muestra un enlace a este cuando su señal S-3 es Sí o No sé. Solo abre esta página: no pasa respuestas ni datos (C-17).
 
 ### 2.2 Rutas (AD-1)
 
@@ -249,7 +252,7 @@ El de Axia NOMs, sin modificar sus documentos: el simplificado es la sección 3.
 - **Apartado 2, b):** «Respuestas del autodiagnóstico sobre su empresa, con la fecha y la hora en que se dieron. Si usted es persona física con actividad empresarial, algunas respuestas se refieren a su situación fiscal y de seguridad social; para tratarlas le pedimos su aceptación expresa en el formulario.» Se suprime «Las respuestas del autodiagnóstico se refieren al centro de trabajo y no a personas.»
 - **Apartado 7:** igual («Si su empresa contrata a AEXIS, las respuestas pasan a formar parte del servicio contratado…»).
 - **Aviso simplificado:** «{{AEXIS_RAZON_SOCIAL}}, con domicilio en {{AEXIS_DOMICILIO}}, usará su nombre, empresa, correo y teléfono para enviarle el informe de este autodiagnóstico y, si no lo rechaza abajo, para ofrecerle sus servicios. Sus respuestas sobre su empresa sirven para preparar el informe. No le pedimos datos sensibles ni datos de sus trabajadores. Consulte el aviso de privacidad integral en {{AUTODIAG_AVISO_URL}}.»
-- **Casilla de aceptación expresa:** **[DEPENDE corte, VII.1: LFPDPPP 2025]** se programa; si se confirma que no es necesaria, se retira sin otro cambio.
+- **Casilla de aceptación expresa:** obligatoria para enviar el informe. La LFPDPPP vigente (art. 7) pide consentimiento expreso para datos financieros o patrimoniales, y las respuestas de una persona física con actividad empresarial sobre su situación fiscal y de seguridad social lo son (C-17).
 
 ---
 
@@ -307,7 +310,7 @@ No se crean variables de empresa, organigrama ni alta.
 
 | Pendiente (corte, VII) | Qué se programa mientras tanto |
 |---|---|
-| VII.1 Consentimiento expreso de persona física | Casilla obligatoria |
+| VII.1 Consentimiento expreso de persona física | *Cerrado (C-17):* casilla obligatoria, LFPDPPP art. 7 |
 | VII.3 a VII.5 Montos de T5, T3, T4; LFT 992 | *Cerrado (C-15):* T3 y T5 ✔ con cifra en la tabla; T4 ◐ sin cifra; advertencia por persona sin cifra en el apartado 8 (V-8). El texto aprobado del informe (C-14) no muestra las cifras de T3 ni T5 |
 | VII.6 Frecuencia de la verificación por la contratante (K2) | Peso 2 como buena práctica |
 | VII.7 Textos definitivos del informe y del aviso | Los de las secciones 5 y 6 de esta especificación |
