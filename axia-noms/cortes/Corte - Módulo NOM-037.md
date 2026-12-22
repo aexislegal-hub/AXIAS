@@ -1,4 +1,6 @@
-# Corte - Módulo NOM-037 (21/12/2026, actualización 8)
+# Corte - Módulo NOM-037 (21/12/2026, actualización 9)
+
+**Actualización 9 (21/12/2026, Cerebro):** El usuario dio la **aprobación final** a la especificación v1.2, a los modelos y a las decisiones de este módulo. Las marcas «provisional» junto a una aprobación o decisión de este corte son históricas. No cambia ningún contenido.
 
 1. DOCUMENTO
 Módulo NOM-037-STPS-2023 (teletrabajo: condiciones de seguridad y salud en el trabajo) de Axia NOMs.
@@ -13,9 +15,9 @@ Documentos del proyecto:
 Orden de trabajo: el usuario adelantó la NOM-037 a la NOM-002 el 07/12/2026 (mapa, apartado 7).
 
 2. ESTADO
-**Especificación v1.2 emitida y aprobada por el usuario el 21/12/2026 (provisional).** No cambia obligaciones, modelos ni decisiones del usuario.
+**Especificación v1.2 emitida y aprobada por el usuario el 21/12/2026; aprobación final el mismo día.** No cambia obligaciones, modelos ni decisiones del usuario.
 Diseño aprobado por el usuario el 07/12/2026 (provisional): P1 a P14, C-037-1 y D1 a D5.
-Modelos LV, VL y política (NOM037-PT) aprobados (07/12/2026, provisionales). IR, AV, PM y EXP-037 aprobados (08/12/2026, provisionales). Todos los modelos del módulo están redactados y aprobados. Revisión de sencillez y flujo aprobada (08/12/2026, provisional). Especificación v1.0 aprobada por el usuario el 08/12/2026 (provisional). **Especificación v1.1 aprobada por el usuario el 18/12/2026 (provisional hasta la revisión final de la línea). Módulo cerrado en esta conversación.** Los textos de los modelos no cambian.
+Modelos LV, VL y política (NOM037-PT) aprobados (07/12/2026, provisionales). IR, AV, PM y EXP-037 aprobados (08/12/2026, provisionales). Todos los modelos del módulo están redactados y aprobados. Revisión de sencillez y flujo aprobada (08/12/2026, provisional). Especificación v1.0 aprobada por el usuario el 08/12/2026 (provisional). **Especificación v1.1 aprobada por el usuario el 18/12/2026. Módulo cerrado en esta conversación.** Los textos de los modelos no cambian.
 Fuentes cotejadas literalmente el 07/12/2026, sobre los PDF del usuario:
 - NOM-037-STPS-2023 completa: numerales 1 a 13, transitorio, tabla del 10.3 y Apéndices 1 a 3. DOF 08/06/2023; vigor 05/12/2023. Vigente según PLATIICA.
 - LFT, arts. 330-A a 330-K (última reforma DOF 14/05/2026) y transitorio Segundo del decreto de 2021.

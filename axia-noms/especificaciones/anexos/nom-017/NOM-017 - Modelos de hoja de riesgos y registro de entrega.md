@@ -1,6 +1,6 @@
 # NOM-017 — Modelos de hoja de riesgos del puesto (NOM017-CR) y registro de equipo de protección personal (NOM017-RE)
 
-Conversación NOM-017 · 06/12/2026; actualizado el 18/12/2026 con la especificación v1.2 · Estado: **aprobado por el usuario el 06/12/2026 (provisional)**; la autorización de descuento es decisión del usuario del 07/12/2026 y el valor de reposición solo en equipo reutilizable, respuesta A3.3 de la corrida 4 (09/12/2026). No es la versión final para programación.
+Conversación NOM-017 · 06/12/2026; actualizado el 18/12/2026 con la especificación v1.2 · Estado: **aprobación final del usuario el 21/12/2026** (las marcas «provisional» junto a una aprobación o decisión son históricas). Antes: **aprobado por el usuario el 06/12/2026 (provisional)**; la autorización de descuento es decisión del usuario del 07/12/2026 y el valor de reposición solo en equipo reutilizable, respuesta A3.3 de la corrida 4 (09/12/2026).
 
 Base: NOM-017-STPS-2024, 5.3 c) y e), 5.7, 5.12 y 6.1 a 6.4 (cotejados literalmente el 04/12/2026); RFSST, art. 51, fr. IV, IX y XI; LFT, art. 132, fr. III; RIT de Axia RH, arts. 44 a 46. Decisiones aplicadas:
 - P7 y C-017-2: registro único que hace de resguardo, sin cambiar el RIT.

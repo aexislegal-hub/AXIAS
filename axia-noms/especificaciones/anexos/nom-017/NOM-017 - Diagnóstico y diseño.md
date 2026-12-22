@@ -1,6 +1,6 @@
 # NOM-017-STPS-2024 — Diagnóstico y diseño del módulo de equipo de protección personal
 
-Conversación NOM-017 · 04/12/2026 · Estado: **propuestas P1 a P12 aprobadas por el usuario (04/12/2026, provisionales)**; C-017-1 y C-017-2 resueltas; tallas, plazos internos y entrega en el alta decididos (apartado 11). Cambios del autodiagnóstico (4.4) aprobados el 04/12/2026. Modelos de redacción en curso: «NOM-017 - Modelo de análisis de riesgos y determinación del EPP» (AR).
+Conversación NOM-017 · 04/12/2026 · Estado: **aprobación final del usuario el 21/12/2026** (las marcas «provisional» junto a una aprobación o decisión son históricas). Antes: **propuestas P1 a P12 aprobadas por el usuario (04/12/2026, provisionales)**; C-017-1 y C-017-2 resueltas; tallas, plazos internos y entrega en el alta decididos (apartado 11). Cambios del autodiagnóstico (4.4) aprobados el 04/12/2026. Modelos de redacción en curso: «NOM-017 - Modelo de análisis de riesgos y determinación del EPP» (AR).
 
 Encargo atendido: mapa, apartado 6 (NOM-017), y el encargo de la NOM-030 del 04/12/2026 (calzado y trabajo de pie, apartado 7).
 

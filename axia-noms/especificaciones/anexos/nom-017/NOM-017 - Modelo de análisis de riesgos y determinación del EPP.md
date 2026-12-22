@@ -1,6 +1,6 @@
 # NOM-017 — Modelo de análisis de riesgos y determinación del equipo de protección personal (NOM017-AR)
 
-Conversación NOM-017 · 04/12/2026; actualizado el 18/12/2026 con la especificación v1.2 · Estado: **revisado por el usuario el 05/12/2026 (aprobado, provisional)**. Textos de instalación de cliente (inciso h del método y apartado 5 alterno): aprobados por el usuario el 19/12/2026 (especificación v1.2, 12.5 b y c), provisional. No es la versión final para programación. Membrete: DOC_MEMBRETE = Empresa.
+Conversación NOM-017 · 04/12/2026; actualizado el 18/12/2026 con la especificación v1.2 · Estado: **aprobación final del usuario el 21/12/2026** (las marcas «provisional» junto a una aprobación o decisión son históricas). Antes: **revisado por el usuario el 05/12/2026 (aprobado, provisional)**. Textos de instalación de cliente (inciso h del método y apartado 5 alterno): aprobados por el usuario el 19/12/2026 (especificación v1.2, 12.5 b y c), provisional. Membrete: DOC_MEMBRETE = Empresa.
 
 Base: NOM-017-STPS-2024, 5.1 y 5.2 (cotejados literalmente el 04/12/2026); RFSST, art. 51, fr. I y II, y art. 7, fr. X. Decisiones aplicadas: P1, P2, P3, P11 y P12 (aprobadas el 04/12/2026, provisionales) y la respuesta al encargo de la NOM-030 sobre trabajo de pie.
 

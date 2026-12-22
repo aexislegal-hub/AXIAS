@@ -1,5 +1,7 @@
 # Anexos de textos — NOM-019 (especificación v1.2, sección 19)
 
+**Aprobación final (21/12/2026).** El usuario dio la aprobación final a la especificación y a estos anexos. Las marcas «provisional» o «borrador» que acompañen a una aprobación, a una decisión o al propio documento son históricas.
+
 | Archivo | Documentos que contiene | Estado |
 |---|---|---|
 | `NOM-019 - Modelos de integración de la comisión.md` | CSH-1, CSH-2, CSH-3, CSH-12 | Actualizado con la v1.2 (18/12/2026): CSH-1 B con fotografía opcional y envío al personal a distancia; CSH-3 sin justificación de la representación de la Empresa y con la facilidad del 5.14; CSH-12 (acta de hechos) nuevo. Sin la frase del «dispositivo propio» en CSH-3, SÉPTIMO d) (decisión del usuario del 02/12/2026) |

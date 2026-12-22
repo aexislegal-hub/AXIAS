@@ -1,6 +1,6 @@
 # AXIA NOMs — MÓDULO NOM-017: EQUIPO DE PROTECCIÓN PERSONAL
 
-**Especificación para programación v1.3** · 21/12/2026 · Cerebro de Axia NOMs · Sustituye a la v1.2 (18/12/2026, aprobada por el usuario, provisional). Aplica encargos de otras líneas; no cambia obligaciones ni decisiones del usuario. **Aprobada por el usuario el 21/12/2026** (provisional hasta la revisión final de la línea).
+**Especificación para programación v1.3** · 21/12/2026 · Cerebro de Axia NOMs · Sustituye a la v1.2 (18/12/2026, aprobada por el usuario, provisional). Aplica encargos de otras líneas; no cambia obligaciones ni decisiones del usuario. **Aprobada por el usuario el 21/12/2026; aprobación final el mismo día** (las marcas «provisional» junto a una aprobación o decisión son históricas).
 
 **Cambios de la v1.3** (encargos de Axia REPSE del 20/12/2026 y confirmaciones que pedían la NOM-030 v1.2 y la NOM-019 v1.2):
 
@@ -54,7 +54,7 @@ A3.2 y A3.4 de la corrida 4 confirmaron lo que ya hace el sistema: no cambian el
 | 5.2 y 5.5 | Validaciones ajustadas |
 | 13 y 17 | Variables nuevas y casos de prueba nuevos |
 
-Estado del modelo: aprobado por el usuario entre el 04 y el 06/12/2026, provisional hasta la revisión final de la línea:
+Estado del modelo: aprobado por el usuario entre el 04 y el 06/12/2026; aprobación final el 21/12/2026:
 - diseño, propuestas P1 a P12 y decisiones del 04/12/2026;
 - NOM017-AR, NOM017-SE y la experiencia en la plataforma (05/12/2026);
 - NOM017-PU, NOM017-CR y NOM017-RE (06/12/2026);

@@ -1,6 +1,6 @@
 # NOM-037 — Modelo de política de teletrabajo (NOM037-PT)
 
-Conversación NOM-037 · 07/12/2026 · Estado: **aprobada por el usuario (07/12/2026, provisional)**, con los ajustes del apartado G.
+Conversación NOM-037 · 07/12/2026 · Estado: **aprobación final del usuario el 21/12/2026** (las marcas «provisional» junto a una aprobación o decisión son históricas). Antes: **aprobada por el usuario (07/12/2026, provisional)**, con los ajustes del apartado G.
 
 Decisión que atiende: D1 (07/12/2026). La redacta esta conversación; Axia Compliance la adopta como dueña y la administra junto con sus demás políticas.
 

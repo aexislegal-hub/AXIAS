@@ -1,8 +1,8 @@
 # AXIA NOMs — MÓDULO NOM-030: SERVICIOS PREVENTIVOS DE SEGURIDAD Y SALUD EN EL TRABAJO
 
-**Especificación para programación v1.2** · 18/12/2026 · Conversación NOM-030 · Aprobada por el usuario el 18/12/2026 (provisional hasta la revisión final de la línea). Sustituye a la v1.1 (04/12/2026), que está en el repositorio.
+**Especificación para programación v1.2** · 18/12/2026 · Conversación NOM-030 · Aprobada por el usuario el 18/12/2026; **aprobación final el 21/12/2026** (las marcas «provisional» junto a una aprobación o decisión son históricas). Sustituye a la v1.1 (04/12/2026), que está en el repositorio.
 
-Estado: modelo aprobado por el usuario el 02/12/2026, provisional hasta la revisión final de la línea. Incluye el encargo del mapa de Axia NOMs del 02/12/2026 para la NOM-030:
+Estado: modelo aprobado por el usuario el 02/12/2026; aprobación final el 21/12/2026. Incluye el encargo del mapa de Axia NOMs del 02/12/2026 para la NOM-030:
 - TRAMO030 y TRAMO504 con el conteo de Axia RH;
 - códigos de firma NOM030-D1 a D3;
 - C15 (membrete) y C16 (mes calendario);

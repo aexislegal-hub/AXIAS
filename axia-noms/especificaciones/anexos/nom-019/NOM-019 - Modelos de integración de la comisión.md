@@ -1,6 +1,6 @@
 # NOM-019 — Modelos de integración de la comisión de seguridad e higiene
 
-Conversación NOM-019 · 02/12/2026 · Ajustado el 18/12/2026 para la especificación v1.2 · Estado: CSH-1 a CSH-3 aprobados por el usuario (02/12/2026, provisionales); los ajustes del 18/12/2026 aplican encargos del mapa; CSH-12 es nuevo y fue aprobado por el usuario el 18/12/2026 (provisional).
+Conversación NOM-019 · 02/12/2026 · Ajustado el 18/12/2026 para la especificación v1.2 · Estado: **aprobación final del usuario el 21/12/2026** (las marcas «provisional» junto a una aprobación o decisión son históricas). Antes: CSH-1 a CSH-3 aprobados por el usuario (02/12/2026, provisionales); los ajustes del 18/12/2026 aplican encargos del mapa; CSH-12 es nuevo y fue aprobado por el usuario el 18/12/2026 (provisional).
 
 **Ajustes del 18/12/2026 (especificación v1.2):**
 - CSH-1 B: fotografía de la colocación opcional (la frase de la constancia queda condicionada); envío de la convocatoria al personal que trabaja a distancia y su registro en la constancia (NOM-037, 5.14; fila N037-16); requisitos de la candidatura con el criterio de C27 y el de las instalaciones de clientes; participación por videollamada en la asamblea.

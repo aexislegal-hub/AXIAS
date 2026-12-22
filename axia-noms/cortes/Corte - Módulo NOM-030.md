@@ -1,5 +1,7 @@
 # Corte - Módulo NOM-030 (16/11/2026, actualización 21/12/2026)
 
+**Aprobación final (21/12/2026, Cerebro):** El usuario dio la **aprobación final** a la especificación v1.2, a los modelos y a las decisiones de este módulo. Las marcas «provisional» junto a una aprobación o decisión de este corte son históricas. No cambia ningún contenido.
+
 Este corte sustituye al del 04/12/2026. Atiende los encargos pendientes de la NOM-030 (revisión de encargos al 18/12/2026, sección D) y emite la especificación v1.2, **aprobada por el usuario el 18/12/2026** (provisional). La v1.1 está en el repositorio; Cerebro la sustituye.
 
 **Actualización del 21/12/2026 (Cerebro):** TRAMO030 lee PLANTILLA_CENTRO_ADSCRIPCION (diccionario v1.27, 6), que Axia Plataforma ajustó a la regla de esta línea (C38 resuelta); ya no se calcula en el módulo. TRAMO504 no cambia. La NOM-017 v1.3 confirmó ACC_EPP_REF, el aviso de acción concluida o vencida y NOM030_DX_DISPONIBLE. La especificación sigue en v1.2, con Nota de Cerebro. Lo demás, igual que en la actualización del 18/12/2026.
@@ -16,9 +18,9 @@ Documentos del proyecto:
 - **«NOM-030 - Especificación para programación» v1.2 (18/12/2026)**, con tabla de cambios respecto de la v1.1 (04/12/2026, aprobada y en el repositorio).
 
 2. ESTADO
-- Modelo aprobado por el usuario el 02/12/2026 (provisional hasta la revisión final de la línea). Los textos de los modelos **no cambian** en la v1.2.
+- Modelo aprobado por el usuario el 02/12/2026; aprobación final el 21/12/2026. Los textos de los modelos **no cambian** en la v1.2.
 - Especificación v1.1 aprobada el 04/12/2026 y en el repositorio.
-- **Especificación v1.2 aprobada por el usuario el 18/12/2026** (provisional hasta la revisión final de la línea). Falta que Cerebro la registre y marque atendidos los encargos.
+- **Especificación v1.2 aprobada por el usuario el 18/12/2026; aprobación final el 21/12/2026.** Registrada por Cerebro el 19/12/2026.
 
 Encargos que atiende la v1.2:
 - Mapa, apartado 6: NOM-017 (06/12/2026), NOM-037 (07/12/2026) e instalación de cliente REPSE (09/12/2026, N3.1).
@@ -105,10 +107,9 @@ Anteriores (02/12 y 04/12/2026): sin cambios, según la sección 13 de la especi
 - Siguen igual: ficha de trabajo de pie (lee NOM030_BIPEDESTACION_DX_PR y NOM030_DESTINO_CANALIZACION; coteja el Anexo Único); NOM-002 (plan de emergencias, directorio y acciones EM_*); Axia CYA (CAP-030-01); contrato AEXIS–cliente (6.5 de «Diagnóstico y diseño» y NOM030_EJECUCION_EXTERNO).
 
 7. PENDIENTES
-- Registro de la v1.2 por Cerebro.
 - Filas de exámenes de las NOMs de los grupos B y C, por cotejar con cada NOM.
 - El cotejo del 18/12/2026 se hizo sobre los PDF del Catálogo Mexicano de Normas, con lectura asistida; conviene que AEXIS confirme la redacción literal de los numerales antes de la carga en producción.
-- Siguen: revisión final de la línea; Anexo Único de bipedestación (lo coteja la ficha); vigencia de los módulos informáticos de la STPS del 9.2 (ningún texto los cita); vigilancia de la NOM-002 y de las NOM del PNIC 2026 (entre ellas la NOM-011, que toca EXN-011-01 y 02).
+- Siguen: Anexo Único de bipedestación (lo coteja la ficha); vigencia de los módulos informáticos de la STPS del 9.2 (ningún texto los cita); vigilancia de la NOM-002 y de las NOM del PNIC 2026 (entre ellas la NOM-011, que toca EXN-011-01 y 02).
 
 8. CONTRADICCIONES
 - **Resuelta en la v1.2:** «Diagnóstico y diseño», 4.2, contaba en la instalación de cliente al personal asignado a ella; la decisión del usuario del 09/12/2026 lo cuenta en el centro de adscripción. Rige la especificación v1.2.

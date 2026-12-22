@@ -1,6 +1,6 @@
 # NOM-019 — Modelos de operación de la comisión de seguridad e higiene
 
-Conversación NOM-019 · 02/12/2026 · Ajustado el 18/12/2026 para la especificación v1.2 · Estado: CSH-4 a CSH-9 y EXP-019 **aprobados por el usuario (02/12/2026, provisional)**; CSH-11 es nuevo y fue aprobado por el usuario el 18/12/2026 (provisional).
+Conversación NOM-019 · 02/12/2026 · Ajustado el 18/12/2026 para la especificación v1.2 · Estado: **aprobación final del usuario el 21/12/2026** (las marcas «provisional» junto a una aprobación o decisión son históricas). Antes: CSH-4 a CSH-9 y EXP-019 **aprobados por el usuario (02/12/2026, provisional)**; CSH-11 es nuevo y fue aprobado por el usuario el 18/12/2026 (provisional).
 
 **Ajustes del 18/12/2026 (especificación v1.2):** CSH-11 nuevo (acta de sesión, con los acuerdos que piden otras NOMs, con ordinal); CSH-5 toma la plantilla de CSH_PLANTILLA_CENTRO; CSH-6 imprime el lugar de los accidentes en teletrabajo o en instalaciones de clientes sin domicilio particular; EXP-019 con los puntos 11 y 12. El texto de CSH-4 a CSH-9 no cambia.
 

@@ -1,8 +1,8 @@
 # AXIA NOMs — MÓDULO NOM-019: COMISIÓN DE SEGURIDAD E HIGIENE
 
-**Especificación para programación v1.2** · 18/12/2026 · Conversación NOM-019 · Aprobada por el usuario el 18/12/2026 (provisional hasta la revisión final de la línea)
+**Especificación para programación v1.2** · 18/12/2026 · Conversación NOM-019 · Aprobada por el usuario el 18/12/2026; **aprobación final el 21/12/2026** (las marcas «provisional» junto a una aprobación o decisión son históricas)
 
-Estado: modelo aprobado por el usuario (02/12/2026, provisional hasta la revisión final de la línea). La v1.2 aplica los encargos del mapa de Axia NOMs del 06/12/2026 al 13/12/2026 para la NOM-019 (detalle en la tabla de cambios). Las decisiones nuevas de esta versión (CSH-11, CSH-12 y la candidatura en instalaciones de clientes) las aprobó el usuario el 18/12/2026, provisionales hasta la revisión final de la línea.
+Estado: modelo aprobado por el usuario (02/12/2026; aprobación final el 21/12/2026). La v1.2 aplica los encargos del mapa de Axia NOMs del 06/12/2026 al 13/12/2026 para la NOM-019 (detalle en la tabla de cambios). Las decisiones nuevas de esta versión (CSH-11, CSH-12 y la candidatura en instalaciones de clientes) las aprobó el usuario el 18/12/2026; aprobación final el 21/12/2026.
 
 Fuente normativa: NOM-019-STPS-2011 (DOF 13/04/2011; confirmada en la revisión sistemática del 13/05/2026); RFSST, arts. 7, 8, 45, 47 y 115 a 117; LFT, arts. 11, 132, fr. V, 183, 509 y 510; Disposiciones sobre trabajo en bipedestación (DOF 03/12/2026; vigor 03/03/2027), Quinta, frs. II, VII y X, y Sexta, inciso c), cotejadas el 04/12/2026 sobre el DOF. Para las interfaces de esta versión se toman los numerales tal como los cotejaron las conversaciones de cada NOM: NOM-017-STPS-2024, 5.3 a) 4 y los del 4.5 de su diagnóstico; NOM-037-STPS-2023, 4.17, 4.27, 5.3, 5.4, 5.5, 5.12 y 5.14. Esta conversación no volvió a cotejarlos.
 
@@ -848,7 +848,7 @@ Definición completa (nivel, tipo y validación) en el apartado «Impacto en el 
 
 1. No verificado: vigencia y dirección de las herramientas informáticas de la STPS del 9.7 y 9.8. Ningún texto las cita.
 2. Fase 3 del calendario (conexión de cuenta) y asistente con IA: se programan después.
-3. CSH-11 (3.16), CSH-12 (5.9) y la regla de candidatura del personal de instalaciones de clientes (3.18) quedaron aprobadas el 18/12/2026, provisionales. Mientras tanto se programa como está escrito.
+3. CSH-11 (3.16), CSH-12 (5.9) y la regla de candidatura del personal de instalaciones de clientes (3.18) quedaron aprobadas el 18/12/2026, con aprobación final el 21/12/2026: ya no están pendientes y se programan como están escritas.
 4. Instalaciones de clientes: la entrega de información del 5.9 y el acceso para investigar dependen del contrato de la Empresa con su cliente (Axia REPSE). Sin él, la entrega se registra como «No proporcionada por el cliente» (3.7).
 
 ---

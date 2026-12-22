@@ -1,6 +1,6 @@
 # NOM-017 — Experiencia en la plataforma
 
-Conversación NOM-017 · 04/12/2026, act. 06/12/2026 · Estado: **revisada por el usuario el 05/12/2026 (provisional); actualizada con la revisión de sencillez y flujo aprobada el 06/12/2026**.
+Conversación NOM-017 · 04/12/2026, act. 06/12/2026 · Estado: **aprobación final del usuario el 21/12/2026** (las marcas «provisional» junto a una aprobación o decisión son históricas). Antes: **revisada por el usuario el 05/12/2026 (provisional); actualizada con la revisión de sencillez y flujo aprobada el 06/12/2026**.
 
 **Cambios del 18/12/2026 (especificación v1.2):** tablero «Por confirmar» por preguntas pendientes; «Opera» con la selección firmada; ronda con las personas no aptas aparte; autorización de descuento en el kiosco; valor de reposición solo en reutilizables; sin cápsulas; instalación de cliente sin pasos 6 y 7. Donde este documento difiera, manda la especificación v1.2.
 

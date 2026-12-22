@@ -1,6 +1,6 @@
 # NOM-037 — Modelos de lista de verificación y validación
 
-Conversación NOM-037 · 07/12/2026 · Estado: **aprobados por el usuario (07/12/2026, provisionales)**, con las reglas del apartado 8 y los ajustes de sencillez del 08/12/2026.
+Conversación NOM-037 · 07/12/2026 · Estado: **aprobación final del usuario el 21/12/2026** (las marcas «provisional» junto a una aprobación o decisión son históricas). Antes: **aprobados por el usuario (07/12/2026, provisionales)**, con las reglas del apartado 8 y los ajustes de sencillez del 08/12/2026.
 
 Contiene:
 - **NOM037-LV**, Lista de verificación de las condiciones de seguridad y salud del lugar de teletrabajo (secciones I y II);
