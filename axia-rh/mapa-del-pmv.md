@@ -42,6 +42,7 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 | 10. Permisos y licencias | Catálogo de 18 eventos en cuatro familias, siete documentos y dos registros digitales; cadena de autorización; especificación v2.0 (21/12/2026) con lógica y textos | Verificaciones legales hechas y lactancia decidida (21/12/2026) | Diseño terminado (12/11/2026); especificación lista; **no cerrado**. **Aprobación final del usuario, 21/12/2026** |
 | 11. Vacaciones y aguinaldo | VAC-1, VAC-2, VAC-3, avisos N-1 a N-6; periodos de solicitud por antigüedad, días bloqueados y cupos; especificación v1.5 (19/12/2026) y textos (sexta versión) | Verificaciones legales hechas y base de prima y aguinaldo decidida (21/12/2026) | Diseño terminado (17/11/2026); **no cerrado**. **Aprobación final del usuario, 21/12/2026** |
 | Cuadro general de antigüedades (complemento del módulo 11) | CGA-1 acta de la comisión, CGA-2 cuadro, CGA-3 resolución de objeción; especificación v1.1 (21/12/2026) con 6 casos de prueba | Registrar las variables en Axia Plataforma; correr en el software | **Aprobado por el usuario, 21/12/2026**; **no cerrado** |
+| Autodiagnóstico laboral y de capacitación (con Axia CYA; producto público de AEXIS) | Cuestionario, resultado e informe; especificación v1.0 (22/12/2026) con 14 casos de prueba | Área de Capacitación, a cargo de Axia CYA (hay versión provisional); registrar las variables en Axia Plataforma; correr en el software | **Aprobado por el usuario, 21/12/2026**; **no cerrado** |
 
 ---
 
