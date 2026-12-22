@@ -1,6 +1,6 @@
-# AXIA COMPLIANCE — POLÍTICA DE TRABAJO HÍBRIDO Y JORNADA FLEXIBLE
+# AXIA COMPLIANCE — POLÍTICA DE TRABAJO HÍBRIDO
 
-**Especificación para programación v1.2** · 22/12/2026 (v1.1, 21/12/2026; v1.0, 17/12/2026) · Hilo 6 de Axia Compliance (trabajo híbrido y jornada flexible)
+**Especificación para programación v1.3** · 22/12/2026 (v1.2, 22/12/2026; v1.1, 21/12/2026; v1.0, 17/12/2026) · Hilo 6 de Axia Compliance (trabajo híbrido y jornada flexible)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 16/12/2026; PR 24 y PR 25). Esta especificación sale de ese modelo. El usuario la aprobó el 17/12/2026, con los puntos propios EP1 a EP4 (sección 13) y los textos de 11.2, todos con la recomendación. La redactó el hilo 6 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
 
@@ -8,15 +8,18 @@
 
 **Cambios de la v1.2 (22/12/2026, Nota de Cerebro; carátula de las políticas, aprobada por el usuario).** Van marcados «(carátula)». La fecha de vigencia se captura antes de la firma y la publicación ya no la escribe; paso «Revisada» antes de firmar. Reglas y formato: `modelos/Carátula de las políticas.md`. Variables: PL-19.
 
+**Cambios de la v1.3 (22/12/2026, Nota de Cerebro; política de trabajo flexible independiente, aprobada por el usuario).** Van marcados «(v1.3)». El horario flexible sale de COMP-HJ y COMP-HS y pasa a COMP-TF y COMP-TS; esta especificación queda solo para los días en casa. Las reglas del horario flexible que aquí estaban se conservan en el **Anexo A**, ya ajustadas a los documentos nuevos, hasta que exista la especificación de COMP-TF; entonces el anexo se elimina. Origen: `cortes/Corte - Política de trabajo flexible.md`, VII.3 y VII.4 (PR 136). El archivo conserva su nombre para no romper referencias.
+
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
   - la configuración, generación, publicación, firma y revisión de la política COMP-HJ;
-  - la solicitud y la respuesta de días en casa y de horario flexible (COMP-HS), con el acuerdo temporal de horario flexible;
+  - la solicitud y la respuesta de días en casa (COMP-HS);
   - los días en casa ocasionales, los intercambios, las medidas de la Empresa por causa ajena y el regreso urgente;
   - el recordatorio de condiciones (COMP-HR) y la habilitación de la terminación por falta de condiciones;
-  - el tablero de cumplimiento de la categoría «Trabajo híbrido y jornada flexible» y la revisión semestral de RH;
+  - el tablero de cumplimiento de la categoría «Trabajo híbrido» y la revisión semestral de RH;
   - las integraciones con Axia RH, Axia NOMs, Axia CYA y Axia Plataforma.
 - **No cubre:**
+  - (v1.3) el horario flexible, la participación en los horarios y las emergencias familiares: COMP-TF y COMP-TS (Anexo A, provisional, solo para el horario flexible);
   - el convenio de días en casa (MOD-1 con módulo H) ni el comunicado de reducción o terminación (MOD-2): los genera el módulo 5 de Axia RH; esta especificación solo crea la tarea y habilita el comunicado;
   - el cálculo de la jornada esperada, los retardos y la prenómina: los hace el módulo 9 de Axia RH; esta especificación le entrega los eventos (9.1);
   - el teletrabajo (más del 40 %): se rige por NOM037-PT y por la especificación de la NOM-037 de Axia NOMs;
@@ -56,15 +59,15 @@
 
 | Condición | Qué se genera |
 |---|---|
-| LINEA_ESTADO de Axia Compliance = Activa y (DIAS_EN_CASA_EMPRESA = Sí o COMPLIANCE_HIB_FLEX = Sí) | COMP-HJ; COMP-HS (por solicitud); COMP-HR (por recordatorio); formularios del portal según las condiciones de 1.2 |
-| LINEA_ESTADO de Axia Compliance = Activa, DIAS_EN_CASA_EMPRESA = No y COMPLIANCE_HIB_FLEX = No | Nada de este bloque. Si después una de las dos cambia a Sí, se ofrece generar COMP-HJ |
+| (v1.3) LINEA_ESTADO de Axia Compliance = Activa y DIAS_EN_CASA_EMPRESA = Sí | COMP-HJ; COMP-HS (por solicitud); COMP-HR (por recordatorio); formularios del portal según las condiciones de 1.2 |
+| (v1.3) LINEA_ESTADO de Axia Compliance = Activa y DIAS_EN_CASA_EMPRESA = No | Nada de este bloque. Si después cambia a Sí, se ofrece generar COMP-HJ. COMP-TF se genera de todos modos |
 | LINEA_ESTADO de Axia Compliance ≠ Activa | Nada de este bloque. Axia RH sigue alertando que la Empresa no tiene la política de trabajo híbrido (paquete de contratación, módulo H, 5.4) |
 
 ### 1.2 Bloques
 
 1. **Implantación** (por empresa, una vez y en cada versión): configuración, generación, publicación, firma y capacitación (2.1; pantalla 3.1).
-2. **Solicitudes** (por persona): COMP-HS para días en casa pactados (solo con DIAS_EN_CASA_EMPRESA = Sí) y para horario flexible (solo con COMPLIANCE_HIB_FLEX = Sí) (2.2 a 2.4; pantallas 3.2 y 3.3).
-3. **Días en casa del día a día** (solo con DIAS_EN_CASA_EMPRESA = Sí): ocasionales (solo con COMPLIANCE_HIB_OCASIONALES_MES > 0), intercambios, medidas de la Empresa y regreso urgente (2.5 a 2.8).
+2. **Solicitudes** (por persona): COMP-HS para días en casa pactados (2.2 y 2.3; pantallas 3.2 y 3.3).
+3. **Días en casa del día a día:** ocasionales (solo con COMPLIANCE_HIB_OCASIONALES_MES > 0), intercambios, medidas de la Empresa y regreso urgente (2.5 a 2.8).
 4. **Ajuste y terminación:** recordatorio COMP-HR y habilitación del comunicado del módulo 5 (2.9).
 5. **Cumplimiento:** revisión semestral de RH, tablero de la categoría y plan anual (2.10; sección 8).
 
@@ -74,8 +77,7 @@
 |---|---|---|
 | Firma electrónica con código | Axia Plataforma | Firma autógrafa con escaneo cargado. (v1.1) COMP-HS lleva dos o más firmantes: mientras no exista la firma con varios firmantes, se firma en papel y se carga el escaneo |
 | Registro de políticas y acuses (art. 4) y alerta del transitorio quinto | Axia RH (RH-17 b) | El tablero calcula el porcentaje de firmas por su cuenta (CMP-HJ-02) |
-| Remisión del horario flexible en el art. 8 del RIT | Axia RH (RH-15; (v1.1) atendido, rige desde el depósito del RIT) | El horario flexible del personal sin días en casa se ofrece como acuerdo voluntario; el sistema no lo liga a la conducta 21 (5.2) |
-| Capa de horario flexible y de días ocasionales en la jornada esperada (C10) | Axia RH, módulo 9 (RH-16; (v1.1) atendido) | Regla transitoria de 15.1: retardos en revisión de RH |
+| Capa de días ocasionales en la jornada esperada (C10) | Axia RH, módulo 9 (RH-16; (v1.1) atendido) | Regla transitoria de 15.1 |
 | Convenio MOD-1 con módulo H y comunicado MOD-2 con causa | Axia RH, módulo 5 (RH-17 a; (v1.1) atendido en la v1.6) | RH genera el convenio a mano y carga el archivo firmado; la habilitación de 2.9 se muestra como aviso, no como bloqueo |
 | Marca de conflicto entre persona y jefatura (EP1) | Axia Plataforma, canal de denuncias | Solo la casilla de la persona (2.2, paso 1) |
 | Constancias de capacitación | Axia CYA (CYA-5) | Captura de la fecha con evidencia cargada |
@@ -88,14 +90,14 @@
 
 | Paso | Qué pasa | Quién | Evidencia |
 |---|---|---|---|
-| 1 | Configuración: DIAS_EN_CASA_EMPRESA (se lee de Axia RH), COMPLIANCE_HIB_FLEX y, si es Sí, tipos, banda y vigencia; periodo de prueba; plazo de respuesta; meses para volver a solicitar; ocasionales por mes; días para explicar; meses del recordatorio | Consultoría AEXIS con el Administrador de la Empresa | Variables de 12.2, con fecha y usuario |
+| 1 | Configuración: DIAS_EN_CASA_EMPRESA (se lee de Axia RH); periodo de prueba; plazo de respuesta; meses para volver a solicitar; ocasionales por mes; días para explicar; meses del recordatorio. (v1.3) Los valores comunes con COMP-TF (periodo de prueba, plazo de respuesta, meses para volver a solicitar, días para explicar y meses del recordatorio) se capturan una vez y valen para las dos políticas | Consultoría AEXIS con el Administrador de la Empresa | Variables de 12.2, con fecha y usuario |
 | 2 | Generación de COMP-HJ en Borrador | Sistema | Documento en Borrador |
 | 3 | Captura de la fecha de vigencia (COMPLIANCE_HIB_FECHA), con el resumen del cambio desde la versión 2; revisión («Revisada») y firma de la Empresa (representante legal) (carátula) | Administrador de la Empresa; firma REP_NOMBRE | COMPLIANCE_POL_REVISO_NOMBRE, _PUESTO y _FECHA; estado Firmada por la Empresa |
 | 4 | Publicación en el portal de todas las Personas Trabajadoras activas | Sistema | Estado Publicada |
-| 5 | Acuse (H6): firma de las jefaturas (toda persona que sea PERSONA_JEFATURA de alguien) y de quien tenga días en casa pactados (DIAS_EN_CASA_ACTIVO = Sí) u horario flexible vigente; registro de lectura del resto | Cada persona en su portal | COMPLIANCE_HIB_ACUSE por persona y versión, con tipo (Firma · Lectura) |
+| 5 | Acuse (H6): firma de las jefaturas (toda persona que sea PERSONA_JEFATURA de alguien) y de quien tenga días en casa pactados (DIAS_EN_CASA_ACTIVO = Sí); registro de lectura del resto | Cada persona en su portal | COMPLIANCE_HIB_ACUSE por persona y versión, con tipo (Firma · Lectura) |
 | 6 | Capacitación de jefaturas y de personas con la modalidad (CYA-5) | Axia CYA | Constancia por persona |
 
-- **Quien pasa a necesitar firma** (se vuelve jefatura, firma su convenio de días en casa o su acuerdo de horario flexible) recibe la tarea de firma en ese momento. En COMP-HS, la declaración «recibí y conozco la política» firmada cuenta como acuse firmado de la versión que cita.
+- **Quien pasa a necesitar firma** (se vuelve jefatura, firma su convenio de días en casa) recibe la tarea de firma en ese momento. En COMP-HS, la declaración «recibí y conozco la política» firmada cuenta como acuse firmado de la versión que cita.
 - **Altas nuevas:** COMP-HJ llega como pendiente de lectura con el paquete de bienvenida; si el alta tiene DIAS_EN_CASA_ACTIVO = Sí, como pendiente de firma.
 - **Versión nueva:** cualquier cambio de configuración que cambie el texto impreso genera Borrador de versión nueva (COMPLIANCE_HIB_VERSION + 1). El sistema guarda qué apartados cambiaron (COMPLIANCE_HIB_APARTADOS_CAMBIADOS) para 5.1.
 - **Plazo de respuesta y NOM-037:** si la Empresa tiene Axia NOMs con NOM037_DIAS_RESPUESTA_FLEX, el paso 1 propone ese valor para DIAS_RESPUESTA_DIAS_EN_CASA y alerta, sin bloquear, si difieren.
@@ -104,7 +106,7 @@
 
 | Paso | Qué pasa | Quién |
 |---|---|---|
-| 1 | Parte A en el portal: tipo (días en casa, horario flexible o ambos), días o horario, fecha de inicio, lugar (días en casa), motivo opcional con TXT-HJ-MOTIVO, declaración del espacio (días en casa) y casilla «Prefiero que decida la dirección del área» (sin explicación) | Persona Trabajadora |
+| 1 | Parte A en el portal: días, fecha de inicio, lugar, motivo opcional con TXT-HJ-MOTIVO, declaración del espacio y casilla «Prefiero que decida la dirección del área» (sin explicación) | Persona Trabajadora |
 | 2 | El sistema valida (6.2), calcula PORC_TIEMPO_DOMICILIO de los días pedidos, asigna a quien decide (5.3) y fija la fecha límite (5.4) | Sistema |
 | 3 | Parte B: Autorizada · Autorizada con ajustes · Negada; criterio de la lista cerrada si es Negada, explicación, fecha para volver a solicitar (calculada, editable hacia antes) | Quien decide |
 | 4 | Visto bueno de RH | RH |
@@ -112,7 +114,6 @@
 | 6 | La respuesta se pone a disposición de la persona en su portal | Sistema |
 
 - RH puede **revocar una negativa** que no aplique los criterios, a petición de la persona (4.4) o por la revisión semestral: emite una parte B nueva ligada al mismo folio; la anterior queda Sustituida.
-- **Persona con teletrabajo** (TELETRABAJO_ACTIVO = Sí) que pide horario flexible: el formulario la dirige al de NOM037-PT 6.4 (TXT-HJ-TELE) y no crea COMP-HS.
 - La persona puede **cancelar** su solicitud antes de la parte B.
 
 ### 2.3 Días en casa pactados autorizados
@@ -127,25 +128,16 @@
 - Si el convenio no se firma en 30 días naturales desde la parte B, la solicitud pasa a Caducada y la persona puede volver a pedir sin esperar (TXT-HJ-CADUCA).
 - Si los días pedidos más los pactados superan el 40 %, la solicitud no se crea: TXT-HJ-TELETRABAJO (6.2, V7).
 
-### 2.4 Horario flexible (COMP-HS, parte C)
+### 2.4 Horario flexible
 
-| Paso | Qué pasa | Quién |
-|---|---|---|
-| 1 | Con la parte B Autorizada (o con ajustes), el sistema genera la parte C con COMPLIANCE_HIB_FLEX_INICIO, _FIN (≤ inicio + COMPLIANCE_HIB_FLEX_VIGENCIA_MESES) y _HORARIO | Sistema |
-| 2 | Firma de la persona y de la Empresa (quien decidió) | Partes |
-| 3 | Vigente: el horario se publica como capa de la jornada esperada (9.1) | Sistema |
-| 4 | Aviso a los 15 días naturales antes de _FIN (TXT-HJ-VENCE); al vencer sin renovación, Vencido y regreso automático al horario pactado al día siguiente | Sistema |
-| 5 | Renovación: solicitud nueva con el mismo horario precargado; si se autoriza, la parte C nueva inicia al día siguiente del _FIN anterior, sin hueco | Persona; quien decide |
-
-- **Terminación anticipada:** a petición de la persona, al día siguiente o en la fecha que elija; por la Empresa, solo por 2.9 (causas de operación o falta de condiciones) con TELE_AVISO_DIAS días de aviso. No requiere comunicado del módulo 5 (RH-17 a).
-- **Horario permanente o cambio de jornada:** si la persona pide un horario sin fecha de término, o el horario no pasa V10, el sistema no ofrece la parte C y crea la tarea de convenio en el módulo 5 (TXT-HJ-CONVENIO).
+(v1.3) Pasa a COMP-TF. Reglas provisionales: Anexo A, A.2.
 
 ### 2.5 Días en casa ocasionales (COMP-HJ 6.1)
 
 | Paso | Qué pasa | Quién |
 |---|---|---|
 | 1 | Solicitud en el portal, antes del día: fecha y causa (lista cerrada: cita, trámite, transporte, cuidado de un familiar, contingencia local, otra) | Persona Trabajadora |
-| 2 | Validación del tope del mes (5.5) y del máximo por mes (V11) | Sistema |
+| 2 | Validación del tope del mes (5.5) y del máximo por mes (V13) | Sistema |
 | 3 | Autorización o negativa | Jefatura (sin visto bueno de RH) |
 | 4 | El día autorizado se publica como capa de la jornada esperada: «en casa ocasional», registro remoto sin ubicación | Sistema |
 
@@ -185,11 +177,11 @@ No cuenta para el tope de ocasionales ni para el 40 % del mes (5.5). Se puede re
 | Ruta | Paso | Qué pasa | Quién |
 |---|---|---|---|
 | Causa de operación (8.2) | 1 | Registro de la causa (lista: cambio de funciones o de equipo, presencia requerida, reorganización, evaluación del desempeño) con su soporte cargado | Jefatura o RH |
-| | 2 | El módulo 5 genera el comunicado con TELE_AVISO_DIAS días de aviso (días en casa) o el sistema termina la parte C con el mismo aviso (horario flexible) | RH |
-| Falta de condiciones (8.3) | 1 | Recordatorio COMP-HR: modalidad, condición (lista cerrada de 8.3), hecho con fecha | Jefatura o RH |
+| | 2 | El módulo 5 genera el comunicado con TELE_AVISO_DIAS días de aviso | RH |
+| Falta de condiciones (8.3) | 1 | Recordatorio COMP-HR: modalidad (días en casa), condición (lista cerrada de 8.3), hecho con fecha | Jefatura o RH |
 | | 2 | La persona puede explicar en el portal dentro de COMPLIANCE_HIB_DIAS_EXPLICACION días hábiles | Persona Trabajadora |
 | | 3 | Si el mismo tipo de condición se incumple de nuevo antes de COMPLIANCE_HIB_RECORDATORIO_VENCE, se registra el hecho nuevo ligado al COMP-HR y se habilita la terminación (V14) | Jefatura o RH |
-| | 4 | Comunicado del módulo 5 o terminación de la parte C, con TELE_AVISO_DIAS días de aviso | RH |
+| | 4 | Comunicado del módulo 5, con TELE_AVISO_DIAS días de aviso | RH |
 | Incidente grave (8.4) | 1 | Suspensión inmediata: causa (seguridad de la información · seguridad de las personas), con descripción; efectos desde el día siguiente | RH |
 | | 2 | Dentro de 10 días hábiles, RH resuelve: reanuda, o sigue la ruta 8.3 (la suspensión cuenta como primer hecho) | RH |
 
@@ -208,11 +200,11 @@ No cuenta para el tope de ocasionales ni para el 40 % del mes (5.5). Se puede re
 
 ## 3. Pantallas
 
-### 3.1 «Trabajo híbrido y jornada flexible» (implantación; Consultoría AEXIS y Administrador de la Empresa)
+### 3.1 «Trabajo híbrido» (implantación; Consultoría AEXIS y Administrador de la Empresa)
 Configuración del paso 1 de 2.1 con su ayuda; vista previa de COMP-HJ; estado del documento y versiones; porcentaje de acuses por tipo (firma, lectura); botón «Registrar revisión» (sin cambios o versión nueva).
 
 ### 3.2 «Mis días en casa y horario» (portal de la Persona Trabajadora)
-Días pactados vigentes y porcentaje; horario flexible vigente y su fin; ocasionales usados en el mes y disponibles; botones: solicitar días en casa u horario flexible, pedir día ocasional, pedir intercambio, regreso urgente, explicar un recordatorio. Historial de sus solicitudes y respuestas. Se muestra solo lo que la configuración activa.
+(v1.3) Pantalla común con COMP-TF, que entrega el horario flexible vigente, su fin y el botón para pedirlo. Días pactados vigentes y porcentaje; ocasionales usados en el mes y disponibles; botones: solicitar días en casa, pedir día ocasional, pedir intercambio, regreso urgente, explicar un recordatorio. Historial de sus solicitudes y respuestas. Se muestra solo lo que la configuración activa.
 
 ### 3.3 «Solicitudes del equipo» (jefaturas)
 Solicitudes pendientes de su equipo con fecha límite; días ocasionales e intercambios por autorizar; recordatorios emitidos y su vencimiento; calendario semanal de quién trabaja en casa. No muestra la causa de un regreso urgente ni datos de la casilla «Prefiero que decida la dirección del área».
@@ -230,12 +222,9 @@ Todas las solicitudes con estado y plazo; solicitudes escaladas; vistos buenos p
 |---|---|---|
 | Enviada | Se firma la parte A | Respondida; Escalada a RH; Cancelada (por la persona, antes de B) |
 | Escalada a RH | Vence la fecha límite sin parte B | Respondida |
-| Respondida | Parte B con visto bueno de RH | Negada (fin); Convenio pendiente (días en casa); Acuerdo pendiente (horario flexible); Sustituida (RH revoca la negativa) |
-| Convenio pendiente | Autorizada con días en casa | Vigente (convenio firmado); Caducada (30 días naturales sin firma) |
-| Acuerdo pendiente | Autorizada con horario flexible | Vigente (parte C firmada); Caducada (30 días naturales sin firma) |
-| Vigente | Convenio o parte C firmados | Vencida (solo horario flexible, al llegar _FIN); Terminada (2.4, 2.8 o 2.9) |
-
-Una solicitud de ambos tipos lleva dos estados hijos, uno por tipo, con estas mismas reglas.
+| Respondida | Parte B con visto bueno de RH | Negada (fin); Convenio pendiente; Sustituida (RH revoca la negativa) |
+| Convenio pendiente | Autorizada | Vigente (convenio firmado); Caducada (30 días naturales sin firma) |
+| Vigente | Convenio firmado | Terminada (2.8 o 2.9) |
 
 ### 4.2 Recordatorio COMP-HR (COMPLIANCE_HIB_RECORDATORIO_ESTADO)
 
@@ -272,9 +261,10 @@ Una solicitud de ambos tipos lleva dos estados hijos, uno por tipo, con estas mi
 COMPLIANCE_HIB_ACUSE_VIGENTE(persona) = Sí si la persona tiene el tipo de acuse que le toca (firma o lectura, 2.1, paso 5) de la versión Publicada vigente, **o** de una versión anterior y la vigente no cambió los apartados 3, 4, 5, 6, 7 u 8 (EP4). Si la persona pasa de «lectura» a «firma» (se vuelve jefatura o firma su modalidad), su acuse de lectura no basta.
 
 ### 5.2 Conducta 21
-El sistema solo ofrece la conducta 21 del Anexo C (incumplir una política) en el expediente de Axia RH cuando COMPLIANCE_HIB_ACUSE_VIGENTE = Sí **y** la persona tiene días en casa pactados, o tiene horario flexible y el RIT ya contiene la remisión del art. 8 (RH-15). (v1.1: el modelo del RIT ya la contiene; cuenta desde el depósito de cada cliente.) Para el horario flexible del personal sin días en casa mientras no exista esa remisión, no se ofrece (nota de diseño de COMP-HJ, H1).
+El sistema solo ofrece la conducta 21 del Anexo C (incumplir una política) en el expediente de Axia RH cuando COMPLIANCE_HIB_ACUSE_VIGENTE = Sí **y** la persona tiene días en casa pactados. (v1.3) La del horario flexible: Anexo A, A.4.
 
 ### 5.3 Quién decide y marca de conflicto
+(v1.3) 5.3, 5.4 y 5.6 son reglas comunes: COMP-TF las lee de aquí para el horario flexible. 5.1 le aplica con sus propias variables y sus apartados 2 a 7.
 - Por omisión decide PERSONA_JEFATURA; con visto bueno de RH.
 - Decide DIRECTOR_AREA (con RH) si: (a) la persona marcó la casilla «Prefiero que decida la dirección del área»; (b) existe la marca de conflicto COMPLIANCE_HIB_CONFLICTO_JEFATURA (EP1); o (c) PERSONA_JEFATURA está vacía. Si DIRECTOR_AREA también está vacía o es la misma persona que la jefatura, decide RH.
 - La marca de conflicto no revela la existencia ni el contenido de una denuncia: la ve solo el motor de asignación.
@@ -294,7 +284,7 @@ Por persona y mes: (días en casa pactados esperados en el mes + días ocasional
 | Documento | Plazo | Inicio |
 |---|---|---|
 | COMP-HJ y sus acuses | Mientras esté vigente y ANIOS_CONSERVACION_DISCIPLINARIOS años después de sustituida | Fecha de sustitución |
-| COMP-HS autorizada que llevó a un convenio, y su parte C | Igual que la fila 6 de la tabla de Axia RH (modificaciones de condiciones): sigue al contrato | Cierre fiscal del ejercicio de BAJA_FECHA |
+| COMP-HS autorizada que llevó a un convenio; acuerdos de horario flexible (COMP-TS y parte C de COMP-HS v1.0) | Igual que la fila 6 de la tabla de Axia RH (modificaciones de condiciones): sigue al contrato | Cierre fiscal del ejercicio de BAJA_FECHA |
 | COMP-HS negada, cancelada o caducada; días ocasionales, intercambios y medidas | 1 año | Fecha de la respuesta o del día |
 | COMP-HR y hechos ligados | Igual que la fila 6 de Axia RH | Cierre fiscal del ejercicio de BAJA_FECHA |
 | COMPLIANCE_HIB_URGENTE | Igual que la fila 6 de Axia RH | Cierre fiscal del ejercicio de BAJA_FECHA |
@@ -307,9 +297,9 @@ Por persona y mes: (días en casa pactados esperados en el mes + días ocasional
 ### 6.1 Implantación
 | # | Validación |
 |---|---|
-| V1 | No se genera COMP-HJ sin DIAS_EN_CASA_EMPRESA = Sí o COMPLIANCE_HIB_FLEX = Sí, ni sin DIAS_RESPUESTA_DIAS_EN_CASA |
-| V2 | COMPLIANCE_HIB_FLEX = Sí exige al menos un tipo en COMPLIANCE_HIB_FLEX_TIPOS; «Banda de entrada» exige COMPLIANCE_HIB_FLEX_BANDA_MIN |
-| V3 | Rangos: DIAS_RESPUESTA_DIAS_EN_CASA 1 a 15; COMPLIANCE_HIB_MESES_NUEVA_SOLICITUD 1 a 6; COMPLIANCE_HIB_OCASIONALES_MES 0 a 4; COMPLIANCE_HIB_FLEX_BANDA_MIN 15 a 120; COMPLIANCE_HIB_FLEX_VIGENCIA_MESES 1 a 12; COMPLIANCE_HIB_DIAS_EXPLICACION 2 a 5; COMPLIANCE_HIB_MESES_RECORDATORIO 1 a 6 |
+| V1 | (v1.3) No se genera COMP-HJ sin DIAS_EN_CASA_EMPRESA = Sí ni sin DIAS_RESPUESTA_DIAS_EN_CASA |
+| V2 | (v1.3) Pasa al Anexo A |
+| V3 | Rangos: DIAS_RESPUESTA_DIAS_EN_CASA 1 a 15; COMPLIANCE_HIB_MESES_NUEVA_SOLICITUD 1 a 6; COMPLIANCE_HIB_OCASIONALES_MES 0 a 4; COMPLIANCE_HIB_DIAS_EXPLICACION 2 a 5; COMPLIANCE_HIB_MESES_RECORDATORIO 1 a 6 |
 | V4 | No se publica COMP-HJ sin firma de la Empresa |
 
 ### 6.2 Solicitudes
@@ -319,9 +309,8 @@ Por persona y mes: (días en casa pactados esperados en el mes + días ocasional
 | V6 | Periodo de prueba (5.4) con COMPLIANCE_HIB_PERIODO_PRUEBA = Sí: bloqueo con TXT-HJ-PRUEBA. No aplica a la vía de ajustes razonables (RIT, art. 68), que RH registra aparte |
 | V7 | Días en casa: los días pedidos deben estar dentro de los días laborados de la carátula; si el porcentaje resultante supera 40 %, bloqueo con TXT-HJ-TELETRABAJO |
 | V8 | Negativa: criterio obligatorio de la lista cerrada (COMP-HJ 3.2) y explicación de al menos 50 caracteres; la explicación no puede contener las palabras de la lista de motivos prohibidos de COMP-HJ 3.3 (embarazo, hijos, hija, hijo, casada, edad, discapacidad, sindicato, denuncia, queja); si las contiene, aviso a quien decide con TXT-HJ-CRITERIO y no se guarda |
-| V9 | Una solicitud abierta (Enviada, Escalada, Convenio pendiente o Acuerdo pendiente) por tipo y persona; antes de COMPLIANCE_HIB_NUEVA_SOLICITUD_FECHA, la persona solo puede volver a pedir marcando «Cambiaron mis circunstancias» |
-| V10 | Horario flexible: el horario pedido conserva la duración diaria, el tiempo de comida y reposo, el tipo de jornada (diurna, nocturna o mixta, calculado igual que el catálogo de jornadas) y los días de descanso de la versión de condiciones; si cambia cualquiera, no se ofrece la parte C (2.4) |
-| V11 | Horario flexible para personas con rol (ROL_PERIODO) o descanso rotativo (EP2): solo horario escalonado, expresado como desplazamiento de la entrada y la salida del turno de cada día, que aplica V10 a cada turno; sin banda de entrada |
+| V9 | Una solicitud abierta (Enviada, Escalada o Convenio pendiente) por persona; antes de COMPLIANCE_HIB_NUEVA_SOLICITUD_FECHA, la persona solo puede volver a pedir marcando «Cambiaron mis circunstancias» |
+| V10, V11 | (v1.3) Pasan al Anexo A |
 | V12 | Motivo: campo opcional de hasta 500 caracteres con TXT-HJ-MOTIVO a la vista |
 
 ### 6.3 Día a día y terminación
@@ -340,13 +329,12 @@ Por persona y mes: (días en casa pactados esperados en el mes + días ocasional
 
 | Evento | Aviso a | Cuándo | Contenido |
 |---|---|---|---|
-| Solicitud enviada | Quien decide (5.3) | Al enviarse | «Tienes una solicitud de días en casa u horario flexible por responder antes del {{fecha}}» |
+| Solicitud enviada | Quien decide (5.3) | Al enviarse | «Tienes una solicitud de días en casa por responder antes del {{fecha}}» |
 | Solicitud al 60 % del plazo sin parte B | Quien decide | Al cumplirse | Recordatorio |
 | Plazo vencido | RH y quien decidía | Al vencer | Escalada; fecha límite de RH |
 | Escalada sin respuesta | Administrador de la Empresa | Al vencer el plazo de RH | Alerta roja |
 | Parte B emitida | Persona Trabajadora | Al emitirse | Aviso en el portal, sin el sentido en el correo |
-| Convenio o acuerdo sin firma | RH y la persona | A los 10 y 25 días naturales | Recordatorio; caduca a los 30 |
-| Horario flexible por vencer | Persona y jefatura | 15 días naturales antes de _FIN | TXT-HJ-VENCE |
+| Convenio sin firma | RH y la persona | A los 10 y 25 días naturales | Recordatorio; caduca a los 30 |
 | Día ocasional pedido | Jefatura | Al pedirse | Por autorizar |
 | Patrón de ocasionales | RH | Al tercer pedido del mismo día de la semana en semanas seguidas | TXT-HJ-PATRON |
 | Registro remoto sin autorización | Jefatura y RH | Al importar el registro | TXT-HJ-SINAUT |
@@ -365,15 +353,15 @@ Los correos nunca llevan el motivo de una solicitud, el criterio de una negativa
 ## 8. Tablero de cumplimiento y plan anual
 
 ### 8.1 Informe semestral (HB-15)
-Por área y por sexo (TRAB_SEXO), del semestre cerrado: solicitudes por tipo; autorizadas, con ajustes y negadas (por criterio); tiempo medio de respuesta; escaladas; negativas revocadas por RH; recordatorios; terminaciones por causa; regresos urgentes (solo número). Celdas con menos de 3 personas se muestran como «<3». Sin nombres.
+Por área y por sexo (TRAB_SEXO), del semestre cerrado: (v1.3) un solo informe para días en casa y horario flexible, que suma los datos de COMP-TF; solicitudes por tipo; autorizadas, con ajustes y negadas (por criterio); tiempo medio de respuesta; escaladas; negativas revocadas por RH; recordatorios; terminaciones por causa; regresos urgentes (solo número). Celdas con menos de 3 personas se muestran como «<3». Sin nombres.
 
 ### 8.2 Tablero
 
-**Categoría:** «Trabajo híbrido y jornada flexible».
+**Categoría:** «Trabajo híbrido» (v1.3). COMP-TF lleva la suya, «Trabajo flexible» (corte de COMP-TF, VIII, regla 7).
 
 | ID | Obligación | Fuente | Cumple con | Regularizable (plan anual) | Referencia del plan |
 |---|---|---|---|---|---|
-| CMP-HJ-01 | Política publicada | RIT, art. 22.1 [OBL para autorizar días en casa u horario distinto] | COMP-HJ Publicada | Sí | 1 mes |
+| CMP-HJ-01 | Política publicada | RIT, art. 22.1 [OBL para autorizar días en casa] | COMP-HJ Publicada | Sí | 1 mes |
 | CMP-HJ-02 | Acuses | RIT, art. 4 [OBL]; H6 | 100 % de personas con COMPLIANCE_HIB_ACUSE_VIGENTE del tipo que les toca; ámbar desde 90 % | Sí | 1 mes |
 | CMP-HJ-03 | Días en casa con convenio | RIT, art. 22.1; módulo H | Ninguna persona con días pactados sin convenio firmado (Convenio pendiente con más de 30 días o registro remoto recurrente sin autorización) | Sí | 1 mes |
 | CMP-HJ-04 | Respuestas en plazo | COMP-HJ 4.2 | Ninguna solicitud Escalada sin respuesta | No (operativa) | — |
@@ -387,7 +375,7 @@ Por área y por sexo (TRAB_SEXO), del semestre cerrado: solicitudes por tipo; au
 ## 9. Integraciones
 
 ### 9.1 Axia RH
-- **Módulo 9 (RH-16):** recibe por persona y fecha las capas: horario flexible vigente (entrada, salida y, con banda, inicio y fin de la banda; el retardo cuenta desde el fin de la banda más TOLERANCIA_MIN y la salida esperada es la entrada real más la duración de la jornada), día ocasional, intercambio (día que pasa a presencial y día que pasa a casa), medida de la Empresa (con «a disposición» para quien no tiene condiciones), regreso urgente y suspensión (días pactados que pasan a presencial). Devuelve los registros remotos de días sin autorización (V16).
+- **Módulo 9 (RH-16):** recibe por persona y fecha las capas: (v1.3) la del horario flexible la entrega COMP-TF (Anexo A, A.5); día ocasional, intercambio (día que pasa a presencial y día que pasa a casa), medida de la Empresa (con «a disposición» para quien no tiene condiciones), regreso urgente y suspensión (días pactados que pasan a presencial). Devuelve los registros remotos de días sin autorización (V16).
 - **Módulo 5 (RH-17 a):** recibe la tarea de convenio (2.3) y la de terminación con causa (2.9); devuelve la fecha de firma o emisión. Lee COMPLIANCE_HIB_RECORDATORIO_ESTADO para V14. (v1.1) El bloqueo V14 lo ejecuta el módulo 5 v1.6. En un regreso urgente recibe los datos de 2.8, paso 3.
 - **Registro de políticas (RH-17 b):** COMP-HJ con versión, fecha y acuses por persona y tipo; cuenta para el transitorio quinto. Al publicarse, se apaga la alerta del módulo H (paquete, 5.4).
 - **Expediente disciplinario:** botón «Abrir expediente disciplinario» desde un hecho de 2.9, sin copiar el COMP-HR como antecedente; conducta 21 según 5.2.
@@ -395,16 +383,15 @@ Por área y por sexo (TRAB_SEXO), del semestre cerrado: solicitudes por tipo; au
 
 ### 9.2 Axia NOMs
 - La consulta para la NOM-037 del módulo 9 distingue los días ocasionales y las medidas de la Empresa por su tipo; NOM037_TELETRABAJO_DE_HECHO puede excluir las medidas (aviso del 16/12/2026).
-- Persona con TELETRABAJO_ACTIVO = Sí: el horario flexible va al formulario de NOM037-PT 6.4.
 
 ### 9.3 Axia CYA
 - CYA-5: curso de jefaturas (al asumir la jefatura y anual) y curso de inicio de la modalidad (al quedar Vigente la primera solicitud de la persona). Versión nueva del curso solo si COMPLIANCE_HIB_APARTADOS_CAMBIADOS incluye 3, 5, 6, 7 u 8. Entrega por persona la fecha de la última constancia.
 - **Nota de Cerebro (19/12/2026, encargo de Axia CYA del 19/12/2026; corte `axia-compliance/cortes/Corte - Encargo de Axia CYA sobre el catálogo de capacitaciones.md`):**
-  - **Evento «Inicio de modalidad híbrida» (CA2; COMPLIANCE_EVENTO_HIBRIDO_INICIO).** Persona, fecha y modalidad (días en casa u horario flexible). Se publica cuando queda Vigente la primera COMP-HS de la persona **de cada modalidad**, para que Axia CYA le dé el contenido y las preguntas de esa modalidad. Sustituye, para el curso de inicio, la regla «al quedar Vigente la primera solicitud de la persona».
+  - **Evento «Inicio de modalidad híbrida» (CA2; COMPLIANCE_EVENTO_HIBRIDO_INICIO).** (v1.3) COMP-HS publica solo la modalidad «días en casa»; la de «horario flexible» la publica COMP-TS. Persona, fecha y modalidad (días en casa u horario flexible). Se publica cuando queda Vigente la primera solicitud de la persona **de cada modalidad**, para que Axia CYA le dé el contenido y las preguntas de esa modalidad. Sustituye, para el curso de inicio, la regla «al quedar Vigente la primera solicitud de la persona».
   - Lectura de constancias (CA6): Axia CYA entrega por persona y POLCAP_ID POLCAP_ULTIMA_CONSTANCIA, POLCAP_VIGENCIA_ESTADO y la versión del curso (POLCAP v1.0, 1.6). Donde esta especificación usa «la fecha de la última constancia» para habilitar, advertir o calcular un indicador, se lee POLCAP_VIGENCIA_ESTADO: Vigente o Por vencer = con capacitación; Vencida o sin registro = sin capacitación. Sin Axia CYA, vale la fecha que capture la Empresa con evidencia cargada.
 
 ### 9.4 Axia Plataforma
-- Firma electrónica (COMP-HJ, COMP-HS partes A y C, acuses).
+- Firma electrónica (COMP-HJ, COMP-HS, acuses).
 - Folios COMP-HS y COMP-HR (DOC_FOLIO_TIPO).
 - Marca de conflicto COMPLIANCE_HIB_CONFLICTO_JEFATURA desde el canal (EP1).
 - Bitácora: cada consulta de una solicitud, de un recordatorio y de un regreso urgente.
@@ -433,21 +420,18 @@ Por área y por sexo (TRAB_SEXO), del semestre cerrado: solicitudes por tipo; au
 
 | Código | Documento | Modelo | Genera | Firma o acuse | Folio | Conservación |
 |---|---|---|---|---|---|---|
-| COMP-HJ | Política de trabajo híbrido y jornada flexible | `modelos/Política de trabajo híbrido y jornada flexible (COMP-HJ).md` | Sistema, por empresa y versión | Representante legal; firma de jefaturas y de quien tenga la modalidad; lectura del resto | No; versión | 5.6 |
-| COMP-HS | Solicitud y respuesta de días en casa o de horario flexible | `modelos/Solicitud y respuesta de días en casa o de horario flexible (COMP-HS).md` | Sistema, por solicitud | A: persona; B: quien decide, con visto bueno de RH; C: ambas partes | COMP-HS | 5.6 |
-| COMP-HR | Recordatorio de condiciones de la modalidad | `modelos/Recordatorio de condiciones de la modalidad (COMP-HR).md` | Sistema, por recordatorio | Sin firma de la persona; lo emite quien lo registra | COMP-HR | 5.6 |
+| COMP-HJ | Política de trabajo híbrido (v1.1) | `modelos/Política de trabajo híbrido y jornada flexible (COMP-HJ).md` | Sistema, por empresa y versión | Representante legal; firma de jefaturas y de quien tenga la modalidad; lectura del resto | No; versión | 5.6 |
+| COMP-HS | Solicitud y respuesta de días en casa (v1.1) | `modelos/Solicitud y respuesta de días en casa o de horario flexible (COMP-HS).md` | Sistema, por solicitud | A: persona; B: quien decide, con visto bueno de RH; declaración final: ambas partes | COMP-HS | 5.6 |
+| COMP-HR | Recordatorio de condiciones de la modalidad (v1.1; común con COMP-TF) | `modelos/Recordatorio de condiciones de la modalidad (COMP-HR).md` | Sistema, por recordatorio | Sin firma de la persona; lo emite quien lo registra | COMP-HR | 5.6 |
 
 ### 11.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 17/12/2026)
 
 | Clave | Texto |
 |---|---|
 | TXT-HJ-MOTIVO | «Este campo es opcional. No escribas datos de salud ni información de otras personas. Si tu solicitud tiene que ver con tu salud o una discapacidad, puedes pedir un ajuste razonable a Recursos Humanos sin explicar tu condición aquí.» |
-| TXT-HJ-PRUEBA | «Podrás solicitar días en casa u horario flexible a partir del {{fecha}}, al terminar tu periodo de prueba o de capacitación inicial.» |
+| TXT-HJ-PRUEBA | «Podrás solicitar días en casa a partir del {{fecha}}, al terminar tu periodo de prueba o de capacitación inicial.» |
 | TXT-HJ-TELETRABAJO | «Con estos días trabajarías en casa más del 40 % de tu jornada. Eso es teletrabajo, que tiene su propia política y se pacta por acuerdo voluntario. Habla con Recursos Humanos.» |
-| TXT-HJ-TELE | «Como trabajas en teletrabajo, tu horario flexible se pide conforme a la política de teletrabajo.» |
-| TXT-HJ-CONVENIO | «Este horario cambia tu jornada, tus pausas, tu tipo de jornada o tus días de descanso, o lo pides sin fecha de término. Por eso no se autoriza como horario flexible: se pacta por convenio con Recursos Humanos.» |
 | TXT-HJ-CADUCA | «Tu autorización caducó porque el documento no se firmó dentro de 30 días. Puedes volver a solicitarlo cuando quieras.» |
-| TXT-HJ-VENCE | «Tu horario flexible termina el {{fecha}}. Si quieres conservarlo, solicita su renovación antes de esa fecha. Si no, a partir del día siguiente vuelves a tu horario pactado.» |
 | TXT-HJ-CRITERIO | «La explicación de una negativa debe basarse en los criterios de la política y no puede referirse a motivos que la política prohíbe considerar. Revisa el texto.» |
 | TXT-HJ-PATRON | «{{TRAB_NOMBRE}} ha pedido trabajar en casa el mismo día de la semana tres semanas seguidas. Valora con su jefatura si conviene pactar días en casa.» |
 | TXT-HJ-SINAUT | «Hay un registro de jornada desde casa el {{fecha}} sin autorización. El tiempo registrado se paga. Verifica con la persona y su jefatura.» |
@@ -465,6 +449,8 @@ De otras especificaciones, sin fila propia en el diccionario v1.25 (se usan con 
 
 ### 12.2 Del corte (VIII), ya pedidas en PL-12
 DIAS_RESPUESTA_DIAS_EN_CASA, COMPLIANCE_HIB_FLEX, _FLEX_TIPOS, _FLEX_BANDA_MIN, _FLEX_VIGENCIA_MESES, _PERIODO_PRUEBA, _MESES_NUEVA_SOLICITUD, _OCASIONALES_MES, _DIAS_EXPLICACION, _MESES_RECORDATORIO, _VERSION, _FECHA, _FOLIO, _SOLICITUD_*, _RESPUESTA*, _NUEVA_SOLICITUD_FECHA, _FLEX_INICIO, _FLEX_FIN, _FLEX_HORARIO, _OCASIONAL, _INTERCAMBIO, _MEDIDA_EMPRESA, _RECORDATORIO_*, _EXPLICACION_LIMITE, _URGENTE (prefijo COMPLIANCE_HIB_).
+
+(v1.3) COMPLIANCE_HIB_FLEX, _FLEX_* y _SOLICITUD_HORARIO conservan su nombre y las usa COMP-TF. COMPLIANCE_HIB_SOLICITUD_TIPO pierde el valor «Horario flexible»; queda por compatibilidad con las solicitudes de la v1.0. RIT_POLITICA_NOMBRE_ANTERIOR (nombre por confirmar, RH-26) activa la frase puente de COMP-HJ 1.1.
 
 ### 12.3 Nuevas de esta especificación (se piden a Axia Plataforma)
 
@@ -513,8 +499,8 @@ Además, los textos de 11.2 (aprobados el 17/12/2026).
 
 | # | Choque | Propuesta |
 |---|---|---|
-| 15.1 | C10: el módulo 9 no tiene capa para el horario flexible ni para los días ocasionales; el módulo 5 exige convenio para cambiar el horario | (v1.1) **Resuelto** en el módulo 9 v1.2 y el módulo 5 v1.6 (RH-16, 21/12/2026). **Regla transitoria** solo mientras no se programe: con una parte C Vigente, el sistema marca a la persona en la prenómina y sus incidencias de retardo y de registro fuera de horario quedan en «Revisión de RH», que las compara con el horario autorizado antes de cerrar el periodo; ningún retardo de esas personas cuenta para las conductas 1 y 22 sin esa revisión. Los días ocasionales autorizados se listan a RH en el periodo para que no se traten como registros remotos sin autorización |
-| 15.2 | El art. 22 del RIT solo existe con DIAS_EN_CASA_EMPRESA = Sí; el horario flexible para todo el personal (H1) no tiene remisión en el RIT | (v1.1) **Resuelto** en el RIT, arts. 8 y 22.1 (RH-15). Hasta el depósito, 5.2 (sin conducta 21 para el horario flexible del personal sin días en casa) |
+| 15.1 | C10: el módulo 9 no tiene capa para el horario flexible ni para los días ocasionales; el módulo 5 exige convenio para cambiar el horario | (v1.1) **Resuelto** en el módulo 9 v1.2 y el módulo 5 v1.6 (RH-16, 21/12/2026). **Regla transitoria** solo mientras no se programe: con un acuerdo de horario flexible Vigente (COMP-TS; v1.3), el sistema marca a la persona en la prenómina y sus incidencias de retardo y de registro fuera de horario quedan en «Revisión de RH», que las compara con el horario autorizado antes de cerrar el periodo; ningún retardo de esas personas cuenta para las conductas 1 y 22 sin esa revisión. Los días ocasionales autorizados se listan a RH en el periodo para que no se traten como registros remotos sin autorización |
+| 15.2 | El art. 22 del RIT solo existe con DIAS_EN_CASA_EMPRESA = Sí; el horario flexible para todo el personal (H1) no tiene remisión en el RIT | (v1.1) **Resuelto** en el RIT, arts. 8 y 22.1 (RH-15). Hasta el depósito, Anexo A, A.4. (v1.3) El RIT nombra la política anterior (C16): frase puente en COMP-HJ 1.1 y COMP-TF 1.1; el nombre nuevo, en RH-26 |
 | 15.3 | Módulo 5: el comunicado MOD-2 de reducción o revocación de días en casa no tiene campo de causa ni lee el COMP-HR | (v1.1) **Resuelto** en el módulo 5 v1.6 (RH-17 a): el bloqueo V14 vive ahí. El aviso transitorio se retira al programarse |
 | 15.4 | Usuarios, decisión 37: el expediente del canal es solo de AEXIS; la marca de EP1 sale de él | La marca es un dato calculado sin contenido, que solo lee el motor de asignación (no un acceso al expediente). (v1.1) **Confirmado** por Axia Plataforma el 19/12/2026, con las condiciones de 5.3 |
 
@@ -522,12 +508,11 @@ Además, los textos de 11.2 (aprobados el 17/12/2026).
 
 ## 16. Casos de prueba
 
-Calendario: el 01/01/2027 es viernes. Días hábiles de lunes a viernes.
+Calendario: el 01/01/2027 es viernes. Días hábiles de lunes a viernes. (v1.3) Los casos 2, 10 a 13 y 28 pasan al Anexo A con su número.
 
 | # | Caso | Resultado esperado |
 |---|---|---|
-| 1 | Se intenta generar COMP-HJ con DIAS_EN_CASA_EMPRESA = No y COMPLIANCE_HIB_FLEX = No | Bloqueo V1 |
-| 2 | COMPLIANCE_HIB_FLEX = Sí sin tipos | Bloqueo V2 |
+| 1 | Se intenta generar COMP-HJ con DIAS_EN_CASA_EMPRESA = No | Bloqueo V1, aunque COMPLIANCE_HIB_FLEX = Sí (v1.3) |
 | 3 | Persona que no ha leído la versión vigente intenta solicitar | Bloqueo V5; el portal abre la política |
 | 4 | Persona en periodo de prueba que termina el 15/02/2027 intenta solicitar el 20/01/2027 | Bloqueo V6 con TXT-HJ-PRUEBA, fecha 16/02/2027 |
 | 5 | Solicitud el lunes 04/01/2027 con DIAS_RESPUESTA_DIAS_EN_CASA = 5 | Fecha límite sábado 09/01/2027 (no se recorre); recordatorio al 60 % el 07/01/2027; si vence, escalada a RH con límite miércoles 13/01/2027 |
@@ -535,10 +520,6 @@ Calendario: el 01/01/2027 es viernes. Días hábiles de lunes a viernes.
 | 7 | Negativa cuya explicación dice «tiene hijos pequeños» | V8: no se guarda; aviso con TXT-HJ-CRITERIO |
 | 8 | Negativa del 04/01/2027 con COMPLIANCE_HIB_MESES_NUEVA_SOLICITUD = 3 | Nueva solicitud posible desde el 04/04/2027; antes solo con «Cambiaron mis circunstancias» |
 | 9 | Días en casa autorizados sin convenio firmado en 30 días | Caducada; TXT-HJ-CADUCA; CMP-HJ-03 en ámbar mientras estuvo pendiente más de 30 días |
-| 10 | Horario flexible pedido de 9:00 a 18:00 para quien tiene 8:00 a 17:00 con una hora de comida | Pasa V10; parte C del 01/02/2027 al 31/07/2027 (6 meses); aviso el 16/07/2027 |
-| 11 | Horario flexible que termina a las 20:30 y cambia la jornada de diurna a mixta | No se ofrece la parte C; TXT-HJ-CONVENIO; tarea de convenio |
-| 12 | Banda de entrada de 60 minutos, turno a las 9:00, TOLERANCIA_MIN = 10; la persona registra 10:05 | Dentro de banda y tolerancia: no es retardo; salida esperada 10:05 + duración |
-| 13 | Misma persona registra 10:15 sin la capa del módulo 9 programada (RH-16) | Incidencia en «Revisión de RH» (15.1); no cuenta para la conducta 1 sin revisión |
 | 14 | Febrero de 2027, 20 días laborables; persona con 1 día pactado por semana (4 días) pide 2 ocasionales | 6/20 = 30 %: se autorizan; un tercero se bloquea por COMPLIANCE_HIB_OCASIONALES_MES |
 | 15 | Febrero de 2027; persona con 2 días pactados por semana (8 días) pide un ocasional | 9/20 = 45 %: bloqueo V13 por el tope de 5.5 |
 | 16 | Persona pide ocasional los martes 3 semanas seguidas | Aviso a RH con TXT-HJ-PATRON |
@@ -553,10 +534,82 @@ Calendario: el 01/01/2027 es viernes. Días hábiles de lunes a viernes.
 | 25 | Solicitud con la casilla «Prefiero que decida la dirección del área» | Decide DIRECTOR_AREA; la jefatura no ve la solicitud |
 | 26 | Registro remoto el viernes 12/02/2027 sin día pactado ni ocasional | Alerta V16 con TXT-HJ-SINAUT; el tiempo se paga |
 | 27 | Terminación por falta de condiciones | No aparece en el expediente disciplinario; el botón «Abrir expediente» crea uno aparte sin el COMP-HR |
-| 28 | Persona en teletrabajo pide horario flexible | Dirigida a NOM037-PT 6.4 con TXT-HJ-TELE; no se crea COMP-HS |
 | 29 | Versión nueva que solo cambia el apartado 11 | Acuses siguen vigentes (EP4); CMP-HJ-02 no baja |
 | 30 | Informe semestral con un área de 2 mujeres | Celdas de esa área como «<3» |
-| 31 | COMP-HJ publicada | Imprime solo los apartados que activa la configuración; sin marca AEXIS ni Axia; Arial |
+| 31 | COMP-HJ publicada | El apartado 7 (remisión a la política de trabajo flexible) solo con COMPLIANCE_HIB_FLEX = Sí; sin él, 8 a 11 se imprimen como 7 a 10 (v1.3); sin marca AEXIS ni Axia; Arial |
+
+---
+
+## Anexo A. Horario flexible (provisional, v1.3)
+
+Rige para COMP-TF, apartados 4 a 7, y COMP-TS, con COMPLIANCE_HIB_FLEX = Sí, hasta que exista la especificación de COMP-TF. Son las reglas aprobadas el 17/12/2026 (H1, H2, H4, H5 y EP1 a EP4), con los nombres de los documentos nuevos. No cubre la participación en los horarios, las emergencias familiares ni el horario temporal (COMP-TF 2 y 3): esas partes se programan con la especificación de COMP-TF. Si este anexo y COMP-TF difieren, manda COMP-TF.
+
+### A.1 Solicitud y respuesta
+Se siguen 2.2, 4.1, 5.3, 5.4, V5, V6, V8, V9 y V12 con COMP-TS en lugar de COMP-HS y estas diferencias:
+- los criterios de la negativa son los de COMP-TF 5.2 y los motivos prohibidos, los de 5.4;
+- V5 lee COMPLIANCE_TF_ACUSE_VIGENTE, que se calcula como 5.1 y pide acuse nuevo solo si cambian los apartados 2 a 7 de COMP-TF;
+- antes de negar porque varias personas piden el mismo horario, quien decide registra que propuso turnarse (COMP-TF 5.3);
+- «Convenio pendiente» se sustituye por «Acuerdo pendiente», y Vigente puede pasar a Vencida al llegar COMPLIANCE_HIB_FLEX_FIN:
+
+| Estado | Entra cuando | Sale a |
+|---|---|---|
+| Acuerdo pendiente | Autorizada con horario flexible | Vigente (parte C firmada); Caducada (30 días naturales sin firma) |
+
+- **Persona con teletrabajo** (TELETRABAJO_ACTIVO = Sí) que pide horario flexible: el formulario la dirige al de NOM037-PT 6.4 (TXT-HJ-TELE) y no crea COMP-TS.
+
+### A.2 Acuerdo, vigencia y terminación (COMP-TS, parte C)
+
+| Paso | Qué pasa | Quién |
+|---|---|---|
+| 1 | Con la parte B Autorizada (o con ajustes), el sistema genera la parte C con COMPLIANCE_HIB_FLEX_INICIO, _FIN (≤ inicio + COMPLIANCE_HIB_FLEX_VIGENCIA_MESES) y _HORARIO | Sistema |
+| 2 | Firma de la persona y de la Empresa (quien decidió) | Partes |
+| 3 | Vigente: el horario se publica como capa de la jornada esperada (9.1) | Sistema |
+| 4 | Aviso a los 15 días naturales antes de _FIN (TXT-HJ-VENCE); al vencer sin renovación, Vencido y regreso automático al horario pactado al día siguiente | Sistema |
+| 5 | Renovación: solicitud nueva con el mismo horario precargado; si se autoriza, la parte C nueva inicia al día siguiente del _FIN anterior, sin hueco | Persona; quien decide |
+
+- **Terminación anticipada:** a petición de la persona, al día siguiente o en la fecha que elija; por la Empresa, solo por las causas de COMP-TF 7.2 o por falta de condiciones (7.3, con COMP-HR y V14) con COMPLIANCE_TF_AVISO_DIAS días de aviso. No requiere comunicado del módulo 5 (RH-17 a).
+- **Horario permanente o cambio de jornada:** si la persona pide un horario sin fecha de término, o el horario no pasa V10, el sistema no ofrece la parte C y crea la tarea de convenio en el módulo 5 (TXT-HJ-CONVENIO).
+- **Acuerdos de la versión anterior:** los firmados en la parte C de COMP-HS v1.0 siguen valiendo hasta su fecha de término; su renovación se hace en COMP-TS.
+- **No aplican al horario flexible** la suspensión inmediata por incidente grave (2.9) ni la evaluación del desempeño como causa de terminación.
+
+### A.3 Validaciones y avisos
+
+| # | Validación |
+|---|---|
+| V2 | COMPLIANCE_HIB_FLEX = Sí exige al menos un tipo en COMPLIANCE_HIB_FLEX_TIPOS; «Banda de entrada» exige COMPLIANCE_HIB_FLEX_BANDA_MIN |
+| V3 | Rangos: COMPLIANCE_HIB_FLEX_BANDA_MIN 15 a 120; COMPLIANCE_HIB_FLEX_VIGENCIA_MESES 1 a 12; COMPLIANCE_TF_AVISO_DIAS 5 a 30 |
+| V10 | Horario flexible: el horario pedido conserva la duración diaria, el tiempo de comida y reposo, el tipo de jornada (diurna, nocturna o mixta, calculado igual que el catálogo de jornadas) y los días de descanso de la versión de condiciones; si cambia cualquiera, no se ofrece la parte C (A.2) |
+| V11 | Horario flexible para personas con rol (ROL_PERIODO) o descanso rotativo (EP2): solo horario escalonado, expresado como desplazamiento de la entrada y la salida del turno de cada día, que aplica V10 a cada turno; sin banda de entrada |
+
+| Evento | Aviso a | Cuándo | Contenido |
+|---|---|---|---|
+| Horario flexible por vencer | Persona y jefatura | 15 días naturales antes de _FIN | TXT-HJ-VENCE |
+
+### A.4 Conducta 21
+Para el horario flexible, el sistema solo ofrece la conducta 21 con el acuse de COMP-TF vigente y con la remisión del art. 8 del RIT depositada (RH-15). Vale también la remisión que usa el nombre anterior de la política, por la frase puente de COMP-TF 1.1 (C16).
+
+### A.5 Módulo 9
+Recibe por persona y fecha el horario flexible vigente: entrada, salida y, con banda, inicio y fin de la banda. El retardo cuenta desde el fin de la banda más TOLERANCIA_MIN y la salida esperada es la entrada real más la duración de la jornada.
+
+### A.6 Textos (aprobados el 17/12/2026)
+
+| Clave | Texto |
+|---|---|
+| TXT-HJ-TELE | «Como trabajas en teletrabajo, tu horario flexible se pide conforme a la política de teletrabajo.» |
+| TXT-HJ-CONVENIO | «Este horario cambia tu jornada, tus pausas, tu tipo de jornada o tus días de descanso, o lo pides sin fecha de término. Por eso no se autoriza como horario flexible: se pacta por convenio con Recursos Humanos.» |
+| TXT-HJ-VENCE | «Tu horario flexible termina el {{fecha}}. Si quieres conservarlo, solicita su renovación antes de esa fecha. Si no, a partir del día siguiente vuelves a tu horario pactado.» |
+| TXT-HJ-PRUEBA | «Podrás solicitar horario flexible a partir del {{fecha}}, al terminar tu periodo de prueba o de capacitación inicial.» |
+
+### A.7 Casos de prueba
+
+| # | Caso | Resultado esperado |
+|---|---|---|
+| 2 | COMPLIANCE_HIB_FLEX = Sí sin tipos | Bloqueo V2 |
+| 10 | Horario flexible pedido de 9:00 a 18:00 para quien tiene 8:00 a 17:00 con una hora de comida | Pasa V10; parte C del 01/02/2027 al 31/07/2027 (6 meses); aviso el 16/07/2027 |
+| 11 | Horario flexible que termina a las 20:30 y cambia la jornada de diurna a mixta | No se ofrece la parte C; TXT-HJ-CONVENIO; tarea de convenio |
+| 12 | Banda de entrada de 60 minutos, turno a las 9:00, TOLERANCIA_MIN = 10; la persona registra 10:05 | Dentro de banda y tolerancia: no es retardo; salida esperada 10:05 + duración |
+| 13 | Misma persona registra 10:15 sin la capa del módulo 9 programada (RH-16) | Incidencia en «Revisión de RH» (15.1); no cuenta para la conducta 1 sin revisión |
+| 28 | Persona en teletrabajo pide horario flexible | Dirigida a NOM037-PT 6.4 con TXT-HJ-TELE; no se crea COMP-TS |
 
 ---
 
@@ -566,10 +619,11 @@ Calendario: el 01/01/2027 es viernes. Días hábiles de lunes a viernes.
 |---|---|---|---|---|
 | COMPLIANCE_HIB_ACUSE, COMPLIANCE_HIB_ACUSE_VIGENTE | Evento / calculada (persona) | Fecha, tipo y versión / Sí-No | 5.1 (EP4) | Ninguno impreso; V5, 5.2 y CMP-HJ-02 |
 | COMPLIANCE_HIB_APARTADOS_CAMBIADOS | Evento (versión) | Lista | Calculada | Ninguno; 5.1 y Axia CYA |
-| COMPLIANCE_HIB_SOLICITUD_ESTADO | Evento (solicitud y tipo) | Catálogo | 4.1 | COMP-HS; avisos de 7 |
+| COMPLIANCE_HIB_SOLICITUD_ESTADO | Evento (solicitud y tipo) | Catálogo | 4.1; Anexo A, A.1 | COMP-HS y COMP-TS; avisos de 7 |
 | COMPLIANCE_HIB_DECIDE_DIRECCION, COMPLIANCE_HIB_CONFLICTO_JEFATURA | Evento (solicitud) / calculada (par), solo motor | Sí/No | 5.3; EP1 | Ninguno impreso; asignación |
 | COMPLIANCE_HIB_CIRCUNSTANCIAS | Evento (solicitud) | Sí/No | V9 | Ninguno impreso |
 | COMPLIANCE_HIB_RECORDATORIO_ESTADO, COMPLIANCE_HIB_HECHO_REPETIDO | Evento (recordatorio) | Catálogo / fecha y texto | 4.2; V14 | COMP-HR |
 | COMPLIANCE_HIB_TERMINACION, COMPLIANCE_HIB_SUSPENSION | Evento (persona) | Varios | V14, V15 | Comunicado del módulo 5 |
 | COMPLIANCE_HIB_MEDIDA_CONFIRMACION | Evento (persona y medida) | Opción | 2.7 | Ninguno impreso; módulo 9 |
 | COMPLIANCE_HIB_REVISION_SEMESTRE, COMPLIANCE_HIB_REVISION_FECHA | Evento / configuración (empresa) | Resultado y fecha | 2.10 | CMP-HJ-05 |
+| RIT_POLITICA_NOMBRE_ANTERIOR (v1.3; nombre por confirmar) | Sistema, de Axia RH | Sí/No | Sí mientras el RIT depositado nombre la política anterior (C16) | Frase puente de COMP-HJ 1.1 y COMP-TF 1.1 |
