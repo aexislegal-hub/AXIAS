@@ -346,7 +346,7 @@ Los avisos nunca llevan el contenido del expediente (notificaciones 5.1).
 - Entrega por persona la fecha de la última constancia.
 - **Nota de Cerebro (19/12/2026, encargo de Axia CYA del 19/12/2026; corte `axia-compliance/cortes/Corte - Encargo de Axia CYA sobre el catálogo de capacitaciones.md`):**
   - **Versión nueva del curso (CA1).** En cada versión de COMP-CI el sistema guarda COMPLIANCE_CI_APARTADOS_CAMBIADOS. El curso se repite en versión nueva solo si cambian los apartados 2 o 4 a 10 de COMP-CI, o los numerales 7.5, 7.6 o 7.7 de COMP-PR (COMPLIANCE_PR_APARTADOS_CAMBIADOS).
-  - **Eventos hacia Axia CYA (CA2).** «Designación en una función de Compliance» y «Fin de una función de Compliance» (persona, fecha y función «integrante del Comité») al agregar o quitar a una persona de `COMITE_INTEGRANTES`.
+  - **Eventos hacia Axia CYA (CA2).** «Designación en una función de Compliance» (COMPLIANCE_EVENTO_FUNCION_INICIO; nombres registrados por Axia Plataforma el 19/12/2026) y «Fin de una función de Compliance» (COMPLIANCE_EVENTO_FUNCION_FIN) (persona, fecha y función «integrante del Comité») al agregar o quitar a una persona de `COMITE_INTEGRANTES`.
   - Lectura de constancias (CA6): Axia CYA entrega por persona y POLCAP_ID POLCAP_ULTIMA_CONSTANCIA, POLCAP_VIGENCIA_ESTADO y la versión del curso (POLCAP v1.0, 1.6). Donde esta especificación usa «la fecha de la última constancia» para habilitar, advertir o calcular un indicador, se lee POLCAP_VIGENCIA_ESTADO: Vigente o Por vencer = con capacitación; Vencida o sin registro = sin capacitación. Sin Axia CYA, vale la fecha que capture la Empresa con evidencia cargada.
 
 ### 9.4 Axia Plataforma (encargos PL-1 a PL-4)

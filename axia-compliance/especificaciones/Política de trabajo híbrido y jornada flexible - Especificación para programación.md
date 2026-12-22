@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE TRABAJO HÍBRIDO Y JORNADA FLEXIBLE
 
-**Especificación para programación v1.0** · 17/12/2026 · Hilo 6 de Axia Compliance (trabajo híbrido y jornada flexible)
+**Especificación para programación v1.1** · 21/12/2026 (v1.0, 17/12/2026) · Hilo 6 de Axia Compliance (trabajo híbrido y jornada flexible)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 16/12/2026; PR 24 y PR 25). Esta especificación sale de ese modelo. El usuario la aprobó el 17/12/2026, con los puntos propios EP1 a EP4 (sección 13) y los textos de 11.2, todos con la recomendación. La redactó el hilo 6 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.1 (21/12/2026, Nota de Cerebro).** Van marcados «(v1.1)»: RH-15 a RH-17 atendidos por Axia RH, con lo que el bloqueo V14 vive en el módulo 5 y las reglas transitorias se retiran al programarse (1.3, 5.2, 15.1 a 15.3 y casos 13 y 23); datos que recibe el módulo 5 en un regreso urgente (2.8 y 9.1) (Axia RH, 21/12/2026); condiciones de la marca de conflicto (5.3, 13 y 15.4), firma de COMP-HS (1.3) y nombre del evento hacia Axia CYA (9.3) (Axia Plataforma, 19/12/2026).
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -68,11 +70,11 @@
 
 | Necesita | De | Si no está |
 |---|---|---|
-| Firma electrónica con código | Axia Plataforma | Firma autógrafa con escaneo cargado |
+| Firma electrónica con código | Axia Plataforma | Firma autógrafa con escaneo cargado. (v1.1) COMP-HS lleva dos o más firmantes: mientras no exista la firma con varios firmantes, se firma en papel y se carga el escaneo |
 | Registro de políticas y acuses (art. 4) y alerta del transitorio quinto | Axia RH (RH-17 b) | El tablero calcula el porcentaje de firmas por su cuenta (CMP-HJ-02) |
-| Remisión del horario flexible en el art. 8 del RIT | Axia RH (RH-15) | El horario flexible del personal sin días en casa se ofrece como acuerdo voluntario; el sistema no lo liga a la conducta 21 (5.2) |
-| Capa de horario flexible y de días ocasionales en la jornada esperada (C10) | Axia RH, módulo 9 (RH-16) | Regla transitoria de 15.1: retardos en revisión de RH |
-| Convenio MOD-1 con módulo H y comunicado MOD-2 con causa | Axia RH, módulo 5 (RH-17 a) | RH genera el convenio a mano y carga el archivo firmado; la habilitación de 2.9 se muestra como aviso, no como bloqueo |
+| Remisión del horario flexible en el art. 8 del RIT | Axia RH (RH-15; (v1.1) atendido, rige desde el depósito del RIT) | El horario flexible del personal sin días en casa se ofrece como acuerdo voluntario; el sistema no lo liga a la conducta 21 (5.2) |
+| Capa de horario flexible y de días ocasionales en la jornada esperada (C10) | Axia RH, módulo 9 (RH-16; (v1.1) atendido) | Regla transitoria de 15.1: retardos en revisión de RH |
+| Convenio MOD-1 con módulo H y comunicado MOD-2 con causa | Axia RH, módulo 5 (RH-17 a; (v1.1) atendido en la v1.6) | RH genera el convenio a mano y carga el archivo firmado; la habilitación de 2.9 se muestra como aviso, no como bloqueo |
 | Marca de conflicto entre persona y jefatura (EP1) | Axia Plataforma, canal de denuncias | Solo la casilla de la persona (2.2, paso 1) |
 | Constancias de capacitación | Axia CYA (CYA-5) | Captura de la fecha con evidencia cargada |
 
@@ -169,10 +171,11 @@ No cuenta para el tope de ocasionales ni para el 40 % del mes (5.5). Se puede re
 |---|---|---|
 | 1 | Formulario «Regreso urgente» en el portal: medida (regreso a la modalidad presencial temporal, regreso permanente, cambio de días) y causa en dos opciones neutras: «Mi lugar de trabajo ya no es seguro» u «Otra situación personal urgente». Sin texto libre | Persona Trabajadora |
 | 2 | La medida aplica a más tardar al día siguiente, sin autorización. La jefatura recibe solo «{{TRAB_NOMBRE}} trabajará de forma presencial a partir del {{fecha}}» | Sistema |
-| 3 | RH regulariza el instrumento: comunicado del módulo 5 por petición de la persona sin aviso (temporal) o convenio (permanente) | RH |
+| 3 | RH regulariza el instrumento: (v1.1) temporal, comunicado MOD-2 con MOD_DIAS_CASA_CAUSA = «Petición de la Persona Trabajadora», MOD_DIAS_CASA_TEMPORAL = Sí y MOD_DIAS_CASA_FIN (puede ir vacía), sin plazo de aviso; permanente o cambio de días, convenio MOD-1 | RH |
 | 4 | Con «Otra situación personal urgente», el portal muestra TXT-HJ-APOYO con los contactos nacionales de NOM037_CANALIZACION_BASE y CANAL_DENUNCIAS | Sistema |
 
 - COMPLIANCE_HIB_URGENTE guarda solo medida, fecha y la opción elegida; la opción solo la ve RH, nunca la jefatura. No hay campo de hechos.
+- *(v1.1)* **El módulo 5 recibe solo «Petición de la Persona Trabajadora»**, nunca la opción elegida: ni el comunicado ni el convenio pueden sugerir que hubo una situación en el domicilio.
 - Regreso temporal: la persona elige la fecha de fin o la deja abierta; puede reanudar sus días pactados avisando en el portal, sin nueva autorización.
 
 ### 2.9 Ajuste y terminación por la Empresa (COMP-HJ 8.2 a 8.5)
@@ -267,12 +270,13 @@ Una solicitud de ambos tipos lleva dos estados hijos, uno por tipo, con estas mi
 COMPLIANCE_HIB_ACUSE_VIGENTE(persona) = Sí si la persona tiene el tipo de acuse que le toca (firma o lectura, 2.1, paso 5) de la versión Publicada vigente, **o** de una versión anterior y la vigente no cambió los apartados 3, 4, 5, 6, 7 u 8 (EP4). Si la persona pasa de «lectura» a «firma» (se vuelve jefatura o firma su modalidad), su acuse de lectura no basta.
 
 ### 5.2 Conducta 21
-El sistema solo ofrece la conducta 21 del Anexo C (incumplir una política) en el expediente de Axia RH cuando COMPLIANCE_HIB_ACUSE_VIGENTE = Sí **y** la persona tiene días en casa pactados, o tiene horario flexible y el RIT ya contiene la remisión del art. 8 (RH-15). Para el horario flexible del personal sin días en casa mientras no exista esa remisión, no se ofrece (nota de diseño de COMP-HJ, H1).
+El sistema solo ofrece la conducta 21 del Anexo C (incumplir una política) en el expediente de Axia RH cuando COMPLIANCE_HIB_ACUSE_VIGENTE = Sí **y** la persona tiene días en casa pactados, o tiene horario flexible y el RIT ya contiene la remisión del art. 8 (RH-15). (v1.1: el modelo del RIT ya la contiene; cuenta desde el depósito de cada cliente.) Para el horario flexible del personal sin días en casa mientras no exista esa remisión, no se ofrece (nota de diseño de COMP-HJ, H1).
 
 ### 5.3 Quién decide y marca de conflicto
 - Por omisión decide PERSONA_JEFATURA; con visto bueno de RH.
 - Decide DIRECTOR_AREA (con RH) si: (a) la persona marcó la casilla «Prefiero que decida la dirección del área»; (b) existe la marca de conflicto COMPLIANCE_HIB_CONFLICTO_JEFATURA (EP1); o (c) PERSONA_JEFATURA está vacía. Si DIRECTOR_AREA también está vacía o es la misma persona que la jefatura, decide RH.
 - La marca de conflicto no revela la existencia ni el contenido de una denuncia: la ve solo el motor de asignación.
+- *(v1.1)* **Condiciones de Axia Plataforma** (usuarios, 7.2, punto 17): la reasignación se muestra con el motivo genérico «Asignada a la dirección del área» o «Asignada a RH», igual que cuando la persona marca la casilla o no hay jefatura; nadie de la Empresa puede consultarla ni filtrarla; su alta y su retiro quedan en la bitácora del folio, que solo ve AEXIS; se retira al cerrar el folio, salvo que la Unidad de Atención la mantenga por una medida de protección vigente.
 
 ### 5.4 Fechas límite
 - Parte B: COMPLIANCE_HIB_SOLICITUD_FECHA + DIAS_RESPUESTA_DIAS_EN_CASA días naturales. Escalada: + 3 días hábiles desde el día siguiente al vencimiento.
@@ -382,7 +386,7 @@ Por área y por sexo (TRAB_SEXO), del semestre cerrado: solicitudes por tipo; au
 
 ### 9.1 Axia RH
 - **Módulo 9 (RH-16):** recibe por persona y fecha las capas: horario flexible vigente (entrada, salida y, con banda, inicio y fin de la banda; el retardo cuenta desde el fin de la banda más TOLERANCIA_MIN y la salida esperada es la entrada real más la duración de la jornada), día ocasional, intercambio (día que pasa a presencial y día que pasa a casa), medida de la Empresa (con «a disposición» para quien no tiene condiciones), regreso urgente y suspensión (días pactados que pasan a presencial). Devuelve los registros remotos de días sin autorización (V16).
-- **Módulo 5 (RH-17 a):** recibe la tarea de convenio (2.3) y la de terminación con causa (2.9); devuelve la fecha de firma o emisión. Lee COMPLIANCE_HIB_RECORDATORIO_ESTADO para V14.
+- **Módulo 5 (RH-17 a):** recibe la tarea de convenio (2.3) y la de terminación con causa (2.9); devuelve la fecha de firma o emisión. Lee COMPLIANCE_HIB_RECORDATORIO_ESTADO para V14. (v1.1) El bloqueo V14 lo ejecuta el módulo 5 v1.6. En un regreso urgente recibe los datos de 2.8, paso 3.
 - **Registro de políticas (RH-17 b):** COMP-HJ con versión, fecha y acuses por persona y tipo; cuenta para el transitorio quinto. Al publicarse, se apaga la alerta del módulo H (paquete, 5.4).
 - **Expediente disciplinario:** botón «Abrir expediente disciplinario» desde un hecho de 2.9, sin copiar el COMP-HR como antecedente; conducta 21 según 5.2.
 - **Lee:** PERSONA_JEFATURA, DIRECTOR_AREA, AREA, TRAB_SEXO, TELE_DIAS, PORC_TIEMPO_DOMICILIO, DIAS_EN_CASA_ACTIVO, TELETRABAJO_ACTIVO, la jornada de la versión de condiciones, ROL_PERIODO, PRUEBA_OPCION y su fin, BAJA_FECHA.
@@ -394,7 +398,7 @@ Por área y por sexo (TRAB_SEXO), del semestre cerrado: solicitudes por tipo; au
 ### 9.3 Axia CYA
 - CYA-5: curso de jefaturas (al asumir la jefatura y anual) y curso de inicio de la modalidad (al quedar Vigente la primera solicitud de la persona). Versión nueva del curso solo si COMPLIANCE_HIB_APARTADOS_CAMBIADOS incluye 3, 5, 6, 7 u 8. Entrega por persona la fecha de la última constancia.
 - **Nota de Cerebro (19/12/2026, encargo de Axia CYA del 19/12/2026; corte `axia-compliance/cortes/Corte - Encargo de Axia CYA sobre el catálogo de capacitaciones.md`):**
-  - **Evento «Inicio de modalidad híbrida» (CA2).** Persona, fecha y modalidad (días en casa u horario flexible). Se publica cuando queda Vigente la primera COMP-HS de la persona **de cada modalidad**, para que Axia CYA le dé el contenido y las preguntas de esa modalidad. Sustituye, para el curso de inicio, la regla «al quedar Vigente la primera solicitud de la persona».
+  - **Evento «Inicio de modalidad híbrida» (CA2; COMPLIANCE_EVENTO_HIBRIDO_INICIO).** Persona, fecha y modalidad (días en casa u horario flexible). Se publica cuando queda Vigente la primera COMP-HS de la persona **de cada modalidad**, para que Axia CYA le dé el contenido y las preguntas de esa modalidad. Sustituye, para el curso de inicio, la regla «al quedar Vigente la primera solicitud de la persona».
   - Lectura de constancias (CA6): Axia CYA entrega por persona y POLCAP_ID POLCAP_ULTIMA_CONSTANCIA, POLCAP_VIGENCIA_ESTADO y la versión del curso (POLCAP v1.0, 1.6). Donde esta especificación usa «la fecha de la última constancia» para habilitar, advertir o calcular un indicador, se lee POLCAP_VIGENCIA_ESTADO: Vigente o Por vencer = con capacitación; Vencida o sin registro = sin capacitación. Sin Axia CYA, vale la fecha que capture la Empresa con evidencia cargada.
 
 ### 9.4 Axia Plataforma
@@ -485,7 +489,7 @@ DIAS_RESPUESTA_DIAS_EN_CASA, COMPLIANCE_HIB_FLEX, _FLEX_TIPOS, _FLEX_BANDA_MIN, 
 
 | # | Punto | Opciones | Recomendación (aprobada) |
 |---|---|---|---|
-| **EP1** | **¿Cómo sabe el sistema que hay una queja o denuncia entre la persona y su jefatura?** (COMP-HJ 3.1). Los expedientes del canal solo los ve AEXIS (decisión 37) | (a) Casilla de la persona «Prefiero que decida la dirección del área», sin explicación, **más** una marca silenciosa que la Unidad de Atención activa en el folio cuando la persona señalada es la jefatura de quien denuncia, y que solo usa el motor de asignación; (b) solo la casilla | **(a).** La casilla sola deja la carga en la persona, que puede no querer pedirlo. La marca no revela nada: nadie ve por qué decide la dirección. Requiere encargo a Axia Plataforma |
+| **EP1** | **¿Cómo sabe el sistema que hay una queja o denuncia entre la persona y su jefatura?** (COMP-HJ 3.1). Los expedientes del canal solo los ve AEXIS (decisión 37) | (a) Casilla de la persona «Prefiero que decida la dirección del área», sin explicación, **más** una marca silenciosa que la Unidad de Atención activa en el folio cuando la persona señalada es la jefatura de quien denuncia, y que solo usa el motor de asignación; (b) solo la casilla | **(a).** La casilla sola deja la carga en la persona, que puede no querer pedirlo. La marca no revela nada: nadie ve por qué decide la dirección. (v1.1) Axia Plataforma confirmó el 19/12/2026 que es compatible con la decisión 37, con las condiciones de 5.3 |
 | **EP2** | **Horario flexible con rol o descanso rotativo** (V11) | (a) Se permite solo el horario escalonado expresado como desplazamiento del turno de cada día («entrar 30 minutos después de lo que marque el rol»); sin banda; (b) no se ofrece: van por convenio | **(a).** Excluirlos por completo deja fuera a quien trabaja por turnos, que suele necesitarlo más. El desplazamiento no cambia la duración y el módulo 9 lo aplica sobre el turno del día |
 | **EP3** | **Conservación** (5.6) | (a) Lo que lleva a un convenio o a una terminación sigue al contrato (fila 6 de Axia RH); lo negado, cancelado o caducado y el día a día, 1 año; (b) todo sigue al contrato | **(a).** Las negativas solo sirven como prueba en una queja por discriminación, que tiene plazos cortos; guardar todo con el contrato multiplica datos personales sin función. El informe agregado se conserva siempre y es la prueba de criterio |
 | **EP4** | **Acuse vigente** (5.1) | (a) Firma o lectura nueva solo si cambian los apartados 3 a 8; (b) en toda versión nueva | **(a).** Mismo criterio de COMP-TI y COMP-EM: un cambio de redacción en difusión o responsabilidades no justifica volver a firmar |
@@ -507,10 +511,10 @@ Además, los textos de 11.2 (aprobados el 17/12/2026).
 
 | # | Choque | Propuesta |
 |---|---|---|
-| 15.1 | C10: el módulo 9 no tiene capa para el horario flexible ni para los días ocasionales; el módulo 5 exige convenio para cambiar el horario | Encargo RH-16. **Regla transitoria** mientras no se atienda: con una parte C Vigente, el sistema marca a la persona en la prenómina y sus incidencias de retardo y de registro fuera de horario quedan en «Revisión de RH», que las compara con el horario autorizado antes de cerrar el periodo; ningún retardo de esas personas cuenta para las conductas 1 y 22 sin esa revisión. Los días ocasionales autorizados se listan a RH en el periodo para que no se traten como registros remotos sin autorización |
-| 15.2 | El art. 22 del RIT solo existe con DIAS_EN_CASA_EMPRESA = Sí; el horario flexible para todo el personal (H1) no tiene remisión en el RIT | RH-15. Mientras tanto, 5.2 (sin conducta 21 para el horario flexible del personal sin días en casa) |
-| 15.3 | Módulo 5: el comunicado MOD-2 de reducción o revocación de días en casa no tiene campo de causa ni lee el COMP-HR | RH-17 a. Mientras tanto, la habilitación de V14 se muestra como aviso a RH antes de generar el MOD-2, no como bloqueo |
-| 15.4 | Usuarios, decisión 37: el expediente del canal es solo de AEXIS; la marca de EP1 sale de él | La marca es un dato calculado sin contenido, que solo lee el motor de asignación (no un acceso al expediente). Confirmar con Axia Plataforma |
+| 15.1 | C10: el módulo 9 no tiene capa para el horario flexible ni para los días ocasionales; el módulo 5 exige convenio para cambiar el horario | (v1.1) **Resuelto** en el módulo 9 v1.2 y el módulo 5 v1.6 (RH-16, 21/12/2026). **Regla transitoria** solo mientras no se programe: con una parte C Vigente, el sistema marca a la persona en la prenómina y sus incidencias de retardo y de registro fuera de horario quedan en «Revisión de RH», que las compara con el horario autorizado antes de cerrar el periodo; ningún retardo de esas personas cuenta para las conductas 1 y 22 sin esa revisión. Los días ocasionales autorizados se listan a RH en el periodo para que no se traten como registros remotos sin autorización |
+| 15.2 | El art. 22 del RIT solo existe con DIAS_EN_CASA_EMPRESA = Sí; el horario flexible para todo el personal (H1) no tiene remisión en el RIT | (v1.1) **Resuelto** en el RIT, arts. 8 y 22.1 (RH-15). Hasta el depósito, 5.2 (sin conducta 21 para el horario flexible del personal sin días en casa) |
+| 15.3 | Módulo 5: el comunicado MOD-2 de reducción o revocación de días en casa no tiene campo de causa ni lee el COMP-HR | (v1.1) **Resuelto** en el módulo 5 v1.6 (RH-17 a): el bloqueo V14 vive ahí. El aviso transitorio se retira al programarse |
+| 15.4 | Usuarios, decisión 37: el expediente del canal es solo de AEXIS; la marca de EP1 sale de él | La marca es un dato calculado sin contenido, que solo lee el motor de asignación (no un acceso al expediente). (v1.1) **Confirmado** por Axia Plataforma el 19/12/2026, con las condiciones de 5.3 |
 
 ---
 
@@ -532,7 +536,7 @@ Calendario: el 01/01/2027 es viernes. Días hábiles de lunes a viernes.
 | 10 | Horario flexible pedido de 9:00 a 18:00 para quien tiene 8:00 a 17:00 con una hora de comida | Pasa V10; parte C del 01/02/2027 al 31/07/2027 (6 meses); aviso el 16/07/2027 |
 | 11 | Horario flexible que termina a las 20:30 y cambia la jornada de diurna a mixta | No se ofrece la parte C; TXT-HJ-CONVENIO; tarea de convenio |
 | 12 | Banda de entrada de 60 minutos, turno a las 9:00, TOLERANCIA_MIN = 10; la persona registra 10:05 | Dentro de banda y tolerancia: no es retardo; salida esperada 10:05 + duración |
-| 13 | Misma persona registra 10:15 sin la capa del módulo 9 (RH-16 pendiente) | Incidencia en «Revisión de RH» (15.1); no cuenta para la conducta 1 sin revisión |
+| 13 | Misma persona registra 10:15 sin la capa del módulo 9 programada (RH-16) | Incidencia en «Revisión de RH» (15.1); no cuenta para la conducta 1 sin revisión |
 | 14 | Febrero de 2027, 20 días laborables; persona con 1 día pactado por semana (4 días) pide 2 ocasionales | 6/20 = 30 %: se autorizan; un tercero se bloquea por COMPLIANCE_HIB_OCASIONALES_MES |
 | 15 | Febrero de 2027; persona con 2 días pactados por semana (8 días) pide un ocasional | 9/20 = 45 %: bloqueo V13 por el tope de 5.5 |
 | 16 | Persona pide ocasional los martes 3 semanas seguidas | Aviso a RH con TXT-HJ-PATRON |
@@ -542,7 +546,7 @@ Calendario: el 01/01/2027 es viernes. Días hábiles de lunes a viernes.
 | 20 | Recordatorio el miércoles 10/02/2027 por no registrar jornada en casa; COMPLIANCE_HIB_DIAS_EXPLICACION = 3 | Plazo de explicación lunes 15/02/2027; vence el 10/05/2027 |
 | 21 | Nuevo hecho del mismo tipo el 20/04/2027 | COMP-HR Repetido; se habilita la terminación con TELE_AVISO_DIAS días (V14) |
 | 22 | Nuevo hecho de otro tipo (no atender canales) el 20/04/2027 | No habilita la terminación; corresponde un COMP-HR nuevo |
-| 23 | RH intenta generar el comunicado de terminación sin COMP-HR | Bloqueo V14 (aviso mientras 15.3 no se atienda) |
+| 23 | RH intenta generar el comunicado de terminación sin COMP-HR | Bloqueo V14, que ejecuta el módulo 5 (v1.1) |
 | 24 | La jefatura señalada en un folio del canal por la persona intenta emitir un COMP-HR contra ella | Bloqueo V15; dirigido a la dirección del área con RH, sin explicar por qué |
 | 25 | Solicitud con la casilla «Prefiero que decida la dirección del área» | Decide DIRECTOR_AREA; la jefatura no ve la solicitud |
 | 26 | Registro remoto el viernes 12/02/2027 sin día pactado ni ocasional | Alerta V16 con TXT-HJ-SINAUT; el tiempo se paga |

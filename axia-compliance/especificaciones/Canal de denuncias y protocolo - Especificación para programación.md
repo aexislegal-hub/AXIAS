@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — CANAL DE DENUNCIAS Y PROTOCOLO
 
-**Especificación para programación v1.1** · 15/12/2026 · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
+**Especificación para programación v1.2** · 21/12/2026 (v1.1, 15/12/2026) · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 8, 15/12/2026). Esta especificación sale de ese modelo. El usuario aprobó la v1.1 y su publicación en main el 15/12/2026. La redactó el hilo 1 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.2 (21/12/2026, Nota de Cerebro).** Van marcados «(v1.2)»: ruta de entorno y programa de la NOM-035 (2.3, 9.2, 12.3 y 13, punto 3), estados de CMP-CP-01 a CMP-CP-03 para Axia NOMs (8 y 9.2) y canalizaciones de la comisión de seguridad e higiene (9.2) (Axia NOMs, 02, 08 y 19/12/2026); fecha del acta de cierre y límite del expediente (2.3 y 9.1) (Axia RH, 19 y 21/12/2026); nombres de los eventos hacia Axia CYA (9.3) (Axia Plataforma, 19/12/2026). La segunda validación V18 pasa a V19, porque el número estaba repetido.
 
 **Cambios de la v1.1 (15/12/2026, aprobados por el usuario):** textos del sistema de 11.2 aprobados; informe anual agregado a la Dirección incorporado (3.4); los dos choques con usuarios 7.2 se resuelven como dice la sección 15 (encargos 2 y 3).
 
@@ -168,7 +170,7 @@ La variante se decide **al generar cada documento** y queda fija en su versión.
 | P9 | Informe de investigación al subcomité, marcado «Visible para el subcomité» | A más tardar LN − COMPLIANCE_DIAS_MARGEN_COMITE días naturales; de inmediato si la persona señalada reconoce los hechos | COMPLIANCE_ACTA_INFORME_FECHA |
 | P10 | Ampliación (una vez, a petición del subcomité) | No mueve las fechas límite | COMPLIANCE_ACTA_AMPLIACION y fechas |
 | P11 | Acta de cierre (COMP-AC) | Dentro de COMPLIANCE_DIAS_SUBCOMITE días hábiles desde el informe y nunca después de LN − 3 días naturales (7.2 (14)) | COMPLIANCE_ACTA_* |
-| P12 | Entrega a la persona de enlace (contenido mínimo y paquete de hechos) y botón «Abrir expediente disciplinario» | Con la firma del acta | EXP_PROTOCOLO_ACTA_CIERRE_FECHA |
+| P12 | Entrega a la persona de enlace (contenido mínimo y paquete de hechos) y botón «Abrir expediente disciplinario» | Con la firma del acta | EXP_PROTOCOLO_ACTA_CIERRE_FECHA, que toma COMPLIANCE_ACTA_CIERRE_FECHA (v1.2) |
 | P13 | El Comité impone y notifica la medida (FD-3) sin modificar los hechos | Dentro de LN | Axia RH |
 | P14 | Cierre, información a las partes y seguimiento a 30 y 90 días | — | 2.2, pasos 5 y 6 |
 
@@ -188,7 +190,12 @@ La variante se decide **al generar cada documento** y queda fija en su versión.
 - Análisis confidencial y propuesta de acciones de prevención o control a la persona de enlace, sin datos que identifiquen a quien se quejó.
 - Respuesta a quien se quejó dentro de COMPLIANCE_DIAS_RESPUESTA_ENTORNO días hábiles desde FR.
 - **Bloqueo:** un folio de esta ruta no puede generar paquete de hechos ni botón de expediente. Si de la queja resulta una conducta sancionable, la Unidad de Atención reclasifica (2.2), con motivo, y el folio pasa a la ruta que corresponda con su FR original.
-- Si la Empresa tiene Axia NOMs, la propuesta de acciones puede cargarse como acción del programa de la NOM-035 del centro. La carga la hace la Empresa, sin datos del folio (pendiente 13.3).
+- *(v1.2)* **Con Axia NOMs activa** (NOM-035 v1.3, 3.7; decisión del usuario del 18/12/2026), la propuesta se arma para que pueda cargarse en la NOM-035 del centro sin rehacerla:
+  - la Unidad de Atención elige acciones del catálogo NOM035_CATALOGO_ACCIONES y propone el alcance: todo el centro, o áreas que cumplan el mínimo de personas de la NOM-035;
+  - la guarda en COMPLIANCE_ENTORNO_PROPUESTA y la entrega a la persona de enlace **sin datos del folio**: ni número, ni fecha de la queja, ni hechos, ni personas. Si el centro o el área son tan pequeños que la acción señalaría a quien se quejó, propone todo el centro;
+  - RH o la persona de enlace la cargan con «Agregar una acción de prevención»; nace «Por validar» hasta que AEXIS la valida, con NOM035_ACCION_ORIGEN = «Canal de denuncias», que no se imprime;
+  - con programa adoptado es una acción más; sin programa, es medida del capítulo 8.
+  - El folio se cierra con la respuesta a quien se quejó, sin esperar a que la acción se cargue ni se valide.
 
 **Ordinaria** (COMP-CD 7.3):
 - La Unidad de Atención verifica los hechos indispensables y entrega a la persona de enlace el paquete de hechos (7.2 (5)) dentro de COMPLIANCE_DIAS_PAQUETE días hábiles desde FR.
@@ -383,7 +390,7 @@ Personas mínimas recomendadas en el padrón = tamaño del subcomité + 4 por ca
 | V16 | Integrante del Comité de Integridad con relación con los hechos | Alerta a la Unidad de Atención para que pida la excusa (COMP-PR 7.7); la excusa la registra Axia RH |
 | V17 | Información de cierre a quien denunció que contenga la medida impuesta a otra persona | El texto se genera con plantilla cerrada (sección 11.2); no hay campo libre para la medida |
 | V18 | COMPLIANCE_INVESTIGADOR_DESIGNADO sin CP-3 Vigente o Por vencer (9.3, Nota de Cerebro del 19/12/2026) | Bloqueo: sigue investigando la Unidad de Atención. En la variante para clientes que solo tienen Axia NOMs, aviso que no bloquea (decisión Y1 del usuario, 19/12/2026) |
-| V18 | Folio anónimo: ningún campo de identificación de quien denunció en documentos ni en el tablero | Bloqueo |
+| V19 (v1.2; antes, V18 repetida) | Folio anónimo: ningún campo de identificación de quien denunció en documentos ni en el tablero | Bloqueo |
 
 ---
 
@@ -425,7 +432,15 @@ Todos los avisos siguen notificaciones v1.3: sin contenido del folio, solo «Tie
 | CMP-CP-08 | Aviso de privacidad del canal publicado | LFPDPPP [OBL] | Publicado con la versión vigente | No (lo publica el sistema) | — |
 
 - **Los folios no entran** al tablero ni al plan anual: son confidenciales y sus plazos son inmediatos (misma regla que las canalizaciones de la NOM-035).
-- **Matriz de Axia NOMs:** N035-01, N035-08 y N035-14 toman su evidencia de CMP-CP-01 a CMP-CP-03 cuando la Empresa tiene Axia Compliance o el canal de la plataforma (encargo a Axia NOMs, sección 14).
+- **Matriz de Axia NOMs** *(v1.2)*: con CANAL_DENUNCIAS_PLATAFORMA = Sí (Axia Compliance o la variante para clientes que solo tienen Axia NOMs) se exponen a la NOM-035, por empresa y en solo lectura, el estado y la fecha de CMP-CP-01 a CMP-CP-03. La NOM-035 los aplica a cada centro:
+
+| Fila | La lee | Como |
+|---|---|---|
+| CMP-CP-01 | N035-04 | Evidencia del procedimiento contra la violencia laboral (8.2 g 2); no cambia el estado de la fila |
+| CMP-CP-02 | N035-08 | Difusión de las medidas contra la violencia laboral (5.7 b) |
+| CMP-CP-03 | N035-14 (con CANAL_DENUNCIAS no vacío) y N035-08 | Mecanismo de quejas (8.1 b) y su difusión (5.7 d) |
+
+  **N035-01 no lee CMP-CP-01:** el 5.1 pide la política por escrito (NOM035-PO o COMP-PO-035) y el protocolo es otro documento. Solo viajan el estado y la fecha; nunca datos de folios.
 - **Plan anual de cumplimiento:** con esta tabla se cumple lo que el plan anual v1.4, 2.2, deja «Por definir» para Axia Compliance en esta categoría.
 
 ---
@@ -437,19 +452,22 @@ Todos los avisos siguen notificaciones v1.3: sin contenido del folio, solo «Tie
 | Dato | Dirección | Uso |
 |---|---|---|
 | Acta 6.11 (acuerdo, personas consejeras, padrón, COMPLIANCE_PROTOCOLO_VERSION) | RH → Compliance | Paso 3 de 2.1 |
-| EXP_ORIGEN, EXP_FOLIO_CANAL, EXP_FECHA_RECEPCION_CANAL, EXP_RUTA_PROTOCOLO, EXP_PROTOCOLO_AVISO_FECHA, EXP_PROTOCOLO_AUDIENCIA_FECHA, EXP_PROTOCOLO_ACTA_CIERRE_FECHA, EXP_HECHOS | Compliance → RH | Botón «Abrir expediente disciplinario» (7.2 (5) y (14)) |
+| EXP_ORIGEN, EXP_FOLIO_CANAL, EXP_FECHA_RECEPCION_CANAL, EXP_RUTA_PROTOCOLO, EXP_PROTOCOLO_AVISO_FECHA, EXP_PROTOCOLO_AUDIENCIA_FECHA, EXP_PROTOCOLO_ACTA_CIERRE_FECHA (v1.2: toma COMPLIANCE_ACTA_CIERRE_FECHA), EXP_HECHOS | Compliance → RH | Botón «Abrir expediente disciplinario» (7.2 (5) y (14)) |
 | FD-6 y FD6_CONFORMIDAD | Compliance → RH | Medidas de protección (2.4) |
 | Resultado del expediente (FD-3 notificado o decisión de no sancionar) | RH → Compliance | Cierre de la ruta ordinaria (2.3) y aviso de LN (7) |
 | COMITE_INTEGRANTES | RH → Compliance | Exclusiones del subcomité y alerta V16 |
 | Registro de políticas y acuses | Compliance → RH | COMP-CD y COMP-PR en el registro, con su tipo de acuse; paquete de bienvenida (encargo 6) |
 | Organigrama | RH → Compliance | Jefaturas directas para exclusiones (7.2 (12)) |
 
+*(v1.2)* **Límite del expediente.** Con origen «Canal de denuncias», Axia RH calcula el plazo desde la fecha más antigua entre EXP_FECHA_RECEPCION_CANAL y EXP_FECHA_CONOCIMIENTO_JEFATURA (RIT, 4.3). Si la jefatura conoció los hechos antes de FR, el límite del expediente es anterior a LN y manda el del expediente: al entregar el paquete de hechos o el contenido mínimo, la Unidad de Atención avisa a la persona de enlace que RH debe verificar esa fecha.
+
 ### 9.2 Axia NOMs
 
 - **COMP-PO-035** sustituye 6.1, 6.2 y 9.2 de NOM035-PO cuando CANAL_DENUNCIAS no está vacío (modelo COMP-PO-035, A.3).
-- **N035-14:** con Axia Compliance o canal de la plataforma, lee CANAL_DENUNCIAS (revisión de la corrida 5 de Axia NOMs).
-- **Canalizaciones de la comisión de seguridad e higiene** (NOM-035, P10): la comisión registra en el canal el mismo día y no conserva copia (COMP-CD 3).
-- **Ruta de entorno:** pendiente 13.3.
+- **Matriz N035** *(v1.2)*: N035-04, N035-08 y N035-14 leen el estado y la fecha de CMP-CP-01 a CMP-CP-03 (sección 8).
+- **Canalizaciones de la comisión de seguridad e higiene** (NOM-035, 6.4; NOM-019, sección 12 y P10) *(v1.2)*: el botón «Canalizar» registra el contenido directo en el canal, que asigna folio y FR en ese momento. La comisión solo conserva CSH_CANALIZACION (folio, tipo y fechas); no revisa el contenido, no guarda copia ni recibe la clave de seguimiento (COMP-CD 3). COMPLIANCE_MEDIO_QUEJAS, que cita la NOM-019, es equivalencia de CANAL_DENUNCIAS. Los acontecimientos traumáticos severos (6.5) no llegan aquí: van al responsable de la NOM-035.
+- **Clientes que solo tienen Axia NOMs** *(v1.2)*: el mecanismo de quejas (COMP-CD), el protocolo (COMP-PR, 8.2 g) y el lineamiento contra la discriminación (COMP-PR 5, 8.2 a 2) se generan con la variante (1.1); investiga quien designe la Dirección, sin relación con los hechos ni con las personas involucradas.
+- **Ruta de entorno** *(v1.2)*: 2.3. Resuelto el pendiente 13.3.
 
 ### 9.3 Axia CYA
 
@@ -465,7 +483,7 @@ Las preguntas de comprobación están en el corte 8, VII.4.5. Axia CYA devuelve 
 **Nota de Cerebro (19/12/2026, encargo de Axia CYA del 19/12/2026; corte `axia-compliance/cortes/Corte - Encargo de Axia CYA sobre el catálogo de capacitaciones.md`):**
 - **Versión nueva de los cursos (CA1).** En cada versión de COMP-CD y de COMP-PR el sistema guarda qué apartados cambiaron: COMPLIANCE_CD_APARTADOS_CAMBIADOS y COMPLIANCE_PR_APARTADOS_CAMBIADOS (en COMP-PR, con el subnumeral; un cambio en 7.2 cuenta también como cambio en 7). El curso se repite en versión nueva solo si cambian: CP-1 y CP-2, COMP-PR 3, 4, 5, 6 o 9, o COMP-CD 2, 3, 5, 8 o 10; CP-3, COMP-PR 4, 6 bis, 6 ter, 7 u 8, o COMP-CD 4, 6, 7, 8, 9 u 11 bis; CP-4, COMP-PR 4, 5, 6, 7.1 o 7.2, o COMP-CD 3, 8 o 10.
 - **Sensibilización también al ingreso (CA4).** La sensibilización sobre violencia laboral se imparte con la difusión y, además, a cada alta nueva.
-- **Eventos hacia Axia CYA (CA2).** «Designación en una función de Compliance» y «Fin de una función de Compliance» (persona, fecha y función) al agregar o quitar a una persona de COMPLIANCE_PERSONAS_CONSEJERAS, COMPLIANCE_PADRON_SUBCOMITE, DENUNCIAS_ENLACE o DENUNCIAS_ENLACE_SUPLENTE. **Nunca** por COMPLIANCE_INVESTIGADOR_DESIGNADO, que es por folio (decisión Y1 del usuario, 19/12/2026): publicarlo revelaría a RH la existencia del caso.
+- **Eventos hacia Axia CYA (CA2).** «Designación en una función de Compliance» (COMPLIANCE_EVENTO_FUNCION_INICIO; v1.2) y «Fin de una función de Compliance» (COMPLIANCE_EVENTO_FUNCION_FIN) (persona, fecha y función) al agregar o quitar a una persona de COMPLIANCE_PERSONAS_CONSEJERAS, COMPLIANCE_PADRON_SUBCOMITE, DENUNCIAS_ENLACE o DENUNCIAS_ENLACE_SUPLENTE. **Nunca** por COMPLIANCE_INVESTIGADOR_DESIGNADO, que es por folio (decisión Y1 del usuario, 19/12/2026): publicarlo revelaría a RH la existencia del caso.
 - **Persona investigadora designada (Y1).** Al registrarla, el sistema exige el curso de aplicación del protocolo (CP-3) vigente: validación V18. La Empresa que quiera investigadores propios los capacita antes, como necesidad que RH captura en Axia CYA sin ligarla a ningún folio.
 - Lectura de constancias (CA6): Axia CYA entrega por persona y POLCAP_ID POLCAP_ULTIMA_CONSTANCIA, POLCAP_VIGENCIA_ESTADO y la versión del curso (POLCAP v1.0, 1.6). Donde esta especificación usa «la fecha de la última constancia» para habilitar, advertir o calcular un indicador, se lee POLCAP_VIGENCIA_ESTADO: Vigente o Por vencer = con capacitación; Vencida o sin registro = sin capacitación. Sin Axia CYA, vale la fecha que capture la Empresa con evidencia cargada.
 
@@ -556,6 +574,7 @@ COMPLIANCE_FECHA_RECEPCION, COMPLIANCE_FECHA_LIMITE_NOTIFICACION, COMPLIANCE_DIA
 | COMPLIANCE_SEGUIMIENTO | Evento (folio) | Lista: fecha prevista, fecha realizada, resultado | Dos filas (30 y 90) | 2.2, paso 6 |
 | COMPLIANCE_PROTOCOLO_REVISION_FECHA | Configuración propia (empresa) | Fecha | ≤ hoy | CMP-CP-06; V8 |
 | COMPLIANCE_CD_VERSION | Configuración propia (empresa) | Texto | Versión publicada de COMP-CD | Acuses de COMP-CD |
+| COMPLIANCE_ENTORNO_PROPUESTA (v1.2) | Evento (folio de entorno) | Lista: acción del catálogo NOM035_CATALOGO_ACCIONES, descripción y alcance | Sin datos del folio ni de personas; la revisa la Unidad de Atención antes de entregarla | Tablero del enlace; acción del programa de la NOM-035 |
 
 ### 12.4 Cambio pedido
 
@@ -567,7 +586,7 @@ COMPLIANCE_PLANTILLA_TOTAL: se retira. Los modelos ya usan PLANTILLA_NUM (diccio
 
 1. **Canal propio de la Empresa** (CANAL_DENUNCIAS_PLATAFORMA = No): esta versión no genera documentos para ese caso. Si se quiere ofrecer, hace falta un modelo distinto, sin Unidad de Atención.
 2. **Contrato de servicios AEXIS–cliente:** fuera del sistema (7.2 (8)). Debe prever lo que esta especificación supone: recepción, investigación por omisión, Unidad de Atención como firmante sin subcomité, entrega para la defensa.
-3. **Acciones de la ruta de entorno en el programa de la NOM-035:** confirmar con Axia NOMs si la propuesta de acciones puede cargarse como acción del programa sin datos del folio.
+3. **Acciones de la ruta de entorno en el programa de la NOM-035:** (v1.2) resuelto. Decisión del usuario del 18/12/2026 en Axia NOMs (P-1): acción del catálogo, sin datos del folio, validada por AEXIS (2.3).
 4. **Textos del sistema de 11.2:** aprobados el 15/12/2026.
 5. **Lista de instituciones de apoyo por entidad** (TXT-DELITO): la mantiene Consultoría AEXIS [PV].
 6. **Informe anual agregado:** aprobado el 15/12/2026; se programa conforme a 3.4.
@@ -584,7 +603,7 @@ COMPLIANCE_PLANTILLA_TOTAL: se retira. Los modelos ya usan PLANTILLA_NUM (diccio
 | 4 | Axia Plataforma | Notificaciones de la sección 7 y tablero de AEXIS (3.3) |
 | 5 | Axia Plataforma | Gráfica de cumplimiento y plan anual: categoría «Canal y protocolo» con las obligaciones de la sección 8 (plan anual v1.4, secciones 2.2 y 3) |
 | 6 | Axia RH | Paquete de bienvenida: COMP-CD (registro de lectura) y COMP-PR (firma) para cada alta nueva; resultado del expediente disciplinario de origen canal visible para la Unidad de Atención (solo FD-3 notificado o «no se sanciona», con fecha) |
-| 7 | Axia NOMs | N035-01, N035-08 y N035-14 toman evidencia de CMP-CP-01 a CMP-CP-03; confirmar el pendiente 13.3 |
+| 7 | Axia NOMs | N035-04, N035-08 y N035-14 toman evidencia de CMP-CP-01 a CMP-CP-03 (v1.2: atendido el 19/12/2026; N035-01 no, sección 8) |
 | 8 | Axia CYA | Cursos y periodicidades de 9.3 y entrega por persona de la fecha de la última constancia |
 
 ---
@@ -629,6 +648,9 @@ COMPLIANCE_PLANTILLA_TOTAL: se retira. Los modelos ya usan PLANTILLA_NUM (diccio
 | 26 | Persona afectada desiste y no hay riesgo para otras personas | Cerrado con motivo; sin seguimiento obligatorio |
 | 27 | Informe anual de una empresa con 3 folios en el año | Solo dice «menos de 5» folios y los indicadores de cumplimiento; sin desglose por categoría |
 | 28 | Informe anual con 12 folios, 2 de ellos de represalia | La fila de represalias dice «menos de 5»; el resto con cifras |
+| 29 (v1.2) | Folio de entorno en un centro con programa de la NOM-035; la Unidad de Atención propone una acción | La persona de enlace la recibe sin folio, fecha ni hechos; al cargarla queda «Por validar»; el folio se cierra con la respuesta a quien se quejó |
+| 30 (v1.2) | Área de 3 personas, por debajo del mínimo de la NOM-035 | El alcance por área no se ofrece: todo el centro |
+| 31 (v1.2) | La jefatura conoció los hechos 4 días antes de que se registraran en el canal | El límite del expediente (Axia RH) es anterior a LN; aviso a la persona de enlace al entregar el paquete |
 
 ---
 
@@ -645,4 +667,5 @@ COMPLIANCE_PLANTILLA_TOTAL: se retira. Los modelos ya usan PLANTILLA_NUM (diccio
 | COMPLIANCE_SEGUIMIENTO | Evento (folio) | Lista | Dos filas | TXT-SEGUIMIENTO |
 | COMPLIANCE_PROTOCOLO_REVISION_FECHA | Configuración propia (empresa) | Fecha | ≤ hoy | CMP-CP-06 |
 | COMPLIANCE_CD_VERSION | Configuración propia (empresa) | Texto | Versión publicada | Acuses de COMP-CD |
+| COMPLIANCE_ENTORNO_PROPUESTA (v1.2) | Evento (folio) | Lista | Sin datos del folio | Ninguno impreso; NOM-035, 3.7 |
 | COMPLIANCE_PLANTILLA_TOTAL | — | — | Se retira | Sustituida por PLANTILLA_NUM |
