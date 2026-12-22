@@ -1,10 +1,10 @@
 # Política de registro de jornada (COMP-RJ)
 
-Hilo 5 de Axia Compliance (registro de jornada), con autorización del Cerebro de Axia Compliance · 18/12/2026 · Versión 1.1 (21/12/2026) · Estado: v1.0 **aprobada por el usuario en revisión final el 18/12/2026**; el cambio de la v1.1 es **provisional** hasta su revisión final.
+Hilo 5 de Axia Compliance (registro de jornada), con autorización del Cerebro de Axia Compliance · 18/12/2026 · Versión 1.0 · Estado: **aprobado por el usuario en revisión final el 18/12/2026**.
 
 **Origen:** corte 4, versión final, del hilo 5, sección VII.1 (`axia-compliance/cortes/Corte - Política de registro de jornada.md`, PR 21). El análisis, las disposiciones de la STPS (DOF 16/12/2026), los escenarios, el impacto en el sistema y las decisiones J1 a J5 siguen en el corte.
 
-**Cambio de la v1.1 (21/12/2026, Nota de Cerebro; encargo de Axia RH del 19/12/2026):** 3.2, texto con ventana: el tiempo de colocarse o retirarse uniforme o equipo de protección obligatorio también se aclara y se paga. El RIT (art. 9) lo exceptúa de la ventana y COMP-RJ 2.3 ya decía que es jornada, pero el 3.2 lo dejaba como tiempo libre.
+**Nota de Cerebro (21/12/2026).** El texto es el de la v1.0 aprobada. Un ajuste propuesto ese día en 3.2 (tiempo de uniforme y equipo de protección) se retiró por decisión del usuario (J6). El RIT, art. 9, y 2.3 siguen tratando ese tiempo como jornada.
 
 **Convenciones:** Arial; «la Empresa»; «las personas trabajadoras»; sin marca AEXIS ni AXIA en lo que recibe la Empresa. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]` y las notas entre corchetes no se imprimen. Los nombres de variables nuevas están pedidos a Axia Plataforma (PL-11) y a Axia RH (RH-13) y pueden cambiar al registrarse.
 
@@ -48,7 +48,7 @@ Versión {{COMPLIANCE_RJ_VERSION}} · Vigente desde el {{COMPLIANCE_RJ_FECHA}}
 [SI RIT_VENTANA_REGISTRO = Sí]
 3.1. La entrada se registra dentro de los {{COMPLIANCE_RJ_VENTANA_MIN}} minutos anteriores a la hora de entrada del turno y, a más tardar, al terminar la tolerancia. La salida se registra al terminar la jornada y dentro de los {{COMPLIANCE_RJ_VENTANA_MIN}} minutos posteriores a la hora de salida.
 
-3.2. Conforme al Reglamento Interior de Trabajo, el tiempo entre un registro hecho dentro de esos minutos y la hora del turno no es tiempo de trabajo. Es tiempo libre: la persona puede esperar, tomar alimentos o conversar, pero no realiza labores ni preparativos de su puesto, y nadie puede pedírselo. Si la persona sí laboró ese tiempo, o lo destinó a colocarse o retirarse uniforme o equipo de protección obligatorio, puede aclararlo y se le paga.
+3.2. Conforme al Reglamento Interior de Trabajo, el tiempo entre un registro hecho dentro de esos minutos y la hora del turno no es tiempo de trabajo. Es tiempo libre: la persona puede esperar, tomar alimentos o conversar, pero no realiza labores ni preparativos de su puesto, y nadie puede pedírselo. Si la persona sí laboró ese tiempo, puede aclararlo y se le paga.
 [FIN SI]
 [SI RIT_VENTANA_REGISTRO = No]
 3.1. La entrada se registra a partir de la hora de entrada del turno y, a más tardar, al terminar la tolerancia. La salida se registra al terminar la jornada, a la hora de salida del turno.

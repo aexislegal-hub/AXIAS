@@ -10,7 +10,7 @@ Línea de cumplimiento de la familia Axia (proyecto de claude.ai «AXIA COMPLIAN
 | `arranque.md` | Pasos para configurar el proyecto y primer mensaje para el Cerebro | Ídem |
 | `registro-de-decisiones.md` | Catálogo de documentos, reglas heredadas, decisiones, contradicciones y pendientes | Ídem |
 | `mapa.md` | Alcance, avance, dependencias, decisiones de arranque, encargos recibidos y orden de trabajo | Ídem |
-| `encargos-para-axia-rh.md` · `encargos-para-axia-plataforma.md` · `encargos-para-axia-noms.md` · `encargos-para-axia-cya.md` | Lo que esta línea pide a cada una | Cerebro de Axia Compliance; la otra línea solo marca los atendidos |
+| `encargos-para-axia-rh.md` · `encargos-para-axia-plataforma.md` · `encargos-para-axia-noms.md` · `encargos-para-axia-cya.md` · `encargos-para-axia-repse.md` | Lo que esta línea pide a cada una | Cerebro de Axia Compliance; la otra línea solo marca los atendidos |
 | `modelos/` | Modelos y versiones propias de políticas de la línea | Solo el Cerebro de Axia Compliance |
 | `cortes/` | «Corte - [documento].md» de cada hilo | Cada hilo, el suyo |
 | `especificaciones/` | Especificaciones para programación de los documentos cerrados (cuando existan) | Solo el Cerebro de Axia Compliance |
