@@ -6,7 +6,7 @@ Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», c
 - **Multas (8.1, 8.3 y 8.4):** quien impugna paga los gastos de la impugnación, y pagar la multa no impide impugnarla.
 - **Acuerdo de pago:** existe, pero ningún documento impreso lo menciona. Queda en el control interno de RH.
 - **Entrega en dos supuestos (3.1 y 3.2):** vehículo sin asignación fija, con checklist en cada entrega (formato nuevo COMP-VL), y vehículo asignado a una persona, con una sola entrega (COMP-VR) y revisiones periódicas con el mismo checklist.
-- **Carátula:** COMP-VH adopta la carátula común que el usuario aprobó el mismo día («está bien»). COMP-VR, COMP-VL y COMP-VG van sin ella, como todos los formatos.
+- **Carátula:** COMP-VH adopta la carátula común que el usuario aprobó el mismo día («está bien»). COMP-VR, COMP-VL y COMP-VG van sin ella, como todos los formatos. La carátula ya está en main (PR 130; registro v1.26 y mapa v1.25), así que el texto empieza con los datos de `modelos/Carátula de las políticas.md`.
 - **Fallas, desperfectos y faltantes (3.3):** quien no los notifica responde por ellos, salvo que demuestre otra causa (II.5). Sale la regla de no atribuir el daño a la última persona que usó el vehículo y, en COMP-VR, la frase de que firmar la devolución no implica aceptar responsabilidad.
 
 **Cambios del corte 4 (22/12/2026):** el usuario aprobó VH1, VH2 y VH4 («OK») y rechazó que el texto diga «sin acuerdo no hay descuento» («un rotundo NO»). El 8.3 dice ahora, sin salvedades, que esas multas las paga quien conducía; el requisito del acuerdo escrito queda como control interno en las notas. Por la misma razón se redactan en positivo 9.2 y 9.3 y se ajusta 10.3. COMP-VR agrega el compromiso sobre multas (II.4), que el usuario aún no revisa.
@@ -211,7 +211,11 @@ Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», c
 
 [Condición de generación, no se imprime: VEHICULOS_ASIGNADOS = Sí.]
 
-[Carátula común, encabezado y pie: los de `cortes/Corte - Carátula de las políticas.md` (PR 130), aprobados por el usuario el 22/12/2026. Título: «Política de vehículos». Clave: COMP-VH. Aplica a: «Quienes conducen un vehículo de la Empresa[SI COMPLIANCE_VH_PROPIO = Con autorización] o usan el propio para el trabajo[FIN SI] y las jefaturas que asignan vehículos o programan viajes». Versión y fecha: COMPLIANCE_VH_VERSION y COMPLIANCE_VH_FECHA.]
+[Carátula, encabezado y pie: `modelos/Carátula de las políticas.md`. El texto que sigue empieza en la página 2.
+- Título: Política de vehículos
+- Clave: COMP-VH
+- Versión: {{COMPLIANCE_VH_VERSION}} · Vigente desde: {{COMPLIANCE_VH_FECHA}}
+- Aplica a: Quienes conducen un vehículo de la Empresa[SI COMPLIANCE_VH_PROPIO = Con autorización] o usan el propio para el trabajo[FIN SI] y las jefaturas que asignan vehículos o programan viajes]
 
 #### 1. Para qué sirve y a quién aplica
 
@@ -551,7 +555,7 @@ Ninguna existe en el diccionario v1.31, salvo las que se indican. Se piden a Axi
 | COMPLIANCE_VH_GPS_DIAS | Configuración propia | Entero, días | De 30 a 180; por omisión, 90 | 11.6 |
 | COMPLIANCE_VH_PROPIO | Configuración propia | No se permite · Con autorización | Por omisión, No se permite | 1.2, 4.6 y 12 |
 | COMPLIANCE_VH_MESES_REGISTRO | Configuración propia | Entero, meses | De 24 a 60; por omisión, 24 (mínimo de la NOM-087 para la bitácora) | 13.2; tabla de conservación |
-| COMPLIANCE_VH_VERSION, COMPLIANCE_VH_FECHA | Configuración propia | Texto y fecha | La fecha se fija antes de firmar (corte de la carátula, V.2) | Carátula y encabezado |
+| COMPLIANCE_VH_VERSION, COMPLIANCE_VH_FECHA | Configuración propia | Texto y fecha | La fecha se fija antes de firmar (`modelos/Carátula de las políticas.md`, regla 3.2) | Carátula y encabezado |
 | COMPLIANCE_VH_APARTADOS_CAMBIADOS | Evento, por versión | Lista de apartados | La llena el sistema | Historial de cambios de la carátula |
 | Catálogo de vehículos: COMPLIANCE_VH_DESCRIPCION, _PLACAS, _NIV, _ASEGURADORA, _ASEGURADORA_TELEFONO, _POLIZA, _POLIZA_VENCE | Configuración propia, por vehículo | Texto y fecha | Póliza vencida: el vehículo no puede asignarse ni registrar salidas; aviso a 30 días | COMP-VR y COMP-VG |
 | COMPLIANCE_VH_LICENCIA_TIPO, _NUMERO, _VENCE | Por persona | Texto y fecha | Vencida: bloquea la asignación y ofrece abrir D4; avisos a 60 y 30 días | 2.2; COMP-VR |
