@@ -8,11 +8,15 @@ Hilo 8 de Axia Compliance (código de ética y anticorrupción), con autorizaci�
 
 **Acuse:** firma de todo el personal, versión por versión (B2); cambios del apartado 3 piden firma nueva, los demás solo lectura (cuestionario). **Folio:** sin folio; se controla por versión y acuse. **Personalización:** `Cuestionario de personalización del código de ética.md`. **Capacitación:** al ingreso para todo el personal (B7; CYA-6).
 
+**Nota de Cerebro (22/12/2026, carátula aprobada por el usuario):** el título y la línea de versión y vigencia pasan a la carátula común (`Carátula de las políticas.md`). El texto no cambia y conserva su versión.
+
 ---
 
-**CÓDIGO DE ÉTICA DE {{PATRON_RAZON_SOCIAL}}**
-
-Versión {{COMPLIANCE_CE_VERSION}} · Vigente desde el {{COMPLIANCE_CE_FECHA}}
+[Carátula, encabezado y pie: `Carátula de las políticas.md`. El texto que sigue empieza en la página 2.
+- Título: Código de ética
+- Clave: COMP-CE
+- Versión: {{COMPLIANCE_CE_VERSION}} · Vigente desde: {{COMPLIANCE_CE_FECHA}}
+- Aplica a: Todas las personas trabajadoras, incluidas la Dirección y las jefaturas]
 
 [SI COMPLIANCE_CE_MENSAJE ≠ vacío]
 #### Mensaje de la Dirección

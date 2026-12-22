@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.24 · 22/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.25 · 22/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.25 (22/12/2026):** carátula común de las políticas aprobada y aplicada (2).
 
 **Cambios de la v1.24 (22/12/2026):** hilo 10 (prevención de la fatiga) cerrado (2 y 8); fuentes verificadas (7).
 
@@ -81,6 +83,7 @@ Al 13/12/2026:
 - Hilo 7 (condiciones para contratistas): el anexo largo se **descartó** el 17/12/2026 (PR 30, sin fusionar). El 21/12/2026 el usuario pidió una cláusula breve: COMP-CN v1.0 en `modelos/`, **aprobada** ese mismo día.
 - Hilo 9 (código de vestimenta): **cerrado** el 22/12/2026. Código COMP-VS y formato COMP-VA v1.0 en `modelos/`; decisiones O1 y W1 a W6 (registro, sección 3); C14; encargos a Axia RH (RH-19), Axia Plataforma (PL-17), Axia CYA (CYA-7) y Axia NOMs (aviso) del 22/12/2026; corte 3 en `cortes/` (PR 124). Falta la especificación para programación.
 - Hilo 10 (prevención de la fatiga): **cerrado** el 22/12/2026. Política COMP-PF v1.0 en `modelos/`, sin formatos; decisiones F1 a F4 (registro, sección 3); encargos a Axia RH (RH-20), Axia Plataforma (PL-18), Axia CYA (CYA-8) y Axia NOMs (aviso) del 22/12/2026; corte 3 en `cortes/` (PR 128). Falta la especificación para programación.
+- Carátula de las políticas: **aprobada** el 22/12/2026 y aplicada a 12 documentos (`modelos/Carátula de las políticas.md` v1.0); decisiones CAR-1 a CAR-3 (registro, sección 3); encargos a Axia RH (RH-21), Axia Plataforma (PL-19) y Axia NOMs (aviso); corte 3 en `cortes/` (PR 130). Toda política nueva empieza su texto con los datos de la carátula. COMP-VH la adopta en su hilo.
 - Hilo 6 (trabajo híbrido y jornada flexible): **cerrado** el 16/12/2026. Política COMP-HJ y formatos COMP-HS y COMP-HR v1.0 en `modelos/`; decisiones H1 a H6 (registro, sección 3); C10; encargos a Axia RH (RH-15 a RH-17), Axia Plataforma (PL-12 a PL-14), Axia NOMs (aviso) y Axia CYA (CYA-5) del 16/12/2026; corte 3 en `cortes/` (PR 24). Especificación para programación v1.0 aprobada el 17/12/2026 (PR 29).
 
 En el software existe ya una pestaña de Compliance con la gráfica «Cumplimiento por categoría» (Axia NOMs, corrida 1, punto 11). Su contenido se revisa cuando esta línea defina su tablero.

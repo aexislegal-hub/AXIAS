@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — CÓDIGO DE ÉTICA Y POLÍTICA DE INTEGRIDAD Y ANTICORRUPCIÓN
 
-**Especificación para programación v1.0** · 18/12/2026 · Hilo 8 de Axia Compliance (código de ética y anticorrupción)
+**Especificación para programación v1.1** · 22/12/2026 (v1.0, 18/12/2026) · Hilo 8 de Axia Compliance (código de ética y anticorrupción)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 18/12/2026; PR 33, fusionado). Esta especificación sale de ese modelo. El usuario la aprobó el 18/12/2026, con los puntos propios EI1 a EI4 (sección 13) y los textos de 11.2, todos con la recomendación. La redactó el hilo 8 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.1 (22/12/2026, Nota de Cerebro; carátula de las políticas, aprobada por el usuario).** Van marcados «(carátula)». La fecha de vigencia se captura antes de la firma y la publicación ya no la escribe; paso «Revisada» antes de firmar. Reglas y formato: `modelos/Carátula de las políticas.md`. Variables: PL-19.
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -100,8 +102,8 @@
 | Paso | Qué pasa | Quién | Evidencia |
 |---|---|---|---|
 | 1 | Generación de COMP-CE y COMP-AN en Borrador | Sistema | Documentos en Borrador |
-| 2 | Revisión y firma de la Empresa (representante legal) | Administrador de la Empresa; firma REP_NOMBRE | Estado Firmado por la Empresa |
-| 3 | Publicación en el portal de todas las Personas Trabajadoras activas | Sistema | Estado Publicado; COMPLIANCE_CE_FECHA y COMPLIANCE_AN_FECHA |
+| 2 | Captura de la fecha de vigencia (COMPLIANCE_CE_FECHA y COMPLIANCE_AN_FECHA), con el resumen del cambio desde la versión 2; revisión («Revisada») y firma de la Empresa (representante legal) (carátula) | Administrador de la Empresa; firma REP_NOMBRE | COMPLIANCE_POL_REVISO_NOMBRE, _PUESTO y _FECHA; estado Firmado por la Empresa |
+| 3 | Publicación en el portal de todas las Personas Trabajadoras activas | Sistema | Estado Publicado |
 | 4 | Acuse con firma (B2) de ambos por todas las personas | Cada persona en su portal | COMPLIANCE_CE_ACUSE y COMPLIANCE_AN_ACUSE por persona y versión |
 | 5 | Capacitación de ingreso a todas y anual a puestos expuestos (CYA-6) | Axia CYA | Constancia por persona |
 
@@ -235,7 +237,7 @@ Solicitado → Autorizado · Negado; Autorizado → Verificación vencida · Sus
 Solicitado → Aprobado · Negado; Aprobado → Pagado (comprobante).
 
 ### 4.5 Documentos
-COMP-CE y COMP-AN: Borrador → Firmado por la Empresa → Publicado → Sustituido. COMP-DI y COMP-RG: 4.1 y 4.2.
+COMP-CE y COMP-AN: Borrador → Revisado (carátula) → Firmado por la Empresa → Publicado → Sustituido. COMP-DI y COMP-RG: 4.1 y 4.2.
 
 ---
 

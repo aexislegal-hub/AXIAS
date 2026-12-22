@@ -8,13 +8,17 @@ Hilo 10 de Axia Compliance (políticas organizacionales), con autorización del 
 
 **Acuse:** firma de todas las personas trabajadoras, versión por versión. Es obligatoria desde la firma. **Folio:** sin folio; se controla por versión y acuse. **Formatos:** ninguno; el aviso de fatiga y la excepción al descanso son registros de la Plataforma. **Capacitación:** CYA-8.
 
+**Nota de Cerebro (22/12/2026, carátula aprobada por el usuario):** el título y la línea de versión y vigencia pasan a la carátula común (`Carátula de las políticas.md`). El texto no cambia y conserva su versión.
+
 ---
 
 [Condición de generación, no se imprime: para toda empresa con RIT.]
 
-**POLÍTICA DE PREVENCIÓN DE LA FATIGA DE {{PATRON_RAZON_SOCIAL}}**
-
-Versión {{COMPLIANCE_PF_VERSION}} · Vigente desde el {{COMPLIANCE_PF_FECHA}}
+[Carátula, encabezado y pie: `Carátula de las políticas.md`. El texto que sigue empieza en la página 2.
+- Título: Política de prevención de la fatiga
+- Clave: COMP-PF
+- Versión: {{COMPLIANCE_PF_VERSION}} · Vigente desde: {{COMPLIANCE_PF_FECHA}}
+- Aplica a: Todas las personas trabajadoras]
 
 #### 1. Para qué sirve y a quién aplica
 

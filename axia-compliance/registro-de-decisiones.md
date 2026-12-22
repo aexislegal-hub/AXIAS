@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Registro de decisiones
 
-Versión 1.25 · 22/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.26 · 22/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.26 (22/12/2026, hecho por el hilo «Diseñar carátula de las políticas» con autorización del Cerebro):** carátula común de las políticas (sección 1), decisiones CAR-1 a CAR-3 (sección 3), aplicada a 12 documentos sin cambiar su texto; especificaciones ajustadas; encargos RH-21, PL-19 y aviso a Axia NOMs.
 
 **Cambios de la v1.25 (22/12/2026, cierre del hilo 10 hecho por el hilo con autorización del Cerebro):** política de prevención de la fatiga COMP-PF cerrada (sección 1); decisiones F1 a F4 (sección 3); encargos RH-20, PL-18, CYA-8 y aviso a Axia NOMs del 22/12/2026. Sin contradicciones nuevas.
 
@@ -73,6 +75,7 @@ Versión 1.25 · 22/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/1
 | **Política de prevención de la fatiga** | RIT, art. 11.3 | Axia RH (registro de políticas; módulo 9; conducta 25), Axia NOMs (NOM-030 y NOM-035) | **Cerrada** el 22/12/2026 (revisión final del usuario): política COMP-PF v1.0 en `modelos/`; sin formatos; corte 3 en `cortes/Corte - Política de prevención de la fatiga.md` (PR 128); decisiones F1 a F4 (sección 3); encargos RH-20, PL-18, CYA-8 y aviso a Axia NOMs del 22/12/2026. Acuse con firma. Falta la especificación para programación |
 | **Políticas organizacionales** (ergonomía y pausas activas, vehículos, viáticos y traslados) | RIT, arts. 9.5, 11.2 y 50 | Axia RH | Por diseñar, en ese orden (O1); un hilo por política |
 | **Cláusula del contrato con contratistas** (NOM-017: portar el equipo, recibir NOM017-CT, lista de su personal, impedir el ingreso o suspender la actividad) | NOM-017, 5.8 y 5.10 b) | Axia NOMs, Axia REPSE | **Cerrada** el 21/12/2026 (revisión final del usuario): cláusula breve COMP-CN v1.0 (`modelos/Cláusula de seguridad para contratistas (COMP-CN).md`). Sustituye al anexo largo descartado el 17/12/2026 (PR 30, sin fusionar). El expediente de subcontratación es de la línea Axia REPSE |
+| **Carátula de las políticas** (logo, versión, vigencia, quién revisa y autoriza, historial de cambios) | Identificar qué versión rige y cuál conoció cada persona | Todas las políticas de la línea; Axia Plataforma (generador) | **Aprobada** el 22/12/2026: `modelos/Carátula de las políticas.md` v1.0; corte 3 en `cortes/Corte - Carátula de las políticas.md` (PR 130) |
 | **Registro de políticas vigentes y sus acuses** | RIT, art. 4 y transitorio quinto | Axia RH (alerta de DIAS_EMISION_POLITICAS; conducta 21) | Lo lleva Axia RH; esta línea entrega el catálogo |
 
 ---
@@ -275,6 +278,18 @@ Corte 3, versión final (`cortes/Corte - Política de prevención de la fatiga.m
 | F4 | **Dormir en una pausa concedida por fatiga no es falta**; en lo demás, el Reglamento, con revisión previa de horas y descansos | COMP-PF 6; conducta 25 (RH-20 d) |
 
 Criterios que se registran: la LFT (art. 68, 12 horas diarias en total) limita a las personas trabajadoras aunque la NOM-087-SCT-2-2017 tolere 14 horas de conducción. Bitácora, licencias y localización quedan para la política de vehículos; tareas repetitivas, cargas y posturas, para la de ergonomía. COMP-EM y COMP-RJ no cambian.
+
+### Decisiones sobre la carátula de las políticas
+
+Corte 3 (`cortes/Corte - Carátula de las políticas.md`, PR 130). El usuario pidió la carátula el 22/12/2026 a partir de cinco políticas de referencia y la aprobó el mismo día sobre la muestra («ya vi como se ve, está bien»).
+
+| # | Decisión | Consecuencias que se registran |
+|---|---|---|
+| CAR-1 | **Carátula de una página, encabezado y pie comunes** en políticas, códigos, protocolo, procedimiento del canal y lineamientos del Comité; formatos y avisos, sin carátula | Una sola plantilla (`modelos/Carátula de las políticas.md`). La vigencia se fija antes de la firma (PL-19 e). El texto de los modelos no cambia |
+| CAR-2 | **El logo se imprime a todos los clientes de Axia Compliance que lo carguen** | EMPRESA_LOGO (RH-21). La decisión 18 de Axia RH sigue para sus documentos |
+| CAR-3 | **«Revisó» y «Autoriza», sin «Elaboró»** | AEXIS no aparece en documentos del cliente. Donde no firma el representante legal (COMP-PR, COMP-CD y COMP-CI) no se imprime «Autoriza» |
+
+Criterios que se registran: las políticas las emite la Empresa, no la comisión mixta de capacitación (LFT, art. 153-E); la fecha de vigencia no sustituye al acuse para la conducta 21.
 
 ### Decisiones del encargo de Axia CYA sobre el catálogo de capacitaciones
 

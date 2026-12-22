@@ -1,6 +1,12 @@
 # Corte — Carátula de las políticas
 
-Hilo «Diseñar carátula de las políticas» de Axia Compliance · Corte 2 · 22/12/2026 · Estado: **en revisión del usuario**. CAR-2 decidida; CAR-1 y CAR-3 pendientes. Ningún modelo aprobado cambia hasta que el usuario apruebe la carátula.
+Hilo «Diseñar carátula de las políticas» de Axia Compliance · Corte 3 · 22/12/2026 · Estado: **aprobado por el usuario el 22/12/2026** («ya vi como se ve, está bien»). Aplicado por el hilo con autorización del Cerebro.
+
+**Cambios del corte 3 (22/12/2026):** CAR-1 y CAR-3 aprobadas con el diseño. El modelo de la carátula y sus reglas viven en `modelos/Carátula de las políticas.md`, que prevalece sobre las secciones II y V de este corte. Al aplicarla se precisó:
+- COMP-PR, COMP-CD y COMP-CI no los firma el representante legal: no imprimen «Autoriza». El protocolo imprime la fecha del acuerdo con las personas trabajadoras; los otros dos, quién revisó.
+- La copia de COMP-CD y COMP-PR de la página pública del canal sale sin nombres.
+- COMP-CE, COMP-AN y COMP-RJ no traían bloque de firma, aunque su especificación pide la firma del representante legal; lo aporta la carátula.
+- COMP-PO-035 conserva su regla: la vigencia es la fecha de firma.
 
 **Cambios del corte 2 (22/12/2026):** el usuario decidió CAR-2: el logo se imprime a todos los clientes de Axia Compliance que lo carguen.
 
@@ -62,13 +68,13 @@ Hilo «Diseñar carátula de las políticas» de Axia Compliance · Corte 2 · 2
 
 [SI hay más de 5 versiones] Las versiones anteriores se consultan en la Plataforma. [FIN SI]
 
-## III. Decisiones para el usuario
+## III. Decisiones del usuario
 
 | # | Decisión | Propuesta | Por qué |
 |---|---|---|---|
-| CAR-1 [EST] | Diseño de la carátula, el encabezado y el pie | El de la muestra | Sección II |
+| CAR-1 [EST] **Aprobada (22/12/2026)** | Diseño de la carátula, el encabezado y el pie | El de la muestra | Sección II |
 | CAR-2 [EST] **Decidida (usuario, 22/12/2026)** | A qué clientes se les imprime el logo | A todos los de Axia Compliance que lo carguen. Sin logo, la carátula sale con la razón social | En Axia RH el logo se ofrece en otro nivel de servicio (decisión 18 del 26/10/2026). Esa regla es de los documentos de Axia RH y no cambia |
-| CAR-3 [REC] | Quiénes aparecen | «Revisó» y «Autoriza», sin «Elaboró» | «Elaboró» solo tendría dos respuestas: AEXIS, que no puede aparecer en documentos del cliente, o un área de la Empresa que no lo redactó. Un dato falso en la carátula debilita todo el documento |
+| CAR-3 [REC] **Aprobada (22/12/2026)** | Quiénes aparecen | «Revisó» y «Autoriza», sin «Elaboró» | «Elaboró» solo tendría dos respuestas: AEXIS, que no puede aparecer en documentos del cliente, o un área de la Empresa que no lo redactó. Un dato falso en la carátula debilita todo el documento |
 
 ## IV. En qué documentos va
 
@@ -83,8 +89,8 @@ Hilo «Diseñar carátula de las políticas» de Axia Compliance · Corte 2 · 2
 | Código de vestimenta (COMP-VS) | Todas las personas trabajadoras |
 | Política de prevención de la fatiga (COMP-PF) | Todas las personas trabajadoras |
 | Protocolo (COMP-PR) | Todas las personas trabajadoras, en cualquier puesto o modalidad |
-| Procedimiento del canal de denuncias (COMP-CD) | Quienes presentan, reciben o atienden una denuncia |
-| Lineamientos del Comité (COMP-CI) | Integrantes del Comité de Integridad y Disciplina |
+| Procedimiento del canal de denuncias (COMP-CD) | Cualquier persona que denuncie y quienes reciben o atienden denuncias |
+| Lineamientos del Comité (COMP-CI) | Integrantes titulares y suplentes del Comité de Integridad y Disciplina |
 | Política de vehículos (COMP-VH), en curso | La adopta su hilo, con la carátula aprobada |
 | Política de prevención de riesgos psicosociales, versión propia | Todas las personas trabajadoras |
 
@@ -109,7 +115,7 @@ Hilo «Diseñar carátula de las políticas» de Axia Compliance · Corte 2 · 2
 
 ## VI. Impacto en el sistema
 
-No se pide nada a otra línea hasta que el usuario apruebe. Encargos que saldrían:
+Pedido el 22/12/2026 en RH-21, PL-19 y el aviso a Axia NOMs:
 
 | Variable | Nivel | Tipo | Validación | Qué activa |
 |---|---|---|---|---|
@@ -125,9 +131,9 @@ No se pide nada a otra línea hasta que el usuario apruebe. Encargos que saldrí
 - **Axia Plataforma:** registro de las variables; plantilla de carátula, encabezado y pie; cambio de momento de COMPLIANCE_xx_FECHA; paso «Revisada» antes de la firma.
 - **Axia NOMs:** aviso para NOM037-PT.
 
-## VII. Al aprobarse
+## VII. Cierre (22/12/2026)
 
-1. El Cerebro, o este hilo con su autorización, agrega la carátula como modelo único y pone en cada modelo de la sección IV su línea «Aplica a» y la remisión a la carátula, en lugar de las dos líneas de inicio. No se copia la carátula en cada modelo.
-2. Se avisa al hilo de la política de vehículos.
-3. Se registran CAR-1 a CAR-3 y salen los encargos de la sección VI.
-4. Las especificaciones ya aprobadas se ajustan en V.2 y en el estado «Revisada».
+1. Modelo único `modelos/Carátula de las políticas.md` v1.0, y sus datos en los 12 documentos de la sección IV. El texto no cambia.
+2. Especificaciones ajustadas en la fecha de vigencia y el paso «Revisada»: canal v1.3, Comité v1.1, TI v1.2, exámenes médicos v1.2, registro de jornada v1.3, trabajo híbrido v1.2 y código de ética v1.1. Vestimenta y fatiga la toman al redactar la suya.
+3. Registro v1.26 y mapa v1.25; encargos RH-21, PL-19 y aviso a Axia NOMs.
+4. **Pendiente:** COMP-VH la adopta en su hilo.

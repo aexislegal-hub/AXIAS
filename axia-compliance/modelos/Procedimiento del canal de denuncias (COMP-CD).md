@@ -10,9 +10,15 @@ Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización de
 
 **Convenciones:** Arial; «la Empresa»; «las personas trabajadoras»; sin marca AEXIS ni AXIA en lo que recibe la Empresa. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]` y las notas entre corchetes en cursiva no se imprimen.
 
+**Nota de Cerebro (22/12/2026, carátula aprobada por el usuario):** el título pasa a la carátula común (`Carátula de las políticas.md`), que agrega la versión y la fecha de vigencia. El texto no cambia y conserva su versión.
+
 ---
 
-**PROCEDIMIENTO DEL CANAL DE DENUNCIAS**
+[Carátula, encabezado y pie: `Carátula de las políticas.md`. El texto que sigue empieza en la página 2.
+- Título: Procedimiento del canal de denuncias
+- Clave: COMP-CD
+- Versión: {{COMPLIANCE_CD_VERSION}} · Vigente desde: {{COMPLIANCE_CD_FECHA}}
+- Aplica a: Cualquier persona que denuncie y quienes reciben o atienden denuncias]
 
 **1. Objeto.** Este procedimiento regula cómo se presentan, reciben, clasifican y atienden las denuncias y quejas que prevé el Reglamento Interior de Trabajo de {{PATRON_RAZON_SOCIAL}} (la «Empresa») y el mecanismo para recibir quejas y denuncias de su política de prevención de riesgos psicosociales. Desarrolla el Reglamento y no lo modifica; en caso de duda, rige el Reglamento.
 

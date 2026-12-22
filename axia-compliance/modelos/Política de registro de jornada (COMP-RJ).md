@@ -12,11 +12,15 @@ Hilo 5 de Axia Compliance (registro de jornada), con autorización del Cerebro d
 
 **Condición del Reglamento (Nota de Cerebro, 21/12/2026):** Axia RH ya atendió RH-13. `RIT_VENTANA_REGISTRO` pasa a Sí cuando el cliente deposita el RIT con la ventana; antes, se imprime el texto sin ventana. `REGISTRO_JORNADA_EXENTO` ya existe en el alta (No por omisión).
 
+**Nota de Cerebro (22/12/2026, carátula aprobada por el usuario):** el título y la línea de versión y vigencia pasan a la carátula común (`Carátula de las políticas.md`). El texto no cambia y conserva su versión.
+
 ---
 
-**POLÍTICA DE REGISTRO DE JORNADA DE {{PATRON_RAZON_SOCIAL}}**
-
-Versión {{COMPLIANCE_RJ_VERSION}} · Vigente desde el {{COMPLIANCE_RJ_FECHA}}
+[Carátula, encabezado y pie: `Carátula de las políticas.md`. El texto que sigue empieza en la página 2.
+- Título: Política de registro de jornada
+- Clave: COMP-RJ
+- Versión: {{COMPLIANCE_RJ_VERSION}} · Vigente desde: {{COMPLIANCE_RJ_FECHA}}
+- Aplica a: Las personas trabajadoras que registran su jornada]
 
 #### 1. Para qué sirve y a quién aplica
 

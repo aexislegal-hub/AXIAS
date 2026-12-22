@@ -12,9 +12,15 @@ Hilo 2 de Axia Compliance (Comité de Integridad y Disciplina), con autorizació
 
 **Acuse:** registro de lectura de los lineamientos y de cada versión del Anexo 1 (COMP-CI 12). **Folio:** tipo COMP-CI (pedido a Axia Plataforma). **Firma del Anexo 1:** representante legal. **Carta compromiso de los integrantes:** COMP-CC, carácter «Integrante del Comité» (v1.2).
 
+**Nota de Cerebro (22/12/2026, carátula aprobada por el usuario):** el título pasa a la carátula común (`Carátula de las políticas.md`), que agrega la versión y la fecha de vigencia. El texto no cambia y conserva su versión.
+
 ---
 
-**LINEAMIENTOS DE INTEGRACIÓN Y FUNCIONAMIENTO DEL COMITÉ DE INTEGRIDAD Y DISCIPLINA**
+[Carátula, encabezado y pie: `Carátula de las políticas.md`. El texto que sigue empieza en la página 2.
+- Título: Lineamientos de integración y funcionamiento del Comité de Integridad y Disciplina
+- Clave: COMP-CI
+- Versión: {{COMPLIANCE_CI_VERSION}} · Vigente desde: {{COMPLIANCE_CI_FECHA}}
+- Aplica a: Integrantes titulares y suplentes del Comité de Integridad y Disciplina]
 
 **1. Objeto y naturaleza.** Estos lineamientos integran y regulan el funcionamiento del Comité de Integridad y Disciplina (el «Comité») de {{PATRON_RAZON_SOCIAL}} (la «Empresa»), conforme al Reglamento Interior de Trabajo (el «Reglamento»). Desarrollan el Reglamento y no lo modifican: no crean conductas, medidas, cargas ni plazos para las personas trabajadoras distintos de los que el Reglamento establece. En caso de duda, rige el Reglamento y se aplica lo más favorable a la persona trabajadora.
 

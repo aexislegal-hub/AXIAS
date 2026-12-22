@@ -8,13 +8,17 @@ Hilo 9 de Axia Compliance (políticas organizacionales), con autorización del C
 
 **Acuse (W6):** firma de todas las personas trabajadoras, versión por versión. Es obligatorio desde la firma. **Folio:** sin folio; se controla por versión y acuse. **Formato:** COMP-VA (solicitud y respuesta de ajuste al código de vestimenta). La entrega del uniforme es el resguardo del Reglamento (Axia RH).
 
+**Nota de Cerebro (22/12/2026, carátula aprobada por el usuario):** el título y la línea de versión y vigencia pasan a la carátula común (`Carátula de las políticas.md`). El texto no cambia y conserva su versión.
+
 ---
 
 [Condición de generación, no se imprime: se genera para toda empresa con RIT. El apartado 7 solo con COMPLIANCE_VS_PUESTOS_UNIFORME ≠ vacío; el 5.3, solo con COMPLIANCE_VS_APARIENCIA = «Cubrir en atención a terceros».]
 
-**CÓDIGO DE VESTIMENTA DE {{PATRON_RAZON_SOCIAL}}**
-
-Versión {{COMPLIANCE_VS_VERSION}} · Vigente desde el {{COMPLIANCE_VS_FECHA}}
+[Carátula, encabezado y pie: `Carátula de las políticas.md`. El texto que sigue empieza en la página 2.
+- Título: Código de vestimenta
+- Clave: COMP-VS
+- Versión: {{COMPLIANCE_VS_VERSION}} · Vigente desde: {{COMPLIANCE_VS_FECHA}}
+- Aplica a: Todas las personas trabajadoras]
 
 #### 1. Para qué sirve y a quién aplica
 
