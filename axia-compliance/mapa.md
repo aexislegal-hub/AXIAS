@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.18 · 21/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.19 · 21/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.19 (21/12/2026):** cláusula breve para contratistas COMP-CN redactada y sus dos encargos atendidos (1, 2, 4, 5 y 8); COMP-RJ sigue en la v1.0 (J6).
 
 **Cambios de la v1.18 (21/12/2026):** encargos de Axia RH, Axia NOMs, Axia CYA, Axia Plataforma y Axia REPSE atendidos (5), salvo los dos de contratistas, que el usuario dejó fuera el 17/12/2026 (1, 4 y 8); C5 a C13 resueltas (6); COMP-EM v1.1 y COMP-RJ v1.1 por revisar (2).
 
@@ -49,7 +51,7 @@ Versión 1.18 · 21/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/202
 
 **Se queda en Axia RH:** el RIT y sus remisiones; el registro de acuses en el expediente; la alerta del transitorio quinto; la aplicación de la conducta 21.
 
-**Contratistas (D4, 13/12/2026):** la cláusula con contratistas de la NOM-017 entró a esta línea y el usuario la dejó fuera el 17/12/2026 (borrador en el PR 30); el expediente de subcontratación es de la línea Axia REPSE.
+**Contratistas (D4, 13/12/2026):** la cláusula con contratistas de la NOM-017 es de esta línea: cláusula breve COMP-CN (21/12/2026), en lugar del anexo largo del PR 30; el expediente de subcontratación es de la línea Axia REPSE.
 
 ---
 
@@ -63,8 +65,8 @@ Al 13/12/2026:
 - Hilo 3 (política de tecnologías de la información): **cerrado** el 15/12/2026. Política COMP-TI y formatos COMP-TR y COMP-TD v1.0 en `modelos/`; decisiones T1 a T5 (registro, sección 3); encargos a Axia RH (RH-6 a RH-9), Axia Plataforma (PL-5 y PL-6) y Axia CYA (CYA-2) del 15/12/2026; Nota de Cerebro en COMP-CC v1.3. Especificación para programación v1.0 aprobada el 15/12/2026 (`especificaciones/`), con sus encargos.
 - Hilo 4 (exámenes médicos y alcohol y drogas): **cerrado** el 15/12/2026. Política COMP-EM y formatos COMP-ES y COMP-EA v1.0 en `modelos/`; decisiones M1 a M6 (registro, sección 3); encargos a Axia RH (RH-10 a RH-12), Axia Plataforma (PL-7 a PL-10), Axia CYA (CYA-3) y Axia NOMs del 15/12/2026; corte 3 en `cortes/` (PR 18). Especificación para programación v1.0 aprobada el 16/12/2026 (PR 20); carácter «Servicio médico» de COMP-CC v1.4 aprobado por el usuario el 16/12/2026; COMP-EM v1.1 (prueba diaria de alcohol) redactada el 21/12/2026, por revisar.
 - Hilo 8 (código de ética y anticorrupción): **cerrado** el 18/12/2026. COMP-CE, COMP-AN y formatos COMP-DI y COMP-RG v1.0, y cuestionario de personalización del código, en `modelos/`; decisiones B1 a B7 (registro, sección 3); C12 y C13; encargos a Axia RH (RH-18), Axia Plataforma (PL-15 y PL-16) y Axia CYA (CYA-6) del 18/12/2026; Nota de Cerebro en COMP-CI v1.2. Especificación para programación v1.0 aprobada el 18/12/2026 (PR 41).
-- Hilo 5 (registro de jornada): **cerrado** el 18/12/2026. Política COMP-RJ v1.0 en `modelos/`; decisiones J1 a J5 (registro, sección 3); C9 y C11; encargos a Axia RH (RH-13), Axia Plataforma (PL-11) y Axia CYA (CYA-4) del 18/12/2026. Especificación para programación v1.0 aprobada el 19/12/2026 (PR 44), con encargos complementarios del mismo día. COMP-RJ v1.1 (3.2) y especificación v1.1 del 21/12/2026, por revisar.
-- Hilo 7 (condiciones para contratistas): **descartado** por el usuario el 17/12/2026; borrador en el PR 30, sin fusionar.
+- Hilo 5 (registro de jornada): **cerrado** el 18/12/2026. Política COMP-RJ v1.0 en `modelos/`; decisiones J1 a J5 (registro, sección 3); C9 y C11; encargos a Axia RH (RH-13), Axia Plataforma (PL-11) y Axia CYA (CYA-4) del 18/12/2026. Especificación para programación v1.0 aprobada el 19/12/2026 (PR 44), con encargos complementarios del mismo día. Especificación v1.1 del 21/12/2026; COMP-RJ sigue en la v1.0 (J6).
+- Hilo 7 (condiciones para contratistas): el anexo largo se **descartó** el 17/12/2026 (PR 30, sin fusionar). El 21/12/2026 el usuario pidió una cláusula breve: COMP-CN v1.0 en `modelos/`, por revisar.
 - Hilo 6 (trabajo híbrido y jornada flexible): **cerrado** el 16/12/2026. Política COMP-HJ y formatos COMP-HS y COMP-HR v1.0 en `modelos/`; decisiones H1 a H6 (registro, sección 3); C10; encargos a Axia RH (RH-15 a RH-17), Axia Plataforma (PL-12 a PL-14), Axia NOMs (aviso) y Axia CYA (CYA-5) del 16/12/2026; corte 3 en `cortes/` (PR 24). Especificación para programación v1.0 aprobada el 17/12/2026 (PR 29).
 
 En el software existe ya una pestaña de Compliance con la gráfica «Cumplimiento por categoría» (Axia NOMs, corrida 1, punto 11). Su contenido se revisa cuando esta línea defina su tablero.
@@ -91,7 +93,7 @@ En el software existe ya una pestaña de Compliance con la gráfica «Cumplimien
 | D1 | **Un solo canal de denuncias** para el RIT (art. 74), el mecanismo de quejas de la NOM-035 (8.1 b) y el protocolo, o canales separados | Uno solo, con categorías. Nombre canónico CANAL_DENUNCIAS (ya existe en el RIT). COMPLIANCE_MEDIO_QUEJAS pasa a ser equivalencia en el diccionario (contradicción C2). Una persona no tiene que adivinar a dónde acudir, y la Empresa acredita un solo mecanismo |
 | D2 | **Qué reporta AEXIS a la Empresa** de cada denuncia (decisión 37 de la plataforma) | Acuse y folio, categoría, estado, medidas de protección que pide aplicar, conclusión y medida propuesta. Nunca la identidad de quien denuncia sin su consentimiento. La Empresa decide e impone la medida por la ruta del RIT |
 | D3 | **Quién investiga el acoso y el hostigamiento sexual**: el Comité de Integridad y Disciplina, una persona designada con perspectiva de género, o AEXIS | El protocolo designa a una persona investigadora capacitada (de AEXIS o designada por la Empresa) y el Comité resuelve. Evita que la investigación la haga un órgano donde puede haber jerarquía sobre la víctima |
-| D4 | **Contratistas y subcontratación**: cláusula del contrato con contratistas (NOM-017) y expediente de subcontratación disponible en una inspección (informativo de Axia CYA) | Decidir si entran a Axia Compliance o esperan a una línea corporativa o REPSE. Recomendación: la cláusula de la NOM-017, aquí; el expediente REPSE, en su propio módulo (usuarios, decisión 41, ya lo deja para un módulo REPSE, hoy la línea Axia REPSE). *17/12/2026: el usuario dejó fuera la cláusula* |
+| D4 | **Contratistas y subcontratación**: cláusula del contrato con contratistas (NOM-017) y expediente de subcontratación disponible en una inspección (informativo de Axia CYA) | Decidir si entran a Axia Compliance o esperan a una línea corporativa o REPSE. Recomendación: la cláusula de la NOM-017, aquí; el expediente REPSE, en su propio módulo (usuarios, decisión 41, ya lo deja para un módulo REPSE, hoy la línea Axia REPSE). *21/12/2026: cláusula breve COMP-CN* |
 | D5 | **Orden de trabajo** | Sección 8 |
 
 ---
@@ -105,10 +107,10 @@ En el software existe ya una pestaña de Compliance con la gráfica «Cumplimien
 | Axia CYA · 06/12/2026 | Informativo: una inspección de capacitación revisa subcontratación; valorar un expediente disponible en el momento | **Atendido** 13/12/2026 (D4: hoy, línea Axia REPSE) |
 | Axia CYA · 06/12/2026 | Misión, visión y valores: nombres de variable para que la DNC los lea | **Atendido** 13/12/2026: EMPRESA_MISION, EMPRESA_VISION, EMPRESA_VALORES (diccionario, 1.1) |
 | Axia NOMs · 02 a 07/12/2026 | (1) Nombre canónico del medio de quejas (provisional COMPLIANCE_MEDIO_QUEJAS) · (2) exponer COMPLIANCE_POLITICA_ADICCIONES · (3) política de prevención de riesgos psicosociales con C4 resuelta · (4) recibir las canalizaciones de la comisión · (5) adoptar la política de teletrabajo de la NOM-037 cuando el usuario la apruebe | Desde el 08/12/2026, `axia-noms/encargos-para-axia-compliance.md`. **Atendido** 21/12/2026: (1) D1; (2) 15/12/2026; (3) versión propia; (4) especificación del canal v1.2, 9.2; (5) adoptada; N037-03 lee NOM037_POLITICA. El del 08/12/2026 (mecanismo, protocolo y lineamiento para clientes solo de Axia NOMs), con COMP-CD, COMP-PR y su variante |
-| Axia NOMs · 07/12/2026 | Cláusula del contrato con contratistas: portar el equipo, recibir la CT, dar la lista de su personal; impedir el ingreso o suspender la actividad | NOM-017, especificación y anexo de contratistas. **Sin atender:** el usuario la dejó fuera el 17/12/2026 |
-| Axia REPSE · 20/12/2026 | Cláusula de seguridad para contratistas para el Anexo REPSE (F3-6) | **Sin atender**, por la misma decisión |
+| Axia NOMs · 07/12/2026 | Cláusula del contrato con contratistas: portar el equipo, recibir la CT, dar la lista de su personal; impedir el ingreso o suspender la actividad | NOM-017, especificación y anexo de contratistas. **Atendido** 21/12/2026: COMP-CN v1.0 |
+| Axia REPSE · 20/12/2026 | Cláusula de seguridad para contratistas para el Anexo REPSE (F3-6) | **Atendido** 21/12/2026: COMP-CN v1.0; `encargos-para-axia-repse.md` |
 | Axia NOMs · 19/12/2026 | NOM-035 v1.3 (evidencia y ruta de entorno), NOM-037 v1.1 (N037-21) y NOM-030 v1.2 (periodicidad por puesto) | **Atendido** 21/12/2026: especificaciones del canal v1.2, TI v1.1 y exámenes médicos v1.1 |
-| Axia RH · 19 y 21/12/2026 | Fecha de conocimiento; RH-13 y RH-18; ajustes de los encargos del 13 al 17/12/2026; INC-1 | **Atendido** 21/12/2026: COMP-EM v1.1, COMP-RJ v1.1 y especificaciones |
+| Axia RH · 19 y 21/12/2026 | Fecha de conocimiento; RH-13 y RH-18; ajustes de los encargos del 13 al 17/12/2026; INC-1 | **Atendido** 21/12/2026: COMP-EM v1.1 y especificaciones |
 | Axia Plataforma · 15 y 19/12/2026 | Línea Axia REPSE; respuestas a nuestros encargos; nombres de eventos | **Atendido** 21/12/2026 |
 | Axia CYA · 21/12/2026 | COMPLIANCE_RJ_APARTADOS_CAMBIADOS en el diccionario | **Atendido** 21/12/2026: ya está en la v1.27, fila 13.7 |
 | Axia RH · 15 y 20/11/2026 | Documento del Comité; políticas a las que remite el RIT; política de registro de jornada | `axia-rh/registro-de-decisiones.md` y `axia-rh/mapa-del-pmv.md` |
@@ -146,7 +148,7 @@ Un hilo por documento (D5, 13/12/2026):
    - exámenes médicos y alcohol y drogas (NOM-030): **cerrado** el 15/12/2026 (hilo 4);
    - registro de jornada: **cerrado** el 18/12/2026 (hilo 5);
    - trabajo híbrido y jornada flexible (congruente con el 6.4 de NOM037-PT): **cerrado** el 16/12/2026 (hilo 6);
-   - cláusula con contratistas de la NOM-017 (D4): **fuera** por decisión del usuario del 17/12/2026 (hilo 7). Si se retoma, debe incluir negar o suspender el acceso al personal del contratista con signos de intoxicación (corte del hilo 4, E13).
+   - cláusula con contratistas de la NOM-017 (D4): **redactada** el 21/12/2026 (COMP-CN v1.0), con la causa de signos de alcohol o drogas (corte del hilo 4, E13).
 
    Cada documento del punto 4 lleva su propio hilo (15/12/2026).
 
