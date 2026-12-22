@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Registro de decisiones
 
-Versión 1.24 · 22/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.25 · 22/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.25 (22/12/2026, cierre del hilo 10 hecho por el hilo con autorización del Cerebro):** política de prevención de la fatiga COMP-PF cerrada (sección 1); decisiones F1 a F4 (sección 3); encargos RH-20, PL-18, CYA-8 y aviso a Axia NOMs del 22/12/2026. Sin contradicciones nuevas.
 
 **Cambios de la v1.24 (22/12/2026, cierre del hilo 9 hecho por el hilo con autorización del Cerebro):** código de vestimenta COMP-VS y formato COMP-VA cerrados (sección 1); orden de las políticas organizacionales (O1) y decisiones W1 a W6 (sección 3); C14 (sección 4); encargos RH-19, PL-17, CYA-7 y aviso a Axia NOMs del 22/12/2026.
 
@@ -68,7 +70,8 @@ Versión 1.24 · 22/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/1
 | **Política de exámenes médicos y de prevención del consumo de alcohol y drogas** | RIT, arts. 59 a 61; NOM-030, 5.4 | Axia NOMs (COMPLIANCE_POLITICA_ADICCIONES) | **Cerrada** el 15/12/2026 (revisión final del usuario): política COMP-EM y formatos COMP-ES (registro de sospecha razonable y orden de prueba) y COMP-EA (constancia de aptitud y de resultado), v1.0 en `modelos/`; corte 3 del hilo 4 (`cortes/Corte - Política de exámenes médicos y alcohol y drogas.md`, PR 18). Un solo documento (M1). Especificación para programación v1.0 aprobada el 16/12/2026 (`especificaciones/Política de exámenes médicos y alcohol y drogas - Especificación para programación.md`, PR 20). **COMP-EM y COMP-EA v1.1 y especificación v1.1** (21/12/2026): prueba diaria de alcohol antes de iniciar el servicio y confirmación en aire espirado o sangre; la prueba diaria, solo en la política (S7). Aprobadas por el usuario en revisión final el 21/12/2026 |
 | **Política de registro de jornada** | Módulo 9 de Axia RH: la jornada cuenta desde la marca de entrada (RIT, art. 9); LFT, art. 132, fr. XXXIV, y disposiciones de la STPS (DOF 16/12/2026) | Axia RH (RIT, arts. 9, 10 y 13; módulo 9) | **Cerrada** el 18/12/2026 (revisión final del usuario): política COMP-RJ v1.0 en `modelos/`; corte 4 del hilo 5 (`cortes/Corte - Política de registro de jornada.md`, PR 21). Acuse con firma. Sin formatos. Especificación para programación v1.0 aprobada el 19/12/2026 (`especificaciones/Política de registro de jornada - Especificación para programación.md`, PR 44), con el documento COMP-RX (exención del registro). **Especificación v1.1** (21/12/2026): plazo de 15 días hábiles, ventana bloqueada y puestos exentos. **COMP-RJ v1.1** (21/12/2026): sin el 2.3 (J6). **Especificación v1.2** (22/12/2026): fecha del registro electrónico por centro (J7) |
 | **Código de vestimenta** | RIT, arts. 49 y 73, conducta 13 | Axia RH (registro de políticas; conducta 13) | **Cerrado** el 22/12/2026 (revisión final del usuario): código COMP-VS y formato COMP-VA v1.0 en `modelos/`; corte 3 en `cortes/Corte - Código de vestimenta.md` (PR 124); decisiones O1 y W1 a W6 (sección 3); C14; encargos RH-19, PL-17, CYA-7 y aviso a Axia NOMs del 22/12/2026. Falta la especificación para programación |
-| **Políticas organizacionales** (prevención de la fatiga, ergonomía y pausas activas, vehículos, viáticos y traslados) | RIT, arts. 9.5, 11 y 50 | Axia RH | Por diseñar, en ese orden (O1); un hilo por política |
+| **Política de prevención de la fatiga** | RIT, art. 11.3 | Axia RH (registro de políticas; módulo 9; conducta 25), Axia NOMs (NOM-030 y NOM-035) | **Cerrada** el 22/12/2026 (revisión final del usuario): política COMP-PF v1.0 en `modelos/`; sin formatos; corte 3 en `cortes/Corte - Política de prevención de la fatiga.md` (PR 128); decisiones F1 a F4 (sección 3); encargos RH-20, PL-18, CYA-8 y aviso a Axia NOMs del 22/12/2026. Acuse con firma. Falta la especificación para programación |
+| **Políticas organizacionales** (ergonomía y pausas activas, vehículos, viáticos y traslados) | RIT, arts. 9.5, 11.2 y 50 | Axia RH | Por diseñar, en ese orden (O1); un hilo por política |
 | **Cláusula del contrato con contratistas** (NOM-017: portar el equipo, recibir NOM017-CT, lista de su personal, impedir el ingreso o suspender la actividad) | NOM-017, 5.8 y 5.10 b) | Axia NOMs, Axia REPSE | **Cerrada** el 21/12/2026 (revisión final del usuario): cláusula breve COMP-CN v1.0 (`modelos/Cláusula de seguridad para contratistas (COMP-CN).md`). Sustituye al anexo largo descartado el 17/12/2026 (PR 30, sin fusionar). El expediente de subcontratación es de la línea Axia REPSE |
 | **Registro de políticas vigentes y sus acuses** | RIT, art. 4 y transitorio quinto | Axia RH (alerta de DIAS_EMISION_POLITICAS; conducta 21) | Lo lleva Axia RH; esta línea entrega el catálogo |
 
@@ -259,6 +262,19 @@ Corte 3, versión final (`cortes/Corte - Código de vestimenta.md`, PR 124). W3 
 | W6 | **Acuse con firma** de todas las personas, versión por versión | RH-19 a |
 
 Criterio que se registra: el código respeta J6 (no dice si el tiempo de cambio de uniforme es jornada) y el criterio de citas al RIT. La ropa que es equipo de protección queda en la NOM-017 (aviso a Axia NOMs).
+
+### Decisiones del hilo 10: prevención de la fatiga
+
+Corte 3, versión final (`cortes/Corte - Política de prevención de la fatiga.md`, PR 128). F1, elegida por el usuario el 22/12/2026; F2 a F4 y el texto, aprobados el mismo día («Aprobado»). Todas con la recomendación.
+
+| # | Decisión | Consecuencias que se registran |
+|---|---|---|
+| F1 | **Descanso mínimo de 11 horas entre jornadas**, solo en tareas de riesgo (conducir, operar maquinaria, puestos críticos) y después de horas extra; cada empresa puede fijar de 10 a 12 | COMPLIANCE_PF_HORAS_DESCANSO. Es decisión de la Empresa, no obligación legal. La entrada se recorre sin retardo ni descuento; excepción registrada de al menos 8 horas, una por semana y nunca para conducir (COMP-PF 3) |
+| F2 | **Pausa cada 4 horas como máximo en tareas de riesgo:** 30 minutos al conducir y 15 en las demás | La media hora de descanso de la LFT cuenta como pausa; las pausas coincidentes no se suman; si el diagnóstico pide más, rige el diagnóstico (COMP-PF 4) |
+| F3 | **Registro breve de cada aviso de fatiga**, el mismo día y sin datos de salud | COMPLIANCE_PF_AVISO, 24 meses; no se usa para evaluar; al tercer aviso en 30 días, RH revisa la causa. Un aviso no es, por sí solo, sospecha razonable de COMP-EM (COMP-PF 5) |
+| F4 | **Dormir en una pausa concedida por fatiga no es falta**; en lo demás, el Reglamento, con revisión previa de horas y descansos | COMP-PF 6; conducta 25 (RH-20 d) |
+
+Criterios que se registran: la LFT (art. 68, 12 horas diarias en total) limita a las personas trabajadoras aunque la NOM-087-SCT-2-2017 tolere 14 horas de conducción. Bitácora, licencias y localización quedan para la política de vehículos; tareas repetitivas, cargas y posturas, para la de ergonomía. COMP-EM y COMP-RJ no cambian.
 
 ### Decisiones del encargo de Axia CYA sobre el catálogo de capacitaciones
 

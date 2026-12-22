@@ -1,6 +1,8 @@
 # Corte — Política de prevención de la fatiga
 
-Hilo 10 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», segunda en el orden O1) · Corte 2 · 22/12/2026 · Estado: **propuesta**. F1 decidida por el usuario; F2 a F4 están aplicadas en el texto con la recomendación, como provisionales. Falta la revisión final del usuario y, después, el cierre del Cerebro.
+Hilo 10 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», segunda en el orden O1) · Corte 3, versión final · 22/12/2026 · Estado: **aprobado por el usuario en revisión final el 22/12/2026** («Aprobado», sobre el Word y los criterios F2 a F4). Cierre hecho por el hilo con autorización del Cerebro el mismo día: COMP-PF v1.0 en `modelos/`, RH-20, PL-18, CYA-8, aviso a Axia NOMs, registro v1.25 y mapa v1.24.
+
+**Cambios del corte 3 (22/12/2026):** el usuario aprobó F2, F3, F4 y el texto. La redacción no cambia; se quitan las marcas de provisional.
 
 **Cambios del corte 2 (22/12/2026):** el usuario eligió la opción A de F1 (11 horas, solo en tareas de riesgo y después de horas extra). El texto ya la llevaba y no cambia.
 
@@ -295,7 +297,7 @@ c) solo la regresa a la tarea de riesgo cuando la persona confirme que puede rea
 
 ## VIII. Impacto en el sistema
 
-Ninguna existe en el diccionario v1.31. Se piden a Axia Plataforma al cerrar el hilo.
+Ninguna existe en el diccionario v1.31. Pedidas a Axia Plataforma (PL-18).
 
 | Variable | Nivel | Tipo | Validación | Qué activa |
 |---|---|---|---|---|
@@ -314,11 +316,11 @@ Ninguna existe en el diccionario v1.31. Se piden a Axia Plataforma al cerrar el 
 
 ---
 
-## IX. Lo que pido al Cerebro (al cerrar el hilo)
+## IX. Encargos (escritos el 22/12/2026)
 
-- **Axia RH (propuesto RH-20):** alta de COMP-PF en el registro de políticas con firma; en el módulo 9, capa nueva de jornada esperada «entrada recorrida por descanso», con la hora de salida que confirme RH, y el aviso de la regla 1 al capturar `TE_ORDEN` y `ROL_PERIODO`; en el expediente por la conducta 25, mostrar horas trabajadas, descansos y avisos previos. El RIT no cambia.
-- **Axia Plataforma (propuesto PL-18):** variables de VIII, los dos registros, el resumen mensual y la fila de conservación.
-- **Axia CYA (propuesto CYA-8):** curso breve de fatiga para quienes conducen (Reglamento Federal de Seguridad y Salud en el Trabajo, art. 23, frs. VIII y IX) y para las demás tareas de riesgo; guía para jefaturas sobre 5.2 y 5.3.
+- **Axia RH (RH-20):** alta de COMP-PF en el registro de políticas con firma; en el módulo 9, capa nueva de jornada esperada «entrada recorrida por descanso», con la hora de salida que confirme RH, y el aviso de la regla 1 al capturar `TE_ORDEN` y `ROL_PERIODO`; en el expediente por la conducta 25, mostrar horas trabajadas, descansos y avisos previos. El RIT no cambia.
+- **Axia Plataforma (PL-18):** variables de VIII, los dos registros, el resumen mensual y la fila de conservación.
+- **Axia CYA (CYA-8):** curso breve de fatiga para quienes conducen (Reglamento Federal de Seguridad y Salud en el Trabajo, art. 23, frs. VIII y IX) y para las demás tareas de riesgo; guía para jefaturas sobre 5.2 y 5.3.
 - **Axia NOMs (aviso):** (a) que el diagnóstico de la NOM-030 pueda registrar conducción, maquinaria y puestos críticos con su frecuencia de pausas, y exponerla si es más exigente; (b) COMP-PF y sus registros como evidencia de medidas de la NOM-035, sin datos por persona; (c) para la NOM-036-1, la regla de pausas que no se suman (4.2).
 - **Hilos siguientes:** ergonomía hereda 4.2; vehículos hereda las horas de conducción, la bitácora de la NOM-087 (conservación de dos años) y la regla de no conducir con fatiga.
 
@@ -329,9 +331,9 @@ Ninguna existe en el diccionario v1.31. Se piden a Axia Plataforma al cerrar el 
 | # | Decisión | Opciones | Recomendación | Estado |
 |---|---|---|---|---|
 | F1 | Descanso mínimo entre jornadas | **A.** 11 horas (cada empresa puede elegir de 10 a 12) en tareas de riesgo y después de horas extra · **B.** 11 horas para todo el personal · **C.** 8 horas en los casos de A | **A.** La jornada legal más larga, 12 horas con media hora de comida, deja 11.5 horas libres, así que con horario fijo la regla casi nunca estorba. Solo limita dobleces y cambios de turno rápidos. B obliga a la Empresa sin un riesgo que lo justifique. C permite salir a las 22:00 y entrar a las 6:00, que es lo que se quiere evitar | **Decidida por el usuario (22/12/2026):** A |
-| F2 | Pausas en tareas de riesgo | **A.** Cada 4 horas como máximo: 30 minutos al conducir y 15 en lo demás; la media hora de descanso cuenta · **B.** Sin números: «las que fije el diagnóstico» | **A.** Con la media hora a mitad de la jornada, un turno de 8 horas no necesita más pausas. B deja sin contenido lo que el RIT promete | Provisional con A |
-| F3 | Registro de los avisos de fatiga | **A.** Registro breve en la Plataforma, sin datos de salud · **B.** Atender sin registrar | **A.** Es la prueba de que la Empresa actuó. Su riesgo: un aviso registrado y desatendido prueba lo contrario; B no lo evita, porque hay testigos | Provisional con A |
-| F4 | Dormir durante la jornada | **A.** No es falta en una pausa concedida; en lo demás, el Reglamento, con revisión previa de horas · **B.** Siempre falta | **A.** B desalienta el aviso y sostiene mal una sanción cuando la Empresa causó el cansancio | Provisional con A |
+| F2 | Pausas en tareas de riesgo | **A.** Cada 4 horas como máximo: 30 minutos al conducir y 15 en lo demás; la media hora de descanso cuenta · **B.** Sin números: «las que fije el diagnóstico» | **A.** Con la media hora a mitad de la jornada, un turno de 8 horas no necesita más pausas. B deja sin contenido lo que el RIT promete | **Aprobada por el usuario (22/12/2026):** A |
+| F3 | Registro de los avisos de fatiga | **A.** Registro breve en la Plataforma, sin datos de salud · **B.** Atender sin registrar | **A.** Es la prueba de que la Empresa actuó. Su riesgo: un aviso registrado y desatendido prueba lo contrario; B no lo evita, porque hay testigos | **Aprobada por el usuario (22/12/2026):** A |
+| F4 | Dormir durante la jornada | **A.** No es falta en una pausa concedida; en lo demás, el Reglamento, con revisión previa de horas · **B.** Siempre falta | **A.** B desalienta el aviso y sostiene mal una sanción cuando la Empresa causó el cansancio | **Aprobada por el usuario (22/12/2026):** A |
 
 ---
 
