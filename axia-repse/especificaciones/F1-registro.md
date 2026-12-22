@@ -22,7 +22,7 @@ Cada aviso que la STPS emite (inscripción, renovación, actualización) es un r
 | Número del aviso | Texto, tal como aparece | Obligatorio. Aviso, sin bloqueo, si no sigue el patrón siglas-número/año (ejemplo `ARR-12345/2026`) |
 | Fecha del aviso | Fecha | Obligatoria |
 | Vigencia | Fecha de vencimiento, tal como aparece | Obligatoria. El sistema no la calcula |
-| Actividades | Lista: descripción (obligatoria) y folio de la actividad (opcional, solo si el aviso lo trae) | Al menos una |
+| Actividades | Lista: descripción (obligatoria) y folio de la actividad (el aviso lo trae ✔; se captura sin bloqueo, con aviso amarillo «Falta el folio de la actividad» si queda vacío; el ICSOE lo pide en el campo «Servicio») | Al menos una. *Nota de Cerebro (21/12/2026, C-15; corte de verificación de fuentes, V-5.)* |
 | Verificación en el padrón | Resultado (Coincide · No coincide · No localizado), archivo de la consulta, quién y cuándo | Obligatoria para que el aviso quede como vigente (D4) |
 
 **Con Axia REPSE contratada (F1-1), cargar un aviso vigente actualiza** REPSE_FOLIO, REPSE_VIGENCIA y REPSE_ACTIVIDADES de Axia RH. Las pantallas de Axia RH las muestran en solo lectura con la leyenda «Se captura en Axia REPSE · Registro» y un enlace a esta pantalla. Aceptado por Axia RH el 21/12/2026: no hay doble captura ni comparación.
