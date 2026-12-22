@@ -1,10 +1,12 @@
 # AXIA COMPLIANCE — POLÍTICA DE TRABAJO HÍBRIDO Y JORNADA FLEXIBLE
 
-**Especificación para programación v1.1** · 21/12/2026 (v1.0, 17/12/2026) · Hilo 6 de Axia Compliance (trabajo híbrido y jornada flexible)
+**Especificación para programación v1.2** · 22/12/2026 (v1.1, 21/12/2026; v1.0, 17/12/2026) · Hilo 6 de Axia Compliance (trabajo híbrido y jornada flexible)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 16/12/2026; PR 24 y PR 25). Esta especificación sale de ese modelo. El usuario la aprobó el 17/12/2026, con los puntos propios EP1 a EP4 (sección 13) y los textos de 11.2, todos con la recomendación. La redactó el hilo 6 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
 
 **Cambios de la v1.1 (21/12/2026, Nota de Cerebro).** Van marcados «(v1.1)»: RH-15 a RH-17 atendidos por Axia RH, con lo que el bloqueo V14 vive en el módulo 5 y las reglas transitorias se retiran al programarse (1.3, 5.2, 15.1 a 15.3 y casos 13 y 23); datos que recibe el módulo 5 en un regreso urgente (2.8 y 9.1) (Axia RH, 21/12/2026); condiciones de la marca de conflicto (5.3, 13 y 15.4), firma de COMP-HS (1.3) y nombre del evento hacia Axia CYA (9.3) (Axia Plataforma, 19/12/2026).
+
+**Cambios de la v1.2 (22/12/2026, Nota de Cerebro; carátula de las políticas, aprobada por el usuario).** Van marcados «(carátula)». La fecha de vigencia se captura antes de la firma y la publicación ya no la escribe; paso «Revisada» antes de firmar. Reglas y formato: `modelos/Carátula de las políticas.md`. Variables: PL-19.
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -88,8 +90,8 @@
 |---|---|---|---|
 | 1 | Configuración: DIAS_EN_CASA_EMPRESA (se lee de Axia RH), COMPLIANCE_HIB_FLEX y, si es Sí, tipos, banda y vigencia; periodo de prueba; plazo de respuesta; meses para volver a solicitar; ocasionales por mes; días para explicar; meses del recordatorio | Consultoría AEXIS con el Administrador de la Empresa | Variables de 12.2, con fecha y usuario |
 | 2 | Generación de COMP-HJ en Borrador | Sistema | Documento en Borrador |
-| 3 | Revisión y firma de la Empresa (representante legal) | Administrador de la Empresa; firma REP_NOMBRE | Estado Firmada por la Empresa |
-| 4 | Publicación en el portal de todas las Personas Trabajadoras activas | Sistema | Estado Publicada; COMPLIANCE_HIB_FECHA |
+| 3 | Captura de la fecha de vigencia (COMPLIANCE_HIB_FECHA), con el resumen del cambio desde la versión 2; revisión («Revisada») y firma de la Empresa (representante legal) (carátula) | Administrador de la Empresa; firma REP_NOMBRE | COMPLIANCE_POL_REVISO_NOMBRE, _PUESTO y _FECHA; estado Firmada por la Empresa |
+| 4 | Publicación en el portal de todas las Personas Trabajadoras activas | Sistema | Estado Publicada |
 | 5 | Acuse (H6): firma de las jefaturas (toda persona que sea PERSONA_JEFATURA de alguien) y de quien tenga días en casa pactados (DIAS_EN_CASA_ACTIVO = Sí) u horario flexible vigente; registro de lectura del resto | Cada persona en su portal | COMPLIANCE_HIB_ACUSE por persona y versión, con tipo (Firma · Lectura) |
 | 6 | Capacitación de jefaturas y de personas con la modalidad (CYA-5) | Axia CYA | Constancia por persona |
 
@@ -258,7 +260,7 @@ Una solicitud de ambos tipos lleva dos estados hijos, uno por tipo, con estas mi
 
 | Documento | Estados |
 |---|---|
-| COMP-HJ | Borrador → Firmada por la Empresa → Publicada → Sustituida |
+| COMP-HJ | Borrador → Revisada (carátula) → Firmada por la Empresa → Publicada → Sustituida |
 | COMP-HS | Los de 4.1 |
 | COMP-HR | Los de 4.2 |
 

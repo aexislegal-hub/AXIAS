@@ -14,9 +14,15 @@ Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización de
 
 **Cambios de la v1.1 (14/12/2026, aprobados por el usuario):** nuevo 6 ter.6, padrón insuficiente (encargo de Axia Plataforma del 14/12/2026; usuarios 7.2 (12)): primero se pide ampliar el padrón y, si no se amplía a tiempo, cierran dos personas de la Unidad de Atención de distinto sexo. La instalación del subcomité sigue en dos días hábiles fijos (6 ter.2); COMPLIANCE_DIAS_SUBCOMITE es el plazo del acta (7.5 y 7.6).
 
+**Nota de Cerebro (22/12/2026, carátula aprobada por el usuario):** el título pasa a la carátula común (`Carátula de las políticas.md`), que agrega la versión y la fecha de vigencia. El texto no cambia y conserva su versión.
+
 ---
 
-**PROTOCOLO PARA PREVENIR LA DISCRIMINACIÓN Y ATENDER LA VIOLENCIA LABORAL, EL ACOSO Y EL HOSTIGAMIENTO SEXUAL**
+[Carátula, encabezado y pie: `Carátula de las políticas.md`. El texto que sigue empieza en la página 2.
+- Título: Protocolo para prevenir la discriminación y atender la violencia laboral, el acoso y el hostigamiento sexual
+- Clave: COMP-PR
+- Versión: {{COMPLIANCE_PROTOCOLO_VERSION}} · Vigente desde: {{COMPLIANCE_PR_FECHA}}
+- Aplica a: Todas las personas trabajadoras, en cualquier puesto o modalidad]
 
 **1. Objeto y fundamento.** Este protocolo da cumplimiento al artículo 132, fracción XXXI, de la Ley Federal del Trabajo y desarrolla el Reglamento Interior de Trabajo de {{PATRON_RAZON_SOCIAL}} (la «Empresa») en materia de discriminación, violencia laboral, acoso y hostigamiento sexual. Es también el procedimiento de actuación y seguimiento ante la violencia laboral y el lineamiento contra la discriminación de la política de prevención de riesgos psicosociales de la Empresa. Fue acordado con las personas trabajadoras el {{COMPLIANCE_PROTOCOLO_ACUERDO_FECHA}}[SI SINDICATO = Sí] con {{SINDICATO_NOMBRE}}, titular del contrato colectivo,[FIN SI][SI SINDICATO = No] en la Comisión prevista en el Reglamento Interior de Trabajo[FIN SI].
 

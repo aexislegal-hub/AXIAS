@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE EXÁMENES MÉDICOS Y DE PREVENCIÓN DEL CONSUMO DE ALCOHOL Y DROGAS
 
-**Especificación para programación v1.1** · 21/12/2026 (v1.0, 16/12/2026) · Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas)
+**Especificación para programación v1.2** · 22/12/2026 (v1.1, 21/12/2026; v1.0, 16/12/2026) · Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 15/12/2026; PR 18 y PR 19). Esta especificación sale de ese modelo. El usuario la aprobó el 16/12/2026: S1 a S5 (S1, S2 y S3 con sus ajustes), S6 (prueba diaria de alcohol, encargo RH-14) y los textos de 11.2. La redactó el hilo 4 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.2 (22/12/2026, Nota de Cerebro; carátula de las políticas, aprobada por el usuario).** Van marcados «(carátula)». La fecha de vigencia se captura antes de la firma y la publicación ya no la escribe; paso «Revisada» antes de firmar. Reglas y formato: `modelos/Carátula de las políticas.md`. Variables: PL-19.
 
 **Cambios de la v1.1 (21/12/2026, Nota de Cerebro; encargos de Axia RH del 19 y 21/12/2026 y de Axia NOMs del 19/12/2026).** Van marcados «(v1.1)». El usuario aprobó los textos del sistema nuevos en su revisión final el 21/12/2026.
 
@@ -99,8 +101,8 @@
 | 2 | Carta compromiso COMP-CC con carácter «Servicio médico», solo si COMPLIANCE_SERVICIO_MEDICO_TIPO ≠ Institución pública (S2) | Administrador de la Empresa; firma el médico responsable | COMP-CC vigente |
 | 3 | Periodicidad de exámenes por puesto | RH autorizado o Consultoría AEXIS, con la precarga de Axia NOMs (9.2) y lo que indique el servicio médico; (v1.1) V19 advierte si es más larga que la de la NOM | COMPLIANCE_EM_PERIODICIDAD por puesto |
 | 4 | Generación de COMP-EM en Borrador | Sistema | Documento en Borrador |
-| 5 | Revisión y firma de la Empresa (representante legal) | Administrador de la Empresa; firma REP_NOMBRE | Estado Firmada por la Empresa |
-| 6 | Publicación en el portal de cada Persona Trabajadora activa e INTRANET_NOMBRE | Sistema | Estado Publicada; COMPLIANCE_EM_FECHA; COMPLIANCE_POLITICA_ADICCIONES = Sí |
+| 5 | Captura de la fecha de vigencia (COMPLIANCE_EM_FECHA), con el resumen del cambio desde la versión 2; revisión («Revisada») y firma de la Empresa (representante legal) (carátula) | Administrador de la Empresa; firma REP_NOMBRE | COMPLIANCE_POL_REVISO_NOMBRE, _PUESTO y _FECHA; estado Firmada por la Empresa |
+| 6 | Publicación en el portal de cada Persona Trabajadora activa e INTRANET_NOMBRE | Sistema | Estado Publicada; COMPLIANCE_POLITICA_ADICCIONES = Sí |
 | 7 | Firma de cada Persona Trabajadora | Persona Trabajadora en su portal | COMPLIANCE_EM_ACUSE por persona y versión |
 | 8 | Capacitación al ingreso; curso de sospecha razonable para jefaturas y RH (CYA-3) | Axia CYA | Constancia por persona |
 
@@ -240,7 +242,7 @@ Por valorar (solo retorno) → Por programar → Programado → Practicado → C
 
 | Documento | Estados |
 |---|---|
-| COMP-EM | Borrador → Firmada por la Empresa → Publicada → Sustituida |
+| COMP-EM | Borrador → Revisada (carátula) → Firmada por la Empresa → Publicada → Sustituida |
 | COMP-ES | Capturado → Firmado (dos documentantes) → Vinculado a expediente (opcional) |
 | COMP-EA | Emitida (firma del servicio médico) → Sustituida (por una posterior del mismo tipo) |
 

@@ -10,11 +10,15 @@ Hilo 3 de Axia Compliance (tecnologías de la información), con autorización d
 
 **Acuse:** firma, versión por versión (decisión T4). Es obligatoria desde el acuse (RIT, art. 4). **Folio:** sin folio; se controla por versión y acuse, como COMP-CD y COMP-PR. **Formatos:** COMP-TR (orden y constancia de revisión o preservación) y COMP-TD (autorización de dispositivo personal), en esta misma carpeta. **Capacitación:** al ingreso, anual y con cambios relevantes (decisión T5; encargo a Axia CYA del 15/12/2026).
 
+**Nota de Cerebro (22/12/2026, carátula aprobada por el usuario):** el título y la línea de versión y vigencia pasan a la carátula común (`Carátula de las políticas.md`). El texto no cambia y conserva su versión.
+
 ---
 
-**POLÍTICA DE USO DE TECNOLOGÍAS DE LA INFORMACIÓN Y PROTECCIÓN DE DATOS DE {{PATRON_RAZON_SOCIAL}}**
-
-Versión {{COMPLIANCE_TIC_VERSION}} · Vigente desde el {{COMPLIANCE_TIC_FECHA}}
+[Carátula, encabezado y pie: `Carátula de las políticas.md`. El texto que sigue empieza en la página 2.
+- Título: Política de uso de tecnologías de la información y protección de datos
+- Clave: COMP-TI
+- Versión: {{COMPLIANCE_TIC_VERSION}} · Vigente desde: {{COMPLIANCE_TIC_FECHA}}
+- Aplica a: Las personas trabajadoras que usan herramientas digitales o información de la Empresa]
 
 #### 1. Para qué sirve y a quién aplica
 

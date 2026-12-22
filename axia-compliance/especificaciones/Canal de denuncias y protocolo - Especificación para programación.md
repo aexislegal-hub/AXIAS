@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — CANAL DE DENUNCIAS Y PROTOCOLO
 
-**Especificación para programación v1.2** · 21/12/2026 (v1.1, 15/12/2026) · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
+**Especificación para programación v1.3** · 22/12/2026 (v1.2, 21/12/2026; v1.1, 15/12/2026) · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 8, 15/12/2026). Esta especificación sale de ese modelo. El usuario aprobó la v1.1 y su publicación en main el 15/12/2026. La redactó el hilo 1 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.3 (22/12/2026, Nota de Cerebro; carátula de las políticas, aprobada por el usuario).** Van marcados «(carátula)». COMP-CD y COMP-PR llevan carátula, con fecha de vigencia propia (COMPLIANCE_CD_FECHA y COMPLIANCE_PR_FECHA); la copia pública se imprime sin nombres. Reglas y formato: `modelos/Carátula de las políticas.md`. Variables: PL-19.
 
 **Cambios de la v1.2 (21/12/2026, Nota de Cerebro).** Van marcados «(v1.2)»: ruta de entorno y programa de la NOM-035 (2.3, 9.2, 12.3 y 13, punto 3), estados de CMP-CP-01 a CMP-CP-03 para Axia NOMs (8 y 9.2) y canalizaciones de la comisión de seguridad e higiene (9.2) (Axia NOMs, 02, 08 y 19/12/2026); fecha del acta de cierre y límite del expediente (2.3 y 9.1) (Axia RH, 19 y 21/12/2026); nombres de los eventos hacia Axia CYA (9.3) (Axia Plataforma, 19/12/2026). La segunda validación V18 pasa a V19, porque el número estaba repetido.
 
@@ -114,9 +116,9 @@ La variante se decide **al generar cada documento** y queda fija en su versión.
 | 2 | Se genera el **borrador** de COMP-PR con la variante que corresponda (1.1), con las personas consejeras y el padrón propuestos | Consultoría AEXIS | Borrador con versión (COMPLIANCE_PROTOCOLO_VERSION) |
 | 3 | **Acuerdo con las personas trabajadoras** (LFT, art. 132, fr. XXXI): con SINDICATO = Sí, constancia del sindicato titular; con SINDICATO = No, acta 6.11 de la Comisión del RIT. El acuerdo aprueba el texto, designa a las personas consejeras e integra el padrón | Empresa y representación de las personas trabajadoras | Acta 6.11 firmada o constancia del sindicato cargada; escribe COMPLIANCE_PROTOCOLO_ACUERDO_FECHA, COMPLIANCE_PERSONAS_CONSEJERAS y COMPLIANCE_PADRON_SUBCOMITE |
 | 4 | **Cartas compromiso** (COMP-CC) de las personas consejeras y del padrón | Cada persona, en su portal | Carta firmada por persona y versión (7.2 (11)) |
-| 5 | **Versión final** de COMP-PR (exige el paso 3) y de COMP-CD (no exige acuerdo) | Sistema | PDF con versión y fecha |
+| 5 | **Versión final** de COMP-PR (exige el paso 3) y de COMP-CD (no exige acuerdo) | Sistema; quien revisa por la Empresa marca «Revisada» y captura la fecha de vigencia y, desde la versión 2, el resumen del cambio (carátula) | PDF con carátula, versión y fecha (COMPLIANCE_PR_FECHA, no anterior a COMPLIANCE_PROTOCOLO_ACUERDO_FECHA; COMPLIANCE_CD_FECHA) |
 | 6 | **Difusión con acuse:** COMP-CD con registro de lectura (reglas de pantallas y documentos, 4.8); COMP-PR con **firma** de cada Persona Trabajadora (decisión del usuario del 13/12/2026) | Sistema; Personas Trabajadoras | Acuses por persona y versión |
-| 7 | **Publicación** de COMP-CD, COMP-PR (sin las listas internas) y del aviso integral en la página pública del canal | Sistema | Fecha de publicación |
+| 7 | **Publicación** de COMP-CD, COMP-PR (sin las listas internas; los dos, sin los nombres de la carátula) y del aviso integral en la página pública del canal | Sistema | Fecha de publicación |
 | 8 | **Capacitación:** todo el personal al ingreso y cada año; personas consejeras, padrón, persona de enlace e investigadora designada antes de actuar (sección 9.3) | Axia CYA o la Empresa | Constancias |
 
 **Altas posteriores.** Cada alta nueva recibe COMP-CD (registro de lectura) y COMP-PR (firma) en su portal como pendientes, dentro del paquete de bienvenida. Es un encargo a Axia RH (sección 14, encargo 6).

@@ -10,11 +10,15 @@ Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas), con autorizac
 
 **Acuse:** firma, versión por versión (precedente T4). Es obligatoria desde el acuse (RIT, art. 4). **Folio:** sin folio; se controla por versión y acuse. **Formatos:** COMP-ES (registro de sospecha razonable y orden de prueba) y COMP-EA (constancia de aptitud y de resultado), en esta misma carpeta. **Capacitación:** al ingreso y con cambios relevantes; jefaturas y RH, sospecha razonable (CYA-3). **NOM-030:** con esta política vigente, COMPLIANCE_POLITICA_ADICCIONES = Sí. **Condición del Reglamento:** la prueba diaria y la confirmación de alcohol sin laboratorio solo se imprimen con `RIT_ALCOHOL_DEPOSITADO` = Sí (C7, atendida por Axia RH el 21/12/2026).
 
+**Nota de Cerebro (22/12/2026, carátula aprobada por el usuario):** el título y la línea de versión y vigencia pasan a la carátula común (`Carátula de las políticas.md`). El texto no cambia y conserva su versión.
+
 ---
 
-**POLÍTICA DE EXÁMENES MÉDICOS Y DE PREVENCIÓN DEL CONSUMO DE ALCOHOL Y DROGAS DE {{PATRON_RAZON_SOCIAL}}**
-
-Versión {{COMPLIANCE_EM_VERSION}} · Vigente desde el {{COMPLIANCE_EM_FECHA}}
+[Carátula, encabezado y pie: `Carátula de las políticas.md`. El texto que sigue empieza en la página 2.
+- Título: Política de exámenes médicos y de prevención del consumo de alcohol y drogas
+- Clave: COMP-EM
+- Versión: {{COMPLIANCE_EM_VERSION}} · Vigente desde: {{COMPLIANCE_EM_FECHA}}
+- Aplica a: Todas las personas trabajadoras]
 
 #### 1. Para qué sirve y a quién aplica
 
