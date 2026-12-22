@@ -2,7 +2,7 @@
 
 Versión 1.0 · 22/12/2026 · Cerebro de Axia CYA. Atiende el encargo de Axia RH del 22/12/2026 (`axia-rh/encargos-para-axia-cya.md`): escribir el área de Capacitación del autodiagnóstico conjunto (`axia-rh/especificaciones/autodiagnostico-rh-y-cya.md` v1.1, sección 0).
 
-**Estado:** es una propuesta que espera la aprobación del usuario. Mientras no la apruebe, rige la versión provisional de la especificación de Axia RH (F-1 a F-5). Cuando la apruebe, este texto sustituye a esa versión en todo lo del área, sin necesidad de una versión nueva de esa especificación.
+**Estado:** **aprobada por el usuario el 22/12/2026, con F-6** (opción A de la sección 4). A petición del usuario, el Cerebro de Axia CYA la incorporó ese mismo día en `axia-rh/especificaciones/autodiagnostico-rh-y-cya.md` v1.2 (área de Capacitación, multa y casos de prueba). Es una excepción, solo para este cambio, a la regla de que Axia CYA no modifica axia-rh/. Si este documento cambia, el cambio se lleva también allá.
 
 Respeta las reglas de encaje de la sección 0 de Axia RH:
 

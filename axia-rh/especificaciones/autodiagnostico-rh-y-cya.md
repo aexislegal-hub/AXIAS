@@ -1,9 +1,9 @@
 # Autodiagnóstico laboral y de capacitación (Axia RH y Axia CYA)
 
-Especificación para programación · **Versión 1.1** · 22/12/2026 (el tamaño para el registro electrónico se cuenta por centro de trabajo: C-5, su hallazgo, secciones 5, 9 y 10, y variables; sobre la 1.0 del mismo día) · **Propuesta aprobada por el usuario el 21/12/2026.**
+Especificación para programación · **Versión 1.2** · 22/12/2026 (área de Capacitación de Axia CYA aprobada por el usuario el 22/12/2026 e incorporada aquí por el Cerebro de Axia CYA, a petición del usuario: F-1 a F-5 precisadas, F-6 nueva, fundamento de la multa y casos de prueba; v1.1: el tamaño para el registro electrónico se cuenta por centro de trabajo: C-5, su hallazgo, secciones 5, 9 y 10, y variables; sobre la 1.0 del mismo día) · **Propuesta aprobada por el usuario el 21/12/2026.**
 Fuente: propuesta v0.1 (Claude Docs, https://claude.ai/artifact/5HzLk8V8aemtTUXsg9QqcA), que queda como historial.
 
-Es un solo cuestionario para lo laboral y la capacitación. Sigue el modelo de los autodiagnósticos de Axia NOMs y Axia REPSE: público, gratuito, sin cuenta y con informe por correo a nombre de AEXIS. Tiene una pregunta sobre el tamaño de la empresa, entre 25 y 31 preguntas de evidencia y 3 señales. Se responde en unos diez minutos.
+Es un solo cuestionario para lo laboral y la capacitación. Sigue el modelo de los autodiagnósticos de Axia NOMs y Axia REPSE: público, gratuito, sin cuenta y con informe por correo a nombre de AEXIS. Tiene una pregunta sobre el tamaño de la empresa, entre 26 y 32 preguntas de evidencia y 3 señales. Se responde en unos diez minutos.
 
 **Motor común.** Pantallas, envío y reintentos, prospectos, límites contra el abuso, privacidad y conservación son los de `axia-noms/especificaciones/Autodiagnóstico NOMs - Especificación para programación.md`, v1.0 (secciones 3, 4.0, 6 y 8). Aquí va lo que cambia; donde haya diferencia, manda este documento.
 
@@ -16,7 +16,7 @@ Decisión del usuario del 21/12/2026: Axia CYA escribe lo propio de capacitació
 | Estructura, pantallas, cálculo, informe, señales, datos personales y las áreas de Contratos, Pagos y prestaciones, Jornada y descansos, Cambios y salidas, y Reglamento y disciplina | Axia RH, en este documento |
 | Área de Capacitación: preguntas, opciones que no cuentan, condiciones, pesos, textos de los hallazgos, fundamentos, multas que les correspondan y módulo al que pasa cada respuesta | Axia CYA, en `axia-cya/especificaciones/Autodiagnóstico - Área de Capacitación - Axia CYA.md` |
 
-**Mientras Axia CYA no publique ese archivo,** el área de Capacitación de este documento (F-1 a F-5) es la versión provisional y puede programarse. **Cuando lo publique y el usuario lo apruebe,** su contenido sustituye al de aquí en todo lo relativo al área, sin necesidad de una versión nueva de este documento.
+**Desde la v1.2 (22/12/2026),** el área de Capacitación de este documento (F-1 a F-6) es la versión de Axia CYA aprobada por el usuario; su fuente es `axia-cya/especificaciones/Autodiagnóstico - Área de Capacitación - Axia CYA.md`. Si Axia CYA la cambia, el cambio se incorpora aquí. **Cuando lo publique y el usuario lo apruebe,** su contenido sustituye al de aquí en todo lo relativo al área, sin necesidad de una versión nueva de este documento.
 
 **Lo que el área de Capacitación debe respetar para encajar:**
 
@@ -32,7 +32,7 @@ Decisión del usuario del 21/12/2026: Axia CYA escribe lo propio de capacitació
 
 | # | Decisión | Regla | Por qué |
 | --- | --- | --- | --- |
-| 1 | Un solo resultado | Un color general y un color por área. Capacitación es la sexta área, junto a Contratos, Pagos y prestaciones, Jornada y descansos, Cambios y salidas, y Reglamento y disciplina | Capacitación solo tiene de 3 a 5 preguntas; aparte sería un cuestionario demasiado corto |
+| 1 | Un solo resultado | Un color general y un color por área. Capacitación es la sexta área, junto a Contratos, Pagos y prestaciones, Jornada y descansos, Cambios y salidas, y Reglamento y disciplina | Capacitación solo tiene de 4 a 6 preguntas; aparte sería un cuestionario demasiado corto |
 | 2 | Capacitación siempre visible | Si Capacitación no sale en verde, al menos uno de los cinco hallazgos del informe es de capacitación | Sin esta regla, los hallazgos de contratos y pagos ocuparían los cinco lugares |
 | 3 | Se responde por empresa | Una razón social por cuestionario, no por centro. Solo el registro electrónico (C-5) mira el tamaño de cada centro | Contratos, pagos y capacitación se revisan en toda la empresa. El de NOMs sigue siendo por centro |
 | 4 | Una sola pregunta de perfil | Solo cuántas personas trabajan en la empresa. Lo que no aplica se contesta con una opción como «Nadie ha dejado la empresa» y no cuenta | Menos preguntas para quien no sabe de leyes |
@@ -143,15 +143,16 @@ Igual que en NOMs, esta pantalla no muestra el color de cada área ni los hallaz
 
 ### Capacitación
 
-**Versión provisional, a cargo de Axia CYA (sección 0).**
+**Versión de Axia CYA, aprobada por el usuario el 22/12/2026 (sección 0).** F-6 no depende del tamaño.
 
 | Clave | Pregunta | Opción que no cuenta | Se muestra si | Peso | NE |
 | --- | --- | --- | --- | --- | --- |
-| F-1 | ¿Tiene por escrito un plan de capacitación vigente, de no más de dos años, que incluya todos los puestos? | — | Siempre | 3 | Sí |
-| F-2 | ¿Puede mostrar el acta de su comisión mixta de capacitación y las actas de sus reuniones del último año? | — | P-1 mayor que {{UMBRAL_CMPCA_PERSONAS}} | 3 | Sí |
+| F-1 | ¿Tiene por escrito un plan y programas de capacitación vigentes, por periodos de no más de dos años, que comprendan todos los puestos de su empresa? | — | Siempre | 3 | Sí |
+| F-2 | ¿Puede mostrar el acta de integración de su comisión mixta de capacitación (o su formato DC-1) y las actas de sus sesiones del último año? | — | P-1 mayor que {{UMBRAL_CMPCA_PERSONAS}} | 3 | Sí |
 | F-3 | De los cursos que dio en el último año, ¿cada persona que aprobó recibió su constancia (DC-3)? | — | Siempre | 2 | No |
 | F-4 | ¿Avisó a la STPS, en su sistema en línea (SIRCE), de las constancias que entregó? | Todavía no vence el plazo | F-3 = Sí (cualquiera de las dos) o No sé | 2 | Sí |
-| F-5 | Si alguien no pasó su periodo de prueba o su capacitación inicial, ¿tiene por escrito la opinión de la comisión mixta de capacitación? | No ha pasado | P-1 mayor que {{UMBRAL_CMPCA_PERSONAS}} | 2 | Sí |
+| F-5 | Si terminó la relación de alguien porque no acreditó su periodo de prueba o de capacitación inicial, ¿tiene por escrito la opinión de la comisión mixta de capacitación, dada antes de la terminación? | No he terminado ninguna relación por ese motivo | P-1 mayor que {{UMBRAL_CMPCA_PERSONAS}} | 2 | Sí |
+| F-6 | Si contrata con capacitación inicial, ¿puede mostrar qué capacitación recibió cada persona durante ese periodo (temas, fechas, horas y quién la dio) y cómo se evaluó? | No contrato con capacitación inicial | Siempre | 2 | Sí |
 
 ### Señales
 
@@ -195,11 +196,12 @@ Cada hallazgo del informe lleva el título, por qué importa, lo que le pediría
 | E-1 | No puede mostrar un reglamento interior de trabajo depositado | El reglamento surte efectos desde que se deposita. Sin él, una suspensión por disciplina no se sostiene. | Reglamento con su constancia de depósito | LFT 422 a 425 | Reglamento interior |
 | E-2 | No puede mostrar la comisión del reglamento ni que lo repartió | Un reglamento que el personal no conoce es difícil de aplicar. | Acta de la comisión, acuses de entrega y foto de su publicación | LFT 424 fr. I y 425 | Reglamento interior |
 | E-3 | No puede mostrar que escuchó a la persona antes de sancionarla | La ley da derecho a ser oída antes de la sanción. Una medida sin ese paso se puede anular. | Acta con la versión de la persona y la medida | LFT 423 fr. X | Reglamento interior |
-| F-1 | No puede mostrar un plan de capacitación vigente para todos los puestos | Es obligatorio sin importar el tamaño de la empresa. Dar cursos sin plan no basta. | Plan y programas de capacitación, acordados con el personal o el sindicato | LFT 132 fr. XV, 153-A, 153-F Bis y 153-H | Planes y programas |
-| F-2 | No puede mostrar la comisión mixta de capacitación ni sus reuniones | Con más de {{UMBRAL_CMPCA_PERSONAS}} personas es obligatoria. Aunque exista, si no se muestra el acta el inspector la da por no cumplida. | Acta de integración y actas de sesión | LFT 153-E | Comisión mixta |
-| F-3 | No puede mostrar constancias (DC-3) de los cursos del último año | El personal puede decir que tomó cursos, pero lo que cuenta es la constancia. Si no hubo cursos, tampoco hay forma de acreditar que capacita. | Constancias DC-3 con acuse | LFT 153-T y 153-V; Acuerdo STPS DOF 14/06/2013, art. 24 | Constancias |
-| F-4 | No puede mostrar el aviso de sus constancias a la STPS | Muchas empresas entregan constancias y olvidan el aviso. Se presenta dentro de los 60 días hábiles siguientes a cada año del plan. | Acuse del SIRCE | LFT 153-V; Acuerdo STPS DOF 14/06/2013, art. 26, y Acuerdo DOF 04/04/2025 | Constancias y SIRCE |
-| F-5 | No puede mostrar la opinión de la comisión sobre quien no pasó el periodo de prueba | La ley pide tomar en cuenta esa opinión para terminar la relación sin responsabilidad. | Opinión escrita de la comisión, anterior a la terminación | LFT 39-A y 39-B | Comisión mixta; terminación |
+| F-1 | No puede mostrar un plan de capacitación vigente para todos los puestos | Es obligatorio sin importar el tamaño de la empresa. Dar cursos sin plan no basta, y el inspector coteja el plan con los puestos de su organigrama. | Plan y programas de capacitación (formato DC-2 o equivalente), formulados con la comisión mixta cuando existe | LFT 132 fr. XV, 153-A, 153-F Bis y 153-H; Acuerdo STPS DOF 14/06/2013, arts. 9 a 12 | Planes y programas |
+| F-2 | No puede mostrar la comisión mixta de capacitación ni sus sesiones | Con más de {{UMBRAL_CMPCA_PERSONAS}} personas es obligatoria. Ya no se registra ante la STPS, pero debe existir: si no se muestra el acta, el inspector la da por no cumplida. | Acta de integración o formato DC-1, y actas de sesión | LFT 153-E; Acuerdo STPS DOF 14/06/2013, arts. 7 y 8 | Comisión mixta |
+| F-3 | No puede mostrar constancias (DC-3) de los cursos del último año | El personal puede decir que tomó cursos, pero lo que cuenta es la constancia. Si no hubo cursos, tampoco hay forma de acreditar que capacita. | Constancias DC-3 autentificadas, con acuse | LFT 153-T y 153-V; Acuerdo STPS DOF 14/06/2013, arts. 24 y 26 | Constancias |
+| F-4 | No puede mostrar el aviso de sus constancias a la STPS | Muchas empresas entregan constancias y olvidan el aviso. Se presenta dentro de los 60 días hábiles siguientes a cada año del plan y a su término. | Acuse del SIRCE | LFT 153-V; Acuerdo STPS DOF 14/06/2013, art. 26, y Acuerdo DOF 04/04/2025 | Constancias y SIRCE |
+| F-5 | No puede mostrar la opinión de la comisión sobre quien no acreditó el periodo de prueba o la capacitación inicial | La ley pide tomar en cuenta esa opinión para terminar la relación sin responsabilidad. Si no existe o es posterior, la terminación es más difícil de sostener. | Opinión escrita de la comisión, anterior a la terminación o del mismo día | LFT 39-A y 39-B | Comisión mixta; terminación |
+| F-6 | No puede mostrar la capacitación que dio durante la capacitación inicial | Para terminar la relación al concluir ese periodo, la empresa tiene que probar que dio la capacitación y que la persona no adquirió los conocimientos. La constancia DC-3 solo la recibe quien aprueba, así que no sirve para eso. Sin ese registro, la terminación puede tratarse como un despido. | Programa de la capacitación inicial, registro de lo impartido (temas, fechas, horas, quién la dio, asistencia) y evaluación | LFT 39-B y 153-V | Planes y programas (programa del puesto); gestión de cursos (expediente de la capacitación inicial) |
 | S-1 | Puede haber personas que la ley considera trabajadoras y no tienen contrato | Lo que cuenta es cómo se trabaja, no cómo se paga. Si hay subordinación, hay relación de trabajo con todas sus prestaciones. | Contrato de trabajo, o pruebas de que el servicio es realmente independiente | LFT 20, 21 y 784 fr. VII | Contratación |
 | S-2 | Tiene un asunto laboral en curso con plazos que corren | No acudir a la conciliación causa multa. Una demanda se contesta en 15 días; si no se contesta, se tiene por cierto casi todo lo que pide la otra parte. | El citatorio, la demanda o el acta, con su fecha de notificación | LFT 684-E fr. IV, 873-A y 994 fr. VIII | Atención de AEXIS |
 
@@ -245,7 +247,7 @@ Los montos salen de la tabla de cifras. Si falta una cifra vigente, su fila no s
 
 | Tema | Preguntas | Multa (veces la UMA) | Fundamento (LFT) |
 | --- | --- | --- | --- |
-| Capacitación | F-1 a F-4 | 250 a 5,000 | 994 fr. IV |
+| Capacitación | F-1 a F-4 | 250 a 5,000 | 994 fr. IV (incumplimiento del art. 132 fr. XV) |
 | Reparto de utilidades | B-6 y B-7 | 250 a 5,000 | 994 fr. II |
 | Registro electrónico de la jornada | C-5 | 250 a 5,000 | 994 fr. IV Bis |
 | Afiliación al Fonacot | B-8 | 50 a 1,500 | 994 fr. III |
@@ -275,33 +277,34 @@ No se agrega la casilla de aceptación expresa que tiene el de REPSE. La ley la 
 
 Calculados con las reglas de la sección 5. Las señales van en No, salvo que se diga otra cosa.
 
+(v1.2) Con F-6, que se muestra siempre, cada caso suma una pregunta; ningún color ni hallazgo cambia. F-6 va en «Sí, y lo puedo mostrar» salvo en los casos 4 y 5 (como las demás) y en el 14 («No contrato con capacitación inicial»).
+
 | # | Caso | Preguntas | Resultado | Hallazgos |
 | --- | --- | --- | --- | --- |
-| 1 | 10 personas, todo «Sí, y lo puedo mostrar» | 28 | Verde, 6 áreas en verde | Ninguno |
-| 2 | 60 personas, todo «Sí, y lo puedo mostrar» | 30 | Verde | Ninguno; se muestran F-2 y F-5 |
-| 3 | 300 personas en junio de 2027, todo «Sí, y lo puedo mostrar» | 31 | Verde | Ninguno; se muestra C-5 con 251 |
-| 4 | 10 personas, todo «Sí, pero no tengo el documento» | 28 | Ámbar, 6 áreas en ámbar | A-1, B-1, B-2, B-5, F-1 |
-| 5 | 10 personas, todo «No» | 25 | Rojo, 6 áreas en rojo | A-1, B-1, B-2, B-5, F-1 |
-| 6 | Solo falta el plan de capacitación (F-1 en No) | 28 | Rojo; solo Capacitación en rojo | F-1 |
-| 7 | Todo en No, salvo Capacitación, donde solo falla F-4 | 26 | Rojo; Capacitación en ámbar | A-1, B-1, B-2, B-5, F-4 (regla 5) |
-| 8 | Solo falta el aviso al SIRCE (F-4 en No) | 28 | Ámbar | F-4 |
-| 9 | Sin reglamento (E-1 en No) y sin sanciones; lo demás acreditable | 27 | Rojo; solo Reglamento en rojo | E-1 |
-| 10 | Solo falta registrar y pagar el tiempo extra (C-3 en No) | 28 | Ámbar | C-3 |
-| 11 | Solo falta el cuadro de antigüedades (D-5 en No) | 28 | Verde | D-5 |
-| 12 | S-1 en No sé, lo demás acreditable | 28 | Rojo; Contratos en rojo | S-1 |
-| 13 | S-2 en Sí, lo demás acreditable | 28 | Verde | S-2 |
-| 14 | Empresa nueva de 8 personas, con todas las opciones que no cuentan y lo demás acreditable | 27 | Verde | Ninguno |
-| 15 | 300 personas en junio de 2027, en dos centros de 150: C-5 «Ninguno de nuestros centros llega a ese número»; lo demás acreditable | 31 | Verde; C-5 no cuenta | Ninguno; se imprime la nota de etapas |
-| 16 | 300 personas en junio de 2027, un centro de 260 con registro en papel (C-5 en No); lo demás acreditable | 31 | Ámbar | C-5 |
-| 17 | 120 personas en junio de 2027, todo «Sí, y lo puedo mostrar» | 30 | Verde | Ninguno; C-5 no se muestra; la nota lista las etapas de 2029 y 2030 |
+| 1 | 10 personas, todo «Sí, y lo puedo mostrar» | 29 | Verde, 6 áreas en verde | Ninguno |
+| 2 | 60 personas, todo «Sí, y lo puedo mostrar» | 31 | Verde | Ninguno; se muestran F-2 y F-5 |
+| 3 | 300 personas en junio de 2027, todo «Sí, y lo puedo mostrar» | 32 | Verde | Ninguno; se muestra C-5 con 251 |
+| 4 | 10 personas, todo «Sí, pero no tengo el documento» | 29 | Ámbar, 6 áreas en ámbar | A-1, B-1, B-2, B-5, F-1 |
+| 5 | 10 personas, todo «No» | 26 | Rojo, 6 áreas en rojo | A-1, B-1, B-2, B-5, F-1 |
+| 6 | Solo falta el plan de capacitación (F-1 en No) | 29 | Rojo; solo Capacitación en rojo | F-1 |
+| 7 | Todo en No, salvo Capacitación, donde solo falla F-4 | 27 | Rojo; Capacitación en ámbar | A-1, B-1, B-2, B-5, F-4 (regla 5) |
+| 8 | Solo falta el aviso al SIRCE (F-4 en No) | 29 | Ámbar | F-4 |
+| 9 | Sin reglamento (E-1 en No) y sin sanciones; lo demás acreditable | 28 | Rojo; solo Reglamento en rojo | E-1 |
+| 10 | Solo falta registrar y pagar el tiempo extra (C-3 en No) | 29 | Ámbar | C-3 |
+| 11 | Solo falta el cuadro de antigüedades (D-5 en No) | 29 | Verde | D-5 |
+| 12 | S-1 en No sé, lo demás acreditable | 29 | Rojo; Contratos en rojo | S-1 |
+| 13 | S-2 en Sí, lo demás acreditable | 29 | Verde | S-2 |
+| 14 | Empresa nueva de 8 personas, con todas las opciones que no cuentan y lo demás acreditable | 28 | Verde | Ninguno |
+| 15 | 300 personas en junio de 2027, en dos centros de 150: C-5 «Ninguno de nuestros centros llega a ese número»; lo demás acreditable | 32 | Verde; C-5 no cuenta | Ninguno; se imprime la nota de etapas |
+| 16 | 300 personas en junio de 2027, un centro de 260 con registro en papel (C-5 en No); lo demás acreditable | 32 | Ámbar | C-5 |
+| 17 | 120 personas en junio de 2027, todo «Sí, y lo puedo mostrar» | 31 | Verde | Ninguno; C-5 no se muestra; la nota lista las etapas de 2029 y 2030 |
 
 También se corrieron 200,000 combinaciones al azar: ningún resultado distinto de verde quedó sin hallazgos, y Capacitación siempre tuvo el suyo cuando no salió en verde.
 
 ## 10. Pendientes que no bloquean
 
 - **Registro electrónico:** el conteo por centro es criterio del usuario (22/12/2026). Las disposiciones no lo dicen de forma expresa; el sustento y el riesgo están en el módulo 9, sección 16, punto 9. Si la STPS lo aclara en otro sentido, se cambia la regla de C-5.
-- **Área de Capacitación:** falta la versión de Axia CYA (sección 0).
-- **Acuerdos de la STPS sobre constancias (F-3 y F-4):** se toman de la verificación que ya hizo Axia CYA el 06/12/2026; no se volvieron a leer aquí. Los confirma Axia CYA al escribir su área.
+- **LFT 994 fr. IV (fila Capacitación):** cotejado en un texto consolidado no oficial; por confirmar en el de la Cámara de Diputados (área de Capacitación de Axia CYA, sección 5).
 - **Ley Federal del Trabajo:** cotejada con el texto oficial del proyecto, última reforma DOF 14/05/2026.
 - **Ley del Seguro Social, art. 15, fr. I (B-2):** plazo de cinco días hábiles confirmado el 22/12/2026 en el texto de la Cámara de Diputados, última reforma DOF 15/01/2026.
 
