@@ -140,7 +140,7 @@ Un solo componente para F4 (CFDI de ingreso, complementos de pago, nómina de la
 |---|---|
 | Ingreso (emitido o recibido) | UUID, RFC emisor y receptor, fecha, total, método de pago (PUE · PPD), forma de pago |
 | Complemento de pago | UUID del complemento, UUID relacionados, fecha de pago, monto; si es factible, número de operación y cuenta ordenante |
-| Nómina | UUID, RFC del emisor (patrón), CURP, NSS, salario base de cotización, periodo de pago, fecha de pago |
+| Nómina | UUID, RFC del emisor (patrón), CURP, NSS, salario base de cotización, periodo de pago, fecha de pago; días de incapacidad (nodo de incapacidades) y deducción por crédito de vivienda (tipo 010) para el SISUB (F4, 3.4; C-16) |
 
 - **Validaciones:** XML válido; UUID único en su entidad (repetido: se rechaza con el motivo «Este CFDI ya está cargado»); lote o ZIP admitidos.
 - **Asociación:** el CFDI de ingreso se liga a un Cliente por RFC receptor y el recibido a un Proveedor por RFC emisor; si el RFC no está en el catálogo, amarillo y botón «Dar de alta».
