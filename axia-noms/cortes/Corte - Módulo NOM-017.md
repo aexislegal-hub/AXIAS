@@ -1,6 +1,6 @@
 # Corte - Módulo NOM-017 (21/12/2026, actualización 19)
 
-**Actualización 19 (21/12/2026, Cerebro):** Cambio posterior a la aprobación final, encargado por el usuario ese día: el **aviso simplificado de visitantes** agrega el domicilio de la Empresa (PATRON_DOMICILIO). Al revisarlo contra la misma regla, Cerebro agregó también qué datos se tratan y cómo limitar su uso (LFPDPPP, art. 16, fr. II, en relación con el art. 15, fr. I, II y IV). El aviso integral, los demás modelos y la especificación v1.3 no cambian: la especificación remite al documento del aviso y no repite su texto. Sin variables nuevas.
+**Actualización 19 (21/12/2026, Cerebro):** Cambio posterior a la aprobación final, encargado por el usuario ese día: el **aviso simplificado de visitantes** agrega el domicilio de la Empresa (PATRON_DOMICILIO). Al revisarlo contra la misma regla, Cerebro agregó también qué datos se tratan y cómo limitar su uso (LFPDPPP, art. 16, fr. II, en relación con el art. 15, fr. I, II y IV). El aviso integral, los demás modelos y la especificación v1.3 no cambian: la especificación remite al documento del aviso y no repite su texto. Sin variables nuevas. Aprobado por el usuario el mismo día, junto con los encargos por el mismo hueco a Axia REPSE, Axia RH y Axia Compliance.
 
 Antes: **Actualización 18 (21/12/2026, Cerebro):** El usuario dio la **aprobación final** a la especificación v1.3, a los modelos y a las decisiones de este módulo. Las marcas «provisional» junto a una aprobación o decisión de este corte son históricas. No cambia ningún contenido.
 
