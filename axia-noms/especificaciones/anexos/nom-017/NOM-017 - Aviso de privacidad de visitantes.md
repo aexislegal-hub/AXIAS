@@ -1,5 +1,7 @@
 # NOM-017 — Aviso de privacidad de visitantes (préstamo de equipo de protección personal)
 
+> **Cambio del 21/12/2026, posterior a la aprobación final.** Solo cambia el aviso simplificado (apartado 2): agrega el domicilio de la Empresa, qué datos se tratan y cómo limitar su uso, que la Ley pide también en el aviso simplificado (art. 16, fr. II, en relación con el art. 15, fr. I, II y IV). El aviso integral (apartado 3) no cambia. Sin variables nuevas.
+
 Conversación NOM-017 · 06/12/2026 · Estado: **aprobación final del usuario el 21/12/2026** (las marcas «provisional» junto a una aprobación o decisión son históricas). Antes: **aprobado por el usuario el 06/12/2026 (provisional)**, con la condición de basarse en los avisos que ya usa la familia; se ajustó al aviso de candidatos de Axia RH antes de registrarlo. Pedido por el usuario el 06/12/2026. Se usa solo si el centro activa el registro de visitantes (NOM017_VISITANTES_REGISTRO = Sí).
 
 **Fuente.** Ley Federal de Protección de Datos Personales en Posesión de los Particulares, nueva ley DOF 20/03/2025, última reforma DOF 14/11/2025: art. 15 (contenido del aviso, fr. I a VI), art. 16 (aviso simplificado cuando los datos se obtienen por medios electrónicos) y art. 9 (supuestos sin consentimiento). **Consulté el texto vigente de la Cámara de Diputados, pero no lo cotejé literalmente.** Pendiente: cotejo literal con el PDF de la ley.
@@ -26,7 +28,7 @@ Conversación NOM-017 · 06/12/2026 · Estado: **aprobación final del usuario e
 
 ## 2. Aviso simplificado (pantalla del acceso)
 
-{{PATRON_RAZON_SOCIAL}} tratará los datos que nos proporcione en este registro para prestarle el equipo de protección personal obligatorio en el área que visita, registrar su devolución y atender cualquier incidente durante su visita. No le pedimos datos sensibles. Registrarse es voluntario: si no desea hacerlo, le proporcionamos el equipo de todos modos. Consulte el aviso de privacidad integral para visitantes en {{NOM017_AVISO_VIS_CONSULTA}} o solicítelo en {{AVISO_CORREO_DATOS}}.
+{{PATRON_RAZON_SOCIAL}}, con domicilio en {{PATRON_DOMICILIO}}, tratará los datos que nos proporcione en este registro (su nombre, la empresa o institución que representa, los datos de su visita y del equipo que se le presta, y su firma) para prestarle el equipo de protección personal obligatorio en el área que visita, registrar su devolución y atender cualquier incidente durante su visita. No le pedimos datos sensibles. Registrarse es voluntario: si no desea hacerlo, le proporcionamos el equipo de todos modos. Para limitar el uso de sus datos, escriba a {{AVISO_CORREO_DATOS}}. Consulte el aviso de privacidad integral para visitantes en {{NOM017_AVISO_VIS_CONSULTA}} o solicítelo en ese mismo correo.
 
 [Botón] Continuar con el registro · [Botón] Continuar sin registrarme
 
@@ -75,7 +77,8 @@ Podrá revocar su consentimiento o limitar el uso de sus datos por los mismos me
 1. **Primera persona del plural en el simplificado** («nos proporcione», «le proporcionamos»), igual que el simplificado de candidatos. El integral va en tercera persona con «la Empresa».
 2. **Dónde consultar el integral (NOM017_AVISO_VIS_CONSULTA):** AVISO_URL si la Empresa la tiene; si no, «la recepción del centro de trabajo», donde se tiene impreso.
 3. **Correo.** Se reutiliza AVISO_CORREO_DATOS (configuración de la empresa en Axia RH), el mismo que usan los avisos del paquete de contratación. Así los derechos se atienden en un solo canal.
-4. **No se usa en el registro de contratistas.** El personal de contratistas no es visitante (sección 1 de los modelos CT-SV-EXP); sus datos los entrega su patrón con la CT, y ese tratamiento lo cubre el contrato de servicios (encargo a Axia Compliance).
+4. **Contenido del simplificado (21/12/2026).** Al obtenerse los datos por medios electrónicos, el simplificado lleva al menos lo de las fr. I a IV del art. 15 (identidad y domicilio del responsable, datos que se tratan, finalidades y medios para limitar su uso) y dice dónde consultar el integral (art. 16, fr. II). En esto se aparta del simplificado de candidatos de Axia RH, que no lleva el domicilio. **Obligatorio.**
+5. **No se usa en el registro de contratistas.** El personal de contratistas no es visitante (sección 1 de los modelos CT-SV-EXP); sus datos los entrega su patrón con la CT, y ese tratamiento lo cubre el contrato de servicios (encargo a Axia Compliance).
 
 ---
 

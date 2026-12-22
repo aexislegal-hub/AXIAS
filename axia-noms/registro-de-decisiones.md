@@ -272,6 +272,8 @@ Fuente vigente: «Corte - Módulo NOM-017», actualización 16 (19/12/2026; copi
 | 21/12/2026 | **El estado del registro REPSE del contratista (REPSE_PROVEEDOR_ESTADO) se muestra y avisa, pero no bloquea la CT ni el ingreso.** El registro no es requisito de la NOM-017; el bloqueo del contrato y del pago es de Axia REPSE (F3, 3.2) | Decisión del usuario (provisional) |
 | 21/12/2026 | Confirmado con la NOM-030 v1.2 y la NOM-019 v1.2: acción definitiva del uso T con ACC_EPP_REF y aviso al concluir o vencer; NOM030_DX_DISPONIBLE por área para el paso 3; revalidación con CSH_MED_EPP. El enlace al autodiagnóstico REPSE abre la ruta de contratante | Aplicación de encargos |
 | 21/12/2026 | **Especificación para programación v1.3** (corte act. 17), con dos anexos ajustados (CT-SV-EXP y experiencia); el texto impreso no cambia | **Aprobada** (usuario, provisional) |
+| 21/12/2026 | **Aviso simplificado de visitantes** (corte act. 19): agrega el domicilio de la Empresa (PATRON_DOMICILIO). Con el mismo fundamento agrega qué datos se tratan y cómo limitar su uso (LFPDPPP, art. 16, fr. II, en relación con el art. 15, fr. I, II y IV). La especificación v1.3 y el aviso integral no cambian; sin variables nuevas | Domicilio: decisión del usuario, posterior a la aprobación final. Datos y límite de uso: ajuste de Cerebro con el mismo fundamento, aprobado por el usuario el 21/12/2026 |
+| 21/12/2026 | Encargar el domicilio del responsable en los otros avisos simplificados que no lo llevan: autodiagnóstico REPSE (Axia REPSE), vacantes y reportes por QR (Axia RH) y canal de denuncias (Axia Compliance) | Decisión del usuario |
 
 ### 3.3 ter bis NOM-017: autorización de descuento en el registro de entrega
 
