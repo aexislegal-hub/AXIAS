@@ -19,6 +19,12 @@ Fuente: «AXIARH — Módulo de permisos y licencias (diseño)» (https://claude
 
 > **Nota de Cerebro (09/12/2026, encargos de Axia NOMs del 07 y 08/12/2026, NOM-037).** INC-1 agrega `RT_LUGAR_TIPO` (V; Centro de trabajo · Instalación de cliente · Lugar de teletrabajo · Otro lugar; sin valor por omisión). Con «Lugar de teletrabajo», `RT_LUGAR` precarga `TELE_DOMICILIO` (editable) y el evento a Axia NOMs avisa a la comisión de seguridad e higiene del centro. `RT_AVISA` (V; La persona trabajadora · Un familiar · Otra persona): quién dio el aviso del accidente; cuando avisa un familiar, RH captura el evento en nombre de la persona (no hay enlace público). Ninguna de las dos se imprime; el texto de INC-1 no cambia.
 
+> **Nota de Cerebro (21/12/2026, encargos de Axia Compliance del 15 y 16/12/2026 y de Axia NOMs del 19/12/2026; aplicados sin consulta por instrucción del usuario, aprobación provisional).** No cambia ningún documento ni supuesto de permiso.
+> 1. **INC-1 para las pruebas por accidente.** Axia Compliance recibe, en solo lectura, el folio del INC-1, la fecha y la hora, el centro y el área, y los nombres de las personas trabajadoras que señala el aviso. No recibe lesión, diagnóstico, incapacidad ni pago. RH autorizado o la comisión de seguridad e higiene crean desde ahí las pruebas y eligen, una por una, solo a las personas con intervención directa en el hecho. Haber sufrido el accidente no basta para elegir a una persona. El aviso a la autoridad (72 horas) no espera a las pruebas.
+> 2. **Fin de una incapacidad o ausencia por salud.** Al cerrarse, se publica a Axia Compliance un evento con la persona y la fecha de regreso, sin el tipo ni el ramo, para el examen de retorno. El evento no cambia la fecha de regreso: si hace falta el examen, lo decide el servicio médico en Axia Compliance.
+> 3. **Universo de las pruebas aleatorias.** Axia Compliance consulta si la persona está ausente en una fecha (Sí/No), sin el motivo.
+> 4. **Permiso para tratamiento (COMP-EM 11.1).** No se crea un supuesto nuevo. Se usan los que ya existen: permiso de la Empresa (A4), si su catálogo lo prevé, y licencia sin goce (B5). La persona no está obligada a decir el motivo de salud: basta «tratamiento» y RH no pide diagnóstico. La incapacidad que expida el IMSS sigue su propia regla.
+
 **Control de cambios**
 
 | Versión | Fecha | Cambio |
@@ -170,7 +176,7 @@ Cada cambio de estado queda en la bitácora (usuario, fecha y hora).
 6. **D1 y D5 (datos sensibles, decisión 32 del registro):** la evidencia (constancia de detención o arresto, resolución de Declaración Especial de Ausencia) y el tipo del evento solo los ve el personal de RH autorizado para datos sensibles (sección 13). El documento cita la fracción legal, nunca los hechos ni el delito.
 7. **B5:** `LIC3_FECHA_REGRESO` ≤ inicio + `LIC3_MAX_DIAS`; la prórroga genera una nueva versión del convenio.
 8. **INC-2:** `TRANSF_SEMANAS` de 0 a 4; con más de 0, el archivo de la autorización médica es obligatorio antes de generar el documento.
-9. **B1:** `LACTANCIA_FIN` ≤ el máximo legal (cómputo por confirmar: desde el parto o desde el regreso). Con `LACTARIO` = Sí, la trabajadora elige entre reposos y reducción; con `LACTARIO` = No, solo se ofrece la reducción de una hora (RIT, art. 66) y la opción de reposos no aparece. Con Reposos y `UBICACION_LACTARIO` vacío, alerta (no bloquea).
+9. **B1:** `LACTANCIA_FIN` ≤ el máximo legal (21/12/2026: la Ley no dice desde cuándo corren los 6 meses y no se localizó criterio judicial; **decisión del usuario:** se cuentan desde el regreso al trabajo, lectura más favorable a la trabajadora, art. 18 LFT). `LACTANCIA_FIN` ≤ fecha de regreso posnatal + 6 meses. Con `LACTARIO` = Sí, la trabajadora elige entre reposos y reducción; con `LACTARIO` = No, solo se ofrece la reducción de una hora (RIT, art. 66) y la opción de reposos no aparece. Con Reposos y `UBICACION_LACTARIO` vacío, alerta (no bloquea).
 10. **D4:** no se genera SUS-2 sin el visto bueno de consultoría (`D4_VISTO_BUENO`) y sin `SUSP_DOCUMENTO_FUNDAMENTO` (ley o reglamento). Antes de generar SUS-2, la pantalla ofrece la reubicación temporal (MOD-5 del módulo 5, causa «Falta de documentos»):
     - Si la persona la acepta (`D4_REUBICACION` = Sí), la reubicación sustituye a la suspensión mientras dure: no se genera SUS-2, el evento pasa a «Con reubicación», se paga el salario y los días cuentan como trabajados para nómina, IMSS, PTU, aguinaldo y vacaciones.
     - El plazo legal no cambia: `SUSP_LIMITE` = `SUSP_CONOCIMIENTO_FECHA` + 2 meses (arts. 43, fr. IV, y 47, fr. XIV Bis LFT), con las alertas de los días 45 y 60. A los 60 días, consultoría decide.
@@ -213,7 +219,13 @@ Destinatarios: **P** = Persona Trabajadora, **RH**, **J** = jefatura, **C** = co
 ## 8. Nómina e IMSS
 
 - `DIAS_SIN_GOCE_PERIODO` (S): suma por persona y periodo de pago de los días sin goce (A3 sin compensación, A4 sin goce o reclasificado, B4, B5 y suspensiones D; no incluye D4 en estado «Con reubicación»). Se entrega a nómina.
-- **Ausencias sin goce menores de 8 días:** nómina las reporta para la cotización solo del seguro de enfermedades y maternidad (art. 31 LSS; texto oficial por verificar).
+- **Ausencias sin goce menores de 8 días:** nómina las reporta para la cotización solo del seguro de enfermedades y maternidad (art. 31 LSS, cotejado en el texto oficial el 21/12/2026).
+- **Subsidios del IMSS (LSS, cotejados el 21/12/2026; informativos, no se calculan):**
+  - Enfermedad general: 60 % del último salario de cotización desde el cuarto día, hasta 52 semanas y 26 más de prórroga; exige 4 cotizaciones semanales inmediatas anteriores, o 6 en los últimos 4 meses para personas eventuales (arts. 96 a 98).
+  - Riesgo de trabajo: 100 % (art. 58, fr. I).
+  - Maternidad: 100 % por 42 días antes y 42 después del parto; exige 30 cotizaciones semanales en los 12 meses anteriores (arts. 101 y 102). **Si no las reúne, la Empresa paga el salario íntegro (art. 103):** alerta a RH al registrar C3, para que lo confirme con el IMSS.
+  - Adopción de madres (B2): la paga la Empresa. La LFT ordena el goce de sueldo (art. 170, fr. II Bis) y la LSS no prevé subsidio por adopción.
+- **Infonavit durante ausencias e incapacidades (21/12/2026):** el descuento del crédito **no se suspende** por ausencias ni incapacidades (Ley del Infonavit, art. 29, reforma DOF 21-02-2025; aplica desde el sexto bimestre de 2025). Si el salario del periodo no alcanza para cubrirlo, alerta a Ct y RH: «El salario del periodo no cubre el descuento de Infonavit; consulte con el contador cómo pagarlo y conserve los recibos». El sistema no calcula ni decide el pago. Excepción: con D5, los pagos del crédito de vivienda se suspenden conforme a la resolución judicial.
 - **8 o más días consecutivos sin goce:** el sistema **solo informa** a Ct y RH que procede el aviso de baja por ausentismo. No lo propone por omisión: la persona pierde la cobertura y un aviso de baja cercano a una controversia puede usarse en contra de la Empresa. En B5, la decisión se registra en `LIC3_AVISO_BAJA_IMSS` y se imprime en el LIC-3.
 - **Incapacidades:** no se presenta aviso de baja mientras haya una incapacidad en curso.
 - **Reingreso:** si hubo aviso de baja por ausentismo, el regreso exige `IMSS_REINGRESO_FECHA` antes de cerrar SUS-3.
@@ -229,7 +241,7 @@ Destinatarios: **P** = Persona Trabajadora, **RH**, **J** = jefatura, **C** = co
 
 - La ventana es cualquier periodo de 30 días naturales, no el mes calendario. El sistema revisa diario, para cada persona, las faltas de los 30 días que terminan ese día.
 - **3 faltas en la ventana (confirmadas y por confirmar):** alerta preventiva a RH, «en el límite», con cada falta etiquetada («confirmada» o «por confirmar»).
-- **4.ª falta confirmada en la ventana:** alerta crítica a RH y C: se actualiza la causa del art. 47, fr. X LFT y corre el plazo de un mes para rescindir (art. 517). El sistema muestra la fecha límite (fecha de la cuarta falta + 1 mes; criterio de inicio del plazo por verificar). Solo cuentan las faltas confirmadas.
+- **4.ª falta confirmada en la ventana:** alerta crítica a RH y C: se actualiza la causa del art. 47, fr. X LFT y corre el plazo de un mes para rescindir (art. 517). El sistema muestra la fecha límite (fecha de la cuarta falta + 1 mes, como fecha prudente). (21/12/2026) El mes corre desde el día siguiente a la **última** falta injustificada que pueda actualizar la causa (jurisprudencia PR.P.T.CS. J/17 L (11a.), registro 2029474, obligatoria desde el 11/11/2024): con cada nueva falta confirmada dentro de la ventana, el sistema muestra además la fecha límite recalculada desde esa falta. La ventana de 30 días se cuenta desde la primera falta, no por mes calendario (registro 242989), y las medias jornadas no suman (registros 200680 y 200681). Solo cuentan las faltas confirmadas.
 - **4 o más faltas en la ventana con alguna por confirmar:** alerta a RH, «posible cuarta falta: confirme o descarte las faltas pendientes», porque el plazo para rescindir puede correr desde que la Empresa conoce la falta y no desde que la confirma. No es la alerta crítica.
 
 **Patrón de ausentismo (sin necesidad de llegar a 3 faltas):** cuenta las faltas confirmadas y las por confirmar. El sistema revisa los últimos `ALERTA_PATRON_MESES` meses y alerta a RH y C, con el historial de fechas y el estado de cada falta («confirmada» o «por confirmar»), si se cumple **cualquiera** de estos indicadores:
@@ -276,6 +288,7 @@ Destinatarios: **P** = Persona Trabajadora, **RH**, **J** = jefatura, **C** = co
 | Módulo 3 (PTU, cálculo automático, regla R-4) | Días por persona y tipo de evento para los días computables |
 | Módulo 4 (terminación) | `SITUACION_PROTEGIDA` y `SITUACION_PROTEGIDA_TIPO` (alerta crítica con doble confirmación, sin bloqueo), aviso de B4 con doble confirmación, días sin goce para salarios devengados, saldos de vacaciones; D4 vencido para el aviso de rescisión (fr. XIV Bis) |
 | Módulo 5 (modificaciones) | Alerta de regreso al mismo puesto durante un año desde el parto (C3); reubicación en D4 con MOD-5: si la persona la acepta, el módulo 5 devuelve `D4_REUBICACION` = Sí y su fecha de fin, y este módulo no genera SUS-2 (validación 10). La lactancia y la licencia sin goce **no** son modificaciones; `INCAPACIDAD_PARCIAL` e `INCAPACIDAD_PARCIAL_FECHA` al cerrar C2 (situación protegida del módulo 5) |
+| Axia Compliance | (21/12/2026) Datos mínimos del INC-1; fecha de regreso tras incapacidad o ausencia por salud; ausencia Sí/No en una fecha. Nunca el diagnóstico, el tipo ni el motivo |
 | Módulo 9 (jornada) | Eventos que justifican ausencias; jornada esperada reducida en B1; recibe de vuelta las ausencias sin evento como «falta por confirmar» y «falta confirmada» para la sección 9 |
 | Vacaciones y aguinaldo | Eventos por persona y fecha (bloqueo de fechas y regla de interrupción por incapacidad); días generados en suspensiones largas cuando RH lo decide; días de cada evento para el aguinaldo con `AGUINALDO_COMPUTA`. Este módulo recibe de vuelta los días de vacaciones (VAC-1) para la validación 1 y para no marcar faltas |
 
@@ -419,7 +432,7 @@ Del RIT: `PERSONA_JEFATURA` (jefatura inmediata, tomada del organigrama; el regi
 | EVENTO_ORIGEN_TIPO / EVENTO_ORIGEN_NOMBRE / EVENTO_ORIGEN_INICIO / EVENTO_ORIGEN_FIN | S | Del evento que termina | — | SUS-3 |
 | REINCORPORACION_FECHA | V | Fecha | ≥ fin del evento | SUS-3 |
 | EXAMEN_RETORNO / EXAMEN_RETORNO_FECHA | V | Sí/No / fecha | Según las reglas de exámenes del RIT | SUS-3 |
-| HERRAMIENTAS_SUSPENDIDAS | V | Sí/No | Sí si se aplicó la devolución temporal del LIC-3 | SUS-3 |
+| HERRAMIENTAS_SUSPENDIDAS | V | Sí/No | Sí si se aplicó la devolución temporal del LIC-3; (21/12/2026) se captura al emitir el LIC-3 y activa HERRAMIENTAS_TEMPORAL, apartado C del inventario de la carta responsiva (paquete, cambio 33) | SUS-3; inventario de la carta responsiva |
 | BENEF_CONFIRMACION_VENCIDA | S | Sí/No | Más de 12 meses desde BENEF_CONFIRMACION_FECHA | SUS-3 |
 | IMSS_REINGRESO_FECHA | V | Fecha | Obligatoria si hubo aviso de baja por ausentismo | SUS-3 |
 | SUSP_VACACIONES_GENERA / VACACIONES_DIAS_GENERADOS | V | Sí/No / entero | Solo B4, B5, D2, D3; decide RH | SUS-3, vacaciones |
@@ -452,7 +465,9 @@ Del RIT: `PERSONA_JEFATURA` (jefatura inmediata, tomada del organigrama; el regi
 
 ## 16. Pendientes que no bloquean la programación
 
-- Verificar el texto oficial del art. 31 LSS y de los subsidios de incapacidad y maternidad; quién paga la adopción de madres; desde cuándo corren los meses de lactancia; Infonavit durante incapacidades y ausencias; ley de Declaración Especial de Ausencia; inicio del plazo de prescripción por faltas; criterios sobre la fr. XV aplicada al ausentismo sistemático; formato vigente del IMSS de probable riesgo de trabajo; reforma de paternidad (5 días vigentes). Si cambian, afectan parámetros y, en su caso, textos (nueva versión del modelo), no la estructura.
+- **Verificado en fuente oficial (21/12/2026):** art. 31 LSS y subsidios; la adopción de madres la paga la Empresa; Infonavit no se suspende por ausencias ni incapacidades (sección 8); inicio de la prescripción por faltas (sección 9); paternidad, 5 días laborables con goce, sin reforma a la LFT publicada al 21/12/2026; Declaración Especial de Ausencia: permiso sin goce hasta por 5 años, reinstalación en el puesto si la persona aparece, y suspensión de los pagos del crédito de vivienda (ley federal de la materia, art. 26).
+- **Lactancia (21/12/2026, decisión del usuario):** los 6 meses corren desde el regreso al trabajo; la Ley no lo aclara y no se encontró criterio judicial.
+- **No confirmado:** criterio que admita la fr. XV por ausentismo sistemático (no se encontró: se mantiene como sanción disciplinaria y la rescisión se valora solo por la fr. X); edición vigente de los formatos del IMSS (los formatos son ST-7, probable accidente, y ST-9, probable enfermedad de trabajo). Si cambian, afectan parámetros y, en su caso, textos (nueva versión del modelo), no la estructura.
 
 ---
 
@@ -567,7 +582,7 @@ La Empresa y la Persona Trabajadora celebran el presente acuerdo para el ejercic
 
 **Séptima. Naturaleza.** Este acuerdo no modifica las condiciones de trabajo pactadas: regula temporalmente el ejercicio de un derecho legal.
 
-**Notas para programación.** LACTANCIA_FIN lo calcula el sistema; falta confirmar si los 6 meses corren desde el parto o desde el regreso al trabajo. Con LACTANCIA_MODALIDAD = Reposos y UBICACION_LACTARIO vacío, el sistema alerta: el lactario del art. 66 del RIT no está configurado. El análisis de jornada toma la jornada reducida del periodo.
+**Notas para programación.** LACTANCIA_FIN lo calcula el sistema; (21/12/2026, decisión del usuario) los 6 meses se cuentan desde el regreso al trabajo (sección 5, validación 9). Con LACTANCIA_MODALIDAD = Reposos y UBICACION_LACTARIO vacío, el sistema alerta: el lactario del art. 66 del RIT no está configurado. El análisis de jornada toma la jornada reducida del periodo.
 
 ### 17.4 LIC-2. Notificación de licencia por comisión permanente
 

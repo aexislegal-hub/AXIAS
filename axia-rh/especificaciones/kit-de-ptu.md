@@ -1,6 +1,6 @@
 # AXIA RH — MÓDULO 3: PROCEDIMIENTO DE PARTICIPACIÓN DE LOS TRABAJADORES EN LAS UTILIDADES (PTU)
 
-Especificación para programación · Versión 1.3 · 01/12/2026
+Especificación para programación · Versión 1.4 · 19/12/2026 (validación del contador por correo sobre la 1.3 del 01/12/2026)
 Fuente: «Kit maestro – Procedimiento de PTU» (Claude Docs, rev. 97; retroalimentación del corrido en el software, 01/12/2026), «Corte - Kit de PTU» (01/12/2026, actualización 6), registro de decisiones (4.5, 4.7, 4.13 y 5.4) y encargos del mapa del PMV al kit (17/11/2026). Aprobaciones provisionales hasta la revisión final del usuario.
 
 > **Nota de Cerebro (21/11/2026, autorizada por el usuario).** En esta copia se aplicó el encargo 5 del mapa: el cambio 3 y el final de R-4 (5.2) ya no dicen que el módulo 9 descuenta el descanso proporcional en nómina (el módulo 9 v1.1 no lo descuenta). La regla de cálculo no cambia. Cerebro aplicó el mismo cambio en la versión del proyecto el 21/11/2026.
@@ -12,6 +12,19 @@ Fuente: «Kit maestro – Procedimiento de PTU» (Claude Docs, rev. 97; retroali
 > **Nota de Cerebro (03/12/2026, primera corrida de los módulos 6 a 11; decisión del usuario, registro 4.15).** Cambia dónde se muestran las pantallas, no la lógica. El registro y la validación del pago (sección 7 y módulo 6) son la última fase de la pantalla «Ejercicio PTU»: tablero de obligaciones de PTU, zona para soltar los XML de los CFDI (o un ZIP) con el resultado del cotejo antes de confirmar, observadas, ex trabajadores y PTU no cobrada. Ya no hay una pantalla aparte de pagos.
 
 > **Nota de Cerebro (13/12/2026, revisión de la corrida 5, A4.4; aplica la decisión del 02/11/2026: jornada común con boleta separada por comisión).** D-01 y D-02 cubren una o varias comisiones (`COMISIONES_ELECCION`: PTU · Capacitación · Reglamento Interior de Trabajo). Cada comisión se vota por separado, con su propio cómputo y sus propias personas electas; una persona puede ser electa en más de una. La participación y la validez se calculan por jornada, con un solo padrón. Las personas electas de cada comisión alimentan su propia acta: D-03 (PTU), acta de integración de la Comisión de capacitación (Axia CYA) y acta de la CMRIT (RIT, 6.9). Ninguna comisión toma los votos de otra: se sustituye la precarga provisional de la corrida 5, que usaba los votos de PTU para la Comisión de capacitación.
+
+## Cambios de la versión 1.4 respecto de la 1.3 (19/12/2026)
+
+Validación del contador por correo: el contador es un contacto externo sin usuario que aprueba u observa con botones del correo (registro de decisiones, 05/12/2026; propuesta aprobada por el usuario el 19/12/2026). Los textos D-01 a D-14 no cambian.
+
+| # | Sección | Cambio |
+| --- | --- | --- |
+| P-1 | 6 | Quien calcula sustituye cifras con motivo; RH envía el precálculo al contador, por reparto o por una parte de las personas; D-14 final solo con su aprobación |
+| P-2 | 6, Método | La retención sobre la participación total la sustituye quien calcula, por indicación del contador |
+| P-3 | 6, Ingreso mensual ordinario | Lo captura quien calcula |
+| P-4 | 2.3, paso 7 | Envío al contador y `PTU_CALCULO_VALIDADO` (regla VC) |
+| P-5 | 6.1 (nueva), 10.2 | Regla VC; `PTU_CALCULO_VALIDADO` pasa de V a S; nuevas `CALCULO_VERSION` y `VALIDACION_CONTADOR_BITACORA`; se usa `CONTADOR_RECORDATORIO_DIAS` (empresa) |
+| P-6 | A.3 | Caso 27: envío separado después de una observación |
 
 ## Cambios respecto de las versiones 1.0 a 1.2
 
@@ -112,7 +125,7 @@ Reglas generales:
 | 4. Datos por persona (solo B) | `VIA_CALCULO` y R-1, R-2 o R-4 | Reporte de validación | Sin errores; con Automático, `CALCULO_CONFIRMADO` = Sí |
 | 5. Proyecto | Sesión de formulación | D-07 y D-08 (módulo A, B o C) | D-08 B solo con datos por persona validados |
 | 6. Publicación y observaciones | `FECHA_PUBLICACION`, observaciones con folio | D-09 al cierre; D-10 si hay observaciones | D-10 a más tardar en `FECHA_LIMITE_RESOLUCION` |
-| 7. Precálculo (solo B) | R-5; `PTU_CALCULO_VALIDADO` | — | Neto ≥ 0 por persona |
+| 7. Precálculo (solo B) | R-5; envío al contador y `PTU_CALCULO_VALIDADO` (regla VC, 6.1) | — | Neto ≥ 0 por persona |
 | 8. Pago (solo B) | El pago se registra en el módulo 6 | D-11 Parte 1 (avisos), D-14 (recibos), D-11 Parte 2 (constancia) | Ver sección 7 |
 
 Con `RESULTADO` = A o C, el flujo termina en D-09 (publicación) y no hay pasos 7 y 8.
@@ -324,7 +337,7 @@ Ver R-4 (5.2). Debe coincidir con la columna «Día computable para PTU» de la 
 
 ## 6. Precálculo de deducciones (R-5)
 
-Con RESULTADO = B, el sistema calcula por persona el neto estimado de la participación, con los mismos parámetros versionados del módulo 4 (UMA, tarifa mensual del art. 96 LISR del Anexo 8 de la RMF, REF_EXENCION). Es una previsualización: el contador puede sustituir cualquier cifra con motivo y valida el cálculo (PTU_CALCULO_VALIDADO) antes de generar D-14 en versión final. Toda presentación lleva la leyenda «ISR estimado; el definitivo consta en el CFDI de nómina».
+Con RESULTADO = B, el sistema calcula por persona el neto estimado de la participación, con los mismos parámetros versionados del módulo 4 (UMA, tarifa mensual del art. 96 LISR del Anexo 8 de la RMF, REF_EXENCION). Es una previsualización: quien calcula puede sustituir cualquier cifra con motivo, y RH envía el cálculo al contador (regla VC, 6.1). Solo con su aprobación (PTU_CALCULO_VALIDADO) se genera D-14 en versión final. Toda presentación lleva la leyenda «ISR estimado; el definitivo consta en el CFDI de nómina».
 
 | Paso | Cálculo | Fundamento |
 | --- | --- | --- |
@@ -339,8 +352,8 @@ Con RESULTADO = B, el sistema calcula por persona el neto estimado de la partici
 
 Reglas:
 
-- **Método.** PTU_ISR_METODO se configura por empresa: «Art. 174 RLISR» (por omisión, porque retiene menos en el mes de pago; texto verificado en el Reglamento vigente, última reforma DOF 06-05-2016, fracciones I a V) o «Art. 96 LISR». Para quien ya no labora, o no tiene ingreso mensual ordinario, siempre se usa el método general con ingreso ordinario en cero. Con el art. 174, el sistema aplica la tasa a la parte gravada, porque la exenta no causa impuesto (art. 93, fr. XIV LISR); como la fracción IV del art. 174 dice «sin deducción alguna», el contador puede sustituir la retención por la que resulte de aplicar la tasa a la participación total, criterio más conservador.
-- **Ingreso mensual ordinario** (INGRESO_MENSUAL_ORDINARIO): por omisión, SALARIO_PERSONA vigente × 30.4; el contador puede capturarlo.
+- **Método.** PTU_ISR_METODO se configura por empresa: «Art. 174 RLISR» (por omisión, porque retiene menos en el mes de pago; texto verificado en el Reglamento vigente, última reforma DOF 06-05-2016, fracciones I a V) o «Art. 96 LISR». Para quien ya no labora, o no tiene ingreso mensual ordinario, siempre se usa el método general con ingreso ordinario en cero. Con el art. 174, el sistema aplica la tasa a la parte gravada, porque la exenta no causa impuesto (art. 93, fr. XIV LISR); como la fracción IV del art. 174 dice «sin deducción alguna», quien calcula puede sustituir, por indicación del contador, la retención por la que resulte de aplicar la tasa a la participación total, criterio más conservador.
+- **Ingreso mensual ordinario** (INGRESO_MENSUAL_ORDINARIO): por omisión, SALARIO_PERSONA vigente × 30.4; quien calcula puede capturarlo.
 - **Subsidio para el empleo:** no se aplica en el precálculo. Aviso: «Si la PTU se paga en la nómina ordinaria, el subsidio del mes puede cambiar la retención».
 - **Fonacot:** no se descuenta de la PTU. El crédito se paga con una cuota mensual fija que la Empresa retiene del salario conforme a la cédula del Instituto (art. 110, fr. VII LFT); la PTU no cambia esa cuota. Si la persona causa baja, la retención se ve en el finiquito (módulo 4).
 - **Pensión alimenticia:** con PENSION_ALIMENTICIA = Sí y PENSION_INCLUYE_PTU sin capturar, el sistema no calcula la pensión y muestra «Revise si la resolución comprende la PTU».
@@ -348,6 +361,28 @@ Reglas:
 - **Personas pagadas con el finiquito:** el precálculo no se repite; la retención es la del recibo de finiquito.
 
 Caso de prueba (parámetros 2026: UMA $117.31; tarifa mensual del Anexo 8 RMF 2026): participación bruta $18,000.00, ingreso mensual ordinario $15,000.00, sin pensión. Parte exenta $1,759.65; parte gravada $16,240.35. Método del art. 174: PTU mensual $1,352.62, tasa 17.92 %, ISR $2,910.27, neto $15,089.73. Método del art. 96: ISR $3,381.77, neto $14,618.23.
+
+### 6.1 Validación del contador por correo
+
+**Validación del contador por correo (regla VC, 19/12/2026).** Mismo texto en las especificaciones del módulo 4, del kit de PTU, de vacaciones y aguinaldo y de los módulos 6 y 8.
+
+1. **Quién valida.** El contador de la Empresa, contacto externo sin usuario (`CONTADOR_NOMBRE`, `CONTADOR_CORREO`). No entra a Axia RH ni captura cifras: aprueba u observa con los botones del correo.
+2. **Requisito.** Sin `CONTADOR_CORREO_CONFIRMADO` = Sí, el botón «Enviar al contador» no aparece y la pantalla dice: «Capture y confirme el correo del contador en la configuración de la empresa.»
+3. **Envío.** RH revisa el cálculo y pulsa «Enviar al contador». El sistema fija la versión (`CALCULO_VERSION`: número y hash) y envía el correo. El correo no lleva adjuntos ni cifras por persona: dice la empresa, el concepto, el periodo, cuántas personas comprende, el total y las alertas abiertas (cifras propias con su motivo, umbrales rebasados, faltas por confirmar y mensajes del cálculo). El detalle de esa versión se consulta en un enlace de solo lectura. El formato del correo, el enlace y su vigencia los define Axia Plataforma.
+4. **Aprobar.** El botón abre una página de confirmación: «¿Aprueba la versión {{N}} del cálculo de {{CONCEPTO}}?». Solo al confirmar se registra la validación (Sí), con `CONTADOR_NOMBRE`, `CONTADOR_CORREO`, fecha y hora y versión. Se avisa a RH. La página evita que un filtro de correo que abre enlaces apruebe sin que el contador lo vea.
+5. **Observar.** El botón abre una página con un comentario obligatorio. La versión queda «Observada», con el comentario visible para RH, y se le envía alerta. RH corrige o deja el cálculo como está y vuelve a enviar: se crea una nueva versión.
+6. **Una versión, una aprobación.** Cualquier cambio en un monto, o en un evento que lo altere, crea una nueva versión y revierte la validación a No. Los enlaces de versiones anteriores dejan de funcionar y muestran: «Esta versión ya no está vigente; espere el nuevo correo.» Una respuesta a una versión sin vigencia no se registra.
+7. **Sin respuesta.** A los `CONTADOR_RECORDATORIO_DIAS` días hábiles sin respuesta (2 por omisión, configurable por empresa), el sistema envía un recordatorio al contador y avisa a RH. Repite con la misma frecuencia hasta que haya respuesta o una nueva versión. No hay forma de omitir la validación.
+8. **Cambio de contador.** Si cambia `CONTADOR_CORREO` con una versión pendiente, esa versión pierde vigencia y RH la envía de nuevo cuando se confirme el correo nuevo. Las aprobaciones ya dadas conservan el nombre y el correo de quien las dio.
+9. **Cifras del contador.** Donde esta especificación dice que una cifra se sustituye o captura por indicación del contador, la captura quien calcula, con motivo. Si viene de una observación, el motivo es «Indicación del contador» y el texto.
+10. **Evidencia.** Cada envío queda en `VALIDACION_CONTADOR_BITACORA`: versión, hash, destinatario, fecha y hora de envío y de recordatorios, respuesta (Aprobada · Observada · Sin vigencia), comentario y fecha y hora de la respuesta. Forma parte del expediente y del paquete probatorio y nunca se borra.
+11. **Avisos informativos.** Las alertas dirigidas al contador (destinatario **Ct**) van a `CONTADOR_CORREO`, sin botones.
+
+Reglas del kit:
+
+- El precálculo se envía por reparto: una versión comprende a todas las personas del Anexo 1 con precálculo. RH puede enviar solo una parte, por ejemplo las que corrigió después de una observación.
+- La aprobación marca `PTU_CALCULO_VALIDADO` = Sí en cada persona del envío, con la versión aprobada; es lo que el módulo 6 lee para crear la obligación.
+- Las respuestas valen para todo el envío. Si el contador observa por algunas personas, RH reenvía las demás sin cambios y, ya corregidas, las observadas.
 
 ---
 
@@ -1207,7 +1242,10 @@ Extraídas del texto de D-01 a D-14 (incluye las que solo aparecen en condicione
 | SALARIO_PERSONA y versión de condiciones | A / módulo 5 | Moneda con historial | Se lee por periodo | R-2, R-4, R-5, límite individual, SALARIO_REFERENCIA |
 | PENSION_ALIMENTICIA / PENSION_INCLUYE_PTU / PENSION_BASE_PTU | A | Sí/No; Sí/No; Bruta / Neta de ISR | PENSION_INCLUYE_PTU sin dato: no se calcula | R-5 paso 5 |
 | INGRESO_MENSUAL_ORDINARIO | V | Moneda | Por omisión SALARIO_PERSONA × 30.4; editable | R-5 |
-| PTU_CALCULO_VALIDADO (+ contador y fecha) | V | Sí/No | Se revierte si cambia un monto | D-14 final; obligación del módulo 6 |
+| PTU_CALCULO_VALIDADO (+ contador y fecha) | S | Sí/No; nombre y correo del contador al aprobar; fecha y hora; versión | Solo con «Aprobar» del correo sobre una versión vigente (6.1); se revierte si cambia un monto | D-14 final; obligación del módulo 6 |
+| CALCULO_VERSION (19/12/2026) | S | Entero + hash | Se crea en cada envío al contador; un cambio de monto crea otra | Vigencia de la aprobación y de los enlaces del correo |
+| VALIDACION_CONTADOR_BITACORA (19/12/2026) | S | Registro por envío: versión, hash, destinatario, envío, recordatorios, respuesta, comentario, fecha y hora | No editable; nunca se borra | Estado del envío; expediente |
+| CONTADOR_RECORDATORIO_DIAS (19/12/2026) | E | Entero (días hábiles) | 2 por omisión; mínimo 1 | Recordatorio al contador y aviso a RH (6.1, punto 7) |
 | CALCULO_CONFIRMADO | V | Sí/No (la fecha y el usuario quedan en la bitácora) | Obligatoria con VIA_CALCULO = Automático | Habilita D-08 B |
 | PTU_ESTADO_PAGO | Módulo 6 | Pendiente de pago / Pagada / Pagada en finiquito / Pendiente con aviso / No reclamada | R-3 | D-11, alertas |
 | D14_FIRMADO | Módulo 6 | Casilla + archivo opcional | Alerta a RH a los PAGO_EVIDENCIA_DIAS días hábiles; no revierte Pagada | Anexo 1 de D-11 Parte 2 |
@@ -1331,6 +1369,7 @@ Parámetros 2026 (UMA $117.31; tarifa mensual del Anexo 8 RMF 2026, la misma del
 | 24. Fechas propuestas | `FECHA_PRESENTACION` 31/03/2026; persona moral | Sesión de entrega el quinto día hábil siguiente; `FECHA_PUBLICACION` = 30/05/2026 menos 45 días hábiles; D-07 y D-08 un día hábil antes |
 | 25. Quórum | D-07 con un solo integrante de la Empresa marcado y ninguno obrero | El sistema no permite generar el acta: falta al menos una persona de cada representación |
 | 26. Forma de pago | Ana activa y Sara con baja el 30/06 | Ana: Transferencia; Sara: Cheque; D-11 Parte 1 de Sara indica recogerlo en el domicilio de su centro |
+| 27. Envío separado (19/12) | El contador observa la versión 1 (40 personas) por 2 de ellas. RH envía las 38 sin cambios (versión 2) y, ya corregidas, las 2 observadas (versión 3); el contador aprueba las dos | Cada persona queda con `PTU_CALCULO_VALIDADO` = Sí y la versión que el contador aprobó para ella |
 
 Estos valores sirven para probar el programa; el contador valida cada caso real.
 
