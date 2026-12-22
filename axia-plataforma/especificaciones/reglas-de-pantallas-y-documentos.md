@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Reglas generales de pantallas y documentos — Especificación funcional para programación
 
-Versión 1.9 · 22/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.10 · 22/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.10 (22/12/2026, encargos PL-17 a PL-21 de Axia Compliance): carátula, historial y estado «Revisada» (1.15); formatos que se llenan en el celular o impresos (4.18); tipos de folio (1.11).
 
 Cambios de la v1.9 (22/12/2026, encargos de Axia RH y Axia REPSE): informe del autodiagnóstico laboral y de capacitación (1.1 y 1.9); archivos de datos para portales de autoridad (1.14).
 
@@ -100,7 +102,7 @@ Ningún documento que genera el sistema, exhibible o interno, lleva «AXIA», «
 - Un folio nunca se reutiliza. Un documento anulado conserva su folio y su estado. Regenerar un documento antes de firmarlo conserva el folio (la versión queda en la bitácora); una reexpedición después de firmado lleva folio nuevo y la referencia al anterior (por ejemplo, DC3_REEXPIDE_FOLIO).
 - Los folios propios de evento que ya existen (EXP_FOLIO, MOD_FOLIO, DESIGNACION_FOLIO, etc.) siguen igual: identifican el expediente o el evento; DOC_FOLIO identifica cada documento.
 - **Tipos de Axia RH** (21/12/2026): CGA con 1 a 3 (cuadro general de antigüedades). El folio de la objeción, CGA_OBJ_FOLIO, identifica el evento.
-- **Tipos de Axia Compliance** (19/12/2026): COMP-IA, COMP-CI, COMP-TR, COMP-TD, COMP-DI, COMP-RG, COMP-RX, COMP-CC y COMP-AC (diccionario, 13.8).
+- **Tipos de Axia Compliance** (19/12/2026): COMP-IA, COMP-CI, COMP-TR, COMP-TD, COMP-DI, COMP-RG, COMP-RX, COMP-CC y COMP-AC (diccionario, 13.8). Desde el 22/12/2026, también COMP-VA, COMP-VR, COMP-VL y COMP-VC.
 - **Excepción: COMP-CN, cláusula de seguridad para contratistas** (21/12/2026; decisión del usuario en Axia Compliance). No imprime folio, porque se integra al contrato o a la documentación del contratista. Se identifica por contratista, centro, versión (COMPLIANCE_CN_VERSION), fecha y huella, y queda en la bitácora como cualquier documento.
 - **Tipos de Axia REPSE** (21/12/2026): CS-1, CS-3 a CS-6, CC-1, CC-2, EV-1 a EV-3 y REPSE-EM con subtipos CON, INS, LUG, REV y CLI (diccionario, 14).
 - **Fecha de generación** (19/12/2026, encargo de Axia REPSE, F5): todo documento guarda la fecha y hora en que el sistema lo generó, que nadie puede editar; la fecha que el usuario captura (la del hecho) se guarda aparte. En los modelos de evidencia de Axia REPSE (orden de servicio, reporte del periodo, acta de entrega-recepción) se imprimen las dos.
@@ -131,6 +133,15 @@ Para los archivos que el cliente sube a un portal (hoy, ICSOE del IMSS y SISUB d
 - La plataforma no presenta el archivo ante la autoridad. La descarga queda en la bitácora con la huella del archivo; la ven solo los perfiles que ya ven la nómina de esas personas.
 
 ---
+
+### 1.15 Carátula de las políticas [Decidida, 22/12/2026, encargo PL-19 de Axia Compliance; diseño aprobado por el usuario]
+El diseño y las reglas están en `axia-compliance/modelos/Carátula de las políticas.md`, que manda. La plataforma aporta:
+- **Una sola plantilla** de carátula, encabezado, pie e historial de cambios, que leen todos los documentos que la llevan. El total de páginas lo calcula el sistema.
+- **Logo:** EMPRESA_LOGO si está cargado; sin logo, no queda un hueco. En estos documentos DOC_MEMBRETE = Ninguno, para no repetir el logo. Es una excepción a 1.9 solo para Axia Compliance; no cambia los documentos de Axia RH.
+- **Estados:** Borrador, **Revisada**, En firma y Firmada por la Empresa. «Revisada» la marca un usuario de la Empresa; el sistema toma su nombre, puesto y fecha. Un cambio posterior al documento la regresa a Borrador. En los documentos que nadie firma, «Revisada» es el último paso antes de publicar.
+- **Fecha de vigencia:** se captura antes de «Listo para firma» y queda dentro de la huella. Si la firma llega después de esa fecha, el sistema pide otra, regenera el documento y pide revisarlo de nuevo.
+- **Historial:** una fila por versión; después de la firma nadie la edita.
+- **Copia pública** del canal y del protocolo: sin nombres.
 
 ## 2. Pantallas: lenguaje y captura
 
@@ -182,7 +193,7 @@ Un solo significado de color en toda la familia. El color siempre va con ícono 
 | Color | Significa | Ejemplos |
 |---|---|---|
 | Verde | Cumplido, con evidencia | Cumple; Al corriente (periodicidad con evidencia); Firmado; Validado |
-| Azul | En curso, sin atraso | En curso; En firma; En validación |
+| Azul | En curso, sin atraso | En curso; Revisada (falta la firma); En firma; En validación |
 | Ámbar | Falta algo, todavía en plazo | Pendiente; Por determinar; Declarada sin evidencia; Por vencer; Observado; Por confirmar |
 | Rojo | Atraso o incumplimiento | Vencida; Vencido (documento de la entrevista); Incumplida; Rechazado; Sin designar cuando la norma ya lo exige |
 | Gris | No toca ahora | No aplica; Todavía no aplica (depende de un paso anterior); Cancelado; Sustituido |
@@ -305,6 +316,12 @@ Toda tabla global con vigencia (diccionario, sección 5) se edita en el panel de
 - **Versiones anteriores:** se conservan, y los cálculos ya hechos no cambian.
 - **Bitácora:** todo queda en ella.
 - **Prioridad:** la pantalla debe existir antes del 01/01/2027, para cotejar los salarios mínimos 2027 con el DOF.
+
+### 4.18 Formatos que se llenan en el celular o impresos [Decidida, 22/12/2026, encargos PL-20 y PL-21 de Axia Compliance]
+Para formatos de campo (hoy, COMP-VL y COMP-VC):
+- se llenan en el celular (2.8), con fotografías tomadas en el momento o cargadas; cada fotografía guarda quién la subió, fecha y hora;
+- si no hay señal o equipo, se usan impresos: después se carga el escaneo como acuse físico (4.10) y alguien de RH captura los datos que dan lugar a un aviso o un plazo;
+- las firmas siguen la especificación de firma; mientras los documentos con dos o más firmantes vayan en papel, estos también.
 
 ---
 
