@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.19 · 21/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.20 · 21/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.20 (21/12/2026):** prueba diaria de alcohol, solo en la política (S7).
 
 **Cambios de la v1.19 (21/12/2026):** cláusula breve para contratistas COMP-CN redactada y sus dos encargos atendidos (1, 2, 4, 5 y 8); COMP-RJ sigue en la v1.0 (J6).
 
