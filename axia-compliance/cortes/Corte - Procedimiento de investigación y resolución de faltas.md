@@ -1,8 +1,8 @@
 # Corte — Procedimiento de investigación y resolución de faltas
 
-Hilo «Unificar procedimiento de investigación» de Axia Compliance · Corte 2 · 22/12/2026 · Estado: **propuesta completa para revisión del usuario; aprobada solo IN-2**. Los modelos vigentes no cambian con este corte.
+Hilo «Unificar procedimiento de investigación» de Axia Compliance · Corte 3 · 22/12/2026 · Estado: **propuesta completa para revisión del usuario; aprobada solo IN-2**. Los modelos vigentes no cambian con este corte.
 
-**Cambios del corte 2 (22/12/2026):** el usuario decidió que AEXIS investigue siempre, también los reportes internos («Exacto, esto me da justificación comercial»; IN-2, opción B). Cambian 3, 5.2 a 5.6, 6.1, 6.2, 7.2, 7.7, 8.1, 8.2, 8.4, 9.8, 13.2, 15.1 y el Anexo 1 de COMP-IN, y una línea de COMP-II. Análisis nuevo en II.5.
+**Cambios del corte 3 (22/12/2026):** el usuario cambió IN-2 al saber que el catálogo del RIT incluye como graves faltas cotidianas: «mejor dejémoslo a que investiga RH pero le avisa a AEXIS para que nos contactemos si requiere ayuda». Sustituye la decisión del corte 2 (AEXIS investigaba siempre), del mismo día. Cambian 3, 5.2 a 5.6, 6.1, 6.2, 7.7, 8.1, 8.2, 8.4, 9.8, 13.2, 15.1, el Anexo 1 y COMP-II. Además, 5.3 prevé qué pasa si los mismos hechos llegan por el canal y por reporte interno (E19, VI.2 g).
 
 **Encargo del usuario (22/12/2026):** «si existe una investigación, el comité debe seguir un proceso en un documento, no estar buscando en mil documentos»; «Es la misma lógica del protocolo de atención a casos de violencia». Sobre la retroalimentación: «ok» a la propuesta de que el Comité reporte a la Dirección lo aprendido de los casos, sin nombres (interpretado por el Cerebro como aceptación de la idea).
 
@@ -63,7 +63,7 @@ Hilo «Unificar procedimiento de investigación» de Axia Compliance · Corte 2 
 
 - **[OBL]** Oír a la persona antes de sancionar; notificar dentro del mes; dar aviso de rescisión; seguir los pasos del RIT.
 - **[REC]** Persona investigadora distinta de quien resuelve, informe escrito, actas de entrevista, seguimiento a 30 días. Ninguna ley los pide para faltas ordinarias.
-- **[EST]** Que AEXIS investigue todos los casos (IN-2, decisión del usuario); informe anual de causas.
+- **[EST]** Que Recursos Humanos avise a AEXIS de cada reporte interno (IN-2, decisión del usuario); informe anual de causas.
 
 ### II.3 El riesgo de escribir más pasos
 
@@ -87,15 +87,13 @@ Cabe, con poco margen. Si la jefatura conoció los hechos y los reportó tarde, 
 
 ---
 
-### II.5 Lo que implica que AEXIS investigue siempre (IN-2)
+### II.5 Lo que implica que investigue RH y AEXIS reciba el aviso (IN-2)
 
-- **Lo que gana la empresa cliente:** quien investiga no depende de la jefatura ni de Recursos Humanos, y quien reúne las pruebas no es quien organiza la audiencia. Es el argumento comercial y también el de defensa.
-- **Qué volumen entra:** las faltas graves incluyen faltar un día sin justificación, acumular retardos o no usar el equipo de protección. Para que no se conviertan en investigaciones largas, si bastan los documentos el informe sale en COMPLIANCE_DIAS_PAQUETE días hábiles sin entrevistas (5.5 y 8.1). El contrato de servicios debe decir qué incluye el precio.
-- **Si AEXIS se atrasa, la empresa cliente pierde la acción:** el plazo de un mes corre contra ella. El contrato debe fijar tiempos y responsabilidad de ambas partes, incluida la entrega tardía de documentos por la empresa.
-- **Quien investiga no debe llevar la defensa del mismo caso.** Puede tener que declarar como testigo o confirmar sus actas en juicio, y la contraparte alegará parcialidad. AEXIS debe separar a las dos personas.
-- **Cómo se presenta:** «independiente de la estructura de la Empresa», nunca «imparcial» o «tercero neutral», porque la empresa cliente paga el servicio. El texto usa la primera fórmula.
-- **Datos personales:** AEXIS los trata por cuenta de la Empresa, como en el canal. El contrato debe cubrir también los reportes internos, y el aviso de privacidad para personas trabajadoras no debe contradecirlo [PV con Axia RH].
-- **Clientes sin Axia Compliance:** no cambia nada; COMP-IN solo se genera con la línea activa.
+- **Por qué no conviene que AEXIS investigue todo:** el catálogo del RIT (Anexo C) clasifica como graves faltar un día sin justificación (23), acumular retardos (22) o no usar el equipo de protección (29). La clasificación es del RIT, no de este documento, y cambiarla corresponde a Axia RH.
+- **Para qué sirve el aviso:** AEXIS conoce el caso desde el primer día y puede ofrecer ayuda antes de que venza el mes. También detecta si los mismos hechos ya se denunciaron o si la persona señalada es de RH o del Comité.
+- **Qué datos lleva:** nombre de la persona señalada, posible falta y fechas, sin evidencia. El nombre es necesario para detectar esos dos casos. AEXIS solo ve el expediente si RH pide apoyo o si se hace cargo del caso.
+- **Riesgo:** RH designa a quien investiga y también entrega los avisos y cuida el expediente, así que la investigación es menos independiente que una externa. Lo compensan 6.2 a 6.4 (requisitos y conflicto de interés), 8.2 (el informe no propone medida) y 8.4 (el Comité revisa lo que se archiva).
+- **Contrato de servicios de AEXIS:** debe decir qué apoyo está incluido, cuándo una investigación completa se cobra aparte, y que recibir el aviso no hace a AEXIS responsable del plazo ni del resultado. Quien investigue por AEXIS no debe llevar la defensa del mismo caso, porque puede ser llamado a declarar.
 
 ---
 
@@ -112,8 +110,8 @@ Cabe, con poco margen. Si la jefatura conoció los hechos y los reportó tarde, 
 | # | Problema | Riesgo si no se corrige | Propuesta | Carácter |
 |---|---|---|---|---|
 | 1 | Reglas en cuatro documentos | Se omite un paso o el derecho de defensa | COMP-IN y su Anexo 1 en una página | Estratégico |
-| 2 | Nadie investiga los reportes internos | El Comité investiga y juzga, o cita sin pruebas | Siempre la Unidad de Atención; Recursos Humanos conserva pruebas y colabora (5.6, 6.1, 6.2) | Estratégico (IN-2) |
-| 3 | Un reporte interno grave puede archivarse sin que la Empresa lo revise | Trato desigual o caso mal cerrado | El Comité recibe el informe y puede pedir una ampliación (8.4), como el Subcomité en COMP-PR 6 ter.3 | Recomendable |
+| 2 | Nadie investiga los reportes internos | El Comité investiga y juzga, o cita sin pruebas | Investiga una persona capacitada que designa RH; aviso a AEXIS, que apoya o investiga si nadie en la Empresa puede (5.2, 6.1, 6.2) | Estratégico (IN-2) |
+| 3 | RH puede archivar una falta grave sin que nadie más lo sepa | Encubrimiento o trato desigual | AEXIS recibe aviso de todo reporte (5.2); el Comité recibe el informe y puede pedir una ampliación (8.4), como el Subcomité en COMP-PR 6 ter.3 | Recomendable |
 | 4 | El aviso al Comité lleva la evidencia (RIT, 81.1) | Prejuzga antes de la audiencia | El aviso lleva solo nombre, posible falta y fechas; el expediente se conoce al ser asignado (5.1) | Recomendable |
 | 5 | Informe que propone la medida antes de oír a la persona | Audiencia de trámite | El informe no propone medida ni responsabilidad (8.2) | Recomendable |
 | 6 | Presión para firmar o renunciar | Renuncia impugnada; prueba sin valor | 4.5 y 7.7 | Recomendable |
@@ -140,12 +138,12 @@ Se redactó con A. COMP-PR no cambia ni una palabra: su 7.7 remite a «los linea
 |---|---|---|
 | E1 | Denuncia anónima sin otra prueba | Se investiga; si no hay respaldo, se archiva (7.5, 8.3) |
 | E2 | Denuncia falsa a sabiendas | Solo es falta si se acredita que se sabía falsa; se abre otro caso (4.3) |
-| E3 | La persona señalada es de RH, de la Dirección o del Comité | El reporte no pasa por Recursos Humanos: va directo al canal (5.3); el Comité la aparta o se designan integrantes para el caso (9.4) |
+| E3 | La persona señalada es de RH, de la Dirección o del Comité | La investiga la Unidad de Atención (5.3); el Comité la aparta o se designan integrantes para el caso (9.4) |
 | E4 | La persona señalada controla la Empresa | El informe va al órgano de administración o a los socios no involucrados (9.4). Sin ellos, no hay quien sancione: límite real del mecanismo |
 | E5 | Persona de AEXIS involucrada | La atiende otra persona de AEXIS (decisión 37) |
-| E6 | Empresa pequeña: una sola persona en RH | No afecta la investigación, que es de la Unidad de Atención |
+| E6 | Empresa pequeña: una sola persona en RH | Si no hay quien reúna las condiciones, investiga la Unidad de Atención a petición de RH (6.2) |
 | E7 | La jefatura supo de la falta hace tres semanas | La fecha límite corre desde entonces (5.4); el reporte tardío es otra falta de la jefatura |
-| E8 | La investigación no termina, o RH no entrega documentos | Se entrega el informe con lo reunido y se dice qué faltó (8.1, 8.2) |
+| E8 | La investigación no termina | Se entrega el informe con lo reunido y se dice qué faltó (8.1, 8.2) |
 | E9 | La persona renuncia o se incapacita | 7.8 y 9.7. No confirmé que una incapacidad detenga el plazo; el texto no lo supone |
 | E10 | No asiste, no firma o reconoce los hechos | 9.7, 9.6, 10.1 |
 | E11 | Aparece acoso en la investigación de otra falta | Esa parte pasa al canal el mismo día (2.2) |
@@ -156,6 +154,8 @@ Se redactó con A. COMP-PR no cambia ni una palabra: su 7.7 remite a «los linea
 | E16 | Dos casos en el año en una empresa de 20 personas | El informe a la Dirección no lleva cifras ni causas (14.4). Aun así, en un centro muy pequeño alguien puede atar cabos: el texto reduce el riesgo, no lo elimina |
 | E17 | Demanda o inspección | Expediente con originales; entrega de la Unidad de Atención conforme a COMP-CD 11 bis |
 | E18 | Una jefatura investiga o interroga por su cuenta | 6.2 lo prohíbe. Lo obtenido se valora con reserva y la presión para firmar o renunciar es otra falta |
+| E19 | Una jefatura registra en el canal lo que le contaron y además lo reporta a RH y al Comité (COMP-PA 5.3) | Un solo caso a cargo de la Unidad de Atención, sin explicar la razón (5.3). Como también se hace cargo por conflicto o a petición de RH, tomar el caso no confirma que hubo denuncia, aunque RH podría suponerlo |
+| E20 | RH no avisa a AEXIS | El aviso sale al registrar el reporte en la Plataforma. Si el reporte fue por escrito y no se avisó, la falta de aviso no invalida lo actuado (15.1) |
 
 ---
 
@@ -171,7 +171,7 @@ Se redactó con A. COMP-PR no cambia ni una palabra: su 7.7 remite a «los linea
 | COMP-CC, punto 4 | «numeral 4.1 de los lineamientos del Comité» → «numeral 6.3 del procedimiento de investigación y resolución de faltas» |
 | COMP-PR, COMP-AC, variante solo Axia NOMs | Sin cambios |
 | Carátula | Agregar COMP-IN a la lista. Se imprime «Revisó», como en COMP-CD y COMP-CI |
-| Especificaciones del canal y del Comité | Remisiones; reportes internos en el tablero de la Unidad de Atención; TXT-CI-NOCONFLICTO; seguimiento a 30 días en la ruta ordinaria |
+| Especificaciones del canal y del Comité | Remisiones; avisos de reportes internos en el tablero de la Unidad de Atención; TXT-CI-NOCONFLICTO; seguimiento a 30 días en la ruta ordinaria |
 
 ### VI.2 Contradicciones y huecos encontrados
 
@@ -181,8 +181,9 @@ Se redactó con A. COMP-PR no cambia ni una palabra: su 7.7 remite a «los linea
 | b | El RIT (81.1) no dice quién investiga un reporte interno | Lo cubre COMP-IN 6 (IN-2) sin cambiar el RIT. Conviene que Axia RH lo valore en la próxima versión del RIT |
 | c | El RIT (81.1) pide reportar también al Comité «con la evidencia disponible» | Compatible: el registro único avisa a ambos y el Comité ve el expediente al ser asignado. Avisar a Axia RH |
 | d | Las instrucciones del proyecto (5) dicen que en violencia «investiga el Comité»; D3 y COMP-CI 2.2 dicen lo contrario | Rige D3. Conviene corregir esa línea de las instrucciones |
-| e | La ruta ordinaria del canal no tiene seguimiento | Uno a los 30 días (13.2): RH verifica la medida y AEXIS pregunta por represalias. Es trabajo nuevo de AEXIS |
-| f | COMP-PR 7.3 permite que la Empresa designe a su propia persona investigadora en casos de violencia (D3); en las demás faltas ya no podrá (IN-2) | No se cambia: es una decisión anterior y COMP-PR se acuerda con las personas trabajadoras. Si el usuario quiere la misma regla, conviene hacerlo antes de que un cliente acuerde su protocolo |
+| e | La ruta ordinaria del canal no tiene seguimiento | Uno a los 30 días (13.2). En las denuncias del canal es trabajo nuevo de AEXIS |
+| f | COMP-PR 7.3 permite que la Empresa designe a su propia persona investigadora en casos de violencia (D3) | Ya no hay diferencia de criterio con COMP-IN tras el cambio de IN-2. Sin cambios en COMP-PR |
+| g | C17 (PR 135): el RIT 81.1 pide reportar a RH y al Comité lo que COMP-CD 3 ordena registrar en el canal, y COMP-PA 5.3 cumple ambos | COMP-IN no la resuelve ni cambia COMP-PA 5.3: une los dos reportes (5.3). Si Axia RH acepta RH-25 b), COMP-PA 5.3 se elimina y la regla de 5.3 de COMP-IN se conserva |
 
 ### VI.3 Los tres informes periódicos no se repiten
 
@@ -233,8 +234,9 @@ Se redactó con A. COMP-PR no cambia ni una palabra: su 7.7 remite a «los linea
 
 | Quién | Qué hace | Qué no hace |
 |---|---|---|
-| **Recursos Humanos** | Recibe los reportes internos y los envía a la Unidad de Atención, conserva las pruebas, entrega los avisos, cuida los plazos y resguarda el expediente | No investiga ni decide las faltas graves ni muy graves |
-| **Unidad de Atención** | Es independiente de la estructura de la Empresa. Opera el canal de denuncias e investiga todos los casos de este procedimiento, por medio de una **persona investigadora** que reúne las pruebas y entrega un informe | No resuelve ni propone la medida. No revela quién denunció por el canal sin su consentimiento |
+| **Recursos Humanos** | Recibe los reportes internos, los avisa a la Unidad de Atención, designa a quien los investiga, entrega los avisos, cuida los plazos y resguarda el expediente | No decide las faltas graves ni muy graves |
+| **Unidad de Atención** | Es independiente de la estructura de la Empresa. Opera el canal de denuncias, investiga lo que llega por él y apoya a Recursos Humanos cuando lo necesita | No resuelve ni propone la medida. No revela quién denunció por el canal sin su consentimiento |
+| **Persona investigadora** | Reúne las pruebas y entrega un informe | No resuelve ni propone la medida |
 | **Comité de Integridad y Disciplina** (el «Comité») | Escucha a la persona señalada, resuelve e impone la medida | No investiga ni pregunta quién denunció |
 | **La Empresa** | Aplica las medidas provisionales, decide si rescinde y corrige lo que facilitó la falta | No cambia los hechos que el Comité tuvo por acreditados |
 
@@ -256,23 +258,23 @@ Se redactó con A. COMP-PR no cambia ni una palabra: su 7.7 remite a «los linea
 
 5.1. **Reporte interno.** Quien conozca los hechos los reporta de inmediato, a más tardar al día siguiente, a Recursos Humanos y al Comité, con la evidencia que tenga. Un solo registro en la Plataforma avisa a ambos; también puede hacerse por escrito. El aviso al Comité contiene solo el nombre de la persona señalada, la posible falta y las fechas.
 
-5.2. **Envío a la Unidad de Atención.** Recursos Humanos le envía por la Plataforma, el mismo día en que lo recibe, todo reporte interno de los que se atienden aquí, con la evidencia disponible y la fecha en que la jefatura conoció los hechos. Las denuncias del canal las recibe directamente la Unidad de Atención, conforme al procedimiento del canal de denuncias.
+5.2. **Aviso a la Unidad de Atención.** El mismo día, Recursos Humanos avisa a la Unidad de Atención por la Plataforma, con los mismos datos que recibe el Comité, e indica si necesita apoyo. Si lo pide, la Unidad de Atención se comunica a más tardar el día hábil siguiente y lo orienta sobre la ruta, los plazos, las pruebas y el informe. También puede ofrecerlo por iniciativa propia. El aviso no detiene la investigación ni la fecha límite.
 
-5.3. **Casos que no pasan por Recursos Humanos.** Si la persona señalada pertenece a Recursos Humanos, a la Dirección o al Comité, o es el enlace de la Empresa con el canal, quien reciba el reporte lo registra en el canal ese mismo día.
+5.3. **Casos que investiga la Unidad de Atención.** Son las denuncias que llegan por el canal, conforme a su procedimiento, y los reportes contra alguien de Recursos Humanos, de la Dirección o del Comité, o contra el enlace de la Empresa con el canal. Quien reciba uno de estos reportes lo registra en el canal ese mismo día. Si los hechos de un reporte interno también llegan por el canal, la Unidad de Atención se hace cargo de toda la investigación, con la fecha límite más próxima, y no explica a la Empresa la razón.
 
-5.4. **Fecha límite.** La medida se notifica dentro de los 30 días naturales siguientes a lo que ocurra primero: que la jefatura, o cualquier persona con mando sobre la persona señalada, conoció los hechos, o que el canal recibió la denuncia. Nunca se excede el plazo de prescripción que fija la ley. **La investigación no detiene este plazo.** La Unidad de Atención calcula la fecha límite al recibir el caso y la anota en el expediente.
+5.4. **Fecha límite.** La medida se notifica dentro de los 30 días naturales siguientes a lo que ocurra primero: que la jefatura, o cualquier persona con mando sobre la persona señalada, conoció los hechos, o que el canal recibió la denuncia. Nunca se excede el plazo de prescripción que fija la ley. **La investigación no detiene este plazo.** Recursos Humanos o la Unidad de Atención calcula la fecha límite al abrir el caso y la anota en el expediente.
 
-5.5. **Valoración inicial.** A más tardar el día hábil siguiente a que recibe el caso, la Unidad de Atención define la ruta, valora si hay riesgo para personas o pruebas y determina si bastan los documentos recibidos, como un registro de asistencia, o hay que reunir más pruebas.
+5.5. **Valoración inicial.** A más tardar el día hábil siguiente, Recursos Humanos o la Unidad de Atención define la ruta, valora si hay riesgo para personas o pruebas y determina si basta la evidencia recibida o hay que investigar.
 
-5.6. **Pruebas que pueden perderse.** Recursos Humanos conserva videos, registros, documentos, fotografías del lugar y objetos desde que recibe el reporte o la Unidad de Atención se lo pide, sin esperar a la valoración. Se anota quién entregó cada prueba, cuándo y dónde se guarda. El contenido de equipos, correo y sistemas solo se preserva o revisa con la orden que prevé la política de uso de tecnologías de la información.
+5.6. **Pruebas que pueden perderse.** Ese mismo día se pide conservar videos, registros, documentos, fotografías del lugar y objetos. Se anota quién entregó cada prueba, cuándo y dónde se guarda. El contenido de equipos, correo y sistemas solo se preserva o revisa con la orden que prevé la política de uso de tecnologías de la información.
 
 5.7. **Medidas provisionales.** Si hace falta proteger a personas o pruebas, la Empresa puede reasignar temporalmente a la persona señalada de área, turno o funciones, o separarla del centro de trabajo con goce de salario. Lo hace por escrito, a más tardar el día hábil siguiente a que se le pida. No es una sanción, no afecta el salario ni prejuzga. Las condiciones de trabajo de quien denunció no se cambian sin su conformidad.
 
 #### 6. Persona investigadora y conflictos de interés
 
-6.1. **Quién investiga.** Siempre la Unidad de Atención, tanto si el caso llegó por el canal como si lo reportó una jefatura u otra persona de la Empresa. Asigna a una persona investigadora capacitada a más tardar el día hábil siguiente a que recibe el caso. Si esa persona tiene un conflicto, la sustituye otra de la Unidad de Atención.
+6.1. **Quién investiga.** Los reportes internos los investiga Recursos Humanos, por medio de una persona de su área o de otra que designa a más tardar el día hábil siguiente al reporte. Los casos del numeral 5.3 los investiga la Unidad de Atención.
 
-6.2. **Colaboración de la Empresa.** Recursos Humanos entrega los documentos y registros que se le pidan a más tardar el día hábil siguiente, facilita un lugar privado y el tiempo para las entrevistas, y no interviene en ellas. Ni Recursos Humanos ni las jefaturas interrogan a nadie ni investigan por su cuenta.
+6.2. **Requisitos.** La persona designada recibió capacitación para investigar, no reportó ni presenció los hechos, no es jefatura de la persona señalada ni depende de ella, y no integra el Comité. Si nadie en la Empresa reúne estas condiciones, Recursos Humanos pide a la Unidad de Atención que haga la investigación. Las jefaturas no interrogan a nadie ni investigan por su cuenta.
 
 6.3. **Quién no puede intervenir.** No investiga, no resuelve ni apoya el caso quien:
 
@@ -299,15 +301,15 @@ f) tenga cualquier otra circunstancia que afecte su imparcialidad.
 
 7.6. **Varias personas señaladas.** Se investiga en conjunto, pero cada una recibe su aviso, su audiencia y su resolución. Lo que una dice contra otra necesita respaldo de otra prueba.
 
-7.7. **Posible delito.** La Unidad de Atención avisa a la Dirección, que decide con su asesoría si denuncia. El procedimiento sigue su curso. Nadie usa la posibilidad de denunciar para obtener un reconocimiento, un pago o una renuncia.
+7.7. **Posible delito.** Recursos Humanos o la Unidad de Atención avisa a la Dirección, que decide con su asesoría si denuncia. El procedimiento sigue su curso. Nadie usa la posibilidad de denunciar para obtener un reconocimiento, un pago o una renuncia.
 
 7.8. **Fin de la relación de trabajo.** Si la persona señalada deja la Empresa, ya no se impone medida disciplinaria. La investigación solo continúa si sirve para recuperar bienes, aclarar la participación de otras personas, atender una responsabilidad de la Empresa o corregir la causa.
 
 #### 8. Informe de investigación
 
-8.1. **Plazo.** Si los hechos constan en documentos o registros, el informe se entrega dentro de los {{COMPLIANCE_DIAS_PAQUETE}} días hábiles siguientes a que la Unidad de Atención recibe el caso. Si hay que entrevistar o reunir más pruebas, se entrega en cuanto esté listo y **a más tardar 15 días naturales antes de la fecha límite**. Si a esa fecha la investigación no terminó, se entrega con las pruebas reunidas.
+8.1. **Plazo.** Si los hechos constan en documentos o registros, el informe se entrega dentro de los {{COMPLIANCE_DIAS_PAQUETE}} días hábiles siguientes al reporte. Si hay que entrevistar o reunir más pruebas, se entrega en cuanto esté listo y **a más tardar 15 días naturales antes de la fecha límite**. Si a esa fecha la investigación no terminó, se entrega con las pruebas reunidas.
 
-8.2. **Contenido.** La Unidad de Atención entrega el informe a Recursos Humanos o, en las denuncias del canal, al enlace de la Empresa. Contiene los hechos, con fecha, hora y lugar; las pruebas que pueden mostrarse a la persona señalada; la conducta del catálogo del Reglamento que podría actualizarse; lo que no pudo comprobarse, y lo que facilitó la falta. No propone la medida ni afirma que la persona sea responsable, porque aún no se le escucha. Nunca dice quién denunció por el canal.
+8.2. **Contenido.** Los hechos, con fecha, hora y lugar; las pruebas que pueden mostrarse a la persona señalada; la conducta del catálogo del Reglamento que podría actualizarse; lo que no pudo comprobarse, y lo que facilitó la falta. No propone la medida ni afirma que la persona sea responsable, porque aún no se le escucha. Nunca dice quién denunció por el canal.
 
 8.3. **Conclusión.** El informe concluye que:
 
@@ -315,7 +317,7 @@ a) hay elementos para citar a audiencia: sigue el apartado 9;
 b) se trata de una falta leve: pasa a la ruta de faltas leves; o
 c) no hay elementos: el caso se archiva.
 
-8.4. **Archivo.** En los reportes internos, el informe que propone archivar una posible falta grave o muy grave se entrega también al Comité. El Comité puede pedir, dentro de los tres días naturales siguientes, por una sola vez y sin mover la fecha límite, que se amplíe la investigación; si no lo pide, el caso se archiva. Las denuncias del canal las archiva la Unidad de Atención. Un caso archivado no es antecedente ni se agrega al expediente laboral de la persona.
+8.4. **Archivo.** En los reportes internos, Recursos Humanos entrega al Comité el informe que propone archivar una posible falta grave o muy grave. El Comité puede pedir, dentro de los tres días naturales siguientes, por una sola vez y sin mover la fecha límite, que se amplíe la investigación; si no lo pide, el caso se archiva. Las denuncias del canal las archiva la Unidad de Atención. Un caso archivado no es antecedente ni se agrega al expediente laboral de la persona.
 
 #### 9. Audiencia
 
@@ -373,7 +375,7 @@ c) no hay elementos: el caso se archiva.
 
 13.1. **A quién se informa.** A quien reportó se le dice si los hechos se acreditaron y si se adoptaron medidas, sin detallar la medida impuesta a otra persona. Si se entrevistó a la persona señalada y el caso se archivó, se le informa que concluyó.
 
-13.2. **Seguimiento a los 30 días.** Recursos Humanos verifica que la medida se cumplió. La Unidad de Atención pregunta a quien reportó, a quien declaró y a quien se defendió si ha sufrido represalias. Si las hay, se registran en el canal y se atienden con prioridad, como un caso nuevo.
+13.2. **Seguimiento a los 30 días.** Recursos Humanos o, en las denuncias del canal, la Unidad de Atención verifica que la medida se cumplió y que no hay represalias contra quien reportó, declaró o se defendió. Si las hay, se registran en el canal y se atienden con prioridad, como un caso nuevo.
 
 13.3. **Defensa.** El expediente completo, con originales, es la prueba de la Empresa si la medida se impugna. Quienes firmaron un acta pueden ser llamados a confirmarla ante la autoridad.
 
@@ -395,7 +397,7 @@ c) no hay elementos: el caso se archiva.
 
 #### 15. Plazos, difusión y revisión
 
-15.1. Los plazos para asignar a quien investiga, entregar documentos y el informe, avisar y dar seguimiento ordenan el trabajo interno. Rebasar uno de ellos se justifica en el expediente y no invalida lo actuado, siempre que la persona haya sido escuchada y la medida se notifique en los plazos del Reglamento.
+15.1. Los plazos para entregar el informe, designar, avisar y dar seguimiento ordenan el trabajo interno. Rebasar uno de ellos se justifica en el expediente y no invalida lo actuado, siempre que la persona haya sido escuchada y la medida se notifique en los plazos del Reglamento.
 
 15.2. Este procedimiento se da a conocer a las personas trabajadoras con acuse y está disponible en la Plataforma. Se revisa al menos una vez al año y cuando cambien la ley o el Reglamento.
 
@@ -404,18 +406,18 @@ c) no hay elementos: el caso se archiva.
 | Paso | Quién | Plazo | Constancia |
 |---|---|---|---|
 | 1. Reporte o denuncia | Quien conoce los hechos | De inmediato; a más tardar al día siguiente | Registro en la Plataforma o folio del canal |
-| 2. Conservar pruebas y enviar el caso | Recursos Humanos | El mismo día en que recibe el reporte | Lista de pruebas y envío |
-| 3. Fecha límite y valoración inicial | Unidad de Atención | Día hábil siguiente a que recibe el caso | Fecha límite y ruta en el expediente |
+| 2. Avisar a la Unidad de Atención | Recursos Humanos | El mismo día del reporte | Aviso en la Plataforma |
+| 3. Fecha límite, valoración inicial y conservación de pruebas | Recursos Humanos; en el canal, la Unidad de Atención | Día hábil siguiente | Fecha límite, ruta y lista de pruebas en el expediente |
 | 4. Medidas provisionales, si hacen falta | La Empresa | Día hábil siguiente a que se piden | Aviso de medida provisional (FD-6) |
-| 5. Asignar a quien investiga | Unidad de Atención | Día hábil siguiente a que recibe el caso | Declaración de no conflicto |
-| 6. Investigar | Persona investigadora, con documentos de Recursos Humanos | Hasta la entrega del informe | Actas de entrevista (COMP-AE) y pruebas |
+| 5. Designar a quien investiga | Recursos Humanos; en el canal, la Unidad de Atención | Día hábil siguiente al reporte | Declaración de no conflicto |
+| 6. Investigar | Persona investigadora | Hasta la entrega del informe | Actas de entrevista (COMP-AE) y pruebas |
 | 7. Informe | Persona investigadora | {{COMPLIANCE_DIAS_PAQUETE}} días hábiles si hay documentos; si no, a más tardar 15 días naturales antes de la fecha límite | Informe de investigación (COMP-II) |
 | 8. Aviso de hechos | Recursos Humanos | 2 días naturales desde el informe | Aviso firmado (FD-1) |
 | 9. Audiencia | Comité | De 1 a 5 días naturales después del aviso | Acta de audiencia (FD-2) |
 | 10. Resolución y notificación | Comité | 5 días naturales desde la audiencia; nunca después de la fecha límite | Resolución (FD-3) |
 | 11. Rescisión, si se propone | La Empresa | Antes de la fecha límite | Aviso de rescisión |
 | 12. Causa y corrección | Comité y Recursos Humanos | Al concluir el caso | Nota en el expediente |
-| 13. Informar y dar seguimiento | Recursos Humanos y Unidad de Atención | Al cierre y a los 30 días | Registro del seguimiento |
+| 13. Informar y dar seguimiento | Recursos Humanos o Unidad de Atención | Al cierre y a los 30 días | Registro del seguimiento |
 | 14. Informe a la Dirección | Comité | Febrero de cada año | Informe anual (COMP-RA) y respuesta |
 
 **Otros asuntos del Comité**
@@ -483,7 +485,7 @@ Firma de la persona entrevistada: {{COMPLIANCE_AE_FIRMA}} · Firma de quien entr
 | Recepción del reporte o denuncia | {{COMPLIANCE_II_RECEPCION}} |
 | Conocimiento por la jefatura, si fue antes | {{COMPLIANCE_II_CONOCIMIENTO}} |
 | **Fecha límite para notificar la medida** | {{COMPLIANCE_II_LIMITE}} |
-| Investigó, por la Unidad de Atención | {{COMPLIANCE_II_INVESTIGADOR}}, sin conflicto de interés declarado |
+| Investigó | {{COMPLIANCE_II_INVESTIGADOR}}, sin conflicto de interés declarado |
 
 **1. Hechos y pruebas**
 
@@ -554,24 +556,25 @@ Los nombres son propuestas; se piden a Axia Plataforma cuando el usuario apruebe
 | Variable | Nivel | Tipo | Validación | Qué activa |
 |---|---|---|---|---|
 | COMPLIANCE_IN_VERSION, _FECHA, _APARTADOS_CAMBIADOS, _REVISION_FECHA | Configuración propia | Texto, fecha y lista | Carátula, regla 3.2 | Carátula, historial y registro de lectura |
-| COMPLIANCE_IN_INVESTIGADOR | Evento (expediente) | Usuario de la Unidad de Atención | Obligatorio al recibir el caso; nunca una persona de la Empresa; 6.3 | Tarea y firma de COMP-II |
-| COMPLIANCE_IN_ENVIO | Evento (expediente) | Fecha y hora | El mismo día del reporte; aviso si no | Caso en el tablero de la Unidad de Atención |
+| COMPLIANCE_IN_INVESTIGADOR | Evento (expediente) | Persona con alta vigente o usuario de la Unidad de Atención | 6.2 y 6.3: bloqueo si es jefatura o subordinada de la persona señalada, `EXP_REPORTA` o integrante del Comité | Acceso solo a ese expediente; tarea y firma de COMP-II |
+| COMPLIANCE_IN_AVISO | Evento (expediente) | Fecha y hora | Automático al registrar el reporte | Aviso a la Unidad de Atención |
+| COMPLIANCE_IN_APOYO | Evento (expediente) | Lista: No, Orientación, Que investigue la Unidad de Atención | RH puede cambiarlo en cualquier momento | Tarea a la Unidad de Atención, con un día hábil para comunicarse; en las dos últimas opciones, acceso al expediente |
 | COMPLIANCE_IN_DECLARACION | Evento (expediente) | Fecha y aceptación | Antes de ver el expediente | Acceso |
-| COMPLIANCE_IN_LIMITE_INFORME | Calculada | Fecha | COMPLIANCE_IN_ENVIO o recepción en el canal + COMPLIANCE_DIAS_PAQUETE hábiles, o fecha límite − 15 naturales | Avisos |
-| COMPLIANCE_IN_SEGUIMIENTO | Evento (expediente o folio) | Fecha y resultado | Cierre + 30 naturales | Tareas a RH (medida) y a la Unidad de Atención (represalias) |
+| COMPLIANCE_IN_LIMITE_INFORME | Calculada | Fecha | Reporte o recepción en el canal + COMPLIANCE_DIAS_PAQUETE hábiles, o fecha límite − 15 naturales | Avisos |
+| COMPLIANCE_IN_SEGUIMIENTO | Evento (expediente o folio) | Fecha y resultado | Cierre + 30 naturales | Tarea a RH o a la Unidad de Atención |
 | COMPLIANCE_AE_*, COMPLIANCE_II_*, COMPLIANCE_RA_* | Evento | Campos de VII.2 | COMPLIANCE_II_* precarga FD-1 | Formatos con folio propio |
 | COMPLIANCE_RA_CASOS | Calculada | Entero | Casos que el Comité concluyó en el año, sin los del protocolo | Con menos de 5, oculta cifras y causas |
 | Existentes: EXP_FECHA_LIMITE_NOTIFICACION, EXP_FECHA_CONOCIMIENTO_JEFATURA, EXP_REPORTA, COMPLIANCE_DIAS_PAQUETE, CANAL_DENUNCIAS, SINDICATO, MESES_REINCIDENCIA, ANIOS_CONSERVACION_DISCIPLINARIOS, COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS, TESTIGO_1_NOMBRE, TESTIGO_2_NOMBRE | — | — | — | Texto y formatos |
 
-**Reglas:** (1) se genera con las mismas condiciones que COMP-CI y, además, con el RIT de Axia RH vigente, porque repite sus plazos y su escala; con otro reglamento, AEXIS revisa antes el texto. (2) El expediente muestra el Anexo 1 como lista de pasos, con fecha límite, responsable y constancia. (3) Al registrar un reporte, el Comité recibe solo los tres datos de 5.1 y el caso pasa a la Unidad de Atención; el reporte interno no se convierte en denuncia del canal ni cambia lo que RH ya ve de él. (4) COMP-II bloquea «medida» y «quién denunció». (5) COMP-RA escribe «menos de cinco» de 1 a 4 y avisa si el texto libre contiene nombres, puestos o áreas. (6) Un cambio en los plazos o en la escala del RIT obliga a una versión nueva de COMP-IN.
+**Reglas:** (1) se genera con las mismas condiciones que COMP-CI y, además, con el RIT de Axia RH vigente, porque repite sus plazos y su escala; con otro reglamento, AEXIS revisa antes el texto. (2) El expediente muestra el Anexo 1 como lista de pasos, con fecha límite, responsable y constancia. (3) Al registrar un reporte, el Comité y la Unidad de Atención reciben solo los tres datos de 5.1; el reporte interno no se convierte en denuncia del canal ni cambia lo que RH ya ve de él. Si ya hay una denuncia por los mismos hechos, la Unidad de Atención vincula los dos registros y se asigna la investigación; el vínculo solo lo ve ella. Si la persona señalada es de RH, de la Dirección, del Comité o el enlace, el sistema no abre el reporte a RH y lo dirige al canal. (4) COMP-II bloquea «medida» y «quién denunció». (5) COMP-RA escribe «menos de cinco» de 1 a 4 y avisa si el texto libre contiene nombres, puestos o áreas. (6) Un cambio en los plazos o en la escala del RIT obliga a una versión nueva de COMP-IN.
 
 ---
 
 ## IX. Encargos propuestos (los escribe el Cerebro cuando se apruebe)
 
-- **Axia RH:** envío del reporte a la Unidad de Atención y COMP-II en el expediente antes del FD-1; aviso mínimo al Comité; hallazgos VI.2 b y c.
-- **Axia Plataforma:** variables, folios, acceso de la Unidad de Atención a los reportes internos, lista de pasos y ajuste de usuarios 7.2 (5) (VI.2 a).
-- **Axia CYA:** actualizar el curso del Comité; para RH y jefaturas, qué hacer y qué no hacer ante un reporte.
+- **Axia RH:** aviso a la Unidad de Atención con la opción de pedir apoyo, persona investigadora y COMP-II en el expediente antes del FD-1; aviso mínimo al Comité; hallazgos VI.2 b y c.
+- **Axia Plataforma:** variables, folios, avisos y solicitudes de apoyo a la Unidad de Atención, acceso solo a los expedientes en que apoya o investiga, lista de pasos y ajuste de usuarios 7.2 (5) (VI.2 a).
+- **Axia CYA:** curso para personas investigadoras internas (requisito de 6.2); actualizar el del Comité; para jefaturas, qué hacer y qué no hacer ante un reporte.
 - **Axia NOMs:** ninguno.
 
 ---
@@ -581,7 +584,7 @@ Los nombres son propuestas; se piden a Axia Plataforma cuando el usuario apruebe
 | # | Decisión | Opciones | Recomendación | Estado |
 |---|---|---|---|---|
 | IN-1 | ¿La violencia sigue en su protocolo? | **A.** Sí; COMP-IN cubre lo demás · **B.** Un solo documento | **A** (IV.1) | Redactado con A; por confirmar |
-| IN-2 | ¿Quién investiga los reportes internos, que no llegan por el canal? | **A.** Una persona capacitada que designe RH; si no hay quien pueda, AEXIS · **B.** Siempre AEXIS · **C.** RH, sin designar a nadie | A, por agilidad | **Decidida por el usuario (22/12/2026):** B, siempre AEXIS («Exacto, esto me da justificación comercial»). Implicaciones en II.5. No volver a plantearla |
+| IN-2 | ¿Quién investiga los reportes internos, que no llegan por el canal? | **A.** Una persona capacitada que designe RH; si no hay quien pueda, AEXIS · **B.** Siempre AEXIS · **C.** RH, sin designar a nadie | A | **Decidida por el usuario (22/12/2026):** investiga RH y avisa a AEXIS, que se comunica si RH requiere ayuda (A, con aviso). El mismo día había elegido B y la cambió al conocer qué faltas son graves en el RIT |
 | IN-3 | Retroalimentación a la Dirección | Informe anual, más correcciones inmediatas | Anual: con más frecuencia habría menos casos por informe y sería más fácil identificarlos | Idea aceptada («ok», 22/12/2026); detalle por confirmar con el texto |
 | IN-4 | Seguimiento a 30 días en la ruta ordinaria | Sí · No | Sí. En las denuncias del canal lo hace AEXIS | Por confirmar con el texto |
 
@@ -591,6 +594,6 @@ Los nombres son propuestas; se piden a Axia Plataforma cuando el usuario apruebe
 
 - Cotejo literal en el Semanario Judicial, que bloquea la consulta automatizada: tesis 2029627; 2a./J. 65/2012; jurisprudencia de la contradicción 78/2025; y registro del criterio de 2025 sobre el art. 517.
 - Efecto de una incapacidad en el plazo de un mes: no localicé criterio.
-- Contrato de servicios de AEXIS: hoy el texto de COMP-CD solo prevé «verificar los hechos indispensables» en la ruta ordinaria; COMP-IN dice «investigar», incluye los reportes internos y agrega un seguimiento. Debe prever alcance y precio, tiempos, entrega de documentos, responsabilidad si vence el plazo, datos personales y separación entre quien investiga y quien defiende (II.5).
+- Contrato de servicios de AEXIS: hoy el texto de COMP-CD solo prevé «verificar los hechos indispensables» en la ruta ordinaria; COMP-IN dice «investigar», agrega un seguimiento, y el apoyo a RH es nuevo. Debe prever lo que señala II.5 y el tratamiento de datos personales de los avisos.
 - Aviso de privacidad para personas trabajadoras: ya prevé investigar incidencias (finalidad j). Confirmar con Axia RH que cubre a testigos.
 - Revisión final del usuario.
