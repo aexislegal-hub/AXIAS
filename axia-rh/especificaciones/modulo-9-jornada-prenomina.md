@@ -1,6 +1,6 @@
 # AXIA RH — MÓDULO 9: ANÁLISIS DE JORNADA Y VISOR DE PRE-NÓMINA
 
-Especificación para programación · Versión 1.2 · 21/12/2026 (tipo de cada día en casa, ventana de registro y disposiciones de la STPS; sobre la 1.1 del 21/11/2026)
+Especificación para programación · Versión 1.3 · 22/12/2026 (obligatoriedad del registro electrónico por centro de trabajo; sobre la 1.2 del 21/12/2026: tipo de cada día en casa, ventana de registro y disposiciones de la STPS; sobre la 1.1 del 21/11/2026)
 Fuente: decisiones del usuario del 20/11/2026 en la conversación del módulo 9; «AXIARH - Registro de decisiones» (secciones 2, 4.1, 4.4, 4.9, 4.10, 4.14, 5.0 y 5.4, actualizado al 21/11/2026); «Axia RH - Mapa del PMV» (encargos del 21/11/2026); especificaciones del RIT v1.4, permisos v1.6 a v1.9, vacaciones v1.0 a v1.3, módulo 4 v1.4 y v1.5, módulo 5 v1.0 y módulos 6 y 8 v1.0; LFT compilada por la Cámara de Diputados (última reforma DOF 14-05-2026).
 
 **Aprobación final del usuario: 21/12/2026.** Comprende todo el documento, incluidas las notas y los cambios que dicen «aprobación provisional».
@@ -16,6 +16,18 @@ Fuente: decisiones del usuario del 20/11/2026 en la conversación del módulo 9;
 > **Nota de Cerebro (19/12/2026, encargo RH-13 de Axia Compliance y su complemento del 19/12/2026, y disposiciones de la STPS del registro electrónico de la jornada, DOF 16/12/2026; aplicados sin consulta por instrucción del usuario, aprobación provisional).** Cambios en el cuerpo, marcados «(19/12/2026)»: **(1) Ventana de registro (4.1):** con `RIT_VENTANA_REGISTRO` = Sí en la fecha del registro, una marca de entrada dentro de los minutos de la ventana antes de la hora de entrada pactada (incluida la del acuerdo de horario flexible, COMP-HS parte C) se computa desde esa hora, y una de salida dentro de los minutos posteriores a la hora de salida pactada, hasta esa hora, salvo `TE_ORDEN` que cubra ese tiempo. Los minutos son los de la versión depositada del RIT. Las marcas originales se conservan. **(2) «Registro fuera de la ventana» (subtipo de PN-09, 5):** marca de entrada anterior a la ventana o de salida posterior a ella, sin `TE_ORDEN`; con Axia Compliance activa y modo Conectado, la Plataforma pregunta a la persona (COMP-RJ 5, `COMPLIANCE_RJ_CONFIRMACION`), agrupado por periodo (ER3 de Axia Compliance). No se crea la pregunta con `TE_ORDEN`, con PN-05 o PN-07 ese día, ni para personas con `REGISTRO_JORNADA_EXENTO` = Sí; una pregunta se anula si después se carga una orden previa válida o el día se reclasifica como PN-05 o PN-07. Con «No», RH puede corregir con tipo «permanencia sin labor acreditada» y la respuesta como soporte (7.3); con «Sí» o sin respuesta, sigue PN-09 y se paga. Desde `COMPLIANCE_RJ_REGISTROS_EXPEDIENTE` respuestas «No» en 30 días naturales, con COMP-RJ acusada, expediente sugerido por la conducta 21; antes, recordatorio no disciplinario (lo calcula Axia Compliance). Con `RIT_VENTANA_REGISTRO` = No la ventana mide 0. **(3) Personas exentas:** desde la fecha de efectos de `REGISTRO_JORNADA_EXENTO` = Sí no se generan PN-01 a PN-04 ni la pregunta de (2); si registran por su cuenta, sus marcas se muestran y el tiempo extra sigue 4.2. **(4) Plazo de aclaración (7.1, 7.2; C11):** fecha límite por registro = la mayor entre la fecha del registro + `PLAZO_ACLARACION_STPS_DIAS` días hábiles (parámetro legal, 15; Disposición Sexta) y el cierre del periodo + `DIAS_ACLARACION_REGISTRO` días hábiles. Un registro no queda «Conforme» antes de su fecha límite, aunque el periodo ya esté exportado; una aclaración procedente posterior genera ajuste (8.3). **(5) Disposiciones de la STPS (11 y 16):** exportación para la autoridad con los datos de la Disposición Cuarta, en JSON o CSV y en PDF; registro manual y medio alterno con la fecha y hora en que se generó el registro, además de la de captura (Séptima, VI); indicador de obligatoriedad por tamaño (transitorio segundo). Fuente: `axia-compliance/especificaciones/Política de registro de jornada - Especificación para programación.md` (v1.0) y dof.gob.mx, nota 5807804, leída el 19/12/2026.
 
 > **Nota de Cerebro (21/12/2026, encargos de Axia Compliance del 16 y 17/12/2026 y de Axia CYA del 19/12/2026; aplicados sin consulta por instrucción del usuario, aprobación provisional).** Cambios en el cuerpo, marcados «(21/12/2026)»: **(1) Capas de la jornada esperada (3.1, puntos 10 a 12)** con Axia Compliance activa: horario flexible, cambios de lugar por día y medidas de la Empresa. **(2) Registro remoto sin autorización:** alerta «PN-16-R», sin bloquear el registro ni descontar tiempo. **(3) Día de retiro** por un posible estado de alcohol o drogas: tres estados de pago (3.1, punto 13). **(4) Consulta de la NOM-037** (nota del 09/12/2026): cada día remoto o en casa se entrega con su tipo; las medidas de la Empresa, el regreso urgente y la suspensión no cuentan como días en casa. **(5) Capacitación del registro (RJ-1):** evento al cambiar el sistema de registro y consulta de obligatoriedad a una fecha (16, punto 8). Sin Axia Compliance, (1) a (3) no operan. `REGISTRO_JORNADA_EXENTO` y `PUESTO_EXPUESTO_INTEGRIDAD` conservan sus nombres.
+
+## Cambios de la versión 1.3 respecto de la 1.2 (22/12/2026)
+
+Decisión del usuario: el tamaño que fija la fecha del registro electrónico se cuenta por centro de trabajo. No cambia ningún cálculo de jornada ni de pago.
+
+| # | Sección | Cambio |
+| --- | --- | --- |
+| 1 | 13 | La tabla de obligatoriedad se aplica a cada centro |
+| 2 | 16, punto 7 | La configuración muestra la fecha de cada centro con `CENTRO_PLANTILLA_NUM`; ya no una sola fecha con `PLANTILLA_NUM` |
+| 3 | 16, punto 8 | La consulta para Axia CYA responde por centro |
+| 4 | 16, punto 9 | El conteo deja de estar pendiente; queda su sustento y su riesgo |
+| 5 | 18 | Caso de prueba 25 ajustado y caso 26 nuevo |
 
 ## Cambios de la versión 1.2 respecto de la 1.1 (21/12/2026)
 
@@ -427,7 +439,7 @@ En modo «Solo archivo» no hay efectos en otros módulos.
 | `TE_LIMITES` (X) | Sección 4.3; tasas 100 % y 200 %; rama de menores | Arts. 66, 68 y 178 LFT; transitorio cuarto |
 | Prima dominical mínima | 25 % | Art. 71 LFT |
 | `PLAZO_ACLARACION_STPS_DIAS` (X; 19/12/2026) | 15, en días hábiles (las disposiciones no dicen si son naturales o hábiles; se toma la lectura que da el plazo mayor hasta que la STPS lo aclare) | Disposiciones de la STPS del registro electrónico de la jornada (DOF 16/12/2026), Sexta |
-| Obligatoriedad del registro electrónico (X; 19/12/2026) | Desde el 1/05/2027 con 251 o más personas trabajadoras; desde el 1/01/2029 con 51 a 250; desde el 1/01/2030 con 11 a 50; centros de 1 a 10, exceptuados | Mismas disposiciones, transitorio segundo y Quinta, fr. I |
+| Obligatoriedad del registro electrónico (X; 19/12/2026) | **Por centro de trabajo (22/12/2026).** Desde el 1/05/2027, centros con 251 o más personas trabajadoras; desde el 1/01/2029, con 51 a 250; desde el 1/01/2030, con 11 a 50; con 1 a 10, exceptuados | Mismas disposiciones, transitorio segundo y Quinta, fr. I |
 
 Mecánica de vigencia, aprobación y monitor: módulo 4, 5.3 (tabla única de parámetros de Cerebro).
 
@@ -504,11 +516,15 @@ Publicadas en el DOF el 16/12/2026 («Disposiciones de carácter general que det
 4. **Formatos (Séptima, V):** JSON o CSV, y PDF (11).
 5. **Registro alternativo (Séptima, VI):** fecha y hora originales (7.3).
 6. **Conservación (Octava):** el último año de la relación y un año después; coincide con `REGISTRO_CONSERVACION_ANIOS` (mínimo 1).
-7. **Obligatoriedad por tamaño (transitorio segundo):** la configuración muestra la fecha desde la que el registro electrónico es obligatorio para la Empresa (sección 13), según `PLANTILLA_NUM`, y marca los centros de 1 a 10 personas. Es informativo: no bloquea ni cambia el cálculo, porque el RIT y el contrato ya obligan a registrar.
+7. **Obligatoriedad por tamaño (transitorio segundo):** la configuración muestra, por centro, la fecha desde la que el registro electrónico es obligatorio (sección 13), según `CENTRO_PLANTILLA_NUM`, o «Exceptuado» en los de 1 a 10 personas. (22/12/2026) Se usa el lugar donde se presta el servicio, como en la definición de centro de trabajo de las disposiciones (Segunda, fr. II). Es informativo: no bloquea ni cambia el cálculo, porque el RIT y el contrato ya obligan a registrar.
 8. **Capacitación en el sistema de registro (21/12/2026, RJ-1 de Axia CYA):**
    - *Evento.* Al cambiar `SISTEMA_REGISTRO_NOMBRE` se publica a Axia CYA el nombre anterior y el nuevo, la fecha del cambio y los centros afectados. Axia CYA programa la recapacitación de quienes registran, sin las personas con `REGISTRO_JORNADA_EXENTO` = Sí.
-   - *Consulta, en solo lectura.* A una fecha dada: (a) si la Empresa ya está obligada al registro electrónico, según la tabla de la sección 13 y `PLANTILLA_NUM`; (b) la fecha desde la que lo estará; y (c) si ya opera un sistema electrónico, es decir, si `SISTEMA_REGISTRO_NOMBRE` tiene valor y hay marcas importadas o recibidas en el periodo.
-9. **Pendiente [PV]:** si los 15 días son naturales o hábiles, y si el tamaño se cuenta por empresa o por centro (el transitorio no lo dice; la Quinta, fr. I, habla de centros). Se revisan si la STPS emite criterios (Décima Segunda).
+   - *Consulta, en solo lectura.* A una fecha dada: (a) por centro, si ya está obligado al registro electrónico, según la tabla de la sección 13 y `CENTRO_PLANTILLA_NUM` (22/12/2026); (b) la fecha desde la que lo estará, o «Exceptuado»; y (c) si la Empresa ya opera un sistema electrónico, es decir, si `SISTEMA_REGISTRO_NOMBRE` tiene valor y hay marcas importadas o recibidas en el periodo.
+9. **Conteo por centro de trabajo (decisión del usuario, 22/12/2026).** Texto releído ese día en sidof.segob.gob.mx (nota 5807804).
+   - *Sustento.* La Quinta, fr. I, define a las microempresas como «centros de trabajo que empleen de 1 a 10 personas trabajadoras»: mide el tamaño de la empresa por el del centro. La Segunda, fr. II, define el centro de trabajo e incluye las sucursales.
+   - *Riesgo.* El transitorio segundo titula su columna «Tamaño de Empresa» y no dice cómo se cuenta. La interpretación corresponde a la STPS (Décima Segunda). Si contara por empresa, a una con 300 personas en centros pequeños la obligación le habría llegado el 1/05/2027, con multa de 250 a 5,000 UMA (LFT 994, fr. IV Bis).
+   - *Efecto.* El dato es informativo y el RIT y el contrato ya obligan a registrar. Si la STPS emite un criterio distinto, se cambia la variable del conteo, sin otro ajuste.
+   - **Sigue pendiente [PV]:** si los 15 días de la aclaración son naturales o hábiles.
 
 ---
 
@@ -550,4 +566,5 @@ Datos comunes salvo indicación: año 2026; turno diurno de lunes a sábado, 09:
 | 22 | (21/12/2026) Medida de la Empresa por contingencia; la persona confirma «No tengo condiciones» | «A disposición»: sin PN-01, sin descuento; no cuenta en la consulta de la NOM-037 |
 | 23 | (21/12/2026) Marca remota un viernes sin autorización | PN-16-R; el tiempo se paga |
 | 24 | (21/12/2026) Retiro por seguridad el martes; el expediente se resuelve con la conducta acreditada después de exportar | El periodo se exporta sin descuento, con leyenda; después, recuperación como pago en exceso dentro del límite legal |
-| 25 | (21/12/2026) Consulta de Axia CYA al 1/06/2027, empresa con 300 personas y sistema en operación | Obligada: Sí (desde el 1/05/2027); sistema electrónico: Sí |
+| 25 | (21/12/2026) Consulta de Axia CYA al 1/06/2027, empresa con 300 personas en un solo centro y sistema en operación | Centro obligado: Sí (desde el 1/05/2027); sistema electrónico: Sí |
+| 26 | (22/12/2026) Empresa de 300 personas: centro A con 260, centro B con 32 y centro C con 8; consulta al 1/06/2027 | A: obligado desde el 1/05/2027. B: desde el 1/01/2030. C: «Exceptuado» |
