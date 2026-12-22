@@ -1,6 +1,6 @@
 # AXIA RH — CUADRO GENERAL DE ANTIGÜEDADES
 
-Especificación para programación · Versión 1.0 · 21/12/2026 · Complemento del módulo 11 (vacaciones y aguinaldo)
+Especificación para programación · Versión 1.1 · 21/12/2026 (nombres de variables ajustados al diccionario; el texto de los documentos no cambia) · Complemento del módulo 11 (vacaciones y aguinaldo)
 Fuente: propuesta «Cuadro general de antigüedades» (Claude Docs, https://claude.ai/artifact/AhvoSoSzBFLVrq6Lwgyitc), **aprobada por el usuario el 21/12/2026**.
 
 El cuadro publica la antigüedad que la Empresa reconoce a cada persona trabajadora. Lo formula una comisión mixta, se actualiza una vez al año y se puede objetar. Tres documentos: **CGA-1**, acta de integración; **CGA-2**, cuadro; **CGA-3**, resolución de objeción. Todos en Arial. Las marcas `[SI …] … [FIN SI]` y las variables `{{…}}` nunca se imprimen.
@@ -62,14 +62,14 @@ Sin sanción específica: aplica la multa genérica de 50 a 5,000 UMA (art. 1002
 
 | Dato | Contenido |
 | --- | --- |
-| Empresa | {{RAZON_SOCIAL}} |
-| RFC | {{RFC}} |
+| Empresa | {{PATRON_RAZON_SOCIAL}} |
+| RFC | {{PATRON_RFC}} |
 | Centros de trabajo comprendidos | {{DOMICILIOS_CENTROS_TRABAJO}} |
 | Lugar, fecha y hora | {{CGA_LUGAR}}, {{CGA_FECHA_ACTA}}, {{CGA_HORA}} horas |
 
-Las personas que firman, en representación de {{RAZON_SOCIAL}} (la «Empresa») y de las personas trabajadoras, integran la Comisión Mixta del Cuadro General de Antigüedades (la «Comisión»), con fundamento en el artículo 158 de la Ley Federal del Trabajo, conforme a lo siguiente.
+Las personas que firman, en representación de {{PATRON_RAZON_SOCIAL}} (la «Empresa») y de las personas trabajadoras, integran la Comisión Mixta del Cuadro General de Antigüedades (la «Comisión»), con fundamento en el artículo 158 de la Ley Federal del Trabajo, conforme a lo siguiente.
 
-**Primero. Representación.** [SI SINDICATO = Sí]La representación de las personas trabajadoras fue designada por {{SINDICATO_NOMBRE}}, como consta en el documento de designación que se adjunta.[FIN SI][SI SINDICATO = No Y DESIGNACION_OBRERA = Elección]Las personas trabajadoras eligieron a sus representantes en la jornada de elección del {{FECHA_JORNADA_ELECCION}}, como consta en el acta que se adjunta.[FIN SI][SI SINDICATO = No Y DESIGNACION_OBRERA = Designación]Las personas trabajadoras designaron a sus representantes sin intervención de la Empresa.[FIN SI] La Empresa designó a los suyos por conducto de {{REPRESENTANTE_LEGAL_NOMBRE}}.
+**Primero. Representación.** [SI SINDICATO = Sí]La representación de las personas trabajadoras fue designada por {{SINDICATO_NOMBRE}}, como consta en el documento de designación que se adjunta.[FIN SI][SI SINDICATO = No Y DESIGNACION_OBRERA = Elección]Las personas trabajadoras eligieron a sus representantes en la jornada de elección del {{FECHA_ELECCION}}, como consta en el acta que se adjunta.[FIN SI][SI SINDICATO = No Y DESIGNACION_OBRERA = Designación]Las personas trabajadoras designaron a sus representantes sin intervención de la Empresa.[FIN SI] La Empresa designó a los suyos por conducto de {{REP_NOMBRE}}.
 
 **Segundo. Integración.** La Comisión se integra con el mismo número de representantes de cada parte:
 
@@ -97,7 +97,7 @@ Leída esta acta, sus integrantes la firman de conformidad.
 
 ### 4.2 CGA-2. Cuadro general de antigüedades
 
-**CUADRO GENERAL DE ANTIGÜEDADES DE {{RAZON_SOCIAL}}**
+**CUADRO GENERAL DE ANTIGÜEDADES DE {{PATRON_RAZON_SOCIAL}}**
 
 Centro de trabajo: {{CENTRO_NOMBRE}} · Versión {{CGA_VERSION}} · Antigüedad calculada al {{CGA_FECHA_CORTE}} · Publicado el {{CGA_FECHA_PUBLICACION}}
 
@@ -107,7 +107,7 @@ La Comisión Mixta del Cuadro General de Antigüedades formula este cuadro con f
 
 | Núm. | Nombre | Fecha de ingreso reconocida | Antigüedad en la Empresa | Fecha de ingreso a la categoría |
 | --- | --- | --- | --- | --- |
-| {{N}} | {{PERSONA_NOMBRE}} | {{ANTIGUEDAD_FECHA_RECONOCIDA}} | {{CGA_ANTIGUEDAD_TEXTO}} | {{CGA_FECHA_CATEGORIA}} |
+| {{N}} | {{TRAB_NOMBRE}} | {{ANTIGUEDAD_FECHA_RECONOCIDA}} | {{CGA_ANTIGUEDAD_TEXTO}} | {{CGA_FECHA_CATEGORIA}} |
 
 **Objeciones.** Si no está de acuerdo con su antigüedad o con su categoría, puede presentar su objeción a más tardar el {{CGA_FECHA_LIMITE_OBJECION}}, en su portal electrónico o por escrito ante cualquier integrante de la Comisión. Indique qué dato es incorrecto y acompañe los documentos que tenga. Si no está conforme con la resolución, puede recurrirla ante el Tribunal laboral competente.
 
@@ -127,7 +127,7 @@ La Comisión Mixta del Cuadro General de Antigüedades formula este cuadro con f
 | Dato | Contenido |
 | --- | --- |
 | Folio | {{CGA_OBJ_FOLIO}} |
-| Persona trabajadora | {{PERSONA_NOMBRE}} |
+| Persona trabajadora | {{TRAB_NOMBRE}} |
 | Versión del cuadro | {{CGA_VERSION}} |
 | Fecha de la objeción | {{CGA_OBJ_FECHA}} |
 | Fecha de la resolución | {{CGA_OBJ_FECHA_RESOLUCION}} |
@@ -149,9 +149,9 @@ La Comisión Mixta del Cuadro General de Antigüedades formula este cuadro con f
 
 Recibí esta resolución el {{CGA_OBJ_FECHA_ENTREGA}}. Mi firma acredita la entrega, no mi conformidad.
 
-Firma de {{PERSONA_NOMBRE}}: ______________________
+Firma de {{TRAB_NOMBRE}}: ______________________
 
-[SI NEGATIVA_FIRMA = Sí]La persona trabajadora no quiso firmar. Constan la entrega y su negativa ante {{TESTIGO1_NOMBRE}} y {{TESTIGO2_NOMBRE}}, que firman.[FIN SI]
+[SI NEGATIVA_FIRMA = Sí]La persona trabajadora no quiso firmar. Constan la entrega y su negativa ante {{TESTIGO_1_NOMBRE}} y {{TESTIGO_2_NOMBRE}}, que firman.[FIN SI]
 
 ## 5. Impacto en el sistema
 
@@ -169,7 +169,7 @@ Firma de {{PERSONA_NOMBRE}}: ______________________
 | CGA_VERSION, CGA_VERSION_ANTERIOR, CGA_AJUSTADO, CGA_CATEGORIA, CGA_ANTIGUEDAD_TEXTO, CGA_FECHA_CATEGORIA, CGA_FECHA_LIMITE_OBJECION | Sistema | Calculadas; la categoría es el puesto y su fecha sale de la última versión de condiciones | CGA-2 |
 | CGA_OBJ_FOLIO, CGA_OBJ_FECHA, CGA_OBJ_FECHA_RESOLUCION, CGA_OBJ_FECHA_ENTREGA, CGA_OBJ_TEXTO, CGA_OBJ_DOCUMENTOS, CGA_OBJ_RESULTADO, CGA_OBJ_CORRECCION, CGA_OBJ_RAZONES, CGA_OBJ_POSTURAS | Evento | Folio del sistema; resultado: Procedente · Improcedente · Sin acuerdo; razones obligatorias; corrección obligatoria con Procedente; posturas obligatorias con Sin acuerdo | CGA-3 |
 
-**Se leen, no se capturan:** RAZON_SOCIAL, RFC, DOMICILIOS_CENTROS_TRABAJO, SINDICATO, SINDICATO_NOMBRE, DESIGNACION_OBRERA, FECHA_JORNADA_ELECCION, REPRESENTANTE_LEGAL_NOMBRE, CMRIT_DURACION_CARGO_ANIOS, FECHA_INICIO, REINGRESO_ALERTA_DIAS y CENTRO_NOMBRE.
+**Se leen, no se capturan:** PATRON_RAZON_SOCIAL, PATRON_RFC, DOMICILIOS_CENTROS_TRABAJO, SINDICATO, SINDICATO_NOMBRE, DESIGNACION_OBRERA, FECHA_ELECCION, REP_NOMBRE, CMRIT_DURACION_CARGO_ANIOS, FECHA_INICIO, REINGRESO_ALERTA_DIAS, CENTRO_NOMBRE y TRAB_NOMBRE. **Bloque de negativa a firmar (CGA-3), igual que en permisos y licencias:** NEGATIVA_FIRMA (evento, Sí/No; No por omisión), TESTIGO_1_NOMBRE y TESTIGO_2_NOMBRE (evento; obligatorios con Sí). FECHA_ELECCION es la fecha de la jornada en que se eligió (la segunda, si la hubo).
 
 **Cambios en otros documentos (aprobados por el usuario el 21/12/2026):** aviso de privacidad, 3 k) (paquete, cambio 41); kit de PTU v1.5, COMISIONES_ELECCION; plan anual v1.2, fila RH-CGA. No cambian el contrato, el RIT ni los cálculos de los módulos 4 y 11.
 
