@@ -1,6 +1,6 @@
 # Constancia de aptitud y de resultado (COMP-EA)
 
-Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.1 (21/12/2026) · Estado: v1.0 **aprobada por el usuario en revisión final el 15/12/2026**; el cambio de la v1.1 es **provisional** hasta su revisión final.
+Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.1 (21/12/2026) · Estado: **aprobada por el usuario en revisión final**: v1.0, el 15/12/2026; v1.1, el 21/12/2026.
 
 **Origen:** corte 3, versión final, del hilo 4, sección VII.3 (`axia-compliance/cortes/Corte - Política de exámenes médicos y alcohol y drogas.md`, PR 18). El análisis, los escenarios, el impacto en el sistema y las decisiones M1 a M6 siguen en el corte.
 

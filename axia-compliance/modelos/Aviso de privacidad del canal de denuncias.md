@@ -1,6 +1,8 @@
 # Aviso de privacidad del canal de denuncias
 
-Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.0 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final).
+Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.1 (21/12/2026) · Estado: aprobado por el usuario en revisión final el 15/12/2026; el domicilio que agrega la v1.1 lo decidió el usuario el 21/12/2026 (encargo de Axia NOMs), y los datos tratados y la forma de limitar su uso son **provisionales** hasta que los revise.
+
+**Cambio de la v1.1 (21/12/2026, Nota de Cerebro):** solo el aviso simplificado (VII.3.1): domicilio, datos que se tratan y cómo limitar su uso, que también pide el simplificado por medios electrónicos (LFPDPPP, art. 16, fr. II, en relación con el art. 15, fr. I, II y IV; cotejo de Axia NOMs, sin cotejo literal con el PDF). Limitar el uso se pide en el propio canal y no en AVISO_CORREO_DATOS, que suele atender RH (P8). Sin variables nuevas.
 
 **Origen:** corte 7 del hilo 1, sección VII.3 (`axia-compliance/cortes/Corte - Canal de denuncias y protocolo.md`, PR 2). Se publica en main por el encargo de Axia Plataforma del 14/12/2026 para que la plataforma genere el documento. El análisis, los escenarios y el impacto en el sistema siguen en el corte.
 
@@ -20,7 +22,7 @@ Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización de
 
 #### VII.3.1 Aviso simplificado (en el formulario, antes de «Enviar»)
 
-**Aviso de privacidad.** {{PATRON_RAZON_SOCIAL}} es responsable de los datos de esta denuncia. Los usa solo para recibirla, investigarla, adoptar las medidas que correspondan y dar seguimiento, en cumplimiento de sus obligaciones legales. Puede denunciar sin identificarse. Su identidad no se revela a la persona denunciada ni a la Empresa sin su consentimiento. Incluya solo los datos de otras personas que sean necesarios para entender los hechos. Consulte el aviso de privacidad integral aquí [enlace].
+**Aviso de privacidad.** {{PATRON_RAZON_SOCIAL}}, con domicilio en {{PATRON_DOMICILIO}}, es responsable de los datos de esta denuncia: los hechos que describa, las pruebas que acompañe, los datos de las personas involucradas y, si decide identificarse, su nombre y su medio de contacto. Pueden incluir datos sensibles, como los relativos a la salud o la vida sexual. Los usa solo para recibirla, investigarla, adoptar las medidas que correspondan y dar seguimiento, en cumplimiento de sus obligaciones legales. Puede denunciar sin identificarse. Su identidad no se revela a la persona denunciada ni a la Empresa sin su consentimiento. Incluya solo los datos de otras personas que sean necesarios para entender los hechos. Para limitar el uso o la divulgación de sus datos, pídalo por este mismo canal con su folio. Consulte el aviso de privacidad integral aquí [enlace].
 
 #### VII.3.2 Aviso integral (página del enlace)
 
