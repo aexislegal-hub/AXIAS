@@ -1,12 +1,14 @@
 # Corte — Política de vehículos
 
-Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», cuarta en el orden O1; ergonomía se pospone hasta el módulo de la NOM-036-1) · Corte 1 · 22/12/2026 · Estado: **propuesta para revisión del usuario**. VH1 a VH4 pendientes; el texto ya lleva la opción recomendada de cada una.
+Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», cuarta en el orden O1; ergonomía se pospone hasta el módulo de la NOM-036-1) · Corte 2 · 22/12/2026 · Estado: **propuesta para revisión del usuario**. VH1 a VH4 pendientes; el texto ya lleva la opción recomendada de cada una.
+
+**Cambios del corte 2 (22/12/2026):** cotejo con una política de vehículos de otra empresa que el usuario compartió como referencia de estructura. Se incorporan tres temas: limpieza y combustible al devolver (3.5), intercambio de piezas y placas (6.4) y pérdida total (E19). La tabla de III explica lo que no se toma. La carátula común con logo, versión e historial de cambios la diseña otro hilo y se adopta cuando el usuario la apruebe.
 
 **Encargo:** redactar la política de vehículos, con alcance, documentos y decisiones, sin repetir las pausas ni el descanso entre jornadas de COMP-PF ni entrar en viáticos.
 
 **Fuentes del repositorio leídas:** `mapa.md` v1.24 y `registro-de-decisiones.md` v1.25; RIT v2.1 (`axia-rh/especificaciones/rit.md`: arts. 4, 9, 27, 44 a 51, 56, 59 a 62, 76 a 83; catálogo de conductas; FD-5); paquete de contratación (carta responsiva, anexo de inventario y aviso de privacidad integral); permisos y licencias (evento D4 y SUS-2); COMP-TI, COMP-EM v1.1, COMP-AN y COMP-PF; cortes de vestimenta y de fatiga; diccionario v1.31 (búsqueda de VEHIC, LICENCIA_, COMPLIANCE_VH, _VR y _VG: solo existe VEHICULOS_ASIGNADOS).
 
-**Nomenclatura:** VH1 a VH4, decisiones; PV-1 a PV-13, propuestas; E1 a E18, escenarios; C15, contradicción que se propone registrar.
+**Nomenclatura:** VH1 a VH4, decisiones; PV-1 a PV-13, propuestas; E1 a E19, escenarios; C15, contradicción que se propone registrar.
 
 **Documentos de este corte:** la política **COMP-VH** («Política de vehículos», nombre que usa el art. 50 del RIT), el formato **COMP-VR** («Entrega y devolución de vehículo») y la **COMP-VG** («Guía en caso de accidente o robo»), una hoja que viaja en cada vehículo. El uso de vehículos compartidos, las multas, las fallas y los accidentes son registros de la Plataforma, sin formato impreso.
 
@@ -98,6 +100,10 @@ Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», c
 | Rastreo «en todo momento y para cualquier fin» | Finalidad indeterminada; invalida el dato que se quiere usar |
 | Sanciones propias por kilómetros o velocidad | Solo salen del catálogo del Reglamento |
 | Cámaras dentro de la cabina, audio y sensores de somnolencia | Fuera. Si un cliente los usa, requieren su propia regla, aviso de privacidad y valoración de datos sensibles |
+| (Referencia) Multa interna por día si el vehículo no se guarda en la empresa | Prohibida por el art. 107 de la LFT, cualquiera que sea su causa. Se atiende como uso no autorizado |
+| (Referencia) La última persona que usó el vehículo paga las fallas no reportadas; quien no denuncia en 24 horas repone lo robado | Presume la culpa y salta la audiencia. Se sustituye por 3.3, 7.5 y 9.2 |
+| (Referencia) Considerar «depositario» a quien conduce | El vehículo es una herramienta de trabajo; la etiqueta no agrega un cobro válido y contradice el art. 134, fr. VI |
+| (Referencia) Licencia federal y pruebas psicosomáticas para todos | La licencia federal solo se exige en autotransporte federal; los exámenes van en COMP-EM |
 | Repetir las pausas y la prueba de alcohol | Ya están en COMP-PF y COMP-EM |
 
 ---
@@ -144,6 +150,7 @@ Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», c
 | E16 | Incapacidad con el vehículo en su casa | La Empresa lo recoge; no se le pide que lo devuelva conduciendo |
 | E17 | Terminación de la relación y no devuelve el vehículo | Requerimiento escrito, consulta del GPS y, según el caso, acciones civiles o penales con asesoría. No se retiene el finiquito como presión |
 | E18 | Robo con violencia | No responde. Si el reporte resulta falso, es falta de probidad (conducta 59) |
+| E19 | Pérdida total | Se investigan las causas (7.4) y, solo si hay indicios de negligencia, la responsabilidad (9.2). Lo que indemniza la aseguradora no se cobra; el resto tiene el tope legal de un mes de salario |
 
 ---
 
@@ -218,6 +225,8 @@ c) tenga el vehículo asignado o registrado a su nombre para ese viaje.
 
 3.4. La persona devuelve el vehículo, con sus llaves, documentos y accesorios, cuando la Empresa lo solicite, cuando deje de necesitarlo para sus funciones y, a más tardar, el último día que labore. Durante vacaciones, licencias o incapacidades la Empresa puede pedir su devolución o recogerlo. A quien esté incapacitado no se le pide que lo conduzca para devolverlo.
 
+3.5. El vehículo se entrega sin basura ni objetos personales y, si es compartido, con el nivel de combustible que indique el responsable de vehículos. La limpieza y la carga de combustible se hacen dentro de la jornada y a cargo de la Empresa.
+
 #### 4. Uso permitido
 
 4.1. Los vehículos de la Empresa se usan solo para el trabajo. No se usan para asuntos personales, para trabajar para otras personas ni para prestar servicios de transporte o reparto ajenos a la Empresa.
@@ -266,7 +275,7 @@ e) se detiene en un lugar seguro cuando el vehículo, el clima o el camino no pe
 
 6.3. La Empresa paga y mantiene al día el mantenimiento, las placas, la tarjeta de circulación, las verificaciones, los impuestos y el seguro de cada vehículo, que cubre al menos los daños a terceros. Un vehículo sin seguro vigente no circula.
 
-6.4. La persona presenta el vehículo en las fechas de mantenimiento y no lo repara ni lo modifica sin autorización. Puede cambiar una llanta u otra pieza sencilla si sabe hacerlo y el lugar es seguro.
+6.4. La persona presenta el vehículo en las fechas de mantenimiento y no lo repara ni lo modifica sin autorización. Nadie quita, cambia ni intercambia piezas o placas entre vehículos. Puede cambiar una llanta u otra pieza sencilla si sabe hacerlo y el lugar es seguro.
 
 6.5. El combustible y las casetas se pagan con el medio que asigne la Empresa, que solo se usa para ese vehículo y con comprobante. Si la persona cubre un gasto autorizado, la Empresa se lo reembolsa contra el comprobante.
 
