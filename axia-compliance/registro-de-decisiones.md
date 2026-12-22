@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Registro de decisiones
 
-Versión 1.23 · 22/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.24 · 22/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.24 (22/12/2026, cierre del hilo 9 hecho por el hilo con autorización del Cerebro):** código de vestimenta COMP-VS y formato COMP-VA cerrados (sección 1); orden de las políticas organizacionales (O1) y decisiones W1 a W6 (sección 3); C14 (sección 4); encargos RH-19, PL-17, CYA-7 y aviso a Axia NOMs del 22/12/2026.
 
 **Cambios de la v1.23 (22/12/2026, hecho por el hilo «Atiende tus encargos» con autorización del Cerebro):** dos encargos de Axia RH del 22/12/2026 atendidos: la fecha del registro electrónico de la jornada se muestra por centro de trabajo, con la recomendación por el total de la Empresa (J7). Especificación de registro de jornada v1.2. COMP-RJ no cambia.
 
@@ -65,7 +67,8 @@ Versión 1.23 · 22/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/1
 | **Política de teletrabajo** | NOM-037 (5.2, 5.6, 5.10, 5.13) | Axia NOMs | **Adoptada sin cambios** el 13/12/2026: NOM037-PT (`axia-noms/especificaciones/anexos/nom-037/NOM-037 - Modelo de política de teletrabajo.md`). Esta línea la administra; su versión, fecha y acuses los genera la NOM-037 (NOM037_POLITICA): N037-03 los lee directamente y esta línea los lee para su catálogo, sin otro registro (21/12/2026) |
 | **Política de exámenes médicos y de prevención del consumo de alcohol y drogas** | RIT, arts. 59 a 61; NOM-030, 5.4 | Axia NOMs (COMPLIANCE_POLITICA_ADICCIONES) | **Cerrada** el 15/12/2026 (revisión final del usuario): política COMP-EM y formatos COMP-ES (registro de sospecha razonable y orden de prueba) y COMP-EA (constancia de aptitud y de resultado), v1.0 en `modelos/`; corte 3 del hilo 4 (`cortes/Corte - Política de exámenes médicos y alcohol y drogas.md`, PR 18). Un solo documento (M1). Especificación para programación v1.0 aprobada el 16/12/2026 (`especificaciones/Política de exámenes médicos y alcohol y drogas - Especificación para programación.md`, PR 20). **COMP-EM y COMP-EA v1.1 y especificación v1.1** (21/12/2026): prueba diaria de alcohol antes de iniciar el servicio y confirmación en aire espirado o sangre; la prueba diaria, solo en la política (S7). Aprobadas por el usuario en revisión final el 21/12/2026 |
 | **Política de registro de jornada** | Módulo 9 de Axia RH: la jornada cuenta desde la marca de entrada (RIT, art. 9); LFT, art. 132, fr. XXXIV, y disposiciones de la STPS (DOF 16/12/2026) | Axia RH (RIT, arts. 9, 10 y 13; módulo 9) | **Cerrada** el 18/12/2026 (revisión final del usuario): política COMP-RJ v1.0 en `modelos/`; corte 4 del hilo 5 (`cortes/Corte - Política de registro de jornada.md`, PR 21). Acuse con firma. Sin formatos. Especificación para programación v1.0 aprobada el 19/12/2026 (`especificaciones/Política de registro de jornada - Especificación para programación.md`, PR 44), con el documento COMP-RX (exención del registro). **Especificación v1.1** (21/12/2026): plazo de 15 días hábiles, ventana bloqueada y puestos exentos. **COMP-RJ v1.1** (21/12/2026): sin el 2.3 (J6). **Especificación v1.2** (22/12/2026): fecha del registro electrónico por centro (J7) |
-| **Políticas organizacionales** (vestimenta, vehículos, prevención de la fatiga, ergonomía y pausas activas, viáticos y traslados) | RIT, arts. 11, 49, 50 y 73 | Axia RH | Por diseñar |
+| **Código de vestimenta** | RIT, arts. 49 y 73, conducta 13 | Axia RH (registro de políticas; conducta 13) | **Cerrado** el 22/12/2026 (revisión final del usuario): código COMP-VS y formato COMP-VA v1.0 en `modelos/`; corte 3 en `cortes/Corte - Código de vestimenta.md` (PR 124); decisiones O1 y W1 a W6 (sección 3); C14; encargos RH-19, PL-17, CYA-7 y aviso a Axia NOMs del 22/12/2026. Falta la especificación para programación |
+| **Políticas organizacionales** (prevención de la fatiga, ergonomía y pausas activas, vehículos, viáticos y traslados) | RIT, arts. 9.5, 11 y 50 | Axia RH | Por diseñar, en ese orden (O1); un hilo por política |
 | **Cláusula del contrato con contratistas** (NOM-017: portar el equipo, recibir NOM017-CT, lista de su personal, impedir el ingreso o suspender la actividad) | NOM-017, 5.8 y 5.10 b) | Axia NOMs, Axia REPSE | **Cerrada** el 21/12/2026 (revisión final del usuario): cláusula breve COMP-CN v1.0 (`modelos/Cláusula de seguridad para contratistas (COMP-CN).md`). Sustituye al anexo largo descartado el 17/12/2026 (PR 30, sin fusionar). El expediente de subcontratación es de la línea Axia REPSE |
 | **Registro de políticas vigentes y sus acuses** | RIT, art. 4 y transitorio quinto | Axia RH (alerta de DIAS_EMISION_POLITICAS; conducta 21) | Lo lleva Axia RH; esta línea entrega el catálogo |
 
@@ -241,6 +244,22 @@ Criterios que se registran: el programa responde al art. 25 de la LGRA (siete el
 Decisiones de la especificación (18/12/2026, todas con la recomendación; textos de 11.2 aprobados): **EI1** declaración de ingreso de los puestos expuestos en el paquete de contratación, antes del contrato, con aviso si falta y sin bloqueo; los demás, dentro de 10 días hábiles desde FECHA_INICIO; **EI2** el valor «No sé» de un regalo se trata como sobre umbral y lo decide RH; **EI3** el registro de trato con autoridades cubre solo diligencias presenciales y liga las ya registradas en Axia NOMs o CYA; **EI4** el informe anual del programa se genera al aniversario de la publicación de COMP-AN.
 
 ---
+### Decisiones del hilo 9: código de vestimenta
+
+Corte 3, versión final (`cortes/Corte - Código de vestimenta.md`, PR 124). W3 y W4, decisiones propias del usuario del 22/12/2026; W1, W2, W5 y W6, con la recomendación, aprobadas el mismo día («Si, aprobadas»); revisión final del texto aprobada el mismo día («Están bien»).
+
+| # | Decisión | Consecuencias que se registran |
+|---|---|---|
+| O1 | **Orden de las políticas organizacionales:** vestimenta, prevención de la fatiga, ergonomía y pausas activas, vehículos, viáticos y traslados | Por indicación del coordinador del 22/12/2026, mientras el usuario no indique otro. Un hilo por política. Ergonomía conviene después del módulo de la NOM-036-1 de Axia NOMs (B3) |
+| W1 | **Estándar elegido por la Empresa** de cuatro cerrados (formal, casual de negocios, casual, libre con mínimos), con días casuales opcionales y puestos con uniforme | COMPLIANCE_VS_ESTANDAR, COMPLIANCE_VS_DIA_LIBRE y COMPLIANCE_VS_PUESTOS_UNIFORME (configuración propia; sin atributo de puesto de Axia RH) |
+| W2 | **Reglas iguales sin distinción por sexo**; variante de uniforme a elección y vestimenta acorde con la identidad de género sin trámite | COMP-VS 2.1, 2.3 y 7.2 |
+| W3 | **Apariencia configurable por empresa** (usuario: «que se pueda decidir por empresa») | COMPLIANCE_VS_APARIENCIA: «Libre con límites» (por omisión; solo contenido ofensivo, seguridad e higiene) o «Cubrir en atención a terceros» (puestos COMPLIANCE_VS_PUESTOS_ATENCION, solo durante la atención, cubrir sin prohibir). Riesgo de la segunda explicado una vez (LFPED, art. 1, fr. III; ADR 4865/2018): aviso en la Plataforma al elegirla. No se ofrecen prohibiciones generales |
+| W4 | **Sin mención del costo del uniforme** (usuario: «No mencionemos nada del costo») | Sin venta de piezas extra ni número de juegos. La Plataforma no genera cobros ni descuentos por uniforme; la devolución pendiente no bloquea el finiquito. No volver a plantearlo |
+| W5 | **El día del incumplimiento:** corrección en el momento u orientación registrada sin efectos disciplinarios; nadie es enviado a su casa; en seguridad, no se inicia la tarea y se da la prenda u otra tarea; reincidencia o negativa, RH decide el procedimiento del Reglamento | COMP-VS 6.2 y 10; COMPLIANCE_VS_MESES_ORIENTACION = 12 |
+| W6 | **Acuse con firma** de todas las personas, versión por versión | RH-19 a |
+
+Criterio que se registra: el código respeta J6 (no dice si el tiempo de cambio de uniforme es jornada) y el criterio de citas al RIT. La ropa que es equipo de protección queda en la NOM-017 (aviso a Axia NOMs).
+
 ### Decisiones del encargo de Axia CYA sobre el catálogo de capacitaciones
 
 Corte 2 (`cortes/Corte - Encargo de Axia CYA sobre el catálogo de capacitaciones.md`, PR 50). Los demás puntos del encargo (CA1 a CA6) aplican encargos ya aprobados y no contradicen decisiones de esta línea.
@@ -282,6 +301,7 @@ No son decisiones nuevas de esta línea: aplican lo que las otras líneas ya ten
 | C12 | RIT, art. 73: nombra «la política de regalos»; con B1 los regalos son el apartado 5 de COMP-AN | **Encargada a Axia RH** (RH-18 a, 18/12/2026). Mientras tanto, COMP-AN 1.1 dice que su apartado 5 es la política de regalos a la que se refiere el Reglamento **Resuelta** (Axia RH, 19/12/2026) |
 | C13 | Aviso de privacidad para personas trabajadoras: no cubre la declaración de intereses (datos de parientes) | **Encargada a Axia RH** (RH-18 c, 18/12/2026). COMP-DI no pide montos ni patrimonio **Resuelta** (Axia RH, 19/12/2026) |
 | C5 | RIT, art. 81.1, y conducta 43: la jefatura debe reportar las faltas graves «a Recursos Humanos y al Comité» al día siguiente. En casos del protocolo eso expone a la víctima y choca con D1 y con la decisión 37 | Propuesta del hilo 1 (P3): el registro en el canal a más tardar al día siguiente cumple el 81.1 y excluye la conducta 43. Encargo a Axia RH del 13/12/2026. **Resuelta** (Axia RH, 13/12/2026) |
+| C14 | RIT, art. 49: el uniforme o equipo necesario por seguridad es obligatorio «durante toda la jornada»; en la práctica se exige en el área o la tarea de riesgo | **Encargada a Axia RH** (RH-19 c, 22/12/2026). No bloquea: COMP-VS 6.1 dice «durante toda la tarea», lectura más favorable (art. 4) |
 
 ---
 
