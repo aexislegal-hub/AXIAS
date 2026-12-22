@@ -1,6 +1,6 @@
 # AXIA RH — MÓDULO DE VACACIONES Y AGUINALDO
 
-Especificación para programación · Versión 1.5 · 19/12/2026 (validación del contador por correo sobre la 1.4 del 21/11/2026)
+Especificación para programación · Versión 1.5 · 19/12/2026, con ajustes del 21/12/2026 (validación del contador por correo sobre la 1.4 del 21/11/2026)
 
 **Fuentes:**
 - «Corte - Módulo de vacaciones y aguinaldo» (21/11/2026).

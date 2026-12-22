@@ -1,6 +1,6 @@
 # AXIA RH — MÓDULO DE PERMISOS Y LICENCIAS
 
-Especificación para programación · Versión 1.9 · 21/11/2026
+Especificación para programación · Versión 2.0 · 21/12/2026 (verificaciones legales, lactancia e interfaz con Axia Compliance; sobre la 1.9 del 21/11/2026)
 Fuente: «AXIARH — Módulo de permisos y licencias (diseño)» (https://claude.ai/artifact/CzspqdB6hqBzpXk5r9UgKB), «Corte - Módulo de permisos y licencias», «Corte - Firma electrónica» y decisiones del usuario del 12/11/2026.
 
 **Alcance de esta versión:** la lógica completa del módulo (eventos, pantallas, estados, validaciones, plazos, alertas, efectos en otros módulos y variables) y los textos de los siete documentos y los dos registros (sección 17), revisados por el usuario. Visor de los textos: https://claude.ai/artifact/RxLxU4yPFpCGmcxiQkbftL.
@@ -39,6 +39,7 @@ Fuente: «AXIARH — Módulo de permisos y licencias (diseño)» (https://claude
 | 1.7 | 17/11/2026 | Encargos del mapa del 17/11: situaciones protegidas como alerta crítica con doble confirmación, sin bloqueo (decisión 19); B3 no computa para el aguinaldo; lectura de `SUSP_VACACIONES_GENERA` confirmada con el módulo de vacaciones; «catálogo de conductas del RIT»; `INCAPACIDAD_PARCIAL` al cerrar C2; valor «Cupo completo» de `NEGATIVA_CAUSA` (solo vacaciones); la incapacidad interrumpe las vacaciones |
 | 1.8 | 17/11/2026 | D4 con reubicación aceptada (MOD-5) sustituye a la suspensión mientras dure (decisión del usuario) |
 | 1.9 | 21/11/2026 | Encargos 7 y 8 del mapa del 20/11: faltas «por confirmar» y «confirmadas» del módulo 9; D1 y D5 como datos sensibles (decisión 32) |
+| 2.0 | 21/12/2026 | Reúne las notas de Cerebro del 21/12/2026 (las del 03 al 09/12/2026 ya venían con la 1.9). Lactancia: los 6 meses se cuentan desde el regreso al trabajo (5, validación 9; 17.3). Subsidios del IMSS e Infonavit durante ausencias (8). Fecha límite para rescindir, desde la última falta (9). Interfaz con Axia Compliance: INC-1, regreso y ausencia Sí/No (10.2). `HERRAMIENTAS_SUSPENDIDAS` se captura al emitir el LIC-3 (14.2). No cambia ningún documento impreso |
 | 1.9 (nota de Cerebro) | 21/11/2026 | INC-1 toma el salario de `SALARIO_PERSONA` (se elimina `SALARIO_DIARIO`) y `AUTORIDAD_INSPECCION` guarda solo el nombre de la autoridad (decisión P2 del diccionario único). Aplicado por Cerebro con autorización del usuario |
 | 1.9 (nota de Cerebro) | 01/12/2026 | INC-1 se dirige a «la Inspección del Trabajo competente», con texto fijo; se elimina `AUTORIDAD_INSPECCION` de la configuración de la empresa (decisión del usuario, con el mismo criterio del kit de PTU: la autoridad varía por rama y por estado del centro). Aplicado por Cerebro; pasarlo al maestro en la siguiente versión |
 
