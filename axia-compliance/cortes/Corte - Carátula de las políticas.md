@@ -1,6 +1,8 @@
 # Corte — Carátula de las políticas
 
-Hilo «Diseñar carátula de las políticas» de Axia Compliance · Corte 1 · 22/12/2026 · Estado: **propuesta para revisión del usuario**. Ningún modelo aprobado cambia hasta que el usuario apruebe la carátula.
+Hilo «Diseñar carátula de las políticas» de Axia Compliance · Corte 2 · 22/12/2026 · Estado: **en revisión del usuario**. CAR-2 decidida; CAR-1 y CAR-3 pendientes. Ningún modelo aprobado cambia hasta que el usuario apruebe la carátula.
+
+**Cambios del corte 2 (22/12/2026):** el usuario decidió CAR-2: el logo se imprime a todos los clientes de Axia Compliance que lo carguen.
 
 **Encargo del usuario (22/12/2026):** adoptar la estructura de unas políticas que adjuntó, «sobre todo la carátula que te permite identificar la fecha, versión y los datos de las actualizaciones», como la de recursos humanos, y con el logo de la empresa, como la de Orange.
 
@@ -65,7 +67,7 @@ Hilo «Diseñar carátula de las políticas» de Axia Compliance · Corte 1 · 2
 | # | Decisión | Propuesta | Por qué |
 |---|---|---|---|
 | CAR-1 [EST] | Diseño de la carátula, el encabezado y el pie | El de la muestra | Sección II |
-| CAR-2 [EST] | A qué clientes se les imprime el logo | A todos los de Axia Compliance que lo carguen. Sin logo, la carátula sale con la razón social | En Axia RH el logo se ofrece en otro nivel de servicio (decisión 18 del 26/10/2026). Esa regla es de los documentos de Axia RH y no cambia |
+| CAR-2 [EST] **Decidida (usuario, 22/12/2026)** | A qué clientes se les imprime el logo | A todos los de Axia Compliance que lo carguen. Sin logo, la carátula sale con la razón social | En Axia RH el logo se ofrece en otro nivel de servicio (decisión 18 del 26/10/2026). Esa regla es de los documentos de Axia RH y no cambia |
 | CAR-3 [REC] | Quiénes aparecen | «Revisó» y «Autoriza», sin «Elaboró» | «Elaboró» solo tendría dos respuestas: AEXIS, que no puede aparecer en documentos del cliente, o un área de la Empresa que no lo redactó. Un dato falso en la carátula debilita todo el documento |
 
 ## IV. En qué documentos va
