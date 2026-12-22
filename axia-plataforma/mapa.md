@@ -11,9 +11,9 @@ Prioridad: **A** = sin esto alguna línea no funciona o queda expuesta en una in
 | # | Pendiente | De quién depende |
 |---|---|---|
 | 1 | Reporte de la corrida 6: completa la sección 0 de la corrida 7 y permite armar su prompt. **Pendiente por indicación del usuario (21/12/2026)** | Usuario y programador |
-| 2 | Contrato de servicios AEXIS–cliente (registro, 7.8): condición para operar con clientes; fuera del proyecto | Usuario: quién lo redacta |
+| 2 | Contrato de servicios AEXIS–cliente (registro, 7.8): condición para operar con clientes; fuera del proyecto. **Pendiente por indicación del usuario (21/12/2026)**; mientras tanto, cada punto nuevo que lo afecte se suma al registro, 7.8 | Usuario: quién lo redacta |
 | 3 | Proveedores de correo y SMS: sin ellos no salen códigos, avisos ni enlaces. **Pendiente por indicación del usuario (21/12/2026)** | Usuario, con el programador |
-| 4 | Revisión final de las especificaciones, cuyas aprobaciones son provisionales | Usuario |
+| 4 | Revisión final de las especificaciones, cuyas aprobaciones son provisionales. **Pendiente por indicación del usuario (21/12/2026)** | Usuario |
 | 5 | Efecto de los vencimientos, SINDICALIZADO, sección de PTU y precarga del puesto (encargo del 21/12/2026) | Axia RH |
 | 6 | Preguntas de Axia CYA y Axia Compliance para la entrevista inicial (3.14) | Este Cerebro las reúne de sus especificaciones, ya publicadas; cada línea confirma |
 | 7 | Vigilancia normativa (sección 5) | Este Cerebro |
