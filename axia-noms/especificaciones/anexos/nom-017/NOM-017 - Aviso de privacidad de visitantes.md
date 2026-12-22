@@ -1,6 +1,6 @@
 # NOM-017 — Avisos de privacidad de visitantes (préstamo de equipo de protección personal) y del personal de contratistas
 
-> **Cambio del 21/12/2026 con la especificación v1.4** (encargo de Axia Compliance). Se agrega el apartado 3 bis, aviso para el personal de contratistas. Los avisos de visitantes (apartados 2 y 3) no cambian. Sin variables nuevas. **Pendiente de la aprobación del usuario.**
+> **Cambio del 21/12/2026 con la especificación v1.4** (encargo de Axia Compliance). Se agrega el apartado 3 bis, aviso para el personal de contratistas. Los avisos de visitantes (apartados 2 y 3) no cambian. Sin variables nuevas. **Aprobado por el usuario el 21/12/2026 (aprobación final).**
 
 > **Cambio del 21/12/2026, posterior a la aprobación final.** Solo cambia el aviso simplificado (apartado 2): agrega el domicilio de la Empresa, qué datos se tratan y cómo limitar su uso, que la Ley pide también en el aviso simplificado (art. 16, fr. II, en relación con el art. 15, fr. I, II y IV). El aviso integral (apartado 3) no cambia. Sin variables nuevas.
 

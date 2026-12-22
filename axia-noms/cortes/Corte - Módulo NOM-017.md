@@ -1,6 +1,6 @@
 # Corte - Módulo NOM-017 (21/12/2026, actualización 20)
 
-**Actualización 20 (21/12/2026, Cerebro):** Especificación v1.4, por el encargo de Axia Compliance del 21/12/2026 sobre contratistas. **Pendiente de la aprobación del usuario.** (1) La cláusula COMP-CN se ofrece al dar de alta al contratista y se muestra si está firmada, sin bloquear; con el contrato de Axia REPSE llega ya firmada. (2) Aviso de privacidad para el personal de contratistas, texto nuevo (3 bis del documento de avisos), que acompaña a la CT; es obligatorio, porque la Empresa recibe sus datos de su patrón. Corrige el criterio anterior, según el cual bastaba el contrato de servicios. Sin variables nuevas ni cambios en los documentos impresos o en la matriz.
+**Actualización 20 (21/12/2026, Cerebro):** Especificación v1.4, por el encargo de Axia Compliance del 21/12/2026 sobre contratistas. **Aprobada por el usuario el 21/12/2026 (aprobación final).** (1) La cláusula COMP-CN se ofrece al dar de alta al contratista y se muestra si está firmada, sin bloquear; con el contrato de Axia REPSE llega ya firmada. (2) Aviso de privacidad para el personal de contratistas, texto nuevo (3 bis del documento de avisos), que acompaña a la CT; es obligatorio, porque la Empresa recibe sus datos de su patrón. Corrige el criterio anterior, según el cual bastaba el contrato de servicios. Sin variables nuevas ni cambios en los documentos impresos o en la matriz.
 
 Antes: **Actualización 19 (21/12/2026, Cerebro):** Cambio posterior a la aprobación final, encargado por el usuario ese día: el **aviso simplificado de visitantes** agrega el domicilio de la Empresa (PATRON_DOMICILIO). Al revisarlo contra la misma regla, Cerebro agregó también qué datos se tratan y cómo limitar su uso (LFPDPPP, art. 16, fr. II, en relación con el art. 15, fr. I, II y IV). El aviso integral, los demás modelos y la especificación v1.3 no cambian: la especificación remite al documento del aviso y no repite su texto. Sin variables nuevas. Aprobado por el usuario el mismo día, junto con los encargos por el mismo hueco a Axia REPSE, Axia RH y Axia Compliance.
 
@@ -35,7 +35,7 @@ Documentos del proyecto:
 - «NOM-017 - Revisión de sencillez y flujo» (aprobada, provisional; aplicada en la v1.1).
 
 2. ESTADO
-- **Especificación v1.4 emitida el 21/12/2026.** Pendiente de la aprobación del usuario.
+- **Especificación v1.4 emitida el 21/12/2026.** Aprobada por el usuario el 21/12/2026 (aprobación final).
 - **Especificación v1.3 emitida y aprobada por el usuario el 21/12/2026; aprobación final el mismo día.** No cambia obligaciones ni documentos impresos.
 - Especificación v1.2 emitida el 18/12/2026; sus reglas nuevas, aprobadas por el usuario el 19/12/2026 (provisional); registrada el 19/12/2026. Incorporó:
   - la autorización de descuento en el NOM017-RE (decisión del usuario del 07/12/2026, encargo de Axia RH);
