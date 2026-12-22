@@ -2,7 +2,7 @@
 
 **Regla común para todas las políticas v1.0** · 22/12/2026 · Hilo «Permitir que cada cliente modifique sus políticas», con autorización del Cerebro de Axia Compliance
 
-**Estado.** El usuario decidió el 22/12/2026 el alcance (MC-1) y qué pasa si el cliente insiste (MC-2). Lo demás sigue la recomendación del corte y lo confirma el usuario al autorizar la fusión del PR 133.
+**Estado.** El usuario decidió el 22/12/2026 el alcance (MC-1) y qué pasa si el cliente insiste (MC-2). Lo demás sigue la recomendación del corte y lo confirmó al autorizar la fusión del PR 133, el mismo día. También decidió que los cambios de texto se incluyen en el servicio (MC-6).
 
 **Origen:** `cortes/Corte - Cambios del cliente a las políticas.md`, corte 2. El corte guarda el análisis, los fundamentos y las alternativas; en las reglas rige este archivo.
 
@@ -211,5 +211,5 @@ La Empresa vuelve al texto base cuando quiera: el cambio pasa a Sustituido en la
 ## 13. Pendientes
 
 - **Tablas de marcas.** COMP-VS y COMP-VT: hechas en el corte, sección VI; pasan a su especificación. COMP-PF y COMP-VH: con su especificación. COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ y COMP-HJ: Nota de Cerebro en su especificación. Mientras tanto aplica 2.3.
-- **Cobro (MC-6):** el usuario decide si los cambios de texto se incluyen en el servicio o se cobran aparte. No detiene la programación.
+- **Cobro (MC-6):** resuelto el 22/12/2026. Los cambios de texto se incluyen en el servicio; la solicitud de cambio no lleva cotización, cobro ni autorización de costo.
 - **Factibilidad** de la plantilla por numeral: programador.
