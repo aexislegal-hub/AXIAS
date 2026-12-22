@@ -75,7 +75,7 @@ Fecha: 18/12/2026 · Hilo de F5 de Axia REPSE: «Expediente de materialidad» ·
 ### II.4 Datos personales en la evidencia
 
 - **[H]** Listas de asistencia, registros de acceso, fotografías y reportes pueden contener datos de personas trabajadoras. Su tratamiento para acreditar el cumplimiento de obligaciones legales (fiscales y laborales) tiene base en la ley ✔ (hilo F4, II.5), pero sigue sujeto a finalidad y minimización.
-- **[R]** F5 no pide datos biométricos, geolocalización de personas ni fotografías de personas; la Empresa puede cargar fotografías de trabajos o instalaciones. Las listas se limitan al personal asignado al contrato. La entrega del expediente al Cliente (F5-5) excluye nómina, NSS, CURP y salario.
+- **[R]** F5 no pide datos biométricos, geolocalización de personas ni fotografías de personas; la Empresa puede cargar fotografías de trabajos o instalaciones. Las listas se limitan al personal asignado al contrato. La entrega del expediente al Cliente (F5-5) excluye nómina, NSS, CURP y salario. *Nota de Cerebro (21/12/2026, C-12): los nombres del personal van solo con su autorización, salvo inspección o requerimiento informado (especificación de F5, 8).*
 
 ---
 

@@ -1,6 +1,6 @@
 # AXIA REPSE — F2. Contratos de servicios especializados
 
-Especificación para programación · versión 1.6 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE; la mantiene el Cerebro (C-3). **Aprobaciones del usuario provisionales hasta su revisión final.**
+Especificación para programación · versión 1.7 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE; la mantiene el Cerebro (C-3). **Aprobaciones del usuario provisionales hasta su revisión final.**
 
 **Fuentes:** corte F2 (`axia-repse/cortes/Corte - F2 Contratos.md`, VI, con las notas de Cerebro del 18, 19 y 20/12/2026); registro, D2, D5, D7, D8, F2-1 a F2-10 y F2-R (R1 a R7); F3-R (R1); respuestas de Axia Plataforma del 19/12/2026 (firma con dos firmantes). **Lee primero** `00-base-comun-axia-repse.md` y `F1-registro.md` (REPSE_ESTADO).
 
@@ -13,6 +13,8 @@ Especificación para programación · versión 1.6 · 21/12/2026 · Hilo «Redac
 **Nota de Cerebro (21/12/2026, C-7), versión 1.5:** Axia RH atendió sus encargos: se quitan las capturas provisionales de 1.4 y se agrega «Asignar personas». **Ningún texto del contrato ni de los convenios cambia.**
 
 **Nota de Cerebro (21/12/2026, C-10), versión 1.6:** por decisión del usuario, la entrega «Cédula del SUA limitada» se ofrece al registrar el contrato; qué lleva y cuándo se envía, en F4, 4.5.
+
+**Nota de Cerebro (21/12/2026, C-12), versión 1.7:** la lista del personal y la cédula limitada solo incluyen a quien autorizó su entrega (F4, 4.5); la pantalla lo avisa al marcarlas (1.2) y el Anexo C de CS-1 lo dice, con aprobación del usuario (10.1; versión 6 del modelo).
 
 **Alcance:** el contrato de servicios u obras especializadas como **entidad única de la línea** (REPSE_CONTRATOS), en sus dos posiciones; las reglas de la posición Prestadora; el modelo de la Empresa y sus convenios (textos, sección 10). Las reglas propias de la posición Contratante (verificación del Proveedor, Anexo REPSE del contratante, visto bueno) están en `F3-contratante.md`, que usa esta misma entidad.
 
@@ -54,7 +56,7 @@ Especificación para programación · versión 1.6 · 21/12/2026 · Hilo «Redac
 | Campo | Variable | Tipo | Validación |
 |---|---|---|---|
 | Tercero en la ejecución (F2-4) | REPSE_CONTRATO_TERCERO | No · Sí, servicio distinto · Sí, mismo servicio | Obligatoria, sin valor por omisión |
-| Entregas al Cliente (F2-8) | REPSE_CONTRATO_ENTREGAS | Legales (fijas, siempre) y contractuales marcadas una por una: opiniones de cumplimiento · acuses del ICSOE y del SISUB · lista del personal asignado · cédula del SUA limitada · otra (REPSE_CONTRATO_ENTREGA_OTRA, texto, con REPSE_CONTRATO_ENTREGA_OTRA_PERIODICIDAD: mensual, bimestral, a solicitud) | Periodicidad obligatoria si se marca «otra». «Cédula del SUA limitada»: contenido y condiciones de envío en F4, 4.5. Junto a «otra» se muestra: «Si lleva datos de personas trabajadoras, solo puede incluir nombre, puesto, actividad y la identificación necesaria para el acceso.» |
+| Entregas al Cliente (F2-8) | REPSE_CONTRATO_ENTREGAS | Legales (fijas, siempre) y contractuales marcadas una por una: opiniones de cumplimiento · acuses del ICSOE y del SISUB · lista del personal asignado · cédula del SUA limitada · otra (REPSE_CONTRATO_ENTREGA_OTRA, texto, con REPSE_CONTRATO_ENTREGA_OTRA_PERIODICIDAD: mensual, bimestral, a solicitud) | Periodicidad obligatoria si se marca «otra». «Cédula del SUA limitada»: contenido y condiciones de envío en F4, 4.5. Al marcar la lista o la cédula se muestra: «Solo incluirá a las personas que autoricen su entrega.» Junto a «otra» se muestra: «Si lleva datos de personas trabajadoras, solo puede incluir nombre, puesto, actividad y la identificación necesaria para el acceso.» |
 | No contratación | REPSE_CONTRATO_NO_CONTRATACION | Sí/No | Por omisión Sí |
 | Coordinador | REPSE_CONTRATO_COORDINADOR | Persona trabajadora de la Empresa | Persona activa con REPSE_APLICA = Sí |
 | Responsable del servicio por el Cliente (da la conformidad mensual) | REPSE_CONTRATO_CONTACTO | Nombre, cargo y correo | Correo con formato |
@@ -272,7 +274,7 @@ El contrato no contiene datos de personas trabajadoras salvo el nombre del coord
 
 ## 10. Textos
 
-*Nota de Cerebro (21/12/2026, C-4): el usuario desechó el CS-1 de la versión 1.0 y aprobó como modelo de la prestadora su propio contrato base adaptado (versión 4, 21/12/2026). 10.1 lo transcribe completo. El mismo día aprobó tres correcciones: 5.1.3 remite a la CARÁTULA, 32.1 (y el párrafo final) admite la firma electrónica avanzada y se corrigen erratas en II.1, 5.1.3, 8.2, 9.2 y 23.1. El archivo de origen es `axia-repse/Contrato de servicios especializados v5 - limpio.docx` de los archivos del proyecto. 10.2 se ajusta a él; 10.3 se eliminó (C-5). El texto anterior queda en el historial del repositorio.*
+*Nota de Cerebro (21/12/2026, C-4): el usuario desechó el CS-1 de la versión 1.0 y aprobó como modelo de la prestadora su propio contrato base adaptado (versión 4, 21/12/2026). 10.1 lo transcribe completo. El mismo día aprobó tres correcciones: 5.1.3 remite a la CARÁTULA, 32.1 (y el párrafo final) admite la firma electrónica avanzada y se corrigen erratas en II.1, 5.1.3, 8.2, 9.2 y 23.1. El archivo de origen es `axia-repse/Contrato de servicios especializados v6 - limpio.docx` de los archivos del proyecto (la versión 6 agrega el párrafo final del Anexo C, C-12). 10.2 se ajusta a él; 10.3 se eliminó (C-5). El texto anterior queda en el historial del repositorio.*
 
 Arial; sin marca AEXIS ni AXIA; genéricos, sin giros. Los plazos contractuales son del contrato y quedan fijos en el texto. En los textos de esta sección, «EL PRESTADOR» es la Empresa y «EL CLIENTE» es el Cliente: es la denominación del contrato del usuario y se conserva.
 
@@ -698,6 +700,10 @@ El sistema inserta las páginas del PDF que la Empresa cargó en Registro (F1, 1
 > | [SI REPSE_CONTRATO_ENTREGAS incluye Lista del personal]Lista del personal asignado a este CONTRATO, con nombre, puesto y actividad | Mensual[FIN SI] |
 > | [SI REPSE_CONTRATO_ENTREGAS incluye Cédula]Cédula de determinación de cuotas obrero-patronales, limitada al personal asignado a este CONTRATO | Mensual[FIN SI] |
 > | [POR CADA OTRA ENTREGA]{{REPSE_CONTRATO_ENTREGA_OTRA}} | {{REPSE_CONTRATO_ENTREGA_OTRA_PERIODICIDAD}}[FIN POR CADA OTRA ENTREGA][FIN SI] |
+>
+> [SI REPSE_CONTRATO_ENTREGAS incluye Lista del personal, Cédula u Otra]La documentación de la tabla anterior que contenga datos de personas trabajadoras del PRESTADOR incluye solo a quienes autorizaron su entrega y no muestra salarios ni importes por persona. La falta de autorización de una persona no constituye incumplimiento del PRESTADOR ni afecta la entrega de la documentación que exigen las disposiciones fiscales.[FIN SI]
+
+*Nota de Cerebro (21/12/2026, C-12): el usuario aprobó agregar el párrafo final (versión 6 de CS-1). Lo demás del contrato no cambia.*
 
 Se llena solo: al registrar el contrato, la pantalla muestra cuatro casillas (opiniones, acuses, lista del personal, cédula) y «Otro» con su periodicidad. Solo se imprimen los renglones marcados.
 
@@ -953,7 +959,6 @@ Las de 1.1, 1.2 y 1.4 con su tipo y validación. Además:
 | Corte F2, VII.4: criterio oficial sobre la subcontratación en cadena | Alerta sin bloqueo (F2-4). Si aparece un criterio que confirme la prohibición, es hecho nuevo para replantear el bloqueo |
 | Corte F2, VII.5: criterio para la actividad preponderante | Ambas fuentes y análisis del responsable |
 | Firma con varios firmantes | Autógrafa con escaneo |
-| Aviso de privacidad de Axia RH: no prevé la cédula del SUA (encargo del 21/12/2026) | La opción se ofrece y se imprime en el Anexo C; el envío espera a que el aviso publicado la mencione (F4, 4.5) |
 | **CS-1, 19.1 y 19.2:** el Prestador puede suspender el servicio por inactividad o falta de pago; F2 no tiene un estado para esa suspensión | El contrato conserva su estado; el responsable lo anota en el contrato y en el expediente del mes (F5) |
 | **SISUB y monto con Por evento** (corte F4, VII.2): no se ha confirmado si el informe exige el monto del contrato | La hoja muestra «Por evento» y los precios del Anexo B (F4, 10) |
 
@@ -985,6 +990,7 @@ Las de 1.1, 1.2 y 1.4 con su tipo y validación. Además:
 | 18 | Generar CS-1 sin archivo del aviso en Registro | Bloqueo «Falta el aviso de registro. Cárgalo en Registro.» |
 | 19 | Entregas: opiniones y «otra» con periodicidad bimestral | Anexo C con dos renglones; 2.2 y 6.3 lo mencionan |
 | 20 | Sin entregas contractuales | Sin Anexo C ni sus menciones; el Anexo D conserva su letra |
+| 20 bis | Entregas: solo opiniones y acuses · lista del personal | Sin el párrafo de autorización · con él |
 | 21 | Contrato de la contraparte en posición Prestadora | La plataforma no ofrece generar ningún anexo; pide el ejemplar firmado y la lista de revisión |
 | 22 | Aviso de terminación de una parte cargado con fecha de efectos | Vigente hasta esa fecha; después, Terminado y tarea de reasignar, sin CS-5 |
 | 23 | Generar CS-1 con firma autógrafa | 32.1 dice «firma autógrafa» y el cierre «en 2 originales»; no se imprime el texto de firma electrónica |
