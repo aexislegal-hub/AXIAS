@@ -1,8 +1,18 @@
 # AXIA COMPLIANCE — POLÍTICA DE REGISTRO DE JORNADA
 
-**Especificación para programación v1.0** · 19/12/2026 · Hilo 5 de Axia Compliance (registro de jornada)
+**Especificación para programación v1.1** · 21/12/2026 (v1.0, 19/12/2026) · Hilo 5 de Axia Compliance (registro de jornada)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 4, 18/12/2026; PR 21 y PR 36): `modelos/Política de registro de jornada (COMP-RJ).md` v1.0. Esta especificación sale de ese modelo. El usuario la aprobó el 19/12/2026, con los puntos propios ER1 a ER6 (sección 13) y los textos de 11.2 y 11.3, todos con la recomendación. La redactó el hilo 5 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.1 (21/12/2026, Nota de Cerebro; encargo de Axia RH del 19/12/2026, RH-13 y RH-18 atendidos).** Van marcados «(v1.1)». Los textos del sistema que cambian son provisionales hasta la revisión final del usuario.
+
+| Sección | Cambio |
+|---|---|
+| Fuente normativa, 1.3, 5.3, 15.2 y casos 6 y 11 | El plazo de la Disposición Sexta se programa en **días hábiles**: PLAZO_ACLARACION_STPS_DIAS (15). La regla de 15.2 deja de ser transitoria |
+| 2.1, 3.1, 6 (V1 y V9) y caso 25 | COMPLIANCE_RJ_VENTANA_MIN se bloquea con RIT_VENTANA_REGISTRO = Sí; cambiarla exige una versión nueva del RIT |
+| 2.2, 3.3, 4.1, 5.2, 11.2, 12.3 y casos 26 y 27 | La pregunta incluye el uniforme y el equipo de protección obligatorio; ese tiempo se paga y no genera la explicación de la jefatura ni la conducta 5 |
+| 2.3, 6 (V4), 9.1 y caso 15 | Puesto elegible para la exención: CLASIFICACION = Confianza o PUESTO_MANDO = Sí; la exención excluye también PN-04 |
+| 1.3 y 15 | Dependencias de RH-13 atendidas; C9 y C11 resueltas en el RIT |
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -24,9 +34,9 @@
 
 **Fuente normativa** (verificada en el corte; [PV] = por verificar).
 - LFT: arts. 58, 66 a 68, 132, fr. XXXIV (DOF 01/05/2026), y transitorio quinto del decreto.
-- Disposiciones de carácter general que determinan el ámbito de aplicación y excepción del Registro Electrónico de la Jornada Laboral (STPS, DOF 16/12/2026): Cuarta, Quinta (fr. XV), Sexta, Séptima, Octava, Novena, Décima Primera y transitorio segundo. Si los «15 días» de la Sexta son naturales o hábiles: [PV]; se programan naturales.
+- Disposiciones de carácter general que determinan el ámbito de aplicación y excepción del Registro Electrónico de la Jornada Laboral (STPS, DOF 16/12/2026): Cuarta, Quinta (fr. XV), Sexta, Séptima, Octava, Novena, Décima Primera y transitorio segundo. Si los «15 días» de la Sexta son naturales o hábiles: [PV]; (v1.1) se programan **hábiles** (PLAZO_ACLARACION_STPS_DIAS, Axia RH), que es la lectura que da más plazo: si la STPS los leyera en hábiles, un plazo en naturales quedaría corto y el «Conforme» sería impugnable.
 - RIT de Axia RH: arts. 4, 9, 10, 13, 17, 18, 43, 52, 74 y Anexo C (conductas 3, 5, 21 y 45).
-- Módulo 9 de Axia RH v1.1 y sus notas de Cerebro.
+- Módulo 9 de Axia RH v1.2.
 
 ---
 
@@ -65,11 +75,11 @@
 
 | Necesita | De | Si no está |
 |---|---|---|
-| Párrafo nuevo del art. 9 del RIT depositado | Axia RH (RH-13 a y b) | RIT_VENTANA_REGISTRO = No: COMP-RJ imprime el texto sin ventana y la ventana mide 0 (0) |
-| Cómputo desde la hora pactada dentro de la ventana | Axia RH, módulo 9 (RH-13 c) | Igual que la fila anterior |
-| Subtipo «Registro fuera de la ventana» de PN-09 con la pregunta | Axia RH, módulo 9 (RH-13 d); Axia Plataforma (PL-11 b) | No hay confirmaciones: PN-09 sigue su flujo actual. El tablero muestra CMP-RJ-05 en gris |
-| Plazo de aclaración de 15 días desde el registro (C11) | Axia RH (RH-13 g) | Regla transitoria de 15.2 |
-| REGISTRO_JORNADA_EXENTO y salvedad del art. 13 | Axia RH (RH-13 i) | No se ofrece la exención (2.3); todos registran |
+| Párrafo nuevo del art. 9 del RIT depositado | Axia RH (RH-13 a y b; (v1.1) atendido el 19/12/2026, rige desde el depósito de cada cliente) | RIT_VENTANA_REGISTRO = No: COMP-RJ imprime el texto sin ventana y la ventana mide 0 (0) |
+| Cómputo desde la hora pactada dentro de la ventana | Axia RH, módulo 9 (RH-13 c; (v1.1) atendido) | Igual que la fila anterior |
+| Subtipo «Registro fuera de la ventana» (PN-09-V) con la pregunta | Axia RH, módulo 9 (RH-13 d; (v1.1) atendido); Axia Plataforma (PL-11 b) | No hay confirmaciones: PN-09 sigue su flujo actual. El tablero muestra CMP-RJ-05 en gris |
+| Plazo de aclaración de 15 días desde el registro (C11) | Axia RH (RH-13 g; (v1.1) atendido: PLAZO_ACLARACION_STPS_DIAS) | Regla de 15.2 |
+| REGISTRO_JORNADA_EXENTO y salvedad del art. 13 | Axia RH (RH-13 i; (v1.1) atendido) | No se ofrece la exención (2.3); todos registran |
 | Registro de políticas y acuses (art. 4) | Axia RH (RH-13 j) | El tablero calcula el porcentaje de firmas por su cuenta (CMP-RJ-02) |
 | Firma electrónica con código | Axia Plataforma | Firma autógrafa con escaneo cargado |
 | Constancias de capacitación | Axia CYA (CYA-4) | Captura de la fecha con evidencia cargada |
@@ -82,7 +92,7 @@
 
 | Paso | Qué pasa | Quién | Evidencia |
 |---|---|---|---|
-| 1 | Configuración: COMPLIANCE_RJ_VENTANA_MIN (15 por omisión) y COMPLIANCE_RJ_REGISTROS_EXPEDIENTE (3 por omisión). Lee de Axia RH SISTEMA_REGISTRO_NOMBRE, CHECADOR_REGISTRA_COMIDA, RIT_VENTANA_REGISTRO y CANAL_DENUNCIAS | Consultoría AEXIS con el Administrador de la Empresa | Variables con fecha y usuario |
+| 1 | Configuración: COMPLIANCE_RJ_VENTANA_MIN (15 por omisión) y COMPLIANCE_RJ_REGISTROS_EXPEDIENTE (3 por omisión). Lee de Axia RH SISTEMA_REGISTRO_NOMBRE, CHECADOR_REGISTRA_COMIDA, RIT_VENTANA_REGISTRO y CANAL_DENUNCIAS. (v1.1) Con RIT_VENTANA_REGISTRO = Sí, COMPLIANCE_RJ_VENTANA_MIN está bloqueada (V9) | Consultoría AEXIS con el Administrador de la Empresa | Variables con fecha y usuario |
 | 2 | Generación de COMP-RJ en Borrador | Sistema | Documento en Borrador |
 | 3 | Revisión y firma de la Empresa (representante legal) | Administrador de la Empresa; firma REP_NOMBRE | Estado Firmada por la Empresa |
 | 4 | Publicación en el portal de todas las Personas Trabajadoras activas | Sistema | Estado Publicada; COMPLIANCE_RJ_FECHA |
@@ -99,10 +109,11 @@ Solo con PRENOMINA_MODO = Conectado y el subtipo de RH-13 d programado.
 
 | Paso | Qué pasa | Quién | Evidencia |
 |---|---|---|---|
-| 1 | Al clasificar la importación, el módulo 9 detecta un registro fuera del horario y crea el subtipo «Registro fuera de la ventana» de PN-09 | Módulo 9 | Incidencia con fecha, marca, hora de entrada o salida del día y minutos fuera |
-| 2 | La pregunta aparece en «Mis registros» de la persona, agrupada por periodo (ER3), con TXT-RJ-PREGUNTA por cada registro y las respuestas «Sí, laboré desde esa hora» / «No, inicié labores a la hora de mi turno» (o «terminé a la hora de mi turno» en la salida) | Sistema | COMPLIANCE_RJ_CONFIRMACION en estado Pendiente; fecha límite (5.3) |
+| 1 | Al clasificar la importación, el módulo 9 detecta un registro fuera del horario y crea el subtipo «Registro fuera de la ventana» de PN-09 (PN-09-V) | Módulo 9 | Incidencia con fecha, marca, hora de entrada o salida del día y minutos fuera |
+| 2 | La pregunta aparece en «Mis registros» de la persona, agrupada por periodo (ER3), con TXT-RJ-PREGUNTA por cada registro y tres respuestas: «Sí, trabajé», «Solo me coloqué o me quité uniforme o equipo de protección obligatorio» y «No, inicié labores a la hora de mi turno» (o «terminé a la hora de mi turno» en la salida) (v1.1; la segunda es nueva) | Sistema | COMPLIANCE_RJ_CONFIRMACION en estado Pendiente; fecha límite (5.3) |
 | 3a | **Respuesta «No»:** RH puede corregir con tipo «permanencia sin labor acreditada» y la respuesta como soporte, sin borrar la marca (módulo 9, 7.3). La persona recibe un recordatorio con TXT-RJ-RECORDATORIO, salvo que se active el paso 5 | Persona; RH | Respuesta firmada con código (no repudio, Disposición Novena) |
 | 3b | **Respuesta «Sí»:** el tiempo se paga. La jefatura recibe la tarea de explicar por qué se laboró sin orden (TXT-RJ-JEFATURA). El módulo 9 sigue el flujo de PN-09 y propone la conducta 5 a quien omitió la orden | Persona; jefatura | Respuesta firmada; explicación de la jefatura |
+| 3b bis (v1.1) | **Respuesta «Solo me coloqué o me quité uniforme o equipo»:** el tiempo también se paga (RIT, art. 9). No hay tarea para la jefatura, no se propone la conducta 5 y no cuenta para la conducta 21. Si se repite en un equipo, RH recibe TXT-RJ-UNIFORME para que el horario prevea ese tiempo | Persona; RH | Respuesta firmada |
 | 3c | **Sin respuesta al vencer el plazo:** se trata como laborado; sigue PN-09 y se paga. La falta de respuesta no es falta | Sistema | Estado Sin respuesta |
 | 4 | Si el periodo llega a «Validado» con preguntas pendientes, se exporta con el tiempo como laborado. Una respuesta «No» posterior no se descuenta en automático: sigue la vía de pago en exceso del art. 28 del RIT (módulo 9, 7.3) | Módulo 9 | Ajuste en el periodo siguiente |
 | 5 | **Conducta 21:** si la persona acumula COMPLIANCE_RJ_REGISTROS_EXPEDIENTE respuestas «No» en 30 días naturales (5.2) y tiene acuse vigente, el sistema genera un expediente sugerido por la conducta 21 en lugar del recordatorio | Sistema; RH decide si lo abre | Expediente sugerido con los registros y respuestas como soporte |
@@ -119,7 +130,7 @@ Solo con PRENOMINA_MODO = Conectado y el subtipo de RH-13 d programado.
 | 2 | Validación V4 (puesto elegible) y advertencia TXT-RJ-EXENCION-RIESGO, que RH debe aceptar | Sistema | Aceptación con fecha y usuario |
 | 3 | Se genera la comunicación COMP-RX (11.1, ER2) y se pone a disposición en el portal de la persona para su firma | Sistema | Documento en estado Por firmar |
 | 4 | Firma de la persona. La exención surte efectos desde la fecha de firma; antes, la persona sigue registrando | Persona | COMP-RX firmado |
-| 5 | Desde la firma, el módulo 9 no genera PN-01, PN-02 ni PN-03 por falta de registro para esa persona (RH-13 i) | Módulo 9 | — |
+| 5 | Desde la firma, el módulo 9 no genera PN-01 a PN-04 por falta de registro para esa persona (RH-13 i; PN-04, v1.1) | Módulo 9 | — |
 | 6 | **Revocación:** RH cambia a No; se genera COMP-RX en su variante de revocación, con efectos desde el día hábil siguiente a su puesta a disposición | RH; sistema | COMP-RX de revocación |
 
 - La persona exenta que registra por su cuenta («salvo que decidan hacerlo») ve sus registros como cualquier otra, pero no recibe preguntas ni recordatorios y no se le cuenta para la conducta 21 ni la conducta 3.
@@ -130,7 +141,7 @@ Solo con PRENOMINA_MODO = Conectado y el subtipo de RH-13 d programado.
 ## 3. Pantallas
 
 ### 3.1 «Registro de jornada» (implantación; Consultoría AEXIS y Administrador de la Empresa)
-Configuración de 2.1, paso 1; estado del documento y de su versión; vista previa con lo que activa cada valor; estado de RIT_VENTANA_REGISTRO con el texto «El Reglamento con la ventana de registro no está depositado: la política se imprime sin ventana» cuando es No.
+Configuración de 2.1, paso 1; estado del documento y de su versión; vista previa con lo que activa cada valor; estado de RIT_VENTANA_REGISTRO con el texto «El Reglamento con la ventana de registro no está depositado: la política se imprime sin ventana» cuando es No. (v1.1) Cuando es Sí, el campo de la ventana aparece bloqueado con TXT-RJ-VENTANA.
 
 ### 3.2 «Mis registros» (portal de la Persona Trabajadora; pantalla del módulo 9)
 Se agrega la sección «Registros por confirmar» con las preguntas del periodo (2.2, paso 2), su fecha límite y el historial de respuestas. Para personas exentas, la leyenda TXT-RJ-EXENTA.
@@ -152,6 +163,7 @@ Bandeja de respuestas «No» por corregir; registros sin respuesta; explicacione
 | Pendiente | Paso 2 de 2.2 | Responder hasta la fecha límite |
 | Respondida «No» | Respuesta de la persona | Corrección de RH; cuenta para 5.2 |
 | Respondida «Sí» | Respuesta de la persona | Tarea de explicación de la jefatura |
+| Respondida «Uniforme o equipo» (v1.1) | Respuesta de la persona | Pago; cierre sin tarea de la jefatura |
 | Explicada | La jefatura escribe la explicación | Cierre |
 | Sin respuesta | Vence la fecha límite | Ninguna; se paga |
 | Anulada | RH carga después una TE_ORDEN previa válida, o se reclasifica el día como PN-05 o PN-07 | Ninguna |
@@ -176,11 +188,10 @@ COMPLIANCE_RJ_ACUSE_VIGENTE(persona) = Sí si la persona firmó la versión Publ
 - Si el conteo ≥ COMPLIANCE_RJ_REGISTROS_EXPEDIENTE y COMPLIANCE_RJ_ACUSE_VIGENTE = Sí: expediente sugerido por la conducta 21, con EXP_FECHA_CONOCIMIENTO_JEFATURA = fecha en que se registró la respuesta que alcanzó el umbral.
 - Después de un expediente sugerido, el conteo vuelve a cero para esa persona (ER5).
 - Sin acuse vigente, nunca expediente: solo recordatorio.
-- Las respuestas «Sí» y las «Sin respuesta» nunca cuentan para la persona.
+- Las respuestas «Sí», «Uniforme o equipo» (v1.1) y las «Sin respuesta» nunca cuentan para la persona.
 
 ### 5.3 Fecha límite de la respuesta
-- Con RH-13 g atendido: la del plazo de aclaración del art. 13.5 del RIT para ese registro, es decir, la mayor entre la fecha del registro + 15 días naturales y el cierre del periodo de pago + DIAS_ACLARACION_REGISTRO días hábiles.
-- Mientras RH-13 g no se atienda: la misma fórmula (15.2).
+*(v1.1)* La del plazo de aclaración del art. 13.5 del RIT para ese registro, que calcula el módulo 9 (7.2): la mayor entre la fecha del registro + PLAZO_ACLARACION_STPS_DIAS **días hábiles** (15) y el cierre del periodo de pago + DIAS_ACLARACION_REGISTRO días hábiles. COMP-RJ 5.2 («nunca es menor de 15 días») no cambia: el plazo programado siempre es igual o mayor.
 
 ### 5.4 Umbral de alerta por equipo (COMP-RJ 7.3)
 Por jefatura y periodo de pago: registros fuera del horario de su equipo ÷ días laborados por su equipo ≥ 10 % (COMPLIANCE_RJ_UMBRAL_EQUIPO_PCT, por omisión 10) → alerta a DIRECTOR_AREA y a RH con TXT-RJ-EQUIPO.
@@ -202,11 +213,12 @@ Por jefatura y periodo de pago: registros fuera del horario de su equipo ÷ día
 | V1 | COMPLIANCE_RJ_VENTANA_MIN entre 0 y 30 | Bloqueo al guardar |
 | V2 | COMPLIANCE_RJ_REGISTROS_EXPEDIENTE ≥ 2 | Bloqueo al guardar |
 | V3 | No se publica COMP-RJ sin SISTEMA_REGISTRO_NOMBRE | Bloqueo |
-| V4 | REGISTRO_JORNADA_EXENTO = Sí solo si el puesto tiene CLASIFICACION = Confianza o pertenece a las categorías de la Disposición Quinta, fr. XV (dirección, gerencia, administración, contraloría, auditoría, subdirección, jefatura o encargo de departamento, supervisión de área) según el atributo del organigrama de RH-13 i | Bloqueo, con el texto «Solo se puede eximir del registro al personal de confianza o con puestos de dirección, gerencia, jefatura o supervisión» |
+| V4 | REGISTRO_JORNADA_EXENTO = Sí solo si el puesto tiene CLASIFICACION = Confianza o (v1.1) PUESTO_MANDO = Sí, atributo del organigrama de Axia RH para las categorías de la Disposición Quinta, fr. XV (dirección, gerencia, administración, contraloría, auditoría, subdirección, jefatura o encargo de departamento, supervisión de área). REGISTRO_JORNADA_EXENTO es No por omisión | Bloqueo, con el texto «Solo se puede eximir del registro al personal de confianza o con puestos de dirección, gerencia, jefatura o supervisión» |
 | V5 | La explicación de la jefatura (3.3) tiene al menos 20 caracteres | No se guarda |
 | V6 | RH no puede corregir con tipo «permanencia sin labor acreditada» un registro cuya confirmación está en «Sí», «Pendiente» o «Sin respuesta», salvo con otro soporte cargado | Bloqueo |
 | V7 | La pregunta no se crea en los casos de 2.2 (orden, PN-05, PN-07, persona exenta) | — |
 | V8 | El expediente sugerido de 5.2 no se genera sin COMPLIANCE_RJ_ACUSE_VIGENTE = Sí | — |
+| V9 (v1.1) | COMPLIANCE_RJ_VENTANA_MIN no se edita con RIT_VENTANA_REGISTRO = Sí. El valor nuevo se captura en el borrador de una versión nueva del RIT y rige para COMP-RJ y el módulo 9 desde su depósito, para que la política nunca imprima una cifra distinta de la depositada | Bloqueo, con TXT-RJ-VENTANA |
 
 ---
 
@@ -252,11 +264,11 @@ Los correos nunca llevan fechas, horas, respuestas ni explicaciones (notificacio
 ## 9. Integraciones
 
 ### 9.1 Axia RH
-- **Módulo 9:** aplica la ventana (RH-13 c) con COMPLIANCE_RJ_VENTANA_MIN y RIT_VENTANA_REGISTRO; crea el subtipo de PN-09 (RH-13 d) y lee COMPLIANCE_RJ_CONFIRMACION para la corrección y el pago; calcula la fecha límite de 5.3 (RH-13 g); excluye a las personas exentas de PN-01 a PN-03 (RH-13 i).
+- **Módulo 9:** aplica la ventana (RH-13 c) con COMPLIANCE_RJ_VENTANA_MIN y RIT_VENTANA_REGISTRO; crea el subtipo de PN-09 (RH-13 d) y lee COMPLIANCE_RJ_CONFIRMACION para la corrección y el pago; calcula la fecha límite de 5.3 (RH-13 g); excluye a las personas exentas de PN-01 a PN-04 (RH-13 i). (v1.1) Todo lo anterior ya está en el módulo 9 v1.2; falta que PN-09-V reconozca la respuesta «Uniforme o equipo» sin proponer la conducta 5 (encargo a Axia RH del 21/12/2026).
 - **Registro de políticas (RH-13 j):** COMP-RJ con versión, fecha y acuses por persona; cuenta para el transitorio quinto.
 - **Expediente disciplinario:** expediente sugerido de 5.2 con la conducta 21 precargada; RH decide si abre FD-1 o FD-4. La conducta 5 a la jefatura la sigue proponiendo PN-09.
-- **Alta y organigrama:** REGISTRO_JORNADA_EXENTO y el atributo de puesto de V4 (RH-13 i); CLASIFICACION.
-- **Lee:** PERSONA_JEFATURA, DIRECTOR_AREA, AREA, PUESTO, CHECADOR_REGISTRA_COMIDA, SISTEMA_REGISTRO_NOMBRE, PRENOMINA_MODO, DIAS_ACLARACION_REGISTRO, PLANTILLA_NUM, BAJA_FECHA.
+- **Alta y organigrama:** REGISTRO_JORNADA_EXENTO y PUESTO_MANDO (V4; v1.1); CLASIFICACION.
+- **Lee:** PERSONA_JEFATURA, DIRECTOR_AREA, AREA, PUESTO, CHECADOR_REGISTRA_COMIDA, SISTEMA_REGISTRO_NOMBRE, PRENOMINA_MODO, DIAS_ACLARACION_REGISTRO, PLAZO_ACLARACION_STPS_DIAS (v1.1), PLANTILLA_NUM, BAJA_FECHA.
 
 ### 9.2 Axia CYA
 - CYA-4: curso para todas las personas que registran (al ingreso y con cada versión nueva que cambie los apartados 2, 3, 5 o 6, o con cambio de SISTEMA_REGISTRO_NOMBRE) y módulo de jefaturas (al asumir la jefatura). Entrega por persona la fecha de la última constancia para CMP-RJ-03.
@@ -294,16 +306,18 @@ Los correos nunca llevan fechas, horas, respuestas ni explicaciones (notificacio
 | COMP-RJ | Política de registro de jornada | `modelos/Política de registro de jornada (COMP-RJ).md` | Sistema, por empresa y versión | Representante legal; firma de todas las personas activas | No; versión | 5.5 |
 | COMP-RX | Comunicación de exención del registro de jornada (y su revocación) | Texto de 11.3 (ER2) | Sistema, por persona | Firma de la persona; con negativa, dos testigos | COMP-RX | 5.5 |
 
-### 11.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 19/12/2026)
+### 11.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 19/12/2026; los marcados v1.1, provisionales hasta su revisión final)
 
 | Clave | Texto |
 |---|---|
-| TXT-RJ-PREGUNTA | «El {{fecha}} registraste tu {{entrada o salida}} a las {{hora}}, {{n}} minutos {{antes de tu hora de entrada o después de tu hora de salida}}. ¿Trabajaste en ese tiempo? Tu respuesta no afecta tu derecho a aclarar tus registros ni a reclamar el tiempo que hayas trabajado.» |
+| TXT-RJ-PREGUNTA (v1.1) | «El {{fecha}} registraste tu {{entrada o salida}} a las {{hora}}, {{n}} minutos {{antes de tu hora de entrada o después de tu hora de salida}}. ¿Trabajaste, o te colocaste o te quitaste uniforme o equipo de protección obligatorio, en ese tiempo? Tu respuesta no afecta tu derecho a aclarar tus registros ni a reclamar el tiempo que hayas trabajado.» |
 | TXT-RJ-RECORDATORIO | «Gracias por confirmar. Recuerda: si llegas antes, espera en las áreas comunes y registra tu entrada [SI RIT_VENTANA_REGISTRO = Sí]dentro de los {{COMPLIANCE_RJ_VENTANA_MIN}} minutos anteriores a tu hora[FIN SI][SI RIT_VENTANA_REGISTRO = No]a partir de tu hora de entrada[FIN SI]. Registra tu salida al terminar.» |
 | TXT-RJ-JEFATURA | «{{TRAB_NOMBRE}} confirmó que trabajó el {{fecha}} de {{hora}} a {{hora}} sin orden de tiempo extraordinario. Ese tiempo se paga. Explica por qué se trabajó sin orden previa.» |
 | TXT-RJ-EQUIPO | «En el periodo {{periodo}}, el equipo de {{PERSONA_JEFATURA}} tuvo registros fuera del horario en el {{porcentaje}} % de los días trabajados. Revisa con la jefatura si hace falta emitir órdenes previas o recordar la política.» |
 | TXT-RJ-EXENTA | «La Empresa te eximió de registrar tu jornada. Puedes registrarla si lo deseas.» |
 | TXT-RJ-EXENCION-RIESGO | «Si eximes a esta persona, la Empresa no tendrá registro de su jornada para defenderse de un reclamo de tiempo extra. La exención no cambia sus límites de jornada, descansos ni tiempo extra. ¿Continuar?» |
+| TXT-RJ-VENTANA (v1.1) | «Los minutos de la ventana son los del Reglamento depositado. Para cambiarlos hay que depositar una versión nueva del Reglamento.» |
+| TXT-RJ-UNIFORME (v1.1) | «En el periodo {{periodo}}, {{n}} personas del equipo de {{PERSONA_JEFATURA}} registraron fuera de su horario para colocarse o quitarse uniforme o equipo de protección. Ese tiempo se paga. Revisa si el horario debe incluirlo.» |
 
 ### 11.3 Texto de COMP-RX (ER2; aprobado por el usuario el 19/12/2026)
 
@@ -326,7 +340,7 @@ Los correos nunca llevan fechas, horas, respuestas ni explicaciones (notificacio
 ## 12. Variables
 
 ### 12.1 Reutilizadas (sin cambios)
-PATRON_RAZON_SOCIAL, REP_NOMBRE, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_TRAB, LUGAR_FIRMA, FECHA_FIRMA, DOC_FOLIO, DOC_FOLIO_TIPO, TRAB_NOMBRE, PUESTO, AREA, PERSONA_JEFATURA, DIRECTOR_AREA, PLANTILLA_NUM, BAJA_FECHA, CANAL_DENUNCIAS, SISTEMA_REGISTRO_NOMBRE, CHECADOR_REGISTRA_COMIDA, PRENOMINA_MODO, DIAS_ACLARACION_REGISTRO, REGISTRO_CONSERVACION_ANIOS, ANIOS_CONSERVACION_DISCIPLINARIOS, TE_ORDEN, EXP_FECHA_CONOCIMIENTO_JEFATURA, CLASIFICACION (Base · Confianza).
+PATRON_RAZON_SOCIAL, REP_NOMBRE, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_TRAB, LUGAR_FIRMA, FECHA_FIRMA, DOC_FOLIO, DOC_FOLIO_TIPO, TRAB_NOMBRE, PUESTO, AREA, PERSONA_JEFATURA, DIRECTOR_AREA, PLANTILLA_NUM, BAJA_FECHA, CANAL_DENUNCIAS, SISTEMA_REGISTRO_NOMBRE, CHECADOR_REGISTRA_COMIDA, PRENOMINA_MODO, DIAS_ACLARACION_REGISTRO, REGISTRO_CONSERVACION_ANIOS, ANIOS_CONSERVACION_DISCIPLINARIOS, TE_ORDEN, EXP_FECHA_CONOCIMIENTO_JEFATURA, CLASIFICACION (Base · Confianza). (v1.1) PUESTO_MANDO y PLAZO_ACLARACION_STPS_DIAS (Axia RH).
 
 ### 12.2 Del corte (VIII), ya pedidas en PL-11 y RH-13
 COMPLIANCE_RJ_VERSION, COMPLIANCE_RJ_FECHA, COMPLIANCE_RJ_VENTANA_MIN, COMPLIANCE_RJ_REGISTROS_EXPEDIENTE, RIT_VENTANA_REGISTRO, REGISTRO_JORNADA_EXENTO.
@@ -338,7 +352,7 @@ COMPLIANCE_RJ_VERSION, COMPLIANCE_RJ_FECHA, COMPLIANCE_RJ_VENTANA_MIN, COMPLIANC
 | COMPLIANCE_RJ_ACUSE | Evento, por persona y versión | Fecha y hora; versión | Una por persona y versión |
 | COMPLIANCE_RJ_ACUSE_VIGENTE | Calculada, por persona | Sí/No | 5.1 |
 | COMPLIANCE_RJ_APARTADOS_CAMBIADOS | Evento, por versión | Lista de apartados | La llena el sistema |
-| COMPLIANCE_RJ_CONFIRMACION | Evento, por registro | Estado (4.1); respuesta; fecha y hora; fecha límite; explicación de la jefatura | 2.2 |
+| COMPLIANCE_RJ_CONFIRMACION | Evento, por registro | Estado (4.1); respuesta (Sí · Uniforme o equipo · No; la segunda, v1.1); fecha y hora; fecha límite; explicación de la jefatura | 2.2 |
 | COMPLIANCE_RJ_UMBRAL_EQUIPO_PCT | Configuración propia (empresa) | Porcentaje | 1 a 100; 10 por omisión |
 | COMPLIANCE_RJ_EXENCION_RIESGO | Evento, por persona | Aceptación de RH con fecha y usuario | 2.3, paso 2 |
 
@@ -371,10 +385,10 @@ Además, los textos de 11.2 y 11.3 (aprobados el 19/12/2026).
 
 | # | Choque | Propuesta |
 |---|---|---|
-| 15.1 | Módulo 9, 4.1: la marca anticipada cuenta siempre como jornada | RH-13 c. Mientras tanto, RIT_VENTANA_REGISTRO = No y la ventana mide 0; todo registro antes de la hora es «fuera del horario» y se pregunta (2.2) |
-| 15.2 | C11: el art. 13.5 del RIT da 5 días hábiles desde el cierre; la Disposición Sexta, 15 días desde el registro | RH-13 g. **Regla transitoria** desde el 1/01/2027: la fecha límite de la pregunta es la de 5.3, y el módulo 9 no marca un registro como «Conforme» antes de los 15 días naturales desde la fecha del registro, aunque el periodo ya esté exportado (las aclaraciones posteriores al cierre generan ajuste del periodo siguiente, módulo 9, 8.3) |
+| 15.1 | Módulo 9, 4.1: la marca anticipada cuenta siempre como jornada | (v1.1) **Resuelto** en el módulo 9 v1.2 (RH-13 c). Mientras el cliente no deposite el RIT con la ventana, RIT_VENTANA_REGISTRO = No y la ventana mide 0; todo registro antes de la hora es «fuera del horario» y se pregunta (2.2) |
+| 15.2 | C11: el art. 13.5 del RIT daba 5 días hábiles desde el cierre; la Disposición Sexta, 15 días desde el registro | (v1.1) **Resuelto** (RH-13 g): el art. 13.5 remite al plazo de la STPS. Regla permanente: la fecha límite es la de 5.3 y el módulo 9 no marca un registro como «Conforme» antes de PLAZO_ACLARACION_STPS_DIAS **días hábiles** desde su fecha, aunque el periodo ya esté exportado (las aclaraciones posteriores al cierre generan ajuste del periodo siguiente, módulo 9, 8.3) |
 | 15.3 | Módulo 9, PN-09: lo no corregido antes de «Validado» se paga; una respuesta «No» posterior no puede descontar en automático | Se respeta: 2.2, paso 4, remite al art. 28 del RIT |
-| 15.4 | RIT, art. 13 y conducta 3: «cada persona trabajadora registrará» | RH-13 i (salvedad). Mientras tanto no se ofrece la exención (1.3) |
+| 15.4 | RIT, art. 13 y conducta 3: «cada persona trabajadora registrará» | (v1.1) **Resuelto** (RH-13 i): el art. 13 tiene la salvedad. Rige desde el depósito del RIT; antes no se ofrece la exención (1.3) |
 | 15.5 | Modo Solo archivo: sin efectos en otros módulos | Sin confirmaciones ni conteo (1.1) |
 
 ---
@@ -390,17 +404,17 @@ Calendario: el 01/01/2027 es viernes. Días hábiles de lunes a viernes. Turno d
 | 3 | RIT_VENTANA_REGISTRO = No; entrada 08:50 | Fuera del horario (ventana 0): pregunta |
 | 4 | Salida 17:40 con ventana | Dentro: se computa hasta 17:30; sin pregunta |
 | 5 | Salida 18:10 con TE_ORDEN capturada a las 16:00 por 1 hora | Sin pregunta (V7); PN-08 |
-| 6 | Registro del lunes 11/01/2027 | Fecha límite: mayor entre 26/01/2027 (15 naturales) y 22/01/2027 (cierre domingo 17/01 + 5 hábiles) = 26/01/2027 |
+| 6 (v1.1) | Registro del lunes 11/01/2027 | Fecha límite: mayor entre 02/02/2027 (15 días hábiles; el lunes 01/02/2027 es descanso obligatorio y no cuenta) y 22/01/2027 (cierre domingo 17/01 + 5 hábiles) = 02/02/2027 |
 | 7 | La persona responde «No» al caso 2 | RH puede corregir con «permanencia sin labor acreditada»; recordatorio TXT-RJ-RECORDATORIO; conteo 1 |
 | 8 | Tercera respuesta «No» el 25/01/2027, con las otras el 11 y el 18/01 | Conteo 3 en 30 días: expediente sugerido por la conducta 21, sin recordatorio; conteo a 0 (ER5) |
 | 9 | Igual que 8, pero la persona no ha firmado la política | Sin expediente (V8); recordatorio |
 | 10 | La persona responde «Sí» | Se paga; tarea a la jefatura con TXT-RJ-JEFATURA; PN-09 propone conducta 5 a la jefatura |
-| 11 | La persona no responde al 26/01/2027 | Sin respuesta: se paga; no cuenta |
+| 11 (v1.1) | La persona no responde al 02/02/2027 | Sin respuesta: se paga; no cuenta |
 | 12 | Periodo validado el 19/01 con pregunta pendiente; «No» el 21/01 | Ya se pagó; no hay descuento automático; RH sigue el art. 28 |
 | 13 | Día con PN-07 en el centro | Sin preguntas ese día |
 | 14 | Jefatura abre su bandeja | Ve solo las «Sí» por explicar; no ve las «No» ni el conteo |
-| 15 | RH marca exención a una persona con puesto «Auxiliar administrativo» sin atributo de V4 | Bloqueo V4 |
-| 16 | Exención de una «Gerente de ventas»; RH acepta la advertencia; la persona firma el 15/01/2027 | Desde el 15/01 sin PN-01 a PN-03 ni preguntas; antes, todo igual |
+| 15 | RH marca exención a una persona con puesto «Auxiliar administrativo», de base y con PUESTO_MANDO = No | Bloqueo V4 |
+| 16 | Exención de una «Gerente de ventas»; RH acepta la advertencia; la persona firma el 15/01/2027 | Desde el 15/01 sin PN-01 a PN-04 ni preguntas; antes, todo igual |
 | 17 | Persona exenta registra 08:00 por su cuenta | Registro visible; sin pregunta; no cuenta |
 | 18 | Persona exenta pasa a «Analista» | Alerta a RH para revocar |
 | 19 | Equipo con 12 registros fuera del horario en 100 días trabajados | 12 % ≥ 10 %: TXT-RJ-EQUIPO a la dirección del área y a RH |
@@ -409,6 +423,9 @@ Calendario: el 01/01/2027 es viernes. Días hábiles de lunes a viernes. Turno d
 | 22 | Empresa con PLANTILLA_NUM 120 | CMP-RJ-07: «Obligatorio desde el 1/01/2029» (por empresa con PLANTILLA_NUM; centros con CENTRO_PLANTILLA_NUM ≤ 10, «Exceptuado») |
 | 23 | Empresa con PRENOMINA_MODO Solo archivo | COMP-RJ y acuse; sin preguntas ni conteo |
 | 24 | COMP-RJ publicada con CHECADOR_REGISTRA_COMIDA = No | Imprime la segunda versión del 2.2; sin marca AEXIS ni Axia; Arial |
+| 25 (v1.1) | RIT depositado con ventana de 15; Consultoría AEXIS intenta poner 20 | Bloqueo V9 con TXT-RJ-VENTANA; COMP-RJ sigue imprimiendo 15 |
+| 26 (v1.1) | Entrada 08:30; la persona responde «Solo me coloqué… equipo de protección» | Se pagan los 30 minutos; sin tarea a la jefatura, sin conducta 5 y sin conteo |
+| 27 (v1.1) | Entrada 08:50, dentro de la ventana, para ponerse el equipo | Sin pregunta; el cómputo inicia a las 09:00; si la persona lo aclara antes de la fecha límite de 5.3, se paga desde las 08:50 (COMP-RJ 3.2 y RIT, art. 9) |
 
 ---
 

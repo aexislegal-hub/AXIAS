@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE USO DE TECNOLOGÍAS DE LA INFORMACIÓN Y PROTECCIÓN DE DATOS
 
-**Especificación para programación v1.0** · 15/12/2026 · Hilo 3 de Axia Compliance (tecnologías de la información)
+**Especificación para programación v1.1** · 21/12/2026 (v1.0, 15/12/2026) · Hilo 3 de Axia Compliance (tecnologías de la información)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 15/12/2026; PR 13 y PR 14). Esta especificación sale de ese modelo. El usuario la aprobó el 15/12/2026, con los cuatro puntos propios de la especificación (5.1, 5.3, alerta de vulneraciones y textos de 11.2). La redactó el hilo 3 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.1 (21/12/2026, Nota de Cerebro).** Van marcados «(v1.1)»: COMPLIANCE_TIC_CANALES en lugar de TELE_CANALES y TELETRABAJO_EMPRESA definida (V14, 12.1 a 12.3; Axia Plataforma, 19/12/2026); fecha de borrado del perfil para el acta de devolución (2.4 y 9.1) y cita del artículo de herramientas digitales con REF_ART_51 (0 y 9.1) (Axia RH, 21/12/2026); COMPLIANCE_TIC_ACUSE_VIGENTE por persona para la NOM-037 (8, 9.2 y 14; Axia NOMs, 19/12/2026); nombres de los eventos hacia Axia CYA (9.3; Axia Plataforma, 19/12/2026).
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -129,7 +131,7 @@
 2. El responsable de TI autoriza o niega (motivo obligatorio si niega).
 3. Firma la persona y el responsable de TI. Estado Vigente.
 4. La persona revoca en su portal cuando quiera: estado Revocada; tarea para el responsable de TI «Borrar el perfil de trabajo» (o «Cerrar sesiones», con Solo navegador) con plazo de 1 día hábil.
-5. En la baja (Axia RH) o en el reporte de pérdida o robo: la misma tarea, con fecha límite el último día laborado o el día del reporte; queda en el acta de devolución (Axia RH) cuando es por baja.
+5. En la baja (Axia RH) o en el reporte de pérdida o robo: la misma tarea, con fecha límite el último día laborado o el día del reporte; queda en el acta de devolución (Axia RH) cuando es por baja. *(v1.1)* Al cerrar la tarea de una baja, el responsable de TI registra la fecha del borrado, que llega a Axia RH como `DEV_PERFIL_BORRADO_FECHA`. Con «Cerrar sesiones» (Solo navegador) no hay perfil que borrar y no se envía fecha. Sin fecha, Axia RH genera el acta sin la línea y avisa a su equipo; no detiene el pago.
 6. Si COMPLIANCE_TIC_DISPOSITIVOS_PERSONALES cambia a «No se permiten», todas las autorizaciones vigentes pasan a «Por retirar» y se crean las tareas de borrado con plazo de 10 días naturales y aviso a cada persona.
 
 ### 2.5 Incidentes y vulneraciones
@@ -237,7 +239,7 @@ COMPLIANCE_TIC_ACUSE_VIGENTE(persona) = Sí si la persona firmó la versión Pub
 | V11 | Casos a) a d): COMPLIANCE_TR_MOTIVO obligatorio, mínimo 30 caracteres |
 | V12 | COMPLIANCE_TR_PERIODO_FIN ≥ COMPLIANCE_TR_PERIODO_INICIO; aviso si el periodo es mayor de 12 meses («¿Es proporcional?») |
 | V13 | Parte C: COMPLIANCE_TR_HASH obligatorio si hay resultado; COMPLIANCE_TR_EXCLUIDOS_PROTEGIDOS y _PERSONALES obligatorios (pueden ser 0) |
-| V14 | Herramientas: solo de la lista de la Empresa (correo institucional, equipos de EQUIPO_DESCRIPCION con tipo TIC, sistemas de PUESTO_SISTEMAS, canales de TELE_CANALES). **No existe opción para dispositivos ni cuentas personales** |
+| V14 | Herramientas: solo de la lista de la Empresa (correo institucional, equipos de EQUIPO_DESCRIPCION con tipo TIC, sistemas de PUESTO_SISTEMAS, canales de COMPLIANCE_TIC_CANALES (v1.1)). **No existe opción para dispositivos ni cuentas personales** |
 | V15 | Criterios de búsqueda: el sistema rechaza criterios que contengan EXP_FOLIO_CANAL, «denuncia», «canal», el nombre de la persona consejera o del canal (TXT-TI-PROTEGIDO) |
 | V16 | Ninguna orden puede tener como persona revisada a la persona que denunció en un folio abierto, si el solicitante es la persona señalada en ese folio: el sistema rechaza sin decir por qué («No es posible registrar esta solicitud. Consulta a Consultoría AEXIS») y avisa a la Unidad de Atención |
 
@@ -285,7 +287,7 @@ Los correos nunca llevan el contenido de una orden, un resultado ni un incidente
 | CMP-TI-07 | Borrado de perfiles pendiente | COMP-TI 7.2 | Ninguna tarea de borrado vencida | No (operativa) | — |
 
 - Las órdenes, sus motivos, los resultados y los incidentes **no entran** al tablero ni al plan anual más que como conteo de pendientes (CMP-TI-06 y 07).
-- **Matriz de Axia NOMs:** con teletrabajo, la fila de la NOM-037 que verifica el 6.6 toma su evidencia de CMP-TI-01 y CMP-TI-02 (encargo a Axia NOMs, sección 14).
+- **Matriz de Axia NOMs** *(v1.1)*: con teletrabajo, la fila N037-21 de la NOM-037 (6.6) lee CMP-TI-01 en «Cumple» y COMPLIANCE_TIC_ACUSE_VIGENTE = Sí de cada persona con TELETRABAJO_ACTIVO = Sí del centro. **No** lee el porcentaje de CMP-TI-02, que mide a todo el personal y podría estar en ámbar aunque todas las personas en teletrabajo hayan firmado, o al revés.
 
 ---
 
@@ -294,17 +296,18 @@ Los correos nunca llevan el contenido de una orden, un resultado ni un incidente
 ### 9.1 Axia RH
 - **Registro de políticas (art. 4):** COMP-TI con versión, fecha y acuses por persona; cuenta para la alerta del transitorio quinto (RH-9).
 - **Expediente disciplinario:** botón «Vincular a expediente» en una orden Cerrada (casos a, b, d); copia al expediente la orden, la constancia y el resultado para la audiencia (RIT, arts. 80 y 81). En caso e), el resultado llega solo por el informe de AEXIS (canal y protocolo, 9.1).
-- **Baja:** lee la fecha de baja para las tareas de COMP-TD (2.4) y la sugerencia de preservación (7). Escribe en el acta de devolución la línea «Perfil de trabajo borrado el {{fecha}}» cuando hay COMP-TD.
+- **Baja:** lee la fecha de baja para las tareas de COMP-TD (2.4) y la sugerencia de preservación (7). (v1.1) Entrega `DEV_PERFIL_BORRADO_FECHA` (2.4, punto 5); la línea del acta la imprime Axia RH.
+- **Cita del artículo sobre herramientas digitales** *(v1.1)*: en el expediente y en las ayudas de pantalla se usa `REF_ART_51`, porque el número cambia según el cliente. El texto impreso de COMP-TI no cita el número (regla del usuario del 18/12/2026).
 - **Carta responsiva, aviso de privacidad y asignación de correo:** lee COMPLIANCE_TIC_USO_PERSONAL (texto de la cuarta b, RH-6) y COMPLIANCE_TIC_DISPOSITIVOS_PERSONALES (aviso 2 i, RH-7).
 - **Anexo C:** tabla de correspondencia del corte (VIII, regla 7) como ayuda en el expediente; no impone conducta.
 
 ### 9.2 Axia NOMs
-- NOM-037: evidencia del 6.6 (sección 8). La política de teletrabajo NOM037-PT remite a COMP-TI en 11.2.6 y 14.1; no cambia.
+- NOM-037: evidencia del 6.6 (sección 8). *(v1.1)* Expone COMPLIANCE_TIC_ACUSE_VIGENTE (Sí/No y versión firmada), por persona y en solo lectura, de quienes tienen TELETRABAJO_ACTIVO = Sí; nada más de su expediente. La política de teletrabajo NOM037-PT remite a COMP-TI en 11.2.6 y 14.1; no cambia.
 
 ### 9.3 Axia CYA
 - Curso «Uso de tecnologías de la información y protección de datos» (CYA-2): al ingreso, anual y en versión nueva con cambios en 3, 7, 9 o 10; módulo adicional para personas facultadas y responsable de TI. Entrega por persona la fecha de la última constancia.
 - **Nota de Cerebro (19/12/2026, encargo de Axia CYA del 19/12/2026; corte `axia-compliance/cortes/Corte - Encargo de Axia CYA sobre el catálogo de capacitaciones.md`):**
-  - **Eventos hacia Axia CYA (CA2).** «Designación en una función de Compliance» y «Fin de una función de Compliance» (persona, fecha y función «TI») al agregar o quitar a una persona de COMPLIANCE_TIC_RESPONSABLE, COMPLIANCE_TIC_AUTORIZA_REVISION_NOMBRE, COMPLIANCE_TIC_AUTORIZA_SUPLENTE_NOMBRE o de las personas del apartado 2.2 de COMP-TI.
+  - **Eventos hacia Axia CYA (CA2).** «Designación en una función de Compliance» (COMPLIANCE_EVENTO_FUNCION_INICIO) y «Fin de una función de Compliance» (COMPLIANCE_EVENTO_FUNCION_FIN) (persona, fecha y función «TI») al agregar o quitar a una persona de COMPLIANCE_TIC_RESPONSABLE, COMPLIANCE_TIC_AUTORIZA_REVISION_NOMBRE, COMPLIANCE_TIC_AUTORIZA_SUPLENTE_NOMBRE o de las personas del apartado 2.2 de COMP-TI.
   - **Módulo de revisiones (TI-2), recomendado y no obligatorio (CA5; decisión del usuario del 19/12/2026 en Axia CYA).** Al autorizar o ejecutar una COMP-TR, si la persona no tiene TI-2 Vigente o Por vencer, la pantalla muestra un aviso que no bloquea: «Esta persona no tiene vigente el módulo de capacitación para revisiones. Puedes continuar.» El aviso queda en la bitácora de la orden.
   - Lectura de constancias (CA6): Axia CYA entrega por persona y POLCAP_ID POLCAP_ULTIMA_CONSTANCIA, POLCAP_VIGENCIA_ESTADO y la versión del curso (POLCAP v1.0, 1.6). Donde esta especificación usa «la fecha de la última constancia» para habilitar, advertir o calcular un indicador, se lee POLCAP_VIGENCIA_ESTADO: Vigente o Por vencer = con capacitación; Vencida o sin registro = sin capacitación. Sin Axia CYA, vale la fecha que capture la Empresa con evidencia cargada.
 
@@ -361,8 +364,10 @@ Los correos nunca llevan el contenido de una orden, un resultado ni un incidente
 ### 12.1 Reutilizadas (sin cambios)
 PATRON_RAZON_SOCIAL, REP_NOMBRE, REP_CARACTER, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_TRAB, LUGAR_FIRMA, FECHA_FIRMA, DOC_FOLIO, DOC_FOLIO_TIPO, TRAB_NOMBRE, PUESTO, PERSONA_JEFATURA, INTRANET, INTRANET_NOMBRE, CORREO_INSTITUCIONAL, CORREO_AUDITORIA, CORREO_RETENCION_MESES, AVISO_CORREO_DATOS, CANAL_DENUNCIAS, EQUIPO_DESCRIPCION, PUESTO_SISTEMAS, NIVEL_ACCESO_INFO, EXP_FOLIO_CANAL, ANIOS_CONSERVACION_DISCIPLINARIOS, COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS, COMPLIANCE_CC_CARACTER (opción nueva, PL-5), PLANTILLA_NUM, LINEA_ESTADO.
 
-### 12.2 Pendientes de definición en Axia Plataforma (PL-5)
-TELETRABAJO_EMPRESA (marcador de COMP-TI 1.3 y 8.2) y el uso de TELE_CANALES como canales institucionales de toda la Empresa (COMP-TI 3.1).
+### 12.2 Definidas por Axia Plataforma (v1.1; respuesta del 19/12/2026 a PL-5)
+- TELETRABAJO_EMPRESA (COMP-TI 1.3 y 8.2): calculada, diccionario, sección 6.
+- COMPLIANCE_TIC_CANALES (COMP-TI 3.1 y V14): configuración propia, por empresa; canales de mensajería institucional de toda la Empresa; diccionario, 13.3. TELE_CANALES queda solo para el contrato de teletrabajo.
+- De Axia RH: REF_ART_51 y DEV_PERFIL_BORRADO_FECHA.
 
 ### 12.3 Nuevas (se piden a Axia Plataforma)
 - **Del corte (VIII), ya pedidas en PL-5:** COMPLIANCE_TIC_VERSION, COMPLIANCE_TIC_FECHA, COMPLIANCE_TIC_RESPONSABLE, COMPLIANCE_TIC_AUTORIZA_REVISION_NOMBRE y _PUESTO, COMPLIANCE_TIC_AUTORIZA_SUPLENTE_NOMBRE y _PUESTO, COMPLIANCE_TIC_INCIDENTES_MEDIO, COMPLIANCE_TIC_USO_PERSONAL, COMPLIANCE_TIC_DISPOSITIVOS_PERSONALES, COMPLIANCE_TIC_REGLAS_DISPOSITIVOS, COMPLIANCE_TIC_IA_AUTORIZADAS, COMPLIANCE_TIC_CONTROLES, COMPLIANCE_TIC_REVISION_MESES, COMPLIANCE_TR_*, COMPLIANCE_TD_*, FIRMA_SELLO_EJECUTA.
@@ -397,7 +402,7 @@ Resueltos el 15/12/2026 (aprobación del usuario): acuse vigente sin firma nueva
 
 - **Axia Plataforma:** (a) funciones calculadas «Responsable de TI» y «Autoriza revisiones de TI» (sección 10); (b) variables nuevas de 12.3; (c) formulario de incidentes en el portal y pantalla 3.4; (d) regla de no cruce (V16) y filtro de criterios (V15); (e) carga del resultado de caso e) directo al expediente del folio con pérdida de acceso de quien carga (2.3, paso 4). Complementa PL-5 y PL-6.
 - **Axia RH:** (a) botón «Vincular a expediente» y recepción de orden, constancia y resultado como pruebas (9.1); (b) línea del acta de devolución sobre el borrado del perfil (9.1); (c) evento de baja hacia esta línea. Complementa RH-6 a RH-9.
-- **Axia NOMs:** la fila de la NOM-037 que verifica el 6.6 toma evidencia de CMP-TI-01 y CMP-TI-02.
+- **Axia NOMs:** (v1.1) atendido: la fila N037-21 toma evidencia de CMP-TI-01 y de COMPLIANCE_TIC_ACUSE_VIGENTE por persona, no de CMP-TI-02.
 - **Axia CYA:** el curso de CYA-2 se repite en versión nueva solo si COMPLIANCE_TIC_APARTADOS_CAMBIADOS incluye 3, 7, 9 o 10.
 
 ---

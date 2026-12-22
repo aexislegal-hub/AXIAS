@@ -1,8 +1,10 @@
 # Política de uso de tecnologías de la información y protección de datos (COMP-TI)
 
-Hilo 3 de Axia Compliance (tecnologías de la información), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.0 · Estado: **aprobado por el usuario en revisión final el 15/12/2026**.
+Hilo 3 de Axia Compliance (tecnologías de la información), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.0.1 (21/12/2026) · Estado: **aprobado por el usuario en revisión final el 15/12/2026**; la 1.0.1 solo cambia el nombre de una variable, sin tocar el texto.
 
 **Origen:** corte 3, versión final, del hilo 3, sección VII.1 (`axia-compliance/cortes/Corte - Política de tecnologías de la información.md`, PR 13). El análisis, los escenarios, el impacto en el sistema y las decisiones T1 a T5 siguen en el corte.
+
+**Cambio de la 1.0.1 (21/12/2026, Nota de Cerebro; encargo de Axia Plataforma del 19/12/2026):** en 3.1, `TELE_CANALES` → `COMPLIANCE_TIC_CANALES` (diccionario, 13.3). El texto aprobado no cambia.
 
 **Convenciones:** Arial; «la Empresa»; «las personas trabajadoras»; sin marca AEXIS ni AXIA en lo que recibe la Empresa. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]` y las notas entre corchetes no se imprimen. Los nombres de variables nuevas están pedidos a Axia Plataforma (encargo del 15/12/2026, PL-5) y pueden cambiar al registrarse.
 
@@ -39,7 +41,7 @@ Versión {{COMPLIANCE_TIC_VERSION}} · Vigente desde el {{COMPLIANCE_TIC_FECHA}}
 
 #### 3. Uso de las herramientas digitales
 
-3.1. Las herramientas digitales se entregan para el trabajo. La cuenta de correo institucional y los canales de mensajería institucional {{TELE_CANALES}} son de **uso exclusivamente laboral**: no son un medio de comunicación privada y no se usan para comunicaciones, registros ni asuntos personales.
+3.1. Las herramientas digitales se entregan para el trabajo. La cuenta de correo institucional y los canales de mensajería institucional {{COMPLIANCE_TIC_CANALES}} son de **uso exclusivamente laboral**: no son un medio de comunicación privada y no se usan para comunicaciones, registros ni asuntos personales.
 
 [SI COMPLIANCE_TIC_USO_PERSONAL = Incidental]
 3.2. En los equipos de la Empresa y en su acceso a internet se permite un uso personal incidental, siempre que:
@@ -217,6 +219,6 @@ Los requerimientos de autoridad sobre herramientas digitales o información los 
 ---
 
 *Notas de redacción (no se imprimen):*
-- 1.1 no cita el número del artículo del RIT porque la numeración puede variar entre clientes; si Axia RH confirma que el art. 51 es fijo, puede decir «artículo 51».
-- TELETRABAJO_EMPRESA no existe en el diccionario con ese nombre: es el marcador del texto condicional «la Empresa tiene personas en teletrabajo». Pido a Axia Plataforma que diga qué variable existente lo expresa (por ejemplo, una calculada de NOM037_REQUIERE o de TELETRABAJO_ACTIVO en alguna alta); si no hay, se registra. Ver VIII.
-- TELE_CANALES se usa en 3.1 como lista de canales institucionales. Hoy es una variable del módulo de teletrabajo (diccionario 1.6). Pido a Axia Plataforma confirmar si puede ser el nombre canónico de los canales institucionales de toda la Empresa o si se crea otro (VIII).
+- 1.1 no cita el número del artículo del RIT: el texto que se imprime no lleva referencias exactas al Reglamento (regla del usuario del 18/12/2026) y el número cambia según el cliente. Axia RH pidió citar `REF_ART_51` (21/12/2026): se usa en la especificación y en el expediente, no en el texto impreso.
+- TELETRABAJO_EMPRESA (1.3 y 8.2) es la variable calculada del diccionario, sección 6 (Axia Plataforma, 19/12/2026).
+- COMPLIANCE_TIC_CANALES (3.1) es la lista de canales institucionales de toda la Empresa. TELE_CANALES sigue siendo el canal del contrato de teletrabajo, de Axia RH (Axia Plataforma, 19/12/2026).

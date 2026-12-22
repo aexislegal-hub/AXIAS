@@ -1,12 +1,14 @@
 # Política de exámenes médicos y de prevención del consumo de alcohol y drogas (COMP-EM)
 
-Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.0 · Estado: **aprobado por el usuario en revisión final el 15/12/2026**.
+Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.1 (21/12/2026) · Estado: v1.0 **aprobada por el usuario en revisión final el 15/12/2026**; los cambios de la v1.1 son **provisionales** hasta su revisión final.
 
 **Origen:** corte 3, versión final, del hilo 4, sección VII.1 (`axia-compliance/cortes/Corte - Política de exámenes médicos y alcohol y drogas.md`, PR 18). El análisis, los escenarios, el impacto en el sistema y las decisiones M1 a M6 siguen en el corte.
 
+**Cambios de la v1.1 (21/12/2026, Nota de Cerebro; decisión S6 del usuario del 16/12/2026 y encargo de Axia RH del 21/12/2026, RIT arts. 60.1 d, 60.2 y 60.3):** 7.3 bis nuevo (prueba diaria de alcohol antes de iniciar el servicio); 2.2, 8.1, 8.2, 8.3, 9.1 y 9.2 d), sus reglas propias; 8.4, confirmación de alcohol en aire espirado o en sangre (M2, C7), y 8.5, contraanálisis cuando no queda muestra. Todo es condicional: sin el Reglamento depositado con esas reglas, el texto que se imprime es el de la v1.0. El detalle está en las notas del final.
+
 **Convenciones:** Arial; «la Empresa»; «las personas trabajadoras»; sin marca AEXIS ni AXIA en lo que recibe la Empresa. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]` y las notas entre corchetes no se imprimen. Los nombres de variables nuevas están pedidos a Axia Plataforma (encargo del 15/12/2026, PL-7) y pueden cambiar al registrarse.
 
-**Acuse:** firma, versión por versión (precedente T4). Es obligatoria desde el acuse (RIT, art. 4). **Folio:** sin folio; se controla por versión y acuse. **Formatos:** COMP-ES (registro de sospecha razonable y orden de prueba) y COMP-EA (constancia de aptitud y de resultado), en esta misma carpeta. **Capacitación:** al ingreso y con cambios relevantes; jefaturas y RH, sospecha razonable (CYA-3). **NOM-030:** con esta política vigente, COMPLIANCE_POLITICA_ADICCIONES = Sí. **Pendiente de Axia RH:** C7 (RH-10); mientras no se atienda, rige la nota de redacción de 8.4.
+**Acuse:** firma, versión por versión (precedente T4). Es obligatoria desde el acuse (RIT, art. 4). **Folio:** sin folio; se controla por versión y acuse. **Formatos:** COMP-ES (registro de sospecha razonable y orden de prueba) y COMP-EA (constancia de aptitud y de resultado), en esta misma carpeta. **Capacitación:** al ingreso y con cambios relevantes; jefaturas y RH, sospecha razonable (CYA-3). **NOM-030:** con esta política vigente, COMPLIANCE_POLITICA_ADICCIONES = Sí. **Condición del Reglamento:** la prueba diaria y la confirmación de alcohol sin laboratorio solo se imprimen con `RIT_ALCOHOL_DEPOSITADO` = Sí (C7, atendida por Axia RH el 21/12/2026).
 
 ---
 
@@ -32,7 +34,7 @@ Versión {{COMPLIANCE_EM_VERSION}} · Vigente desde el {{COMPLIANCE_EM_FECHA}}
 
 2.1. El servicio médico decide con autonomía sobre la aptitud de cada persona. La Empresa no puede pedirle que cambie una valoración ni que le entregue información clínica.
 
-2.2. Del servicio médico y del laboratorio, la Empresa solo recibe la constancia de aptitud y de resultado, con las categorías que establecen los apartados 5 y 9. Nunca recibe diagnósticos, padecimientos, medicamentos, valores de laboratorio ni el resultado de una prueba preliminar.
+2.2. Del servicio médico y del laboratorio, la Empresa solo recibe la constancia de aptitud y de resultado, con las categorías que establecen los apartados 5 y 9. Nunca recibe diagnósticos, padecimientos, medicamentos, valores de laboratorio ni el resultado de una prueba preliminar.[SI RIT_ALCOHOL_DEPOSITADO = Sí y PUESTOS_PRUEBA_DIARIA_ALCOHOL ≠ vacío] De la prueba diaria de 7.3 bis solo recibe el registro «Sin alcohol» o «No inicia el servicio», sin cifras.[FIN SI]
 
 2.3. Dentro de la Empresa, la constancia completa solo la ven las personas de Recursos Humanos autorizadas para datos sensibles. La jefatura inmediata solo conoce si la persona puede trabajar y, en su caso, las restricciones funcionales que debe respetar al asignarle tareas. El Comité de Integridad y Disciplina solo conoce el resultado confirmado cuando es necesario para resolver un procedimiento.
 
@@ -110,11 +112,15 @@ Solo se aplican en los siguientes supuestos:
 
 7.3. **Después de un accidente o incidente grave**, solo a las personas que por su intervención directa pudieron contribuir a que ocurriera, tan pronto como sea posible y sin retrasar la atención médica de nadie. A una persona lesionada solo se le aplica si el personal médico que la atiende lo permite.
 
+[SI RIT_ALCOHOL_DEPOSITADO = Sí y PUESTOS_PRUEBA_DIARIA_ALCOHOL ≠ vacío]
+7.3 bis. **Antes de iniciar el servicio, solo de alcohol.** Quienes ocupan los puestos que la Empresa determina por su riesgo, como la conducción de vehículos, presentan una prueba de alcohol en aire espirado cada día que trabajan, antes de iniciar el servicio y una vez registrada su entrada. Esos puestos son: {{PUESTOS_PRUEBA_DIARIA_ALCOHOL}}. La prueba se aplica por igual a todas las personas de esos puestos que trabajen ese día, y el tiempo que tome forma parte de la jornada.
+[FIN SI]
+
 7.4. Una denuncia, un rumor o la opinión de una persona no bastan para aplicar una prueba.
 
 #### 8. Cómo se aplican las pruebas
 
-8.1. Las pruebas las practica el servicio médico o el laboratorio, en un lugar privado y con respeto a la dignidad de la persona. Quien tome la muestra no puede ser la jefatura de la persona.
+8.1. Las pruebas las practica el servicio médico o el laboratorio, en un lugar privado y con respeto a la dignidad de la persona. [SI RIT_ALCOHOL_DEPOSITADO = Sí y PUESTOS_PRUEBA_DIARIA_ALCOHOL ≠ vacío]La prueba diaria de 7.3 bis puede practicarla también personal capacitado de la Empresa, con un equipo calibrado. [FIN SI]Quien tome la muestra o aplique la prueba no puede ser la jefatura de la persona.
 
 8.2. Antes de la prueba, el personal que la aplica:
 a) identifica a la persona;
@@ -122,17 +128,19 @@ b) le explica qué se va a analizar, para qué y quién conocerá el resultado;
 c) le pregunta si toma algún medicamento con prescripción y, en su caso, lo registra en un documento que solo conserva el servicio médico; y
 d) le pide firmar la constancia de la prueba.
 
-8.3. La muestra se identifica, se divide y se resguarda con cadena de custodia. Si la cadena de custodia se rompe o la muestra no es suficiente, la prueba no produce efectos y así se registra.
+[SI RIT_ALCOHOL_DEPOSITADO = Sí y PUESTOS_PRUEBA_DIARIA_ALCOHOL ≠ vacío]
+En la prueba diaria de 7.3 bis, la explicación se da cuando la persona empieza a ocupar el puesto y cada vez que cambie el procedimiento, y el registro diario sustituye a la firma de la constancia. Quien la aplica no pregunta por medicamentos ni padecimientos; la persona los avisa al servicio médico conforme a 6.2.
+[FIN SI]
 
-8.4. Un resultado preliminar positivo se confirma en laboratorio. El laboratorio entrega la confirmación dentro de los {{COMPLIANCE_AD_DIAS_CONFIRMACION}} días hábiles siguientes a la toma de la muestra.
+8.3. La muestra se identifica, se divide y se resguarda con cadena de custodia. Si la cadena de custodia se rompe o la muestra no es suficiente, la prueba no produce efectos y así se registra.[SI RIT_ALCOHOL_DEPOSITADO = Sí] En las pruebas en aire espirado no hay muestra que resguardar: la lectura del equipo se entrega al servicio médico, que es el único que la conserva, y la persona recibe copia si la pide.[FIN SI]
 
-[Nota de redacción (no se imprime): 8.4 recoge el RIT, art. 60.3, tal como está. Si Axia RH acepta el ajuste de C7 (M2), se agrega: «Tratándose de alcohol, la confirmación puede hacerse también con una segunda prueba en aire espirado, practicada por personal médico con un equipo de medición de precisión, dentro de los quince a treinta minutos siguientes a la primera, o con una prueba en sangre.» Mientras tanto, la segunda prueba en aire espirado puede practicarse como apoyo, pero no sustituye la confirmación de laboratorio.]
+8.4. Un resultado preliminar positivo se confirma en laboratorio. El laboratorio entrega la confirmación dentro de los {{COMPLIANCE_AD_DIAS_CONFIRMACION}} días hábiles siguientes a la toma de la muestra.[SI RIT_ALCOHOL_DEPOSITADO = Sí] Tratándose de alcohol, la confirmación puede hacerse también con una segunda prueba en aire espirado, practicada por personal médico con un equipo de medición de precisión, entre quince y treinta minutos después de la primera, o con una prueba en sangre.[FIN SI]
 
-8.5. Dentro de los {{COMPLIANCE_AD_DIAS_CONTRAANALISIS}} días hábiles siguientes a que se le notifique un resultado positivo confirmado, la persona puede pedir a Recursos Humanos que la parte resguardada de su muestra se analice en un laboratorio distinto. La Empresa cubre el costo. Si los resultados no coinciden, prevalece el más favorable a la persona.
+8.5. Dentro de los {{COMPLIANCE_AD_DIAS_CONTRAANALISIS}} días hábiles siguientes a que se le notifique un resultado positivo confirmado, la persona puede pedir a Recursos Humanos que la parte resguardada de su muestra se analice en un laboratorio distinto. La Empresa cubre el costo. Si los resultados no coinciden, prevalece el más favorable a la persona.[SI RIT_ALCOHOL_DEPOSITADO = Sí] Cuando el alcohol se haya confirmado solo en aire espirado no queda muestra que analizar de nuevo; en ese caso, la persona puede pedir copia de las dos lecturas y de la constancia de calibración del equipo.[FIN SI]
 
 #### 9. Resultados y sus efectos
 
-9.1. Recursos Humanos solo recibe el resultado confirmado, con una de estas categorías:
+9.1. Recursos Humanos solo recibe[SI RIT_ALCOHOL_DEPOSITADO = Sí y PUESTOS_PRUEBA_DIARIA_ALCOHOL ≠ vacío], además del registro diario de 7.3 bis,[FIN SI] el resultado confirmado, con una de estas categorías:
 - **Negativo o justificado por prescripción médica.**
 - **Positivo confirmado sin prescripción médica.**
 - **Sin resultado válido.**
@@ -141,6 +149,9 @@ d) le pide firmar la constancia de la prueba.
 a) Si la persona presenta signos de estar bajo los efectos de alguna sustancia, el servicio médico la declara no apta temporalmente para ese día, no labora y la Empresa la retira con seguridad: no se le permite conducir y se le acompaña o se avisa a quien ella designe. Si la confirmación resulta negativa o justificada, ese día se le paga.
 b) Si no presenta signos, ocupa un puesto crítico y el resultado preliminar es positivo, mientras llega la confirmación realiza funciones que no sean críticas o queda separada del centro de trabajo con goce de salario.
 c) En cualquier otro caso, sigue trabajando normalmente.
+[SI RIT_ALCOHOL_DEPOSITADO = Sí y PUESTOS_PRUEBA_DIARIA_ALCOHOL ≠ vacío]
+d) Si el resultado positivo es de la prueba diaria de 7.3 bis, la persona no inicia el servicio mientras se confirma. Además se le aplica el inciso a) o el b), según presente o no signos.
+[FIN SI]
 
 9.3. Un resultado positivo confirmado sin prescripción médica implica:
 a) en un puesto crítico, el retiro de funciones críticas hasta que el servicio médico emita una constancia de aptitud; y
@@ -206,3 +217,6 @@ b) en todos los casos, el ofrecimiento de canalización a atención especializad
 - COMPLIANCE_EM_EVENTOS_ALCOHOL: decisión de la Empresa en la configuración; por omisión No. Si es Sí, solo exceptúa la conducta 49 en eventos autorizados por escrito; nunca la 50.
 - El 11.1 remite a los permisos del RIT; no crea un permiso nuevo. Si Axia RH lo considera conveniente, puede añadir un supuesto de permiso para tratamiento (no lo pido como encargo; lo señalo en RH-12).
 - La conducta 21 solo procede por deberes propios de esta política no previstos en otro punto del Anexo C (por ejemplo, no avisar un medicamento en un puesto crítico, E5).
+- (v1.1) 7.3 bis, 8.1, 8.4 y 9.2 d) recogen el RIT, arts. 60.1 (d), 60.2 y 60.3. PUESTOS_PRUEBA_DIARIA_ALCOHOL imprime la lista de la versión depositada; solo incluye puestos críticos (PUESTO_CRITICO_SEGURIDAD = Sí), por eso el 9.2 b) alcanza a todos ellos.
+- (v1.1) Redacción propia de esta línea, que el RIT no trae y que se somete a revisión final: que la prueba se aplique por igual a todas las personas del puesto (evita que se use para señalar a alguien); que la explicación no se repita ni se firme cada día; que quien la aplica no pregunte por medicamentos (no es personal médico, RIT, art. 61); quién conserva la lectura; y qué recibe la persona cuando no queda muestra para el contraanálisis (M4 supone una muestra resguardada).
+- (v1.1) Si dentro de los treinta minutos no hay personal médico para la segunda prueba en aire, la confirmación se hace en sangre o en laboratorio. Sin confirmación, el resultado es «Sin resultado válido» y el día se paga: el alcohol se elimina en horas y una confirmación tardía no prueba nada.
