@@ -1,6 +1,8 @@
 # Corte — Código de vestimenta
 
-Hilo 9 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», orden D5) · Corte 2 · 22/12/2026 · Estado: **texto completo propuesto; W3 y W4 decididas por el usuario; W1, W2, W5 y W6 aplicadas con la recomendación de forma provisional, sin respuesta del usuario; pendiente la revisión final**.
+Hilo 9 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», orden D5) · Corte 3 · 22/12/2026 · Estado: **texto completo; W1 a W6 decididas por el usuario; pendiente su revisión final del texto**.
+
+**Cambios del corte 3 (22/12/2026):** el usuario aprobó W1, W2, W5 y W6 con la recomendación («Si, aprobadas»). El texto no cambia; se quitan las marcas de provisional.
 
 **Cambios del corte 2 (22/12/2026):**
 - **W3 (usuario, 22/12/2026: «Sugiero que esto se pueda decidir por empresa»):** la regla de apariencia es configurable por empresa con COMPLIANCE_VS_APARIENCIA, con dos opciones (VS-6 y X.2). La opción que agrega restricciones lleva su riesgo explicado una vez.
@@ -140,7 +142,7 @@ Lo que **no** debe llevar el código, aunque suele aparecer en los formatos habi
 - **Cambio:** cuatro reglas, no declaraciones: (1) las mismas reglas para todas las personas; (2) toda restricción tiene una razón escrita; (3) la seguridad prevalece; (4) la corrección se hace en privado y sin exponer a la persona.
 
 ### VS-3. Estándar general elegido por la Empresa (W1) [EST]
-- **Cambio:** la Empresa elige un estándar de un catálogo cerrado (COMPLIANCE_VS_ESTANDAR): formal, casual de negocios, casual, o libre con mínimos. Cada uno tiene una descripción corta y verificable. Con días de vestimenta casual opcionales (COMPLIANCE_VS_DIA_LIBRE). Provisional: el usuario no ha respondido W1.
+- **Cambio:** la Empresa elige un estándar de un catálogo cerrado (COMPLIANCE_VS_ESTANDAR): formal, casual de negocios, casual, o libre con mínimos. Cada uno tiene una descripción corta y verificable. Con días de vestimenta casual opcionales (COMPLIANCE_VS_DIA_LIBRE).
 - **Por qué:** el modelo es genérico (convención del proyecto: sin giros). Un texto único no sirve igual a un despacho y a una planta; un texto libre del cliente pierde el control de calidad.
 
 ### VS-4. Reglas comunes a todos los estándares [REC]
@@ -233,7 +235,7 @@ El art. 49 del RIT dice que el uniforme o equipo necesario por seguridad es obli
 
 **Convenciones:** Arial; «la Empresa»; «las personas trabajadoras»; sin marca AEXIS ni AXIA. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]` y las notas entre corchetes no se imprimen. El texto no cita artículos ni el catálogo del Reglamento por número (criterio de citas); la correspondencia está en las notas de diseño. Los nombres de variables nuevas se pedirán a Axia Plataforma al cerrar el hilo y pueden cambiar al registrarse.
 
-**Decisiones aplicadas:** W3 y W4, del usuario. W1, W2, W5 y W6, con la recomendación y **de forma provisional**: el usuario no las ha respondido. Las partes que dependen de cada una están marcadas en las notas de diseño.
+**Decisiones aplicadas:** W1 a W6, del usuario (22/12/2026). Las partes que dependen de cada una están marcadas en las notas de diseño.
 
 ### VII.1 Código de vestimenta (COMP-VS)
 
@@ -381,7 +383,7 @@ b) cuando lo exijan la seguridad o la higiene de la tarea, como el trabajo cerca
 
 [Notas de diseño, no se imprimen:
 - Correspondencia con el RIT: 1.1 y 12.1, arts. 4, 49 y 73; 1.3 y 6, art. 49 y conductas 29 y 30; 7.2 a 7.4, arts. 44 a 46 y 27; 10.6, conducta 13 y arts. 80 y 81; 7.5, conducta 21 (sin conducta propia); 10.7, conductas 36 y 39; 10.8, art. 74.
-- W1 (provisional): apartado 3 y COMPLIANCE_VS_ESTANDAR. W2 (provisional): 2.1, 2.3, 7.2. W5 (provisional): 6.2, 10.3, 10.5 y 10.6. W6 (provisional): 12.1.
+- W1: apartado 3 y COMPLIANCE_VS_ESTANDAR. W2: 2.1, 2.3, 7.2. W5: 6.2, 10.3, 10.5 y 10.6. W6: 12.1.
 - W3 (usuario): 5.2 es la base común; 5.3 solo con «Cubrir en atención a terceros».
 - W4 (usuario): ninguna mención del costo; sin venta de piezas extra; sin número de juegos.
 - J6 (usuario): no se menciona si el tiempo de cambio de uniforme es jornada.
@@ -444,7 +446,7 @@ Ninguna de las variables nuevas existe en el diccionario (búsqueda de UNIFORME,
 
 ## IX. Lo que pido al Cerebro (encargos y registro, al cerrar el hilo)
 
-- **Axia RH:** (a) alta de COMP-VS en el registro de políticas con acuse con firma, versión por versión, para la alerta del transitorio quinto y la conducta 21 (W6, provisional); (b) la tabla 9.1 liga la conducta 13 a COMP-VS; (c) C14 en la próxima versión del RIT; (d) que el resguardo del art. 44 pueda listar prendas de uniforme con talla y fecha de reposición, y que la devolución pendiente no bloquee el finiquito. Ya **no** se pide un atributo de puesto.
+- **Axia RH:** (a) alta de COMP-VS en el registro de políticas con acuse con firma, versión por versión, para la alerta del transitorio quinto y la conducta 21 (W6); (b) la tabla 9.1 liga la conducta 13 a COMP-VS; (c) C14 en la próxima versión del RIT; (d) que el resguardo del art. 44 pueda listar prendas de uniforme con talla y fecha de reposición, y que la devolución pendiente no bloquee el finiquito. Ya **no** se pide un atributo de puesto.
 - **Axia Plataforma:** registro de las variables de VIII; formulario COMP-VA con acceso restringido al motivo; registro de orientaciones con su conservación; fila en la tabla de conservación; aviso de riesgo al elegir «Cubrir en atención a terceros».
 - **Axia NOMs:** confirmar que la ropa que es equipo de protección queda en la NOM-017 y avisar si su análisis de riesgos fija reglas de cabello, vello facial o joyería que el código deba remitir.
 - **Axia CYA:** fila de COMP-VS en el catálogo de capacitaciones: sin curso para todo el personal (basta la firma del código); guía breve para jefaturas sobre cómo observar sin discriminar y cómo registrar la orientación.
@@ -459,12 +461,12 @@ Ninguna de las variables nuevas existe en el diccionario (búsqueda de UNIFORME,
 | # | Decisión | Estado |
 |---|---|---|
 | O1 | Orden de las cinco políticas | Se sigue el recomendado (vestimenta, fatiga, ergonomía, vehículos, viáticos) por indicación del coordinador del 22/12/2026; el usuario puede cambiarlo |
-| W1 | Estándar elegido de cuatro opciones cerradas, con puestos con uniforme | **Provisional** con la recomendación; sin respuesta del usuario |
-| W2 | Reglas iguales sin distinción por sexo; variante de uniforme a elección | **Provisional** con la recomendación; sin respuesta del usuario |
+| W1 | Estándar elegido de cuatro opciones cerradas, con puestos con uniforme | **Aprobada por el usuario (22/12/2026)** con la recomendación |
+| W2 | Reglas iguales sin distinción por sexo; variante de uniforme a elección | **Aprobada por el usuario (22/12/2026)** con la recomendación |
 | W3 | Apariencia | **Decidida por el usuario (22/12/2026):** configurable por empresa (X.2) |
 | W4 | Costo del uniforme | **Decidida por el usuario (22/12/2026):** no se menciona; sin venta de piezas extra |
-| W5 | Qué pasa el día del incumplimiento | **Provisional** con la recomendación (orientación sin efectos; nadie es enviado a casa; reincidencia o negativa, procedimiento del Reglamento) |
-| W6 | Acuse con firma | **Provisional** con la recomendación |
+| W5 | Qué pasa el día del incumplimiento | **Aprobada por el usuario (22/12/2026)** con la recomendación (orientación sin efectos; nadie es enviado a casa; reincidencia o negativa, procedimiento del Reglamento) |
+| W6 | Acuse con firma | **Aprobada por el usuario (22/12/2026)** |
 
 ### X.2 Opciones de apariencia que puede elegir cada Empresa (W3)
 
