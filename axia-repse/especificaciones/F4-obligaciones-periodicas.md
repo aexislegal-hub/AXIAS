@@ -71,10 +71,11 @@ El día se recorre al siguiente hábil con la capa de la autoridad (IMSS para el
 | Hoja | Contratos que entran | Por contrato | Por persona asignada (sección 7) | Tipo propuesto sin contratos |
 |---|---|---|---|---|
 | ICSOE | REPSE_CONTRATO_FECHA dentro del periodo | Objeto, actividades, inicio, fin | NSS, CURP, salario base de cotización (del XML) | «Sin información» |
-| SISUB | Celebrados en el periodo y vigentes de periodos anteriores, marcados por separado **[DEPENDE corte F4, VII.2]** | Además, PDF del contrato vigente y del aviso de registro | Salario base de aportación; aportaciones y amortizaciones del periodo | «Sin actividad» |
+| SISUB | Celebrados en el periodo y vigentes de periodos anteriores, marcados por separado (V-3 ✔) | Número de contrato: consecutivo numérico que la hoja asigna y conserva por contrato, igual en el archivo de contratos y en el de personas (V-2). Número del aviso sin el año (ejemplo oficial: AR65000). PDF del contrato, escritura y aviso de registro **solo la primera vez, si cambian o si el contrato es nuevo** (V-3). Monto: el del contrato al terminar el cuatrimestre; sin monto fijo, la hoja propone el total facturado del contrato en el cuatrimestre y el responsable lo confirma (V-4) | Salario base de aportación; aportaciones y amortizaciones del periodo | «Sin actividad» |
 | Aviso de actualización | Convenios CS-3 y CS-6 del cuatrimestre anterior que cambian objeto, servicio o fechas (lista automática, R2) | Contrato, convenio, qué cambió | — | No hay obligación |
 
-- **Persona en dos o más contratos del periodo:** aparece en cada uno con sus datos completos (7.4); el total de personas de la hoja la cuenta una sola vez.
+- **Persona en dos o más contratos del periodo:** en el ICSOE aparece en cada contrato con sus datos completos, sin repetirse dentro del mismo; en el SISUB, **un solo renglón por persona** con los números de contrato separados por puntos («1.2.3») (7.4). El total de personas de la hoja la cuenta una sola vez. *Nota de Cerebro (21/12/2026, C-15; corte de verificación de fuentes, V-1.)*
+- **ICSOE, campo «Servicio»:** folio y descripción de la actividad registrada (F1, 1.1). *Nota de Cerebro (21/12/2026, C-15; corte de verificación de fuentes, V-5.)*
 - **Descarga:** PDF y hoja de cálculo. **Archivos en el formato oficial** del SISUB solo si el programador confirma factibilidad. **[DEPENDE PLATAFORMA F-5]**
 - **Cruce previo (R7, reglas de F5):** antes de descargar, alerta amarilla si las personas por contrato se apartan del Anexo B más de REPSE_MARGEN_PERSONAS, si una persona asignada del periodo no está en la hoja de su contrato, o si el total de personas asignadas no coincide con la cédula del SUA del último mes del periodo (si se cargó).
 
@@ -247,7 +248,8 @@ Axia RH no registra horas ni porcentaje por contrato. Reglas de esta línea:
 | Dónde | Regla |
 |---|---|
 | Paquete al Cliente | El CFDI de nómina va completo a cada Cliente. Con varios contratos del mismo Cliente, una sola vez |
-| ICSOE y SISUB | La persona aparece en cada contrato, con salario, aportaciones y amortizaciones completos; no se prorratean. La hoja marca «También en el contrato {{REPSE_CONTRATO_NUMERO}}». **[DEPENDE corte F4, VII.2: guías del ICSOE y del SISUB]** |
+| ICSOE | La persona aparece en cada contrato, con salario completo, sin repetirse dentro del mismo; no se prorratea. La hoja marca «También en el contrato {{REPSE_CONTRATO_NUMERO}}» ✔ |
+| SISUB | Un solo renglón por persona, con sus aportaciones y amortizaciones completas y los números de contrato separados por puntos («1.2.3»). Con contratos de Clientes distintos es lectura del instructivo ◐. *Nota de Cerebro (21/12/2026, C-15; corte de verificación de fuentes, V-1.)* |
 | Costo de nómina por contrato (F5, 6) | El costo del mes se reparte por días: cada día, por partes iguales entre los contratos con renglón vigente. Es una estimación interna: no se imprime, no se exporta y no se entrega a nadie |
 
 ### 7.5 Versión leída
@@ -289,11 +291,11 @@ REPSE_APLICA, ASIGNACION_CONTRATOS, ASIGNACION_ACTIVIDAD, ASIGNACION_INICIO, ASI
 | Pendiente (corte F4, VII) | Qué se programa mientras tanto |
 |---|---|
 | VII.1 RMF 2026 y 2027: facilidad que sustituya la documentación | Se entrega lo que exigen la LISR y la LIVA |
-| VII.2 Guía del SISUB (datos continuos, sin actividad, monto) | La hoja incluye los contratos vigentes de periodos anteriores, marcados; el monto se muestra. Con REPSE_CONTRATO_MODALIDAD_PAGO = Por evento no hay monto en el contrato (C-4, 21/12/2026): la hoja dice «Por evento» y muestra los precios del Anexo B |
+| VII.2 Guía del SISUB | *Cerrado (C-15): vigentes de periodos anteriores ✔; PDF solo si es nuevo o cambia ✔; monto al terminar el cuatrimestre ✔, con el total facturado como propuesta que confirma el responsable ◐ (3.2).* |
 | VII.3 LSS 15-A literal | Sin efecto en las reglas |
 | VII.6 Contenido de los acuses y de la cédula del SUA | Acuses y cédula como entrega contractual se habilitan cuando se confirme que no muestran otros clientes; mientras tanto, los acuses aparecen con la marca «Revisa que no contenga datos de otros clientes» y exigen confirmación; la cédula se carga ya limitada a quien autorizó, con su propia casilla (4.5) |
-| VII.2 Guías del ICSOE y del SISUB: cómo se informa a una persona que atendió dos contratos | En cada contrato, con sus datos completos (7.4) |
-| VII.7 Multa del CFF 82 fr. XLI | T5 sin cifra |
+| VII.2 Persona en dos contratos | *Cerrado (C-15): 7.4.* |
+| VII.7 Multa del CFF 82 fr. XLI | *Cerrado (C-15): T5 ✔ con cifra (base común, 6.3).* |
 | VII.8 Factibilidad técnica (XML, layouts, estatus) | Lectura de XML si F-4 la confirma; sin ella, captura manual de UUID, fechas y personas |
 
 ---
