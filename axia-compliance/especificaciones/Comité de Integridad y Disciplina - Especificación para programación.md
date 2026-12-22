@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — COMITÉ DE INTEGRIDAD Y DISCIPLINA
 
-**Especificación para programación v1.0** · 15/12/2026 (pendiente 13.1 resuelto por el usuario el mismo día) · Hilo 2 de Axia Compliance (Comité de Integridad y Disciplina)
+**Especificación para programación v1.1** · 22/12/2026 (v1.0, 15/12/2026; pendiente 13.1 resuelto por el usuario el mismo día) · Hilo 2 de Axia Compliance (Comité de Integridad y Disciplina)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 2, versión final, 15/12/2026; PR 11 y PR 12). Esta especificación sale de ese modelo y el usuario la **aprobó el 15/12/2026**, con los textos del sistema de 11.2 y sin variante para clientes sin Axia Compliance (13.1). La redactó el hilo 2 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.1 (22/12/2026, Nota de Cerebro; carátula de las políticas, aprobada por el usuario).** Van marcados «(carátula)». COMP-CI lleva carátula, con fecha de vigencia propia (COMPLIANCE_CI_FECHA), distinta de la del Anexo 1 (COMITE_INTEGRACION_FECHA). El Anexo 1 no lleva carátula y su cambio no es una versión nueva de los lineamientos. Reglas y formato: `modelos/Carátula de las políticas.md`. Variables: PL-19.
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -92,7 +94,7 @@
 | 2 | Carta COMP-CC, carácter «Integrante del Comité», de cada integrante | Cada integrante | COMP-CC firmada |
 | 3 | Capacitación antes de actuar (CYA-1) | Axia CYA o constancia cargada | Fecha de constancia |
 | 4 | Designación: el Anexo 1 se genera con los integrantes capturados y lo firma el representante legal | Representante legal (`REP_NOMBRE`, `REP_CARACTER`) | Anexo 1 firmado; folio COMP-CI |
-| 5 | Publicación de COMP-CI y del Anexo 1 a las Personas Trabajadoras activas | Sistema | Registro de lectura por persona |
+| 5 | Revisión de COMP-CI («Revisada») por el Administrador de la Empresa, con su fecha de vigencia y, desde la versión 2, el resumen del cambio (carátula); publicación de COMP-CI y del Anexo 1 a las Personas Trabajadoras activas | Administrador de la Empresa; Sistema | Registro de lectura por persona |
 | 6 | Revisión anual de los lineamientos y la integración | Consultoría AEXIS con el Administrador de la Empresa | `COMPLIANCE_CI_REVISION_FECHA` |
 
 - El paso 4 exige que cada integrante tenga el paso 2; el paso 3 sin cumplir da alerta, no bloqueo (V-CI-4).

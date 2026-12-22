@@ -8,11 +8,15 @@ Hilo 8 de Axia Compliance (código de ética y anticorrupción), con autorizaci�
 
 **Acuse:** firma de todo el personal, versión por versión (B2); cambios de los apartados 4 a 9 piden firma nueva (13.1). **Folio:** sin folio. **Formatos:** COMP-DI (declaración de intereses) y COMP-RG (registro de regalos y atenciones), en esta carpeta. **Capacitación:** al ingreso (reglas básicas) y anual para puestos expuestos (B7; CYA-6). Su apartado 5 es la política de regalos del art. 73 del RIT (C12).
 
+**Nota de Cerebro (22/12/2026, carátula aprobada por el usuario):** el título y la línea de versión y vigencia pasan a la carátula común (`Carátula de las políticas.md`). El texto no cambia y conserva su versión.
+
 ---
 
-**POLÍTICA DE INTEGRIDAD Y ANTICORRUPCIÓN DE {{PATRON_RAZON_SOCIAL}}**
-
-Versión {{COMPLIANCE_AN_VERSION}} · Vigente desde el {{COMPLIANCE_AN_FECHA}}
+[Carátula, encabezado y pie: `Carátula de las políticas.md`. El texto que sigue empieza en la página 2.
+- Título: Política de integridad y anticorrupción
+- Clave: COMP-AN
+- Versión: {{COMPLIANCE_AN_VERSION}} · Vigente desde: {{COMPLIANCE_AN_FECHA}}
+- Aplica a: Todas las personas trabajadoras y, por contrato, los intermediarios que actúan ante autoridades]
 
 #### 1. Objeto, alcance y relación con otros documentos
 

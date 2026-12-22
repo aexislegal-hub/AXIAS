@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE REGISTRO DE JORNADA
 
-**Especificación para programación v1.2** · 22/12/2026 (v1.1, 21/12/2026; v1.0, 19/12/2026) · Hilo 5 de Axia Compliance (registro de jornada)
+**Especificación para programación v1.3** · 22/12/2026 (v1.2, mismo día; v1.1, 21/12/2026; v1.0, 19/12/2026) · Hilo 5 de Axia Compliance (registro de jornada)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 4, 18/12/2026; PR 21 y PR 36): `modelos/Política de registro de jornada (COMP-RJ).md` v1.0 (v1.1 desde el 21/12/2026, sin efecto en esta especificación). Esta especificación sale de ese modelo. El usuario la aprobó el 19/12/2026, con los puntos propios ER1 a ER6 (sección 13) y los textos de 11.2 y 11.3, todos con la recomendación. La redactó el hilo 5 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.3 (22/12/2026, Nota de Cerebro; carátula de las políticas, aprobada por el usuario).** Van marcados «(carátula)». La fecha de vigencia se captura antes de la firma y la publicación ya no la escribe; paso «Revisada» antes de firmar. Reglas y formato: `modelos/Carátula de las políticas.md`. Variables: PL-19.
 
 **Cambios de la v1.2 (22/12/2026, Nota de Cerebro; dos encargos de Axia RH del 22/12/2026).** Aplican decisiones del usuario de ese día (J7) y van marcados «(v1.2)». El texto de COMP-RJ no cambia.
 
@@ -103,8 +105,8 @@
 |---|---|---|---|
 | 1 | Configuración: COMPLIANCE_RJ_VENTANA_MIN (15 por omisión) y COMPLIANCE_RJ_REGISTROS_EXPEDIENTE (3 por omisión). Lee de Axia RH SISTEMA_REGISTRO_NOMBRE, CHECADOR_REGISTRA_COMIDA, RIT_VENTANA_REGISTRO y CANAL_DENUNCIAS. (v1.1) Con RIT_VENTANA_REGISTRO = Sí, COMPLIANCE_RJ_VENTANA_MIN está bloqueada (V9) | Consultoría AEXIS con el Administrador de la Empresa | Variables con fecha y usuario |
 | 2 | Generación de COMP-RJ en Borrador | Sistema | Documento en Borrador |
-| 3 | Revisión y firma de la Empresa (representante legal) | Administrador de la Empresa; firma REP_NOMBRE | Estado Firmada por la Empresa |
-| 4 | Publicación en el portal de todas las Personas Trabajadoras activas | Sistema | Estado Publicada; COMPLIANCE_RJ_FECHA |
+| 3 | Captura de la fecha de vigencia (COMPLIANCE_RJ_FECHA), con el resumen del cambio desde la versión 2; revisión («Revisada») y firma de la Empresa (representante legal) (carátula) | Administrador de la Empresa; firma REP_NOMBRE | COMPLIANCE_POL_REVISO_NOMBRE, _PUESTO y _FECHA; estado Firmada por la Empresa |
+| 4 | Publicación en el portal de todas las Personas Trabajadoras activas | Sistema | Estado Publicada |
 | 5 | Acuse con firma de todas las personas activas (J4), incluidas las exentas y las jefaturas | Cada persona en su portal | COMPLIANCE_RJ_ACUSE por persona y versión |
 | 6 | Capacitación (CYA-4): curso para todas; módulo adicional para jefaturas | Axia CYA | Constancia por persona |
 
@@ -179,7 +181,7 @@ Bandeja de respuestas «No» por corregir; registros sin respuesta; explicacione
 
 | Documento | Estados |
 |---|---|
-| COMP-RJ | Borrador → Firmada por la Empresa → Publicada → Sustituida |
+| COMP-RJ | Borrador → Revisada (carátula) → Firmada por la Empresa → Publicada → Sustituida |
 | COMP-RX | Por firmar → Firmada · Negativa a firmar (con dos testigos, como en el RIT) → Revocada |
 
 ---

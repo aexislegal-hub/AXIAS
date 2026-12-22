@@ -8,13 +8,17 @@ Hilo 6 de Axia Compliance (trabajo híbrido y jornada flexible), con autorizaci�
 
 **Acuse (H6):** firma de las jefaturas y de quien tenga días en casa u horario flexible (en el COMP-HS de su autorización); registro de lectura del resto. Es obligatoria desde el acuse (RIT, art. 4). **Folio:** sin folio; se controla por versión y acuse. **Formatos:** COMP-HS (solicitud y respuesta de días en casa o de horario flexible) y COMP-HR (recordatorio de condiciones de la modalidad), en esta misma carpeta. **Capacitación:** jefaturas y personas que inician la modalidad (CYA-5). **Pendiente de Axia RH:** remisión del horario flexible en el art. 8 del RIT (RH-15) y C10 (RH-16); mientras no se atienda C10, rige la regla transitoria 9 de la sección VIII del corte. **Teletrabajo:** se rige por NOM037-PT; esta política no lo regula.
 
+**Nota de Cerebro (22/12/2026, carátula aprobada por el usuario):** el título y la línea de versión y vigencia pasan a la carátula común (`Carátula de las políticas.md`). El texto no cambia y conserva su versión.
+
 ---
 
 [Condición de generación, no se imprime: se genera si DIAS_EN_CASA_EMPRESA = Sí o COMPLIANCE_HIB_FLEX = Sí. Los apartados 3 a 7 solo con DIAS_EN_CASA_EMPRESA = Sí; el apartado 8, solo con COMPLIANCE_HIB_FLEX = Sí.]
 
-**POLÍTICA DE TRABAJO HÍBRIDO Y JORNADA FLEXIBLE DE {{PATRON_RAZON_SOCIAL}}**
-
-Versión {{COMPLIANCE_HIB_VERSION}} · Vigente desde el {{COMPLIANCE_HIB_FECHA}}
+[Carátula, encabezado y pie: `Carátula de las políticas.md`. El texto que sigue empieza en la página 2.
+- Título: Política de trabajo híbrido y jornada flexible
+- Clave: COMP-HJ
+- Versión: {{COMPLIANCE_HIB_VERSION}} · Vigente desde: {{COMPLIANCE_HIB_FECHA}}
+- Aplica a: Las personas trabajadoras que tienen o solicitan [SI DIAS_EN_CASA_EMPRESA = Sí]días en casa[FIN SI][SI DIAS_EN_CASA_EMPRESA = Sí Y COMPLIANCE_HIB_FLEX = Sí] u [FIN SI][SI COMPLIANCE_HIB_FLEX = Sí]horario flexible[FIN SI], y sus jefaturas]
 
 #### 1. Para qué sirve y a quién aplica
 

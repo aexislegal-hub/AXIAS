@@ -1,10 +1,12 @@
 # AXIA COMPLIANCE — POLÍTICA DE USO DE TECNOLOGÍAS DE LA INFORMACIÓN Y PROTECCIÓN DE DATOS
 
-**Especificación para programación v1.1** · 21/12/2026 (v1.0, 15/12/2026) · Hilo 3 de Axia Compliance (tecnologías de la información)
+**Especificación para programación v1.2** · 22/12/2026 (v1.1, 21/12/2026; v1.0, 15/12/2026) · Hilo 3 de Axia Compliance (tecnologías de la información)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 15/12/2026; PR 13 y PR 14). Esta especificación sale de ese modelo. El usuario la aprobó el 15/12/2026, con los cuatro puntos propios de la especificación (5.1, 5.3, alerta de vulneraciones y textos de 11.2). La redactó el hilo 3 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
 
 **Cambios de la v1.1 (21/12/2026, Nota de Cerebro).** Van marcados «(v1.1)»: COMPLIANCE_TIC_CANALES en lugar de TELE_CANALES y TELETRABAJO_EMPRESA definida (V14, 12.1 a 12.3; Axia Plataforma, 19/12/2026); fecha de borrado del perfil para el acta de devolución (2.4 y 9.1) y cita del artículo de herramientas digitales con REF_ART_51 (0 y 9.1) (Axia RH, 21/12/2026); COMPLIANCE_TIC_ACUSE_VIGENTE por persona para la NOM-037 (8, 9.2 y 14; Axia NOMs, 19/12/2026); nombres de los eventos hacia Axia CYA (9.3; Axia Plataforma, 19/12/2026).
+
+**Cambios de la v1.2 (22/12/2026, Nota de Cerebro; carátula de las políticas, aprobada por el usuario).** Van marcados «(carátula)». La fecha de vigencia se captura antes de la firma y la publicación ya no la escribe; paso «Revisada» antes de firmar. Reglas y formato: `modelos/Carátula de las políticas.md`. Variables: PL-19.
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -85,8 +87,8 @@
 |---|---|---|---|
 | 1 | Configuración: responsable de TI, personas facultadas, medio de incidentes, uso personal, dispositivos personales, herramientas de IA autorizadas, controles activos y periodicidad de revisión | Consultoría AEXIS con el Administrador de la Empresa | Variables de 12.3, con fecha y usuario |
 | 2 | Generación de COMP-TI en Borrador con la configuración | Sistema | Documento en Borrador |
-| 3 | Revisión y firma de la Empresa (representante legal) | Administrador de la Empresa; firma REP_NOMBRE | Sello de firma; estado Firmada por la Empresa |
-| 4 | Publicación en el portal de cada Persona Trabajadora activa e INTRANET_NOMBRE | Sistema | Estado Publicada; COMPLIANCE_TIC_FECHA |
+| 3 | Captura de la fecha de vigencia (COMPLIANCE_TIC_FECHA), con el resumen del cambio desde la versión 2; revisión («Revisada») y firma de la Empresa (representante legal) (carátula) | Administrador de la Empresa; firma REP_NOMBRE | COMPLIANCE_POL_REVISO_NOMBRE, _PUESTO y _FECHA; sello de firma; estado Firmada por la Empresa |
+| 4 | Publicación en el portal de cada Persona Trabajadora activa e INTRANET_NOMBRE | Sistema | Estado Publicada |
 | 5 | Firma de cada Persona Trabajadora (decisión T4) | Persona Trabajadora en su portal | Acuse firmado por persona y versión (COMPLIANCE_TIC_ACUSE) |
 | 6 | Carta compromiso COMP-CC con carácter «Revisión de herramientas digitales» de las personas facultadas y del responsable de TI | Cada una | COMP-CC vigente |
 | 7 | Capacitación al ingreso y anual (decisión T5) | Axia CYA | Constancia por persona |
@@ -189,7 +191,7 @@
 
 | Documento | Estados |
 |---|---|
-| COMP-TI | Borrador → Firmada por la Empresa → Publicada → Sustituida |
+| COMP-TI | Borrador → Revisada (carátula) → Firmada por la Empresa → Publicada → Sustituida |
 | COMP-TD | Solicitada → Vigente / Negada → Revocada / Por retirar → Retirada (tarea de borrado cumplida) |
 | Incidente | Reportado → Contenido → Evaluado (si aplica) → Cerrado |
 

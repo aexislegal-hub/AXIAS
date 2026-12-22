@@ -1,8 +1,10 @@
 # Política de prevención de riesgos psicosociales — versión propia de Axia Compliance (COMP-PO-035)
 
-Cerebro de Axia Compliance · 13/12/2026 · Versión 1.2 · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final). El hilo del canal de denuncias y protocolo puede ajustar esta versión cuando cierre el procedimiento del canal; si lo hace, lo registra en su corte.
+Cerebro de Axia Compliance · 13/12/2026 · Versión 1.3 (22/12/2026) · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final). El hilo del canal de denuncias y protocolo puede ajustar esta versión cuando cierre el procedimiento del canal; si lo hace, lo registra en su corte.
 
 Decisión que atiende: adopción de la política NOM035-PO de Axia NOMs (encargo del 08/12/2026) con versión propia conforme a su regla F.8, para alinearla con las decisiones D1 y D3 de esta línea (registro, sección 3) y con el RIT, arts. 71 y 85. Aprobado por el usuario el 13/12/2026.
+
+**Cambios de la v1.3 (22/12/2026), Nota de Cerebro:** se imprime con la carátula común de la línea (`Carátula de las políticas.md`), aprobada por el usuario (A.5). El texto no cambia. Aviso a Axia NOMs del 22/12/2026.
 
 **Cambios de la v1.2 (13/12/2026), Nota de Cerebro:** el 6.2 incorpora el subcomité de atención y seguimiento, por la decisión del usuario del 13/12/2026 (registro, P19; corte 6 del hilo 1, IX, punto 12).
 
@@ -16,6 +18,7 @@ Decisión que atiende: adopción de la política NOM035-PO de Axia NOMs (encargo
 2. **Sustituciones.** Solo cambian los apartados 6.1, 6.2 y 9.2, numeral 3 (apartado B de este documento). Todo lo demás se imprime igual que en NOM035-PO. No se copia aquí el resto del texto para no mantener dos versiones que puedan separarse.
 3. **Cuándo se usa.** Para la Empresa que tiene contratado Axia Compliance y el canal de denuncias de la plataforma activo (CANAL_DENUNCIAS no vacío). En cualquier otro caso se genera NOM035-PO sin cambios (regla F.8 de Axia NOMs).
 4. **Si Axia NOMs cambia NOM035-PO.** Los cambios fuera de los apartados sustituidos se heredan. Si un cambio toca 6.1, 6.2 o 9.2, el Cerebro de Axia Compliance revisa esta versión antes de que se publique para la Empresa.
+5. **Carátula (v1.3).** El título y la línea de versión de NOM035-PO se imprimen en `Carátula de las políticas.md`: título «Política de prevención de riesgos psicosociales»; clave COMP-PO-035; versión {{NOM035_POLITICA_VERSION}}; vigente desde {{NOM035_POLITICA_FECHA}}, que sigue siendo la fecha de firma; aplica a «Todas las personas trabajadoras». NOM035-PO, para clientes sin Axia Compliance, no cambia.
 
 ## B. Texto que sustituye
 
