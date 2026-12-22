@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Usuarios, perfiles y accesos — Especificación funcional para programación
 
-Versión 1.13 · 19/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.14 · 21/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.14 (21/12/2026, encargos de Axia REPSE, Axia NOMs, Axia Compliance y Axia RH): funciones de Axia REPSE en la posición contratante, con el autorizador de excepciones distinto del responsable (4); lecturas entre líneas sin datos personales (7.3); sustitución patronal entre empresas, propuesta (9.1); pantalla de prospectos de los autodiagnósticos solo para AEXIS (16).
 
 Cambios de la v1.13 (19/12/2026, tarde, encargo de Axia RH): REP_CORREO ya existe; el aviso al representante legal va a su usuario y también a REP_CORREO, y por SMS a REP_CELULAR si lo tiene (8.7).
 
@@ -155,6 +157,7 @@ Solo firman por la Empresa el representante legal y los firmantes designados de 
 | Funciones de la NOM-035 (47): contacto de canalización, responsable de acción, validador de salud, firmante del programa | Designación por persona en Axia NOMs (NOM035_PERFILES, NOM035_FIRMANTE_PROGRAMA) | Baja, cambio de puesto o retiro de la designación | Lo que defina la especificación de la NOM-035. El contacto de canalización ve el resultado de la Guía I y la valoración, no las respuestas (7) |
 | Integrante del Comité de Integridad y Disciplina (19/12/2026, Axia Compliance) | COMITE_INTEGRANTES (Anexo 1 de los lineamientos, firmado por el representante legal); carácter «Para el caso» ligado a un expediente | Fecha de fin, cese, baja o revocación | Ver y firmar solo los expedientes disciplinarios que se le asignan (FD-2, FD-3 y resolución de revisión), previa declaración de no conflicto. **Nunca** el expediente de la denuncia ni la identidad de quien denunció (decisión 37). Un integrante externo recibe un usuario limitado a esta función (11) |
 | Responsable de TI y Autoriza revisiones de TI, con su suplente (19/12/2026, Axia Compliance) | COMPLIANCE_TIC_RESPONSABLE, COMPLIANCE_TIC_AUTORIZA_REVISION_* y COMPLIANCE_TIC_AUTORIZA_SUPLENTE_* | Cambio de la designación, baja o cambio de puesto | Lo que fija la especificación de la política de TI (sección 10). Quien autoriza una revisión ve solo folio, persona, herramientas, periodo y criterios; el resultado va solo al expediente de AEXIS |
+| Funciones de Axia REPSE (21/12/2026): REPSE_RESPONSABLE (y, si se designan, responsables de informes, de paquetes y de proveedores), área usuaria de cada contrato (REPSE_CONTRATO_AREA_USUARIA), autorizador de excepciones (REPSE_AUTORIZADOR_EXCEPCIONES), destinos de pagos y fiscal, y quien atiende visitas (REPSE_ATIENDE_VISITAS) | Configuración de Axia REPSE y cada contrato | Cambio de la designación, baja o cambio de puesto | Lo que fijan las especificaciones de Axia REPSE. **El autorizador de excepciones no puede ser el responsable que pide la excepción** (segregación de funciones): el sistema lo rechaza al designarlo y al autorizar |
 
 Reglas:
 - Ninguna función se asigna a mano: la pantalla de usuarios solo las muestra. Para darla o quitarla se cambia el dato de origen.
@@ -357,6 +360,13 @@ La decisión 37 sigue en pie: las denuncias llegan a AEXIS, y ni el Administrado
    - nadie de la Empresa puede consultarla ni filtrarla; su alta y su retiro quedan en la bitácora del folio, que solo ve AEXIS;
    - se retira al cerrar el folio, salvo que la Unidad de Atención la mantenga por una medida de protección vigente.
 
+### 7.3 Lecturas entre líneas [Decidida, 21/12/2026, encargo de Axia Compliance]
+Una línea lee datos de otra solo en la forma mínima que necesita:
+- **Agregados, sin datos personales:** estado y fecha de una obligación (por ejemplo, CMP-CP-01 a CMP-CP-03 y CMP-TI-01 de Axia Compliance para Axia NOMs) y avances por centro y puesto. En los avances, **los puestos con menos de 3 personas se agrupan** para que nadie quede identificado (por ejemplo, el avance de exámenes periódicos).
+- **Por persona, solo lo indispensable y declarado:** hoy, COMPLIANCE_TIC_ACUSE_VIGENTE de quien tiene TELETRABAJO_ACTIVO = Sí. Cualquier otra lectura por persona se pide por encargo a la plataforma.
+- **Precargas:** una línea puede precargar un dato de otra (por ejemplo, NOM030_EM_PERIODICIDAD_PUESTO y CENTRO_MEDICINA_* de Axia NOMs en Axia Compliance). Si el dato de origen cambia, la línea que lo precargó recibe un aviso; no se sobrescribe lo que su usuario ya confirmó.
+- Ninguna lectura entre líneas toca el canal de denuncias (7.2) ni los datos sensibles sin estar en DATOS_SENSIBLES_ACCESO.
+
 ---
 
 ## 8. Alta, activación, cambio y baja de usuarios
@@ -430,6 +440,16 @@ AEXIS restablece el acceso, nunca la contraseña.
 - Las reglas sobre lo propio se aplican en cada empresa con la CURP de la persona.
 - La baja en una empresa solo desactiva el acceso a esa empresa.
 - Consultoría ve en el selector solo los clientes que tiene asignados.
+
+### 9.1 Sustitución patronal: paso de personas entre empresas [Propuesta, 21/12/2026, encargo de Axia RH; prioridad C, no entra en una corrida todavía]
+Cuando la Empresa es la sustituida y la sustituta también es cliente (MOD-6 de Axia RH, SUST_*):
+1. **Traspaso:** Consultoría o el Administrador de la sustituida preparan el traspaso de las personas del alcance (SUST_ALCANCE y SUST_CENTROS). El Administrador de la sustituta lo acepta. Sin las dos partes no se mueve nada.
+2. **Qué pasa:** el alta de cada persona con FECHA_INICIO original (antigüedad), la versión vigente de sus condiciones, su historial y su expediente laboral. Llegan como copia sellada con su huella; la sustituida conserva su expediente según la tabla de conservación, porque sigue siendo responsable solidaria hasta SUST_SOLIDARIA_FIN.
+3. **Usuarios:** los usuarios de una empresa no ven los de la otra. Una persona con usuario en las dos sigue la regla de 9.
+4. **Si la sustituta no es cliente:** la sustituida exporta el paquete de cada persona (PDF y datos) para entregarlo, con constancia en la bitácora.
+5. **Si la Empresa es la sustituta:** recibe el paquete y crea las altas con la fecha de inicio original y la marca «Por sustitución patronal», sin generar contratos nuevos.
+
+Queda pendiente de la aprobación del usuario.
 
 ---
 
@@ -590,6 +610,9 @@ Los cambios se guardan con «Guardar cambios» y un resumen de lo que cambia ant
 **9. Perfil configurable.** Pantalla de módulos de las líneas activas con cuatro casillas (Ver · Capturar · Autorizar o validar · Descargar) y selección de centros. Las casillas que quien configura no tiene aparecen deshabilitadas.
 
 **10. «Agregar a datos sensibles».** Solo la ve el Administrador de la Empresa y Consultoría; se agrega o quita desde el detalle, con confirmación y bitácora.
+
+## 16 bis. Pantalla de prospectos de los autodiagnósticos [Decidida, 21/12/2026, encargo de Axia NOMs]
+La ven solo Administración AEXIS y Consultoría AEXIS. No pertenece a ninguna empresa cliente ni aparece en sus pantallas. Separa los prospectos por producto (AUTODIAG_PRODUCTO: NOMs · REPSE).
 
 ## 17. Bandeja de entrada y acciones rápidas (44)
 

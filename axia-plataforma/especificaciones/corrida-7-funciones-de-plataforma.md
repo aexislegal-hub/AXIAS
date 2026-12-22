@@ -1,6 +1,6 @@
 # Corrida 7 — funciones de Axia Plataforma: qué cargar
 
-Preparado por el Cerebro de Axia Plataforma el 19/12/2026. Reúne los encargos que las líneas dejaron a la plataforma del 15 al 19/12/2026 (42 por la mañana y 4 por la tarde).
+Preparado por el Cerebro de Axia Plataforma el 19/12/2026. Reúne los encargos que las líneas dejaron a la plataforma del 15 al 19/12/2026 (42 por la mañana y 4 por la tarde) y los 24 del 19 al 21/12/2026.
 
 **Todavía no se corre.** Falta el reporte de la corrida 6. Cuando llegue, sus respuestas se agregan en la sección 0 y se prepara el prompt.
 
@@ -16,15 +16,16 @@ Pendiente.
 
 | # | Archivo | Versión | Qué aplicar |
 |---|---|---|---|
-| 1 | `base-comun/diccionario-variables.md` | 1.27 | Cambios de la v1.25 a la v1.27; en la v1.27, REP_CORREO, las variables del RIT y del módulo 9, la regla de PLANTILLA_CENTRO_ADSCRIPCION y los eventos de Compliance hacia CYA. Desde la v1.25: Axia REPSE (14), Axia Compliance (13.1 a 13.8), Axia NOMs (15), POLCAP_ de Axia CYA (12.1), contador por correo y piezas de la plataforma (11), TELETRABAJO_EMPRESA y PLANTILLA_CENTRO_ADSCRIPCION (6) |
-| 2 | `axia-plataforma/especificaciones/usuarios-y-perfiles.md` | 1.13 | Aviso al representante legal con REP_CORREO y REP_CELULAR (8.7); Línea Axia REPSE (5 y 13); permiso «Integridad» (2.4); funciones del Comité y de TI (4); subcomité: instalación en 2 días hábiles, padrón insuficiente y cliente sin RIT (7.2, 12 y 14); aclaraciones del Comité (7.2, 16); marca de conflicto con la jefatura (7.2, 17); contador (10); externos (11) |
+| 1 | `base-comun/diccionario-variables.md` | 1.28 | Cambios de la v1.25 a la v1.28; en la v1.28, las variables de Axia RH de 6.1, F3, F6, F7 y el contrato de Axia REPSE (14), el autodiagnóstico común (15) y la cláusula para contratistas (13.10); en la v1.27, REP_CORREO, las variables del RIT y del módulo 9, la regla de PLANTILLA_CENTRO_ADSCRIPCION y los eventos de Compliance hacia CYA. Desde la v1.25: Axia REPSE (14), Axia Compliance (13.1 a 13.8), Axia NOMs (15), POLCAP_ de Axia CYA (12.1), contador por correo y piezas de la plataforma (11), TELETRABAJO_EMPRESA y PLANTILLA_CENTRO_ADSCRIPCION (6) |
+| 2 | `axia-plataforma/especificaciones/usuarios-y-perfiles.md` | 1.14 | Funciones de Axia REPSE con segregación del autorizador (4); lecturas entre líneas (7.3); pantalla de prospectos (16 bis); la sustitución patronal (9.1) es propuesta y **no** se programa; Aviso al representante legal con REP_CORREO y REP_CELULAR (8.7); Línea Axia REPSE (5 y 13); permiso «Integridad» (2.4); funciones del Comité y de TI (4); subcomité: instalación en 2 días hábiles, padrón insuficiente y cliente sin RIT (7.2, 12 y 14); aclaraciones del Comité (7.2, 16); marca de conflicto con la jefatura (7.2, 17); contador (10); externos (11) |
 | 3 | `axia-plataforma/especificaciones/notificaciones.md` | 1.4 | Días inhábiles por autoridad y recorrido (7.2); correos a personas sin usuario (8.5); integración (10) |
-| 4 | `axia-plataforma/especificaciones/calendario-comun.md` | 1.1 | Capas de días inhábiles por autoridad; tipos de evento de Axia REPSE (2) |
-| 5 | `axia-plataforma/especificaciones/plan-anual-de-cumplimiento.md` | 1.6 | Filas de Axia RH, Axia Compliance y Axia REPSE (2.2) |
-| 6 | `axia-plataforma/especificaciones/reglas-de-pantallas-y-documentos.md` | 1.6 | Alertas de una línea en el panel general (4.3 bis); fecha de generación no editable y tipos de folio de Compliance (1.11) |
-| 7 | `axia-plataforma/especificaciones/bitacora-y-conservacion.md` | 1.5 | Filas de Compliance, Axia REPSE y autodiagnósticos (4.3) |
+| 4 | `axia-plataforma/especificaciones/calendario-comun.md` | 1.2 | Capas de días inhábiles por autoridad; tipos de evento de Axia REPSE (2) |
+| 5 | `axia-plataforma/especificaciones/plan-anual-de-cumplimiento.md` | 1.7 | Filas de Axia RH, Axia Compliance y Axia REPSE (2.2) |
+| 6 | `axia-plataforma/especificaciones/reglas-de-pantallas-y-documentos.md` | 1.7 | Informes de los autodiagnósticos generados en el servidor (1.1); COMP-CN sin folio impreso (1.11); generador con repeticiones e inserción de PDF (1.13); Alertas de una línea en el panel general (4.3 bis); fecha de generación no editable y tipos de folio de Compliance (1.11) |
+| 7 | `axia-plataforma/especificaciones/bitacora-y-conservacion.md` | 1.6 | Retención propuesta por una línea (5.4); filas C1 a C11 de Axia REPSE; Filas de Compliance, Axia REPSE y autodiagnósticos (4.3) |
 | 8 | `axia-plataforma/especificaciones/componentes-de-campo.md` | 1.3 | Sorteo verificable (8 ter) |
-| 9 | `axia-plataforma/especificaciones/firma-electronica.md` | 1.5 con notas | Nota de Cerebro del 19/12/2026: tipos de NOM-019, Compliance y Axia REPSE |
+| 9 | `axia-plataforma/especificaciones/firma-electronica.md` | 1.5 con notas | Notas de Cerebro del 19 y 21/12/2026: tipos de NOM-019, Compliance, Axia REPSE y Anexo A de Axia RH |
+| 10 | `axia-plataforma/especificaciones/entrevista-inicial.md` | 1.2 | Documentos y preguntas con Axia REPSE contratada (2 y 3.12) |
 
 ---
 
@@ -42,6 +43,11 @@ Pendiente.
 7. **Ajustes al canal de denuncias** (usuarios 7.2, 12, 14, 16 y 17).
 8. **Eventos de Axia Compliance hacia Axia CYA** (diccionario 13.9) y validación V18 del canal, que lee POLCAP_VIGENCIA_ESTADO.
 9. **REP_CORREO:** confirmación por enlace y avisos de usuarios 8.7.
+10. **Generador de documentos** (reglas 1.13) e informes de los autodiagnósticos en el servidor (reglas 1.1).
+11. **Retención propuesta por una línea** (bitácora 5.4) y lecturas entre líneas (usuarios 7.3).
+12. **Portal:** casilla «Entrega de datos al cliente» (AVISO_CLIENTES_CONSENT) al publicar el aviso de privacidad con el párrafo de clientes REPSE; la persona la puede cambiar cuando quiera.
+13. **Canal de denuncias:** texto v1.1 del aviso simplificado antes de «Enviar» (`axia-compliance/modelos/Aviso de privacidad del canal de denuncias.md`, VII.3.1).
+14. **INFONAVIT_DESCUENTO_TIPO:** valor nuevo «Factor de descuento (veces UMI)»; un alta con el valor anterior queda «Por confirmar» (diccionario, sección 3).
 
 ---
 
@@ -56,6 +62,7 @@ Contéstalas en tu reporte. No programes nada de esta sección todavía.
 | F-3 | ¿Se puede verificar una opinión de cumplimiento del SAT, el IMSS o el INFONAVIT a partir del PDF que carga la Empresa (código QR o folio)? | Axia REPSE, D4 |
 | F-4 | ¿Se pueden leer los XML de los CFDI de nómina, ingreso y pago (UUID, fechas, montos, RFC, CURP y complemento de pago, incluidos el número de operación y la cuenta ordenante) sin consultar al SAT? | Axia REPSE, F4 y F5 |
 | F-5 | ¿Se pueden generar los archivos de carga del SISUB en su formato oficial? | Axia REPSE, F4-6 |
+| F-6 | ¿Se puede consultar la lista del SAT de contribuyentes del art. 69-B del CFF (operaciones presuntamente inexistentes) para cada proveedor? | Axia REPSE, F3 |
 
 Mientras no haya respuesta, toda validación es manual y la bitácora registra quién la hizo.
 
@@ -92,3 +99,8 @@ Mientras no haya respuesta, toda validación es manual y la bitácora registra q
 | 15 | Reemplazo del Administrador; el representante tiene usuario y REP_CORREO confirmado | El aviso llega a su usuario y a REP_CORREO; si tiene REP_CELULAR, también por SMS |
 | 16 | Se designa a una persona investigadora en un folio | No sale ningún evento hacia Axia CYA. Si la persona no tiene vigente CP-3, se bloquea con Axia Compliance activa y solo avisa en la variante solo NOMs |
 | 17 | Persona adscrita a un centro cuyo lugar de prestación titular es otro centro propio | Cuenta en PLANTILLA_CENTRO_ADSCRIPCION del centro donde presta servicios, no en el de adscripción |
+| 18 | Contrato CS-1 con tres actividades en REPSE_CONTRATO_ACTIVIDADES y el aviso de registro como anexo | La tabla del contrato repite tres renglones; el anexo trae las páginas del PDF del aviso con el folio al pie. Sin el PDF, el contrato no se genera y se dice qué falta |
+| 19 | El responsable REPSE intenta designarse como autorizador de excepciones | Se rechaza |
+| 20 | Avance de exámenes periódicos de un centro con un puesto de 2 personas | Ese puesto aparece agrupado con otros; nunca solo |
+| 21 | Cláusula COMP-CN generada | No imprime folio; la bitácora la identifica por contratista, centro, versión, fecha y huella |
+| 22 | Autodiagnóstico enviado | El informe va adjunto, generado en el servidor, con membrete de AEXIS y dirección de respuesta AEXIS_CORREO_RESPUESTAS |

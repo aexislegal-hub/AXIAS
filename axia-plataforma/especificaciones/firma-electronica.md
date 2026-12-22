@@ -17,6 +17,14 @@ Cambios de la v1.5 (encargos 6 y 7 del mapa y armonización con el registro del 
 
 > **Nota de Cerebro (30/11/2026, encargo de Axia NOMs).** Se agregan a la sección 11 las designaciones de la NOM-030 (NOM030-D1, D2 y D3) y la regla del firmante externo. La conversación de firma electrónica las incorpora en su siguiente versión, junto con el encargo 8 (varios firmantes por documento).
 
+> **Nota de Cerebro (21/12/2026, encargos de Axia REPSE y Axia RH).** Tipos que se registran:
+> - **Axia REPSE, prestadora:** CS-1 (contrato de servicios; la cláusula 32.1 se imprime según la forma de firma, autógrafa o electrónica avanzada), CS-3 (prórroga), CS-4 (Anexo B actualizado), CS-5 (terminación) y CS-6 (convenio modificatorio). Firman la Empresa y el cliente; el cliente, como externo sin usuario (sección 11). Ya no existe CS-2.
+> - **Axia REPSE, contratante (segunda etapa):** CC-1 y CC-2, con la misma regla.
+> - **Axia REPSE, modelos de evidencia:** EV-1 a EV-3. Llevan fecha de generación no editable (reglas 1.11). Si el cliente solo confirma, es confirmación por enlace y no firma.
+> - **Axia RH:** el Anexo A del convenio de confidencialidad posterior al alta lo firma por la Empresa la persona de RH designada.
+>
+> Todos los de dos firmantes van en papel con carga del escaneo mientras no exista la firma con varios firmantes.
+
 > **Nota de Cerebro (19/12/2026, encargos de Axia NOMs, Axia Compliance y Axia REPSE).** Tipos que se registran:
 > - **Axia NOMs, NOM-019 v1.2:** CSH-11, acta de sesión de la comisión (todos los integrantes presentes; sin acuse); CSH-12, acta de hechos (representante de la Empresa y dos testigos).
 > - **Axia Compliance:** Anexo 1 de los lineamientos del Comité (COMP-CI), firma el representante legal con e.firma; COMP-TR parte C, sello de quien ejecuta (FIRMA_SELLO_EJECUTA); respuestas de confirmación del registro de jornada (COMP-RX), firma de la Persona Trabajadora con código de un solo uso, una por respuesta; acuerdo de horario flexible (COMP-HS), Persona Trabajadora y quien decide; COMP-EA, formato en blanco que se firma en papel y se carga escaneado.

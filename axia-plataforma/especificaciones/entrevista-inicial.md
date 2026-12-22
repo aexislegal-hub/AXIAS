@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Entrevista inicial del cliente — Especificación funcional para programación
 
-Versión 1.1 · 06/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.2 · 21/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.2 (21/12/2026, encargos de Axia REPSE y Axia RH): con Axia REPSE contratada se piden comprobante de domicilio por domicilio y tarjeta patronal por registro patronal (2), y los datos de la Empresa para el contrato de servicios (3.12).
 
 Cambios de la v1.1 (06/12/2026): se aplica la revisión de Axia RH (`axia-rh/revision-entrevista-inicial.md`): 14 preguntas con redacción nueva (dos cambiaban el sentido del dato: revisión de correos y elección de la representación obrera), dos agregados al candado y PUESTO_DIRECCION_TECNICO con cuatro valores (decisión del usuario del 06/12/2026).
 Fuentes: decisión 45 del corte de «Usuarios y perfiles» y sección 18 de su especificación (v1.2); encargo de Axia RH del 05/12/2026 (la entrevista la prepara Axia Plataforma, también para Axia RH); diccionario único v1.9 (nombres, niveles, validaciones y columna «La usan»); corrida 1 de Axia NOMs (sección 3.6, «Primeros pasos»).
@@ -43,6 +45,10 @@ Cada documento se sube completo (PDF o imagen). El sistema extrae lo que puede, 
 | FONACOT | Convenio o constancia de afiliación al Fonacot | Si está afiliada o en trámite | FONACOT_NUM_CLIENTE, FONACOT_AFILIACION_FECHA, FONACOT_CONVENIO_ARCHIVO | M8 |
 | MEMBRETE | Hoja membretada de la Empresa | Opcional | EMPRESA_MEMBRETE | Según el nivel de servicio (reglas generales, 1.9) |
 | PLANTILLA | Plantilla de personas: nómina, cédula del SUA o formato propio | Siempre | Sección 3.6 | Todas |
+| DOMICILIO (21/12/2026) | Comprobante de domicilio, uno por cada domicilio de la Empresa | Con Axia REPSE contratada, si no existe ya | CENTRO_DOMICILIO (confirma) | Axia REPSE (anexo 1 del Protocolo de inspección) |
+| CUENTA_COBRO (21/12/2026) | Carátula bancaria de la cuenta de cobro a clientes | Con Axia REPSE contratada; se puede dejar para después | PATRON_CUENTA_COBRO | Axia REPSE (contrato de servicios) |
+
+**IMSS con Axia REPSE (21/12/2026):** la tarjeta patronal por cada registro patronal es obligatoria (anexo 2 del Protocolo de inspección).
 
 **Lo que no se extrae:** el registro patronal nunca se toma de la constancia fiscal; el salario diario integrado del SUA nunca precarga el salario de la persona (SALARIO_PERSONA); la fecha de alta en el IMSS solo se propone como fecha de inicio y se confirma.
 
@@ -197,6 +203,7 @@ El resto del expediente de cada persona (domicilio, contacto de emergencia, bene
 | ¿Tu personal trabaja en instalaciones de tus clientes? Sube el contrato de cada cliente y dinos en qué instalación y centro queda cada uno | Catálogo de clientes REPSE (sección 2.3 del diccionario) | Doc (CLIENTE_SE) y P | PAQ, M4, M5 |
 | ★ ¿En qué zona de salario mínimo está cada instalación? | CLIENTE_INSTALACION_ZONA_SM | P (propuesta por el municipio; sin valor por omisión) | PAQ, M4, M5 |
 | ¿Con cuántos días avisas a la persona de un cambio de instalación? | ASIGNACION_AVISO_DIAS | P | PAQ, M5 |
+| Con Axia REPSE contratada (21/12/2026): objeto social de la Empresa, datos del acta constitutiva y del poder de cada representante, y cuenta en la que cobras a tus clientes. Puedes dejarlos para después: solo se piden al generar el contrato de servicios, nunca para el alta de una persona | PATRON_OBJETO_SOCIAL, PATRON_ACTA_DATOS, REP_PODER_DATOS, PATRON_CUENTA_COBRO | Doc (ACTA, PODER, CUENTA_COBRO) y P | Axia REPSE |
 
 ### 3.13 Usuarios y datos sensibles
 

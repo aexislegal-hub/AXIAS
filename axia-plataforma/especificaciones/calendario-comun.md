@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Calendario común
 
-Especificación para programación · versión 1.1 · 19/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+Especificación para programación · versión 1.2 · 21/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.2 (21/12/2026, encargo de Axia REPSE):** tipos de evento de la posición contratante (2).
 
 **Cambios de la v1.1 (19/12/2026, encargos de Axia REPSE del 16 y 18/12/2026):** días inhábiles por autoridad (CAL_INHABILES_AUTORIDAD) y tipos de evento de Axia REPSE (2).
 
@@ -58,7 +60,7 @@ Cada línea registra sus tipos en el catálogo de la plataforma. Por cada tipo:
 | Axia CYA | Sesión de curso | En gestión de cursos (asistente del módulo) | Sí, con las reglas del módulo | Recordatorio GC_RECORDATORIO_SESION_DIAS; convocados = inscritos |
 | Axia RH | Los que la línea registre (por ejemplo, la programación de vacaciones, MES_CALENDARIO_VACACIONES y VAC) | Según la línea | Según la línea | Sin registrar todavía; el módulo de vacaciones conserva su propia pantalla |
 | Todas | **Fecha límite** | No: sale sola de cada pendiente de la bandeja con fecha límite | No | Se muestra con el color del semáforo del pendiente y su botón «Resolver» |
-| Axia REPSE (19/12/2026) | Fecha límite de tipo «Informe cuatrimestral», «Aviso de actualización», «Paquete a cliente» y «Carga mensual REPSE», y ventana de renovación del registro | No: salen de los plazos de la línea (REPSE_TABLA_PLAZOS) | No | Muestran si el plazo es normativo o interno (corte F4, VI.7) |
+| Axia REPSE (19/12/2026; 21/12/2026) | Fecha límite de tipo «Informe cuatrimestral», «Aviso de actualización», «Paquete a cliente», «Carga mensual REPSE», «Documentación de proveedor» y «Complementaria del IVA», y ventana de renovación del registro (lista completa en `axia-repse/especificaciones/00-base-comun-axia-repse.md`, 10) | No: salen de los plazos de la línea (REPSE_TABLA_PLAZOS) | No | Muestran si el plazo es normativo o interno (corte F4, VI.7) |
 | Plataforma | Días inhábiles | No: salen del calendario global, de los días que marque la Empresa y de CAL_INHABILES_AUTORIDAD | No | Fondo sombreado con el nombre del día (diccionario v1.6). Una capa por autoridad (STPS, IMSS, INFONAVIT, SAT; 19/12/2026), que AEXIS mantiene con vigencia en el editor de tablas globales (reglas, 4.17) |
 
 ### 2.3 Colores (decisión de este proyecto)
