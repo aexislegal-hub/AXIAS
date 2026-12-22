@@ -120,7 +120,7 @@ Solo se aplican en los siguientes supuestos:
 
 #### 8. Cómo se aplican las pruebas
 
-8.1. Las pruebas las practica el servicio médico o el laboratorio, en un lugar privado y con respeto a la dignidad de la persona. [SI RIT_ALCOHOL_DEPOSITADO = Sí y PUESTOS_PRUEBA_DIARIA_ALCOHOL ≠ vacío]La prueba diaria de 7.3 bis puede practicarla también personal capacitado de la Empresa, con un equipo calibrado. [FIN SI]Quien tome la muestra o aplique la prueba no puede ser la jefatura de la persona.
+8.1. Las pruebas las practica el servicio médico o el laboratorio, en un lugar privado y con respeto a la dignidad de la persona. [SI RIT_ALCOHOL_DEPOSITADO = Sí y PUESTOS_PRUEBA_DIARIA_ALCOHOL ≠ vacío]La prueba diaria de 7.3 bis puede practicarla también personal capacitado de la Empresa, con un equipo calibrado. [FIN SI]Quien tome la muestra[SI RIT_ALCOHOL_DEPOSITADO = Sí y PUESTOS_PRUEBA_DIARIA_ALCOHOL ≠ vacío] o aplique la prueba[FIN SI] no puede ser la jefatura de la persona.
 
 8.2. Antes de la prueba, el personal que la aplica:
 a) identifica a la persona;
