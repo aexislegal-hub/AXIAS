@@ -1,6 +1,6 @@
 # AXIA CYA: autodiagnóstico laboral y de capacitación, área de Capacitación
 
-Versión 1.0 · 22/12/2026 · Cerebro de Axia CYA. Atiende el encargo de Axia RH del 22/12/2026 (`axia-rh/encargos-para-axia-cya.md`): escribir el área de Capacitación del autodiagnóstico conjunto (`axia-rh/especificaciones/autodiagnostico-rh-y-cya.md` v1.0, sección 0).
+Versión 1.0 · 22/12/2026 · Cerebro de Axia CYA. Atiende el encargo de Axia RH del 22/12/2026 (`axia-rh/encargos-para-axia-cya.md`): escribir el área de Capacitación del autodiagnóstico conjunto (`axia-rh/especificaciones/autodiagnostico-rh-y-cya.md` v1.1, sección 0).
 
 **Estado:** es una propuesta que espera la aprobación del usuario. Mientras no la apruebe, rige la versión provisional de la especificación de Axia RH (F-1 a F-5). Cuando la apruebe, este texto sustituye a esa versión en todo lo del área, sin necesidad de una versión nueva de esa especificación.
 
@@ -99,7 +99,7 @@ Solo cambian si el usuario elige la opción A. F-6 se muestra siempre: suma una 
 | 6 | 28 → 29 | Igual | F-1 | F-6 acreditable |
 | 7 | 26 → 27 | Rojo; Capacitación en ámbar | Igual (regla 5) | Capacitación con 10 personas: F-1 (3), F-3 (2), F-4 (2) y F-6 (2). Con F-4 en No: 7/9 = 78 %, ámbar |
 | 8 | 28 → 29 | Ámbar | F-4 | 7/9 = 78 %, ámbar, igual que antes (5/7 = 71 %) |
-| 9 a 13 | +1 cada uno | Igual | Igual | F-6 acreditable |
+| 9 a 13 y 15 a 17 | +1 cada uno | Igual | Igual | F-6 acreditable (casos 15 a 17 de la v1.1 de Axia RH, registro electrónico por centro) |
 | 14 | 27 → 28 | Verde | Ninguno | F-6 en «No contrato con capacitación inicial», que no cuenta |
 
 Axia RH no tiene que volver a correr las 200,000 combinaciones. F-6 tiene peso 2 y texto de hallazgo, así que la garantía de su sección 5 se mantiene.
