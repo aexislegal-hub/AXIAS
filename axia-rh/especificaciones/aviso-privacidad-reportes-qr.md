@@ -1,6 +1,8 @@
 # AXIA RH — Aviso de privacidad para reportes por código QR
 
-Versión 1.0 · 07/12/2026 · Cerebro de Axia RH. Aprobado por el usuario el 07/12/2026 (provisional hasta su revisión final).
+Versión 1.1 · 21/12/2026 · Cerebro de Axia RH. La 1.0 la aprobó el usuario el 07/12/2026 (provisional hasta su revisión final).
+
+**Cambio de la versión 1.1** (21/12/2026, encargo de Axia NOMs del mismo día; aplicado sin consulta por instrucción del usuario, aprobación provisional)**:** el aviso simplificado agrega el domicilio de la Empresa, los datos que se tratan y el medio para limitar su uso o divulgación (LFPDPPP, arts. 15, frs. I a IV, y 16, fr. II). El aviso integral no cambia.
 
 **Por qué existe.** El formulario del QR del área (Axia Plataforma, componentes de campo v1.0, 3.2) lo puede usar cualquier persona que esté en el centro: personas trabajadoras, contratistas, proveedores o visitantes. El aviso de privacidad de personas trabajadoras (paquete, cambio 19) solo cubre a las primeras. Este aviso cubre a todos.
 
@@ -14,7 +16,7 @@ Versión 1.0 · 07/12/2026 · Cerebro de Axia RH. Aprobado por el usuario el 07/
 
 ## 1. Aviso simplificado (en el formulario)
 
-**Aviso de privacidad.** {{PATRON_RAZON_SOCIAL}} es responsable de los datos de este reporte. Los usa para atender la condición o el hecho que usted reporta, darle seguimiento y prevenir riesgos de trabajo, en cumplimiento de la normativa de seguridad y salud en el trabajo. Puede reportar sin identificarse; si da su nombre o un medio de contacto, solo se usarán para darle seguimiento. No fotografíe rostros ni incluya datos de otras personas que no sean necesarios para entender el reporte. Consulte el aviso de privacidad integral aquí [enlace] o escriba a {{AVISO_CORREO_DATOS}}.
+**Aviso de privacidad.** {{PATRON_RAZON_SOCIAL}}, con domicilio en {{PATRON_DOMICILIO}}, es responsable de los datos de este reporte. Trata lo que usted describa, las fotografías que envíe y, si decide darlos, su nombre, su medio de contacto y su relación con la Empresa. Los usa para atender la condición o el hecho que usted reporta, darle seguimiento y prevenir riesgos de trabajo, en cumplimiento de la normativa de seguridad y salud en el trabajo. Puede reportar sin identificarse; si da su nombre o un medio de contacto, solo se usarán para darle seguimiento. No fotografíe rostros ni incluya datos de otras personas que no sean necesarios para entender el reporte. Para limitar el uso o la divulgación de sus datos, escriba a {{AVISO_CORREO_DATOS}}. Consulte el aviso de privacidad integral aquí [enlace].
 
 ---
 
