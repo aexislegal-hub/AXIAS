@@ -1,5 +1,12 @@
 # AXIA CYA — Expediente único para inspección — Especificación para programación
 
+> **Nota de Cerebro (21/12/2026), rubros de subcontratación (encargo de Axia REPSE del 19/12/2026, contradicción C3).** Donde dice Axia Compliance para los rubros 2 («Subcontratación») y 3 («Contrato de servicios especializados»), léase **Axia REPSE**. La D4 de Axia Compliance mandó el expediente de subcontratación a esa línea, y la decisión 41 de Axia Plataforma lo confirma.
+> 1. **EXP_LINEA_RESPONSABLE (§6.1):** 2 Subcontratación · Axia REPSE; 3 Contrato de servicios especializados · Axia REPSE. Los rubros 1 y 5 no cambian.
+> 2. **Con Axia REPSE contratada (LINEA_ESTADO):** el autodiagnóstico (EXP-2) calcula los rubros 2 y 3 con REPSE_PREPARACION, en lugar de «Fuera de Axia CYA». Rubro 2: indicadores 10, 15, 16 y 17. Rubro 3: indicadores 4 y 14. Resultado: «Cuenta» si todos cuentan; «No cuenta» si alguno no cuenta o queda en «Manifestación», con el motivo y el enlace que da Axia REPSE. Un indicador que Axia REPSE marca «Fuera de Axia REPSE» se muestra igual, con su línea. REPSE_PREPARACION solo llega al autodiagnóstico, nunca al exhibible (regla de separación de ambas líneas).
+> 3. **Exhibible:** en la sección de esos rubros, RH puede insertar la emisión vigente de la variante 3 del expediente de Axia REPSE («inspección en un lugar», F6-1) del centro inspeccionado, o pedir que se genere en ese momento. Entra con su folio y su huella, tal como la emitió Axia REPSE. Si no la inserta, la sección no aparece.
+> 4. **Sin Axia REPSE:** «Fuera de Axia CYA · Axia REPSE».
+> 5. La referencia «Inspección en capacitación - lo que revisa la STPS» se corrigió en la misma fecha (rubros 1 a 3). El indicador 11 del tablero de Axia REPSE (capacitación acorde a la actividad) puede usar GC_REPSE_ACTIVIDADES (`axia-cya/especificaciones/Capacitaciones que piden otras líneas - Axia CYA.md`, 3.1).
+
 > **Nota de Cerebro (19/12/2026), trato con autoridades.** Rige la sección 3.2 de `axia-cya/especificaciones/Capacitaciones que piden otras líneas - Axia CYA.md` (propuesta por aprobar, mapa, punto 29). Con Axia Compliance activa, cada visita del EXP-3 se liga a COMPLIANCE_TA_REGISTRO y precarga sus datos (COMP-AN 7.3). Axia CYA no muestra ni lee la casilla «Me pidieron un pago o un favor». Si la visita ya existe en Axia Compliance, el EXP-3 ofrece ligarla.
 
 > **Nota de Cerebro (13/12/2026), corrida 5.** Rigen las respuestas A4.22 de `axia-cya/revision-corrida-5.md`.

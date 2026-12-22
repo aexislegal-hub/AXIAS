@@ -1,5 +1,7 @@
 # Modelo - Expediente único para inspección
 
+> **Nota de Cerebro (21/12/2026).** Los rubros 2 y 3 (subcontratación y contrato de servicios especializados) son de **Axia REPSE**, no de Axia Compliance. Rige la Nota de Cerebro del 21/12/2026 de la especificación del expediente único.
+
 Línea: Axia CYA (módulo 6, Expediente único para inspección). **Versión 1.0 del 06/12/2026. Cerrado: aprobado por el usuario el 06/12/2026.** Decisiones E1 a E13, reglas de calificación y propuestas 1 a 7 del «Corte - Expediente único para inspección» (octava versión, 06/12/2026).
 
 Convenciones: variables en MAYÚSCULAS_CON_GUION_BAJO y, en el texto, {{VARIABLE}}. Texto condicional: [SI condición] … [FIN SI]. Las marcas nunca se imprimen. «la Empresa»; «la Persona Trabajadora» en los documentos individuales; «las personas trabajadoras» en los colectivos. Arial. Los documentos que recibe el cliente no llevan marca AXIA ni AEXIS. Prefijo propio: EXP_ (por verificar en el diccionario único antes del alta).
