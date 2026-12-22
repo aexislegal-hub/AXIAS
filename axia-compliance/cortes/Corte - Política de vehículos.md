@@ -1,20 +1,27 @@
 # Corte — Política de vehículos
 
-Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», cuarta en el orden O1; ergonomía se pospone hasta el módulo de la NOM-036-1) · Corte 4 · 22/12/2026 · Estado: VH1 a VH4 decididas por el usuario; **falta su revisión final de los tres documentos**.
+Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», cuarta en el orden O1; ergonomía se pospone hasta el módulo de la NOM-036-1) · Corte 5 · 22/12/2026 · Estado: VH1 a VH4 decididas por el usuario; **falta su revisión final de los cuatro documentos**.
+
+**Cambios del corte 5 (22/12/2026), pedidos por el usuario:**
+- **Multas (8.1, 8.3 y 8.4):** quien impugna paga los gastos de la impugnación, y pagar la multa no impide impugnarla.
+- **Acuerdo de pago:** existe, pero ningún documento impreso lo menciona. Queda en el control interno de RH.
+- **Entrega en dos supuestos (3.1 y 3.2):** vehículo sin asignación fija, con checklist en cada entrega (formato nuevo COMP-VL), y vehículo asignado a una persona, con una sola entrega (COMP-VR) y revisiones periódicas con el mismo checklist.
+- **Carátula:** COMP-VH adopta la carátula común que el usuario aprobó el mismo día («está bien»). COMP-VR, COMP-VL y COMP-VG van sin ella, como todos los formatos.
+- **Fallas, desperfectos y faltantes (3.3):** quien no los notifica responde por ellos, salvo que demuestre otra causa (II.5). Sale la regla de no atribuir el daño a la última persona que usó el vehículo y, en COMP-VR, la frase de que firmar la devolución no implica aceptar responsabilidad.
 
 **Cambios del corte 4 (22/12/2026):** el usuario aprobó VH1, VH2 y VH4 («OK») y rechazó que el texto diga «sin acuerdo no hay descuento» («un rotundo NO»). El 8.3 dice ahora, sin salvedades, que esas multas las paga quien conducía; el requisito del acuerdo escrito queda como control interno en las notas. Por la misma razón se redactan en positivo 9.2 y 9.3 y se ajusta 10.3. COMP-VR agrega el compromiso sobre multas (II.4), que el usuario aún no revisa.
 
 **Cambios del corte 3 (22/12/2026):** el usuario eligió la opción A de VH3 («Quien conducía, con acuerdo escrito»). El 8.3 queda como regla única y sale la variable COMPLIANCE_VH_MULTAS, que ya no hace falta.
 
-**Cambios del corte 2 (22/12/2026):** cotejo con una política de vehículos de otra empresa que el usuario compartió como referencia de estructura. Se incorporan tres temas: limpieza y combustible al devolver (3.5), intercambio de piezas y placas (6.4) y pérdida total (E19). La tabla de III explica lo que no se toma. La carátula común con logo, versión e historial de cambios la diseña otro hilo y se adopta cuando el usuario la apruebe.
+**Cambios del corte 2 (22/12/2026):** cotejo con una política de vehículos de otra empresa que el usuario compartió como referencia de estructura. Se incorporan tres temas: limpieza y combustible al devolver (3.5), intercambio de piezas y placas (6.4) y pérdida total (E19). La tabla de III explica lo que no se toma. La carátula común la diseñó otro hilo.
 
 **Encargo:** redactar la política de vehículos, con alcance, documentos y decisiones, sin repetir las pausas ni el descanso entre jornadas de COMP-PF ni entrar en viáticos.
 
 **Fuentes del repositorio leídas:** `mapa.md` v1.24 y `registro-de-decisiones.md` v1.25; RIT v2.1 (`axia-rh/especificaciones/rit.md`: arts. 4, 9, 27, 44 a 51, 56, 59 a 62, 76 a 83; catálogo de conductas; FD-5); paquete de contratación (carta responsiva, anexo de inventario y aviso de privacidad integral); permisos y licencias (evento D4 y SUS-2); COMP-TI, COMP-EM v1.1, COMP-AN y COMP-PF; cortes de vestimenta y de fatiga; diccionario v1.31 (búsqueda de VEHIC, LICENCIA_, COMPLIANCE_VH, _VR y _VG: solo existe VEHICULOS_ASIGNADOS).
 
-**Nomenclatura:** VH1 a VH4, decisiones; PV-1 a PV-13, propuestas; E1 a E19, escenarios; C15, contradicción que se propone registrar.
+**Nomenclatura:** VH1 a VH4, decisiones; PV-1 a PV-13, propuestas; E1 a E21, escenarios; C15, contradicción que se propone registrar.
 
-**Documentos de este corte:** la política **COMP-VH** («Política de vehículos», nombre que usa el art. 50 del RIT), el formato **COMP-VR** («Entrega y devolución de vehículo») y la **COMP-VG** («Guía en caso de accidente o robo»), una hoja que viaja en cada vehículo. El uso de vehículos compartidos, las multas, las fallas y los accidentes son registros de la Plataforma, sin formato impreso.
+**Documentos de este corte:** la política **COMP-VH** («Política de vehículos», nombre que usa el art. 50 del RIT), el formato **COMP-VR** («Entrega y devolución de vehículo asignado»), el checklist **COMP-VL** («Checklist de entrega y revisión de vehículo») y la **COMP-VG** («Guía en caso de accidente o robo»), una hoja que viaja en cada vehículo. Las multas, las fallas y los accidentes son registros de la Plataforma, sin formato impreso.
 
 **Marcas:** [OBL] requisito legal o condición para que el mecanismo valga; [REC] recomendación; [EST] decisión estratégica; [V] verificado el 22/12/2026 en fuente oficial; [S] cotejo de otro hilo o línea; [PV] por verificar.
 
@@ -71,6 +78,7 @@ Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», c
 | Ley de Caminos, Puentes y Autotransporte Federal, art. 36 (última reforma DOF 14/11/2025) | Los conductores de autotransporte federal requieren licencia federal, salvo los vehículos de los arts. 40 y 44; el permisionario vigila que esté vigente | 2.1 a) condicionado | [V] [OBL] para esos clientes |
 | Misma Ley, art. 63 Bis | Todo vehículo que transite en vías federales necesita seguro de daños a terceros; lo contrata el propietario | 6.3 | [V] [OBL] en vías federales; en las locales, según cada entidad |
 | NOM-087-SCT-2-2017 (DOF 28/06/2018), 4.3, 4.4, 8.2.1 y 8.5 | El conductor porta la bitácora, personal e intransferible, y la exhibe; puede ser impresa o electrónica; contenido mínimo; se conserva al menos dos años | 5.5 condicionado | [V] [OBL] para esos clientes |
+| Código Fiscal de la Federación, art. 22 (última reforma DOF 09/04/2026) | Si se pagó en cumplimiento de un acto de autoridad, el derecho a la devolución nace cuando ese acto se anula | Confirma, en materia **federal**, que pagar y luego obtener la anulación son compatibles (8.4) | [V] el federal; [PV] las multas de tránsito locales, que dependen de cada entidad |
 | Código Civil Federal, arts. 1913, 1924 y 1928 (última reforma DOF 14/11/2025) | Responsabilidad objetiva; responsabilidad del patrón; quien paga puede repetir contra su empleado | Fundamento general. En un accidente rige normalmente el código civil **local**, que puede variar | [V] el federal; [PV] el local |
 | Ley Federal de Protección de Datos Personales en Posesión de los Particulares, arts. 2, 5, 9, fr. IV, 11, 12, 14 y 15 (DOF 20/03/2025; última reforma 14/11/2025) | La ubicación ligada a una persona es dato personal; no requiere consentimiento si es necesaria para la relación jurídica, pero sí aviso previo, finalidad determinada y proporcionalidad | 11 y C15 | [V] el texto; la aplicación al GPS es interpretación propia |
 | Código Penal Federal, arts. 60 y 171, fr. II (última reforma DOF 13/11/2026) | Los delitos culposos pueden llevar suspensión de la licencia; conducir en ebriedad e infringir el reglamento es delito | Razón de la guía de accidentes. Normalmente aplica el código local | [V] el federal |
@@ -79,9 +87,9 @@ Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», c
 
 1. Que la licencia estaba vigente y era la adecuada: registro con su fecha de vencimiento.
 2. Que la persona conocía las reglas y fue capacitada: firma de la política y constancia de Axia CYA.
-3. En qué estado se entregó el vehículo: COMP-VR o registro de salida, con fotografías.
+3. En qué estado se entregó el vehículo: COMP-VR o checklist COMP-VL, con fotografías.
 4. Que se dio mantenimiento y se atendieron las fallas: bitácora del art. 48 del RIT.
-5. Quién conducía en una fecha y hora: asignación o registro de salida. Sin eso, no hay a quién atribuir la multa ni el daño.
+5. Quién conducía en una fecha y hora: asignación o checklist de entrega. Sin eso, no hay a quién atribuir la multa ni el daño.
 6. Que el descuento tuvo reconocimiento o determinación, autorización y topes: FD-5 o FD-3.
 
 ### II.3 Interpretación abierta: las multas
@@ -94,10 +102,17 @@ Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», c
 
 | Alternativa | Sustento | Riesgo |
 |---|---|---|
-| **A.** Compromiso de pagar las multas propias y de reintegrarlas si la Empresa las cubre, en la forma que se acuerde por escrito (**incluida en COMP-VR**) | Pagar a la autoridad una infracción propia no es un descuento al salario. Prueba que la persona conocía la regla al recibir el vehículo | Bajo. No basta por sí solo para descontar en nómina |
+| **A.** Compromiso de pagar las multas propias y de reintegrarlas si la Empresa las cubre, sin mencionar el acuerdo de pago (**incluida en COMP-VR y COMP-VL**) | Pagar a la autoridad una infracción propia no es un descuento al salario. Prueba que la persona conocía la regla al recibir el vehículo | Bajo. No basta por sí solo para descontar en nómina |
 | **B.** Lo anterior más una autorización general de descuento firmada por adelantado | Se parece a la cláusula décima segunda de la carta responsiva, que cubre daños a los bienes | Alto si se usa sola: al firmar no hay deuda, importe ni pagos; el art. 27 del RIT pide reconocer la deuda «con su monto y número de pagos», y el art. 110 de la LFT no menciona las multas |
 
-**Recomendación: A.** Cuando llegue la multa y la Empresa la haya pagado, se firma un acuerdo breve con el importe y los pagos. Quien usa vehículos compartidos no firma COMP-VR, pero sí la política, que contiene la misma regla (8.3).
+**Recomendación: A.** Cuando llegue la multa y la Empresa la haya pagado, se firma un acuerdo breve con el importe y los pagos. El personal no lo lee en ningún documento; RH lo formaliza en cada caso.
+
+### II.5 Fallas, desperfectos y faltantes no notificados
+
+- **Sustento:** la persona debe comunicar las deficiencias que advierta (LFT, art. 134, fr. XII [V]) y conservar los instrumentos en buen estado (fr. VI). El RIT ya ordena reportar cualquier daño o pérdida el mismo día (art. 45) y sanciona no hacerlo (conducta 19).
+- **Regla (3.3):** la omisión hace responsable a quien tiene el vehículo a su cargo, y le toca demostrar que la falla ya existía o que se debe a otra causa. Así cumple lo que pidió el usuario sin contradecir la fr. VI, que excluye el desgaste, el caso fortuito, la fuerza mayor y la mala calidad.
+- **Riesgo:** callar una falla no prueba haberla causado. Si la Empresa cobra solo por la omisión, sin escuchar a la persona ni determinar su responsabilidad (RIT, arts. 27 y 46), el descuento puede anularse. Alternativa ya incorporada: 9.2.
+- **De qué depende:** de que el checklist se llene de verdad en cada entrega. Sin un estado inicial firmado, la regla no se sostiene.
 
 ---
 
@@ -114,7 +129,7 @@ Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», c
 | Sanciones propias por kilómetros o velocidad | Solo salen del catálogo del Reglamento |
 | Cámaras dentro de la cabina, audio y sensores de somnolencia | Fuera. Si un cliente los usa, requieren su propia regla, aviso de privacidad y valoración de datos sensibles |
 | (Referencia) Multa interna por día si el vehículo no se guarda en la empresa | Prohibida por el art. 107 de la LFT, cualquiera que sea su causa. Se atiende como uso no autorizado |
-| (Referencia) La última persona que usó el vehículo paga las fallas no reportadas; quien no denuncia en 24 horas repone lo robado | Presume la culpa y salta la audiencia. Se sustituye por 3.3, 7.5 y 9.2 |
+| (Referencia) La última persona que usó el vehículo paga las fallas no reportadas; quien no denuncia en 24 horas repone lo robado | No se toma el cobro automático. Se conserva la responsabilidad por no notificar, con posibilidad de demostrar otra causa y con audiencia (3.3, 7.5 y 9.2) |
 | (Referencia) Considerar «depositario» a quien conduce | El vehículo es una herramienta de trabajo; la etiqueta no agrega un cobro válido y contradice el art. 134, fr. VI |
 | (Referencia) Licencia federal y pruebas psicosomáticas para todos | La licencia federal solo se exige en autotransporte federal; los exámenes van en COMP-EM |
 | Repetir las pausas y la prueba de alcohol | Ya están en COMP-PF y COMP-EM |
@@ -125,10 +140,10 @@ Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», c
 
 | # | Problema | Cambio | Si no se corrige | Carácter |
 |---|---|---|---|---|
-| PV-1 | El art. 50 habla de «quien tenga asignado un vehículo»; los vehículos compartidos quedan sin regla | Aplica a quien conduzca, con asignación o por viaje | Daños y multas sin responsable identificable | [REC] |
+| PV-1 | El art. 50 habla de «quien tenga asignado un vehículo»; los vehículos sin asignación fija quedan sin regla | Aplica a quien conduzca, en los dos supuestos de entrega | Daños y multas sin responsable identificable | [REC] |
 | PV-2 | La licencia se revisa al contratar y nunca más | Registro con fecha de vencimiento, avisos a 60 y 30 días | Negligencia de la Empresa ante un tercero | [OBL] en autotransporte federal; [REC] en lo demás |
 | PV-3 | Quien pierde la licencia lo oculta por miedo | Avisar no es falta; se ofrece otra tarea y, si no hay, la ruta legal | Conduce sin licencia | [REC] |
-| PV-4 | El inventario no registra placas, kilometraje, póliza ni daños previos | COMP-VR complementa el inventario, sin sustituirlo | Disputa sobre daños anteriores | [REC] |
+| PV-4 | El inventario no registra placas, kilometraje, póliza ni daños previos | COMP-VR y COMP-VL complementan el inventario, sin sustituirlo | Disputa sobre daños anteriores | [REC] |
 | PV-5 | Vehículo en casa sin autorización ni límites | Guarda en domicilio solo autorizada; el trayecto directo es uso permitido (**VH1**) | Uso personal tolerado, que debilita la conducta 35 | [EST] |
 | PV-6 | La jefatura presiona con tiempos y mensajes | Reglas para quien programa: rutas posibles, sin exigir respuesta al conducir | La culpa pasa a la Empresa | [REC] |
 | PV-7 | Fallas reportadas sin respuesta | La persona puede negarse a conducir un vehículo inseguro; se detiene hasta repararlo | Falta inexcusable (LFT, art. 490, fr. IV [S]) | [REC], ligado al 490 |
@@ -148,7 +163,7 @@ Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», c
 | E1 | Choca y se niega a pagar el deducible | FD-5 sin reconocimiento, aviso de hechos, audiencia y resolución. Sin determinación no hay descuento. Plazo legal: un mes |
 | E2 | El otro conductor tuvo la culpa | No hay cargo ni falta. El deducible se recupera por la aseguradora |
 | E3 | El daño supera un mes de salario | El descuento no pasa de ese importe. Si hubo negligencia grave que sea causa única, la Empresa valora con su asesoría la rescisión (art. 47, fr. VI) |
-| E4 | Llega una fotomulta tres meses después | El responsable identifica quién conducía por la asignación o el registro de salida y se lo comunica en cinco días hábiles. Si no puede saberse, paga la Empresa |
+| E4 | Llega una fotomulta tres meses después | El responsable identifica quién conducía por la asignación o el checklist y se lo comunica en cinco días hábiles. Si no puede saberse, paga la Empresa |
 | E5 | Multa por placas o verificación vencidas | Paga la Empresa, siempre |
 | E6 | Multa por estacionarse donde la jefatura indicó | Paga la Empresa |
 | E7 | Se vence la licencia de quien es chofer | No conduce. Se ofrece reubicación temporal; si no la acepta o no existe, suspensión hasta dos meses (SUS-2), con visto bueno de consultoría |
@@ -164,6 +179,8 @@ Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», c
 | E17 | Terminación de la relación y no devuelve el vehículo | Requerimiento escrito, consulta del GPS y, según el caso, acciones civiles o penales con asesoría. No se retiene el finiquito como presión |
 | E18 | Robo con violencia | No responde. Si el reporte resulta falso, es falta de probidad (conducta 59) |
 | E19 | Pérdida total | Se investigan las causas (7.4) y, solo si hay indicios de negligencia, la responsabilidad (9.2). Lo que indemniza la aseguradora no se cobra; el resto tiene el tope legal de un mes de salario |
+| E20 | Al entregar el vehículo se descubre un golpe que nadie notificó | Responde quien lo tuvo a su cargo, si el checklist de su entrega no lo registra. Se le escucha: puede demostrar que ya existía o que lo causó otra persona |
+| E21 | Paga la multa con descuento por pronto pago y después la impugna | Puede hacerlo si la ley del lugar lo permite y está en plazo; cubre sus gastos. Si se anula, la devolución es de quien pagó |
 
 ---
 
@@ -174,7 +191,8 @@ Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», c
 | RIT | Uso laboral, licencia, deber de cumplir la política; conductas y descuentos | Cómo se asigna, se guarda o se atiende un accidente |
 | COMP-VH | Lo de la sección 0 | — |
 | Carta responsiva e inventario | Propiedad, valor, autorización previa de descuento, devolución | Placas, póliza, kilometraje, daños previos |
-| COMP-VR | Estado y datos del vehículo, licencia y guarda | Descuentos: no lleva autorización propia, para no duplicar la de la carta |
+| COMP-VR | Vehículo asignado: estado, datos, licencia, guarda y compromisos | Descuentos: no lleva autorización propia, para no duplicar la de la carta |
+| COMP-VL | Vehículo sin asignación fija: estado en cada entrega y devolución. Vehículo asignado: revisiones periódicas | Lo que ya consta en COMP-VR |
 | COMP-VG | Qué hacer en los primeros minutos | Reglas ni responsabilidades |
 | COMP-PF, COMP-EM, COMP-AN, COMP-TI | Fatiga; sustancias; trato con autoridades; localización de equipos digitales | El GPS del vehículo |
 | Aviso de privacidad (Axia RH) | Debe incluir la ubicación del vehículo cuando haya GPS | — |
@@ -193,15 +211,13 @@ Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», c
 
 [Condición de generación, no se imprime: VEHICULOS_ASIGNADOS = Sí.]
 
-**POLÍTICA DE VEHÍCULOS DE {{PATRON_RAZON_SOCIAL}}**
-
-Versión {{COMPLIANCE_VH_VERSION}} · Vigente desde el {{COMPLIANCE_VH_FECHA}}
+[Carátula común, encabezado y pie: los de `cortes/Corte - Carátula de las políticas.md` (PR 130), aprobados por el usuario el 22/12/2026. Título: «Política de vehículos». Clave: COMP-VH. Aplica a: «Quienes conducen un vehículo de la Empresa[SI COMPLIANCE_VH_PROPIO = Con autorización] o usan el propio para el trabajo[FIN SI] y las jefaturas que asignan vehículos o programan viajes». Versión y fecha: COMPLIANCE_VH_VERSION y COMPLIANCE_VH_FECHA.]
 
 #### 1. Para qué sirve y a quién aplica
 
 1.1. Esta política establece quién puede conducir los vehículos de la Empresa, cómo se usan y qué se hace ante una falla, una multa, un accidente o un robo. Desarrolla el Reglamento Interior de Trabajo y no lo modifica.
 
-1.2. Aplica a las personas trabajadoras que conduzcan un vehículo de la Empresa, porque lo tengan asignado o porque lo usen para un viaje, y a las jefaturas que asignen vehículos o programen viajes.[SI COMPLIANCE_VH_PROPIO = Con autorización] También aplica, en lo que indica su apartado, a quienes usen su propio vehículo para el trabajo.[FIN SI]
+1.2. Aplica a las personas trabajadoras que conduzcan un vehículo de la Empresa, porque lo tengan asignado o porque se les entregue para un trabajo, y a las jefaturas que asignen vehículos o programen viajes.[SI COMPLIANCE_VH_PROPIO = Con autorización] También aplica, en lo que indica su apartado, a quienes usen su propio vehículo para el trabajo.[FIN SI]
 
 1.3. Para esta política:
 
@@ -216,7 +232,7 @@ a) tenga licencia vigente, del tipo que exija el vehículo[SI COMPLIANCE_PF_AUTO
 
 b) haya firmado esta política y recibido la capacitación que establece; y
 
-c) tenga el vehículo asignado o registrado a su nombre para ese viaje.
+c) tenga el vehículo asignado o lo haya recibido con el checklist de entrega.
 
 2.2. El responsable de vehículos revisa la licencia antes de la primera entrega y registra su tipo, número y fecha de vencimiento. La Plataforma avisa a la persona y al responsable 60 y 30 días antes de que venza.
 
@@ -230,15 +246,15 @@ c) tenga el vehículo asignado o registrado a su nombre para ese viaje.
 
 #### 3. Entrega y devolución
 
-3.1. **Vehículo asignado.** La entrega y la devolución constan en el formato de entrega y devolución de vehículo, con los datos del vehículo, sus documentos, el kilometraje y fotografías de su estado. El vehículo se incluye además en el inventario de herramientas de trabajo de la persona.
+3.1. **Vehículo sin asignación fija.** Se entrega al iniciar los trabajos. Cada vez se llena el checklist de entrega de vehículo, en el que se verifica que cuente con lo indispensable, como seguro vigente, combustible, llanta de refacción y documentos, y se anotan el kilometraje y su estado actual, con fotografías. El checklist se completa cuando la persona devuelve el vehículo.
 
-3.2. **Vehículo compartido.** Cada salida y regreso se registra en la Plataforma: quién conduce, vehículo, hora, kilometraje, destino y daños visibles. Quien lo recibe revisa su estado y registra los daños antes de salir.
+3.2. **Vehículo asignado a una persona.** Se entrega una sola vez, con el formato de entrega y devolución de vehículo asignado, y se incluye en el inventario de herramientas de trabajo de la persona. Mientras lo tenga asignado, es responsable de su cuidado y custodia. La Empresa puede hacer revisiones periódicas con el mismo checklist.
 
-3.3. Un daño que aparezca sin registro previo se investiga. No se atribuye automáticamente a la última persona que usó el vehículo.
+3.3. En ambos casos, quien recibe el vehículo lo revisa y notifica en ese momento cualquier falla, desperfecto o faltante que no esté anotado. Los que aparezcan después los notifica el mismo día. Quien no los notifique es responsable de ellos, salvo que demuestre que ya existían o que se deben a alguna de las causas del numeral 9.1.
 
 3.4. La persona devuelve el vehículo, con sus llaves, documentos y accesorios, cuando la Empresa lo solicite, cuando deje de necesitarlo para sus funciones y, a más tardar, el último día que labore. Durante vacaciones, licencias o incapacidades la Empresa puede pedir su devolución o recogerlo. A quien esté incapacitado no se le pide que lo conduzca para devolverlo.
 
-3.5. El vehículo se entrega sin basura ni objetos personales y, si es compartido, con el nivel de combustible que indique el responsable de vehículos. La limpieza y la carga de combustible se hacen dentro de la jornada y a cargo de la Empresa.
+3.5. El vehículo se entrega sin basura ni objetos personales y, si no tiene asignación fija, con el nivel de combustible que indique el responsable de vehículos. La limpieza y la carga de combustible se hacen dentro de la jornada y a cargo de la Empresa.
 
 #### 4. Uso permitido
 
@@ -282,7 +298,7 @@ e) se detiene en un lugar seguro cuando el vehículo, el clima o el camino no pe
 
 #### 6. Revisión, fallas y mantenimiento
 
-6.1. Antes del primer viaje del día, quien conduce revisa llantas, frenos, luces, espejos, cinturones, fugas visibles y que lleve los documentos del vehículo. Solo registra la revisión cuando encuentra una falla.
+6.1. Antes del primer viaje del día, quien conduce revisa llantas, frenos, luces, espejos, cinturones, fugas visibles y que lleve los documentos del vehículo. En los vehículos asignados solo registra la revisión cuando encuentra una falla; en los demás, la revisión es la del checklist de entrega.
 
 6.2. Si la falla compromete la seguridad, el vehículo no se usa hasta que el responsable de vehículos confirme su reparación. Negarse a conducir por esa causa no es una falta.
 
@@ -316,13 +332,15 @@ e) no firma convenios, no ofrece ni entrega dinero y no acepta responsabilidad e
 
 #### 8. Multas de tránsito
 
-8.1. Quien reciba una multa la entrega o la comunica al responsable de vehículos a más tardar el día hábil siguiente. Si la multa llega a la Empresa, el responsable la comunica a quien conducía dentro de los cinco días hábiles siguientes, para que exponga su versión y, si procede, se impugne.
+8.1. Quien reciba una multa la entrega o la comunica al responsable de vehículos a más tardar el día hábil siguiente. Si la multa llega a la Empresa, el responsable la comunica a quien conducía dentro de los cinco días hábiles siguientes, para que exponga su versión y, si lo decide, la impugne en plazo.
 
 8.2. Paga la Empresa las multas por el estado, los documentos, las placas o la verificación del vehículo, por la carga, por una ruta o instrucción de la Empresa, y aquellas en las que no se pueda determinar quién conducía.
 
-8.3. Las multas por la forma de conducir, como exceder la velocidad, usar el teléfono o estacionarse en un lugar prohibido, las paga quien conducía, directamente a la autoridad y dentro del plazo que esta fije. Si considera que la multa no procede, puede pedir que se impugne. Cuando la Empresa la pague para evitar recargos, la persona le reintegra el importe en la forma que acuerden por escrito.
+8.3. Las multas por la forma de conducir, como exceder la velocidad, usar el teléfono o estacionarse en un lugar prohibido, las paga quien conducía, directamente a la autoridad y dentro del plazo que esta fije. Cuando la Empresa la pague para evitar recargos, la persona le reintegra el importe.
 
-8.4. Con independencia de quién pague, conducir sin respetar las disposiciones de tránsito puede atenderse conforme al Reglamento Interior de Trabajo, después de escuchar a la persona.
+8.4. Quien considere que una de esas multas no procede puede impugnarla y cubre los gastos de la impugnación. Pagar provisionalmente la multa no impide ejercer los medios de defensa que prevea la ley aplicable. La Empresa le facilita los documentos del vehículo que necesite. Si la multa se anula, lo que devuelva la autoridad corresponde a quien la pagó.
+
+8.5. Con independencia de quién pague, conducir sin respetar las disposiciones de tránsito puede atenderse conforme al Reglamento Interior de Trabajo, después de escuchar a la persona.
 
 #### 9. Daños al vehículo
 
@@ -334,11 +352,11 @@ e) no firma convenios, no ofrece ni entrega dinero y no acepta responsabilidad e
 
 #### 10. Responsabilidades de la Empresa y las jefaturas
 
-10.1. **Responsable de vehículos:** mantener vigentes documentos, seguros y mantenimiento; revisar las licencias; atender el mismo día las fallas que comprometan la seguridad, y poner en cada vehículo la guía en caso de accidente o robo.
+10.1. **Responsable de vehículos:** entregar, recibir y revisar los vehículos con los formatos de esta política; mantener vigentes documentos, seguros y mantenimiento; revisar las licencias; atender el mismo día las fallas que comprometan la seguridad, y poner en cada vehículo la guía en caso de accidente o robo.
 
 10.2. **Jefaturas:** asignar vehículos solo a quien cumpla el apartado 2; programar rutas realizables y retirar de la conducción a quien avise que no puede conducir.
 
-10.3. **Recursos Humanos:** llevar los procedimientos por daños, multas o incumplimientos y formalizar los acuerdos de pago.
+10.3. **Recursos Humanos:** llevar los procedimientos por daños, multas o incumplimientos.
 
 [SI COMPLIANCE_VH_GPS = Sí]
 #### 11. Localización de los vehículos
@@ -372,7 +390,7 @@ e) no firma convenios, no ofrece ni entrega dinero y no acepta responsabilidad e
 
 13.1. El incumplimiento de esta política se atiende conforme al Reglamento Interior de Trabajo. También incumple quien ordene o permita conducir a una persona sin licencia vigente, bajo los efectos del alcohol o de drogas o que haya avisado fatiga, o usar un vehículo con una falla que comprometa la seguridad.[SI CANAL_DENUNCIAS ≠ vacío] Estos hechos pueden denunciarse por {{CANAL_DENUNCIAS}}.[FIN SI]
 
-13.2. Los registros de licencias, entregas, viajes, multas y accidentes los consultan la persona, su jefatura, el responsable de vehículos y Recursos Humanos, en lo que necesiten para sus funciones. Se conservan {{COMPLIANCE_VH_MESES_REGISTRO}} meses; los relacionados con una reclamación o un procedimiento, hasta que concluya.
+13.2. Los registros de licencias, entregas, revisiones, multas y accidentes los consultan la persona, su jefatura, el responsable de vehículos y Recursos Humanos, en lo que necesiten para sus funciones. Se conservan {{COMPLIANCE_VH_MESES_REGISTRO}} meses; los relacionados con una reclamación o un procedimiento, hasta que concluya.
 
 #### 14. Capacitación, firma y revisión
 
@@ -391,19 +409,20 @@ e) no firma convenios, no ofrece ni entrega dinero y no acepta responsabilidad e
 ---
 
 [Notas de diseño, no se imprimen:
-- Correspondencia con el RIT: 1.1, arts. 4 y 50; 2.4, evento D4 de permisos y licencias; 2.6, art. 82; 3.1, art. 44 e inventario de la carta responsiva; 4.1, art. 50 y conducta 35; 6.2, arts. 48 y 56, último párrafo; 7.3, arts. 60.1 (c) y 62; 9, arts. 27 y 46 y FD-5; 13.1, conductas 14, 19, 20, 21, 26, 31, 35, 46, 47, 49, 50 y 59, según el caso.
+- Correspondencia con el RIT: 1.1, arts. 4 y 50; 2.4, evento D4 de permisos y licencias; 2.6, art. 82; 3.2, art. 44 e inventario de la carta responsiva; 3.3, art. 45 y conducta 19; 4.1, art. 50 y conducta 35; 6.2, arts. 48 y 56, último párrafo; 7.3, arts. 60.1 (c) y 62; 9, arts. 27 y 46 y FD-5; 13.1, conductas 14, 19, 20, 21, 26, 31, 35, 46, 47, 49, 50 y 59, según el caso.
 - VH1: 4.2. VH2: 11. VH3: 8.3. VH4: 4.6 y 12.
 - 2.5: cero alcohol es obligación legal en carga y pasajeros (Ley General de Movilidad y Seguridad Vial, art. 49, fr. XII, b) y regla de la Empresa en los demás vehículos. Un resultado bajo sin embriaguez no es la conducta 50; se valora como 21 o 47.
 - 4.2: el texto no dice si el trayecto es tiempo de trabajo. Rige el Reglamento (la jornada empieza con el registro de entrada). Si la persona sale de su casa directamente a visitar a un cliente, registra la entrada en ese lugar.
 - 7.2: la Empresa no promete fianzas ni defensa penal propia; solo lo que cubra la póliza.
-- **Control interno de RH, 8.3 (no se comunica al personal en la política):** ningún importe de una multa se descuenta en nómina sin un acuerdo firmado con monto y número de pagos (RIT, art. 27; LFT, art. 110, fr. I). Si la persona no paga ni acuerda, RH valora la conducta y la recuperación con asesoría.
+- **Control interno de RH, 8.3 (no se menciona en ningún documento impreso, por instrucción del usuario):** el reintegro de una multa se formaliza en un acuerdo. Ningún importe de una multa se descuenta en nómina sin un acuerdo firmado con monto y número de pagos (RIT, art. 27; LFT, art. 110, fr. I). Si la persona no paga ni acuerda, RH valora la conducta y la recuperación con asesoría.
+- 8.4: antes de aconsejar el pago provisional, RH confirma en la ley de la entidad que no se toma como aceptación de la multa. Las multas de 8.2 las impugna y paga la Empresa.
 - 9.2: la autorización previa es la cláusula décima segunda de la carta responsiva; sin ella o sin valor de reposición en el inventario no hay descuento.
 - 12.1: si el contrato pide vehículo propio, revisar antes el art. 132, fr. III, de la LFT.
 - Antes de la firma no procede la conducta 21 por esta política (transitorio quinto). La conducta 35 sí, porque está en el catálogo.]
 
-### VII.2 Entrega y devolución de vehículo (COMP-VR)
+### VII.2 Entrega y devolución de vehículo asignado (COMP-VR)
 
-**ENTREGA Y DEVOLUCIÓN DE VEHÍCULO**
+**ENTREGA Y DEVOLUCIÓN DE VEHÍCULO ASIGNADO**
 
 {{PATRON_RAZON_SOCIAL}}
 
@@ -430,7 +449,7 @@ Fotografías: {{COMPLIANCE_VR_ENTREGA_FOTOS}}
 Este vehículo lleva un equipo de localización, que se usa en los términos de la política de vehículos y del aviso de privacidad.
 [FIN SI]
 
-Recibí el vehículo en el estado que se indica y lo usaré conforme a la política de vehículos. Pagaré las multas que se deban a mi forma de conducir. Si la Empresa paga alguna para evitar recargos, le reintegraré su importe en la forma que acordemos por escrito.
+Recibo el vehículo en el estado que se indica y soy responsable de su cuidado y custodia mientras lo tenga asignado. Notificaré el mismo día cualquier falla, desperfecto o faltante; de lo contrario, seré responsable en los términos de la política de vehículos. Pagaré las multas que se deban a mi forma de conducir y reintegraré a la Empresa las que ella pague.
 
 Entrega por la Empresa: {{COMPLIANCE_VR_ENTREGA_POR}} · {{FIRMA_SELLO_EMPRESA}}
 Recibe la persona trabajadora: {{FIRMA_SELLO_TRAB}}
@@ -442,12 +461,10 @@ Daños que no constaban al entregar: {{COMPLIANCE_VR_DEVOLUCION_DANOS}}
 Fotografías: {{COMPLIANCE_VR_DEVOLUCION_FOTOS}}
 Comentarios de la persona trabajadora: {{COMPLIANCE_VR_DEVOLUCION_COMENTARIOS}}
 
-Firmar la devolución no significa aceptar responsabilidad por los daños anotados.
-
 Recibe por la Empresa: {{COMPLIANCE_VR_DEVOLUCION_POR}} · {{FIRMA_SELLO_EMPRESA}}
 Devuelve la persona trabajadora: {{FIRMA_SELLO_TRAB}}
 
-[Notas de diseño, no se imprimen: no lleva autorización de descuento: la de daños está en la carta responsiva y la de multas se firma cuando ya hay importe (II.4). Al firmarse la entrega se propone la fila del inventario (descripción, placas y NIV como identificador, estado y valor de reposición). La devolución se firma en el mismo registro. Si hay daños nuevos, el sistema ofrece abrir FD-5 y muestra el plazo de un mes. En una entrega sin persona (incapacidad o abandono), la firma se sustituye por constancia de dos testigos.]
+[Notas de diseño, no se imprimen: no lleva autorización de descuento: la de daños está en la carta responsiva y la de multas se firma cuando ya hay importe (II.4). Al firmarse la entrega se propone la fila del inventario (descripción, placas y NIV como identificador, estado y valor de reposición). La devolución se firma en el mismo registro; la firma acredita el estado del vehículo, no un adeudo (9.2). Si hay daños nuevos, el sistema ofrece abrir FD-5 y muestra el plazo de un mes. En una entrega sin persona (incapacidad o abandono), la firma se sustituye por constancia de dos testigos.]
 
 ### VII.3 Guía en caso de accidente o robo (COMP-VG)
 
@@ -478,6 +495,46 @@ Detente en un lugar seguro, señala el sitio y avisa. No sigas si los frenos, la
 
 [Notas de diseño, no se imprimen: una hoja, letra de 12 puntos o mayor, impresa para la guantera y disponible en el portal. Usa «tú» porque se lee bajo presión; es la única pieza con ese trato. Se genera de nuevo cuando cambian la póliza o los teléfonos. No lleva datos de la persona.]
 
+### VII.4 Checklist de entrega y revisión de vehículo (COMP-VL)
+
+**CHECKLIST DE ENTREGA Y REVISIÓN DE VEHÍCULO**
+
+{{PATRON_RAZON_SOCIAL}}
+
+Motivo: ☐ Entrega al iniciar los trabajos ☐ Revisión periódica de vehículo asignado
+Vehículo: {{COMPLIANCE_VH_DESCRIPCION}} · Placas: {{COMPLIANCE_VH_PLACAS}}
+Quien conduce: {{TRAB_NOMBRE}} · Puesto: {{PUESTO}} · Licencia vigente hasta el {{COMPLIANCE_VH_LICENCIA_VENCE}}
+Trabajo o destino: {{COMPLIANCE_VL_TRABAJO}}
+
+| Qué se verifica | Entrega o revisión | Devolución |
+|---|---|---|
+| Fecha y hora | {{COMPLIANCE_VL_FECHA}} | {{COMPLIANCE_VL_DEVOLUCION_FECHA}} |
+| Kilometraje | {{COMPLIANCE_VL_KM}} | {{COMPLIANCE_VL_DEVOLUCION_KM}} |
+| Nivel de combustible | {{COMPLIANCE_VL_COMBUSTIBLE}} | {{COMPLIANCE_VL_DEVOLUCION_COMBUSTIBLE}} |
+| Seguro vigente y póliza a bordo | ☐ Sí ☐ No | ☐ Sí ☐ No |
+| Tarjeta de circulación, placas y verificación | ☐ Sí ☐ No | ☐ Sí ☐ No |
+| Llanta de refacción, gato y llave de cruz | ☐ Sí ☐ No | ☐ Sí ☐ No |
+| Señales de emergencia y extintor | ☐ Sí ☐ No | ☐ Sí ☐ No |
+| Guía en caso de accidente o robo | ☐ Sí ☐ No | ☐ Sí ☐ No |
+| Llantas en buen estado | ☐ Sí ☐ No | ☐ Sí ☐ No |
+| Frenos y dirección responden bien | ☐ Sí ☐ No | ☐ Sí ☐ No |
+| Luces, limpiaparabrisas y claxon | ☐ Sí ☐ No | ☐ Sí ☐ No |
+| Espejos, cristales y cinturones | ☐ Sí ☐ No | ☐ Sí ☐ No |
+| Sin fugas ni testigos encendidos en el tablero | ☐ Sí ☐ No | ☐ Sí ☐ No |
+| Limpio y sin objetos personales | ☐ Sí ☐ No | ☐ Sí ☐ No |
+
+Golpes, rayones, fallas o faltantes al entregar o revisar: {{COMPLIANCE_VL_ESTADO}}
+Golpes, rayones, fallas o faltantes al devolver: {{COMPLIANCE_VL_DEVOLUCION_ESTADO}}
+Fotografías: {{COMPLIANCE_VL_FOTOS}}
+Resultado: ☐ Puede circular ☐ No circula hasta que se corrija: {{COMPLIANCE_VL_PENDIENTE}}
+
+Revisé el vehículo y su estado es el que se indica. Notificaré el mismo día cualquier falla, desperfecto o faltante; de lo contrario, seré responsable en los términos de la política de vehículos. Pagaré las multas que se deban a mi forma de conducir y reintegraré a la Empresa las que ella pague.
+
+**Entrega o revisión** · Por la Empresa: {{COMPLIANCE_VL_ENTREGA_POR}} · {{FIRMA_SELLO_EMPRESA}} · Quien conduce: {{FIRMA_SELLO_TRAB}}
+**Devolución** · Por la Empresa: {{COMPLIANCE_VL_DEVOLUCION_POR}} · {{FIRMA_SELLO_EMPRESA}} · Quien conduce: {{FIRMA_SELLO_TRAB}}
+
+[Notas de diseño, no se imprimen: se llena en el celular o impreso. En una revisión periódica no se usa la columna de devolución. «No» en seguro, llantas, frenos, dirección, luces o cinturones marca «No circula». El estado al devolver se propone como estado inicial de la siguiente entrega, y quien recibe lo confirma o lo corrige. En motocicleta se sustituyen refacción, cristales y cinturones por casco y cadena.]
+
 ---
 
 ## VIII. Impacto en el sistema
@@ -486,7 +543,7 @@ Ninguna existe en el diccionario v1.31, salvo las que se indican. Se piden a Axi
 
 | Variable | Nivel | Tipo | Validación | Qué activa |
 |---|---|---|---|---|
-| VEHICULOS_ASIGNADOS (existente, Axia RH) | Empresa | Sí/No | — | Generación de COMP-VH, COMP-VR y COMP-VG |
+| VEHICULOS_ASIGNADOS (existente, Axia RH) | Empresa | Sí/No | — | Generación de COMP-VH, COMP-VR, COMP-VL y COMP-VG |
 | COMPLIANCE_PF_AUTOTRANSPORTE (existente, pedida en PL-18) | Configuración propia | Sí/No | — | 2.1 a) y 5.5 |
 | COMPLIANCE_VH_RESPONSABLE, COMPLIANCE_VH_RESPONSABLE_TELEFONO | Configuración propia de Axia Compliance | Puesto del organigrama; teléfono | Obligatorias | 1.3; COMP-VG |
 | COMPLIANCE_VH_GPS | Configuración propia | Sí/No | Sin valor por omisión. Con Sí, exige el aviso de privacidad ajustado y puesto a disposición (C15) | 11; línea de COMP-VR |
@@ -494,12 +551,14 @@ Ninguna existe en el diccionario v1.31, salvo las que se indican. Se piden a Axi
 | COMPLIANCE_VH_GPS_DIAS | Configuración propia | Entero, días | De 30 a 180; por omisión, 90 | 11.6 |
 | COMPLIANCE_VH_PROPIO | Configuración propia | No se permite · Con autorización | Por omisión, No se permite | 1.2, 4.6 y 12 |
 | COMPLIANCE_VH_MESES_REGISTRO | Configuración propia | Entero, meses | De 24 a 60; por omisión, 24 (mínimo de la NOM-087 para la bitácora) | 13.2; tabla de conservación |
-| COMPLIANCE_VH_VERSION, COMPLIANCE_VH_FECHA | Configuración propia (calculadas) | Texto y fecha | — | Encabezado |
+| COMPLIANCE_VH_VERSION, COMPLIANCE_VH_FECHA | Configuración propia | Texto y fecha | La fecha se fija antes de firmar (corte de la carátula, V.2) | Carátula y encabezado |
+| COMPLIANCE_VH_APARTADOS_CAMBIADOS | Evento, por versión | Lista de apartados | La llena el sistema | Historial de cambios de la carátula |
 | Catálogo de vehículos: COMPLIANCE_VH_DESCRIPCION, _PLACAS, _NIV, _ASEGURADORA, _ASEGURADORA_TELEFONO, _POLIZA, _POLIZA_VENCE | Configuración propia, por vehículo | Texto y fecha | Póliza vencida: el vehículo no puede asignarse ni registrar salidas; aviso a 30 días | COMP-VR y COMP-VG |
 | COMPLIANCE_VH_LICENCIA_TIPO, _NUMERO, _VENCE | Por persona | Texto y fecha | Vencida: bloquea la asignación y ofrece abrir D4; avisos a 60 y 30 días | 2.2; COMP-VR |
 | COMPLIANCE_VR_* (los campos de VII.2) | Evento, por entrega | Fecha, entero, texto, archivos | Devolución no anterior a la entrega; kilometraje no menor | COMP-VR |
-| COMPLIANCE_VH_SALIDA | Evento, vehículo compartido | Persona, vehículo, horas, kilometraje, destino y daños | Bloqueada sin licencia, política firmada o póliza vigente | 3.2 |
-| COMPLIANCE_VH_FALLA, COMPLIANCE_VH_MULTA, COMPLIANCE_VH_SINIESTRO | Evento | Campos cerrados y evidencia | Multa: propone quién conducía según la asignación o la salida; plazo de cinco días hábiles. Siniestro: sin datos de salud; con lesión, abre INC-1 | 6, 7 y 8 |
+| COMPLIANCE_VL_* (los campos de VII.4) | Evento, por entrega o revisión | Motivo, fechas, enteros, casillas, texto y fotografías | Bloqueado sin licencia vigente, política firmada o póliza vigente; devolución no anterior a la entrega; kilometraje no menor | COMP-VL; 3.1 a 3.3 |
+| COMPLIANCE_VH_REVISION_MESES | Configuración propia | Entero, meses | De 1 a 12; puede quedar vacía (sin recordatorio). No se imprime | Recordatorio al responsable para la revisión periódica (3.2) |
+| COMPLIANCE_VH_FALLA, COMPLIANCE_VH_MULTA, COMPLIANCE_VH_SINIESTRO | Evento | Campos cerrados y evidencia | Multa: propone quién conducía según la asignación o el checklist; plazo de cinco días hábiles. Siniestro: sin datos de salud; con lesión, abre INC-1 | 6, 7 y 8 |
 
 **Reglas:** (1) falla que compromete la seguridad: el vehículo queda bloqueado hasta el alta del responsable; (2) daño o multa por recuperar: alerta a RH a los 10 y 20 días del mes de prescripción; (3) el descuento solo se genera desde FD-5, FD-3 o el acuerdo de pago de la multa, nunca desde el registro; (4) al terminar la relación, el vehículo pendiente aparece en el acta de devolución de herramientas.
 
@@ -531,6 +590,7 @@ Ninguna existe en el diccionario v1.31, salvo las que se indican. Se piden a Axi
 ## XI. Pendientes de validación
 
 - Criterios judiciales sobre multas de tránsito y art. 110, sobre el automóvil como parte del salario y sobre la prueba de GPS: el buscador del Semanario Judicial no respondió a la consulta automatizada y la búsqueda general no arrojó criterios mexicanos. Las lecturas de este corte son del texto legal.
+- Pago provisional e impugnación de multas de tránsito (8.4): confirmado en materia federal para la devolución; no localicé una fuente oficial que lo resuelva para todas las entidades. Por eso el texto remite a «la ley aplicable».
 - Código civil, código penal y reglamento de tránsito de la entidad de cada cliente.
 - Seguro obligatorio en vías locales: depende de cada entidad.
 - Reglamento de la LFPDPPP de 2025: vigilar su publicación.
