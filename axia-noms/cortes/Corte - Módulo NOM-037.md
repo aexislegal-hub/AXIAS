@@ -109,7 +109,7 @@ De la revisión de sencillez: se eliminan NOM037_DIAS_VALIDACION y NOM037_DIAS_M
 
 7. PENDIENTES
 Ninguno del usuario en esta conversación.
-No bloquean: exposición de versión, vigencia y acuses de NOM037-PT por Axia Compliance; dato de la comisión mixta de capacitación para N037-16 (Axia CYA); COMPLIANCE_TIC_ACUSE_VIGENTE por persona (Axia Compliance); que las copias del RIT y del módulo 9 en el repositorio de Axia RH muestren RIT_TELETRABAJO_DEPOSITADO y el tipo de día (encargo del 21/12/2026).
+No bloquean: exposición de versión, vigencia y acuses de NOM037-PT por Axia Compliance; dato de la comisión mixta de capacitación para N037-16 (Axia CYA); COMPLIANCE_TIC_ACUSE_VIGENTE por persona (Axia Compliance). Las copias del RIT y del módulo 9 en el repositorio de Axia RH ya traen RIT_TELETRABAJO_DEPOSITADO y el tipo de día (PR 78, 21/12/2026); cotejadas con la v1.2, coinciden, y el encargo quedó atendido.
 Verificación cerrada (08/12/2026): no hay criterios ni guías de la STPS sobre la NOM-037 posteriores a 2023 (confirmado por el usuario).
 
 8. CONTRADICCIONES

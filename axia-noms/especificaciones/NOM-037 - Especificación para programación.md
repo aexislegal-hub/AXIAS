@@ -719,7 +719,7 @@ NOM037_DIAS_VALIDACION, NOM037_DIAS_MEDIDAS, NOM037_DIAS_ATENCION_AVISO, NOM037_
 1. Cerrado (08/12/2026): la STPS no ha publicado criterios ni guías de aplicación de la NOM-037 posteriores a 2023 (confirmado por el usuario).
 2. Axia Compliance adoptó la política (07/12/2026); falta que exponga versión, vigencia y acuses.
 4. N037-16: el dato equivalente de la comisión mixta de capacitación (Axia CYA); mientras tanto, captura manual (11.1).
-5. Copias del repositorio de Axia RH: al 21/12/2026, la especificación del RIT y la del módulo 9 en `axia-rh/especificaciones/` todavía no muestran RIT_TELETRABAJO_DEPOSITADO ni el tipo de día, aunque Axia RH ya los dio por listos. Antes de programar estas dos lecturas, se toma el texto vigente de Axia RH.
+5. Copias del repositorio de Axia RH: **resuelto el 21/12/2026** (PR 78). `axia-rh/especificaciones/rit.md` trae RIT_TELETRABAJO_DEPOSITADO (cambio 19 y 8.2) y `modulo-9-jornada-prenomina.md` trae el tipo de cada día (nota del 21/12/2026, 3.1, puntos 9 a 12, y PN-16-R). Cerebro las cotejó con la sección 1 y con el 11.1 de esta especificación y coinciden: las dos lecturas se programan con esos textos.
 3. Resuelto (08/12/2026, usuario): no hay catálogo por estado. NOM037_CANALIZACION_VF se precarga con NOM037_CANALIZACION_BASE (contactos nacionales) y la Empresa puede agregar instituciones locales.
 
 ---
