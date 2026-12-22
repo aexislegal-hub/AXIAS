@@ -1,8 +1,8 @@
 # AXIA RH — Aviso de privacidad para reportes por código QR
 
-Versión 1.1 · 21/12/2026 · Cerebro de Axia RH. La 1.0 la aprobó el usuario el 07/12/2026 (provisional hasta su revisión final).
+Versión 1.1 · 21/12/2026 · Cerebro de Axia RH. **Aprobación final del usuario: 21/12/2026** (avisos simplificado e integral).
 
-**Cambio de la versión 1.1** (21/12/2026, encargo de Axia NOMs del mismo día; aplicado sin consulta por instrucción del usuario, aprobación provisional)**:** el aviso simplificado agrega el domicilio de la Empresa, los datos que se tratan y el medio para limitar su uso o divulgación (LFPDPPP, arts. 15, frs. I a IV, y 16, fr. II). El aviso integral no cambia.
+**Cambio de la versión 1.1** (21/12/2026, encargo de Axia NOMs del mismo día; aprobado por el usuario)**:** el aviso simplificado agrega el domicilio de la Empresa, los datos que se tratan y el medio para limitar su uso o divulgación (LFPDPPP, arts. 15, frs. I a IV, y 16, fr. II). El aviso integral no cambia.
 
 **Por qué existe.** El formulario del QR del área (Axia Plataforma, componentes de campo v1.0, 3.2) lo puede usar cualquier persona que esté en el centro: personas trabajadoras, contratistas, proveedores o visitantes. El aviso de privacidad de personas trabajadoras (paquete, cambio 19) solo cubre a las primeras. Este aviso cubre a todos.
 
