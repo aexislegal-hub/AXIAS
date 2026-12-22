@@ -1,6 +1,6 @@
 # Aviso de privacidad del canal de denuncias
 
-Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.1 (21/12/2026) · Estado: aprobado por el usuario en revisión final el 15/12/2026; el domicilio que agrega la v1.1 lo decidió el usuario el 21/12/2026 (encargo de Axia NOMs), y los datos tratados y la forma de limitar su uso son **provisionales** hasta que los revise.
+Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.1 (21/12/2026) · Estado: **aprobado por el usuario en revisión final**: v1.0, el 15/12/2026; v1.1, el 21/12/2026.
 
 **Cambio de la v1.1 (21/12/2026, Nota de Cerebro):** solo el aviso simplificado (VII.3.1): domicilio, datos que se tratan y cómo limitar su uso, que también pide el simplificado por medios electrónicos (LFPDPPP, art. 16, fr. II, en relación con el art. 15, fr. I, II y IV; cotejo de Axia NOMs, sin cotejo literal con el PDF). Limitar el uso se pide en el propio canal y no en AVISO_CORREO_DATOS, que suele atender RH (P8). Sin variables nuevas.
 

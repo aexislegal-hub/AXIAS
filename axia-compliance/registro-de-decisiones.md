@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Registro de decisiones
 
-Versión 1.21 · 21/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.22 · 21/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.22 (21/12/2026, respuestas del usuario del mismo día):** aviso simplificado del canal v1.1 aprobado; el catálogo de políticas (mapa, 8, punto 7) no se inicia todavía.
 
 **Cambios de la v1.21 (21/12/2026, respuestas del usuario del mismo día):** (1) **revisión final aprobada** de COMP-EM v1.1, COMP-EA v1.1, los mensajes de la plataforma marcados «v1.1» y la cláusula para contratistas COMP-CN v1.0; (2) COMP-RJ v1.1: se quita el 2.3, sobre uniforme y equipo de protección (J6); (3) encargo de Axia NOMs del 21/12/2026 atendido: aviso simplificado del canal v1.1. Donde las versiones anteriores dicen «provisional» de los documentos del punto 1, rige esta aprobación.
 
@@ -299,7 +301,7 @@ No son decisiones nuevas de esta línea: aplican lo que las otras líneas ya ten
 - [x] Hilo 8, código de ética y política de integridad y anticorrupción: cerrado el 18/12/2026 (PR 33, con el cierre); especificación para programación aprobada el 18/12/2026 (PR 41).
 - [x] Encargo de Axia CYA del 19/12/2026 (catálogo POLCAP): atendido el 19/12/2026 (Y1; PR 50).
 - [x] Revisión final del usuario de COMP-EM v1.1, COMP-EA v1.1, los textos del sistema «v1.1» y COMP-CN v1.0: aprobada el 21/12/2026.
-- [ ] Aviso simplificado del canal v1.1: que el usuario confirme los datos tratados y la forma de limitar su uso (el domicilio ya lo decidió).
+- [x] Aviso simplificado del canal v1.1: aprobado por el usuario el 21/12/2026.
 - [x] Contratistas: cláusula breve COMP-CN redactada (21/12/2026).
 - [ ] G1: la nota de generación de COMP-HJ no coincide con las condiciones de su texto (corte del encargo de Axia CYA).
 - [ ] Contrato de servicios de AEXIS con el cliente: regular el canal de denuncias operado por AEXIS (pendiente de Axia Plataforma, corte de usuarios, sección 4, punto 12, inciso h).

@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.21 · 21/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.22 · 21/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.22 (21/12/2026):** aviso simplificado del canal v1.1 aprobado; el catálogo de políticas espera indicación del usuario (8).
 
 **Cambios de la v1.21 (21/12/2026):** revisión final aprobada de COMP-EM v1.1, COMP-EA v1.1 y COMP-CN v1.0 (2 y 8); COMP-RJ v1.1 sin el 2.3 (J6); encargo de Axia NOMs sobre el aviso simplificado del canal atendido (5).
 
@@ -160,6 +162,6 @@ Un hilo por documento (D5, 13/12/2026):
 Sin hilo propio (hechas por el Cerebro el 13/12/2026): adopción de la política psicosocial con versión propia y de la de teletrabajo.
 5. **Código de ética** (con misión, visión y valores), anticorrupción, regalos y conflictos de interés: **cerrado** el 18/12/2026 (hilo 8).
 6. **Políticas organizacionales:** vestimenta, vehículos, fatiga, ergonomía, viáticos.
-7. **Catálogo de políticas** para el registro de acuses de Axia RH, el catálogo de capacitaciones de Axia CYA, las obligaciones del plan anual y los plazos de conservación.
+7. **Catálogo de políticas** para el registro de acuses de Axia RH, el catálogo de capacitaciones de Axia CYA, las obligaciones del plan anual y los plazos de conservación. *En espera: el usuario indicó el 21/12/2026 que aún no se inicia.*
 
 **Por qué importa el orden comercialmente:** con el transitorio quinto del RIT, un cliente que deposita su RIT tiene DIAS_EMISION_POLITICAS días (60 por omisión) para emitir y comunicar sus políticas. Tenerlas listas es lo que permite cumplir ese plazo.
