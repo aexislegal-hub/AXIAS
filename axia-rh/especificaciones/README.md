@@ -2,6 +2,8 @@
 
 Copia de la versión vigente de cada especificación. La fuente es el documento del proyecto de claude.ai que entrega la conversación de cada módulo; el Cerebro de Axia RH la copia aquí al integrar los cortes. **No se editan en este repositorio.** Si el código y la especificación no coinciden, se reporta; no se corrige aquí.
 
+**Aprobación final del usuario (21/12/2026):** RIT con sus formatos y el acta de la CMRIT, paquete de contratación y módulos 3 a 6 y 8 a 11, en las versiones de la tabla.
+
 | Archivo | Módulo | Versión | Fecha | Estado |
 |---|---|---|---|---|
 | `corrida-2-modulos-1-a-5.md` | **Segunda corrida de los módulos 1 a 5**: qué cargar por módulo, reglas de pantalla nuevas, datos que cambian y casos de prueba | — | 01/12/2026 | Empezar por aquí para la segunda corrida |

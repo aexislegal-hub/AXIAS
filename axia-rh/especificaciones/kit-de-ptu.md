@@ -1,7 +1,9 @@
 # AXIA RH — MÓDULO 3: PROCEDIMIENTO DE PARTICIPACIÓN DE LOS TRABAJADORES EN LAS UTILIDADES (PTU)
 
 Especificación para programación · Versión 1.4 · 19/12/2026 (validación del contador por correo sobre la 1.3 del 01/12/2026)
-Fuente: «Kit maestro – Procedimiento de PTU» (Claude Docs, rev. 97; retroalimentación del corrido en el software, 01/12/2026), «Corte - Kit de PTU» (01/12/2026, actualización 6), registro de decisiones (4.5, 4.7, 4.13 y 5.4) y encargos del mapa del PMV al kit (17/11/2026). Aprobaciones provisionales hasta la revisión final del usuario.
+Fuente: «Kit maestro – Procedimiento de PTU» (Claude Docs, rev. 97; retroalimentación del corrido en el software, 01/12/2026), «Corte - Kit de PTU» (01/12/2026, actualización 6), registro de decisiones (4.5, 4.7, 4.13 y 5.4) y encargos del mapa del PMV al kit (17/11/2026). Revisión final del usuario: 21/12/2026.
+
+**Aprobación final del usuario: 21/12/2026.** Comprende todo el documento, incluidas las notas y los cambios que dicen «aprobación provisional».
 
 > **Nota de Cerebro (21/11/2026, autorizada por el usuario).** En esta copia se aplicó el encargo 5 del mapa: el cambio 3 y el final de R-4 (5.2) ya no dicen que el módulo 9 descuenta el descanso proporcional en nómina (el módulo 9 v1.1 no lo descuenta). La regla de cálculo no cambia. Cerebro aplicó el mismo cambio en la versión del proyecto el 21/11/2026.
 >
@@ -1304,7 +1306,7 @@ Extraídas del texto de D-01 a D-14 (incluye las que solo aparecen en condicione
 
 ### 11.2 Pendientes que no bloquean la programación
 
-1. Revisión final del usuario del modelo maestro (aprobaciones provisionales).
+1. (Resuelto, 21/12/2026) Revisión final del usuario del modelo maestro: aprobado.
 
 ### 11.3 Decisiones resueltas
 

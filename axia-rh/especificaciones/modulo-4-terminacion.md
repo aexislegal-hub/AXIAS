@@ -3,6 +3,8 @@
 Especificación para programación · Versión 1.7 · 21/12/2026 (notificación de terminación de temporada; sobre la 1.6 del 19/12/2026: validación del contador por correo sobre la 1.5 del 17/11/2026, con los encargos 12 a 15 del mapa agregados el 20 y 21/11/2026)
 Fuente: documento de trabajo «Axia RH — Módulo 4», registro de decisiones (4.8, 4.10, 4.12, 4.13 y 5.5), encargos del mapa del PMV al módulo 4 (15, 17 y 18/11/2026) y ajustes del usuario del 10 y 12/11/2026.
 
+**Aprobación final del usuario: 21/12/2026.** Comprende todo el documento, incluidas las notas y los cambios que dicen «aprobación provisional».
+
 > **Nota de Cerebro (21/12/2026, encargos de Axia Compliance del 13 al 17/12/2026; aplicados sin consulta por instrucción del usuario, aprobación provisional).** Solo cambia el acta de devolución.
 > 1. **Acta de devolución (7.7).** Si la persona tuvo un dispositivo personal autorizado (COMP-TD), Axia Compliance abre la tarea de borrado del perfil de trabajo; su fecha llega como `DEV_PERFIL_BORRADO_FECHA` (S) y se imprime en el apartado II del acta (paquete, cambio 30). Sin fecha, el acta se genera sin la línea y RH recibe la alerta «Falta borrar el perfil de trabajo del dispositivo personal». No detiene el acta ni el pago.
 > 2. **Evento de baja y su cancelación.** Se publican también a Axia Compliance, con `BAJA_FECHA`, para cerrar accesos y dispositivos, exámenes pendientes, la calidad de integrante del Comité, de persona consejera o del padrón, y para contar los plazos de conservación. El motivo de la baja no se envía.
