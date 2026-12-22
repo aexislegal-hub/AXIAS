@@ -1,6 +1,6 @@
 # Corte — Política de puertas abiertas
 
-Hilo 13 de Axia Compliance (política organizacional pedida por el usuario el 22/12/2026; no estaba en el mapa) · Corte 1 · 22/12/2026 · Estado: **texto completo para revisión del usuario**. Nada está aprobado todavía.
+Hilo 13 de Axia Compliance (política organizacional pedida por el usuario el 22/12/2026; no estaba en el mapa) · Corte 1 · 22/12/2026 · Estado: **texto completo para revisión del usuario**. PA3 decidida por el usuario el 22/12/2026 (tarjeta), sin cambios de texto; faltan PA1, PA2, PA4 y la aprobación del texto.
 
 **Encargo:** redactar la política de puertas abiertas; confirmar antes que no exista algo equivalente y si conviene un documento propio o un apartado en otro; cuidar la frontera con el canal de denuncias.
 
@@ -338,7 +338,7 @@ Ninguna existe en el diccionario v1.31. Se piden a Axia Plataforma cuando el usu
 |---|---|---|---|---|
 | PA1 | ¿Documento propio? | **A.** Propio y opcional por empresa · **B.** Apartado en el código de ética o en el canal | **A.** La ley no obliga a tenerla y crea plazos que hay que cumplir: debe adoptarla quien vaya a operarla | Pendiente |
 | PA2 | ¿Se puede ir directamente a un nivel superior? | **A.** Sí, sin explicar por qué · **B.** Primero la jefatura inmediata, salvo que el asunto sea sobre ella | **A.** Con B, la persona tendría que revelar que el problema es su jefatura para poder saltarla. A tiene un costo: más asuntos llegan a la Dirección; lo modera el 3.5 | Pendiente |
-| PA3 | ¿Qué se registra? | **A.** Solo lo que queda pendiente de respuesta · **B.** Todas las conversaciones · **C.** Nada | **A.** Prueba que se respondió sin volver un trámite cada plática. Su riesgo: un asunto vencido prueba que no se atendió. B lo aumenta y desalienta hablar; C deja la política sin evidencia ante una inspección | Pendiente (tarjeta) |
+| PA3 | ¿Qué se registra? | **A.** Solo lo que queda pendiente de respuesta · **B.** Todas las conversaciones · **C.** Nada | **A.** Prueba que se respondió sin volver un trámite cada plática. Su riesgo: un asunto vencido prueba que no se atendió. B lo aumenta y desalienta hablar; C deja la política sin evidencia ante una inspección | **Decidida por el usuario (22/12/2026, tarjeta):** A |
 | PA4 | ¿Quién firma? | Criterio de diseño: firman jefaturas, RH y la Dirección, que son quienes quedan obligados; lectura registrada del resto (como en COMP-HJ) | — | Pendiente, con el texto |
 
 ---
