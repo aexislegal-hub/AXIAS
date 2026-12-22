@@ -1,6 +1,6 @@
 # AXIA REPSE — F2. Contratos de servicios especializados
 
-Especificación para programación · versión 1.4 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE; la mantiene el Cerebro (C-3). **Aprobaciones del usuario provisionales hasta su revisión final.**
+Especificación para programación · versión 1.5 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE; la mantiene el Cerebro (C-3). **Aprobaciones del usuario provisionales hasta su revisión final.**
 
 **Fuentes:** corte F2 (`axia-repse/cortes/Corte - F2 Contratos.md`, VI, con las notas de Cerebro del 18, 19 y 20/12/2026); registro, D2, D5, D7, D8, F2-1 a F2-10 y F2-R (R1 a R7); F3-R (R1); respuestas de Axia Plataforma del 19/12/2026 (firma con dos firmantes). **Lee primero** `00-base-comun-axia-repse.md` y `F1-registro.md` (REPSE_ESTADO).
 
@@ -9,6 +9,8 @@ Especificación para programación · versión 1.4 · 21/12/2026 · Hilo «Redac
 **Nota de Cerebro (21/12/2026, C-5), versión 1.3:** el usuario eliminó el Anexo REPSE de la prestadora (CS-2). El contrato que impone un Cliente se carga y se revisa, sin anexo; lo que le falte queda como faltante de contenido mínimo. Cambian 1.1, 1.3, 3 a 6, 8, 10.2, 10.3, los casos de prueba y el Impacto.
 
 **Nota de Cerebro (21/12/2026, C-6), versión 1.4:** el usuario aprobó los convenios de prórroga (CS-3), modificatorio (CS-6, antes parte de CS-3) y de terminación (CS-5). Cambian 6.1, 10.2, los casos de prueba y el Impacto. Con esto quedan aprobados todos los textos de la prestadora.
+
+**Nota de Cerebro (21/12/2026, C-7), versión 1.5:** Axia RH atendió sus encargos: se quitan las capturas provisionales de 1.4 y se agrega «Asignar personas». La entrega «Cédula del SUA limitada» no se ofrece por ahora (F4, 4.5). **Ningún texto del contrato ni de los convenios cambia.**
 
 **Alcance:** el contrato de servicios u obras especializadas como **entidad única de la línea** (REPSE_CONTRATOS), en sus dos posiciones; las reglas de la posición Prestadora; el modelo de la Empresa y sus convenios (textos, sección 10). Las reglas propias de la posición Contratante (verificación del Proveedor, Anexo REPSE del contratante, visto bueno) están en `F3-contratante.md`, que usa esta misma entidad.
 
@@ -50,7 +52,7 @@ Especificación para programación · versión 1.4 · 21/12/2026 · Hilo «Redac
 | Campo | Variable | Tipo | Validación |
 |---|---|---|---|
 | Tercero en la ejecución (F2-4) | REPSE_CONTRATO_TERCERO | No · Sí, servicio distinto · Sí, mismo servicio | Obligatoria, sin valor por omisión |
-| Entregas al Cliente (F2-8) | REPSE_CONTRATO_ENTREGAS | Legales (fijas, siempre) y contractuales marcadas una por una: opiniones de cumplimiento · acuses del ICSOE y del SISUB · lista del personal asignado · cédula del SUA limitada · otra (REPSE_CONTRATO_ENTREGA_OTRA, texto, con REPSE_CONTRATO_ENTREGA_OTRA_PERIODICIDAD: mensual, bimestral, a solicitud) | Periodicidad obligatoria si se marca «otra» |
+| Entregas al Cliente (F2-8) | REPSE_CONTRATO_ENTREGAS | Legales (fijas, siempre) y contractuales marcadas una por una: opiniones de cumplimiento · acuses del ICSOE y del SISUB · lista del personal asignado · cédula del SUA limitada · otra (REPSE_CONTRATO_ENTREGA_OTRA, texto, con REPSE_CONTRATO_ENTREGA_OTRA_PERIODICIDAD: mensual, bimestral, a solicitud) | Periodicidad obligatoria si se marca «otra». «Cédula del SUA limitada» no se ofrece mientras el aviso de privacidad de Axia RH no la prevea (F4, 4.5). Junto a «otra» se muestra: «Si lleva datos de personas trabajadoras, solo puede incluir nombre, puesto, actividad y la identificación necesaria para el acceso.» |
 | No contratación | REPSE_CONTRATO_NO_CONTRATACION | Sí/No | Por omisión Sí |
 | Coordinador | REPSE_CONTRATO_COORDINADOR | Persona trabajadora de la Empresa | Persona activa con REPSE_APLICA = Sí |
 | Responsable del servicio por el Cliente (da la conformidad mensual) | REPSE_CONTRATO_CONTACTO | Nombre, cargo y correo | Correo con formato |
@@ -68,7 +70,7 @@ Especificación para programación · versión 1.4 · 21/12/2026 · Hilo «Redac
 
 ### 1.4 Ficha del Cliente (catálogo de clientes REPSE)
 
-Con Axia REPSE contratada, el Cliente se captura una sola vez en F2, dentro del catálogo de clientes REPSE de Axia RH (F2-9). Variables de Axia RH: CLIENTE_RAZON_SOCIAL, CLIENTE_RFC, CLIENTE_INSTALACION_* . Variables nuevas pedidas a Axia RH por encargo (F2-9, 17/12/2026, y C-4, 21/12/2026) **[DEPENDE AXIA RH]**; mientras no las registre, F2 las captura en esa ficha con estos nombres:
+Con Axia REPSE contratada, el Cliente se captura una sola vez en F2, dentro del catálogo de clientes REPSE de Axia RH (F2-9). Variables de Axia RH: CLIENTE_RAZON_SOCIAL, CLIENTE_RFC, CLIENTE_INSTALACION_* . Variables que Axia RH aceptó con estos nombres el 21/12/2026 (encargos F2-9 y C-4), solo con Axia REPSE contratada; se capturan en esta ficha y en Axia RH son de consulta:
 
 | Variable | Tipo | Validación | Qué activa |
 |---|---|---|---|
@@ -82,7 +84,7 @@ Con Axia REPSE contratada, el Cliente se captura una sola vez en F2, dentro del 
 | CLIENTE_CORREO_ENTREGAS | Correo | Obligatoria; formato de correo | Carátula; cláusulas 6.3 y 20.1; envíos de F1-5, F2-5, F4 |
 | CLIENTE_OBJETO_SOCIAL, CLIENTE_ACTIVIDAD_PREPONDERANTE | Texto con fecha y archivo de la fuente | Obligatorias para la verificación F2-3 | REPSE_CONTRATO_VERIFICACION; la actividad preponderante, además, carátula |
 
-**Datos de la Empresa que pide CS-1** y que decide Axia RH (encargo del 21/12/2026) **[DEPENDE AXIA RH]**; mientras no los registre, F2 los pide una sola vez al generar el primer contrato y los conserva con estos nombres:
+**Datos de la Empresa que pide CS-1**, de Axia RH, que los aceptó con estos nombres el 21/12/2026. Vienen de la entrevista inicial; si faltan al generar el primer contrato, F2 los pide una sola vez y los guarda en las mismas variables:
 
 | Variable | Tipo | Validación | Qué activa |
 |---|---|---|---|
@@ -90,7 +92,9 @@ Con Axia REPSE contratada, el Cliente se captura una sola vez en F2, dentro del 
 | REP_PODER_DATOS (**nueva**; una por representante) | Texto: escritura, fecha y notaría del poder | Obligatoria con persona moral para generar CS-1 | Carátula, renglón del representante |
 | PATRON_CUENTA_COBRO (**nueva**) | Banco, titular y CLABE de 18 dígitos | Obligatoria para generar CS-1 | Carátula, datos bancarios; cláusula 8.1 |
 
-**Oficio de asignación de Axia RH** (F2-2, F2-9): elige un contrato en posición Prestadora; SERVICIO_CONTRATO_FECHA se calcula de REPSE_CONTRATO_NUMERO y REPSE_CONTRATO_FECHA; CLIENTE_ACTIVIDAD_REPSE se elige entre REPSE_CONTRATO_ACTIVIDADES; CLIENTE_DECLARACION_FECHA = REPSE_CONTRATO_FECHA. **[DEPENDE AXIA RH]**
+**Oficio de asignación de Axia RH** (F2-2, F2-9): elige un contrato en posición Prestadora; SERVICIO_CONTRATO_FECHA se calcula de REPSE_CONTRATO_NUMERO y REPSE_CONTRATO_FECHA; CLIENTE_ACTIVIDAD_REPSE se elige entre REPSE_CONTRATO_ACTIVIDADES; CLIENTE_DECLARACION_FECHA = REPSE_CONTRATO_FECHA. Aceptado por Axia RH el 21/12/2026.
+
+**Asignar personas (C-7).** La pantalla del contrato tiene el botón «Asignar personas», que abre la asignación en lote de Axia RH con el contrato ya elegido. Llena ASIGNACION_CONTRATOS; F2 no guarda otra lista (F4, 7).
 
 ---
 
@@ -145,7 +149,7 @@ Con «Sí, servicio distinto»: el tercero se da de alta en el catálogo de prov
 |---|---|---|
 | Inicio sin firmas | Rojo | Hoy ≥ inicio y estado En firma |
 | Término próximo | Amarillo / rojo | TERMINO_AMARILLO / TERMINO_ROJO días antes del término, sin convenio de prórroga firmado |
-| Personas fuera del margen | Amarillo; rojo si dura más de MARGEN_ROJO_MESES | Personas asignadas al lugar (Axia RH, P2, o asignación provisional de F4) se apartan del Anexo B más de REPSE_MARGEN_PERSONAS. Propone generar el Anexo B actualizado (F2-7) |
+| Personas fuera del margen | Amarillo; rojo si dura más de MARGEN_ROJO_MESES | Personas con renglón vigente hoy en ese lugar (ASIGNACION_CONTRATOS, Axia RH) se apartan del Anexo B más de REPSE_MARGEN_PERSONAS. Propone generar el Anexo B actualizado (F2-7) |
 | Verificación del Cliente antigua | Amarillo | Más de VERIFICACION_CLIENTE_MESES sin repetirse |
 | Aviso F2-5 pendiente | Rojo con cuenta regresiva | Desde la notificación de cancelación, negativa o baja de actividad hasta confirmar el envío |
 | Renovación en trámite | Rojo | REPSE_ESTADO = Vencido con renovación en trámite, en todos los contratos Vigentes |
@@ -247,7 +251,7 @@ Cuando el Cliente avisa un cambio (declaración I.6 de CS-1, o por cualquier med
 
 | Destino | Qué lee o recibe |
 |---|---|
-| Axia RH, oficio de asignación | REPSE_CONTRATO_ESTADO (Vigente o Firmado, por iniciar), actividades, número y fecha (F2-2, F2-9). Con lugar Empresa, la asignación sin oficio queda en rojo |
+| Axia RH, oficio de asignación | REPSE_CONTRATO_ESTADO (Vigente o Firmado, por iniciar), actividades, número y fecha (F2-2, F2-9). Con lugar Empresa, la asignación a un contrato no vigente queda en rojo, sin bloqueo |
 | Axia RH, reasignación | Tarea «Reasigna al personal del contrato {{n}}» al quedar Vencido, Terminado o Suspendido por registro (R6) |
 | F1 | Clientes con contrato para el aviso de renovación (F1-5) |
 | F3 | Entidad, estados y documentos en posición Contratante; alta del tercero de «servicio distinto» |
@@ -693,7 +697,7 @@ El sistema inserta las páginas del PDF que la Empresa cargó en Registro (F1, 1
 > | [SI REPSE_CONTRATO_ENTREGAS incluye Cédula]Cédula de determinación de cuotas obrero-patronales, limitada al personal asignado a este CONTRATO | Mensual[FIN SI] |
 > | [POR CADA OTRA ENTREGA]{{REPSE_CONTRATO_ENTREGA_OTRA}} | {{REPSE_CONTRATO_ENTREGA_OTRA_PERIODICIDAD}}[FIN POR CADA OTRA ENTREGA][FIN SI] |
 
-Se llena solo: al registrar el contrato, la pantalla muestra cuatro casillas (opiniones, acuses, lista del personal, cédula) y «Otro» con su periodicidad. Solo se imprimen los renglones marcados.
+Se llena solo: al registrar el contrato, la pantalla muestra cuatro casillas (opiniones, acuses, lista del personal y cédula; esta última, oculta por ahora: 1.1) y «Otro» con su periodicidad. Solo se imprimen los renglones marcados.
 
 #### Anexo D. Reglas de seguridad y salud del Cliente
 
@@ -947,7 +951,7 @@ Las de 1.1, 1.2 y 1.4 con su tipo y validación. Además:
 | Corte F2, VII.4: criterio oficial sobre la subcontratación en cadena | Alerta sin bloqueo (F2-4). Si aparece un criterio que confirme la prohibición, es hecho nuevo para replantear el bloqueo |
 | Corte F2, VII.5: criterio para la actividad preponderante | Ambas fuentes y análisis del responsable |
 | Firma con varios firmantes | Autógrafa con escaneo |
-| Encargos a Axia RH (F2-9, F2-2, C-4) | Captura de las CLIENTE_ nuevas en la ficha del Cliente y de los tres datos de la Empresa al generar el primer contrato (1.4); oficio de asignación sin lectura del contrato hasta que RH lo programe |
+| Aviso de privacidad de Axia RH: no prevé la cédula del SUA (encargo del 21/12/2026) | La opción «Cédula» de REPSE_CONTRATO_ENTREGAS no se ofrece (F4, 4.5) |
 | **CS-1, 19.1 y 19.2:** el Prestador puede suspender el servicio por inactividad o falta de pago; F2 no tiene un estado para esa suspensión | El contrato conserva su estado; el responsable lo anota en el contrato y en el expediente del mes (F5) |
 | **SISUB y monto con Por evento** (corte F4, VII.2): no se ha confirmado si el informe exige el monto del contrato | La hoja muestra «Por evento» y los precios del Anexo B (F4, 10) |
 

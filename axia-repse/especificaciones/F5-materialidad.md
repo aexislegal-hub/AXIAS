@@ -1,8 +1,10 @@
 # AXIA REPSE — F5. Expediente de materialidad
 
-Especificación para programación · versión 1.2 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
+Especificación para programación · versión 1.3 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
 
 **Fuentes:** corte F5 (`axia-repse/cortes/Corte - F5 Materialidad.md`, VI, con las notas de Cerebro del 19 y 20/12/2026); registro, D2, D5, F5-1 a F5-5, F5-R (R1 a R11), F6-3 (factor 6 ampliado), F3-5 y F3-R (R3, R6); reglas de pantallas v1.6 (fecha de generación). **Lee primero** `00-base-comun-axia-repse.md`, `F2-contratos.md` y `F4-obligaciones-periodicas.md`.
+
+**Nota de Cerebro (21/12/2026, C-7), versión 1.3:** las personas asignadas se leen de ASIGNACION_CONTRATOS (Axia RH; F4, 7).
 
 **Alcance:** un expediente por contrato y mes calendario, **para las dos posiciones**: en Prestadora prueba que la Empresa prestó el servicio (nivel c) y sostiene sus CFDI; en Contratante prueba que la Empresa recibió el servicio que deduce. Niveles Base y Reforzado, evidencia, confirmación de la contraparte, congruencia, cierre del mes y versión para el Cliente. **La plataforma registra lo que ocurrió; nunca genera ni fecha evidencia hacia atrás.**
 
@@ -31,7 +33,7 @@ Especificación para programación · versión 1.2 · 21/12/2026 · Hilo «Redac
 | Factores de riesgo (1) y (3) | ✔ | ✔ | Captura única al dar de alta el contrato |
 | Origen del servicio (requerimiento, propuesta o cotización aceptada) | Opcional | ✔ | REPSE_CONTRATO_ORIGEN |
 | **De cada mes** | | | |
-| Personas asignadas con actividad registrada | ✔ | ✔ | Axia RH (P2) o asignación provisional (F4, 7) |
+| Personas asignadas con actividad registrada | ✔ | ✔ | ASIGNACION_CONTRATOS (Axia RH; F4, 7) |
 | CFDI de nómina de esas personas | ✔ | ✔ | Carga mensual (F4) |
 | CFDI de ingreso que cubre el mes | ✔ | ✔ | REPSE_CFDI_INGRESOS (F4) |
 | Cobro | ✔ | ✔, con número de operación o comprobante de transferencia | F4-3; en Reforzado, del complemento si F-4 lo permite, o carga |
@@ -149,7 +151,7 @@ Tarea interna a REPSE_CONTRATO_AREA_USUARIA en los días CONFIRMACION_SOLICITUD 
 | Personas asignadas frente a CFDI de ingreso | Prestadora | Cierre del mes | SIN_FACTURAR_MESES meses seguidos con personas y sin CFDI | Amarillo «¿Servicio sin facturar?» |
 | Personas por contrato frente a ICSOE y SISUB | Prestadora | Al preparar el informe (F4) | Cada persona asignada en el periodo está en el informe de su contrato | Amarillo antes de presentar |
 | Total REPSE frente a la cédula del SUA | Prestadora | Si se cargó la cédula | Personas con REPSE_APLICA = Sí y asignación ≤ personas en la cédula | Amarillo |
-| Facturación frente a costo de nómina asignado | Prestadora, solo Reforzado | Cierre del mes | Facturación menor que el costo durante PERDIDA_MESES meses | Amarillo informativo |
+| Facturación frente a costo de nómina asignado | Prestadora, solo Reforzado | Cierre del mes | Facturación menor que el costo durante PERDIDA_MESES meses. Con personas en varios contratos, el costo se reparte por días (F4, 7.4) | Amarillo informativo |
 | Personas de los XML de nómina del Proveedor frente a su lista y al número aproximado | Contratante | Al cargar la documentación (F3-4) | Coinciden personas y periodo | Amarillo por renglón |
 
 Ningún cruce bloquea (D5). La explicación de un rojo (texto y, si aplica, evidencia) lo cierra; queda en bitácora.
@@ -170,7 +172,7 @@ Ningún cruce bloquea (D5). La explicación de un rojo (texto y, si aplica, evid
 
 - **Cuándo:** a petición, por ejemplo cuando el SAT revisa al Cliente.
 - **Contenido:** por contrato y meses elegidos: contrato y convenios, CFDI de ingreso, cobros, evidencias y confirmaciones, con nombres y actividad del personal asignado. **Sin nómina, NSS, CURP ni salario.**
-- **Envío:** solo con la confirmación del responsable, por correo con enlace de descarga y acuse (base común, 7). La emisión queda en REPSE_EMISIONES (F6) con destino Cliente.
+- **Envío:** solo con la confirmación del responsable, por correo con enlace de descarga y acuse, con las condiciones del aviso de privacidad (base común, 7). La emisión queda en REPSE_EMISIONES (F6) con destino Cliente.
 - Las evidencias con marca «cargado después del cierre» llevan la marca también aquí.
 
 ---
@@ -186,13 +188,13 @@ Ningún cruce bloquea (D5). La explicación de un rojo (texto y, si aplica, evid
 
 ### 10.1 Reutilizadas
 
-REPSE_CONTRATOS y sus campos (F2) · REPSE_CFDI_INGRESOS, REPSE_PAQUETES, REPSE_CARGAS (F4) · REPSE_CFDI_RECIBIDOS, REPSE_DOC_PROVEEDOR, REPSE_PAGO_VISTO_BUENO, REPSE_PROVEEDOR_RECLAMACIONES, REPSE_PROVEEDOR_RIESGO (F3) · REPSE_NOTIFICACIONES, REPSE_DILIGENCIAS (base común, F6) · REPSE_APLICA (Axia RH) · NOM017_CONTRATISTA_PERSONAL (Axia NOMs).
+REPSE_CONTRATOS y sus campos (F2) · REPSE_CFDI_INGRESOS, REPSE_PAQUETES, REPSE_CARGAS (F4) · REPSE_CFDI_RECIBIDOS, REPSE_DOC_PROVEEDOR, REPSE_PAGO_VISTO_BUENO, REPSE_PROVEEDOR_RECLAMACIONES, REPSE_PROVEEDOR_RIESGO (F3) · REPSE_NOTIFICACIONES, REPSE_DILIGENCIAS (base común, F6) · REPSE_APLICA, ASIGNACION_CONTRATOS y ASIGNACION_ACTIVIDAD (Axia RH) · NOM017_CONTRATISTA_PERSONAL (Axia NOMs).
 
 ### 10.2 De F5
 
 | Variable | Nivel | Tipo | Validación | Qué activa |
 |---|---|---|---|---|
-| REPSE_EXPEDIENTES | V (contrato y mes) | Contrato, mes, nivel aplicado, elementos con su estado, semáforo, cierre (quién, cuándo, nota) | Uno por contrato y mes (sección 2); cierre con faltantes exige nota | Tablero, tarea mensual, plan anual, F6 |
+| REPSE_EXPEDIENTES | V (contrato y mes) | Contrato, mes, nivel aplicado, elementos con su estado, semáforo, cierre (quién, cuándo, nota, asignación leída: F4, 7.5) | Uno por contrato y mes (sección 2); cierre con faltantes exige nota | Tablero, tarea mensual, plan anual, F6 |
 | REPSE_EVIDENCIAS | V | Sección 3 | Fecha del hecho ≤ carga; personas solo asignadas; no se edita ni se borra | Expediente; versión para el Cliente; F6 |
 | REPSE_CONFIRMACIONES | V (contrato y mes) | Solicitud (fecha, acuse), origen (Cliente · Área usuaria), estado, respuesta, solución de observaciones | «Aceptada tácitamente» solo tras CONFIRMACION_TACITA | Expediente; calendario; visto bueno (F3) |
 | REPSE_CONTRATO_NIVEL | S (contrato y mes) | Base · Reforzado, con las causas | Subir manual con nota; nunca bajar manual | Contenido exigido |
@@ -209,7 +211,6 @@ REPSE_CONTRATOS y sus campos (F2) · REPSE_CFDI_INGRESOS, REPSE_PAQUETES, REPSE_
 | VII.1 a VII.3 Jurisprudencia y textos literales del CFF | Sin efecto en las reglas |
 | VII.4 Aceptación tácita como prueba ante el SAT | Base admite la tácita; si un criterio la descarta, es hecho nuevo para F5-3 |
 | VII.6 Número de operación del complemento; firma de actas recurrentes | Carga del comprobante; firma autógrafa o confirmación por enlace |
-| VII.7 P2 de Axia RH | Asignación provisional (F4, 7) |
 
 ---
 
