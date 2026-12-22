@@ -1,6 +1,8 @@
 # Corte — Política de prevención de la fatiga
 
-Hilo 10 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», segunda en el orden O1) · Corte 1 · 22/12/2026 · Estado: **propuesta**. F1 está pendiente del usuario; F2 a F4 están aplicadas en el texto con la recomendación, como provisionales. Falta la revisión final del usuario y, después, el cierre del Cerebro.
+Hilo 10 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», segunda en el orden O1) · Corte 2 · 22/12/2026 · Estado: **propuesta**. F1 decidida por el usuario; F2 a F4 están aplicadas en el texto con la recomendación, como provisionales. Falta la revisión final del usuario y, después, el cierre del Cerebro.
+
+**Cambios del corte 2 (22/12/2026):** el usuario eligió la opción A de F1 (11 horas, solo en tareas de riesgo y después de horas extra). El texto ya la llevaba y no cambia.
 
 **Encargo:** redactar la política de prevención de la fatiga, con alcance, documentos y decisiones, y delimitarla frente a ergonomía y pausas activas, registro de jornada y las NOM que lleva Axia NOMs.
 
@@ -297,7 +299,7 @@ Ninguna existe en el diccionario v1.31. Se piden a Axia Plataforma al cerrar el 
 
 | Variable | Nivel | Tipo | Validación | Qué activa |
 |---|---|---|---|---|
-| COMPLIANCE_PF_HORAS_DESCANSO | Configuración propia de Axia Compliance | Entero, horas | De 10 a 12; por omisión, 11 (sujeta a F1) | 3.1 |
+| COMPLIANCE_PF_HORAS_DESCANSO | Configuración propia de Axia Compliance | Entero, horas | De 10 a 12; por omisión, 11 (F1) | 3.1 |
 | COMPLIANCE_PF_HORAS_CONTINUAS | Configuración propia | Decimal, horas | De 2 a 5; por omisión, 4 | 4.1 |
 | COMPLIANCE_PF_MINUTOS_CONDUCCION | Configuración propia | Entero, minutos | De 15 a 60; por omisión, 30; mínimo 30 con COMPLIANCE_PF_AUTOTRANSPORTE = Sí | 4.1 a) |
 | COMPLIANCE_PF_MINUTOS_PAUSA | Configuración propia | Entero, minutos | De 10 a 60; por omisión, 15 | 4.1 b) |
@@ -326,7 +328,7 @@ Ninguna existe en el diccionario v1.31. Se piden a Axia Plataforma al cerrar el 
 
 | # | Decisión | Opciones | Recomendación | Estado |
 |---|---|---|---|---|
-| F1 | Descanso mínimo entre jornadas | **A.** 11 horas (cada empresa puede elegir de 10 a 12) en tareas de riesgo y después de horas extra · **B.** 11 horas para todo el personal · **C.** 8 horas en los casos de A | **A.** La jornada legal más larga, 12 horas con media hora de comida, deja 11.5 horas libres, así que con horario fijo la regla casi nunca estorba. Solo limita dobleces y cambios de turno rápidos. B obliga a la Empresa sin un riesgo que lo justifique. C permite salir a las 22:00 y entrar a las 6:00, que es lo que se quiere evitar | **Pendiente del usuario**; el texto lleva A |
+| F1 | Descanso mínimo entre jornadas | **A.** 11 horas (cada empresa puede elegir de 10 a 12) en tareas de riesgo y después de horas extra · **B.** 11 horas para todo el personal · **C.** 8 horas en los casos de A | **A.** La jornada legal más larga, 12 horas con media hora de comida, deja 11.5 horas libres, así que con horario fijo la regla casi nunca estorba. Solo limita dobleces y cambios de turno rápidos. B obliga a la Empresa sin un riesgo que lo justifique. C permite salir a las 22:00 y entrar a las 6:00, que es lo que se quiere evitar | **Decidida por el usuario (22/12/2026):** A |
 | F2 | Pausas en tareas de riesgo | **A.** Cada 4 horas como máximo: 30 minutos al conducir y 15 en lo demás; la media hora de descanso cuenta · **B.** Sin números: «las que fije el diagnóstico» | **A.** Con la media hora a mitad de la jornada, un turno de 8 horas no necesita más pausas. B deja sin contenido lo que el RIT promete | Provisional con A |
 | F3 | Registro de los avisos de fatiga | **A.** Registro breve en la Plataforma, sin datos de salud · **B.** Atender sin registrar | **A.** Es la prueba de que la Empresa actuó. Su riesgo: un aviso registrado y desatendido prueba lo contrario; B no lo evita, porque hay testigos | Provisional con A |
 | F4 | Dormir durante la jornada | **A.** No es falta en una pausa concedida; en lo demás, el Reglamento, con revisión previa de horas · **B.** Siempre falta | **A.** B desalienta el aviso y sostiene mal una sanción cuando la Empresa causó el cansancio | Provisional con A |
