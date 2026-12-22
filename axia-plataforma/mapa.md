@@ -130,7 +130,7 @@ Ver la sección 13 de las instrucciones del proyecto. Verificado en el corte de 
 
 ## 8. Orden de trabajo
 
-- (21/12/2026) 24 encargos atendidos. Pendiente del usuario: aprobar la propuesta de sustitución patronal (usuarios 9.1). Siguen esperando el reporte de la corrida 6 y la conversación de firma.
+- (21/12/2026) 24 encargos atendidos. Siguen esperando el reporte de la corrida 6 y la conversación de firma.
 - (19/12/2026) 42 encargos atendidos; corrida 7 preparada; pendiente el reporte de la corrida 6 y la conversación de firma.
 - (15/12/2026) Línea Axia REPSE creada; su Cerebro presenta D1 a D6 al usuario.
 - (14/12/2026) Corrida 6 preparada con las respuestas de las tres líneas al reporte de la corrida 5 y el canal de denuncias completo. Encargos nuevos a Axia Compliance (`encargos-para-axia-compliance.md`) y a Axia NOMs (correo de NOM035_ENVIOS).

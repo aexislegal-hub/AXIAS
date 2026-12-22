@@ -1,8 +1,10 @@
 # AXIA PLATAFORMA — Usuarios, perfiles y accesos — Especificación funcional para programación
 
-Versión 1.14 · 21/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.15 · 21/12/2026 · Responsable: Cerebro de Axia Plataforma
 
-Cambios de la v1.14 (21/12/2026, encargos de Axia REPSE, Axia NOMs, Axia Compliance y Axia RH): funciones de Axia REPSE en la posición contratante, con el autorizador de excepciones distinto del responsable (4); lecturas entre líneas sin datos personales (7.3); sustitución patronal entre empresas, propuesta (9.1); pantalla de prospectos de los autodiagnósticos solo para AEXIS (16).
+Cambios de la v1.15 (21/12/2026, decisión del usuario): se retira la propuesta de traspaso de personas entre empresas por sustitución patronal; no es asunto de la plataforma.
+
+Cambios de la v1.14 (21/12/2026, encargos de Axia REPSE, Axia NOMs, Axia Compliance y Axia RH): funciones de Axia REPSE en la posición contratante, con el autorizador de excepciones distinto del responsable (4); lecturas entre líneas sin datos personales (7.3); pantalla de prospectos de los autodiagnósticos solo para AEXIS (16).
 
 Cambios de la v1.13 (19/12/2026, tarde, encargo de Axia RH): REP_CORREO ya existe; el aviso al representante legal va a su usuario y también a REP_CORREO, y por SMS a REP_CELULAR si lo tiene (8.7).
 
@@ -440,16 +442,6 @@ AEXIS restablece el acceso, nunca la contraseña.
 - Las reglas sobre lo propio se aplican en cada empresa con la CURP de la persona.
 - La baja en una empresa solo desactiva el acceso a esa empresa.
 - Consultoría ve en el selector solo los clientes que tiene asignados.
-
-### 9.1 Sustitución patronal: paso de personas entre empresas [Propuesta, 21/12/2026, encargo de Axia RH; prioridad C, no entra en una corrida todavía]
-Cuando la Empresa es la sustituida y la sustituta también es cliente (MOD-6 de Axia RH, SUST_*):
-1. **Traspaso:** Consultoría o el Administrador de la sustituida preparan el traspaso de las personas del alcance (SUST_ALCANCE y SUST_CENTROS). El Administrador de la sustituta lo acepta. Sin las dos partes no se mueve nada.
-2. **Qué pasa:** el alta de cada persona con FECHA_INICIO original (antigüedad), la versión vigente de sus condiciones, su historial y su expediente laboral. Llegan como copia sellada con su huella; la sustituida conserva su expediente según la tabla de conservación, porque sigue siendo responsable solidaria hasta SUST_SOLIDARIA_FIN.
-3. **Usuarios:** los usuarios de una empresa no ven los de la otra. Una persona con usuario en las dos sigue la regla de 9.
-4. **Si la sustituta no es cliente:** la sustituida exporta el paquete de cada persona (PDF y datos) para entregarlo, con constancia en la bitácora.
-5. **Si la Empresa es la sustituta:** recibe el paquete y crea las altas con la fecha de inicio original y la marca «Por sustitución patronal», sin generar contratos nuevos.
-
-Queda pendiente de la aprobación del usuario.
 
 ---
 
