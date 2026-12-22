@@ -1,6 +1,8 @@
 # Corte — Cambios del cliente a las políticas
 
-Hilo «Permitir que cada cliente modifique sus políticas» de Axia Compliance · Corte 1 · 22/12/2026 · Estado: **propuesta; ninguna decisión aprobada todavía**.
+Hilo «Permitir que cada cliente modifique sus políticas» de Axia Compliance · Corte 2 · 22/12/2026 · Estado: **MC-1 y MC-2 aprobadas por el usuario el 22/12/2026**; MC-3 a MC-5 se confirman al autorizar la fusión del PR 133.
+
+**Cambios del corte 2 (22/12/2026):** el usuario eligió «Opciones y cambios revisados» (MC-1) y «Decide la Empresa, salvo si es ilegal» (MC-2), las dos con la recomendación. Las reglas pasan a `especificaciones/Cambios del cliente a las políticas - Regla común.md`, que **prevalece sobre las secciones III.1, III.2, IV, V, X y XI** de este corte. Al escribirla se precisó: Consultoría nunca acepta por la Empresa; volver al texto base no requiere revisión; sin tabla de marcas, una política solo admite opciones y reglas agregadas. Encargos PL-22, RH-24, CYA-10 y aviso a Axia NOMs, escritos.
 
 **Encargo del usuario (22/12/2026):** «estos textos son propuestas para el cliente, sin embargo, debe existir la opción para poderse modificar, ya que habrá empresas que necesiten cambiar algo en especifico».
 
@@ -174,12 +176,12 @@ La prueba mostró que **la marca debe poder ponerse en parte de un numeral**: 4.
 
 | # | Decisión | Recomendación | Estado |
 |---|---|---|---|
-| MC-1 | Hasta dónde puede cambiar el texto un cliente | B: opciones, más cambios de texto revisados por AEXIS antes de publicarse | Pendiente del usuario |
-| MC-2 | Qué pasa si el cliente insiste contra la recomendación | Si es solo un riesgo, decide la Empresa y queda constancia firmada. Si es contrario a la ley o al RIT, no se publica | Pendiente del usuario |
-| MC-3 | Quién redacta | El cliente explica lo que necesita y AEXIS redacta | Propuesta; se confirma con el corte |
-| MC-4 | Qué documentos entran | Tabla III.2 | Propuesta; se confirma con el corte |
-| MC-5 | Qué pasa con los cambios al actualizar el texto base | Se conservan, salvo reforma legal o cambio del RIT (V.3) | Propuesta; se confirma con el corte |
-| MC-6 | Si los cambios de texto se incluyen en el servicio o se cobran aparte | Sin recomendación: es una decisión comercial y no tengo datos de costos. No detiene la programación | Pendiente del usuario |
+| MC-1 | Hasta dónde puede cambiar el texto un cliente | B: opciones, más cambios de texto revisados por AEXIS antes de publicarse | **Aprobada** por el usuario el 22/12/2026 |
+| MC-2 | Qué pasa si el cliente insiste contra la recomendación | Si es solo un riesgo, decide la Empresa y queda constancia firmada. Si es contrario a la ley o al RIT, no se publica | **Aprobada** por el usuario el 22/12/2026 |
+| MC-3 | Quién redacta | El cliente explica lo que necesita y AEXIS redacta | Incluida en la opción aprobada de MC-1 |
+| MC-4 | Qué documentos entran | Tabla III.2 | Se confirma al autorizar la fusión del PR 133 |
+| MC-5 | Qué pasa con los cambios al actualizar el texto base | Se conservan, salvo reforma legal o cambio del RIT (V.3) | Se confirma al autorizar la fusión del PR 133 |
+| MC-6 | Si los cambios de texto se incluyen en el servicio o se cobran aparte | Sin recomendación: es una decisión comercial y no tengo datos de costos. No detiene la programación | Pendiente del usuario; puede esperar |
 
 ## IX. Escenarios
 
@@ -216,7 +218,7 @@ La prueba mostró que **la marca debe poder ponerse en parte de un numeral**: 4.
 
 ## XI. Impacto en el sistema
 
-Nombres provisionales; no existen en el diccionario. **Todavía no se piden:** el encargo sale con la aprobación de MC-1 y MC-2.
+Nombres provisionales, pedidos a Axia Plataforma en PL-22 (22/12/2026).
 
 | Variable | Nivel | Tipo y validación | Qué activa |
 |---|---|---|---|
@@ -229,20 +231,20 @@ Nombres provisionales; no existen en el diccionario. **Todavía no se piden:** e
 | COMPLIANCE_CAMBIO_DIAS | Configuración de la plataforma | Entero, días hábiles, mayor que 0; 5 | Fecha límite y escalamiento |
 | Clave, marca y motivo de cada numeral | Plantilla | Clave única que no cambia; Fijo · Con opciones · Modificable; Fijo si está vacía | Botón, remisiones y comparación de versiones |
 
-**Encargos propuestos (los escribe el Cerebro cuando el usuario decida):**
+**Encargos (escritos el 22/12/2026 con autorización del Cerebro: PL-22, RH-24, CYA-10 y aviso a Axia NOMs):**
 - **Axia Plataforma:** variables de esta sección; plantillas por numeral con clave, marca y motivo; pantalla de petición, revisión y comparación; borrador con los tres casos de V.3; permisos (piden Administrador y RH; revisa Consultoría; acepta Administrador o representante legal); constancia fuera de expedientes y portal; punto nuevo en la lista del contrato de servicios (7.8).
 - **Axia RH:** avisar a esta línea qué artículos cambian en cada versión del RIT que se deposita (V.3).
 - **Axia CYA:** aviso cuando un cambio aceptado afecta un curso (E12).
 - **Axia NOMs:** informativo; NOM037-PT queda fuera.
 
-**En esta línea, al aprobarse:**
-- una pieza común, «Cambios del cliente a las políticas», en `especificaciones/`, como la carátula: se define una vez y las políticas remiten a ella;
+**En esta línea:**
+- una pieza común en `especificaciones/` (hecha), como la carátula: se define una vez y las políticas remiten a ella;
 - las cuatro especificaciones pendientes (vestimenta, fatiga, vehículos y viáticos) nacen con su tabla de marcas; VI.1 y VI.2 son la base de dos de ellas;
 - las especificaciones de COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ y COMP-HJ reciben su tabla con una Nota de Cerebro. **El texto de los modelos no cambia.**
 
 ## XII. Pendientes de validación
 
-1. MC-1 y MC-2 (usuario). MC-6, cuando quiera.
+1. MC-6 (usuario), cuando quiera. MC-1 y MC-2, aprobadas.
 2. Marcas de los numerales de las otras ocho políticas: no se han hecho; van en cada especificación.
 3. Factibilidad técnica de la plantilla por numeral (programador).
 4. Contrato de servicios AEXIS–cliente: el usuario lo dejó en espera el 21/12/2026; no se le vuelve a pedir.

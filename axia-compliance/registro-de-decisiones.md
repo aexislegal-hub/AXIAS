@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Registro de decisiones
 
-Versión 1.28 · 22/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.29 · 22/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.29 (22/12/2026, hecho por el hilo «Permitir que cada cliente modifique sus políticas» con autorización del Cerebro):** regla común para que cada Empresa modifique el texto de sus políticas (sección 1); decisiones MC-1 a MC-6 (sección 3); encargos PL-22, RH-24, CYA-10 y aviso a Axia NOMs. Los modelos no cambian. Sin contradicciones nuevas.
 
 **Cambios de la v1.28 (22/12/2026, cierre del hilo 12 hecho por el hilo con autorización del Cerebro):** política de viáticos y traslados COMP-VT y formato COMP-VC cerrados (sección 1); decisiones VT1 a VT5 (sección 3); encargos RH-23, PL-21 y aviso a Axia REPSE del 22/12/2026. Sin contradicciones nuevas.
 
@@ -82,6 +84,7 @@ Versión 1.28 · 22/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/1
 | **Política organizacional pendiente** (ergonomía y pausas activas) | RIT, art. 11.2 | Axia RH | Por diseñar; conviene después del módulo de la NOM-036-1 de Axia NOMs (O1) |
 | **Cláusula del contrato con contratistas** (NOM-017: portar el equipo, recibir NOM017-CT, lista de su personal, impedir el ingreso o suspender la actividad) | NOM-017, 5.8 y 5.10 b) | Axia NOMs, Axia REPSE | **Cerrada** el 21/12/2026 (revisión final del usuario): cláusula breve COMP-CN v1.0 (`modelos/Cláusula de seguridad para contratistas (COMP-CN).md`). Sustituye al anexo largo descartado el 17/12/2026 (PR 30, sin fusionar). El expediente de subcontratación es de la línea Axia REPSE |
 | **Carátula de las políticas** (logo, versión, vigencia, quién revisa y autoriza, historial de cambios) | Identificar qué versión rige y cuál conoció cada persona | Todas las políticas de la línea; Axia Plataforma (generador) | **Aprobada** el 22/12/2026: `modelos/Carátula de las políticas.md` v1.0; corte 3 en `cortes/Corte - Carátula de las políticas.md` (PR 130) |
+| **Cambios del cliente a las políticas** (regla común) | Que cada Empresa adapte su texto sin perder validez, acuse ni ejecución | Todas las políticas de la línea; Axia Plataforma | **Regla v1.0** del 22/12/2026: `especificaciones/Cambios del cliente a las políticas - Regla común.md`; corte 2 en `cortes/Corte - Cambios del cliente a las políticas.md` (PR 133). Faltan las tablas de marcas de cada política |
 | **Registro de políticas vigentes y sus acuses** | RIT, art. 4 y transitorio quinto | Axia RH (alerta de DIAS_EMISION_POLITICAS; conducta 21) | Lo lleva Axia RH; esta línea entrega el catálogo |
 
 ---
@@ -324,6 +327,21 @@ Corte 4, versión final (`cortes/Corte - Política de viáticos y traslados.md`,
 
 Criterios que se registran: (1) la tarjeta está a cargo de una sola persona, todo cargo se comprueba y un cargo personal por error se avisa el mismo día y se reintegra en tres días hábiles; (2) los traslados dentro de la franja de 50 km se pagan aunque no sean deducibles como viáticos; (3) COMP-VH, COMP-PF y COMP-RJ no cambian.
 
+### Decisiones sobre los cambios del cliente a las políticas
+
+Corte 2 (`cortes/Corte - Cambios del cliente a las políticas.md`, PR 133). El usuario lo pidió el 22/12/2026: «estos textos son propuestas para el cliente, sin embargo, debe existir la opción para poderse modificar». MC-1 y MC-2, elegidas por el usuario en tarjeta el mismo día, con la recomendación.
+
+| # | Decisión | Consecuencias que se registran |
+|---|---|---|
+| MC-1 | **Opciones y cambios revisados:** la Empresa ajusta sola lo previsto; lo demás lo pide, AEXIS lo revisa y redacta, y la Empresa decide si se publica | Sin edición libre. Numerales fijos, con opciones o modificables; sin marca, fijo. Usa la salvedad de usuarios y perfiles, 2.1 («los ajustes que cada línea permita»). Encargo PL-22 |
+| MC-2 | **Si el cliente insiste, decide la Empresa, salvo si es ilegal:** con un riesgo, se publica y el representante legal firma que lo conoce; si es contrario a la ley o a su RIT, no se publica | Constancia de la advertencia, fuera del documento impreso, del expediente de inspección y del portal |
+| MC-3 | **La Empresa explica lo que necesita y AEXIS redacta** | Incluida en MC-1. Consultoría nunca acepta por la Empresa |
+| MC-4 | **Documentos:** las diez políticas de la Empresa admiten cambios; el protocolo y la política psicosocial, solo opciones y reglas que mejoren la protección; el canal, el Comité, los formatos y los avisos, solo opciones | Recomendación del hilo; la confirma el usuario al autorizar la fusión. El protocolo exige además un acuerdo nuevo (Q3) |
+| MC-5 | **Los cambios del cliente se conservan** al actualizar el texto base, salvo reforma o cambio del RIT, en que quedan «Por revisar» con fecha límite | Recomendación del hilo; la confirma el usuario al autorizar la fusión. Encargo RH-24 |
+| MC-6 | Si los cambios de texto se incluyen en el servicio o se cobran aparte | **Pendiente** del usuario; no detiene la programación |
+
+Criterios que se registran: ningún cambio crea sanciones (LFT, arts. 423, fr. X, y 424) ni descuentos fuera del art. 110; una regla propia que obligue a las personas pide firma nueva; ante las personas trabajadoras y la autoridad responde la Empresa, y AEXIS responde ante ella por su revisión, por lo que un deslinde general no basta (Código Civil Federal, arts. 2106 y 2615).
+
 ### Decisiones del encargo de Axia CYA sobre el catálogo de capacitaciones
 
 Corte 2 (`cortes/Corte - Encargo de Axia CYA sobre el catálogo de capacitaciones.md`, PR 50). Los demás puntos del encargo (CA1 a CA6) aplican encargos ya aprobados y no contradicen decisiones de esta línea.
@@ -395,4 +413,5 @@ No son decisiones nuevas de esta línea: aplican lo que las otras líneas ya ten
 - [ ] Vehículos: clientes con VEHICULOS_ASIGNADOS = No cuyo personal usa vehículo propio; hoy no generan COMP-VH, y COMP-VT 4.3 no permite viajar en vehículo propio sin esa autorización (cortes de los hilos 11 y 12, XI).
 - [ ] Vehículos: criterios judiciales sobre multas de tránsito y el art. 110 de la LFT, y ley local sobre pagar una multa y después impugnarla (corte del hilo 11, XI).
 - [ ] Viáticos: cotejo literal de la tesis 2018878 y de la regla 2.7.5.3 de la Resolución Miscelánea Fiscal; criterio judicial sobre el tiempo de viaje como pasajero; y, con el contador, a nombre de quién se expide la tarjeta (LISR, art. 28, fr. V) (corte del hilo 12, XI).
+- [ ] Cambios del cliente: tablas de marcas de COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ y COMP-HJ (Nota de Cerebro en su especificación); las de COMP-VS, COMP-PF, COMP-VH y COMP-VT, en su especificación nueva. MC-6, cuando el usuario quiera.
 - [ ] Contrato de servicios de AEXIS con el cliente: regular el canal de denuncias operado por AEXIS (pendiente de Axia Plataforma, corte de usuarios, sección 4, punto 12, inciso h).
