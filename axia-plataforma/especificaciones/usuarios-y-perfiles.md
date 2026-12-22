@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Usuarios, perfiles y accesos — Especificación funcional para programación
 
-Versión 1.16 · 21/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.17 · 22/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.17 (22/12/2026, encargo de Axia RH): tercer producto en la pantalla de prospectos (16 bis).
 
 Cambios de la v1.16 (21/12/2026): integrantes de la comisión del cuadro general de antigüedades (4) y su publicación y objeciones en el portal (12), encargo de Axia RH; entrevista inicial con las decisiones E1 a E14 del corte del 06/12/2026 (17, 18, 19 y 21).
 
@@ -614,7 +616,7 @@ Los cambios se guardan con «Guardar cambios» y un resumen de lo que cambia ant
 **10. «Agregar a datos sensibles».** Solo la ve el Administrador de la Empresa y Consultoría; se agrega o quita desde el detalle, con confirmación y bitácora.
 
 ## 16 bis. Pantalla de prospectos de los autodiagnósticos [Decidida, 21/12/2026, encargo de Axia NOMs]
-La ven solo Administración AEXIS y Consultoría AEXIS. No pertenece a ninguna empresa cliente ni aparece en sus pantallas. Separa los prospectos por producto (AUTODIAG_PRODUCTO: NOMs · REPSE).
+La ven solo Administración AEXIS y Consultoría AEXIS. No pertenece a ninguna empresa cliente ni aparece en sus pantallas. Separa los prospectos por producto (AUTODIAG_PRODUCTO: NOMs · REPSE · RH y CYA). En «RH y CYA», Consultoría AEXIS puede vincular a mano el cuestionario con una empresa cliente (RHCYA_AUTODIAG_EMPRESA_VINCULADA) dentro de los 12 meses de conservación; nada entra como cumplido (22/12/2026).
 
 ## 17. Bandeja de entrada y acciones rápidas (44)
 

@@ -1,12 +1,12 @@
 # AXIA PLATAFORMA — Mapa
 
-Creado el 02/12/2026 por el Cerebro de Axia RH como arranque del proyecto. **Desde esta fecha lo escribe solo el Cerebro de Axia Plataforma.** Es el documento «AXIA PLATAFORMA - Mapa»; el proyecto lo lee del repositorio (sin copia aparte). Última actualización: 21/12/2026, noche (encargo de Axia RH del cuadro general de antigüedades; decisiones de la entrevista inicial integradas; diccionario v1.30; usuarios v1.16; reglas v1.8; entrevista inicial v1.3; notificaciones v1.5; bitácora v1.7; plan anual v1.8; corrida 7 actualizada).
+Creado el 02/12/2026 por el Cerebro de Axia RH como arranque del proyecto. **Desde esta fecha lo escribe solo el Cerebro de Axia Plataforma.** Es el documento «AXIA PLATAFORMA - Mapa»; el proyecto lo lee del repositorio (sin copia aparte). Última actualización: 22/12/2026 (seis encargos de Axia RH, Axia REPSE y Axia Compliance; diccionario v1.31; usuarios v1.17; reglas v1.9; entrevista inicial v1.4). Anterior: 21/12/2026, noche (encargo de Axia RH del cuadro general de antigüedades; decisiones de la entrevista inicial integradas; diccionario v1.30; usuarios v1.16; reglas v1.8; entrevista inicial v1.3; notificaciones v1.5; bitácora v1.7; plan anual v1.8; corrida 7 actualizada).
 
 Prioridad: **A** = sin esto alguna línea no funciona o queda expuesta en una inspección o un juicio · **B** = necesario para el PMV · **C** = puede esperar.
 
 ---
 
-## 0. Pendientes al 21/12/2026 (lista única)
+## 0. Pendientes al 22/12/2026 (lista única)
 
 | # | Pendiente | De quién depende |
 |---|---|---|
@@ -28,15 +28,15 @@ Mientras tanto, los documentos con dos o más firmantes van en papel con carga d
 | Función | Qué existe | Qué falta | Prioridad |
 |---|---|---|---|
 | Firma electrónica | Especificación v1.5 con notas de Cerebro (21/11, 30/11 y 05/12/2026); corrida en el software con los módulos de Axia RH | Varios firmantes (Comisión de PTU y comisión de seguridad e higiene); prueba de integridad sin copia en poder de la Persona Trabajadora y puesta a disposición (nota del 05/12); firma de externos por enlace sin usuario; tipos de documento de la NOM-030 y la NOM-019; incorporar las notas; proveedores de correo, SMS, verificación de identidad y NOM-151; decisiones técnicas del programador | A |
-| Usuarios, perfiles y permisos | **Especificación v1.16** (21/12/2026, `especificaciones/usuarios-y-perfiles.md`); corte en `cortes/corte-usuarios-y-perfiles.md` | Revisión final | A |
+| Usuarios, perfiles y permisos | **Especificación v1.17** (22/12/2026, `especificaciones/usuarios-y-perfiles.md`); corte en `cortes/corte-usuarios-y-perfiles.md` | Revisión final | A |
 | Acceso por producto contratado | En la especificación de usuarios v1.0, sección 13 | Revisión del usuario | B |
 | Derechos de los titulares (ARCO) | **Decidido** (usuarios v1.3, 7.1): procedimiento en la plataforma, búsqueda por CURP en todas las líneas | Cada línea declara qué datos son de la persona | A |
 | Datos sensibles | Reglas comunes, catálogo por línea, bitácora inalterable y excepciones (denuncias, NOM-035) en la especificación de usuarios v1.2, sección 7 | Cada línea marca sus campos sensibles en su especificación | A |
 | Acceso pericial | En la especificación de usuarios v1.0, sección 14 | Revisión del usuario | B |
 | Muro de comunicación interna | En la especificación de usuarios v1.0, sección 15 | Axia RH verifica el aviso de privacidad (fotografías) | C |
 | Bandeja de entrada y acciones rápidas | En la especificación de usuarios v1.0, sección 17 | Cada línea declara sus tipos de pendiente | B |
-| Entrevista inicial del cliente | **Especificación v1.3** (21/12/2026, `especificaciones/entrevista-inicial.md`), con las decisiones E1 a E14 del corte del 06/12/2026 (`cortes/corte-entrevista-inicial.md`) | Respuesta de Axia RH al encargo del 21/12/2026; preguntas de Axia CYA y Axia Compliance | B |
-| Reglas de pantalla y documentos | **Especificación v1.8** (21/12/2026, `especificaciones/reglas-de-pantallas-y-documentos.md`): todas sus reglas decididas, incluidos semáforo, componentes comunes y membretes de AEXIS y de la Empresa | Cada línea asigna sus estados al semáforo, declara DOC_MEMBRETE y define su gráfica | B |
+| Entrevista inicial del cliente | **Especificación v1.4** (22/12/2026, `especificaciones/entrevista-inicial.md`), con las decisiones E1 a E14 del corte del 06/12/2026 (`cortes/corte-entrevista-inicial.md`) | Respuesta de Axia RH al encargo del 21/12/2026; preguntas de Axia CYA y Axia Compliance | B |
+| Reglas de pantalla y documentos | **Especificación v1.9** (22/12/2026, `especificaciones/reglas-de-pantallas-y-documentos.md`): todas sus reglas decididas, incluidos semáforo, componentes comunes y membretes de AEXIS y de la Empresa | Cada línea asigna sus estados al semáforo, declara DOC_MEMBRETE y define su gráfica | B |
 | Notificaciones | **Especificación v1.5** (21/12/2026, `especificaciones/notificaciones.md`): medios, catálogo de tipos, plantillas de la plataforma, preferencias, tareas programadas, regla de mes calendario, anticipaciones, bitácora, reintentos y modo de prueba | Cada línea registra sus tipos al programar; fase 2 (mensajería y aplicación); elección de proveedores (AEXIS) | B |
 | Bitácora general y conservación | **Especificación v1.7** (21/12/2026, `especificaciones/bitacora-y-conservacion.md`) | Reglamento de la LFPDPPP 2025 | B |
 | Funciones comunes que proponen las líneas | Aprobadas por el usuario al encargarlas (criterio del 05/12/2026); gráfica, ruta, asistente, panel general y membretes ya en la especificación de reglas generales | Ninguna especificación pendiente | B |
@@ -44,7 +44,7 @@ Mientras tanto, los documentos con dos o más firmantes van en papel con carga d
 | Canal de denuncias (Axia Compliance) | Usuarios v1.10, 7.2 (puntos 0 a 15, 13 y 14/12/2026): formulario, seguimiento anónimo, persona de enlace, persona investigadora designada, persona consejera, carta compromiso, padrón y subcomité, acta de cierre, variante para clientes que solo tienen Axia NOMs, entrega de pruebas para la defensa | Textos de Axia Compliance en main; acta 6.11 de Axia RH con consejeras y padrón; firma con varios firmantes para el acta de cierre; contrato AEXIS–cliente | A |
 | Corrida 7 de la plataforma | Preparada sin prompt (19/12/2026, `especificaciones/corrida-7-funciones-de-plataforma.md`) | Reporte de la corrida 6 para completar su sección 0 y armar el prompt | A |
 | Firma con varios firmantes | Pendiente de la conversación «Firma electrónica»; la esperan Axia RH, NOMs, CYA, Compliance y REPSE | Que el usuario abra esa conversación | A |
-| Línea Axia REPSE | Proyecto en marcha, con especificaciones F1 a F7 en `axia-repse/especificaciones/` | Nada de la plataforma; F-1 a F-6 de la corrida 7 las contesta el programador | B |
+| Línea Axia REPSE | Proyecto en marcha, con especificaciones F1 a F7 en `axia-repse/especificaciones/` | Nada de la plataforma; F-1 a F-4 y F-6 de la corrida 7 las contesta el programador | B |
 | Corrida 6 de la plataforma | Preparada (14/12/2026, `especificaciones/corrida-6-funciones-de-plataforma.md`; prompt en `prompt-corridas-6.md`) | Que el usuario la corra y el programador reporte | A |
 | Calendario común | **Especificación v1.2** (21/12/2026, `especificaciones/calendario-comun.md`) | Cada línea registra sus tipos de evento; fase 3 (Google y Microsoft 365) después; canales en «Notificaciones» | B |
 | Plan anual de cumplimiento | **Especificación v1.8** (21/12/2026, `especificaciones/plan-anual-de-cumplimiento.md`), con resumen para juntas; las cinco líneas definidas | Revisión final | B |

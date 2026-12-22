@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Entrevista inicial del cliente — Especificación funcional para programación
 
-Versión 1.3 · 21/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.4 · 22/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.4 (22/12/2026, encargo de Axia RH): administrador único o presidente del consejo junto con los datos del acta (3.12).
 
 Cambios de la v1.3 (21/12/2026, corte «Entrevista inicial» del 06/12/2026, decisiones E1 a E14 aprobadas por el usuario; copia en `cortes/corte-entrevista-inicial.md`):
 - lo que captura Consultoría lo confirma el cliente (1, regla 9; E1);
@@ -248,7 +250,7 @@ El resto del expediente de cada persona (domicilio, contacto de emergencia, bene
 | ¿Tu personal trabaja en instalaciones de tus clientes? Sube el contrato de cada cliente y dinos en qué instalación y centro queda cada uno | Catálogo de clientes REPSE (sección 2.3 del diccionario) | Doc (CLIENTE_SE) y P | PAQ, M4, M5 |
 | ★ ¿En qué zona de salario mínimo está cada instalación? | CLIENTE_INSTALACION_ZONA_SM | P (propuesta por el municipio; sin valor por omisión) | PAQ, M4, M5 |
 | ¿Con cuántos días avisas a la persona de un cambio de instalación? | ASIGNACION_AVISO_DIAS | P | PAQ, M5 |
-| Con Axia REPSE contratada (21/12/2026): objeto social de la Empresa, datos del acta constitutiva y del poder de cada representante, y cuenta en la que cobras a tus clientes. Puedes dejarlos para después: solo se piden al generar el contrato de servicios, nunca para el alta de una persona | PATRON_OBJETO_SOCIAL, PATRON_ACTA_DATOS, REP_PODER_DATOS, PATRON_CUENTA_COBRO | Doc (ACTA, PODER, CUENTA_COBRO) y P | Axia REPSE |
+| Con Axia REPSE contratada (21/12/2026): objeto social de la Empresa, datos del acta constitutiva (con el nombre del administrador único o de quien preside el consejo, y el acta que lo nombró; 22/12/2026) y del poder de cada representante, y cuenta en la que cobras a tus clientes. Puedes dejarlos para después: solo se piden al generar el contrato de servicios o, el administrador, al preparar el informe del INFONAVIT; nunca para el alta de una persona | PATRON_OBJETO_SOCIAL, PATRON_ACTA_DATOS, REP_PODER_DATOS, PATRON_CUENTA_COBRO | Doc (ACTA, PODER, CUENTA_COBRO) y P | Axia REPSE |
 
 ### 3.13 Usuarios y datos sensibles
 

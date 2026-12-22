@@ -140,7 +140,7 @@ Un solo componente para F4 (CFDI de ingreso, complementos de pago, nómina de la
 |---|---|
 | Ingreso (emitido o recibido) | UUID, RFC emisor y receptor, fecha, total, método de pago (PUE · PPD), forma de pago |
 | Complemento de pago | UUID del complemento, UUID relacionados, fecha de pago, monto; si es factible, número de operación y cuenta ordenante |
-| Nómina | UUID, RFC del emisor (patrón), CURP, NSS, salario base de cotización, periodo de pago, fecha de pago |
+| Nómina | UUID, RFC del emisor (patrón), CURP, NSS, salario base de cotización, periodo de pago, fecha de pago; días de incapacidad (nodo de incapacidades) y deducción por crédito de vivienda (tipo 010) para el SISUB (F4, 3.4; C-16) |
 
 - **Validaciones:** XML válido; UUID único en su entidad (repetido: se rechaza con el motivo «Este CFDI ya está cargado»); lote o ZIP admitidos.
 - **Asociación:** el CFDI de ingreso se liga a un Cliente por RFC receptor y el recibido a un Proveedor por RFC emisor; si el RFC no está en el catálogo, amarillo y botón «Dar de alta».
@@ -160,10 +160,10 @@ Columnas: clave · plazo · unidad · capa de días inhábiles (STPS · IMSS · 
 |---|---|---|---|---|---|---|
 | VENTANA_MESES | 3 | Meses calendario anteriores al mes de vencimiento | — | Normativo | Disposiciones, Décimo Sexto (2024) ✔ | F1, F7 |
 | VENTANA_INTERNO_MESES | 1 | Meses desde el inicio de la ventana | — | Interno | F1-3 | F1 |
-| RESOLUCION_HASTA_10 | 5 | Días hábiles | STPS | Normativo | Acuerdo de 2026 ◐ | F1 |
+| RESOLUCION_HASTA_10 | 5 | Días hábiles | STPS | Normativo | Acuerdo de 2026, art. Quinto ✔ (C-15) | F1 |
 | RESOLUCION_MAS_10 | 20 | Días hábiles | STPS | Normativo | Se usa el más largo mientras no se cierre 15 o 20 (corte F1, VII.2) ◐ | F1 |
 | UMBRAL_TAMANO | 10 | Personas trabajadoras (PLANTILLA_NUM a la fecha de presentación) | — | Normativo | Acuerdo de 2026 ✔ | F1 |
-| EMISION_TRAS_REQUERIMIENTO | 3 | Días hábiles | STPS | Normativo | LFT 15 ✔; hábiles ◐ (se usa el más largo) | F1 |
+| EMISION_TRAS_REQUERIMIENTO | 3 | Días hábiles | STPS | Normativo | LFT 15 ✔; hábiles: Disposiciones, Décimo ✔ (C-15) | F1 |
 | AUDIENCIA_CANCELACION | 5 | Días hábiles | STPS | Normativo | Décimo Quinto ✔ | F1 |
 | AVISO_RENOVACION_CLIENTES | 5 | Días hábiles desde la carga del aviso | Empresa | Interno | F1-5 | F1 |
 | AVISO_CANCELACION_CONTRAPARTE | 5 | Días hábiles desde la notificación | Empresa | Contractual | CS-1, 11.4 (F2-5); CC-1, 11.4; Anexo del contratante, A7 | F2, F3 |
@@ -192,7 +192,7 @@ Columnas: clave · plazo · unidad · capa de días inhábiles (STPS · IMSS · 
 | DOCPROV_ROJO | 5 | Días hábiles antes del vencimiento | Empresa | Interno | F3-4 | F3 |
 | EXCEPCION_FACTOR_MESES | 6 | Meses | — | Interno | F3-5 | F3 |
 | INFO_INSPECCION_PROVEEDOR | 2 | Días hábiles | Empresa | Contractual | CC-1, 11.5; Anexo del contratante, A8 | F3 |
-| OBSERVACIONES_ACTA | 5 | Días hábiles tras el acta de inspección | STPS | Normativo | RGITAS 36 ✔; hábiles ◐ | F6 |
+| OBSERVACIONES_ACTA | 5 | Días hábiles tras el acta de inspección | STPS | Normativo | RGITAS 36 ✔; hábiles: LFPA 28 ✔ (C-15) | F6 |
 | ART_49_BIS | 5 | Días hábiles | SAT | Normativo | CFF 49 Bis ✔ | F6 |
 | CSF_ANTIGUEDAD | 3 | Meses | — | Interno | F6, R7 | F6 |
 | MUESTRA_ENTREVISTAS | 1 a 50: 100 % · 51 a 100: 50 % · más de 100: 40 % | Personas asignadas por lugar | — | Normativo | Protocolo, tabla 1 ✔ | F6, F7 |
@@ -223,12 +223,12 @@ Textos de alerta de F4 y F6, e informe de F7. **Solo se muestra una cifra si el 
 |---|---|---|---|---|---|---|
 | T1 | Subcontratación de personal o prestar sin registro | LFT 1004-C | Multa de 2,000 a 50,000 UMA; alcanza también a quien se beneficia | 24/04/2021 | ✔ para el rango (AD-3) | Sí |
 | T2 | No permitir la inspección | LFT 1004-A | Multa de 250 a 5,000 UMA y presunción de no tener la información | 24/04/2021 | ✔ | Sí |
-| T3 | No presentar o presentar fuera de plazo el ICSOE | LSS 304-A fr. XXII y 304-B fr. V | Multa de 500 a 2,000 UMA | 24/04/2021 | ◐ | No |
-| T4 | No presentar el SISUB | Ley del INFONAVIT y reglas | Por confirmar | — | ✘ | No |
-| T5 | No entregar al Cliente la información de LISR y LIVA | CFF 81 fr. XLV y 82 fr. XLI | Multa por obligación; monto actualizable | 01/08/2021 | ✔ conducta; monto ✘ | No |
+| T3 | No presentar o presentar fuera de plazo el ICSOE | LSS 304-A fr. XXII y 304-B fr. V | Multa de 500 a 2,000 UMA | 24/04/2021 | ✔ (C-15) | Sí |
+| T4 | No presentar el SISUB | Ley del INFONAVIT y reglas; Reglamento de multas del INFONAVIT, arts. 6 fr. XVIII y 8 fr. IV | Posible multa de 251 a 300 UMA por no dar información exigida por la Ley (el reglamento no menciona el 29 Bis); el INFONAVIT informa a la STPS ✔ | — | ◐ (C-15) | No |
+| T5 | No entregar al Cliente la información de LISR y LIVA | CFF 81 fr. XLV y 82 fr. XLI | Multa de $196,540.00 a $393,090.00 por cada obligación de entregar información no cumplida; revisar con el Anexo 5 de la RMF 2027 | 01/01/2026 | ✔ (C-15) | Sí |
 | T6 | Causas de negativa o cancelación del registro | Disposiciones, Décimo Cuarto y Décimo Quinto | Negativa o cancelación; baja del padrón | 25/05/2021 | ✔ | Sin cifra |
 | T8 | Para el Cliente o la contratante: falta de documentación | LISR 27 fr. V; LIVA 5o. fr. II | No deducible; IVA no acreditable | 01/08/2021 | ✔ | Sin cifra |
-| T9 | CFDI que no ampara una operación real (emisor) | CFF 29-A fr. IX y 49 Bis | Suspensión de la emisión de CFDI; resolución en un máximo de veinticuatro días hábiles; publicación; vista penal | 01/01/2026 | ✔ | Sin cifra |
+| T9 | CFDI que no ampara una operación real (emisor) | CFF 29-A fr. IX y 49 Bis | Suspensión de la emisión de CFDI; resolución en un máximo de veinticuatro días hábiles; publicación; vista penal. Efecto en el Cliente: publicado el emisor en el DOF, tiene 30 días naturales para presentar complementaria; si no, se le restringe temporalmente el certificado de sello digital (CFF 49 Bis fr. X ✔, C-15) | 01/01/2026 | ✔ | Sin cifra |
 
 T7 queda sustituido por T9 en lo que se refiere al emisor y no se carga. Las cifras en pesos se calculan con la tabla de UMA de la base común, a la fecha que se indique.
 
@@ -306,18 +306,18 @@ La carga mensual (REPSE-CARGA-aaaa-mm) no entra al plan anual: es periodicidad a
 | # | Documento o dato | Plazo | Inicio | Fuente | Acción |
 |---|---|---|---|---|---|
 | C1 | Avisos, trámites, acuses, requerimientos y resoluciones del registro (F1) | Mientras exista la Empresa | — | Criterio probatorio | Conservar |
-| C2 | Contratos de servicios, Anexos REPSE, convenios, Anexo B, terminación y verificación del objeto (F2, ambas posiciones) | 10 años; nunca menos que C4 del último CFDI del contrato | Término del contrato | Código de Comercio 49 ◐ | Revisar y eliminar |
-| C3 | Revisiones mensuales (padrón y opiniones) | RF (Axia RH) | Cierre fiscal del ejercicio de la revisión | CFF 30 ◐ | Revisar y eliminar |
-| C4 | Carga mensual, CFDI de ingreso y complementos, ICSOE y SISUB con acuses, paquetes y acuses de envío (F4) | RF | Cierre fiscal del ejercicio del periodo o del cobro | CFF 30 ◐; LSS 15 ◐ | Revisar y eliminar |
-| C5 | Expediente de materialidad: evidencias, confirmaciones y cierres (F5) | RF | Cierre fiscal del ejercicio del mes | CFF 30 ◐ | Revisar y eliminar |
+| C2 | Contratos de servicios, Anexos REPSE, convenios, Anexo B, terminación y verificación del objeto (F2, ambas posiciones) | 10 años; nunca menos que C4 del último CFDI del contrato | Término del contrato | Código de Comercio 49 ✔ (C-15): diez años como mínimo, incluye mensajes de datos | Revisar y eliminar |
+| C3 | Revisiones mensuales (padrón y opiniones) | RF (Axia RH) | Cierre fiscal del ejercicio de la revisión | CFF 30 ✔ | Revisar y eliminar |
+| C4 | Carga mensual, CFDI de ingreso y complementos, ICSOE y SISUB con acuses, paquetes y acuses de envío (F4) | RF | Cierre fiscal del ejercicio del periodo o del cobro | CFF 30 ✔; LSS 15 fr. II ✔ (C-15) | Revisar y eliminar. **Excepto las declaraciones de pagos provisionales y del ejercicio y sus acuses de pago: se conservan mientras exista la Empresa** (CFF 30, tercer párrafo ✔; que alcance a la declaración mensual del IVA y al entero de retenciones es interpretación ◐, y se aplica por prudencia). *Nota de Cerebro (21/12/2026, C-15; corte de verificación de fuentes, V-6.)* |
+| C5 | Expediente de materialidad: evidencias, confirmaciones y cierres (F5) | RF | Cierre fiscal del ejercicio del mes | CFF 30 ✔ | Revisar y eliminar |
 | C6 | Diligencias (F6) y las demás notificaciones de autoridad, con escritos, acuses y resolución (las del trámite del registro siguen C1) | 5 años | Conclusión o resolución firme | Criterio probatorio; CFF 30 ◐ | Revisar y eliminar |
 | C7 | Emisiones de F6 exhibidas o enviadas | Como la diligencia; sin ella, como C4 | — | Prueba de lo entregado | Revisar y eliminar |
 | C8 | Emisiones de F6 no exhibidas ni enviadas | 1 año | Emisión | Minimización (LFPDPPP) | Eliminar |
-| C9 | Verificaciones de proveedores y de la Empresa en posición Contratante | RF | Cierre fiscal del ejercicio del último pago al Proveedor | CFF 30 ◐ | Revisar y eliminar |
-| C10 | CFDI recibidos, pagos, visto bueno, documentación de cada pago y solicitudes (F3) | RF | Cierre fiscal del ejercicio del pago | CFF 30 ◐; LISR 27 fr. V | Revisar y eliminar |
+| C9 | Verificaciones de proveedores y de la Empresa en posición Contratante | RF | Cierre fiscal del ejercicio del último pago al Proveedor | CFF 30 ✔ | Revisar y eliminar |
+| C10 | CFDI recibidos, pagos, visto bueno, documentación de cada pago y solicitudes (F3) | RF | Cierre fiscal del ejercicio del pago | CFF 30 ✔; LISR 27 fr. V | Revisar y eliminar |
 | C11 | Carpetas del beneficiario emitidas | Las de C7 y C8 | — | Minimización | Las de C7 y C8 |
 
-Las evidencias de cada documento lo siguen (bitácora y conservación 4.2). Una retención confirmada (F6) detiene todo lo que abarca. Las respuestas del autodiagnóstico siguen CONSERVACION_AUTODIAG_PROSPECTO (12 meses), salvo lo que pasó a la línea por el plan de arranque (F7).
+Con recurso o juicio, los plazos de CFF 30 corren desde que quede firme la resolución ✔ (C-15). Las evidencias de cada documento lo siguen (bitácora y conservación 4.2). Una retención confirmada (F6) detiene todo lo que abarca. Las respuestas del autodiagnóstico siguen CONSERVACION_AUTODIAG_PROSPECTO (12 meses), salvo lo que pasó a la línea por el plan de arranque (F7).
 
 ---
 
