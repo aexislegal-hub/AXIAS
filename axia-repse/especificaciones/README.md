@@ -1,6 +1,6 @@
 # Especificaciones para programación — Axia REPSE
 
-Versión 1.6 de F4 (22/12/2026, C-16: archivos de carga del ICSOE y del SISUB); 1.5 de la base común; 1.4 de F5 y F6; 1.3 de F1; 1.7 de F2; 1.2 de F3 y F7 (21/12/2026) · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final** (instrucciones del proyecto, sección 12). Las redacta el hilo a partir de las decisiones integradas por el Cerebro (registro, mapa y cortes de `axia-repse/`); el Cerebro las integra y, desde entonces, las mantiene.
+Versión 1.6 de F4 (22/12/2026, C-16: archivos de carga del ICSOE y del SISUB); 1.5 de la base común; 1.4 de F5 y F6; 1.3 de F1; 1.7 de F2; 1.3 de F7 (22/12/2026, C-17); 1.2 de F3 (21/12/2026) · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final** (instrucciones del proyecto, sección 12). Las redacta el hilo a partir de las decisiones integradas por el Cerebro (registro, mapa y cortes de `axia-repse/`); el Cerebro las integra y, desde entonces, las mantiene.
 
 **Nota de Cerebro (21/12/2026, C-4).** El modelo de contrato de la prestadora (CS-1) es ahora el contrato base del usuario, aprobado por él. F2 lo transcribe completo; F3 lo refleja en CC-1, y la base común, F1, F4, F5 y F6 ajustan sus remisiones a cláusulas y anexos. Las decisiones de cada función no cambian.
 
@@ -30,7 +30,7 @@ Versión 1.6 de F4 (22/12/2026, C-16: archivos de carga del ICSOE y del SISUB); 
 | `F5-materialidad.md` | F5. Expediente por contrato y mes, dos posiciones | A | 1.4 | 5 | F2, F4 |
 | `F6-inspecciones.md` | F6. Variantes del expediente, tablero de preparación, diligencias, carpetas | B | 1.4 | 6 | F1 a F5; Axia CYA, Axia RH (P11), Axia NOMs |
 | `F3-contratante.md` | F3. Verificación de proveedores (posición de contratante; segunda etapa, D1) | A | 1.2 | 7 (el catálogo de proveedores, con F2) | F2, F5; Axia RH (PATRON_OBJETO_SOCIAL: atendido); Axia Compliance (cláusula de contratistas: atendido) |
-| `F7-autodiagnostico.md` | F7. Autodiagnóstico público y gratuito (D6) | C | 1.2 | Independiente; reutiliza el motor de Axia NOMs | Axia Plataforma (AUTODIAG_PRODUCTO); Axia NOMs (enlaces) |
+| `F7-autodiagnostico.md` | F7. Autodiagnóstico público y gratuito (D6) | C | 1.3 | Independiente; reutiliza el motor de Axia NOMs | Axia Plataforma (AUTODIAG_PRODUCTO); Axia NOMs (enlaces) |
 
 ## Marcas
 
