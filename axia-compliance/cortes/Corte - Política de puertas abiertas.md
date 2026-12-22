@@ -1,12 +1,14 @@
 # Corte — Política de puertas abiertas
 
-Hilo 13 de Axia Compliance (política organizacional pedida por el usuario el 22/12/2026; no estaba en el mapa) · Corte 1 · 22/12/2026 · Estado: **texto completo para revisión del usuario**. PA3 decidida por el usuario el 22/12/2026 (tarjeta), sin cambios de texto; faltan PA1, PA2, PA4 y la aprobación del texto.
+Hilo 13 de Axia Compliance (política organizacional pedida por el usuario el 22/12/2026; no estaba en el mapa) · Corte 2, versión final · 22/12/2026 · Estado: **aprobado por el usuario en revisión final el 22/12/2026** («Si, aprobado», sobre el Word y los criterios PA1, PA2 y PA4; PA3, en tarjeta). Cierre hecho por el hilo con autorización del Cerebro el mismo día: COMP-PA v1.0 en `modelos/`, RH-25, PL-23, CYA-11, aviso a Axia NOMs, C17, registro v1.30 y mapa v1.29.
+
+**Cambios del corte 2 (22/12/2026):** aprobaciones registradas; la redacción de la política no cambia. La contradicción propuesta se numera C17; la C16 queda para el hilo de trabajo flexible, que ya la usa (PR 136). Encargos escritos (IX) y criterio para la tabla de marcas (VIII).
 
 **Encargo:** redactar la política de puertas abiertas; confirmar antes que no exista algo equivalente y si conviene un documento propio o un apartado en otro; cuidar la frontera con el canal de denuncias.
 
 **Fuentes del repositorio leídas:** `mapa.md` v1.27 y `registro-de-decisiones.md` v1.28; RIT (`axia-rh/especificaciones/rit.md`: arts. 4, 5, 7, 38 a 41, 56, 69 a 87; conductas 21, 27, 42, 43 y 55); COMP-CD, COMP-PR, COMP-CE, COMP-CI, COMP-PO-035 y NOM035-PO; especificación del canal (2.2 y 2.3); usuarios y perfiles, 7.2 (formulario de queja y persona de enlace); cortes de fatiga y de viáticos; carátula común; diccionario v1.31 (búsqueda de COMPLIANCE_PA y COMP-PA: ninguno existe). Búsqueda de «puertas abiertas», «buzón» y «sugerencias» en todo el repositorio.
 
-**Nomenclatura:** PA1 a PA4, decisiones; PP-1 a PP-10, propuestas; E1 a E16, escenarios. Una contradicción propuesta para el registro: C16 (sección VI).
+**Nomenclatura:** PA1 a PA4, decisiones; PP-1 a PP-10, propuestas; E1 a E16, escenarios. Una contradicción nueva para el registro: C17 (sección VI).
 
 **Documento de este corte:** uno solo, la política **COMP-PA** («Política de puertas abiertas»). Sin formatos impresos: los asuntos pendientes se registran en la Plataforma.
 
@@ -63,7 +65,7 @@ Hilo 13 de Axia Compliance (política organizacional pedida por el usuario el 22
 | LFT, art. 133, frs. XII y XIII | Prohibido realizar, permitir o tolerar hostigamiento o acoso sexual | La jefatura que oye y calla compromete a la Empresa: 5.2 | [V] [OBL] |
 | LFT, arts. 133, frs. IV, V, VII y XVII, y 357 | Prohibido intervenir en el sindicato, impedir la actividad sindical con represalias o restringir derechos; protección contra la injerencia | 4.3 | [V] [OBL] |
 | LFT, art. 517, fr. I | Un mes para disciplinar, desde el día siguiente al conocimiento de la falta | Registro el mismo día: 5.2 b) | [V] [OBL] |
-| RIT, arts. 74, 81.1 y 83; conducta 43; COMP-CD 3; COMP-PR 5.5 | Quien recibe una denuncia la registra ese mismo día sin investigar; la jefatura reporta las faltas graves a RH y al Comité al día siguiente | 5.2 y 5.3; C16 | Repositorio |
+| RIT, arts. 74, 81.1 y 83; conducta 43; COMP-CD 3; COMP-PR 5.5 | Quien recibe una denuncia la registra ese mismo día sin investigar; la jefatura reporta las faltas graves a RH y al Comité al día siguiente | 5.2 y 5.3; C17 | Repositorio |
 | RIT, art. 4 | Las políticas obligan desde su comunicación con acuse | 9.1. La política no está entre las que anuncia el RIT: no hay que emitirla dentro del plazo del transitorio quinto | Repositorio |
 
 ### II.2 Lo que debe poder probarse
@@ -147,11 +149,11 @@ COMP-CD 3 pide registrar **el mismo día** la denuncia que alguien entrega a una
 | RIT | Trato, medidas y procedimiento; no cambia | — |
 | Axia CYA | Capacitación de quien recibe | — |
 
-**Contradicción propuesta, C16 (para el registro; no bloquea).** El art. 81.1 y la conducta 43 del RIT obligan a la jefatura a reportar toda falta grave «a Recursos Humanos y al Comité», salvo los casos del protocolo, en que basta el canal. COMP-CD 3 le ordena registrar en el canal cualquier denuncia que reciba, sin conservar copia. Entonces, ante una denuncia de robo, la jefatura que cumple con el canal debe además reportar por otra vía lo que el canal protege, y quedan dos caminos para los mismos hechos.
+**Contradicción C17 (registrada el 22/12/2026; no bloquea).** El art. 81.1 y la conducta 43 del RIT obligan a la jefatura a reportar toda falta grave «a Recursos Humanos y al Comité», salvo los casos del protocolo, en que basta el canal. COMP-CD 3 le ordena registrar en el canal cualquier denuncia que reciba, sin conservar copia. Entonces, ante una denuncia de robo, la jefatura que cumple con el canal debe además reportar por otra vía lo que el canal protege, y quedan dos caminos para los mismos hechos.
 - **Qué hace el texto hoy:** cumple los dos y cuida la identidad (5.3).
-- **Propuesta a Axia RH:** que el registro en el canal también cumpla el 81.1 cuando la jefatura conoció los hechos por una denuncia. Al ajustarse el RIT, el 5.3 se elimina.
+- **Propuesta a Axia RH (RH-25 b):** que el registro en el canal también cumpla el 81.1 cuando la jefatura conoció los hechos por una denuncia. Al ajustarse el RIT, el 5.3 se elimina.
 
-**Otros hilos:** cómo podrá cada cliente cambiar los textos lo define el hilo «Permitir que cada cliente modifique sus políticas»; aquí no se resuelve. La retroalimentación del Comité tampoco es de este documento.
+**Otros hilos:** los cambios que pida cada cliente siguen la regla común del 22/12/2026 (`especificaciones/Cambios del cliente a las políticas - Regla común.md`); COMP-PA entra en su primer grupo. El hilo del procedimiento de investigación (PR 137, sin aprobar) propone un registro único de los reportes internos: si se aprueba, revisar el 5.3 junto con C17. La retroalimentación del Comité tampoco es de este documento.
 
 ---
 
@@ -294,7 +296,7 @@ d) no conserva copia, no investiga, no entrevista a otras personas, no habla con
 - Correspondencia con el RIT: 1.1, art. 4; 2.6, art. 56; 3.6, art. 40; 4.1, arts. 13, 30, 74 y 80.4; 4.3, arts. 41 y 87; 5, arts. 74, 81.1 y 85 y conducta 43; 7.1, art. 38.4; 7.2, conducta 21, y 55 solo si hubo denuncia; 7.3, arts. 80 a 82; 9.1, art. 4.
 - Correspondencia con el canal: 5.2, COMP-CD 3, 5 y 8; 5.4, COMP-PR 7.2.
 - PA1: condición de generación. PA2: 2.1 y 3.4. PA3: 6. PA4: 9.1.
-- 5.3 se elimina si Axia RH adopta C16.
+- 5.3 se elimina si Axia RH adopta C17 (RH-25 b).
 - Si se omite el 2.4, el sistema renumera los siguientes y ajusta las remisiones.
 - Los plazos de 2.3 y 3.2 son compromisos de la Empresa, no requisitos legales.]
 
@@ -302,7 +304,7 @@ d) no conserva copia, no investiga, no entrevista a otras personas, no habla con
 
 ## VIII. Impacto en el sistema
 
-Ninguna existe en el diccionario v1.31. Se piden a Axia Plataforma cuando el usuario apruebe el texto.
+Ninguna existe en el diccionario v1.31. Pedidas a Axia Plataforma (PL-23).
 
 | Variable | Nivel | Tipo | Validación | Qué activa |
 |---|---|---|---|---|
@@ -321,13 +323,15 @@ Ninguna existe en el diccionario v1.31. Se piden a Axia Plataforma cuando el usu
 4. El registro no se liga al expediente laboral ni al disciplinario, y no guarda si hubo una denuncia.
 5. Acuse: firma de los puestos con mando, RH y Dirección; lectura de los demás. Una versión que solo cambie plazos de 2.3 o el 2.4 pide lectura.
 
+**Tabla de marcas (la fija la especificación; propuesta de este corte):** fijos, los apartados 4, 5 y 7 y los numerales 3.6, 6.2 y 6.3; con opciones, 2.3, 2.4 y 3.2; modificables, los demás.
+
 ---
 
-## IX. Encargos que resultarían (se escriben al aprobarse el texto)
+## IX. Encargos (escritos el 22/12/2026)
 
-- **Axia RH:** alta de COMP-PA en el registro de políticas, solo con COMPLIANCE_PA_ACTIVA = Sí, con firma de quienes reciben y lectura del resto; fuera de la alerta del transitorio quinto, porque el RIT no la anuncia; C16; confirmar que las finalidades del aviso de privacidad integral cubren este registro.
-- **Axia Plataforma:** variables y registro de VIII; fila de conservación; y en el formulario del canal, la opción «La recibí de otra persona» para jefaturas, RH y la Dirección, que (a) guarda como contacto a quien contó los hechos y no a quien los captura, (b) muestra el folio y la clave para entregarlos, y (c) deja a quien captura una constancia con fecha y sin contenido.
-- **Axia CYA:** curso breve para quienes reciben: reconocer una denuncia, los cuatro pasos del 5.2 con ejemplos, qué nunca hacer (investigar, carear, prometer secreto, preguntar por la afiliación sindical, ofrecer condiciones) y cómo dar una respuesta negativa.
+- **Axia RH (RH-25):** alta de COMP-PA en el registro de políticas, solo con COMPLIANCE_PA_ACTIVA = Sí, con firma de quienes reciben y lectura del resto; fuera de la alerta del transitorio quinto, porque el RIT no la anuncia; C17; confirmar que las finalidades del aviso de privacidad integral cubren este registro.
+- **Axia Plataforma (PL-23):** variables y registro de VIII; fila de conservación; y en el formulario del canal, la opción «La recibí de otra persona» para jefaturas, RH y la Dirección, que (a) guarda como contacto a quien contó los hechos y no a quien los captura, (b) muestra el folio y la clave para entregarlos, y (c) deja a quien captura una constancia con fecha y sin contenido.
+- **Axia CYA (CYA-11):** curso breve para quienes reciben: reconocer una denuncia, los cuatro pasos del 5.2 con ejemplos, qué nunca hacer (investigar, carear, prometer secreto, preguntar por la afiliación sindical, ofrecer condiciones) y cómo dar una respuesta negativa.
 - **Axia NOMs (aviso):** COMP-PA y sus conteos, sin nombres, como evidencia de la NOM-035, 8.1 c) y 8.2, a) 3 y c) 3.
 
 ---
@@ -336,15 +340,15 @@ Ninguna existe en el diccionario v1.31. Se piden a Axia Plataforma cuando el usu
 
 | # | Decisión | Opciones | Recomendación | Estado |
 |---|---|---|---|---|
-| PA1 | ¿Documento propio? | **A.** Propio y opcional por empresa · **B.** Apartado en el código de ética o en el canal | **A.** La ley no obliga a tenerla y crea plazos que hay que cumplir: debe adoptarla quien vaya a operarla | Pendiente |
-| PA2 | ¿Se puede ir directamente a un nivel superior? | **A.** Sí, sin explicar por qué · **B.** Primero la jefatura inmediata, salvo que el asunto sea sobre ella | **A.** Con B, la persona tendría que revelar que el problema es su jefatura para poder saltarla. A tiene un costo: más asuntos llegan a la Dirección; lo modera el 3.5 | Pendiente |
+| PA1 | ¿Documento propio? | **A.** Propio y opcional por empresa · **B.** Apartado en el código de ética o en el canal | **A.** La ley no obliga a tenerla y crea plazos que hay que cumplir: debe adoptarla quien vaya a operarla | **Aprobada por el usuario (22/12/2026, «Si, aprobado»):** A |
+| PA2 | ¿Se puede ir directamente a un nivel superior? | **A.** Sí, sin explicar por qué · **B.** Primero la jefatura inmediata, salvo que el asunto sea sobre ella | **A.** Con B, la persona tendría que revelar que el problema es su jefatura para poder saltarla. A tiene un costo: más asuntos llegan a la Dirección; lo modera el 3.5 | **Aprobada por el usuario (22/12/2026, «Si, aprobado»):** A |
 | PA3 | ¿Qué se registra? | **A.** Solo lo que queda pendiente de respuesta · **B.** Todas las conversaciones · **C.** Nada | **A.** Prueba que se respondió sin volver un trámite cada plática. Su riesgo: un asunto vencido prueba que no se atendió. B lo aumenta y desalienta hablar; C deja la política sin evidencia ante una inspección | **Decidida por el usuario (22/12/2026, tarjeta):** A |
-| PA4 | ¿Quién firma? | Criterio de diseño: firman jefaturas, RH y la Dirección, que son quienes quedan obligados; lectura registrada del resto (como en COMP-HJ) | — | Pendiente, con el texto |
+| PA4 | ¿Quién firma? | Criterio de diseño: firman jefaturas, RH y la Dirección, que son quienes quedan obligados; lectura registrada del resto (como en COMP-HJ) | — | **Aprobada por el usuario (22/12/2026, «Si, aprobado»)** |
 
 ---
 
 ## XI. Pendientes de validación
 
 - Criterios judiciales sobre desde cuándo «conoce» la Empresa cuando quien se entera es una jefatura: no los busqué; el texto usa la regla más segura, que es la del Reglamento.
-- C16, si el Cerebro la adopta.
+- C17: respuesta de Axia RH (RH-25 b).
 - Tamaño mínimo de área para el informe mensual: lo define la especificación para programación.
