@@ -1,11 +1,28 @@
 # AXIA RH — MÓDULOS 6 Y 8: VALIDACIÓN DE PAGO DE PTU Y AGUINALDO · FONACOT
 
-Especificación para programación · Versión 1.1 · 21/11/2026
+Especificación para programación · Versión 1.2 · 19/12/2026 (validación del contador por correo sobre la 1.1 del 21/11/2026)
 Fuente: registro de decisiones (4.7, 4.8, 4.10, 4.11, 5.0, 5.5 y 6), mapa del PMV (módulos 6 y 8 y encargos), «Corte - Kit de PTU» (13/11/2026) y kit maestro de PTU rev. 74 (regla R-3, D-11 y D-14), especificación del módulo 4 v1.4 (4.8, 5.1, 5.3 y 9), especificación de vacaciones y aguinaldo v1.0 (10 y 15), texto vigente de la LFT (última reforma DOF 14-05-2026) y convenio de afiliación de centro de trabajo del Instituto FONACOT, formulario FO411.07 (persona moral), publicado en fonacot.gob.mx.
 
 > **Nota de Cerebro (03/12/2026, primera corrida de los módulos 6 a 11; decisión del usuario, registro 4.15).** Cambia dónde se muestran las pantallas, no la lógica. El módulo 6 no tiene pantalla propia en el menú (desaparece «Pagos de PTU y Aguinaldo»): es el motor común de obligaciones de pago. Las pantallas de la sección 9 se muestran dentro de **PTU** (última fase del ejercicio) y de **Aguinaldo** (pantalla propia), cada una filtrada a su concepto; la evidencia del finiquito se sigue capturando en el cierre de la baja. El registro por lote de 4.2 se presenta como **zona para soltar archivos** (varios XML o un ZIP, igual que la carga masiva de colaboradores): el sistema lee RFC del emisor, CURP y RFC del receptor, clave de percepción, importe, UUID y fecha de pago, propone la obligación de cada CFDI y muestra asignados, sin persona, de otro concepto, duplicados y con diferencia antes de que RH confirme. Un XML de otro concepto no se rechaza: se ofrece asignarlo a la obligación que le corresponde. El módulo 8 (Fonacot) conserva su pantalla. `PAGO_CLAVES_SAT` agrega la fila «Prima vacacional» (021, verificada por el usuario con el catálogo del SAT el 04/12/2026), que usa la zona de carga de «Vacaciones y permisos» para guardar el UUID de cada bloque de vacaciones; no se crean obligaciones de pago de vacaciones en este módulo.
 
 > **Nota de Cerebro (07/12/2026, encargo de Axia Plataforma: tabla única de conservación).** `PAGO_CONSERVACION_ANIOS` (5) cuenta desde el **cierre fiscal** del ejercicio del pago, el 30 de abril del año siguiente, y no desde la fecha del pago: CFF 30 cuenta los cinco años desde la declaración anual del ejercicio, y con «desde el pago» un comprobante de enero quedaba hasta 16 meses por debajo. Nunca menos de un año después de la baja (LFT 804). El plazo lo administra la tabla de la plataforma (`parametros/conservacion-axia-rh.md`, filas 8, 9 y 13); la alerta de depuración propia de este módulo deja de mostrarse cuando la plataforma tenga su ciclo de conservación.
+
+## Cambios de la versión 1.2 respecto de la 1.1 (19/12/2026)
+
+Validación del contador por correo: el contador es un contacto externo sin usuario que aprueba u observa con botones del correo (registro de decisiones, 05/12/2026; propuesta aprobada por el usuario el 19/12/2026). La bandeja de Observadas pasa a RH. Fonacot (módulo 8) no cambia.
+
+| # | Sección | Cambio |
+| --- | --- | --- |
+| S-1 | 1 | La reversión de `AGUINALDO_VALIDADO` es automática; el contador no revierte |
+| S-2 | 2, punto 1 | La obligación de aguinaldo nace con la aprobación del contador por correo |
+| S-3 | 3, Observada | Se resuelve con nueva evidencia de RH o con la aceptación del contador por correo |
+| S-4, S-5 | 4.4 | Las diferencias se envían al contador para su aceptación (4.6) |
+| S-6 | 4.5 | RH atiende las Observadas; el pago parcial se cierra con el registro de la diferencia |
+| S-7 | 4.6 (nueva) | Aceptación del contador por correo, con la regla VC |
+| S-8 | 6 | El aviso de baja llega al contador por correo |
+| S-9 | 9, punto 3 | Bandeja de Observadas de RH, con «Cargar nueva evidencia» y «Enviar al contador» |
+| S-10 | 10, 24 | `PAGO_ACEPTADO_MOTIVO` pasa de V a S; nuevas `CALCULO_VERSION` y `VALIDACION_CONTADOR_BITACORA`; se usa `CONTADOR_RECORDATORIO_DIAS` (empresa) |
+| S-11 | 23, caso 2 | Aceptación por correo |
 
 ## Cambios respecto de la versión 1.0 (15/11/2026)
 
@@ -65,13 +82,13 @@ Conceptos (`PAGO_CONCEPTO`):
 | PTU adicional {ejercicio} | Kit de PTU: reparto adicional (D-08 B modificado) | `FECHA_LIMITE_PAGO_ADICIONAL` del kit |
 | Finiquito **[D3]** | Módulo 4: `TOTAL_NETO` con `CALCULO_VALIDADO` | Sin alerta en este módulo. La evidencia se captura en el cierre de la baja del módulo 4 y se guarda aquí |
 
-Regla de unicidad: una sola obligación por persona, concepto y periodo. Si el módulo de origen recalcula (por ejemplo, el contador revierte `AGUINALDO_VALIDADO`), la obligación se actualiza y guarda su versión anterior en la bitácora; si ya tenía pagos registrados, pasa a «Observada» (sección 4.4).
+Regla de unicidad: una sola obligación por persona, concepto y periodo. Si el módulo de origen recalcula (por ejemplo, se revierte `AGUINALDO_VALIDADO` por un cambio de evento), la obligación se actualiza y guarda su versión anterior en la bitácora; si ya tenía pagos registrados, pasa a «Observada» (sección 4.4).
 
 ---
 
 ## 2. Nacimiento de las obligaciones
 
-1. **Aguinaldo.** Al validar el contador el cálculo de una persona (`AGUINALDO_VALIDADO`, módulo 11, 10.4), se crea su obligación con `PAGO_MONTO_BRUTO` = `AGUINALDO_MONTO`. El aguinaldo no tiene neto en el sistema (lo calcula nómina; módulo 11, 10.6).
+1. **Aguinaldo.** Al aprobar el contador, por correo, el cálculo de una persona (`AGUINALDO_VALIDADO`, módulo 11, 10.4), se crea su obligación con `PAGO_MONTO_BRUTO` = `AGUINALDO_MONTO`. El aguinaldo no tiene neto en el sistema (lo calcula nómina; módulo 11, 10.6).
 2. **PTU.** Al quedar firme el dictamen con RESULTADO = B y validarse el precálculo de la persona (`PTU_CALCULO_VALIDADO`), se crea su obligación con `PAGO_MONTO_BRUTO` = monto individual del dictamen y `PAGO_MONTO_NETO` = `MONTO_NETO` de R-5. Incluye a las personas con `EX_TRABAJADOR` = Sí.
 3. **PTU adicional.** Igual que la PTU, con el monto adicional y su fecha límite.
 4. **Finiquito [D3].** Al validarse el cálculo de la baja (`CALCULO_VALIDADO`), con `PAGO_MONTO_NETO` = `TOTAL_NETO`. Si el convenio prevé pago diferido, se crea una obligación por parcialidad (`CONV_PARCIALIDADES`). El registro del pago y su evidencia (comprobante de transferencia, Anexo 2 del convenio, y CFDI) los captura RH en la pantalla de cierre de la baja del módulo 4; el módulo 6 los recibe, aplica el cotejo de 4.3 y los guarda. Lo que el módulo 4 exige para cerrar la baja no cambia desde este módulo.
@@ -86,7 +103,7 @@ Regla de unicidad: una sola obligación por persona, concepto y periodo. Si el m
 | Pendiente | Obligación creada, sin registro de pago | Alertas del calendario (sección 5) |
 | Pago declarado **[D1]** | RH marcó «pagado» sin evidencia | No cierra la obligación. Alerta a RH a los `PAGO_EVIDENCIA_DIAS` días hábiles y después cada semana. No habilita D-11 Parte 2 ni la exportación probatoria como «Pagada» |
 | Pago parcial | La suma de pagos con evidencia es menor que el monto | Alerta a RH y al contador. Si vence la fecha límite, alerta crítica |
-| Observada | La evidencia no coincide con la obligación (4.4) o el CFDI fue cancelado | Alerta al contador; se resuelve con «Aceptar con motivo» o con nueva evidencia |
+| Observada | La evidencia no coincide con la obligación (4.4) o el CFDI fue cancelado | Alerta a RH y al contador. Se resuelve con nueva evidencia que cargue RH o con la aceptación del contador por correo (4.6) |
 | Pagada | Evidencia cotejada que cubre el monto (4.3) | Cierra la obligación. Para PTU, habilita D-14 con el UUID **[D2]** |
 | Pagada en finiquito | El concepto se pagó dentro del finiquito (sección 6) | Bloquea un segundo pago del mismo concepto y periodo |
 | Pendiente con aviso | Solo PTU: ex trabajador que no ha cobrado y ya recibió el aviso D-11 Parte 1 | Recordatorio y alerta de traspaso del kit (R-3) |
@@ -137,19 +154,45 @@ Reglas:
 
 | Caso | Efecto |
 | --- | --- |
-| Importe distinto del monto, fuera de la tolerancia | Observada; el contador ve la diferencia. «Aceptar con motivo» (motivo obligatorio, usuario y fecha) la pasa a Pagada; si la diferencia es a la baja, a Pago parcial |
+| Importe distinto del monto, fuera de la tolerancia | Observada. RH carga nueva evidencia o la envía al contador (4.6). Si el contador acepta, pasa a Pagada; si la diferencia es a la baja, a Pago parcial |
 | CURP o RFC del XML que no coincide | El archivo no se asigna; queda en «sin persona» |
 | Clave de percepción distinta | Observada |
 | CFDI cancelado | La obligación vuelve a Observada hasta cargar el sustituto; D-14 genera nueva versión con el UUID nuevo |
-| El módulo de origen recalcula después del pago | Observada; si el nuevo monto es mayor, la diferencia se convierte en Pago parcial; si es menor, el contador decide (aceptar con motivo) |
+| El módulo de origen recalcula después del pago | Observada; si el nuevo monto es mayor, la diferencia se convierte en Pago parcial; si es menor, RH la envía al contador para su aceptación (4.6) |
 | Pago después de la fecha límite | Pagada, con marca «Pago extemporáneo» y la fecha real; nunca se bloquea |
 
 ### 4.5 Quién hace qué
 
 - RH registra pagos y evidencia.
-- El contador resuelve las Observadas y los pagos parciales.
+- RH atiende las Observadas: carga nueva evidencia o las envía al contador (4.6). Un pago parcial se cierra cuando RH registra el pago de la diferencia.
 - Consultoría recibe las alertas escaladas (sección 5) y no captura pagos.
 - Nadie puede borrar un registro de pago o una evidencia: solo sustituirla, con la anterior en la bitácora.
+
+### 4.6 Aceptación del contador por correo
+
+**Validación del contador por correo (regla VC, 19/12/2026).** Mismo texto en las especificaciones del módulo 4, del kit de PTU, de vacaciones y aguinaldo y de los módulos 6 y 8.
+
+1. **Quién valida.** El contador de la Empresa, contacto externo sin usuario (`CONTADOR_NOMBRE`, `CONTADOR_CORREO`). No entra a Axia RH ni captura cifras: aprueba u observa con los botones del correo.
+2. **Requisito.** Sin `CONTADOR_CORREO_CONFIRMADO` = Sí, el botón «Enviar al contador» no aparece y la pantalla dice: «Capture y confirme el correo del contador en la configuración de la empresa.»
+3. **Envío.** RH revisa el cálculo y pulsa «Enviar al contador». El sistema fija la versión (`CALCULO_VERSION`: número y hash) y envía el correo. El correo no lleva adjuntos ni cifras por persona: dice la empresa, el concepto, el periodo, cuántas personas comprende, el total y las alertas abiertas (cifras propias con su motivo, umbrales rebasados, faltas por confirmar y mensajes del cálculo). El detalle de esa versión se consulta en un enlace de solo lectura. El formato del correo, el enlace y su vigencia los define Axia Plataforma.
+4. **Aprobar.** El botón abre una página de confirmación: «¿Aprueba la versión {{N}} del cálculo de {{CONCEPTO}}?». Solo al confirmar se registra la validación (Sí), con `CONTADOR_NOMBRE`, `CONTADOR_CORREO`, fecha y hora y versión. Se avisa a RH. La página evita que un filtro de correo que abre enlaces apruebe sin que el contador lo vea.
+5. **Observar.** El botón abre una página con un comentario obligatorio. La versión queda «Observada», con el comentario visible para RH, y se le envía alerta. RH corrige o deja el cálculo como está y vuelve a enviar: se crea una nueva versión.
+6. **Una versión, una aprobación.** Cualquier cambio en un monto, o en un evento que lo altere, crea una nueva versión y revierte la validación a No. Los enlaces de versiones anteriores dejan de funcionar y muestran: «Esta versión ya no está vigente; espere el nuevo correo.» Una respuesta a una versión sin vigencia no se registra.
+7. **Sin respuesta.** A los `CONTADOR_RECORDATORIO_DIAS` días hábiles sin respuesta (2 por omisión, configurable por empresa), el sistema envía un recordatorio al contador y avisa a RH. Repite con la misma frecuencia hasta que haya respuesta o una nueva versión. No hay forma de omitir la validación.
+8. **Cambio de contador.** Si cambia `CONTADOR_CORREO` con una versión pendiente, esa versión pierde vigencia y RH la envía de nuevo cuando se confirme el correo nuevo. Las aprobaciones ya dadas conservan el nombre y el correo de quien las dio.
+9. **Cifras del contador.** Donde esta especificación dice que una cifra se sustituye o captura por indicación del contador, la captura quien calcula, con motivo. Si viene de una observación, el motivo es «Indicación del contador» y el texto.
+10. **Evidencia.** Cada envío queda en `VALIDACION_CONTADOR_BITACORA`: versión, hash, destinatario, fecha y hora de envío y de recordatorios, respuesta (Aprobada · Observada · Sin vigencia), comentario y fecha y hora de la respuesta. Forma parte del expediente y del paquete probatorio y nunca se borra.
+11. **Avisos informativos.** Las alertas dirigidas al contador (destinatario **Ct**) van a `CONTADOR_CORREO`, sin botones.
+
+Reglas del módulo:
+
+1. En la bandeja de Observadas, RH elige una o varias obligaciones y pulsa «Enviar al contador».
+2. El correo dice cuántas obligaciones comprende, el concepto, el periodo y la suma de las diferencias. El enlace muestra, por obligación, la persona, el monto, la evidencia y la diferencia.
+3. Los botones son «Aceptar» y «Solicitar nueva evidencia». Los dos piden un texto obligatorio: el motivo de la aceptación o qué evidencia falta.
+4. Con «Aceptar», cada obligación del envío pasa a Pagada, o a Pago parcial si la diferencia es a la baja. Se guarda `PAGO_ACEPTADO_MOTIVO` y queda la marca «aceptado con motivo» en el tablero y en el paquete probatorio.
+5. Con «Solicitar nueva evidencia», las obligaciones siguen en Observada, RH ve el texto y recibe una alerta. Si el contador solo objeta algunas, RH reenvía las demás en un envío aparte.
+6. Si mientras espera respuesta se carga nueva evidencia o el módulo de origen recalcula, el envío pierde vigencia (punto 6 de la regla VC).
+7. La aceptación pide motivo aunque sea por botón: una diferencia aceptada sin explicación es difícil de sostener ante una inspección o en juicio, donde la Empresa prueba el pago con sus documentos.
 
 ---
 
@@ -198,7 +241,7 @@ La presentación de objeciones ante el SAT no suspende el pago (art. 122 LFT; D-
 | --- | --- |
 | Baja antes del pago del aguinaldo del año | No se crea la obligación anual; si ya existía sin pago, pasa a «Pagada en finiquito» cuando el finiquito tenga evidencia. El aguinaldo proporcional consta en el recibo de finiquito (módulo 4) |
 | Baja después del pago del aguinaldo | La obligación anual queda Pagada; el finiquito no incluye aguinaldo ni descuenta el pago (módulo 11, 10.5) |
-| Baja entre `AGUINALDO_VALIDADO` y el pago | Al registrarse la baja, la persona sale del lote pendiente y su obligación anual se cancela con motivo «Pago en finiquito»; el contador ve el aviso para no incluirla en la nómina anual |
+| Baja entre `AGUINALDO_VALIDADO` y el pago | Al registrarse la baja, la persona sale del lote pendiente y su obligación anual se cancela con motivo «Pago en finiquito»; el contador recibe el aviso por correo para no incluirla en la nómina anual |
 | PTU determinada y no pagada a la baja | Si el finiquito incluye «PTU determinada no pagada», la obligación de PTU pasa a «Pagada en finiquito» con la evidencia del finiquito y bloquea el segundo pago (kit) |
 | PTU no determinada a la baja | La obligación nace después, con `EX_TRABAJADOR` = Sí; se avisa con D-11 Parte 1 y sigue la regla R-3 |
 | Fallecimiento | Lo pendiente se paga a beneficiarios con el convenio 7.8 del módulo 4; la evidencia es el pago a cada beneficiaria. Estado: Pagada, con marca «Pagada a beneficiarios» |
@@ -230,7 +273,7 @@ La presentación de objeciones ante el SAT no suspende el pago (art. 122 LFT; D-
 
 1. **Tablero de obligaciones:** filtros por concepto, periodo, centro, estado y activo o ex trabajador; semáforo por fecha límite; totales por estado (personas y montos).
 2. **Registrar pago:** por persona (4.1) o por lote (4.2), con el resultado del cotejo antes de confirmar.
-3. **Observadas:** bandeja del contador con la diferencia, la evidencia y los botones «Aceptar con motivo» y «Solicitar nueva evidencia».
+3. **Observadas:** bandeja de RH con la diferencia, la evidencia, el estado del envío al contador y los botones «Cargar nueva evidencia» y «Enviar al contador» (4.6).
 4. **Ex trabajadores (PTU):** avisos D-11 Parte 1 enviados, recordatorios, fechas de traspaso y reclamaciones tardías.
 5. **Expediente de pagos:** búsqueda por persona y exportación del paquete probatorio (8).
 6. **Configuración:** tolerancia, días de alerta y conservación (sección 10).
@@ -262,7 +305,9 @@ Del módulo 11: `AGUINALDO_MONTO`, `AGUINALDO_VALIDADO`, `AGUINALDO_FECHA_PAGO`.
 | PAGO_ALERTAS_AGUINALDO | E | Lista de días antes de AGUINALDO_FECHA_PAGO | 10 y 3 hábiles por omisión | 5.1 |
 | PAGO_ALERTAS_PTU | E | Lista de días hábiles antes de FECHA_LIMITE_PAGO | 15 y 5 por omisión | 5.2 |
 | PAGO_EXTEMPORANEO | S | Sí/No | Fecha de pago > fecha límite | Marca en tablero y paquete |
-| PAGO_ACEPTADO_MOTIVO | V | Texto + usuario + fecha | Obligatorio para «Aceptar con motivo» | Observada → Pagada o Pago parcial |
+| PAGO_ACEPTADO_MOTIVO | S | Texto del contador; su nombre y correo; fecha y hora | Solo con «Aceptar» del correo (4.6) | Observada → Pagada o Pago parcial |
+| CALCULO_VERSION (19/12/2026) | S | Entero + hash, por envío de obligaciones observadas | Se crea en cada envío al contador; nueva evidencia o un recálculo crea otra | Vigencia de la aceptación y de los enlaces del correo |
+| VALIDACION_CONTADOR_BITACORA (19/12/2026) | S | Registro por envío: versión, hash, destinatario, envío, recordatorios, respuesta, texto, fecha y hora | No editable; nunca se borra | Bandeja de Observadas; paquete probatorio |
 | PAGO_CFDI_CANCELADO | V | Sí/No + UUID sustituto | — | Observada; nueva versión de D-14 |
 | PAGO_A_BENEFICIARIOS | S | Sí/No | Baja por fallecimiento | Marca de la sección 6 |
 | PAGO_CONSERVACION_ANIOS | E | Entero | 5 por omisión; nunca menos que el plazo del art. 804 | Sección 8 |
@@ -289,7 +334,26 @@ Marco verificado:
 
 **Los plazos de las secciones 13 a 17 salen del convenio, no de la Ley.** Por eso viven en la tabla `FONACOT_PLAZOS` (X) con la versión del convenio. El cliente puede tener firmada otra versión (la persona física usa otro apartado del formulario): al cargar su convenio, consultoría confirma los plazos de su versión.
 
-**Fecha límite de entero: no confirmada.** Los procedimientos internos publicados por el Instituto (2019) remiten al «Calendario de Emisión, Cobro y Aplicación de Cédulas» con límite el quinto día hábil de cada mes; una publicación especializada de diciembre de 2025 lo sitúa al cierre del mes, con cinco días hábiles de gracia. El convenio solo remite al calendario anual que el Instituto publica en su portal. Por eso la fecha no se fija: vive en `FONACOT_CALENDARIO` (X), que AEXIS carga cada año desde el calendario oficial, con la misma mecánica de aprobación y monitor de los parámetros del módulo 4 (5.3). Mientras no se cargue, el sistema usa «quinto día hábil del mes» y muestra «Calendario Fonacot pendiente de confirmar».
+**Fecha límite de entero: confirmada (21/12/2026).** Rige el calendario oficial que publica el Instituto en su portal (fonacot.gob.mx, calendario de cédulas, actualizado el 17/12/2026). En general coincide con el quinto día hábil del mes siguiente. La fecha vive en `FONACOT_CALENDARIO` (X), que AEXIS carga cada año, con la misma mecánica de aprobación y monitor de los parámetros del módulo 4 (5.3). El Instituto advierte que las fechas pueden variar ligeramente: conviene revisarlas cada mes. Si falta un mes, el sistema usa «quinto día hábil del mes» y muestra «Calendario Fonacot pendiente de confirmar».
+
+Valores iniciales de `FONACOT_CALENDARIO` (por aprobar en el sistema):
+
+| Emisión de | Generación de la cédula | Publicación | Fecha límite de pago |
+| --- | --- | --- | --- |
+| Dic. 2026 | 24/11/2026 | 25/11/2026 | 08/01/2027 |
+| Ene. 2027 | 13/12/2026 | 14/12/2026 | 08/02/2027 |
+| Feb. 2027 | 24/01/2027 | 25/01/2027 | 05/03/2027 |
+| Mar. 2027 | 23/02/2027 | 24/02/2027 | 07/04/2027 |
+| Abr. 2027 | 23/03/2027 | 24/03/2027 | 07/05/2027 |
+| May. 2027 | 22/04/2027 | 23/04/2027 | 07/06/2027 |
+| Jun. 2027 | 23/05/2027 | 24/05/2027 | 07/07/2027 |
+| Jul. 2027 | 24/06/2027 | 25/06/2027 | 06/08/2027 |
+| Ago. 2027 | 22/07/2027 | 23/07/2027 | 07/09/2027 |
+| Sep. 2027 | 23/08/2027 | 24/08/2027 | 07/10/2027 |
+| Oct. 2027 | 23/09/2027 | 24/09/2027 | 08/11/2027 |
+| Nov. 2027 | 24/10/2027 | 25/10/2027 | 07/12/2027 |
+| Dic. 2027 | 23/11/2027 | 24/11/2027 | 07/01/2028 |
+| Ene. 2028 | 12/12/2027 | 13/12/2027 | 08/02/2028 |
 
 ---
 
@@ -427,7 +491,7 @@ El sistema detecta el hecho, crea la incidencia (`FONACOT_INCIDENCIA`) para cada
 | CENTRO_FONACOT | E (catálogo de centros) | Sí · No · No aplica | Sin valor por omisión | 12.2 |
 | FONACOT_AVISO_PERSONA | E | Sí/No | Sí por omisión [D7] | FON-1 |
 | FONACOT_PLAZOS | X | Tabla con vigencia y versión del convenio: incidencia, plazo, unidad | Valores de la sección 15 | 15 y 16 |
-| FONACOT_CALENDARIO | X | Tabla anual: mes, fecha de emisión, fecha límite | Aprobación humana (módulo 4, 5.3) | 14 |
+| FONACOT_CALENDARIO | X | Tabla anual: mes, fecha de emisión, fecha límite (valores iniciales de dic. 2026 a ene. 2028 en la sección 11) | Aprobación humana (módulo 4, 5.3) | 14 |
 | FONACOT_CREDITOS | V | Tabla por persona: número de crédito, retención mensual, mes de inicio, fuente | Solo de la cédula o declarada | 13 |
 | FONACOT_CEDULA | V | Por mes: archivo, fecha de carga, importación opcional [D6] | Archivo obligatorio para pasar a Cargada | 14 |
 | FONACOT_CEDULA_ESTADO | S | Sección 14.1 | — | Alertas |
@@ -501,10 +565,10 @@ No se programa. La Empresa no recibe del finiquito pagos voluntarios del crédit
 
 ## 22. Pendientes que no bloquean la programación
 
-- Cargar `FONACOT_CALENDARIO` 2026 y 2027 desde el calendario oficial del Instituto y confirmar la fecha límite real de entero.
+- ~~Confirmar la fecha límite real de entero.~~ Confirmada (21/12/2026) con el calendario oficial; falta aprobar en el sistema los valores de `FONACOT_CALENDARIO` (sección 11).
 - Confirmar los plazos de `FONACOT_PLAZOS` con el convenio que firmó cada cliente (persona física y persona moral).
-- Cotejar con el catálogo oficial vigente del SAT (complemento de nómina 1.2, con la actualización de 2026) las claves iniciales de `PAGO_CLAVES_SAT`: 002 gratificación anual (aguinaldo) y 003 PTU. Hoy solo constan en fuentes secundarias.
-- Verificar CFF, art. 30 y LSS, art. 15, fr. II para el plazo de conservación de 5 años.
+- Cotejar con el catálogo oficial vigente del SAT (complemento de nómina 1.2, con la actualización de 2026) las claves iniciales de `PAGO_CLAVES_SAT`: 002 gratificación anual (aguinaldo) y 003 PTU. (21/12/2026) Una guía de llenado del SAT usa la 002 como aguinaldo, pero es de la versión anterior del CFDI; la 003 no se pudo leer en fuente oficial. Siguen no confirmadas.
+- LSS, art. 15, fr. II: 5 años, confirmado en el texto oficial (21/12/2026). CFF, art. 30: 5 años desde que se presentó o debió presentarse la declaración, leído en una fuente no oficial; falta el cotejo en el texto oficial.
 - Verificar con el contador si el CFDI de nómina se puede emitir después de la dispersión y en qué plazo (la alerta «CFDI pendiente» usa `PAGO_EVIDENCIA_DIAS`).
 - Fase posterior: verificación del estado del CFDI ante el SAT.
 
@@ -513,7 +577,7 @@ No se programa. La Empresa no recibe del finiquito pagos voluntarios del crédit
 | Caso | Datos | Resultado esperado |
 | --- | --- | --- |
 | 1. Lote de aguinaldo con XML | 3 personas validadas; ZIP con 3 XML, clave correcta, importes iguales | 3 Pagadas; UUID guardados; paquete exportable |
-| 2. Importe distinto | XML con $10.00 menos que `AGUINALDO_MONTO`; tolerancia $1.00 | Observada; con «Aceptar con motivo» del contador → Pago parcial (diferencia a la baja) |
+| 2. Importe distinto | XML con $10.00 menos que `AGUINALDO_MONTO`; tolerancia $1.00 | Observada; RH la envía al contador; con «Aceptar» y su motivo → Pago parcial (diferencia a la baja) |
 | 3. Solo casilla | RH marca «pagado» sin archivo | Pago declarado; alerta a los 5 días hábiles; no cuenta como Pagada en el paquete |
 | 4. Aguinaldo sin pagar | `AGUINALDO_FECHA_PAGO` 15/12/2026; persona en Pendiente | Crítica el 15/12; escalada a consultoría el 19/12/2026 (sábado: si es inhábil para la empresa, la alerta del límite legal se adelanta al día hábil anterior) |
 | 5. Baja antes del pago | Baja el 10/12/2026 con aguinaldo validado sin pagar | La obligación anual se cancela con motivo «Pago en finiquito»; con la evidencia del finiquito, Pagada en finiquito |
@@ -536,6 +600,8 @@ Variables que se piden a Cerebro (niveles 1 a 3):
 | FONACOT_AFILIACION_ALERTA_DIAS, FONACOT_REINTENTO_MESES, FONACOT_AVISO_PERSONA | Empresa | Entero / entero / Sí-No | 30 / 12 / Sí | 12.2, 12.1 y FON-1 |
 | CENTRO_FONACOT | Empresa (catálogo de centros) | Sí · No · No aplica | Sin valor por omisión | 12.2 |
 | PAGO_TOLERANCIA, PAGO_EVIDENCIA_DIAS, PAGO_ALERTAS_AGUINALDO, PAGO_ALERTAS_PTU, PAGO_CONSERVACION_ANIOS | Empresa | Sección 10.2 | Valores por omisión de 10.2 | Módulo 6 |
+| CALCULO_VERSION, VALIDACION_CONTADOR_BITACORA (19/12/2026) | Sistema | Sección 10 | — | Aceptación del contador por correo (4.6) |
+| CONTADOR_RECORDATORIO_DIAS (19/12/2026) | Empresa | Entero (días hábiles) | 2 por omisión; mínimo 1 | Recordatorio al contador (4.6, punto 7 de la regla VC) |
 | FONACOT_CREDITO | Alta | Sí/No | Ya pedida en 5.5 | Secciones 13, 15 y 16; renglón automático del módulo 4 |
 
 Tablas globales (X, AEXIS): `FONACOT_PLAZOS`, `FONACOT_CALENDARIO`, `PAGO_CLAVES_SAT`. Las demás variables son de evento o calculadas y viven en estos módulos.

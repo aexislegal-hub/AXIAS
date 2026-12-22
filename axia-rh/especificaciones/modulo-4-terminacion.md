@@ -1,7 +1,15 @@
 # AXIA RH — MÓDULO 4: TERMINACIÓN DE LA RELACIÓN DE TRABAJO Y PRECÁLCULO DE FINIQUITO
 
-Especificación para programación · Versión 1.5 · 17/11/2026 (con los encargos 12 a 15 del mapa agregados el 20 y 21/11/2026)
+Especificación para programación · Versión 1.7 · 21/12/2026 (notificación de terminación de temporada; sobre la 1.6 del 19/12/2026: validación del contador por correo sobre la 1.5 del 17/11/2026, con los encargos 12 a 15 del mapa agregados el 20 y 21/11/2026)
 Fuente: documento de trabajo «Axia RH — Módulo 4», registro de decisiones (4.8, 4.10, 4.12, 4.13 y 5.5), encargos del mapa del PMV al módulo 4 (15, 17 y 18/11/2026) y ajustes del usuario del 10 y 12/11/2026.
+
+> **Nota de Cerebro (21/12/2026, encargos de Axia Compliance del 13 al 17/12/2026; aplicados sin consulta por instrucción del usuario, aprobación provisional).** Solo cambia el acta de devolución.
+> 1. **Acta de devolución (7.7).** Si la persona tuvo un dispositivo personal autorizado (COMP-TD), Axia Compliance abre la tarea de borrado del perfil de trabajo; su fecha llega como `DEV_PERFIL_BORRADO_FECHA` (S) y se imprime en el apartado II del acta (paquete, cambio 30). Sin fecha, el acta se genera sin la línea y RH recibe la alerta «Falta borrar el perfil de trabajo del dispositivo personal». No detiene el acta ni el pago.
+> 2. **Evento de baja y su cancelación.** Se publican también a Axia Compliance, con `BAJA_FECHA`, para cerrar accesos y dispositivos, exámenes pendientes, la calidad de integrante del Comité, de persona consejera o del padrón, y para contar los plazos de conservación. El motivo de la baja no se envía.
+> 3. **Rescisión con expediente de origen canal.** La fecha en que se entrega el aviso de rescisión pasa al expediente disciplinario (`EXP_RESCISION_AVISO_FECHA`, especificación del RIT), que la devuelve al canal para cerrar el folio.
+> 4. **Fin del periodo de prueba o de capacitación inicial.** Axia Compliance lee `PERIODO_FIN`, solo lectura, para las solicitudes de días en casa. No es variable nueva.
+
+> **Nota de Cerebro (21/12/2026, encargos de Axia REPSE).** Con `REPSE_APLICA` = Sí, la baja cierra los renglones vigentes de `ASIGNACION_CONTRATOS` en `BAJA_FECHA`, sin captura; la cancelación de la baja los reabre. Ningún documento de la baja cambia.
 
 > **Nota de Cerebro (06/12/2026, encargos de Axia CYA del 02 y 06/12/2026; decisiones del usuario registradas en Axia CYA).** Cambios para la siguiente corrida; el texto del convenio no cambia.
 
@@ -28,6 +36,34 @@ Fuente: documento de trabajo «Axia RH — Módulo 4», registro de decisiones (
 > 6. **Evento de baja para Axia CYA.** Al registrar la baja (y al cancelarla), se publica el evento con `BAJA_FECHA` y el motivo, para que Axia CYA cierre los cursos de la persona.
 > 7. **Estadística sin nombres para la DNC.** Bajas por área, puesto y motivo de baja; cuando una celda tiene menos de 3 personas se agrupa en «Otros».
 > 8. **Axia NOMs, NOM-017 (07/12/2026).** El evento de baja (y su cancelación) se publica también a Axia NOMs. Con NOM-017 activa, el acta de devolución (7.7) precarga en `DEV_BIENES` el equipo de protección vigente de la persona con `EPP_REQUIERE_DEVOLUCION` = Sí, con su identificación y su valor de reposición (`RE_VALOR_REPOSICION`); la devolución se registra además en Axia NOMs como registro de devolución. El equipo desechable no se lista. El descuento por equipo de protección solo procede con la autorización firmada en el registro de entrega, en equipo reutilizable y por pérdida o daño por dolo o negligencia (RIT, cambio 11; decisión del usuario del 07/12/2026).
+
+## Cambios de la versión 1.7 respecto de la 1.6 (21/12/2026)
+
+Decisiones del usuario del 21/12/2026; aprobación provisional hasta la revisión final. El convenio y el recibo no cambian.
+
+| # | Sección | Cambio |
+| --- | --- | --- |
+| T-1 | 2.1, 3, 7.11 (nueva), 8.2, A.4 | Fin de temporada: la relación termina con el convenio por mutuo consentimiento, acompañado de la notificación 7.11 (`TEMPORADA_TERMINACION`). Sustituye la suspensión por fin de temporada |
+| T-2 | 0, 4.6, 10 | El escenario de negociación se muestra solo en pantalla; se elimina la hoja interna imprimible |
+| T-3 | 2.1, 10 | Incapacidad: no se genera documento propio (alto riesgo); solo convenio y recibo |
+| T-4 | 4.2, 4.3, 8.2, A.4 | Incapacidad: la indemnización (30 × `SDI`) y la prima de antigüedad (12 días por año) van en renglones separados, para no pagar dos veces los doce días. El total no cambia |
+
+## Cambios de la versión 1.6 respecto de la 1.5 (19/12/2026)
+
+Validación del contador por correo: el contador es un contacto externo sin usuario que aprueba u observa con botones del correo (registro de decisiones, 05/12/2026; encargo del mapa a los módulos 4, PTU, vacaciones y aguinaldo y 6 y 8; propuesta aprobada por el usuario el 19/12/2026). El convenio y el recibo no cambian.
+
+| # | Sección | Cambio |
+| --- | --- | --- |
+| M4-1 | 1, paso 8 | «Envío al contador y generación» (regla VC) |
+| M4-2 | 4.1 | El contador aprueba por correo; las cifras propias las captura quien calcula |
+| M4-3 | 4.5 | Regla VC completa; la validación queda ligada a una versión (`CALCULO_VERSION`) |
+| M4-4 | 4.7, paso 2 | `REF_EXENCION` la cambia quien calcula, por indicación del contador |
+| M4-5 | 4.7 | Los mensajes «al contador» se muestran a quien calcula y se listan en el correo de envío |
+| M4-6 | 4.7 y Anexo A | USMO, `IMSS_CONCEPTOS_GRAVADOS` y la sustitución de resultados los captura quien calcula |
+| M4-7 | 5.3, paso 5 | El aviso por cambio de parámetro pide reenviar al contador; la versión pendiente pierde vigencia |
+| M4-8 | 7.6 | La fórmula también se ve en el detalle de la versión que consulta el contador |
+| M4-9 | 8.2 | `CALCULO_VALIDADO` pasa de V a S; nuevas `CALCULO_VERSION` y `VALIDACION_CONTADOR_BITACORA`; se usa `CONTADOR_RECORDATORIO_DIAS` (empresa) |
+| M4-10 | A.4 | Caso 19: observación del contador |
 
 ## Cambios respecto de la versión 1.4 (la que está cargada en el software)
 
@@ -75,7 +111,7 @@ Los cambios 12 a 17 se agregaron el 20/11/2026 y el 18 el 21/11/2026, cuando la 
 - Fechas: se imprimen en formato largo («10 de noviembre de 2026»).
 - **Días hábiles:** varios plazos se cuentan en días hábiles. Se necesita un calendario configurable de días inhábiles (fines de semana, días de descanso obligatorio y días que la empresa marque). El conteo empieza el día hábil siguiente al evento.
 - Ningún texto fija cifras que cambian por reforma (salario mínimo, jornada, porcentajes legales). Esas cifras viven en tablas del sistema.
-- **Formato de impresión:** todos los documentos del módulo (convenio, recibo, comunicados, constancias, acta, FON-1 y hoja interna) en Arial 12, incluidos títulos, tablas y bloques de firma. Los títulos van en negrita, del mismo tamaño. Única excepción: el ajuste del recibo para que quepa en una hoja (7.6). Tamaño de papel: carta. PDF con la impresión del navegador, sin encabezado ni pie del navegador. (Nota de Cerebro, 22/11/2026: rige la impresión del navegador; ver el registro, sección 3.)
+- **Formato de impresión:** todos los documentos del módulo (convenio, recibo, comunicados, constancias, acta y FON-1) en Arial 12, incluidos títulos, tablas y bloques de firma. Los títulos van en negrita, del mismo tamaño. Única excepción: el ajuste del recibo para que quepa en una hoja (7.6). Tamaño de papel: carta. PDF con la impresión del navegador, sin encabezado ni pie del navegador. (Nota de Cerebro, 22/11/2026: rige la impresión del navegador; ver el registro, sección 3.)
 
 ---
 
@@ -90,7 +126,7 @@ Objetivo: que RH cierre una baja con el mínimo de pasos. Solo son obligatorios 
 5. **Cálculo.** Previsualización por concepto, otros devengados, prima de antigüedad, gratificación y escenario de negociación (sección 4).
 6. **Deducciones y pago.** Otras deducciones (tabla dinámica, 4.8), forma de pago (`CONV_FORMA_PAGO`) y si es diferido (`CONV_PAGO_DIFERIDO`, con sus parcialidades).
 7. **Documentos.** «¿Se entrega constancia de servicios?» (`CONSTANCIA_SERVICIOS`). El acta de devolución se genera sola si hay carta responsiva; FON-1, si aplica (7.10).
-8. **Validación del contador** (`CALCULO_VALIDADO`) y generación. Sin validación solo se generan borradores con marca de agua «BORRADOR — CÁLCULO NO VALIDADO».
+8. **Envío al contador y generación.** RH envía el cálculo al contador (regla VC, 4.5). Con su aprobación (`CALCULO_VALIDADO`) se generan las versiones finales. Sin ella, solo borradores con marca de agua «BORRADOR — CÁLCULO NO VALIDADO».
 9. **Cierre y seguimiento.** Registrar el pago y su evidencia (5.4), subir los documentos firmados o cerrar el seguimiento (5.2).
 
 ---
@@ -104,12 +140,12 @@ No existe el motivo «Despido injustificado» ni «Despido sin causa». Una sali
 | `BAJA_MOTIVO` | Fundamento (interno) | Documento de respaldo que genera el sistema | Mensaje informativo |
 | --- | --- | --- | --- |
 | Voluntad de la Persona Trabajadora | Art. 53, fr. I LFT | Ninguno | — |
-| Mutuo consentimiento | Art. 53, fr. I | Ninguno | — |
+| Mutuo consentimiento | Art. 53, fr. I | Ninguno; con `TEMPORADA_TERMINACION` = Sí, notificación 7.11 | — |
 | Rescisión por causa imputable a la Persona Trabajadora | Art. 47 | Ninguno (el aviso es servicio aparte) | Mensaje de rescisión (2.2) |
 | Rescisión por causa imputable a la Empresa | Arts. 51 y 52 | Ninguno | «Consulte a su asesor antes de firmar» |
 | Fin del periodo de prueba o de capacitación inicial | Arts. 39-A, 39-B | Comunicado 7.4, solo si se cumplen los requisitos de 2.3 | Requisitos (2.3) |
 | Vencimiento del plazo o terminación de la obra | Arts. 36, 37, 53, fr. III | Comunicado 7.5, solo si se cumplen los requisitos de 2.3 | Requisitos (2.3) |
-| Incapacidad (riesgo no profesional) | Arts. 53, fr. IV, 54 | Ninguno (documento propio pendiente, prioridad C) | — |
+| Incapacidad (riesgo no profesional) | Arts. 53, fr. IV, 54 | Ninguno (sin documento propio, por decisión del usuario, 21/12/2026) | — |
 | Fallecimiento | Arts. 53, fr. II, 115, 162, fr. V, 501 | Convenio de pago a beneficiarios (7.8) en lugar del convenio 7.2 | — |
 
 En todos los motivos, salvo fallecimiento, se genera el mismo convenio (7.2), por mutuo consentimiento, y el recibo (7.6). **No se genera formato de renuncia.**
@@ -184,7 +220,7 @@ Reglas comunes:
 | Motivo | Convenio 7.2 | Recibo 7.6 | Respaldo | Acta de devolución 7.7 | Constancia de servicios 7.9 | FON-1 (7.10) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Voluntad | Sí | Sí | — | Si `CARTA_RESPONSIVA` = Sí | Si `CONSTANCIA_SERVICIOS` = Sí | Si `FONACOT_CREDITO` = Sí y `FONACOT_AVISO_PERSONA` = Sí |
-| Mutuo consentimiento | Sí | Sí | — | Ídem | Ídem | Ídem |
+| Mutuo consentimiento | Sí | Sí | Notificación 7.11 si `TEMPORADA_TERMINACION` = Sí | Ídem | Ídem | Ídem |
 | Rescisión art. 47 | Sí | Sí | — (aviso: servicio aparte) | Ídem | Ídem | Ídem |
 | Rescisión art. 51 | Sí | Sí | — | Ídem | Ídem | Ídem |
 | Fin del periodo | Sí | Sí | Comunicado 7.4 si cumple 2.3 | Ídem | Ídem | Ídem |
@@ -202,7 +238,7 @@ Reglas comunes:
 
 - El precálculo es **neto estimado** (decisión del usuario, 10/11/2026): el sistema calcula percepciones brutas, ISR, subsidio para el empleo, cuotas obreras del IMSS y demás deducciones (4.7).
 - Toda presentación del neto lleva la leyenda «ISR y cuotas estimados; los definitivos constan en el CFDI de nómina».
-- El precálculo es una **previsualización**: el sistema propone cada monto, quien calcula puede sustituirlo y el contador valida (secciones 4.4 y 4.5). El cálculo de impuestos también puede sustituirse con cifra propia.
+- El precálculo es una **previsualización**: el sistema propone cada monto, quien calcula puede sustituirlo y el contador lo aprueba por correo (secciones 4.4 y 4.5). El cálculo de impuestos también puede sustituirse con cifra propia.
 - **Condiciones de la persona (1.5).** El salario, el puesto, la jornada y las prestaciones son los de la versión de condiciones de la persona vigente a `BAJA_FECHA` (módulo 5), nunca los del catálogo. Si la persona no firmó un convenio modificatorio, conserva su versión anterior.
 
 ### 4.2 Conceptos que proceden por motivo
@@ -219,11 +255,12 @@ Leyenda: **Sí** = se calcula siempre · **Opcional** = casilla `PA_INCLUIR` edi
 | PTU pendiente | Info | Info | Info | Info | Info | Info | Info |
 | Prima de antigüedad | Fija con 15 años o más; Opcional con menos | Opcional | Fija | Fija | Opcional | Opcional | Fija (sin requisito de antigüedad) |
 | Indemnización art. 50 | No | Escenario de negociación | Solo escenario de riesgo | Sí, obligatoria | No | No | No |
-| Indemnización art. 54 | — | — | — | — | — | — | — (con motivo Incapacidad: Sí) |
+| Indemnización art. 54 | — | — | — | — | — | — | — (con motivo Incapacidad: Sí, solo el mes de salario) |
 
 Reglas:
 
 - `PA_INCLUIR` registra quién la marcó o desmarcó y cuándo.
+- **Motivo Incapacidad (21/12/2026).** Proceden los mismos conceptos devengados que en las demás bajas. La prima de antigüedad es **Fija**, sin requisito de antigüedad: son los doce días por año a que se refiere el art. 54, que remite al art. 162. `INDEMNIZACION_MONTO` lleva solo el mes de salario. El recibo imprime dos renglones, «Indemnización» y «Prima de antigüedad»; los doce días nunca se suman en ambos.
 - **PTU pendiente:** no se suma al finiquito; se paga en la fecha de reparto aunque la persona ya no trabaje. El convenio deja a salvo el derecho (art. 987 LFT). Si el reparto ya se determinó y no se pagó, se suma como concepto «PTU determinada no pagada».
 - **Otros devengados y prestaciones** (`OTROS_DEVENGADOS`), pantalla:
   - Se muestra **un** renglón vacío por omisión.
@@ -243,17 +280,18 @@ Reglas:
 | --- | --- | --- |
 | Antigüedad | Años, meses y días de `FECHA_INICIO` a `BAJA_FECHA`, incluido el periodo de prueba o capacitación | — |
 | Salario diario (`SALARIO_PERSONA`) | Salario diario de la versión de condiciones de la persona vigente a `BAJA_FECHA` (módulo 5). Ya es diario: no se divide entre los días de la periodicidad. En ascenso temporal o con periodo de adaptación, el del puesto que ocupa | — |
-| Aguinaldo proporcional | Según 4.9: `AGUINALDO_DIAS` × días computables (`AGUINALDO_COMPUTA`) de `AGUINALDO_PERIODO_INICIO` a `BAJA_FECHA` ÷ 365. Cero si el aguinaldo del año ya se pagó | `SALARIO_PERSONA` |
-| Vacaciones pendientes | Suma de los saldos de los periodos Vigentes y Fuera de plazo del módulo 11 (4.9) | `SALARIO_PERSONA` |
-| Vacaciones proporcionales | Días del periodo siguiente × días transcurridos desde el último aniversario (o desde `FECHA_INICIO`, si no ha cumplido el año) ÷ 365 (módulo 11, sección 11) | `SALARIO_PERSONA` |
+| Aguinaldo proporcional | Según 4.9: `AGUINALDO_DIAS` × días computables (`AGUINALDO_COMPUTA`) de `AGUINALDO_PERIODO_INICIO` a `BAJA_FECHA` ÷ 365. Cero si el aguinaldo del año ya se pagó | `SALARIO_BASE_PRESTACIONES` |
+| Vacaciones pendientes | Suma de los saldos de los periodos Vigentes y Fuera de plazo del módulo 11 (4.9) | `SALARIO_BASE_PRESTACIONES` |
+| Vacaciones proporcionales | Días del periodo siguiente × días transcurridos desde el último aniversario (o desde `FECHA_INICIO`, si no ha cumplido el año) ÷ 365 (módulo 11, sección 11) | `SALARIO_BASE_PRESTACIONES` |
 | Prima vacacional | Importe total de vacaciones × `PRIMA_VACACIONAL_PCT` | — |
+| Base con prestaciones fijas (`SALARIO_BASE_PRESTACIONES`, 21/12/2026, decisión del usuario) | `SALARIO_PERSONA` más el importe diario de las prestaciones fijas del puesto (módulo 11, sección 8), vigente a `BAJA_FECHA`. Solo para aguinaldo, vacaciones y prima vacacional; los salarios devengados y la prima de antigüedad no cambian | — |
 | Prima de antigüedad | 12 × (años completos + fracción del año en curso) × `SALARIO_TOPADO` | `SALARIO_TOPADO` |
 | Salario topado | Menor entre `SALARIO_PERSONA` y 2 × salario mínimo del área geográfica del centro de trabajo. Si el centro abarca varias áreas: 2 × promedio de los mínimos | Tabla de salarios mínimos por año y zona |
 | Salario diario integrado (`SDI`) | Cuota diaria + parte proporcional de prestaciones. Si el salario es variable: promedio de los 30 días efectivamente trabajados antes de `BAJA_FECHA` (si hubo aumento en ese lapso, promedio desde el aumento) | — |
 | Indemnización constitucional | 90 × `SDI` | `SDI` |
 | 20 días por año (art. 50, fr. II) | 20 × años de servicio (incluida la fracción) × `SDI` | `SDI` |
 | Art. 50, fr. I (relación por tiempo determinado) | Menos de un año: salarios de la mitad del tiempo servido. Más de un año: 6 meses por el primero + 20 días por cada año siguiente | `SDI` |
-| Art. 54 | 30 × `SDI` + 12 días por año × `SALARIO_TOPADO` | — |
+| Art. 54 | 30 × `SDI`. Los 12 días por año se calculan aparte, en el renglón «Prima de antigüedad» (21/12/2026) | `SDI` |
 
 La tabla de salarios mínimos es configurable por año y zona (general y Zona Libre de la Frontera Norte). Nunca se escribe un monto en el texto de un documento.
 
@@ -268,15 +306,33 @@ La tabla de salarios mínimos es configurable por año y zona (general y Zona Li
 
 ### 4.5 Validación del contador
 
-- Ningún convenio ni recibo se genera en versión final sin `CALCULO_VALIDADO` = Sí, con `CONTADOR_NOMBRE` y `VALIDACION_FECHA`.
-- Cualquier cambio posterior en un monto revierte la validación a No.
+**Validación del contador por correo (regla VC, 19/12/2026).** Mismo texto en las especificaciones del módulo 4, del kit de PTU, de vacaciones y aguinaldo y de los módulos 6 y 8.
+
+1. **Quién valida.** El contador de la Empresa, contacto externo sin usuario (`CONTADOR_NOMBRE`, `CONTADOR_CORREO`). No entra a Axia RH ni captura cifras: aprueba u observa con los botones del correo.
+2. **Requisito.** Sin `CONTADOR_CORREO_CONFIRMADO` = Sí, el botón «Enviar al contador» no aparece y la pantalla dice: «Capture y confirme el correo del contador en la configuración de la empresa.»
+3. **Envío.** RH revisa el cálculo y pulsa «Enviar al contador». El sistema fija la versión (`CALCULO_VERSION`: número y hash) y envía el correo. El correo no lleva adjuntos ni cifras por persona: dice la empresa, el concepto, el periodo, cuántas personas comprende, el total y las alertas abiertas (cifras propias con su motivo, umbrales rebasados, faltas por confirmar y mensajes del cálculo). El detalle de esa versión se consulta en un enlace de solo lectura. El formato del correo, el enlace y su vigencia los define Axia Plataforma.
+4. **Aprobar.** El botón abre una página de confirmación: «¿Aprueba la versión {{N}} del cálculo de {{CONCEPTO}}?». Solo al confirmar se registra la validación (Sí), con `CONTADOR_NOMBRE`, `CONTADOR_CORREO`, fecha y hora y versión. Se avisa a RH. La página evita que un filtro de correo que abre enlaces apruebe sin que el contador lo vea.
+5. **Observar.** El botón abre una página con un comentario obligatorio. La versión queda «Observada», con el comentario visible para RH, y se le envía alerta. RH corrige o deja el cálculo como está y vuelve a enviar: se crea una nueva versión.
+6. **Una versión, una aprobación.** Cualquier cambio en un monto, o en un evento que lo altere, crea una nueva versión y revierte la validación a No. Los enlaces de versiones anteriores dejan de funcionar y muestran: «Esta versión ya no está vigente; espere el nuevo correo.» Una respuesta a una versión sin vigencia no se registra.
+7. **Sin respuesta.** A los `CONTADOR_RECORDATORIO_DIAS` días hábiles sin respuesta (2 por omisión, configurable por empresa), el sistema envía un recordatorio al contador y avisa a RH. Repite con la misma frecuencia hasta que haya respuesta o una nueva versión. No hay forma de omitir la validación.
+8. **Cambio de contador.** Si cambia `CONTADOR_CORREO` con una versión pendiente, esa versión pierde vigencia y RH la envía de nuevo cuando se confirme el correo nuevo. Las aprobaciones ya dadas conservan el nombre y el correo de quien las dio.
+9. **Cifras del contador.** Donde esta especificación dice que una cifra se sustituye o captura por indicación del contador, la captura quien calcula, con motivo. Si viene de una observación, el motivo es «Indicación del contador» y el texto.
+10. **Evidencia.** Cada envío queda en `VALIDACION_CONTADOR_BITACORA`: versión, hash, destinatario, fecha y hora de envío y de recordatorios, respuesta (Aprobada · Observada · Sin vigencia), comentario y fecha y hora de la respuesta. Forma parte del expediente y del paquete probatorio y nunca se borra.
+11. **Avisos informativos.** Las alertas dirigidas al contador (destinatario **Ct**) van a `CONTADOR_CORREO`, sin botones.
+
+Reglas del módulo:
+
+- Una baja es un solo cálculo y un solo envío.
+- Ningún convenio ni recibo se genera en versión final sin `CALCULO_VALIDADO` = Sí, con `CONTADOR_NOMBRE`, `VALIDACION_FECHA` y la versión aprobada (`CALCULO_VERSION`).
+- Cualquier cambio posterior en un monto crea una nueva versión y revierte la validación a No; RH la envía de nuevo.
 - Sin validación, los documentos se generan como borrador con marca de agua.
+- Si el contador no responde, el finiquito no sale en versión final: el recordatorio y el aviso a RH sirven para enviar el cálculo con tiempo y no retrasar el pago.
 
 ### 4.6 Escenario de negociación
 
-Se muestra en pantalla y en una hoja interna imprimible. **Nunca** se imprime en el convenio, los comunicados ni el recibo.
+Se muestra solo en pantalla. No tiene botón de impresión ni de descarga y **nunca** aparece en el convenio, los comunicados ni el recibo.
 
-Leyenda fija de la hoja: «Escenario interno para la toma de decisiones. No constituye reconocimiento de adeudo ni de despido».
+Leyenda fija de la pantalla: «Escenario interno para la toma de decisiones. No constituye reconocimiento de adeudo ni de despido».
 
 | Capa | Contenido | Cuándo se muestra |
 | --- | --- | --- |
@@ -298,7 +354,7 @@ Todos los valores numéricos (UMA, tarifas, subsidio, salarios mínimos, cuotas)
 | Ordinarias | Salarios devengados, otros devengados, vacaciones, prima vacacional, aguinaldo, prestaciones superiores, PTU determinada no pagada | Exenciones del art. 93 LISR y tarifa mensual del art. 96 |
 | Por separación | Prima de antigüedad, indemnizaciones (art. 50 o 54), gratificación por terminación | Exención del art. 93, fr. XIII y tasa del art. 96 (pagos del art. 95) |
 
-**Paso 2. Exenciones** (parámetro `REF_EXENCION`: unidad de referencia, por omisión UMA; el contador puede cambiarla a salario mínimo)
+**Paso 2. Exenciones** (parámetro `REF_EXENCION`: unidad de referencia, por omisión UMA; quien calcula puede cambiarla a salario mínimo, por indicación del contador)
 
 | Concepto | Exento | Fundamento |
 | --- | --- | --- |
@@ -312,30 +368,30 @@ Todos los valores numéricos (UMA, tarifas, subsidio, salarios mínimos, cuotas)
 
 Nota: el art. 93 habla de «salario mínimo general del área geográfica». Cuando funciona como unidad de medida (topes de exención), se usa la UMA por la desindexación del salario mínimo; por eso `REF_EXENCION` vale UMA por omisión. Cuando define a quién aplica la regla («trabajadores del salario mínimo»), se compara con el salario mínimo real de la zona del centro de trabajo.
 
-Las exenciones de aguinaldo, prima vacacional y PTU se reducen por lo ya exento en el mismo año calendario, si el dato existe en nómina (`EXENTO_ACUMULADO_ANIO`); si no existe, el sistema calcula como si no hubiera pagos previos y lo indica al contador.
+Las exenciones de aguinaldo, prima vacacional y PTU se reducen por lo ya exento en el mismo año calendario, si el dato existe en nómina (`EXENTO_ACUMULADO_ANIO`); si no existe, el sistema calcula como si no hubiera pagos previos y lo indica en pantalla.
 
 **Paso 3. ISR de las percepciones ordinarias**
 
 1. Base gravable ordinaria = percepciones ordinarias − exentos.
 2. ISR = tarifa mensual del art. 96 vigente a `BAJA_FECHA` (tabla del Anexo 8 de la RMF del año), aplicada a la base gravable.
-   - Si `SALARIO_PERSONA` es igual al salario mínimo del área geográfica del centro de trabajo, los salarios devengados no causan retención (art. 96, primer párrafo) y se restan de la base. Las demás percepciones gravadas sí se gravan. Mensaje al contador: «Persona con salario mínimo: no se retuvo ISR sobre el salario».
+   - Si `SALARIO_PERSONA` es igual al salario mínimo del área geográfica del centro de trabajo, los salarios devengados no causan retención (art. 96, primer párrafo) y se restan de la base. Las demás percepciones gravadas sí se gravan. Mensaje: «Persona con salario mínimo: no se retuvo ISR sobre el salario».
 3. Subsidio para el empleo: se aplica según el decreto vigente (porcentaje de la UMA mensual y límite de ingresos de la tabla de parámetros), proporcional a los días del periodo (monto mensual ÷ 30.4 × días).
 4. ISR ordinario = ISR − subsidio (no menor que cero).
 
 **Paso 4. ISR de los pagos por separación**
 
 1. Base gravable de separación = pagos por separación − exento del paso 2.
-2. Último sueldo mensual ordinario (`USMO`): por omisión, `SALARIO_PERSONA` × 30. Si el salario es variable o hubo cambios, el contador lo captura.
+2. Último sueldo mensual ordinario (`USMO`): por omisión, `SALARIO_PERSONA` × 30. Si el salario es variable o hubo cambios, quien calcula lo captura.
 3. Tasa = ISR del USMO con la tarifa mensual ÷ USMO.
 4. ISR de separación = base gravable de separación × tasa.
    - La tasa se aplica a la parte gravada, no al total: lo exento por la fr. XIII del art. 93 no causa impuesto.
 5. Si el total de los pagos por separación (antes de exenciones) es menor que el USMO, no se usa la tasa: la base gravable de separación se suma a la base gravable ordinaria y se aplica la tarifa mensual a la suma (arts. 95, fr. I y 96 LISR). El ISR de separación es la diferencia entre el ISR de la suma y el ISR del paso 3, inciso 2 (antes del subsidio), para que el recibo lo muestre en su renglón.
-6. Mensaje al contador: «Los pagos por separación se timbran en un CFDI aparte (régimen de indemnización o separación).»
+6. Mensaje: «Los pagos por separación se timbran en un CFDI aparte (régimen de indemnización o separación).»
 7. Aviso de cálculo anual (no bloquea): si `BAJA_FECHA` es del 1 al 31 de diciembre, la persona ingresó antes del 1 de enero de ese año y sus ingresos por salarios del año no rebasan el tope del Anexo A, el sistema muestra: «La Empresa debe hacer el cálculo anual de esta persona (art. 97 LISR). El ISR del finiquito es estimado y puede cambiar con el ajuste anual.» Si la baja es antes del 1 de diciembre, no hay cálculo anual a cargo de la Empresa.
 
 **Paso 5. Cuotas obreras del IMSS**
 
-Sobre los salarios devengados del último periodo (días de `DEV_DIAS`), con el SBC vigente y las cuotas obreras de la tabla de parámetros. No se calculan cuotas sobre vacaciones pagadas a la terminación, aguinaldo, prima de antigüedad ni pagos por separación, salvo que el contador lo indique (`IMSS_CONCEPTOS_GRAVADOS`, editable).
+Sobre los salarios devengados del último periodo (días de `DEV_DIAS`), con el SBC vigente y las cuotas obreras de la tabla de parámetros. No se calculan cuotas sobre vacaciones pagadas a la terminación, aguinaldo, prima de antigüedad ni pagos por separación, salvo que quien calcula lo marque, por indicación del contador (`IMSS_CONCEPTOS_GRAVADOS`, editable).
 
 **Paso 6. Neto estimado**
 
@@ -343,7 +399,8 @@ Neto = percepciones brutas − ISR ordinario − ISR de separación − cuotas o
 
 **Reglas**
 
-- El contador puede sustituir cualquier resultado (ISR, subsidio, cuotas, USMO) con cifra propia (4.4).
+- Quien calcula puede sustituir cualquier resultado (ISR, subsidio, cuotas, USMO) con cifra propia (4.4).
+- Los mensajes de esta sección se muestran a quien calcula y se listan en el correo al contador (regla VC, punto 3).
 - Sin `CALCULO_VALIDADO` no hay versión final (4.5).
 - **Parámetros iniciales.** Al instalar el módulo se cargan como aprobados los parámetros 2026 del Anexo A. Sin ellos el cálculo no funciona.
 - Si a `BAJA_FECHA` no hay parámetros vigentes para el año, el sistema calcula con los últimos aprobados y muestra: «Parámetros de [año] pendientes de aprobación; el cálculo puede variar.»
@@ -376,7 +433,7 @@ El módulo 4 no calcula saldos de vacaciones ni días de aguinaldo: los lee del 
 
 | Dato | Qué toma el módulo 4 | Se suma al finiquito |
 | --- | --- | --- |
-| Periodos Vigentes o Fuera de plazo | Saldo de días de cada periodo, salario base (`SALARIO_PERSONA` vigente a la baja) y prima | Sí, en «Vacaciones de periodos cumplidos no disfrutados» |
+| Periodos Vigentes o Fuera de plazo | Saldo de días de cada periodo, salario base (`SALARIO_BASE_PRESTACIONES` vigente a la baja) y prima | Sí, en «Vacaciones de periodos cumplidos no disfrutados» |
 | Proporcional del año en curso | Días del periodo siguiente × días transcurridos desde el último aniversario (o desde `FECHA_INICIO`) ÷ 365 | Sí, en «Vacaciones proporcionales del año en curso» |
 | Periodos Prescritos | Días y fecha de prescripción | **No.** Solo se muestran en pantalla, como dato informativo para consultoría; no se imprimen |
 | Aguinaldo, baja antes del pago del año | Proporcional de `AGUINALDO_PERIODO_INICIO` a `BAJA_FECHA`, con la tabla de días computables `AGUINALDO_COMPUTA` | Sí |
@@ -398,7 +455,7 @@ El módulo 4 no calcula saldos de vacaciones ni días de aguinaldo: los lee del 
 | Constancia de servicios | Si `CONSTANCIA_SERVICIOS` = Sí, o si la Persona Trabajadora la solicita después | 3 días | Art. 132, fr. VIII LFT |
 | Baja ante Fonacot | Persona con `FONACOT_CREDITO` = Sí, salvo fallecimiento | `FONACOT_AVISO_DIAS` días hábiles desde `BAJA_FECHA` (5 por omisión, de `FONACOT_PLAZOS`) | Convenio de afiliación con el Instituto, cláusula Quinta (plazo contractual, no legal). Es la misma incidencia de baja del módulo 8: se cierra una sola vez |
 | Aviso de defunción a Fonacot (1.5) | Fallecimiento de una persona con `FONACOT_CREDITO` = Sí | 15 días hábiles, con el acta de defunción | Convenio, cláusula Séptima |
-| Suspensión de descuentos Infonavit | Persona con crédito Infonavit | Configurable (`INFONAVIT_AVISO_DIAS`) | Pendiente de verificar |
+| Suspensión de descuentos Infonavit (aviso de baja) | Persona con crédito Infonavit | `INFONAVIT_AVISO_DIAS` días hábiles desde el día siguiente a `BAJA_FECHA` (5) | Art. 31 de la Ley del Infonavit y art. 20 de su reglamento (verificado el 21/12/2026). La responsabilidad por los descuentos dura hasta que se presenta el aviso |
 | Cierre de accesos | Toda baja con accesos registrados | `BAJA_FECHA` + 1 día hábil | Política interna |
 | Vencimiento de contrato | Contratos por tiempo determinado | 15 días naturales antes de `FECHA_TERMINO`; contador de renovaciones con alerta desde la segunda | Política interna |
 | Entrega del comunicado de vencimiento | Contratos por tiempo determinado | `VENC_AVISO_DIAS` hábiles antes del vencimiento (por omisión 5) | Política interna |
@@ -454,7 +511,7 @@ Los parámetros son globales (los administra AEXIS, no cada cliente) y se guarda
 2. **Alerta.** Llega al administrador de AEXIS: «Se publicó [parámetro] en [fuente] el [fecha]. Revise y cargue los valores nuevos.» Incluye el enlace a la publicación.
 3. **Carga y aprobación.** El administrador captura los valores y su fecha de vigencia, y los aprueba (`PARAM_APROBADO_POR`, `PARAM_APROBADO_FECHA`). Una segunda persona puede revisar antes de activar (opcional, `PARAM_DOBLE_REVISION`).
 4. **Activación.** El parámetro aprobado se aplica a los cálculos con `BAJA_FECHA` dentro de su vigencia. Los cálculos ya validados no cambian.
-5. **Aviso a clientes.** Si hay bajas en proceso (sin validar) afectadas por el cambio, el sistema avisa a su RH y a su contador: «Cambió [parámetro]. Recalcule y valide de nuevo.»
+5. **Aviso a clientes.** Si hay bajas en proceso (sin validar) afectadas por el cambio, el sistema avisa a RH: «Cambió [parámetro]. Recalcule y envíe de nuevo al contador.» Si había una versión enviada y sin respuesta, pierde vigencia (regla VC, punto 6).
 6. **Recordatorio de calendario.** Aunque el monitor no detecte nada, el sistema alerta al administrador el 2 de enero y el 2 de febrero si no se han cargado la tarifa, el subsidio, los salarios mínimos o la UMA del año.
 
 ### 5.4 Cierre de la baja: registro del pago (nueva en 1.5)
@@ -741,9 +798,9 @@ A. PERCEPCIONES
 | Concepto                                                  | Base               | Factor            | Importe              |
 | Salarios devengados del {{DEV_DESDE}} al {{BAJA_FECHA}}   | {{SALARIO_PERSONA}} | {{DEV_FACTOR}}    | {{DEV_IMPORTE}}      |
 [SI OTROS_DEVENGADOS] Una fila por cada renglón capturado y no vacío: concepto · base · factor · importe [FIN SI]
-[SI AGUI_IMPORTE > 0] | Aguinaldo proporcional {{ANIO}} | {{SALARIO_PERSONA}} | {{AGUI_FACTOR}} | {{AGUI_IMPORTE}} | [FIN SI]
-[SI VAC_PEND_IMPORTE > 0] | Vacaciones de periodos cumplidos no disfrutados | {{SALARIO_PERSONA}} | {{VAC_PEND_FACTOR}} | {{VAC_PEND_IMPORTE}} | [FIN SI]
-| Vacaciones proporcionales del año en curso                | {{SALARIO_PERSONA}} | {{VAC_PROP_FACTOR}} | {{VAC_PROP_IMPORTE}} |
+[SI AGUI_IMPORTE > 0] | Aguinaldo proporcional {{ANIO}} | {{SALARIO_BASE_PRESTACIONES}} | {{AGUI_FACTOR}} | {{AGUI_IMPORTE}} | [FIN SI]
+[SI VAC_PEND_IMPORTE > 0] | Vacaciones de periodos cumplidos no disfrutados | {{SALARIO_BASE_PRESTACIONES}} | {{VAC_PEND_FACTOR}} | {{VAC_PEND_IMPORTE}} | [FIN SI]
+| Vacaciones proporcionales del año en curso                | {{SALARIO_BASE_PRESTACIONES}} | {{VAC_PROP_FACTOR}} | {{VAC_PROP_IMPORTE}} |
 | Prima vacacional                                          | {{PV_BASE}}        | {{PRIMA_VACACIONAL_PCT}} | {{PV_IMPORTE}}  |
 [SI PA_INCLUIR = Sí] | Prima de antigüedad | {{SALARIO_TOPADO}} | {{PA_FACTOR}} | {{PA_IMPORTE}} | [FIN SI]
 [SI PRESTACIONES_SUPERIORES] Una fila por cada prestación superior devengada [FIN SI]
@@ -780,7 +837,7 @@ Reglas del recibo:
 - **Una sola hoja tamaño carta** (21.59 × 27.94 cm), sin excepción. Formato base: márgenes de 2 cm, interlineado sencillo, Arial 12, un solo renglón en blanco entre secciones y la firma al pie de la misma hoja. No se imprimen filas con importe cero ni bloques condicionales falsos.
 - Si el contenido no cabe con el formato base, el sistema ajusta en este orden hasta que quepa: (1) márgenes de 1.5 cm; (2) sin renglones en blanco entre secciones; (3) las tablas A y B en Arial 10, con encabezado, neto y firma en Arial 12. Nunca pasa a una segunda hoja. Si aun así no cabe, la pantalla avisa: «El recibo excede una hoja; reduzca o agrupe renglones de otros devengados o deducciones».
 - **Factor**: solo el número, nunca la fórmula. Es la cantidad que, multiplicada por la base, da el importe: días (4 decimales, por ejemplo 0.4932; los salarios devengados en días enteros, por ejemplo 12) o porcentaje (prima vacacional, por ejemplo 25 %). `PV_BASE` es el importe total de vacaciones del recibo.
-- La pantalla de cálculo puede mostrar la fórmula como ayuda al contador; los documentos impresos no.
+- La pantalla de cálculo y el detalle de la versión que consulta el contador pueden mostrar la fórmula; los documentos impresos no.
 - Los importes son los vigentes tras cifras propias (4.4); solo se genera en versión final con `CALCULO_VALIDADO` = Sí.
 - `ISR` (suma del ISR ordinario y de separación) e `IMSS_OBRERA` salen del cálculo 4.7. La leyenda de estimación solo se muestra en pantalla: el recibo impreso lleva las cifras validadas por el contador.
 - Los periodos de vacaciones prescritos nunca se imprimen (4.9).
@@ -792,7 +849,7 @@ La plantilla ya existe en el kit de contratación. Este módulo agrega estas reg
 
 1. **No condiciona el pago.** El finiquito se paga en su fecha aunque el acta no se haya firmado o haya faltantes.
 2. **Faltantes o daños (actualizada en 1.5, art. 46 vigente del RIT).** Cada bien con «Se devuelve = No» o con daño se investiga conforme al procedimiento de los arts. 80 y 81 del RIT: FD-5 y, si la persona no reconoce, FD-1 → FD-3. El descuento solo procede con reconocimiento en FD-5 o con determinación de responsabilidad en FD-3, conforme al art. 27 del RIT, con resguardo que tenga valor de reposición y dentro de los límites del art. 110, fr. I LFT. Si el expediente no concluye antes del pago, el finiquito se paga completo y no se descuenta. Las referencias a los artículos del RIT se resuelven con `REF_ART_n` (el RIT renumera).
-3. **Cierre de accesos.** Cada cuenta de `DEV_ACCESOS` requiere fecha de baja, igual o anterior a `BAJA_FECHA` + 1 día hábil.
+3. **Cierre de accesos.** Cada cuenta de `DEV_ACCESOS` requiere fecha de baja, igual o anterior a `BAJA_FECHA` + 1 día hábil. (21/12/2026) Con dispositivo personal autorizado, el acta imprime además `DEV_PERFIL_BORRADO_FECHA`.
 4. **Persona que no se presenta.** RH registra la inasistencia y el sistema genera un requerimiento de devolución dirigido a `TRAB_EMAIL`, con plazo de 5 días hábiles. No se retiene el finiquito.
 5. **Plazo:** el acta se levanta en la misma fecha del convenio o, a más tardar, dentro de 3 días hábiles.
 6. **Valor de reposición (20/11).** Cada bien de `DEV_BIENES` se precarga con la descripción y el valor de reposición de la columna de `EQUIPO_DESCRIPCION` de la carta responsiva vigente. RH puede corregirlo con motivo. Un bien sin valor de reposición no admite descuento (regla 2); la pantalla lo marca «Sin valor de reposición: no procede descuento».
@@ -864,6 +921,39 @@ ______________________________
 - **Firma:** por la Empresa, la persona de RH designada (`FIRMANTES_EMPRESA`) o, sin ella, el representante; la Persona Trabajadora firma de recibido en forma autógrafa, con el convenio y el recibo.
 - **Si la persona no se presenta:** se envía a `TRAB_EMAIL` y queda la constancia de envío en la bitácora.
 
+### 7.11 Notificación de terminación de temporada (nueva en 1.7)
+
+Se genera con `TEMPORADA_TERMINACION` = Sí. Acompaña al convenio (7.2) y al recibo (7.6); no los sustituye y por sí sola no termina la relación de trabajo.
+
+```text
+NOTIFICACIÓN DE TERMINACIÓN DE TEMPORADA
+
+{{LUGAR_FIRMA}}, a {{FECHA_FIRMA}}.
+
+{{TRAB_NOMBRE}}
+Puesto: {{PUESTO}}
+
+En su contrato de trabajo, firmado el {{CONTRATO_FECHA}}, se pactó una relación de trabajo por temporada, por la causa siguiente: {{CAUSA_TEMPORALIDAD}}.
+
+La temporada concluye el {{BAJA_FECHA}}, que será su último día de servicios.
+
+Con motivo de la conclusión de la temporada, la relación de trabajo se dará por terminada en esa fecha, de común acuerdo, mediante el convenio de terminación y finiquito que se le presenta con esta notificación.
+
+Los salarios y las prestaciones que le corresponden se detallan en el recibo de finiquito anexo al convenio.
+
+______________________________
+{{REP_NOMBRE}}, {{REP_CARACTER}}
+
+Recibí: ______________________________ {{TRAB_NOMBRE}}, el ___ de ________ de ____.
+```
+
+Reglas:
+
+- Se entrega junto con el convenio y el recibo, nunca antes ni por separado.
+- El finiquito se calcula como en cualquier baja por mutuo consentimiento. La gratificación es opcional.
+- Si la persona no firma el convenio, la relación sigue vigente y rige el seguimiento de 5.2 (mensaje de Mutuo consentimiento).
+- Si la persona vuelve en otra temporada, se registra como reingreso, con contrato nuevo; rige la alerta de `REINGRESO_ALERTA_DIAS` del módulo de vacaciones.
+
 ---
 
 ## 8. Diccionario de variables
@@ -897,10 +987,12 @@ Faltan en el alta: `PENSION_ALIMENTICIA`, `PENSION_AUTORIDAD`, `PENSION_PORCENTA
 | BAJA_CONFIRMACION_PROTEGIDA (1.5) | V | Registro: usuario, fecha y hora de cada una de las dos confirmaciones, situaciones mostradas | Obligatoria si `SITUACION_PROTEGIDA` = Sí o hay `EMBARAZO_INFORMADO_FECHA` sin C3 a `BAJA_FECHA` | Avance al paso 4 (2.4). **No se imprime** |
 | EMBARAZO_INFORMADO_FECHA (20/11) | A (expediente) | Fecha en que la trabajadora informó el embarazo; la captura RH cuando se le informa; deja de usarse al registrarse C3 | Opcional; sin valor por omisión | Alerta de 2.4. **No se imprime** |
 | BAJA_CONFIRMACION_B4 (1.5) | V | Registro: usuario, fecha y hora | Obligatoria si hay B4 vigente a `BAJA_FECHA` | Avance al paso 4 (2.4). **No se imprime** |
+| TEMPORADA_TERMINACION (21/12/2026) | V | Casilla Sí/No | Solo aparece con `TIPO_RELACION` = Temporada y motivo Mutuo consentimiento; No por omisión | Notificación 7.11 |
 | CANDADOS_OMITIDOS | S | Registro: usuario, fecha, requisitos faltantes | Automático al oprimir «Continuar sin requisitos» | Suprime el comunicado de respaldo (2.3) |
 | ANTIGUEDAD_TEXTO | S | Texto | Años, meses y días | Convenio; recibo |
 | SALARIO_PERSONA | A/S (módulo 5) | Moneda, diario | Vigente a BAJA_FECHA según la versión de condiciones de la persona; en ascenso, el del puesto ocupado | Convenio; recibo; base de cálculo |
 | SDI | S | Moneda | Sección 4.3 | Convenio; recibo; escenario |
+| SALARIO_BASE_PRESTACIONES (21/12/2026) | S | Moneda, diario | Del módulo de vacaciones y aguinaldo (8); igual a SALARIO_PERSONA si el puesto no tiene prestaciones fijas | Recibo: aguinaldo y vacaciones |
 | SALARIO_TOPADO | S | Moneda | Sección 4.3 | Prima de antigüedad |
 | SALARIO_MINIMO (tabla) | E (global) | Tabla: año, zona, monto | Obligatoria | SALARIO_TOPADO |
 | AGUINALDO_DIAS | E | Entero | ≥ 15 | Aguinaldo |
@@ -911,7 +1003,7 @@ Faltan en el alta: `PENSION_ALIMENTICIA`, `PENSION_AUTORIDAD`, `PENSION_PORCENTA
 | PA_INCLUIR | V | Sí/No | Bloqueada en Sí en los casos legales (4.2) | Recibo; convenio, cláusula tercera |
 | PTU_PENDIENTE / PTU_EJERCICIO | S | Sí/No; año | Del kit de PTU | Convenio, cláusula de PTU; recibo |
 | PTU_DETERMINADA_NO_PAGADA / PTU_IMPORTE | S | Moneda | Del kit de PTU | Recibo |
-| INDEMNIZACION_MONTO | S | Moneda | Solo rescisión art. 51 o incapacidad art. 54 | Recibo |
+| INDEMNIZACION_MONTO | S | Moneda | Solo rescisión art. 51 o incapacidad art. 54 (en esta, solo 30 × `SDI`; 21/12/2026) | Recibo |
 | CONV_HECHOS | V | Texto largo | Opcional; aviso si imputa conductas | Convenio, antecedente tercero |
 | CONV_GRATIFICACION | V | Moneda | ≥ 0; muestra % de capas 2 y 3 | Convenio, cláusula de gratificación; recibo |
 | CONV_FORMA_PAGO | V | Opción: Transferencia / Cheque / Efectivo | Obligatoria; efectivo pide confirmación; prohibido en pago a beneficiarios por designación | Convenio; recibo; medio del registro de pago (5.4) |
@@ -922,11 +1014,14 @@ Faltan en el alta: `PENSION_ALIMENTICIA`, `PENSION_AUTORIDAD`, `PENSION_PORCENTA
 | DEDUCCIONES | V | Tabla dinámica: tipo, concepto, importe, soporte | 1 renglón por omisión; «+ Agregar deducción»; renglones automáticos por créditos y pensión del alta; avisos de 4.8 | Recibo; neto |
 | FONACOT_RETENCION_FINIQUITO (+ _LETRA) (1.5) | V/S | Moneda | Importe del renglón «Crédito Fonacot»; aviso si supera la retención mensual de la cédula; no existe en fallecimiento | Recibo; FON-1; cédula siguiente (módulo 8) |
 | DEV_FACTOR / AGUI_FACTOR / VAC_PEND_FACTOR / VAC_PROP_FACTOR / PA_FACTOR / IND_FACTOR / PV_BASE | S | Número (4 decimales) o moneda | Importe ÷ base | Recibo, columna Factor |
-| DOCUMENTO_NEGADO | V | Opción: comunicado de fin del periodo / comunicado de vencimiento / otro | Al generar la constancia de negativa | Constancia de negativa |
+| DOCUMENTO_NEGADO | V | Opción: comunicado de fin del periodo / comunicado de vencimiento / notificación de terminación de temporada (21/12/2026) / otro | Al generar la constancia de negativa | Constancia de negativa |
 | CIFRA_PROPIA | V | Por concepto: monto, motivo, usuario, fecha | Motivo obligatorio | Recibo; convenio |
 | UMBRAL_DESVIACION_PCT | E | Porcentaje | Por omisión 0 | Previsualización |
 | UMBRALES_CONCEPTO | E | Tabla: concepto, monto de alerta | Opcional | Previsualización; recomendación de ratificación |
-| CALCULO_VALIDADO / CONTADOR_NOMBRE / VALIDACION_FECHA | V | Sí/No; texto; fecha | Obligatoria para versión final; se revierte si cambia un monto | Todos los documentos con montos; obligación del módulo 6 |
+| CALCULO_VALIDADO / CONTADOR_NOMBRE / VALIDACION_FECHA | S | Sí/No; nombre y correo del contador al aprobar; fecha y hora; versión | Solo con «Aprobar» del correo sobre una versión vigente (regla VC); se revierte si cambia un monto | Todos los documentos con montos; obligación del módulo 6 |
+| CALCULO_VERSION (19/12/2026) | S | Entero + hash | Se crea en cada envío al contador; un cambio de monto crea otra | Vigencia de la aprobación y de los enlaces del correo |
+| VALIDACION_CONTADOR_BITACORA (19/12/2026) | S | Registro por envío: versión, hash, destinatario, envío, recordatorios, respuesta, comentario, fecha y hora | No editable; nunca se borra | Estado del envío; expediente y paquete probatorio |
+| CONTADOR_RECORDATORIO_DIAS (19/12/2026) | E | Entero (días hábiles) | 2 por omisión; mínimo 1 | Recordatorio al contador y aviso a RH (regla VC, punto 7) |
 | CONSTANCIA_SERVICIOS | V | Sí/No | Por omisión No | Genera 7.9 |
 | ISR_ORDINARIO / ISR_SEPARACION / SUBSIDIO_EMPLEO / ISR | S | Moneda | Sección 4.7; sustituibles con cifra propia | Recibo (ISR = ordinario + separación) |
 | EXENTO_ORDINARIO / EXENTO_SEPARACION | S | Moneda | Sección 4.7, paso 2 | Pantalla de cálculo |
@@ -951,7 +1046,7 @@ Faltan en el alta: `PENSION_ALIMENTICIA`, `PENSION_AUTORIDAD`, `PENSION_PORCENTA
 | VENCIMIENTO_HECHOS | V | Texto | Opcional | Comunicado 7.5 |
 | VENC_AVISO_DIAS | E | Entero | Por omisión 5 | Alerta 5.1 |
 | FONACOT_AVISO_DIAS | E | Entero (días hábiles) | 5 por omisión, de `FONACOT_PLAZOS` (convenio, cláusula Quinta) | Alerta 5.1 e incidencia de baja del módulo 8 |
-| INFONAVIT_AVISO_DIAS | E | Entero | Pendiente de verificación legal | Alerta 5.1 |
+| INFONAVIT_AVISO_DIAS | E | Entero, días hábiles | 5 por omisión y como máximo; es plazo legal (21/12/2026) | Alerta 5.1 |
 | DEV_DESDE / DEV_DIAS / DEV_IMPORTE, AGUI_*, VAC_*_IMPORTE, PV_IMPORTE, PA_DIAS, PA_IMPORTE, IND_DIAS, IND_IMPORTE, ANIO | S | Varios | Sección 4.3 | Recibo |
 | BENEF_RUTA | S | Opción: Designación / Tribunal | Sección 7.8 | Convenio de beneficiarios |
 | BENEF_UMBRAL | E | Moneda | Umbral de verificación | Recomendación de ruta |
@@ -1007,10 +1102,8 @@ Se elimina la dependencia con los formatos disciplinarios del RIT (el aviso de r
 
 ## 10. Pendientes que no bloquean la programación
 
-- Plazo de aviso de baja ante Infonavit (variable configurable mientras se verifica). El de Fonacot quedó en 5 días hábiles por convenio.
-- Comunicado de suspensión por fin de temporada.
-- Documento de terminación por incapacidad (art. 54), prioridad C.
-- Formato de la hoja interna del escenario de negociación.
+- ~~Plazo de aviso de baja ante Infonavit.~~ Verificado (21/12/2026): 5 días hábiles, por ley. El de Fonacot quedó en 5 días hábiles por convenio.
+- (21/12/2026) Prima de antigüedad en mutuo consentimiento: se trata como retiro voluntario; con menos de 15 años solo procede si se pacta (registros 243325, aislada, y 220700, jurisprudencia de colegiado). Periodo de prueba: sin criterio localizado. Contradicción 165/2025: no localizada, no confirmada.
 - Verificaciones legales en curso (prima de antigüedad en casos opcionales; transitorios de la reforma de jornada; criterio de la SCJN sobre el aviso de rescisión). Si cambian, afectan valores por omisión y textos, no la estructura.
 - Parámetros 2027: tarifa, subsidio y salarios mínimos en diciembre de 2026; UMA en enero de 2027 (alerta 5.3).
 
@@ -1054,7 +1147,7 @@ Tarifa mensual del art. 96 LISR para 2026 (Anexo 8 RMF 2026, DOF 28/12/2025, apa
 
 ### A.2 Regla del subsidio en el finiquito
 
-Por omisión, el subsidio se calcula proporcional a los días del último periodo: $535.65 ÷ 30.4 × días. El contador puede sustituirlo con cifra propia.
+Por omisión, el subsidio se calcula proporcional a los días del último periodo: $535.65 ÷ 30.4 × días. Quien calcula puede sustituirlo con cifra propia.
 
 ### A.3 Caso de prueba (baja del 27/11/2026, ingreso 16/11/2026, `SALARIO_PERSONA` $500.00, SDI $524.66, USMO $15,000.00, gratificación $50,000.00, sin situaciones protegidas, sin crédito Fonacot, aguinaldo del año no pagado)
 
@@ -1097,5 +1190,8 @@ Valores esperados con los parámetros de A.1, para verificar la programación:
 | 16. Acta con negativa (20/11) | `DEV_FIRMA_FORMA` = Electrónica; la persona rechaza firmar | El acta pasa a autógrafa; constancia de negativa con dos testigos; envío a `TRAB_EMAIL` |
 | 17. Embarazo informado (20/11) | `EMBARAZO_INFORMADO_FECHA` capturada, sin C3 | Alerta con «Embarazo informado» y doble confirmación; la baja continúa |
 | 18. Tiempo extra pendiente (21/11) | Módulo 9 con 6 horas de tiempo extra validadas y no exportadas y una prima dominical en ajuste pendiente; además, 2 horas «por validar» | Dos renglones «Sugerido» en «Otros devengados» con el importe y el folio del módulo 9; aviso de lo «por validar», sin bloqueo |
+| 19. Observación del contador (19/12) | RH envía la versión 1; el contador observa «falta la prima dominical del último domingo»; RH agrega el renglón con motivo «Indicación del contador» y envía la versión 2; el contador la aprueba | `CALCULO_VALIDADO` = Sí con la versión 2; el enlace de la versión 1 muestra «Esta versión ya no está vigente; espere el nuevo correo.» |
+| 20. Fin de temporada (21/12) | `TIPO_RELACION` = Temporada, motivo Mutuo consentimiento, `TEMPORADA_TERMINACION` = Sí | Notificación 7.11, convenio y recibo; sin firma, el seguimiento muestra «Sin firma, la relación de trabajo sigue vigente.» |
+| 21. Incapacidad (21/12) | Motivo Incapacidad, cinco años exactos, `SALARIO_PERSONA` $500.00, `SDI` $524.66, zona general 2026 | `PA_INCLUIR` = Sí y bloqueada; indemnización $15,739.80; prima de antigüedad $30,000.00; suma $45,739.80; ISR de separación $0.00 (exento hasta $52,789.50) |
 
 Estos valores sirven para probar el programa; el contador valida cada caso real.

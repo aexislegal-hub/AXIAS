@@ -1,6 +1,6 @@
 # AXIA RH — MÓDULO DE VACACIONES Y AGUINALDO
 
-Especificación para programación · Versión 1.4 · 21/11/2026
+Especificación para programación · Versión 1.5 · 19/12/2026 (validación del contador por correo sobre la 1.4 del 21/11/2026)
 
 **Fuentes:**
 - «Corte - Módulo de vacaciones y aguinaldo» (21/11/2026).
@@ -25,6 +25,21 @@ El módulo 6 valida el pago del aguinaldo y el módulo 4 hace el finiquito; ambo
 > **Nota de Cerebro (03/12/2026, primera corrida; decisiones del usuario, registro 4.15).** (4) **Zona para soltar archivos en «Vacaciones y permisos»**, igual que la de PTU y Aguinaldo. Acepta: (a) **XML de los CFDI de nómina** con el pago de vacaciones y de prima vacacional: el sistema identifica a la persona por la CURP del receptor y el RFC de la Empresa como emisor, busca los bloques de vacaciones (`VAC_FOLIO`) cuyo pago corresponde a la fecha de pago del CFDI, coteja la prima vacacional (clave de `PAGO_CLAVES_SAT`, fila nueva «Prima vacacional», 021, verificada por el usuario con el catálogo del SAT el 04/12/2026) contra `VAC_PRIMA_MONTO` dentro de `PAGO_TOLERANCIA`, y guarda el UUID en `VAC_CFDI_UUID` de cada bloque. El salario de los días de vacaciones suele timbrarse con el sueldo del periodo: solo se verifica que el CFDI cubra ese periodo, sin cotejo de importe. Muestra asignados, sin persona, con diferencia y duplicados antes de confirmar. Con el UUID cesa la alerta de 8. Los CFDI entran al paquete probatorio de 12.3 (comprobantes de vacaciones y primas, art. 804, fr. IV LFT). (b) **Evidencia de los eventos** (certificados de incapacidad del IMSS, actas, constancias, oficios): el sistema propone el evento pendiente de evidencia de la persona cuando puede leer el nombre o la CURP y las fechas del archivo; si no, RH lo asigna. Cierra el plazo de evidencia del evento (permisos, secciones 6 y 7). La evidencia de D1 y D5 sigue la regla de `DATOS_SENSIBLES_ACCESO`. (5) **Ventana de preferencias del calendario anual:** se calcula para el año que se programa: los `VAC_PREFERENCIAS_DIAS` días anteriores a la siguiente ocurrencia de `MES_CALENDARIO_VACACIONES` a partir de hoy. Ejemplo: publicado el 03/12/2026 con enero y 15 días, ventana del 17 al 31 de diciembre de 2026 para el calendario de 2027. En la primera corrida salía con el año anterior.
 
 > **Nota de Cerebro (05/12/2026, decisión del usuario; negativa a firmar y decisión 30 de Axia Plataforma).** Ningún documento se envía al correo personal de la Persona Trabajadora. Con negativa a firmar, los dos testigos firman como hasta ahora; el sistema pone el documento a disposición en su portal (`DOC_PUESTA_DISPOSICION`) y al correo personal solo se envía un aviso, sin el documento ni adjuntos («Tiene un documento nuevo en su portal»). Las variables de fecha de envío conservan su nombre y guardan la fecha y hora de la puesta a disposición. No aplica a los documentos de la baja (módulo 4), que conservan su forma de entrega. Cambios: tabla de documentos (VAC-2). El bloque de negativa impreso es el común de permisos (17.1), ya ajustado. La nota de armado de VAC-2 en el archivo de textos («la constancia se envía a su correo personal») queda sustituida por esta nota. Los avisos N-1 a N-6 por correo no cambian: son avisos, no documentos.
+
+## Cambios de la versión 1.5 respecto de la 1.4 (19/12/2026)
+
+Validación del contador por correo: el contador es un contacto externo sin usuario que aprueba u observa con botones del correo (registro de decisiones, 05/12/2026; propuesta y decisiones del usuario del 19/12/2026). Los textos VAC no cambian.
+
+| # | Sección | Cambio |
+| --- | --- | --- |
+| V-1 | 9 | **Ct** recibe por `CONTADOR_CORREO` (regla VC) |
+| V-2 | 9 | La alerta de faltas por confirmar habla de enviar el cálculo al contador |
+| V-3 | 10.4, 10.7 (nueva) | RH envía el aguinaldo al contador por lote; con «Aprobar», `AGUINALDO_VALIDADO` = Sí por persona; regla VC |
+| V-4 | 10.4 | Tras una reversión, RH reenvía a la persona, sola o en un lote nuevo |
+| V-5 | 13.2, punto 8 | Envío al contador y estado de cada envío |
+| V-6 | 14.2 | `AGUINALDO_VALIDADO` pasa de V a S; nuevas `CALCULO_VERSION` y `VALIDACION_CONTADOR_BITACORA`; se usa `CONTADOR_RECORDATORIO_DIAS` (empresa) |
+| V-7 | Casos 23 y 24 | Caso 23 ajustado; caso 24 nuevo de la alerta crítica |
+| V-8 | 9 | Alerta crítica a RH a 10 días hábiles de `AGUINALDO_FECHA_PAGO` sin aprobación del contador (decisión del usuario, 19/12/2026) |
 
 ## Cambios respecto de la versión 1.3
 
@@ -81,7 +96,7 @@ Si la v1.3 ya se cargó, basta aplicar esta tabla. No cambia ningún cálculo ni
 - **Días laborables:** se toman de la jornada de la versión de condiciones vigente de la persona (registro, sección 2) y de las constancias MOD-5 vigentes del módulo 5.
 - **Días hábiles** (plazos de RH): calendario de días inhábiles del módulo 4.
 - **Cifras legales:** ningún texto fija cifras que cambian por reforma. La tabla de días, el bloque continuo mínimo y el mínimo de menores viven en `PARAMETROS_LEGALES_VACACIONES`, dentro de la tabla global de parámetros legales con fecha de vigencia. Se activan solo con aprobación humana (módulo 4, 5.3).
-- **Salario:** todo cálculo de este módulo usa `SALARIO_PERSONA` de la versión de condiciones vigente de la persona en la fecha que indica cada sección.
+- **Salario (21/12/2026, decisión del usuario):** todo cálculo de este módulo usa `SALARIO_BASE_PRESTACIONES` de la versión de condiciones vigente de la persona en la fecha que indica cada sección: `SALARIO_PERSONA` más las prestaciones fijas diarias del puesto (sección 8).
 - **Fuentes de ausencias justificadas:**
   - Este módulo es la fuente de los días de vacaciones; el módulo de permisos, de los demás eventos.
   - Las faltas vienen del módulo 9 por medio del módulo de permisos, como «por confirmar» o «confirmadas».
@@ -390,6 +405,7 @@ La activación de un bloqueo no cambia el estado de ninguna solicitud. Cada camb
    - Cada periodo debe tener, entre sus bloques Autorizados o Disfrutados, al menos uno continuo de `VAC_BLOQUE_MINIMO` días laborables, o del saldo total si es menor.
    - Si una solicitud deja el saldo restante por debajo del bloque mínimo y todavía no existe un bloque continuo, el sistema pregunta a la persona si quiere fraccionarlo.
    - Si confirma, la solicitud continúa, la confirmación queda en la bitácora y se envía una alerta a consultoría, sin bloqueo.
+   - (21/12/2026) Si con el fraccionamiento no queda ningún bloque continuo de al menos 6 días laborables, la alerta a consultoría es crítica: el Convenio 52 de la OIT (art. 2.4) solo admite fraccionar lo que exceda de ese mínimo. Sin bloqueo.
 5. **Traslape con eventos:**
    - No se pueden solicitar vacaciones en días con evento de día completo de las familias C o D, de la familia B (salvo B1, lactancia) ni en días con otro bloque de vacaciones. Bloqueo.
    - Si después se registra un evento C sobre días de vacaciones, rige la sección 7.
@@ -438,7 +454,13 @@ No se captura diagnóstico. Este módulo solo lee del certificado la fecha de in
 
 ## 8. Pago de vacaciones y prima
 
-- `VAC_SALARIO_BASE` = `SALARIO_PERSONA` de la versión de condiciones vigente de la persona al iniciar el bloque. Es el salario ordinario, no el integrado.
+- **Base con prestaciones fijas (21/12/2026, decisión del usuario; jurisprudencia I.13o.T. J/8, registro 173974):** `SALARIO_BASE_PRESTACIONES` = `SALARIO_PERSONA` + suma del importe diario de cada renglón de `PRESTACIONES_FIJAS`.
+  - `PRESTACIONES_FIJAS` (catálogo de puestos, tabla de renglones; parte de `PRESTACIONES_VERSION`): concepto, importe y cada cuánto se paga (Diario · Semanal · Quincenal · Mensual). Importe diario = importe entre 1, 7, 15 o 30.
+  - Solo entran las que la persona recibe de forma regular y por un importe que no cambia; por ejemplo, despensa. No entran las variables u ocasionales (horas extra, bonos por metas, comisiones), los reembolsos ni las herramientas. Un premio de asistencia entra solo si se paga siempre por el mismo importe. La pantalla lo explica con esos ejemplos.
+  - Si el puesto tiene `PRESTACIONES_EXTRA` y ningún renglón, alerta informativa a RH y consultoría: «¿Alguna de estas prestaciones se paga de forma fija? Agréguela o marque que no hay», con botón «No hay prestaciones fijas», que se guarda en la bitácora. Sin bloqueo.
+  - Un cambio en la tabla sigue las reglas de versiones del módulo 5; no modifica pagos ya hechos.
+- `VAC_SALARIO_BASE` = `SALARIO_BASE_PRESTACIONES` vigente al iniciar el bloque. Es el salario ordinario, no el integrado.
+- Las prestaciones fijas de los días de vacaciones se pagan una sola vez: si nómina las sigue pagando por separado durante el bloque, no las suma otra vez al salario de vacaciones. La prima siempre se calcula con la base completa.
 - Salario de vacaciones = `VAC_SALARIO_BASE` × `VAC_DIAS`. Nómina lo paga en el periodo de pago que corresponda.
 - `VAC_PRIMA_MONTO` = `VAC_SALARIO_BASE` × `VAC_DIAS` × `PRIMA_VACACIONAL_PCT` ÷ 100.
 - Momento de la prima (`MOMENTO_PAGO_PRIMA`):
@@ -452,7 +474,7 @@ No se captura diagnóstico. Este módulo solo lee del certificado la fecha de in
 
 ## 9. Plazos y alertas
 
-Destinatarios: **P** Persona Trabajadora, **J** jefatura, **RH**, **C** consultoría, **Ct** contador.
+Destinatarios: **P** Persona Trabajadora, **J** jefatura, **RH**, **C** consultoría, **Ct** contador (a `CONTADOR_CORREO`; regla VC, 10.7).
 
 | Evento | Momento | Destinatarios | Acción |
 | --- | --- | --- | --- |
@@ -478,7 +500,8 @@ Destinatarios: **P** Persona Trabajadora, **J** jefatura, **RH**, **C** consulto
 | Fraccionamiento del bloque mínimo | Al confirmarlo la persona | C | Informativa |
 | Reingreso cercano | Al dar el alta | C | 3.3 |
 | Aguinaldo | 30 días antes de `AGUINALDO_FECHA_PAGO` | RH, Ct | Cálculo provisional para revisión (10.4) |
-| Faltas por confirmar en el aguinaldo | En el cálculo provisional y cada vez que se recalcula, si alguna persona tiene faltas por confirmar en el año | RH | «{{N}} faltas por confirmar en el año: confírmelas o descártelas antes de la validación del contador; mientras no se confirmen, cuentan como días computables» (10.4). Sin bloqueo |
+| Faltas por confirmar en el aguinaldo | En el cálculo provisional y cada vez que se recalcula, si alguna persona tiene faltas por confirmar en el año | RH | «{{N}} faltas por confirmar en el año: confírmelas o descártelas antes de enviar el cálculo al contador; mientras no se confirmen, cuentan como días computables» (10.4). Sin bloqueo |
+| Aguinaldo sin aprobación del contador (19/12/2026) | 10 días hábiles antes de `AGUINALDO_FECHA_PAGO` (los mismos 10 de `PAGO_ALERTAS_AGUINALDO` por omisión), si alguna persona activa no tiene `AGUINALDO_VALIDADO` = Sí | RH (crítica), Ct | «El cálculo del aguinaldo no está aprobado por el contador. La fecha de pago es el {{AGUINALDO_FECHA_PAGO}}.» Al contador, el recordatorio de la regla VC menciona la fecha de pago. Sin bloqueo |
 | Baja con aguinaldo validado y sin pago | Al registrar la baja | Ct | «La persona sale de la nómina anual de aguinaldo; se paga en el finiquito» (10.5) |
 | Faltas por confirmar a la baja | Al registrar la baja, si hay faltas por confirmar en el año | RH | Misma alerta, para el aguinaldo proporcional del finiquito (10.5). Sin bloqueo |
 
@@ -498,7 +521,7 @@ Destinatarios: **P** Persona Trabajadora, **J** jefatura, **RH**, **C** consulto
   - El cálculo se hace al 31 de diciembre y considera computables los días que van de la fecha de cálculo al 31 de diciembre.
   - No se recalcula ni se descuenta por lo que ocurra después del pago.
 - `AGUINALDO_DIAS_COMPUTABLES` = días naturales del periodo − días de eventos con `AGUINALDO_COMPUTA` = No.
-- `AGUINALDO_SALARIO_BASE` = `SALARIO_PERSONA` de la versión de condiciones vigente de la persona en `AGUINALDO_FECHA_PAGO`.
+- `AGUINALDO_SALARIO_BASE` = `SALARIO_BASE_PRESTACIONES` (sección 8) vigente en `AGUINALDO_FECHA_PAGO` (21/12/2026, decisión del usuario).
 - `AGUINALDO_MONTO` = `AGUINALDO_DIAS` × `AGUINALDO_DIAS_COMPUTABLES` ÷ días del año (365 o 366) × `AGUINALDO_SALARIO_BASE`, redondeado a centavos.
 
 ### 10.3 `AGUINALDO_COMPUTA` (tabla global, E; la administra este módulo)
@@ -546,8 +569,8 @@ Notas para programación:
 2. RH revisa los días no computables por persona, con el detalle de los eventos.
    - La pantalla muestra aparte las **faltas por confirmar** de cada persona en el año, con un botón para confirmarlas o descartarlas.
    - Si quedan faltas por confirmar, se envía la alerta de la sección 9. No hay bloqueo.
-   - El contador valida (`AGUINALDO_VALIDADO`, V: usuario y fecha). Al validar, la pantalla le muestra cuántas faltas por confirmar quedan.
-   - Si después cambia un evento del año de esa persona, se revierte su validación. Cuentan como cambios de evento:
+   - RH envía el cálculo al contador (regla VC, 10.7), por lote: todas las personas pendientes de validar o una selección. El correo dice cuántas faltas por confirmar quedan. Con «Aprobar», `AGUINALDO_VALIDADO` = Sí para cada persona del lote, con el nombre y el correo del contador, la fecha y hora y la versión.
+   - Si después cambia un evento del año de esa persona, se revierte su validación y RH la envía de nuevo, sola o en un lote nuevo. Cuentan como cambios de evento:
      - la confirmación de una falta;
      - el descarte de una falta;
      - la llegada de un evento justificado que borra una falta.
@@ -558,7 +581,7 @@ Notas para programación:
 ### 10.5 Bajas
 
 - **Baja antes del pago del año:**
-  - El aguinaldo proporcional va en el finiquito (módulo 4), de `AGUINALDO_PERIODO_INICIO` a `BAJA_FECHA`, con la misma tabla de cómputo y con `SALARIO_PERSONA` vigente a la baja.
+  - El aguinaldo proporcional va en el finiquito (módulo 4), de `AGUINALDO_PERIODO_INICIO` a `BAJA_FECHA`, con la misma tabla de cómputo y con `SALARIO_BASE_PRESTACIONES` vigente a la baja.
   - Solo descuentan las faltas confirmadas a la fecha del cálculo. Si hay faltas por confirmar, se envía a RH la alerta de la sección 9, sin bloqueo.
   - La persona sale del cálculo anual.
 - **Baja con `AGUINALDO_VALIDADO` y sin pago registrado:**
@@ -572,13 +595,35 @@ Notas para programación:
 
 El ISR y las exenciones del aguinaldo los calcula nómina. El PMV calcula en bruto.
 
+### 10.7 Validación del contador por correo
+
+**Validación del contador por correo (regla VC, 19/12/2026).** Mismo texto en las especificaciones del módulo 4, del kit de PTU, de vacaciones y aguinaldo y de los módulos 6 y 8.
+
+1. **Quién valida.** El contador de la Empresa, contacto externo sin usuario (`CONTADOR_NOMBRE`, `CONTADOR_CORREO`). No entra a Axia RH ni captura cifras: aprueba u observa con los botones del correo.
+2. **Requisito.** Sin `CONTADOR_CORREO_CONFIRMADO` = Sí, el botón «Enviar al contador» no aparece y la pantalla dice: «Capture y confirme el correo del contador en la configuración de la empresa.»
+3. **Envío.** RH revisa el cálculo y pulsa «Enviar al contador». El sistema fija la versión (`CALCULO_VERSION`: número y hash) y envía el correo. El correo no lleva adjuntos ni cifras por persona: dice la empresa, el concepto, el periodo, cuántas personas comprende, el total y las alertas abiertas (cifras propias con su motivo, umbrales rebasados, faltas por confirmar y mensajes del cálculo). El detalle de esa versión se consulta en un enlace de solo lectura. El formato del correo, el enlace y su vigencia los define Axia Plataforma.
+4. **Aprobar.** El botón abre una página de confirmación: «¿Aprueba la versión {{N}} del cálculo de {{CONCEPTO}}?». Solo al confirmar se registra la validación (Sí), con `CONTADOR_NOMBRE`, `CONTADOR_CORREO`, fecha y hora y versión. Se avisa a RH. La página evita que un filtro de correo que abre enlaces apruebe sin que el contador lo vea.
+5. **Observar.** El botón abre una página con un comentario obligatorio. La versión queda «Observada», con el comentario visible para RH, y se le envía alerta. RH corrige o deja el cálculo como está y vuelve a enviar: se crea una nueva versión.
+6. **Una versión, una aprobación.** Cualquier cambio en un monto, o en un evento que lo altere, crea una nueva versión y revierte la validación a No. Los enlaces de versiones anteriores dejan de funcionar y muestran: «Esta versión ya no está vigente; espere el nuevo correo.» Una respuesta a una versión sin vigencia no se registra.
+7. **Sin respuesta.** A los `CONTADOR_RECORDATORIO_DIAS` días hábiles sin respuesta (2 por omisión, configurable por empresa), el sistema envía un recordatorio al contador y avisa a RH. Repite con la misma frecuencia hasta que haya respuesta o una nueva versión. No hay forma de omitir la validación.
+8. **Cambio de contador.** Si cambia `CONTADOR_CORREO` con una versión pendiente, esa versión pierde vigencia y RH la envía de nuevo cuando se confirme el correo nuevo. Las aprobaciones ya dadas conservan el nombre y el correo de quien las dio.
+9. **Cifras del contador.** Donde esta especificación dice que una cifra se sustituye o captura por indicación del contador, la captura quien calcula, con motivo. Si viene de una observación, el motivo es «Indicación del contador» y el texto.
+10. **Evidencia.** Cada envío queda en `VALIDACION_CONTADOR_BITACORA`: versión, hash, destinatario, fecha y hora de envío y de recordatorios, respuesta (Aprobada · Observada · Sin vigencia), comentario y fecha y hora de la respuesta. Forma parte del expediente y del paquete probatorio y nunca se borra.
+11. **Avisos informativos.** Las alertas dirigidas al contador (destinatario **Ct**) van a `CONTADOR_CORREO`, sin botones.
+
+Reglas del módulo:
+
+- `AGUINALDO_VALIDADO` es por persona, porque el módulo 6 crea una obligación por persona y la reversión por cambio de evento es individual; el envío es por lote.
+- Las respuestas valen para todo el lote. Si el contador observa por algunas personas, RH reenvía las demás sin cambios y, ya corregidas, las observadas.
+- Sin aprobación no hay exportación a nómina ni obligación en el módulo 6. Por eso, a 10 días hábiles de `AGUINALDO_FECHA_PAGO` sin aprobación, la alerta a RH es crítica (sección 9).
+
 ---
 
 ## 11. Terminación (interfaz con el módulo 4)
 
 El módulo 4 (v1.5) toma de este módulo, a la fecha de `BAJA_FECHA`:
 
-- Por cada periodo Vigente o Fuera de plazo: saldo de días, salario base (`SALARIO_PERSONA` vigente a la baja) y prima.
+- Por cada periodo Vigente o Fuera de plazo: saldo de días, salario base (`SALARIO_BASE_PRESTACIONES` vigente a la baja) y prima.
 - Proporcional del año en curso: días del periodo siguiente × días transcurridos desde el último aniversario (o desde `FECHA_INICIO`, si no ha cumplido el año) ÷ 365. Es la fórmula del caso de prueba A.3 del módulo 4.
 - Periodos Prescritos: solo como dato informativo para consultoría; no se suman.
 - Aguinaldo: según 10.5, con el número de faltas por confirmar como dato para la pantalla de la baja.
@@ -653,7 +698,7 @@ El aguinaldo no tiene documento propio: se acredita con el CFDI en el módulo 6.
 8. **Aguinaldo:**
    - Cálculo provisional por persona, con el detalle de los días no computables.
    - Columna de faltas por confirmar, con su acceso a confirmar o descartar.
-   - Validación del contador.
+   - Envío al contador y estado de cada envío: Enviado · Aprobado · Observado, con el comentario · Sin vigencia.
    - Exportación a nómina.
    - Avisos de bajas (10.5).
 9. **Configuración** (consultoría y RH, según permisos): parámetros de la sección 14. `VAC_PROGRAMACION_MODO` se muestra desde la configuración común con el RIT.
@@ -686,7 +731,7 @@ Es la bandeja de la especificación de permisos, sección 3.3, con las solicitud
 - **Del módulo 9, por medio del módulo de permisos:** el estado de cada falta del año (Por confirmar · Confirmada), con su fecha. Este módulo solo lo lee; lo confirma o descarta RH con las reglas de los módulos 9 y 10.
 - **Del alta, del organigrama y del módulo 5:**
   - Persona: `FECHA_INICIO`, CURP, **`SALARIO_PERSONA`** y la versión de condiciones de la persona (`JORNADA_VERSION`, `PRESTACIONES_VERSION`).
-  - Puesto: `PRESTACIONES_EXTRA`, `PERSONA_JEFATURA`, `DIRECTOR_AREA`.
+  - Puesto: `PRESTACIONES_EXTRA`, `PRESTACIONES_FIJAS` (21/12/2026), `PERSONA_JEFATURA`, `DIRECTOR_AREA`.
   - Firma: `FIRMA_MODALIDAD`, `FIRMANTES_EMPRESA`.
   - Constancias MOD-5 vigentes.
 - **Del módulo 4:** `BAJA_FECHA` y el calendario de días inhábiles.
@@ -733,15 +778,20 @@ Es la bandeja de la especificación de permisos, sección 3.3, con las solicitud
 | VAC2_FECHA / VAC2_VERSION / VAC2_FECHA_ANTERIOR | S | Fecha / entero / fecha | 12.2 | VAC-2 |
 | VAC_DIAS_INTERRUMPIDOS / VAC_INTERRUPCION_FECHA | S | Entero / fecha | 7.1 | VAC-1, apartado III; VAC-3 |
 | VAC_REINCORPORACION_FECHA | S (editable por RH) | Fecha | Siguiente día laborable al fin del bloque | VAC-3 |
-| VAC_SALARIO_BASE | S | Moneda | `SALARIO_PERSONA` vigente al iniciar el bloque | Nómina, prima |
+| PRESTACIONES_FIJAS (21/12/2026) | O | Tabla: concepto · importe · periodicidad (Diario · Semanal · Quincenal · Mensual) | Opcional; importe > 0; versionada con PRESTACIONES_VERSION; no se imprime | SALARIO_BASE_PRESTACIONES |
+| SALARIO_BASE_PRESTACIONES (21/12/2026) | S | Moneda, diario | `SALARIO_PERSONA` + importes diarios de `PRESTACIONES_FIJAS`; igual a `SALARIO_PERSONA` si no hay | Vacaciones, prima, aguinaldo y finiquito (módulo 4) |
+| VAC_SALARIO_BASE | S | Moneda | `SALARIO_BASE_PRESTACIONES` vigente al iniciar el bloque | Nómina, prima |
 | VAC_PRIMA_MONTO | S | Moneda | Sección 8 | Nómina, VAC-3 |
 | VAC_CFDI_UUID | V | Texto (UUID) | Opcional; alerta si falta | VAC-3 |
 | VAC3_OBSERVACION | V | Texto | Obligatoria con «No estoy de acuerdo» | Alerta a RH |
 | VAC_CONFIRMACION_FECHAHORA | B | Fecha y hora | No editable | VAC-3 |
 | VAC_AVISO_ENVIOS | B | Registro por envío (aviso, canal, fecha y hora, resultado) | No editable | Paquete probatorio |
 | AGUINALDO_PERIODO_INICIO / AGUINALDO_DIAS_COMPUTABLES / AGUINALDO_MONTO | S | Fecha / entero / moneda | 10.2 | Exportación a nómina; módulo 6 |
-| AGUINALDO_SALARIO_BASE | S | Moneda | `SALARIO_PERSONA` vigente en `AGUINALDO_FECHA_PAGO` | 10.2 |
-| AGUINALDO_VALIDADO | V | Usuario y fecha del contador | Se revierte si cambia un evento del año, incluida la confirmación o el descarte de una falta | Exportación; obligación en el módulo 6; aviso de baja (10.5) |
+| AGUINALDO_SALARIO_BASE | S | Moneda | `SALARIO_BASE_PRESTACIONES` vigente en `AGUINALDO_FECHA_PAGO` | 10.2 |
+| AGUINALDO_VALIDADO | S | Sí/No; nombre y correo del contador al aprobar; fecha y hora; versión del lote | Solo con «Aprobar» del correo sobre una versión vigente (10.7); se revierte si cambia un evento del año, incluida la confirmación o el descarte de una falta | Exportación; obligación en el módulo 6; aviso de baja (10.5); alerta crítica (9) |
+| CALCULO_VERSION (19/12/2026) | S | Entero + hash | Se crea en cada envío al contador; un cambio de monto o de evento crea otra | Vigencia de la aprobación y de los enlaces del correo |
+| VALIDACION_CONTADOR_BITACORA (19/12/2026) | S | Registro por envío: versión, hash, destinatario, envío, recordatorios, respuesta, comentario, fecha y hora | No editable; nunca se borra | Estado del envío; paquete probatorio |
+| CONTADOR_RECORDATORIO_DIAS (19/12/2026) | E | Entero (días hábiles) | 2 por omisión; mínimo 1 | Recordatorio al contador y aviso a RH (10.7, punto 7) |
 
 ### 14.3 Eliminadas (no programar)
 
@@ -752,7 +802,7 @@ Es la bandeja de la especificación de permisos, sección 3.3, con las solicitud
   - El valor por omisión de `VAC_PROGRAMACION_MODO`.
   - La devolución automática de solicitudes en curso al activarse un bloqueo.
 - Fila genérica «Falta injustificada» de `AGUINALDO_COMPUTA`: se sustituye por las filas de falta confirmada y falta por confirmar.
-- Base salarial: el uso del salario del puesto (`SALARIO_DIARIO`, eliminada en todo el sistema) como base; rige `SALARIO_PERSONA`.
+- Base salarial: el uso del salario del puesto (`SALARIO_DIARIO`, eliminada en todo el sistema) como base; rige `SALARIO_BASE_PRESTACIONES` (21/12/2026), que parte de `SALARIO_PERSONA`.
 
 ---
 
@@ -777,12 +827,13 @@ Es la bandeja de la especificación de permisos, sección 3.3, con las solicitud
 
 ## 16. Pendientes que no bloquean la programación
 
-- Cotejar con el Semanario Judicial: 2a./J. 15/98, 2a./J. 1/97, 2a./J. 63/2019, 2a./J. 31/2011, I.13o.T. J/8, III.T.268 L y la tesis colegiada sobre faltas y aguinaldo.
-- Cotejar el texto oficial del Convenio 52 de la OIT y su ámbito.
-- Buscar criterios sobre el fraccionamiento del bloque continuo (art. 78).
-- Definir si las prestaciones extralegales regulares integran el salario ordinario para la prima y el aguinaldo (hoy la base es `SALARIO_PERSONA`).
+- **Tesis cotejadas en el Semanario Judicial (21/12/2026):** 2a./J. 1/97 (registro 199519), la prescripción corre al terminar los 6 meses; 2a./J. 15/98 (196592), la incapacidad por enfermedad general no genera vacaciones, pero el sistema no las reduce porque es más favorable; 2a./J. 31/2011 (2000190), la Empresa prueba el pago del aguinaldo; III.T.268 L (209010), el riesgo de trabajo computa para el aguinaldo; faltas y aguinaldo, tesis aislada de la Cuarta Sala, no de colegiado (243642). **Se retira 2a./J. 63/2019:** trata de otra materia (honorarios fiscales).
+- **Convenio 52 de la OIT, confirmado (21/12/2026):** ratificado por México y en vigor. Su art. 2.3 respalda que la incapacidad interrumpa las vacaciones (7.1).
+- **Fraccionamiento (art. 78):** la Ley permite que la persona lo decida; no se encontró criterio judicial. Se mantiene solo a petición de la persona, con constancia (6.4).
+- **Reingreso (3.3):** con ruptura real son dos relaciones distintas (XVI.1o.T.51 L, registro 2017407, aislada). El riesgo persiste si la baja fue simulada.
+- **Base de la prima y el aguinaldo: resuelta (21/12/2026, decisión del usuario).** Se suman las prestaciones fijas diarias (sección 8). Los casos de prueba anteriores no cambian: suponen un puesto sin prestaciones fijas.
 - Cuadro general de antigüedades (art. 158): si entra al PMV, tomará la antigüedad de este módulo.
-- Preferencia por antigüedad cuando hay contrato colectivo: sus reglas prevalecen y la tabla de 4.5 debe reflejarlas.
+- Preferencia por antigüedad cuando hay contrato colectivo: sus reglas prevalecen y la tabla de 4.5 debe reflejarlas (confirmado el 21/12/2026: la LFT no fija preferencia y el art. 391 deja las vacaciones al contrato colectivo).
 
 Si cambian, afectan parámetros o textos, no la estructura.
 
@@ -814,7 +865,9 @@ Si cambian, afectan parámetros o textos, no la estructura.
 | 20. Bloqueo antes de la solicitud | Bloqueo del 18 al 20/05/2027 activado el 5/04; E intenta solicitar el 6/04 del 17 al 21/05 | No se puede enviar; los días 18 a 20 aparecen bloqueados en el calendario; E puede pedir otras fechas |
 | 21. Borrador frente a bloqueo | F guardó un borrador el 1/04 del 18 al 20/05 sin enviarlo; el bloqueo se activa el 5/04 | El borrador no está protegido; al enviarlo, la validación 9 lo rechaza |
 | 22. Faltas por confirmar y confirmadas | Año completo 2026; `SALARIO_PERSONA` $500.00; 15 días; 2 faltas confirmadas y 3 por confirmar en el cálculo provisional del 15/11/2026 | Días computables: 365 − 2 = 363; 15 × 363 ÷ 365 × 500 = **$7,458.90**. Alerta a RH por las 3 faltas por confirmar; el contador puede validar. Los días de descanso de esas semanas computan |
-| 23. Confirmación después de validar | Caso 22 validado el 20/11/2026; el 25/11 RH confirma una de las faltas por confirmar | Se revierte `AGUINALDO_VALIDADO` de esa persona; nuevo cálculo con 362 días: 15 × 362 ÷ 365 × 500 = **$7,438.36**; el contador valida de nuevo |
+| 23. Confirmación después de validar | Caso 22 validado el 20/11/2026; el 25/11 RH confirma una de las faltas por confirmar | Se revierte `AGUINALDO_VALIDADO` de esa persona; nuevo cálculo con 362 días: 15 × 362 ÷ 365 × 500 = **$7,438.36**; RH envía de nuevo a esa persona y el contador aprueba la nueva versión |
+| 24. Aguinaldo sin aprobación (19/12) | `AGUINALDO_FECHA_PAGO` = 18/12/2026; el 4/12/2026 hay 3 personas sin `AGUINALDO_VALIDADO` = Sí | Alerta crítica a RH con la fecha de pago; recordatorio al contador que la menciona; sin bloqueo |
+| 25. Prestación fija (21/12/2026) | `SALARIO_PERSONA` $500.00; despensa fija de $1,200.00 mensual; bloque de 12 días; prima 25 %; aguinaldo de 15 días, año completo | Base: 500 + 1,200 ÷ 30 = **$540.00**. Prima: 540 × 12 × 25 % = **$1,620.00**. Aguinaldo: 15 × 540 = **$8,100.00** |
 
 ---
 

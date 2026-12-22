@@ -30,17 +30,17 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 
 | Módulo | Documentos redactados | Faltan | Situación |
 |---|---|---|---|
-| 1. Kit de contratación | Paquete completo (contrato A-D rev. 507, biblioteca rev. 91, kit integrado con adenda y asignación de correo) | Módulo H y LIC-3 en la carta responsiva; Anexo A del convenio; dar estructura a las 34 variables usadas sin definir; correr la versión del 21/11 en el software; republicar el visor | Versión para programación regenerada el 21/11/2026 (205 variables), con los encargos 6 a 8; **no cerrado** |
-| 2. RIT y su comisión | RIT (rev. 1388), formatos FD-1 a FD-5, FR-1 y FR-2 (borrador, rev. 39), acta de la CMRIT (rev. 36); especificación v1.9 (03/12/2026, trabajo de pie) | Corrido de la v1.9 con la segunda corrida de los módulos 6 a 11; pasar al maestro los cambios de la v1.8 y la v1.9; confirmar las propuestas 11.1; revisión de los formatos | Diseño para programación terminado; en corrido; **no cerrado** |
+| 1. Kit de contratación | Paquete completo (contrato A-D rev. 507, biblioteca rev. 91, kit integrado con adenda y asignación de correo) | Dar estructura a las 34 variables usadas sin definir; correr la versión del 21/11 en el software; republicar el visor | Versión para programación regenerada el 21/11/2026 (205 variables), con los encargos 6 a 8; **no cerrado** |
+| 2. RIT y su comisión | RIT (rev. 1474), formatos FD-1 a FD-7, FR-1 y FR-2 (rev. 108), acta de la CMRIT (rev. 39); especificación v1.9 con los cambios 1 a 22. **Aprobados (aprobación final del usuario, 21/12/2026)** | Corrido de la v1.9 con la segunda corrida de los módulos 6 a 11; verificaciones legales hechas (21/12/2026); confirmar las propuestas 11.1 | Documentos aprobados; en corrido; **no cerrado** |
 | 3. PTU | Kit D-01 a D-14, reglas R-1 a R-5 (precálculo neto), visor; especificación v1.3 (01/12/2026; ajustes del corrido: carga de la declaración, fechas automáticas, actas solo de la Comisión, 45 variables calculadas) | Segunda corrida con la v1.3; SINDICATO_REPRESENTANTE en la pantalla de la empresa y quitar AUTORIDAD_INSPECCION; firma electrónica con varios firmantes; revisión final del usuario | Modelo maestro terminado (rev. 97, 01/12/2026); **no cerrado** |
 | 7. Capacitación | — | — | **Pasa a Axia CYA (15/11/2026)** |
-| 4. Terminación | Convenio único por mutuo consentimiento, recibo, comunicados de respaldo, beneficiarios, constancia de servicios; precálculo neto; especificación v1.4 cargada y v1.5 (17/11/2026, con los encargos 1 a 15 y las decisiones del 20 y 21/11) | Cargar la v1.5 en el software; plazo de Infonavit; suspensión por temporada, incapacidad, hoja interna | **Cerrado por el usuario y cargado en el software (12/11/2026)** — único módulo cerrado |
+| 4. Terminación | Convenio único por mutuo consentimiento, recibo, comunicados de respaldo, beneficiarios, constancia de servicios; precálculo neto; especificación v1.4 cargada y v1.5 (17/11/2026, con los encargos 1 a 15 y las decisiones del 20 y 21/11) | Cargar la v1.5 en el software; plazo de Infonavit verificado (5 días hábiles, 21/12/2026); cargar la v1.7 (21/12/2026, notificación de terminación de temporada) | **Cerrado por el usuario y cargado en el software (12/11/2026)** — único módulo cerrado |
 | 5. Modificación | MOD-1, MOD-2, MOD-4, MOD-5, ACT-1; especificación v1.3 (01/12/2026) con 20 casos de prueba | Segunda corrida con la v1.3 (la primera fue con la v1.1); MOD-6 (prioridad C); verificaciones | Diseño terminado (15/11/2026); **no cerrado** |
-| 6. Validación de pagos | Obligaciones de pago con evidencia cotejada (CFDI o dispersión); especificación v1.1 (21/11/2026; PAGO_CLAVES_SAT como tabla única) | Correr en el software; verificaciones del SAT | Diseño terminado (15/11/2026); **no cerrado** |
-| 8. Fonacot | Afiliación, cédula mensual, incidencias, retención en el finiquito, FON-1; especificación v1.1 (con el módulo 6) | Calendario de cédulas y fecha de entero | Diseño terminado (15/11/2026); **no cerrado** |
+| 6. Validación de pagos | Obligaciones de pago con evidencia cotejada (CFDI o dispersión); especificación v1.1 (21/11/2026; PAGO_CLAVES_SAT como tabla única) | Correr en el software; claves 002 y 003 del SAT sin confirmar en fuente oficial | Diseño terminado (15/11/2026); **no cerrado** |
+| 8. Fonacot | Afiliación, cédula mensual, incidencias, retención en el finiquito, FON-1; especificación v1.1 (con el módulo 6) | Aprobar en el sistema el calendario oficial de cédulas (cargado en la especificación el 21/12/2026) | Diseño terminado (15/11/2026); **no cerrado** |
 | 9. Análisis de jornada | Motor de análisis con visor de pre-nómina (modos Conectado y Solo archivo), importación del checador, catálogo PN-01 a PN-18, aclaraciones, salida a nómina, personas con baja; especificación v1.1 (21/11/2026) con 19 casos de prueba | Correr en el software; revisar la sección 16 cuando la STPS publique las disposiciones del registro electrónico; lecturas propias por confirmar (sección 17) | Diseño terminado (20/11/2026); **no cerrado** |
-| 10. Permisos y licencias | Catálogo de 18 eventos en cuatro familias, siete documentos y dos registros digitales; cadena de autorización; especificación v1.9 (21/11/2026) con lógica y textos | Verificaciones legales (afectan parámetros, no la estructura) | Diseño terminado (12/11/2026); especificación lista; **no cerrado** |
-| 11. Vacaciones y aguinaldo | VAC-1, VAC-2, VAC-3, avisos N-1 a N-6; periodos de solicitud por antigüedad, días bloqueados y cupos; especificación v1.4 (21/11/2026) y textos (sexta versión) | Verificaciones legales; decidir el cuadro general de antigüedades | Diseño terminado (17/11/2026); **no cerrado** |
+| 10. Permisos y licencias | Catálogo de 18 eventos en cuatro familias, siete documentos y dos registros digitales; cadena de autorización; especificación v1.9 (21/11/2026) con lógica y textos | Verificaciones legales hechas y lactancia decidida (21/12/2026) | Diseño terminado (12/11/2026); especificación lista; **no cerrado** |
+| 11. Vacaciones y aguinaldo | VAC-1, VAC-2, VAC-3, avisos N-1 a N-6; periodos de solicitud por antigüedad, días bloqueados y cupos; especificación v1.4 (21/11/2026) y textos (sexta versión) | Verificaciones legales hechas y base de prima y aguinaldo decidida (21/12/2026); decidir el cuadro general de antigüedades | Diseño terminado (17/11/2026); **no cerrado** |
 
 ---
 
@@ -79,12 +79,12 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 
 | Documento | Estado | Prioridad |
 |---|---|---|
-| Reglamento Interior de Trabajo (89 artículos, Anexo A de 60 conductas y escala, Anexo B de horarios, Anexos C y D opcionales) | **Cerrado para programación (12/11/2026)**; especificación v1.1 | A |
-| Acta de integración de la CMRIT | Modelo maestro redactado; en revisión | A |
-| Constancia de recibo del RIT por persona trabajadora (FR-1) | Borrador; en la especificación | A |
-| Constancia de difusión (FR-2) | Borrador; en la especificación | A |
+| Reglamento Interior de Trabajo (89 artículos, Anexo A de 60 conductas y escala, Anexo B de horarios, Anexos C y D opcionales) | **Aprobado (aprobación final del usuario, 21/12/2026)**; especificación v1.9 | A |
+| Acta de integración de la CMRIT | **Aprobada (aprobación final del usuario, 21/12/2026)** | A |
+| Constancia de recibo del RIT por persona trabajadora (FR-1) | **Aprobada (aprobación final del usuario, 21/12/2026)**; en la especificación | A |
+| Constancia de difusión (FR-2) | **Aprobada (aprobación final del usuario, 21/12/2026)**; en la especificación | A |
 | Depósito ante el CFCRL | Autoridad verificada; falta el formato de solicitud o el registro de la constancia en el sistema | A |
-| Formatos disciplinarios FD-1 a FD-5 (declaraciones manuscritas) | Borrador; en la especificación | A |
+| Formatos disciplinarios FD-1 a FD-7 (declaraciones manuscritas) | **Aprobados (aprobación final del usuario, 21/12/2026)**; en la especificación | A |
 
 **Resuelto (12/11/2026):** formatos disciplinarios en borrador; el Anexo B se deposita de nuevo cuando cambia (art. 88); días en casa y horarios flexibles pasan a la política de trabajo híbrido (art. 22); traslado entre clientes REPSE en el art. 9.
 
@@ -261,7 +261,7 @@ Decidido (26/10/2026): el PMV solo alerta y guarda evidencia; no calcula retenci
 - **Firma electrónica:** SP-1, SUS-3 y el acuse de LIC-2 se apoyan en el «Corte - Firma electrónica». Resuelto: la especificación de firma electrónica admite al firmante de RH designado desde la v1.1.
 - **RIT:** la cadena de autorización incluye los permisos legales, sin opción de negarlos. Resuelto en el RIT v1.3 (arts. 30 y 16 y tabla II).
 
-**Pendientes:** solo verificaciones legales (sección 7 del corte), que afectan parámetros y no la estructura.
+**Pendientes:** verificaciones legales hechas el 21/12/2026; lactancia decidida, desde el regreso al trabajo.
 
 ---
 
@@ -486,6 +486,8 @@ Cada conversación lee aquí lo que le toca cuando el usuario le dice «revisa e
 - **Resuelto por el usuario (07/12/2026):** se validan los salarios mínimos profesionales con `PUESTO_OFICIO_CONASAMI` en el organigrama, que capturan Consultoría, Administración AEXIS, RH y el Administrador de la Empresa (corrección del usuario del mismo día; paquete, cambio 18; módulo 5; corrida 4).
 - **Encargos de Axia Plataforma (07/12/2026), atendidos el mismo día:** tabla de conservación de Axia RH (`axia-rh/especificaciones/parametros/conservacion-axia-rh.md`, 23 filas; `PAGO_CONSERVACION_ANIOS` desde el cierre fiscal); aviso de privacidad con medios de aviso, fotografías y reportes por QR (paquete, cambio 19); corrida 4 con diccionario v1.17. Encargo a Axia Plataforma para cargar las filas. (07/12/2026, decisión del usuario) Expediente con acceso restringido al cerrarse la baja (RH, Consultoría, Administrador y AEXIS), con encargo a Axia Plataforma.
 - **Revisión de la corrida 4 (09/12/2026):** claves de Axia RH respondidas (A2.1 a A2.6, N2.3 y P1) y encargos de Axia NOMs del 07 y 08/12/2026 atendidos (NOM-037 y NOM-035). **Corrida 5 de Axia RH lista** con `axia-rh/especificaciones/corrida-5-modulos-axia-rh.md`, junto con la corrida 5 de la plataforma. Variables pedidas a Axia Plataforma. (07/12/2026, decisión del usuario) Aviso de privacidad para reportes por QR (`axia-rh/especificaciones/aviso-privacidad-reportes-qr.md`), con encargo a Axia Plataforma.
+- **Encargos de Axia REPSE (16 al 21/12/2026):** atendidos los nueve el 21/12/2026: paquete (cambios 23 a 25), módulo 5 v1.5, nota en el módulo 4, plan anual y registro, sección 2. Van en la siguiente corrida.
+- **Encargos de Axia Compliance (13 al 17/12/2026), Axia NOMs (13 y 19/12/2026) y Axia CYA (19/12/2026):** atendidos los 28 el 21/12/2026: RIT (cambios 17 a 20), paquete (cambios 26 a 31), módulo 5 v1.6 y notas en los módulos 4, 9 y permisos; registro, sección 2. Variables pedidas a Axia Plataforma. Van en la siguiente corrida. El RIT es un modelo sin depositar: los cambios entran en la primera versión que se deposite.
 - **Encargos de Axia Compliance (13/12/2026):** atendidos los ocho (canal de denuncias, persona de enlace, expediente con origen en el canal, plazo desde la recepción, medidas provisionales y FD-6, ruta del protocolo, acuerdo del protocolo en la Comisión del RIT y C4). RIT, cambio 13. Variables pedidas a Axia Plataforma; encargos nuevos a Axia Compliance (`axia-rh/encargos-para-axia-compliance.md`). Entran en la siguiente corrida.
 - **Revisión de la corrida 5 (13/12/2026):** puntos de Axia RH respondidos en `axia-rh/revision-corrida-5.md` (orden de las causas sin descuento del FD-3; votación por comisión en D-01 y D-02, encargo a Axia CYA). Entran en la siguiente corrida.
 - **Plan anual de cumplimiento (encargo de Axia Plataforma del 07/12/2026):** el usuario lo trabaja directamente con Axia Plataforma; Cerebro no lo atiende mientras el usuario no se lo pida.
@@ -588,11 +590,11 @@ Las segundas corridas de los módulos 1 a 5 y 6 a 11 quedaron verificadas por el
    - Jornada máxima de 46 horas: `JORNADA_MAXIMA` ya la tiene; a los clientes con turnos de más de 46 horas el sistema les genera el lote de MOD-2 «Ajuste legal de jornada» con `DIAS_AVISO_AJUSTE_HORARIO` días de anticipación (RIT 2.6).
    - Disposiciones de la STPS del registro electrónico de jornada (vigencia 1/01/2027; no publicadas al 1/12/2026): al publicarse, revisar la sección 16 del módulo 9 y los arts. 13 y 22 del RIT.
 2. **Cerebro:** tabla de conservación de documentos (registro 5.6) y tabla única de parámetros legales.
-3. **Conversaciones de documento** (cuando el usuario las abra): pasar al maestro las notas de Cerebro (RIT encargo 19 y notas del 01/12; módulo 5, textos de MOD-1 y MOD-2; kit de PTU, ajustes de coherencia; permisos, INC-1; vacaciones, notas del 03/12).
-4. **Redacción pendiente:** módulo 4 (suspensión por fin de temporada, terminación por incapacidad del art. 54 y hoja interna del escenario de negociación); módulo 1 (módulo H y LIC-3 en la carta responsiva, Anexo A del convenio, variables sin estructura); MOD-6 (prioridad C).
+3. **Conversaciones de documento** (cuando el usuario las abra): pasar al maestro las notas de Cerebro (RIT encargo 19 y notas del 01/12; módulo 5, textos de MOD-1 y MOD-2; kit de PTU, ajustes de coherencia; permisos, INC-1 (**cumplido el 19/12/2026**: notas de Cerebro del 21/11, 01/12, 05/12 y 07/12 pasadas al maestro y revisadas por el usuario; el visor no se republica; ver «Corte - Módulo de permisos y licencias», sección 2 bis); vacaciones, notas del 03/12).
+4. **Redacción pendiente:** módulo 4 (notificación de terminación de temporada, **incorporada el 21/12/2026 en la v1.7**; encargo al paquete de contratación: apartado 3.2 del contrato por temporada, congruente con la terminación; la terminación por incapacidad y la hoja interna quedan fuera por decisión del usuario, 21/12/2026); módulo 1 (módulo H y LIC-3 en la carta responsiva y Anexo A del convenio, **aprobados y aplicados el 21/12/2026**; apartado 3.2 por temporada, **aprobado y aplicado el 21/12/2026**; variables sin estructura); MOD-6 (prioridad C).
 5. **Decisiones abiertas del usuario:** cuadro general de antigüedades (art. 158); propuestas de programación 11.1 del RIT; contradicción 15 (lineamientos de perfiles).
 6. **Otras líneas con dependencia directa de Axia RH:** Axia Compliance (documento del Comité de Integridad y Disciplina al que remite el art. 79 del RIT y políticas a las que remite el RIT; transitorio quinto: 60 días desde la vigencia del RIT) y Axia Plataforma (varios firmantes, proveedores de correo y SMS, pantallas sin nombres técnicos, perfiles para el expediente completo).
-7. Revisión final y cierre de cada módulo por el usuario (hoy solo el módulo 4 está cerrado).
+7. Revisión final y cierre de cada módulo por el usuario (hoy solo el módulo 4 está cerrado; del módulo 2, el RIT, sus formatos y el acta tienen aprobación final desde el 21/12/2026).
 
 ## Orden sugerido de trabajo (20/11/2026; historial)
 
