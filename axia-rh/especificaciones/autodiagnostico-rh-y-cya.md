@@ -1,6 +1,6 @@
 # Autodiagnóstico laboral y de capacitación (Axia RH y Axia CYA)
 
-Especificación para programación · **Versión 1.2** · 22/12/2026 (área de Capacitación de Axia CYA aprobada por el usuario el 22/12/2026 e incorporada aquí por el Cerebro de Axia CYA, a petición del usuario: F-1 a F-5 precisadas, F-6 nueva, fundamento de la multa y casos de prueba; v1.1: el tamaño para el registro electrónico se cuenta por centro de trabajo: C-5, su hallazgo, secciones 5, 9 y 10, y variables; sobre la 1.0 del mismo día) · **Propuesta aprobada por el usuario el 21/12/2026.**
+Especificación para programación · **Versión 1.3** · 22/12/2026 (recomendación del registro electrónico a empresas de 251 personas o más en total: secciones 5, 6 y 9 y variables; en la v1.2, área de Capacitación de Axia CYA aprobada por el usuario el 22/12/2026 e incorporada aquí por el Cerebro de Axia CYA, a petición del usuario: F-1 a F-5 precisadas, F-6 nueva, fundamento de la multa y casos de prueba; v1.1: el tamaño para el registro electrónico se cuenta por centro de trabajo: C-5, su hallazgo, secciones 5, 9 y 10, y variables; sobre la 1.0 del mismo día) · **Propuesta aprobada por el usuario el 21/12/2026.**
 Fuente: propuesta v0.1 (Claude Docs, https://claude.ai/artifact/5HzLk8V8aemtTUXsg9QqcA), que queda como historial.
 
 Es un solo cuestionario para lo laboral y la capacitación. Sigue el modelo de los autodiagnósticos de Axia NOMs y Axia REPSE: público, gratuito, sin cuenta y con informe por correo a nombre de AEXIS. Tiene una pregunta sobre el tamaño de la empresa, entre 26 y 32 preguntas de evidencia y 3 señales. Se responde en unos diez minutos.
@@ -16,7 +16,7 @@ Decisión del usuario del 21/12/2026: Axia CYA escribe lo propio de capacitació
 | Estructura, pantallas, cálculo, informe, señales, datos personales y las áreas de Contratos, Pagos y prestaciones, Jornada y descansos, Cambios y salidas, y Reglamento y disciplina | Axia RH, en este documento |
 | Área de Capacitación: preguntas, opciones que no cuentan, condiciones, pesos, textos de los hallazgos, fundamentos, multas que les correspondan y módulo al que pasa cada respuesta | Axia CYA, en `axia-cya/especificaciones/Autodiagnóstico - Área de Capacitación - Axia CYA.md` |
 
-**Desde la v1.2 (22/12/2026),** el área de Capacitación de este documento (F-1 a F-6) es la versión de Axia CYA aprobada por el usuario; su fuente es `axia-cya/especificaciones/Autodiagnóstico - Área de Capacitación - Axia CYA.md`. Si Axia CYA la cambia, el cambio se incorpora aquí. **Cuando lo publique y el usuario lo apruebe,** su contenido sustituye al de aquí en todo lo relativo al área, sin necesidad de una versión nueva de este documento.
+**Desde la v1.2 (22/12/2026),** el área de Capacitación de este documento (F-1 a F-6) es la versión de Axia CYA aprobada por el usuario; su fuente es `axia-cya/especificaciones/Autodiagnóstico - Área de Capacitación - Axia CYA.md`. Si Axia CYA la cambia y el usuario lo aprueba, el cambio se incorpora aquí.
 
 **Lo que el área de Capacitación debe respetar para encajar:**
 
@@ -227,6 +227,7 @@ Es el mismo cálculo de Axia NOMs, por área en lugar de por norma:
 - No se agrega otra pregunta de perfil. Si toda la empresa (P-1) no llega a ese número, ningún centro llega. Si llega, la opción que no cuenta separa a las empresas grandes con centros pequeños.
 - **Nota del informe.** Se imprime si queda alguna fecha futura con un tamaño mínimo que no rebase P-1, o si contestó «Ninguno de nuestros centros llega a ese número»: «El registro electrónico de la jornada se exige por etapas, según el tamaño: {{RHCYA_REGISTRO_ELECTRONICO_ETAPAS}}. Los centros de hasta 10 personas están exceptuados. Aquí contamos el tamaño por centro de trabajo; las reglas de la Secretaría del Trabajo no lo dicen de forma expresa.» Con 10 personas o menos en toda la empresa no se imprime.
 - RHCYA_REGISTRO_ELECTRONICO_ETAPAS lista las etapas, vigentes o futuras, cuyo mínimo no rebasa P-1. Ejemplo con 120 personas: «de 51 a 250 personas, desde el 1 de enero de 2029; de 11 a 50, desde el 1 de enero de 2030».
+- **Recomendación (aprobada por el usuario, 22/12/2026).** Si P-1 es 251 o más, el informe agrega, en Notas y antes o después de esa fecha: «Su empresa tiene 251 personas o más en total. Le recomendamos llevar el registro electrónico en todos sus centros desde el 1 de mayo de 2027, aunque sean pequeños: si la autoridad contara el tamaño por empresa, le sería exigible desde ese día.» No es hallazgo, no cambia el color y no cuenta en C-5.
 
 ## 6. Informe
 
@@ -236,7 +237,7 @@ PDF con membrete de AEXIS, generado en el servidor y adjunto al correo. **Asunto
 2. **Resultado general.**
 3. **Resultado por área:** nombre y color, de rojo a verde.
 4. **Lo más importante por atender:** los hallazgos de la sección 4. Si no hay: «No encontramos hallazgos graves en lo que nos respondió.»
-5. **Notas,** solo las que correspondan: S-2 en No sé, S-3 y las etapas del registro electrónico (sección 5).
+5. **Notas,** solo las que correspondan: S-2 en No sé, S-3, las etapas del registro electrónico y su recomendación (sección 5).
 6. **Cuánto puede costar.** Texto:
 
 > **En un juicio:** si la empresa no presenta los documentos que la ley le obliga a conservar, se toma por cierto lo que diga la persona sobre ellos, salvo prueba en contrario. Si no prueba la causa de un despido, puede pagar, además de la indemnización o la reinstalación, hasta doce meses de salarios vencidos, más intereses.
@@ -283,7 +284,7 @@ Calculados con las reglas de la sección 5. Las señales van en No, salvo que se
 | --- | --- | --- | --- | --- |
 | 1 | 10 personas, todo «Sí, y lo puedo mostrar» | 29 | Verde, 6 áreas en verde | Ninguno |
 | 2 | 60 personas, todo «Sí, y lo puedo mostrar» | 31 | Verde | Ninguno; se muestran F-2 y F-5 |
-| 3 | 300 personas en junio de 2027, todo «Sí, y lo puedo mostrar» | 32 | Verde | Ninguno; se muestra C-5 con 251 |
+| 3 | 300 personas en junio de 2027, todo «Sí, y lo puedo mostrar» | 32 | Verde | Ninguno; se muestra C-5 con 251; se imprime la recomendación |
 | 4 | 10 personas, todo «Sí, pero no tengo el documento» | 29 | Ámbar, 6 áreas en ámbar | A-1, B-1, B-2, B-5, F-1 |
 | 5 | 10 personas, todo «No» | 26 | Rojo, 6 áreas en rojo | A-1, B-1, B-2, B-5, F-1 |
 | 6 | Solo falta el plan de capacitación (F-1 en No) | 29 | Rojo; solo Capacitación en rojo | F-1 |
@@ -295,16 +296,16 @@ Calculados con las reglas de la sección 5. Las señales van en No, salvo que se
 | 12 | S-1 en No sé, lo demás acreditable | 29 | Rojo; Contratos en rojo | S-1 |
 | 13 | S-2 en Sí, lo demás acreditable | 29 | Verde | S-2 |
 | 14 | Empresa nueva de 8 personas, con todas las opciones que no cuentan y lo demás acreditable | 28 | Verde | Ninguno |
-| 15 | 300 personas en junio de 2027, en dos centros de 150: C-5 «Ninguno de nuestros centros llega a ese número»; lo demás acreditable | 32 | Verde; C-5 no cuenta | Ninguno; se imprime la nota de etapas |
-| 16 | 300 personas en junio de 2027, un centro de 260 con registro en papel (C-5 en No); lo demás acreditable | 32 | Ámbar | C-5 |
-| 17 | 120 personas en junio de 2027, todo «Sí, y lo puedo mostrar» | 31 | Verde | Ninguno; C-5 no se muestra; la nota lista las etapas de 2029 y 2030 |
+| 15 | 300 personas en junio de 2027, en dos centros de 150: C-5 «Ninguno de nuestros centros llega a ese número»; lo demás acreditable | 32 | Verde; C-5 no cuenta | Ninguno; se imprimen la nota de etapas y la recomendación |
+| 16 | 300 personas en junio de 2027, un centro de 260 con registro en papel (C-5 en No); lo demás acreditable | 32 | Ámbar | C-5; se imprime la recomendación |
+| 17 | 120 personas en junio de 2027, todo «Sí, y lo puedo mostrar» | 31 | Verde | Ninguno; C-5 no se muestra; la nota lista las etapas de 2029 y 2030; sin recomendación |
 
 También se corrieron 200,000 combinaciones al azar: ningún resultado distinto de verde quedó sin hallazgos, y Capacitación siempre tuvo el suyo cuando no salió en verde.
 
 ## 10. Pendientes que no bloquean
 
 - **Registro electrónico:** el conteo por centro es criterio del usuario (22/12/2026). Las disposiciones no lo dicen de forma expresa; el sustento y el riesgo están en el módulo 9, sección 16, punto 9. Si la STPS lo aclara en otro sentido, se cambia la regla de C-5.
-- **LFT 994 fr. IV (fila Capacitación):** cotejado en un texto consolidado no oficial; por confirmar en el de la Cámara de Diputados (área de Capacitación de Axia CYA, sección 5).
+- **LFT 994 fr. IV (fila Capacitación):** confirmado el 22/12/2026 en el texto de la Cámara de Diputados, última reforma DOF 14/05/2026.
 - **Ley Federal del Trabajo:** cotejada con el texto oficial del proyecto, última reforma DOF 14/05/2026.
 - **Ley del Seguro Social, art. 15, fr. I (B-2):** plazo de cinco días hábiles confirmado el 22/12/2026 en el texto de la Cámara de Diputados, última reforma DOF 15/01/2026.
 
@@ -319,6 +320,7 @@ Ninguna variable es de empresa, organigrama ni alta. Las variables nuevas se pid
 | RHCYA_AUTODIAG_AREAS, RHCYA_AUTODIAG_AREAS_ROJO, RHCYA_AUTODIAG_AREAS_AMBAR y RHCYA_AUTODIAG_AREAS_VERDE | Sistema | Enteros | Resultado e informe |
 | RHCYA_REGISTRO_ELECTRONICO_MINIMO | Calculada con la fecha y la tabla del módulo 9 | Entero: 251, 51 u 11; vacía antes del 01/05/2027 | C-5 |
 | RHCYA_REGISTRO_ELECTRONICO_ETAPAS | Calculada con P-1 y la tabla del módulo 9 | Texto; vacía con 10 personas o menos | Nota del informe |
+| RHCYA_REGISTRO_ELECTRONICO_RECOMENDADO | Calculada con P-1 y la primera etapa de la tabla del módulo 9 | Sí / No; Sí con 251 personas o más en toda la empresa | Recomendación del informe |
 | RHCYA_AUTODIAG_EMPRESA_VINCULADA | Evento; la fija Consultoría AEXIS | Referencia a una razón social | Sección 7 |
 | UMBRAL_CMPCA_PERSONAS | Plataforma, tabla con vigencia | Entero; 50, comparación «mayor que» | F-2 y F-5 |
 | JORNADA_MAXIMA_ANIO | Calculada de JORNADA_MAXIMA (ya existe) | Horas del año en curso | Texto de C-2 |
