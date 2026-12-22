@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.26 · 22/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.27 · 22/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.27 (22/12/2026):** hilo 12 (viáticos y traslados) cerrado (2 y 8); fuentes verificadas (7).
 
 **Cambios de la v1.26 (22/12/2026):** hilo 11 (vehículos) cerrado (2 y 8); C15 (6); fuentes verificadas (7).
 
@@ -85,8 +87,9 @@ Al 13/12/2026:
 - Hilo 7 (condiciones para contratistas): el anexo largo se **descartó** el 17/12/2026 (PR 30, sin fusionar). El 21/12/2026 el usuario pidió una cláusula breve: COMP-CN v1.0 en `modelos/`, **aprobada** ese mismo día.
 - Hilo 9 (código de vestimenta): **cerrado** el 22/12/2026. Código COMP-VS y formato COMP-VA v1.0 en `modelos/`; decisiones O1 y W1 a W6 (registro, sección 3); C14; encargos a Axia RH (RH-19), Axia Plataforma (PL-17), Axia CYA (CYA-7) y Axia NOMs (aviso) del 22/12/2026; corte 3 en `cortes/` (PR 124). Falta la especificación para programación.
 - Hilo 10 (prevención de la fatiga): **cerrado** el 22/12/2026. Política COMP-PF v1.0 en `modelos/`, sin formatos; decisiones F1 a F4 (registro, sección 3); encargos a Axia RH (RH-20), Axia Plataforma (PL-18), Axia CYA (CYA-8) y Axia NOMs (aviso) del 22/12/2026; corte 3 en `cortes/` (PR 128). Falta la especificación para programación.
-- Carátula de las políticas: **aprobada** el 22/12/2026 y aplicada a 12 documentos (`modelos/Carátula de las políticas.md` v1.0); decisiones CAR-1 a CAR-3 (registro, sección 3); encargos a Axia RH (RH-21), Axia Plataforma (PL-19) y Axia NOMs (aviso); corte 3 en `cortes/` (PR 130). Toda política nueva empieza su texto con los datos de la carátula. COMP-VH también la lleva.
+- Carátula de las políticas: **aprobada** el 22/12/2026 y aplicada a 12 documentos (`modelos/Carátula de las políticas.md` v1.0); decisiones CAR-1 a CAR-3 (registro, sección 3); encargos a Axia RH (RH-21), Axia Plataforma (PL-19) y Axia NOMs (aviso); corte 3 en `cortes/` (PR 130). Toda política nueva empieza su texto con los datos de la carátula. COMP-VH y COMP-VT también la llevan.
 - Hilo 11 (vehículos): **cerrado** el 22/12/2026. Política COMP-VH y formatos COMP-VR, COMP-VL y COMP-VG v1.0 en `modelos/`; decisiones VH1 a VH4 (registro, sección 3); C15; encargos a Axia RH (RH-22), Axia Plataforma (PL-20), Axia CYA (CYA-9) y Axia NOMs (aviso) del 22/12/2026; corte 6 en `cortes/` (PR 129). Falta la especificación para programación.
+- Hilo 12 (viáticos y traslados): **cerrado** el 22/12/2026, con la fusión del PR 131, en la que el usuario da su revisión final. Política COMP-VT y formato COMP-VC v1.0 en `modelos/`; decisiones VT1 a VT5 (registro, sección 3); encargos a Axia RH (RH-23), Axia Plataforma (PL-21) y Axia REPSE (aviso) del 22/12/2026; corte 4 en `cortes/` (PR 131). Falta la especificación para programación.
 - Hilo 6 (trabajo híbrido y jornada flexible): **cerrado** el 16/12/2026. Política COMP-HJ y formatos COMP-HS y COMP-HR v1.0 en `modelos/`; decisiones H1 a H6 (registro, sección 3); C10; encargos a Axia RH (RH-15 a RH-17), Axia Plataforma (PL-12 a PL-14), Axia NOMs (aviso) y Axia CYA (CYA-5) del 16/12/2026; corte 3 en `cortes/` (PR 24). Especificación para programación v1.0 aprobada el 17/12/2026 (PR 29).
 
 En el software existe ya una pestaña de Compliance con la gráfica «Cumplimiento por categoría» (Axia NOMs, corrida 1, punto 11). Su contenido se revisa cuando esta línea defina su tablero.
@@ -159,6 +162,8 @@ Verificadas por el hilo 10 el 22/12/2026: LFT, arts. 58 a 69, 475 Bis, 490 y 519
 
 Verificadas por el hilo 11 el 22/12/2026 (Cámara de Diputados y DOF): LFT, arts. 42, 43, 47, 84, 102, 107, 110, 132, 134, 135, 474, 488 y 517; Ley General de Movilidad y Seguridad Vial, art. 49; Ley de Caminos, Puentes y Autotransporte Federal, arts. 36, 40 y 63 Bis; Código Fiscal de la Federación, art. 22; Código Civil Federal, arts. 1913, 1924 y 1928; Código Penal Federal, arts. 60 y 171; LFPDPPP, arts. 2, 5, 9, 11, 12, 14 y 15; NOM-087-SCT-2-2017, 4.3, 4.4, 8.2.1 y 8.5. El tránsito y la responsabilidad civil dependen además de cada entidad.
 
+Verificadas por el hilo 12 el 22/12/2026 (Cámara de Diputados): LFT, arts. 28, 30, 58, 66, 68, 82, 84, 110, 132, fr. III, 474, 516, 517, 784 y 804; LISR, arts. 27, fr. III, 28, fr. V, y 93, fr. XVII; su Reglamento, arts. 57, 58 y 152; LSS, art. 27; CFF, art. 30. Solo en fuente secundaria: tesis 2018878 y regla 2.7.5.3 de la Resolución Miscelánea Fiscal.
+
 Por verificar: criterio de colegiados sobre investigación y prescripción; art. 994 LFT; cotejo literal del art. 25 de la LGRA; Convenio 190; LFPDPPP 2025 y su reglamento; CNPP, art. 222; CPF, art. 222.
 
 ---
@@ -185,7 +190,7 @@ Sin hilo propio (hechas por el Cerebro el 13/12/2026): adopción de la política
    - prevención de la fatiga: **cerrada** el 22/12/2026 (hilo 10);
    - ergonomía y pausas activas (conviene después del módulo de la NOM-036-1 de Axia NOMs);
    - vehículos (solo con VEHICULOS_ASIGNADOS = Sí): **cerrada** el 22/12/2026 (hilo 11);
-   - viáticos y traslados.
+   - viáticos y traslados: **cerrada** el 22/12/2026 (hilo 12).
 7. **Catálogo de políticas** para el registro de acuses de Axia RH, el catálogo de capacitaciones de Axia CYA, las obligaciones del plan anual y los plazos de conservación. *En espera: el usuario indicó el 21/12/2026 que aún no se inicia.*
 
 **Por qué importa el orden comercialmente:** con el transitorio quinto del RIT, un cliente que deposita su RIT tiene DIAS_EMISION_POLITICAS días (60 por omisión) para emitir y comunicar sus políticas. Tenerlas listas es lo que permite cumplir ese plazo.
