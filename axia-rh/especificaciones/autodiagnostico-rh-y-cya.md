@@ -1,6 +1,6 @@
 # Autodiagnóstico laboral y de capacitación (Axia RH y Axia CYA)
 
-Especificación para programación · **Versión 1.0** · 22/12/2026 · **Propuesta aprobada por el usuario el 21/12/2026.**
+Especificación para programación · **Versión 1.1** · 22/12/2026 (el tamaño para el registro electrónico se cuenta por centro de trabajo: C-5, su hallazgo, secciones 5, 9 y 10, y variables; sobre la 1.0 del mismo día) · **Propuesta aprobada por el usuario el 21/12/2026.**
 Fuente: propuesta v0.1 (Claude Docs, https://claude.ai/artifact/5HzLk8V8aemtTUXsg9QqcA), que queda como historial.
 
 Es un solo cuestionario para lo laboral y la capacitación. Sigue el modelo de los autodiagnósticos de Axia NOMs y Axia REPSE: público, gratuito, sin cuenta y con informe por correo a nombre de AEXIS. Tiene una pregunta sobre el tamaño de la empresa, entre 25 y 31 preguntas de evidencia y 3 señales. Se responde en unos diez minutos.
@@ -34,7 +34,7 @@ Decisión del usuario del 21/12/2026: Axia CYA escribe lo propio de capacitació
 | --- | --- | --- | --- |
 | 1 | Un solo resultado | Un color general y un color por área. Capacitación es la sexta área, junto a Contratos, Pagos y prestaciones, Jornada y descansos, Cambios y salidas, y Reglamento y disciplina | Capacitación solo tiene de 3 a 5 preguntas; aparte sería un cuestionario demasiado corto |
 | 2 | Capacitación siempre visible | Si Capacitación no sale en verde, al menos uno de los cinco hallazgos del informe es de capacitación | Sin esta regla, los hallazgos de contratos y pagos ocuparían los cinco lugares |
-| 3 | Se responde por empresa | Una razón social por cuestionario, no por centro | Contratos, pagos y capacitación se revisan en toda la empresa. El de NOMs sigue siendo por centro |
+| 3 | Se responde por empresa | Una razón social por cuestionario, no por centro. Solo el registro electrónico (C-5) mira el tamaño de cada centro | Contratos, pagos y capacitación se revisan en toda la empresa. El de NOMs sigue siendo por centro |
 | 4 | Una sola pregunta de perfil | Solo cuántas personas trabajan en la empresa. Lo que no aplica se contesta con una opción como «Nadie ha dejado la empresa» y no cuenta | Menos preguntas para quien no sabe de leyes |
 | 5 | El informe no reproduce las respuestas | Dice «No puede mostrar…», nunca «incumple», y no pide montos, adeudos ni nombres | El informe podría llegar a un juicio o a una inspección. Así no queda una lista de faltas reconocidas por la empresa |
 | 6 | Fuera de alcance | Seguridad y salud, servicios especializados y el protocolo contra la violencia y el acoso (LFT 132, fr. XXXI) no se califican; el informe avisa que se revisan aparte | Los dos primeros ya tienen su autodiagnóstico; el protocolo es de Axia Compliance |
@@ -121,7 +121,7 @@ Igual que en NOMs, esta pantalla no muestra el color de cada área ni los hallaz
 | C-2 | ¿Los horarios de su personal están por escrito y caben en el máximo de {{JORNADA_MAXIMA_ANIO}} horas por semana que rige este año? | — | Siempre | 3 | Sí |
 | C-3 | Cuando alguien trabaja tiempo extra, ¿queda registrado y aparece pagado en su recibo? | Nadie trabaja tiempo extra | Siempre | 2 | No |
 | C-4 | ¿Su personal descansa al menos un día por semana y, si trabaja en domingo o en día festivo, su recibo muestra el pago adicional? | — | Siempre | 2 | No |
-| C-5 | ¿El registro de entradas y salidas es electrónico? | Todos nuestros centros tienen 10 personas o menos | Solo si, por el número de personas (P-1), el registro electrónico ya es obligatorio en la fecha en que contesta | 2 | No |
+| C-5 | En sus centros de trabajo con {{RHCYA_REGISTRO_ELECTRONICO_MINIMO}} personas o más, ¿el registro de entradas y salidas es electrónico? | Ninguno de nuestros centros llega a ese número | Solo si P-1 es igual o mayor que {{RHCYA_REGISTRO_ELECTRONICO_MINIMO}} en la fecha en que contesta | 2 | No |
 
 ### Cambios y salidas
 
@@ -186,7 +186,7 @@ Cada hallazgo del informe lleva el título, por qué importa, lo que le pediría
 | C-2 | No puede mostrar que sus horarios caben en el máximo legal de este año | El máximo semanal baja poco a poco hasta llegar a 40 horas en 2030. Lo que lo rebasa se paga como tiempo extra. | Horarios por escrito, vigentes este año | LFT 59 y 61; decreto DOF 01/05/2026, transitorio segundo | Análisis de jornada; modificación de condiciones |
 | C-3 | No puede mostrar el registro y el pago del tiempo extra | Es de lo que más se reclama en los juicios. El recibo debe mostrarlo por separado para poder probarlo. | Registro de horas y recibos con el pago del tiempo extra | LFT 66 a 68 y 784 fr. VIII | Análisis de jornada |
 | C-4 | No puede mostrar los descansos ni el pago de domingos y festivos trabajados | El domingo lleva una prima. El festivo trabajado se paga con salario doble, además del salario del día. | Calendario de descansos y recibos con esos pagos | LFT 69, 71, 73 a 75 y 784 frs. IX y XI | Análisis de jornada |
-| C-5 | No puede mostrar el registro electrónico de la jornada | Con el tamaño de su empresa, el registro electrónico ya es obligatorio y tiene su propia multa. | Sistema de registro y archivo para entregar a la autoridad | LFT 132 fr. XXXIV y 994 fr. IV Bis; disposiciones de la STPS (DOF 16/12/2026) | Análisis de jornada |
+| C-5 | No puede mostrar el registro electrónico de la jornada | En los centros de ese tamaño, el registro electrónico ya es obligatorio y tiene su propia multa. | Sistema de registro y archivo para entregar a la autoridad | LFT 132 fr. XXXIV y 994 fr. IV Bis; disposiciones de la STPS (DOF 16/12/2026), Quinta, fr. I, y transitorio segundo | Análisis de jornada |
 | D-1 | No puede mostrar por escrito los cambios de puesto, salario, horario o lugar | Si el contrato dice una cosa y la práctica otra, la empresa no puede probar que la persona aceptó el cambio. | Convenios o comunicados firmados | LFT 24, 25 y 784 frs. VII, VIII y XII | Modificación de condiciones |
 | D-2 | No puede mostrar el registro de permisos, faltas e incapacidades | Las faltas las tiene que probar la empresa. Sin registro, no puede descontarlas ni sancionarlas con seguridad. | Solicitudes, autorizaciones y certificados de incapacidad | LFT 42, 132 fr. XXVII Bis y 784 fr. III | Permisos y licencias |
 | D-3 | No puede mostrar los documentos y el pago de quienes dejaron la empresa | Un finiquito sin desglose o sin prueba de pago puede reclamarse después. | Renuncia o convenio con el desglose, y comprobante de pago | LFT 33, 784 y 804 | Terminación |
@@ -219,7 +219,12 @@ Es el mismo cálculo de Axia NOMs, por área en lugar de por norma:
 
 **Color:** AUTODIAG_SEMAFORO, por área y general. **Hallazgos:** AUTODIAG_HALLAZGOS, lista ordenada de 0 a 5 claves. Las respuestas se guardan con RHCYA_AUTODIAG_BANCO_VERSION, y un informe ya enviado no se vuelve a generar con otra versión.
 
-**C-5, registro electrónico.** Se muestra según la tabla de fechas que ya usa el módulo 9: 251 personas o más, desde el 01/05/2027; de 51 a 250, desde el 01/01/2029; de 11 a 50, desde el 01/01/2030. Antes de su fecha no cuenta, y el informe solo imprime: «El registro electrónico de la jornada será obligatorio para una empresa de su tamaño a partir del {{RHCYA_REGISTRO_ELECTRONICO_FECHA}}.» Con 10 personas o menos no se imprime.
+**C-5, registro electrónico.** El tamaño se cuenta **por centro de trabajo** (decisión del usuario, 22/12/2026), con la tabla de fechas del módulo 9: centros de 251 personas o más, desde el 01/05/2027; de 51 a 250, desde el 01/01/2029; de 11 a 50, desde el 01/01/2030. Los de 1 a 10 están exceptuados.
+
+- RHCYA_REGISTRO_ELECTRONICO_MINIMO es el menor tamaño ya obligado en la fecha en que contesta: 251, 51 u 11. Antes del 01/05/2027 está vacío y C-5 no se muestra.
+- No se agrega otra pregunta de perfil. Si toda la empresa (P-1) no llega a ese número, ningún centro llega. Si llega, la opción que no cuenta separa a las empresas grandes con centros pequeños.
+- **Nota del informe.** Se imprime si queda alguna fecha futura con un tamaño mínimo que no rebase P-1, o si contestó «Ninguno de nuestros centros llega a ese número»: «El registro electrónico de la jornada se exige por etapas, según el tamaño: {{RHCYA_REGISTRO_ELECTRONICO_ETAPAS}}. Los centros de hasta 10 personas están exceptuados. Aquí contamos el tamaño por centro de trabajo; las reglas de la Secretaría del Trabajo no lo dicen de forma expresa.» Con 10 personas o menos en toda la empresa no se imprime.
+- RHCYA_REGISTRO_ELECTRONICO_ETAPAS lista las etapas, vigentes o futuras, cuyo mínimo no rebasa P-1. Ejemplo con 120 personas: «de 51 a 250 personas, desde el 1 de enero de 2029; de 11 a 50, desde el 1 de enero de 2030».
 
 ## 6. Informe
 
@@ -229,7 +234,7 @@ PDF con membrete de AEXIS, generado en el servidor y adjunto al correo. **Asunto
 2. **Resultado general.**
 3. **Resultado por área:** nombre y color, de rojo a verde.
 4. **Lo más importante por atender:** los hallazgos de la sección 4. Si no hay: «No encontramos hallazgos graves en lo que nos respondió.»
-5. **Notas,** solo las que correspondan: S-2 en No sé, S-3 y la fecha del registro electrónico.
+5. **Notas,** solo las que correspondan: S-2 en No sé, S-3 y las etapas del registro electrónico (sección 5).
 6. **Cuánto puede costar.** Texto:
 
 > **En un juicio:** si la empresa no presenta los documentos que la ley le obliga a conservar, se toma por cierto lo que diga la persona sobre ellos, salvo prueba en contrario. Si no prueba la causa de un despido, puede pagar, además de la indemnización o la reinstalación, hasta doce meses de salarios vencidos, más intereses.
@@ -274,7 +279,7 @@ Calculados con las reglas de la sección 5. Las señales van en No, salvo que se
 | --- | --- | --- | --- | --- |
 | 1 | 10 personas, todo «Sí, y lo puedo mostrar» | 28 | Verde, 6 áreas en verde | Ninguno |
 | 2 | 60 personas, todo «Sí, y lo puedo mostrar» | 30 | Verde | Ninguno; se muestran F-2 y F-5 |
-| 3 | 300 personas en junio de 2027, todo «Sí, y lo puedo mostrar» | 31 | Verde | Ninguno; se muestra C-5 |
+| 3 | 300 personas en junio de 2027, todo «Sí, y lo puedo mostrar» | 31 | Verde | Ninguno; se muestra C-5 con 251 |
 | 4 | 10 personas, todo «Sí, pero no tengo el documento» | 28 | Ámbar, 6 áreas en ámbar | A-1, B-1, B-2, B-5, F-1 |
 | 5 | 10 personas, todo «No» | 25 | Rojo, 6 áreas en rojo | A-1, B-1, B-2, B-5, F-1 |
 | 6 | Solo falta el plan de capacitación (F-1 en No) | 28 | Rojo; solo Capacitación en rojo | F-1 |
@@ -286,12 +291,15 @@ Calculados con las reglas de la sección 5. Las señales van en No, salvo que se
 | 12 | S-1 en No sé, lo demás acreditable | 28 | Rojo; Contratos en rojo | S-1 |
 | 13 | S-2 en Sí, lo demás acreditable | 28 | Verde | S-2 |
 | 14 | Empresa nueva de 8 personas, con todas las opciones que no cuentan y lo demás acreditable | 27 | Verde | Ninguno |
+| 15 | 300 personas en junio de 2027, en dos centros de 150: C-5 «Ninguno de nuestros centros llega a ese número»; lo demás acreditable | 31 | Verde; C-5 no cuenta | Ninguno; se imprime la nota de etapas |
+| 16 | 300 personas en junio de 2027, un centro de 260 con registro en papel (C-5 en No); lo demás acreditable | 31 | Ámbar | C-5 |
+| 17 | 120 personas en junio de 2027, todo «Sí, y lo puedo mostrar» | 30 | Verde | Ninguno; C-5 no se muestra; la nota lista las etapas de 2029 y 2030 |
 
 También se corrieron 200,000 combinaciones al azar: ningún resultado distinto de verde quedó sin hallazgos, y Capacitación siempre tuvo el suyo cuando no salió en verde.
 
 ## 10. Pendientes que no bloquean
 
-- **Registro electrónico:** las disposiciones de la STPS no aclaran si el tamaño se cuenta por empresa o por centro. Se usa el total de la empresa, con la opción «Todos nuestros centros tienen 10 personas o menos».
+- **Registro electrónico:** el conteo por centro es criterio del usuario (22/12/2026). Las disposiciones no lo dicen de forma expresa; el sustento y el riesgo están en el módulo 9, sección 16, punto 9. Si la STPS lo aclara en otro sentido, se cambia la regla de C-5.
 - **Área de Capacitación:** falta la versión de Axia CYA (sección 0).
 - **Acuerdos de la STPS sobre constancias (F-3 y F-4):** se toman de la verificación que ya hizo Axia CYA el 06/12/2026; no se volvieron a leer aquí. Los confirma Axia CYA al escribir su área.
 - **Ley Federal del Trabajo:** cotejada con el texto oficial del proyecto, última reforma DOF 14/05/2026.
@@ -306,7 +314,8 @@ Ninguna variable es de empresa, organigrama ni alta. Las variables nuevas se pid
 | AUTODIAG_PRODUCTO (ya existe) | Evento del prospecto | Se agrega el valor «RH y CYA» | Aviso, informe, conservación y filtro de prospectos |
 | RHCYA_AUTODIAG_BANCO y RHCYA_AUTODIAG_BANCO_VERSION | Plataforma | Tabla con versión y vigencia por fila; texto (v1.0) | Preguntas, hallazgos e informe |
 | RHCYA_AUTODIAG_AREAS, RHCYA_AUTODIAG_AREAS_ROJO, RHCYA_AUTODIAG_AREAS_AMBAR y RHCYA_AUTODIAG_AREAS_VERDE | Sistema | Enteros | Resultado e informe |
-| RHCYA_REGISTRO_ELECTRONICO_FECHA | Calculada con P-1 y la tabla de fechas del módulo 9 | Fecha; vacía con 10 personas o menos | C-5 y su nota en el informe |
+| RHCYA_REGISTRO_ELECTRONICO_MINIMO | Calculada con la fecha y la tabla del módulo 9 | Entero: 251, 51 u 11; vacía antes del 01/05/2027 | C-5 |
+| RHCYA_REGISTRO_ELECTRONICO_ETAPAS | Calculada con P-1 y la tabla del módulo 9 | Texto; vacía con 10 personas o menos | Nota del informe |
 | RHCYA_AUTODIAG_EMPRESA_VINCULADA | Evento; la fija Consultoría AEXIS | Referencia a una razón social | Sección 7 |
 | UMBRAL_CMPCA_PERSONAS | Plataforma, tabla con vigencia | Entero; 50, comparación «mayor que» | F-2 y F-5 |
 | JORNADA_MAXIMA_ANIO | Calculada de JORNADA_MAXIMA (ya existe) | Horas del año en curso | Texto de C-2 |
