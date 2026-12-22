@@ -20,9 +20,9 @@ Cada rubro se califica CUENTA · NO CUENTA · NO APLICA, con observaciones.
 
 | # | Rubro | Lo que pide | Dónde lo cubre Axia |
 |---|---|---|---|
-| 1 | Seguridad social | Inscripción de las personas trabajadoras al IMSS (se revisó la cédula de cuotas) y de las de subcontratación especializada | Axia RH / Axia Compliance |
-| 2 | Subcontratación | Contrato escrito; registro ante la STPS (REPSE) del contratista; que no realice el objeto social; identificación de su personal | Axia Compliance |
-| 3 | Contrato de servicios especializados | Objeto, número aproximado de personas, registro y folio del aviso | Axia Compliance |
+| 1 | Seguridad social | Inscripción de las personas trabajadoras al IMSS (se revisó la cédula de cuotas) y de las de subcontratación especializada | Axia RH / Axia REPSE |
+| 2 | Subcontratación | Contrato escrito; registro ante la STPS (REPSE) del contratista; que no realice el objeto social; identificación de su personal | Axia REPSE |
+| 3 | Contrato de servicios especializados | Objeto, número aproximado de personas, registro y folio del aviso | Axia REPSE |
 | 4 | Capacitación y adiestramiento | Proporcionar capacitación en los términos del capítulo III Bis | Axia CYA en su conjunto |
 | 5 | Tipo de contratación | Contratos individuales (muestra), contrato colectivo, contrato ley | Axia RH |
 | 6 | Cláusulas de capacitación | Cláusula de capacitación en los contratos individuales revisados y en el contrato colectivo | Axia RH: contrato, cláusula 11.1 (general) y 3.2 (capacitación inicial) |
@@ -60,3 +60,5 @@ La visita era de capacitación, pero el inspector asentó: inscripción al IMSS 
 3. **La comisión participa en la inspección.** Sus integrantes deben saber que pueden ser llamados y qué se les va a pedir.
 4. **La persona debe poder decir qué cursos recibió.** Su historial y sus constancias deben estar a su alcance, y deben coincidir con el expediente.
 5. **Negativa a recibir capacitación:** hace falta registrar el certificado de competencia o el examen de suficiencia.
+
+*Nota de Cerebro (21/12/2026): los rubros 1 (parte de subcontratación), 2 y 3 pasan a Axia REPSE (encargo de Axia REPSE del 19/12/2026, contradicción C3).*

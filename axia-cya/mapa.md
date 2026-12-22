@@ -90,6 +90,8 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 
 **Encargos recibidos de otras líneas** (19/12/2026) — ✔ Atendidos por el Cerebro: 14 de Axia Compliance (13/12 a 18/12/2026: canal y protocolo, Comité, CYA-2 a CYA-6) y 1 de Axia REPSE (16/12/2026, actividades registradas), marcados en `axia-compliance/encargos-para-axia-cya.md` y `axia-repse/encargos-para-axia-cya.md`. Integrados en `especificaciones/Capacitaciones que piden otras líneas - Axia CYA.md`. Propuestas aprobadas el 19/12/2026 (sección 4, punto 29). Pendiente: respuesta de los encargos del 19/12/2026 a Axia Compliance, Axia RH y Axia Plataforma.
 
+**Encargos recibidos de otras líneas** (21/12/2026) — ✔ Atendidos por el Cerebro: respuesta de Axia Compliance al catálogo POLCAP (CA1 a CA6, Y1) y disparadores de CYA-4; nombres de eventos de Axia Plataforma; evento y consulta del módulo 9 de Axia RH (catálogo POLCAP v1.1, HJ-2 dividido en HJ-2C y HJ-2F); rubros 2 y 3 del expediente único pasan a Axia REPSE (contradicción C3 de esa línea; Nota de Cerebro en la especificación y el modelo; referencia corregida). Nuevo encargo a Axia Compliance: COMPLIANCE_RJ_APARTADOS_CAMBIADOS en el diccionario.
+
 **Comisión mixta** (conversación traída del proyecto de Axia RH el 02/12/2026) — ✔ Cumplidos el 06/12/2026; modelo cerrado. Las decisiones 8 a 10 de la sección 4 las aplica el Cerebro en la especificación con Nota de Cerebro.
 1. Aplicar el criterio común del 02/11/2026 (registro, sección 3): designación por omisión, sin votación secreta, CONFORMIDAD_FIRMAS opcional, elección solo con D-01 y D-02 del kit de PTU; quitar convocatoria, constancia y acta de elección propias.
 2. Normalizar «la Empresa» y «las personas trabajadoras», `{{VARIABLES}}` y `[SI …] … [FIN SI]`.
