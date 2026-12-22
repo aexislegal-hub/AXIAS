@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.22 · 21/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.23 · 22/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.23 (22/12/2026):** encargos de Axia RH sobre la fecha del registro electrónico por centro atendidos (2, 5 y 7).
 
 **Cambios de la v1.22 (21/12/2026):** aviso simplificado del canal v1.1 aprobado; el catálogo de políticas espera indicación del usuario (8).
 
@@ -71,7 +73,7 @@ Al 13/12/2026:
 - Hilo 3 (política de tecnologías de la información): **cerrado** el 15/12/2026. Política COMP-TI y formatos COMP-TR y COMP-TD v1.0 en `modelos/`; decisiones T1 a T5 (registro, sección 3); encargos a Axia RH (RH-6 a RH-9), Axia Plataforma (PL-5 y PL-6) y Axia CYA (CYA-2) del 15/12/2026; Nota de Cerebro en COMP-CC v1.3. Especificación para programación v1.0 aprobada el 15/12/2026 (`especificaciones/`), con sus encargos.
 - Hilo 4 (exámenes médicos y alcohol y drogas): **cerrado** el 15/12/2026. Política COMP-EM y formatos COMP-ES y COMP-EA v1.0 en `modelos/`; decisiones M1 a M6 (registro, sección 3); encargos a Axia RH (RH-10 a RH-12), Axia Plataforma (PL-7 a PL-10), Axia CYA (CYA-3) y Axia NOMs del 15/12/2026; corte 3 en `cortes/` (PR 18). Especificación para programación v1.0 aprobada el 16/12/2026 (PR 20); carácter «Servicio médico» de COMP-CC v1.4 aprobado por el usuario el 16/12/2026; COMP-EM v1.1 (prueba diaria de alcohol) aprobada el 21/12/2026.
 - Hilo 8 (código de ética y anticorrupción): **cerrado** el 18/12/2026. COMP-CE, COMP-AN y formatos COMP-DI y COMP-RG v1.0, y cuestionario de personalización del código, en `modelos/`; decisiones B1 a B7 (registro, sección 3); C12 y C13; encargos a Axia RH (RH-18), Axia Plataforma (PL-15 y PL-16) y Axia CYA (CYA-6) del 18/12/2026; Nota de Cerebro en COMP-CI v1.2. Especificación para programación v1.0 aprobada el 18/12/2026 (PR 41).
-- Hilo 5 (registro de jornada): **cerrado** el 18/12/2026. Política COMP-RJ v1.0 en `modelos/`; decisiones J1 a J5 (registro, sección 3); C9 y C11; encargos a Axia RH (RH-13), Axia Plataforma (PL-11) y Axia CYA (CYA-4) del 18/12/2026. Especificación para programación v1.0 aprobada el 19/12/2026 (PR 44), con encargos complementarios del mismo día. Especificación v1.1 del 21/12/2026; COMP-RJ v1.1 del mismo día, sin el 2.3 (J6).
+- Hilo 5 (registro de jornada): **cerrado** el 18/12/2026. Política COMP-RJ v1.0 en `modelos/`; decisiones J1 a J5 (registro, sección 3); C9 y C11; encargos a Axia RH (RH-13), Axia Plataforma (PL-11) y Axia CYA (CYA-4) del 18/12/2026. Especificación para programación v1.0 aprobada el 19/12/2026 (PR 44), con encargos complementarios del mismo día. Especificación v1.1 del 21/12/2026; COMP-RJ v1.1 del mismo día, sin el 2.3 (J6). Especificación v1.2 del 22/12/2026 (J7).
 - Hilo 7 (condiciones para contratistas): el anexo largo se **descartó** el 17/12/2026 (PR 30, sin fusionar). El 21/12/2026 el usuario pidió una cláusula breve: COMP-CN v1.0 en `modelos/`, **aprobada** ese mismo día.
 - Hilo 6 (trabajo híbrido y jornada flexible): **cerrado** el 16/12/2026. Política COMP-HJ y formatos COMP-HS y COMP-HR v1.0 en `modelos/`; decisiones H1 a H6 (registro, sección 3); C10; encargos a Axia RH (RH-15 a RH-17), Axia Plataforma (PL-12 a PL-14), Axia NOMs (aviso) y Axia CYA (CYA-5) del 16/12/2026; corte 3 en `cortes/` (PR 24). Especificación para programación v1.0 aprobada el 17/12/2026 (PR 29).
 
@@ -118,6 +120,7 @@ En el software existe ya una pestaña de Compliance con la gráfica «Cumplimien
 | Axia NOMs · 19/12/2026 | NOM-035 v1.3 (evidencia y ruta de entorno), NOM-037 v1.1 (N037-21) y NOM-030 v1.2 (periodicidad por puesto) | **Atendido** 21/12/2026: especificaciones del canal v1.2, TI v1.1 y exámenes médicos v1.1 |
 | Axia NOMs · 21/12/2026 | Domicilio de la Empresa en el aviso simplificado del canal de denuncias | **Atendido** 21/12/2026: aviso v1.1, VII.3.1 |
 | Axia RH · 19 y 21/12/2026 | Fecha de conocimiento; RH-13 y RH-18; ajustes de los encargos del 13 al 17/12/2026; INC-1 | **Atendido** 21/12/2026: COMP-EM v1.1 y especificaciones |
+| Axia RH · 22/12/2026 | Fecha del registro electrónico por centro de trabajo y aviso de recomendación en CMP-RJ-07 | **Atendido** 22/12/2026: especificación de registro de jornada v1.2, 8 |
 | Axia Plataforma · 15 y 19/12/2026 | Línea Axia REPSE; respuestas a nuestros encargos; nombres de eventos | **Atendido** 21/12/2026 |
 | Axia CYA · 21/12/2026 | COMPLIANCE_RJ_APARTADOS_CAMBIADOS en el diccionario | **Atendido** 21/12/2026: ya está en la v1.27, fila 13.7 |
 | Axia RH · 15 y 20/11/2026 | Documento del Comité; políticas a las que remite el RIT; política de registro de jornada | `axia-rh/registro-de-decisiones.md` y `axia-rh/mapa-del-pmv.md` |
@@ -136,7 +139,7 @@ Lista de la sección 13 de las instrucciones del proyecto.
 
 Verificadas por el hilo 1 el 13/12/2026 (corte 1, II.1): LFT vigente, última reforma DOF 14/05/2026 (arts. 3o. Bis, 47 fr. VIII, 51 fr. II, 132 fr. XXXI, 133 fr. XII y XIII, 517 fr. I); reforma de igualdad sustantiva, DOF 15/01/2026 (arts. 2, 3, 16 y 56; vigente desde el 16/01/2026; el art. 16 obliga a capacitar para prevenir las violencias contra las mujeres); NOM-035-STPS-2018, 5.7, 8.1 b, 8.2 a 2 y 8.2 g. Modelo de protocolo de la STPS (2020), solo por fuentes secundarias.
 
-Verificadas por el hilo 5 el 17/12/2026 en dof.gob.mx: disposiciones de carácter general del registro electrónico de la jornada laboral (DOF 16/12/2026; vigentes desde el 1/01/2027; obligatorias desde el 1/05/2027 con 251 o más personas, 1/01/2029 con 51 a 250 y 1/01/2030 con 11 a 50; centros de 1 a 10 exceptuados).
+Verificadas por el hilo 5 el 17/12/2026 en dof.gob.mx: disposiciones de carácter general del registro electrónico de la jornada laboral (DOF 16/12/2026; vigentes desde el 1/01/2027; obligatorias desde el 1/05/2027 con 251 o más personas, 1/01/2029 con 51 a 250 y 1/01/2030 con 11 a 50; centros de 1 a 10 exceptuados). El tamaño se cuenta por centro de trabajo (J7, 22/12/2026); vigilar si la STPS emite un criterio distinto.
 
 Verificadas por el hilo 8 el 17 y 18/12/2026 (Cámara de Diputados): LGRA, última reforma DOF 15/12/2025 (arts. 24, 25, 66 a 72, 74, 81, 88 y 89; la reforma del «oficial de cumplimiento» del art. 25 no está publicada); CPF, última reforma DOF 13/11/2026 (art. 11 Bis); CNPP, arts. 421 y 422.
 
