@@ -173,7 +173,7 @@ Versión {{COMPLIANCE_PF_VERSION}} · Vigente desde el {{COMPLIANCE_PF_FECHA}}
 1.3. Para esta política:
 
 - **Fatiga** es la disminución de la capacidad para trabajar con seguridad por falta de descanso, jornadas largas o tareas sostenidas. Se nota, por ejemplo, en sueño, reacciones lentas, errores repetidos o dificultad para concentrarse.
-- **Tareas de riesgo** son conducir un vehículo por motivos de trabajo, sea de la Empresa o no; operar maquinaria o equipo que pueda causar una lesión grave[SI PUESTOS_CRITICOS_SEGURIDAD ≠ vacío]; y las funciones de los puestos críticos para la seguridad: {{PUESTOS_CRITICOS_SEGURIDAD}}[FIN SI]. El trayecto entre el domicilio y el trabajo no es una tarea de riesgo para esta política.
+- **Tareas de riesgo** son conducir un vehículo por motivos de trabajo, sea de la Empresa o no, y operar maquinaria o equipo que pueda causar una lesión grave[SI PUESTOS_CRITICOS_SEGURIDAD ≠ vacío], así como las funciones de los puestos críticos para la seguridad: {{PUESTOS_CRITICOS_SEGURIDAD}}[FIN SI]. El trayecto entre el domicilio y el trabajo no es una tarea de riesgo para esta política.
 
 #### 2. Jornadas y horas extra
 
