@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Entrevista inicial del cliente — Especificación funcional para programación
 
-Versión 1.4 · 22/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.5 · 22/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.5 (22/12/2026, respuesta de Axia RH): efecto definitivo de los vencimientos (2.2); salario sindicalizado más alto y apertura de la sección de PTU (3.15); el candado de PTU ya no detiene la integración de la Comisión (4).
 
 Cambios de la v1.4 (22/12/2026, encargo de Axia RH): administrador único o presidente del consejo junto con los datos del acta (3.12).
 
@@ -94,7 +96,7 @@ Consultoría marca cada punto de la lista para pasar el documento a «Validado»
 1. Los tipos con vigencia guardan su fecha en DOC_EMPRESA_VIGENCIA. Antes del vencimiento sale un aviso a la bandeja del Administrador y de Consultoría.
 2. Al llegar la fecha, o al marcar el Administrador un poder como revocado, el documento pasa a «Vencido».
 3. Al validarse el documento nuevo, el anterior queda «Sustituido», con su historial.
-4. **Qué se bloquea al vencer lo decide Axia RH para cada módulo** (encargo del 21/12/2026). Mientras responde, solo bloquean los casos ya decididos: poder revocado o cambio de representante (1, regla 8), certificado de e.firma vencido (especificación de firma) y registro REPSE vencido (contratos de personal REPSE, 3.12). Los demás vencimientos, incluida la antigüedad de la CSF, solo avisan.
+4. **Qué se bloquea al vencer (definitivo; Axia RH, 22/12/2026).** Solo tres casos: poder revocado o cambio de representante (1, regla 8), certificado de e.firma vencido (los documentos que firma con ella) y registro REPSE según REPSE_ESTADO (contratos de personal REPSE, oficio y MOD-4). La CSF, el registro patronal (IMSS), el contrato con el cliente (CLIENTE_SE) y el convenio del Fonacot solo avisan; con Axia REPSE activa, el oficio y MOD-4 siguen REPSE_CONTRATO_ESTADO. Ningún vencimiento detiene por sí solo un pago, un finiquito o una baja.
 
 **Lo que no se extrae:** el registro patronal nunca se toma de la constancia fiscal; el salario diario integrado del SUA nunca precarga el salario de la persona (SALARIO_PERSONA); la fecha de alta en el IMSS solo se propone como fecha de inicio y se confirma.
 
@@ -266,15 +268,14 @@ El resto del expediente de cada persona (domicilio, contacto de emergencia, bene
 
 ### 3.15 «Antes de calcular tu PTU» (sección diferida, E13)
 
-La abre el kit de PTU la primera vez que el cliente calcula. No aparece en la entrevista inicial.
+La abre el kit de PTU en el paso 4 del primer ejercicio con utilidad. No aparece en la entrevista inicial. En los ejercicios siguientes solo se repite la pregunta del salario sindicalizado.
 
 | Pregunta | Dato | Origen | Para |
 |---|---|---|---|
 | ★ ¿Este puesto es el de director, administrador o gerente general de la empresa? ¿Por qué? Solo esos puestos no participan en el reparto de utilidades; los demás puestos de confianza sí participan, con un tope | PTU_EXCLUIDO | P | PTU |
 | ¿Hay personas que trabajan en el hogar (trabajo doméstico)? | TRABAJO_HOGAR | P | PTU |
 | Usaremos estos valores para calcular tu PTU | PTU_ISR_METODO, PTU_AVISO_RECORDATORIO_DIAS | S | PTU |
-
-**Sindicalizados (E11).** La entrevista no pregunta quiénes son sindicalizados: el cálculo solo necesita el salario más alto entre ellos. Se propuso a Axia RH sustituir SINDICALIZADO por un dato de la Empresa, SALARIO_SINDICALIZADO_MAX, que se pediría aquí con SINDICATO = Sí. Mientras Axia RH no responda, el kit de PTU sigue leyendo SINDICALIZADO del alta y esa variable no cambia. Con SINDICATO = Sí, si falta en alguna persona (por ejemplo, la que se cargó con la plantilla), el kit lo señala antes de calcular: sin ese dato, el tope del personal de confianza saldría mal.
+| Con SINDICATO = Sí: ¿Cuál fue el salario diario más alto entre tu personal sindicalizado en el ejercicio? (opción: «No hubo personas sindicalizadas»). Se pregunta cada año | SALARIO_SINDICALIZADO_MAX | P (por ejercicio) | PTU |
 
 ---
 
@@ -287,7 +288,7 @@ Un documento de Axia RH no se genera hasta que los datos de su columna están co
 | Contratación (PAQ) | Empresa: tipo de persona, razón social, RFC, domicilio, actividad, competencia, representante y cargo (con persona física, sus datos). Centro de la persona: domicilio, registro patronal, zona de salario mínimo. Puesto: clasificación (y funciones de confianza), dirección o técnico, trabajo material, periodicidad, salario base, estructura del salario, nivel de acceso a la información, horario. Día de pago de su periodicidad. Sistema de registro (nombre, tipo, ubicación, biométrico y alterno). Correo de datos personales y plazos de candidatos. Con firma electrónica: plataforma de firma. Con intranet: su nombre y acuse, y si el correo registra la actividad (CORREO_AUDITORIA) y, con Sí, los meses de conservación. Con REPSE: folio, vigencia y actividades | CSF; PODER; IMSS del centro; REPSE si presta servicios especializados; CLIENTE_SE si la persona trabaja en un cliente |
 | RIT | Empresa, centros (domicilio, estado, registro patronal), horarios, días de pago, sindicato, modo de vacaciones, lactario, periodo de prueba, días en casa, puestos (clasificación, de pie y asiento, riesgos), descanso de los puestos de pie, valores del reglamento | CSF; IMSS de cada centro; RIT_ANT si existe; SINDICATO si hay |
 | Comisión Mixta del RIT (CMR) | Sindicato o forma de designación, número de representantes y suplentes, lugares de publicación | SINDICATO si hay |
-| PTU | Tipo de persona, razón social, RFC, competencia, centros, sindicato (nombre y representante), forma de designación, plantilla con tipo de relación, contador confirmado y la sección «Antes de calcular tu PTU» (3.15) completa | CSF; IMSS de cada centro; SINDICATO si hay |
+| PTU | Tipo de persona, razón social, RFC, competencia, centros, sindicato (nombre y representante), forma de designación, plantilla con tipo de relación, contador confirmado. La sección «Antes de calcular tu PTU» (3.15) solo condiciona el cálculo y D-08 B; no detiene D-01 a D-07 ni D-13 | CSF; IMSS de cada centro; SINDICATO si hay |
 | Terminación (M4) | Empresa, representante y cargo, centro de la persona, prima vacacional, aguinaldo, nivel de acceso a la información del puesto, contador confirmado | CSF; PODER |
 | Modificación (M5) | Representante y cargo, mes de actualización anual, zona de salario mínimo del centro, salario base del puesto | PODER |
 | Validación de pagos (M6) | Fecha de pago del aguinaldo, valores de pagos, contador confirmado | — |
@@ -333,7 +334,7 @@ Revisadas por Axia RH el 06/12/2026 (`axia-rh/revision-entrevista-inicial.md`); 
 | CONSULTORIA_VALIDACION_DIAS (21/12/2026) | Configuración de la plataforma | Entero, días hábiles; 3 | > 0; valor comercial | Fecha límite del pendiente y escalamiento a Administración AEXIS |
 | ENTREVISTA_CONFIRMACION (21/12/2026) | Sistema, por empresa y sección | Quién confirmó, fecha y hora, versión de la leyenda y resumen de respuestas | Obligatoria para «Completa» | ENTREVISTA_AVANCE; prueba de la confirmación del cliente |
 
-Se registran en el diccionario único, sección 11 (v1.10; las del 21/12/2026, v1.30).
+Se registran en el diccionario único, sección 11 (v1.10; las del 21/12/2026, v1.30; SALARIO_SINDICALIZADO_MAX, v1.32, sección 6).
 
 Cambian de momento, no de nombre, nivel ni validación: PTU_EXCLUIDO, TRABAJO_HOGAR, PTU_ISR_METODO y PTU_AVISO_RECORDATORIO_DIAS (3.15) y CHECADOR_MAPEO (módulo 9).
 
@@ -341,6 +342,5 @@ Cambian de momento, no de nombre, nivel ni validación: PTU_EXCLUIDO, TRABAJO_HO
 
 ## 8. Pendientes
 
-- Axia RH (encargo del 21/12/2026): qué bloquea cada vencimiento, por módulo; SINDICALIZADO o SALARIO_SINDICALIZADO_MAX; apertura de 3.15 desde el kit de PTU; precarga completa del puesto en el alta.
 - Preguntas de Axia CYA y Axia Compliance cuando especifiquen sus módulos.
 - Formato propio de plantilla (columnas) común con Axia NOMs: lo fija el mecanismo de carga que ya existe en Axia NOMs.
