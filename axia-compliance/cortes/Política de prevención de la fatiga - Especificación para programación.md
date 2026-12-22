@@ -36,7 +36,7 @@
 
 ## 0. Convenciones
 
-- **Variables.** Las del corte (VIII) están pedidas en PL-18 y PL-19; las nuevas, en 13.3. Mientras no se registren, se programan con el nombre propuesto. Los textos usan `{{VARIABLE}}` y `[SI …] … [FIN SI]`; las marcas y las notas entre corchetes nunca se imprimen.
+- **Variables.** Las del corte (VIII) ya están en el diccionario v1.32, 13.12; las nuevas y los cambios están en 13.2 y 13.3. Mientras no se registren, se programan con el nombre propuesto. Los textos usan `{{VARIABLE}}` y `[SI …] … [FIN SI]`; las marcas y las notas entre corchetes nunca se imprimen.
 - **Días.** «Días hábiles» son los de la Empresa (notificaciones v1.2, 7.2). «Días naturales» no descuentan nada.
 - **Semana.** La semana de cómputo del módulo 9.
 - **Fin de una jornada.** Para prever: hora de salida esperada del día más las horas de `TE_ORDEN`. Para revisar lo ocurrido: la marca de salida con la que el módulo 9 termina el cómputo.
@@ -301,7 +301,9 @@ Un juicio, una inspección o una retención detiene la eliminación (bitácora y
 | Firma pendiente | Persona | A los 5 y 10 días naturales; después, cada semana | Recordatorio |
 | Texto por actualizar | Administrador y Consultoría | Al cambiar el dato; después, cada mes | Borrador pendiente |
 
-Los correos dicen solo que hay algo por ver en la Plataforma: nunca mencionan fatiga, causas, horas ni nombres (notificaciones, 5.1). La excepción es la nueva hora de entrada, que va completa en la notificación del portal, no en el correo.
+La entrada recorrida y la excepción se avisan de inmediato, aunque la persona esté fuera de su turno, porque cambian la hora en que debe presentarse; no piden respuesta. Los demás avisos a la persona van dentro del turno (notificaciones v1.6, 10).
+
+Los correos dicen solo que hay algo por ver en la Plataforma: nunca mencionan fatiga, causas, horas ni nombres (notificaciones, 5.1). La nueva hora de entrada se lee en la notificación del portal, no en el correo.
 
 ---
 
@@ -493,7 +495,7 @@ Los registros no se imprimen como formatos. RH los puede exportar conforme a la 
 ### 13.1 Reutilizadas
 PATRON_RAZON_SOCIAL, REP_NOMBRE, REP_CARACTER, FIRMA_SELLO_EMPRESA, LUGAR_FIRMA, FECHA_FIRMA, TRAB_NOMBRE, TRAB_CURP, USUARIO_CURP, PUESTO, AREA, PERSONA_JEFATURA, DIRECTOR_AREA, PUESTO_CRITICO_SEGURIDAD, PUESTOS_CRITICOS_SEGURIDAD, CANAL_DENUNCIAS, LINEA_ESTADO, PRENOMINA_MODO, TE_ORDEN, ROL_PERIODO, TOLERANCIA_MIN, REGISTRO_JORNADA_EXENTO, REGISTRO_CONSERVACION_ANIOS, ANIOS_CONSERVACION_DISCIPLINARIOS, ACCIDENTE_TIPO, EXP_FECHA_LIMITE_NOTIFICACION, BAJA_FECHA, CSH_MEDIDA, POLCAP_VIGENCIA_ESTADO, COMPLIANCE_POL_HISTORIAL, COMPLIANCE_POL_REVISO_*, COMPLIANCE_CAMBIO_*.
 
-### 13.2 Del corte, ya pedidas en PL-18 y PL-19
+### 13.2 Del corte, registradas en el diccionario v1.32 (13.12)
 
 | Variable | Precisión de esta especificación |
 |---|---|
@@ -531,7 +533,7 @@ Por aprobar: los textos de 12.2 y la tabla de la sección 11.
 ## 15. Encargos que derivan de esta especificación (se escriben al aprobarla)
 
 - **Axia RH, complemento de RH-20:** (a) en `TE_ORDEN`, dato «Antes de la entrada» o «Después de la salida» y vista previa de 2.2; proponemos, además, que no se pueda guardar una orden que rebase el máximo diario de `TE_LIMITES`, salvo de tipo Siniestro, porque el art. 17 del RIT pide que la orden respete esos límites y hoy PN-10 avisa cuando ya ocurrió; (b) reglas de 2.3 y 9.1 para la capa: salida habitual, pago completo y día completo sin marcas; (c) revisión previa de 2.8 como requisito del FD-1 por la conducta 25, y solo su resumen en el expediente; (d) INC-1 abre la tarea de 2.9. El RIT no cambia.
-- **Axia Plataforma, complemento de PL-18:** variables de 13.3 y precisiones de 13.2; pantallas de la sección 3; accesos de la 10; filas de 5.6; tabla de marcas de la 11 con las claves PF-; apagado de funciones al quitar PF-3.3-a, PF-5.6-b o PF-10.1-b.
+- **Axia Plataforma, complemento de PL-18:** variables de 13.3 y precisiones de 13.2; pantallas de la sección 3; accesos de la 10; filas de 5.6; tabla de marcas de la 11 con las claves PF-; avisos de la sección 7, con la entrada recorrida y la excepción como inmediatos; apagado de funciones al quitar PF-3.3-a, PF-5.6-b o PF-10.1-b.
 - **Axia CYA, complemento de CYA-8:** disparadores y repetición de 9.2.
 - **Axia NOMs, complemento del aviso:** 9.3, con CSH_MEDIDA como único registro de propuestas y la precarga de COMPLIANCE_PF_DIAGNOSTICO.
 
