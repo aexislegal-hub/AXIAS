@@ -1,6 +1,6 @@
 # Mapa — Axia NOMs
 
-Lo escribe solo el Cerebro de Axia NOMs. Creado el 15/11/2026; actualizado el 21/12/2026 (aprobación final del usuario a las cinco NOMs), el 21/12/2026 (encargos de Axia REPSE del 20/12 y de Axia RH del 21/12: NOM-017 v1.3 y NOM-037 v1.2; C38 resuelta), el 19/12/2026 (respuestas de Axia Plataforma del 19/12/2026: conteo común, CSH-11 y CSH-12, datos de AEXIS y dos nombres de la NOM-037; C38), el 19/12/2026 (cortes del 18 y 19/12/2026: NOM-035 v1.3, NOM-030 v1.2, NOM-019 v1.2, NOM-017 v1.2, NOM-037 v1.1 y autodiagnóstico; encargos de otras líneas marcados; C29 a C37), el 08/12/2026 (corte de la NOM-037, act. 6; corte de la NOM-035, act. 22), el 07/12/2026 (corte de la NOM-037, act. 2; encargos de Axia RH y Axia CYA; corrida 4), el 30/11/2026 (cortes de la NOM-030, la NOM-035 y el autodiagnóstico; base común del 17 al 22/11) el 01/12/2026 (corte de la NOM-035, act. 13; base común y diccionario v1.4) el 06/12/2026 (corrida 2 de experiencia; corte de la NOM-017, act. 12, especificación v1.0; y act. 14, especificación v1.1) el 05/12/2026 (visto bueno a la NOM-019 v1.1; corrida 1 de experiencia de uso; C24) el 04/12/2026 (especificaciones v1.1 de la NOM-030 y la NOM-019, trabajo de pie) el 03/12/2026 (ficha de trabajo de pie, aviso de Axia RH) y el 02/12/2026 (C15 y C16 aprobadas; Axia Plataforma; corte de la NOM-019, act. 8; y, por la tarde, cortes de la NOM-019 act. 10, NOM-030 y NOM-035 act. 15 con sus especificaciones v1.0). Las decisiones viven en `registro-de-decisiones.md`; aquí solo alcance, avance, dependencias, contradicciones, encargos y orden de trabajo.
+Lo escribe solo el Cerebro de Axia NOMs. Creado el 15/11/2026; actualizado el 21/12/2026 (autodiagnóstico: especificación v1.0; NOM-005-STPS-2025 definitiva), el 21/12/2026 (aprobación final del usuario a las cinco NOMs), el 21/12/2026 (encargos de Axia REPSE del 20/12 y de Axia RH del 21/12: NOM-017 v1.3 y NOM-037 v1.2; C38 resuelta), el 19/12/2026 (respuestas de Axia Plataforma del 19/12/2026: conteo común, CSH-11 y CSH-12, datos de AEXIS y dos nombres de la NOM-037; C38), el 19/12/2026 (cortes del 18 y 19/12/2026: NOM-035 v1.3, NOM-030 v1.2, NOM-019 v1.2, NOM-017 v1.2, NOM-037 v1.1 y autodiagnóstico; encargos de otras líneas marcados; C29 a C37), el 08/12/2026 (corte de la NOM-037, act. 6; corte de la NOM-035, act. 22), el 07/12/2026 (corte de la NOM-037, act. 2; encargos de Axia RH y Axia CYA; corrida 4), el 30/11/2026 (cortes de la NOM-030, la NOM-035 y el autodiagnóstico; base común del 17 al 22/11) el 01/12/2026 (corte de la NOM-035, act. 13; base común y diccionario v1.4) el 06/12/2026 (corrida 2 de experiencia; corte de la NOM-017, act. 12, especificación v1.0; y act. 14, especificación v1.1) el 05/12/2026 (visto bueno a la NOM-019 v1.1; corrida 1 de experiencia de uso; C24) el 04/12/2026 (especificaciones v1.1 de la NOM-030 y la NOM-019, trabajo de pie) el 03/12/2026 (ficha de trabajo de pie, aviso de Axia RH) y el 02/12/2026 (C15 y C16 aprobadas; Axia Plataforma; corte de la NOM-019, act. 8; y, por la tarde, cortes de la NOM-019 act. 10, NOM-030 y NOM-035 act. 15 con sus especificaciones v1.0). Las decisiones viven en `registro-de-decisiones.md`; aquí solo alcance, avance, dependencias, contradicciones, encargos y orden de trabajo.
 
 ---
 
@@ -38,7 +38,7 @@ Criterio: peso en la inspección (criterio profesional; no hay estadística ofic
 | B4 | NOM-034-STPS-2016 | Laboran personas con discapacidad (campo por cotejar) |
 | B5 | NOM-006-STPS-2023 | Manejo y almacenamiento de materiales con maquinaria |
 | B6 | NOM-029-STPS-2011, NOM-004-STPS-1999 | Mantenimiento eléctrico; maquinaria y equipo |
-| B7 | NOM-018-STPS-2015, NOM-005-STPS-1998 | Sustancias químicas peligrosas |
+| B7 | NOM-018-STPS-2015, NOM-005-STPS-1998 (la sustituye la NOM-005-STPS-2025 en noviembre de 2029) | Sustancias químicas peligrosas |
 
 ### B bis. Disposiciones de la STPS que no son NOM
 
@@ -62,7 +62,7 @@ NOMs de producto y NOMs por sector.
 |---|---|---|---|
 | NOM-035 | **Modelo definitivo; especificación para programación v1.3** (18/12/2026; **aprobación final del usuario el 21/12/2026**), con sus anexos, en el repositorio | 21/12/2026, act. 26 | Ninguno; lista para programación |
 | NOM-030 | **Especificación para programación v1.2 aprobada** (18/12/2026; **aprobación final del usuario el 21/12/2026**; NOM-017, NOM-037, instalaciones de clientes y matriz de exámenes), con sus anexos, en el repositorio | 21/12/2026 | Ninguno; lista para programación |
-| Autodiagnóstico NOMs | Diseño, banco v1.1, reglas R01 a R16, pantallas, informe y aviso del prospecto aprobados (19/12/2026, provisional); pantallas en `autodiagnostico/` | 21/12/2026, act. 4 | Especificación para programación; preguntas de trabajo de pie (las define la ficha) |
+| Autodiagnóstico NOMs | **Especificación para programación v1.0 aprobada** (usuario, 21/12/2026), con el banco v1.2, en el repositorio | 21/12/2026, act. 6 | Lista para programación; preguntas de trabajo de pie (las define la ficha) |
 | NOM-019 | **Especificación para programación v1.2 aprobada** (18/12/2026; **aprobación final del usuario el 21/12/2026**; CSH-11 y CSH-12), con sus anexos, en el repositorio | 21/12/2026, act. 15 | Ninguno; lista para programación |
 | NOM-017 | **Especificación para programación v1.3 aprobada** (21/12/2026; **aprobación final del usuario el mismo día**; nombres del catálogo de proveedores y confirmaciones con la NOM-030 y la NOM-019), con sus anexos, en el repositorio | 21/12/2026, act. 19 (aviso simplificado de visitantes) | Ninguno; lista para programación |
 | Ficha de trabajo de pie | Sin iniciar; puntos 1, 4 (destino) y 5 y estado del RIT ya resueltos en la NOM-030, la NOM-019 y Axia RH | — | Conversación propia, en paralelo; fecha límite 03/03/2027 |
@@ -86,7 +86,7 @@ NOMs de producto y NOMs por sector.
 - CENTRO_PLANTILLA_NUM y PERSONA_CENTRO_HISTORIAL (30/11/2026) para los tramos por centro; CT_DOMICILIO es el centro de adscripción y el conteo va por lugar de prestación titular (instalación del cliente REPSE, si aplica).
 - INC-1 (aviso de accidente de trabajo) **es de Axia RH**: abre la investigación de la comisión (NOM-019, P8) sin copiar sus datos sensibles; Axia Compliance lo lee directamente de Axia RH para las pruebas por accidente (encargo a Axia RH del 19/12/2026); Axia NOMs no expone las personas de una investigación ni de un riesgo grave. Usarlo en el diagnóstico de la NOM-030 es buena práctica, no obligación (el 6.1 no exige estadísticas).
 - Firma electrónica: la designación de la NOM-030 entra con los códigos NOM030-D1, NOM030-D2 y NOM030-D3 (sección 11 de la especificación); el representante del externo firma con e.firma o de forma autógrafa.
-- Tabla de cifras con vigencia (UMA y multas de la LFT) para el autodiagnóstico.
+- Tabla de la UMA con vigencia para el autodiagnóstico (ya existe). La de la multa de la LFT 994, fr. V, se pidió a Axia Plataforma el 21/12/2026.
 
 **Conteo por centro de adscripción (18/12/2026)**
 - NOM035_TRAMO, TRAMO019 (CSH_PLANTILLA_CENTRO) y TRAMO030 suman al personal adscrito (CT_DOMICILIO) que trabaja en instalaciones de clientes; CENTRO_PLANTILLA_NUM lo cuenta en la instalación (C31). Los tres leen el conteo común PLANTILLA_CENTRO_ADSCRIPCION (diccionario v1.27, 6; C38 resuelta el 21/12/2026); ya no lo calcula cada módulo.
@@ -187,6 +187,8 @@ NOMs de producto y NOMs por sector.
 | C36 | «NOM-030 - Diagnóstico y diseño», 4.2, contaba en la instalación de cliente al personal asignado a ella; la decisión del usuario del 09/12/2026 lo cuenta en su centro de adscripción | **Resuelta** (NOM-030 v1.2): rige la especificación |
 | C37 | Autodiagnóstico: rango de multa por infracción frente a la LFT 992 (una sanción por cada persona afectada) | **Resuelta** (19/12/2026, usuario, R07): se conserva el rango por infracción y se agrega la advertencia |
 | C38 | PLANTILLA_CENTRO_ADSCRIPCION (diccionario v1.26, 6) cuenta a todas las personas por su centro de adscripción (CT_DOMICILIO) y no dice si incluye a las suspendidas; la NOM-035, la NOM-019 y la NOM-030 cuentan por lugar de prestación titular, con las suspendidas, y usan CT_DOMICILIO solo para quien presta servicios en una instalación de cliente (N3.1) | **Resuelta** (Axia Plataforma, 19/12/2026, diccionario v1.27; aplicada el 21/12/2026): la definición es la de Axia NOMs, CENTRO_PLANTILLA_NUM del centro, suspendidas incluidas, más las personas adscritas que prestan servicios en una instalación de cliente. Las tres especificaciones la leen (Notas de Cerebro del 21/12/2026) |
+| C39 | Autodiagnóstico: con R03 y R05, un centro al que solo le falta un estudio de peso 1 salía en rojo y su informe decía que no había hallazgos graves | **Resuelta** (21/12/2026, usuario, E-14): las preguntas de peso 1 completan hasta tres hallazgos |
+| C40 | La regla general es imprimir los PDF desde el navegador (Axia Plataforma, 1.1); el informe del autodiagnóstico se envía sin nadie frente a la pantalla | **Resuelta** en Axia NOMs (21/12/2026, usuario, E-13): se genera en el servidor; excepción pedida a Axia Plataforma |
 
 ## 6. Encargos vigentes por conversación
 
@@ -221,7 +223,7 @@ NOMs de producto y NOMs por sector.
 | NOM-017 y autodiagnóstico | (20/12/2026, de Axia REPSE) Nombres canónicos del catálogo único de proveedores, estado del registro y RFC; enlaces al autodiagnóstico REPSE con la ruta de contratante **Atendido** (NOM-017 v1.3; `autodiagnostico/`, 4; hoja del banco, P05; 21/12/2026). |
 | NOM-037 | (21/12/2026, de Axia RH) N037-19 se lee de RIT_TELETRABAJO_DEPOSITADO; NOM037_TELETRABAJO_DE_HECHO, con el tipo de día del módulo 9 **Atendido** (especificación v1.2, 21/12/2026). |
 | Conversaciones de NOM de los grupos B y C (al abrirse) | (18/12/2026, de la NOM-030 v1.2) Entregar sus filas de MATRIZ_EXAMENES_NOM cotejadas con su NOM (NOM-010, NOM-012, NOM-013, NOM-014, NOM-015, NOM-024 y las demás), con la forma de la sección 8 bis de la especificación de la NOM-030 |
-| Autodiagnóstico NOMs | (19/12/2026) Especificación para programación cuando el usuario la pida; exportar el banco v1.1 al repositorio. Las preguntas de trabajo de pie las define la ficha |
+| Autodiagnóstico NOMs | (19/12/2026) Especificación para programación cuando el usuario la pida; exportar el banco al repositorio **Atendido** (especificación v1.0 con el banco v1.2, 21/12/2026). Las preguntas de trabajo de pie las define la ficha |
 | Conversaciones de NOM nuevas (NOM-002, ficha de trabajo de pie y las siguientes) | (19/12/2026, C34) Decidir con el usuario, en su diseño, si sus plazos internos operativos se programan con alerta o quedan fuera del software; no hay regla única de la línea |
 
 ---
@@ -254,7 +256,7 @@ El autodiagnóstico (no previsto en el orden original) avanza en paralelo; depen
 |---|---|---|
 | NOM-002-STPS-2010 | Modificación inscrita en el Suplemento del PNIC 2026 (DOF 26/08/2026), ago-dic 2026; toca el mecanismo que cita el 5.3 de la NOM-030 | Numerales en la matriz |
 | PNIC 2026 (STPS) | Modificación de las NOM-005-STPS-1998, NOM-011-STPS-2001, NOM-014-STPS-2000 y NOM-032-STPS-2008; tema «Factores de riesgo ergonómico - Identificación, prevención y seguimiento»; PROY-NOM-004-STPS-2020 (avance 80%). La NOM-030 no está inscrita | Filas del motor de aplicabilidad |
-| PROY-NOM-005-STPS-2025 | Publicado el 29/09/2026; sustituirá a la NOM-005-STPS-1998 | Grupo B7 |
+| NOM-005-STPS-2025 | **Definitiva** (DOF 24/11/2026; el proyecto se publicó el 29/09/2026). Entra en vigor a los tres años (noviembre de 2029) y sustituye a la NOM-005-STPS-1998, que rige mientras tanto; se puede adoptar antes | Grupo B7: diseñar el módulo con las dos; fila del autodiagnóstico (Anexo B.2) |
 | PROY-NOM-032-STPS-2026 | En proyecto | Fuera de alcance |
 | NOM de riesgos por cambio climático | Acordada por el comité (26/05/2026); propuesta para el PNIC 2027 | Vigilar |
 | NOM-017-STPS-2008 | Sustituida por la 2024, pero NOM-006-STPS-2023 y NOM-029-STPS-2011 aún la citan | Los módulos citan la 2024 |
