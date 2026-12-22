@@ -1,5 +1,7 @@
 # Autodiagnóstico NOMs — Pantallas, informe y aviso de privacidad del prospecto
 
+> **Sustituido en parte (21/12/2026).** Las secciones 1 (pantallas), 2 (informe), 3.1 (aviso simplificado) y 4 (impacto) las sustituye «Autodiagnóstico NOMs - Especificación para programación» v1.0, aprobada por el usuario el 21/12/2026. De este documento solo se programa la **sección 3.2 (aviso integral)**.
+
 Conversación Autodiagnóstico NOMs · 18/12/2026 · Estado: **aprobado por el usuario el 19/12/2026 (provisional)**, incluidas la finalidad comercial que se puede rechazar, AEXIS como responsable del aviso y la conservación de 12 meses. Usa las reglas de la hoja «Autodiagnóstico NOMs – Banco de preguntas» (https://claude.ai/artifact/QiFXVwVTtQkiPHB6e9W4Rx), aprobadas por el usuario (provisionales) el 19/12/2026, incluidas las aclaraciones de R05.
 
 Convenciones: variables {{MAYÚSCULAS_CON_GUION_BAJO}}; condiciones [SI …] … [FIN SI], que no se imprimen; Arial; PDF generado en el servidor. La versión pública y el informe llevan la marca AEXIS (R14; C15 del mapa: el informe del autodiagnóstico es documento con membrete de AEXIS). La marca Axia no aparece.
