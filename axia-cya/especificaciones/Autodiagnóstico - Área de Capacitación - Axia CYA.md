@@ -81,7 +81,7 @@ P-1 sigue activando F-2 y F-5. F-6 no depende del tamaño: la capacitación inic
 | --- | --- | --- | --- |
 | Capacitación | F-1 a F-4 | 250 a 5,000 | 994 fr. IV (incumplimiento del art. 132 fr. XV) |
 
-Las claves de la fila y los montos no cambian; solo se precisa el fundamento. F-5 y F-6 no imprimen multa. Fuente del art. 994: texto consolidado en mley.mx, consultado el 22/12/2026, con la fr. III reformada el 04/04/2024 y la última adición el 01/05/2026. El texto oficial de la Cámara de Diputados (última reforma DOF 14/05/2026) no se pudo leer completo en esta sesión. **Por confirmar en la fuente oficial.**
+Las claves de la fila y los montos no cambian; solo se precisa el fundamento. F-5 y F-6 no imprimen multa. Fuente del art. 994: texto consolidado en mley.mx, consultado el 22/12/2026, con la fr. III reformada el 04/04/2024 y la última adición el 01/05/2026. El usuario lo confirmó en la fuente oficial el 22/12/2026.
 
 ---
 
@@ -126,7 +126,7 @@ Nada entra como cumplido. El EXP-2, autodiagnóstico interno, no cambia.
 - **Acuerdo del 04/04/2025:** solo cambia el trámite STPS-04-002. La lista de constancias pasa a aviso por formulario en línea en el SIRCE, el DC-4 queda sin efectos y no cambian los plazos (registro, sección 3).
 - **Acuerdo de simplificación de mayo de 2026:** elimina el trámite STPS-04-004, constitución de la comisión, sin eliminar la obligación (registro, sección 3; SIDOF, nota 5788734).
 - **LFT 39-A, 39-B, 132 fr. XV, 153-A, 153-E, 153-F Bis, 153-H, 153-J, 153-T y 153-V:** cotejados por la línea contra el texto con última reforma DOF 14/05/2026 (registro, secciones 3, 7, 8 y 10).
-- **LFT 994 fr. IV:** ver sección 5, por confirmar en la fuente oficial.
+- **LFT 994 fr. IV:** confirmado por el usuario en la fuente oficial el 22/12/2026 (sección 5).
 
 ---
 
