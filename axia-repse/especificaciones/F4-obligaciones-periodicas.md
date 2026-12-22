@@ -1,10 +1,12 @@
 # AXIA REPSE — F4. Obligaciones periódicas de la prestadora
 
-Especificación para programación · versión 1.3 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
+Especificación para programación · versión 1.4 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
 
 **Fuentes:** corte F4 (`axia-repse/cortes/Corte - F4 Obligaciones periódicas.md`, VI, con la nota de Cerebro del 18/12/2026); registro, D3, D4, D5, F4-1 a F4-6, F4-R (R1 a R8), C-1; corte F5, R5 y VI.5 (congruencia). **Lee primero** `00-base-comun-axia-repse.md` (lector de XML, envíos, tablas) y `F2-contratos.md`.
 
 **Nota de Cerebro (21/12/2026, C-7), versión 1.3:** atiende dos encargos de Axia RH. La asignación de personas a contratos se lee de ASIGNACION_CONTRATOS y se retira la captura provisional (sección 7); la entrega de datos personales al Cliente cumple las condiciones del aviso de privacidad (4.5). No cambian F4-1 a F4-6.
+
+**Nota de Cerebro (21/12/2026, C-10), versión 1.4:** el usuario decidió que la cédula del SUA limitada sí se ofrezca como entrega adicional; reglas en 4.5.
 
 **Alcance:** posición Prestadora: carga mensual única, informes cuatrimestrales ICSOE y SISUB (hoja de preparación y acuses), paquete fiscal por Cliente y mes de cobro, fecha de cobro y uso de la asignación de personas a contratos que registra Axia RH. **Sin bloqueos** (D5, R8): todo es alerta. Con REPSE_ESTADO Vencido o Cancelado, los informes y paquetes se siguen debiendo. La plataforma no presenta los informes ante el IMSS ni el INFONAVIT.
 
@@ -109,7 +111,7 @@ El día se recorre al siguiente hábil con la capa de la autoridad (IMSS para el
 | Comprobante del pago de cuotas IMSS | Ídem | Renglón 3 |
 | Comprobante del pago de aportaciones INFONAVIT del bimestre | Bimestre que contiene el periodo | Renglón 4 |
 
-- **Contenido contractual (solo lo marcado en REPSE_CONTRATO_ENTREGAS):** opiniones de cumplimiento (de REPSE_REVISIONES, sin recaptura, R5); acuses del ICSOE y del SISUB del último periodo **[DEPENDE corte F4, VII.6: si el acuse muestra otros clientes, no se envía hasta definirlo]**; lista del personal asignado, solo con nombre, puesto y actividad registrada (4.5); cédula del SUA limitada, si el formato lo permite y el aviso de privacidad la prevé **[DEPENDE AXIA RH, 4.5]**.
+- **Contenido contractual (solo lo marcado en REPSE_CONTRATO_ENTREGAS):** opiniones de cumplimiento (de REPSE_REVISIONES, sin recaptura, R5); acuses del ICSOE y del SISUB del último periodo **[DEPENDE corte F4, VII.6: si el acuse muestra otros clientes, no se envía hasta definirlo]**; lista del personal asignado, solo con nombre, puesto y actividad registrada (4.5); cédula del SUA limitada, con las reglas de 4.5.
 - **Una persona que atendió a dos Clientes** en el periodo: su CFDI va completo a ambos paquetes; no se divide (7.4).
 
 ### 4.2 Estados
@@ -155,12 +157,15 @@ La entrega de los CFDI de nómina al Cliente la prevé la ley y no requiere cons
 | Condición | Regla | Si no se cumple |
 |---|---|---|
 | **Solo personas del contrato** | CFDI de nómina de quien tiene renglón de ASIGNACION_CONTRATOS en ese contrato y periodo | El CFDI no entra al paquete |
-| **Lista del personal, solo si se pactó** | Con «Lista del personal» en REPSE_CONTRATO_ENTREGAS: nombre, puesto y actividad registrada. Nunca CURP, NSS, salario, domicilio, teléfono ni fotografía | No se genera |
+| **Lista del personal, solo si se pactó** | Con «Lista del personal» en REPSE_CONTRATO_ENTREGAS: nombre, puesto y actividad registrada. Nunca CURP, NSS, salario, domicilio, teléfono ni fotografía. El NSS solo va en la cédula limitada, si también se pactó | No se genera |
 | **La persona ya fue informada** | Su aviso de privacidad con el párrafo de comunicación a clientes está publicado en el portal (o lo recibió en su alta) antes del envío. Basta la publicación; no se exige que lo haya leído | Al nacer el paquete, tarea a RH «Publica el aviso de privacidad a {{n}} personas». Si no se publica, su CFDI y su nombre en la lista cuentan como **faltantes**: el resto se envía en plazo (F4-4) y ellos van en el complemento. El IVA, que tiene plazo de ley, nunca se detiene por esta causa |
 | **El Cliente recibe el aviso** | El primer envío a cada Cliente con datos personales, y el primero después de cada versión nueva, incluye el texto vigente del aviso (Anexo 4 del paquete de contratación), sin los datos ni el acuse de ninguna persona, y el párrafo de finalidades del correo (4.4) | «Listo con faltantes» hasta que exista el archivo; el IVA se envía en plazo |
 
 - **[DEPENDE AXIA RH, encargo del 21/12/2026]** Axia RH da la fecha de publicación por persona y el archivo del aviso para clientes. Mientras tanto, y en Empresas sin Axia RH, REPSE_RESPONSABLE_PAQUETES carga el archivo una vez por versión y confirma, con casilla y fecha, a qué personas se les publicó; queda en bitácora.
-- **Cédula del SUA limitada:** lleva NSS y salario base de las personas, no la exige la ley fiscal y el aviso no la menciona. La opción «Cédula» de REPSE_CONTRATO_ENTREGAS no se ofrece hasta que Axia RH la prevea en el aviso. El comprobante de pago de las cuotas, que sí es legal, se entrega siempre. **[DEPENDE AXIA RH, encargo del 21/12/2026]**
+- **Cédula del SUA limitada (C-10, decisión del usuario, 21/12/2026).** Se ofrece siempre como entrega adicional y se envía solo si el contrato la pacta («Cédula» en REPSE_CONTRATO_ENTREGAS). No sustituye al comprobante de pago de las cuotas, que es legal y se entrega siempre.
+  - **Contenido:** solo las personas con renglón en ese contrato y periodo, con nombre, NSS y días cotizados. **Sin salario ni importes por persona:** son datos patrimoniales, ninguna ley fiscal obliga a entregar la cédula y su entrega pediría consentimiento expreso (LFPDPPP 7 y 36). *Pendiente de que el usuario confirme este punto.*
+  - **Carga:** el responsable sube la versión limitada y confirma con casilla «Solo contiene a las personas de este contrato, sin salario ni importes por persona». Sin la casilla no se envía. La cédula completa de la carga mensual nunca entra a un paquete.
+  - **Aviso de privacidad:** se envía cuando el aviso publicado a esas personas ya la menciona. Mientras tanto es un faltante contractual: no detiene lo legal ni el resto del paquete. **[DEPENDE AXIA RH, encargo del 21/12/2026]**
 
 ---
 
@@ -271,7 +276,7 @@ REPSE_APLICA, ASIGNACION_CONTRATOS, ASIGNACION_ACTIVIDAD, ASIGNACION_INICIO, ASI
 | VII.1 RMF 2026 y 2027: facilidad que sustituya la documentación | Se entrega lo que exigen la LISR y la LIVA |
 | VII.2 Guía del SISUB (datos continuos, sin actividad, monto) | La hoja incluye los contratos vigentes de periodos anteriores, marcados; el monto se muestra. Con REPSE_CONTRATO_MODALIDAD_PAGO = Por evento no hay monto en el contrato (C-4, 21/12/2026): la hoja dice «Por evento» y muestra los precios del Anexo B |
 | VII.3 LSS 15-A literal | Sin efecto en las reglas |
-| VII.6 Contenido de los acuses y de la cédula del SUA | Acuses y cédula como entrega contractual se habilitan cuando se confirme que no muestran otros clientes; mientras tanto, los acuses aparecen con la marca «Revisa que no contenga datos de otros clientes» y exigen confirmación; la cédula, además, no se ofrece mientras el aviso de privacidad no la prevea (4.5) |
+| VII.6 Contenido de los acuses y de la cédula del SUA | Acuses y cédula como entrega contractual se habilitan cuando se confirme que no muestran otros clientes; mientras tanto, los acuses aparecen con la marca «Revisa que no contenga datos de otros clientes» y exigen confirmación; la cédula se carga ya limitada, con su propia casilla (4.5) |
 | VII.2 Guías del ICSOE y del SISUB: cómo se informa a una persona que atendió dos contratos | En cada contrato, con sus datos completos (7.4) |
 | VII.7 Multa del CFF 82 fr. XLI | T5 sin cifra |
 | VII.8 Factibilidad técnica (XML, layouts, estatus) | Lectura de XML si F-4 la confirma; sin ella, captura manual de UUID, fechas y personas |
@@ -301,7 +306,9 @@ REPSE_APLICA, ASIGNACION_CONTRATOS, ASIGNACION_ACTIVIDAD, ASIGNACION_INICIO, ASI
 | 17 | RH corrige en noviembre la asignación de septiembre, con el informe ya presentado | El informe conserva lo que leyó; amarillo «La asignación cambió después de este informe» |
 | 18 | Primer paquete a un Cliente; 3 de 20 personas sin el aviso publicado | Tarea a RH; «Listo con faltantes» por 3 CFDI; el resto y el IVA salen en plazo, con el aviso y el párrafo de finalidades; complemento al publicarse |
 | 19 | Segundo paquete al mismo Cliente, sin versión nueva del aviso | Sin aviso ni párrafo de finalidades |
-| 20 | El Cliente pide la cédula del SUA sin haberla pactado | No se envía |
+| 20 | El Cliente pide la cédula del SUA sin haberla pactado | No se envía; se propone pactarla por convenio |
+| 21 | Cédula pactada y aviso que todavía no la menciona | Faltante contractual; lo legal y el resto salen en plazo |
+| 22 | Cédula pactada, aviso publicado y sin marcar la casilla de contenido | No se envía hasta marcarla |
 
 ---
 
