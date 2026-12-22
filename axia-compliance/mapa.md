@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.23 · 22/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.24 · 22/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.24 (22/12/2026):** hilo 10 (prevención de la fatiga) cerrado (2 y 8); fuentes verificadas (7).
 
 **Cambios de la v1.23 (22/12/2026):** encargos de Axia RH sobre la fecha del registro electrónico por centro atendidos (2, 5 y 7).
 
@@ -78,6 +80,7 @@ Al 13/12/2026:
 - Hilo 5 (registro de jornada): **cerrado** el 18/12/2026. Política COMP-RJ v1.0 en `modelos/`; decisiones J1 a J5 (registro, sección 3); C9 y C11; encargos a Axia RH (RH-13), Axia Plataforma (PL-11) y Axia CYA (CYA-4) del 18/12/2026. Especificación para programación v1.0 aprobada el 19/12/2026 (PR 44), con encargos complementarios del mismo día. Especificación v1.1 del 21/12/2026; COMP-RJ v1.1 del mismo día, sin el 2.3 (J6). Especificación v1.2 del 22/12/2026 (J7).
 - Hilo 7 (condiciones para contratistas): el anexo largo se **descartó** el 17/12/2026 (PR 30, sin fusionar). El 21/12/2026 el usuario pidió una cláusula breve: COMP-CN v1.0 en `modelos/`, **aprobada** ese mismo día.
 - Hilo 9 (código de vestimenta): **cerrado** el 22/12/2026. Código COMP-VS y formato COMP-VA v1.0 en `modelos/`; decisiones O1 y W1 a W6 (registro, sección 3); C14; encargos a Axia RH (RH-19), Axia Plataforma (PL-17), Axia CYA (CYA-7) y Axia NOMs (aviso) del 22/12/2026; corte 3 en `cortes/` (PR 124). Falta la especificación para programación.
+- Hilo 10 (prevención de la fatiga): **cerrado** el 22/12/2026. Política COMP-PF v1.0 en `modelos/`, sin formatos; decisiones F1 a F4 (registro, sección 3); encargos a Axia RH (RH-20), Axia Plataforma (PL-18), Axia CYA (CYA-8) y Axia NOMs (aviso) del 22/12/2026; corte 3 en `cortes/` (PR 128). Falta la especificación para programación.
 - Hilo 6 (trabajo híbrido y jornada flexible): **cerrado** el 16/12/2026. Política COMP-HJ y formatos COMP-HS y COMP-HR v1.0 en `modelos/`; decisiones H1 a H6 (registro, sección 3); C10; encargos a Axia RH (RH-15 a RH-17), Axia Plataforma (PL-12 a PL-14), Axia NOMs (aviso) y Axia CYA (CYA-5) del 16/12/2026; corte 3 en `cortes/` (PR 24). Especificación para programación v1.0 aprobada el 17/12/2026 (PR 29).
 
 En el software existe ya una pestaña de Compliance con la gráfica «Cumplimiento por categoría» (Axia NOMs, corrida 1, punto 11). Su contenido se revisa cuando esta línea defina su tablero.
@@ -146,6 +149,8 @@ Verificadas por el hilo 5 el 17/12/2026 en dof.gob.mx: disposiciones de carácte
 
 Verificadas por el hilo 8 el 17 y 18/12/2026 (Cámara de Diputados): LGRA, última reforma DOF 15/12/2025 (arts. 24, 25, 66 a 72, 74, 81, 88 y 89; la reforma del «oficial de cumplimiento» del art. 25 no está publicada); CPF, última reforma DOF 13/11/2026 (art. 11 Bis); CNPP, arts. 421 y 422.
 
+Verificadas por el hilo 10 el 22/12/2026: LFT, arts. 58 a 69, 475 Bis, 490 y 519 (Cámara de Diputados); Reglamento Federal de Seguridad y Salud en el Trabajo, arts. 23 y 43 (DOF 13/11/2014); NOM-035-STPS-2018, 7.2 d) y 8.2; NOM-087-SCT-2-2017 (DOF 28/06/2018). Vigilar el PROY-NOM-087-SICT-2-2024, sin versión definitiva localizada.
+
 Por verificar: criterio de colegiados sobre investigación y prescripción; art. 994 LFT; cotejo literal del art. 25 de la LGRA; Convenio 190; LFPDPPP 2025 y su reglamento; CNPP, art. 222; CPF, art. 222.
 
 ---
@@ -169,7 +174,7 @@ Sin hilo propio (hechas por el Cerebro el 13/12/2026): adopción de la política
 5. **Código de ética** (con misión, visión y valores), anticorrupción, regalos y conflictos de interés: **cerrado** el 18/12/2026 (hilo 8).
 6. **Políticas organizacionales**, una por hilo, en este orden (O1, 22/12/2026):
    - código de vestimenta: **cerrado** el 22/12/2026 (hilo 9);
-   - prevención de la fatiga;
+   - prevención de la fatiga: **cerrada** el 22/12/2026 (hilo 10);
    - ergonomía y pausas activas (conviene después del módulo de la NOM-036-1 de Axia NOMs);
    - vehículos (solo con VEHICULOS_ASIGNADOS = Sí);
    - viáticos y traslados.
