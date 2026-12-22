@@ -149,7 +149,7 @@ Fecha: 18/12/2026 · Hilo de F4 de Axia REPSE: «Obligaciones periódicas» · E
 | E12 | Registro cancelado a mitad del cuatrimestre | Las obligaciones de informes y paquetes subsisten por lo prestado | Siguen las tareas (R8); F2 suspende el contrato (F2-5) |
 | E13 | Visita de la STPS | Pide los últimos tres acuses de cada sistema | F6 los toma de REPSE_INFORMES |
 | E14 | Revisión del SAT al Cliente | El Cliente prueba que obtuvo la documentación | Acuse del envío y contenido exacto de cada paquete en bitácora (D3) |
-| E15 | El Cliente pide documentos no pactados (por ejemplo, la cédula completa del SUA) | Sin base legal para datos de otras personas | Se envía solo si se pacta como contractual (convenio de F2); mientras tanto, el responsable decide en bitácora |
+| E15 | El Cliente pide documentos no pactados (por ejemplo, la cédula completa del SUA) | Sin base legal para datos de otras personas | Se envía solo si se pacta como contractual (convenio de F2); mientras tanto, el responsable decide en bitácora *Nota de Cerebro (21/12/2026, C-7): si contienen datos de personas trabajadoras, no se envían mientras no estén pactados y previstos en el aviso de privacidad (especificación de F4, 4.5 y 8).* |
 
 ---
 
@@ -233,7 +233,7 @@ Responsables: R3. Tipos de evento nuevos del calendario: «Informe cuatrimestral
 
 ### VI.8 Sin asignación (mientras Axia RH no atienda P2)
 
-Si una persona con REPSE_APLICA = Sí tiene XML de nómina en el mes y no tiene asignación a ningún contrato, el sistema pide al responsable, una vez por persona y periodo, a qué contrato o contratos se asignó; queda en bitácora y alimenta informes, paquetes y F5. Cuando Axia RH atienda P2, la asignación llega sola y esta pantalla desaparece. *Nota de Cerebro (18/12/2026), por el corte F5 (R5): si el contrato tiene más de una actividad, la asignación provisional pide también qué actividad registrada ejecutó la persona; con una sola, se toma sola.*
+Si una persona con REPSE_APLICA = Sí tiene XML de nómina en el mes y no tiene asignación a ningún contrato, el sistema pide al responsable, una vez por persona y periodo, a qué contrato o contratos se asignó; queda en bitácora y alimenta informes, paquetes y F5. Cuando Axia RH atienda P2, la asignación llega sola y esta pantalla desaparece. *Nota de Cerebro (18/12/2026), por el corte F5 (R5): si el contrato tiene más de una actividad, la asignación provisional pide también qué actividad registrada ejecutó la persona; con una sola, se toma sola.* *Nota de Cerebro (21/12/2026, C-7): Axia RH atendió P2. La asignación se lee de ASIGNACION_CONTRATOS y esta captura provisional no se programa (`axia-repse/especificaciones/F4-obligaciones-periodicas.md`, 7).*
 
 ### VI.9 Impacto en el sistema (nombres propuestos al Cerebro; verificados contra el diccionario v1.25: ninguno existe)
 

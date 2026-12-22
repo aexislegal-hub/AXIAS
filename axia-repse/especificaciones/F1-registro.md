@@ -1,6 +1,6 @@
 # AXIA REPSE — F1. Registro REPSE de la Empresa prestadora
 
-Especificación para programación · versión 1.2 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE; la mantiene el Cerebro (C-3). **Aprobaciones del usuario provisionales hasta su revisión final.**
+Especificación para programación · versión 1.3 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE; la mantiene el Cerebro (C-3). **Aprobaciones del usuario provisionales hasta su revisión final.**
 
 **Fuentes:** corte F1 (`axia-repse/cortes/Corte - F1 Registro.md`, VI, con las notas de Cerebro del 18, 19 y 20/12/2026); registro, D2, D4, D5, D8, F1-1 a F1-7, C-1 y C-2. **Lee primero** `00-base-comun-axia-repse.md` (responsables, notificaciones, revisión mensual, tablas y envíos).
 
@@ -25,7 +25,7 @@ Cada aviso que la STPS emite (inscripción, renovación, actualización) es un r
 | Actividades | Lista: descripción (obligatoria) y folio de la actividad (opcional, solo si el aviso lo trae) | Al menos una |
 | Verificación en el padrón | Resultado (Coincide · No coincide · No localizado), archivo de la consulta, quién y cuándo | Obligatoria para que el aviso quede como vigente (D4) |
 
-**Con Axia REPSE contratada (F1-1), cargar un aviso vigente actualiza** REPSE_FOLIO, REPSE_VIGENCIA y REPSE_ACTIVIDADES de Axia RH. Las pantallas de Axia RH las muestran en solo lectura con la leyenda «Se captura en Axia REPSE · Registro». **[DEPENDE AXIA RH, encargo del 17/12/2026]** Mientras Axia RH no lo atienda, F1 guarda su propio aviso y muestra en su panel el aviso «Los datos del registro también se capturan en Axia RH; verifica que coincidan», con la comparación campo por campo.
+**Con Axia REPSE contratada (F1-1), cargar un aviso vigente actualiza** REPSE_FOLIO, REPSE_VIGENCIA y REPSE_ACTIVIDADES de Axia RH. Las pantallas de Axia RH las muestran en solo lectura con la leyenda «Se captura en Axia REPSE · Registro» y un enlace a esta pantalla. Aceptado por Axia RH el 21/12/2026: no hay doble captura ni comparación.
 
 ### 1.2 Trámites (REPSE_TRAMITES)
 
@@ -91,7 +91,7 @@ Textos del siguiente paso (cerrados):
 
 - «Ventana abierta» no es un estado: es REPSE_VENTANA_INICIO ≤ hoy ≤ REPSE_VENTANA_FIN.
 - **Afirmativa ficta:** al registrarla, el trámite queda «Renovado por afirmativa ficta» y REPSE_ESTADO = Vigente. **[DEPENDE corte F1, VII.4]** El sistema no calcula la nueva vigencia: pide capturarla con la leyenda «Vigencia por afirmativa ficta, pendiente de aviso de la STPS» y la conserva hasta que se cargue el aviso. Mientras no se capture, queda en «Vencido con renovación en trámite».
-- **Con F1-2** (encargo a Axia RH): el bloqueo del módulo R y REPSE_EMPRESA leen REPSE_ESTADO; «Vencido con renovación en trámite» cuenta como vigente y la alerta de Axia RH dice «Renovación presentada el {{REPSE_RENOVACION_FECHA}}, folio {{REPSE_RENOVACION_FOLIO}}». **[DEPENDE AXIA RH]**
+- **Con F1-2** (encargo a Axia RH): el bloqueo del módulo R y REPSE_EMPRESA leen REPSE_ESTADO; «Vencido con renovación en trámite» cuenta como vigente y la alerta de Axia RH dice «Renovación presentada el {{REPSE_RENOVACION_FECHA}}, folio {{REPSE_RENOVACION_FOLIO}}». Aceptado por Axia RH el 21/12/2026.
 - **Actividad:** REPSE_ESTADO no cambia por una actividad; el bloqueo por actividad no registrada lo aplica F2 al comparar las actividades del contrato con las del aviso vigente.
 - **Efectos en otras funciones:** el cambio a Vencido o Cancelado pone en «Suspendido por registro» los contratos en posición Prestadora (F2) y abre la tarea de aviso pactado (F2-5). F4 no se bloquea (R8 de F4).
 
@@ -244,5 +244,5 @@ REPSE_FOLIO, REPSE_VIGENCIA, REPSE_ACTIVIDADES (REPSE_ACT_NUMERO opcional, REPSE
 ## Impacto en el sistema
 
 - **Variables nuevas (C-4, 21/12/2026):** REPSE_AVISO_ARCHIVO y REPSE_RENOVACION_ACUSE, calculadas de REPSE_AVISOS y REPSE_TRAMITES; dan nombre a archivos que F1 ya pide. Las demás son las del corte F1 y del diccionario v1.27 (sección 14). Se precisan: REPSE_RENOVACION_FECHA y REPSE_RENOVACION_FOLIO se calculan en F1 (antes listadas en F2); REPSE_ESTADO conserva cuatro valores y la ventana se deriva de REPSE_VENTANA_INICIO y REPSE_VENTANA_FIN.
-- **Lee de Axia RH:** FONACOT_AFILIACION_ESTADO (C-2), PLANTILLA_NUM. **Escribe en Axia RH** con F1-1: REPSE_FOLIO, REPSE_VIGENCIA, REPSE_ACTIVIDADES. **[DEPENDE AXIA RH]**
+- **Lee de Axia RH:** FONACOT_AFILIACION_ESTADO (C-2), PLANTILLA_NUM. **Escribe en Axia RH** con F1-1: REPSE_FOLIO, REPSE_VIGENCIA, REPSE_ACTIVIDADES (aceptado el 21/12/2026).
 - **Tablas:** renglones de F1 en REPSE_TABLA_PLAZOS (VENTANA_MESES, VENTANA_INTERNO_MESES, RESOLUCION_*, UMBRAL_TAMANO, EMISION_TRAS_REQUERIMIENTO, AUDIENCIA_CANCELACION, AVISO_RENOVACION_CLIENTES) y REPSE_TABLA_REQUISITOS con la afiliación al Instituto FONACOT.

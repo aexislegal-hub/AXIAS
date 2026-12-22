@@ -164,7 +164,7 @@ Contradicciones con otras líneas: **ninguna.** La diferencia con Axia NOMs en l
 
 ### VI.1 Flujo y pantallas
 
-Igual que el autodiagnóstico de Axia NOMs (pantallas 1.1 a 1.7), con estos cambios:
+Igual que el autodiagnóstico de Axia NOMs (pantallas 1.1 a 1.7), con estos cambios: *Nota de Cerebro (21/12/2026, C-8): esas pantallas son hoy las secciones 3.1 a 3.7 de la especificación del autodiagnóstico NOMs v1.0. Las respuestas no se guardan si no se pide el informe.*
 
 **Inicio.**
 - **Título:** Si mañana llegara la STPS a revisar su registro REPSE, o el SAT a revisar a su cliente, ¿qué no podría acreditar?
@@ -326,7 +326,7 @@ PDF con membrete de AEXIS, generado con las respuestas guardadas y la versión d
 - **RR3. Peso 2:** Falta o No sabe ponen el área en **ámbar**; Declarado sin evidencia, también ámbar. **Peso 1:** dos o más respuestas no acreditables de peso 1 en un área la ponen en ámbar.
 - **RR4. Área verde** si no cae en RR2 ni RR3.
 - **RR5. Señales rojas (resultado general en rojo, aunque todas las áreas estén en verde):** RP08 = Venció o lo cancelaron; A2 = Algunos no o No sé; E6 distinto de «Sí, siempre»; S1 o S2 en Sí o No sé; K3 en No o No sé. RP08 = «Venció, pero presenté la renovación a tiempo» no es señal roja (D8): pone el área A en ámbar.
-- **RR6. Hallazgos principales (3 a 5):** primero las señales rojas; luego las preguntas de peso 3 en Falta o No sabe en este orden de áreas: Registro, Personal y evidencia del servicio, Lo que su cliente necesita, Contratos, Informes, Preparación; luego las de peso 3 Declarado sin evidencia; si no se juntan tres, se completan con peso 2; si no hay ninguno, el informe dice que no se encontraron hallazgos graves. Con S5 = Sí, el primer hallazgo es revisar los plazos abiertos de esa actuación.
+- **RR6. Hallazgos principales (3 a 5):** primero las señales rojas; luego las preguntas de peso 3 en Falta o No sabe en este orden de áreas: Registro, Personal y evidencia del servicio, Lo que su cliente necesita, Contratos, Informes, Preparación; luego las de peso 3 Declarado sin evidencia; si no se juntan tres, se completan con peso 2; si no hay ninguno, el informe dice que no se encontraron hallazgos graves. Con S5 = Sí, el primer hallazgo es revisar los plazos abiertos de esa actuación. *Nota de Cerebro (21/12/2026, C-8): si aún faltan para llegar a tres, se completan con peso 1; la renovación en trámite también es hallazgo (especificación de F7, RR6).*
 - **RR7. Resultado general:** rojo si hay un área roja o una señal roja; ámbar si hay un área ámbar; verde en otro caso.
 - **RR8. Orientación:** OR2 en Sí o No sé → «Lo que describe parece subcontratación de personal, que la ley prohíbe aunque haya registro» (rojo, con el texto de R7). Si no, OR1 = Sí, OR3 = No y OR4 = Sí → «Probablemente necesita registro»: rojo si OR5 = Sí, ámbar si OR5 = No. OR3 en Sí → «Ese servicio no puede prestarse como servicio especializado a esa empresa» (rojo si OR5 = Sí). En otro caso → «Con sus respuestas no identificamos que necesite registro; si presta servicios a otras empresas, revíselo con un especialista» (sin color verde: gris).
 - **RR9. Ruta Ambas:** dos resultados generales (prestadora y contratante) y uno combinado con RR7.
@@ -334,11 +334,11 @@ PDF con membrete de AEXIS, generado con las respuestas guardadas y la versión d
 
 ### VI.5 Aviso de privacidad del prospecto
 
-El de Axia NOMs (`axia-noms/autodiagnostico/`, 3.1 y 3.2) con estos cambios, sin modificar aquel documento:
+El de Axia NOMs (`axia-noms/autodiagnostico/`, 3.1 y 3.2) con estos cambios, sin modificar aquel documento: *Nota de Cerebro (21/12/2026, C-8): el simplificado es hoy la sección 3.6 de la especificación del autodiagnóstico NOMs v1.0; el integral sigue en 3.2.*
 - Nombre: «aviso de privacidad integral del autodiagnóstico de servicios u obras especializados».
 - Apartado 2, b): «Respuestas del autodiagnóstico sobre su empresa, con la fecha y la hora en que se dieron. Si usted es persona física con actividad empresarial, algunas respuestas se refieren a su situación fiscal y de seguridad social; para tratarlas le pedimos su aceptación expresa en el formulario.» Se suprime la frase «se refieren al centro de trabajo y no a personas».
 - Apartado 7: «Si su empresa contrata a AEXIS, las respuestas pasan a formar parte del servicio contratado…» (igual).
-- Aviso simplificado: «…Sus respuestas sobre su empresa sirven para preparar el informe. No le pedimos datos sensibles ni datos de sus trabajadores…»
+- Aviso simplificado: «…Sus respuestas sobre su empresa sirven para preparar el informe. No le pedimos datos sensibles ni datos de sus trabajadores…» *Nota de Cerebro (21/12/2026, C-8), por encargo de Axia NOMs: empieza «{{AEXIS_RAZON_SOCIAL}}, con domicilio en {{AEXIS_DOMICILIO}}, usará su nombre, empresa, correo y teléfono para…» (LFPDPPP, arts. 15, fr. I, y 16, fr. II).*
 - Fundamento de la casilla expresa: pendiente VII.1; si se confirma que no es necesaria, se retira sin otro cambio.
 
 ### VI.6 Impacto en el sistema (nombres propuestos al Cerebro; verificados contra el diccionario v1.27 y los cortes F1 a F6: ninguno existe)

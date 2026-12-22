@@ -1,10 +1,12 @@
 # AXIA REPSE — F3. Verificación de proveedores (posición de contratante)
 
-Especificación para programación · versión 1.1 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE; la mantiene el Cerebro (C-3). **Aprobaciones del usuario provisionales hasta su revisión final. Segunda etapa del producto (D1):** se programa después de F1, F2, F4, F5 y F6, salvo el catálogo único de proveedores (sección 2), que se programa con F2 porque lo leen F2-4 y la NOM-017.
+Especificación para programación · versión 1.2 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE; la mantiene el Cerebro (C-3). **Aprobaciones del usuario provisionales hasta su revisión final. Segunda etapa del producto (D1):** se programa después de F1, F2, F4, F5 y F6, salvo el catálogo único de proveedores (sección 2), que se programa con F2 porque lo leen F2-4 y la NOM-017.
 
 **Fuentes:** corte F3 (`axia-repse/cortes/Corte - F3 Contratante.md`, VI); registro, D3, D4, D5, D7, D8, F3-1 a F3-7 y F3-R (R1 a R11). **Lee primero** `00-base-comun-axia-repse.md`, `F2-contratos.md` (entidad de contratos) y `F5-materialidad.md` (expediente de las dos posiciones).
 
 **Nota de Cerebro (21/12/2026, C-4), versión 1.1:** CC-1 (10.1) toma la estructura del contrato base del usuario; los Anexos A y B siguen el nuevo formato de F2 (A, aviso de registro; B, servicios, lugares y personal), y CC-2 ajusta sus remisiones a ellos. No cambian las decisiones F3-1 a F3-7.
+
+**Nota de Cerebro (21/12/2026, C-9), versión 1.2:** la cláusula de seguridad para contratistas de Axia Compliance (COMP-CN v1.0, aprobada por el usuario el 21/12/2026) entra completa en 11.1.10 de CC-1 y en A12 de CC-2; PATRON_OBJETO_SOCIAL ya existe. Los textos siguen en la segunda etapa (D1).
 
 **Alcance:** «la Empresa» es la contratante (beneficiaria) y **«el Proveedor»** la prestadora que la Empresa contrata. Catálogo único de proveedores, clasificación del contrato, verificación previa con bloqueo, contrato en posición Contratante y su Anexo REPSE, CFDI recibidos y visto bueno de pago, documentación de cada pago, estado del riesgo, reclamaciones. **El Proveedor no entra a la plataforma ni sube nada (D3):** la Empresa carga lo que recibe. **La plataforma no paga:** el pago se ejecuta fuera.
 
@@ -83,7 +85,7 @@ Cada actividad del contrato (REPSE_CONTRATO_ACTIVIDADES) se liga a una actividad
 
 | Campo | Fuente |
 |---|---|
-| Objeto social y actividad de la Empresa | PATRON_OBJETO_SOCIAL **[DEPENDE AXIA RH, encargo del 20/12/2026; mientras tanto, el acta de la entrevista inicial (ACTA) con su fecha]** y PATRON_ACTIVIDAD |
+| Objeto social y actividad de la Empresa | PATRON_OBJETO_SOCIAL (Axia RH; texto con fecha y archivo del acta) y PATRON_ACTIVIDAD |
 | Cruce automático (R4) | Si la Empresa también es prestadora: ¿la actividad contratada coincide con una de REPSE_ACTIVIDADES de la Empresa? |
 | Coincidencia | Sí · No; con «Sí» del cruce, el análisis es obligatorio |
 | Análisis | Texto del responsable |
@@ -281,12 +283,12 @@ En las condiciones de CS-1, CLIENTE_TIPO_PERSONA se lee como PATRON_TIPO_PERSONA
 | 8.2 | Los gastos a terceros, viáticos, transporte u otros conceptos que EL PRESTADOR requiera para la ejecución de los servicios solo correrán a cargo del CLIENTE si este los autorizó previamente y por escrito. | Ajuste a la posición |
 | 8.3 | EL CLIENTE pagará cada comprobante en el plazo que LAS PARTES acuerden por escrito y, a falta de acuerdo, dentro de los treinta días naturales siguientes a su recepción, salvo lo previsto en la cláusula 6.4. | CC-1 v1.0, 14 |
 | 10.4 | EL CLIENTE, por conducto del responsable del servicio que designó en la CARÁTULA, manifestará cada mes su conformidad con los servicios o sus observaciones dentro de los diez días hábiles siguientes al cierre del mes; si no lo hace, se tendrán por recibidos para efectos de pago. Cada parte conservará esa documentación durante el plazo que exijan las disposiciones fiscales. | A9 |
-| 11.1.10 | [SI existe la cláusula de seguridad para contratistas de Axia Compliance]{{texto de la cláusula de Axia Compliance}}[FIN SI][SI no existe]Hacer que su personal cumpla las reglas de seguridad y salud del CLIENTE que integran el Anexo D y proporcionarle el equipo de protección personal que requiera la actividad.[FIN SI] **[DEPENDE AXIA COMPLIANCE]** | A12 |
+| 11.1.10 | Cláusula de seguridad para contratistas (COMP-CN, puntos 1 a 5): texto completo después de esta tabla | A12 |
 | 11.4 | Si la Secretaría del Trabajo y Previsión Social cancela el registro del PRESTADOR, niega su renovación o elimina una actividad del Anexo A, EL PRESTADOR lo comunicará al CLIENTE dentro de los cinco días hábiles siguientes a aquel en que le sea notificado. Desde la fecha de notificación quedará suspendida la prestación de los servicios afectados, sin responsabilidad para EL CLIENTE, que pagará los servicios recibidos hasta esa fecha. Si dentro de los treinta días naturales siguientes EL PRESTADOR no acredita un registro vigente que ampare esos servicios, EL CLIENTE podrá dar por terminado el CONTRATO respecto de ellos, sin pena convencional ni indemnización. | A7 |
 | 11.5 (se agrega) | Si una autoridad inspecciona al CLIENTE o le requiere información sobre estos servicios, EL PRESTADOR le entregará, dentro de los dos días hábiles siguientes a su solicitud, la lista de las personas trabajadoras que prestan los servicios en el lugar de que se trate, con su número de seguridad social, el contrato vigente y la constancia de su inscripción en el Instituto Mexicano del Seguro Social, y le dará la colaboración que la diligencia requiera. | A8 |
 | 12.1.1 | Pagarle al PRESTADOR los honorarios resultantes de los servicios objeto del presente contrato y los gastos que haya autorizado conforme a la cláusula 8.2. | Ajuste a la posición |
 | 12.1.5 | Entregar al PRESTADOR la información y documentación necesaria para la integración de su expediente como cliente. | CS-1, sin el traslado de responsabilidad al CLIENTE |
-| 12.1.8 | Se omite: F3 no decidió esta obligación a cargo de la Empresa; si procede, la fija la cláusula de Axia Compliance | A12 |
+| 12.1.8 | Se omite: F3 no decidió esta obligación a cargo de la Empresa, y COMP-CN deja fuera los accidentes porque la comunicación de riesgos de la NOM-017 (NOM017-CT) ya pide avisarlos | A12 |
 | 14.2 | Cualquier gasto a terceros no previsto en este CONTRATO requiere la autorización previa y por escrito del CLIENTE. | Ajuste a la posición |
 | 15.2 | Se omite: REPSE_CONTRATO_NO_CONTRATACION es de la posición Prestadora | F2, 1.3 |
 | 16.1 | EL PRESTADOR solo podrá usar el nombre del CLIENTE con fines publicitarios si este lo autoriza previamente y por escrito. | Ajuste a la posición |
@@ -296,9 +298,25 @@ En las condiciones de CS-1, CLIENTE_TIPO_PERSONA se lee como PATRON_TIPO_PERSONA
 | 19.4 | Si EL CLIENTE concluye que los servicios forman parte de su objeto social o de su actividad económica preponderante, podrá dar por terminado el CONTRATO mediante aviso por escrito al PRESTADOR, sin pena convencional ni indemnización. EL CLIENTE pagará los servicios recibidos hasta esa fecha, sin perjuicio de la cláusula 6.4. | CC-1 v1.0, 16 d) |
 | 24.4 | La documentación que EL PRESTADOR entregue contiene datos personales de sus personas trabajadoras. EL CLIENTE los tratará únicamente para verificar el cumplimiento de las obligaciones fiscales, laborales y de seguridad social relacionadas con este CONTRATO y para atender requerimientos de autoridad; los conservará solo durante el plazo que exijan las disposiciones aplicables, y no los transferirá salvo a autoridades competentes. | A11 |
 
+**11.1.10 de CC-1** (COMP-CN con los nombres de este contrato; sustitución fija de la plantilla):
+
+> 11.1.10. Cumplir las siguientes reglas de seguridad en las instalaciones del CLIENTE:
+>
+> 11.1.10.1. **Información de seguridad.** Antes de iniciar los trabajos, EL PRESTADOR recibe del CLIENTE la comunicación escrita con los riesgos de las áreas, las medidas de seguridad y el equipo de protección personal obligatorio. La da a conocer a todo su personal y se asegura de que la cumpla.
+>
+> 11.1.10.2. **Equipo de protección personal.** EL PRESTADOR, como patrón de su personal, le proporciona sin costo el equipo que requieren sus trabajos y el obligatorio en cada área, lo capacita en su uso y se asegura de que lo porte durante toda su permanencia en ellas.
+>
+> 11.1.10.3. **Lista del personal.** Antes de que su personal ingrese, EL PRESTADOR entrega al CLIENTE la lista con el nombre de cada persona y sus constancias de capacitación en el uso del equipo, y la actualiza antes de que ingrese alguien nuevo. Informa a su personal que entrega esos datos al CLIENTE para controlar el acceso y cuidar su seguridad.
+>
+> 11.1.10.4. **Acceso y suspensión.** EL CLIENTE supervisa que se cumplan estas reglas y puede impedir el ingreso o suspender la actividad de quien: a) no porte el equipo obligatorio o lo porte en condiciones que no protejan; b) no esté en la lista; c) presente signos evidentes de estar bajo los efectos del alcohol o de alguna droga; o d) realice actos de violencia o ponga en riesgo a otras personas. La medida dura hasta que se corrija la causa. EL CLIENTE la avisa de inmediato al PRESTADOR, registra la fecha, la hora y la causa, y no practica pruebas de alcohol o drogas al personal del PRESTADOR.
+>
+> 11.1.10.5. **Efectos.** Impedir el ingreso o suspender la actividad es una medida de seguridad, no una sanción laboral: la dirección y la disciplina de su personal corresponden solo al PRESTADOR. El tiempo que dure la medida por una causa del PRESTADOR no genera pago, no es incumplimiento del CLIENTE y no amplía los plazos de los trabajos. EL PRESTADOR responde de que también cumplan estas reglas los subcontratistas que ingresen con autorización del CLIENTE.
+
+**Notas de la cláusula (no se imprimen; valen también para A12).** El texto es de Axia Compliance: aquí no se modifica, solo cambian los nombres de las partes; si cambia allá, el Cerebro lo actualiza. Con el contrato o el Anexo firmado y cargado, COMPLIANCE_CN_FORMA = Contrato y COMPLIANCE_CN_FECHA = la de la firma, sin otra captura ni hoja aparte. La mención de subcontratistas en el punto 5 no autoriza a otra empresa a prestar el servicio especializado: rigen 3.6 y 11.1.2 (en CC-2, A3 y A4).
+
 A3, A4 y A13 no necesitan texto propio: los cubren las cláusulas 3.1 a 3.6, 9.1, 9.3 y 11.1.9 de CS-1.
 
-**Anexos.** A: el aviso de registro que el Proveedor entregó (3.1); si no lo ha entregado, el archivo de la última consulta del padrón, y el texto dice «la consulta del padrón público del registro» en lugar de «el aviso de registro». B: el de F2, con los servicios del Proveedor. No hay Anexo C. D: las reglas de seguridad y salud de la Empresa o, cuando exista, lo que pida la cláusula de Axia Compliance.
+**Anexos.** A: el aviso de registro que el Proveedor entregó (3.1); si no lo ha entregado, el archivo de la última consulta del padrón, y el texto dice «la consulta del padrón público del registro» en lugar de «el aviso de registro». B: el de F2, con los servicios del Proveedor. No hay Anexo C. D: la comunicación escrita de riesgos (NOM017-CT, de Axia NOMs) y las reglas de seguridad y salud que la Empresa entregue.
 
 ### 10.2 CC-2 Anexo REPSE del contratante (vía del contrato del Proveedor)
 
@@ -326,13 +344,23 @@ A3, A4 y A13 no necesitan texto propio: los cubren las cláusulas 3.1 a 3.6, 9.1
 >
 > **A11. Datos personales.** La documentación que el Proveedor entregue contiene datos personales de sus personas trabajadoras. La Empresa los tratará únicamente para verificar el cumplimiento de las obligaciones fiscales, laborales y de seguridad social relacionadas con este contrato y para atender requerimientos de autoridad; los conservará solo durante el plazo que exijan las disposiciones aplicables, y no los transferirá salvo a autoridades competentes.
 >
-> **A12. Seguridad para contratistas.** [SI existe la cláusula de seguridad para contratistas de Axia Compliance]{{texto de la cláusula de Axia Compliance}}[FIN SI][SI no existe]El personal del Proveedor cumplirá las reglas de seguridad y salud que la Empresa le entregue por escrito para sus instalaciones, que se agregan como anexo de este contrato.[FIN SI] **[DEPENDE AXIA COMPLIANCE]**
+> **A12. Seguridad en las instalaciones de la Empresa.**
+>
+> A12.1. **Información de seguridad.** Antes de iniciar los trabajos, el Proveedor recibe de la Empresa la comunicación escrita con los riesgos de las áreas, las medidas de seguridad y el equipo de protección personal obligatorio. La da a conocer a todo su personal y se asegura de que la cumpla.
+>
+> A12.2. **Equipo de protección personal.** El Proveedor, como patrón de su personal, le proporciona sin costo el equipo que requieren sus trabajos y el obligatorio en cada área, lo capacita en su uso y se asegura de que lo porte durante toda su permanencia en ellas.
+>
+> A12.3. **Lista del personal.** Antes de que su personal ingrese, el Proveedor entrega a la Empresa la lista con el nombre de cada persona y sus constancias de capacitación en el uso del equipo, y la actualiza antes de que ingrese alguien nuevo. Informa a su personal que entrega esos datos a la Empresa para controlar el acceso y cuidar su seguridad.
+>
+> A12.4. **Acceso y suspensión.** La Empresa supervisa que se cumplan estas reglas y puede impedir el ingreso o suspender la actividad de quien: a) no porte el equipo obligatorio o lo porte en condiciones que no protejan; b) no esté en la lista; c) presente signos evidentes de estar bajo los efectos del alcohol o de alguna droga; o d) realice actos de violencia o ponga en riesgo a otras personas. La medida dura hasta que se corrija la causa. La Empresa la avisa de inmediato al Proveedor, registra la fecha, la hora y la causa, y no practica pruebas de alcohol o drogas al personal del Proveedor.
+>
+> A12.5. **Efectos.** Impedir el ingreso o suspender la actividad es una medida de seguridad, no una sanción laboral: la dirección y la disciplina de su personal corresponden solo al Proveedor. El tiempo que dure la medida por una causa del Proveedor no genera pago, no es incumplimiento de la Empresa y no amplía los plazos de los trabajos. El Proveedor responde de que también cumplan estas reglas los subcontratistas que ingresen con autorización de la Empresa.
 >
 > **A13. Vigencia y prórroga.** Los servicios se prestarán del {{REPSE_CONTRATO_INICIO}} al {{REPSE_CONTRATO_FIN}}. Solo podrán prorrogarse mediante convenio por escrito firmado por ambas partes antes de su término.
 >
 > Este anexo se firma en la fecha de la última firma. Firmas de ambas partes.
 
-**Anexos A y B:** los de CC-1, con las denominaciones de este anexo. En el B se omite la contraprestación, que rige el contrato del Proveedor.
+**Anexos A y B:** los de CC-1, con las denominaciones de este anexo. La comunicación escrita de riesgos y las reglas de seguridad se entregan por separado, antes de iniciar los trabajos (A12.1). En el B se omite la contraprestación, que rige el contrato del Proveedor.
 
 Convenios de prórroga, Anexo B actualizado y terminación: los de F2 (CS-3 a CS-6), con el Proveedor como EL PRESTADOR y la Empresa como EL CLIENTE. En CS-3 y CS-6, la declaración I la hace el Proveedor con sus datos REPSE_PROVEEDOR_*, y la II, la Empresa con su nueva verificación (3.4).
 
@@ -349,7 +377,6 @@ Convenios de prórroga, Anexo B actualizado y terminación: los de F2 (CS-3 a CS
 | VII.5 Criterio oficial sobre servicios que requieren registro | Pregunta F3-1 con «No sé» como especializado |
 | VII.6 Momento de la documentación para deducir | Marca «Deducción en riesgo» sin afirmar el momento |
 | VII.7 LSS 15-A y Ley del INFONAVIT 29 Bis literales | Sin efecto en las reglas |
-| VII.8 Cláusula de seguridad para contratistas | A12 en su forma alternativa |
 
 ---
 
@@ -374,6 +401,8 @@ Convenios de prórroga, Anexo B actualizado y terminación: los de F2 (CS-3 a CS
 | 15 | Empresa sin Axia REPSE con contratista en la NOM-017 | Proveedor en REPSE_PROVEEDORES con razón social, RFC y folio, sin verificación |
 | 16 | Generar CC-1 | Estructura de CS-1 con las sustituciones de 10.1; sin 3.7, 12.1.8, 15.2 ni Anexo C; las demás conservan su número |
 | 17 | Generar CC-1 sin aviso entregado por el Proveedor | Anexo A con la última consulta del padrón |
+| 18 | Generar CC-1 y CC-2 | 11.1.10 y A12 con los cinco puntos de COMP-CN y los nombres de las partes de cada documento; en ninguno aparece «el Contratista» |
+| 19 | Cargar CC-1 firmado de un contratista de la NOM-017 | COMPLIANCE_CN_FORMA = Contrato con la fecha de firma; no se pide la hoja aparte |
 
 ---
 
@@ -384,6 +413,7 @@ Convenios de prórroga, Anexo B actualizado y terminación: los de F2 (CS-3 a CS
 | REPSE_PROVEEDOR_DOMICILIO (**nueva**) | Del proveedor | Texto por campos | Obligatoria para generar CC-1 o CC-2 | Declaración A1 |
 | REPSE_PROVEEDOR_REP_NOMBRE, REPSE_PROVEEDOR_REP_CARACTER (**nuevas**) | Del proveedor | Texto | Obligatorias con persona moral para generar CC-1 o CC-2 | Carátula y firma |
 
+- **Desde la versión 1.2 (C-9),** al cargar CC-1 o CC-2 firmado se llenan COMPLIANCE_CN_FORMA y COMPLIANCE_CN_FECHA (Axia Compliance). Sin variables nuevas.
 - **Desde la versión 1.1 (C-4),** CC-1 usa también REPSE_CONTRATO_OBJETO, REPSE_CONTRATO_CONCEPTO_FACTURA, REPSE_CONTRATO_MODALIDAD_PAGO, REPSE_CONTRATO_LUGAR_FIRMA, REPSE_CONTRATO_ANEXO_B_FECHA, REPSE_CONTRATO_SERVICIO_PRECIO y REPSE_CONTRATO_COTIZACION (F2, Impacto) y PATRON_ACTA_DATOS y REP_PODER_DATOS (Axia RH). REPSE_PROVEEDOR_VERIFICACIONES suma el aviso entregado por el Proveedor. Sin variables nuevas del Proveedor.
 - **Por qué:** el corte F3 fijó la estructura del Anexo y del contrato, pero no los datos que necesita su carátula y su firma; sin ellos no se pueden generar. **Pedirlas al diccionario por encargo a Axia Plataforma** (las registra el Cerebro); verificadas contra el diccionario v1.27 y los cortes: no existen.
 - **Las demás variables** son las del corte F3, VI.9, ya propuestas en el encargo a Axia Plataforma del 20/12/2026.

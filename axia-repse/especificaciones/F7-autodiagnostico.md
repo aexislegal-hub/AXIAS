@@ -1,8 +1,10 @@
 # AXIA REPSE — F7. Autodiagnóstico de servicios u obras especializados
 
-Especificación para programación · versión 1.1 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
+Especificación para programación · versión 1.2 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
 
-**Fuentes:** corte del autodiagnóstico (`axia-repse/cortes/Corte - Autodiagnóstico.md`, VI, con la nota de Cerebro del 20/12/2026); registro, D6, AD-1 a AD-4, AD-R (R1 a R10), C-2, F3-R (R9); especificación del autodiagnóstico de Axia NOMs (`axia-noms/autodiagnostico/Autodiagnóstico NOMs - Pantallas, informe y aviso de privacidad.md`), cuyo motor se reutiliza. **Lee primero** esa especificación de Axia NOMs y, de esta línea, `00-base-comun-axia-repse.md` (tablas).
+**Fuentes:** corte del autodiagnóstico (`axia-repse/cortes/Corte - Autodiagnóstico.md`, VI, con la nota de Cerebro del 20/12/2026); registro, D6, AD-1 a AD-4, AD-R (R1 a R10), C-2, F3-R (R9); especificación del autodiagnóstico de Axia NOMs v1.0 (`axia-noms/especificaciones/Autodiagnóstico NOMs - Especificación para programación.md`), cuyo motor se reutiliza; aviso integral, en `axia-noms/autodiagnostico/Autodiagnóstico NOMs - Pantallas, informe y aviso de privacidad.md`, 3.2. **Lee primero** esa especificación de Axia NOMs y, de esta línea, `00-base-comun-axia-repse.md` (tablas).
+
+**Nota de Cerebro (21/12/2026, C-8), versión 1.2:** atiende dos encargos de Axia NOMs: el aviso simplificado lleva el domicilio de AEXIS (6), las citas remiten a la especificación del autodiagnóstico NOMs v1.0 y se adoptan sus mejoras del motor común (1.1). No cambian AD-1 a AD-4 ni el banco de preguntas.
 
 **Alcance:** producto **público y gratuito de AEXIS, separado de la línea** (D6): cuestionario sin cuenta con tres rutas, resultado gratuito sin datos, informe en PDF por correo, aviso de privacidad del prospecto y plan de arranque cuando el prospecto contrata Axia REPSE. **Es el único documento de la línea con membrete de AEXIS.** Prioridad C.
 
@@ -10,11 +12,24 @@ Especificación para programación · versión 1.1 · 21/12/2026 · Hilo «Redac
 
 ## 1. Motor común con Axia NOMs
 
-- Mismo motor, pantallas (1.1 a 1.7), envío del informe, aviso y conservación que el autodiagnóstico de Axia NOMs, con los cambios de esta especificación (AD-2).
+- Mismo motor, pantallas (sus secciones 3.1 a 3.7), envío del informe (4.0 y 6.2), aviso (3.6) y conservación (8) que el autodiagnóstico de Axia NOMs, con los cambios de esta especificación (AD-2).
 - **Registro común del prospecto** con AUTODIAG_PRODUCTO = REPSE (NOMs · REPSE). **[DEPENDE PLATAFORMA, encargo del 20/12/2026]**
-- Las variables AUTODIAG_PROSPECTO, AUTODIAG_RESPUESTAS, AUTODIAG_CONTACTO_COMERCIAL, AUTODIAG_FECHA, AUTODIAG_NOMBRE, AUTODIAG_EMPRESA, AUTODIAG_CORREO, AUTODIAG_AVISO_VERSION y AUTODIAG_AVISO_URL valen para los dos productos. AUTODIAG_PROSPECTO suma la aceptación expresa (Sí · No aplica) con fecha y hora cuando RP02 = Persona física.
-- **Enlaces de Axia NOMs** (pregunta I-T-1 y NOM-017, contratista de tipo «Servicios u obras especializadas») abren este autodiagnóstico con RP01 = «Contrata servicios u obras especializados de otras empresas» preseleccionada (R8). **[DEPENDE AXIA NOMs, encargo del 20/12/2026]**
-- Cada respuesta se guarda con REPSE_AUTODIAG_BANCO_VERSION; el informe es un PDF con huella que no se regenera con otra versión (R9, RR10).
+- Las variables AUTODIAG_PROSPECTO, AUTODIAG_RESPUESTAS, AUTODIAG_CONTACTO_COMERCIAL, AUTODIAG_FECHA, AUTODIAG_NOMBRE, AUTODIAG_EMPRESA, AUTODIAG_CORREO, AUTODIAG_AVISO_VERSION y AUTODIAG_AVISO_URL valen para los dos productos; las dos últimas se guardan por producto, porque cada aviso tiene texto propio. También son comunes AUTODIAG_ENVIO_ESTADO, AUTODIAG_ENVIO_FECHA y AUTODIAG_LIMITE_DIARIO. AUTODIAG_PROSPECTO suma la aceptación expresa (Sí · No aplica) con fecha y hora cuando RP02 = Persona física.
+- **Enlaces de Axia NOMs** (pregunta I-T-1 y NOM-017, contratista de tipo «Servicios u obras especializadas») abren este autodiagnóstico con RP01 = «Contrata servicios u obras especializados de otras empresas» preseleccionada (R8). No pasan respuestas ni datos. Atendido por Axia NOMs el 21/12/2026.
+- Al enviar, las respuestas se guardan con REPSE_AUTODIAG_BANCO_VERSION; el informe es un PDF con huella que no se regenera con otra versión (R9, RR10).
+
+### 1.1 Mejoras del motor común de Axia NOMs (su sección 1)
+
+| De Axia NOMs | En F7 | Cómo queda |
+|---|---|---|
+| E-5 Domicilio en el aviso simplificado | **Se adopta** (obligatorio) | Sección 6. Sin AEXIS_RAZON_SOCIAL, AEXIS_DOMICILIO, AEXIS_CORREO_DATOS y AUTODIAG_AVISO_URL, el formulario no se publica |
+| E-7 Nota cuando «No sé» no mueve el color | **Se adopta** para S3, S4 y S5 | Informe, apartado 4 |
+| E-10 Título de cada hallazgo | **Se adopta** para RP08, S1, S2 y S5, que no lo tenían | RR6 |
+| E-12 No guardar respuestas si no se pide el informe | **Se adopta** | Las respuestas viven en el navegador hasta «Enviar informe»; antes no llega nada al servidor. Evita, además, tratar datos patrimoniales de una persona física sin su aceptación expresa |
+| E-13 PDF en el servidor | **Se adopta** | Misma excepción a la impresión del navegador que en Axia NOMs |
+| E-14 Completar los hallazgos con peso 1 | **Se adopta** | RR6: un resultado que no es verde nunca dice «No encontramos hallazgos graves» |
+| E-15 Lista de prospectos y límites contra el abuso | **Se adopta** (es el mismo registro) | Secciones 6.1 a 6.3 de Axia NOMs, con filtro por producto |
+| E-1 a E-4, E-6, E-8, E-9 y E-11; tope de 40 preguntas | No se adoptan | Son propias de las normas o de los centros de trabajo. El estado inicial al contratar ya lo fija AD-4 |
 
 ---
 
@@ -179,11 +194,23 @@ Columnas: clave · texto para el prospecto · opciones · se muestra si · peso 
 - **RR3. Peso 2:** Falta, No sabe o Declarado sin evidencia ponen el área en **ámbar**. **Peso 1:** dos o más respuestas no acreditables de peso 1 en un área la ponen en ámbar.
 - **RR4.** Área **verde** si no cae en RR2 ni RR3.
 - **RR5. Señales rojas** (resultado general en rojo aunque todas las áreas estén en verde): RP08 = Venció o lo cancelaron; A2 = Algunos no o No sé; E6 distinto de «Sí, siempre»; S1 o S2 en Sí o No sé; K3 en No o No sé. RP08 = «Venció, pero presenté la renovación a tiempo» **no** es señal roja (D8): pone el área A en ámbar.
-- **RR6. Hallazgos principales (3 a 5):** primero las señales rojas; luego las preguntas de peso 3 en Falta o No sabe en este orden de áreas: Registro, Personal y evidencia del servicio, Lo que su cliente necesita, Contratos, Informes, Preparación; luego las de peso 3 Declarado sin evidencia; si no se juntan tres, se completan con peso 2; si no hay ninguno, el informe dice que no se encontraron hallazgos graves. Con S5 = Sí, el primer hallazgo es revisar los plazos abiertos de esa actuación.
+- **RR6. Hallazgos principales (3 a 5):** primero las señales rojas; luego las preguntas de peso 3 en Falta o No sabe en este orden de áreas: Registro, Personal y evidencia del servicio, Lo que su cliente necesita, Contratos, Informes, Preparación; luego las de peso 3 Declarado sin evidencia; luego, RP08 = «Venció, pero presenté la renovación a tiempo»; si no se juntan tres, se completan solo hasta tres con peso 2 y, si aún faltan, con peso 1 (no acreditables, en el mismo orden de áreas). Máximo cinco. Con S5 = Sí, el primer hallazgo es revisar los plazos abiertos de esa actuación.
+  - Si no hay ninguno, el informe dice que no se encontraron hallazgos graves. **Garantía:** eso solo ocurre con resultado verde.
+  - **Ruta Ambas:** la regla se aplica por separado a cada parte del informe. **Ruta Orientación:** no hay hallazgos; el informe lleva el texto de RR8 (sección 5).
+  - **Textos de los hallazgos que no vienen de una pregunta con columna «Hallazgo»:**
+
+    | Origen | Hallazgo | Evidencia que pediría | Fundamento |
+    |---|---|---|---|
+    | RP08 = Venció o lo cancelaron | Presta servicios especializados sin registro vigente: se sanciona con multa y su cliente no puede deducir el pago ni acreditar el IVA | Aviso de registro vigente | LFT 13, 15 y 1004-C; LISR 27 fr. V; LIVA 5o. fr. II |
+    | RP08 = Venció, pero presenté la renovación a tiempo | Su registro venció y la renovación sigue en trámite: mientras no se resuelva, necesita probar que la presentó a tiempo | Acuse de la renovación con folio de ingreso y fecha | Disposiciones, Décimo Sexto (mod. 2024) |
+    | S1 en Sí o No sé | Personas que no son trabajadoras de su empresa pueden estar ejecutando el mismo servicio: la autoridad puede verlo como subcontratación de personal | Lista del personal que presta cada servicio, con su contrato y su alta en el IMSS | LFT 12 y 13 |
+    | S2 en Sí o No sé | Un servicio puede formar parte de la actividad principal o del objeto social de su cliente: en ese caso no puede prestarse como especializado | Constancia de situación fiscal u objeto social del cliente, con fecha | LFT 13; Disposiciones, Décimo Quinto |
+    | S5 en Sí | Recibió una visita o un requerimiento en los últimos doce meses: revise primero si tiene plazos abiertos | Documento notificado, respuesta y acuse | Disposiciones, Décimo Quinto; RGITAS 36 |
+
 - **RR7. Resultado general:** rojo si hay un área roja o una señal roja; ámbar si hay un área ámbar; verde en otro caso.
 - **RR8. Orientación:** OR2 en Sí o No sé → «Lo que describe parece subcontratación de personal, que la ley prohíbe aunque haya registro» (rojo, con el texto de la sección 5, apartado 7). Si no: OR1 = Sí, OR3 = No y OR4 = Sí → «Probablemente necesita registro»: rojo si OR5 = Sí, ámbar si OR5 = No. OR3 = Sí → «Ese servicio no puede prestarse como servicio especializado a esa empresa» (rojo si OR5 = Sí, ámbar si no). En otro caso → «Con sus respuestas no identificamos que necesite registro; si presta servicios a otras empresas, revíselo con un especialista» (gris).
 - **RR9. Ruta Ambas:** dos resultados generales (prestadora y contratante) y uno combinado con RR7.
-- **RR10.** Cada respuesta se guarda con REPSE_AUTODIAG_BANCO_VERSION; el informe no se regenera con otra versión.
+- **RR10.** Al enviar, cada respuesta se guarda con REPSE_AUTODIAG_BANCO_VERSION; quien ya empezó termina con la versión con que empezó; el informe no se regenera con otra versión.
 
 **Áreas** (para los conteos): A Registro · B Contratos · C Informes al IMSS y al INFONAVIT · D Lo que su cliente necesita para deducir · E Personal y evidencia del servicio · F Preparación para una visita · K Sus proveedores (solo rutas Contratante y Ambas). Las preguntas del perfil y las señales no forman área.
 
@@ -191,7 +218,9 @@ Columnas: clave · texto para el prospecto · opciones · se muestra si · peso 
 
 ## 5. Informe
 
-PDF con membrete de AEXIS (AEXIS_MEMBRETE), generado con las respuestas guardadas y la versión del banco.
+PDF con membrete de AEXIS (AEXIS_MEMBRETE), generado **en el servidor** con las respuestas guardadas y la versión del banco. Archivo: «Autodiagnostico de servicios especializados - {{AUTODIAG_FECHA}}.pdf».
+
+**Ruta Orientación:** los apartados 3 a 6 no se imprimen; en su lugar va el texto de REPSE_AUTODIAG_ORIENTACION. Los demás se renumeran.
 
 **Correo** (a nombre de AEXIS, con AEXIS_CORREO_RESPUESTAS como dirección de respuesta; notificaciones 8.5, regla 7). **Asunto:** Su autodiagnóstico de servicios especializados (REPSE). **Cuerpo:** {{AUTODIAG_NOMBRE}}: le enviamos el informe del autodiagnóstico que respondió el {{AUTODIAG_FECHA}} para {{AUTODIAG_EMPRESA}}. En él encontrará sus principales hallazgos y lo que pediría la autoridad en cada uno. Si quiere revisarlo con nosotros, responda este correo. Adjunto: informe en PDF.
 
@@ -200,7 +229,7 @@ PDF con membrete de AEXIS (AEXIS_MEMBRETE), generado con las respuestas guardada
 1. **Cómo leer este informe** (texto fijo): Este informe resume lo que usted respondió sobre una razón social. Le dice, en cada punto que revisa la autoridad, si podría mostrar la evidencia que pediría. No es un dictamen ni una opinión legal: se basa en sus respuestas; no revisa documentos ni consulta el padrón público del registro. Los colores significan: **Verde:** podría acreditar lo que revisamos. **Ámbar:** cumple en parte o lo hace sin documento que lo pruebe. **Rojo:** falta algo que la autoridad revisa primero, o no sabe si lo tiene. Este resultado vale solo para la razón social que evaluó; si su grupo tiene varias, evalúe cada una por separado. [SI RP01 = Las dos cosas] El informe tiene dos partes: como prestadora y como contratante. [FIN SI]
 2. **Resultado general** (texto de 2.3).
 3. **Resultado por área:** Registro · Contratos · Informes al IMSS y al INFONAVIT · Lo que su cliente necesita para deducir · Personal y evidencia del servicio · Preparación para una visita [· Sus proveedores]. Orden: rojo, ámbar, verde.
-4. **Sus principales hallazgos** (RR6): título (lo que falta, de la columna «Hallazgo»), por qué importa, lo que pediría la autoridad (columna «Evidencia»), fundamento; con las notas de Axia NOMs para «Sí, pero no tengo el documento» y «No sé». [SI ninguno] No encontramos hallazgos graves en lo que nos respondió. [FIN SI]
+4. **Sus principales hallazgos** (RR6): título (lo que falta, de la columna «Hallazgo»), por qué importa, lo que pediría la autoridad (columna «Evidencia»), fundamento; con las notas de Axia NOMs (4.4) para «Sí, pero no tengo el documento» y «No sé». [SI ninguno] No encontramos hallazgos graves en lo que nos respondió. [FIN SI] [SI S3, S4 o S5 en No sé] **Por confirmar.** Nos dijo que no sabe {{lista: «si algún cliente es de su mismo grupo» · «si factura servicios antes de prestarlos o sin un resultado que quede en manos del cliente» · «si recibió una visita, notificación o requerimiento en los últimos doce meses»}}. Confírmelo: cambia la prioridad de lo que tiene que atender. [FIN SI]
 5. [SI RP09 con mes] **Su renovación:** Su registro vence en {{REPSE_AUTODIAG_VENCIMIENTO}}. Puede presentar la renovación de {{REPSE_AUTODIAG_VENTANA_INICIO}} a {{REPSE_AUTODIAG_VENTANA_FIN}}; le recomendamos hacerlo en el primer mes, para que la resolución llegue antes del vencimiento. Si no la presenta en ese plazo, el registro se cancela y tendría que inscribirse de nuevo. [FIN SI]
 6. **Lo que se comprueba en las entrevistas** (texto fijo, R6; solo rutas Prestadora y Ambas): En una inspección, la autoridad entrevista por separado a una parte de su personal; con {{RP04}} personas, la muestra puede ser de {{REPSE_AUTODIAG_MUESTRA}}. Pregunta quién le paga y cuántos recibos recibe, quién le da instrucciones, de quién es el equipo que usa, dónde trabaja y si ha firmado con otras empresas. Las respuestas deben coincidir con sus contratos, su nómina y la asignación de cada persona. **No prepare respuestas para su personal:** la autoridad lo lee como influencia en la diligencia y, si lo dicho no coincide con los hechos, como indicio de simulación. Lo que hay que corregir son los hechos.
 7. [SI E6 ≠ «Sí, siempre», OR2 en Sí o No sé, S1 en Sí o No sé, o K8 ≠ «Sí»] **Subcontratación de personal** (texto fijo, R7): La ley prohíbe poner personal a disposición de otra empresa para que trabaje bajo su dirección, aunque se tenga registro. No se corrige cambiando los contratos: la salida es que el cliente contrate directamente a ese personal, o que su empresa preste un servicio especializado real, con su propia dirección, su equipo y su responsabilidad sobre el resultado. [FIN SI]
@@ -214,19 +243,19 @@ PDF con membrete de AEXIS (AEXIS_MEMBRETE), generado con las respuestas guardada
 
 ## 6. Aviso de privacidad del prospecto
 
-El de Axia NOMs (3.1 y 3.2 de su especificación), sin modificar aquel documento, con estos cambios:
+El de Axia NOMs, sin modificar sus documentos: el simplificado es la sección 3.6 de su especificación v1.0; el integral, la 3.2 de «Pantallas, informe y aviso de privacidad», que ya lleva el domicilio. Con estos cambios:
 
 - **Nombre:** «Aviso de privacidad integral del autodiagnóstico de servicios u obras especializados».
 - **Apartado 2, b):** «Respuestas del autodiagnóstico sobre su empresa, con la fecha y la hora en que se dieron. Si usted es persona física con actividad empresarial, algunas respuestas se refieren a su situación fiscal y de seguridad social; para tratarlas le pedimos su aceptación expresa en el formulario.» Se suprime «Las respuestas del autodiagnóstico se refieren al centro de trabajo y no a personas.»
 - **Apartado 7:** igual («Si su empresa contrata a AEXIS, las respuestas pasan a formar parte del servicio contratado…»).
-- **Aviso simplificado:** «{{AEXIS_RAZON_SOCIAL}} usará su nombre, empresa, correo y teléfono para enviarle el informe de este autodiagnóstico y, si no lo rechaza abajo, para ofrecerle sus servicios. Sus respuestas sobre su empresa sirven para preparar el informe. No le pedimos datos sensibles ni datos de sus trabajadores. Consulte el aviso de privacidad integral en {{AUTODIAG_AVISO_URL}}.»
+- **Aviso simplificado:** «{{AEXIS_RAZON_SOCIAL}}, con domicilio en {{AEXIS_DOMICILIO}}, usará su nombre, empresa, correo y teléfono para enviarle el informe de este autodiagnóstico y, si no lo rechaza abajo, para ofrecerle sus servicios. Sus respuestas sobre su empresa sirven para preparar el informe. No le pedimos datos sensibles ni datos de sus trabajadores. Consulte el aviso de privacidad integral en {{AUTODIAG_AVISO_URL}}.»
 - **Casilla de aceptación expresa:** **[DEPENDE corte, VII.1: LFPDPPP 2025]** se programa; si se confirma que no es necesaria, se retira sin otro cambio.
 
 ---
 
 ## 7. Plan de arranque al contratar (AD-4)
 
-Cuando el prospecto contrata Axia REPSE dentro del plazo de conservación (12 meses) y la Empresa lo vincula con su cuestionario:
+Cuando el prospecto contrata Axia REPSE dentro del plazo de conservación (12 meses), Consultoría AEXIS vincula a mano su cuestionario con la Empresa. El sistema puede sugerir coincidencias por correo o nombre, pero nunca vincula solo (Axia NOMs, 7):
 
 - **Cada respuesta distinta de «Sí, y lo puedo mostrar»** se vuelve un pendiente inicial de la función de la columna «Pasa a», con estado **«Declarado sin evidencia»** (si respondió «Sí, pero no tengo el documento») o **«Por revisar»** (cualquier otra).
 - **Las respuestas «Sí, y lo puedo mostrar»** se vuelven una tarea «Carga la evidencia de lo que nos dijiste que tienes», sin estado de cumplimiento.
@@ -240,7 +269,8 @@ Cuando el prospecto contrata Axia REPSE dentro del plazo de conservación (12 me
 
 ## 8. Conservación y accesos
 
-- CONSERVACION_AUTODIAG_PROSPECTO: 12 meses desde el envío del informe (bitácora y conservación v1.5, 4.3). No alcanza lo que pasó a la línea por el plan de arranque, que sigue la conservación de la función a la que pasó.
+- **Antes de «Enviar informe» no se guarda nada en el servidor:** ni respuestas ni datos de contacto a medio llenar. Se puede contar cuántas personas empiezan y terminan, sin identificarlas.
+- CONSERVACION_AUTODIAG_PROSPECTO: 12 meses desde AUTODIAG_ENVIO_FECHA; si nunca se entregó, desde la solicitud (bitácora y conservación v1.5, 4.3). No alcanza lo que pasó a la línea por el plan de arranque, que sigue la conservación de la función a la que pasó.
 - Respuestas e informes: solo Administración AEXIS y Consultoría AEXIS (reportes comerciales separados por AUTODIAG_PRODUCTO).
 - AUTODIAG_CONTACTO_COMERCIAL = «No» si el prospecto lo pide después de recibir el informe; el informe y la conservación siguen.
 
@@ -301,10 +331,18 @@ No se crean variables de empresa, organigrama ni alta.
 | 11 | Enlace desde la NOM-017 | Ruta Contratante preseleccionada |
 | 12 | RP04 = 80 | Muestra estimada de 40 (50 %) |
 | 13 | Prospecto contrata a los 14 meses | Sin plan de arranque |
+| 14 | Cierra la página en el resultado gratuito | No queda nada en el servidor |
+| 15 | F2 y F3 (peso 1, área F) en No; lo demás acreditable | Área F y resultado general en ámbar; las dos salen como hallazgos |
+| 16 | RP08 = Venció, pero presenté la renovación a tiempo, con todo lo demás acreditable | Ámbar; hallazgo de la renovación en trámite; no dice «No encontramos hallazgos graves» |
+| 17 | S1 en No sé, con todo lo demás acreditable | Rojo; hallazgo de S1 |
+| 18 | S5 en No sé | Nota «Por confirmar»; no mueve el color |
+| 19 | Falta AEXIS_DOMICILIO | El formulario no se publica |
+| 20 | Ruta Orientación en rojo | Informe con el texto de RR8, sin apartados 3 a 6 |
 
 ---
 
 ## Impacto en el sistema
 
 - **Sin variables nuevas** respecto del corte del autodiagnóstico (VI.6), salvo **T1_MIN_PESOS y T1_MAX_PESOS**, que se nombran explícitamente (el corte decía «y sus pesos»); son calculadas, no se capturan. Registro por encargo a Axia Plataforma junto con las de VI.6.
+- **Versión 1.2 (C-8):** sin variables nuevas de esta línea; usa AUTODIAG_ENVIO_ESTADO, AUTODIAG_ENVIO_FECHA y AUTODIAG_LIMITE_DIARIO, que Axia NOMs ya pidió a Axia Plataforma. Textos nuevos del informe: cinco hallazgos (RR6) y la nota «Por confirmar» (apartado 4).
 - **Se precisan:** el estado gris de la ruta Orientación en la pantalla de resultado; la tarea de carga para las respuestas «Sí, y lo puedo mostrar» al contratar (sin estado de cumplimiento); los textos de las secciones 1, 9 y 10 del informe, redactados aquí (pendiente VII.7 del corte).

@@ -1,10 +1,12 @@
 # Especificaciones para programación — Axia REPSE
 
-Versión 1.2 de la base común, F1, F4, F5 y F6; 1.4 de F2; 1.1 de F3 y F7 (21/12/2026) · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final** (instrucciones del proyecto, sección 12). Las redacta el hilo a partir de las decisiones integradas por el Cerebro (registro, mapa y cortes de `axia-repse/`); el Cerebro las integra y, desde entonces, las mantiene.
+Versión 1.3 de la base común, F1, F4, F5 y F6; 1.5 de F2; 1.2 de F3 y F7 (21/12/2026) · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final** (instrucciones del proyecto, sección 12). Las redacta el hilo a partir de las decisiones integradas por el Cerebro (registro, mapa y cortes de `axia-repse/`); el Cerebro las integra y, desde entonces, las mantiene.
 
 **Nota de Cerebro (21/12/2026, C-4).** El modelo de contrato de la prestadora (CS-1) es ahora el contrato base del usuario, aprobado por él. F2 lo transcribe completo; F3 lo refleja en CC-1, y la base común, F1, F4, F5 y F6 ajustan sus remisiones a cláusulas y anexos. Las decisiones de cada función no cambian.
 
 **Nota de Cerebro (21/12/2026, C-5).** El usuario eliminó el Anexo REPSE de la prestadora (CS-2): el contrato que impone un Cliente se carga y se revisa, sin anexo. Los textos de la contratante (CC-1 y CC-2) son de la segunda etapa (D1) y no se programan ni se revisan ahora.
+
+**Nota de Cerebro (21/12/2026, C-7 a C-9).** Encargos de otras líneas atendidos: la asignación de personas a contratos se lee de Axia RH y se retira la captura provisional; las entregas al Cliente cumplen el aviso de privacidad (F4, 4.5); el autodiagnóstico adopta las mejoras del motor de Axia NOMs (F7, 1.1); la cláusula de seguridad para contratistas entra en los textos de la contratante (F3, 10; segunda etapa). No cambia ningún texto del contrato ni de los convenios de la prestadora.
 
 ## Orden de lectura
 
@@ -17,14 +19,14 @@ Versión 1.2 de la base común, F1, F4, F5 y F6; 1.4 de F2; 1.1 de F3 y F7 (21/1
 
 | Archivo | Función | Prioridad | Versión | Orden de programación | Depende de |
 |---|---|---|---|---|---|
-| `00-base-comun-axia-repse.md` | Base común de la línea | — | 1.2 | 1 | Axia Plataforma (usuarios, notificaciones, calendario, plan anual, conservación, firma) |
-| `F1-registro.md` | F1. Registro REPSE de la Empresa prestadora | A | 1.2 | 2 | Axia RH (F1-1, F1-2) |
-| `F2-contratos.md` | F2. Contratos de servicios especializados (entidad única, dos posiciones; modelo y convenios de la prestadora) | A | 1.4 | 3 | F1; Axia RH (F2-9, F2-2, variables CLIENTE_); catálogo de proveedores de F3 (sección 2) |
-| `F4-obligaciones-periodicas.md` | F4. Carga mensual, ICSOE y SISUB, paquete por Cliente y mes de cobro | A | 1.2 | 4 | F2; Axia RH (P2; mientras tanto, asignación provisional); Axia Plataforma (F-4, F-5) |
-| `F5-materialidad.md` | F5. Expediente por contrato y mes, dos posiciones | A | 1.2 | 5 | F2, F4 |
-| `F6-inspecciones.md` | F6. Variantes del expediente, tablero de preparación, diligencias, carpetas | B | 1.2 | 6 | F1 a F5; Axia CYA, Axia RH (P11), Axia NOMs |
-| `F3-contratante.md` | F3. Verificación de proveedores (posición de contratante; segunda etapa, D1) | A | 1.1 | 7 (el catálogo de proveedores, con F2) | F2, F5; Axia RH (PATRON_OBJETO_SOCIAL); Axia Compliance (cláusula de contratistas) |
-| `F7-autodiagnostico.md` | F7. Autodiagnóstico público y gratuito (D6) | C | 1.1 | Independiente; reutiliza el motor de Axia NOMs | Axia Plataforma (AUTODIAG_PRODUCTO); Axia NOMs (enlaces) |
+| `00-base-comun-axia-repse.md` | Base común de la línea | — | 1.3 | 1 | Axia Plataforma (usuarios, notificaciones, calendario, plan anual, conservación, firma) |
+| `F1-registro.md` | F1. Registro REPSE de la Empresa prestadora | A | 1.3 | 2 | Axia RH (F1-1, F1-2: atendidos) |
+| `F2-contratos.md` | F2. Contratos de servicios especializados (entidad única, dos posiciones; modelo y convenios de la prestadora) | A | 1.5 | 3 | F1; Axia RH (F2-9, F2-2, variables CLIENTE_: atendidos); catálogo de proveedores de F3 (sección 2) |
+| `F4-obligaciones-periodicas.md` | F4. Carga mensual, ICSOE y SISUB, paquete por Cliente y mes de cobro | A | 1.3 | 4 | F2; Axia RH (ASIGNACION_CONTRATOS; datos del aviso de privacidad, pendientes); Axia Plataforma (F-4, F-5) |
+| `F5-materialidad.md` | F5. Expediente por contrato y mes, dos posiciones | A | 1.3 | 5 | F2, F4 |
+| `F6-inspecciones.md` | F6. Variantes del expediente, tablero de preparación, diligencias, carpetas | B | 1.3 | 6 | F1 a F5; Axia CYA, Axia RH (P11), Axia NOMs |
+| `F3-contratante.md` | F3. Verificación de proveedores (posición de contratante; segunda etapa, D1) | A | 1.2 | 7 (el catálogo de proveedores, con F2) | F2, F5; Axia RH (PATRON_OBJETO_SOCIAL: atendido); Axia Compliance (cláusula de contratistas: atendido) |
+| `F7-autodiagnostico.md` | F7. Autodiagnóstico público y gratuito (D6) | C | 1.2 | Independiente; reutiliza el motor de Axia NOMs | Axia Plataforma (AUTODIAG_PRODUCTO); Axia NOMs (enlaces) |
 
 ## Marcas
 
@@ -45,7 +47,7 @@ Ninguna cambia una decisión del registro. Estas precisiones llenan huecos que l
 | P-5 | Un contrato en Reforzado por causa calculada baja a Base el mes siguiente a que la causa desaparezca, salvo que la Empresa lo haya subido manualmente | F5, 2.3 |
 | P-6 | Mientras no exista la firma con varios firmantes en la plataforma, los contratos, anexos, convenios y actas con dos firmantes van en papel con carga del escaneo (condición de Axia Plataforma del 19/12/2026); la e.firma por enlace de F2-10 queda para cuando exista | Base común, 7; F2, 7 |
 | P-7 | Textos de los correos (aviso de renovación, aviso pactado de cancelación, paquete, solicitud de confirmación, solicitud de documentación al Proveedor) y de los modelos de evidencia EV-1 a EV-3 | F1, F2, F3, F4, F5 |
-| P-8 | Textos de las secciones 1, 9 y 10 del informe del autodiagnóstico (pendiente VII.7 de su corte) y nombres T1_MIN_PESOS y T1_MAX_PESOS | F7, 5 |
+| P-8 | Textos de las secciones 1, 9 y 10 del informe del autodiagnóstico (pendiente VII.7 de su corte), cinco hallazgos y la nota «Por confirmar» (C-8) y nombres T1_MIN_PESOS y T1_MAX_PESOS | F7, 5 |
 | P-9 | Textos cerrados de las alertas de Axia REPSE en el panel general (REPSE-PG-01 a 08) | Base común, 8 |
 | P-10 | La recepción tácita del área usuaria se cuenta desde el último día del mes, como dice la cláusula A9 del Anexo del contratante | F5, 5.2 |
 
@@ -55,4 +57,5 @@ Ninguna cambia una decisión del registro. Estas precisiones llenan huecos que l
 - **Por C-4 (21/12/2026):** a Axia RH, siete variables de la Empresa y del Cliente; a Axia Plataforma, las diez de Axia REPSE, esas siete, los campos con nombre y la inserción de archivos en los anexos.
 - **Por C-5 (21/12/2026):** a Axia Plataforma, retirar CS-2 de los tipos de documento y ajustar los valores de REPSE_CONTRATO_VIA.
 - **Por C-6 (21/12/2026):** a Axia Plataforma, sumar CS-6 (convenio modificatorio) a los tipos de documento.
+- **Por C-7 y C-8 (21/12/2026):** a Axia RH, dos datos y tres precisiones del aviso de privacidad; a Axia Plataforma, la asignación leída y el informe del autodiagnóstico en el servidor.
 - Los encargos ya enviados a Axia RH, Axia NOMs, Axia Compliance, Axia CYA y Axia Plataforma siguen como están (base común, 12).
