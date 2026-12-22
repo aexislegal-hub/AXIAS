@@ -1,0 +1,47 @@
+# Checklist de entrega y revisión de vehículo (COMP-VL)
+
+Hilo 11 de Axia Compliance (políticas organizacionales), con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.0 · Estado: **aprobado por el usuario en revisión final el 22/12/2026**.
+
+**Origen:** corte 6, versión final, del hilo 11, sección VII.4 (`axia-compliance/cortes/Corte - Política de vehículos.md`, PR 129). Formato del 3.1 y el 3.2 de COMP-VH: cada entrega de un vehículo sin asignación fija y las revisiones periódicas de los asignados.
+
+**Convenciones:** las de COMP-VH. Sin carátula. Variables nuevas pedidas a Axia Plataforma (PL-20).
+
+---
+
+**CHECKLIST DE ENTREGA Y REVISIÓN DE VEHÍCULO**
+
+{{PATRON_RAZON_SOCIAL}}
+
+Motivo: ☐ Entrega al iniciar los trabajos ☐ Revisión periódica de vehículo asignado
+Vehículo: {{COMPLIANCE_VH_DESCRIPCION}} · Placas: {{COMPLIANCE_VH_PLACAS}}
+Quien conduce: {{TRAB_NOMBRE}} · Puesto: {{PUESTO}} · Licencia vigente hasta el {{COMPLIANCE_VH_LICENCIA_VENCE}}
+Trabajo o destino: {{COMPLIANCE_VL_TRABAJO}}
+
+| Qué se verifica | Entrega o revisión | Devolución |
+|---|---|---|
+| Fecha y hora | {{COMPLIANCE_VL_FECHA}} | {{COMPLIANCE_VL_DEVOLUCION_FECHA}} |
+| Kilometraje | {{COMPLIANCE_VL_KM}} | {{COMPLIANCE_VL_DEVOLUCION_KM}} |
+| Nivel de combustible | {{COMPLIANCE_VL_COMBUSTIBLE}} | {{COMPLIANCE_VL_DEVOLUCION_COMBUSTIBLE}} |
+| Seguro vigente y póliza a bordo | ☐ Sí ☐ No | ☐ Sí ☐ No |
+| Tarjeta de circulación, placas y verificación | ☐ Sí ☐ No | ☐ Sí ☐ No |
+| Llanta de refacción, gato y llave de cruz | ☐ Sí ☐ No | ☐ Sí ☐ No |
+| Señales de emergencia y extintor | ☐ Sí ☐ No | ☐ Sí ☐ No |
+| Guía en caso de accidente o robo | ☐ Sí ☐ No | ☐ Sí ☐ No |
+| Llantas en buen estado | ☐ Sí ☐ No | ☐ Sí ☐ No |
+| Frenos y dirección responden bien | ☐ Sí ☐ No | ☐ Sí ☐ No |
+| Luces, limpiaparabrisas y claxon | ☐ Sí ☐ No | ☐ Sí ☐ No |
+| Espejos, cristales y cinturones | ☐ Sí ☐ No | ☐ Sí ☐ No |
+| Sin fugas ni testigos encendidos en el tablero | ☐ Sí ☐ No | ☐ Sí ☐ No |
+| Limpio y sin objetos personales | ☐ Sí ☐ No | ☐ Sí ☐ No |
+
+Golpes, rayones, fallas o faltantes al entregar o revisar: {{COMPLIANCE_VL_ESTADO}}
+Golpes, rayones, fallas o faltantes al devolver: {{COMPLIANCE_VL_DEVOLUCION_ESTADO}}
+Fotografías: {{COMPLIANCE_VL_FOTOS}}
+Resultado: ☐ Puede circular ☐ No circula hasta que se corrija: {{COMPLIANCE_VL_PENDIENTE}}
+
+Revisé el vehículo y su estado es el que se indica. Notificaré el mismo día cualquier falla, desperfecto o faltante; de lo contrario, seré responsable en los términos de la política de vehículos. Pagaré las multas que se deban a mi forma de conducir y reintegraré a la Empresa las que ella pague.
+
+**Entrega o revisión** · Por la Empresa: {{COMPLIANCE_VL_ENTREGA_POR}} · {{FIRMA_SELLO_EMPRESA}} · Quien conduce: {{FIRMA_SELLO_TRAB}}
+**Devolución** · Por la Empresa: {{COMPLIANCE_VL_DEVOLUCION_POR}} · {{FIRMA_SELLO_EMPRESA}} · Quien conduce: {{FIRMA_SELLO_TRAB}}
+
+[Notas de diseño, no se imprimen: se llena en el celular o impreso. En una revisión periódica no se usa la columna de devolución. «No» en seguro, llantas, frenos, dirección, luces o cinturones marca «No circula». El estado al devolver se propone como estado inicial de la siguiente entrega, y quien recibe lo confirma o lo corrige. En motocicleta se sustituyen refacción, cristales y cinturones por casco y cadena.]
