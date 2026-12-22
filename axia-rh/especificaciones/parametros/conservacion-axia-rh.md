@@ -1,6 +1,6 @@
 # AXIA RH — Plazos de conservación de documentos (filas de Axia RH para TABLA_CONSERVACION)
 
-Versión 1.0 · 07/12/2026 · Cerebro de Axia RH, encargo de Axia Plataforma del 07/12/2026 (bitácora y conservación v1.0, secciones 4 y 5).
+Versión 1.1 · 21/12/2026 (fila 24, cuadro general de antigüedades) · Versión 1.0 · 07/12/2026 · Cerebro de Axia RH, encargo de Axia Plataforma del 07/12/2026 (bitácora y conservación v1.0, secciones 4 y 5).
 
 Axia Plataforma carga estas filas en `TABLA_CONSERVACION` sin cambiarlas (bitácora y conservación, 4.2, regla 1). Sustituye la lista «Por agregar» del registro de Axia RH, 5.6. Las variables de conservación de Axia RH no cambian de nombre ni de valor por omisión.
 
@@ -66,6 +66,7 @@ Axia Plataforma carga estas filas en `TABLA_CONSERVACION` sin cambiarlas (bitác
 | 21 | Axia RH · Datos de candidatos no contratados (aviso de candidatos) | `CAND_PLAZO_CONSERVACION` | Cierre de la vacante | Aviso de privacidad para candidatos, apartado 7 | CAND_PLAZO_CONSERVACION | La Empresa | Revisar y eliminar | Consentimientos |
 | 22 | Axia RH · Bolsa de trabajo (candidatos que la aceptaron) | `CAND_PLAZO_BOLSA` | Aceptación | Aviso de privacidad para candidatos, apartado 5 | CAND_PLAZO_BOLSA | La Empresa | Revisar y eliminar | Consentimiento |
 | 23 | Axia RH · Plantilla biométrica del registro de jornada | Hasta la revocación del consentimiento o `BAJA_FECHA` | — | Aviso de privacidad, 2 f) y 9 | — | El sistema de registro designado por la Empresa (tercero) | Eliminar; la Empresa instruye al proveedor y guarda su constancia | Constancia del proveedor |
+| 24 | Axia RH · Cuadro general de antigüedades: acta de la comisión, versiones del cuadro, objeciones y resoluciones (CGA) | RP: `CMRIT_ANIOS_CONSERVACION` (5) | Fecha en que una versión nueva sustituye al cuadro; el acta, al terminar el cargo de sus integrantes | Criterio: igual que el archivo de la comisión del RIT; prueba de la antigüedad (LFT 158 y 784, frs. I y II) | CMRIT_ANIOS_CONSERVACION | La Empresa | Revisar y eliminar | Todas |
 
 **Fuera de esta tabla:** el expediente clínico (servicio médico, registro 5.6), las grabaciones de videovigilancia (se sobrescriben; las de un incidente siguen la retención) y los documentos de Axia CYA y Axia NOMs, que fijan sus propias filas.
 

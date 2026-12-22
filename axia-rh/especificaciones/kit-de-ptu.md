@@ -1,6 +1,6 @@
 # AXIA RH — MÓDULO 3: PROCEDIMIENTO DE PARTICIPACIÓN DE LOS TRABAJADORES EN LAS UTILIDADES (PTU)
 
-Especificación para programación · Versión 1.4 · 19/12/2026 (validación del contador por correo sobre la 1.3 del 01/12/2026)
+Especificación para programación · Versión 1.5 · 21/12/2026 (cuadro general de antigüedades en la jornada común de elección) · sobre la 1.4 del 19/12/2026 (validación del contador por correo sobre la 1.3 del 01/12/2026)
 Fuente: «Kit maestro – Procedimiento de PTU» (Claude Docs, rev. 97; retroalimentación del corrido en el software, 01/12/2026), «Corte - Kit de PTU» (01/12/2026, actualización 6), registro de decisiones (4.5, 4.7, 4.13 y 5.4) y encargos del mapa del PMV al kit (17/11/2026). Revisión final del usuario: 21/12/2026.
 
 **Aprobación final del usuario: 21/12/2026.** Comprende todo el documento, incluidas las notas y los cambios que dicen «aprobación provisional».
@@ -14,6 +14,14 @@ Fuente: «Kit maestro – Procedimiento de PTU» (Claude Docs, rev. 97; retroali
 > **Nota de Cerebro (03/12/2026, primera corrida de los módulos 6 a 11; decisión del usuario, registro 4.15).** Cambia dónde se muestran las pantallas, no la lógica. El registro y la validación del pago (sección 7 y módulo 6) son la última fase de la pantalla «Ejercicio PTU»: tablero de obligaciones de PTU, zona para soltar los XML de los CFDI (o un ZIP) con el resultado del cotejo antes de confirmar, observadas, ex trabajadores y PTU no cobrada. Ya no hay una pantalla aparte de pagos.
 
 > **Nota de Cerebro (13/12/2026, revisión de la corrida 5, A4.4; aplica la decisión del 02/11/2026: jornada común con boleta separada por comisión).** D-01 y D-02 cubren una o varias comisiones (`COMISIONES_ELECCION`: PTU · Capacitación · Reglamento Interior de Trabajo). Cada comisión se vota por separado, con su propio cómputo y sus propias personas electas; una persona puede ser electa en más de una. La participación y la validez se calculan por jornada, con un solo padrón. Las personas electas de cada comisión alimentan su propia acta: D-03 (PTU), acta de integración de la Comisión de capacitación (Axia CYA) y acta de la CMRIT (RIT, 6.9). Ninguna comisión toma los votos de otra: se sustituye la precarga provisional de la corrida 5, que usaba los votos de PTU para la Comisión de capacitación.
+
+## Cambios de la versión 1.5 respecto de la 1.4 (21/12/2026)
+
+Aprobado por el usuario el 21/12/2026. Los textos D-01 a D-14 no cambian.
+
+| # | Sección | Cambio |
+| --- | --- | --- |
+| E-1 | 10.1, COMISIONES_ELECCION, COMISIONES_ELECCION_TEXTO y COMISION_ELECCION; D-01 y D-02 | Opción nueva «Cuadro General de Antigüedades». Se vota por separado y sus personas electas alimentan CGA-1 (`cuadro-general-de-antiguedades.md`) |
 
 ## Cambios de la versión 1.4 respecto de la 1.3 (19/12/2026)
 
@@ -1056,7 +1064,7 @@ Extraídas del texto de D-01 a D-14 (incluye las que solo aparecen en condicione
 | AJUSTES | S | Sí/No | Sí si algún AJUSTE cambia un monto | D-10 |
 | ASUNTO_SESION | S | Texto | Según el paso: entrega de la declaración, formulación del proyecto, resolución de observaciones o sesión extraordinaria | D-04 |
 | CANDIDATURA | V | Texto | — | D-02 |
-| COMISIONES_ELECCION (13/12/2026) | V | Selección múltiple: Participación de los Trabajadores en las Utilidades · Capacitación, Adiestramiento y Productividad · Reglamento Interior de Trabajo | Al menos una; solo comisiones sin sindicato y con DESIGNACION_OBRERA = Elección | D-01, D-02 |
+| COMISIONES_ELECCION (13/12/2026) | V | Selección múltiple: Participación de los Trabajadores en las Utilidades · Capacitación, Adiestramiento y Productividad · Reglamento Interior de Trabajo · Cuadro General de Antigüedades (21/12/2026) | Al menos una; solo comisiones sin sindicato y con DESIGNACION_OBRERA = Elección | D-01, D-02 |
 | COMISIONES_ELECCION_TEXTO / NUM_COMISIONES_ELECCION (13/12/2026) | S | Texto / entero | «la Comisión Mixta de …» con una; «las comisiones mixtas de …, de … y de …» con varias | D-01 |
 | COMISION_ELECCION (13/12/2026) | V | Fila: una comisión de COMISIONES_ELECCION | Cada fila de cómputo y de personas electas pertenece a una comisión; cada comisión tiene su cómputo, sus votos nulos y su desempate | D-02, actas de cada comisión |
 | CANDIDATURAS_EMPATADAS | V | Texto | — | D-02 |
