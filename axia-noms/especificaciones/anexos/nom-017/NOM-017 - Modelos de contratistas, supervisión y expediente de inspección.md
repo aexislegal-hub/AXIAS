@@ -1,6 +1,6 @@
 # NOM-017 — Modelos de comunicación a contratistas (NOM017-CT), registro de supervisión (NOM017-SV) y expediente de inspección (EXP-017)
 
-Conversación NOM-017 · 06/12/2026; actualizado el 18/12/2026 con la especificación v1.2 (catálogo único de proveedores de Axia REPSE; sin cápsula de repaso) y el 21/12/2026 con la v1.3 (nombres canónicos del catálogo; el texto impreso no cambia) · Estado: **aprobación final del usuario el 21/12/2026** (las marcas «provisional» junto a una aprobación o decisión son históricas). Antes: **aprobado por el usuario el 06/12/2026 (provisional)**.
+Conversación NOM-017 · 06/12/2026; actualizado el 18/12/2026 con la especificación v1.2 (catálogo único de proveedores de Axia REPSE; sin cápsula de repaso) el 21/12/2026 con la v1.3 (nombres canónicos del catálogo) y el mismo día con la v1.4 (aviso de privacidad para el personal de contratistas entre los documentos por omisión y cláusula COMP-CN); el texto impreso no cambia · Estado: **aprobación final del usuario el 21/12/2026** (las marcas «provisional» junto a una aprobación o decisión son históricas). Antes: **aprobado por el usuario el 06/12/2026 (provisional)**.
 
 Base: NOM-017-STPS-2024, 5.8, 5.10, 9.3 (tabla de evaluación), 9.4 (Tabla 1) y 9.5 (cotejados literalmente el 04/12/2026); RFSST, arts. 7, fr. XX, y 51, fr. VIII y XI; LFT, arts. 47, fr. XII, y 489. Decisiones aplicadas:
 - P8: expediente único de contratistas, compartido con N030-25.
@@ -26,6 +26,7 @@ Base: NOM-017-STPS-2024, 5.8, 5.10, 9.3 (tabla de evaluación), 9.4 (Tabla 1) y 
 4. **Qué declara el contratista.** Los riesgos de **sus propios trabajos** y el equipo que dará a su personal, porque es el patrón de ese personal y la NOM-017 lo obliga respecto de él. La Empresa no los determina ni los certifica: los recibe y supervisa que se cumplan (5.10 b). Corrige el error de los formatos anteriores, que hacían «certificar» a la Empresa (depuración del 04/12/2026).
 5. **Documentos que se entregan (criterio de aceptación del 5.8).** Reglamentos internos, procedimientos y manuales de seguridad del centro aplicables a los trabajos:
    - por omisión, el procedimiento de EPP y sus fichas, el RIT en lo relativo a seguridad si existe, y el plan de emergencias cuando exista el módulo NOM-002;
+   - siempre, el aviso de privacidad para el personal de contratistas («NOM-017 - Aviso de privacidad de visitantes», 3 bis; v1.4);
    - la Empresa puede agregar otros.
 
    Se listan en el documento y se adjuntan en el enlace.
@@ -33,7 +34,7 @@ Base: NOM-017-STPS-2024, 5.8, 5.10, 9.3 (tabla de evaluación), 9.4 (Tabla 1) y 
 7. **Autorizaciones especiales.** Solo donde otra NOM las exige para la actividad (por ejemplo, trabajos en altura o mantenimiento eléctrico). Se remiten a ese módulo cuando exista; aquí no se crean.
 8. **Incumplimiento del contratista.**
    - La Empresa puede impedir el ingreso, o suspender los trabajos, de quien no porte el equipo obligatorio.
-   - Es una medida que debe constar en el contrato de servicios (encargo a Axia Compliance).
+   - Conviene que conste en el contrato de servicios: es la cláusula COMP-CN de Axia Compliance (21/12/2026), que se ofrece al dar de alta al contratista, sin bloquear (especificación, 3.11). Sin ella, el tiempo detenido queda en discusión.
    - El documento la anuncia como regla del centro.
 9. **Firma.**
    - Por la Empresa: quien contrata o RH, sin necesidad del representante. Es una comunicación formal interna, que es la evidencia que acepta la tabla.
@@ -242,7 +243,7 @@ Generado el: {{EXP017_FECHA}} · Periodo: del {{EXP017_DESDE}} al {{EXP017_HASTA
 | CT_FICHA_REF | Derivada | FICHA_ID del modelo seleccionado para el área | Apartado 2 |
 | CT_MEDIDAS_ADICIONALES | Evento | Texto opcional de la Empresa | Apartado 3 e) |
 | CT_RIESGO_CONTRATISTA, CT_EPP_CONTRATISTA | Evento (capturado por el contratista en el enlace) | Texto; al menos una fila o la declaración «sin riesgos que requieran equipo» | Apartado 4 |
-| CT_DOC_NOMBRE, CT_DOC_VERSION | Evento | Lista; por omisión PU con fichas, RIT de seguridad si existe y plan de emergencias si existe | Apartado 6; adjuntos del enlace |
+| CT_DOC_NOMBRE, CT_DOC_VERSION | Evento | Lista; por omisión PU con fichas, RIT de seguridad si existe, plan de emergencias si existe y aviso de privacidad para el personal de contratistas (siempre; v1.4) | Apartado 6; adjuntos del enlace |
 | CT_EMISOR_NOMBRE | Evento | Quien contrata o RH | Firma de la Empresa |
 | CT_REPRESENTANTE_NOMBRE, CT_ACUSE_FECHA | Evento | Nombre; fecha y hora del acuse por enlace | Acuse; N017-13 |
 | CT_PERSONAL, CT_PERSONA_NOMBRE, CT_PERSONA_CONSTANCIA | Evento | Lista cargada por el contratista; archivo o «Sin constancia cargada» | Lista previa al inicio; supervisión |
@@ -266,5 +267,5 @@ Generado el: {{EXP017_FECHA}} · Periodo: del {{EXP017_DESDE}} al {{EXP017_HASTA
 
 **Encargos que salen de este documento:**
 - **Axia REPSE:** catálogo único de proveedores para el contratista de servicios u obras especializadas (D7, 16/12/2026).
-- **Axia Compliance:** cláusula en el contrato de servicios con contratistas que obligue a portar el equipo, a recibir la CT y a dar la lista de su personal, y que permita impedir el ingreso o suspender la actividad de quien no lo porte.
+- **Axia Compliance:** cláusula en el contrato de servicios con contratistas que obligue a portar el equipo, a recibir la CT y a dar la lista de su personal, y que permita impedir el ingreso o suspender la actividad de quien no lo porte. **Atendido** el 21/12/2026: COMP-CN v1.0.
 - **Axia Plataforma:** firma de NOM017-SV por el supervisor; descarga de EXP-017 como PDF único con índice o como ZIP («Descargar todos»).

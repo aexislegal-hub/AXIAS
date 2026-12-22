@@ -694,9 +694,9 @@ NOM037_DIAS_VALIDACION, NOM037_DIAS_MEDIDAS, NOM037_DIAS_ATENCION_AVISO, NOM037_
 **Axia CYA:** CAP-037-01 y CAP-037-02 (sección 13). Para N037-16, el dato de si la convocatoria o integración de la comisión mixta de capacitación llegó al personal en teletrabajo: **lo valora Cerebro**; la corrida 5 solo lo pidió a la NOM-019.
 
 **Axia Compliance:**
-- NOM037-PT ya está adoptada (07/12/2026); falta exponer versión, vigencia y acuses (N037-03).
+- NOM037-PT ya está adoptada (07/12/2026). N037-03 lee directamente la versión, la fecha y los acuses de NOM037_POLITICA, que genera este módulo; Axia Compliance los lee de aquí y no crea otro registro (21/12/2026).
 - COMP-HJ es congruente con el 6.4 (avisos del 16 y 17/12/2026): acuse, sin cambios en el texto de la política.
-- Respuesta a su encargo del 15/12/2026: la fila N037-21 toma su evidencia de CMP-TI-01 y de COMPLIANCE_TIC_ACUSE_VIGENTE de las personas en teletrabajo (11.1). Se pide que esa variable quede expuesta por persona.
+- Respuesta a su encargo del 15/12/2026: la fila N037-21 toma su evidencia de CMP-TI-01 y de COMPLIANCE_TIC_ACUSE_VIGENTE de las personas en teletrabajo (11.1). Atendido el 21/12/2026: la variable está expuesta por persona.
 - Aviso: COMP-HJ lee NOM037_DIAS_RESPUESTA_FLEX y NOM037_CANALIZACION_BASE; esta línea avisará cualquier cambio en ellas.
 
 **Base común:** filas LFT_LACTANCIA_* en la tabla de cifras.

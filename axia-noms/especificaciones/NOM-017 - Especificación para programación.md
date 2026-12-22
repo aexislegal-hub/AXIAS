@@ -1,8 +1,17 @@
 # AXIA NOMs — MÓDULO NOM-017: EQUIPO DE PROTECCIÓN PERSONAL
 
-**Especificación para programación v1.3** · 21/12/2026 · Cerebro de Axia NOMs · Sustituye a la v1.2 (18/12/2026, aprobada por el usuario, provisional). Aplica encargos de otras líneas; no cambia obligaciones ni decisiones del usuario. **Aprobada por el usuario el 21/12/2026; aprobación final el mismo día** (las marcas «provisional» junto a una aprobación o decisión son históricas).
+**Especificación para programación v1.4** · 21/12/2026 · Cerebro de Axia NOMs · Sustituye a la v1.3 (21/12/2026, con aprobación final del usuario). Aplica el encargo de Axia Compliance del 21/12/2026 sobre contratistas; no cambia los documentos impresos, las filas de la matriz ni las decisiones del usuario. **Pendiente de la aprobación del usuario.** Las marcas «provisional» junto a una aprobación o decisión son históricas.
 
-**Cambios de la v1.3** (encargos de Axia REPSE del 20/12/2026 y confirmaciones que pedían la NOM-030 v1.2 y la NOM-019 v1.2):
+**Cambios de la v1.4** (encargo de Axia Compliance del 21/12/2026):
+
+| Sección | Cambio | Origen |
+|---|---|---|
+| 3.11, 6.3, 8, 13.2 y 14 | Cláusula de seguridad para contratistas (COMP-CN): se ofrece al dar de alta al contratista, antes de la comunicación, y se muestra si está firmada. No bloquea | Axia Compliance, 21/12/2026 (5 a) |
+| 3.11, 5.6, 10 y 16 | Aviso de privacidad para el personal de contratistas: texto nuevo, que acompaña a la comunicación | Axia Compliance, 21/12/2026 (5 b); LFPDPPP, arts. 14 y 17 |
+| 13.2 y 15 | REPSE_PROVEEDORES y sus campos ya están en el diccionario (v1.28, 14) | Axia Plataforma, 21/12/2026 |
+| 17 | Casos 64 a 68 | — |
+
+**Cambios de la v1.3** (historial; 21/12/2026; encargos de Axia REPSE del 20/12/2026 y confirmaciones que pedían la NOM-030 v1.2 y la NOM-019 v1.2):
 
 | Sección | Cambio | Origen |
 |---|---|---|
@@ -66,7 +75,8 @@ Incluye:
 - el encargo del mapa de Axia NOMs del 05/12/2026 (ruta de implementación y tipos de pendiente para la bandeja, con la forma de la corrida 1 de experiencia);
 - el encargo de la NOM-030 v1.1 sobre calzado y trabajo de pie;
 - (v1.2) los encargos del mapa del 07/12/2026 (autorización de descuento) y del 09/12/2026 (corrida 4), y el de Axia REPSE del 16/12/2026 (catálogo único de proveedores);
-- (v1.3) los de Axia REPSE del 20/12/2026 (nombres canónicos del catálogo y enlace a la ruta de contratante).
+- (v1.3) los de Axia REPSE del 20/12/2026 (nombres canónicos del catálogo y enlace a la ruta de contratante);
+- (v1.4) el de Axia Compliance del 21/12/2026 (cláusula COMP-CN y aviso de privacidad para el personal de contratistas).
 
 Fuente normativa (cotejada literalmente sobre los PDF del usuario):
 - NOM-017-STPS-2024 (DOF 28/03/2025; vigor 28/09/2025; sustituyó a la NOM-017-STPS-2008), completa;
@@ -335,7 +345,14 @@ Asistente de la experiencia, sección 7.
   - Sin registro, el préstamo se anota sin datos personales; el equipo se presta igual.
 
 ### 3.11 Contratistas (paso 7)
-- **Captura de la Empresa:** contratista, tipo, trabajos, áreas, fechas, medidas adicionales y documentos (por omisión: PU con fichas, RIT de seguridad si existe y plan de emergencias si existe).
+- **Captura de la Empresa:** contratista, tipo, trabajos, áreas, fechas, medidas adicionales y documentos (por omisión: PU con fichas, RIT de seguridad si existe, plan de emergencias si existe y, desde la v1.4, el aviso de privacidad para el personal de contratistas).
+- **Cláusula de seguridad (COMP-CN de Axia Compliance; v1.4).** Con Axia Compliance activa, al guardar el alta del contratista y antes de emitir la comunicación, tarjeta «Cláusula de seguridad» con el texto: «Con esta cláusula firmada, puedes impedir la entrada o detener el trabajo de quien no cumpla las reglas, sin que cuente como incumplimiento tuyo».
+  - **Tres acciones:** «Generar la hoja para firma» (la genera Axia Compliance con los datos ya capturados), «Ya está en el contrato» (carga el contrato firmado y su fecha) y «Ahora no».
+  - **Estado a la vista** en la ficha del contratista, en la lista del paso 7 y en la ronda: «Firmada en el contrato», «Firmada en hoja», con su fecha, o «Sin firmar». Se lee de COMPLIANCE_CN_FORMA y COMPLIANCE_CN_FECHA; este módulo no guarda copia ni crea variables.
+  - **No bloquea** la CT, el acuse ni el ingreso: comunicar los riesgos es obligación de la Empresa (5.8; RFSST 7, fr. XX) aunque el contratista no firme. Con «Sin firmar» se avisa a quien contrata (6.3). Es una medida contractual recomendable, no un requisito de la NOM.
+  - **Con el contrato de Axia REPSE** (F3, cláusula 11.1.10 o A12), el estado llega ya como «Firmada en el contrato»; no se pide la hoja.
+  - **Sin Axia Compliance** no se ofrece. Si el contrato de Axia REPSE ya la trae, se muestra su estado.
+- **Aviso de privacidad para el personal de contratistas (v1.4; obligatorio).** La Empresa recibe del contratista el nombre y las constancias de personas que no son sus trabajadoras, así que debe informarles cómo los trata (LFPDPPP, arts. 14 y 17). El aviso va entre los documentos que se entregan con la CT, que el contratista se obliga a dar a conocer a todo su personal en el acuse, y queda disponible en NOM017_AVISO_VIS_CONSULTA. La cláusula COMP-CN hace que el patrón también informe, pero no sustituye este aviso.
 - **Contratista de servicios u obras especializadas (CT_TIPO):** se elige del catálogo único de proveedores de Axia REPSE (REPSE_PROVEEDORES), del que se leen REPSE_PROVEEDOR_RAZON_SOCIAL y REPSE_PROVEEDOR_FOLIO; este módulo no lleva catálogo propio (v1.3).
   - **Si la Empresa no tiene Axia REPSE,** se capturan aquí, en esa misma tabla, REPSE_PROVEEDOR_RAZON_SOCIAL, REPSE_PROVEEDOR_RFC y REPSE_PROVEEDOR_FOLIO, sin verificación. Con un RFC que ya existe no se crea otro proveedor: se ofrece usar el que está. Al contratar Axia REPSE, el catálogo se completa sin recaptura.
   - **Contratistas ya capturados con la v1.2:** su razón social y su folio pasan al catálogo; el RFC se pide la siguiente vez que se abra el contratista. Las CT ya firmadas no cambian.
@@ -345,7 +362,7 @@ Asistente de la experiencia, sección 7.
   - El «Otro contratista» se captura como hasta ahora (CT_CONTRATISTA_RAZON_SOCIAL) y no entra al catálogo.
 - **Enlace de un solo uso** al representante del contratista, en dos momentos (v1.1):
   1. **Acuse:** consulta la comunicación, marca los riesgos de sus trabajos y el equipo que da a su personal **en una lista de casillas** (los riesgos y tipos de TIPOS_EPP, con «Otro» para escribir) y acusa.
-  2. **Después del acuse,** en el mismo enlace, que sigue activo hasta CT_INICIO: sube la lista de su personal y sus constancias.
+  2. **Después del acuse,** en el mismo enlace, que sigue activo hasta CT_INICIO: sube la lista de su personal y sus constancias. Antes del botón de carga, la pantalla dice (v1.4): «Entrega a cada persona de la lista el aviso de privacidad de la Empresa», con el botón «Descargar el aviso». La bitácora guarda la versión del aviso que estaba vigente al subir la lista.
 
   Todo queda en la bitácora.
 - **Antes del inicio,** el supervisor ve el estado del acuse y la lista con constancias. Las constancias se registran, no se validan. Axia REPSE lee esa lista (NOM017_CONTRATISTA_PERSONAL) para su expediente del Proveedor por centro.
@@ -460,6 +477,8 @@ Borrador → Pendiente de firma → Firmado → Entregado (acuses) → No vigent
 - Con «Servicios u obras especializadas», contratista de REPSE_PROVEEDORES con REPSE_PROVEEDOR_FOLIO. Sin Axia REPSE, además REPSE_PROVEEDOR_RFC, obligatorio, con formato de RFC y único en el catálogo.
 - REPSE_PROVEEDOR_ESTADO no valida ni bloquea nada en este módulo (3.11).
 - El contratista marca al menos un riesgo de sus trabajos, o «sin riesgos que requieran equipo», para poder acusar. La lista de personal y las constancias no se exigen para el acuse (v1.1).
+- (v1.4) El aviso de privacidad para el personal de contratistas necesita versión vigente y AVISO_CORREO_DATOS capturado. Si falta el correo, la CT se emite y se acusa igual, pero la carga de la lista se abre hasta que RH lo capture (pendiente para RH: «Captura el correo para datos personales»). No depende de NOM017_VISITANTES_REGISTRO.
+- (v1.4) COMPLIANCE_CN_FORMA no valida ni bloquea nada en este módulo (3.11).
 
 ### 5.7 Supervisión
 - Al menos una persona o contratista observado.
@@ -510,6 +529,7 @@ La misma de la NOM-030 (especificación, 6.2): aviso el día exacto del aniversa
 | Ronda semanal sin registro | Al cerrar la semana | Supervisor; RH |
 | Existencias bajo el mínimo | Inmediato | Responsable de entrega |
 | Contratista sin CT acusada | Antes del inicio; el día de inicio | Quien contrata; RH; supervisor |
+| Contratista con la cláusula de seguridad «Sin firmar» (informativo; solo con Axia Compliance; v1.4) | Al emitir la CT; una sola vez por CT | Quien contrata |
 | Reposición por Daño o Pérdida | Inmediato | RH (decide en Axia RH si abre la investigación del RIT 46) |
 
 Los avisos a personas trabajadoras se envían dentro de su turno.
@@ -544,7 +564,7 @@ Rigen las reglas de la especificación de la NOM-030, sección 7.1.
 | NOM-026 (cuando exista) | Reglas de señalización | Áreas de uso obligatorio |
 | Axia RH | Puestos, áreas, actividades, PUESTO_BIPEDESTACION, personas y centros, FIRMA_MODALIDAD, idioma (encargo), eventos de alta, reingreso, cambio y baja; RIT | Bloque «Equipo de protección» en el alta y el cambio; BIEN_* de EPP_REGISTRO para FD-5; equipo con EPP_REQUIERE_DEVOLUCION para el acta de devolución de la baja |
 | Axia CYA | Constancias y fechas programadas | Asignación de cursos por tipo de equipo; refuerzo por vencimiento o cambio de modelo |
-| Axia Compliance | Cláusula del contrato con contratistas | — |
+| Axia Compliance | COMP-CN, cláusula de seguridad para contratistas (v1.0, 21/12/2026): COMPLIANCE_CN_FORMA y COMPLIANCE_CN_FECHA, solo lectura (v1.4) | Al generar la hoja: CT_TIPO, razón social del contratista, CT_TRABAJOS, CENTRO_NOMBRE y CT_REPRESENTANTE_NOMBRE |
 | Axia REPSE | REPSE_PROVEEDORES: REPSE_PROVEEDOR_RAZON_SOCIAL, REPSE_PROVEEDOR_FOLIO y REPSE_PROVEEDOR_ESTADO (informativo) del contratista de servicios u obras especializadas | NOM017_CONTRATISTA_PERSONAL (lista de personas por centro, para F3). Sin Axia REPSE, la NOM-017 captura en la misma tabla razón social, RFC y folio. Enlace al autodiagnóstico REPSE con la ruta de contratante |
 | Autodiagnóstico | Respuestas de P06 a P15 y P21 | Preguntas I-017-1 a I-017-4 alineadas |
 | Axia Plataforma | Bandeja, firmas, figuras, membrete, portal | Tipos de pendiente (3.2), figuras (10) |
@@ -597,6 +617,8 @@ En una instalación de cliente no hay intercambio con la NOM-030 ni con la NOM-0
 | Jefatura | Si una persona de su equipo está «No apta para tareas expuestas», sin el detalle | — |
 | Persona Trabajadora | Lo suyo en «Mi equipo» | Firma, reporta, revisa |
 | Contratista (externo, sin usuario) | Su CT y los documentos adjuntos | Captura sus riesgos y su personal; acusa |
+
+**Personal de contratistas (v1.4).** Su aviso de privacidad acompaña a la CT (3.11). La lista y las constancias solo las ven RH, quien contrata y el supervisor del área; con «Servicios u obras especializadas» las lee también Axia REPSE (F3). Se conservan CONSERVACION_NOM017 contado desde CT_FIN y después se suprimen, salvo las que formen parte del expediente del Proveedor de Axia REPSE, que siguen su propio plazo. Las constancias pueden traer la CURP: no se muestra en listas ni en la ronda.
 
 **Sin datos de salud.** EPP_AJUSTE_PERSONA describe el ajuste del equipo, nunca la condición; lo ven solo RH y el responsable de entrega. Los reportes de reacción adversa no registran diagnósticos. Ningún perfil de este módulo ve expedientes clínicos ni resultados de la NOM-035.
 
@@ -690,7 +712,8 @@ PATRON_RAZON_SOCIAL, CENTRO_NOMBRE, CENTRO_DOMICILIO, CENTRO_PLANTILLA_NUM, PERS
 - CSH_INTEGRANTES, CSH_PUNTOS_VERIFICACION y CSH_MED_EPP (NOM-019).
 - BANCO_AUTODIAGNOSTICO y AUTODIAG_RESPUESTAS (autodiagnóstico).
 - LUGAR_TIPO (plataforma), CLIENTE_RAZON_SOCIAL y CLIENTE_INSTALACION_CENTRO (catálogo de clientes REPSE de Axia RH), para la instalación de cliente (12.5).
-- REPSE_PROVEEDORES, REPSE_PROVEEDOR_RAZON_SOCIAL, REPSE_PROVEEDOR_RFC, REPSE_PROVEEDOR_FOLIO y REPSE_PROVEEDOR_ESTADO (catálogo único de proveedores de Axia REPSE, F3; su registro en el diccionario lo pidió Axia REPSE el 20/12/2026).
+- REPSE_PROVEEDORES, REPSE_PROVEEDOR_RAZON_SOCIAL, REPSE_PROVEEDOR_RFC, REPSE_PROVEEDOR_FOLIO y REPSE_PROVEEDOR_ESTADO (catálogo único de proveedores de Axia REPSE, F3; diccionario v1.28, 14).
+- (v1.4) COMPLIANCE_CN_FORMA y COMPLIANCE_CN_FECHA (Axia Compliance, por contratista y centro; diccionario, 13.10); LINEA_ESTADO (plataforma), para ofrecer la cláusula.
 
 ### 13.3 Del módulo
 
@@ -760,7 +783,7 @@ Definición completa (nivel, tipo, validación y qué activa) en el apartado «I
   - captura móvil sin conexión;
   - EXP-017 como PDF único o ZIP.
 - **Axia CYA:** curso por tipo de equipo con práctica presencial, constancia de habilidades laborales, y refuerzo a 24 meses y por cambio de modelo. Sin cápsulas (v1.2); si después se quieren, será un encargo nuevo.
-- **Axia Compliance:** cláusula del contrato con contratistas (equipo, CT, lista de personal, impedir el ingreso o suspender la actividad).
+- **Axia Compliance:** cláusula del contrato con contratistas (equipo, CT, lista de personal, impedir el ingreso o suspender la actividad): atendido con COMP-CN v1.0 (`axia-compliance/modelos/Cláusula de seguridad para contratistas (COMP-CN).md`, 21/12/2026). El punto 5 de NOM017-CT no cambia: sus reglas coinciden.
 - **Axia REPSE:** catálogo único de proveedores (D7) con sus nombres canónicos (F3, 20/12/2026): atendido. Aviso a la NOM-017 cuando un proveedor pasa a «Sin registro vigente» (F3, 3.2).
 - **NOM-030** (v1.2, confirmado): origen «Análisis de EPP», acción con uso T y ACC_EPP_REF, NOM030_DX_DISPONIBLE, lectura de NOM017_CALZADO_PUESTO, evidencia compartida de contratistas (N030-25).
 - **NOM-019** (v1.2, confirmado): tarea «Opinión sobre selección de EPP»; filas PV-017; CSH_MED_EPP.
@@ -773,8 +796,9 @@ Definición completa (nivel, tipo, validación y qué activa) en el apartado «I
 
 1. Estado de la NOM-113-STPS-2009 y la NOM-116-STPS-2009 en PLATIICA antes de cargarlas en NOM_PRODUCTO_EPP. La NOM-115-STPS-2009 está vigente.
 2. Firma con trazo en tableta solo en el RE (decidida el 06/12/2026): pendiente de que Axia Plataforma la incorpore; mientras tanto, FES o papel.
-3. Cotejo literal de los arts. 9, 15 y 16 de la LFPDPPP (DOF 20/03/2025, última reforma 14/11/2025) para el aviso de visitantes. El aviso sigue la estructura del aviso de candidatos de Axia RH, ya en uso.
-4. Registro de REPSE_PROVEEDORES y sus campos en el diccionario: lo pidió Axia REPSE a Axia Plataforma el 20/12/2026. Los nombres ya son los definitivos.
+3. Cotejo literal de los arts. 9, 14, 15, 16 y 17 de la LFPDPPP (DOF 20/03/2025, última reforma 14/11/2025) para los avisos de visitantes y del personal de contratistas. Siguen la estructura del aviso de candidatos de Axia RH, ya en uso. El contenido de los arts. 14 a 17 se consultó el 21/12/2026, sin cotejo literal.
+
+Resuelto el 21/12/2026: REPSE_PROVEEDORES y sus campos están en el diccionario (v1.28, 14).
 
 Resuelto el 06/12/2026 al integrar el corte: C-017-1 = C25 y C-017-2 = C26 en el mapa.
 
@@ -795,12 +819,18 @@ Se programan **literalmente** desde los modelos aprobados, sin corregir la redac
 | NOM017-CR, NOM017-RE | «NOM-017 - Modelos de hoja de riesgos y registro de entrega», apartados 3 y 5 |
 | NOM017-CT, NOM017-SV, EXP-017 | «NOM-017 - Modelos de contratistas, supervisión y expediente de inspección», apartados 2, 4 y 6 |
 | Aviso de privacidad de visitantes (simplificado e integral) | «NOM-017 - Aviso de privacidad de visitantes», apartados 2 y 3 |
+| Aviso de privacidad para el personal de contratistas (v1.4) | «NOM-017 - Aviso de privacidad de visitantes», apartado 3 bis |
 
 Las tablas de depuración, las notas de redacción y los escenarios de esos documentos no se programan.
 
 Para el repositorio: el Cerebro copia esos documentos junto con esta especificación, como anexos de textos.
 
-**Anexos que cambian con la v1.3:**
+**Anexos que cambian con la v1.4:**
+- «NOM-017 - Aviso de privacidad de visitantes»: apartado 3 bis, aviso para el personal de contratistas;
+- «NOM-017 - Modelos de contratistas, supervisión y expediente de inspección»: el aviso entra en la lista de documentos por omisión y se menciona la cláusula COMP-CN; el texto impreso no cambia;
+- «NOM-017 - Experiencia en la plataforma» (documento de diseño): tarjeta de la cláusula y aviso en el enlace.
+
+**Anexos que cambiaron con la v1.3:**
 - «NOM-017 - Modelos de contratistas, supervisión y expediente de inspección»: variables del contratista según CT_TIPO; el texto impreso no cambia;
 - «NOM-017 - Experiencia en la plataforma» (documento de diseño): enlace al autodiagnóstico REPSE y estado del registro.
 
@@ -880,3 +910,8 @@ Para el repositorio: el Cerebro copia esos documentos junto con esta especificac
 | 61 | (v1.3) Enlace al autodiagnóstico REPSE desde el contratista | Abre la ruta de contratante con RP01 ya contestada |
 | 62 | (v1.3) Concluye en la NOM-030 la acción definitiva de un uso T | Aviso a quien realiza el análisis; análisis «Por revisar»; el equipo sigue siendo obligatorio hasta la nueva versión firmada |
 | 63 | (v1.3) La Empresa responde «Alternativa equivalente» a una medida con CSH_MED_EPP = Sí | Análisis «Por revisar» |
+| 64 | (v1.4) Alta de un contratista con Axia Compliance activa; se elige «Ahora no» | La CT se emite y se acusa igual; la ficha dice «Sin firmar»; un aviso a quien contrata |
+| 65 | (v1.4) Contratista con CC-1 de Axia REPSE firmado y cargado | «Firmada en el contrato», con su fecha; no se ofrece la hoja |
+| 66 | (v1.4) Cliente sin Axia Compliance ni Axia REPSE | No aparece la tarjeta de la cláusula; el aviso de privacidad para el personal de contratistas sí acompaña a la CT |
+| 67 | (v1.4) El contratista acusa y abre la carga de su lista | Ve la indicación y «Descargar el aviso»; la bitácora guarda la versión |
+| 68 | (v1.4) Empresa sin AVISO_CORREO_DATOS | La CT se emite y se acusa; la carga de la lista espera a que RH capture el correo |

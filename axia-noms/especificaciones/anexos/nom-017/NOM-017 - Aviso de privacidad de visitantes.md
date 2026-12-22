@@ -1,4 +1,6 @@
-# NOM-017 — Aviso de privacidad de visitantes (préstamo de equipo de protección personal)
+# NOM-017 — Avisos de privacidad de visitantes (préstamo de equipo de protección personal) y del personal de contratistas
+
+> **Cambio del 21/12/2026 con la especificación v1.4** (encargo de Axia Compliance). Se agrega el apartado 3 bis, aviso para el personal de contratistas. Los avisos de visitantes (apartados 2 y 3) no cambian. Sin variables nuevas. **Pendiente de la aprobación del usuario.**
 
 > **Cambio del 21/12/2026, posterior a la aprobación final.** Solo cambia el aviso simplificado (apartado 2): agrega el domicilio de la Empresa, qué datos se tratan y cómo limitar su uso, que la Ley pide también en el aviso simplificado (art. 16, fr. II, en relación con el art. 15, fr. I, II y IV). El aviso integral (apartado 3) no cambia. Sin variables nuevas.
 
@@ -72,13 +74,58 @@ Podrá revocar su consentimiento o limitar el uso de sus datos por los mismos me
 
 ---
 
+## 3 bis. Aviso para el personal de contratistas
+
+Se entrega con la comunicación a contratistas (NOM017-CT, apartado 6) y está disponible en NOM017_AVISO_VIS_CONSULTA. Es una sola pieza, completa: los datos los entrega el patrón de cada persona, no una pantalla.
+
+#### Aviso de privacidad para el personal de contratistas
+
+##### 1. Responsable del tratamiento
+{{PATRON_RAZON_SOCIAL}}, en lo sucesivo la Empresa, con domicilio en {{PATRON_DOMICILIO}}, es responsable del tratamiento de los datos personales de quienes trabajan en sus instalaciones como personal de un contratista, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares, en lo sucesivo la Ley. Para cualquier asunto relacionado con sus datos personales puede escribir a {{AVISO_CORREO_DATOS}} o presentar un escrito en el domicilio señalado.
+
+##### 2. Datos personales que se tratan
+- a) Identificación: nombre y la empresa para la que trabaja.
+- b) Capacitación: las constancias de capacitación en el uso del equipo de protección personal, con los datos que contienen, como la CURP y el puesto.
+- c) Seguridad: el uso del equipo de protección personal durante los trabajos y, si se le impide el ingreso o se suspende su actividad, la fecha, la hora y la causa.
+
+La Empresa no solicita datos personales sensibles para estos fines.
+
+##### 3. Cómo se obtienen los datos
+De su patrón, que entrega a la Empresa la lista de su personal y las constancias, y de la supervisión durante los trabajos.
+
+##### 4. Finalidades necesarias
+- a) Controlar el ingreso y la permanencia en el centro de trabajo.
+- b) Contar con las constancias de capacitación en el uso del equipo y supervisar que se use durante los trabajos.
+- c) Cuidar la seguridad en las instalaciones, atender cualquier incidente y, en su caso, investigar un accidente.
+- d) Acreditar ante la autoridad del trabajo el cumplimiento de las obligaciones de la Empresa en materia de seguridad y salud en el trabajo.
+[SI CT_TIPO = Servicios u obras especializadas]- e) Comprobar que su patrón cumple las obligaciones relacionadas con los servicios u obras especializados que presta a la Empresa.[FIN SI]
+
+La Empresa no trata sus datos para otras finalidades.
+
+##### 5. Comunicación de datos a terceros
+La Empresa informará a su patrón de los incidentes y de las medidas sobre su ingreso o su actividad. También comunicará sus datos, sin requerir su consentimiento, en los supuestos de excepción que prevé la Ley, como el requerimiento de una autoridad competente en una inspección o en la investigación de un accidente. Podrá apoyarse en proveedores de servicios tecnológicos que traten los datos por su cuenta, obligados a guardar confidencialidad y a usarlos solo para prestar el servicio contratado.
+
+##### 6. Conservación
+La Empresa conservará sus datos mientras duren los trabajos y, después, solo durante el plazo que exijan las disposiciones aplicables. Al terminar ese plazo los suprimirá.
+
+##### 7. Derechos de acceso, rectificación, cancelación y oposición (ARCO)
+Podrá ejercerlos mediante solicitud al correo o domicilio del apartado 1, con su nombre y medio para recibir la respuesta, copia de su identificación o del documento que acredite la representación, y la descripción de los datos y del derecho que ejerce. La Empresa responderá por el mismo medio dentro de los plazos de la Ley.
+
+##### 8. Limitación y cambios
+Podrá limitar el uso de sus datos por los mismos medios. Los cambios a este aviso se publicarán en {{NOM017_AVISO_VIS_CONSULTA}} y se entregarán a su patrón con la siguiente comunicación. Si considera vulnerado su derecho a la protección de datos personales, puede acudir ante la Secretaría Anticorrupción y Buen Gobierno.
+
+---
+
 ## 4. Notas de redacción
 
 1. **Primera persona del plural en el simplificado** («nos proporcione», «le proporcionamos»), igual que el simplificado de candidatos. El integral va en tercera persona con «la Empresa».
 2. **Dónde consultar el integral (NOM017_AVISO_VIS_CONSULTA):** AVISO_URL si la Empresa la tiene; si no, «la recepción del centro de trabajo», donde se tiene impreso.
 3. **Correo.** Se reutiliza AVISO_CORREO_DATOS (configuración de la empresa en Axia RH), el mismo que usan los avisos del paquete de contratación. Así los derechos se atienden en un solo canal.
 4. **Contenido del simplificado (21/12/2026).** Al obtenerse los datos por medios electrónicos, el simplificado lleva al menos lo de las fr. I a IV del art. 15 (identidad y domicilio del responsable, datos que se tratan, finalidades y medios para limitar su uso) y dice dónde consultar el integral (art. 16, fr. II). En esto se aparta del simplificado de candidatos de Axia RH, que no lleva el domicilio. **Obligatorio.**
-5. **No se usa en el registro de contratistas.** El personal de contratistas no es visitante (sección 1 de los modelos CT-SV-EXP); sus datos los entrega su patrón con la CT, y ese tratamiento lo cubre el contrato de servicios (encargo a Axia Compliance).
+5. **Personal de contratistas (corregido el 21/12/2026).** No es visitante (sección 1 de los modelos CT-SV-EXP) y no usa los avisos de los apartados 2 y 3: tiene el suyo, en el 3 bis. Antes, esta nota decía que ese tratamiento lo cubría el contrato de servicios. No basta: el contrato obliga al contratista, pero quien decide para qué usa los datos es la Empresa, y ella debe informarlo a cada persona (LFPDPPP, art. 14; art. 17 cuando los datos no se obtienen directamente de ella). **Obligatorio.**
+6. **Por qué un texto aparte y no el de visitantes.** El de visitantes dice que registrarse es voluntario, que los datos los da la propia persona y que solo se presta equipo. Nada de eso es cierto para el personal de contratistas.
+7. **Constancias.** La constancia de habilidades laborales (DC-3) trae la CURP y el puesto; por eso el 3 bis los menciona.
+8. **Conservación en el 3 bis.** No imprime una cifra porque el plazo depende del tipo de contratista: CONSERVACION_NOM017 desde CT_FIN y, con servicios u obras especializadas, el del expediente del Proveedor en Axia REPSE.
 
 ---
 
@@ -86,15 +133,16 @@ Podrá revocar su consentimiento o limitar el uso de sus datos por los mismos me
 
 | Variable | Nivel | Tipo y validación | Qué activa |
 |---|---|---|---|
-| NOM017_AVISO_VIS_VERSION, NOM017_AVISO_VIS_FECHA | Configuración NOMs (empresa) | Consecutivo y fecha; cada cambio de texto crea versión nueva | Aviso integral y simplificado |
-| NOM017_AVISO_VIS_CONSULTA | Derivada | AVISO_URL o «la recepción del centro de trabajo» | Ambos avisos |
+| NOM017_AVISO_VIS_VERSION, NOM017_AVISO_VIS_FECHA | Configuración NOMs (empresa) | Consecutivo y fecha; cada cambio de texto crea versión nueva | Aviso integral y simplificado de visitantes y, desde el 21/12/2026, aviso del personal de contratistas: los tres comparten versión |
+| NOM017_AVISO_VIS_CONSULTA | Derivada | AVISO_URL o «la recepción del centro de trabajo» | Todos los avisos |
 | NOM017_VISITANTE (campos nuevos) | Evento | AVISO_VERSION mostrada, fecha y hora; REGISTRADO Sí/No («Visitante sin registro» solo guarda área, equipo y fechas) | Prueba del consentimiento; préstamo sin datos |
 | CONSERVACION_NOM017_VISITANTES | Tabla de plazos (plataforma, con vigencia) | Mes calendario; propuesta 12 | Supresión automática |
 | NOM017_VIS_PLAZO_CONSERVACION | Derivada | Texto de CONSERVACION_NOM017_VISITANTES (p. ej., «doce meses») | Apartado 6 del integral |
-| Reutilizadas | — | PATRON_RAZON_SOCIAL, PATRON_DOMICILIO, AVISO_CORREO_DATOS, AVISO_URL | — |
+| Reutilizadas | — | PATRON_RAZON_SOCIAL, PATRON_DOMICILIO, AVISO_CORREO_DATOS, AVISO_URL; CT_TIPO (3 bis) | — |
 
 **Reglas:**
 - NOM017_VISITANTES_REGISTRO = Sí exige un aviso con versión vigente y AVISO_CORREO_DATOS capturado.
 - La pantalla muestra el simplificado antes de cualquier campo. «Continuar sin registrarme» lleva directo al préstamo sin datos.
 - Supresión automática de los registros de visitantes al vencer CONSERVACION_NOM017_VISITANTES, con constancia en la bitácora.
-- DOC_MEMBRETE = Empresa en el aviso integral impreso.
+- DOC_MEMBRETE = Empresa en el aviso integral impreso y en el del personal de contratistas.
+- **Aviso del personal de contratistas (3 bis):** aplica con CENTRO_RECIBE_CONTRATISTAS = Sí, aunque el centro no registre visitantes. Se agrega solo a CT_DOC_NOMBRE en cada CT y se descarga en la pantalla donde el contratista sube su lista. Los documentos de una CT ya acusada no cambian; el aviso entra con la siguiente.
