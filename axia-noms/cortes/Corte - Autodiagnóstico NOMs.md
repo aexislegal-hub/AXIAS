@@ -50,7 +50,7 @@ Tomados de otras conversaciones: NOM-035, 5.2, 5.3, 5.5 y 7.9 (especificación v
 - AEXIS_RAZON_SOCIAL, AEXIS_DOMICILIO, AEXIS_CORREO_DATOS · plataforma · aviso integral · ya existen (diccionario, 11).
 - AEXIS_CORREO_RESPUESTAS · plataforma · recibe las respuestas al correo del informe (confirmado por Axia Plataforma, 19/12/2026).
 - CONSERVACION_AUTODIAG_PROSPECTO · tabla de plazos con vigencia · propuesta 12 meses · supresión automática.
-- Rango de multa: tabla de cifras de la base común (UMA y LFT 994, fr. V), con vigencia. La UMA ya tiene tabla (diccionario, 5); la multa no tiene tabla ni encargo registrado, aunque este corte lo daba por hecho.
+- Rango de multa: tabla de cifras de la base común (UMA y LFT 994, fr. V), con vigencia. La UMA ya tiene tabla (diccionario, 5); la de la multa también desde el 21/12/2026 (diccionario v1.28, 15).
 No se crean variables de empresa, organigrama ni alta: P01 y P02 son datos del prospecto; al contratar, el conteo sale del alta de Axia RH y los sustituye.
 
 6. DEPENDENCIAS
@@ -61,7 +61,7 @@ No se crean variables de empresa, organigrama ni alta: P01 y P02 son datos del p
 - Axia Compliance: mecanismo de quejas (S-5).
 - Axia CYA: constancias DC-3 y DC-4 (I-T-2).
 - Axia Plataforma: datos de AEXIS para el aviso y correo del informe (atendidos).
-- Encargos de la especificación (su sección 10): Axia Plataforma, informe generado en el servidor, tabla de la multa de la LFT 994, fr. V, y variables nuevas; Axia REPSE, equivalencia de secciones y domicilio de AEXIS en su aviso simplificado; NOM-017, domicilio de la Empresa en el aviso simplificado de visitantes (corregido por su conversación el 21/12/2026); NOM-030, banco v1.2.
+- Encargos de la especificación (su sección 10), atendidos por Axia Plataforma y Axia REPSE el 21/12/2026: Axia Plataforma, informe generado en el servidor, tabla de la multa de la LFT 994, fr. V, y variables nuevas; Axia REPSE, equivalencia de secciones y domicilio de AEXIS en su aviso simplificado; NOM-017, domicilio de la Empresa en el aviso simplificado de visitantes (corregido por su conversación el 21/12/2026); NOM-030, banco v1.2.
 
 7. PENDIENTES
 Del usuario:

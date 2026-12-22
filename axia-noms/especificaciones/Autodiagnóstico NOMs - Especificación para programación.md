@@ -76,7 +76,7 @@ En una **instalación de cliente** (LUGAR_TIPO) el uso interno trae solo P21 y P
 | Resultado | Sistema | Semáforos, conteos y hallazgos, calculados por el servidor al enviar |
 | Informe | Documento | PDF con huella; no se regenera con otra versión del banco |
 
-**Motor compartido.** El autodiagnóstico de Axia REPSE (`F7-autodiagnostico.md`) usa el mismo motor. AUTODIAG_PRODUCTO (NOMs · REPSE) separa registros, avisos, informes y reportes. El aviso tiene texto propio por producto, así que AUTODIAG_AVISO_VERSION y AUTODIAG_AVISO_URL se guardan **por producto**. **[DEPENDE PLATAFORMA, encargo de Axia REPSE del 20/12/2026]** Mientras tanto se programa con el valor fijo «NOMs».
+**Motor compartido.** El autodiagnóstico de Axia REPSE (`F7-autodiagnostico.md`) usa el mismo motor. AUTODIAG_PRODUCTO (NOMs · REPSE) separa registros, avisos, informes y reportes. El aviso tiene texto propio por producto, así que AUTODIAG_AVISO_VERSION y AUTODIAG_AVISO_URL se guardan **por producto**. Registrado en el diccionario v1.28, 15 (21/12/2026).
 
 **Versiones (R15).** Publicar un cambio del banco crea una versión nueva. Quien ya empezó termina con la versión con que empezó.
 
@@ -473,10 +473,10 @@ Ninguna es de empresa, organigrama ni alta: no se pide nada a Axia RH.
 
 | Con | Qué se pide | ¿Bloquea? |
 |---|---|---|
-| Axia Plataforma | Generar AUTODIAG-IN en el servidor, como excepción (0) | Sí, para enviar el informe |
-| Axia Plataforma | Tabla con vigencia para la multa de la LFT 994, fr. V | No: sin cifra no se imprime 4.8 |
-| Axia Plataforma | Registrar las variables de 9.2 y AUTODIAG_PRODUCTO | No |
-| Axia REPSE | F7 cita secciones del documento anterior: 1.1 a 1.7 pasan a 3.1 a 3.7; 3.1 pasa a 3.6; 3.2 no cambia. Su aviso simplificado tampoco lleva el domicilio de AEXIS (LFPDPPP 15, fr. I, y 16, fr. II) | No |
+| Axia Plataforma | Generar AUTODIAG-IN en el servidor, como excepción (0). **Atendido el 21/12/2026** (reglas v1.7, 1.1) | Ya no |
+| Axia Plataforma | Tabla con vigencia para la multa de la LFT 994, fr. V. **Atendido el 21/12/2026** (diccionario v1.28, 15) | No: sin cifra no se imprime 4.8 |
+| Axia Plataforma | Registrar las variables de 9.2 y AUTODIAG_PRODUCTO. **Atendido el 21/12/2026** (diccionario v1.28, 15) | No |
+| Axia REPSE | F7 cita secciones del documento anterior: 1.1 a 1.7 pasan a 3.1 a 3.7; 3.1 pasa a 3.6; 3.2 no cambia. Su aviso simplificado tampoco lleva el domicilio de AEXIS (LFPDPPP 15, fr. I, y 16, fr. II) **Atendido el 21/12/2026** (F7 v1.2) | No |
 | NOM-017 | Su aviso simplificado de visitantes tampoco llevaba el domicilio de la Empresa. Corregido por la conversación de la NOM-017 el 21/12/2026 | No |
 | NOM-030 | CUESTIONARIO_APLICABILIDAD pasa a la v1.2 del banco. Para el uso interno solo cambian la ayuda de P01 y «No sé» en P16 y P17, que el motor ya trataba así (12.2) | No |
 | Ficha de trabajo de pie | Preguntas de trabajo de pie, que entrarán como filas nuevas del banco | No |

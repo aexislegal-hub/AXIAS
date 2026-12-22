@@ -1,6 +1,8 @@
-# Corte - Módulo NOM-017 (21/12/2026, actualización 19)
+# Corte - Módulo NOM-017 (21/12/2026, actualización 20)
 
-**Actualización 19 (21/12/2026, Cerebro):** Cambio posterior a la aprobación final, encargado por el usuario ese día: el **aviso simplificado de visitantes** agrega el domicilio de la Empresa (PATRON_DOMICILIO). Al revisarlo contra la misma regla, Cerebro agregó también qué datos se tratan y cómo limitar su uso (LFPDPPP, art. 16, fr. II, en relación con el art. 15, fr. I, II y IV). El aviso integral, los demás modelos y la especificación v1.3 no cambian: la especificación remite al documento del aviso y no repite su texto. Sin variables nuevas. Aprobado por el usuario el mismo día, junto con los encargos por el mismo hueco a Axia REPSE, Axia RH y Axia Compliance.
+**Actualización 20 (21/12/2026, Cerebro):** Especificación v1.4, por el encargo de Axia Compliance del 21/12/2026 sobre contratistas. **Aprobada por el usuario el 21/12/2026 (aprobación final).** (1) La cláusula COMP-CN se ofrece al dar de alta al contratista y se muestra si está firmada, sin bloquear; con el contrato de Axia REPSE llega ya firmada. (2) Aviso de privacidad para el personal de contratistas, texto nuevo (3 bis del documento de avisos), que acompaña a la CT; es obligatorio, porque la Empresa recibe sus datos de su patrón. Corrige el criterio anterior, según el cual bastaba el contrato de servicios. Sin variables nuevas ni cambios en los documentos impresos o en la matriz.
+
+Antes: **Actualización 19 (21/12/2026, Cerebro):** Cambio posterior a la aprobación final, encargado por el usuario ese día: el **aviso simplificado de visitantes** agrega el domicilio de la Empresa (PATRON_DOMICILIO). Al revisarlo contra la misma regla, Cerebro agregó también qué datos se tratan y cómo limitar su uso (LFPDPPP, art. 16, fr. II, en relación con el art. 15, fr. I, II y IV). El aviso integral, los demás modelos y la especificación v1.3 no cambian: la especificación remite al documento del aviso y no repite su texto. Sin variables nuevas. Aprobado por el usuario el mismo día, junto con los encargos por el mismo hueco a Axia REPSE, Axia RH y Axia Compliance.
 
 Antes: **Actualización 18 (21/12/2026, Cerebro):** El usuario dio la **aprobación final** a la especificación v1.3, a los modelos y a las decisiones de este módulo. Las marcas «provisional» junto a una aprobación o decisión de este corte son históricas. No cambia ningún contenido.
 
@@ -28,11 +30,12 @@ Documentos del proyecto:
 - «NOM-017 - Modelo de procedimiento de uso y fichas del EPP» (NOM017-PU; aprobado, provisional);
 - «NOM-017 - Modelos de hoja de riesgos y registro de entrega» (NOM017-CR y NOM017-RE; aprobados, provisional; **18/12/2026: autorización de descuento y valor de reposición solo en reutilizables, como texto propio**);
 - «NOM-017 - Modelos de contratistas, supervisión y expediente de inspección» (NOM017-CT, NOM017-SV y EXP-017; aprobados, provisional; **18/12/2026: catálogo de Axia REPSE y sin cápsula**);
-- **«NOM-017 - Especificación para programación» v1.3 (21/12/2026)**. Sustituye a la v1.2 (18/12/2026; reglas nuevas aprobadas el 19/12/2026), que sustituyó a la v1.1 (aprobada el 06/12/2026, provisional) e incorpora sus notas de Cerebro del 06/12, 07/12 y 09/12/2026;
-- «NOM-017 - Aviso de privacidad de visitantes» (aprobado, provisional; ajustado a la estructura del aviso de candidatos de Axia RH; **21/12/2026: el simplificado lleva domicilio, datos tratados y medio para limitar su uso**);
+- **«NOM-017 - Especificación para programación» v1.4 (21/12/2026)**. Sustituye a la v1.3 (21/12/2026, aprobación final), que sustituyó a la v1.2 (18/12/2026; reglas nuevas aprobadas el 19/12/2026), que sustituyó a la v1.1 (aprobada el 06/12/2026, provisional) e incorpora sus notas de Cerebro del 06/12, 07/12 y 09/12/2026;
+- «NOM-017 - Aviso de privacidad de visitantes» (aprobado, provisional; ajustado a la estructura del aviso de candidatos de Axia RH; **21/12/2026: el simplificado lleva domicilio, datos tratados y medio para limitar su uso; 3 bis, aviso para el personal de contratistas**);
 - «NOM-017 - Revisión de sencillez y flujo» (aprobada, provisional; aplicada en la v1.1).
 
 2. ESTADO
+- **Especificación v1.4 emitida el 21/12/2026.** Aprobada por el usuario el 21/12/2026 (aprobación final).
 - **Especificación v1.3 emitida y aprobada por el usuario el 21/12/2026; aprobación final el mismo día.** No cambia obligaciones ni documentos impresos.
 - Especificación v1.2 emitida el 18/12/2026; sus reglas nuevas, aprobadas por el usuario el 19/12/2026 (provisional); registrada el 19/12/2026. Incorporó:
   - la autorización de descuento en el NOM017-RE (decisión del usuario del 07/12/2026, encargo de Axia RH);
@@ -58,6 +61,11 @@ Fuentes cotejadas literalmente sobre los PDF del usuario:
 Publicación en el DOF: 28/03/2025, según PLATIICA y SIDOF. Vigor: 28/09/2025.
 
 3. DECISIONES NUEVAS
+De la v1.4 (21/12/2026; encargo de Axia Compliance):
+- **Cláusula COMP-CN:** tarjeta al dar de alta al contratista, con «Generar la hoja para firma», «Ya está en el contrato» y «Ahora no»; estado a la vista; aviso a quien contrata si falta; no bloquea la CT, el acuse ni el ingreso.
+- **Aviso de privacidad para el personal de contratistas:** texto propio, no el de visitantes; se entrega con la CT y se descarga al subir la lista. Sin AVISO_CORREO_DATOS no se abre la carga de la lista; la CT no se detiene.
+- **Conservación** de la lista y las constancias del contratista: CONSERVACION_NOM017 desde CT_FIN; con servicios especializados, el expediente del Proveedor de Axia REPSE sigue su plazo.
+
 De la v1.3 (21/12/2026; aprobadas por el usuario, provisionales):
 - **Nombres canónicos del catálogo único de proveedores.** Con «Servicios u obras especializadas» se leen REPSE_PROVEEDOR_RAZON_SOCIAL y REPSE_PROVEEDOR_FOLIO; sin Axia REPSE se captura también REPSE_PROVEEDOR_RFC (obligatorio y único). CT_REPSE_FOLIO se elimina; CT_CONTRATISTA_RAZON_SOCIAL queda solo para «Otro contratista».
 - **Estado del registro (REPSE_PROVEEDOR_ESTADO): se muestra y avisa, no bloquea (decisión del usuario, 21/12/2026).** No es requisito de la NOM-017; el bloqueo del contrato y del pago es de Axia REPSE. No se imprime en la CT.
@@ -193,6 +201,8 @@ Propuestas de NOM017-CR y NOM017-RE (aprobadas el 06/12/2026):
 - en el alta, si el puesto no tiene análisis firmado, el bloque queda en «Todavía no aplica» y no detiene el alta.
 
 4. DECISIONES QUE CAMBIAN EL REGISTRO
+De la v1.4: secciones 1 y 3.3 ter; mapa, apartados 3 y 6. Encargo de Axia Compliance del 21/12/2026, atendido.
+
 De la v1.3: sección 1 (módulo NOM-017 con v1.3), 3.3 ter y 5; mapa, apartados 3, 4 y 6. Encargos de Axia REPSE del 20/12/2026, atendidos. Aplicado en el repositorio el 21/12/2026.
 
 De la v1.2 (ya registradas):
@@ -323,7 +333,7 @@ Anteriores, sin cambio salvo lo dicho arriba:
   - captura móvil sin conexión para SV y para la visita;
   - firma de NOM017-SV por el supervisor; descarga de EXP-017 como PDF único con índice o como ZIP;
   - **firma electrónica:** firma con trazo en tableta para la Persona Trabajadora solo en NOM017-RE, con los candados de la sección 3 (nueva; hoy no existe en la especificación de firma).
-- **Axia Compliance:** cláusula del contrato de servicios con contratistas: portar el equipo, recibir la CT, dar la lista de su personal y aceptar que se impida el ingreso o se suspenda la actividad de quien no lo porte.
+- **Axia Compliance:** cláusula del contrato de servicios con contratistas: portar el equipo, recibir la CT, dar la lista de su personal y aceptar que se impida el ingreso o se suspenda la actividad de quien no lo porte. **Atendido** (21/12/2026): COMP-CN v1.0.
 - **Axia CYA:** curso por tipo de equipo con práctica presencial, constancia de habilidades laborales y refuerzo a 24 meses; cápsulas por tipo de equipo para fichas y «Mi equipo».
 - **NOM-019:** tarea «Opinión sobre selección de EPP»; filas PV-017-01 a 10.
 - **NOM-030:**
@@ -336,9 +346,9 @@ Anteriores, sin cambio salvo lo dicho arriba:
 - **Autodiagnóstico:** aplicar en la hoja del banco los cambios aprobados.
 
 7. PENDIENTES
-- Registro de REPSE_PROVEEDORES en el diccionario (lo pidió Axia REPSE a Axia Plataforma el 20/12/2026).
+- ~~Registro de REPSE_PROVEEDORES en el diccionario~~: hecho (v1.28, 21/12/2026).
 - Firma con trazo en tableta en NOM017-RE (Axia Plataforma; mientras tanto, FES o papel).
-- Cotejo literal de los arts. 9, 15 y 16 de la LFPDPPP 2025 (no bloquea).
+- Cotejo literal de los arts. 9 y 14 a 17 de la LFPDPPP 2025 (no bloquea).
 - Estado de la NOM-113 y la NOM-116 en PLATIICA.
 - ~~Revisión final de la línea~~: aprobación final del usuario el 21/12/2026.
 
