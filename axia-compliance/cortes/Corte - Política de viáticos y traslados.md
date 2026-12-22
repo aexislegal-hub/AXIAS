@@ -1,6 +1,8 @@
 # Corte — Política de viáticos y traslados
 
-Hilo 12 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», quinta en el orden O1; ergonomía sigue en espera del módulo de la NOM-036-1) · Corte 1 · 22/12/2026 · Estado: **propuesta con texto completo, pendiente de revisión del usuario**. Decisiones VT1 a VT5 (sección X) por confirmar; el texto ya sigue la recomendación de cada una.
+Hilo 12 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», quinta en el orden O1; ergonomía sigue en espera del módulo de la NOM-036-1) · Corte 2 · 22/12/2026 · Estado: **propuesta con texto completo, pendiente de revisión del usuario**. VT3 decidida por el usuario; VT1, VT2, VT4 y VT5 (sección X) por confirmar, con el texto conforme a la recomendación.
+
+**Cambios del corte 2 (22/12/2026):** el usuario eligió en VT3 que el tiempo como pasajero fuera de la jornada no es jornada (opción C). Cambian 5.1, 5.2, 5.3 y 5.5 de COMP-VT, una línea de COMP-VC, E7 a E9 y las reglas del sistema. La regla se limita a los viajes a otra localidad, para no contradecir lo que el RIT ya dispone sobre los traslados del personal REPSE (II.3).
 
 **Encargo:** redactar la política de viáticos y traslados, confirmar si debe servir también a clientes sin REPSE y no repetir lo que ya regulan vehículos y fatiga.
 
@@ -21,7 +23,7 @@ Hilo 12 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», q
 | Autorización, límites, anticipo, comprobación y reembolso de gastos de viaje y de traslados | **Aquí** | Todo |
 | Vehículos de la Empresa, combustible con el medio de pago del vehículo, multas, accidentes de tránsito, autorización del vehículo propio | **COMP-VH** | Remite. Aquí solo la tarifa del vehículo propio, que COMP-VH 12.2 deja a estas reglas |
 | Pausas, descanso entre jornadas y conducción | **COMP-PF** | Remite |
-| Registro de entrada y salida; orden y pago de horas extra | COMP-RJ; RIT, arts. 17 y 18 | Que el viaje fuera de la jornada lleva esa orden (VT3) |
+| Registro de entrada y salida; orden y pago de horas extra | COMP-RJ; RIT, arts. 17 y 18 | Qué parte del viaje es jornada (VT3) |
 | Comidas con clientes, proveedores y autoridades; viajes pagados por terceros | **COMP-AN**, apartados 4 y 5 | Que no son viáticos |
 | Vestimenta en viajes; equipo de cómputo en viajes | COMP-VS 9.2; COMP-TI 8 | Nada |
 | Descuentos y anticipos no devueltos | RIT, art. 27; control interno de RH | Que se devuelven en plazo; nada sobre el descuento |
@@ -36,7 +38,7 @@ Hilo 12 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», q
 2. **El riesgo mayor no es fiscal, es salarial.** Un viático permanente y de libre disposición, sin obligación de comprobarlo, forma parte del salario según un tribunal colegiado (tesis aislada XVII.1o.C.T.69 L (10a.), registro 2018878 [S]). Eso aumenta aguinaldo, vacaciones, indemnización y cuotas. La comprobación es lo que lo mantiene fuera (VT2).
 3. **Las reglas fiscales coinciden con la protección laboral.** Los viáticos están exentos para la persona si se gastan en servicio del patrón y se comprueban con comprobantes fiscales (LISR, art. 93, fr. XVII [V]) y son deducibles para la Empresa dentro de los límites del art. 28, fr. V [V].
 4. **Los gastos de traslado dentro de la ciudad no son viáticos para efectos fiscales.** La LISR no permite deducir como viáticos los que se aplican dentro de una franja de 50 kilómetros alrededor del establecimiento, que es donde la persona trabaja normalmente (Reglamento, art. 57 [V]). Los clientes REPSE van a tener sobre todo ese tipo de gastos. La Empresa los paga igual, porque el RIT la obliga; su contador debe definir cómo los registra.
-5. **El tiempo de viaje fuera de la jornada es la contingencia oculta.** Nada en el RIT dice qué pasa cuando alguien vuela un domingo o regresa de noche en autobús. En un juicio, a la Empresa le toca probar la jornada extraordinaria de hasta nueve horas semanales (LFT, art. 784, fr. VIII [V]). No localicé un criterio judicial que resuelva el tiempo de viaje como pasajero (VT3).
+5. **El tiempo de viaje fuera de la jornada es la contingencia oculta.** El RIT dice que la jornada empieza «en el lugar de la comisión encomendada» (art. 9), pero no menciona a quien vuela un domingo o regresa de noche en autobús. En un juicio, a la Empresa le toca probar la jornada extraordinaria de hasta nueve horas semanales (LFT, art. 784, fr. VIII [V]). No localicé un criterio judicial que resuelva el tiempo de viaje como pasajero (VT3).
 6. **Un anticipo sin comprobar se vuelve incobrable en un mes.** La acción para descontar prescribe en un mes desde que la deuda es exigible (LFT, art. 517, fr. I [V]). Sin una fecha límite firmada, no se sabe cuándo empieza a correr. COMP-VC la fija.
 7. **Los formatos habituales piden tres documentos** (solicitud, vale y reporte). Aquí basta uno, con dos momentos.
 
@@ -74,13 +76,18 @@ Hilo 12 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», q
 3. Que se gastó en el viaje: relación y comprobantes.
 4. Que lo no comprobado se devolvió, se recuperó o se trató como ingreso de la persona.
 5. Cuándo venció el plazo: de ahí corre el mes para actuar.
-6. Que el tiempo fuera de la jornada tuvo orden: módulo 9.
+6. Que quien viajó fuera de la jornada lo hizo como pasajero y sin trabajo encargado: COMP-VC y registro de jornada.
 
 ### II.3 Interpretación abierta: el tiempo de viaje
 
 - **Lectura amplia:** quien viaja por orden de la Empresa está a su disposición (art. 58); todo el trayecto es jornada y lo que exceda, tiempo extra.
 - **Lectura estricta:** como pasajero, la persona no presta servicios ni recibe órdenes; solo es jornada si conduce, trabaja o viaja dentro de su horario.
-- El RIT ya tomó la lectura amplia para el personal REPSE: el traslado ordenado que prolonga la jornada se rige por las reglas de horas extra (art. 9, numerales 3 y 4). Tratar distinto a los demás no tendría una razón defendible.
+- **Decisión del usuario (VT3, 22/12/2026): lectura estricta.** Cómo se hace defendible:
+  1. **Apoyo en el RIT:** la jornada inicia y termina con el registro «en el centro de trabajo asignado o en el lugar de la comisión encomendada» (art. 9, primer párrafo).
+  2. **Libre disposición real:** el 5.3 dice que en el trayecto no se trabaja ni se atienden instrucciones. Si la jefatura escribe y espera respuesta, el argumento se cae.
+  3. **Conducir no es ser pasajero:** es trabajo y lleva orden previa. Así lo tratan COMP-PF y COMP-VH.
+  4. **Personal REPSE:** el art. 9, numerales 3 y 4, ya reconoce como trabajo el traslado entre la Empresa y un cliente, o entre clientes, y como horas extra lo que prolongue la jornada. La política no puede contradecirlo (art. 4), así que 5.2 lo conserva. El 5.3 opera para el viaje a otra localidad fuera de la jornada.
+- **Riesgo, ya explicado al usuario:** un tribunal puede seguir la lectura amplia y ordenar el pago de horas extra. Para el personal REPSE el riesgo es mayor, porque la persona puede alegar que su viaje es también un traslado «entre la Empresa y un cliente».
 
 ---
 
@@ -108,7 +115,7 @@ Hilo 12 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», q
 | PT-2 | Se confunden traslado diario, viaje y asignación a un cliente | Tres definiciones y una exclusión (1.3 y 1.4) | Reclamos por el trayecto casa-cliente | [REC] |
 | PT-3 | Viático fijo y libre | Gasto real, comprobado y con tope (**VT2**) | Integración al salario y pago de impuestos | [EST] sobre base [OBL] fiscal |
 | PT-4 | La persona financia el viaje | La Empresa paga directamente lo más caro y anticipa el resto | Negativas a viajar y reclamos | [REC] |
-| PT-5 | Viajes de noche y en descanso sin control | Se programan en jornada; fuera de ella, con orden previa y sin rebasar 12 horas (**VT3**) | Horas extra que la Empresa no puede desmentir | [EST] |
+| PT-5 | Viajes de noche y en descanso sin control | Se programan en jornada; fuera de ella, el tiempo como pasajero no es jornada, y conducir o trabajar lleva orden previa (**VT3**) | Horas extra que la Empresa no puede desmentir | [EST] |
 | PT-6 | Anticipos que nadie recupera | Fecha límite firmada, aviso al día siguiente, sin nuevos anticipos (**VT4**) | Prescripción en un mes; ingreso gravable para la persona | [REC] |
 | PT-7 | Comprobantes con datos equivocados o fuera de mes | La Empresa da sus datos antes de salir; la factura se pide al pagar | Gasto no deducible | [REC] |
 | PT-8 | Lugares sin factura | Registro simple dentro del límite fiscal | Se obliga a inventar comprobantes | [REC] |
@@ -129,9 +136,9 @@ Hilo 12 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», q
 | E4 | Come en un mercado sin factura | Registro con fotografía (7.3), dentro del límite fiscal |
 | E5 | Presenta una factura de un restaurante de su ciudad con fecha del viaje | Aclaración en tres días hábiles. Si es falsa o ajena, conducta 59, con audiencia |
 | E6 | La jefatura pide facturas para justificar un gasto que no existió | Incumple la jefatura (11.1). Puede denunciarse por el canal |
-| E7 | Vuelo de regreso a las 22:00 después de ocho horas de trabajo | Solo si el total no pasa de 12 horas; si pasa, se autoriza otra noche (5.3) |
-| E8 | Viaja el domingo para estar el lunes a las 8:00 | Requiere orden previa; el trabajo en descanso se paga conforme a la Ley. Alternativa: salir el lunes en jornada |
-| E9 | Trabaja en el hotel por la noche sin que se lo pidan | El RIT, art. 18: lo efectivamente laborado y registrado se paga; la falta de orden se atiende aparte |
+| E7 | Vuelo de regreso a las 22:00 después de ocho horas de trabajo | El vuelo no es jornada (5.3). La jefatura cuida el descanso antes de la siguiente (5.1). Si la persona condujera de regreso, sí sería trabajo: con orden y sin pasar de 12 horas en el día |
+| E8 | Viaja el domingo para estar el lunes a las 8:00 | Como pasajero, no es jornada. Conviene evitarlo cuando sea su día de descanso semanal: el reclamo por ese día es el más fácil de sostener. Alternativa: salir el lunes en jornada |
+| E9 | Trabaja en el avión o en el hotel sin que se lo pidan | El RIT, art. 18: lo efectivamente laborado y registrado se paga; la falta de orden se atiende aparte |
 | E10 | No hay hotel dentro del límite | Autorización antes de pagar o explicación al comprobar (3.4) |
 | E11 | Se niega a viajar porque cuida a un familiar | La jefatura valora otra fecha o persona. Una negativa sin causa, dentro del ámbito geográfico del contrato, se atiende por el Reglamento |
 | E12 | El cliente REPSE no paga los viáticos que le tocan | No afecta a la persona: la Empresa le paga. El contrato de Axia REPSE los cobra al cliente a partir de 30 km y con autorización previa; el límite fiscal es de 50 km. Son reglas distintas |
@@ -263,15 +270,15 @@ d) multas, salvo las que correspondan a la Empresa.
 
 #### 5. Tiempo de viaje
 
-5.1. Las jefaturas programan los viajes y traslados dentro de la jornada siempre que sea posible, con tiempo suficiente para llegar con seguridad.
+5.1. Las jefaturas programan los viajes y traslados dentro de la jornada siempre que sea posible, con tiempo suficiente para llegar con seguridad y para que la persona descanse antes de su siguiente jornada.
 
-5.2. El tiempo de los traslados que se hacen durante la jornada es tiempo de trabajo.
+5.2. El tiempo de los traslados y viajes que se hacen durante la jornada es tiempo de trabajo.[SI REPSE_EMPRESA = Sí] El traslado ordenado entre la Empresa y un cliente, o entre clientes, que obligue a prolongar la jornada se rige por el Reglamento Interior de Trabajo.[FIN SI]
 
-5.3. Cuando un viaje deba hacerse, en todo o en parte, fuera de la jornada, la jefatura autoriza ese tiempo antes de la salida, con la orden que el Reglamento Interior de Trabajo prevé para las horas extra. Si la jornada y el viaje juntos exceden el máximo diario que fija la Ley Federal del Trabajo, el viaje se programa para otro día o se autoriza el hospedaje.
+5.3. El tiempo que la persona viaja como pasajera fuera de su jornada no forma parte de ella ni es tiempo extraordinario. Durante ese trayecto la persona dispone libremente de su tiempo: no trabaja ni tiene que atender llamadas, mensajes o instrucciones de trabajo. Si la Empresa le encarga conducir o trabajar en ese tiempo, la jefatura lo autoriza antes con la orden que el Reglamento Interior de Trabajo prevé para las horas extra.
 
 5.4. El descanso en el hospedaje, las comidas y el tiempo libre durante el viaje no forman parte de la jornada, salvo que la Empresa encargue un trabajo en ese tiempo.
 
-5.5. Durante el viaje, la persona registra su entrada y su salida conforme a la política de registro de jornada. La conducción, las pausas y el descanso entre jornadas se rigen por la política de prevención de la fatiga.
+5.5. Durante el viaje, la persona registra su entrada al empezar a trabajar en el lugar de destino y su salida al terminar, conforme a la política de registro de jornada. Si viaja durante su jornada, registra la entrada a su hora habitual. La conducción, las pausas y el descanso entre jornadas se rigen por la política de prevención de la fatiga.
 
 #### 6. Anticipo y medios de pago
 
@@ -375,7 +382,8 @@ Vigentes desde el {{COMPLIANCE_VT_LIMITES_FECHA}}. Importes máximos por persona
 - 2.6: los cargos por cancelar solo se recuperan si se acredita que la causa fue personal y no justificada, después de escuchar a la persona y con el mismo acuerdo.
 - 3.2: no ofrecer «por excepción» una cantidad diaria sin comprobantes. Si un cliente la quiere, la paga como salario.
 - 4.3: la tarifa puede superar lo que la LISR deja deducir (Reglamento, art. 58). La diferencia, y si es ingreso de la persona, las define el contador.
-- 5.4: si la Empresa exige permanecer disponible, ese tiempo puede ser jornada.
+- 5.3 y 5.4: si la Empresa exige permanecer disponible, ese tiempo puede ser jornada. RH instruye a las jefaturas para que no envíen trabajo a quien viaja fuera de su horario.
+- 5.3: no aplica al chofer ni a quien conduce por turnos; esas horas son trabajo y cuentan para el máximo diario.
 - 7.7: el texto no dice que el derecho al reembolso se pierda, porque no se pierde.
 - Traslados dentro de la franja de 50 km: se pagan igual; no son deducibles como viáticos.
 - Antes de la firma no procede la conducta 21 por esta política.]
@@ -400,7 +408,7 @@ Transporte: ☐ Avión ☐ Autobús ☐ Vehículo de la Empresa o rentado ☐ Ve
 
 Hospedaje: ☐ No requiere ☐ Individual ☐ Compartido, aceptado por ambas personas · Lugar: {{COMPLIANCE_VC_HOSPEDAJE}}
 
-Viaje fuera de la jornada: ☐ No ☐ Sí, con orden de horas extra: {{COMPLIANCE_VC_TIEMPO_ORDEN}}
+Conducción o trabajo fuera de la jornada: ☐ No ☐ Sí, con orden de horas extra: {{COMPLIANCE_VC_TIEMPO_ORDEN}}
 
 | Concepto | Lo paga la Empresa | Anticipo |
 |---|---|---|
@@ -467,7 +475,7 @@ Ninguna existe en el diccionario v1.31, salvo las que se indican. Por pedir a Ax
 | COMPLIANCE_VT_APARTADOS_CAMBIADOS | Evento, por versión | Lista | La llena el sistema | Historial de cambios |
 | COMPLIANCE_VC_* (campos de VII.2) | Evento, por viaje | Fechas, importes, casillas, texto y archivos | Regreso no anterior a la salida; quien viaja no autoriza ni revisa; UUID no repetido; habitación compartida solo con la aceptación de ambas personas | COMP-VC |
 
-**Reglas:** (1) sin política firmada no se libera un anticipo; (2) al vencer la comprobación: aviso a la persona ese día, a RH el día hábil siguiente y alertas a los 10 y 20 días del mes de prescripción; (3) comprobación vencida: bloquea anticipos nuevos, no el pago directo; (4) el sistema nunca genera descuentos desde estos registros; (5) viaje fuera de jornada: exige la orden de horas extra y avisa si la suma pasa de 12 horas; (6) alimentos sin comprobante de hospedaje ni transporte, o fuera de la franja de 50 km sin acreditar: aviso «revise la deducción con su contador»; (7) viajes al mismo destino por más de 30 días seguidos: aviso para valorar una asignación (E13); (8) entrega y comprobación se exportan a nómina para el CFDI.
+**Reglas:** (1) sin política firmada no se libera un anticipo; (2) al vencer la comprobación: aviso a la persona ese día, a RH el día hábil siguiente y alertas a los 10 y 20 días del mes de prescripción; (3) comprobación vencida: bloquea anticipos nuevos, no el pago directo; (4) el sistema nunca genera descuentos desde estos registros; (5) conducción o trabajo fuera de la jornada: exige la orden de horas extra y avisa si la suma pasa de 12 horas; el trayecto como pasajero no genera registro de jornada ni horas extra; aviso a la jefatura si el viaje cae en el día de descanso de la persona; (6) alimentos sin comprobante de hospedaje ni transporte, o fuera de la franja de 50 km sin acreditar: aviso «revise la deducción con su contador»; (7) viajes al mismo destino por más de 30 días seguidos: aviso para valorar una asignación (E13); (8) entrega y comprobación se exportan a nómina para el CFDI.
 
 ---
 
@@ -486,7 +494,7 @@ Ninguna existe en el diccionario v1.31, salvo las que se indican. Por pedir a Ax
 |---|---|---|---|---|
 | VT1 | ¿A qué clientes sirve? | **A.** A toda empresa cuyo personal viaje o se traslade; obligatoria con REPSE · **B.** Solo a clientes con REPSE | **A.** El RIT no cambia y se llenan las remisiones de COMP-VH y de los contratos | Por confirmar |
 | VT2 | ¿Cómo se pagan los alimentos y demás gastos? | **A.** Gasto real con comprobante y tope · **B.** Cuota diaria fija sin comprobantes | **A.** B se presta a que el viático se considere salario y pague impuestos | Por confirmar |
-| VT3 | ¿Cómo se trata el viaje fuera de la jornada? | **A.** Con orden previa, como horas extra · **B.** El texto solo pide programar en jornada y calla lo demás · **C.** El tiempo como pasajero no es jornada | **A.** Cuesta, pero se controla: sin orden no hay viaje. B ahorra texto y deja el reclamo abierto. C contradice lo que el RIT ya dice para el personal REPSE | Por decidir (tarjeta) |
+| VT3 | ¿Cómo se trata el viaje fuera de la jornada? | **A.** Con orden previa, como horas extra · **B.** El texto solo pide programar en jornada y calla lo demás · **C.** El tiempo como pasajero no es jornada | **A.** Cuesta, pero se controla | **Decidida por el usuario (22/12/2026, tarjeta):** C. Se limita al viaje a otra localidad; los traslados del personal REPSE siguen el RIT (II.3). No volver a plantearla |
 | VT4 | ¿Qué pasa con el anticipo sin comprobar? | **A.** Se devuelve en el mismo plazo; no hay otro anticipo mientras tanto; el acuerdo de pago queda solo en control interno · **B.** Anunciar el descuento en nómina | **A.** Sigue el criterio del usuario en las multas de COMP-VH | Por confirmar |
 | VT5 | ¿Habitación individual o compartida? | **A.** Individual; compartida solo si ambas personas aceptan, nunca con la jefatura · **B.** Compartida por regla | **A.** Reduce el riesgo de acoso en viajes. Encarece las cuadrillas que no acepten compartir | Por confirmar |
 
