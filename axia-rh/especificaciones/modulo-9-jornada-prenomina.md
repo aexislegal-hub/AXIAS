@@ -1,6 +1,6 @@
 # AXIA RH — MÓDULO 9: ANÁLISIS DE JORNADA Y VISOR DE PRE-NÓMINA
 
-Especificación para programación · Versión 1.4 · 22/12/2026 (recomendación a empresas de 251 personas o más en total; en la 1.3, del mismo día, obligatoriedad del registro electrónico por centro de trabajo; sobre la 1.2 del 21/12/2026: tipo de cada día en casa, ventana de registro y disposiciones de la STPS; sobre la 1.1 del 21/11/2026)
+Especificación para programación · Versión 1.5 · 22/12/2026 (recomendación del registro electrónico según el total de la Empresa, en las tres etapas; en la 1.3, del mismo día, obligatoriedad del registro electrónico por centro de trabajo; sobre la 1.2 del 21/12/2026: tipo de cada día en casa, ventana de registro y disposiciones de la STPS; sobre la 1.1 del 21/11/2026)
 Fuente: decisiones del usuario del 20/11/2026 en la conversación del módulo 9; «AXIARH - Registro de decisiones» (secciones 2, 4.1, 4.4, 4.9, 4.10, 4.14, 5.0 y 5.4, actualizado al 21/11/2026); «Axia RH - Mapa del PMV» (encargos del 21/11/2026); especificaciones del RIT v1.4, permisos v1.6 a v1.9, vacaciones v1.0 a v1.3, módulo 4 v1.4 y v1.5, módulo 5 v1.0 y módulos 6 y 8 v1.0; LFT compilada por la Cámara de Diputados (última reforma DOF 14-05-2026).
 
 **Aprobación final del usuario: 21/12/2026.** Comprende todo el documento, incluidas las notas y los cambios que dicen «aprobación provisional».
@@ -17,12 +17,12 @@ Fuente: decisiones del usuario del 20/11/2026 en la conversación del módulo 9;
 
 > **Nota de Cerebro (21/12/2026, encargos de Axia Compliance del 16 y 17/12/2026 y de Axia CYA del 19/12/2026; aplicados sin consulta por instrucción del usuario, aprobación provisional).** Cambios en el cuerpo, marcados «(21/12/2026)»: **(1) Capas de la jornada esperada (3.1, puntos 10 a 12)** con Axia Compliance activa: horario flexible, cambios de lugar por día y medidas de la Empresa. **(2) Registro remoto sin autorización:** alerta «PN-16-R», sin bloquear el registro ni descontar tiempo. **(3) Día de retiro** por un posible estado de alcohol o drogas: tres estados de pago (3.1, punto 13). **(4) Consulta de la NOM-037** (nota del 09/12/2026): cada día remoto o en casa se entrega con su tipo; las medidas de la Empresa, el regreso urgente y la suspensión no cuentan como días en casa. **(5) Capacitación del registro (RJ-1):** evento al cambiar el sistema de registro y consulta de obligatoriedad a una fecha (16, punto 8). Sin Axia Compliance, (1) a (3) no operan. `REGISTRO_JORNADA_EXENTO` y `PUESTO_EXPUESTO_INTEGRIDAD` conservan sus nombres.
 
-## Cambios de la versión 1.4 respecto de la 1.3 (22/12/2026)
+## Cambios de las versiones 1.4 y 1.5 respecto de la 1.3 (22/12/2026)
 
 | # | Sección | Cambio |
 | --- | --- | --- |
-| 1 | 16, punto 7 | Aviso de recomendación cuando la Empresa tiene 251 personas o más en total, con `REGISTRO_ELECTRONICO_RECOMENDADO` |
-| 2 | 18 | Caso 26 con el aviso |
+| 1 | 16, punto 7 | Aviso de recomendación según el total de la Empresa. La 1.4 solo cubría 251 personas o más; la 1.5 cubre las tres etapas, con `REGISTRO_ELECTRONICO_RECOMENDADO_FECHA` en lugar de `REGISTRO_ELECTRONICO_RECOMENDADO` |
+| 2 | 18 | Caso 26 con el aviso y caso 27 nuevo |
 
 ## Cambios de la versión 1.3 respecto de la 1.2 (22/12/2026)
 
@@ -523,7 +523,7 @@ Publicadas en el DOF el 16/12/2026 («Disposiciones de carácter general que det
 4. **Formatos (Séptima, V):** JSON o CSV, y PDF (11).
 5. **Registro alternativo (Séptima, VI):** fecha y hora originales (7.3).
 6. **Conservación (Octava):** el último año de la relación y un año después; coincide con `REGISTRO_CONSERVACION_ANIOS` (mínimo 1).
-7. **Obligatoriedad por tamaño (transitorio segundo):** la configuración muestra, por centro, la fecha desde la que el registro electrónico es obligatorio (sección 13), según `CENTRO_PLANTILLA_NUM`, o «Exceptuado» en los de 1 a 10 personas. (22/12/2026) Se usa el lugar donde se presta el servicio, como en la definición de centro de trabajo de las disposiciones (Segunda, fr. II). Es informativo: no bloquea ni cambia el cálculo, porque el RIT y el contrato ya obligan a registrar. **Recomendación (aprobada por el usuario, 22/12/2026):** si `PLANTILLA_NUM` es 251 o más (primera etapa de la tabla), `REGISTRO_ELECTRONICO_RECOMENDADO` = Sí (calculada, Empresa) y la configuración muestra: «Su Empresa tiene 251 personas o más en total. Se recomienda llevar el registro electrónico en todos los centros desde el 1 de mayo de 2027, aunque sean pequeños: si la autoridad contara el tamaño por empresa, sería exigible desde ese día». Solo lo ve RH; no bloquea, no cambia las fechas por centro ni la consulta del punto 8.
+7. **Obligatoriedad por tamaño (transitorio segundo):** la configuración muestra, por centro, la fecha desde la que el registro electrónico es obligatorio (sección 13), según `CENTRO_PLANTILLA_NUM`, o «Exceptuado» en los de 1 a 10 personas. (22/12/2026) Se usa el lugar donde se presta el servicio, como en la definición de centro de trabajo de las disposiciones (Segunda, fr. II). Es informativo: no bloquea ni cambia el cálculo, porque el RIT y el contrato ya obligan a registrar. **Recomendación (aprobada por el usuario, 22/12/2026):** `REGISTRO_ELECTRONICO_RECOMENDADO_FECHA` (calculada, Empresa) es la fecha de la etapa que corresponde a `PLANTILLA_NUM`; vacía con 10 personas o menos. Si algún centro tiene una fecha posterior o está exceptuado, la configuración muestra: «Por el total de personas de su Empresa, se recomienda llevar el registro electrónico en todos los centros desde el {{REGISTRO_ELECTRONICO_RECOMENDADO_FECHA}}, aunque sean pequeños: si la autoridad contara el tamaño por empresa, sería exigible desde ese día». Solo lo ve RH; no bloquea, no cambia las fechas por centro ni la consulta del punto 8.
 8. **Capacitación en el sistema de registro (21/12/2026, RJ-1 de Axia CYA):**
    - *Evento.* Al cambiar `SISTEMA_REGISTRO_NOMBRE` se publica a Axia CYA el nombre anterior y el nuevo, la fecha del cambio y los centros afectados. Axia CYA programa la recapacitación de quienes registran, sin las personas con `REGISTRO_JORNADA_EXENTO` = Sí.
    - *Consulta, en solo lectura.* A una fecha dada: (a) por centro, si ya está obligado al registro electrónico, según la tabla de la sección 13 y `CENTRO_PLANTILLA_NUM` (22/12/2026); (b) la fecha desde la que lo estará, o «Exceptuado»; y (c) si la Empresa ya opera un sistema electrónico, es decir, si `SISTEMA_REGISTRO_NOMBRE` tiene valor y hay marcas importadas o recibidas en el periodo.
@@ -574,4 +574,5 @@ Datos comunes salvo indicación: año 2026; turno diurno de lunes a sábado, 09:
 | 23 | (21/12/2026) Marca remota un viernes sin autorización | PN-16-R; el tiempo se paga |
 | 24 | (21/12/2026) Retiro por seguridad el martes; el expediente se resuelve con la conducta acreditada después de exportar | El periodo se exporta sin descuento, con leyenda; después, recuperación como pago en exceso dentro del límite legal |
 | 25 | (21/12/2026) Consulta de Axia CYA al 1/06/2027, empresa con 300 personas en un solo centro y sistema en operación | Centro obligado: Sí (desde el 1/05/2027); sistema electrónico: Sí |
-| 26 | (22/12/2026) Empresa de 300 personas: centro A con 260, centro B con 32 y centro C con 8; consulta al 1/06/2027 | A: obligado desde el 1/05/2027. B: desde el 1/01/2030. C: «Exceptuado». Con el aviso de recomendación, porque la Empresa suma 300 |
+| 26 | (22/12/2026) Empresa de 300 personas: centro A con 260, centro B con 32 y centro C con 8; consulta al 1/06/2027 | A: obligado desde el 1/05/2027. B: desde el 1/01/2030. C: «Exceptuado». Con el aviso de recomendación desde el 1/05/2027, porque la Empresa suma 300 |
+| 27 | (22/12/2026) Empresa de 120 personas en tres centros de 40 | Los tres: desde el 1/01/2030. Aviso de recomendación desde el 1/01/2029. Con un solo centro de 120, obligado desde el 1/01/2029 y sin aviso |
