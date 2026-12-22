@@ -1,6 +1,8 @@
 # Corte — Política de viáticos y traslados
 
-Hilo 12 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», quinta en el orden O1; ergonomía sigue en espera del módulo de la NOM-036-1) · Corte 3 · 22/12/2026 · Estado: **propuesta con texto completo, pendiente de revisión del usuario**. VT1 y VT3 decididas por el usuario; VT2 con el agregado que pidió; VT4 y VT5 (sección X) por confirmar, con el texto conforme a la recomendación.
+Hilo 12 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», quinta en el orden O1; ergonomía sigue en espera del módulo de la NOM-036-1) · Corte 4 · 22/12/2026 · Estado: **versión final; el usuario da su revisión final de los documentos al autorizar la fusión del PR 131**. Criterios VT1 a VT5 resueltos por el usuario (sección X). Los modelos vigentes están en `axia-compliance/modelos/`; este corte conserva el análisis.
+
+**Cambios del corte 4 (22/12/2026):** VT4 y VT5 aprobadas («ok»). En COMP-VC, la frase sobre los cargos a la tarjeta solo se imprime si la Empresa usa tarjeta. Encargos escritos (IX). Sin otros cambios de texto.
 
 **Cambios del corte 3 (22/12/2026):** el usuario aprobó VT1 (toda empresa cuyo personal viaje) y pidió prever que la Empresa tenga tarjetas para viáticos. El apartado 6 pasa a «Formas de pago»: pago directo, tarjeta, anticipo y reembolso; cada empresa activa la tarjeta y el anticipo. Reglas nuevas de uso, cargos, robo y devolución de la tarjeta (6.5 a 6.8), ajustes en 2.1, 2.6, 7.4, 7.6 y 8.3 y en COMP-VC, y escenarios E19 a E22.
 
@@ -170,7 +172,7 @@ Hilo 12 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», q
 
 **El RIT no cambia.** Para una empresa sin REPSE la política obliga por el art. 4 (políticas comunicadas con acuse), sin necesidad de una remisión propia. Sacar el numeral 5 del bloque REPSE exigiría depositar de nuevo el RIT sin ganar nada.
 
-**Dos ajustes de texto sugeridos a Axia RH** (no son contradicciones):
+**Dos ajustes de texto pedidos a Axia RH en RH-23** (no son contradicciones):
 1. M-C.7 dice que los viáticos «se reembolsan contra comprobación». Con esta política también se anticipan. Propuesta: «se cubren o reembolsan contra comprobación, conforme a la política de viáticos y traslados, y no forman parte del salario».
 2. M-H.4 remite a «la política de reembolso de la Empresa», que no existe. COMP-VT 1.5 da el procedimiento; conviene que la cláusula la nombre.
 
@@ -448,7 +450,7 @@ Conducción o trabajo fuera de la jornada: ☐ No ☐ Sí, con orden de horas ex
 
 [SI COMPLIANCE_VT_TARJETA = Sí]Tarjeta para viáticos con terminación {{COMPLIANCE_VC_TARJETA_TERMINACION}} · Límite para este viaje: {{COMPLIANCE_VC_TARJETA_LIMITE}} · ☐ Ya la tengo a mi cargo ☐ La recibo para este viaje y la devuelvo al terminar · Teléfono de bloqueo: {{COMPLIANCE_VT_TARJETA_TELEFONO}}[FIN SI]
 
-Usaré los recursos que se indican solo para los gastos autorizados de este viaje. A más tardar el {{COMPLIANCE_VC_FECHA_LIMITE}} presentaré la comprobación de todos los gastos, incluidos los que pague con la tarjeta de la Empresa, y devolveré los importes que no haya gastado, que no compruebe o que no correspondan a gastos autorizados.
+Usaré los recursos que se indican solo para los gastos autorizados de este viaje. A más tardar el {{COMPLIANCE_VC_FECHA_LIMITE}} presentaré la comprobación de todos los gastos[SI COMPLIANCE_VT_TARJETA = Sí], incluidos los que pague con la tarjeta de la Empresa,[FIN SI] y devolveré los importes que no haya gastado, que no compruebe o que no correspondan a gastos autorizados.
 
 Autoriza: {{COMPLIANCE_VC_AUTORIZA}} · {{FIRMA_SELLO_EMPRESA}}
 
@@ -488,7 +490,7 @@ Revisa: {{COMPLIANCE_VC_REVISA}} · {{FIRMA_SELLO_EMPRESA}}
 
 ## VIII. Impacto en el sistema
 
-Ninguna existe en el diccionario v1.31, salvo las que se indican. Por pedir a Axia Plataforma cuando se apruebe el texto.
+Ninguna existe en el diccionario v1.31, salvo las que se indican. Pedidas a Axia Plataforma en PL-21.
 
 | Variable | Nivel | Tipo | Validación | Qué activa |
 |---|---|---|---|---|
@@ -514,12 +516,9 @@ Ninguna existe en el diccionario v1.31, salvo las que se indican. Por pedir a Ax
 
 ---
 
-## IX. Encargos por escribir al aprobarse
+## IX. Encargos
 
-- **Axia RH:** alta de COMP-VT en el registro de políticas, con firma solo de quienes viajan o se trasladan y de sus jefaturas; acuerdo de descuento con origen «Anticipo de viáticos reconocido»; anticipos, cargos por comprobar y tarjeta por devolver a la vista en la baja; tarjeta permanente como fila del inventario de la carta responsiva; los dos ajustes de texto de VI (M-C.7 y M-H.4); datos de entrega y comprobación para la prenómina. El RIT no cambia.
-- **Axia Plataforma:** variables y registros de VIII, tabla fiscal con vigencia, avisos y fila de conservación.
-- **Axia REPSE (aviso):** COMP-VC ligada a la orden de servicio sirve como evidencia de que el servicio se prestó (F5) y como soporte del cobro de viáticos al cliente (F2, cláusula 14).
-- **Axia CYA:** ninguno. No hay obligación de capacitar; basta una guía en pantalla.
+Escritos el 22/12/2026 en los archivos de encargos de la línea: Axia RH (RH-23), Axia Plataforma (PL-21) y Axia REPSE (aviso). Axia CYA y Axia NOMs, ninguno: no hay obligación de capacitar y basta una guía en pantalla. El RIT no cambia.
 
 ---
 
@@ -528,10 +527,10 @@ Ninguna existe en el diccionario v1.31, salvo las que se indican. Por pedir a Ax
 | # | Decisión | Opciones | Recomendación | Estado |
 |---|---|---|---|---|
 | VT1 | ¿A qué clientes sirve? | **A.** A toda empresa cuyo personal viaje o se traslade; obligatoria con REPSE · **B.** Solo a clientes con REPSE | **A.** El RIT no cambia y se llenan las remisiones de COMP-VH y de los contratos | **Aprobada por el usuario (22/12/2026):** A |
-| VT2 | ¿Cómo se pagan los alimentos y demás gastos? | **A.** Gasto real con comprobante y tope · **B.** Cuota diaria fija sin comprobantes | **A.** B se presta a que el viático se considere salario y pague impuestos | **Comentada por el usuario (22/12/2026)**, sin objetar A: agregar tarjetas para viáticos. Aplicado en el corte 3; se confirma con la revisión final |
+| VT2 | ¿Cómo se pagan los alimentos y demás gastos? | **A.** Gasto real con comprobante y tope · **B.** Cuota diaria fija sin comprobantes | **A.** B se presta a que el viático se considere salario y pague impuestos | **Comentada por el usuario (22/12/2026)**, sin objetar A: prever tarjetas de la Empresa para viáticos (corte 3). Queda A con ese agregado |
 | VT3 | ¿Cómo se trata el viaje fuera de la jornada? | **A.** Con orden previa, como horas extra · **B.** El texto solo pide programar en jornada y calla lo demás · **C.** El tiempo como pasajero no es jornada | **A.** Cuesta, pero se controla | **Decidida por el usuario (22/12/2026, tarjeta):** C. Se limita al viaje a otra localidad; los traslados del personal REPSE siguen el RIT (II.3). No volver a plantearla |
-| VT4 | ¿Qué pasa con el anticipo sin comprobar? | **A.** Se devuelve en el mismo plazo; no hay otro anticipo mientras tanto; el acuerdo de pago queda solo en control interno · **B.** Anunciar el descuento en nómina | **A.** Sigue el criterio del usuario en las multas de COMP-VH | Por confirmar |
-| VT5 | ¿Habitación individual o compartida? | **A.** Individual; compartida solo si ambas personas aceptan, nunca con la jefatura · **B.** Compartida por regla | **A.** Reduce el riesgo de acoso en viajes. Encarece las cuadrillas que no acepten compartir | Por confirmar |
+| VT4 | ¿Qué pasa con el anticipo sin comprobar? | **A.** Se devuelve en el mismo plazo; no hay otro anticipo mientras tanto; el acuerdo de pago queda solo en control interno · **B.** Anunciar el descuento en nómina | **A.** Sigue el criterio del usuario en las multas de COMP-VH | **Aprobada por el usuario (22/12/2026, «ok»):** A |
+| VT5 | ¿Habitación individual o compartida? | **A.** Individual; compartida solo si ambas personas aceptan, nunca con la jefatura · **B.** Compartida por regla | **A.** Reduce el riesgo de acoso en viajes. Encarece las cuadrillas que no acepten compartir | **Aprobada por el usuario (22/12/2026, «ok»):** A |
 
 **Criterio de diseño, sin tarjeta:** firman solo quienes viajan o se trasladan y las jefaturas que autorizan, como en COMP-VH.
 
@@ -545,5 +544,5 @@ Ninguna existe en el diccionario v1.31, salvo las que se indican. Por pedir a Ax
 - Con el contador de cada cliente: registro de los traslados dentro de la franja de 50 km, tarifa por kilómetro y lo no comprobado.
 - Con el contador y el banco: a nombre de quién se expide la tarjeta. Si un viaje solo tiene comprobante de transporte, la LISR (art. 28, fr. V) pide pagar los alimentos con la tarjeta de crédito «de la persona que realiza el viaje»; no es claro que baste una a nombre de la Empresa.
 - Límites de gasto del anexo: los define cada cliente. No propongo importes.
-- Clientes con VEHICULOS_ASIGNADOS = No cuyo personal usa su propio vehículo: siguen sin COMP-VH (pendiente del registro), y aquí el 4.3 lo prohíbe. Conviene que el Cerebro resuelva ese pendiente al cerrar esta política.
+- Clientes con VEHICULOS_ASIGNADOS = No cuyo personal usa su propio vehículo: siguen sin COMP-VH (pendiente del registro), y aquí el 4.3 lo prohíbe. Sigue abierto en el registro, sección 5.
 - Alcance de los arts. 28 y 30 de la LFT en viajes breves, sobre todo al extranjero.
