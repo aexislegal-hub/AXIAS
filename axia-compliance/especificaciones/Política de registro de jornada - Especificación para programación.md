@@ -1,8 +1,17 @@
 # AXIA COMPLIANCE — POLÍTICA DE REGISTRO DE JORNADA
 
-**Especificación para programación v1.1** · 21/12/2026 (v1.0, 19/12/2026) · Hilo 5 de Axia Compliance (registro de jornada)
+**Especificación para programación v1.2** · 22/12/2026 (v1.1, 21/12/2026; v1.0, 19/12/2026) · Hilo 5 de Axia Compliance (registro de jornada)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 4, 18/12/2026; PR 21 y PR 36): `modelos/Política de registro de jornada (COMP-RJ).md` v1.0 (v1.1 desde el 21/12/2026, sin efecto en esta especificación). Esta especificación sale de ese modelo. El usuario la aprobó el 19/12/2026, con los puntos propios ER1 a ER6 (sección 13) y los textos de 11.2 y 11.3, todos con la recomendación. La redactó el hilo 5 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.2 (22/12/2026, Nota de Cerebro; dos encargos de Axia RH del 22/12/2026).** Aplican decisiones del usuario de ese día (J7) y van marcados «(v1.2)». El texto de COMP-RJ no cambia.
+
+| Sección | Cambio |
+|---|---|
+| 8 (CMP-RJ-07) | La fecha del registro electrónico se muestra por centro de trabajo, con CENTRO_PLANTILLA_NUM, y se agrega el aviso de recomendación por el total de la Empresa |
+| 8 (CMP-RJ-03) | La obligación de capacitar se toma de la fecha del centro de cada persona. El indicador no cambia |
+| 9.1 y 12.1 | Se leen CENTRO_PLANTILLA_NUM y REGISTRO_ELECTRONICO_RECOMENDADO_FECHA; se deja de leer PLANTILLA_NUM |
+| Casos 22 y 26 a 28 | Caso 22 ajustado y tres nuevos |
 
 **Cambios de la v1.1 (21/12/2026, Nota de Cerebro; encargo de Axia RH del 19/12/2026, RH-13 y RH-18 atendidos).** Van marcados «(v1.1)». El usuario aprobó los textos del sistema en su revisión final el 21/12/2026.
 
@@ -249,13 +258,16 @@ Los correos nunca llevan fechas, horas, respuestas ni explicaciones (notificacio
 |---|---|---|---|---|---|
 | CMP-RJ-01 | Política publicada | RIT, art. 4 y transitorio quinto [OBL para la conducta 21] | COMP-RJ Publicada | Sí | 1 mes |
 | CMP-RJ-02 | Acuses | RIT, art. 4 [OBL]; J4 | 100 % de personas activas con COMPLIANCE_RJ_ACUSE_VIGENTE; ámbar desde 90 % | Sí | 1 mes |
-| CMP-RJ-03 | Capacitación en el uso del sistema | Disposición Décima Primera, fr. III [OBL desde la fecha de obligatoriedad del transitorio segundo] | 100 % de personas que registran con constancia de CYA-4; ámbar desde 90 % | Sí | 2 meses |
+| CMP-RJ-03 | Capacitación en el uso del sistema | Disposición Décima Primera, fr. III [OBL desde la fecha de obligatoriedad del transitorio segundo que corresponde al centro de la persona (v1.2)] | 100 % de personas que registran con constancia de CYA-4; ámbar desde 90 % | Sí | 2 meses |
 | CMP-RJ-04 | RIT con ventana depositado | J1 [EST] | RIT_VENTANA_REGISTRO = Sí | Sí | Próximo depósito del RIT |
 | CMP-RJ-05 | Registros fuera del horario | COMP-RJ 7.3 [REC] | Ningún equipo sobre el umbral de 5.4 en el último periodo validado | No (operativa) | — |
 | CMP-RJ-06 | Exenciones documentadas | Disposición Quinta, fr. XV; J5 | Ninguna persona con REGISTRO_JORNADA_EXENTO = Sí sin COMP-RX firmado (o con negativa y testigos) | Sí | 1 mes |
-| CMP-RJ-07 | Fecha de obligatoriedad del registro electrónico | Transitorio segundo de las disposiciones | Informativo: muestra la fecha según PLANTILLA_NUM (1/05/2027, 1/01/2029 o 1/01/2030) o «Exceptuada» por centro con 10 o menos | No | — |
+| CMP-RJ-07 (v1.2) | Fecha de obligatoriedad del registro electrónico, por centro | Transitorio segundo y Quinta, fr. I, de las disposiciones; J7 | Informativo: un renglón por centro, con la fecha que da la tabla del módulo 9 de Axia RH (sección 13) según CENTRO_PLANTILLA_NUM, o «Exceptuado» con 10 personas o menos. Debajo, el aviso de recomendación, si procede | No | — |
 
 - Las respuestas individuales no entran al tablero más que como conteo.
+- **(v1.2) CMP-RJ-07.** Las fechas no se copian aquí: se leen de la tabla con vigencia del módulo 9 (v1.5, secciones 13 y 16, punto 7), para que las dos pantallas muestren siempre lo mismo.
+  - **Aviso de recomendación.** Se muestra si REGISTRO_ELECTRONICO_RECOMENDADO_FECHA tiene valor y algún centro tiene una fecha posterior a ella o está exceptuado. Es el texto del módulo 9: «Por el total de personas de su Empresa, se recomienda llevar el registro electrónico en todos los centros desde el {{REGISTRO_ELECTRONICO_RECOMENDADO_FECHA}}, aunque sean pequeños: si la autoridad contara el tamaño por empresa, sería exigible desde ese día».
+  - Es una recomendación, no una obligación. No cambia el color ni las fechas por centro, no bloquea, no genera tarea ni entra al plan anual, y no se muestra a las personas trabajadoras.
 
 ---
 
@@ -266,7 +278,7 @@ Los correos nunca llevan fechas, horas, respuestas ni explicaciones (notificacio
 - **Registro de políticas (RH-13 j):** COMP-RJ con versión, fecha y acuses por persona; cuenta para el transitorio quinto.
 - **Expediente disciplinario:** expediente sugerido de 5.2 con la conducta 21 precargada; RH decide si abre FD-1 o FD-4. La conducta 5 a la jefatura la sigue proponiendo PN-09.
 - **Alta y organigrama:** REGISTRO_JORNADA_EXENTO y PUESTO_MANDO (V4; v1.1); CLASIFICACION.
-- **Lee:** PERSONA_JEFATURA, DIRECTOR_AREA, AREA, PUESTO, CHECADOR_REGISTRA_COMIDA, SISTEMA_REGISTRO_NOMBRE, PRENOMINA_MODO, DIAS_ACLARACION_REGISTRO, PLAZO_ACLARACION_STPS_DIAS (v1.1), PLANTILLA_NUM, BAJA_FECHA.
+- **Lee:** PERSONA_JEFATURA, DIRECTOR_AREA, AREA, PUESTO, CHECADOR_REGISTRA_COMIDA, SISTEMA_REGISTRO_NOMBRE, PRENOMINA_MODO, DIAS_ACLARACION_REGISTRO, PLAZO_ACLARACION_STPS_DIAS (v1.1), CENTRO_PLANTILLA_NUM y REGISTRO_ELECTRONICO_RECOMENDADO_FECHA (v1.2; CMP-RJ-07), BAJA_FECHA.
 
 ### 9.2 Axia CYA
 - CYA-4: curso para todas las personas que registran (al ingreso y con cada versión nueva que cambie los apartados 2, 3, 5 o 6, o con cambio de SISTEMA_REGISTRO_NOMBRE) y módulo de jefaturas (al asumir la jefatura). Entrega por persona la fecha de la última constancia para CMP-RJ-03.
@@ -337,7 +349,7 @@ Los correos nunca llevan fechas, horas, respuestas ni explicaciones (notificacio
 ## 12. Variables
 
 ### 12.1 Reutilizadas (sin cambios)
-PATRON_RAZON_SOCIAL, REP_NOMBRE, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_TRAB, LUGAR_FIRMA, FECHA_FIRMA, DOC_FOLIO, DOC_FOLIO_TIPO, TRAB_NOMBRE, PUESTO, AREA, PERSONA_JEFATURA, DIRECTOR_AREA, PLANTILLA_NUM, BAJA_FECHA, CANAL_DENUNCIAS, SISTEMA_REGISTRO_NOMBRE, CHECADOR_REGISTRA_COMIDA, PRENOMINA_MODO, DIAS_ACLARACION_REGISTRO, REGISTRO_CONSERVACION_ANIOS, ANIOS_CONSERVACION_DISCIPLINARIOS, TE_ORDEN, EXP_FECHA_CONOCIMIENTO_JEFATURA, CLASIFICACION (Base · Confianza). (v1.1) PUESTO_MANDO y PLAZO_ACLARACION_STPS_DIAS (Axia RH).
+PATRON_RAZON_SOCIAL, REP_NOMBRE, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_TRAB, LUGAR_FIRMA, FECHA_FIRMA, DOC_FOLIO, DOC_FOLIO_TIPO, TRAB_NOMBRE, PUESTO, AREA, PERSONA_JEFATURA, DIRECTOR_AREA, BAJA_FECHA, CANAL_DENUNCIAS, SISTEMA_REGISTRO_NOMBRE, CHECADOR_REGISTRA_COMIDA, PRENOMINA_MODO, DIAS_ACLARACION_REGISTRO, REGISTRO_CONSERVACION_ANIOS, ANIOS_CONSERVACION_DISCIPLINARIOS, TE_ORDEN, EXP_FECHA_CONOCIMIENTO_JEFATURA, CLASIFICACION (Base · Confianza). (v1.1) PUESTO_MANDO y PLAZO_ACLARACION_STPS_DIAS (Axia RH). (v1.2) CENTRO_PLANTILLA_NUM y REGISTRO_ELECTRONICO_RECOMENDADO_FECHA (calculadas; Axia RH).
 
 ### 12.2 Del corte (VIII), ya pedidas en PL-11 y RH-13
 COMPLIANCE_RJ_VERSION, COMPLIANCE_RJ_FECHA, COMPLIANCE_RJ_VENTANA_MIN, COMPLIANCE_RJ_REGISTROS_EXPEDIENTE, RIT_VENTANA_REGISTRO, REGISTRO_JORNADA_EXENTO.
@@ -418,10 +430,13 @@ Calendario: el 01/01/2027 es viernes. Días hábiles de lunes a viernes. Turno d
 | 19 | Equipo con 12 registros fuera del horario en 100 días trabajados | 12 % ≥ 10 %: TXT-RJ-EQUIPO a la dirección del área y a RH |
 | 20 | Versión nueva que solo cambia el apartado 9 | Acuses vigentes (ER1); CMP-RJ-02 no baja |
 | 21 | RIT con ventana depositado | Borrador de versión nueva automático; al publicarse cambia el apartado 3 y se piden firmas nuevas |
-| 22 | Empresa con PLANTILLA_NUM 120 | CMP-RJ-07: «Obligatorio desde el 1/01/2029» (por empresa con PLANTILLA_NUM; centros con CENTRO_PLANTILLA_NUM ≤ 10, «Exceptuado») |
+| 22 (v1.2) | Empresa de 120 personas en tres centros de 40 | CMP-RJ-07: los tres, «Obligatorio desde el 1/01/2030»; aviso de recomendación desde el 1/01/2029 |
 | 23 | Empresa con PRENOMINA_MODO Solo archivo | COMP-RJ y acuse; sin preguntas ni conteo |
 | 24 | COMP-RJ publicada con CHECADOR_REGISTRA_COMIDA = No | Imprime la segunda versión del 2.2; sin marca AEXIS ni Axia; Arial |
 | 25 (v1.1) | RIT depositado con ventana de 15; Consultoría AEXIS intenta poner 20 | Bloqueo V9 con TXT-RJ-VENTANA; COMP-RJ sigue imprimiendo 15 |
+| 26 (v1.2) | Empresa de 300 personas: centro A con 260, B con 32 y C con 8 | A: 1/05/2027. B: 1/01/2030. C: «Exceptuado». Aviso de recomendación desde el 1/05/2027 |
+| 27 (v1.2) | Empresa de 120 personas en un solo centro | 1/01/2029, sin aviso: la fecha del centro es la misma que la de la Empresa |
+| 28 (v1.2) | Empresa de 9 personas en dos centros | Los dos, «Exceptuado»; sin aviso, porque REGISTRO_ELECTRONICO_RECOMENDADO_FECHA está vacía |
 
 ---
 

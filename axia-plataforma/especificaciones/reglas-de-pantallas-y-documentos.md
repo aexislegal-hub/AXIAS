@@ -1,6 +1,10 @@
 # AXIA PLATAFORMA — Reglas generales de pantallas y documentos — Especificación funcional para programación
 
-Versión 1.7 · 21/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.9 · 22/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.9 (22/12/2026, encargos de Axia RH y Axia REPSE): informe del autodiagnóstico laboral y de capacitación (1.1 y 1.9); archivos de datos para portales de autoridad (1.14).
+
+Cambios de la v1.8 (21/12/2026): folios del cuadro general de antigüedades (1.11, encargo de Axia RH); estados de la entrevista inicial en el semáforo (3, corte del 06/12/2026).
 
 Cambios de la v1.7 (21/12/2026, encargos de Axia NOMs, Axia REPSE y Axia Compliance):
 - excepción a la impresión desde el navegador para los informes de los autodiagnósticos (1.1);
@@ -44,7 +48,7 @@ Este documento dice **qué** debe hacer el sistema. **Cómo** lo decide el progr
 - El PDF se genera con la impresión del navegador, en todos los módulos. Lo que digan las especificaciones de las líneas sobre generarlo en el servidor queda sustituido.
 - El resultado sale **sin encabezado ni pie del navegador** (fecha, título, URL, número de página del navegador).
 - Si un documento lleva membrete (1.9), el membrete va como imagen de fondo en cada página, con este mismo mecanismo.
-- **Excepción (21/12/2026, encargos de Axia NOMs y Axia REPSE):** el informe de cada autodiagnóstico (AUTODIAG-IN de Axia NOMs y el de Axia REPSE) se genera en el servidor, con la misma plantilla y el mismo resultado que la impresión, porque va adjunto a un correo para un prospecto que no tiene sesión. No contiene datos de personas trabajadoras, así que la regla de no adjuntar (notificaciones 8.5, regla 1) no le aplica. Ningún otro documento se genera en el servidor.
+- **Excepción (21/12/2026, encargos de Axia NOMs y Axia REPSE):** el informe de cada autodiagnóstico (AUTODIAG-IN de Axia NOMs, el de Axia REPSE y, desde el 22/12/2026, el laboral y de capacitación de Axia RH y Axia CYA) se genera en el servidor, con la misma plantilla y el mismo resultado que la impresión, porque va adjunto a un correo para un prospecto que no tiene sesión. No contiene datos de personas trabajadoras, así que la regla de no adjuntar (notificaciones 8.5, regla 1) no le aplica. Ningún otro documento se genera en el servidor.
 
 ### 1.2 Formato [Decidida, 13/11/2026]
 - Arial en todos los documentos: 12 puntos en el cuerpo; títulos en negrita del mismo tamaño o uno mayor; papel carta.
@@ -77,7 +81,7 @@ Este documento dice **qué** debe hacer el sistema. **Cómo** lo decide el progr
 
 ### 1.9 Marca en los documentos [Decidida]
 - Regla general: los documentos que recibe el cliente **no llevan la marca AEXIS ni Axia**.
-- Excepción (decisión del usuario del 02/12/2026, aprobada en Axia NOMs, C15): llevan **hoja membretada de AEXIS** solo los documentos que AEXIS emite como trabajo profesional propio. Hoy: ficha individual, reporte del centro e informe de la NOM-035; informe anual del responsable de la NOM-030 (NOM030-IA) cuando el responsable es AEXIS; informe del autodiagnóstico de Axia NOMs y, desde el 21/12/2026, el del autodiagnóstico REPSE. Van sin marca los que la Empresa emite, adopta, firma o exhibe como propios (designaciones, diagnósticos, programas, comunicados, actas, procedimientos); en ellos AEXIS aparece solo con los datos que exija la norma.
+- Excepción (decisión del usuario del 02/12/2026, aprobada en Axia NOMs, C15): llevan **hoja membretada de AEXIS** solo los documentos que AEXIS emite como trabajo profesional propio. Hoy: ficha individual, reporte del centro e informe de la NOM-035; informe anual del responsable de la NOM-030 (NOM030-IA) cuando el responsable es AEXIS; informe del autodiagnóstico de Axia NOMs y, desde el 21/12/2026, el del autodiagnóstico REPSE, y desde el 22/12/2026, el laboral y de capacitación. Van sin marca los que la Empresa emite, adopta, firma o exhibe como propios (designaciones, diagnósticos, programas, comunicados, actas, procedimientos); en ellos AEXIS aparece solo con los datos que exija la norma.
 - La marca Axia nunca aparece en ningún documento.
 - **Hoja membretada de la Empresa** [Decidida, encargo de Axia NOMs del 02/12/2026; variable registrada por Axia RH en la corrida 3]: si la Empresa cargó su membrete (EMPRESA_MEMBRETE, en la configuración de la empresa; lo cargan el Administrador de la Empresa o Consultoría), los documentos que la Empresa emite como propios lo llevan como fondo de página cuando la línea lo declara para ese documento. Sin membrete cargado, el documento sale sin membrete. En Axia RH solo aplica con el nivel de servicio que incluye el logo del cliente; hoy todos sus documentos tienen DOC_MEMBRETE = Ninguno.
 - **Cómo funciona:** cada línea declara en su especificación, por tipo de documento, DOC_MEMBRETE (Ninguno · AEXIS · Empresa), con el caso condicional cuando aplica (por ejemplo, NOM030-IA solo si el responsable es AEXIS). Administración AEXIS carga y versiona AEXIS_MEMBRETE (imagen de fondo de página carta). Cada documento generado guarda DOC_MEMBRETE_VERSION (versión de AEXIS_MEMBRETE o de EMPRESA_MEMBRETE); regenerarlo no cambia el membrete de un documento ya firmado.
@@ -95,6 +99,7 @@ Ningún documento que genera el sistema, exhibible o interno, lleva «AXIA», «
 - **Cuándo toma folio (09/12/2026, A4.20):** al generarse el documento (su primera emisión), no al imprimirse. Imprimir o descargar otra vez el mismo documento conserva el folio.
 - Un folio nunca se reutiliza. Un documento anulado conserva su folio y su estado. Regenerar un documento antes de firmarlo conserva el folio (la versión queda en la bitácora); una reexpedición después de firmado lleva folio nuevo y la referencia al anterior (por ejemplo, DC3_REEXPIDE_FOLIO).
 - Los folios propios de evento que ya existen (EXP_FOLIO, MOD_FOLIO, DESIGNACION_FOLIO, etc.) siguen igual: identifican el expediente o el evento; DOC_FOLIO identifica cada documento.
+- **Tipos de Axia RH** (21/12/2026): CGA con 1 a 3 (cuadro general de antigüedades). El folio de la objeción, CGA_OBJ_FOLIO, identifica el evento.
 - **Tipos de Axia Compliance** (19/12/2026): COMP-IA, COMP-CI, COMP-TR, COMP-TD, COMP-DI, COMP-RG, COMP-RX, COMP-CC y COMP-AC (diccionario, 13.8).
 - **Excepción: COMP-CN, cláusula de seguridad para contratistas** (21/12/2026; decisión del usuario en Axia Compliance). No imprime folio, porque se integra al contrato o a la documentación del contratista. Se identifica por contratista, centro, versión (COMPLIANCE_CN_VERSION), fecha y huella, y queda en la bitácora como cualquier documento.
 - **Tipos de Axia REPSE** (21/12/2026): CS-1, CS-3 a CS-6, CC-1, CC-2, EV-1 a EV-3 y REPSE-EM con subtipos CON, INS, LUG, REV y CLI (diccionario, 14).
@@ -114,6 +119,16 @@ Ningún documento que genera el sistema, exhibible o interno, lleva «AXIA», «
 - **Renglones repetidos:** `[POR CADA lista] … [FIN POR CADA lista]` repite un renglón de tabla o un bloque por cada elemento de una lista (por ejemplo, REPSE_CONTRATO_ACTIVIDADES), como en los modelos de Axia NOMs. Las marcas nunca se imprimen.
 - **Inserción de un PDF cargado:** un anexo puede incluir, en su lugar, las páginas de un PDF ya cargado (aviso de registro, acuse, cotización, reglas del cliente), con el folio del documento al pie de cada página insertada. Si el archivo no existe o no se puede leer, el documento no se genera y se dice cuál falta.
 - **Emisión desde el teléfono:** un expediente se emite también desde el teléfono; el índice aparece en segundos y los archivos se juntan después, como en 1.12.
+
+### 1.14 Archivos de datos para portales de autoridad [Decidida, 22/12/2026, encargo de Axia REPSE, C-16]
+Para los archivos que el cliente sube a un portal (hoy, ICSOE del IMSS y SISUB del INFONAVIT). Las columnas, los encabezados y los límites los fija la especificación de la línea.
+- **Formato:** CSV separado por comas, sin fórmulas y sin salto de línea al final del archivo.
+- **Codificación: ANSI (Windows-1252), sin marca de orden de bytes (BOM).** El instructivo del INFONAVIT pide guardar desde Excel como «CSV (delimitado por comas)», que en Excel para Windows en español se guarda en ANSI. Los datos van sin acentos y con la Ñ como N, así que ahí ANSI y UTF-8 son idénticos; la diferencia está en los encabezados oficiales del SISUB, que sí traen «ñ» y «ó» («año que se declara», «Amortización») y se copian tal cual. El encabezado que lleva una coma va entre comillas, como lo deja Excel. Se confirma con la primera carga real de cada portal ◐. Si el correo electrónico trae un carácter fuera de ASCII, se marca como error antes de generar.
+- **Ceros a la izquierda:** NSS, registro patronal y código postal se tratan siempre como texto.
+- **Límites:** si se rebasa el máximo de renglones o de tamaño, se generan archivos numerados.
+- **Validación previa:** con un renglón en error no se descarga; se señalan el campo y el renglón.
+- **Aviso al descargar:** «Suba el archivo tal como se descargó. Si lo abre y lo guarda en Excel, se pierden los ceros a la izquierda».
+- La plataforma no presenta el archivo ante la autoridad. La descarga queda en la bitácora con la huella del archivo; la ven solo los perfiles que ya ven la nómina de esas personas.
 
 ---
 
@@ -168,9 +183,9 @@ Un solo significado de color en toda la familia. El color siempre va con ícono 
 |---|---|---|
 | Verde | Cumplido, con evidencia | Cumple; Al corriente (periodicidad con evidencia); Firmado; Validado |
 | Azul | En curso, sin atraso | En curso; En firma; En validación |
-| Ámbar | Falta algo, todavía en plazo | Pendiente; Por determinar; Declarada sin evidencia; Por vencer; Observado |
-| Rojo | Atraso o incumplimiento | Vencida; Incumplida; Rechazado; Sin designar cuando la norma ya lo exige |
-| Gris | No toca ahora | No aplica; Todavía no aplica (depende de un paso anterior); Cancelado |
+| Ámbar | Falta algo, todavía en plazo | Pendiente; Por determinar; Declarada sin evidencia; Por vencer; Observado; Por confirmar |
+| Rojo | Atraso o incumplimiento | Vencida; Vencido (documento de la entrevista); Incumplida; Rechazado; Sin designar cuando la norma ya lo exige |
+| Gris | No toca ahora | No aplica; Todavía no aplica (depende de un paso anterior); Cancelado; Sustituido |
 
 Reglas:
 - Verde **solo** para lo cumplido. «Sin documentos», «No aplica» o «Sin programa firmado» nunca son verdes.

@@ -17,6 +17,8 @@ Cambios de la v1.5 (encargos 6 y 7 del mapa y armonización con el registro del 
 
 > **Nota de Cerebro (30/11/2026, encargo de Axia NOMs).** Se agregan a la sección 11 las designaciones de la NOM-030 (NOM030-D1, D2 y D3) y la regla del firmante externo. La conversación de firma electrónica las incorpora en su siguiente versión, junto con el encargo 8 (varios firmantes por documento).
 
+> **Nota de Cerebro (21/12/2026, encargo de Axia RH: cuadro general de antigüedades).** Se registran CGA-1 (acta de la comisión), CGA-2 (cuadro) y CGA-3 (resolución de objeción, con acuse de la Persona Trabajadora o dos testigos). Los firman todos los integrantes, así que van en papel con carga del escaneo mientras no exista la firma con varios firmantes. No se decide nada más: la firma sigue pendiente por indicación del usuario (21/12/2026).
+
 > **Nota de Cerebro (21/12/2026, encargos de Axia REPSE y Axia RH).** Tipos que se registran:
 > - **Axia REPSE, prestadora:** CS-1 (contrato de servicios; la cláusula 32.1 se imprime según la forma de firma, autógrafa o electrónica avanzada), CS-3 (prórroga), CS-4 (Anexo B actualizado), CS-5 (terminación) y CS-6 (convenio modificatorio). Firman la Empresa y el cliente; el cliente, como externo sin usuario (sección 11). Ya no existe CS-2.
 > - **Axia REPSE, contratante (segunda etapa):** CC-1 y CC-2, con la misma regla.

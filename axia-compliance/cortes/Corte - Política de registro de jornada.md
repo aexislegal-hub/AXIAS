@@ -80,6 +80,8 @@ La ventana de registro, la confirmación de la persona sobre si laboró, el avis
 
 Leídas el 17/12/2026 en dof.gob.mx (nota 5807804) [V]. Vigentes desde el 1/01/2027. El registro electrónico es obligatorio por tamaño de empresa: desde el 1/05/2027 con 251 o más personas trabajadoras, desde el 1/01/2029 con 51 a 250 y desde el 1/01/2030 con 11 a 50 (transitorio segundo).
 
+> **Nota de Cerebro (22/12/2026, encargos de Axia RH; decisión del usuario del mismo día, J7).** El tamaño que fija la fecha se cuenta **por centro de trabajo**, no por empresa; los centros de 1 a 10 personas quedan exceptuados. Además, se recomienda a la Empresa llevar el registro en todos sus centros desde la fecha que le tocaría por su total de personas. Esta nota rige donde el corte dice «por tamaño de empresa». Sustento y riesgo, en el módulo 9 de Axia RH (v1.5, 16, puntos 7 y 9). El texto de la política no cambia.
+
 | Disposición | Qué dice (paráfrasis) | Efecto |
 | --- | --- | --- |
 | Cuarta | El registro identifica la fecha, las horas de inicio y de fin, las horas ordinarias y extraordinarias, las incidencias y, en su caso, los descansos; también los datos de la Empresa (razón social, RFC o registro patronal) y de la persona (nombre, CURP, puesto) | Encargo al módulo 9 (RH-13 h). La política no cambia |

@@ -1,6 +1,6 @@
 # AXIA RH — CUADRO GENERAL DE ANTIGÜEDADES
 
-Especificación para programación · Versión 1.1 · 21/12/2026 (nombres de variables ajustados al diccionario; el texto de los documentos no cambia) · Complemento del módulo 11 (vacaciones y aguinaldo)
+Especificación para programación · Versión 1.2 · 22/12/2026 (CGA-1, Quinto: nadie vota su propia objeción; aprobado por el usuario) · Versión 1.1 · 21/12/2026 (nombres de variables ajustados al diccionario; el texto de los documentos no cambia) · Complemento del módulo 11 (vacaciones y aguinaldo)
 Fuente: propuesta «Cuadro general de antigüedades» (Claude Docs, https://claude.ai/artifact/AhvoSoSzBFLVrq6Lwgyitc), **aprobada por el usuario el 21/12/2026**.
 
 El cuadro publica la antigüedad que la Empresa reconoce a cada persona trabajadora. Lo formula una comisión mixta, se actualiza una vez al año y se puede objetar. Tres documentos: **CGA-1**, acta de integración; **CGA-2**, cuadro; **CGA-3**, resolución de objeción. Todos en Arial. Las marcas `[SI …] … [FIN SI]` y las variables `{{…}}` nunca se imprimen.
@@ -53,6 +53,7 @@ Sin sanción específica: aplica la multa genérica de 50 a 5,000 UMA (art. 1002
 8. Los tres documentos se firman de forma autógrafa hasta que Axia Plataforma habilite varios firmantes por documento.
 9. Con contrato colectivo, sus reglas de escalafón prevalecen. Con `SINDICATO` = Sí, el sindicato designa a la representación de las personas trabajadoras.
 10. Conservación: `TABLA_CONSERVACION`, fila 24.
+11. (22/12/2026) Si quien objeta integra la comisión, el sistema no le permite votar ni firmar CGA-3 como integrante; la firma su suplente o quien designe su representación. Firma solo la recepción, como persona trabajadora.
 
 ## 4. Plantillas
 
@@ -82,7 +83,7 @@ Las personas que firman, en representación de {{PATRON_RAZON_SOCIAL}} (la «Emp
 
 **Cuarto. Información.** La Empresa entrega a la Comisión la relación de personas trabajadoras con su nombre, categoría y fecha de ingreso, y le muestra los documentos necesarios para resolver una objeción. La Comisión usa esa información solo para sus funciones y guarda confidencialidad sobre los demás datos que conozca.
 
-**Quinto. Decisiones.** Hay quórum con al menos una persona de cada representación. Los acuerdos requieren el voto favorable de la mayoría de las personas presentes de cada representación. Si no hay acuerdo, se asienta la postura de cada una.
+**Quinto. Decisiones.** Hay quórum con al menos una persona de cada representación. Los acuerdos requieren el voto favorable de la mayoría de las personas presentes de cada representación. Si no hay acuerdo, se asienta la postura de cada una. Quien objeta su propia antigüedad no vota esa objeción; en su lugar vota su suplente o quien designe su representación.
 
 **Sexto. Objeciones.** La persona trabajadora puede objetar el cuadro dentro de los {{CGA_DIAS_OBJECION}} días hábiles siguientes a su publicación, por el portal electrónico o por escrito. La Comisión resuelve dentro de los {{CGA_DIAS_RESOLUCION}} días hábiles siguientes a la objeción y le entrega su resolución. La objeción presentada después se atiende en la siguiente actualización del cuadro, salvo que se trate de un error evidente, que se corrige de inmediato. Estos plazos no limitan el derecho de acudir ante el Tribunal.
 
@@ -183,3 +184,4 @@ Firma de {{TRAB_NOMBRE}}: ______________________
 | Resultado «Sin acuerdo» sin posturas | No se genera CGA-3 |
 | Ingreso posterior a la fecha de corte | No aparece hasta la siguiente actualización |
 | Persona sin conformidad que presenta su objeción fuera de plazo | Queda para la siguiente actualización, salvo error evidente |
+| La persona que objeta es representante propietaria de las personas trabajadoras | No puede votar ni firmar como integrante; el sistema pide a su suplente o a quien designe su representación |
