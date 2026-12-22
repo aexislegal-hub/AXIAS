@@ -1,6 +1,8 @@
 # Corte — Política de vehículos
 
-Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», cuarta en el orden O1; ergonomía se pospone hasta el módulo de la NOM-036-1) · Corte 3 · 22/12/2026 · Estado: **propuesta para revisión del usuario**. VH3 decidida; VH1, VH2 y VH4 pendientes, y el texto ya lleva la opción recomendada de cada una.
+Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», cuarta en el orden O1; ergonomía se pospone hasta el módulo de la NOM-036-1) · Corte 4 · 22/12/2026 · Estado: VH1 a VH4 decididas por el usuario; **falta su revisión final de los tres documentos**.
+
+**Cambios del corte 4 (22/12/2026):** el usuario aprobó VH1, VH2 y VH4 («OK») y rechazó que el texto diga «sin acuerdo no hay descuento» («un rotundo NO»). El 8.3 dice ahora, sin salvedades, que esas multas las paga quien conducía; el requisito del acuerdo escrito queda como control interno en las notas. Por la misma razón se redactan en positivo 9.2 y 9.3 y se ajusta 10.3. COMP-VR agrega el compromiso sobre multas (II.4), que el usuario aún no revisa.
 
 **Cambios del corte 3 (22/12/2026):** el usuario eligió la opción A de VH3 («Quien conducía, con acuerdo escrito»). El 8.3 queda como regla única y sale la variable COMPLIANCE_VH_MULTAS, que ya no hace falta.
 
@@ -87,6 +89,15 @@ Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», c
 - **Lectura estricta:** el art. 110 no menciona multas; ninguna se descuenta, ni con convenio.
 - **Lectura amplia:** si la Empresa pagó una multa que correspondía a quien conducía, hay una deuda por «error» o «pérdida» y cabe el convenio de la fr. I.
 - No localicé un criterio judicial que lo resuelva [PV]. El texto propuesto privilegia el pago directo a la autoridad, que no es un descuento, y deja el convenio como segunda vía, con reconocimiento escrito. Es la vía más defendible si no se quiere absorber todo, y no elimina el riesgo de que un tribunal siga la lectura estricta y ordene devolver lo descontado.
+
+### II.4 Compromiso sobre multas al recibir el vehículo
+
+| Alternativa | Sustento | Riesgo |
+|---|---|---|
+| **A.** Compromiso de pagar las multas propias y de reintegrarlas si la Empresa las cubre, en la forma que se acuerde por escrito (**incluida en COMP-VR**) | Pagar a la autoridad una infracción propia no es un descuento al salario. Prueba que la persona conocía la regla al recibir el vehículo | Bajo. No basta por sí solo para descontar en nómina |
+| **B.** Lo anterior más una autorización general de descuento firmada por adelantado | Se parece a la cláusula décima segunda de la carta responsiva, que cubre daños a los bienes | Alto si se usa sola: al firmar no hay deuda, importe ni pagos; el art. 27 del RIT pide reconocer la deuda «con su monto y número de pagos», y el art. 110 de la LFT no menciona las multas |
+
+**Recomendación: A.** Cuando llegue la multa y la Empresa la haya pagado, se firma un acuerdo breve con el importe y los pagos. Quien usa vehículos compartidos no firma COMP-VR, pero sí la política, que contiene la misma regla (8.3).
 
 ---
 
@@ -309,7 +320,7 @@ e) no firma convenios, no ofrece ni entrega dinero y no acepta responsabilidad e
 
 8.2. Paga la Empresa las multas por el estado, los documentos, las placas o la verificación del vehículo, por la carga, por una ruta o instrucción de la Empresa, y aquellas en las que no se pueda determinar quién conducía.
 
-8.3. Las multas por la forma de conducir, como exceder la velocidad, usar el teléfono o estacionarse en un lugar prohibido, corresponden a quien conducía, que puede pagarlas directamente a la autoridad o pedir que se impugnen. Si la Empresa las paga para evitar recargos, solo puede recuperar el importe cuando la persona lo reconozca por escrito y acuerde la forma de pago, dentro de los límites de la Ley Federal del Trabajo. Sin ese acuerdo no hay descuento alguno.
+8.3. Las multas por la forma de conducir, como exceder la velocidad, usar el teléfono o estacionarse en un lugar prohibido, las paga quien conducía, directamente a la autoridad y dentro del plazo que esta fije. Si considera que la multa no procede, puede pedir que se impugne. Cuando la Empresa la pague para evitar recargos, la persona le reintegra el importe en la forma que acuerden por escrito.
 
 8.4. Con independencia de quién pague, conducir sin respetar las disposiciones de tránsito puede atenderse conforme al Reglamento Interior de Trabajo, después de escuchar a la persona.
 
@@ -317,9 +328,9 @@ e) no firma convenios, no ofrece ni entrega dinero y no acepta responsabilidad e
 
 9.1. La persona no responde del desgaste normal, de las fallas mecánicas, del caso fortuito o la fuerza mayor, del robo con violencia ni del daño que cause otra persona.
 
-9.2. Si el daño o la pérdida pudo deberse a su negligencia, se investiga conforme al Reglamento Interior de Trabajo y se le escucha. Solo hay descuento si ella reconoce su responsabilidad por escrito o esta se determina en ese procedimiento, si existe la autorización que firmó con su inventario de herramientas y dentro de los límites de la Ley.
+9.2. Si el daño o la pérdida pudo deberse a su negligencia, se investiga conforme al Reglamento Interior de Trabajo y se le escucha. Cuando su responsabilidad quede establecida, porque la reconozca por escrito o porque se determine en ese procedimiento, cubre el costo conforme a la autorización que firmó con su inventario de herramientas y a la Ley Federal del Trabajo.
 
-9.3. El descuento nunca excede lo que la Empresa pagó en realidad por la reparación, la reposición o el deducible. Lo que cubre la aseguradora no se cobra a la persona.
+9.3. El importe a su cargo es el que la Empresa pagó en realidad por la reparación, la reposición o el deducible, sin incluir lo que cubra la aseguradora.
 
 #### 10. Responsabilidades de la Empresa y las jefaturas
 
@@ -327,7 +338,7 @@ e) no firma convenios, no ofrece ni entrega dinero y no acepta responsabilidad e
 
 10.2. **Jefaturas:** asignar vehículos solo a quien cumpla el apartado 2; programar rutas realizables y retirar de la conducción a quien avise que no puede conducir.
 
-10.3. **Recursos Humanos:** llevar los procedimientos por daños, multas o incumplimientos, y cuidar que los descuentos tengan sustento.
+10.3. **Recursos Humanos:** llevar los procedimientos por daños, multas o incumplimientos y formalizar los acuerdos de pago.
 
 [SI COMPLIANCE_VH_GPS = Sí]
 #### 11. Localización de los vehículos
@@ -385,6 +396,7 @@ e) no firma convenios, no ofrece ni entrega dinero y no acepta responsabilidad e
 - 2.5: cero alcohol es obligación legal en carga y pasajeros (Ley General de Movilidad y Seguridad Vial, art. 49, fr. XII, b) y regla de la Empresa en los demás vehículos. Un resultado bajo sin embriaguez no es la conducta 50; se valora como 21 o 47.
 - 4.2: el texto no dice si el trayecto es tiempo de trabajo. Rige el Reglamento (la jornada empieza con el registro de entrada). Si la persona sale de su casa directamente a visitar a un cliente, registra la entrada en ese lugar.
 - 7.2: la Empresa no promete fianzas ni defensa penal propia; solo lo que cubra la póliza.
+- **Control interno de RH, 8.3 (no se comunica al personal en la política):** ningún importe de una multa se descuenta en nómina sin un acuerdo firmado con monto y número de pagos (RIT, art. 27; LFT, art. 110, fr. I). Si la persona no paga ni acuerda, RH valora la conducta y la recuperación con asesoría.
 - 9.2: la autorización previa es la cláusula décima segunda de la carta responsiva; sin ella o sin valor de reposición en el inventario no hay descuento.
 - 12.1: si el contrato pide vehículo propio, revisar antes el art. 132, fr. III, de la LFT.
 - Antes de la firma no procede la conducta 21 por esta política (transitorio quinto). La conducta 35 sí, porque está en el catálogo.]
@@ -418,7 +430,7 @@ Fotografías: {{COMPLIANCE_VR_ENTREGA_FOTOS}}
 Este vehículo lleva un equipo de localización, que se usa en los términos de la política de vehículos y del aviso de privacidad.
 [FIN SI]
 
-Recibí el vehículo en el estado que se indica. Lo usaré conforme a la política de vehículos.
+Recibí el vehículo en el estado que se indica y lo usaré conforme a la política de vehículos. Pagaré las multas que se deban a mi forma de conducir. Si la Empresa paga alguna para evitar recargos, le reintegraré su importe en la forma que acordemos por escrito.
 
 Entrega por la Empresa: {{COMPLIANCE_VR_ENTREGA_POR}} · {{FIRMA_SELLO_EMPRESA}}
 Recibe la persona trabajadora: {{FIRMA_SELLO_TRAB}}
@@ -435,7 +447,7 @@ Firmar la devolución no significa aceptar responsabilidad por los daños anotad
 Recibe por la Empresa: {{COMPLIANCE_VR_DEVOLUCION_POR}} · {{FIRMA_SELLO_EMPRESA}}
 Devuelve la persona trabajadora: {{FIRMA_SELLO_TRAB}}
 
-[Notas de diseño, no se imprimen: no lleva autorización de descuento, que está en la carta responsiva. Al firmarse la entrega se propone la fila del inventario (descripción, placas y NIV como identificador, estado y valor de reposición). La devolución se firma en el mismo registro. Si hay daños nuevos, el sistema ofrece abrir FD-5 y muestra el plazo de un mes. En una entrega sin persona (incapacidad o abandono), la firma se sustituye por constancia de dos testigos.]
+[Notas de diseño, no se imprimen: no lleva autorización de descuento: la de daños está en la carta responsiva y la de multas se firma cuando ya hay importe (II.4). Al firmarse la entrega se propone la fila del inventario (descripción, placas y NIV como identificador, estado y valor de reposición). La devolución se firma en el mismo registro. Si hay daños nuevos, el sistema ofrece abrir FD-5 y muestra el plazo de un mes. En una entrega sin persona (incapacidad o abandono), la firma se sustituye por constancia de dos testigos.]
 
 ### VII.3 Guía en caso de accidente o robo (COMP-VG)
 
@@ -507,10 +519,10 @@ Ninguna existe en el diccionario v1.31, salvo las que se indican. Se piden a Axi
 
 | # | Decisión | Opciones | Recomendación | Estado |
 |---|---|---|---|---|
-| VH1 | Uso personal y guarda nocturna | **A.** Solo trabajo; guarda en el domicilio únicamente con autorización escrita, y el trayecto directo permitido · **B.** Permitir uso personal limitado | **A.** Coincide con el RIT. B exige cambiarlo, puede convertir el vehículo en prestación en especie que integra el salario (LFT, arts. 84 y 102) y deja a la Empresa expuesta por accidentes ajenos al trabajo | Pendiente |
-| VH2 | GPS | **A.** Cada empresa decide si lo usa; si lo usa, con las reglas del apartado 11 y el aviso de privacidad ajustado · **B.** Sin GPS en el modelo | **A.** Muchos clientes ya lo tienen; sin reglas, sus datos son impugnables | Pendiente |
-| VH3 | Multas por la forma de conducir | **A.** Corresponden a quien conducía: pago directo o acuerdo por escrito; sin acuerdo no hay descuento · **B.** Las paga siempre la Empresa y solo se atiende la conducta | **A.** Conserva el incentivo y evita el descuento automático. Riesgo residual en II.3 | **Decidida por el usuario (22/12/2026, tarjeta):** A |
-| VH4 | Vehículo propio para el trabajo | **A.** Cada empresa elige: no se permite (por omisión) o con autorización, licencia y seguro verificados · **B.** Prohibirlo siempre | **A.** Hay clientes con personal de ventas que lo usa; callarlo no quita la responsabilidad | Pendiente |
+| VH1 | Uso personal y guarda nocturna | **A.** Solo trabajo; guarda en el domicilio únicamente con autorización escrita, y el trayecto directo permitido · **B.** Permitir uso personal limitado | **A.** Coincide con el RIT. B exige cambiarlo, puede convertir el vehículo en prestación en especie que integra el salario (LFT, arts. 84 y 102) y deja a la Empresa expuesta por accidentes ajenos al trabajo | **Aprobada por el usuario (22/12/2026):** A |
+| VH2 | GPS | **A.** Cada empresa decide si lo usa; si lo usa, con las reglas del apartado 11 y el aviso de privacidad ajustado · **B.** Sin GPS en el modelo | **A.** Muchos clientes ya lo tienen; sin reglas, sus datos son impugnables | **Aprobada por el usuario (22/12/2026):** A |
+| VH3 | Multas por la forma de conducir | **A.** Corresponden a quien conducía: pago directo o acuerdo por escrito; sin acuerdo no hay descuento · **B.** Las paga siempre la Empresa y solo se atiende la conducta | **A.** Conserva el incentivo y evita el descuento automático. Riesgo residual en II.3 | **Decidida por el usuario (22/12/2026, tarjeta):** A. El texto no dice que sin acuerdo no hay descuento (usuario, mismo día) |
+| VH4 | Vehículo propio para el trabajo | **A.** Cada empresa elige: no se permite (por omisión) o con autorización, licencia y seguro verificados · **B.** Prohibirlo siempre | **A.** Hay clientes con personal de ventas que lo usa; callarlo no quita la responsabilidad | **Aprobada por el usuario (22/12/2026):** A |
 
 **Criterio de diseño, sin tarjeta:** firman solo quienes conducen y sus jefaturas (como la firma de H6), no todo el personal.
 
