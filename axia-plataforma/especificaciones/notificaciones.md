@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Notificaciones y tareas programadas
 
-Especificación para programación · versión 1.4 · 19/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+Especificación para programación · versión 1.5 · 21/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.5 (21/12/2026):** avisos de la entrevista inicial (5.2, corte del 06/12/2026) y del cuadro general de antigüedades de Axia RH (10).
 
 **Cambios de la v1.4 (19/12/2026, encargos de Axia REPSE, Axia RH, Axia Compliance y Axia NOMs):** días inhábiles por autoridad y recorrido al siguiente día hábil (7.2); correos y enlaces para personas sin usuario, envíos de documentos a externos y envíos en lote con confirmación (8.5); Axia REPSE y los avisos nuevos de Compliance y NOMs en la integración (10).
 
@@ -121,6 +123,9 @@ Lo informativo va a la campana y, si el tipo lo pide, al correo. Lo que hay que 
 | PLAT-LINEA-SUSPENDIDA | Suspensión de una línea (decisión 33) | «La línea [X] está suspendida; no se están emitiendo sus alertas» | Plataforma + correo al Administrador y a Consultoría |
 | PLAT-LINEA-CANCELADA | Cancelación (decisión 34) | Aviso con plazo de exportación y las advertencias de la decisión 34 (acceso al portal, conservación, arts. 804 y 805 LFT) | Correo al Administrador, con acuse en la plataforma |
 | PLAT-ENTREVISTA | Documento de la entrevista validado u observado | «Tu documento «[nombre]» fue validado» / «tiene observaciones» | Plataforma + correo |
+| PLAT-ENTREVISTA-VENCE | Documento de la entrevista por vencer, vencido o marcado como revocado (entrevista inicial, 2.2) | «Tu documento «[nombre]» vence el [fecha]» / «venció»; qué se detiene, si algo se detiene, y enlace para subir el nuevo | Plataforma + correo al Administrador y a Consultoría |
+| PLAT-ENTREVISTA-ESCALA | Documento sin validar al vencer CONSULTORIA_VALIDACION_DIAS | «Documento sin validar de [Empresa]» | Plataforma + correo a Administración AEXIS |
+| PLAT-ENTREVISTA-CONFIRMA | Consultoría capturó datos o documentos por el cliente | «Revisa lo que capturó tu consultor» | Plataforma + correo al Administrador |
 | PLAT-PERFIL-PUESTO | Cambio de puesto de un usuario (usuarios, 8.4) | Pendiente «Confirmar perfil de [nombre] por cambio de puesto» | Plataforma |
 | PLAT-RESUMEN | Resumen diario | Lista de avisos del día que no son inmediatos | Correo |
 | PLAT-CAL-INVITACION | Calendario común (5) | Invitación con datos mínimos | Plataforma + correo |
@@ -238,7 +243,7 @@ Lo usan el contador (usuarios, 10), el órgano de administración (Axia Complian
 
 | Línea | Qué toma | Qué decide la línea |
 |---|---|---|
-| Axia RH | Motor, plantillas de la plataforma, preferencias, bitácora. Vacaciones N-1 a N-6 con VAC_NOTIFICACION_CANALES | Sus tipos de aviso, textos de sus avisos y anticipaciones |
+| Axia RH | Motor, plantillas de la plataforma, preferencias, bitácora. Vacaciones N-1 a N-6 con VAC_NOTIFICACION_CANALES. Cuadro general de antigüedades (21/12/2026): 30 días antes de la actualización anual, al recibir una objeción y 3 días hábiles antes de que venza el plazo para resolverla; a las personas del centro, «Se publicó el cuadro de antigüedades», dentro del turno | Sus tipos de aviso, textos de sus avisos y anticipaciones |
 | Axia NOMs (19/12/2026: el aviso de valoración clínica de la NOM-035 va a AEXIS **por perfil**, nunca a una dirección fija) | Cálculo diario, regla de mes calendario, «vence hoy», anticipaciones, avisos inmediatos de riesgo grave | Sus tipos, destinatarios y anticipaciones (NOM-035, 7.9; NOM-019, 6.3; las demás) |
 | Axia CYA | Recordatorios de sesiones (calendario), avisos con registro de lectura (reglas 4.8) | Sus tipos y anticipaciones |
 | Axia Compliance | Motor y plantillas | Sus tipos. Las denuncias nunca generan avisos con contenido. Registra como NOTIF_TIPO los avisos de la sección 7 de sus especificaciones (canal y protocolo; Comité: asignación, empate, límites, revisión solicitada, integración bajo el mínimo, capacitación por vencer, cese, cruce de PLANTILLA_NUM en 15, revisión anual; trabajo híbrido: respuesta al 60 % del plazo y vencida, vencimiento del horario flexible, tope del 40 %, mismo día tres semanas, registro remoto sin autorización), todos sin contenido del expediente (19/12/2026) |

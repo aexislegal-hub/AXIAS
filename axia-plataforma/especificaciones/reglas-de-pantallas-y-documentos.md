@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Reglas generales de pantallas y documentos — Especificación funcional para programación
 
-Versión 1.7 · 21/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.8 · 21/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.8 (21/12/2026): folios del cuadro general de antigüedades (1.11, encargo de Axia RH); estados de la entrevista inicial en el semáforo (3, corte del 06/12/2026).
 
 Cambios de la v1.7 (21/12/2026, encargos de Axia NOMs, Axia REPSE y Axia Compliance):
 - excepción a la impresión desde el navegador para los informes de los autodiagnósticos (1.1);
@@ -95,6 +97,7 @@ Ningún documento que genera el sistema, exhibible o interno, lleva «AXIA», «
 - **Cuándo toma folio (09/12/2026, A4.20):** al generarse el documento (su primera emisión), no al imprimirse. Imprimir o descargar otra vez el mismo documento conserva el folio.
 - Un folio nunca se reutiliza. Un documento anulado conserva su folio y su estado. Regenerar un documento antes de firmarlo conserva el folio (la versión queda en la bitácora); una reexpedición después de firmado lleva folio nuevo y la referencia al anterior (por ejemplo, DC3_REEXPIDE_FOLIO).
 - Los folios propios de evento que ya existen (EXP_FOLIO, MOD_FOLIO, DESIGNACION_FOLIO, etc.) siguen igual: identifican el expediente o el evento; DOC_FOLIO identifica cada documento.
+- **Tipos de Axia RH** (21/12/2026): CGA con 1 a 3 (cuadro general de antigüedades). El folio de la objeción, CGA_OBJ_FOLIO, identifica el evento.
 - **Tipos de Axia Compliance** (19/12/2026): COMP-IA, COMP-CI, COMP-TR, COMP-TD, COMP-DI, COMP-RG, COMP-RX, COMP-CC y COMP-AC (diccionario, 13.8).
 - **Excepción: COMP-CN, cláusula de seguridad para contratistas** (21/12/2026; decisión del usuario en Axia Compliance). No imprime folio, porque se integra al contrato o a la documentación del contratista. Se identifica por contratista, centro, versión (COMPLIANCE_CN_VERSION), fecha y huella, y queda en la bitácora como cualquier documento.
 - **Tipos de Axia REPSE** (21/12/2026): CS-1, CS-3 a CS-6, CC-1, CC-2, EV-1 a EV-3 y REPSE-EM con subtipos CON, INS, LUG, REV y CLI (diccionario, 14).
@@ -168,9 +171,9 @@ Un solo significado de color en toda la familia. El color siempre va con ícono 
 |---|---|---|
 | Verde | Cumplido, con evidencia | Cumple; Al corriente (periodicidad con evidencia); Firmado; Validado |
 | Azul | En curso, sin atraso | En curso; En firma; En validación |
-| Ámbar | Falta algo, todavía en plazo | Pendiente; Por determinar; Declarada sin evidencia; Por vencer; Observado |
-| Rojo | Atraso o incumplimiento | Vencida; Incumplida; Rechazado; Sin designar cuando la norma ya lo exige |
-| Gris | No toca ahora | No aplica; Todavía no aplica (depende de un paso anterior); Cancelado |
+| Ámbar | Falta algo, todavía en plazo | Pendiente; Por determinar; Declarada sin evidencia; Por vencer; Observado; Por confirmar |
+| Rojo | Atraso o incumplimiento | Vencida; Vencido (documento de la entrevista); Incumplida; Rechazado; Sin designar cuando la norma ya lo exige |
+| Gris | No toca ahora | No aplica; Todavía no aplica (depende de un paso anterior); Cancelado; Sustituido |
 
 Reglas:
 - Verde **solo** para lo cumplido. «Sin documentos», «No aplica» o «Sin programa firmado» nunca son verdes.

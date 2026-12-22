@@ -1,6 +1,18 @@
 # AXIA PLATAFORMA — Entrevista inicial del cliente — Especificación funcional para programación
 
-Versión 1.2 · 21/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.3 · 21/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.3 (21/12/2026, corte «Entrevista inicial» del 06/12/2026, decisiones E1 a E14 aprobadas por el usuario; copia en `cortes/corte-entrevista-inicial.md`):
+- lo que captura Consultoría lo confirma el cliente (1, regla 9; E1);
+- botón «No estoy seguro» y sugerencias sin preseleccionar en las preguntas ★ (1, regla 10; E5);
+- confirmación por sección con leyenda (1, regla 11; E6);
+- cambios con un documento nuevo en validación (1, regla 8; E9);
+- secciones diferidas (1, regla 12; E13);
+- forma de validación, lista de revisión, vencimiento y revocación por tipo de documento (2.1 y 2.2; E2 a E4, E7, E8 y E10);
+- «Configura tus puestos» (3.3; E14);
+- ya no se pregunta quiénes son sindicalizados (3.6; E11) ni dos veces por el checador (3.7; E12);
+- «Antes de calcular tu PTU» (3.15; E13);
+- candado, pantallas e impacto en el sistema (4, 6 y 7).
 
 Cambios de la v1.2 (21/12/2026, encargos de Axia REPSE y Axia RH): con Axia REPSE contratada se piden comprobante de domicilio por domicilio y tarjeta patronal por registro patronal (2), y los datos de la Empresa para el contrato de servicios (3.12).
 
@@ -22,13 +34,17 @@ Este documento dice **qué** pregunta la entrevista, de qué documento sale cada
 5. **Lenguaje común.** Las preguntas no muestran nombres de variables ni claves (reglas generales, 2.1). Cada pregunta con efecto jurídico tiene «¿Por qué te lo preguntamos?» con una línea de explicación.
 6. **Guarda y se retoma.** Cada respuesta se guarda al contestarla. El avance se ve por sección (ENTREVISTA_AVANCE).
 7. **Cada dato sabe de dónde viene** (DATO_ORIGEN): documento (con su estado), respuesta del cliente, valor sugerido confirmado o cálculo; quién lo confirmó y cuándo.
-8. **Cambios posteriores.** Después de la entrevista, cada dato se cambia en su pantalla normal (configuración de la empresa, catálogos, organigrama, expediente). Si el dato venía de un documento validado, cambiarlo pide subir el documento nuevo, que vuelve a validación.
+8. **Cambios posteriores.** Después de la entrevista, cada dato se cambia en su pantalla normal (configuración de la empresa, catálogos, organigrama, expediente). Si el dato venía de un documento validado, cambiarlo pide subir el documento nuevo, que vuelve a validación. Mientras se valida, los documentos se siguen generando con el último dato validado; el dato nuevo entra al validarse y cada documento generado guarda la versión de la configuración que usó. **Excepción:** si cambia el representante o se revoca su poder, se bloquea de inmediato todo documento que él firma o en el que comparece por la Empresa, hasta validar el poder nuevo, que entra con prioridad en la bandeja de Consultoría (E9).
+9. **Lo que captura Consultoría lo confirma el cliente (E1).** Consultoría puede contestar secciones y subir documentos por el cliente, pero cada dato queda «Por confirmar» hasta que el Administrador de la Empresa lo confirma en «Revisa lo que capturó tu consultor». Un dato «Por confirmar» no cuenta para el candado (4).
+10. **Preguntas ★ (E5).** Todas tienen el botón «No estoy seguro»: crea un pendiente para Consultoría y el dato queda sin confirmar. En los datos sin valor por omisión, la propuesta del sistema se muestra con su razón («Por tu actividad, te sugerimos…») y **sin preseleccionar**: el cliente elige.
+11. **Confirmación por sección (E6).** Cada sección se cierra con la leyenda «Confirmo que esta información y los documentos que subí son correctos, completos y vigentes» y el botón «Confirmar». Sin ella, la sección no pasa a «Completa». Se guarda en ENTREVISTA_CONFIRMACION. Un cambio posterior a un dato de la sección se confirma con la misma leyenda.
+12. **Secciones diferidas (E13).** Una sección que solo sirve a un módulo aparece como «Todavía no aplica» hasta que ese módulo la abre. Hoy solo existe «Antes de calcular tu PTU» (3.15). Sigue las mismas reglas de avance, confirmación y candado.
 
 ---
 
 ## 2. Documentos que pide la entrevista
 
-Cada documento se sube completo (PDF o imagen). El sistema extrae lo que puede, el cliente lo confirma y Consultoría lo valida (Cargado · Validado · Observado; DOC_EMPRESA_ESTADO).
+Cada documento se sube completo (PDF o imagen). El sistema extrae lo que puede, el cliente lo confirma y se valida según su tipo (2.1). Estados (DOC_EMPRESA_ESTADO): Cargado · Validado · Observado · Vencido · Sustituido.
 
 | Clave interna | Documento (nombre en pantalla) | Cuándo se pide | Qué datos respalda | Para |
 |---|---|---|---|---|
@@ -49,6 +65,34 @@ Cada documento se sube completo (PDF o imagen). El sistema extrae lo que puede, 
 | CUENTA_COBRO (21/12/2026) | Carátula bancaria de la cuenta de cobro a clientes | Con Axia REPSE contratada; se puede dejar para después | PATRON_CUENTA_COBRO | Axia REPSE (contrato de servicios) |
 
 **IMSS con Axia REPSE (21/12/2026):** la tarjeta patronal por cada registro patronal es obligatoria (anexo 2 del Protocolo de inspección).
+
+### 2.1 Validación por tipo de documento (E2, E4, E7 y E10)
+
+Consultoría marca cada punto de la lista para pasar el documento a «Validado»; queda guardado qué marcó, quién y cuándo (DOC_EMPRESA_REVISION). Un punto no cumplido lo lleva a «Observado», con comentario. Las listas las mantiene Administración AEXIS, con versión.
+
+| Tipo | Forma de validación | Lista de revisión | Vigencia |
+|---|---|---|---|
+| CSF | Automática al cargar y después Consultoría | Al cargar: el RFC es igual al del alta del cliente; si no, se rechaza con «Esta constancia es de otro RFC» y no llega a Consultoría. Consultoría: QR verificado en el sitio del SAT; RFC y razón social coinciden con lo confirmado; antigüedad dentro del máximo | 3 meses desde su emisión (criterio comercial del usuario, no legal) |
+| ACTA | Consultoría | La razón social coincide con la CSF | — |
+| PODER | Consultoría | Otorgado ante notario; facultades suficientes para actos de administración en materia laboral; el apoderado coincide con REP_NOMBRE; no hay constancia de revocación | Hasta su revocación, que marca el Administrador |
+| IMSS | Consultoría | Registro patronal a nombre de la Empresa; domicilio y estado del centro coinciden con lo propuesto | — |
+| REPSE | Consultoría | Folio vigente en el padrón público de la STPS; las actividades coinciden con REPSE_ACTIVIDADES | REPSE_VIGENCIA |
+| CLIENTE_SE, SINDICATO, RIT_ANT, FONACOT, CURP_PF, DOMICILIO, CUENTA_COBRO | Consultoría | Los datos extraídos coinciden con el documento; documento completo y legible | — |
+| EFIRMA_REP | Automática | El sistema lee el RFC, la vigencia y el emisor (SAT) | REP_EFIRMA_VIGENCIA |
+| PLANTILLA | Automática | Formato de CURP, RFC y NSS; duplicados; personas sin centro o sin puesto; confirmación del cliente (1, regla 11) | — |
+| MEMBRETE | Sin validación | Solo el formato de la imagen; fuera del candado | — |
+
+- **Nadie valida lo que subió.** Un documento que subió Consultoría lo valida otra persona de Consultoría o Administración AEXIS. Si la Empresa tiene un solo usuario de Consultoría, lo valida Administración AEXIS.
+- **Plazo.** Consultoría tiene CONSULTORIA_VALIDACION_DIAS días hábiles (3; valor comercial) para validar u observar. Al vencer, el pendiente escala a Administración AEXIS y queda en la bitácora.
+- **Alcance.** Es una revisión documental, no una garantía de veracidad (contrato de servicios AEXIS–cliente).
+- **Extracción con un proveedor externo (E8).** Si la lectura de los documentos usa un servicio de terceros, ese proveedor trata los datos por cuenta de la Empresa y entra a la lista de proveedores del contrato de servicios.
+
+### 2.2 Vencimiento, revocación y sustitución (E3)
+
+1. Los tipos con vigencia guardan su fecha en DOC_EMPRESA_VIGENCIA. Antes del vencimiento sale un aviso a la bandeja del Administrador y de Consultoría.
+2. Al llegar la fecha, o al marcar el Administrador un poder como revocado, el documento pasa a «Vencido».
+3. Al validarse el documento nuevo, el anterior queda «Sustituido», con su historial.
+4. **Qué se bloquea al vencer lo decide Axia RH para cada módulo** (encargo del 21/12/2026). Mientras responde, solo bloquean los casos ya decididos: poder revocado o cambio de representante (1, regla 8), certificado de e.firma vencido (especificación de firma) y registro REPSE vencido (contratos de personal REPSE, 3.12). Los demás vencimientos, incluida la antigüedad de la CSF, solo avisan.
 
 **Lo que no se extrae:** el registro patronal nunca se toma de la constancia fiscal; el salario diario integrado del SUA nunca precarga el salario de la persona (SALARIO_PERSONA); la fecha de alta en el IMSS solo se propone como fecha de inicio y se confirma.
 
@@ -88,9 +132,14 @@ Una ficha por centro. El sistema propone un centro por cada registro patronal ca
 | ¿Las personas de este centro tienen créditos Fonacot? | CENTRO_FONACOT | P (sin valor por omisión) | M8 |
 | Si en el centro hay puestos de pie sin asiento: ¿dónde descansan sentadas las personas? | CENTRO_DESCANSO_BIPEDESTACION, CENTRO_DESCANSO_UBICACION | P (solo si algún puesto del centro es de pie sin asiento; sin valor por omisión) | RIT, NOM |
 
-### 3.3 Puestos (organigrama)
+### 3.3 «Configura tus puestos» (organigrama)
 
-Los puestos se proponen a partir de la plantilla (3.6). Una ficha por puesto. Lo que es igual en varios puestos se puede contestar una vez para todos los seleccionados.
+La entrevista pregunta «¿Quieres configurar tus puestos?» y lleva a la **pantalla de configuración de puestos**, la misma del organigrama que se usa después, con los puestos que propuso la plantilla (3.6). No es un cuestionario aparte (E14).
+
+- Cada puesto se registra con todas sus condiciones, que son las de la tabla. Lo que es igual en varios puestos se captura una vez para todos los seleccionados.
+- **Al contratar** basta asignar el puesto: el alta se precarga con sus condiciones. Lo que se puede ajustar por persona sigue las validaciones de Axia RH. Si el puesto no tiene actividades principales, las pide el alta.
+- **«Después»:** la sección queda «Por contestar». Al generar un contrato, el candado lleva a configurar el puesto que falta.
+- **Cambios posteriores a un puesto:** aplican a las contrataciones nuevas. Las condiciones de quien ya lo ocupa no cambian solas; se modifican con el módulo 5. Cada persona conserva la versión del puesto con la que se contrató (PUESTO_VERSION).
 
 | Pregunta | Dato | Origen | Para |
 |---|---|---|---|
@@ -104,7 +153,6 @@ Los puestos se proponen a partir de la plantilla (3.6). Una ficha por puesto. Lo
 | ¿Tiene prestaciones superiores a las de la ley? Descríbelas (opcional) | PRESTACIONES_EXTRA | P | PAQ, M4, VAC |
 | ★ Además de la información de su trabajo diario, ¿este puesto tiene acceso a información cuya filtración dañaría gravemente a la empresa: secretos industriales o fórmulas, información financiera o estratégica que no es pública, código fuente, o bases de datos completas de clientes o de personas? Si sí, ¿de qué tipo? ¿Por qué? Si la respuesta es sí, la persona firma además un convenio de confidencialidad | NIVEL_ACCESO_INFO, PUESTO_INFO_CATEGORIAS | P | PAQ, M4 |
 | ¿Con qué horario trabaja? (elige del catálogo de horarios, 3.4) | JORNADA_ID | P | PAQ, RIT, M9 |
-| ★ ¿Este puesto es el de director, administrador o gerente general de la empresa? ¿Por qué? Solo esos puestos no participan en el reparto de utilidades; los demás puestos de confianza sí participan, con un tope | PTU_EXCLUIDO | P | PTU |
 | ★ ¿El trabajo se hace de pie? Si sí: ¿la persona se mueve poco, en el mismo lugar, o se desplaza de forma amplia y continua? ¿Hay asiento en el puesto? | PUESTO_BIPEDESTACION, PUESTO_ASIENTO_EN_PUESTO | P (sin valor por omisión) | RIT, NOM, M9 |
 | ¿Es un puesto peligroso para una mujer embarazada o en lactancia? ¿Está prohibido para menores de edad? ¿Una falla en él pone en riesgo a otras personas? | PUESTO_RIESGO_EMBARAZO_LACTANCIA, PUESTO_VEDADO_MENORES, PUESTO_CRITICO_SEGURIDAD | P | RIT, PER |
 | ¿Qué tipo de puesto es: operativo, supervisión, profesional o técnico, o gerencia? | PUESTO_TIPO_NOM035 | P | NOM |
@@ -130,7 +178,6 @@ Los puestos se proponen a partir de la plantilla (3.6). Una ficha por puesto. Lo
 | ★ ¿Alguien en tu empresa trabaja desde casa de forma regular, en días fijos o acordados (no solo de vez en cuando)? | DIAS_EN_CASA_EMPRESA | P (sin valor por omisión) | RIT |
 | Si sí: ¿les das un apoyo para gastos (monto fijo o reembolso)? | HIBRIDO_APOYO_MODO, HIBRIDO_APOYO_MONTO | P | PAQ, M5, M9 |
 | ¿En qué mes revisas cada año los datos de tu personal? | ACTUALIZACION_ANUAL_MES | P | M5 |
-| ¿Hay personas que trabajan en el hogar (trabajo doméstico)? | TRABAJO_HOGAR | P | PTU |
 
 ### 3.6 Plantilla
 
@@ -139,7 +186,6 @@ Los puestos se proponen a partir de la plantilla (3.6). Una ficha por puesto. Lo
 | Sube tu plantilla: archivo de nómina, cédula del SUA o nuestro formato | TRAB_NOMBRE, TRAB_CURP, TRAB_RFC, TRAB_NSS, PUESTO, centro (por registro patronal o columna), SALARIO_PERSONA (solo de nómina o formato propio), FECHA_INICIO (propuesta), NUM_EMPLEADO, TRAB_EMAIL, TRAB_TELEFONO | Doc (PLANTILLA), mismo mecanismo que Axia NOMs | Todas |
 | Revisa a las personas sin centro o sin puesto y asígnalos | CT_DOMICILIO, PUESTO | P | Todas |
 | ★ ¿Hay personas contratadas por obra, por tiempo determinado o por temporada? Márcalas y escribe la causa de cada una. ¿Por qué? Sin una causa que lo justifique (por ejemplo, sustituir a alguien que está de licencia), la ley considera que la relación es por tiempo indeterminado | TIPO_RELACION, CAUSA_TEMPORALIDAD (y sus datos) | P (por persona, solo las excepciones) | PTU, M4, M5 |
-| ★ ¿Quiénes son sindicalizados? | SINDICALIZADO | P (solo con SINDICATO = Sí) | PTU |
 | — | TRAB_EDAD, TRAB_SEXO | C (de la CURP) | PAQ, M9, VAC |
 
 El resto del expediente de cada persona (domicilio, contacto de emergencia, beneficiarios, créditos, forma de pago) no se pide en la entrevista: se completa en el alta o, para el personal vigente, en la actualización anual o cuando un módulo lo necesite.
@@ -148,13 +194,12 @@ El resto del expediente de cada persona (domicilio, contacto de emergencia, bene
 
 | Pregunta | Dato | Origen | Para |
 |---|---|---|---|
-| ★ ¿Con qué sistema registra tu personal su entrada y salida? ¿Es app, reloj checador o página web? | SISTEMA_REGISTRO_NOMBRE, SISTEMA_REGISTRO_TIPO | P | PAQ |
+| ★ ¿Con qué sistema registra tu personal su entrada y salida? ¿Cómo se llama? ¿Es app, reloj checador o página web? (se pregunta una vez; el módulo 9 lo precarga como nombre del dispositivo, y ahí se arma el mapeo de sus archivos) | SISTEMA_REGISTRO_NOMBRE, SISTEMA_REGISTRO_TIPO | P | PAQ |
 | ★ ¿Ese sistema guarda la ubicación en el momento de registrar la entrada o la salida? | REGISTRO_GEOLOC | P | PAQ, M9 |
 | ★ ¿Usa huella o rostro? Si sí, ¿qué otro medio tiene quien no quiera usarlos (PIN o tarjeta)? | REGISTRO_BIOMETRICO, SISTEMA_REGISTRO_ALTERNO | P | PAQ, M9 |
 | ★ ¿Quieres que tu personal firme sus documentos de forma electrónica? ¿Por qué? Algunos documentos se firman siempre en papel, aunque elijas la firma electrónica (por ejemplo, el convenio y el recibo de finiquito, y las actas disciplinarias) | PLATAFORMA_FIRMA (y FIRMA_MODALIDAD por omisión del alta) | P | PAQ, Firma |
 | Usaremos estos valores: código de firma por correo y celular; enlace de firma válido 5 días; sin constancia NOM-151 ni verificación con INE (servicios opcionales) | FES_CANAL_OTP, FIRMA_ENLACE_DIAS, NOM151_SERVICIO, IDV_SERVICIO | S | Firma |
 | ¿Quién firmará por la Empresa los documentos de Recursos Humanos? (solo personas de confianza; se designan con un documento que firma tu representante) | FIRMANTES_EMPRESA | P (la designación se genera después) | Firma, PAQ, PER, M5, VAC, M8 |
-| ¿Cómo se llama tu reloj checador o sistema de asistencia y cómo exporta los registros? | CHECADOR_MAPEO | P | M9 |
 | ¿Tu nómina se conecta con Axia o nos mandas un archivo? ¿Qué día empieza tu semana de nómina? ¿El checador registra la comida? | PRENOMINA_MODO, SEMANA_INICIO, CHECADOR_REGISTRA_COMIDA | P (sin valor por omisión) | M9 |
 
 ### 3.8 Comunicación y datos personales
@@ -193,7 +238,7 @@ El resto del expediente de cada persona (domicilio, contacto de emergencia, bene
 |---|---|---|---|
 | ¿Tu empresa está afiliada al Fonacot? Si sí, sube el convenio | FONACOT_AFILIACION_ESTADO y sus datos | P (sin valor por omisión) y Doc (FONACOT) | M8 |
 | ¿Quién es tu contador y cuál es su correo? Le enviaremos un correo para confirmarlo | CONTADOR_NOMBRE, CONTADOR_CORREO | P | M4, PTU, VAC, M6 |
-| Usaremos estos valores para bajas, pagos y Fonacot (avisos a 5 días, tolerancia de $1.00, conservación de comprobantes 5 años, alertas de pago de aguinaldo y PTU) | ALERTA_BAJA_INTERVALO, VENC_AVISO_DIAS, FONACOT_AVISO_DIAS, PAGO_TOLERANCIA, PAGO_EVIDENCIA_DIAS, PAGO_ALERTAS_*, PAGO_CONSERVACION_ANIOS, PTU_AVISO_RECORDATORIO_DIAS, PTU_ISR_METODO | S | M4, M6, M8, PTU |
+| Usaremos estos valores para bajas, pagos y Fonacot (avisos a 5 días, tolerancia de $1.00, conservación de comprobantes 5 años, alertas de pago de aguinaldo y PTU) | ALERTA_BAJA_INTERVALO, VENC_AVISO_DIAS, FONACOT_AVISO_DIAS, PAGO_TOLERANCIA, PAGO_EVIDENCIA_DIAS, PAGO_ALERTAS_*, PAGO_CONSERVACION_ANIOS | S | M4, M6, M8 |
 
 ### 3.12 REPSE (solo si la Empresa presta servicios especializados)
 
@@ -217,23 +262,35 @@ El resto del expediente de cada persona (domicilio, contacto de emergencia, bene
 - **Axia NOMs:** su sección es el cuestionario de aplicabilidad y los «Primeros pasos» de su tablero (corrida 1 de Axia NOMs, 3.6). Lo ya contestado aquí (centros, plantilla, puestos de pie, sindicato) llega precargado.
 - **Axia CYA y Axia Compliance:** agregan sus preguntas cuando especifiquen sus módulos, con esta misma forma.
 
+### 3.15 «Antes de calcular tu PTU» (sección diferida, E13)
+
+La abre el kit de PTU la primera vez que el cliente calcula. No aparece en la entrevista inicial.
+
+| Pregunta | Dato | Origen | Para |
+|---|---|---|---|
+| ★ ¿Este puesto es el de director, administrador o gerente general de la empresa? ¿Por qué? Solo esos puestos no participan en el reparto de utilidades; los demás puestos de confianza sí participan, con un tope | PTU_EXCLUIDO | P | PTU |
+| ¿Hay personas que trabajan en el hogar (trabajo doméstico)? | TRABAJO_HOGAR | P | PTU |
+| Usaremos estos valores para calcular tu PTU | PTU_ISR_METODO, PTU_AVISO_RECORDATORIO_DIAS | S | PTU |
+
+**Sindicalizados (E11).** La entrevista no pregunta quiénes son sindicalizados: el cálculo solo necesita el salario más alto entre ellos. Se propuso a Axia RH sustituir SINDICALIZADO por un dato de la Empresa, SALARIO_SINDICALIZADO_MAX, que se pediría aquí con SINDICATO = Sí. Mientras Axia RH no responda, el kit de PTU sigue leyendo SINDICALIZADO del alta y esa variable no cambia. Con SINDICATO = Sí, si falta en alguna persona (por ejemplo, la que se cargó con la plantilla), el kit lo señala antes de calcular: sin ese dato, el tope del personal de confianza saldría mal.
+
 ---
 
 ## 4. Candado por documento de Axia RH
 
-Un documento de Axia RH no se genera hasta que los datos de su columna están confirmados y, si vienen de un documento, ese documento está Validado (especificación de usuarios, 18.7). Los datos con valor sugerido cuentan como confirmados cuando el cliente aceptó la pantalla de valores sugeridos. Los datos del alta de cada persona siguen las validaciones de cada módulo y no forman parte de este candado.
+Un documento de Axia RH no se genera hasta que los datos de su columna están confirmados y, si vienen de un documento, ese documento está Validado (especificación de usuarios, 18.7). Un dato «Por confirmar» o contestado «No estoy seguro» cuenta como faltante. Un documento «Vencido» bloquea solo en los casos de 2.2. Los datos con valor sugerido cuentan como confirmados cuando el cliente aceptó la pantalla de valores sugeridos. Los datos del alta de cada persona siguen las validaciones de cada módulo y no forman parte de este candado.
 
 | Módulo | Datos de la entrevista que necesita | Documentos validados que necesita |
 |---|---|---|
 | Contratación (PAQ) | Empresa: tipo de persona, razón social, RFC, domicilio, actividad, competencia, representante y cargo (con persona física, sus datos). Centro de la persona: domicilio, registro patronal, zona de salario mínimo. Puesto: clasificación (y funciones de confianza), dirección o técnico, trabajo material, periodicidad, salario base, estructura del salario, nivel de acceso a la información, horario. Día de pago de su periodicidad. Sistema de registro (nombre, tipo, ubicación, biométrico y alterno). Correo de datos personales y plazos de candidatos. Con firma electrónica: plataforma de firma. Con intranet: su nombre y acuse, y si el correo registra la actividad (CORREO_AUDITORIA) y, con Sí, los meses de conservación. Con REPSE: folio, vigencia y actividades | CSF; PODER; IMSS del centro; REPSE si presta servicios especializados; CLIENTE_SE si la persona trabaja en un cliente |
 | RIT | Empresa, centros (domicilio, estado, registro patronal), horarios, días de pago, sindicato, modo de vacaciones, lactario, periodo de prueba, días en casa, puestos (clasificación, de pie y asiento, riesgos), descanso de los puestos de pie, valores del reglamento | CSF; IMSS de cada centro; RIT_ANT si existe; SINDICATO si hay |
 | Comisión Mixta del RIT (CMR) | Sindicato o forma de designación, número de representantes y suplentes, lugares de publicación | SINDICATO si hay |
-| PTU | Tipo de persona, razón social, RFC, competencia, centros, sindicato (nombre y representante), forma de designación, puestos excluidos, trabajo del hogar, plantilla con tipo de relación y sindicalizados, contador confirmado | CSF; IMSS de cada centro; SINDICATO si hay |
+| PTU | Tipo de persona, razón social, RFC, competencia, centros, sindicato (nombre y representante), forma de designación, plantilla con tipo de relación, contador confirmado y la sección «Antes de calcular tu PTU» (3.15) completa | CSF; IMSS de cada centro; SINDICATO si hay |
 | Terminación (M4) | Empresa, representante y cargo, centro de la persona, prima vacacional, aguinaldo, nivel de acceso a la información del puesto, contador confirmado | CSF; PODER |
 | Modificación (M5) | Representante y cargo, mes de actualización anual, zona de salario mínimo del centro, salario base del puesto | PODER |
 | Validación de pagos (M6) | Fecha de pago del aguinaldo, valores de pagos, contador confirmado | — |
 | Fonacot (M8) | Afiliación al Fonacot (y sus datos), Fonacot por centro | FONACOT si está afiliada o en trámite |
-| Análisis de jornada (M9) | Modo de prenómina, checador y su mapeo, inicio de semana, registro de comida, zona horaria del centro, horarios | — |
+| Análisis de jornada (M9) | Modo de prenómina, checador (su mapeo se arma en el módulo 9), inicio de semana, registro de comida, zona horaria del centro, horarios | — |
 | Permisos y licencias (PER) | Competencia, lactario, cadena de autorización, catálogo de permisos, lista de datos sensibles | — |
 | Vacaciones y aguinaldo (VAC) | Modo de programación (y mes), aguinaldo, cadena de autorización, contador confirmado | — |
 | Firma electrónica | Plataforma de firma; firmantes de RH si algún documento lo pide; certificado del representante si firma con e.firma; zona horaria del centro | EFIRMA_REP si el representante firma con e.firma |
@@ -248,11 +305,15 @@ Revisadas por Axia RH el 06/12/2026 (`axia-rh/revision-entrevista-inicial.md`); 
 
 ## 6. Pantallas
 
-- **Inicio:** barra de avance por sección, con el semáforo (reglas generales, 3): Por contestar (ámbar), En validación (azul), Completa (verde), No aplica (gris). Botón «Continuar donde me quedé».
+- **Inicio:** barra de avance por sección, con el semáforo (reglas generales, 3): Por contestar (ámbar), En validación (azul), Completa (verde), No aplica y Todavía no aplica (gris). Botón «Continuar donde me quedé».
 - **Documentos:** lista de documentos pedidos con su estado; cada uno se puede subir, ver y sustituir. Un documento Observado muestra el comentario de Consultoría y el botón «Sustituir».
 - **Confirmación de datos extraídos:** cada dato con su valor, el documento de donde salió (con vista del documento) y «Correcto» o «Corregir». Lo corregido queda marcado para que Consultoría lo revise al validar el documento.
 - **Valores sugeridos:** una tabla por sección con el valor y un botón «Cambiar»; abajo, «Confirmar estos valores».
 - **Pendientes de Consultoría:** cada documento por validar en su bandeja, con fecha límite (usuarios, 17).
+- **«Revisa lo que capturó tu consultor»:** lista de datos y documentos «Por confirmar», con «Confirmar» o «Corregir» en cada uno (E1).
+- **Lista de revisión de Consultoría:** el documento a un lado y los puntos de su tipo al otro (2.1).
+- **Poder del representante:** botón «Este poder fue revocado», solo para el Administrador, con confirmación y aviso de lo que se bloquea.
+- **Cierre de sección:** leyenda y botón «Confirmar» (1, regla 11).
 - **Al terminar:** resumen de lo que ya se puede generar por línea y lo que falta, con botón a cada pendiente.
 
 ---
@@ -261,16 +322,23 @@ Revisadas por Axia RH el 06/12/2026 (`axia-rh/revision-entrevista-inicial.md`); 
 
 | Variable | Nivel | Tipo | Validación | Qué activa |
 |---|---|---|---|---|
-| ENTREVISTA_AVANCE | Sistema, por empresa y sección | Por contestar · En validación · Completa · No aplica | Se calcula con las respuestas y los estados de los documentos | Barra de avance, «Primeros pasos» de cada línea |
-| DOC_EMPRESA_TIPO | Catálogo de la plataforma | Las claves de la sección 2, con su nombre en pantalla, cuándo se pide y qué variables respalda | Lo mantiene Administración AEXIS con versión | Lista de documentos de la entrevista y candado (4) |
-| DATO_ORIGEN | Sistema, por variable de empresa, catálogo u organigrama | Documento (con su tipo y estado) · Respuesta · Valor sugerido confirmado · Calculada; quién confirmó y fecha | Se guarda al confirmar | Candado (4) y bitácora |
-| DOC_EMPRESA_ESTADO | Ya existe | — | — | Validación de documentos |
+| ENTREVISTA_AVANCE | Sistema, por empresa y sección | Por contestar · En validación · Completa · No aplica · Todavía no aplica (secciones diferidas) | Se calcula con las respuestas, los estados de los documentos y ENTREVISTA_CONFIRMACION | Barra de avance, «Primeros pasos» de cada línea |
+| DOC_EMPRESA_TIPO | Catálogo de la plataforma | Las claves de la sección 2, con su nombre en pantalla, cuándo se pide, qué variables respalda, forma de validación (Consultoría · Automática · Sin validación), lista de revisión y regla de vigencia o antigüedad máxima | Lo mantiene Administración AEXIS con versión | Lista de documentos de la entrevista y candado (4) |
+| DATO_ORIGEN | Sistema, por variable de empresa, catálogo u organigrama | Documento (con su tipo y estado) · Respuesta · Valor sugerido confirmado · Calculada; quién lo capturó, quién confirmó y fecha; «Por confirmar» si lo capturó Consultoría | Solo el Administrador de la Empresa confirma lo que capturó Consultoría | Candado (4) y bitácora |
+| DOC_EMPRESA_ESTADO | Sistema, por documento | Cargado · Validado · Observado · Vencido · Sustituido, con comentario, quién y fecha | Vencido por DOC_EMPRESA_VIGENCIA o por revocación marcada por el Administrador; Sustituido al validarse el nuevo | Candado y semáforo |
+| DOC_EMPRESA_VIGENCIA (21/12/2026) | Sistema, por documento | Fecha | Solo en tipos con regla de vigencia o antigüedad máxima | Avisos previos y paso a Vencido (2.2) |
+| DOC_EMPRESA_REVISION (21/12/2026) | Sistema, por documento | Puntos marcados, versión de la lista, quién y fecha | Todos cumplidos para «Validado»; uno no cumplido lleva a «Observado» | Prueba de diligencia de la validación (2.1) |
+| CONSULTORIA_VALIDACION_DIAS (21/12/2026) | Configuración de la plataforma | Entero, días hábiles; 3 | > 0; valor comercial | Fecha límite del pendiente y escalamiento a Administración AEXIS |
+| ENTREVISTA_CONFIRMACION (21/12/2026) | Sistema, por empresa y sección | Quién confirmó, fecha y hora, versión de la leyenda y resumen de respuestas | Obligatoria para «Completa» | ENTREVISTA_AVANCE; prueba de la confirmación del cliente |
 
-Se registran en el diccionario único v1.10 (sección 11).
+Se registran en el diccionario único, sección 11 (v1.10; las del 21/12/2026, v1.30).
+
+Cambian de momento, no de nombre, nivel ni validación: PTU_EXCLUIDO, TRABAJO_HOGAR, PTU_ISR_METODO y PTU_AVISO_RECORDATORIO_DIAS (3.15) y CHECADOR_MAPEO (módulo 9).
 
 ---
 
 ## 8. Pendientes
 
+- Axia RH (encargo del 21/12/2026): qué bloquea cada vencimiento, por módulo; SINDICALIZADO o SALARIO_SINDICALIZADO_MAX; apertura de 3.15 desde el kit de PTU; precarga completa del puesto en el alta.
 - Preguntas de Axia CYA y Axia Compliance cuando especifiquen sus módulos.
 - Formato propio de plantilla (columnas) común con Axia NOMs: lo fija el mecanismo de carga que ya existe en Axia NOMs.
