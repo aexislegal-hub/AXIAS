@@ -2,6 +2,8 @@
 
 Especificación para programación · Versión 1.5 · 19/12/2026, con ajustes del 21/12/2026 (validación del contador por correo sobre la 1.4 del 21/11/2026)
 
+**Aprobación final del usuario: 21/12/2026.** Comprende todo el documento, incluidas las notas y los cambios que dicen «aprobación provisional».
+
 **Fuentes:**
 - «Corte - Módulo de vacaciones y aguinaldo» (21/11/2026).
 - «AXIARH - Módulo de vacaciones y aguinaldo - Textos (borrador)», sexta versión del 17/11/2026, sin cambios.
