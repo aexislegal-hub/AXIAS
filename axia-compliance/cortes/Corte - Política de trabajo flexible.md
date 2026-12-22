@@ -1,6 +1,6 @@
 # Corte — Política de trabajo flexible
 
-Hilo «Separar política de trabajo flexible» de Axia Compliance (sale del hilo 6, trabajo híbrido y jornada flexible) · Corte 1 · 22/12/2026 · Estado: **propuesta, pendiente de revisión del usuario**. COMP-HJ, COMP-HS, COMP-HR y su especificación siguen vigentes sin cambios hasta que apruebe.
+Hilo «Separar política de trabajo flexible» de Axia Compliance (sale del hilo 6, trabajo híbrido y jornada flexible) · Corte 1 · 22/12/2026 · Estado: **TF1 resuelta por el usuario (opción A, 22/12/2026); TF2, TF3 y el texto, pendientes de su revisión**. COMP-HJ, COMP-HS, COMP-HR y su especificación siguen vigentes sin cambios hasta que apruebe.
 
 **Encargo del usuario (22/12/2026):** «El trabajo flexible deriva de la nom 035, considero que sería importante que sea independiente, porque le puede aplicar a todas las empresas». Este corte trae la política nueva, su formato y lo que se retira de COMP-HJ, COMP-HS, COMP-HR y la especificación para no duplicar reglas.
 
@@ -516,7 +516,7 @@ En `axia-compliance/`: modelos COMP-TF y COMP-TS; COMP-HJ, COMP-HS y COMP-HR v1.
 
 | # | Decisión | Opciones | Recomendación |
 |---|---|---|---|
-| TF1 | ¿El horario flexible es obligatorio para toda empresa cliente? | **A.** La política se genera para todas; cada una decide si ofrece horario flexible · **B.** Todas lo ofrecen · **C.** Solo se genera a quien lo ofrece | **A.** Cubre el 8.2 e) en toda empresa sin prometer horarios que una planta o una tienda no puede dar. B va más allá de la norma y crea compromisos exigibles; C deja sin documento a las demás |
+| TF1 **(resuelta: A, 22/12/2026)** | ¿El horario flexible es obligatorio para toda empresa cliente? | **A.** La política se genera para todas; cada una decide si ofrece horario flexible · **B.** Todas lo ofrecen · **C.** Solo se genera a quien lo ofrece | **A.** Cubre el 8.2 e) en toda empresa sin prometer horarios que una planta o una tienda no puede dar. B va más allá de la norma y crea compromisos exigibles; C deja sin documento a las demás |
 | TF2 | ¿Qué apoyo se da en una emergencia familiar? | **A.** Salida autorizada en el momento, horario temporal hasta por 15 días y comprobación posterior; el pago sigue el permiso del RIT · **B.** Solo remitir a los permisos del RIT | **A.** La norma pide apoyos; los permisos exigen avisar con días de anticipación |
 | TF3 | ¿Consulta anual sobre horarios? | **A.** Consulta anual y antes de cada cambio · **B.** Solo antes de cada cambio | **A.** Da evidencia aunque el año pase sin cambios. Es recomendable, no obligatoria |
 
