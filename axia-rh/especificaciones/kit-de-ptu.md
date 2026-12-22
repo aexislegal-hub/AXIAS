@@ -1,6 +1,6 @@
 # AXIA RH — MÓDULO 3: PROCEDIMIENTO DE PARTICIPACIÓN DE LOS TRABAJADORES EN LAS UTILIDADES (PTU)
 
-Especificación para programación · Versión 1.5 · 21/12/2026 (cuadro general de antigüedades en la jornada común de elección) · sobre la 1.4 del 19/12/2026 (validación del contador por correo sobre la 1.3 del 01/12/2026)
+Especificación para programación · Versión 1.6 · 22/12/2026 (salario sindicalizado más alto y sección «Antes de calcular tu PTU») · sobre la 1.5 del 21/12/2026 (cuadro general de antigüedades en la jornada común de elección) · sobre la 1.4 del 19/12/2026 (validación del contador por correo sobre la 1.3 del 01/12/2026)
 Fuente: «Kit maestro – Procedimiento de PTU» (Claude Docs, rev. 97; retroalimentación del corrido en el software, 01/12/2026), «Corte - Kit de PTU» (01/12/2026, actualización 6), registro de decisiones (4.5, 4.7, 4.13 y 5.4) y encargos del mapa del PMV al kit (17/11/2026). Revisión final del usuario: 21/12/2026.
 
 **Aprobación final del usuario: 21/12/2026.** Comprende todo el documento, incluidas las notas y los cambios que dicen «aprobación provisional».
@@ -14,6 +14,15 @@ Fuente: «Kit maestro – Procedimiento de PTU» (Claude Docs, rev. 97; retroali
 > **Nota de Cerebro (03/12/2026, primera corrida de los módulos 6 a 11; decisión del usuario, registro 4.15).** Cambia dónde se muestran las pantallas, no la lógica. El registro y la validación del pago (sección 7 y módulo 6) son la última fase de la pantalla «Ejercicio PTU»: tablero de obligaciones de PTU, zona para soltar los XML de los CFDI (o un ZIP) con el resultado del cotejo antes de confirmar, observadas, ex trabajadores y PTU no cobrada. Ya no hay una pantalla aparte de pagos.
 
 > **Nota de Cerebro (13/12/2026, revisión de la corrida 5, A4.4; aplica la decisión del 02/11/2026: jornada común con boleta separada por comisión).** D-01 y D-02 cubren una o varias comisiones (`COMISIONES_ELECCION`: PTU · Capacitación · Reglamento Interior de Trabajo). Cada comisión se vota por separado, con su propio cómputo y sus propias personas electas; una persona puede ser electa en más de una. La participación y la validez se calculan por jornada, con un solo padrón. Las personas electas de cada comisión alimentan su propia acta: D-03 (PTU), acta de integración de la Comisión de capacitación (Axia CYA) y acta de la CMRIT (RIT, 6.9). Ninguna comisión toma los votos de otra: se sustituye la precarga provisional de la corrida 5, que usaba los votos de PTU para la Comisión de capacitación.
+
+## Cambios de la versión 1.6 respecto de la 1.5 (22/12/2026)
+
+Encargo de Axia Plataforma sobre la entrevista inicial (decisiones E11 y E13 del usuario, 06/12/2026). Los textos D-01 a D-14 no cambian.
+
+| # | Sección | Cambio |
+| --- | --- | --- |
+| S-1 | 5.3, paso 3; 10 | `SALARIO_SINDICALIZADO_MAX` sustituye a `SINDICALIZADO`, que se elimina: ya no se registra quién está sindicalizado. Se captura en cada ejercicio, no una sola vez, porque un dato viejo bajaría el tope y la participación del personal de confianza |
+| S-2 | 2.1, 2.3 (paso 4) | El primer cálculo abre «Antes de calcular tu PTU» (entrevista inicial, 3.15). Solo detiene el cálculo y D-08 B: la integración de la Comisión, la entrega de la declaración y los resultados A y C no la necesitan |
 
 ## Cambios de la versión 1.5 respecto de la 1.4 (21/12/2026)
 
@@ -117,6 +126,12 @@ Reglas generales:
 
 `SINDICATO` (con Sí, `SINDICATO_NOMBRE` y `SINDICATO_REPRESENTANTE`), `DESIGNACION_OBRERA` (solo con `SINDICATO` = No; Designación por omisión), `NUM_REPRESENTANTES_POR_PARTE` (mínimo 1; común con la CMRIT), `REPRESENTANTES_SUPLENTES` (Sí por omisión), `EMPRESA_TIPO_PERSONA`, `PTU_ISR_METODO` (Art. 174 RLISR por omisión), `PTU_AVISO_RECORDATORIO_DIAS` (60), `TRABAJO_HOGAR` (No) y, del catálogo de centros, domicilio, municipio, registro patronal y lugares de publicación.
 
+**Antes de calcular tu PTU (22/12/2026).** `PTU_EXCLUIDO`, `TRABAJO_HOGAR`, `PTU_ISR_METODO` y `PTU_AVISO_RECORDATORIO_DIAS` no se piden en la entrevista inicial. Se piden en la sección 3.15 de la entrevista, que este kit abre en el paso 4 del primer ejercicio con `RESULTADO` = B, con la redacción de las preguntas ★ que revisó Axia RH.
+
+- Mientras la sección no esté completa y confirmada no se calcula ni se genera D-08 B. No detiene D-01 a D-07, D-13 ni los resultados A y C.
+- En los ejercicios siguientes no se repite. Antes de calcular, el sistema muestra las respuestas vigentes para confirmarlas y pide `PTU_EXCLUIDO` solo de los puestos que no lo tengan.
+- `SALARIO_SINDICALIZADO_MAX` se pide en cada ejercicio, con `SINDICATO` = Sí (5.3, paso 3).
+
 ### 2.2 Pantalla «Comisión» (fase 0)
 
 1. Si `SINDICATO` = No y `DESIGNACION_OBRERA` = Elección: capturar la jornada y generar D-01 (aviso) y, después de la jornada, D-02 (constancia y acta). Validación: `FECHA_INICIO_PUBLICACION` ≤ `FECHA_ELECCION` − 5 días hábiles; la elección es válida con más de 50 % del padrón en la primera jornada; si no, segunda jornada dentro de 10 días hábiles, sin umbral. Sin voto secreto: la votación se hace como acuerden las personas asistentes.
@@ -132,7 +147,7 @@ Reglas generales:
 | 1. Declaración | Carga de la declaración (2.5). Casilla «La Empresa está en una excepción del art. 126» (No por omisión); solo con Sí: `FRACCION_126`, `HECHO_EXCEPCION`, `DOCUMENTO_EXCEPCION`, `FECHA_FIN_EXCEPCION` | — | Datos confirmados por RH; calcula `RESULTADO` y el calendario (sección 3) |
 | 2. Convocatoria | Datos de la sesión | D-04 | — |
 | 3. Entrega de la declaración | Casillas de asistencia de las personas integrantes | D-05 (acta) y D-06 (aviso de consulta, sin firmas; evidencia: fotografía fechada por centro) | Alerta si la sesión rebasa 10 días hábiles desde `FECHA_PRESENTACION` |
-| 4. Datos por persona (solo B) | `VIA_CALCULO` y R-1, R-2 o R-4 | Reporte de validación | Sin errores; con Automático, `CALCULO_CONFIRMADO` = Sí |
+| 4. Datos por persona (solo B) | Sección «Antes de calcular tu PTU» (2.1); con `SINDICATO` = Sí, `SALARIO_SINDICALIZADO_MAX`; `VIA_CALCULO` y R-1, R-2 o R-4 | Reporte de validación | Sección completa; sin errores; con Automático, `CALCULO_CONFIRMADO` = Sí |
 | 5. Proyecto | Sesión de formulación | D-07 y D-08 (módulo A, B o C) | D-08 B solo con datos por persona validados |
 | 6. Publicación y observaciones | `FECHA_PUBLICACION`, observaciones con folio | D-09 al cierre; D-10 si hay observaciones | D-10 a más tardar en `FECHA_LIMITE_RESOLUCION` |
 | 7. Precálculo (solo B) | R-5; envío al contador y `PTU_CALCULO_VALIDADO` (regla VC, 6.1) | — | Neto ≥ 0 por persona |
@@ -279,7 +294,7 @@ Un archivo CSV o XLSX por ejercicio, una fila por persona que prestó servicios 
 
 **Regla de días.** DIAS_TRABAJADOS incluye los días laborados, las vacaciones y los permisos con goce de salario. Las incapacidades por riesgo de trabajo y por maternidad se reportan aparte y el sistema las suma. No se computan las faltas, los permisos sin goce, las suspensiones ni las incapacidades por enfermedad general.
 
-**Datos que no se importan.** Se toman del sistema: clasificación base o confianza (organigrama), exclusión por dirección, administración o gerencia general (atributo de puesto PTU_EXCLUIDO), tipo de relación y eventualidad (alta), sindicalización cuando SINDICATO = Sí (alta), y domicilio, correo y teléfono (alta).
+**Datos que no se importan.** Se toman del sistema: clasificación base o confianza (organigrama), exclusión por dirección, administración o gerencia general (atributo de puesto PTU_EXCLUIDO), tipo de relación y eventualidad (alta), y domicilio, correo y teléfono (alta).
 
 **Totales de control.** El cliente captura además el total de días y el total de salarios de su nómina. El sistema los compara con la suma de las filas; la diferencia es advertencia, no sustituye los datos por persona.
 
@@ -328,7 +343,7 @@ Reglas: la tabla vive con los parámetros versionados y solo cambia con aprobaci
 
 1. **Total a repartir.** `UTILIDAD_REPARTIBLE` = `RENTA_GRAVABLE_PTU` × `PORCENTAJE_PTU` (tabla X, precargada aprobada en 10 %; Anexo B). `TOTAL_A_REPARTIR` = `UTILIDAD_REPARTIBLE` + `MONTO_NO_RECLAMADO_ANTERIOR` (traspasos de R-3).
 2. **Personas con derecho.** Todas las que prestaron servicios en el ejercicio, activas y bajas, menos: puestos con `PTU_EXCLUIDO` = Sí (art. 127, fr. I); eventuales con menos de 60 días computables (fr. VII); personas trabajadoras del hogar si `TRABAJO_HOGAR` = Sí (fr. VI).
-3. **Salario computado (tope de confianza, art. 127, fr. II).** `SALARIO_REFERENCIA` = salario diario más alto entre las personas sindicalizadas (`SINDICATO` = Sí y `SINDICALIZADO` = Sí) o, a falta de ellas, entre las de planta (clasificación Base). `SALARIO_MAXIMO_CONFIANZA` = `SALARIO_REFERENCIA` × 1.20. Para cada persona de confianza: salario computado = menor entre su salario diario y `SALARIO_MAXIMO_CONFIANZA`; su salario devengado computado = salario computado × días con salario (en Automático) o salario devengado × (salario computado ÷ salario diario) (en Importación y Captura).
+3. **Salario computado (tope de confianza, art. 127, fr. II).** `SALARIO_REFERENCIA` = `SALARIO_SINDICALIZADO_MAX` con `SINDICATO` = Sí o, si no hay personas sindicalizadas en el ejercicio, el salario diario más alto entre las de planta (clasificación Base). (22/12/2026) `SALARIO_SINDICALIZADO_MAX` es el salario diario más alto entre el personal sindicalizado que trabajó en el ejercicio; RH lo captura en cada ejercicio, con la opción «No hubo personas sindicalizadas», y el sistema puede proponerlo con el tabulador del contrato colectivo si está cargado. Sin respuesta no se calcula. Si es mayor que el salario más alto de las personas de clasificación Base del ejercicio, o no coincide con el de ninguna, el sistema pide revisarlo, sin bloquear. `SALARIO_MAXIMO_CONFIANZA` = `SALARIO_REFERENCIA` × 1.20. Para cada persona de confianza: salario computado = menor entre su salario diario y `SALARIO_MAXIMO_CONFIANZA`; su salario devengado computado = salario computado × días con salario (en Automático) o salario devengado × (salario computado ÷ salario diario) (en Importación y Captura).
 4. **Primera mitad (días).** `FACTOR_DIAS` = (`TOTAL_A_REPARTIR` ÷ 2) ÷ suma de días computables. `PTU_POR_DIAS` = días computables × `FACTOR_DIAS`.
 5. **Segunda mitad (salarios).** `FACTOR_SALARIOS` = (`TOTAL_A_REPARTIR` ÷ 2) ÷ suma de salarios devengados computados. `PTU_POR_SALARIOS` = salario devengado computado × `FACTOR_SALARIOS`.
 6. **Bruta.** `PTU_POR_DIAS` + `PTU_POR_SALARIOS`.
@@ -1220,7 +1235,7 @@ Extraídas del texto de D-01 a D-14 (incluye las que solo aparecen en condicione
 | RFC | E | Texto | Equivale a PATRON_RFC | D-03, D-14 |
 | SALARIO_COMPUTADO | S | Moneda | Salario diario, topado si es confianza | D-08 Anexo 1, D-14 |
 | SALARIO_MAXIMO_CONFIANZA | S | Moneda | SALARIO_REFERENCIA × 1.20 | D-08 B |
-| SALARIO_REFERENCIA | S | Moneda | Salario diario más alto de sindicalizados (con SINDICATO = Sí) o de planta | D-08 B |
+| SALARIO_REFERENCIA | S | Moneda | SALARIO_SINDICALIZADO_MAX (con SINDICATO = Sí) o el salario diario más alto de planta | D-08 B |
 | SALIENTE_TENIA_CARGO | S | Sí/No | Sí si era Coordinador o Secretario | D-13 |
 | SECRETARIO | V | Persona (representación obrera) | — | Actas |
 | SECRETARIO_MESA | V | Texto | — | D-02 |
@@ -1246,7 +1261,7 @@ Extraídas del texto de D-01 a D-14 (incluye las que solo aparecen en condicione
 | Variable | Nivel | Tipo | Validación | Activa o imprime |
 | --- | --- | --- | --- | --- |
 | PTU_EXCLUIDO | O | Sí/No | Independiente del atributo de dirección del periodo de prueba | Exclusión art. 127, fr. I (R-4, D-08 B) |
-| SINDICALIZADO | A | Sí/No | Solo con SINDICATO = Sí | SALARIO_REFERENCIA |
+| SALARIO_SINDICALIZADO_MAX (22/12/2026; sustituye a SINDICALIZADO) | V, por ejercicio | Moneda, salario diario, o «No hubo personas sindicalizadas» | Solo con SINDICATO = Sí; obligatoria para calcular; mayor que 0; aviso sin bloqueo si no coincide con el salario de una persona de clasificación Base | SALARIO_REFERENCIA |
 | CLASIFICACION (Base / Confianza) | O | Lista | — | Tope de confianza; elegibilidad de representantes |
 | TIPO_RELACION y eventualidad | A | Lista | — | Regla de 60 días |
 | SALARIO_PERSONA y versión de condiciones | A / módulo 5 | Moneda con historial | Se lee por periodo | R-2, R-4, R-5, límite individual, SALARIO_REFERENCIA |
@@ -1303,7 +1318,7 @@ Extraídas del texto de D-01 a D-14 (incluye las que solo aparecen en condicione
 | --- | --- | --- |
 | Configuración de la empresa | `SINDICATO` (con `SINDICATO_NOMBRE` y `SINDICATO_REPRESENTANTE`), `DESIGNACION_OBRERA`, `NUM_REPRESENTANTES_POR_PARTE`, `REPRESENTANTES_SUPLENTES`, `EMPRESA_TIPO_PERSONA`, `PTU_ISR_METODO`, `TRABAJO_HOGAR`, catálogos de centros (domicilio y centro principal) y turnos | — |
 | Organigrama | Clasificación Base o Confianza; `PTU_EXCLUIDO` | — |
-| Alta | CURP, nombre, fechas, tipo de relación, `SINDICALIZADO`, domicilio, correo, teléfono, `FIRMA_MODALIDAD`, pensión alimenticia (`PENSION_INCLUYE_PTU`, `PENSION_BASE_PTU`); la baja o el cambio a confianza de un integrante precarga D-13 | — |
+| Alta | CURP, nombre, fechas, tipo de relación, domicilio, correo, teléfono, `FIRMA_MODALIDAD`, pensión alimenticia (`PENSION_INCLUYE_PTU`, `PENSION_BASE_PTU`); la baja o el cambio a confianza de un integrante precarga D-13 | — |
 | Módulo 5 | `SALARIO_PERSONA` con historial y versión de condiciones | — |
 | Módulo de permisos (10) y de vacaciones (11) | Eventos por persona y día (fuente única de ausencias) | — |
 | Módulo 4 | Parámetros versionados y `REF_EXENCION`; bajas y `PTU_PENDIENTE` | `PTU_PENDIENTE`, `PTU_EJERCICIO`, monto si el dictamen está firme; padrón de ex trabajadores |
