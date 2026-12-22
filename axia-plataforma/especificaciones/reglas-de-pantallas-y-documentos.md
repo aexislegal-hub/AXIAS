@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Reglas generales de pantallas y documentos — Especificación funcional para programación
 
-Versión 1.10 · 22/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.11 · 22/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.11 (22/12/2026, encargo PL-22 de Axia Compliance): documentos con textos propios de la Empresa (1.16).
 
 Cambios de la v1.10 (22/12/2026, encargos PL-17 a PL-21 de Axia Compliance): carátula, historial y estado «Revisada» (1.15); formatos que se llenan en el celular o impresos (4.18); tipos de folio (1.11).
 
@@ -142,6 +144,15 @@ El diseño y las reglas están en `axia-compliance/modelos/Carátula de las pol�
 - **Fecha de vigencia:** se captura antes de «Listo para firma» y queda dentro de la huella. Si la firma llega después de esa fecha, el sistema pide otra, regenera el documento y pide revisarlo de nuevo.
 - **Historial:** una fila por versión; después de la firma nadie la edita.
 - **Copia pública** del canal y del protocolo: sin nombres.
+
+### 1.16 Documentos con textos propios de la Empresa [Decidida, 22/12/2026, encargo PL-22 de Axia Compliance]
+Hoy solo aplica a las políticas de Axia Compliance. Rige su regla común; la plataforma aporta:
+- **Plantilla por numeral:** cada numeral tiene una clave interna que no cambia, su marca (Fijo · Con opciones · Modificable) y el motivo. Sin marca, es fijo. Nadie edita el texto de forma libre.
+- **Generador:** inserta, sustituye u omite numerales; renumera y ajusta las remisiones. Si otro numeral remite al que se quita, no deja proponer el cambio hasta corregirlo. Las reglas sin apartado propio van al final, en «Reglas propias de la Empresa», antes de la firma.
+- **Comparación:** muestra el texto base y el propuesto, lado a lado, con las diferencias marcadas también con texto, no solo con color.
+- **Actualización del texto base:** prepara un borrador y compara numeral por numeral. **Una política publicada nunca cambia sola.** Una mejora no sustituye el texto propio de la Empresa si ella no contesta. Un cambio obligatorio queda «Por revisar» y, si vence su fecha, en rojo.
+- **Documento impreso:** no dice que se apartó de un modelo ni que hubo una advertencia.
+- **Versión de plantilla** (1.10): además de la versión, se guarda qué numerales son propios y desde qué versión.
 
 ## 2. Pantallas: lenguaje y captura
 
