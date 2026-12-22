@@ -1,8 +1,10 @@
 # AXIA REPSE — F4. Obligaciones periódicas de la prestadora
 
-Especificación para programación · versión 1.5 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
+Especificación para programación · versión 1.6 · 22/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
 
 **Fuentes:** corte F4 (`axia-repse/cortes/Corte - F4 Obligaciones periódicas.md`, VI, con la nota de Cerebro del 18/12/2026); registro, D3, D4, D5, F4-1 a F4-6, F4-R (R1 a R8), C-1; corte F5, R5 y VI.5 (congruencia). **Lee primero** `00-base-comun-axia-repse.md` (lector de XML, envíos, tablas) y `F2-contratos.md`.
+
+**Nota de Cerebro (22/12/2026, C-16), versión 1.6:** sección 3.4 nueva, con los archivos de carga del ICSOE y del SISUB campo por campo, según los layouts oficiales que entregó el usuario. No cambian F4-1 a F4-6.
 
 **Nota de Cerebro (21/12/2026, C-7), versión 1.3:** atiende dos encargos de Axia RH. La asignación de personas a contratos se lee de ASIGNACION_CONTRATOS y se retira la captura provisional (sección 7); la entrega de datos personales al Cliente cumple las condiciones del aviso de privacidad (4.5). No cambian F4-1 a F4-6.
 
@@ -76,7 +78,7 @@ El día se recorre al siguiente hábil con la capa de la autoridad (IMSS para el
 
 - **Persona en dos o más contratos del periodo:** en el ICSOE aparece en cada contrato con sus datos completos, sin repetirse dentro del mismo; en el SISUB, **un solo renglón por persona** con los números de contrato separados por puntos («1.2.3») (7.4). El total de personas de la hoja la cuenta una sola vez. *Nota de Cerebro (21/12/2026, C-15; corte de verificación de fuentes, V-1.)*
 - **ICSOE, campo «Servicio»:** folio y descripción de la actividad registrada (F1, 1.1). *Nota de Cerebro (21/12/2026, C-15; corte de verificación de fuentes, V-5.)*
-- **Descarga:** PDF y hoja de cálculo. **Archivos en el formato oficial** del SISUB solo si el programador confirma factibilidad. **[DEPENDE PLATAFORMA F-5]**
+- **Descarga:** PDF y hoja de cálculo; además, los **archivos de carga en el formato oficial** del ICSOE y del SISUB (3.4).
 - **Cruce previo (R7, reglas de F5):** antes de descargar, alerta amarilla si las personas por contrato se apartan del Anexo B más de REPSE_MARGEN_PERSONAS, si una persona asignada del periodo no está en la hoja de su contrato, o si el total de personas asignadas no coincide con la cédula del SUA del último mes del periodo (si se cargó).
 
 ### 3.3 Registro del informe presentado
@@ -88,6 +90,8 @@ El día se recorre al siguiente hábil con la capa de la autoridad (IMSS para el
 | Tipo | Normal · Sin información · Sin actividad · Datos continuos · Complementaria de corrección · Complementaria sin efectos · Aviso de actualización |
 | Contratos incluidos | Seleccionados de la hoja |
 | Fecha de presentación | Obligatoria |
+| Folio de envío (SISUB) | Opcional; el acuse llega dentro de 48 horas |
+| PDF cargados (SISUB) | Lista: contratos con su versión, escritura o constancia y aviso de registro; decide cuáles tocan en el siguiente periodo (3.4.2) |
 | Acuse | Obligatorio para verde |
 | Asignación leída | S: copia de los renglones de ASIGNACION_CONTRATOS con que se preparó la hoja, con fecha y hora (7.5) |
 | Quién | B |
@@ -96,6 +100,99 @@ El día se recorre al siguiente hábil con la capa de la autoridad (IMSS para el
 - **Requerimiento de corrección del IMSS o del INFONAVIT:** se registra en REPSE_NOTIFICACIONES (tipo «Requerimiento de corrección de informe», plazo CORRECCION_IMSS) ligado al informe.
 - **Semáforo:** gris durante el cuatrimestre; amarillo desde el día 1 del mes de vencimiento; rojo desde INFORME_ROJO días hábiles antes sin acuse; «Vencido» después. El aviso de actualización tiene recordatorio el día INFORME_DIA (plazo interno) y vence el último día del mes.
 - «Sin información» y «Sin actividad» se tratan como cualquier informe: tarea, acuse y semáforo (R1).
+
+### 3.4 Archivos para la carga en el formato oficial
+
+*Nota de Cerebro (22/12/2026, C-16): sección nueva con los layouts, el instructivo y las guías oficiales que entregó el usuario (`axia-repse/referencias/sisub-icsoe/`). Sustituye la marca [DEPENDE PLATAFORMA F-5] de 3.2: generar un CSV es texto plano y no requiere factibilidad.*
+
+Junto con la hoja de preparación (3.2), el botón **«Descargar archivos de carga»** genera los archivos listos para subir a cada portal. El responsable los revisa en la vista previa y los sube él mismo: la plataforma no presenta informes (F4-6).
+
+#### 3.4.1 ICSOE (IMSS): carga masiva de personas trabajadoras
+
+Un archivo por contrato del periodo, con las personas asignadas a ese contrato en el cuatrimestre (7.2). Los datos del contrato se capturan en la pantalla del ICSOE con lo que muestra la hoja (3.2).
+
+| Columna | Dato | Origen | Formato |
+|---|---|---|---|
+| 1 | NSS | TRAB_NSS (Axia RH) o, si falta, el NSS del XML de nómina | 11 dígitos, como texto, con sus ceros a la izquierda |
+| 2 | CURP | TRAB_CURP o la del XML de nómina | 18 caracteres alfanuméricos |
+| 3 | Salario base de cotización | El del último XML de nómina de la persona en el cuatrimestre | Número con dos decimales, sin separador de miles ni signo |
+
+- **CSV** separado por comas, en el orden de la plantilla oficial del IMSS, sin fórmulas. Por omisión, sin renglón de encabezado: es lo que deja el botón «Exportar a CSV» de la plantilla. Se confirma con la primera carga real ◐.
+- **Hasta 3,000 personas y 15 MB por archivo.** Si un contrato tiene más, se generan archivos numerados («-1», «-2»…).
+- **Validación previa:** NSS de 11 dígitos, CURP de 18 caracteres y salario numérico con dos decimales. El renglón que no cumpla se marca en rojo y el archivo no se descarga hasta corregirlo. Es solo una revisión de formato: el IMSS coteja NSS y CURP al recibir el archivo.
+
+#### 3.4.2 SISUB (INFONAVIT): tres archivos por RFC
+
+Se presenta **por RFC**, con todos los registros patronales de la Empresa en los mismos archivos. Cada archivo conserva **los tres renglones de encabezado del layout oficial, sin cambios**, y debajo un renglón por registro.
+
+**Reglas de texto, para los tres archivos (instructivo, 4):**
+
+- CSV separado por comas, sin fórmulas, sin celdas vacías y sin salto de línea al final del archivo.
+- En textos y números no se usan comas, puntos, guiones, diagonales, comillas ni acentos; la Ñ se escribe N. El sistema los quita al generar el archivo. Solo el correo electrónico conserva sus caracteres especiales.
+- Las fechas van como DD/MM/AAAA, y 31/12/9999 si no hay fecha. Los números de contrato del archivo de personas se separan con puntos («1.2.3»).
+- Los montos se escriben sin formato de moneda ni de miles, con punto decimal.
+- Un dato de texto sin valor se escribe NA.
+- NSS, registro patronal y código postal van como texto, con sus ceros a la izquierda.
+- Municipio y entidad federativa se escriben completos, sin abreviar.
+
+**A. Información del sujeto obligado** (un renglón)
+
+| # | Campo del layout | Origen | Regla |
+|---|---|---|---|
+| 1 y 2 | Cuatrimestre y año | Periodo de la hoja | Un dígito (1 enero-abril · 2 mayo-agosto · 3 septiembre-diciembre); año de cuatro dígitos |
+| 3 | RFC | PATRON_RFC | 12 posiciones (moral) o 13 (física) |
+| 4 | Razón social | PATRON_RAZON_SOCIAL | Con el tipo de sociedad, como en la constancia de situación fiscal; hasta 300 caracteres |
+| 5 | Correo | PATRON_CORREO | El instructivo dice «hasta 20 caracteres» ◐ (parece errata): si el correo es más largo, aviso amarillo sin bloqueo |
+| 6 | Teléfono | PATRON_TELEFONO | 10 dígitos |
+| 7 | Registro patronal | CENTRO_REGISTRO_PATRONAL del centro cuyo domicilio es el fiscal; si ese registro no tiene personal REPSE, el que elija el responsable | 11 posiciones |
+| 8 a 16 | Domicilio fiscal | PATRON_DOMICILIO, por campos | Entre calles: NA si no se capturaron |
+| 17 | Representante legal | REP_NOMBRE del representante con poder de administración | Persona física: su nombre |
+| 18 | Administrador único | PATRON_ACTA_DATOS (encargo a Axia RH del 22/12/2026); mientras tanto, se captura en la hoja la primera vez y se precarga en los periodos siguientes | Si es el mismo que el representante, se repite. Persona física: NA |
+| 19 a 23 | Escritura, notario (nombre y número), fecha y folio mercantil | PATRON_ACTA_DATOS | Persona física: 0 · NA · 0000 · 31/12/9999 · 0000 |
+| 24 | Aportaciones sin crédito | Suma de los dos bimestres, solo de las personas de los contratos (C3) | Propuesta del sistema si se cargó el SUA de los bimestres; si no, la captura el responsable |
+| 25 | Aportaciones con crédito | Igual, de las personas con INFONAVIT_CREDITO = Sí | Igual |
+| 26 | Amortizaciones | Suma de las deducciones por crédito de vivienda (tipo 010) de los XML de nómina de esas personas en los dos bimestres | Propuesta del sistema; el responsable la confirma |
+| 27 | Registro en la STPS | REPSE_AVISO_NUMERO del aviso vigente, **sin el año** y sin caracteres especiales (`ARR-12345/2026` → `ARR12345`) | Ejemplo oficial: AR65000. No es el folio de la actividad |
+
+**B. Detalle del contrato** (un renglón por contrato del periodo: celebrados en el cuatrimestre y vigentes de periodos anteriores, 3.2)
+
+| # | Campo del layout | Origen | Regla |
+|---|---|---|---|
+| 1 a 3 | Cuatrimestre, año y RFC | Como en A | Igual en los tres archivos |
+| 4 | Número de contrato | REPSE_CONTRATO_NUM_SISUB | Consecutivo numérico que se asigna la primera vez que el contrato entra al SISUB y no cambia (V-2); hasta 20 caracteres |
+| 5 | Tipo de contrato | «Por tiempo» | Los contratos de esta línea siempre tienen término (F2-6). El layout ofrece tipos propios de contratos laborales ◐ |
+| 6 | Objeto | REPSE_CONTRATO_OBJETO | Hasta 300 caracteres |
+| 7 | Monto | REPSE_CONTRATO_MONTO con Iguala o Mixto; con Por evento, el total facturado del contrato en el cuatrimestre como propuesta que confirma el responsable (V-4) | Monto al terminar el cuatrimestre; hasta 20 caracteres |
+| 8 | Vigencia | REPSE_CONTRATO_FIN | DD/MM/AAAA ◐ (el instructivo la define como la fecha que fija la duración) |
+| 9 y 10 | Inicio y término | REPSE_CONTRATO_INICIO y REPSE_CONTRATO_FIN | DD/MM/AAAA |
+| 11 | Personas estimadas al mes | REPSE_CONTRATO_PERSONAS | Entero |
+| 12 y 13 | RFC y razón social del Cliente | CLIENTE_RFC y CLIENTE_RAZON_SOCIAL | Cliente extranjero: RFC genérico |
+| 14 | Registro patronal del Cliente | CLIENTE_REGISTRO_PATRONAL (opcional; encargo a Axia RH del 22/12/2026) | Sin dato: 12345678912, como indica el instructivo |
+| 15 a 23 | Domicilio fiscal del Cliente | CLIENTE_DOMICILIO_FISCAL, por campos | Código postal de 5 dígitos |
+| 24 y 25 | Correo y teléfono del Cliente | CLIENTE_CORREO_ENTREGAS y CLIENTE_TELEFONO | NA si falta el teléfono |
+
+**C. Detalle de trabajadores** (un renglón por persona y bimestre del cuatrimestre)
+
+| # | Campo del layout | Origen | Regla |
+|---|---|---|---|
+| 1 a 2 | Cuatrimestre y año | Como en A | — |
+| 3 | Bimestre | Bimestre del año (1 a 6) | Dos por cuatrimestre: 1 y 2, 3 y 4, o 5 y 6 |
+| 4 | RFC | PATRON_RFC | — |
+| 5 | Número de contrato | REPSE_CONTRATO_NUM_SISUB de cada contrato de la persona en el bimestre | Un solo renglón por persona y bimestre, con los contratos separados por puntos (V-1); hasta 30 caracteres |
+| 6 | Registro patronal | CENTRO_REGISTRO_PATRONAL del centro de adscripción de la persona | Debe ser uno de los registros del archivo A o del alta de la persona; si el NSS no corresponde a ese registro, el INFONAVIT rechaza el renglón |
+| 7 | NSS | TRAB_NSS | 11 dígitos, como texto |
+| 8 a 14 | Domicilio del centro de trabajo | Domicilio del lugar del contrato donde la persona prestó el servicio la mayor parte del bimestre (ASIGNACION_CONTRATOS y REPSE_CONTRATO_LUGARES); con varios, el último del bimestre | Se repite en cada renglón; NA en número interior si no hay |
+| 15 | Percepciones variables | Las del bimestre inmediato anterior que sirvieron para el salario base de aportación | Se capturan o se importan (abajo) |
+| 16 | Percepciones fijas | Las efectivamente pagadas en el bimestre | Igual |
+| 17 | Días de incapacidad | Suma de los días de incapacidad de los XML de nómina de la persona en el bimestre | Propuesta del sistema; 0 si no hay |
+| 18 | Percepciones no integrables al salario base de aportación | Pagadas en el bimestre | Se capturan o se importan |
+| 19 | Salario no excedente | Salario base de cotización del último XML de nómina del bimestre, topado en 25 UMA con la tabla de UMA vigente | Propuesta del sistema |
+
+- **Montos por persona (15, 16 y 18):** el sistema no los deduce de los XML, porque clasificarlos como fijos, variables o no integrables depende de cómo la Empresa integra el salario en el SUA. La pantalla ofrece una plantilla con NSS y bimestres precargados para llenarla con el sistema de nómina e importarla, o la captura directa. El archivo no se descarga con campos vacíos.
+- **PDF que se suben al SISUB** (contratos con sus convenios, escritura constitutiva y sus modificaciones o, si es persona física, constancia de situación fiscal de no más de tres días, y aviso de registro de la STPS): **solo la primera vez, si cambian o si el contrato es nuevo** (V-3). La hoja lista cuáles tocan en el periodo, según lo que guarda REPSE_INFORMES de los periodos anteriores.
+- **Sin actividad:** si no hay contratos ni personas en el cuatrimestre, no se generan los archivos B y C y la hoja propone el tipo «Sin actividad» (3.2).
+- **Validación previa:** sin celdas vacías; RFC y cuatrimestre iguales en los tres archivos; cada número de contrato del archivo C existe en el archivo B; NSS y registros patronales de 11 posiciones; códigos postales de 5 dígitos. Lo que falle se marca en rojo con el campo y el renglón, y no se descarga hasta corregirlo.
+- **Después de subirlo:** el INFONAVIT da un folio al recibir el envío y el acuse dentro de 48 horas. El responsable registra el folio y, cuando llegue, el acuse (3.3); sin acuse, el informe sigue en amarillo.
 
 ---
 
@@ -281,6 +378,7 @@ REPSE_APLICA, ASIGNACION_CONTRATOS, ASIGNACION_ACTIVIDAD, ASIGNACION_INICIO, ASI
 |---|---|---|---|---|
 | REPSE_CARGAS | V mensual | Mes, documentos (tipo, archivo, UUID si es XML), quién y cuándo | Una por mes; XML válido | Informes, paquetes, congruencia |
 | REPSE_CFDI_INGRESOS | P (entidad) | UUID, Cliente, contrato, periodo de servicio, fecha, total, método de pago, cobros (fecha, monto, fuente: XML o captura) | UUID único; Cliente del catálogo; contrato Vigente en el periodo (alerta si no) | Paquetes; F5 |
+| REPSE_CONTRATO_NUM_SISUB | S (del contrato) | Entero consecutivo por Empresa | Se asigna la primera vez que el contrato entra a una hoja del SISUB; no cambia ni se reutiliza | Archivos B y C del SISUB (3.4.2) |
 | REPSE_INFORMES | V | Sección 3.3, con la asignación leída (7.5) | Acuse para verde; COMPLEMENTARIAS_MAX | Semáforo; plan anual; F6 (últimos tres acuses) |
 | REPSE_PAQUETES | V | Cliente, mes de cobro, CFDI cubiertos, contenido por renglón (legal o contractual), faltantes, estado, envío y acuse, complemento, asignación leída (7.5), versión del aviso de privacidad enviada (4.5) | Contenido legal completo o faltantes confirmados para enviar | Semáforo; plan anual; F5; F6 |
 
@@ -296,7 +394,10 @@ REPSE_APLICA, ASIGNACION_CONTRATOS, ASIGNACION_ACTIVIDAD, ASIGNACION_INICIO, ASI
 | VII.6 Contenido de los acuses y de la cédula del SUA | Acuses y cédula como entrega contractual se habilitan cuando se confirme que no muestran otros clientes; mientras tanto, los acuses aparecen con la marca «Revisa que no contenga datos de otros clientes» y exigen confirmación; la cédula se carga ya limitada a quien autorizó, con su propia casilla (4.5) |
 | VII.2 Persona en dos contratos | *Cerrado (C-15): 7.4.* |
 | VII.7 Multa del CFF 82 fr. XLI | *Cerrado (C-15): T5 ✔ con cifra (base común, 6.3).* |
-| VII.8 Factibilidad técnica (XML, layouts, estatus) | Lectura de XML si F-4 la confirma; sin ella, captura manual de UUID, fechas y personas |
+| VII.8 Layouts del ICSOE y del SISUB | *Cerrado (C-16): sección 3.4.* |
+| Montos por persona del SISUB (3.4.2, C, 15, 16 y 18) | Plantilla de importación o captura; sin deducción automática de los XML |
+| Encabezado del CSV del ICSOE | Sin encabezado, como la plantilla del IMSS; se confirma con la primera carga real ◐ |
+| VII.8 Factibilidad técnica (XML, estatus) | Lectura de XML si F-4 la confirma; sin ella, captura manual de UUID, fechas y personas |
 
 ---
 
@@ -323,6 +424,13 @@ REPSE_APLICA, ASIGNACION_CONTRATOS, ASIGNACION_ACTIVIDAD, ASIGNACION_INICIO, ASI
 | 17 | RH corrige en noviembre la asignación de septiembre, con el informe ya presentado | El informe conserva lo que leyó; amarillo «La asignación cambió después de este informe» |
 | 18 | Primer paquete a un Cliente; 3 de 20 personas sin el aviso publicado | Tarea a RH; «Listo con faltantes» por 3 CFDI; el resto y el IVA salen en plazo, con el aviso y el párrafo de finalidades; complemento al publicarse |
 | 19 | Segundo paquete al mismo Cliente, sin versión nueva del aviso | Sin aviso ni párrafo de finalidades |
+| 20 | Contrato con 3,200 personas en el cuatrimestre | Dos archivos del ICSOE: 3,000 y 200 personas |
+| 21 | NSS que empieza con cero | Se conserva con 11 dígitos en el ICSOE y en el SISUB |
+| 22 | Persona en los contratos 1 y 3 en el bimestre 5 | Un renglón en el archivo C con «1.3» |
+| 23 | Razón social del Cliente con acentos, comas y puntos | El CSV la lleva sin esos caracteres; el correo conserva los suyos |
+| 24 | Contrato que ya entró al SISUB el cuatrimestre anterior, sin convenios | Mismo número consecutivo; su PDF no se vuelve a listar |
+| 25 | Persona sin montos de percepciones capturados | El archivo C no se descarga; se marca el renglón |
+| 26 | Aviso `ARR-12345/2026` | Campo 27 del archivo A: `ARR12345` |
 | 20 | El Cliente pide la cédula del SUA sin haberla pactado | No se envía; se propone pactarla por convenio |
 | 21 | Cédula pactada y sin cargar | Faltante contractual; lo legal y el resto salen en plazo |
 | 22 | Cédula pactada, cargada y sin marcar la casilla de contenido | No se envía hasta marcarla |
@@ -335,7 +443,8 @@ REPSE_APLICA, ASIGNACION_CONTRATOS, ASIGNACION_ACTIVIDAD, ASIGNACION_INICIO, ASI
 
 ## Impacto en el sistema
 
-- **Sin variables nuevas** respecto del corte F4 y del diccionario v1.27 (sección 14).
+- **Versión 1.6 (C-16):** variable nueva **REPSE_CONTRATO_NUM_SISUB** (sistema, del contrato); se leen CENTRO_REGISTRO_PATRONAL, PATRON_ACTA_DATOS, INFONAVIT_CREDITO, TRAB_NSS y TRAB_CURP de Axia RH; se piden a Axia RH CLIENTE_REGISTRO_PATRONAL (opcional) y el administrador único en PATRON_ACTA_DATOS. El lector de XML de nómina suma días de incapacidad y deducción por crédito de vivienda (base común, 5). REPSE_INFORMES suma el folio de envío y los PDF cargados.
+- **Sin variables nuevas** respecto del corte F4 y del diccionario v1.27 (sección 14), hasta la versión 1.5.
 - **Se retira** la asignación provisional (versión 1.3, C-7): la asignación se lee de ASIGNACION_CONTRATOS, de Axia RH.
 - **Se amplían** REPSE_INFORMES y REPSE_PAQUETES con la asignación leída y, el segundo, con la versión del aviso de privacidad enviada. No son variables nuevas.
 - **Se leen** AVISO_CLIENTES_FECHA, AVISO_CLIENTES_VERSION, AVISO_CLIENTES_ARCHIVO y AVISO_CLIENTES_CONSENT, de Axia RH (versión 1.5, C-12), que las pidió a Axia Plataforma para el diccionario. Se retira la carga manual del aviso en Empresas con Axia RH.
