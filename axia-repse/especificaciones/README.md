@@ -1,6 +1,6 @@
 # Especificaciones para programación — Axia REPSE
 
-Versión 1.4 de la base común y F4; 1.3 de F1, F5 y F6; 1.6 de F2; 1.2 de F3 y F7 (21/12/2026) · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final** (instrucciones del proyecto, sección 12). Las redacta el hilo a partir de las decisiones integradas por el Cerebro (registro, mapa y cortes de `axia-repse/`); el Cerebro las integra y, desde entonces, las mantiene.
+Versión 1.5 de la base común y F4; 1.4 de F5 y F6; 1.3 de F1; 1.7 de F2; 1.2 de F3 y F7 (21/12/2026) · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final** (instrucciones del proyecto, sección 12). Las redacta el hilo a partir de las decisiones integradas por el Cerebro (registro, mapa y cortes de `axia-repse/`); el Cerebro las integra y, desde entonces, las mantiene.
 
 **Nota de Cerebro (21/12/2026, C-4).** El modelo de contrato de la prestadora (CS-1) es ahora el contrato base del usuario, aprobado por él. F2 lo transcribe completo; F3 lo refleja en CC-1, y la base común, F1, F4, F5 y F6 ajustan sus remisiones a cláusulas y anexos. Las decisiones de cada función no cambian.
 
@@ -9,6 +9,8 @@ Versión 1.4 de la base común y F4; 1.3 de F1, F5 y F6; 1.6 de F2; 1.2 de F3 y 
 **Nota de Cerebro (21/12/2026, C-7 a C-9).** Encargos de otras líneas atendidos: la asignación de personas a contratos se lee de Axia RH y se retira la captura provisional; las entregas al Cliente cumplen el aviso de privacidad (F4, 4.5); el autodiagnóstico adopta las mejoras del motor de Axia NOMs (F7, 1.1); la cláusula de seguridad para contratistas entra en los textos de la contratante (F3, 10; segunda etapa). No cambia ningún texto del contrato ni de los convenios de la prestadora.
 
 **Nota de Cerebro (21/12/2026, C-10).** La cédula del SUA limitada se ofrece como entrega adicional al Cliente (F4, 4.5).
+
+**Nota de Cerebro (21/12/2026, C-11).** Lo que ninguna ley exige y lleva datos de personas (lista del personal, cédula limitada) solo incluye a quien lo autorizó en el aviso de privacidad de Axia RH (F4, 4.5; F5, 8). La carpeta para la inspección del Cliente ya no lleva la cédula completa del SUA (F6, 6). El Anexo C de CS-1 suma un párrafo aprobado por el usuario (F2, 10.1).
 
 ## Orden de lectura
 
@@ -21,12 +23,12 @@ Versión 1.4 de la base común y F4; 1.3 de F1, F5 y F6; 1.6 de F2; 1.2 de F3 y 
 
 | Archivo | Función | Prioridad | Versión | Orden de programación | Depende de |
 |---|---|---|---|---|---|
-| `00-base-comun-axia-repse.md` | Base común de la línea | — | 1.4 | 1 | Axia Plataforma (usuarios, notificaciones, calendario, plan anual, conservación, firma) |
+| `00-base-comun-axia-repse.md` | Base común de la línea | — | 1.5 | 1 | Axia Plataforma (usuarios, notificaciones, calendario, plan anual, conservación, firma) |
 | `F1-registro.md` | F1. Registro REPSE de la Empresa prestadora | A | 1.3 | 2 | Axia RH (F1-1, F1-2: atendidos) |
-| `F2-contratos.md` | F2. Contratos de servicios especializados (entidad única, dos posiciones; modelo y convenios de la prestadora) | A | 1.6 | 3 | F1; Axia RH (F2-9, F2-2, variables CLIENTE_: atendidos); catálogo de proveedores de F3 (sección 2) |
-| `F4-obligaciones-periodicas.md` | F4. Carga mensual, ICSOE y SISUB, paquete por Cliente y mes de cobro | A | 1.4 | 4 | F2; Axia RH (ASIGNACION_CONTRATOS; datos del aviso de privacidad, pendientes); Axia Plataforma (F-4, F-5) |
-| `F5-materialidad.md` | F5. Expediente por contrato y mes, dos posiciones | A | 1.3 | 5 | F2, F4 |
-| `F6-inspecciones.md` | F6. Variantes del expediente, tablero de preparación, diligencias, carpetas | B | 1.3 | 6 | F1 a F5; Axia CYA, Axia RH (P11), Axia NOMs |
+| `F2-contratos.md` | F2. Contratos de servicios especializados (entidad única, dos posiciones; modelo y convenios de la prestadora) | A | 1.7 | 3 | F1; Axia RH (F2-9, F2-2, variables CLIENTE_: atendidos); catálogo de proveedores de F3 (sección 2) |
+| `F4-obligaciones-periodicas.md` | F4. Carga mensual, ICSOE y SISUB, paquete por Cliente y mes de cobro | A | 1.5 | 4 | F2; Axia RH (ASIGNACION_CONTRATOS y datos del aviso de privacidad: atendidos); Axia Plataforma (F-4, F-5) |
+| `F5-materialidad.md` | F5. Expediente por contrato y mes, dos posiciones | A | 1.4 | 5 | F2, F4 |
+| `F6-inspecciones.md` | F6. Variantes del expediente, tablero de preparación, diligencias, carpetas | B | 1.4 | 6 | F1 a F5; Axia CYA, Axia RH (P11), Axia NOMs |
 | `F3-contratante.md` | F3. Verificación de proveedores (posición de contratante; segunda etapa, D1) | A | 1.2 | 7 (el catálogo de proveedores, con F2) | F2, F5; Axia RH (PATRON_OBJETO_SOCIAL: atendido); Axia Compliance (cláusula de contratistas: atendido) |
 | `F7-autodiagnostico.md` | F7. Autodiagnóstico público y gratuito (D6) | C | 1.2 | Independiente; reutiliza el motor de Axia NOMs | Axia Plataforma (AUTODIAG_PRODUCTO); Axia NOMs (enlaces) |
 
@@ -42,7 +44,7 @@ Ninguna cambia una decisión del registro. Estas precisiones llenan huecos que l
 
 | # | Precisión | Dónde |
 |---|---|---|
-| P-1 | *Nota de Cerebro (21/12/2026, C-4): sustituida.* El modelo de la prestadora (CS-1) es el contrato base del usuario adaptado, **aprobado el 21/12/2026** (versión 5, con sus correcciones), con sus plazos (treinta días hábiles de aviso de terminación, 9.2 y 18.1; treinta días naturales de pago, 8.3; seis meses de no contratación, 15.2). CS-2 eliminado (C-5). Convenios de prórroga, modificatorio y de terminación aprobados el 21/12/2026 (C-6) | F2, 10 |
+| P-1 | *Nota de Cerebro (21/12/2026, C-4): sustituida.* El modelo de la prestadora (CS-1) es el contrato base del usuario adaptado, **aprobado el 21/12/2026** (versión 5, con sus correcciones; versión 6, con el párrafo final del Anexo C, C-11), con sus plazos (treinta días hábiles de aviso de terminación, 9.2 y 18.1; treinta días naturales de pago, 8.3; seis meses de no contratación, 15.2). CS-2 eliminado (C-5). Convenios de prórroga, modificatorio y de terminación aprobados el 21/12/2026 (C-6) | F2, 10 |
 | P-2 | *Segunda etapa (D1): no se revisa ahora.* Modelo de contrato de la contratante (CC-1), desde el 21/12/2026 con la estructura de CS-1 y los ajustes a la posición de contratante (F3, 10.1), y Anexo REPSE del contratante (CC-2, cláusulas A1 a A13). Plazos contractuales nuevos: diez días hábiles para pagar lo retenido (CC-1, 6.4; A6), treinta días naturales de pago (CC-1, 8.3) y quince días naturales de aviso por incumplimiento (CC-1, 19.3) | F3, 10 |
 | P-3 | Variables nuevas REPSE_PROVEEDOR_DOMICILIO, REPSE_PROVEEDOR_REP_NOMBRE y REPSE_PROVEEDOR_REP_CARACTER, sin las cuales no se generan CC-1 ni CC-2 | F3, Impacto |
 | P-4 | En posición Contratante, «Vigente» exige el Proveedor verificado al pasar a Vigente; después, la verificación pendiente del mes solo retiene el visto bueno, sin sacar al contrato de Vigente cada día 1 | F3, 3.2 y 4.2 |

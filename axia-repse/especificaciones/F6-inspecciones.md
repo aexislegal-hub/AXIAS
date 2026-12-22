@@ -1,10 +1,12 @@
 # AXIA REPSE — F6. Preparación para inspecciones y revisiones
 
-Especificación para programación · versión 1.3 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
+Especificación para programación · versión 1.4 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
 
 **Fuentes:** corte F6 (`axia-repse/cortes/Corte - F6 Inspecciones.md`, VI, con la nota de Cerebro del 20/12/2026); registro, F6-1 a F6-5, F6-R (R1 a R10), F3-7 y F3-R (R10); Protocolo de Inspección en Materia de Subcontratación (STPS, septiembre de 2025; anexos 1 a 5). **Lee primero** `00-base-comun-axia-repse.md` y las especificaciones de F1 a F5.
 
 **Nota de Cerebro (21/12/2026, C-7), versión 1.3:** las personas asignadas se leen de ASIGNACION_CONTRATOS (Axia RH; F4, 7) a la fecha de corte; la carpeta del Cliente sigue las condiciones del aviso de privacidad (sección 6).
+
+**Nota de Cerebro (21/12/2026, C-11), versión 1.4:** la carpeta del Cliente distingue lo que lleva con y sin inspección informada, y ya no incluye la cédula completa del SUA, que muestra el salario (sección 6). Precisa F6-4.
 
 **Alcance:** expedientes que se generan de lo que existe (cuatro variantes, la carpeta del Cliente y la carpeta del beneficiario), tablero interno de preparación, muestra de entrevistas, diligencias y quién atiende las visitas. **Nada de este módulo crea evidencia:** reúne y fotografía lo que las demás funciones ya registraron.
 
@@ -142,9 +144,20 @@ Constatación: Registrada → En revisión de la autoridad (sin plazo) → Concl
 ## 6. Carpeta para la inspección del Cliente (F6-4)
 
 - **Solicitud:** desde un contrato en posición Prestadora, el responsable indica el lugar y si el Cliente informó una inspección o requerimiento (fecha, autoridad, número de orden si lo tiene). Ese dato queda registrado.
-- **Contenido:** aviso vigente con QR; contrato y Anexo B vigente; lista de las personas asignadas al lugar con nombre, puesto, actividad y persona empleadora, **y NSS solo si se informó la inspección o el requerimiento**; constancias de alta y SUA pagado del último mes **de esas personas**; credenciales (cuando existan, P11). **Sin salario, CURP ni fecha de nacimiento.**
+- **Contenido, según lo que informó el Cliente (C-11):**
+
+| Documento | Sin inspección ni requerimiento informado | Con inspección o requerimiento informado |
+|---|---|---|
+| Aviso vigente con QR; contrato y Anexo B vigente | ✔ | ✔ |
+| Lista de las personas asignadas al lugar: nombre, puesto, actividad y persona empleadora | Solo quien tiene AVISO_CLIENTES_CONSENT = Sí (F4, 4.5) | Todas, **con NSS** |
+| Constancias de alta en el IMSS de esas personas | — | ✔ |
+| Comprobante de pago de las cuotas del último mes | ✔ | ✔ |
+| Relación de cuotas limitada del último mes: nombre, NSS y días cotizados | — (va en el paquete de F4, si se pactó) | Solo si la autoridad pide la prueba por persona; de todas las personas del lugar. La carga el responsable y confirma «Solo contiene a las personas de este lugar, sin salario ni importes por persona» |
+| Credenciales (cuando existan, P11) | Solo de quien autorizó | ✔ |
+
+- **Nunca** salario, importes por persona, CURP ni fecha de nacimiento. Por eso **la cédula completa del SUA no entra a esta carpeta:** muestra el salario. Si una constancia de alta muestra el salario o la CURP, el responsable la carga con esos datos ocultos.
 - **Envío:** correo al REPSE_CONTRATO_CONTACTO con enlace de descarga y acuse, solo con la confirmación del responsable; nunca automático. La emisión queda en REPSE_EMISIONES con destino Cliente. Con las condiciones del aviso de privacidad (base común, 7).
-- **Alcance del aviso:** el aviso de la Persona Trabajadora menciona su nombre, su puesto y su identificación para el acceso, pero no el NSS ni la constancia de alta que esta carpeta lleva con una inspección informada (F6-4). Se pidió a Axia RH agregarlo. **[DEPENDE AXIA RH, encargo del 21/12/2026]** La carpeta se programa como está decidida.
+- **Aviso de privacidad:** lo que se entrega por una inspección o un requerimiento no depende de la autorización de la persona (apartado 6, inciso a, del aviso de Axia RH), pero sí de que el Cliente lo haya informado y quede registrado. Sin ese registro, el sistema arma la primera columna.
 
 ---
 
@@ -214,8 +227,8 @@ Todas las de F1 a F5 que se listan como fuente en 2.1 y 3; DOC_FOLIO (plataforma
 | 6 | Tercero «Sí, mismo servicio» en un contrato | Indicador 10 «No cuenta»; REPSE-PG-05 |
 | 7 | Registrar orden de inspección con acta y sin plazo en el documento | Plazo OBSERVACIONES_ACTA en días hábiles STPS; retención propuesta; contratos a Reforzado |
 | 8 | Documento no exhibido sin razón | No se guarda la diligencia |
-| 9 | Carpeta del Cliente sin inspección informada | Lista sin NSS |
-| 10 | Carpeta del Cliente con inspección informada | Lista con NSS; dato de la inspección registrado; envío solo con confirmación |
+| 9 | Carpeta del Cliente sin inspección informada | Lista sin NSS y solo con quien autorizó; sin constancias de alta; con el comprobante de pago de las cuotas |
+| 10 | Carpeta del Cliente con inspección informada | Lista de todas las personas del lugar, con NSS, y constancias de alta, sin importar su autorización; sin la cédula completa del SUA; dato de la inspección registrado; envío solo con confirmación |
 | 11 | Usuario sin acceso a nómina intenta emitir la variante 2 | No puede; puede emitir la 3 si es la persona designada |
 | 12 | Empresa solo contratante | Se muestran los indicadores 2, 3 y 19 |
 | 13 | Emisión no enviada de hace 13 meses | Eliminada (C8), salvo retención |

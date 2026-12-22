@@ -1,10 +1,12 @@
 # AXIA REPSE — F5. Expediente de materialidad
 
-Especificación para programación · versión 1.3 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
+Especificación para programación · versión 1.4 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
 
 **Fuentes:** corte F5 (`axia-repse/cortes/Corte - F5 Materialidad.md`, VI, con las notas de Cerebro del 19 y 20/12/2026); registro, D2, D5, F5-1 a F5-5, F5-R (R1 a R11), F6-3 (factor 6 ampliado), F3-5 y F3-R (R3, R6); reglas de pantallas v1.6 (fecha de generación). **Lee primero** `00-base-comun-axia-repse.md`, `F2-contratos.md` y `F4-obligaciones-periodicas.md`.
 
 **Nota de Cerebro (21/12/2026, C-7), versión 1.3:** las personas asignadas se leen de ASIGNACION_CONTRATOS (Axia RH; F4, 7).
+
+**Nota de Cerebro (21/12/2026, C-11), versión 1.4:** en la versión para el Cliente, los nombres del personal dependen de su autorización (sección 8).
 
 **Alcance:** un expediente por contrato y mes calendario, **para las dos posiciones**: en Prestadora prueba que la Empresa prestó el servicio (nivel c) y sostiene sus CFDI; en Contratante prueba que la Empresa recibió el servicio que deduce. Niveles Base y Reforzado, evidencia, confirmación de la contraparte, congruencia, cierre del mes y versión para el Cliente. **La plataforma registra lo que ocurrió; nunca genera ni fecha evidencia hacia atrás.**
 
@@ -172,6 +174,7 @@ Ningún cruce bloquea (D5). La explicación de un rojo (texto y, si aplica, evid
 
 - **Cuándo:** a petición, por ejemplo cuando el SAT revisa al Cliente.
 - **Contenido:** por contrato y meses elegidos: contrato y convenios, CFDI de ingreso, cobros, evidencias y confirmaciones, con nombres y actividad del personal asignado. **Sin nómina, NSS, CURP ni salario.**
+- **Nombres del personal (C-11):** solo de quien tiene AVISO_CLIENTES_CONSENT = Sí (F4, 4.5), con la frase «La relación incluye a las personas que autorizaron su entrega». Si el Cliente informó una inspección o un requerimiento, que se registra como en F6, 6, van todas las personas asignadas. Las evidencias que el Cliente ya firmó o recibió van como están; en las demás, si nombran a alguien sin autorización, el sistema lo avisa y el responsable decide si las quita.
 - **Envío:** solo con la confirmación del responsable, por correo con enlace de descarga y acuse, con las condiciones del aviso de privacidad (base común, 7). La emisión queda en REPSE_EMISIONES (F6) con destino Cliente.
 - Las evidencias con marca «cargado después del cierre» llevan la marca también aquí.
 
@@ -228,7 +231,7 @@ REPSE_CONTRATOS y sus campos (F2) · REPSE_CFDI_INGRESOS, REPSE_PAQUETES, REPSE_
 | 8 | Corrección de una evidencia | Nueva evidencia que sustituye; ambas visibles |
 | 9 | Cierre con faltantes sin nota | No se permite |
 | 10 | Diligencia del SAT registrada sobre un Cliente | Sus contratos pasan a Reforzado desde el mes en curso (factor 6) |
-| 11 | Versión para el Cliente de tres meses | PDF o ZIP sin nómina, NSS, CURP ni salario; envío solo con confirmación |
+| 11 | Versión para el Cliente de tres meses | PDF o ZIP sin nómina, NSS, CURP ni salario; nombres solo de quien autorizó, salvo requerimiento informado; envío solo con confirmación |
 | 12 | Contrato en posición Contratante, área usuaria no responde en Base | Aceptada tácitamente; requisito de recepción cumplido para el visto bueno |
 | 13 | Revisión trimestral en Reforzado con «A veces» | Rojo y REPSE-PG-07 |
 
