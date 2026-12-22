@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Usuarios, perfiles y accesos — Especificación funcional para programación
 
-Versión 1.19 · 22/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.20 · 22/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.20 (22/12/2026, encargo PL-24 de Axia Compliance): aviso de emergencia familiar en el portal (12 bis) y causa del horario temporal como dato sensible (7).
 
 Cambios de la v1.19 (22/12/2026, encargos PL-22 y PL-23 de Axia Compliance): cambios de la Empresa a sus políticas (2.1, 2.2, 2.4 bis, 6 y 14); denuncia recibida de otra persona (7.2, 9); registro de puertas abiertas (7.3 bis).
 
@@ -268,7 +270,7 @@ Mensaje al bloquear: «No puedes realizar esta acción sobre tu propio expedient
 - **Jefatura en la NOM-035** (48): ve los resultados de su área solo si se alcanza el mínimo de respuestas que fija Axia NOMs, y no tiene lista de quién no ha contestado (tampoco en la bandeja).
 - **Expediente de inspección de la NOM-035** (49): sin respuestas ni fichas individuales. La misma regla aplica a la exportación por cancelación (13) y al paquete pericial (14), salvo que el juicio verse sobre esos datos y la Empresa decida ofrecerlos.
 
-**Catálogo de datos sensibles.** Cada línea marca en su especificación qué campos, documentos y evidencias son sensibles. A la fecha: evidencia, SUS-1 y tipo de los eventos D1 y D5 (permisos); causa y soporte de MOD-5 y dictamen de incapacidad parcial (modificación de condiciones); video y resultados de la verificación con INE (firma); expediente clínico; respuestas, fichas individuales, Guía I y NOM035_VALORACION (NOM-035); opinión médica y datos de salud de la NOM-030; motivo y constancia médica de la solicitud de ajuste de vestimenta (COMP-VA, 22/12/2026), que pueden revelar salud o creencias: los ven la persona y RH con DATOS_SENSIBLES_ACCESO, y la jefatura solo ve el ajuste autorizado y su vigencia. El aviso de fatiga (COMPLIANCE_PF_AVISO) no lleva datos de salud y no se usa en evaluaciones de desempeño.
+**Catálogo de datos sensibles.** Cada línea marca en su especificación qué campos, documentos y evidencias son sensibles. A la fecha: evidencia, SUS-1 y tipo de los eventos D1 y D5 (permisos); causa y soporte de MOD-5 y dictamen de incapacidad parcial (modificación de condiciones); video y resultados de la verificación con INE (firma); expediente clínico; respuestas, fichas individuales, Guía I y NOM035_VALORACION (NOM-035); opinión médica y datos de salud de la NOM-030; motivo y constancia médica de la solicitud de ajuste de vestimenta (COMP-VA, 22/12/2026), que pueden revelar salud o creencias: los ven la persona y RH con DATOS_SENSIBLES_ACCESO, y la jefatura solo ve el ajuste autorizado y su vigencia. El aviso de fatiga (COMPLIANCE_PF_AVISO) no lleva datos de salud y no se usa en evaluaciones de desempeño. La causa de un horario temporal y los comprobantes de una emergencia familiar (22/12/2026, COMP-TF) los ve solo RH con DATOS_SENSIBLES_ACCESO; la jefatura ve el horario y las fechas. En el caso de COMP-TF 3.7 la causa no se guarda: solo «Atendido por RH».
 
 **Reglas:**
 - Para quien no tiene acceso, el dato sensible se sustituye por su texto genérico (por ejemplo, «Suspensión» y las fechas) en pantallas, reportes, exportaciones y «Descargar todos»; nunca aparece vacío sin explicación ni se filtra por un reporte general.
@@ -555,6 +557,12 @@ El responsable externo de una NOM y cualquier otro externo con una función (por
 **Baja.** En la fecha de efectos de la baja deja de tener acceso (29). Reingreso: sección 8.6.
 
 ---
+
+## 12 bis. Aviso de emergencia familiar [Decidida, 22/12/2026, encargo PL-24 de Axia Compliance]
+- Botón propio en el portal de la Persona Trabajadora. En ese momento no pide explicación ni archivos.
+- RH puede registrar un aviso que recibió por teléfono; queda quién lo registró.
+- Crea la solicitud de permiso. Mientras corre el plazo de comprobación, ese día no genera falta ni retardo automáticos. Esto depende de la parte de Axia RH (RH-26); hasta entonces, RH lo aplica a mano.
+- La jefatura recibe el aviso sin la causa.
 
 ## 13. Líneas por cliente (32 a 35)
 
