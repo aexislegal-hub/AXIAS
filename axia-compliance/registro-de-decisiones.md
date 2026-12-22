@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Registro de decisiones
 
-Versión 1.26 · 22/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.27 · 22/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.27 (22/12/2026, cierre del hilo 11 hecho por el hilo con autorización del Cerebro):** política de vehículos COMP-VH y formatos COMP-VR, COMP-VL y COMP-VG cerrados (sección 1); decisiones VH1 a VH4 (sección 3); C15 (sección 4); encargos RH-22, PL-20, CYA-9 y aviso a Axia NOMs del 22/12/2026.
 
 **Cambios de la v1.26 (22/12/2026, hecho por el hilo «Diseñar carátula de las políticas» con autorización del Cerebro):** carátula común de las políticas (sección 1), decisiones CAR-1 a CAR-3 (sección 3), aplicada a 12 documentos sin cambiar su texto; especificaciones ajustadas; encargos RH-21, PL-19 y aviso a Axia NOMs.
 
@@ -73,7 +75,8 @@ Versión 1.26 · 22/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/1
 | **Política de registro de jornada** | Módulo 9 de Axia RH: la jornada cuenta desde la marca de entrada (RIT, art. 9); LFT, art. 132, fr. XXXIV, y disposiciones de la STPS (DOF 16/12/2026) | Axia RH (RIT, arts. 9, 10 y 13; módulo 9) | **Cerrada** el 18/12/2026 (revisión final del usuario): política COMP-RJ v1.0 en `modelos/`; corte 4 del hilo 5 (`cortes/Corte - Política de registro de jornada.md`, PR 21). Acuse con firma. Sin formatos. Especificación para programación v1.0 aprobada el 19/12/2026 (`especificaciones/Política de registro de jornada - Especificación para programación.md`, PR 44), con el documento COMP-RX (exención del registro). **Especificación v1.1** (21/12/2026): plazo de 15 días hábiles, ventana bloqueada y puestos exentos. **COMP-RJ v1.1** (21/12/2026): sin el 2.3 (J6). **Especificación v1.2** (22/12/2026): fecha del registro electrónico por centro (J7) |
 | **Código de vestimenta** | RIT, arts. 49 y 73, conducta 13 | Axia RH (registro de políticas; conducta 13) | **Cerrado** el 22/12/2026 (revisión final del usuario): código COMP-VS y formato COMP-VA v1.0 en `modelos/`; corte 3 en `cortes/Corte - Código de vestimenta.md` (PR 124); decisiones O1 y W1 a W6 (sección 3); C14; encargos RH-19, PL-17, CYA-7 y aviso a Axia NOMs del 22/12/2026. Falta la especificación para programación |
 | **Política de prevención de la fatiga** | RIT, art. 11.3 | Axia RH (registro de políticas; módulo 9; conducta 25), Axia NOMs (NOM-030 y NOM-035) | **Cerrada** el 22/12/2026 (revisión final del usuario): política COMP-PF v1.0 en `modelos/`; sin formatos; corte 3 en `cortes/Corte - Política de prevención de la fatiga.md` (PR 128); decisiones F1 a F4 (sección 3); encargos RH-20, PL-18, CYA-8 y aviso a Axia NOMs del 22/12/2026. Acuse con firma. Falta la especificación para programación |
-| **Políticas organizacionales** (ergonomía y pausas activas, vehículos, viáticos y traslados) | RIT, arts. 9.5, 11.2 y 50 | Axia RH | Por diseñar, en ese orden (O1); un hilo por política |
+| **Política de vehículos** (solo con VEHICULOS_ASIGNADOS = Sí) | RIT, art. 50 y conducta 35 | Axia RH (registro de políticas; inventario; FD-5; evento D4; aviso de privacidad), Axia NOMs (NOM-030) | **Cerrada** el 22/12/2026 (revisión final del usuario): política COMP-VH y formatos COMP-VR, COMP-VL y COMP-VG v1.0 en `modelos/`; corte 6 en `cortes/Corte - Política de vehículos.md` (PR 129); decisiones VH1 a VH4 (sección 3); C15; encargos RH-22, PL-20, CYA-9 y aviso a Axia NOMs del 22/12/2026. Acuse con firma solo de quienes conducen y de las jefaturas que asignan o programan. Falta la especificación para programación |
+| **Políticas organizacionales** (ergonomía y pausas activas, viáticos y traslados) | RIT, arts. 9.5 y 11.2 | Axia RH | Por diseñar, en ese orden (O1); un hilo por política |
 | **Cláusula del contrato con contratistas** (NOM-017: portar el equipo, recibir NOM017-CT, lista de su personal, impedir el ingreso o suspender la actividad) | NOM-017, 5.8 y 5.10 b) | Axia NOMs, Axia REPSE | **Cerrada** el 21/12/2026 (revisión final del usuario): cláusula breve COMP-CN v1.0 (`modelos/Cláusula de seguridad para contratistas (COMP-CN).md`). Sustituye al anexo largo descartado el 17/12/2026 (PR 30, sin fusionar). El expediente de subcontratación es de la línea Axia REPSE |
 | **Carátula de las políticas** (logo, versión, vigencia, quién revisa y autoriza, historial de cambios) | Identificar qué versión rige y cuál conoció cada persona | Todas las políticas de la línea; Axia Plataforma (generador) | **Aprobada** el 22/12/2026: `modelos/Carátula de las políticas.md` v1.0; corte 3 en `cortes/Corte - Carátula de las políticas.md` (PR 130) |
 | **Registro de políticas vigentes y sus acuses** | RIT, art. 4 y transitorio quinto | Axia RH (alerta de DIAS_EMISION_POLITICAS; conducta 21) | Lo lleva Axia RH; esta línea entrega el catálogo |
@@ -291,6 +294,19 @@ Corte 3 (`cortes/Corte - Carátula de las políticas.md`, PR 130). El usuario pi
 
 Criterios que se registran: las políticas las emite la Empresa, no la comisión mixta de capacitación (LFT, art. 153-E); la fecha de vigencia no sustituye al acuse para la conducta 21.
 
+### Decisiones del hilo 11: política de vehículos
+
+Corte 6, versión final (`cortes/Corte - Política de vehículos.md`, PR 129). VH3, elegida por el usuario el 22/12/2026; VH1, VH2 y VH4, aprobadas el mismo día («OK»); los cuatro documentos, en revisión final («Están bien»).
+
+| # | Decisión | Consecuencias que se registran |
+|---|---|---|
+| VH1 | **Los vehículos se usan solo para el trabajo**; se guardan en el domicilio únicamente con autorización escrita, y el trayecto directo está permitido | COMP-VH 4.1 y 4.2; COMP-VR. El RIT no cambia (art. 50 y conducta 35) |
+| VH2 | **GPS opcional por empresa**, con finalidades cerradas, consulta restringida fuera de la jornada y conservación corta | COMPLIANCE_VH_GPS; COMP-VH 11. No se activa sin el aviso de privacidad ajustado (C15, RH-22 b) |
+| VH3 | **Las multas por la forma de conducir las paga quien conducía.** Las del vehículo, la ruta o una instrucción de la Empresa, y las que no puedan atribuirse, las paga la Empresa. Quien impugna cubre los gastos de la impugnación; pagar provisionalmente no impide impugnar | COMP-VH 8. El acuerdo de pago existe, pero **ningún documento impreso lo menciona** (instrucción del usuario, 22/12/2026); es control interno de RH: sin él no se genera el descuento en nómina (RH-22 d) |
+| VH4 | **Vehículo propio:** cada empresa elige entre no permitirlo (por omisión) o permitirlo con autorización, licencia y seguro verificados | COMPLIANCE_VH_PROPIO; COMP-VH 4.6 y 12 |
+
+Criterios que se registran: (1) dos supuestos de entrega, por instrucción del usuario: vehículo sin asignación fija, con checklist COMP-VL cada vez, y vehículo asignado a una persona, con una sola entrega (COMP-VR) y revisiones periódicas; (2) quien no notifica una falla, un desperfecto o un faltante responde por él, salvo que demuestre que ya existía o que tiene otra causa (COMP-VH 3.3); el riesgo de cobrar solo por la omisión, sin escuchar a la persona, ya se explicó al usuario; (3) avisar que la licencia venció no es falta; conducir sin ella, sí; (4) COMP-TI, COMP-EM, COMP-PF y COMP-AN no cambian.
+
 ### Decisiones del encargo de Axia CYA sobre el catálogo de capacitaciones
 
 Corte 2 (`cortes/Corte - Encargo de Axia CYA sobre el catálogo de capacitaciones.md`, PR 50). Los demás puntos del encargo (CA1 a CA6) aplican encargos ya aprobados y no contradicen decisiones de esta línea.
@@ -333,6 +349,7 @@ No son decisiones nuevas de esta línea: aplican lo que las otras líneas ya ten
 | C13 | Aviso de privacidad para personas trabajadoras: no cubre la declaración de intereses (datos de parientes) | **Encargada a Axia RH** (RH-18 c, 18/12/2026). COMP-DI no pide montos ni patrimonio **Resuelta** (Axia RH, 19/12/2026) |
 | C5 | RIT, art. 81.1, y conducta 43: la jefatura debe reportar las faltas graves «a Recursos Humanos y al Comité» al día siguiente. En casos del protocolo eso expone a la víctima y choca con D1 y con la decisión 37 | Propuesta del hilo 1 (P3): el registro en el canal a más tardar al día siguiente cumple el 81.1 y excluye la conducta 43. Encargo a Axia RH del 13/12/2026. **Resuelta** (Axia RH, 13/12/2026) |
 | C14 | RIT, art. 49: el uniforme o equipo necesario por seguridad es obligatorio «durante toda la jornada»; en la práctica se exige en el área o la tarea de riesgo | **Encargada a Axia RH** (RH-19 c, 22/12/2026). No bloquea: COMP-VS 6.1 dice «durante toda la tarea», lectura más favorable (art. 4) |
+| C15 | Aviso de privacidad integral para personas trabajadoras, 2 g) y 5: dice que no se realiza seguimiento continuo de la ubicación y la limita al registro de jornada; con GPS en los vehículos de la Empresa sería inexacto | **Encargada a Axia RH** (RH-22 b, 22/12/2026). No bloquea la política: el sistema no activa COMPLIANCE_VH_GPS hasta que el aviso ajustado se ponga a disposición de quienes conducen |
 
 ---
 
@@ -358,4 +375,6 @@ No son decisiones nuevas de esta línea: aplican lo que las otras líneas ya ten
 - [x] Aviso simplificado del canal v1.1: aprobado por el usuario el 21/12/2026.
 - [x] Contratistas: cláusula breve COMP-CN redactada (21/12/2026).
 - [ ] G1: la nota de generación de COMP-HJ no coincide con las condiciones de su texto (corte del encargo de Axia CYA).
+- [ ] Vehículos: clientes con VEHICULOS_ASIGNADOS = No cuyo personal usa vehículo propio; hoy no generan COMP-VH (corte del hilo 11, XI).
+- [ ] Vehículos: criterios judiciales sobre multas de tránsito y el art. 110 de la LFT, y ley local sobre pagar una multa y después impugnarla (corte del hilo 11, XI).
 - [ ] Contrato de servicios de AEXIS con el cliente: regular el canal de denuncias operado por AEXIS (pendiente de Axia Plataforma, corte de usuarios, sección 4, punto 12, inciso h).

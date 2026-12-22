@@ -1,6 +1,8 @@
 # Corte — Política de vehículos
 
-Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», cuarta en el orden O1; ergonomía se pospone hasta el módulo de la NOM-036-1) · Corte 5 · 22/12/2026 · Estado: VH1 a VH4 decididas por el usuario; **falta su revisión final de los cuatro documentos**.
+Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», cuarta en el orden O1; ergonomía se pospone hasta el módulo de la NOM-036-1) · Corte 6, versión final · 22/12/2026 · Estado: **aprobado por el usuario en revisión final el 22/12/2026** («Están bien», sobre los Word de los cuatro documentos). Cierre hecho por el hilo con autorización del Cerebro el mismo día: COMP-VH, COMP-VR, COMP-VL y COMP-VG v1.0 en `modelos/`, C15, RH-22, PL-20, CYA-9, aviso a Axia NOMs, registro v1.27 y mapa v1.26.
+
+**Cambios del corte 6 (22/12/2026):** el usuario aprobó los cuatro documentos. La redacción no cambia.
 
 **Cambios del corte 5 (22/12/2026), pedidos por el usuario:**
 - **Multas (8.1, 8.3 y 8.4):** quien impugna paga los gastos de la impugnación, y pagar la multa no impide impugnarla.
@@ -9,7 +11,7 @@ Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», c
 - **Carátula:** COMP-VH adopta la carátula común que el usuario aprobó el mismo día («está bien»). COMP-VR, COMP-VL y COMP-VG van sin ella, como todos los formatos. La carátula ya está en main (PR 130; registro v1.26 y mapa v1.25), así que el texto empieza con los datos de `modelos/Carátula de las políticas.md`.
 - **Fallas, desperfectos y faltantes (3.3):** quien no los notifica responde por ellos, salvo que demuestre otra causa (II.5). Sale la regla de no atribuir el daño a la última persona que usó el vehículo y, en COMP-VR, la frase de que firmar la devolución no implica aceptar responsabilidad.
 
-**Cambios del corte 4 (22/12/2026):** el usuario aprobó VH1, VH2 y VH4 («OK») y rechazó que el texto diga «sin acuerdo no hay descuento» («un rotundo NO»). El 8.3 dice ahora, sin salvedades, que esas multas las paga quien conducía; el requisito del acuerdo escrito queda como control interno en las notas. Por la misma razón se redactan en positivo 9.2 y 9.3 y se ajusta 10.3. COMP-VR agrega el compromiso sobre multas (II.4), que el usuario aún no revisa.
+**Cambios del corte 4 (22/12/2026):** el usuario aprobó VH1, VH2 y VH4 («OK») y rechazó que el texto diga «sin acuerdo no hay descuento» («un rotundo NO»). El 8.3 dice ahora, sin salvedades, que esas multas las paga quien conducía; el requisito del acuerdo escrito queda como control interno en las notas. Por la misma razón se redactan en positivo 9.2 y 9.3 y se ajusta 10.3. COMP-VR agrega el compromiso sobre multas (II.4).
 
 **Cambios del corte 3 (22/12/2026):** el usuario eligió la opción A de VH3 («Quien conducía, con acuerdo escrito»). El 8.3 queda como regla única y sale la variable COMPLIANCE_VH_MULTAS, que ya no hace falta.
 
@@ -19,7 +21,7 @@ Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», c
 
 **Fuentes del repositorio leídas:** `mapa.md` v1.24 y `registro-de-decisiones.md` v1.25; RIT v2.1 (`axia-rh/especificaciones/rit.md`: arts. 4, 9, 27, 44 a 51, 56, 59 a 62, 76 a 83; catálogo de conductas; FD-5); paquete de contratación (carta responsiva, anexo de inventario y aviso de privacidad integral); permisos y licencias (evento D4 y SUS-2); COMP-TI, COMP-EM v1.1, COMP-AN y COMP-PF; cortes de vestimenta y de fatiga; diccionario v1.31 (búsqueda de VEHIC, LICENCIA_, COMPLIANCE_VH, _VR y _VG: solo existe VEHICULOS_ASIGNADOS).
 
-**Nomenclatura:** VH1 a VH4, decisiones; PV-1 a PV-13, propuestas; E1 a E21, escenarios; C15, contradicción que se propone registrar.
+**Nomenclatura:** VH1 a VH4, decisiones; PV-1 a PV-13, propuestas; E1 a E21, escenarios; C15, contradicción registrada.
 
 **Documentos de este corte:** la política **COMP-VH** («Política de vehículos», nombre que usa el art. 50 del RIT), el formato **COMP-VR** («Entrega y devolución de vehículo asignado»), el checklist **COMP-VL** («Checklist de entrega y revisión de vehículo») y la **COMP-VG** («Guía en caso de accidente o robo»), una hoja que viaja en cada vehículo. Las multas, las fallas y los accidentes son registros de la Plataforma, sin formato impreso.
 
@@ -197,7 +199,7 @@ Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», c
 | COMP-PF, COMP-EM, COMP-AN, COMP-TI | Fatiga; sustancias; trato con autoridades; localización de equipos digitales | El GPS del vehículo |
 | Aviso de privacidad (Axia RH) | Debe incluir la ubicación del vehículo cuando haya GPS | — |
 
-**Contradicción que se propone registrar (C15):** el aviso de privacidad integral, 2 g), dice «No se realiza seguimiento continuo de la ubicación», y su apartado 5 limita la ubicación al registro de jornada. Con COMPLIANCE_VH_GPS = Sí es inexacto. Solución: texto condicionado en el aviso (sección IX); el sistema no deja activar el GPS en la política hasta que el aviso ajustado se haya puesto a disposición de quienes conducen.
+**Contradicción registrada (C15, encargada a Axia RH en RH-22):** el aviso de privacidad integral, 2 g), dice «No se realiza seguimiento continuo de la ubicación», y su apartado 5 limita la ubicación al registro de jornada. Con COMPLIANCE_VH_GPS = Sí es inexacto. Solución: texto condicionado en el aviso (sección IX); el sistema no deja activar el GPS en la política hasta que el aviso ajustado se haya puesto a disposición de quienes conducen.
 
 **COMP-TI no cambia.** Su 9.2 dice que la Empresa no sigue la ubicación «a través de las herramientas digitales». COMP-VH 11.1 usa solo un equipo instalado en el vehículo y excluye el teléfono. Si un cliente rastrea con una aplicación en el celular, contradice COMP-TI y no puede hacerlo con estos textos.
 
@@ -543,7 +545,7 @@ Revisé el vehículo y su estado es el que se indica. Notificaré el mismo día 
 
 ## VIII. Impacto en el sistema
 
-Ninguna existe en el diccionario v1.31, salvo las que se indican. Se piden a Axia Plataforma cuando el usuario apruebe el texto.
+Ninguna existe en el diccionario v1.31, salvo las que se indican. Pedidas a Axia Plataforma (PL-20).
 
 | Variable | Nivel | Tipo | Validación | Qué activa |
 |---|---|---|---|---|
@@ -568,7 +570,7 @@ Ninguna existe en el diccionario v1.31, salvo las que se indican. Se piden a Axi
 
 ---
 
-## IX. Encargos que resultarían (se escriben al aprobar el texto)
+## IX. Encargos (escritos el 22/12/2026: RH-22, PL-20, CYA-9 y aviso a Axia NOMs)
 
 - **Axia RH:** (a) alta de COMP-VH en el registro de políticas, con firma solo de quienes conducen y de las jefaturas que asignan o programan; (b) **C15**, aviso de privacidad: con COMPLIANCE_VH_GPS = Sí, agregar en 2 g) «y, cuando conduzca un vehículo de la Empresa con equipo de localización, la ubicación, el recorrido y la velocidad del vehículo, para la seguridad de las personas y del vehículo, la organización de rutas, su mantenimiento y la aclaración de accidentes, multas o reportes de uso indebido, en los términos de la política de vehículos», y limitar la frase «No se realiza seguimiento continuo» al dispositivo de registro de jornada; ajustar en congruencia los apartados 3 y 5; (c) inventario: tomar de COMP-VR la fila del vehículo; (d) acuerdo de descuento con origen «Multa de tránsito reconocida» (VH3); (e) D4: ofrecerlo cuando venza la licencia de quien conduce. El RIT no cambia.
 - **Axia Plataforma:** variables y registros de VIII, avisos de vencimiento, catálogo de vehículos y filas de conservación.
