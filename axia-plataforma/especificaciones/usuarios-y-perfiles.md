@@ -1,6 +1,10 @@
 # AXIA PLATAFORMA — Usuarios, perfiles y accesos — Especificación funcional para programación
 
-Versión 1.15 · 21/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.17 · 22/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.17 (22/12/2026, encargo de Axia RH): tercer producto en la pantalla de prospectos (16 bis).
+
+Cambios de la v1.16 (21/12/2026): integrantes de la comisión del cuadro general de antigüedades (4) y su publicación y objeciones en el portal (12), encargo de Axia RH; entrevista inicial con las decisiones E1 a E14 del corte del 06/12/2026 (17, 18, 19 y 21).
 
 Cambios de la v1.15 (21/12/2026, decisión del usuario): se retira la propuesta de traspaso de personas entre empresas por sustitución patronal; no es asunto de la plataforma.
 
@@ -150,6 +154,7 @@ Solo firman por la Empresa el representante legal y los firmantes designados de 
 | Representante legal | Registro del representante en la configuración de la empresa (con su certificado) | Se da de baja el representante o su certificado vence o se revoca (para firmar) | Firmar con e.firma lo que le corresponde y las designaciones |
 | Firmante de RH | FIRMANTES_EMPRESA (designación firmada) | Revocación, baja, cambio a puesto que no sea de confianza o fecha de fin | Firmar los documentos de tipo «RH designado» |
 | Integrante de comisión mixta | Acta de integración o de sustitución de la comisión | Acta de sustitución, baja o fin del cargo | Firmar las actas y consultar el expediente de su comisión. En la comisión mixta de capacitación (Axia CYA, 06/12/2026): los F-2 (opinión sobre el periodo de prueba o la capacitación inicial) solo los ven RH, la coordinación y la secretaría vigentes; el resto del expediente, la DNC-1 y la DNC-4, en solo lectura. (07/12/2026) La coordinación y la secretaría vigentes ven la variante «Comisión» del expediente único para inspección desde que se registra una visita hasta la fecha límite de observaciones; el acceso se retira solo |
+| Integrante de la Comisión Mixta del Cuadro General de Antigüedades (21/12/2026, Axia RH) | CGA-1 | Igual que las demás comisiones mixtas | Firmar CGA-1 a CGA-3, ver las versiones del cuadro y resolver objeciones con los documentos necesarios para cada una. **No vota la objeción a su propia antigüedad** (0, regla 2): lo cubre su suplente o quien designe la misma representación |
 | Integrante de la comisión de seguridad e higiene del centro, en teletrabajo (NOM-037; encargo de Axia NOMs del 07/12/2026) | La misma acta de la comisión del centro | Igual | Recibe los avisos de la Persona Trabajadora en teletrabajo de su centro y consulta, solo de su centro, lo del 5.12 de la NOM-037: listas de verificación, validaciones, fotografías del lugar de trabajo y Anexo T1. Nunca de otro centro |
 | Responsable de NOM y figuras de cada NOM | Designación o configuración de Axia NOMs | Lo que fije Axia NOMs para cada figura, y siempre la baja o el cambio de puesto | Lo que defina la especificación de la NOM |
 | Integrante de la comisión de seguridad e higiene (Axia NOMs, NOM-019) | Acta de integración de la comisión, con su cargo: coordinación, secretaría o vocal | Acta de sustitución, baja o fin del cargo | Permisos según el cargo, que fija Axia NOMs; firma de actas y recorridos; su bandeja de tareas con guía |
@@ -492,13 +497,20 @@ El responsable externo de una NOM y cualquier otro externo con una función (por
 
 **Formularios de teletrabajo (NOM-037; encargo de Axia NOMs del 07/12/2026).** A la Persona Trabajadora en teletrabajo, su portal le muestra los formularios que defina Axia NOMs, con lo que el sistema sabe ya prellenado (reglas 4.9): lista de verificación del lugar de trabajo (NOM037-LV) y avisos de alteración, fuerza mayor o acontecimiento traumático severo, cambio de domicilio del lugar y riesgo de trabajo. Se envían a la vez a la Empresa y a la comisión de su centro. Además (NOM-037 v1.0, 08/12/2026): horario flexible, horario de lactancia (solo lo ve RH), sugerencias sobre la política y autorización de visita. Fotografías del lugar: componentes de campo, 2.1. Comprobación a distancia: componentes de campo, 8 bis.
 
+**Cuadro general de antigüedades** (encargo de Axia RH del 21/12/2026; `axia-rh/especificaciones/cuadro-general-de-antiguedades.md`).
+- **Publicación:** CGA-2 se publica a las personas activas del centro al que corresponde, en consulta y sin descarga; a nadie de otro centro. No crea un pendiente de firma. Una versión ajustada sustituye a la anterior en el portal.
+- **Objeción:** botón «No estoy de acuerdo con mi antigüedad», hasta CGA_FECHA_LIMITE_OBJECION, con texto y archivos de respaldo. Después de esa fecha se puede enviar y se registra para la siguiente actualización, salvo error evidente. La persona recibe un comprobante con folio, fecha y hora.
+- **A quién llega:** RH y la comisión. Las demás personas nunca ven que alguien objetó.
+- **Resolución:** CGA-3 solo la ve la persona que objetó, además de RH y la comisión.
+- RH registra la objeción que llegue por escrito, con su fecha de recepción y el archivo.
+
 **Creación.** El usuario Trabajador se crea solo:
 - con el alta de Axia RH, con TRAB_EMAIL; o
 - con la carga de plantilla, cuando el cliente no tiene Axia RH y una línea contratada pide que la persona participe (por ejemplo, cuestionarios de la NOM-035 o constancias). En ese caso el portal muestra solo lo de esa línea.
 
 **Invitación y entrada.** Cargar la plantilla o registrar el alta no envía invitaciones. La invitación sale cuando la persona tiene algo que hacer en el portal (un documento por firmar, un cuestionario, una confirmación). Con Axia RH entra con contraseña (enlace de activación); si el cliente solo tiene Axia NOMs, con código de un solo uso a su correo o celular (8.2).
 
-**Qué ve.** Sus documentos, solicitudes, confirmaciones, «Mis registros» y su bandeja mínima (sección 17), según las líneas activas. Con Axia CYA, además: el plan de capacitación vigente en solo lectura (también lo ve la jefatura) y «Mi capacitación» (sus cursos, avances y constancias), donde la persona puede **cargar** documentos de capacitación externa para que RH los revise. Es la única carga de archivos del portal; lo cargado entra a revisión y queda en la bitácora.
+**Qué ve.** Sus documentos, solicitudes, confirmaciones, «Mis registros» y su bandeja mínima (sección 17), según las líneas activas. Con Axia CYA, además: el plan de capacitación vigente en solo lectura (también lo ve la jefatura) y «Mi capacitación» (sus cursos, avances y constancias), donde la persona puede **cargar** documentos de capacitación externa para que RH los revise. Junto con los respaldos de una objeción al cuadro de antigüedades (21/12/2026) y las fotografías de los formularios de teletrabajo, es la única carga de archivos del portal; lo cargado entra a revisión y queda en la bitácora.
 
 **Consulta sin descarga** (30):
 - Los documentos no se le envían por correo: al correo solo llegan avisos, sin el documento ni adjuntos («Tiene un documento nuevo en su portal»). Excepciones que fijó Axia RH (corrida 3, decisión del usuario del 05/12/2026): los recibos de nómina y CFDI, que genera nómina y se envían al correo según la cláusula 8.3 del contrato; y los documentos de la baja (módulo 4), que conservan su forma de entrega porque el portal se desactiva en la fecha de la baja.
@@ -604,7 +616,7 @@ Los cambios se guardan con «Guardar cambios» y un resumen de lo que cambia ant
 **10. «Agregar a datos sensibles».** Solo la ve el Administrador de la Empresa y Consultoría; se agrega o quita desde el detalle, con confirmación y bitácora.
 
 ## 16 bis. Pantalla de prospectos de los autodiagnósticos [Decidida, 21/12/2026, encargo de Axia NOMs]
-La ven solo Administración AEXIS y Consultoría AEXIS. No pertenece a ninguna empresa cliente ni aparece en sus pantallas. Separa los prospectos por producto (AUTODIAG_PRODUCTO: NOMs · REPSE).
+La ven solo Administración AEXIS y Consultoría AEXIS. No pertenece a ninguna empresa cliente ni aparece en sus pantallas. Separa los prospectos por producto (AUTODIAG_PRODUCTO: NOMs · REPSE · RH y CYA). En «RH y CYA», Consultoría AEXIS puede vincular a mano el cuestionario con una empresa cliente (RHCYA_AUTODIAG_EMPRESA_VINCULADA) dentro de los 12 meses de conservación; nada entra como cumplido (22/12/2026).
 
 ## 17. Bandeja de entrada y acciones rápidas (44)
 
@@ -615,6 +627,7 @@ La ven solo Administración AEXIS y Consultoría AEXIS. No pertenece a ninguna e
 - Cada pendiente tiene tipo, empresa, persona o asunto, estado (Pendiente · En proceso · Vencido · Resuelto), fecha límite, responsable y enlace a la pantalla donde se resuelve. Cuándo llegó y cuándo se atendió quedan en la bitácora, como evidencia de diligencia.
 - Si el responsable pierde el acceso o la función, el pendiente pasa a RH como vencido para reasignarlo.
 - **Acciones rápidas** (por ejemplo, contratar, dar de baja): aparecen solo si el perfil tiene «Capturar» en ese módulo y la línea está Activa.
+- **Entrevista inicial (21/12/2026):** documento por validar, con CONSULTORIA_VALIDACION_DIAS y escalamiento a Administración AEXIS; «No estoy seguro», para Consultoría; sección o dato por confirmar, para el Administrador; documento por vencer o vencido, para ambos.
 - **Bandeja mínima de la Persona Trabajadora:** documentos por firmar, lo que debe confirmar (incluida la puesta a disposición) y respuestas a sus solicitudes.
 
 ---
@@ -623,11 +636,11 @@ La ven solo Administración AEXIS y Consultoría AEXIS. No pertenece a ninguna e
 
 1. Es el primer acceso del Administrador de la Empresa. No es un diagnóstico de cumplimiento: son preguntas amigables para conocer a la Empresa (jornada, puestos, si tiene tabulador, etc.).
 2. Solo pregunta lo que piden las líneas contratadas y lo que el sistema no sabe. Guarda el avance y se puede retomar.
-3. Cada sección la responde quien tiene permiso: la configuración de la empresa, el Administrador o Consultoría; el organigrama y la plantilla, el Administrador, RH o Consultoría.
+3. Cada sección la responde quien tiene permiso: la configuración de la empresa, el Administrador o Consultoría; el organigrama y la plantilla, el Administrador, RH o Consultoría. **Lo que captura Consultoría queda «Por confirmar» hasta que lo confirma el Administrador** (21/12/2026, E1).
 4. **Plantilla de trabajadores:** se carga con el mismo mecanismo que ya existe en Axia NOMs (nómina, cédula del SUA o formato propio) y llena las mismas tablas. No envía invitaciones al portal.
 5. **Documentos:** el cliente sube los documentos completos (constancia de situación fiscal, constancia REPSE, poder del representante, etc.). Lo que el sistema extrae de cada uno aparece precargado y el cliente lo confirma; queda en bitácora quién confirmó y cuándo.
-6. **Validación** (DOC_EMPRESA_ESTADO): cada documento pasa de Cargado a Validado u Observado por Consultoría, con nombre y fecha. Cada documento por validar es un pendiente de Consultoría con fecha límite. El cliente ve «En validación», «Validado» u «Observado» con el comentario; un documento observado regresa al cliente para corregirlo o sustituirlo.
-7. **Candado:** una línea no genera documentos hasta que la información obligatoria que necesita está confirmada por el cliente y validada por Consultoría. La pantalla de generación dice qué falta y lleva a la sección de la entrevista correspondiente.
+6. **Validación** (DOC_EMPRESA_ESTADO): cada documento pasa de Cargado a Validado u Observado por Consultoría, con nombre y fecha. Cada documento por validar es un pendiente de Consultoría con fecha límite. El cliente ve «En validación», «Validado» u «Observado» con el comentario; un documento observado regresa al cliente para corregirlo o sustituirlo. (21/12/2026, E2 a E4) Se valida con la lista de revisión de su tipo, en CONSULTORIA_VALIDACION_DIAS días hábiles; al vencer, escala a Administración AEXIS. **Nadie valida lo que él mismo subió.** La plantilla y el certificado de e.firma se validan automáticamente. Un documento puede pasar a «Vencido» o «Sustituido» (entrevista inicial, 2.1 y 2.2).
+7. **Candado:** una línea no genera documentos hasta que la información obligatoria que necesita está confirmada por el cliente y validada por Consultoría. La pantalla de generación dice qué falta y lleva a la sección de la entrevista correspondiente; si falta un puesto, a su configuración. Los datos «Por confirmar» cuentan como faltantes. Un documento vencido bloquea en los casos de la entrevista inicial, 2.2.
 8. Las preguntas, los documentos y el candado por documento están en `axia-plataforma/especificaciones/entrevista-inicial.md` (preparada por Axia Plataforma también para Axia RH, decisión del usuario del 05/12/2026); los nombres y validaciones de los datos son los del diccionario único.
 
 ---
@@ -652,7 +665,8 @@ Eventos mínimos de esta especificación:
 - Cambios de la configuración de la empresa y del organigrama, con versión.
 - Muro: publicaciones, comentarios ocultos y fotos retiradas.
 - Bandeja: llegada, reasignación y atención de cada pendiente.
-- Entrevista inicial: confirmaciones del cliente y validaciones u observaciones de Consultoría.
+- Entrevista inicial: confirmaciones del cliente por sección, con la versión de la leyenda; validaciones u observaciones de Consultoría, con la lista marcada; escalamientos, vencimientos, sustituciones y poderes marcados como revocados.
+- Cuadro general de antigüedades: publicación, objeciones y resoluciones.
 
 La bitácora la ven Administración AEXIS, Consultoría y el Administrador de la Empresa (sección 5); cada uno solo de las empresas a las que tiene acceso.
 
@@ -688,7 +702,7 @@ La bitácora la ven Administración AEXIS, Consultoría y el Administrador de la
 | LINEA_EXPORTACION_DIAS | Configuración de la plataforma | Entero | 15 (valor comercial, no legal) | Plazo de exportación tras la cancelación |
 | ACCESO_PERICIAL | Configuración de la plataforma, por acceso | Registro: perito, juicio, documentos, vencimiento, quién lo otorgó | Vencimiento obligatorio | Usuario temporal de solo lectura (14) |
 | DOC_PUESTA_DISPOSICION | Sistema, por documento | Fecha y hora, hash, fecha y hora de la confirmación | Se crea al quedar firmado | Acreditación del acceso de la Persona Trabajadora (12) |
-| DOC_EMPRESA_ESTADO | Sistema, por documento cargado en la entrevista | Cargado · Validado · Observado, con comentario, quién y fecha | Solo Consultoría valida u observa | Candado de generación de las líneas (18) |
+| DOC_EMPRESA_ESTADO | Sistema, por documento cargado en la entrevista | Cargado · Validado · Observado · Vencido · Sustituido, con comentario, quién y fecha | Consultoría valida u observa, nunca lo que ella misma subió; automática en la plantilla y el certificado de e.firma | Candado de generación de las líneas (18) |
 | PORTAL_ACCESO_MODO | Calculada, por empresa | Contraseña · Código de un solo uso | «Código de un solo uso» si la empresa tiene activa Axia NOMs y no Axia RH; «Contraseña» si tiene Axia RH | Cómo entra la Persona Trabajadora a su portal (8.2) |
 | USUARIO_TEMPORAL_NOM035 | Configuración de la plataforma, por persona externa designada en la NOM-035 | Registro: empresa, función, fecha de vencimiento, aceptación de confidencialidad con fecha y hora | Vencimiento obligatorio; sin aceptación no accede | Usuario de solo lectura limitado a los datos de la NOM-035 (11) |
 | ARCO_SOLICITUD | Evento, por solicitud | Tipo, persona (CURP), fecha de recepción, medio, lo pedido, estado, respuesta y fechas | Fecha límite de la tabla ARCO_PLAZOS | Bandeja y bitácora (7.1) |
@@ -713,9 +727,7 @@ Las variables de la v1.0 ya están en el diccionario único (v1.7, sección 11).
 
 - Contrato de servicios AEXIS–cliente (registro, 7.8): autorización de acceso de AEXIS, suspensión, exportación y devolución, denuncias, alcance de la validación de Consultoría.
 - Firma electrónica: forma de firma de los externos por enlace (11) y prueba de integridad sin copia en poder de la Persona Trabajadora (12).
-- Axia NOMs ajusta su matriz de permisos de la NOM-035 al catálogo de esta especificación (contradicción C2 del mapa).
 - Axia Compliance: textos del canal y del protocolo (COMP-CD, COMP-PR, carta compromiso, acta de cierre, aviso de privacidad del canal) publicados en `axia-compliance/modelos/`; confirmar el escenario de padrón insuficiente (7.2, 12) y el acta sin RIT de Axia RH (7.2, 14).
 - Cada línea: tipos de pendiente de la bandeja, campos sensibles y preguntas de la entrevista inicial.
-- Notificaciones, bitácora general y mecanismo de conservación (funciones por diseñar).
 - Acceso del cliente beneficiario de servicios REPSE: módulo REPSE (41).
 - ~~Detalles operativos propuestos por el Cerebro~~: aprobados por el usuario el 05/12/2026 (contraseña olvidada, 8.2; reingreso sin reactivar perfiles internos, 8.6; solo el Administrador y RH en DATOS_SENSIBLES_ACCESO, 7; acuse del aviso de cancelación, 13; usuario configurable para el externo que opera módulos, 11; plazos de los enlaces, 20.1).
