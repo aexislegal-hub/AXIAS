@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Registro de decisiones
 
-Versión 1.29 · 22/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.30 · 22/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.30 (22/12/2026, cierre del hilo 13 hecho por el hilo con autorización del Cerebro):** política de puertas abiertas COMP-PA cerrada (sección 1); decisiones PA1 a PA4 (sección 3); C17 (sección 4); encargos RH-25, PL-23, CYA-11 y aviso a Axia NOMs del 22/12/2026. La C16 queda reservada para el hilo de trabajo flexible (PR 136).
 
 **Cambios de la v1.29 (22/12/2026, hecho por el hilo «Permitir que cada cliente modifique sus políticas» con autorización del Cerebro):** regla común para que cada Empresa modifique el texto de sus políticas (sección 1); decisiones MC-1 a MC-6 (sección 3); encargos PL-22, RH-24, CYA-10 y aviso a Axia NOMs. Los modelos no cambian. Sin contradicciones nuevas.
 
@@ -81,6 +83,7 @@ Versión 1.29 · 22/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/1
 | **Política de prevención de la fatiga** | RIT, art. 11.3 | Axia RH (registro de políticas; módulo 9; conducta 25), Axia NOMs (NOM-030 y NOM-035) | **Cerrada** el 22/12/2026 (revisión final del usuario): política COMP-PF v1.0 en `modelos/`; sin formatos; corte 3 en `cortes/Corte - Política de prevención de la fatiga.md` (PR 128); decisiones F1 a F4 (sección 3); encargos RH-20, PL-18, CYA-8 y aviso a Axia NOMs del 22/12/2026. Acuse con firma. Falta la especificación para programación |
 | **Política de vehículos** (solo con VEHICULOS_ASIGNADOS = Sí) | RIT, art. 50 y conducta 35 | Axia RH (registro de políticas; inventario; FD-5; evento D4; aviso de privacidad), Axia NOMs (NOM-030) | **Cerrada** el 22/12/2026 (revisión final del usuario): política COMP-VH y formatos COMP-VR, COMP-VL y COMP-VG v1.0 en `modelos/`; corte 6 en `cortes/Corte - Política de vehículos.md` (PR 129); decisiones VH1 a VH4 (sección 3); C15; encargos RH-22, PL-20, CYA-9 y aviso a Axia NOMs del 22/12/2026. Acuse con firma solo de quienes conducen y de las jefaturas que asignan o programan. Falta la especificación para programación |
 | **Política de viáticos y traslados** (toda empresa cuyo personal viaje; forzosa con REPSE_EMPRESA = Sí) | RIT, art. 9.5; COMP-VH 12; contrato, M-C.7 y M-H.4 | Axia RH (registro de políticas; baja; prenómina), Axia REPSE (evidencia del servicio) | **Cerrada** el 22/12/2026, con la fusión del PR 131, en la que el usuario da su revisión final: política COMP-VT y formato COMP-VC v1.0 en `modelos/`; corte 4 en `cortes/Corte - Política de viáticos y traslados.md` (PR 131); decisiones VT1 a VT5 (sección 3); encargos RH-23, PL-21 y aviso a Axia REPSE del 22/12/2026. Acuse con firma solo de quienes viajan o se trasladan y de las jefaturas que autorizan. Falta la especificación para programación |
+| **Política de puertas abiertas** (opcional por empresa; exige CANAL_DENUNCIAS) | Sin remisión del RIT; NOM-035, 8.1 c) y 8.2, a) 3 y c) 3 | Axia RH (registro de políticas), Axia NOMs (evidencia de la NOM-035), Axia CYA | **Cerrada** el 22/12/2026 (revisión final del usuario): política COMP-PA v1.0 en `modelos/`; sin formatos; corte 2 en `cortes/Corte - Política de puertas abiertas.md` (PR 135); decisiones PA1 a PA4 (sección 3); C17; encargos RH-25, PL-23, CYA-11 y aviso a Axia NOMs del 22/12/2026. Firma de jefaturas, RH y la Dirección; lectura del resto. Falta la especificación para programación |
 | **Política organizacional pendiente** (ergonomía y pausas activas) | RIT, art. 11.2 | Axia RH | Por diseñar; conviene después del módulo de la NOM-036-1 de Axia NOMs (O1) |
 | **Cláusula del contrato con contratistas** (NOM-017: portar el equipo, recibir NOM017-CT, lista de su personal, impedir el ingreso o suspender la actividad) | NOM-017, 5.8 y 5.10 b) | Axia NOMs, Axia REPSE | **Cerrada** el 21/12/2026 (revisión final del usuario): cláusula breve COMP-CN v1.0 (`modelos/Cláusula de seguridad para contratistas (COMP-CN).md`). Sustituye al anexo largo descartado el 17/12/2026 (PR 30, sin fusionar). El expediente de subcontratación es de la línea Axia REPSE |
 | **Carátula de las políticas** (logo, versión, vigencia, quién revisa y autoriza, historial de cambios) | Identificar qué versión rige y cuál conoció cada persona | Todas las políticas de la línea; Axia Plataforma (generador) | **Aprobada** el 22/12/2026: `modelos/Carátula de las políticas.md` v1.0; corte 3 en `cortes/Corte - Carátula de las políticas.md` (PR 130) |
@@ -342,6 +345,19 @@ Corte 2 (`cortes/Corte - Cambios del cliente a las políticas.md`, PR 133). El u
 
 Criterios que se registran: ningún cambio crea sanciones (LFT, arts. 423, fr. X, y 424) ni descuentos fuera del art. 110; una regla propia que obligue a las personas pide firma nueva; ante las personas trabajadoras y la autoridad responde la Empresa, y AEXIS responde ante ella por su revisión, por lo que un deslinde general no basta (Código Civil Federal, arts. 2106 y 2615).
 
+### Decisiones del hilo 13: política de puertas abiertas
+
+Corte 2, versión final (`cortes/Corte - Política de puertas abiertas.md`, PR 135). El usuario pidió la política el 22/12/2026. PA3, elegida en tarjeta; las demás y el texto, aprobados el mismo día («Si, aprobado»), todas con la recomendación.
+
+| # | Decisión | Consecuencias que se registran |
+|---|---|---|
+| PA1 | **Documento propio y opcional por empresa** | COMPLIANCE_PA_ACTIVA, No por omisión; exige el canal. No entra en la alerta del transitorio quinto |
+| PA2 | **Se puede ir directo a un nivel superior, a RH o a la Dirección**, sin explicar por qué | COMP-PA 2.1 y 3.4. Quien recibe no cambia decisiones de otra jefatura sin escucharla (3.5) |
+| PA3 | **Se registra solo lo que queda pendiente de respuesta** | COMP-PA 6; evento COMPLIANCE_PA_ASUNTO. Lo que se resuelve al hablar no se anota |
+| PA4 | **Firman jefaturas, RH y la Dirección**; lectura registrada del resto | COMP-PA 9.1 |
+
+Criterios que se registran: (1) una denuncia contada en la conversación se registra en el canal el mismo día, sin investigar ni conciliar, y nunca se anota en el registro de esta política; (2) en caso de duda, se trata como denuncia; (3) la represalia por usar esta política es la conducta 21, no la 55, que solo protege a quien denuncia o colabora en una investigación; (4) la prohibición de preguntar por la afiliación sindical va en la capacitación, no en el texto; (5) COMP-CD, COMP-PR, COMP-CE y COMP-PO-035 no cambian.
+
 ### Decisiones del encargo de Axia CYA sobre el catálogo de capacitaciones
 
 Corte 2 (`cortes/Corte - Encargo de Axia CYA sobre el catálogo de capacitaciones.md`, PR 50). Los demás puntos del encargo (CA1 a CA6) aplican encargos ya aprobados y no contradicen decisiones de esta línea.
@@ -385,6 +401,7 @@ No son decisiones nuevas de esta línea: aplican lo que las otras líneas ya ten
 | C5 | RIT, art. 81.1, y conducta 43: la jefatura debe reportar las faltas graves «a Recursos Humanos y al Comité» al día siguiente. En casos del protocolo eso expone a la víctima y choca con D1 y con la decisión 37 | Propuesta del hilo 1 (P3): el registro en el canal a más tardar al día siguiente cumple el 81.1 y excluye la conducta 43. Encargo a Axia RH del 13/12/2026. **Resuelta** (Axia RH, 13/12/2026) |
 | C14 | RIT, art. 49: el uniforme o equipo necesario por seguridad es obligatorio «durante toda la jornada»; en la práctica se exige en el área o la tarea de riesgo | **Encargada a Axia RH** (RH-19 c, 22/12/2026). No bloquea: COMP-VS 6.1 dice «durante toda la tarea», lectura más favorable (art. 4) |
 | C15 | Aviso de privacidad integral para personas trabajadoras, 2 g) y 5: dice que no se realiza seguimiento continuo de la ubicación y la limita al registro de jornada; con GPS en los vehículos de la Empresa sería inexacto | **Encargada a Axia RH** (RH-22 b, 22/12/2026). No bloquea la política: el sistema no activa COMPLIANCE_VH_GPS hasta que el aviso ajustado se ponga a disposición de quienes conducen |
+| C17 | RIT, art. 81.1 y conducta 43: la jefatura reporta toda falta grave a RH y al Comité, salvo los casos del protocolo, en que basta el canal. COMP-CD 3: toda denuncia que reciba la registra en el canal el mismo día y no conserva copia. Ante la denuncia de un robo, por ejemplo, quedan dos caminos para los mismos hechos | **Encargada a Axia RH** (RH-25 b, 22/12/2026): que el registro en el canal cumpla también el 81.1 cuando la jefatura conoció los hechos por una denuncia. No bloquea: COMP-PA 5.3 cumple las dos vías sin revelar quién denunció. Relacionada con el procedimiento de investigación (PR 137), si se aprueba |
 
 ---
 
@@ -413,5 +430,5 @@ No son decisiones nuevas de esta línea: aplican lo que las otras líneas ya ten
 - [ ] Vehículos: clientes con VEHICULOS_ASIGNADOS = No cuyo personal usa vehículo propio; hoy no generan COMP-VH, y COMP-VT 4.3 no permite viajar en vehículo propio sin esa autorización (cortes de los hilos 11 y 12, XI).
 - [ ] Vehículos: criterios judiciales sobre multas de tránsito y el art. 110 de la LFT, y ley local sobre pagar una multa y después impugnarla (corte del hilo 11, XI).
 - [ ] Viáticos: cotejo literal de la tesis 2018878 y de la regla 2.7.5.3 de la Resolución Miscelánea Fiscal; criterio judicial sobre el tiempo de viaje como pasajero; y, con el contador, a nombre de quién se expide la tarjeta (LISR, art. 28, fr. V) (corte del hilo 12, XI).
-- [ ] Cambios del cliente: tablas de marcas de COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ y COMP-HJ (Nota de Cerebro en su especificación); las de COMP-VS, COMP-PF, COMP-VH y COMP-VT, en su especificación nueva.
+- [ ] Cambios del cliente: tablas de marcas de COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ y COMP-HJ (Nota de Cerebro en su especificación); las de COMP-VS, COMP-PF, COMP-VH, COMP-VT y COMP-PA, en su especificación nueva.
 - [ ] Contrato de servicios de AEXIS con el cliente: regular el canal de denuncias operado por AEXIS (pendiente de Axia Plataforma, corte de usuarios, sección 4, punto 12, inciso h).
