@@ -14,7 +14,7 @@ Especificación para programación · versión 1.7 · 21/12/2026 · Hilo «Redac
 
 **Nota de Cerebro (21/12/2026, C-10), versión 1.6:** por decisión del usuario, la entrega «Cédula del SUA limitada» se ofrece al registrar el contrato; qué lleva y cuándo se envía, en F4, 4.5.
 
-**Nota de Cerebro (21/12/2026, C-11), versión 1.7:** la lista del personal y la cédula limitada solo incluyen a quien autorizó su entrega (F4, 4.5); la pantalla lo avisa al marcarlas (1.2) y el Anexo C de CS-1 lo dice, con aprobación del usuario (10.1; versión 6 del modelo).
+**Nota de Cerebro (21/12/2026, C-12), versión 1.7:** la lista del personal y la cédula limitada solo incluyen a quien autorizó su entrega (F4, 4.5); la pantalla lo avisa al marcarlas (1.2) y el Anexo C de CS-1 lo dice, con aprobación del usuario (10.1; versión 6 del modelo).
 
 **Alcance:** el contrato de servicios u obras especializadas como **entidad única de la línea** (REPSE_CONTRATOS), en sus dos posiciones; las reglas de la posición Prestadora; el modelo de la Empresa y sus convenios (textos, sección 10). Las reglas propias de la posición Contratante (verificación del Proveedor, Anexo REPSE del contratante, visto bueno) están en `F3-contratante.md`, que usa esta misma entidad.
 
@@ -274,7 +274,7 @@ El contrato no contiene datos de personas trabajadoras salvo el nombre del coord
 
 ## 10. Textos
 
-*Nota de Cerebro (21/12/2026, C-4): el usuario desechó el CS-1 de la versión 1.0 y aprobó como modelo de la prestadora su propio contrato base adaptado (versión 4, 21/12/2026). 10.1 lo transcribe completo. El mismo día aprobó tres correcciones: 5.1.3 remite a la CARÁTULA, 32.1 (y el párrafo final) admite la firma electrónica avanzada y se corrigen erratas en II.1, 5.1.3, 8.2, 9.2 y 23.1. El archivo de origen es `axia-repse/Contrato de servicios especializados v6 - limpio.docx` de los archivos del proyecto (la versión 6 agrega el párrafo final del Anexo C, C-11). 10.2 se ajusta a él; 10.3 se eliminó (C-5). El texto anterior queda en el historial del repositorio.*
+*Nota de Cerebro (21/12/2026, C-4): el usuario desechó el CS-1 de la versión 1.0 y aprobó como modelo de la prestadora su propio contrato base adaptado (versión 4, 21/12/2026). 10.1 lo transcribe completo. El mismo día aprobó tres correcciones: 5.1.3 remite a la CARÁTULA, 32.1 (y el párrafo final) admite la firma electrónica avanzada y se corrigen erratas en II.1, 5.1.3, 8.2, 9.2 y 23.1. El archivo de origen es `axia-repse/Contrato de servicios especializados v6 - limpio.docx` de los archivos del proyecto (la versión 6 agrega el párrafo final del Anexo C, C-12). 10.2 se ajusta a él; 10.3 se eliminó (C-5). El texto anterior queda en el historial del repositorio.*
 
 Arial; sin marca AEXIS ni AXIA; genéricos, sin giros. Los plazos contractuales son del contrato y quedan fijos en el texto. En los textos de esta sección, «EL PRESTADOR» es la Empresa y «EL CLIENTE» es el Cliente: es la denominación del contrato del usuario y se conserva.
 
@@ -703,7 +703,7 @@ El sistema inserta las páginas del PDF que la Empresa cargó en Registro (F1, 1
 >
 > [SI REPSE_CONTRATO_ENTREGAS incluye Lista del personal, Cédula u Otra]La documentación de la tabla anterior que contenga datos de personas trabajadoras del PRESTADOR incluye solo a quienes autorizaron su entrega y no muestra salarios ni importes por persona. La falta de autorización de una persona no constituye incumplimiento del PRESTADOR ni afecta la entrega de la documentación que exigen las disposiciones fiscales.[FIN SI]
 
-*Nota de Cerebro (21/12/2026, C-11): el usuario aprobó agregar el párrafo final (versión 6 de CS-1). Lo demás del contrato no cambia.*
+*Nota de Cerebro (21/12/2026, C-12): el usuario aprobó agregar el párrafo final (versión 6 de CS-1). Lo demás del contrato no cambia.*
 
 Se llena solo: al registrar el contrato, la pantalla muestra cuatro casillas (opiniones, acuses, lista del personal, cédula) y «Otro» con su periodicidad. Solo se imprimen los renglones marcados.
 

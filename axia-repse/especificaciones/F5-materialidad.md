@@ -6,7 +6,7 @@ Especificación para programación · versión 1.4 · 21/12/2026 · Hilo «Redac
 
 **Nota de Cerebro (21/12/2026, C-7), versión 1.3:** las personas asignadas se leen de ASIGNACION_CONTRATOS (Axia RH; F4, 7).
 
-**Nota de Cerebro (21/12/2026, C-11), versión 1.4:** en la versión para el Cliente, los nombres del personal dependen de su autorización (sección 8).
+**Nota de Cerebro (21/12/2026, C-12), versión 1.4:** en la versión para el Cliente, los nombres del personal dependen de su autorización (sección 8).
 
 **Alcance:** un expediente por contrato y mes calendario, **para las dos posiciones**: en Prestadora prueba que la Empresa prestó el servicio (nivel c) y sostiene sus CFDI; en Contratante prueba que la Empresa recibió el servicio que deduce. Niveles Base y Reforzado, evidencia, confirmación de la contraparte, congruencia, cierre del mes y versión para el Cliente. **La plataforma registra lo que ocurrió; nunca genera ni fecha evidencia hacia atrás.**
 
@@ -174,7 +174,7 @@ Ningún cruce bloquea (D5). La explicación de un rojo (texto y, si aplica, evid
 
 - **Cuándo:** a petición, por ejemplo cuando el SAT revisa al Cliente.
 - **Contenido:** por contrato y meses elegidos: contrato y convenios, CFDI de ingreso, cobros, evidencias y confirmaciones, con nombres y actividad del personal asignado. **Sin nómina, NSS, CURP ni salario.**
-- **Nombres del personal (C-11):** solo de quien tiene AVISO_CLIENTES_CONSENT = Sí (F4, 4.5), con la frase «La relación incluye a las personas que autorizaron su entrega». Si el Cliente informó una inspección o un requerimiento, que se registra como en F6, 6, van todas las personas asignadas. Las evidencias que el Cliente ya firmó o recibió van como están; en las demás, si nombran a alguien sin autorización, el sistema lo avisa y el responsable decide si las quita.
+- **Nombres del personal (C-12):** solo de quien tiene AVISO_CLIENTES_CONSENT = Sí (F4, 4.5), con la frase «La relación incluye a las personas que autorizaron su entrega». Si el Cliente informó una inspección o un requerimiento, que se registra como en F6, 6, van todas las personas asignadas. Las evidencias que el Cliente ya firmó o recibió van como están; en las demás, si nombran a alguien sin autorización, el sistema lo avisa y el responsable decide si las quita.
 - **Envío:** solo con la confirmación del responsable, por correo con enlace de descarga y acuse, con las condiciones del aviso de privacidad (base común, 7). La emisión queda en REPSE_EMISIONES (F6) con destino Cliente.
 - Las evidencias con marca «cargado después del cierre» llevan la marca también aquí.
 

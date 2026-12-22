@@ -81,7 +81,7 @@ Fecha: 18/12/2026 · Hilo de F4 de Axia REPSE: «Obligaciones periódicas» · E
 ### II.5 Datos personales (O23; cierra el pendiente VII.9 del hilo 1 y VII.1 del corte F2)
 
 - **[H]** La transferencia está prevista en una ley (LISR 27 fr. V): no requiere consentimiento (LFPDPPP arts. 9 fr. I y 36 fr. I) ✔. La cláusula 11 del contrato de F2 queda sustentada.
-- **[H]** Las entregas contractuales con datos personales (lista del personal asignado, cédula del SUA, acuses filtrados) no están previstas en una ley: se sostienen en la relación jurídica y deben informarse en el aviso de privacidad ◐ (art. 36, fracciones aplicables por confirmar con el reglamento, VII.4). *Nota de Cerebro (21/12/2026, C-11): por decisión del usuario, la lista y la cédula limitada solo incluyen a quien las autorizó en el aviso de privacidad (especificación de F4, 4.5).*
+- **[H]** Las entregas contractuales con datos personales (lista del personal asignado, cédula del SUA, acuses filtrados) no están previstas en una ley: se sostienen en la relación jurídica y deben informarse en el aviso de privacidad ◐ (art. 36, fracciones aplicables por confirmar con el reglamento, VII.4). *Nota de Cerebro (21/12/2026, C-12): por decisión del usuario, la lista y la cédula limitada solo incluyen a quien las autorizó en el aviso de privacidad (especificación de F4, 4.5).*
 - **[R]** Minimización por diseño: el paquete solo toma los CFDI de nómina de las personas asignadas al contrato en el periodo de servicio (P2); no incluye NSS, domicilios ni otros datos que la ley no pide; el aviso de privacidad del paquete de contratación de Axia RH debe prever la transferencia a clientes (encargo a Axia RH, V).
 
 ### II.6 Lo que la Empresa ya entrega por otras funciones

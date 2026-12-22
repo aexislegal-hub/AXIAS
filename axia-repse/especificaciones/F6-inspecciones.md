@@ -6,7 +6,7 @@ Especificación para programación · versión 1.4 · 21/12/2026 · Hilo «Redac
 
 **Nota de Cerebro (21/12/2026, C-7), versión 1.3:** las personas asignadas se leen de ASIGNACION_CONTRATOS (Axia RH; F4, 7) a la fecha de corte; la carpeta del Cliente sigue las condiciones del aviso de privacidad (sección 6).
 
-**Nota de Cerebro (21/12/2026, C-11), versión 1.4:** la carpeta del Cliente distingue lo que lleva con y sin inspección informada, y ya no incluye la cédula completa del SUA, que muestra el salario (sección 6). Precisa F6-4.
+**Nota de Cerebro (21/12/2026, C-12), versión 1.4:** la carpeta del Cliente distingue lo que lleva con y sin inspección informada, y ya no incluye la cédula completa del SUA, que muestra el salario (sección 6). Precisa F6-4.
 
 **Alcance:** expedientes que se generan de lo que existe (cuatro variantes, la carpeta del Cliente y la carpeta del beneficiario), tablero interno de preparación, muestra de entrevistas, diligencias y quién atiende las visitas. **Nada de este módulo crea evidencia:** reúne y fotografía lo que las demás funciones ya registraron.
 
@@ -144,7 +144,7 @@ Constatación: Registrada → En revisión de la autoridad (sin plazo) → Concl
 ## 6. Carpeta para la inspección del Cliente (F6-4)
 
 - **Solicitud:** desde un contrato en posición Prestadora, el responsable indica el lugar y si el Cliente informó una inspección o requerimiento (fecha, autoridad, número de orden si lo tiene). Ese dato queda registrado.
-- **Contenido, según lo que informó el Cliente (C-11):**
+- **Contenido, según lo que informó el Cliente (C-12):**
 
 | Documento | Sin inspección ni requerimiento informado | Con inspección o requerimiento informado |
 |---|---|---|

@@ -10,7 +10,7 @@ Versión 1.5 de la base común y F4; 1.4 de F5 y F6; 1.3 de F1; 1.7 de F2; 1.2 d
 
 **Nota de Cerebro (21/12/2026, C-10).** La cédula del SUA limitada se ofrece como entrega adicional al Cliente (F4, 4.5).
 
-**Nota de Cerebro (21/12/2026, C-11).** Lo que ninguna ley exige y lleva datos de personas (lista del personal, cédula limitada) solo incluye a quien lo autorizó en el aviso de privacidad de Axia RH (F4, 4.5; F5, 8). La carpeta para la inspección del Cliente ya no lleva la cédula completa del SUA (F6, 6). El Anexo C de CS-1 suma un párrafo aprobado por el usuario (F2, 10.1).
+**Nota de Cerebro (21/12/2026, C-12).** Lo que ninguna ley exige y lleva datos de personas (lista del personal, cédula limitada) solo incluye a quien lo autorizó en el aviso de privacidad de Axia RH (F4, 4.5; F5, 8). La carpeta para la inspección del Cliente ya no lleva la cédula completa del SUA (F6, 6). El Anexo C de CS-1 suma un párrafo aprobado por el usuario (F2, 10.1).
 
 ## Orden de lectura
 
@@ -44,7 +44,7 @@ Ninguna cambia una decisión del registro. Estas precisiones llenan huecos que l
 
 | # | Precisión | Dónde |
 |---|---|---|
-| P-1 | *Nota de Cerebro (21/12/2026, C-4): sustituida.* El modelo de la prestadora (CS-1) es el contrato base del usuario adaptado, **aprobado el 21/12/2026** (versión 5, con sus correcciones; versión 6, con el párrafo final del Anexo C, C-11), con sus plazos (treinta días hábiles de aviso de terminación, 9.2 y 18.1; treinta días naturales de pago, 8.3; seis meses de no contratación, 15.2). CS-2 eliminado (C-5). Convenios de prórroga, modificatorio y de terminación aprobados el 21/12/2026 (C-6) | F2, 10 |
+| P-1 | *Nota de Cerebro (21/12/2026, C-4): sustituida.* El modelo de la prestadora (CS-1) es el contrato base del usuario adaptado, **aprobado el 21/12/2026** (versión 5, con sus correcciones; versión 6, con el párrafo final del Anexo C, C-12), con sus plazos (treinta días hábiles de aviso de terminación, 9.2 y 18.1; treinta días naturales de pago, 8.3; seis meses de no contratación, 15.2). CS-2 eliminado (C-5). Convenios de prórroga, modificatorio y de terminación aprobados el 21/12/2026 (C-6) | F2, 10 |
 | P-2 | *Segunda etapa (D1): no se revisa ahora.* Modelo de contrato de la contratante (CC-1), desde el 21/12/2026 con la estructura de CS-1 y los ajustes a la posición de contratante (F3, 10.1), y Anexo REPSE del contratante (CC-2, cláusulas A1 a A13). Plazos contractuales nuevos: diez días hábiles para pagar lo retenido (CC-1, 6.4; A6), treinta días naturales de pago (CC-1, 8.3) y quince días naturales de aviso por incumplimiento (CC-1, 19.3) | F3, 10 |
 | P-3 | Variables nuevas REPSE_PROVEEDOR_DOMICILIO, REPSE_PROVEEDOR_REP_NOMBRE y REPSE_PROVEEDOR_REP_CARACTER, sin las cuales no se generan CC-1 ni CC-2 | F3, Impacto |
 | P-4 | En posición Contratante, «Vigente» exige el Proveedor verificado al pasar a Vigente; después, la verificación pendiente del mes solo retiene el visto bueno, sin sacar al contrato de Vigente cada día 1 | F3, 3.2 y 4.2 |

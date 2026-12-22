@@ -6,7 +6,7 @@ Especificación para programación · versión 1.5 · 21/12/2026 · Hilo «Redac
 
 **Nota de Cerebro (21/12/2026, C-7 a C-9), versión 1.3:** condiciones del aviso de privacidad en los envíos (7), asignación de personas leída de Axia RH (9) y estado de las dependencias (12).
 
-**Nota de Cerebro (21/12/2026, C-10 y C-11), versión 1.5:** las entregas que ninguna ley exige y llevan datos de personas solo incluyen a quien las autorizó (7 y 9).
+**Nota de Cerebro (21/12/2026, C-10 y C-12), versión 1.5:** las entregas que ninguna ley exige y llevan datos de personas solo incluyen a quien las autorizó (7 y 9).
 
 **Qué contiene:** lo que comparten todas las funciones de la línea, para que ninguna especificación lo repita: arquitectura, posiciones, responsables, permisos, semáforo, tablas con vigencia, notificaciones de autoridad, revisión mensual, lector de XML, envíos a externos, panel general, plan anual, calendario y conservación. Cada especificación de función remite aquí.
 
@@ -240,7 +240,7 @@ T7 queda sustituido por T9 en lo que se refiere al emisor y no se carga. Las cif
 - **Nunca automático.** La plataforma prepara; el responsable revisa, quita o corrige y confirma, uno por uno o en lote (F4-5). Un envío con faltantes se confirma uno por uno.
 - **Destinatario:** el correo del contrato o del catálogo: CLIENTE_CORREO_ENTREGAS (paquetes, avisos), REPSE_CONTRATO_CONTACTO (confirmaciones, carpeta), REPSE_PROVEEDOR_CORREO (solicitudes a proveedores).
 - **Aviso de privacidad (posición Prestadora; C-7).** Todo envío a un Cliente con datos de personas trabajadoras (paquete, lista del personal, versión para el Cliente de F5, carpeta de F6) cumple F4, 4.5: solo personas con renglón en ese contrato, ya informadas por el aviso; y el primer envío a cada Cliente, y el primero tras cada versión nueva, lleva el texto del aviso y las finalidades. Si el Cliente ya lo recibió con otro envío, no se repite.
-- **Autorización de la persona (C-11).** Lo que ninguna ley exige (lista del personal, cédula limitada, nombres en la versión para el Cliente de F5 y en la carpeta de F6 sin inspección informada) solo incluye a quien tiene AVISO_CLIENTES_CONSENT = Sí. Los CFDI de nómina, los comprobantes de pago y lo que se entrega por una inspección o un requerimiento informado no dependen de ella. Al Cliente no se le dice quién se negó (F4, 4.5).
+- **Autorización de la persona (C-12).** Lo que ninguna ley exige (lista del personal, cédula limitada, nombres en la versión para el Cliente de F5 y en la carpeta de F6 sin inspección informada) solo incluye a quien tiene AVISO_CLIENTES_CONSENT = Sí. Los CFDI de nómina, los comprobantes de pago y lo que se entrega por una inspección o un requerimiento informado no dependen de ella. Al Cliente no se le dice quién se negó (F4, 4.5).
 - **Rebote:** rojo y tarea de corregir el correo y reenviar; el plazo se cuenta como cumplido solo desde el envío que llegó.
 - **Firma de externos:** el Cliente o el Proveedor firma por enlace sin usuario con e.firma o de forma autógrafa con carga del escaneo. **Mientras no exista la firma con varios firmantes, el contrato y los documentos con dos firmantes van en papel con carga del escaneo** (firma electrónica, nota de Cerebro del 19/12/2026). **[DEPENDE PLATAFORMA: firma con varios firmantes]**
 - **Confirmaciones por enlace** (REPSE_CONFIRMACIONES): el contacto confirma o no, con comentario; es evidencia, no firma.
