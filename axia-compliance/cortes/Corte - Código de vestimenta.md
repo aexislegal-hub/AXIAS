@@ -1,8 +1,8 @@
 # Corte — Código de vestimenta
 
-Hilo 9 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», orden D5) · Corte 3 · 22/12/2026 · Estado: **texto completo; W1 a W6 decididas por el usuario; pendiente su revisión final del texto**.
+Hilo 9 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», orden D5) · Corte 3, versión final · 22/12/2026 · Estado: **aprobado por el usuario en revisión final el 22/12/2026** («Están bien», sobre los Word de `/mnt/project-files/hilo-9/revision/`). Falta el cierre del Cerebro: COMP-VS y COMP-VA a `modelos/`, encargos de la sección IX, registro y mapa.
 
-**Cambios del corte 3 (22/12/2026):** el usuario aprobó W1, W2, W5 y W6 con la recomendación («Si, aprobadas»). El texto no cambia; se quitan las marcas de provisional.
+**Cambios del corte 3 (22/12/2026):** el usuario aprobó W1, W2, W5 y W6 con la recomendación («Si, aprobadas»). El texto no cambia; se quitan las marcas de provisional. El mismo día aprobó el texto de COMP-VS y COMP-VA en revisión final.
 
 **Cambios del corte 2 (22/12/2026):**
 - **W3 (usuario, 22/12/2026: «Sugiero que esto se pueda decidir por empresa»):** la regla de apariencia es configurable por empresa con COMPLIANCE_VS_APARIENCIA, con dos opciones (VS-6 y X.2). La opción que agrega restricciones lleva su riesgo explicado una vez.
@@ -482,4 +482,3 @@ Ninguna de las variables nuevas existe en el diccionario (búsqueda de UNIFORME,
 - Criterio judicial vigente sobre la gratuidad del uniforme exigido (hoy, solo doctrina). Con W4 ya no afecta el texto.
 - NOM-087-SCT-2-2017 (para el hilo de fatiga, no para este).
 - Instrucciones de ajuste de respiradores (E8): dependen del equipo y del análisis de riesgos de Axia NOMs.
-- Revisión final del usuario del texto de COMP-VS y COMP-VA.
