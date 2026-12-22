@@ -1,6 +1,6 @@
 # Política de exámenes médicos y de prevención del consumo de alcohol y drogas (COMP-EM)
 
-Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.1 (21/12/2026) · Estado: v1.0 **aprobada por el usuario en revisión final el 15/12/2026**; los cambios de la v1.1 son **provisionales** hasta su revisión final.
+Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.1 (21/12/2026) · Estado: **aprobada por el usuario en revisión final**: v1.0, el 15/12/2026; v1.1, el 21/12/2026.
 
 **Origen:** corte 3, versión final, del hilo 4, sección VII.1 (`axia-compliance/cortes/Corte - Política de exámenes médicos y alcohol y drogas.md`, PR 18). El análisis, los escenarios, el impacto en el sistema y las decisiones M1 a M6 siguen en el corte.
 
@@ -218,6 +218,6 @@ b) en todos los casos, el ofrecimiento de canalización a atención especializad
 - El 11.1 remite a los permisos del RIT; no crea un permiso nuevo. Si Axia RH lo considera conveniente, puede añadir un supuesto de permiso para tratamiento (no lo pido como encargo; lo señalo en RH-12).
 - La conducta 21 solo procede por deberes propios de esta política no previstos en otro punto del Anexo C (por ejemplo, no avisar un medicamento en un puesto crítico, E5).
 - (v1.1) 7.3 bis, 8.1, 8.4 y 9.2 d) recogen el RIT, arts. 60.1 (d), 60.2 y 60.3. PUESTOS_PRUEBA_DIARIA_ALCOHOL imprime la lista de la versión depositada; solo incluye puestos críticos (PUESTO_CRITICO_SEGURIDAD = Sí), por eso el 9.2 b) alcanza a todos ellos.
-- (v1.1) Redacción propia de esta línea, que el RIT no trae y que se somete a revisión final: que la prueba se aplique por igual a todas las personas del puesto (evita que se use para señalar a alguien); que la explicación no se repita ni se firme cada día; que quien la aplica no pregunte por medicamentos (no es personal médico, RIT, art. 61); quién conserva la lectura; y qué recibe la persona cuando no queda muestra para el contraanálisis (M4 supone una muestra resguardada).
+- (v1.1) Redacción propia de esta línea, que el RIT no trae, aprobada por el usuario en revisión final (21/12/2026): que la prueba se aplique por igual a todas las personas del puesto (evita que se use para señalar a alguien); que la explicación no se repita ni se firme cada día; que quien la aplica no pregunte por medicamentos (no es personal médico, RIT, art. 61); quién conserva la lectura; y qué recibe la persona cuando no queda muestra para el contraanálisis (M4 supone una muestra resguardada).
 - (v1.1) Si dentro de los treinta minutos no hay personal médico para la segunda prueba en aire, la confirmación se hace en sangre o en laboratorio. Sin confirmación, el resultado es «Sin resultado válido» y el día se paga: el alcohol se elimina en horas y una confirmación tardía no prueba nada.
 - (v1.1) **Solo política** (S7, decisión del usuario del 21/12/2026): la Empresa aplica la prueba diaria y lleva su registro por su cuenta; la plataforma no la opera ni la guarda. El «registro diario» de 2.2, 8.2 y 9.1 es el de la Empresa.

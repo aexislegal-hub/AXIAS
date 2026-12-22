@@ -1,10 +1,10 @@
 # Política de registro de jornada (COMP-RJ)
 
-Hilo 5 de Axia Compliance (registro de jornada), con autorización del Cerebro de Axia Compliance · 18/12/2026 · Versión 1.0 · Estado: **aprobado por el usuario en revisión final el 18/12/2026**.
+Hilo 5 de Axia Compliance (registro de jornada), con autorización del Cerebro de Axia Compliance · 18/12/2026 · Versión 1.1 (21/12/2026) · Estado: **aprobado por el usuario en revisión final el 18/12/2026**; el cambio de la v1.1 lo ordenó el usuario el 21/12/2026.
 
 **Origen:** corte 4, versión final, del hilo 5, sección VII.1 (`axia-compliance/cortes/Corte - Política de registro de jornada.md`, PR 21). El análisis, las disposiciones de la STPS (DOF 16/12/2026), los escenarios, el impacto en el sistema y las decisiones J1 a J5 siguen en el corte.
 
-**Nota de Cerebro (21/12/2026).** El texto es el de la v1.0 aprobada. Un ajuste propuesto ese día en 3.2 (tiempo de uniforme y equipo de protección) se retiró por decisión del usuario (J6). El RIT, art. 9, y 2.3 siguen tratando ese tiempo como jornada.
+**Cambio de la v1.1 (21/12/2026, Nota de Cerebro; decisión del usuario, J6):** se quitó el 2.3 (uniforme y equipo de protección personal) y 2.4 y 2.5 pasaron a ser 2.3 y 2.4. Ningún otro apartado los citaba. La política ya no menciona ese tiempo; rige el RIT, art. 9, que no cambia y lo cuenta como jornada.
 
 **Convenciones:** Arial; «la Empresa»; «las personas trabajadoras»; sin marca AEXIS ni AXIA en lo que recibe la Empresa. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]` y las notas entre corchetes no se imprimen. Los nombres de variables nuevas están pedidos a Axia Plataforma (PL-11) y a Axia RH (RH-13) y pueden cambiar al registrarse.
 
@@ -37,11 +37,9 @@ Versión {{COMPLIANCE_RJ_VERSION}} · Vigente desde el {{COMPLIANCE_RJ_FECHA}}
 2.2. También registra la salida y el regreso cuando tenga autorización para ausentarse durante la jornada.
 [FIN SI]
 
-2.3. Quien deba colocarse uniforme o equipo de protección personal registra su entrada antes de hacerlo y su salida después de retirárselo. Ese tiempo forma parte de la jornada.
+2.3. Quien inicie o termine su jornada fuera del centro de trabajo, en una comisión, en la instalación de un cliente o en su domicilio, la registra en el lugar y por el medio que corresponden a ese caso según el Reglamento Interior de Trabajo y su contrato.
 
-2.4. Quien inicie o termine su jornada fuera del centro de trabajo, en una comisión, en la instalación de un cliente o en su domicilio, la registra en el lugar y por el medio que corresponden a ese caso según el Reglamento Interior de Trabajo y su contrato.
-
-2.5. Al ingresar y con cada cambio del sistema, la Empresa capacita a cada persona para registrar su entrada y su salida, reportar incidencias y consultar sus registros.
+2.4. Al ingresar y con cada cambio del sistema, la Empresa capacita a cada persona para registrar su entrada y su salida, reportar incidencias y consultar sus registros.
 
 #### 3. Cuándo se registra
 

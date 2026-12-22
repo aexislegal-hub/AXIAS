@@ -1,6 +1,6 @@
 # Cláusula de seguridad para contratistas (COMP-CN)
 
-Cerebro de Axia Compliance · 21/12/2026 · Versión 1.0 · Estado: **provisional hasta la revisión final del usuario**.
+Cerebro de Axia Compliance · 21/12/2026 · Versión 1.0 · Estado: **aprobada por el usuario en revisión final el 21/12/2026**.
 
 **Origen:** decisión del usuario del 21/12/2026: una cláusula breve, de una página. Sustituye al anexo largo que dejó fuera el 17/12/2026 (PR 30, sin fusionar). Atiende los encargos de Axia NOMs (07/12/2026) y Axia REPSE (20/12/2026).
 

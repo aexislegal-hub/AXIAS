@@ -2,9 +2,9 @@
 
 **Especificación para programación v1.1** · 21/12/2026 (v1.0, 19/12/2026) · Hilo 5 de Axia Compliance (registro de jornada)
 
-**Estado.** El usuario aprobó en revisión final el modelo maestro (corte 4, 18/12/2026; PR 21 y PR 36): `modelos/Política de registro de jornada (COMP-RJ).md` v1.0. Esta especificación sale de ese modelo. El usuario la aprobó el 19/12/2026, con los puntos propios ER1 a ER6 (sección 13) y los textos de 11.2 y 11.3, todos con la recomendación. La redactó el hilo 5 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+**Estado.** El usuario aprobó en revisión final el modelo maestro (corte 4, 18/12/2026; PR 21 y PR 36): `modelos/Política de registro de jornada (COMP-RJ).md` v1.0 (v1.1 desde el 21/12/2026, sin efecto en esta especificación). Esta especificación sale de ese modelo. El usuario la aprobó el 19/12/2026, con los puntos propios ER1 a ER6 (sección 13) y los textos de 11.2 y 11.3, todos con la recomendación. La redactó el hilo 5 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
 
-**Cambios de la v1.1 (21/12/2026, Nota de Cerebro; encargo de Axia RH del 19/12/2026, RH-13 y RH-18 atendidos).** Van marcados «(v1.1)». Los textos del sistema que cambian son provisionales hasta la revisión final del usuario.
+**Cambios de la v1.1 (21/12/2026, Nota de Cerebro; encargo de Axia RH del 19/12/2026, RH-13 y RH-18 atendidos).** Van marcados «(v1.1)». El usuario aprobó los textos del sistema en su revisión final el 21/12/2026.
 
 | Sección | Cambio |
 |---|---|
@@ -304,7 +304,7 @@ Los correos nunca llevan fechas, horas, respuestas ni explicaciones (notificacio
 | COMP-RJ | Política de registro de jornada | `modelos/Política de registro de jornada (COMP-RJ).md` | Sistema, por empresa y versión | Representante legal; firma de todas las personas activas | No; versión | 5.5 |
 | COMP-RX | Comunicación de exención del registro de jornada (y su revocación) | Texto de 11.3 (ER2) | Sistema, por persona | Firma de la persona; con negativa, dos testigos | COMP-RX | 5.5 |
 
-### 11.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 19/12/2026; los marcados v1.1, provisionales hasta su revisión final)
+### 11.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 19/12/2026; los marcados v1.1, el 21/12/2026)
 
 | Clave | Texto |
 |---|---|
@@ -387,7 +387,7 @@ Además, los textos de 11.2 y 11.3 (aprobados el 19/12/2026).
 | 15.3 | Módulo 9, PN-09: lo no corregido antes de «Validado» se paga; una respuesta «No» posterior no puede descontar en automático | Se respeta: 2.2, paso 4, remite al art. 28 del RIT |
 | 15.4 | RIT, art. 13 y conducta 3: «cada persona trabajadora registrará» | (v1.1) **Resuelto** (RH-13 i): el art. 13 tiene la salvedad. Rige desde el depósito del RIT; antes no se ofrece la exención (1.3) |
 | 15.5 | Modo Solo archivo: sin efectos en otros módulos | Sin confirmaciones ni conteo (1.1) |
-| 15.6 (v1.1) | RIT, art. 9: el tiempo de colocarse o retirarse uniforme o equipo de protección obligatorio es jornada, también dentro de la ventana. COMP-RJ 3.2 y TXT-RJ-PREGUNTA no lo mencionan | Decisión del usuario del 21/12/2026 (J6): no se menciona. No cambia el derecho: si la persona lo aclara, se paga conforme al RIT |
+| 15.6 (v1.1) | RIT, art. 9: el tiempo de colocarse o retirarse uniforme o equipo de protección obligatorio es jornada, también dentro de la ventana. COMP-RJ v1.1 (que quitó su 2.3) y TXT-RJ-PREGUNTA no lo mencionan | Decisión del usuario del 21/12/2026 (J6): no se menciona. No cambia el derecho: si la persona lo aclara, se paga conforme al RIT |
 
 ---
 
