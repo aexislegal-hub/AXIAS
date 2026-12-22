@@ -1,6 +1,8 @@
 # Corte — Política de vehículos
 
-Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», cuarta en el orden O1; ergonomía se pospone hasta el módulo de la NOM-036-1) · Corte 2 · 22/12/2026 · Estado: **propuesta para revisión del usuario**. VH1 a VH4 pendientes; el texto ya lleva la opción recomendada de cada una.
+Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», cuarta en el orden O1; ergonomía se pospone hasta el módulo de la NOM-036-1) · Corte 3 · 22/12/2026 · Estado: **propuesta para revisión del usuario**. VH3 decidida; VH1, VH2 y VH4 pendientes, y el texto ya lleva la opción recomendada de cada una.
+
+**Cambios del corte 3 (22/12/2026):** el usuario eligió la opción A de VH3 («Quien conducía, con acuerdo escrito»). El 8.3 queda como regla única y sale la variable COMPLIANCE_VH_MULTAS, que ya no hace falta.
 
 **Cambios del corte 2 (22/12/2026):** cotejo con una política de vehículos de otra empresa que el usuario compartió como referencia de estructura. Se incorporan tres temas: limpieza y combustible al devolver (3.5), intercambio de piezas y placas (6.4) y pérdida total (E19). La tabla de III explica lo que no se toma. La carátula común con logo, versión e historial de cambios la diseña otro hilo y se adopta cuando el usuario la apruebe.
 
@@ -307,12 +309,7 @@ e) no firma convenios, no ofrece ni entrega dinero y no acepta responsabilidad e
 
 8.2. Paga la Empresa las multas por el estado, los documentos, las placas o la verificación del vehículo, por la carga, por una ruta o instrucción de la Empresa, y aquellas en las que no se pueda determinar quién conducía.
 
-[SI COMPLIANCE_VH_MULTAS = Quien conducía]
 8.3. Las multas por la forma de conducir, como exceder la velocidad, usar el teléfono o estacionarse en un lugar prohibido, corresponden a quien conducía, que puede pagarlas directamente a la autoridad o pedir que se impugnen. Si la Empresa las paga para evitar recargos, solo puede recuperar el importe cuando la persona lo reconozca por escrito y acuerde la forma de pago, dentro de los límites de la Ley Federal del Trabajo. Sin ese acuerdo no hay descuento alguno.
-[FIN SI]
-[SI COMPLIANCE_VH_MULTAS = La Empresa]
-8.3. Las multas por la forma de conducir, como exceder la velocidad, usar el teléfono o estacionarse en un lugar prohibido, también las paga la Empresa y no se descuentan del salario.
-[FIN SI]
 
 8.4. Con independencia de quién pague, conducir sin respetar las disposiciones de tránsito puede atenderse conforme al Reglamento Interior de Trabajo, después de escuchar a la persona.
 
@@ -483,7 +480,6 @@ Ninguna existe en el diccionario v1.31, salvo las que se indican. Se piden a Axi
 | COMPLIANCE_VH_GPS | Configuración propia | Sí/No | Sin valor por omisión. Con Sí, exige el aviso de privacidad ajustado y puesto a disposición (C15) | 11; línea de COMP-VR |
 | COMPLIANCE_VH_GPS_CONSULTA | Configuración propia | Lista de puestos | Obligatoria con GPS = Sí; ayuda: los menos posibles | 11.3 |
 | COMPLIANCE_VH_GPS_DIAS | Configuración propia | Entero, días | De 30 a 180; por omisión, 90 | 11.6 |
-| COMPLIANCE_VH_MULTAS | Configuración propia | Quien conducía · La Empresa | Por omisión, según VH3 | 8.3 |
 | COMPLIANCE_VH_PROPIO | Configuración propia | No se permite · Con autorización | Por omisión, No se permite | 1.2, 4.6 y 12 |
 | COMPLIANCE_VH_MESES_REGISTRO | Configuración propia | Entero, meses | De 24 a 60; por omisión, 24 (mínimo de la NOM-087 para la bitácora) | 13.2; tabla de conservación |
 | COMPLIANCE_VH_VERSION, COMPLIANCE_VH_FECHA | Configuración propia (calculadas) | Texto y fecha | — | Encabezado |
@@ -499,7 +495,7 @@ Ninguna existe en el diccionario v1.31, salvo las que se indican. Se piden a Axi
 
 ## IX. Encargos que resultarían (se escriben al aprobar el texto)
 
-- **Axia RH:** (a) alta de COMP-VH en el registro de políticas, con firma solo de quienes conducen y de las jefaturas que asignan o programan; (b) **C15**, aviso de privacidad: con COMPLIANCE_VH_GPS = Sí, agregar en 2 g) «y, cuando conduzca un vehículo de la Empresa con equipo de localización, la ubicación, el recorrido y la velocidad del vehículo, para la seguridad de las personas y del vehículo, la organización de rutas, su mantenimiento y la aclaración de accidentes, multas o reportes de uso indebido, en los términos de la política de vehículos», y limitar la frase «No se realiza seguimiento continuo» al dispositivo de registro de jornada; ajustar en congruencia los apartados 3 y 5; (c) inventario: tomar de COMP-VR la fila del vehículo; (d) acuerdo de descuento con origen «Multa de tránsito reconocida», si VH3 queda en la opción A; (e) D4: ofrecerlo cuando venza la licencia de quien conduce. El RIT no cambia.
+- **Axia RH:** (a) alta de COMP-VH en el registro de políticas, con firma solo de quienes conducen y de las jefaturas que asignan o programan; (b) **C15**, aviso de privacidad: con COMPLIANCE_VH_GPS = Sí, agregar en 2 g) «y, cuando conduzca un vehículo de la Empresa con equipo de localización, la ubicación, el recorrido y la velocidad del vehículo, para la seguridad de las personas y del vehículo, la organización de rutas, su mantenimiento y la aclaración de accidentes, multas o reportes de uso indebido, en los términos de la política de vehículos», y limitar la frase «No se realiza seguimiento continuo» al dispositivo de registro de jornada; ajustar en congruencia los apartados 3 y 5; (c) inventario: tomar de COMP-VR la fila del vehículo; (d) acuerdo de descuento con origen «Multa de tránsito reconocida» (VH3); (e) D4: ofrecerlo cuando venza la licencia de quien conduce. El RIT no cambia.
 - **Axia Plataforma:** variables y registros de VIII, avisos de vencimiento, catálogo de vehículos y filas de conservación.
 - **Axia CYA:** curso de manejo seguro y actuación en accidentes para quienes conducen (Reglamento Federal de Seguridad y Salud en el Trabajo, art. 23, frs. VIII y IX), unido al de fatiga (CYA-8) para no duplicar; guía breve para jefaturas sobre 5.2 y 10.2.
 - **Axia NOMs (aviso):** la política como medida preventiva de la conducción en el diagnóstico de la NOM-030.
@@ -513,7 +509,7 @@ Ninguna existe en el diccionario v1.31, salvo las que se indican. Se piden a Axi
 |---|---|---|---|---|
 | VH1 | Uso personal y guarda nocturna | **A.** Solo trabajo; guarda en el domicilio únicamente con autorización escrita, y el trayecto directo permitido · **B.** Permitir uso personal limitado | **A.** Coincide con el RIT. B exige cambiarlo, puede convertir el vehículo en prestación en especie que integra el salario (LFT, arts. 84 y 102) y deja a la Empresa expuesta por accidentes ajenos al trabajo | Pendiente |
 | VH2 | GPS | **A.** Cada empresa decide si lo usa; si lo usa, con las reglas del apartado 11 y el aviso de privacidad ajustado · **B.** Sin GPS en el modelo | **A.** Muchos clientes ya lo tienen; sin reglas, sus datos son impugnables | Pendiente |
-| VH3 | Multas por la forma de conducir | **A.** Corresponden a quien conducía: pago directo o acuerdo por escrito; sin acuerdo no hay descuento · **B.** Las paga siempre la Empresa y solo se atiende la conducta | **A.** Conserva el incentivo y evita el descuento automático. Riesgo residual en II.3 | Pendiente |
+| VH3 | Multas por la forma de conducir | **A.** Corresponden a quien conducía: pago directo o acuerdo por escrito; sin acuerdo no hay descuento · **B.** Las paga siempre la Empresa y solo se atiende la conducta | **A.** Conserva el incentivo y evita el descuento automático. Riesgo residual en II.3 | **Decidida por el usuario (22/12/2026, tarjeta):** A |
 | VH4 | Vehículo propio para el trabajo | **A.** Cada empresa elige: no se permite (por omisión) o con autorización, licencia y seguro verificados · **B.** Prohibirlo siempre | **A.** Hay clientes con personal de ventas que lo usa; callarlo no quita la responsabilidad | Pendiente |
 
 **Criterio de diseño, sin tarjeta:** firman solo quienes conducen y sus jefaturas (como la firma de H6), no todo el personal.
