@@ -1,6 +1,8 @@
-# Corte - Módulo NOM-017 (21/12/2026, actualización 18)
+# Corte - Módulo NOM-017 (21/12/2026, actualización 19)
 
-**Actualización 18 (21/12/2026, Cerebro):** El usuario dio la **aprobación final** a la especificación v1.3, a los modelos y a las decisiones de este módulo. Las marcas «provisional» junto a una aprobación o decisión de este corte son históricas. No cambia ningún contenido.
+**Actualización 19 (21/12/2026, Cerebro):** Cambio posterior a la aprobación final, encargado por el usuario ese día: el **aviso simplificado de visitantes** agrega el domicilio de la Empresa (PATRON_DOMICILIO). Al revisarlo contra la misma regla, Cerebro agregó también qué datos se tratan y cómo limitar su uso (LFPDPPP, art. 16, fr. II, en relación con el art. 15, fr. I, II y IV). El aviso integral, los demás modelos y la especificación v1.3 no cambian: la especificación remite al documento del aviso y no repite su texto. Sin variables nuevas.
+
+Antes: **Actualización 18 (21/12/2026, Cerebro):** El usuario dio la **aprobación final** a la especificación v1.3, a los modelos y a las decisiones de este módulo. Las marcas «provisional» junto a una aprobación o decisión de este corte son históricas. No cambia ningún contenido.
 
 La actualización 17 sustituyó a la 16 del 19/12/2026. La 17 registra la especificación v1.3, emitida por Cerebro con los encargos de Axia REPSE del 20/12/2026 y las confirmaciones que pedían la NOM-030 v1.2 y la NOM-019 v1.2.
 
@@ -27,7 +29,7 @@ Documentos del proyecto:
 - «NOM-017 - Modelos de hoja de riesgos y registro de entrega» (NOM017-CR y NOM017-RE; aprobados, provisional; **18/12/2026: autorización de descuento y valor de reposición solo en reutilizables, como texto propio**);
 - «NOM-017 - Modelos de contratistas, supervisión y expediente de inspección» (NOM017-CT, NOM017-SV y EXP-017; aprobados, provisional; **18/12/2026: catálogo de Axia REPSE y sin cápsula**);
 - **«NOM-017 - Especificación para programación» v1.3 (21/12/2026)**. Sustituye a la v1.2 (18/12/2026; reglas nuevas aprobadas el 19/12/2026), que sustituyó a la v1.1 (aprobada el 06/12/2026, provisional) e incorpora sus notas de Cerebro del 06/12, 07/12 y 09/12/2026;
-- «NOM-017 - Aviso de privacidad de visitantes» (aprobado, provisional; ajustado a la estructura del aviso de candidatos de Axia RH);
+- «NOM-017 - Aviso de privacidad de visitantes» (aprobado, provisional; ajustado a la estructura del aviso de candidatos de Axia RH; **21/12/2026: el simplificado lleva domicilio, datos tratados y medio para limitar su uso**);
 - «NOM-017 - Revisión de sencillez y flujo» (aprobada, provisional; aplicada en la v1.1).
 
 2. ESTADO

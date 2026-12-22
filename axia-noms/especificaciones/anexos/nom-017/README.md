@@ -11,7 +11,7 @@ Textos que se programan literalmente. Las tablas de depuración, las notas de re
 | `NOM-017 - Modelo de procedimiento de uso y fichas del EPP.md` | NOM017-PU y fichas por modelo (apartados 2 y 3) | Subido (06/12/2026) |
 | `NOM-017 - Modelos de hoja de riesgos y registro de entrega.md` | NOM017-CR y NOM017-RE (apartados 3 y 5) | Actualizado con la v1.2 (18/12/2026): autorización de descuento como texto propio del RE (la nota de Cerebro del 07/12/2026 queda incorporada); valor de reposición solo en reutilizables |
 | `NOM-017 - Modelos de contratistas, supervisión y expediente de inspección.md` | NOM017-CT, NOM017-SV y EXP-017 (apartados 2, 4 y 6) | Actualizado con la v1.3 (21/12/2026): nombres canónicos del catálogo de proveedores de Axia REPSE; el texto impreso no cambia |
-| `NOM-017 - Aviso de privacidad de visitantes.md` | Aviso simplificado e integral (apartados 2 y 3) | Subido (06/12/2026) |
+| `NOM-017 - Aviso de privacidad de visitantes.md` | Aviso simplificado e integral (apartados 2 y 3) | **Actualizado (21/12/2026), después de la aprobación final:** el simplificado agrega el domicilio de la Empresa, los datos que se tratan y cómo limitar su uso; el integral no cambia. Si ya se programó, se sustituye el texto y se crea versión nueva del aviso (NOM017_AVISO_VIS_VERSION) |
 
 Documentos de diseño a los que remite la especificación (no son textos que se impriman):
 
