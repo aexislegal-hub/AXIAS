@@ -1,6 +1,6 @@
 # AXIA REPSE — Base común de la línea
 
-Especificación para programación · versión 1.3 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final** (instrucciones del proyecto, sección 12).
+Especificación para programación · versión 1.4 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final** (instrucciones del proyecto, sección 12).
 
 **Fuentes:** registro de decisiones de Axia REPSE (D1 a D8, C-1, C-2 y las decisiones de cada función); cortes F1 a F6, F3 y del autodiagnóstico (sección VI de cada uno, con sus notas de Cerebro); respuestas de Axia Plataforma del 19/12/2026 (`axia-plataforma/encargos-para-axia-repse.md`); especificaciones de Axia Plataforma vigentes (usuarios y perfiles v1.13, notificaciones v1.4, reglas de pantallas y documentos v1.6, calendario común v1.1, plan anual v1.6, bitácora y conservación v1.5); diccionario único v1.27, sección 14.
 
@@ -323,7 +323,7 @@ Las evidencias de cada documento lo siguen (bitácora y conservación 4.2). Una 
 | Línea | Qué necesita la línea | Encargo | Estado | Mientras tanto |
 |---|---|---|---|---|
 | Axia RH | Asignación persona-contrato-periodo con actividad registrada (P2, R5 de F5) | 16 y 18/12/2026 | **Atendido 21/12/2026:** ASIGNACION_CONTRATOS | — (F4, 7; se retiró la asignación provisional) |
-| Axia RH | Aviso de privacidad: fecha de publicación por persona, archivo del aviso para clientes y alcance (actividad, cédula del SUA, NSS y constancia de alta en una inspección) | 21/12/2026 | Pendiente | Confirmación y archivo a cargo de REPSE_RESPONSABLE_PAQUETES; sin entrega de la cédula (F4, 4.5) |
+| Axia RH | Aviso de privacidad: fecha de publicación por persona, archivo del aviso para clientes y alcance (actividad, cédula del SUA, NSS y constancia de alta en una inspección) | 21/12/2026 | Pendiente | Confirmación y archivo a cargo de REPSE_RESPONSABLE_PAQUETES; la cédula se pacta, pero no se envía hasta que el aviso la mencione (F4, 4.5; C-10) |
 | Axia RH | Única captura del registro (F1-1) y renovación en trámite en el módulo R (F1-2, C2) | 17/12/2026 | **Atendido 21/12/2026** | — |
 | Axia RH | Cliente y contrato con una sola captura; oficio de asignación por contrato (F2-9, F2-2); CLIENTE_TIPO_PERSONA, CLIENTE_DOMICILIO_FISCAL, CLIENTE_REP_NOMBRE, CLIENTE_REP_CARACTER, CLIENTE_CORREO_ENTREGAS, CLIENTE_OBJETO_SOCIAL, CLIENTE_ACTIVIDAD_PREPONDERANTE | 17/12/2026 | **Atendido 21/12/2026,** con esos nombres | — (se capturan en F2, 1.4) |
 | Axia RH | PATRON_OBJETO_SOCIAL | 20/12/2026 | **Atendido 21/12/2026** | — |
