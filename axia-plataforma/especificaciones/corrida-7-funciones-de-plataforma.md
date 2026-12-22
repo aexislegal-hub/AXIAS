@@ -16,16 +16,16 @@ Pendiente.
 
 | # | Archivo | Versión | Qué aplicar |
 |---|---|---|---|
-| 1 | `base-comun/diccionario-variables.md` | 1.31 | Cambios de la v1.25 a la v1.31; en la v1.31, autodiagnóstico RH y CYA, multas de la LFT, registro electrónico por centro y datos del SISUB; en la v1.30, CGA_ y las de la entrevista inicial; en la v1.28, las variables de Axia RH de 6.1, F3, F6, F7 y el contrato de Axia REPSE (14), el autodiagnóstico común (15) y la cláusula para contratistas (13.10); en la v1.27, REP_CORREO, las variables del RIT y del módulo 9, la regla de PLANTILLA_CENTRO_ADSCRIPCION y los eventos de Compliance hacia CYA. Desde la v1.25: Axia REPSE (14), Axia Compliance (13.1 a 13.8), Axia NOMs (15), POLCAP_ de Axia CYA (12.1), contador por correo y piezas de la plataforma (11), TELETRABAJO_EMPRESA y PLANTILLA_CENTRO_ADSCRIPCION (6) |
-| 2 | `axia-plataforma/especificaciones/usuarios-y-perfiles.md` | 1.17 | Prospectos «RH y CYA» (16 bis); Cuadro general de antigüedades (4 y 12); entrevista inicial (17 a 19); Funciones de Axia REPSE con segregación del autorizador (4); lecturas entre líneas (7.3); pantalla de prospectos (16 bis); Aviso al representante legal con REP_CORREO y REP_CELULAR (8.7); Línea Axia REPSE (5 y 13); permiso «Integridad» (2.4); funciones del Comité y de TI (4); subcomité: instalación en 2 días hábiles, padrón insuficiente y cliente sin RIT (7.2, 12 y 14); aclaraciones del Comité (7.2, 16); marca de conflicto con la jefatura (7.2, 17); contador (10); externos (11) |
-| 3 | `axia-plataforma/especificaciones/notificaciones.md` | 1.5 | Avisos de la entrevista inicial (5.2); Días inhábiles por autoridad y recorrido (7.2); correos a personas sin usuario (8.5); integración (10) |
+| 1 | `base-comun/diccionario-variables.md` | 1.32 | Cambios de la v1.25 a la v1.32; en la v1.32, cinco políticas de Axia Compliance (13.11 a 13.15), SALARIO_SINDICALIZADO_MAX en lugar de SINDICALIZADO y VIATICOS_LIMITES_FISCALES; en la v1.31, autodiagnóstico RH y CYA, multas de la LFT, registro electrónico por centro y datos del SISUB; en la v1.30, CGA_ y las de la entrevista inicial; en la v1.28, las variables de Axia RH de 6.1, F3, F6, F7 y el contrato de Axia REPSE (14), el autodiagnóstico común (15) y la cláusula para contratistas (13.10); en la v1.27, REP_CORREO, las variables del RIT y del módulo 9, la regla de PLANTILLA_CENTRO_ADSCRIPCION y los eventos de Compliance hacia CYA. Desde la v1.25: Axia REPSE (14), Axia Compliance (13.1 a 13.8), Axia NOMs (15), POLCAP_ de Axia CYA (12.1), contador por correo y piezas de la plataforma (11), TELETRABAJO_EMPRESA y PLANTILLA_CENTRO_ADSCRIPCION (6) |
+| 2 | `axia-plataforma/especificaciones/usuarios-y-perfiles.md` | 1.18 | Funciones de vehículos y viáticos (4 y 6), dato sensible de COMP-VA (7); Prospectos «RH y CYA» (16 bis); Cuadro general de antigüedades (4 y 12); entrevista inicial (17 a 19); Funciones de Axia REPSE con segregación del autorizador (4); lecturas entre líneas (7.3); pantalla de prospectos (16 bis); Aviso al representante legal con REP_CORREO y REP_CELULAR (8.7); Línea Axia REPSE (5 y 13); permiso «Integridad» (2.4); funciones del Comité y de TI (4); subcomité: instalación en 2 días hábiles, padrón insuficiente y cliente sin RIT (7.2, 12 y 14); aclaraciones del Comité (7.2, 16); marca de conflicto con la jefatura (7.2, 17); contador (10); externos (11) |
+| 3 | `axia-plataforma/especificaciones/notificaciones.md` | 1.6 | Avisos de Axia Compliance del 22/12/2026 (3 y 10); Avisos de la entrevista inicial (5.2); Días inhábiles por autoridad y recorrido (7.2); correos a personas sin usuario (8.5); integración (10) |
 | 4 | `axia-plataforma/especificaciones/calendario-comun.md` | 1.2 | Capas de días inhábiles por autoridad; tipos de evento de Axia REPSE (2) |
 | 5 | `axia-plataforma/especificaciones/plan-anual-de-cumplimiento.md` | 1.8 | Filas de Axia RH (con RH-CGA), Axia Compliance y Axia REPSE (2.2) |
-| 6 | `axia-plataforma/especificaciones/reglas-de-pantallas-y-documentos.md` | 1.9 | Archivos para portales de autoridad (1.14); Folios CGA (1.11); estados de la entrevista en el semáforo (3); Informes de los autodiagnósticos generados en el servidor (1.1); COMP-CN sin folio impreso (1.11); generador con repeticiones e inserción de PDF (1.13); Alertas de una línea en el panel general (4.3 bis); fecha de generación no editable y tipos de folio de Compliance (1.11) |
-| 7 | `axia-plataforma/especificaciones/bitacora-y-conservacion.md` | 1.7 | Fila 24 de Axia RH (4.3); Retención propuesta por una línea (5.4); filas C1 a C11 de Axia REPSE; Filas de Compliance, Axia REPSE y autodiagnósticos (4.3) |
+| 6 | `axia-plataforma/especificaciones/reglas-de-pantallas-y-documentos.md` | 1.10 | Carátula de las políticas (1.15); formatos en el celular o impresos (4.18); Archivos para portales de autoridad (1.14); Folios CGA (1.11); estados de la entrevista en el semáforo (3); Informes de los autodiagnósticos generados en el servidor (1.1); COMP-CN sin folio impreso (1.11); generador con repeticiones e inserción de PDF (1.13); Alertas de una línea en el panel general (4.3 bis); fecha de generación no editable y tipos de folio de Compliance (1.11) |
+| 7 | `axia-plataforma/especificaciones/bitacora-y-conservacion.md` | 1.8 | Filas de vestimenta, fatiga, vehículos y viáticos (4.3); Fila 24 de Axia RH (4.3); Retención propuesta por una línea (5.4); filas C1 a C11 de Axia REPSE; Filas de Compliance, Axia REPSE y autodiagnósticos (4.3) |
 | 8 | `axia-plataforma/especificaciones/componentes-de-campo.md` | 1.3 | Sorteo verificable (8 ter) |
 | 9 | `axia-plataforma/especificaciones/firma-electronica.md` | 1.5 con notas | Notas de Cerebro del 19 y 21/12/2026: tipos de NOM-019, Compliance, Axia REPSE y Anexo A de Axia RH |
-| 10 | `axia-plataforma/especificaciones/entrevista-inicial.md` | 1.4 | Administrador único en los datos del acta (3.12). Todo el texto: decisiones E1 a E14 (1, 2.1, 2.2, 3.3, 3.6, 3.7, 3.15, 4, 6 y 7); documentos y preguntas con Axia REPSE contratada (2 y 3.12) |
+| 10 | `axia-plataforma/especificaciones/entrevista-inicial.md` | 1.5 | Vencimientos definitivos (2.2), salario sindicalizado (3.15) y candado de PTU (4); Administrador único en los datos del acta (3.12). Todo el texto: decisiones E1 a E14 (1, 2.1, 2.2, 3.3, 3.6, 3.7, 3.15, 4, 6 y 7); documentos y preguntas con Axia REPSE contratada (2 y 3.12) |
 
 ---
 
@@ -48,11 +48,16 @@ Pendiente.
 12. **Portal:** casilla «Entrega de datos al cliente» (AVISO_CLIENTES_CONSENT) al publicar el aviso de privacidad con el párrafo de clientes REPSE; la persona la puede cambiar cuando quiera.
 13. **Canal de denuncias:** texto v1.1 del aviso simplificado antes de «Enviar» (`axia-compliance/modelos/Aviso de privacidad del canal de denuncias.md`, VII.3.1).
 14. **INFONAVIT_DESCUENTO_TIPO:** valor nuevo «Factor de descuento (veces UMI)»; un alta con el valor anterior queda «Por confirmar» (diccionario, sección 3).
-15. **Entrevista inicial v1.3:** primero la validación por tipo de documento, los estados «Vencido» y «Sustituido» y la confirmación del cliente; después «Configura tus puestos» y la sección diferida de PTU.
+15. **Entrevista inicial v1.5:** primero la validación por tipo de documento, los estados «Vencido» y «Sustituido» y la confirmación del cliente; después «Configura tus puestos» y la sección diferida de PTU.
 16. **Cuadro general de antigüedades** (`axia-rh/especificaciones/cuadro-general-de-antiguedades.md` v1.1): publicación y objeciones en el portal (usuarios, 12), función de la comisión (usuarios, 4), avisos (notificaciones, 10), fila del plan anual y fila de conservación.
 17. **Autodiagnóstico laboral y de capacitación** (`axia-rh/especificaciones/autodiagnostico-rh-y-cya.md` v1.4): usa el motor común del de Axia NOMs; producto nuevo «RH y CYA»; el banco admite publicar una versión nueva solo del área de Capacitación, sin tocar las demás.
 18. **Archivos para el ICSOE y el SISUB** (reglas 1.14; `axia-repse/especificaciones/F4-obligaciones-periodicas.md` v1.6, 3.4) y lector de XML con los días de incapacidad y la deducción por crédito de vivienda.
 19. **Registro electrónico por centro:** el módulo 9 y CMP-RJ-07 leen la misma tabla de fechas con CENTRO_PLANTILLA_NUM y la misma recomendación con REGISTRO_ELECTRONICO_RECOMENDADO_FECHA.
+20. **Carátula de las políticas y estado «Revisada»** (reglas 1.15). Va antes que 21 a 23, que la usan.
+21. **Vestimenta y fatiga** (Axia Compliance, `modelos/`: COMP-VS, COMP-VA y COMP-PF; cortes de los hilos 9 y 10, VIII). El aviso de descanso corto se conecta al módulo 9 cuando Axia RH confirme su parte (RH-20).
+22. **Vehículos** (COMP-VH, COMP-VR, COMP-VL y COMP-VG; corte del hilo 11, VIII): catálogo, bloqueos, avisos y consulta del GPS con bitácora. COMPLIANCE_VH_GPS = Sí queda bloqueado hasta que Axia RH publique el aviso de privacidad ajustado (RH-22).
+23. **Viáticos y traslados** (COMP-VT y COMP-VC; corte del hilo 12, VIII), con la tabla VIATICOS_LIMITES_FISCALES. Ningún descuento se genera desde los registros de vehículos, vestimenta o viáticos.
+24. **SINDICALIZADO se elimina** del alta y de la plantilla de carga; el kit de PTU v1.6 pide SALARIO_SINDICALIZADO_MAX en cada ejercicio.
 
 ---
 
@@ -113,12 +118,22 @@ Mientras no haya respuesta, toda validación es manual y la bitácora registra q
 | 24 | El cliente carga una constancia de situación fiscal con otro RFC | Se rechaza al cargarla y no llega a Consultoría |
 | 25 | Un documento cumple 3 días hábiles sin validar | Escala a Administración AEXIS y queda en la bitácora |
 | 26 | El Administrador marca el poder como revocado | Se bloquea de inmediato lo que firma el representante o en lo que comparece; lo demás sigue |
-| 27 | La constancia de situación fiscal cumple 3 meses | Pasa a «Vencido» y avisa; no bloquea la generación mientras Axia RH no lo decida |
+| 27 | La constancia de situación fiscal cumple 3 meses | Pasa a «Vencido» y avisa; no bloquea ningún documento (definitivo; Axia RH, 22/12/2026) |
 | 28 | El cliente deja los puestos para después y genera un contrato | El candado lo lleva a configurar ese puesto |
-| 29 | Primera PTU | Se abre «Antes de calcular tu PTU»; sin completarla no se calcula |
+| 29 | Primera PTU con utilidad | «Antes de calcular tu PTU» se abre en el paso 4. Sin completarla no se calcula ni sale D-08 B; la integración de la Comisión (D-01 a D-07) sigue |
 | 30 | Se publica el cuadro de un centro y una persona objeta dentro del plazo | Solo lo ven las personas de ese centro; la objeción llega a RH y a la comisión, nadie más la ve |
 | 31 | Integrante de la comisión que objeta su propia antigüedad | No puede votar su objeción; la resuelve su suplente o quien designe la misma representación |
 | 32 | Archivo del SISUB en ANSI, con una persona «Muñoz», un NSS que empieza con 0 y un cliente sin registro patronal | «MUNOZ» o «Munoz» sin Ñ, el NSS con su cero, 12345678912 en el registro patronal del cliente; el dato guardado del cliente sigue vacío |
 | 33 | Contrato que ya entró al SISUB y se vuelve a informar | Conserva su REPSE_CONTRATO_NUM_SISUB; el de un contrato cancelado no se reutiliza |
 | 34 | Empresa de 300 personas con un centro de 40 | El centro muestra su propia fecha (1/01/2030) y el aviso de recomendación con la de la Empresa (1/05/2027); nada se bloquea |
 | 35 | Axia CYA publica una versión nueva de Capacitación | Los informes ya enviados no cambian; los nuevos usan la versión nueva y las demás áreas siguen igual |
+| 36 | Política con vigencia del 1/03/2027 que se firma el 5/03/2027 | El sistema pide otra fecha, regenera el documento y regresa a revisión antes de firmar |
+| 37 | Empresa sin logo cargado genera COMP-PF | La carátula sale sin logo ni hueco, sin marca AEXIS ni Axia |
+| 38 | Persona pide un ajuste de vestimenta con constancia médica | La jefatura ve el ajuste y su vigencia; no ve el motivo ni la constancia |
+| 39 | Excepción de descanso de 7 horas, o de 9 horas para alguien que va a conducir | Las dos se bloquean |
+| 40 | Se asigna un vehículo a una persona con licencia vencida, o con la póliza del vehículo vencida | Se bloquea y dice qué falta |
+| 41 | Consulta del GPS a las 22:00 de una persona con jornada hasta las 18:00 | Exige motivo y queda en la bitácora |
+| 42 | Quien autoriza viajes registra el suyo | No puede autorizarlo; lo resuelve el Administrador de la Empresa |
+| 43 | Se captura el número completo de una tarjeta | Se rechaza; solo admite los últimos cuatro dígitos |
+| 44 | Comprobación de viáticos vencida | Bloquea anticipos nuevos, no el pago directo; no genera ningún descuento |
+| 45 | Empresa con sindicato, segundo ejercicio de PTU | Vuelve a pedir el salario sindicalizado más alto; no propone el del año anterior |
