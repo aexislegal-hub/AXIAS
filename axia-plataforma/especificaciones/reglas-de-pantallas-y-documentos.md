@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Reglas generales de pantallas y documentos — Especificación funcional para programación
 
-Versión 1.12 · 22/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.13 · 23/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.13 (23/12/2026, encargos de Axia Compliance y Axia NOMs): anexos comunes de diagrama y documentos de referencia (1.17, nueva); la carátula sirve también a NOM035-PO y NOM037-PT (1.15); ajustes de Consultoría y publicación bloqueada (1.16); COMP-VC con aprobación interna (4.13); viáticos: comprobantes, fotografías y tarjetas (4.18); folios COMP-AE, COMP-II y COMP-RA (1.11).
 
 Cambios de la v1.12 (22/12/2026, encargo PL-24 de Axia Compliance): folio COMP-TS (1.11).
 
@@ -106,7 +108,7 @@ Ningún documento que genera el sistema, exhibible o interno, lleva «AXIA», «
 - Un folio nunca se reutiliza. Un documento anulado conserva su folio y su estado. Regenerar un documento antes de firmarlo conserva el folio (la versión queda en la bitácora); una reexpedición después de firmado lleva folio nuevo y la referencia al anterior (por ejemplo, DC3_REEXPIDE_FOLIO).
 - Los folios propios de evento que ya existen (EXP_FOLIO, MOD_FOLIO, DESIGNACION_FOLIO, etc.) siguen igual: identifican el expediente o el evento; DOC_FOLIO identifica cada documento.
 - **Tipos de Axia RH** (21/12/2026): CGA con 1 a 3 (cuadro general de antigüedades). El folio de la objeción, CGA_OBJ_FOLIO, identifica el evento.
-- **Tipos de Axia Compliance** (19/12/2026): COMP-IA, COMP-CI, COMP-TR, COMP-TD, COMP-DI, COMP-RG, COMP-RX, COMP-CC y COMP-AC (diccionario, 13.8). Desde el 22/12/2026, también COMP-VA, COMP-VR, COMP-VL, COMP-VC y COMP-TS.
+- **Tipos de Axia Compliance** (19/12/2026): COMP-IA, COMP-CI, COMP-TR, COMP-TD, COMP-DI, COMP-RG, COMP-RX, COMP-CC y COMP-AC (diccionario, 13.8). Desde el 22/12/2026, también COMP-VA, COMP-VR, COMP-VL, COMP-VC y COMP-TS. Desde el 23/12/2026, COMP-AE, COMP-II (el informe complementario agrega «-A») y COMP-RA. Siguen el formato común de cinco dígitos. El consecutivo de COMP-AE y COMP-II solo lo ve quien ve el caso, y un informe vinculado a una denuncia nunca imprime el folio del canal.
 - **Excepción: COMP-CN, cláusula de seguridad para contratistas** (21/12/2026; decisión del usuario en Axia Compliance). No imprime folio, porque se integra al contrato o a la documentación del contratista. Se identifica por contratista, centro, versión (COMPLIANCE_CN_VERSION), fecha y huella, y queda en la bitácora como cualquier documento.
 - **Tipos de Axia REPSE** (21/12/2026): CS-1, CS-3 a CS-6, CC-1, CC-2, EV-1 a EV-3 y REPSE-EM con subtipos CON, INS, LUG, REV y CLI (diccionario, 14).
 - **Fecha de generación** (19/12/2026, encargo de Axia REPSE, F5): todo documento guarda la fecha y hora en que el sistema lo generó, que nadie puede editar; la fecha que el usuario captura (la del hecho) se guarda aparte. En los modelos de evidencia de Axia REPSE (orden de servicio, reporte del periodo, acta de entrega-recepción) se imprimen las dos.
@@ -146,6 +148,7 @@ El diseño y las reglas están en `axia-compliance/modelos/Carátula de las pol�
 - **Fecha de vigencia:** se captura antes de «Listo para firma» y queda dentro de la huella. Si la firma llega después de esa fecha, el sistema pide otra, regenera el documento y pide revisarlo de nuevo.
 - **Historial:** una fila por versión; después de la firma nadie la edita.
 - **Copia pública** del canal y del protocolo: sin nombres.
+- **También en Axia NOMs** (23/12/2026): NOM035-PO y NOM037-PT usan la misma plantilla, aunque el cliente solo tenga Axia NOMs.
 
 ### 1.16 Documentos con textos propios de la Empresa [Decidida, 22/12/2026, encargo PL-22 de Axia Compliance]
 Hoy solo aplica a las políticas de Axia Compliance. Rige su regla común; la plataforma aporta:
@@ -155,6 +158,18 @@ Hoy solo aplica a las políticas de Axia Compliance. Rige su regla común; la pl
 - **Actualización del texto base:** prepara un borrador y compara numeral por numeral. **Una política publicada nunca cambia sola.** Una mejora no sustituye el texto propio de la Empresa si ella no contesta. Un cambio obligatorio queda «Por revisar» y, si vence su fecha, en rojo.
 - **Documento impreso:** no dice que se apartó de un modelo ni que hubo una advertencia.
 - **Versión de plantilla** (1.10): además de la versión, se guarda qué numerales son propios y desde qué versión.
+- **Ajustes** (23/12/2026, PL-28 y PL-33): los numerales con opciones guardan su valor en la variable _AJUSTES de cada política, que solo cambia Consultoría con un cambio aceptado. El sistema aplica ese mismo valor. Si cambió un numeral con parámetro y Consultoría no lo confirmó, no se publica.
+- En los documentos de «Solo opciones», el botón no ofrece agregar una regla propia (PL-30).
+
+### 1.17 Anexos comunes: diagrama y documentos de referencia [Decidida, 23/12/2026; decisión DR-1 del usuario; encargos PL-37 de Axia Compliance y de Axia NOMs]
+Las reglas de contenido están en `axia-compliance/modelos/Carátula de las políticas.md`, sección 4. La plataforma aporta **una sola pieza del generador** para todas las líneas:
+- **Qué indica cada documento:** su diagrama, con su condición si tiene más de uno (COMP-PR usa uno u otro según PLANTILLA_NUM, de 15 en adelante o menos), y su tabla de referencias. Un documento puede llevar solo la tabla.
+- **Dónde van:** al final, después de sus propios anexos y del bloque de firma; primero el diagrama, cada uno en página nueva, con la numeración que siga (en NOM030-RI, Anexos 2 y 3).
+- **Diagramas:** son archivos HTML de la línea y se insertan tal como están. Si traen una marca `[SI …]`, se resuelve antes de insertarlos; las marcas nunca se imprimen.
+- **Cambio solo en la lista de referencias:** versión nueva sin acuse, lectura, firma ni acuerdo nuevos.
+- **Cambio de la Empresa a un numeral que cita el diagrama:** avisa a Consultoría AEXIS antes de publicar.
+- **Quién los lleva hoy:** COMP-CD, COMP-PR, COMP-CI (Anexo 2) y COMP-IN (Anexo 3; su Anexo 1 hace las veces de diagrama, no hay HTML); en Axia NOMs, referencias en NOM035-PO, NOM035-PR, NOM030-PR, NOM030-RI, NOM017-PU y NOM037-PT, y diagrama en NOM030-RI, NOM017-PU y NOM037-PT, también para clientes que solo tienen Axia NOMs. Los demás los reciben en su revisión final.
+- **Documentos de la plataforma:** hoy ninguno los lleva. El único que genera, el acta de eliminación (ELI), es una constancia.
 
 ## 2. Pantallas: lenguaje y captura
 
@@ -302,7 +317,7 @@ La carga de archivos externos (plantilla, reportes de plataformas de capacitaci�
 Los catálogos que alimentan textos o preguntas de una línea (por ejemplo, la lista de palabras de temas sensibles de la DNC, que avisa al guardar sin bloquear, y el banco de valores y de opciones incorrectas de sus preguntas de comprobación) son catálogos de plataforma: los mantiene Administración AEXIS con versión y vigencia, como los demás (especificación de usuarios, 2.1). Su contenido lo decide la línea.
 
 ### 4.13 Aprobación interna sin firma [Decidida por el usuario, 06/12/2026]
-Para documentos que la Empresa no tiene que suscribir y que una línea declara «Sin firma de la Empresa» con aprobación interna (hoy, en Axia CYA: DNC-1, programa del puesto PPC-3, modificación operativa del plan PPC-4 y GC-5):
+Para documentos que la Empresa no tiene que suscribir y que una línea declara «Sin firma de la Empresa» con aprobación interna (hoy, en Axia CYA: DNC-1, programa del puesto PPC-3, modificación operativa del plan PPC-4 y GC-5; desde el 23/12/2026, COMP-VC de Axia Compliance, **sin la salvedad de quien elaboró el documento**: nadie aprueba su propio viaje; suple el Administrador de la Empresa, usuarios, 6):
 - el botón es «Aprobar», no «Firmar»; lo puede usar cualquier usuario con permiso de autorizar en ese módulo, **incluso quien elaboró el documento** (excepción a la regla de no aprobar lo propio, solo para estos documentos);
 - se registran usuario, perfil, fecha, hora y huella (hash) de la versión aprobada; cambiar el documento después exige aprobarlo de nuevo;
 - el documento puede imprimir la leyenda «Aprobado en el sistema por {nombre}, {puesto}, el {fecha}», sin sello de firma;
@@ -334,7 +349,13 @@ Toda tabla global con vigencia (diccionario, sección 5) se edita en el panel de
 Para formatos de campo (hoy, COMP-VL y COMP-VC):
 - se llenan en el celular (2.8), con fotografías tomadas en el momento o cargadas; cada fotografía guarda quién la subió, fecha y hora;
 - si no hay señal o equipo, se usan impresos: después se carga el escaneo como acuse físico (4.10) y alguien de RH captura los datos que dan lugar a un aviso o un plazo;
-- las firmas siguen la especificación de firma; mientras los documentos con dos o más firmantes vayan en papel, estos también.
+- las firmas siguen la especificación de firma; mientras los documentos con dos o más firmantes vayan en papel, estos también. COMP-VC ya no lleva firma de la Empresa, sino aprobación interna (4.13).
+
+**Viáticos** (23/12/2026, PL-28):
+- **Comprobantes:** el sistema lee el XML (UUID, RFC, fecha, total y forma de pago) y rechaza un UUID ya usado en la misma Empresa.
+- **Fotografías:** se eliminan los metadatos de ubicación al cargarlas.
+- **Estados de cuenta:** se importan en CSV y XLSX (4.11).
+- **Tarjetas:** se bloquea toda captura de más de cuatro dígitos en su campo, y de 13 a 19 dígitos seguidos en texto libre.
 
 ---
 
