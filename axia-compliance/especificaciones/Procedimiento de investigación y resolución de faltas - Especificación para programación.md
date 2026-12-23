@@ -4,7 +4,7 @@
 
 **Estado.** El modelo maestro está aprobado en revisión final (COMP-IN, COMP-AE, COMP-II y COMP-RA v1.0, 22/12/2026; PR 137). El usuario aprobó esta especificación el 22/12/2026 («Apruebo y fusiona»), con los puntos propios EN1 a EN5 (sección 13), los textos del sistema (11.2) y la tabla de marcas (11.3), todos con la recomendación. Lo demás aplica decisiones ya tomadas (IN-1 a IN-4, carátula, regla común de cambios del cliente). La redactó el hilo y se integró en `especificaciones/` con autorización del Cerebro (PR 146).
 
-**Cambios de la v1.1 (22/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-27 y RH-32).** Van marcados «(v1.1)». El RIT v2.5 ya dice lo que pedía RH-27 (g): la evidencia va solo a Recursos Humanos. COMP-IN v1.1 (5.1 y 5.3) y COMP-AE v1.1, con aviso de privacidad para personas externas, son provisionales hasta la revisión del usuario. Cambian 1.3, 2.7, 6 (V23 y V24), 9.1, 10, 12.3, 15.3 y los casos 38 a 41.
+**Cambios de la v1.1 (22/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-27 y RH-32).** Van marcados «(v1.1)». El RIT v2.5 ya dice lo que pedía RH-27 (g): la evidencia va solo a Recursos Humanos. COMP-IN v1.1 (5.1 y 5.3) y COMP-AE v1.1, con aviso de privacidad para personas externas, fueron aprobados por el usuario el 23/12/2026. Cambian 1.3, 2.7, 6 (V23 y V24), 9.1, 10, 12.3, 15.3 y los casos 38 a 41.
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:

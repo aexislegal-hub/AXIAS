@@ -1,6 +1,6 @@
 # Acta de entrevista (COMP-AE)
 
-Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 · Estado: v1.0 **aprobada por el usuario en revisión final el 22/12/2026**; lo que agrega la v1.1 es **provisional** hasta que lo revise.
+Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 · Estado: v1.0 **aprobada por el usuario en revisión final el 22/12/2026**; v1.1, **aprobada por el usuario en revisión final el 23/12/2026**.
 
 **Cambios de la v1.1 (22/12/2026, Nota de Cerebro; encargo de Axia RH del mismo día):** aviso de privacidad y puntos 6 y 7, solo cuando la persona entrevistada no trabaja en la Empresa (cliente, proveedor, visitante), porque el aviso para personas trabajadoras no la cubre. El aviso integral es `Aviso de privacidad para entrevistas a personas externas.md`. Con personas trabajadoras el acta se imprime igual que en la v1.0.
 

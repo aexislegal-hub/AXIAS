@@ -1,6 +1,6 @@
 # Aviso de privacidad para entrevistas a personas externas
 
-Cerebro de Axia Compliance · 22/12/2026 · Versión 1.0 · Estado: **provisional** hasta la revisión final del usuario.
+Cerebro de Axia Compliance · 22/12/2026 · Versión 1.0 · Estado: **aprobado por el usuario en revisión final el 23/12/2026**.
 
 **Origen:** encargo de Axia RH del 22/12/2026: su aviso para personas trabajadoras cubre a quien declara como testigo, pero no a clientes, proveedores ni visitantes. Es el aviso integral; el simplificado se imprime en el acta de entrevista (COMP-AE v1.1).
 

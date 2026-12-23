@@ -1,6 +1,6 @@
 # Procedimiento de investigación y resolución de faltas (COMP-IN)
 
-Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 · Estado: v1.0 **aprobada por el usuario en revisión final el 22/12/2026**; los cambios de la v1.1 (5.1 y 5.3) son **provisionales** hasta que los revise.
+Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 · Estado: v1.0 **aprobada por el usuario en revisión final el 22/12/2026**; v1.1, **aprobada por el usuario en revisión final el 23/12/2026**.
 
 **Cambios de la v1.1 (22/12/2026, Nota de Cerebro; encargo de Axia RH del mismo día):** se iguala con el art. 81.1 del RIT v2.5, aprobado por el usuario. 5.1: la evidencia se entrega solo a Recursos Humanos y el Comité la recibe con el expediente. 5.3: la jefatura que recibe una denuncia de otra persona también la registra en el canal, y con eso cumple. Lo demás no cambia.
 
