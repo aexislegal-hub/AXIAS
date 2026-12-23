@@ -44,7 +44,7 @@
 |---|---|
 | COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ, COMP-HJ, COMP-VS, COMP-PF, COMP-VH y COMP-VT | Opciones, agregar, cambiar y quitar |
 | COMP-PR y COMP-PO-035 | Opciones y agregar reglas que mejoren la protección. En COMP-PR, la versión final exige un acuerdo nuevo (COMPLIANCE_PROTOCOLO_ACUERDO_FECHA; Q3) |
-| COMP-CD, COMP-CI, COMP-CN, formatos, constancias, cartas, actas y avisos de privacidad | Solo opciones |
+| COMP-CD, COMP-CI, COMP-IN (22/12/2026: recoge los apartados 4 a 8 de COMP-CI), COMP-CN, formatos, constancias, cartas, actas y avisos de privacidad | Solo opciones |
 | NOM037-PT | No entra; el texto es de Axia NOMs |
 
 Las políticas nuevas de esta línea entran al primer grupo, salvo que su especificación diga otra cosa.

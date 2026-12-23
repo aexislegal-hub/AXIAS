@@ -1,6 +1,8 @@
 # Corte — Procedimiento de investigación y resolución de faltas
 
-Hilo «Unificar procedimiento de investigación» de Axia Compliance · Corte 3 · 22/12/2026 · Estado: **propuesta completa para revisión del usuario; aprobada solo IN-2**. Los modelos vigentes no cambian con este corte.
+Hilo «Unificar procedimiento de investigación» de Axia Compliance · Corte 4, versión final · 22/12/2026 · Estado: **aprobado por el usuario en revisión final el 22/12/2026** («Si, lo apruebo»). Cierre hecho por el hilo con autorización del Cerebro el mismo día: COMP-IN, COMP-AE, COMP-II y COMP-RA v1.0 en `modelos/`, COMP-CI v1.3, COMP-CD v1.2, COMP-AN v1.1, COMP-CC v1.6, RH-27, PL-25, CYA-13, registro v1.32 y mapa v1.31.
+
+**Cambios del corte 4 (22/12/2026):** aprobaciones registradas y cierre aplicado; la redacción de VII no cambia. Dos precisiones al aplicar la sección VI: (1) el nuevo 4 de COMP-CI conserva tres reglas aprobadas que COMP-IN no repite (acceso solo a lo asignado, deliberación privada y firma de la mayoría); (2) COMP-CD 7.3 conserva su texto anterior, por condición, para las empresas sin COMP-IN, incluidas las que solo tienen Axia NOMs.
 
 **Cambios del corte 3 (22/12/2026):** el usuario cambió IN-2 al saber que el catálogo del RIT incluye como graves faltas cotidianas: «mejor dejémoslo a que investiga RH pero le avisa a AEXIS para que nos contactemos si requiere ayuda». Sustituye la decisión del corte 2 (AEXIS investigaba siempre), del mismo día. Cambian 3, 5.2 a 5.6, 6.1, 6.2, 7.7, 8.1, 8.2, 8.4, 9.8, 13.2, 15.1, el Anexo 1 y COMP-II. Además, 5.3 prevé qué pasa si los mismos hechos llegan por el canal y por reporte interno (E19, VI.2 g).
 
@@ -8,7 +10,7 @@ Hilo «Unificar procedimiento de investigación» de Axia Compliance · Corte 3 
 
 **Marcas:** [OBL] requisito legal o condición para que la medida valga; [REC] recomendación; [EST] decisión estratégica; [V] verificado el 22/12/2026 en fuente oficial; [S] fuente secundaria; [PV] por verificar.
 
-**Claves propuestas:** COMP-IN (procedimiento), COMP-AE (acta de entrevista), COMP-II (informe de investigación) y COMP-RA (informe anual de causas y mejoras). Ninguna existe hoy en el repositorio. COMP-IA ya es el informe anual del canal.
+**Claves:** COMP-IN (procedimiento), COMP-AE (acta de entrevista), COMP-II (informe de investigación) y COMP-RA (informe anual de causas y mejoras). COMP-IA ya es el informe anual del canal.
 
 ---
 
@@ -161,7 +163,7 @@ Se redactó con A. COMP-PR no cambia ni una palabra: su 7.7 remite a «los linea
 
 ## VI. Estrategia documental (Etapa 5)
 
-### VI.1 Cambios a otros documentos (solo cuando el usuario apruebe COMP-IN)
+### VI.1 Cambios a otros documentos (aplicados el 22/12/2026)
 
 | Documento | Cambio propuesto |
 |---|---|
@@ -551,7 +553,7 @@ Por el Comité: {{COMPLIANCE_RA_FIRMA_COMITE}} · Por la Dirección, fecha de re
 
 ## VIII. Impacto en el sistema
 
-Los nombres son propuestas; se piden a Axia Plataforma cuando el usuario apruebe el texto.
+Los nombres son propuestas, pedidas a Axia Plataforma (PL-25).
 
 | Variable | Nivel | Tipo | Validación | Qué activa |
 |---|---|---|---|---|
@@ -570,7 +572,7 @@ Los nombres son propuestas; se piden a Axia Plataforma cuando el usuario apruebe
 
 ---
 
-## IX. Encargos propuestos (los escribe el Cerebro cuando se apruebe)
+## IX. Encargos (escritos el 22/12/2026: RH-27, PL-25 y CYA-13)
 
 - **Axia RH:** aviso a la Unidad de Atención con la opción de pedir apoyo, persona investigadora y COMP-II en el expediente antes del FD-1; aviso mínimo al Comité; hallazgos VI.2 b y c.
 - **Axia Plataforma:** variables, folios, avisos y solicitudes de apoyo a la Unidad de Atención, acceso solo a los expedientes en que apoya o investiga, lista de pasos y ajuste de usuarios 7.2 (5) (VI.2 a).
@@ -583,10 +585,10 @@ Los nombres son propuestas; se piden a Axia Plataforma cuando el usuario apruebe
 
 | # | Decisión | Opciones | Recomendación | Estado |
 |---|---|---|---|---|
-| IN-1 | ¿La violencia sigue en su protocolo? | **A.** Sí; COMP-IN cubre lo demás · **B.** Un solo documento | **A** (IV.1) | Redactado con A; por confirmar |
+| IN-1 | ¿La violencia sigue en su protocolo? | **A.** Sí; COMP-IN cubre lo demás · **B.** Un solo documento | **A** (IV.1) | **Aprobada con el texto (22/12/2026):** A |
 | IN-2 | ¿Quién investiga los reportes internos, que no llegan por el canal? | **A.** Una persona capacitada que designe RH; si no hay quien pueda, AEXIS · **B.** Siempre AEXIS · **C.** RH, sin designar a nadie | A | **Decidida por el usuario (22/12/2026):** investiga RH y avisa a AEXIS, que se comunica si RH requiere ayuda (A, con aviso). El mismo día había elegido B y la cambió al conocer qué faltas son graves en el RIT |
-| IN-3 | Retroalimentación a la Dirección | Informe anual, más correcciones inmediatas | Anual: con más frecuencia habría menos casos por informe y sería más fácil identificarlos | Idea aceptada («ok», 22/12/2026); detalle por confirmar con el texto |
-| IN-4 | Seguimiento a 30 días en la ruta ordinaria | Sí · No | Sí. En las denuncias del canal lo hace AEXIS | Por confirmar con el texto |
+| IN-3 | Retroalimentación a la Dirección | Informe anual, más correcciones inmediatas | Anual: con más frecuencia habría menos casos por informe y sería más fácil identificarlos | **Aprobada con el texto (22/12/2026)** |
+| IN-4 | Seguimiento a 30 días en la ruta ordinaria | Sí · No | Sí. En las denuncias del canal lo hace AEXIS | **Aprobada con el texto (22/12/2026):** sí |
 
 ---
 
@@ -596,4 +598,4 @@ Los nombres son propuestas; se piden a Axia Plataforma cuando el usuario apruebe
 - Efecto de una incapacidad en el plazo de un mes: no localicé criterio.
 - Contrato de servicios de AEXIS: hoy el texto de COMP-CD solo prevé «verificar los hechos indispensables» en la ruta ordinaria; COMP-IN dice «investigar», agrega un seguimiento, y el apoyo a RH es nuevo. Debe prever lo que señala II.5 y el tratamiento de datos personales de los avisos.
 - Aviso de privacidad para personas trabajadoras: ya prevé investigar incidencias (finalidad j). Confirmar con Axia RH que cubre a testigos.
-- Revisión final del usuario.
+- Especificación para programación.

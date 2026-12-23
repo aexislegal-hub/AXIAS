@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — COMITÉ DE INTEGRIDAD Y DISCIPLINA
 
-**Especificación para programación v1.1** · 22/12/2026 (v1.0, 15/12/2026; pendiente 13.1 resuelto por el usuario el mismo día) · Hilo 2 de Axia Compliance (Comité de Integridad y Disciplina)
+**Especificación para programación v1.2** · 22/12/2026 (v1.1, 22/12/2026; v1.0, 15/12/2026; pendiente 13.1 resuelto por el usuario el mismo día) · Hilo 2 de Axia Compliance (Comité de Integridad y Disciplina)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 2, versión final, 15/12/2026; PR 11 y PR 12). Esta especificación sale de ese modelo y el usuario la **aprobó el 15/12/2026**, con los textos del sistema de 11.2 y sin variante para clientes sin Axia Compliance (13.1). La redactó el hilo 2 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.2 (22/12/2026, Nota de Cerebro; procedimiento de investigación y resolución de faltas, COMP-IN, aprobado por el usuario).** Los apartados 4 a 8 de COMP-CI pasaron a COMP-IN y los 9 a 12 son ahora 5 a 8. Las remisiones de esta especificación a «COMP-CI 4» a «COMP-CI 12» siguen la numeración de la v1.2 de COMP-CI y se leen con la tabla de equivalencias de `modelos/Lineamientos del Comité de Integridad y Disciplina (COMP-CI).md` (v1.3). Las reglas de decisión, recusación, desempate y revisión no cambian. Sí cambia: (a) TXT-CI-NOCONFLICTO cita COMP-IN 6.3; (b) COMP-CI v1.3 y COMP-IN se publican juntos; (c) V-CI-6 bloquea también a quien investiga un reporte interno, solo en ese expediente (COMP-IN 6.2 y 6.3 e). El resto de COMP-IN tendrá su propia especificación; mientras tanto, rige la sección VIII de su corte.
 
 **Cambios de la v1.1 (22/12/2026, Nota de Cerebro; carátula de las políticas, aprobada por el usuario).** Van marcados «(carátula)». COMP-CI lleva carátula, con fecha de vigencia propia (COMPLIANCE_CI_FECHA), distinta de la del Anexo 1 (COMITE_INTEGRACION_FECHA). El Anexo 1 no lleva carátula y su cambio no es una versión nueva de los lineamientos. Reglas y formato: `modelos/Carátula de las políticas.md`. Variables: PL-19.
 
@@ -386,7 +388,7 @@ Los avisos nunca llevan el contenido del expediente (notificaciones 5.1).
 
 | Clave | Texto |
 |---|---|
-| TXT-CI-NOCONFLICTO | «Declaro que no me encuentro en ninguna de las causas de excusa del numeral 4.1 de los lineamientos del Comité respecto de este expediente, y que me excusaré si advierto alguna. Guardaré reserva sobre lo que conozca.» Opciones: «Acepto» · «Tengo causa de excusa» (pide la causa, que va solo a la bitácora) |
+| TXT-CI-NOCONFLICTO | «Declaro que no me encuentro en ninguna de las causas de excusa del numeral 6.3 del procedimiento de investigación y resolución de faltas respecto de este expediente, y que me excusaré si advierto alguna. Guardaré reserva sobre lo que conozca.» Opciones: «Acepto» · «Tengo causa de excusa» (pide la causa, que va solo a la bitácora) |
 | TXT-CI-REVISION-EXTEMPORANEA | «Tu solicitud de revisión llegó después del plazo de 3 días naturales que señala el Reglamento Interior de Trabajo, contado desde el {{FD4_FECHA}}. La medida queda firme. Esto no limita tu derecho a acudir ante la autoridad laboral.» |
 | TXT-CI-REVISION-RECIBIDA | «Recibimos tu solicitud de revisión de la medida del {{FD4_FECHA}}. El Comité resolverá a más tardar el {{fecha límite}}. Mientras tanto, la medida no se toma en cuenta como antecedente.» |
 | Estructura de la resolución de revisión | Folio; fecha de la petición; fecha de la resolución; medida revisada; lo que la persona expuso; sentido (confirma · sustituye por… · revoca); razones; «Esta resolución no puede agravar la medida y no limita tu derecho a acudir ante la autoridad laboral»; firmas de quienes resolvieron; notificación |
