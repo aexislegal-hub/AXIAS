@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — COMITÉ DE INTEGRIDAD Y DISCIPLINA
 
-**Especificación para programación v1.3** · 22/12/2026 (v1.1 y v1.2, 22/12/2026; v1.0, 15/12/2026; pendiente 13.1 resuelto por el usuario el mismo día) · Hilo 2 de Axia Compliance (Comité de Integridad y Disciplina)
+**Especificación para programación v1.4** · 23/12/2026 (v1.1 a v1.3, 22/12/2026; v1.0, 15/12/2026; pendiente 13.1 resuelto por el usuario el mismo día) · Hilo 2 de Axia Compliance (Comité de Integridad y Disciplina)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 2, versión final, 15/12/2026; PR 11 y PR 12). Esta especificación sale de ese modelo y el usuario la **aprobó el 15/12/2026**, con los textos del sistema de 11.2 y sin variante para clientes sin Axia Compliance (13.1). La redactó el hilo 2 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.4 (23/12/2026, Nota de Cerebro; revisión final de COMP-CI v1.4 y COMP-IN v1.3, aprobada por el usuario el 23/12/2026 («Aprobados»; PR 167)).** Van marcados «(v1.4)»: firma del FD-3 cuando no hubo mayoría (2.4, 5.4 y V-CI-15); designación para un solo caso, sin publicarla (2.2, 2.3 y TXT-CI-DESIGNACION-CASO); quién no puede integrar el Comité (V-CI-6); personas sin capacitación previa (V-CI-4 bis); a quién se informa quién escucha el caso (2.4); versión nueva del curso con la numeración vigente (9.3); Anexo 2 (11.1), y casos 29 a 35. Análisis: `cortes/Corte - Revisión final del Comité y de la investigación.md`.
 
 **Cambios de la v1.3 (22/12/2026, Nota de Cerebro; especificación de COMP-IN aprobada por el usuario).** `Procedimiento de investigación y resolución de faltas - Especificación para programación.md` rige lo que COMP-IN agrega al Comité, y sustituye la remisión de la v1.2 a la sección VIII del corte: aviso con tres datos de cada reporte interno, sin acceso al expediente (2.2); revisión del informe que propone archivar una falta grave o muy grave, con al menos dos integrantes habilitados y las exclusiones de 2.3 de esta especificación (2.8); causa y corrección al concluir (2.10), e informe anual COMP-RA (2.11). La asignación, la recusación, la votación y la revisión de faltas leves no cambian.
 
@@ -101,12 +103,13 @@
 | 5 | Revisión de COMP-CI («Revisada») por el Administrador de la Empresa, con su fecha de vigencia y, desde la versión 2, el resumen del cambio (carátula); publicación de COMP-CI y del Anexo 1 a las Personas Trabajadoras activas | Administrador de la Empresa; Sistema | Registro de lectura por persona |
 | 6 | Revisión anual de los lineamientos y la integración | Consultoría AEXIS con el Administrador de la Empresa | `COMPLIANCE_CI_REVISION_FECHA` |
 
-- El paso 4 exige que cada integrante tenga el paso 2; el paso 3 sin cumplir da alerta, no bloqueo (V-CI-4).
+- El paso 4 exige que cada integrante tenga el paso 2; el paso 3 sin cumplir da alerta, no bloqueo (V-CI-4 y V-CI-4 bis).
 - Un integrante solo puede ser asignado a un expediente cuando está **habilitado** (5.1).
 
 ### 2.2 Cambio de integración
 
 - Alta, cese o cambio de titular a suplente: se captura en `COMITE_INTEGRANTES` y genera un **Anexo 1 nuevo** con su `COMITE_INTEGRACION_FECHA`, que firma el representante legal y se publica con registro de lectura. El Anexo anterior se conserva.
+- (v1.4) **Excepción:** los integrantes «Para el caso» no aparecen en el Anexo 1, no generan uno nuevo ni se publican. Publicarlos revelaría que hay un caso contra alguien con mando sobre todo el Comité (COMP-CI 8). Su designación es el documento de 2.3, paso 4.
 - Cese automático: baja de la Persona Trabajadora, fin del contrato del externo, medida firme por falta grave o muy grave del integrante, hechos acreditados en un acta de cierre contra el integrante, o revocación. El sistema pone la fecha de fin y avisa al Administrador de la Empresa.
 - Si los integrantes habilitados bajan del mínimo (5.2), alerta inmediata y alerta crítica a los 10 días naturales (V-CI-2).
 - Los cambios de integración no generan versión ni alerta del RIT (RIT 3.2).
@@ -120,11 +123,12 @@
    - en la revisión de falta leve, quien firmó el FD-4 como jefatura y la persona de RH que lo registró.
 2. Cada integrante asignado acepta la **declaración de no conflicto** (texto TXT-CI-NOCONFLICTO, 11.2) antes de ver el expediente. Si declara causa, queda excusado con la causa en la bitácora y RH asigna a otro el mismo día.
 3. En la ruta del protocolo, la Unidad de Atención conserva la alerta V16 de la especificación del canal (integrante con relación con la persona afectada, que RH no conoce). El integrante señalado por V16 queda excusado sin que se registre el motivo en el expediente de RH.
-4. Si la persona señalada tiene mando sobre todos los integrantes habilitados, el sistema lo detecta por el organigrama, bloquea la asignación y pide a la Empresa designar integrantes para el caso (COMP-CI 4.5): un alta temporal en `COMITE_INTEGRANTES` con carácter «Para el caso» ligada al expediente, con carta y firma del representante legal.
+4. Si la persona señalada tiene mando sobre todos los integrantes habilitados, el sistema lo detecta por el organigrama, bloquea la asignación y pide a la Empresa designar integrantes para el caso (COMP-CI 4.5): un alta temporal en `COMITE_INTEGRANTES` con carácter «Para el caso» ligada al expediente, con carta y firma del representante legal. (v1.4) La designación se imprime con TXT-CI-DESIGNACION-CASO, se guarda solo en ese expediente y termina al concluir el caso. Si la persona señalada es quien representa legalmente a la Empresa, firma el órgano de administración o los socios no involucrados; ella no ve ni recibe tarea alguna de esta designación (COMP-IN 9.4).
 5. Si la persona señalada es integrante del Comité, su estado pasa a «Apartado por caso» mientras el expediente esté abierto (COMP-CI 4.4) y no puede ser asignada a ningún expediente.
 
 ### 2.4 Recusación, audiencia y decisión (ruta ordinaria)
 
+0. **Quién escucha el caso** (v1.4; COMP-IN 9.1). La asignación se hace antes de entregar el FD-1. Al entregarlo, la persona señalada recibe los nombres de los integrantes asignados y el aviso de que puede pedir que alguno no participe. Si cambia uno, se le informa ese día.
 1. **Recusación** (COMP-CI 4.3): RH la registra en 3.2 cuando la persona la presenta por la plataforma, por escrito o al inicio de la audiencia. Campos de `EXP_RECUSACION` (12.3).
    - Causa del 4.1 con hecho verificable: resultado «Aceptada» sin más trámite; sustitución obligatoria antes de continuar.
    - Otra: la resuelven los demás integrantes asignados, con razones. Se imprime en el FD-2 (encargo RH-3).
@@ -132,7 +136,7 @@
 2. **Audiencia** (RIT, art. 81.3): con al menos 2 integrantes asignados sin excusa. Videollamada solo con `EXP_AUDIENCIA_DISTANCIA` = Sí y la conformidad escrita cargada, o si la persona tiene teletrabajo activo.
 3. **Sustitución entre audiencia y resolución** (COMP-CI 5.2): el sustituto marca «Revisé el acta de audiencia y el expediente» y la constancia queda en el expediente.
 4. **Votación** (COMP-CI 5.3): cada integrante registra su voto en la pantalla 3.2 (resultado y medida). Reglas de 5.4.
-5. **FD-3**: lo firman los integrantes de la mayoría; el voto en contra y sus razones quedan en el expediente y no se imprimen (COMP-CI 5.5).
+5. **FD-3**: lo firman los integrantes de la mayoría. (v1.4) Si se aplicó la opción más favorable de 5.4, no hay mayoría y lo firman todos los que votaron. El voto en contra y sus razones quedan en el expediente y no se imprimen (COMP-CI 5.5).
 
 ### 2.5 Ruta del protocolo (`EXP_RUTA_PROTOCOLO` = Sí)
 
@@ -236,7 +240,9 @@ Vigente si la fecha de la última constancia es posterior a hoy − 2 años. Ale
 - 2 votos: si coinciden, hay decisión; si no, **empate**.
 - 3 o más: mayoría simple; sin mayoría, **empate**.
 - Con empate, el sistema pide a RH asignar ese mismo día un integrante habilitado adicional (aplicando 2.3) y fija como **límite del desempate** la menor de: fecha de notificación del FD-3 según el RIT (FD-2 + 5) y LN.
-- Si al límite del desempate no hay decisión, el sistema aplica la **opción más favorable**: entre los votos emitidos, el de menor gravedad en este orden: Sin responsabilidad < Amonestación escrita < Suspensión (menos días primero) < Propuesta de rescisión. El FD-3 imprime la medida resultante y la constancia de la regla queda en el expediente.
+- Si al límite del desempate no hay decisión, el sistema aplica la **opción más favorable**: entre los votos emitidos, el de menor gravedad en este orden: Sin responsabilidad < Amonestación escrita < Suspensión (menos días primero) < Propuesta de rescisión. El FD-3 imprime la medida resultante y la constancia de la regla queda en el expediente. (v1.4) Lo firman todos los que votaron (COMP-CI 4).
+- (v1.4) El voto por «Propuesta de rescisión» incluye la medida que se aplica si la Empresa no rescinde (COMP-IN 10.6). Dos votos por la rescisión con medidas distintas coinciden en la propuesta; en la medida se aplica la menor.
+- (v1.4) Las reglas de esta sección rigen también la ruta del protocolo y la revisión de faltas leves (COMP-IN 11.4 y 12.4).
 
 ### 5.5 Plazos propios del Comité
 
@@ -271,8 +277,9 @@ Vigente si la fecha de la última constancia es posterior a hoy − 2 años. Ale
 | V-CI-2 | Habilitados por debajo del mínimo (5.2) | Alerta; crítica a los 10 días naturales |
 | V-CI-3 | Sin carta COMP-CC vigente | No se habilita (bloqueo para asignar) |
 | V-CI-4 | Sin capacitación vigente | Alerta al integrante, a RH y al Administrador; no bloquea |
+| V-CI-4 bis (v1.4) | Asignar a quien nunca ha recibido la capacitación (COMP-CI 3.2 d) | La lista muestra primero a quienes la tienen. Elegir a alguien sin ella pide el motivo, que queda en el expediente. No bloquea, para no perder la fecha límite |
 | V-CI-5 | Todos los habilitados del mismo sexo | Alerta (buena práctica, COMP-CI 3.3) |
-| V-CI-6 | Persona en `COMPLIANCE_PERSONAS_CONSEJERAS`, `COMPLIANCE_PADRON_SUBCOMITE`, usuario de la Unidad de Atención, o persona investigadora designada en un folio abierto | Bloqueo (COMP-CI 3.4) |
+| V-CI-6 | Persona en `COMPLIANCE_PERSONAS_CONSEJERAS`, `COMPLIANCE_PADRON_SUBCOMITE`, usuario de la Unidad de Atención, persona investigadora designada en un folio abierto o, (v1.4) persona con fila activa en `COMPLIANCE_IN_INVESTIGADORES` | Bloqueo (COMP-CI 3.4) |
 | V-CI-6 bis | Integrante con medida firme grave o muy grave dentro de `MESES_CANCELACION_ANTECEDENTES` | Bloqueo al capturar; cese automático si ocurre después |
 
 ### 6.2 Expediente
@@ -287,7 +294,8 @@ Vigente si la fecha de la última constancia es posterior a hoy − 2 años. Ale
 | V-CI-12 | Revisión: medida sustituta igual o mayor que la del FD-4 | No se ofrece |
 | V-CI-13 | Revisión extemporánea (RIT 4.3, regla b) | Rechazo con TXT-CI-REVISION-EXTEMPORANEA |
 | V-CI-14 | Audiencia por videollamada sin conformidad cargada ni teletrabajo activo | Bloqueo |
-| V-CI-15 | FD-3 firmado por quien no votó con la mayoría | Bloqueo |
+| V-CI-15 | FD-3 firmado por quien no votó con la mayoría, (v1.4) salvo que se haya aplicado la opción más favorable de 5.4: entonces firman todos los que votaron | Bloqueo |
+| V-CI-16 (v1.4) | Integrante «Para el caso» en un Anexo 1, en su publicación o en un aviso al personal | No se incluye |
 
 ---
 
@@ -351,8 +359,8 @@ Los avisos nunca llevan el contenido del expediente (notificaciones 5.1).
 - Curso «Comité de Integridad y Disciplina»: antes de actuar y cada 2 años; preguntas de comprobación del corte, VII.4.
 - Entrega por persona la fecha de la última constancia.
 - **Nota de Cerebro (19/12/2026, encargo de Axia CYA del 19/12/2026; corte `axia-compliance/cortes/Corte - Encargo de Axia CYA sobre el catálogo de capacitaciones.md`):**
-  - **Versión nueva del curso (CA1).** En cada versión de COMP-CI el sistema guarda COMPLIANCE_CI_APARTADOS_CAMBIADOS. El curso se repite en versión nueva solo si cambian los apartados 2 o 4 a 10 de COMP-CI, o los numerales 7.5, 7.6 o 7.7 de COMP-PR (COMPLIANCE_PR_APARTADOS_CAMBIADOS).
-  - **Eventos hacia Axia CYA (CA2).** «Designación en una función de Compliance» (COMPLIANCE_EVENTO_FUNCION_INICIO; nombres registrados por Axia Plataforma el 19/12/2026) y «Fin de una función de Compliance» (COMPLIANCE_EVENTO_FUNCION_FIN) (persona, fecha y función «integrante del Comité») al agregar o quitar a una persona de `COMITE_INTEGRANTES`.
+  - **Versión nueva del curso (CA1).** En cada versión de COMP-CI el sistema guarda COMPLIANCE_CI_APARTADOS_CAMBIADOS. El curso se repite en versión nueva solo si cambian los apartados 2 o 4 a 6 de COMP-CI; (v1.4) los apartados 6 o 9 a 12 de COMP-IN (COMPLIANCE_IN_APARTADOS_CAMBIADOS), que sustituyeron a los 4 a 8 de COMP-CI; o los numerales 7.5, 7.6 o 7.7 de COMP-PR (COMPLIANCE_PR_APARTADOS_CAMBIADOS).
+  - **Eventos hacia Axia CYA (CA2).** «Designación en una función de Compliance» (COMPLIANCE_EVENTO_FUNCION_INICIO; nombres registrados por Axia Plataforma el 19/12/2026) y «Fin de una función de Compliance» (COMPLIANCE_EVENTO_FUNCION_FIN) (persona, fecha y función «integrante del Comité») al agregar o quitar a una persona de `COMITE_INTEGRANTES`. (v1.4) Con carácter «Para el caso», el evento no lleva el expediente ni ese carácter.
   - Lectura de constancias (CA6): Axia CYA entrega por persona y POLCAP_ID POLCAP_ULTIMA_CONSTANCIA, POLCAP_VIGENCIA_ESTADO y la versión del curso (POLCAP v1.0, 1.6). Donde esta especificación usa «la fecha de la última constancia» para habilitar, advertir o calcular un indicador, se lee POLCAP_VIGENCIA_ESTADO: Vigente o Por vencer = con capacitación; Vencida o sin registro = sin capacitación. Sin Axia CYA, vale la fecha que capture la Empresa con evidencia cargada.
 
 ### 9.4 Axia Plataforma (encargos PL-1 a PL-4)
@@ -383,6 +391,8 @@ Los avisos nunca llevan el contenido del expediente (notificaciones 5.1).
 |---|---|---|---|---|---|---|
 | COMP-CI | Lineamientos del Comité | `modelos/Lineamientos del Comité de Integridad y Disciplina (COMP-CI).md` | Sistema, por empresa y versión | Registro de lectura de cada Persona Trabajadora | No; versión | Mientras esté vigente y `ANIOS_CONSERVACION_DISCIPLINARIOS` años más |
 | COMP-CI, Anexo 1 | Integración del Comité | Mismo modelo | Sistema, en cada cambio de integración | Firma del representante legal; registro de lectura | COMP-CI | Igual |
+| COMP-CI, Anexo 2 (v1.4) | Documentos de referencia | Mismo modelo; `modelos/Carátula de las políticas.md`, sección 4 | Sistema, con COMP-CI | Ninguna; su cambio no pide lectura nueva | COMP-CI | Igual |
+| (v1.4) | Designación para un solo caso | TXT-CI-DESIGNACION-CASO | Sistema, por expediente | Firma de quien designa; no se publica | `EXP_FOLIO` | La del expediente disciplinario |
 | COMP-CC | Carta compromiso, carácter «Integrante del Comité» | `modelos/Carta compromiso (COMP-CC).md` | Sistema, por persona y versión del texto | Como en el canal | COMP-CC | Mientras sea integrante y `ANIOS_CONSERVACION_DISCIPLINARIOS` años más |
 | (Axia RH) | Resolución de la revisión de falta leve | Estructura de 11.2 (encargo RH-2) | RH, por expediente | Integrantes que resolvieron; notificación a la persona | `EXP_FOLIO` | La del expediente disciplinario |
 
@@ -393,6 +403,7 @@ Los avisos nunca llevan el contenido del expediente (notificaciones 5.1).
 | TXT-CI-NOCONFLICTO | «Declaro que no me encuentro en ninguna de las causas de excusa del numeral 6.3 del procedimiento de investigación y resolución de faltas respecto de este expediente, y que me excusaré si advierto alguna. Guardaré reserva sobre lo que conozca.» Opciones: «Acepto» · «Tengo causa de excusa» (pide la causa, que va solo a la bitácora) |
 | TXT-CI-REVISION-EXTEMPORANEA | «Tu solicitud de revisión llegó después del plazo de 3 días naturales que señala el Reglamento Interior de Trabajo, contado desde el {{FD4_FECHA}}. La medida queda firme. Esto no limita tu derecho a acudir ante la autoridad laboral.» |
 | TXT-CI-REVISION-RECIBIDA | «Recibimos tu solicitud de revisión de la medida del {{FD4_FECHA}}. El Comité resolverá a más tardar el {{fecha límite}}. Mientras tanto, la medida no se toma en cuenta como antecedente.» |
+| TXT-CI-DESIGNACION-CASO (v1.4) | «{{PATRON_RAZON_SOCIAL}} designa a las personas siguientes como integrantes del Comité de Integridad y Disciplina, solo para el expediente {{EXP_FOLIO}}, porque quienes lo integran dependen de la persona señalada. Ninguna de las personas designadas depende de ella. Su encargo termina cuando concluya el caso. Esta designación queda en el expediente y no se publica.» Tabla: nombre; puesto o carácter externo. Fecha y firma de quien designa |
 | Estructura de la resolución de revisión | Folio; fecha de la petición; fecha de la resolución; medida revisada; lo que la persona expuso; sentido (confirma · sustituye por… · revoca); razones; «Esta resolución no puede agravar la medida y no limita tu derecho a acudir ante la autoridad laboral»; firmas de quienes resolvieron; notificación |
 
 ---
@@ -416,7 +427,7 @@ PATRON_RAZON_SOCIAL, PLANTILLA_NUM, LINEA_ESTADO, CANAL_DENUNCIAS_PLATAFORMA, ME
 | COMITE_INTEGRACION_FECHA | Configuración propia (empresa), derivada | Fecha | Fecha del último Anexo 1 firmado | Axia Plataforma (PL-4) |
 | COMPLIANCE_CI_VERSION | Configuración propia (empresa) | Texto | Versión publicada de COMP-CI | Axia Plataforma |
 | COMPLIANCE_CI_REVISION_FECHA | Configuración propia (empresa) | Fecha | ≤ hoy | Axia Plataforma |
-| EXP_COMITE_DECLARACIONES | Evento (expediente) | Lista: integrante, fecha y hora, resultado (Sin causa · Con causa) | Una por integrante asignado | Axia RH (RH-5) |
+| EXP_COMITE_DECLARACIONES | Evento (expediente) | Lista: integrante, fecha y hora, resultado (Sin causa · Con causa) | Una por integrante asignado. (v1.4) Agrega el motivo de V-CI-4 bis | Axia RH (RH-5; RH-39) |
 | EXP_RECUSACION | Evento (expediente) | Lista: integrante, causa, hecho, resultado (Aceptada · Rechazada), razones, sustituto | Sustituto obligatorio si Aceptada | Axia RH (RH-3) |
 | EXP_COMITE_VOTOS | Evento (expediente) | Lista: integrante, resultado, medida, razones del voto en contra | No se imprime | Axia RH (RH-3) |
 | EXP_AUDIENCIA_DISTANCIA | Evento (expediente) | Sí/No con documento de conformidad | V-CI-14 | Axia RH (RH-3) |
@@ -488,6 +499,13 @@ Ya escritos el 15/12/2026 (RH-1 a RH-5, PL-1 a PL-4, CYA-1). Nuevos:
 | 26 | `PLANTILLA_NUM` pasa de 14 a 15 | Aviso para generar versión nueva de COMP-CI; mínimo de 5.2 cambia a 3 y 2 |
 | 27 | Anexo 1 publicado | Imprime nombre, puesto o carácter, titular o suplente y fecha de designación; no imprime sexo, correo ni capacitación |
 | 28 | Aclaración al canal en un expediente de origen canal, ruta ordinaria | Llega a la Unidad de Atención por el enlace; respuesta sin identidades |
+| 29 (v1.4) | Empate de 11 y 12 sin tercer integrante | FD-3 con la opción más favorable, firmado por los dos que votaron |
+| 30 (v1.4) | Designación «Para el caso» del 7 | TXT-CI-DESIGNACION-CASO en el expediente; el Anexo 1 no cambia y nadie más recibe aviso |
+| 31 (v1.4) | Se captura como integrante a quien está en `COMPLIANCE_IN_INVESTIGADORES` | Bloqueo V-CI-6 |
+| 32 (v1.4) | RH asigna a un integrante nunca capacitado, con otro capacitado disponible | Pide el motivo y continúa |
+| 33 (v1.4) | Se entrega el FD-1 | La persona recibe los nombres de quienes la escucharán |
+| 34 (v1.4) | Dos votos por la rescisión; medidas si no se rescinde: suspensión de 6 y de 8 días | Propuesta de rescisión, con suspensión de 6 días |
+| 35 (v1.4) | Versión de COMP-CI con cambio solo en el Anexo 2 | Sin lectura nueva ni curso nuevo |
 
 ---
 
@@ -505,3 +523,5 @@ Ya escritos el 15/12/2026 (RH-1 a RH-5, PL-1 a PL-4, CYA-1). Nuevos:
 | EXP_AUDIENCIA_DISTANCIA | Evento (expediente) | Sí/No | V-CI-14 | Ninguno impreso |
 | FD3_RAZONES_MEDIDA | Evento (expediente) | Texto | V-CI-11 | FD-3, punto 4 |
 | EXP_REVISION_* | Evento (expediente) | Varios | 5.5, 5.6, V-CI-12, V-CI-13 | Resolución de la revisión |
+
+(v1.4) Sin variables nuevas de esta línea. `EXP_COMITE_DECLARACIONES` agrega el motivo de V-CI-4 bis; el carácter «Para el caso» de `COMITE_INTEGRANTES` activa TXT-CI-DESIGNACION-CASO y excluye del Anexo 1. Encargos RH-39, PL-40 y CYA-24.
