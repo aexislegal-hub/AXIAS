@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE VEHÍCULOS
 
-**Especificación para programación v1.1** · 22/12/2026 (v1.0 del mismo día) · Hilo 11 de Axia Compliance (políticas organizacionales)
+**Especificación para programación v1.2** · 23/12/2026 (v1.1 y v1.0, 22/12/2026) · Hilo 11 de Axia Compliance (políticas organizacionales)
 
 **Estado.** Aprobada por el usuario el 22/12/2026, con los puntos EV1 a EV4 (sección 13) y los textos de la sección 11, todos con la recomendación. Sale de los cuatro documentos aprobados en revisión final (COMP-VH, COMP-VR, COMP-VL y COMP-VG v1.0; PR 129) y del corte 6. Los ajustes de EV1 y EV2 ya están en `modelos/`: COMP-VH, COMP-VR y COMP-VL v1.1; COMP-VG sigue en v1.0. La redactó el hilo 11 y la integró ese mismo día con autorización del Cerebro (PR 143).
+
+**Cambios de la v1.2 (23/12/2026, Nota de Cerebro; encargo de Axia CYA del mismo día).** Van marcados «(v1.2)». Eventos hacia Axia CYA por rol, repetición de la guía para jefaturas y apartados de la versión corta (5.2 y 9.3). Ningún texto impreso ni del sistema cambia.
 
 **Cambios de la v1.1 (22/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-22 y RH-29).** Van marcados «(v1.1)». (1) El usuario aprobó el aviso de privacidad ajustado: COMPLIANCE_VH_GPS ya puede ser Sí, con activación por persona (1.3, 2.10, V2, V12, 15.2 y casos 4 y 42). (2) El daño de un vehículo sin asignación fija admite descuento solo con reconocimiento y acuerdo firmado (9.1, 15.3 y casos 18 y 43). Ningún texto impreso ni del sistema cambia.
 
@@ -300,7 +302,7 @@ COMPLIANCE_VH_HABILITADA(persona, fecha) = Sí si se cumple todo:
 1. rol «Conduce» y relación vigente;
 2. licencia vigente ese día (vale el día de su vencimiento) y sin reporte de extravío, suspensión o cancelación;
 3. firma vigente (5.1);
-4. capacitación: POLCAP_VIGENCIA_ESTADO Vigente o Por vencer. Cuando una versión nueva cambia los apartados 2 a 7, el curso nuevo sigue la misma regla de la firma nueva.
+4. capacitación: POLCAP_VIGENCIA_ESTADO Vigente o Por vencer. Cuando una versión nueva cambia los apartados 2 a 7 (en la versión corta, 2 a 4; v1.2), el curso nuevo sigue la misma regla de la firma nueva.
 
 Para entregar un vehículo hoy se agrega: sin ausencia registrada y COMPLIANCE_PF_RETIRO_VIGENTE = No (Axia Compliance, fatiga: Sí desde el aviso hasta su hora de regreso y, sin ella, hasta el inicio de su siguiente jornada). En ambos casos la pantalla solo dice «Hoy no puede recibir un vehículo», sin motivo.
 
@@ -472,6 +474,10 @@ Alertas a RH a los 10 y 20 días naturales de la fecha base. Al abrirse un exped
 - Curso para rol «Conduce»: antes de conducir por primera vez y en cada versión que cambie los apartados 2 a 7. Guía breve para «Asigna o programa».
 - Disparador: asignar COMPLIANCE_VH_ROL. Lee POLCAP_VIGENCIA_ESTADO.
 - Con la versión corta, el curso aplica a quienes tienen autorizado su vehículo; se omiten el checklist y el aviso de fallas.
+- **(v1.2) Nota de Cerebro (23/12/2026; `axia-compliance/cortes/Corte - Encargo de Axia CYA del 23-12-2026 (preguntas y eventos).md`, CB1 a CB3):**
+  - **Eventos.** Al marcar COMPLIANCE_VH_ROL se publica COMPLIANCE_EVENTO_FUNCION_INICIO (persona, fecha y función «conduce» o «asigna o programa vehículos»), uno por cada rol. Al terminar el rol se publica COMPLIANCE_EVENTO_FUNCION_FIN. La solicitud de vehículo propio (2.9) también publica el inicio; si se niega y la persona no conduce otro vehículo, se termina el rol y se publica el fin.
+  - **Repetición.** Curso (VH-1): versión completa, 2 a 7; versión corta, 2, 3 o 4. Guía para quien asigna o programa (VH-2): versión completa, 2, 4, 5, 10 o 12; versión corta, 2, 3 o 5. COMPLIANCE_VH_APARTADOS_CAMBIADOS guarda la clave del apartado en el modelo, no el número impreso. Pasar de una versión a la otra cuenta como cambio de todos los apartados.
+  - **Preguntas de comprobación** del curso: en el corte.
 
 ### 9.4 Axia NOMs
 - Lectura: política publicada, porcentaje de capacitación y conteo de accidentes por centro, sin personas, para el diagnóstico de la NOM-030.

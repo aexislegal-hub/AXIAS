@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — PROCEDIMIENTO DE INVESTIGACIÓN Y RESOLUCIÓN DE FALTAS
 
-**Especificación para programación v1.3** · 23/12/2026 (v1.2, 23/12/2026; v1.1 y v1.0, 22/12/2026) · Hilo «Unificar procedimiento de investigación» de Axia Compliance
+**Especificación para programación v1.3.1** · 23/12/2026 (v1.3 y v1.2, 23/12/2026; v1.1 y v1.0, 22/12/2026) · Hilo «Unificar procedimiento de investigación» de Axia Compliance
 
 **Estado.** El modelo maestro está aprobado en revisión final (COMP-IN, COMP-AE, COMP-II y COMP-RA v1.0, 22/12/2026; PR 137). El usuario aprobó esta especificación el 22/12/2026 («Apruebo y fusiona»), con los puntos propios EN1 a EN5 (sección 13), los textos del sistema (11.2) y la tabla de marcas (11.3), todos con la recomendación. Lo demás aplica decisiones ya tomadas (IN-1 a IN-4, carátula, regla común de cambios del cliente). La redactó el hilo y se integró en `especificaciones/` con autorización del Cerebro (PR 146).
+
+**Cambios de la v1.3.1 (23/12/2026, Nota de Cerebro; encargo de Axia CYA del 23/12/2026):** nota en 9.3 sobre los avisos del padrón de investigación y la vigencia del curso. COMP-IN no cambia. Análisis: `cortes/Corte - Encargo de Axia CYA del 23-12-2026 (preguntas y eventos).md`.
 
 **Cambios de la v1.3 (23/12/2026, Nota de Cerebro; revisión final de COMP-IN v1.3 y COMP-CI v1.4, aprobada por el usuario el 23/12/2026 («Aprobados»; PR 167)).** Van marcados «(v1.3)»: cuándo toma un caso la Unidad de Atención, que el texto ya no explica (2.5); casos sobre Recursos Humanos (2.5.5 y V25); posible delito (2.6); falta leve con reincidencia y archivo con medida provisional (2.8 y 2.9); audiencia, propuesta de rescisión y medida si la Empresa no rescinde (2.8 bis, V26 a V28); tabla de marcas (11.3); Anexo 3 (11.1), y casos 43 a 53. Ningún numeral de COMP-IN se renumera. Análisis: `cortes/Corte - Revisión final del Comité y de la investigación.md`.
 
@@ -460,6 +462,8 @@ Los avisos por correo o mensaje solo dicen que hay un pendiente en la plataforma
 
 ### 9.3 Axia CYA (CYA-13)
 Lee POLCAP_VIGENCIA_ESTADO del curso de personas investigadoras: Vigente o Por vencer habilitan; Vencida o sin registro excluyen. Sin Axia CYA, RH carga la constancia. Recibe COMPLIANCE_IN_APARTADOS_CAMBIADOS para saber si repite un curso.
+
+**Nota de Cerebro (23/12/2026, encargo de Axia CYA).** (a) Al dar de alta o de baja a una persona en COMPLIANCE_IN_INVESTIGADORES se publica COMPLIANCE_EVENTO_FUNCION_INICIO o _FIN con la función «padrón de investigación». La exclusión en un caso concreto (5.3), una constancia vencida y la designación nunca se publican. (b) El curso IN-1 vence a los 12 meses (decisión del usuario, 23/12/2026). (c) La vigencia se revisa al designar; si vence durante la investigación, la persona la termina. (d) El curso para jefaturas (IN-2) se repite si cambian los apartados 2, 4 o 5.
 
 ### 9.4 Axia NOMs
 Ninguna.
