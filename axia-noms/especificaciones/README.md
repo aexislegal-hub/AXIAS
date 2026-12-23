@@ -17,4 +17,6 @@ La especificación manda sobre los documentos de diseño en el detalle. Los anex
 
 Anexos de textos: `anexos/nom-035/`, `anexos/nom-030/`, `anexos/nom-019/`, `anexos/nom-017/` y `anexos/nom-037/` (cada carpeta trae su lista y su estado).
 
+**Diagramas:** `anexos/diagramas/` (NOM017-PU, NOM030-RI y NOM037-PT). Son HTML que el generador coloca como anexo; traen marcas [SI …] que se resuelven al generar. Los usan los documentos con pasos y responsables; las políticas, los programas y los procedimientos llevan además su tabla de documentos de referencia (23/12/2026, por revisar por el usuario (23/12/2026)).
+
 Los archivos conservan el nombre de su documento del proyecto. Una versión nueva sustituye a la anterior en el mismo archivo; la versión vigente se anota aquí y la anterior queda en el historial del repositorio, con el commit indicado.

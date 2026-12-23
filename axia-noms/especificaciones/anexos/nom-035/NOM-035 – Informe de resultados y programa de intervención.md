@@ -130,6 +130,24 @@ La IA adapta la redacción a la actividad del centro, pero no agrega acciones fu
 
 **Evaluaciones específicas.** Si el nivel es muy alto, el programa incluye las evaluaciones específicas. Su parte clínica la hace un profesional de la salud; si la Empresa no lo tiene, se canaliza (decisión previa).
 
+> **Nota de Cerebro (23/12/2026, diagrama y documentos de referencia; decisión DR-1 del usuario).** El programa lleva al final, después de la firma de adopción, un anexo de documentos de referencia. No lleva diagrama: es una lista de acciones con fechas y responsables. Los renglones condicionados se imprimen solo si el programa incluye la acción del catálogo que los usa; el anexo no agrega acciones y no lo redacta la IA. Con el título «Acciones recomendadas», «este programa» cambia a «este documento». El informe 7.7 no lo lleva, porque es un informe de resultados. Los bloques 1 a 8 no cambian. Regla común: `axia-compliance/modelos/Carátula de las políticas.md`, sección 4. Los anexos entran con la siguiente versión del documento; por sí solos no obligan a emitir de nuevo uno ya firmado.
+
+#### Anexo. Documentos de referencia
+
+Se consultan en su texto vigente. Actualizar esta lista no modifica este programa.
+
+| Documento | Para qué se usa y dónde |
+|---|---|
+| **Leyes y normas** | |
+| NOM-035-STPS-2018, Factores de riesgo psicosocial en el trabajo-Identificación, análisis y prevención (DOF 23/10/2018) | Todo el programa; el fundamento de cada acción está en la tabla de acciones |
+| [SI el programa lleva D11 o D14]Ley Federal del Trabajo (DOF 01/04/1970) | Límites de la jornada o desconexión en el teletrabajo (tabla de acciones)[FIN SI] |
+| [SI el programa lleva D01]NOM-030-STPS-2009, Servicios preventivos de seguridad y salud en el trabajo-Funciones y actividades (DOF 22/12/2009) | Condiciones del ambiente de trabajo (tabla de acciones)[FIN SI] |
+| **Documentos de la Empresa** | |
+| Informe de resultados de la evaluación | Alcance y dominios que atienden las acciones (alcance y tabla de acciones) |
+| Política de prevención de riesgos psicosociales | Revisión, aplicación y difusión (tabla de acciones) |
+| [SI el programa lleva D29 y CANAL_DENUNCIAS_PLATAFORMA = Sí]Procedimiento del canal de denuncias | Mecanismo de quejas (tabla de acciones)[FIN SI] |
+| [SI el programa lleva D01]Diagnóstico de seguridad y salud en el trabajo | Condiciones del ambiente de trabajo (tabla de acciones)[FIN SI] |
+
 ## 3. Lineamientos para la IA
 
 La IA redacta borradores; nunca emite. AEXIS revisa, corrige y aprueba cada texto antes de que salga, y el sistema guarda el borrador original junto a la versión final (NOM035\_IA\_BORRADOR).

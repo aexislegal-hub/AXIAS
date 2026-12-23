@@ -58,7 +58,29 @@ ______________________________          ______________________________
 Elabora: Responsable de seguridad             Aprueba por {{PATRON_RAZON_SOCIAL}}
 y salud en el trabajo
 
-**Anexo. Personas que ocupan hoy los puestos de los puntos 3 b) y 3 c)** (lo genera el sistema): puesto · nombre · contacto.
+**Anexo 1. Personas que ocupan hoy los puestos de los puntos 3 b) y 3 c)** (lo genera el sistema): puesto · nombre · contacto.
+
+#### Anexo 2. Diagrama del procedimiento
+
+Resume este procedimiento. Los números entre paréntesis remiten a sus numerales. Si difiere del texto, rige el texto.
+
+[Diagrama: `../diagramas/NOM030-RI.html`]
+
+#### Anexo 3. Documentos de referencia
+
+Se consultan en su texto vigente. Actualizar esta lista no modifica este procedimiento.
+
+| Documento | Para qué se usa y dónde |
+|---|---|
+| **Leyes y normas** | |
+| NOM-030-STPS-2009, Servicios preventivos de seguridad y salud en el trabajo-Funciones y actividades (DOF 22/12/2009) | Mecanismos de respuesta inmediata (1, 3, 4) |
+| Reglamento Federal de Seguridad y Salud en el Trabajo (DOF 13/11/2014) | Aviso inmediato de las condiciones inseguras (4 a) |
+| **Documentos de la Empresa** | |
+| Plan de atención a emergencias y directorio de emergencia del centro | Riesgo que se convierte en emergencia (4 c) |
+| Programa de seguridad y salud en el trabajo | Acción correctiva (4 f) |
+| Procedimiento de aviso de accidente de trabajo | Accidentes (5) |
+
+> **Nota de Cerebro (23/12/2026, diagrama y documentos de referencia; decisión DR-1 del usuario).** Se agregan el Anexo 2 (diagrama) y el Anexo 3 (documentos de referencia); el anexo de personas pasa a llamarse Anexo 1. La frase sobre la comisión se imprime en el diagrama solo con CSH_CONSTITUIDA, igual que el 4 g). Los puntos 1 a 7 no cambian. El informe (IA) y el comunicado (CO-2) no llevan anexos. Regla común: `axia-compliance/modelos/Carátula de las políticas.md`, sección 4. Los anexos entran con la siguiente versión del documento; por sí solos no obligan a emitir de nuevo uno ya firmado.
 
 **Notas**
 1. El punto 6 es buena práctica, no obligación de la NOM. Si no hay garantía de que reportar no trae represalias, el mecanismo de 5.3 no funciona: nadie avisa.

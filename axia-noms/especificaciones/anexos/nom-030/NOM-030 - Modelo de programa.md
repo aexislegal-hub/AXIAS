@@ -121,6 +121,27 @@ y salud en el trabajo
 | {{CSH_INTEGRANTE_NOMBRE}} | {{CSH_INTEGRANTE_REPRESENTACION}} | {{CSH_ACUSE_FECHA}} | {{CSH_ACUSE_OBSERVA}} |
 [FIN SI]
 
+#### Anexo. Documentos de referencia
+
+Se consultan en su texto vigente. Actualizar esta lista no modifica este programa.
+
+| Documento | Para qué se usa y dónde |
+|---|---|
+| **Leyes y normas** | |
+| NOM-030-STPS-2009, Servicios preventivos de seguridad y salud en el trabajo-Funciones y actividades (DOF 22/12/2009) | Contenido, actualización, procedimientos y seguimiento del programa (1 a 4, [SI NOM035_PROGRAMA_VIGENTE]6[FIN SI][SI NO NOM035_PROGRAMA_VIGENTE]5[FIN SI] y [SI NOM035_PROGRAMA_VIGENTE]7[FIN SI][SI NO NOM035_PROGRAMA_VIGENTE]6[FIN SI]) |
+| Reglamento Federal de Seguridad y Salud en el Trabajo (DOF 13/11/2014) | Obligación de contar con el programa (1) |
+| [SI NOM035_PROGRAMA_VIGENTE]NOM-035-STPS-2018, Factores de riesgo psicosocial en el trabajo-Identificación, análisis y prevención (DOF 23/10/2018) | Factores de riesgo psicosocial (5)[FIN SI] |
+| **Documentos de la Empresa** | |
+| Diagnóstico de seguridad y salud en el trabajo | Aspectos que atienden las acciones (1, 2) |
+| Plan de atención a emergencias | Actuación ante cada emergencia (4) |
+| Procedimiento de respuesta inmediata ante riesgo grave e inminente | Riesgos graves e inminentes (4) |
+| [SI COMPLIANCE_POLITICA_ADICCIONES]Política de exámenes médicos y de prevención del consumo de alcohol y drogas | Prevención de las adicciones (3)[FIN SI] |
+| [SI NOM035_PROGRAMA_VIGENTE]Programa de intervención de factores de riesgo psicosocial | Acciones que forman parte de este programa por remisión (5)[FIN SI] |
+
+La fuente de cada acción de salud y de emergencia está en la columna «Fuente» de los apartados 3 y 4.
+
+> **Nota de Cerebro (23/12/2026, diagrama y documentos de referencia; decisión DR-1 del usuario).** Se agrega un anexo de documentos de referencia, después de las firmas y de la recepción por la comisión. No lleva diagrama: es un programa con acciones y fechas, no un procedimiento. El anexo no cuenta como acción ni sustituye las columnas que pide el capítulo 7 de la norma. Los apartados no cambian. Regla común: `axia-compliance/modelos/Carátula de las políticas.md`, sección 4. Los anexos entran con la siguiente versión del documento; por sí solos no obligan a emitir de nuevo uno ya firmado.
+
 ---
 
 ## 4. Notas de redacción

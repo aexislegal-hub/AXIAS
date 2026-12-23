@@ -42,6 +42,8 @@ Si la v1.1 ya está cargada, basta aplicar esta tabla. Lo que la corrida 2 (secc
 
 > **Nota de Cerebro (23/12/2026; encargo de Axia Compliance del 22/12/2026 sobre prevención de la fatiga).** (1) Las propuestas de la comisión sobre pausas y rotación de tareas se registran como cualquier otra medida (CSH_MEDIDA) y la Empresa las contesta con CSH-9. No hay otro registro: esa respuesta es también la que pide la política de prevención de la fatiga (COMP-PF, 8.4). Si la medida se acepta, la NOM-030 propone actualizar su bloque de tareas de riesgo (NOM-030 v1.3, 3.5). (2) Cuando Recursos Humanos revisa si la fatiga influyó en un accidente, la comisión recibe solo la conclusión y las correcciones. Nunca recibe los avisos de fatiga de una persona. La investigación de la comisión (CSH-6) no cambia. La especificación sigue en v1.2.
 
+> **Nota de Cerebro (23/12/2026; diagrama y documentos de referencia; por revisar por el usuario (23/12/2026)).** Ningún documento de este módulo los lleva: todos son actas, nombramientos, constancias, calendarios, avisos o respuestas. Regla común: `axia-compliance/modelos/Carátula de las políticas.md`, sección 4 (decisión DR-1 del usuario, 23/12/2026).
+
 ## 0. Convenciones
 
 - Nombres de variables canónicos del diccionario único. Los textos usan `{{VARIABLE}}` y `[SI …] … [FIN SI]`; las marcas nunca se imprimen.
