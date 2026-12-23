@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE TRABAJO FLEXIBLE
 
-**Especificación para programación v1.2** · 23/12/2026 (v1.1 del mismo día; v1.0, 22/12/2026) · Hilo «Especificar política de trabajo flexible para programación» de Axia Compliance
+**Especificación para programación v1.3** · 23/12/2026 (v1.2 y v1.1 del mismo día; v1.0, 22/12/2026) · Hilo «Especificar política de trabajo flexible para programación» de Axia Compliance
 
 **Estado.** Aprobada por el usuario el 22/12/2026 («si»), con ET1 a ET3 (sección 13), los textos y preguntas de 11.2 y la tabla de marcas de 11.3. Sale de los modelos `modelos/Política de trabajo flexible (COMP-TF).md` y `modelos/Solicitud y acuerdo de horario flexible (COMP-TS).md`, cuya v1.0.1 incorpora ET1 y ET3. Las decisiones TF1 a TF3, H1, H2, H4 a H6 y EP1 a EP4 solo se aplican aquí. La redactó el hilo y la integró en `especificaciones/` con autorización del Cerebro (PR 150). Sustituye al Anexo A de la especificación de COMP-HJ v1.3, que se eliminó.
+
+**Cambios de la v1.3 (23/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-33 a RH-36 y encargo de Axia NOMs del mismo día).** Van marcados «(v1.3)». (1) Qué hace el sistema con cada respuesta a «¿Ya se consultó?», que ahora preguntan los módulos 9 y 5 (2.2, 9.1 y 12.2). (2) La jefatura recibe los mismos avisos por todo horario que no decidió, sea flexible o temporal; texto del sistema nuevo, TXT-TF-JEFATURA-FIN (2.6, 3.3, 7 y 11.2). (3) Evidencia para la NOM-035 (9.3). Casos 46 a 49. Ningún texto impreso cambia.
 
 **Cambios de la v1.2 (23/12/2026, Nota de Cerebro; encargo de Axia CYA del mismo día).** El curso para jefaturas es una fila propia del catálogo, TF-1 (9.2). Las reglas no cambian.
 
@@ -86,7 +88,7 @@ COMP-TF se genera para toda Empresa (TF1); no tiene interruptor propio. Cuenta p
 | Registro de políticas y acuses | Axia RH (RH-26 c) | El tablero calcula las firmas por su cuenta |
 | Acta 6.13 o constancia del sindicato | Axia RH (RH-26 f) | La Empresa carga su propia acta y captura la fecha |
 | Solicitud de permiso desde un aviso | Permisos v2.1, 3.5 | RH registra el permiso a mano. El aviso queda igual |
-| Capa «horario flexible» y «horario temporal» | Módulo 9 v1.6, 3.1, punto 10, con PRENOMINA_MODO = Conectado | En modo Solo archivo, RH recibe la lista de horarios vigentes del periodo antes de validar la prenómina. Mientras la capa no se programe, los retardos de esas personas quedan en «Revisión de RH» y no cuentan para las conductas 1 y 22 |
+| Capa «horario flexible» y «horario temporal» | Módulo 9 v1.8, 3.1, punto 10, con PRENOMINA_MODO = Conectado (v1.3) | En modo Solo archivo, RH recibe la lista de horarios vigentes del periodo antes de validar la prenómina. Mientras la capa no se programe, los retardos de esas personas quedan en «Revisión de RH» y no cuentan para las conductas 1 y 22 |
 | Firma con varios firmantes | Axia Plataforma | COMP-TS, parte C, se firma en papel y se carga escaneada |
 | Marca de conflicto entre persona y jefatura (EP1) | Axia Plataforma, canal | Solo la casilla de la persona |
 | Generador por numeral, con clave y marca | Axia Plataforma (PL-22) | Solo opciones |
@@ -131,7 +133,15 @@ COMP-TF se genera para toda Empresa (TF1); no tiene interruptor propio. Cuenta p
 - **Urgente:** se aplica primero. El sistema abre la opinión el mismo día y la jefatura debe escuchar dentro de los 3 días hábiles siguientes. Después decide y corrige lo que sea posible. Pide explicar la urgencia.
 - **Por reforma de la Ley:** no pide opinión. Se informa a las personas y queda registrado.
 - **Rol del periodo (ET1).** Se consultan las reglas del rol: turnos, orden de rotación, descansos y personal por turno. Publicar el rol de cada semana con reglas ya consultadas no abre otra consulta.
-- **Aviso al cambiar horarios.** Al importar un ROL_PERIODO con un turno que el área no usó en los 60 días anteriores, o al cambiar la JORNADA_ID de dos o más personas de un área en 30 días, el sistema pregunta: «¿Ya se consultó?», con cuatro respuestas: Sí, y elige la consulta · Es urgente · Sigue las mismas reglas · Es por una reforma. **Avisa, no bloquea.**
+- **Aviso al cambiar horarios.** Al importar un ROL_PERIODO con un turno que el área no usó en los 60 días anteriores, o al cambiar la JORNADA_ID de dos o más personas de un área en 30 días, el sistema pregunta: «¿Ya se consultó?», con cuatro respuestas: Sí, y elige la consulta · Es urgente · Sigue las mismas reglas · Es por una reforma. **Avisa, no bloquea.** (v1.3) La pregunta la hace Axia RH, una vez por área: el módulo 9 (3.5) al importar el rol y el módulo 5 (3.1) al cambiar la jornada. Aquí llega la respuesta, con área, usuario y fecha:
+
+| Respuesta (v1.3) | Qué hace el sistema aquí |
+|---|---|
+| Sí | Liga el cambio a la consulta elegida. Si se hizo en reunión y no está registrada, RH la captura (paso 3) |
+| Es urgente | Abre una consulta **Urgente** con el área y la fecha del cambio; RH completa qué cambia y explica la urgencia. Corren los 3 días hábiles para escuchar (5.3) |
+| Es por una reforma | Abre una consulta **Por reforma**, para informar a las personas |
+| Sigue las mismas reglas | Solo queda la constancia. No abre consulta |
+
 - La consulta **no sustituye el acuerdo de la persona.** Si el cambio modifica lo pactado, la decisión muestra TXT-TF-PACTADO y enlaza al módulo 5. El silencio nunca se registra como conformidad.
 - Con SINDICATO = Sí, la pantalla recuerda revisar el contrato colectivo antes de aplicar.
 - Las opiniones con nombre las ven la jefatura y RH, no las demás personas. No pasan a evaluaciones.
@@ -203,6 +213,7 @@ COMP-TF se genera para toda Empresa (TF1); no tiene interruptor propio. Cuenta p
 - **Duración (ET2):** hasta 90 días naturales por acuerdo. RH lo renueva a petición de la persona, sin pruebas.
 - **Qué se guarda:** solo COMPLIANCE_TS_ORIGEN = «Atendido por RH», visible para RH. No hay campo de causa ni de notas. No crea solicitud de permiso. Los datos de contacto se borran al registrar el horario.
 - **Qué ve la jefatura:** «Horario autorizado por Recursos Humanos», con horas y fechas. Es la misma leyenda que ve en cualquier horario que no decidió ella: solicitud escalada, casilla o marca de conflicto. Así el tipo y la duración no delatan el motivo.
+- (v1.3) **Los avisos a la jefatura siguen la misma regla.** Por todo horario que no decidió, flexible o temporal, recibe TXT-TF-JEFATURA al autorizarse y TXT-TF-JEFATURA-FIN 2 días naturales antes de que termine. Si solo la vía directa produjera un aviso, o si cada tipo avisara con distinta anticipación, el aviso mismo diría de qué se trata.
 - Si quien atiende RH es parte del problema, TXT-TF-APOYO indica el canal de denuncias.
 
 ### 2.7 Solicitud de horario flexible (COMP-TF 4 a 6; COMP-TS, partes A y B)
@@ -274,7 +285,7 @@ Configuración, estado del documento, acuerdo sobre emergencias, porcentaje de a
 Comparte pantalla con «Mis días en casa». Horario pactado y horario vigente con su fin; botones: **«Tengo una emergencia familiar»**, siempre visible sin desplazarse; «Necesito cambiar mi horario y tratarlo solo con Recursos Humanos»; «Pedir horario flexible», solo con COMPLIANCE_HIB_FLEX = Sí; «Volver a mi horario pactado». Además, consultas abiertas, consulta anual y su historial. La vía directa con RH **no deja rastro en el historial del portal** ni en notificaciones visibles en la pantalla bloqueada: el teléfono puede verlo otra persona.
 
 ### 3.3 «Horarios de mi equipo» (jefaturas)
-Avisos de emergencia por contestar, al inicio; solicitudes con fecha límite; consultas y su estado; calendario con el horario vigente de cada persona. No muestra tipo ni origen de los horarios que no decidió la jefatura.
+Avisos de emergencia por contestar, al inicio; solicitudes con fecha límite; consultas y su estado; calendario con el horario vigente de cada persona. No muestra tipo ni origen de los horarios que no decidió la jefatura; (v1.3) tampoco ofrece un filtro por tipo ni lo incluye en lo que exporta.
 
 ### 3.4 «Trabajo flexible» (RH)
 Avisos sin respuesta y «No me dejaron salir», al inicio; vía directa, en una bandeja aparte; emergencias por comprobar; horarios temporales y firmas pendientes; solicitudes, vistos buenos y negativas por revisar; consultas; consulta anual; informe semestral.
@@ -400,11 +411,13 @@ Los comprobantes de la emergencia siguen la fila del permiso (Axia RH). Un juici
 | Vía directa sin atender | Otro usuario de RH o el Administrador de la Empresa, solo «Petición de horario vencida» | Al vencer el día natural siguiente (v1.1) | Alerta roja |
 | Horario temporal por responder | Jefatura y RH | De inmediato, dentro del turno | Tarea del día |
 | Firma pendiente del horario temporal | Persona y RH | A los 2 días hábiles | Recordatorio |
-| Fin del horario temporal | Persona y jefatura | 2 días naturales antes | «Tu horario temporal termina el {{fecha}}» |
+| Fin del horario temporal | Persona; jefatura, solo si ella lo decidió (v1.3) | 2 días naturales antes | A la persona, «Tu horario temporal termina el {{fecha}}»; a la jefatura, TXT-TF-JEFATURA-FIN |
+| Inicio de un horario que la jefatura no decidió, flexible o temporal (v1.3) | Jefatura | Al autorizarse | TXT-TF-JEFATURA |
+| Fin de un horario que la jefatura no decidió, flexible o temporal (v1.3) | Jefatura | 2 días naturales antes | TXT-TF-JEFATURA-FIN |
 | Comprobación por vencer | Persona y RH | Los del módulo de permisos | — |
 | Solicitud de horario flexible | Quien decide | Al enviarse y al 60 % del plazo | Fecha límite |
 | Solicitud vencida | RH; después, Administrador | Al vencer cada plazo | Escalada |
-| Horario flexible por vencer | Persona y jefatura | 15 días naturales antes | TXT-TF-VENCE |
+| Horario flexible por vencer | Persona; jefatura, solo si ella lo decidió (v1.3) | 15 días naturales antes | TXT-TF-VENCE |
 | Consulta de un cambio | Personas del área | Al publicarse y un día hábil antes de cerrar | TXT-TF-CONSULTA |
 | Consulta por decidir | Jefatura; a RH, a los 10 días hábiles | Al cerrar la opinión | Tarea |
 | Cambio urgente sin escuchar | Jefatura y RH | Día hábil anterior al límite; al vencer, rojo | Tarea |
@@ -442,7 +455,7 @@ El tablero muestra conteos, nunca nombres. La vía directa con RH no se cuenta: 
 - **Módulo 5.** Tarea de convenio (2.8). La terminación no pasa por él.
 - **Registro de políticas.** Versión, fecha, COMPLIANCE_TF_DEBE_FIRMAR y COMPLIANCE_TF_ACUSE_VIGENTE por persona, al día. Atiende el punto 1 del encargo de Axia RH del 22/12/2026.
 - **Acta 6.13.** Recibe el texto acordado de 5.2; devuelve COMPLIANCE_TF_ACUERDO_FECHA.
-- **Cambio de horarios.** Pregunta de 2.2 al importar un rol o cambiar jornadas.
+- **Cambio de horarios.** (v1.3) El módulo 9 v1.8 (3.5) y el módulo 5 v1.8 (3.1) hacen la pregunta de 2.2 y entregan área, respuesta, consulta elegida, usuario y fecha. Un COMP-TS no la genera, porque no cambia JORNADA_ID.
 - **Lee:** PERSONA_JEFATURA, DIRECTOR_AREA, AREA, centro, TRAB_SEXO, JORNADA_ID y su versión de condiciones, ROL_PERIODO, PRUEBA_OPCION y su fin, TELETRABAJO_ACTIVO, SINDICATO, PRENOMINA_MODO, TOLERANCIA_MIN, RIT_POLITICA_NOMBRE_ANTERIOR y BAJA_FECHA.
 
 ### 9.2 Axia CYA (CYA-12)
@@ -452,7 +465,7 @@ El tablero muestra conteos, nunca nombres. La vía directa con RH no se cuenta: 
 - **Nota de Cerebro (v1.2, 23/12/2026; `axia-compliance/cortes/Corte - Encargo de Axia CYA del 23-12-2026 (preguntas y eventos).md`, CB1, CB2 y CB4).** El curso para jefaturas es la fila **TF-1** del catálogo de Axia CYA, separada de HJ-1 (decisión del usuario, 23/12/2026). COMPLIANCE_TF_APARTADOS_CAMBIADOS guarda la clave del apartado (TF-1 a TF-10 de esta especificación), no el número impreso. Las preguntas de comprobación están en el corte.
 
 ### 9.3 Axia NOMs
-- CMP-TF-01, 03, 04 y 06 como evidencia del 8.2 e), en conteos y por centro cuando exista el dato. Falta que Axia NOMs confirme si la toma en N035-04 (aviso del 22/12/2026).
+- (v1.3) Se exponen a la NOM-035, por empresa y sin nombres, el estado y la fecha de CMP-TF-01, 03, 04 y 06 (NOM-035 v1.4, 14). La fecha es la de publicación, la del acuerdo, la de la última consulta comunicada y la del último cálculo, en ese orden. Apoyan las acciones D12 y D13; no cambian por sí solas el estado de N035-04. Nada de la vía directa con RH entra en CMP-TF-06 ni en lo que se expone.
 
 ### 9.4 Axia Compliance
 - **COMP-HJ:** reglas comunes (0) e informe semestral (2.10). COMP-HR es formato común.
@@ -507,6 +520,7 @@ La jefatura no firma por la Empresa (usuarios, 3): aprueba con su usuario y el f
 | TXT-TF-SINDOCUMENTO | «Si no existe un documento, explica por escrito qué pasó y cuándo, de forma que Recursos Humanos pueda verificarlo.» |
 | TXT-TF-APOYO | «Recursos Humanos te contactará como lo pediste. No tienes que explicar el motivo y a tu jefatura solo se le informará tu horario. Si necesitas apoyo, puedes comunicarte a: {{NOM037_CANALIZACION_BASE}}.[SI CANAL_DENUNCIAS ≠ vacío] Si prefieres no tratarlo con Recursos Humanos, usa {{CANAL_DENUNCIAS}}.[FIN SI] Si estás en peligro, llama al 911.» |
 | TXT-TF-JEFATURA | «El horario de {{TRAB_NOMBRE}} será {{horario}}, del {{fecha}} al {{fecha}}. Autorizado por Recursos Humanos.» |
+| TXT-TF-JEFATURA-FIN (v1.3) | «El horario autorizado de {{TRAB_NOMBRE}} termina el {{fecha}}.» |
 | TXT-TF-RH-DIRECTO | «No preguntes el motivo ni pidas pruebas. Contacta a la persona solo por el medio y a la hora que indicó. No dejes recados con otras personas. No escribas el motivo en ningún campo.» |
 | TXT-TF-MOTIVO | «Este campo es opcional. No escribas datos de salud ni de otras personas. Si necesitas otro horario por tu salud o por una discapacidad, pide un ajuste razonable a Recursos Humanos sin explicar tu condición aquí.» |
 | TXT-TF-CONTINUO | «Con esta renovación, {{TRAB_NOMBRE}} tendría más de 12 meses seguidos con este horario. Un horario que se repite por mucho tiempo puede reclamarse como condición de trabajo. Valora pactarlo por convenio.» |
@@ -631,7 +645,7 @@ PATRON_RAZON_SOCIAL, REP_NOMBRE, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_TRAB, LUGAR_FI
 |---|---|
 | COMPLIANCE_TF_VERSION, _FECHA, _DIAS_EMERGENCIA, _AVISO_DIAS, _ACUSE, _ACUSE_VIGENTE, _APARTADOS_CAMBIADOS, _REVISION_FECHA, COMPLIANCE_TS_FOLIO, _TIPO | Sin cambio (V3, 5.1) |
 | COMPLIANCE_TF_ACUERDO_FECHA | Se liga al texto de 5.2, que incluye dos definiciones de 1.3. Pasa a la versión siguiente si ese texto no cambia |
-| COMPLIANCE_TF_CONSULTA | Se agregan: tipo (Ordinario · Urgente · Por reforma), qué cambia, medio (Portal · Reunión), estado y archivo |
+| COMPLIANCE_TF_CONSULTA | Se agregan: tipo (Ordinario · Urgente · Por reforma), qué cambia, medio (Portal · Reunión), estado y archivo; (v1.3) origen (Trabajo flexible · Rol · Cambio de jornada) y respuesta a «¿Ya se consultó?» |
 | COMPLIANCE_TF_CONSULTA_ANUAL | Se agregan: estado, participación y fecha de entrega a la Dirección |
 | COMPLIANCE_TF_EMERGENCIA | Se agregan: qué necesita, quién registró, «No pudo avisar antes», hora de autorización, relevo (No hacía falta · hora de llegada), «No me dejaron salir» y estado. El caso lo marca RH al comprobar, nunca antes |
 | COMPLIANCE_TS_SOLICITUD_FIN | Topes: vigencia (flexible), COMPLIANCE_TF_DIAS_EMERGENCIA (emergencia) o 90 días naturales (vía directa, ET2) |
@@ -748,6 +762,10 @@ Calendario: el 11/01/2027 es lunes. Días hábiles de lunes a viernes; el 01/02/
 | 43 | «Pedir un cambio» en TF-3.7 | Muestra el motivo; solo ofrece agregar |
 | 44 | Modo Solo archivo | Avisos, consultas y acuerdos funcionan; RH recibe la lista de horarios vigentes antes de validar |
 | 45 | COMP-TF publicada | Carátula en la página 1, texto desde la 2; Arial; sin marca AEXIS ni Axia; sin marcas de condición ni claves TF- |
+| 46 (v1.3) | En el caso 11, RH contesta «Es urgente» el lunes 11/01/2027 y el rol se aplica ese día | Consulta Urgente del área, por completar; límite para escuchar, el jueves 14/01 |
+| 47 (v1.3) | Contesta «Sigue las mismas reglas» | Constancia con usuario y fecha; no se abre consulta |
+| 48 (v1.3) | Una jefatura tiene a dos personas con horario que no decidió: una flexible, por solicitud escalada, y otra por la vía directa | Recibe por las dos TXT-TF-JEFATURA al autorizarse y TXT-TF-JEFATURA-FIN 2 días antes del fin. En el calendario y en lo que exporta no se distinguen |
+| 49 (v1.3) | La jefatura autorizó ella misma un horario flexible que vence el 31/07/2027 | Aviso el 16/07, como hasta ahora (caso 30) |
 
 ---
 
@@ -758,7 +776,7 @@ Calendario: el 11/01/2027 es lunes. Días hábiles de lunes a viernes; el 01/02/
 | COMPLIANCE_TF_DEBE_FIRMAR (nueva) | Calculada (persona) | Sí/No | 5.1 | Ninguno impreso; tipo de acuse y registro de políticas |
 | COMPLIANCE_TS_ORIGEN (nueva) | Evento (horario temporal) | Emergencia familiar · Atendido por RH | Solo RH; se borra al año | Ninguno |
 | COMPLIANCE_TF_PETICION_RH (nueva) | Evento (persona) | Horario, fecha, contacto y estado | Sin causa; V18 | TXT-TF-APOYO, TXT-TF-RH-DIRECTO, TXT-TF-JEFATURA |
-| COMPLIANCE_TF_CONSULTA, _CONSULTA_ANUAL, _EMERGENCIA (se precisan) | Evento | 12.2 | V12, V13, V16, V17 | Textos de 11.2; CMP-TF-04 y 06 |
+| COMPLIANCE_TF_CONSULTA, _CONSULTA_ANUAL, _EMERGENCIA (se precisan; (v1.3) la primera agrega origen y respuesta) | Evento | 12.2 | V12, V13, V16, V17 | Textos de 11.2; CMP-TF-04 y 06 |
 | COMPLIANCE_TF_ACUERDO_FECHA (se precisa) | Evento (texto acordado) | Fecha | 5.2; V4 | COMP-TF 3.1, último párrafo |
 | COMPLIANCE_TS_SOLICITUD_FIN (se precisa) | Evento (solicitud) | Fecha | Topes de 12.2 | COMP-TS, parte A |
 | COMPLIANCE_TS_TIPO (existente) | Evento (solicitud) | Horario flexible · Horario temporal | — | Con ET3: título, negativa y segundo párrafo de la parte C de COMP-TS |

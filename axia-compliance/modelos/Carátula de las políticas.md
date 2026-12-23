@@ -1,6 +1,8 @@
 # Carátula de las políticas
 
-Hilo «Diseñar carátula de las políticas» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.2 (23/12/2026) · Estado: **diseño aprobado por el usuario el 22/12/2026**; la sección 4, según su decisión DR-1 del 23/12/2026.
+Hilo «Diseñar carátula de las políticas» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.3 (23/12/2026) · Estado: **diseño aprobado por el usuario el 22/12/2026**; la sección 4, según su decisión DR-1 del 23/12/2026.
+
+**Cambios de la v1.3 (23/12/2026, Nota de Cerebro; encargo de Axia NOMs del mismo día):** la llevan también NOM035-PO y NOM037-PT, cuyo texto es de Axia NOMs (Dónde va, 3.2, 3.3 y 4.2). El diseño no cambia.
 
 **Cambios de la v1.2 (23/12/2026, Nota de Cerebro; aprobada por el usuario el 23/12/2026 («Aprobados»; PR 167)):** 4.2, una tabla de la ruta puede hacer las veces de diagrama (COMP-IN, Anexo 1).
 
@@ -10,7 +12,7 @@ Hilo «Diseñar carátula de las políticas» de Axia Compliance, con autorizaci
 
 **Qué es:** la única definición de la carátula, el encabezado, el pie y el historial de cambios de las políticas de la línea. Cada modelo solo guarda sus datos (título, clave, versión, vigencia y a quién aplica) en la nota con que empieza su texto. No se copia en cada modelo.
 
-**Dónde va:** COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ, COMP-HJ, COMP-VS, COMP-PF, COMP-VH, COMP-VT, COMP-PA, COMP-TF, COMP-PR, COMP-CD, COMP-IN, COMP-CI (sin su Anexo 1, que se emite y se firma aparte) y COMP-PO-035. (COMP-VH y COMP-VT se agregaron el 22/12/2026, al cerrar los hilos 11 y 12, COMP-PA, al cerrar el hilo 13, COMP-TF, el mismo día, al separarse de COMP-HJ, y COMP-IN, al aprobarse.) **No va** en formatos, constancias, avisos de privacidad, cuestionarios ni en COMP-CN.
+**Dónde va:** COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ, COMP-HJ, COMP-VS, COMP-PF, COMP-VH, COMP-VT, COMP-PA, COMP-TF, COMP-PR, COMP-CD, COMP-IN, COMP-CI (sin su Anexo 1, que se emite y se firma aparte) y COMP-PO-035. (COMP-VH y COMP-VT se agregaron el 22/12/2026, al cerrar los hilos 11 y 12, COMP-PA, al cerrar el hilo 13, COMP-TF, el mismo día, al separarse de COMP-HJ, y COMP-IN, al aprobarse.) (v1.3) También NOM035-PO y NOM037-PT, de Axia NOMs, con esas claves: su vigencia es la fecha de firma y no llevan «Revisó». **No va** en formatos, constancias, avisos de privacidad, cuestionarios ni en COMP-CN.
 
 **Convenciones:** Arial; sin marca AEXIS ni AXIA. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]`, las repeticiones `[POR CADA …]` y las notas entre corchetes no se imprimen. `COMPLIANCE_xx_…` es el prefijo de cada documento. Los nombres nuevos están pedidos a Axia RH (RH-21) y a Axia Plataforma (PL-19), y pueden cambiar al registrarse.
 
@@ -61,9 +63,9 @@ Hilo «Diseñar carátula de las políticas» de Axia Compliance, con autorizaci
 
 3.1. **Un solo dato.** La versión y la fecha de la carátula, del encabezado, del historial y del acuse salen de las mismas variables. Nadie las escribe a mano.
 
-3.2. **La fecha de vigencia se fija antes de firmar.** Se captura antes de «Listo para firma», porque ya se imprime en el documento que se firma. No puede ser anterior a la firma: si la firma llega después de esa fecha, el sistema pide otra y regenera el documento. La publicación no la escribe. En COMP-PO-035 sigue siendo la fecha de firma, como fija NOM035-PO.
+3.2. **La fecha de vigencia se fija antes de firmar.** Se captura antes de «Listo para firma», porque ya se imprime en el documento que se firma. No puede ser anterior a la firma: si la firma llega después de esa fecha, el sistema pide otra y regenera el documento. La publicación no la escribe. En COMP-PO-035 y, desde la v1.3, en NOM035-PO y NOM037-PT, es la fecha de firma.
 
-3.3. **«Revisó».** Es el usuario de la Empresa que marca «Revisada» antes de la firma; el sistema toma su nombre, su puesto y la fecha. Se omite si es el mismo representante legal que firma.
+3.3. **«Revisó».** Es el usuario de la Empresa que marca «Revisada» antes de la firma; el sistema toma su nombre, su puesto y la fecha. Se omite si es el mismo representante legal que firma y, desde la v1.3, siempre en NOM035-PO y NOM037-PT.
 
 3.4. **«Autoriza».** Solo en los documentos que firma el representante legal. No lleva fecha, porque la firma aún no existe al generarlos; la fecha queda en el sello del final. En COMP-PR se imprime el acuerdo con las personas trabajadoras. En COMP-CD, COMP-CI y COMP-IN, que nadie firma, se imprime siempre «Revisó».
 
@@ -103,7 +105,7 @@ Decisión DR-1 del usuario (23/12/2026): «Referencias en todos; diagrama si apl
 
 4.1. **Dónde van.** Al final del texto, después de sus propios anexos y del bloque de firma, si lo hay. Primero el diagrama y luego las referencias, cada uno en página nueva. Los formatos, avisos y constancias no los llevan.
 
-4.2. **Diagrama.** Solo en documentos con pasos, plazos y responsables. Cada paso cita su numeral. No crea pasos, plazos ni excepciones, y no imprime variables: si el plazo es una variable, remite al numeral. Cabe en una página, con letra de 7.5 puntos o más, en grises. Archivos: `modelos/diagramas/`. Si el documento ya tiene un anexo de una página que resume la ruta con pasos, responsables, plazos y constancias, ese anexo hace las veces de diagrama: cita sus numerales y lleva la primera frase de 4.4. Es una tabla de texto y sí imprime variables. Hoy, solo COMP-IN (Anexo 1).
+4.2. **Diagrama.** Solo en documentos con pasos, plazos y responsables. Cada paso cita su numeral. No crea pasos, plazos ni excepciones, y no imprime variables: si el plazo es una variable, remite al numeral. Cabe en una página, con letra de 7.5 puntos o más, en grises. Archivos: `modelos/diagramas/`; el de NOM037-PT, en `axia-noms/especificaciones/anexos/diagramas/` (v1.3). Si el documento ya tiene un anexo de una página que resume la ruta con pasos, responsables, plazos y constancias, ese anexo hace las veces de diagrama: cita sus numerales y lleva la primera frase de 4.4. Es una tabla de texto y sí imprime variables. Hoy, solo COMP-IN (Anexo 1).
 
 4.3. **Documentos de referencia.** Tabla con el documento y para qué se usa, con su numeral. Solo entran fuentes usadas en el texto. Las leyes llevan su nombre oficial y la fecha de su publicación en el DOF, no la de su última reforma. Las guías no obligatorias van aparte, con ese título. El Reglamento se cita sin artículos.
 

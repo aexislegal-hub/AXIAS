@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — CAMBIOS DEL CLIENTE A LAS POLÍTICAS
 
-**Regla común para todas las políticas v1.0** · 22/12/2026 · Hilo «Permitir que cada cliente modifique sus políticas», con autorización del Cerebro de Axia Compliance
+**Regla común para todas las políticas v1.0.1** · 23/12/2026 (v1.0, 22/12/2026) · Hilo «Permitir que cada cliente modifique sus políticas», con autorización del Cerebro de Axia Compliance
 
 **Estado.** El usuario decidió el 22/12/2026 el alcance (MC-1) y qué pasa si el cliente insiste (MC-2). Lo demás sigue la recomendación del corte y lo confirmó al autorizar la fusión del PR 133, el mismo día. También decidió que los cambios de texto se incluyen en el servicio (MC-6).
+
+**Cambio de la v1.0.1 (23/12/2026, Nota de Cerebro; confirmación pedida por Axia Plataforma en PL-22).** 8.4: cuánto se conservan las peticiones que no se incorporan.
 
 **Origen:** `cortes/Corte - Cambios del cliente a las políticas.md`, corte 2. El corte guarda el análisis, los fundamentos y las alternativas; en las reglas rige este archivo.
 
@@ -144,7 +146,7 @@ La Empresa puede emitir por su cuenta otro documento. La plataforma no lo genera
 
 8.3. **Cómo se redacta:** describe la regla y su posible consecuencia jurídica. No califica la conducta de la Empresa ni dice que la regla es ilegal; si lo es, el resultado es «No procede». Una autoridad podría pedirla.
 
-8.4. Se conserva lo mismo que la versión de la política en que entró el cambio.
+8.4. Se conserva lo mismo que la versión de la política en que entró el cambio. (v1.0.1) Una petición que no se incorpora se conserva lo mismo que la versión que estaba vigente cuando se resolvió: acredita que se revisó y por qué no procedió.
 
 8.5. Ante las personas trabajadoras y la autoridad responde la Empresa. AEXIS responde ante ella por la calidad de su revisión. El contrato de servicios lo debe regular (Axia Plataforma, registro 7.8).
 

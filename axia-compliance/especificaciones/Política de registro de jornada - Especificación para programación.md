@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE REGISTRO DE JORNADA
 
-**Especificación para programación v1.5** · 23/12/2026 (v1.4, v1.3 y v1.2, 22/12/2026; v1.1, 21/12/2026; v1.0, 19/12/2026) · Hilo 5 de Axia Compliance (registro de jornada)
+**Especificación para programación v1.6** · 23/12/2026 (v1.5 del mismo día; v1.4, v1.3 y v1.2, 22/12/2026; v1.1, 21/12/2026; v1.0, 19/12/2026) · Hilo 5 de Axia Compliance (registro de jornada)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 4, 18/12/2026; PR 21 y PR 36): `modelos/Política de registro de jornada (COMP-RJ).md` v1.0 (v1.1 desde el 21/12/2026, sin efecto en esta especificación). Esta especificación sale de ese modelo. El usuario la aprobó el 19/12/2026, con los puntos propios ER1 a ER6 (sección 13) y los textos de 11.2 y 11.3, todos con la recomendación. La redactó el hilo 5 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.6 (23/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-33 a RH-36).** Va marcado «(v1.6)»: Axia RH avisa cada cambio de REGISTRO_GEOLOC y el sistema prepara la versión nueva (2.1 y 9.1); caso 29. Ningún texto cambia.
 
 **Cambios de la v1.5 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario).** Van marcados «(v1.5)». COMP-RJ v1.2, 8: la ubicación se imprime solo con REGISTRO_GEOLOC = Sí (Axia RH), con la aclaración de los días en casa. El uso del teléfono personal se rige por COMP-TI 7.6.
 
@@ -117,6 +119,7 @@
 - **Altas nuevas:** COMP-RJ llega como pendiente de firma con el paquete de bienvenida.
 - **Versión nueva:** un cambio de configuración que cambie el texto impreso genera un Borrador de versión nueva (COMPLIANCE_RJ_VERSION + 1). El sistema guarda qué apartados cambiaron (COMPLIANCE_RJ_APARTADOS_CAMBIADOS) para 5.1. **Cambio de RIT_VENTANA_REGISTRO de No a Sí** (al depositarse el RIT reformado): genera el Borrador en automático y avisa a Consultoría AEXIS y al Administrador.
 - **Cambio de CHECADOR_REGISTRA_COMIDA o de SISTEMA_REGISTRO_NOMBRE:** versión nueva (cambian 2.1 o 2.2).
+- **Cambio de REGISTRO_GEOLOC (v1.6):** con el evento de Axia RH, y si COMP-RJ está publicada, se genera el Borrador en automático (cambia el apartado 8) y se avisa a Consultoría AEXIS y al Administrador, junto con el de COMP-TI. No pide firma nueva (ER1). Si pasa a Sí, el aviso dice: «Publica esta versión antes de empezar a registrar la ubicación.»
 
 ### 2.2 Registro fuera del horario (COMP-RJ 5)
 
@@ -284,7 +287,7 @@ Los correos nunca llevan fechas, horas, respuestas ni explicaciones (notificacio
 - **Registro de políticas (RH-13 j):** COMP-RJ con versión, fecha y acuses por persona; cuenta para el transitorio quinto.
 - **Expediente disciplinario:** expediente sugerido de 5.2 con la conducta 21 precargada; RH decide si abre FD-1 o FD-4. La conducta 5 a la jefatura la sigue proponiendo PN-09.
 - **Alta y organigrama:** REGISTRO_JORNADA_EXENTO y PUESTO_MANDO (V4; v1.1); CLASIFICACION.
-- **Lee:** PERSONA_JEFATURA, DIRECTOR_AREA, AREA, PUESTO, CHECADOR_REGISTRA_COMIDA, SISTEMA_REGISTRO_NOMBRE, PRENOMINA_MODO, DIAS_ACLARACION_REGISTRO, PLAZO_ACLARACION_STPS_DIAS (v1.1), CENTRO_PLANTILLA_NUM y REGISTRO_ELECTRONICO_RECOMENDADO_FECHA (v1.2; CMP-RJ-07), BAJA_FECHA.
+- **Lee:** PERSONA_JEFATURA, DIRECTOR_AREA, AREA, PUESTO, CHECADOR_REGISTRA_COMIDA, SISTEMA_REGISTRO_NOMBRE, PRENOMINA_MODO, DIAS_ACLARACION_REGISTRO, PLAZO_ACLARACION_STPS_DIAS (v1.1), CENTRO_PLANTILLA_NUM y REGISTRO_ELECTRONICO_RECOMENDADO_FECHA (v1.2; CMP-RJ-07), BAJA_FECHA. (v1.6) REGISTRO_GEOLOC, con un evento en cada cambio (módulo 9 v1.8, 10).
 
 ### 9.2 Axia CYA
 - CYA-4: curso para todas las personas que registran (al ingreso y con cada versión nueva que cambie los apartados 2, 3, 5 o 6, o con cambio de SISTEMA_REGISTRO_NOMBRE) y módulo de jefaturas (al asumir la jefatura). Entrega por persona la fecha de la última constancia para CMP-RJ-03.
@@ -443,6 +446,7 @@ Calendario: el 01/01/2027 es viernes. Días hábiles de lunes a viernes. Turno d
 | 26 (v1.2) | Empresa de 300 personas: centro A con 260, B con 32 y C con 8 | A: 1/05/2027. B: 1/01/2030. C: «Exceptuado». Aviso de recomendación desde el 1/05/2027 |
 | 27 (v1.2) | Empresa de 120 personas en un solo centro | 1/01/2029, sin aviso: la fecha del centro es la misma que la de la Empresa |
 | 28 (v1.2) | Empresa de 9 personas en dos centros | Los dos, «Exceptuado»; sin aviso, porque REGISTRO_ELECTRONICO_RECOMENDADO_FECHA está vacía |
+| 29 (v1.6) | REGISTRO_GEOLOC pasa de No a Sí con COMP-RJ y COMP-TI publicadas | Dos borradores automáticos y un aviso. COMP-RJ no pide firma nueva; COMP-TI sí, porque cambia su apartado 9 |
 
 ---
 
