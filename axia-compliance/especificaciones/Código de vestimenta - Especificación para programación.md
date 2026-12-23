@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — CÓDIGO DE VESTIMENTA
 
-**Especificación para programación v1.1** · 22/12/2026 (v1.0 del mismo día) · Hilo 9 de Axia Compliance (código de vestimenta)
+**Especificación para programación v1.2** · 23/12/2026 (v1.1 y v1.0, 22/12/2026) · Hilo 9 de Axia Compliance (código de vestimenta)
 
 **Estado.** El modelo maestro está aprobado en revisión final (COMP-VS y COMP-VA v1.0, 22/12/2026; PR 124). Esta especificación sale de ese modelo. El usuario la aprobó el 22/12/2026 («Aprobados»), con los puntos propios EV1 a EV3 (sección 13) y los textos de 11.2, todos con la recomendación. La redactó el hilo 9 y se integró en `axia-compliance/especificaciones/` con autorización del Cerebro (PR 140). Lo demás aplica decisiones ya tomadas (W1 a W6, carátula, regla común de cambios del cliente).
+
+**Cambios de la v1.2 (23/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-33 a RH-36).** Van marcados «(v1.2)». La publicación junto con el aviso de privacidad se comprueba en AVISO_PRIVACIDAD_PUBLICACION (1.3, 2.1 y 12.1); caso nuevo. Ningún texto cambia.
 
 **Cambios de la v1.1 (22/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-19 y RH-28).** El aviso de privacidad para personas trabajadoras ya cubre las solicitudes de ajuste (paquete de contratación, cambio 45; aprobado por el usuario) y RH-19 está atendido: cambian 1.3, 15.1 y 15.3. El consentimiento se sigue pidiendo en la solicitud (TXT-VS-CONSENTIMIENTO). Ningún texto cambia.
 
@@ -77,7 +79,7 @@
 | Conducta 13 ligada a COMP-VS y bloqueada sin acuse | Axia RH (RH-19 b y e) | El botón «Iniciar procedimiento» (2.4) solo se muestra con acuse vigente (5.2) y abre el expediente sin conducta precargada |
 | Resguardo con prendas y devolución sin bloqueo del finiquito | Axia RH (RH-19 d) | Las tareas de 2.5 se muestran a RH como recordatorio, sin enlace al resguardo |
 | Variables de configuración y formulario COMP-VA | Axia Plataforma (PL-17) | Se programan con el nombre propuesto |
-| Aviso de privacidad que cubra los datos sensibles de COMP-VA | Axia RH (RH-28 c; atendido, v1.1) | COMP-VS se publica junto con el aviso ajustado, con registro de lectura; así queda siempre antes de la primera COMP-VA. A quien no lo haya leído se le muestra al abrir la solicitud, sin impedírsela. El consentimiento expreso de 2.2, paso 1, se pide siempre |
+| Aviso de privacidad que cubra los datos sensibles de COMP-VA | Axia RH (RH-28 c; atendido, v1.1) | COMP-VS se publica junto con el aviso ajustado, con registro de lectura; así queda siempre antes de la primera COMP-VA. (v1.2) El sistema lo comprueba en AVISO_PRIVACIDAD_PUBLICACION («ajustes de vestimenta»). A quien no lo haya leído se le muestra al abrir la solicitud, sin impedírsela. El consentimiento expreso de 2.2, paso 1, se pide siempre |
 | Guía para jefaturas | Axia CYA (CYA-7) | El indicador CMP-VS-05 se muestra «Sin dato» |
 | Tabla de marcas y «Pedir un cambio» | Axia Plataforma (PL-22) | Rige la regla común, 2.3: solo opciones y agregar |
 
@@ -92,7 +94,7 @@
 | 1 | Configuración: COMPLIANCE_VS_ESTANDAR, COMPLIANCE_VS_DIA_LIBRE, COMPLIANCE_VS_PUESTOS_UNIFORME, COMPLIANCE_VS_APARIENCIA (al elegir «Cubrir en atención a terceros», TXT-VS-APARIENCIA y COMPLIANCE_VS_PUESTOS_ATENCION obligatoria), COMPLIANCE_VS_DIAS_RESPUESTA_AJUSTE y COMPLIANCE_VS_MESES_ORIENTACION | Consultoría AEXIS con el Administrador de la Empresa | Variables con fecha y usuario; si eligió la segunda opción de apariencia, quién vio TXT-VS-APARIENCIA y cuándo |
 | 2 | Generación de COMP-VS en Borrador, con la carátula | Sistema | Documento en Borrador |
 | 3 | Fecha de vigencia (COMPLIANCE_VS_FECHA), resumen del cambio desde la versión 2, «Revisada» y firma del representante legal (carátula, 3.2 a 3.4) | Administrador de la Empresa; firma REP_NOMBRE | COMPLIANCE_POL_REVISO_*; estado Firmada por la Empresa |
-| 4 | Publicación en el portal de todas las Personas Trabajadoras activas | Sistema | Estado Publicada |
+| 4 | Publicación en el portal de todas las Personas Trabajadoras activas. (v1.2) Si la versión vigente de AVISO_PRIVACIDAD_PUBLICACION no incluye «ajustes de vestimenta», el aviso ajustado se publica en el mismo acto | Sistema | Estado Publicada |
 | 5 | Acuse con firma de todas las personas, versión por versión (W6; excepción de EV3) | Cada persona en su portal | COMPLIANCE_VS_ACUSE por persona y versión |
 
 - **Altas nuevas:** COMP-VS llega como pendiente de firma con el paquete de bienvenida.
@@ -402,7 +404,7 @@ Sin integración de datos. Aviso del 22/12/2026: la ropa que es equipo de protec
 ## 12. Variables
 
 ### 12.1 Reutilizadas (sin cambios)
-PATRON_RAZON_SOCIAL, REP_NOMBRE, REP_CARACTER, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_TRAB, LUGAR_FIRMA, FECHA_FIRMA, EMPRESA_LOGO, TRAB_NOMBRE, TRAB_SEXO, PUESTO, AREA, PERSONA_JEFATURA, DIRECTOR_AREA, CANAL_DENUNCIAS, BAJA_FECHA, RIT_ESTADO, ANIOS_CONSERVACION_DISCIPLINARIOS, EXP_ORIGEN, EXP_FECHA_CONOCIMIENTO_JEFATURA, LINEA_ESTADO, COMPLIANCE_POL_* (carátula, PL-19) y COMPLIANCE_CAMBIO_* (regla común, PL-22).
+PATRON_RAZON_SOCIAL, REP_NOMBRE, REP_CARACTER, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_TRAB, LUGAR_FIRMA, FECHA_FIRMA, EMPRESA_LOGO, TRAB_NOMBRE, TRAB_SEXO, PUESTO, AREA, PERSONA_JEFATURA, DIRECTOR_AREA, CANAL_DENUNCIAS, BAJA_FECHA, RIT_ESTADO, ANIOS_CONSERVACION_DISCIPLINARIOS, EXP_ORIGEN, EXP_FECHA_CONOCIMIENTO_JEFATURA, LINEA_ESTADO, AVISO_PRIVACIDAD_PUBLICACION (v1.2), COMPLIANCE_POL_* (carátula, PL-19) y COMPLIANCE_CAMBIO_* (regla común, PL-22).
 
 ### 12.2 Del corte (VIII), ya pedidas en PL-17
 COMPLIANCE_VS_ESTANDAR, _DIA_LIBRE, _PUESTOS_UNIFORME, _APARIENCIA, _PUESTOS_ATENCION, _DIAS_RESPUESTA_AJUSTE, _MESES_ORIENTACION, _VERSION, _FECHA (prefijo COMPLIANCE_VS_) y COMPLIANCE_VA_AJUSTE, _HASTA, _MOTIVO, _ALTERNATIVA, _MOTIVO_NEGATIVA, _FECHA_SOLICITUD, _FECHA_RESPUESTA, _RESPONDE.
@@ -488,6 +490,7 @@ Calendario: el 01/02/2027 es lunes. Días hábiles de lunes a viernes. COMPLIANC
 | 21 | La Empresa pide cambiar el 10.5 («Nadie es enviado a su casa») | Numeral fijo: muestra el motivo y solo ofrece agregar |
 | 22 | La Empresa pide agregar «no se permiten tatuajes visibles en la cara» en el apartado 5 | Revisión: pregunta 5 en Sí; prohibición general: No procede, con la alternativa de la segunda opción de apariencia |
 | 23 | Persona que es RH pide un ajuste | Responde otro usuario de RH o el Administrador (V9) |
+| 24 (v1.2) | AVISO_PRIVACIDAD_PUBLICACION no incluye «ajustes de vestimenta» | El aviso ajustado y COMP-VS se publican en el mismo acto. Si ya lo incluye, solo se publica el código |
 
 ---
 

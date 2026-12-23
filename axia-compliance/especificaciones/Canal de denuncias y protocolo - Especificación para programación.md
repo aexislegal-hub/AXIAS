@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — CANAL DE DENUNCIAS Y PROTOCOLO
 
-**Especificación para programación v1.10** · 23/12/2026 (v1.9, v1.8, v1.7 y v1.6, mismo día; v1.5, v1.4 y v1.3, 22/12/2026; v1.2, 21/12/2026; v1.1, 15/12/2026) · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
+**Especificación para programación v1.10.1** · 23/12/2026 (v1.10, v1.9, v1.8, v1.7 y v1.6, mismo día; v1.5, v1.4 y v1.3, 22/12/2026; v1.2, 21/12/2026; v1.1, 15/12/2026) · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 8, 15/12/2026). Esta especificación sale de ese modelo. El usuario aprobó la v1.1 y su publicación en main el 15/12/2026. La redactó el hilo 1 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambio de la v1.10.1 (23/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-38 a RH-40).** Va marcado «(v1.10.1)»: dato de la audiencia en las actas de cierre anteriores a COMP-AC v1.4 (V21 y caso 48), porque el FD-3 lo lee. Ningún texto cambia.
 
 **Cambios de la v1.10 (23/12/2026, Nota de Cerebro; variante v1.5, aprobado por el usuario el 23/12/2026 (tarjeta, «Sí, y ajustar también el plazo»; PR 163)).** Van marcados «(v1.10)»: sin Axia Compliance ni Axia RH, el protocolo no menciona al Comité y decide la Dirección (1.1 y 2.3); caso 47. Sin variables nuevas.
 
@@ -417,7 +419,7 @@ Personas mínimas recomendadas en el padrón = tamaño del subcomité + 4 por ca
 | V18 | COMPLIANCE_INVESTIGADOR_DESIGNADO sin CP-3 Vigente o Por vencer (9.3, Nota de Cerebro del 19/12/2026) | Bloqueo: sigue investigando la Unidad de Atención. En la variante para clientes que solo tienen Axia NOMs, aviso que no bloquea (decisión Y1 del usuario, 19/12/2026) |
 | V19 (v1.2; antes, V18 repetida) | Folio anónimo: ningún campo de identificación de quien denunció en documentos ni en el tablero | Bloqueo |
 | V20 (v1.6) | Solicitud de derechos de quien denunció sin identificarse: copiar su nombre o su identificación al expediente del folio | Bloqueo |
-| V21 (v1.9) | COMP-AC sin COMPLIANCE_ACTA_AUDIENCIA; «No asistió» sin EXP_PROTOCOLO_AVISO_FECHA o con causa justificada registrada; «No se celebró» sin causa | Bloqueo |
+| V21 (v1.9) | COMP-AC sin COMPLIANCE_ACTA_AUDIENCIA; «No asistió» sin EXP_PROTOCOLO_AVISO_FECHA o con causa justificada registrada; «No se celebró» sin causa. (v1.10.1) En un acta firmada antes de COMP-AC v1.4 y sin FD-3, la Unidad de Atención completa el dato con lo que consta en el expediente antes de enviar el caso al Comité; el acta firmada no se modifica | Bloqueo |
 | V22 (v1.9) | Conducta y medida disciplinaria en COMP-AC si COMPLIANCE_SENALADA_EXTERNA = Sí o la persona señalada tiene BAJA_FECHA; resultado distinto de «No acreditado» con «No se celebró» y persona señalada en activo | Bloqueo |
 | V23 (v1.9) | Entregar a la Empresa o a la persona señalada un documento con la identidad de quien denunció sin consentimiento vigente | Bloqueo, salvo orden de autoridad registrada |
 
@@ -719,6 +721,7 @@ COMPLIANCE_PLANTILLA_TOTAL: se retira. Los modelos ya usan PLANTILLA_NUM (diccio
 | 45 (v1.9) | Quien denunció retira su consentimiento después de la entrega a la Empresa | Lo entregado no cambia; todo documento posterior sale sin su identidad (V23) |
 | 46 (v1.9) | Se publica COMP-CC v1.8 | Solo las personas consejeras y el servicio médico reciben la carta para firmar |
 | 47 (v1.10) | Empresa con Axia NOMs, sin Axia Compliance ni Axia RH | COMP-PR y su diagrama no mencionan al Comité; 7.7 dice que decide la Dirección, y 7.5, que el plazo es el de la ley o, si es menor, el del Reglamento. Con Axia RH activa, conservan al Comité y el plazo del Reglamento |
+| 48 (v1.10.1) | Acta de cierre firmada con COMP-AC v1.3 y FD-3 sin generar | Tarea a la Unidad de Atención: COMPLIANCE_ACTA_AUDIENCIA. Sin ese dato no se genera el FD-3; el acta no cambia |
 
 ---
 

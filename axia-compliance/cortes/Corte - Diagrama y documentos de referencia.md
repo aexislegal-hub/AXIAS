@@ -38,7 +38,8 @@ Hilo «Revisar versión final del canal y protocolo» · 23/12/2026 · Corte 3 �
 | COMP-IN | Por decidir | Su Anexo 1 ya resume la ruta en una tabla; un diagrama debe sustituirla o no repetirla |
 | COMP-VH | No | El accidente ya tiene su guía (COMP-VG) |
 | COMP-CE, COMP-AN, COMP-RJ, COMP-VS, COMP-PF y COMP-CI | No | Son reglas o integración, no pasos |
-| COMP-PO-035 | No | Remite al canal y al protocolo; las referencias se coordinan con Axia NOMs |
+| COMP-PO-035 | No | Remite al canal y al protocolo. Referencias, hechas el 23/12/2026 (v1.5) con la lista de NOM035-PO |
+| NOM037-PT (Axia NOMs) | Sí, hecho | Solicitud de cambio de modalidad, respuesta y cambios. Diagrama y referencias, hechos por Axia NOMs el 23/12/2026; esta línea la publica con los dos |
 
 ## IV. Anexos de COMP-CD
 

@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE USO DE TECNOLOGÍAS DE LA INFORMACIÓN Y PROTECCIÓN DE DATOS
 
-**Especificación para programación v1.4** · 23/12/2026 (v1.3 y v1.2, 22/12/2026; v1.1, 21/12/2026; v1.0, 15/12/2026) · Hilo 3 de Axia Compliance (tecnologías de la información)
+**Especificación para programación v1.5** · 23/12/2026 (v1.4 del mismo día; v1.3 y v1.2, 22/12/2026; v1.1, 21/12/2026; v1.0, 15/12/2026) · Hilo 3 de Axia Compliance (tecnologías de la información)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 15/12/2026; PR 13 y PR 14). Esta especificación sale de ese modelo. El usuario la aprobó el 15/12/2026, con los cuatro puntos propios de la especificación (5.1, 5.3, alerta de vulneraciones y textos de 11.2). La redactó el hilo 3 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.5 (23/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-33 a RH-36).** Va marcado «(v1.5)»: Axia RH avisa cada cambio de REGISTRO_GEOLOC y el sistema prepara la versión nueva (2.1 y 9.1); caso 27. Ningún texto cambia.
 
 **Cambios de la v1.4 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario).** Van marcados «(v1.4)». COMP-TI v1.1 y COMP-TR v1.0.1: usos sin COMP-TD desde un dispositivo propio (7.6; 2.4), ubicación del registro de jornada (9.2) y persona revisada en la ruta e) (10.9; 2.3 ya lo decía). Pide firma nueva por los apartados 7, 9 y 10 (5.1). Sin variables nuevas.
 
@@ -99,6 +101,7 @@
 
 - **Altas nuevas:** COMP-TI llega como pendiente de firma al portal con el paquete de contratación (Anexo 3 de Axia RH, que ya la lista). El acuse del Anexo 3 cuenta como acuse firmado de la versión vigente si FIRMA_MODALIDAD lo firmó.
 - **Versión nueva:** cualquier cambio de las variables del paso 1 que cambie el texto impreso genera Borrador de versión nueva (COMPLIANCE_TIC_VERSION + 1). Los cambios que no cambian el texto (por ejemplo, el nombre de la persona suplente) también generan versión nueva, porque 2.2 imprime nombres; el sistema lo avisa antes de guardar.
+- **Cambio de REGISTRO_GEOLOC (v1.5):** con el evento de Axia RH, y si COMP-TI está publicada, se genera el Borrador en automático (cambia el 9.2) y se avisa a Consultoría AEXIS y al Administrador, junto con el de COMP-RJ. Pide firma nueva, porque cambia el apartado 9 (5.1).
 
 ### 2.2 Orden de preservación o de revisión (casos a a d)
 
@@ -305,6 +308,7 @@ Los correos nunca llevan el contenido de una orden, un resultado ni un incidente
 - **Registro de políticas (art. 4):** COMP-TI con versión, fecha y acuses por persona; cuenta para la alerta del transitorio quinto (RH-9).
 - **Expediente disciplinario:** botón «Vincular a expediente» en una orden Cerrada (casos a, b, d); copia al expediente la orden, la constancia y el resultado para la audiencia (RIT, arts. 80 y 81). En caso e), el resultado llega solo por el informe de AEXIS (canal y protocolo, 9.1).
 - **Baja:** lee la fecha de baja para las tareas de COMP-TD (2.4) y la sugerencia de preservación (7). (v1.1) Entrega `DEV_PERFIL_BORRADO_FECHA` (2.4, punto 5); la línea del acta la imprime Axia RH.
+- **Ubicación del registro de jornada (v1.5):** lee REGISTRO_GEOLOC, con un evento en cada cambio (módulo 9 v1.8, 10).
 - **Cita del artículo sobre herramientas digitales** *(v1.1)*: en el expediente y en las ayudas de pantalla se usa `REF_ART_51`, porque el número cambia según el cliente. El texto impreso de COMP-TI no cita el número (regla del usuario del 18/12/2026).
 - **Carta responsiva, aviso de privacidad y asignación de correo:** lee COMPLIANCE_TIC_USO_PERSONAL (texto de la cuarta b, RH-6) y COMPLIANCE_TIC_DISPOSITIVOS_PERSONALES (aviso 2 i, RH-7).
 - **Anexo C:** tabla de correspondencia del corte (VIII, regla 7) como ayuda en el expediente; no impone conducta.
@@ -455,6 +459,7 @@ Resueltos el 15/12/2026 (aprobación del usuario): acuse vigente sin firma nueva
 | 24 | COMP-TI publicada | Imprime responsables, controles y herramientas configurados; sin marca AEXIS ni Axia; Arial |
 | 25 (v1.4) | COMPLIANCE_TIC_DISPOSITIVOS_PERSONALES = No se permiten y una persona firma un acuse y registra su entrada desde su teléfono | Se aceptan los dos, sin COMP-TD |
 | 26 (v1.4) | REGISTRO_GEOLOC = No | COMP-TI 9.2 y COMP-RJ 8 no mencionan la ubicación del registro |
+| 27 (v1.5) | REGISTRO_GEOLOC cambia con COMP-TI publicada | Borrador automático de COMP-TI y de COMP-RJ, con aviso; COMP-TI pide firma nueva |
 
 ---
 

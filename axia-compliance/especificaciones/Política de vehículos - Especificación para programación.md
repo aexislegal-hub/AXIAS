@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE VEHÍCULOS
 
-**Especificación para programación v1.2** · 23/12/2026 (v1.1 y v1.0, 22/12/2026) · Hilo 11 de Axia Compliance (políticas organizacionales)
+**Especificación para programación v1.3** · 23/12/2026 (v1.2 del mismo día; v1.1 y v1.0, 22/12/2026) · Hilo 11 de Axia Compliance (políticas organizacionales)
 
 **Estado.** Aprobada por el usuario el 22/12/2026, con los puntos EV1 a EV4 (sección 13) y los textos de la sección 11, todos con la recomendación. Sale de los cuatro documentos aprobados en revisión final (COMP-VH, COMP-VR, COMP-VL y COMP-VG v1.0; PR 129) y del corte 6. Los ajustes de EV1 y EV2 ya están en `modelos/`: COMP-VH, COMP-VR y COMP-VL v1.1; COMP-VG sigue en v1.0. La redactó el hilo 11 y la integró ese mismo día con autorización del Cerebro (PR 143).
+
+**Cambios de la v1.3 (23/12/2026, Nota de Cerebro; encargo de Axia NOMs del mismo día).** Va marcado «(v1.3)»: puestos que conducen, para la NOM-030 (9.4). Ningún texto cambia.
 
 **Cambios de la v1.2 (23/12/2026, Nota de Cerebro; encargo de Axia CYA del mismo día).** Van marcados «(v1.2)». Eventos hacia Axia CYA por rol, repetición de la guía para jefaturas y apartados de la versión corta (5.2 y 9.3). Ningún texto impreso ni del sistema cambia.
 
@@ -481,6 +483,7 @@ Alertas a RH a los 10 y 20 días naturales de la fecha base. Al abrirse un exped
 
 ### 9.4 Axia NOMs
 - Lectura: política publicada, porcentaje de capacitación y conteo de accidentes por centro, sin personas, para el diagnóstico de la NOM-030.
+- (v1.3) Puestos que conducen, por centro: los de las personas cuyo COMPLIANCE_VH_ROL vigente incluye «Conduce». Se entrega la lista de puestos, sin nombres ni número de personas; la NOM-030 los propone en su bloque de tareas de riesgo (NOM-030 v1.3, 3.5) y el responsable confirma.
 
 ### 9.5 Axia Plataforma
 - Firma, folios COMP-VR y COMP-VL, catálogo, avisos, funciones calculadas, bitácora y conservación (PL-20, atendido; PL-27).

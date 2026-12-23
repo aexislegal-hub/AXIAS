@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — PROCEDIMIENTO DE INVESTIGACIÓN Y RESOLUCIÓN DE FALTAS
 
-**Especificación para programación v1.4** · 23/12/2026 (v1.2 a v1.3.1, 23/12/2026; v1.1 y v1.0, 22/12/2026) · Hilo «Unificar procedimiento de investigación» de Axia Compliance
+**Especificación para programación v1.4.1** · 23/12/2026 (v1.2 a v1.4, 23/12/2026; v1.1 y v1.0, 22/12/2026) · Hilo «Unificar procedimiento de investigación» de Axia Compliance
 
 **Estado.** El modelo maestro está aprobado en revisión final (COMP-IN, COMP-AE, COMP-II y COMP-RA v1.0, 22/12/2026; PR 137). El usuario aprobó esta especificación el 22/12/2026 («Apruebo y fusiona»), con los puntos propios EN1 a EN5 (sección 13), los textos del sistema (11.2) y la tabla de marcas (11.3), todos con la recomendación. Lo demás aplica decisiones ya tomadas (IN-1 a IN-4, carátula, regla común de cambios del cliente). La redactó el hilo y se integró en `especificaciones/` con autorización del Cerebro (PR 146).
+
+**Cambios de la v1.4.1 (23/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-33 a RH-36, y de Axia Plataforma a PL-25).** Van marcados «(v1.4.1)». La solicitud de una persona externa pasa a RH con su fecha límite (10 y caso 63), y los folios de COMP-AE y COMP-II llevan cinco dígitos, como todos (11.1). Con la respuesta de Axia RH a RH-38 a RH-40 (RIT v2.8), nombres definitivos de los campos de la rescisión y de la inasistencia, y sin FD-2 cuando la salud impide toda defensa (2.8 bis, V26 a V28 y caso 49). Ningún texto cambia.
 
 **Cambios de la v1.4 (23/12/2026, Nota de Cerebro; revisión final de COMP-AE v1.2, COMP-II v1.1 y COMP-RA v1.1, aprobada por el usuario el 23/12/2026 («aprobados»; PR 169)).** Van marcados «(v1.4)»: actas de personas externas que no firman, lectura en voz alta y firma por videollamada (2.7); informe sin medida disciplinaria e informe complementario (2.8); ejemplar para el órgano de administración (2.11); reglas de COMP-RA (5.5); V12, V14, V20, V24, V29 y V30; variables (12.3), y casos 54 a 62. COMP-IN no cambia. Análisis: `cortes/Corte - Revisión final de los formatos de la investigación.md`.
 
@@ -221,12 +223,12 @@ Los expedientes que propone otra política (alcohol y drogas, vehículos, viáti
 | Opción | Qué sigue |
 |---|---|
 | Sin causa justificada | Se levanta el FD-2 con la inasistencia y el Comité resuelve con el expediente |
-| Con causa justificada; puede defenderse por escrito o por videollamada | Se le ofrece por escrito, con fecha. Si no lo usa, el Comité resuelve con el expediente |
-| Su salud le impide toda defensa antes de LN | No se genera FD-3 con medida (V28). El expediente se cierra «Sin medida» y la Empresa recibe TXT-IN-SINDEFENSA antes de LN |
+| Con causa justificada; puede defenderse por escrito o por videollamada | Se le ofrece por escrito, con fecha. Si no lo usa, el Comité resuelve con el expediente. (v1.4.1) El FD-2 imprime la fecha de la oferta y su límite (EXP_DEFENSA_OFERTA_FECHA y EXP_DEFENSA_LIMITE), sin la causa. Si acepta la videollamada, hay audiencia y no se registra inasistencia |
+| Su salud le impide toda defensa antes de LN | No se generan FD-2 ni FD-3 (V28; v1.4.1); el motivo queda solo en el expediente. El expediente se cierra «Sin medida» y la Empresa recibe TXT-IN-SINDEFENSA antes de LN |
 
    La causa se acredita con la incapacidad o la constancia de aptitud. No se pide ni se guarda el diagnóstico (V10).
-3. **Propuesta de rescisión.** El Comité captura además la medida que se aplica si la Empresa no rescinde, dentro del rango de la conducta (V26). El FD-3 imprime la propuesta y esa medida, con la aclaración de que solo se aplica una.
-4. **Decisión de la Empresa.** El FD-3 imprime desde cuándo se aplica la otra medida: la suspensión, a más tardar 10 días naturales después de notificada (COMP-IN 10.5); la amonestación, el día siguiente a LN. Límite para decidir: el menor entre LN y el día anterior a esa fecha. Al llegar el límite:
+3. **Propuesta de rescisión.** El Comité captura además la medida que se aplica si la Empresa no rescinde, dentro del rango de la conducta (V26). El FD-3 imprime la propuesta y esa medida, con la aclaración de que solo se aplica una. (v1.4.1) En Axia RH son FD3_MEDIDA_ALTERNA y FD3_MEDIDA_ALTERNA_INICIO.
+4. **Decisión de la Empresa.** El FD-3 imprime desde cuándo se aplica la otra medida: la suspensión, a más tardar 10 días naturales después de notificada (COMP-IN 10.5); la amonestación, el día siguiente a LN. Límite para decidir: el menor entre LN y el día anterior a esa fecha; (v1.4.1) el FD-3 imprime solo esa fecha (FD3_RESCISION_LIMITE). La decisión se registra en EXP_RESCISION_DECISION, con su fecha. Al llegar el límite:
    - con aviso de rescisión entregado, la otra medida no se aplica ni cuenta como antecedente;
    - con «No rescinde» o sin respuesta, se aplica la medida señalada, sin otra resolución, y la rescisión por esos hechos deja de ofrecerse (V27).
 
@@ -400,9 +402,9 @@ Lo ligado a un procedimiento o juicio se retiene hasta que concluya (CONS_RETENC
 | V23 (v1.1) | COMP-AE de una persona externa sin COMPLIANCE_AE_AVISO, o con «No consiento» y sin confirmar «Quité los datos sensibles» | Bloqueo de la firma |
 | V24 (v1.1) | COMP-AE con COMPLIANCE_AE_TRANSFERENCIA = No acepta, elegida como prueba en COMP-II o en el expediente disciplinario; (v1.4) también el acta sin firma de una persona externa, salvo la señalada | Bloqueo |
 | V25 (v1.3) | Persona señalada de RH, con el informe entregado o una medida provisional por aplicar, y sin COMPLIANCE_IN_RH_SUSTITUTO; o sustituta que es la señalada o depende de ella | Pide designar a REP_NOMBRE; la persona excluida no aparece en la lista |
-| V26 (v1.3) | FD-3 con «Propuesta de rescisión» sin la medida que se aplica si la Empresa no rescinde | Bloqueo para generar el FD-3 |
+| V26 (v1.3) | FD-3 con «Propuesta de rescisión» sin la medida que se aplica si la Empresa no rescinde (FD3_MEDIDA_ALTERNA; v1.4.1) | Bloqueo para generar el FD-3 |
 | V27 (v1.3) | Aviso de rescisión y medida disciplinaria aplicados por los mismos hechos | Bloqueo de la segunda |
-| V28 (v1.3) | FD-3 con una medida cuando EXP_AUDIENCIA_IMPEDIMENTO dice que la persona no pudo defenderse | Bloqueo |
+| V28 (v1.3) | FD-2 (v1.4.1) o FD-3 cuando EXP_AUDIENCIA_IMPEDIMENTO dice que su salud le impide toda defensa | Bloqueo |
 | V29 (v1.4) | FD-1, FD-4 o conclusión ordinaria con COMPLIANCE_II_SIN_MEDIDA ≠ No | No se ofrecen |
 | V30 (v1.4) | COMP-II sin pruebas a favor registradas | Pregunta a quien investigó: «¿Encontraste algo a favor de la persona señalada?» Con «Sí», pide anotarlo; con «No», guarda la respuesta. No bloquea ni se imprime |
 
@@ -501,7 +503,7 @@ Ninguna.
 - Cada consulta queda en la bitácora. Los intentos de RH de abrir un caso a cargo de la UA muestran el mismo texto, exista o no un folio.
 - **La marca de vínculo** no aparece en exportaciones, bitácoras de la Empresa, el paquete pericial ni el expediente de inspección.
 - **Encargo de datos:** el envío de los tres datos a la UA es una remisión a la persona encargada y debe estar en el contrato de servicios (PL-25 k). (v1.1) El aviso de Axia RH cubre a los testigos que son personas trabajadoras (2 c); a los externos, el aviso propio de 2.7.
-- **Solicitudes de personas externas sobre sus datos (v1.1):** llegan al canal con el folio del acta. Si el caso es interno, la UA las pasa a RH ese mismo día. Si no, las atiende ella. A quien pregunta se le contesta igual en los dos casos. Tarea con vencimiento a 20 días hábiles para responder y 15 más para cumplir, ampliables una sola vez con motivo (LFPDPPP, art. 31).
+- **Solicitudes de personas externas sobre sus datos (v1.1):** llegan al canal con el folio del acta. Si el caso es interno, la UA las pasa a RH ese mismo día, (v1.4.1) con la fecha límite ya calculada. Cuenta desde que la solicitud llegó al canal, no desde que RH la recibe. Si no, las atiende ella. A quien pregunta se le contesta igual en los dos casos. Tarea con vencimiento a 20 días hábiles para responder y 15 más para cumplir, ampliables una sola vez con motivo (LFPDPPP, art. 31).
 - **Publicación (v1.1):** el aviso integral para personas externas se publica en la página pública del canal, junto a los demás documentos.
 - **Defensa en juicio:** el expediente completo se entrega como prevén el RIT y usuarios, 7.2 (8). En un caso vinculado, la UA revisa antes la entrega.
 
@@ -514,8 +516,8 @@ Ninguna.
 | Código | Documento | Firma o acuse | Folio | Carátula |
 |---|---|---|---|---|
 | COMP-IN | Procedimiento de investigación y resolución de faltas | Registro de lectura por persona y versión | No; versión | **Sí**, con «Revisó» |
-| COMP-AE | Acta de entrevista | A mano: persona entrevistada y quien entrevistó; con negativa, dos testigos (EN2) | COMP-AE-AAAA-NNNN | No |
-| COMP-II | Informe de investigación | Quien investigó, con firma electrónica (EN2) | COMP-II-AAAA-NNNN; el complementario agrega «-A» | No |
+| COMP-AE | Acta de entrevista | A mano: persona entrevistada y quien entrevistó; con negativa, dos testigos (EN2) | COMP-AE-AAAA-NNNNN (v1.4.1) | No |
+| COMP-II | Informe de investigación | Quien investigó, con firma electrónica (EN2) | COMP-II-AAAA-NNNNN (v1.4.1); el complementario agrega «-A» | No |
 | COMP-RA | Informe anual de causas y mejoras | Dos integrantes del Comité y la Dirección; en papel mientras no haya firma con varios firmantes | COMP-RA-AAAA | No |
 
 - (v1.3) **Anexos de COMP-IN:** 1 (ruta del caso, que hace las veces de diagrama), 2 (medidas) y 3 (documentos de referencia). Un cambio solo en el 3 no pide lectura nueva.
@@ -738,7 +740,7 @@ Calendario de 5.6. COMPLIANCE_DIAS_PAQUETE = 3.
 | 46 (v1.3) | FD-3 notificado el 16/01/2027 con rescisión propuesta y suspensión de 8 días que inicia el 26/01; LN 06/02 | Límite para decidir: 25/01. Sin respuesta, el 26/01 inicia la suspensión |
 | 47 (v1.3) | El mismo caso; la Empresa entrega el aviso de rescisión el 20/01 | La suspensión no se aplica ni cuenta como antecedente |
 | 48 (v1.3) | El mismo caso; RH intenta capturar un aviso de rescisión el 28/01 | Bloqueo V27 |
-| 49 (v1.3) | Persona hospitalizada desde el FD-1 hasta LN, sin posibilidad de contestar | Sin medida (V28); TXT-IN-SINDEFENSA antes de LN |
+| 49 (v1.3) | Persona hospitalizada desde el FD-1 hasta LN, sin posibilidad de contestar | Sin FD-2 ni FD-3 (V28; v1.4.1); el caso se cierra «Sin medida»; TXT-IN-SINDEFENSA antes de LN |
 | 50 (v1.3) | Persona con incapacidad que puede escribir, recibe la oferta y no contesta | El Comité resuelve con el expediente |
 | 51 (v1.3) | Informe «Falta leve» y RH confirma reincidencia que amerita suspensión | Sigue al FD-1; no se ofrece el FD-4 |
 | 52 (v1.3) | Medida provisional abierta y caso archivado | El FD-6 se cierra; la persona recibe TXT-IN-ARCHIVO |
@@ -752,6 +754,7 @@ Calendario de 5.6. COMPLIANCE_DIAS_PAQUETE = 3.
 | 60 (v1.4) | El Comité pide ampliar | El complementario imprime el folio del original y lo que se pidió |
 | 61 (v1.4) | Informe anual con una propuesta sobre la Dirección | Dos ejemplares; la Dirección solo ve el suyo, sin señal del otro |
 | 62 (v1.4) | Primer informe anual | «No hay correcciones acordadas en informes anteriores»; imprime la fecha para contestar |
+| 63 (v1.4.1) | La UA recibe el 04/01/2027 una solicitud de copia de una persona externa que declaró en un caso interno | La pasa a RH ese día con la fecha límite: 20 días hábiles desde el 04/01/2027 |
 
 ---
 
@@ -761,6 +764,6 @@ Las variables nuevas son las de 12.3: una de configuración (COMPLIANCE_IN_INVES
 
 (v1.1) COMPLIANCE_AE_EXTERNA, _AVISO, _TRANSFERENCIA y _SENSIBLES (evento, por acta; 12.3): la primera activa el aviso y los puntos 6 y 7 de COMP-AE. Pedidas en PL-34.
 
-(v1.3) COMPLIANCE_IN_RH_SUSTITUTO (evento, expediente; 12.3): dirige las tareas de RH; no se imprime. Se piden a Axia RH, con el nombre que decida, tres campos del expediente: la medida si la Empresa no rescinde (FD-3), la decisión de la Empresa con su fecha, y EXP_AUDIENCIA_IMPEDIMENTO (FD-2). Encargos PL-40 y RH-39.
+(v1.3) COMPLIANCE_IN_RH_SUSTITUTO (evento, expediente; 12.3): dirige las tareas de RH; no se imprime. Se piden a Axia RH, con el nombre que decida, tres campos del expediente: la medida si la Empresa no rescinde (FD-3), la decisión de la Empresa con su fecha, y EXP_AUDIENCIA_IMPEDIMENTO (FD-2). Encargos PL-40 y RH-39. (v1.4.1) Nombres definitivos, del RIT v2.8: FD3_MEDIDA_ALTERNA, FD3_MEDIDA_ALTERNA_INICIO, FD3_RESCISION_LIMITE, EXP_RESCISION_DECISION, EXP_RESCISION_DECISION_FECHA, EXP_AUDIENCIA_IMPEDIMENTO, EXP_DEFENSA_OFERTA_FECHA y EXP_DEFENSA_LIMITE. Los administra Axia RH; aquí solo se leen.
 
 (v1.4) COMPLIANCE_AE_CONTACTO, COMPLIANCE_AE_LEIDA, COMPLIANCE_II_SIN_MEDIDA, COMPLIANCE_II_COMPLEMENTA y COMPLIANCE_RA_EJEMPLAR (evento; 12.3): salvo la primera, activan textos de COMP-AE, COMP-II y COMP-RA. COMPLIANCE_AE_ACOMPANANTE, COMPLIANCE_AE_CARACTER, COMPLIANCE_IN_AMPLIACION, COMPLIANCE_RA_PREVIA y COMPLIANCE_RA_FECHA_LIMITE ya existían y tienen uso nuevo en el texto. Encargos PL-42, RH-40 y CYA-26.
