@@ -1,10 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE TRABAJO FLEXIBLE
 
-**Especificación para programación v0.1 (propuesta)** · 23/12/2026 · Hilo «Especificar política de trabajo flexible para programación» de Axia Compliance
+**Especificación para programación v1.0** · 22/12/2026 · Hilo «Especificar política de trabajo flexible para programación» de Axia Compliance
 
-**Estado.** Propuesta. Sale de los modelos aprobados por el usuario el 22/12/2026: `modelos/Política de trabajo flexible (COMP-TF).md` y `modelos/Solicitud y acuerdo de horario flexible (COMP-TS).md` v1.0 (PR 136). Las decisiones TF1 a TF3, H1, H2, H4 a H6 y EP1 a EP4 ya están tomadas y aquí solo se aplican. Esperan la aprobación del usuario los puntos ET1 a ET3 (sección 13), los textos de 11.2 y la tabla de marcas de 11.3. Al aprobarse pasa a `especificaciones/` como v1.0 y se elimina el Anexo A de la especificación de COMP-HJ, cuyas reglas ya están incorporadas aquí.
+**Estado.** Aprobada por el usuario el 22/12/2026 («si»), con ET1 a ET3 (sección 13), los textos y preguntas de 11.2 y la tabla de marcas de 11.3. Sale de los modelos `modelos/Política de trabajo flexible (COMP-TF).md` y `modelos/Solicitud y acuerdo de horario flexible (COMP-TS).md`, cuya v1.0.1 incorpora ET1 y ET3. Las decisiones TF1 a TF3, H1, H2, H4 a H6 y EP1 a EP4 solo se aplican aquí. La redactó el hilo y la integró en `especificaciones/` con autorización del Cerebro (PR 150). Sustituye al Anexo A de la especificación de COMP-HJ v1.3, que se eliminó.
 
-**Relación con lo ya hecho por otras líneas (22/12/2026).** Axia Plataforma registró las variables (diccionario v1.34, 13.18) y el aviso de emergencia (usuarios, 12 bis; notificaciones, 3 y 10). Axia RH atendió RH-26: RIT v2.3 (arts. 8 y 22.1, registro de políticas y acta 6.13), permisos v2.1 (3.5), módulo 5 v1.7 y módulo 9 v1.6 (3.1, puntos 6 y 10). Lo que esta especificación agrega está en la sección 14.
+**Relación con lo ya hecho por otras líneas (22/12/2026).** Axia Plataforma registró las variables (diccionario v1.34, 13.18) y el aviso de emergencia (usuarios, 12 bis; notificaciones, 3 y 10). Axia RH atendió RH-26: RIT v2.3 (arts. 8 y 22.1, registro de políticas y acta 6.13), permisos v2.1 (3.5), módulo 5 v1.7 y módulo 9 v1.6 (3.1, puntos 6 y 10). Lo que esta especificación agrega va en RH-34, PL-32 y CYA-20 (sección 14).
 
 **Qué cubre y qué no.**
 - **Cubre:**
@@ -489,7 +489,7 @@ Firma de COMP-TF y COMP-TS, folio COMP-TS, bitácora de cada consulta de una sol
 
 La jefatura no firma por la Empresa (usuarios, 3): aprueba con su usuario y el formato imprime su nombre y fecha en «Decide». Quien firma por la Empresa no puede ser quien capturó la respuesta (usuarios, regla «Nadie resuelve lo suyo»); ve el COMP-TS, que solo dice «horario temporal», y no COMPLIANCE_TS_ORIGEN.
 
-### 11.2 Textos del sistema (plantillas cerradas; por aprobar)
+### 11.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 22/12/2026)
 
 | Clave | Texto |
 |---|---|
@@ -507,7 +507,7 @@ La jefatura no firma por la Empresa (usuarios, 3): aprueba con su usuario y el f
 | TXT-TF-CONTINUO | «Con esta renovación, {{TRAB_NOMBRE}} tendría más de 12 meses seguidos con este horario. Un horario que se repite por mucho tiempo puede reclamarse como condición de trabajo. Valora pactarlo por convenio.» |
 | TXT-TF-TERMINA | «Tu horario flexible termina el {{fecha}}, por esta causa: {{causa}}. {{explicación}}. Al día siguiente vuelves a tu horario pactado: {{horario}}. No es una sanción ni queda como antecedente. Si no estás de acuerdo, puedes pedir a Recursos Humanos que lo revise.» |
 
-**Aprobados el 17/12/2026 en el Anexo A, sin cambios; solo cambia su clave:** TXT-TF-TELE, TXT-TF-CONVENIO, TXT-TF-VENCE y TXT-TF-PRUEBA (antes TXT-HJ-). Se comparte TXT-HJ-CRITERIO.
+**Aprobados el 17/12/2026 con la especificación de COMP-HJ, sin cambios; solo cambia su clave:** TXT-TF-TELE, TXT-TF-CONVENIO, TXT-TF-VENCE y TXT-TF-PRUEBA (antes TXT-HJ-). Se comparte TXT-HJ-CRITERIO.
 
 | Clave | Texto |
 |---|---|
@@ -526,7 +526,7 @@ La jefatura no firma por la Empresa (usuarios, 3): aprueba con su usuario y el f
 | 4 | Si tuvieras una emergencia familiar, ¿sabes cómo avisar? | Sí · No |
 | 5 | ¿Qué cambio propones? (opcional; no escribas nombres ni datos de salud) | Texto de hasta 300 caracteres |
 
-### 11.3 Qué puede cambiar cada cliente (tabla de marcas; por aprobar)
+### 11.3 Qué puede cambiar cada cliente (tabla de marcas; aprobada el 22/12/2026)
 
 Rige `Cambios del cliente a las políticas - Regla común.md`. COMP-TF entra al primer grupo (opciones, agregar, cambiar y quitar). COMP-TS y COMP-HR, solo opciones. El motivo completa la frase «Este punto no se puede cambiar porque…». Las letras después del guion dividen un numeral en frases. **«Con acuerdo»** quiere decir que el cambio se publica solo con un acuerdo nuevo del personal (V4).
 
@@ -641,9 +641,9 @@ PATRON_RAZON_SOCIAL, REP_NOMBRE, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_TRAB, LUGAR_FI
 
 ---
 
-## 13. Puntos propios de la especificación (por decidir)
+## 13. Puntos propios de la especificación (aprobados por el usuario el 22/12/2026, todos con la opción a)
 
-| # | Punto | Opciones | Recomendación |
+| # | Punto | Opciones | Opción aprobada y motivo |
 |---|---|---|---|
 | **ET1** | **¿El rol de cada semana se consulta?** COMP-TF 2.1 pide escuchar antes de definir o cambiar «los roles». Leída al pie de la letra, una tienda o una planta tendría que esperar tres días hábiles cada semana | (a) Se consultan las reglas del rol, no cada publicación, y el texto lo dice. Se agrega al final de 2.1: «El rol de cada periodo que siga reglas ya consultadas no requiere una nueva consulta.»; (b) cada rol se consulta | **(a).** La norma pide involucrar al personal en la definición de los horarios, y las reglas del rol son esa definición. Con (b), la política se incumpliría cada semana y ese incumplimiento sería prueba contra la Empresa |
 | **ET2** | **¿Cuánto dura el horario de la vía directa con RH?** COMP-TF 3.7 no fija límite; el tope de 15 días es de las emergencias | (a) Hasta 90 días naturales, renovable a petición de la persona y sin pruebas; (b) 15 días, como una emergencia | **(a).** Una situación de violencia rara vez se resuelve en dos semanas, y obligar a la persona a volver a pedirlo la expone. Sigue siendo temporal: no cambia el contrato. El texto de la política no cambia |
@@ -654,24 +654,24 @@ PATRON_RAZON_SOCIAL, REP_NOMBRE, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_TRAB, LUGAR_FI
 2. **Respuesta negada, horario temporal:** «No se autoriza este horario. Razón: {{COMPLIANCE_HIB_RESPUESTA_MOTIVO}}. Se le propone: {{COMPLIANCE_HIB_RESPUESTA_AJUSTES}}. Puede pedir a Recursos Humanos que revise hoy mismo esta respuesta.»
 3. **Parte C, segundo párrafo, horario temporal:** «Este acuerdo es temporal y no modifica su contrato. La Persona Trabajadora puede terminarlo cuando lo decida.»
 
-Junto con ET1 a ET3 se piden la aprobación de los textos de 11.2, las preguntas de la consulta anual y la tabla de marcas de 11.3.
+También aprobó los textos de 11.2, las preguntas de la consulta anual y la tabla de marcas de 11.3.
 
 **Valores operativos** que no requieren decisión y se ajustan en la configuración de la plataforma: 10 minutos para pasar un aviso a RH; 10 días hábiles de consulta anual abierta; 60 y 30 días para la pregunta de 2.2; aviso de más de 12 meses seguidos; 15 días naturales de continuidad durante una renovación sin respuesta; dos retardos en 30 días para el COMP-HR.
 
 ---
 
-## 14. Encargos que derivan de esta especificación (se escriben al cierre)
+## 14. Encargos que derivan de esta especificación (escritos el 22/12/2026)
 
-- **Axia RH** (complementa RH-26):
+- **Axia RH, RH-34** (complementa RH-26):
   - (a) registro de políticas: leer COMPLIANCE_TF_DEBE_FIRMAR y COMPLIANCE_TF_ACUSE_VIGENTE;
   - (b) acta 6.13: agregar como anexo, además del apartado 3, las definiciones de «emergencia familiar» y «familiares», porque sin ellas el acuerdo no dice a quién protege;
   - (c) módulo 9: en toda vista de la jefatura, mostrar «Horario autorizado», no «Horario temporal»; el temporal prevalece sobre el flexible;
   - (d) permisos, 3.5: aviso con «No pudo avisar antes», que protege desde la hora del hecho; devolver si quedó comprobada;
   - (e) módulo 9 y módulo 5: pregunta de 2.2 al importar un rol o cambiar jornadas, sin bloqueo.
-- **Axia Plataforma** (complementa PL-24): variables de 12.3 y cambios de 12.2; la **jefatura** también registra avisos (usuarios, 12 bis, hoy solo nombra a RH); botones «No me dejaron salir» y vía directa con RH; separación entre respuesta y participación en la consulta anual; avisos inmediatos de la sección 7; ocultar la vía directa en el historial y en la pantalla bloqueada; conservación (5.6), y tabla de marcas.
-- **Axia CYA** (complementa CYA-12): disparadores y repetición de 9.2.
-- **Axia NOMs** (complementa el aviso del 22/12/2026): CMP-TF-06 como evidencia adicional.
-- **En esta línea:** COMP-TF v1.0.1 (ET1) y COMP-TS v1.0.1 (ET3); especificación de COMP-HJ sin Anexo A; remisión de la especificación de registro de jornada; regla común, sección 3, con COMP-TF.
+- **Axia Plataforma, PL-32** (complementa PL-24): variables de 12.3 y cambios de 12.2; la **jefatura** también registra avisos (usuarios, 12 bis, hoy solo nombra a RH); botones «No me dejaron salir» y vía directa con RH; separación entre respuesta y participación en la consulta anual; avisos inmediatos de la sección 7; ocultar la vía directa en el historial y en la pantalla bloqueada; conservación (5.6), y tabla de marcas.
+- **Axia CYA, CYA-20** (complementa CYA-12): disparadores y repetición de 9.2.
+- **Axia NOMs, aviso** (complementa el del mismo día): CMP-TF-06 como evidencia adicional.
+- **En esta línea, aplicado:** COMP-TF v1.0.1 (ET1) y COMP-TS v1.0.1 (ET3); especificación de COMP-HJ v1.4, sin Anexo A; remisión de la especificación de registro de jornada; regla común, sección 3, con COMP-TF.
 
 ---
 
@@ -679,7 +679,7 @@ Junto con ET1 a ET3 se piden la aprobación de los textos de 11.2, las preguntas
 
 | # | Choque | Propuesta |
 |---|---|---|
-| 15.1 | El Anexo A de COMP-HJ (A.2) dice que por la Empresa firma «quien decidió»; usuarios, 3, solo admite al representante legal y a RH designado | Firma RH designado; la jefatura aprueba con su usuario (11.1). Es el criterio que el usuario aprobó para viáticos (EV2) |
+| 15.1 | El Anexo A de COMP-HJ v1.3 (A.2, eliminado) decía que por la Empresa firma «quien decidió»; usuarios, 3, solo admite al representante legal y a RH designado | Firma RH designado; la jefatura aprueba con su usuario (11.1). Es el criterio que el usuario aprobó para viáticos (EV2) |
 | 15.2 | El módulo 9 muestra «Horario temporal». Si la jefatura ve ese nombre con una duración mayor que la de una emergencia, puede deducir un caso de 3.7 | La jefatura ve la misma leyenda en todo horario que no decidió (2.6); encargo c a Axia RH |
 | 15.3 | COMP-TF 10.2: «cada versión se comunica con acuse»; corte: acuse nuevo solo si cambian los apartados 2 a 7 | No se contradicen: la lectura es de cada versión y la firma se repite solo con esos cambios (5.1) |
 | 15.4 | El acta 6.13 agrega solo el apartado 3; quiénes son «familiares» está en 1.3 | Encargo b a Axia RH. Las actas ya firmadas valen |

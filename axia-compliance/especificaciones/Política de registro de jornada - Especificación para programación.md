@@ -36,7 +36,7 @@
   - la importación del checador, la jornada esperada, el cálculo del tiempo laborado y del tiempo extra, las incidencias PN-01 a PN-18, las aclaraciones y correcciones ni la prenómina: los hace el **módulo 9 de Axia RH**. Esta especificación le dice qué reglas aplicar (RH-13 c, d, e, g, h, i) y qué textos mostrar;
   - el sistema designado, la ubicación y los biométricos: los resuelven el contrato (6.5), el Anexo 3 y el aviso de privacidad (Axia RH);
   - el uso del teléfono personal: COMP-TI, 7.1;
-  - el horario flexible: COMP-TF (22/12/2026; antes, COMP-HJ) y, mientras no tenga especificación, el Anexo A de la de COMP-HJ v1.3 (la ventana se mide contra el horario del día que entrega esa especificación al módulo 9).
+  - el horario flexible: COMP-TF (22/12/2026; antes, COMP-HJ) su especificación, 9.1 (la ventana se mide contra el horario del día que entrega esa especificación al módulo 9).
 - **Precedencia.**
   - Accesos, perfiles, firma, bitácora y conservación: mandan las especificaciones de Axia Plataforma.
   - Cómputo de la jornada, incidencias y prenómina: manda el módulo 9 de Axia RH.

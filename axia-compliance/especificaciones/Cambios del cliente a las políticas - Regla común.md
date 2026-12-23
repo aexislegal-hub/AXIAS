@@ -42,7 +42,7 @@
 
 | Documentos | Qué se permite |
 |---|---|
-| COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ, COMP-HJ, COMP-VS, COMP-PF, COMP-VH y COMP-VT | Opciones, agregar, cambiar y quitar |
+| COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ, COMP-HJ, COMP-VS, COMP-PF, COMP-VH, COMP-VT, COMP-PA y COMP-TF (las dos últimas, 22/12/2026; en COMP-TF, lo acordado sobre emergencias familiares exige un acuerdo nuevo) | Opciones, agregar, cambiar y quitar |
 | COMP-PR y COMP-PO-035 | Opciones y agregar reglas que mejoren la protección. En COMP-PR, la versión final exige un acuerdo nuevo (COMPLIANCE_PROTOCOLO_ACUERDO_FECHA; Q3) |
 | COMP-CD, COMP-CI, COMP-IN (22/12/2026: recoge los apartados 4 a 8 de COMP-CI), COMP-CN, formatos, constancias, cartas, actas y avisos de privacidad | Solo opciones |
 | NOM037-PT | No entra; el texto es de Axia NOMs |
@@ -210,6 +210,6 @@ La Empresa vuelve al texto base cuando quiera: el cambio pasa a Sustituido en la
 
 ## 13. Pendientes
 
-- **Tablas de marcas.** COMP-VS, COMP-PF, COMP-VH, COMP-VT y COMP-PA: hechas, en su especificación (22/12/2026). COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ y COMP-HJ: Nota de Cerebro en su especificación. Mientras tanto aplica 2.3.
+- **Tablas de marcas.** COMP-VS, COMP-PF, COMP-VH, COMP-VT, COMP-PA y COMP-TF: hechas, en su especificación (22/12/2026). COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ y COMP-HJ: Nota de Cerebro en su especificación. Mientras tanto aplica 2.3.
 - **Cobro (MC-6):** resuelto el 22/12/2026. Los cambios de texto se incluyen en el servicio; la solicitud de cambio no lleva cotización, cobro ni autorización de costo.
 - **Factibilidad** de la plantilla por numeral: programador.
