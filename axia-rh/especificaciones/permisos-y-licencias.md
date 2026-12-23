@@ -1,6 +1,6 @@
 # AXIA RH — MÓDULO DE PERMISOS Y LICENCIAS
 
-Especificación para programación · Versión 2.0 · 21/12/2026 (verificaciones legales, lactancia e interfaz con Axia Compliance; sobre la 1.9 del 21/11/2026)
+Especificación para programación · Versión 2.1 · 22/12/2026 (D4 por licencia de conducir vencida y permiso desde un aviso de emergencia familiar; sin cambio de textos; en la 2.0, del 21/12/2026, verificaciones legales, lactancia e interfaz con Axia Compliance; sobre la 1.9 del 21/11/2026)
 Fuente: «AXIARH — Módulo de permisos y licencias (diseño)» (https://claude.ai/artifact/CzspqdB6hqBzpXk5r9UgKB), «Corte - Módulo de permisos y licencias», «Corte - Firma electrónica» y decisiones del usuario del 12/11/2026.
 
 **Aprobación final del usuario: 21/12/2026.** Comprende todo el documento, incluidas las notas y los cambios que dicen «aprobación provisional».
@@ -42,6 +42,8 @@ Fuente: «AXIARH — Módulo de permisos y licencias (diseño)» (https://claude
 | 1.8 | 17/11/2026 | D4 con reubicación aceptada (MOD-5) sustituye a la suspensión mientras dure (decisión del usuario) |
 | 1.9 | 21/11/2026 | Encargos 7 y 8 del mapa del 20/11: faltas «por confirmar» y «confirmadas» del módulo 9; D1 y D5 como datos sensibles (decisión 32) |
 | 2.0 | 21/12/2026 | Reúne las notas de Cerebro del 21/12/2026 (las del 03 al 09/12/2026 ya venían con la 1.9). Lactancia: los 6 meses se cuentan desde el regreso al trabajo (5, validación 9; 17.3). Subsidios del IMSS e Infonavit durante ausencias (8). Fecha límite para rescindir, desde la última falta (9). Interfaz con Axia Compliance: INC-1, regreso y ausencia Sí/No (10.2). `HERRAMIENTAS_SUSPENDIDAS` se captura al emitir el LIC-3 (14.2). No cambia ningún documento impreso |
+| 2.1 | 22/12/2026 | Encargo RH-22 f de Axia Compliance, aplicado sin consulta por instrucción del usuario; posterior a su aprobación final: el sistema propone D4 al vencer la licencia de quien conduce (5, validación 10). Ningún documento cambia |
+| 2.1 (cont.) | 22/12/2026 | Encargo RH-26 e de Axia Compliance: solicitud creada desde un aviso de emergencia familiar (3.5) y su plazo (6). Ningún documento cambia |
 | 1.9 (nota de Cerebro) | 21/11/2026 | INC-1 toma el salario de `SALARIO_PERSONA` (se elimina `SALARIO_DIARIO`) y `AUTORIDAD_INSPECCION` guarda solo el nombre de la autoridad (decisión P2 del diccionario único). Aplicado por Cerebro con autorización del usuario |
 | 1.9 (nota de Cerebro) | 01/12/2026 | INC-1 se dirige a «la Inspección del Trabajo competente», con texto fijo; se elimina `AUTORIDAD_INSPECCION` de la configuración de la empresa (decisión del usuario, con el mismo criterio del kit de PTU: la autoridad varía por rama y por estado del centro). Aplicado por Cerebro; pasarlo al maestro en la siguiente versión |
 
@@ -146,6 +148,17 @@ Origen: **Ley** = permiso o licencia que otorga la Ley (no se puede negar); **Em
 11. **Cancelación.** La Persona Trabajadora puede cancelar su solicitud mientras no haya iniciado el permiso.
 12. **Constancia.** Cada paso queda en la bitácora (usuario, cargo, fecha y hora, decisión). `AUTORIZACIONES` (S) arma la lista que se imprime en SP-1.
 
+### 3.5 Aviso de emergencia familiar (22/12/2026, RH-26 e)
+
+Solo con Axia Compliance activa y COMP-TF publicada. El aviso (`COMPLIANCE_TF_EMERGENCIA`) lo registra la persona, su jefatura o RH.
+
+1. **Crea la solicitud.** Queda en borrador con `AVISO_URGENTE` = Sí y la fecha y hora del aviso. Quien recibe el aviso autoriza en ese momento la salida, la llegada posterior o la ausencia de ese día; la persona completa la solicitud al regresar y la cadena corre después (3.4, punto 10).
+2. **Qué permiso es.** RH elige el evento que corresponde a la causa: fallecimiento, hospitalización, cita médica, asuntos personales, permiso por horas o el que tenga la Empresa. El goce de salario es el de ese permiso; el aviso no crea un permiso nuevo ni promete goce.
+3. **Sin falta ni retardo automáticos.** Desde el aviso y mientras corre el plazo de comprobación, el tiempo se muestra «Pendiente de comprobar» y no genera falta, retardo ni descuento.
+4. **Plazo.** Es el de la evidencia de los permisos (RIT, art. 31; sección 6), no los 2 días hábiles del art. 15. Vale cualquier documento que muestre el hecho y su fecha o, si no existe, una explicación escrita que RH pueda verificar. No se piden diagnósticos.
+5. **Al vencer sin comprobar.** Alerta a RH, que decide: permiso sin goce (sección 7) o «falta por confirmar» (sección 9). El sistema nunca lo resuelve solo.
+6. **Privacidad.** Los comprobantes los ve solo RH. Lo relacionado con violencia familiar (COMP-TF 3.7) no crea solicitud ni evidencia en este módulo: solo llega el horario temporal al módulo 9.
+
 ---
 
 ## 4. Estados (`EVENTO_ESTADO`)
@@ -185,6 +198,7 @@ Cada cambio de estado queda en la bitácora (usuario, fecha y hora).
     - El plazo legal no cambia: `SUSP_LIMITE` = `SUSP_CONOCIMIENTO_FECHA` + 2 meses (arts. 43, fr. IV, y 47, fr. XIV Bis LFT), con las alertas de los días 45 y 60. A los 60 días, consultoría decide.
     - Si la reubicación termina antes de que la persona regularice (`D4_REUBICACION_FIN`), se genera SUS-2 con suspensión desde esa fecha y la misma `SUSP_LIMITE`.
     - Si la persona regulariza, el evento se cierra y MOD-5 concluye con el regreso a su puesto.
+    - **Licencia de conducir vencida (22/12/2026, RH-22 f).** Con COMP-VH activa, al llegar `COMPLIANCE_VH_LICENCIA_VENCE` sin renovación registrada, o al avisar la persona que la autoridad suspendió o canceló su licencia, el sistema propone a RH el evento D4; nunca lo crea solo. RH confirma primero que conducir es necesario para el puesto. Si conducir es accesorio, no hay D4: solo se retira el vehículo y la persona sigue en sus demás tareas. Si es necesario, se ofrece antes la reubicación. `SUSP_CONOCIMIENTO_FECHA` se precarga con la fecha del vencimiento o del aviso, la que haya hecho saber el hecho a la Empresa, y RH la confirma, porque de ella corren los dos meses. Se conservan el visto bueno de consultoría y el fundamento del documento exigido (reglamento de tránsito o de autotransporte aplicable).
 
 ---
 
@@ -196,6 +210,7 @@ Destinatarios: **P** = Persona Trabajadora, **RH**, **J** = jefatura, **C** = co
 | --- | --- | --- | --- |
 | Cada paso de la cadena (A4, B5) | `AUTORIZACION_PLAZO_DIAS` días hábiles desde que lo recibe (por omisión 1) | Autorizador al recibir; autorizador y RH al vencer | La falta de respuesta no es autorización; RH reasigna a un suplente o, si llegó la fecha del permiso, resuelve el mismo día (3.4) |
 | Evidencia de un permiso | 10 días hábiles desde el fin del evento | P y RH en los días 5 y 9 | Legal: se conserva con goce; nueva alerta a P y RH; aviso a C. Empresa: casilla `EVIDENCIA_DESCUENTO` (sección 7) |
+| Comprobación de una emergencia familiar (22/12/2026) | El mismo de la evidencia de un permiso | P y RH en los días 5 y 9 | RH decide: permiso sin goce o falta por confirmar (3.5) |
 | Entrega de la incapacidad | 2 días hábiles desde su expedición | P y RH el día 2 | Alerta a RH; los días no se marcan como falta mientras exista aviso de ausencia |
 | Aviso de accidente (INC-1) | 72 horas desde el accidente | RH y C inmediata; crítica a las 48 horas | Alerta crítica a C |
 | Fallecimiento por riesgo de trabajo | Inmediato | RH y C, crítica | INC-1 con datos de posibles beneficiarios |
@@ -291,7 +306,7 @@ Destinatarios: **P** = Persona Trabajadora, **RH**, **J** = jefatura, **C** = co
 | Módulo 3 (PTU, cálculo automático, regla R-4) | Días por persona y tipo de evento para los días computables |
 | Módulo 4 (terminación) | `SITUACION_PROTEGIDA` y `SITUACION_PROTEGIDA_TIPO` (alerta crítica con doble confirmación, sin bloqueo), aviso de B4 con doble confirmación, días sin goce para salarios devengados, saldos de vacaciones; D4 vencido para el aviso de rescisión (fr. XIV Bis) |
 | Módulo 5 (modificaciones) | Alerta de regreso al mismo puesto durante un año desde el parto (C3); reubicación en D4 con MOD-5: si la persona la acepta, el módulo 5 devuelve `D4_REUBICACION` = Sí y su fecha de fin, y este módulo no genera SUS-2 (validación 10). La lactancia y la licencia sin goce **no** son modificaciones; `INCAPACIDAD_PARCIAL` e `INCAPACIDAD_PARCIAL_FECHA` al cerrar C2 (situación protegida del módulo 5) |
-| Axia Compliance | (21/12/2026) Datos mínimos del INC-1; fecha de regreso tras incapacidad o ausencia por salud; ausencia Sí/No en una fecha. Nunca el diagnóstico, el tipo ni el motivo |
+| Axia Compliance | (21/12/2026) Datos mínimos del INC-1; fecha de regreso tras incapacidad o ausencia por salud; ausencia Sí/No en una fecha. Nunca el diagnóstico, el tipo ni el motivo. (22/12/2026) De una emergencia familiar, solo si quedó comprobada |
 | Módulo 9 (jornada) | Eventos que justifican ausencias; jornada esperada reducida en B1; recibe de vuelta las ausencias sin evento como «falta por confirmar» y «falta confirmada» para la sección 9 |
 | Vacaciones y aguinaldo | Eventos por persona y fecha (bloqueo de fechas y regla de interrupción por incapacidad); días generados en suspensiones largas cuando RH lo decide; días de cada evento para el aguinaldo con `AGUINALDO_COMPUTA`. Este módulo recibe de vuelta los días de vacaciones (VAC-1) para la validación 1 y para no marcar faltas |
 
