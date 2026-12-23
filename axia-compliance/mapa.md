@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.45 · 23/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.46 · 23/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.46 (23/12/2026):** variante del protocolo sin Comité para clientes sin Axia Compliance ni Axia RH (variante v1.5, especificación del canal v1.10 y encargo PL-39), aprobada por el usuario el 23/12/2026 (tarjeta, «Sí, y ajustar también el plazo»; PR 163).
 
 **Cambios de la v1.45 (23/12/2026):** revisión final del aviso del canal, la carta compromiso y el acta de cierre, aprobada por el usuario (2).
 
