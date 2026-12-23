@@ -4,7 +4,7 @@
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 8, 15/12/2026). Esta especificación sale de ese modelo. El usuario aprobó la v1.1 y su publicación en main el 15/12/2026. La redactó el hilo 1 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
 
-**Cambios de la v1.10 (23/12/2026, Nota de Cerebro; variante v1.5, pendiente de aprobación del usuario).** Van marcados «(v1.10)»: sin Axia Compliance ni Axia RH, el protocolo no menciona al Comité y decide la Dirección (1.1 y 2.3); caso 47. Sin variables nuevas.
+**Cambios de la v1.10 (23/12/2026, Nota de Cerebro; variante v1.5, aprobado por el usuario el 23/12/2026 (tarjeta, «Sí, y ajustar también el plazo»; PR 163)).** Van marcados «(v1.10)»: sin Axia Compliance ni Axia RH, el protocolo no menciona al Comité y decide la Dirección (1.1 y 2.3); caso 47. Sin variables nuevas.
 
 **Cambios de la v1.9 (23/12/2026, Nota de Cerebro; revisión final de tres documentos, aprobada por el usuario el mismo día).** Van marcados «(v1.9)». Aviso v1.4, COMP-CC v1.8, COMP-AC v1.4 y variante v1.4: audiencia en el acta (V21), acta sin medida disciplinaria (V22), desacuerdo entre dos firmantes (5.4), consentimiento para revelar la identidad y su retiro (10 y V23), versión del aviso (11.1), firma nueva de la carta solo para algunos caracteres (4.2 y 15.4) y casos 40 a 46. Variables: 12.3.
 
@@ -718,7 +718,7 @@ COMPLIANCE_PLANTILLA_TOTAL: se retira. Los modelos ya usan PLANTILLA_NUM (diccio
 | 44 (v1.9) | Medida de protección sin fecha de fin | El punto 5 imprime solo «Vigencia: hasta el cierre del caso.» |
 | 45 (v1.9) | Quien denunció retira su consentimiento después de la entrega a la Empresa | Lo entregado no cambia; todo documento posterior sale sin su identidad (V23) |
 | 46 (v1.9) | Se publica COMP-CC v1.8 | Solo las personas consejeras y el servicio médico reciben la carta para firmar |
-| 47 (v1.10) | Empresa con Axia NOMs, sin Axia Compliance ni Axia RH | COMP-PR y su diagrama no mencionan al Comité; 7.7 dice que decide la Dirección. Con Axia RH activa, conservan al Comité |
+| 47 (v1.10) | Empresa con Axia NOMs, sin Axia Compliance ni Axia RH | COMP-PR y su diagrama no mencionan al Comité; 7.7 dice que decide la Dirección, y 7.5, que el plazo es el de la ley o, si es menor, el del Reglamento. Con Axia RH activa, conservan al Comité y el plazo del Reglamento |
 
 ---
 

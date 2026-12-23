@@ -1,6 +1,6 @@
 # Corte: revisión final del aviso, la carta y el acta del canal
 
-Hilo «Revisar versión final de documentos del canal» · 23/12/2026 · Corte 2 (VII, pendiente de aprobación del usuario; I a VI, versión final) · Estado: **aprobado por el usuario** el 23/12/2026 (tarjeta, «Sí, fusionar; quedan definitivos»); los tres documentos quedan definitivos (PR 161).
+Hilo «Revisar versión final de documentos del canal» · 23/12/2026 · Corte 2, versión final (VII, aprobado por el usuario el 23/12/2026 (tarjeta, «Sí, y ajustar también el plazo»; PR 163)) · Estado: **aprobado por el usuario** el 23/12/2026 (tarjeta, «Sí, fusionar; quedan definitivos»); los tres documentos quedan definitivos (PR 161).
 
 **Encargo del usuario (23/12/2026):** seguir su revisión final con el aviso de privacidad del canal, la carta compromiso (COMP-CC) y el acta de cierre (COMP-AC).
 
@@ -58,7 +58,7 @@ LFPDPPP, arts. 7, 9, 15, 16, 35 y 36: cotejo literal con el PDF de la Cámara de
 
 **Acuerdo nuevo.** Sí, donde ya se hubiera acordado esa variante: la LFT, art. 132, fr. XXXI, pide implementar el protocolo en acuerdo con las personas trabajadoras, y COMP-PR 10 lo pide para toda modificación. No, en las empresas con Axia Compliance o con Axia RH, porque su texto no cambia. COMP-PR ya pide acuerdo nuevo desde la v1.4, así que basta uno solo para los dos cambios.
 
-**Detectado y no aplicado:** 7.5 toma el plazo «que fija el Reglamento». Sin Axia RH, el reglamento de la Empresa puede no fijarlo. La LFT, art. 517, fr. I, da un mes para disciplinar. Propuesta: «dentro del plazo que fija la ley o, si es menor, el Reglamento». Cotejo literal de los dos artículos con el PDF de la Cámara de Diputados (última reforma, DOF 14/05/2026) el 23/12/2026.
+**Plazo (aprobado y aplicado en la misma variante).** 7.5 toma el plazo «que fija el Reglamento». Sin Axia RH, el reglamento de la Empresa puede no fijarlo. La LFT, art. 517, fr. I, da un mes para disciplinar. Texto: «dentro del plazo que fija la ley o, si es menor, el Reglamento». Cotejo literal de los dos artículos con el PDF de la Cámara de Diputados (última reforma, DOF 14/05/2026) el 23/12/2026.
 
 ## Impacto en el sistema
 
