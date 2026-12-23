@@ -1,6 +1,8 @@
 # AXIA CYA: capacitaciones que piden otras líneas (catálogo de capacitaciones por política y enlaces)
 
-Versión 1.3 · 22/12/2026 (v1.2 del mismo día; v1.1 del 21/12/2026; v1.0 del 19/12/2026) · Cerebro de Axia CYA. Atiende los encargos de Axia Compliance del 13/12/2026 al 18/12/2026 (`axia-compliance/encargos-para-axia-cya.md`, 14 filas) y el de Axia REPSE del 16/12/2026 (`axia-repse/encargos-para-axia-cya.md`).
+Versión 1.4 · 23/12/2026 (v1.3 y v1.2 del 22/12/2026; v1.1 del 21/12/2026; v1.0 del 19/12/2026) · Cerebro de Axia CYA. Atiende los encargos de Axia Compliance del 13/12/2026 al 18/12/2026 (`axia-compliance/encargos-para-axia-cya.md`, 14 filas) y el de Axia REPSE del 16/12/2026 (`axia-repse/encargos-para-axia-cya.md`).
+
+**Cambios de la v1.4 (23/12/2026).** Atiende los encargos CYA-7 a CYA-23 de Axia Compliance del 22 y 23/12/2026 (16 filas; no hay CYA-16), con autorización del usuario del 23/12/2026. Filas nuevas VS-1, PF-1 a PF-3, VH-1, VH-2, PA-1, TF-1, IN-1 e IN-2 (2.1); HJ-2F pasa a la política de trabajo flexible y HJ-1 queda solo para trabajo híbrido; CI-1 reparte su contenido con COMP-IN; nueva forma «Guía» (1.4); capacitación que ajusta cada empresa (2.5) y contenido que fija Axia Compliance (2.6); diagramas del canal y del protocolo como material (1.4). Decisiones del usuario del 23/12/2026: IN-1 se repite cada año («certificación anual»), no cada dos años como proponía Axia Compliance; los anexos de diagrama y referencias entran a las Bases de la comisión mixta en su siguiente versión (mapa, punto 31); el curso de trabajo flexible para jefaturas es una fila propia (TF-1) y no una parte de HJ-1, porque HJ-1 solo existe donde se publica COMP-HJ.
 
 **Cambios de la v1.3 (22/12/2026).** Encargo de Axia RH del 22/12/2026 (decisión del usuario: el tamaño para el registro electrónico se cuenta por centro de trabajo). La prioridad de RJ-1 se calcula por persona, con el centro donde trabaja (2.4, caso 9).
 
@@ -42,6 +44,10 @@ Axia Compliance es dueña del contenido de cada fila: destinatarios, periodicida
 | Persona de enlace y su suplente | DENUNCIAS_ENLACE y DENUNCIAS_ENLACE_SUPLENTE | Axia RH (variables de empresa) |
 | Persona investigadora designada | **No se calcula.** La designación es por folio y no se publica (decisión Y1 del usuario, 19/12/2026). La Empresa que quiera investigadores propios captura a mano a las candidatas como necesidad organizacional de CP-3, sin ligarla a ningún folio. Axia Compliance rechaza la designación si la persona no tiene CP-3 Vigente o Por vencer | Captura de RH |
 | Responsable de TI y personas que autorizan o ejecutan revisiones | COMPLIANCE_TIC_RESPONSABLE, COMPLIANCE_TIC_AUTORIZA_REVISION_NOMBRE, COMPLIANCE_TIC_AUTORIZA_SUPLENTE_NOMBRE y las personas del apartado 2.2 de COMP-TI | Axia Compliance |
+| Personas que conducen vehículos; personas que asignan vehículos o programan viajes | COMPLIANCE_VH_ROL = «Conduce» o «Asigna o programa» (no depende del puesto) | Axia Compliance |
+| Puestos con riesgo de fatiga | Puestos de COMPLIANCE_PF_PUESTOS con tarea «Conducir» o «Maquinaria», y PUESTOS_CRITICOS_SEGURIDAD | Axia Compliance; Axia RH (organigrama) |
+| Personas que pueden investigar (padrón de COMP-IN) | COMPLIANCE_IN_INVESTIGADORES. Es una lista de personas habilitadas, no la designación en un folio, que sigue sin publicarse (decisión Y1) | Axia Compliance |
+| Quienes reciben por puertas abiertas | COMPLIANCE_PA_RECIBE (jefaturas, Recursos Humanos y la Dirección), solo con COMPLIANCE_PA_ACTIVA = Sí | Axia Compliance |
 | Personas que registran su jornada | Personas con relación vigente y REGISTRO_JORNADA_EXENTO ≠ Sí | Axia RH (alta) |
 | Personas que inician días en casa; personas que inician horario flexible | Persona con su primera solicitud COMP-HS Vigente de esa modalidad (COMPLIANCE_EVENTO_HIBRIDO_INICIO) | Axia Compliance |
 
@@ -55,8 +61,10 @@ Ningún disparador crea un mecanismo nuevo. Cada uno usa un evento de la DNC que
 |---|---|---|
 | Al ingreso | Alta (existe) | Necesidad individual con el POLCAP_ID para la persona |
 | Periódica (anual, cada dos años) | Vencimiento de capacitación (existe; gestión de cursos lo propone con GC_VIGENTE_HASTA) | Necesidad individual cuando la constancia vence. GC_VIGENCIA_MESES del curso = POLCAP_VIGENCIA_MESES |
-| Antes de actuar (designación) | **Nuevo:** COMPLIANCE_EVENTO_FUNCION_INICIO (persona, fecha y función: persona consejera, padrón del subcomité, Comité, persona de enlace o TI). Axia Compliance lo publica cuando agrega a una persona a una de las listas de 1.2. La función decide la fila: CP-3 (consejera, padrón, enlace y Comité), CI-1 (Comité) o TI-2 (TI) | Necesidad individual con la prioridad de la fila (A en CP-3 y CI-1; B en TI-2, que no es obligatorio), salvo que la persona ya tenga una constancia vigente de ese POLCAP_ID |
+| Antes de actuar (designación) | **Nuevo:** COMPLIANCE_EVENTO_FUNCION_INICIO (persona, fecha y función: persona consejera, padrón del subcomité, Comité, persona de enlace, TI, padrón de investigación, recibe por puertas abiertas, conduce, o asigna o programa vehículos). Axia Compliance lo publica cuando agrega a una persona a una de las listas de 1.2. La función decide la fila: CP-3 (consejera, padrón del subcomité, enlace y Comité), CI-1 (Comité), TI-2 (TI), IN-1 (padrón de investigación), PA-1 (puertas abiertas), VH-1 y PF-1 (conduce) o VH-2 (asigna o programa) | Necesidad individual con la prioridad de la fila (A en CP-3, CI-1, VH-1 y PF-1; B en las demás), salvo que la persona ya tenga una constancia vigente de ese POLCAP_ID |
 | Al asumir una jefatura | Cambio de puesto (existe) | Si el nuevo puesto está en POLCAP_PUESTOS_JEFATURA (o en POLCAP_PUESTOS_RH, para las filas de RH), necesidad individual de las filas de jefaturas que no tenga vigentes |
+| Un puesto entra a una lista de Compliance (COMPLIANCE_PF_PUESTOS) | Cambio en el catálogo de Compliance (existe) | Necesidad individual de PF-1 o PF-2, según la tarea, para las personas de ese puesto que no la tengan vigente |
+| Cambio que hace la Empresa al texto de su política | Cambio en el catálogo de Compliance (existe), con el aviso de Axia Compliance | Ver 2.5 |
 | Fin de la función | **Nuevo:** COMPLIANCE_EVENTO_FUNCION_FIN (persona, fecha y función) | Si la necesidad de esa función sigue abierta, se cierra con la justificación «La persona dejó la función» y deja de mostrarse como «Bloquea una función de Compliance». Las constancias ya emitidas se conservan |
 | Al iniciar la modalidad híbrida | **Nuevo:** COMPLIANCE_EVENTO_HIBRIDO_INICIO (persona, fecha y modalidad). Axia Compliance lo publica con la primera COMP-HS Vigente de cada modalidad | Necesidad individual de HJ-2C (días en casa) o de HJ-2F (horario flexible), según la modalidad |
 | Con la difusión de la política, o con una versión nueva relevante | Nueva política o cambio en el catálogo de Compliance (existe) | Ver 2.3 |
@@ -73,6 +81,12 @@ Siguen el camino ordinario:
 3. Gestión de cursos convoca, registra la asistencia, evalúa y cierra. Constancias emite la DC-3 a quien aprobó.
 
 **Antes de actuar no espera al siguiente ciclo** ⚑. Para las necesidades con disparador «antes de actuar», el sistema propone a RH abrir un grupo, en cualquier modalidad, dentro de los 10 días hábiles siguientes a la designación, y muestra la necesidad en el tablero como «Bloquea una función de Compliance». Axia CYA no bloquea la designación. Habilitar o no a la persona es una regla de Axia Compliance, que la calcula con POLCAP_VIGENCIA_ESTADO (1.6). Si llega COMPLIANCE_EVENTO_FUNCION_FIN antes del curso, la necesidad se cierra (1.3).
+
+**Mismo mecanismo para IN-1, VH-1 y PF-1.** Son requisito para investigar (COMP-IN 6.2) o para conducir (COMP-VH 2.1 b), así que reciben la propuesta de grupo en 10 días hábiles y la marca «Bloquea una función de Compliance». En PF-2, PF-3, VH-2, PA-1, TF-1 e IN-2 la falta de constancia solo avisa y no bloquea, como pidió Axia Compliance.
+
+**Guías** (POLCAP_FORMA = Guía; VS-1, PF-3 y VH-2). Son material breve para jefaturas, sin evaluación. La persona confirma su lectura en el sistema. No hay DC-3, porque no es un curso con evaluación de aprendizaje. El historial registra «Guía leída» con la fecha y la versión, y esa fecha es la que se entrega como POLCAP_ULTIMA_CONSTANCIA (1.6). Una guía no cuenta como capacitación en el plan y programas ni en el reporte de la comisión. Las filas con POLCAP_FORMA = Curso siguen el camino ordinario.
+
+**Material de los cursos.** Los diagramas del procedimiento del canal y del protocolo (`axia-compliance/modelos/diagramas/`) se usan como material de CP-1 a CP-4. El contenido de los cursos no cambia por eso (encargo CYA-23 b).
 
 **En línea.** Varias filas piden modalidad en línea. Gestión de cursos ya admite en línea sincrónica, en línea asincrónica y mixta (v1.1, G10), con una plataforma externa o con instructor interno. Hasta que exista la etapa de cursos en la plataforma (mapa, orden de trabajo, punto 8), el curso lo imparte un instructor interno o un agente capacitador y el temario sale de la política vigente. No hace falta otra regla.
 
@@ -116,23 +130,40 @@ En sentido inverso, Axia CYA no lee del expediente de Compliance más que las li
 | CP-3 | Aplicación del protocolo | Canal y protocolo | Personas consejeras, padrón del subcomité, persona de enlace y suplente, integrantes del Comité; candidatas a persona investigadora capturadas por RH (1.2) | Antes de actuar; cada dos años | 24 | NOM-035, 8.2 g) 2 [OBL]; periodicidad propuesta por Axia Compliance | A | Corte del canal, VII.4.5 (3) |
 | CP-4 | Recepción de denuncias sin revictimizar | Canal y protocolo | Jefaturas, RH, comisión de seguridad e higiene | Al asumir la función; anual | 12 | Protocolo modelo de la STPS [BP] | B | Corte del canal, VII.4.5 (4) |
 | CI-1 | Comité de Integridad y Disciplina | COMP-CI | Integrantes del Comité | Antes de actuar; cada dos años | 24 | NOM-035, 8.2 g) 2, solo la parte del protocolo [OBL]; el resto [REC] | A | Corte del Comité, VII.4 |
-| TI-1 | Uso de tecnologías de la información y protección de datos | COMP-TI | Todo el personal | Ingreso; anual; versión nueva | 12 | Teletrabajo: NOM-037, 5.9 [OBL], ya cubierta por CAP-037-02; demás personas: LFPDPPP, art. 18 [REC] | B (2.4) | Corte de TI, VII.5, preguntas 1 a 7 |
+| TI-1 | Uso de tecnologías de la información y protección de datos | COMP-TI | Todo el personal | Ingreso; repetición según la empresa (2.5); versión nueva | 12, 24 o sin vencimiento (2.5) | Teletrabajo: NOM-037, 5.9 [OBL], ya cubierta por CAP-037-02; demás personas: LFPDPPP, art. 18 [REC] | B (2.4) | Corte de TI, VII.5, preguntas 1 a 7 |
 | TI-2 | Módulo para quien autoriza o ejecuta revisiones | COMP-TI | Responsable de TI y personas del 2.2 de COMP-TI | Al designarse (recomendado, no obligatorio: 2.2); anual; versión nueva | 12 | [REC] | B | Corte de TI, VII.5, preguntas 8 a 10 |
 | EM-1 | Política de exámenes médicos y alcohol y drogas | COMP-EM | Todo el personal | Ingreso; versión nueva | Sin vencimiento | COMP-EM 14.1 [REC] | B | Sección 4.1 (propuesta de Axia CYA) |
 | EM-2 | Sospecha razonable | COMP-EM | Jefaturas y RH | Antes de documentar una sospecha (al asumir la jefatura o la función de RH); versión nueva | Sin vencimiento ⚑ | COMP-EM 14.1 [REC]; condición práctica de la conducta 50 | B | Sección 4.2 (propuesta de Axia CYA) |
 | RJ-1 | Uso del sistema de registro de jornada | COMP-RJ | Personas que registran | Ingreso; cambio del sistema (por centro); versión nueva de COMP-RJ | Sin vencimiento | Disposiciones de la STPS sobre el registro electrónico de la jornada, Décima Primera, fr. III [OBL desde que la empresa está obligada; ver 2.4] | A o B (2.4) | Sección 4.3 (propuesta de Axia CYA) |
 | RJ-2 | Registro de jornada para jefaturas | COMP-RJ | Jefaturas | Al asumir la jefatura; versión nueva | Sin vencimiento | COMP-RJ 4 y 7.2 [REC] | B | Sección 4.4 (propuesta de Axia CYA) |
-| HJ-1 | Trabajo híbrido y jornada flexible para jefaturas | COMP-HJ | Jefaturas | Al asumir la jefatura; anual; versión nueva | 12 | [BP]; la NOM-037 no aplica al híbrido | B | Sección 4.5 (propuesta de Axia CYA) |
+| HJ-1 | Trabajo híbrido para jefaturas (el horario flexible pasó a TF-1, 2.2) | COMP-HJ | Jefaturas | Al asumir la jefatura; anual; versión nueva | 12 | [BP]; la NOM-037 no aplica al híbrido | B | Sección 4.5 (propuesta de Axia CYA) |
 | HJ-2C | Inicio de días en casa | COMP-HJ | Personas que inician días en casa | COMPLIANCE_EVENTO_HIBRIDO_INICIO con modalidad días en casa; versión nueva | Sin vencimiento | [BP] | B | Sección 4.6, preguntas 1 a 4 |
-| HJ-2F | Inicio de horario flexible | COMP-HJ | Personas que inician horario flexible | COMPLIANCE_EVENTO_HIBRIDO_INICIO con modalidad horario flexible; versión nueva | Sin vencimiento | [BP] | B | Sección 4.6, pregunta 5 |
+| HJ-2F | Inicio de horario flexible | COMP-TF, 4 a 7 | Personas que inician horario flexible | COMPLIANCE_EVENTO_HIBRIDO_INICIO con modalidad horario flexible, que publica COMP-TS con el primer horario flexible Vigente; versión nueva | Sin vencimiento | [BP] | B | Sección 4.6, pregunta 5 |
 | AN-1 | Código de ética y reglas básicas de integridad | COMP-CE y COMP-AN | Todo el personal | Ingreso; versión nueva | Sin vencimiento | LGRA, art. 25, fr. V [REC: sostiene el programa de integridad; no impone capacitar a toda empresa] | B | Sección 4.7 (propuesta de Axia CYA) |
 | AN-2 | Política de integridad y anticorrupción completa | COMP-AN | Puestos expuestos | Al ocupar el puesto ⚑; anual; versión nueva | 12 | LGRA, art. 25, fr. V [REC] | B | Sección 4.8 (propuesta de Axia CYA) |
+| VS-1 | Guía de código de vestimenta para jefaturas (Guía) | COMP-VS | Jefaturas | Al asumir la jefatura; versión nueva | Sin vencimiento | COMP-VS 10 y 11 [REC] | B | Sin preguntas (guía) |
+| PF-1 | Fatiga al conducir | COMP-PF | Quienes conducen (COMPLIANCE_VH_ROL = Conduce) y puestos de COMPLIANCE_PF_PUESTOS con tarea «Conducir» | Ingreso, al asumir la función o el puesto, o cuando el puesto entra a la lista; versión nueva | Sin vencimiento | Reglamento Federal de Seguridad y Salud en el Trabajo, art. 23, frs. VIII y IX, según Axia Compliance [OBL] | A | Por recibir de Axia Compliance (sección 4) |
+| PF-2 | Fatiga en otras tareas de riesgo | COMP-PF | Puestos de COMPLIANCE_PF_PUESTOS con tarea «Maquinaria» y PUESTOS_CRITICOS_SEGURIDAD | Igual que PF-1 | Sin vencimiento | COMP-PF 10.1 [REC] | B | Por recibir de Axia Compliance |
+| PF-3 | Guía de fatiga para jefaturas (Guía) | COMP-PF | Jefaturas | Al asumir la jefatura; versión nueva | Sin vencimiento | COMP-PF 10.1 [REC] | B | Sin preguntas (guía) |
+| VH-1 | Manejo seguro y actuación en accidentes | COMP-VH (completa o corta) | Quienes conducen (COMPLIANCE_VH_ROL = Conduce) | Antes de conducir por primera vez; versión nueva | Sin vencimiento | Reglamento Federal de Seguridad y Salud en el Trabajo, art. 23, frs. VIII y IX, según Axia Compliance [OBL]; COMP-VH 2.1 b) | A | Por recibir de Axia Compliance |
+| VH-2 | Guía para quien asigna vehículos o programa viajes (Guía) | COMP-VH | COMPLIANCE_VH_ROL = Asigna o programa | Al marcarse el rol; versión nueva | Sin vencimiento | COMP-VH 14.1 [REC] | B | Sin preguntas (guía) |
+| PA-1 | Recepción por puertas abiertas | COMP-PA | COMPLIANCE_PA_RECIBE | Al publicarse COMP-PA; al entrar a la lista; versión nueva | Sin vencimiento | COMP-PA 9.1 [REC]; apoya NOM-035, 8.2 a) 5 | B | Por recibir de Axia Compliance |
+| TF-1 | Trabajo flexible para jefaturas | COMP-TF, 2, 3 y 5 | Jefaturas | Al asumir la jefatura; al publicarse COMP-TF; versión nueva | Sin vencimiento | [REC] | B | Por recibir de Axia Compliance |
+| IN-1 | Personas investigadoras internas | COMP-IN | Padrón COMPLIANCE_IN_INVESTIGADORES | Antes de investigar (al entrar al padrón); anual (decisión del usuario del 23/12/2026); versión nueva | 12 | COMP-IN 6.2 [REC] | B | Por recibir de Axia Compliance |
+| IN-2 | Qué hace una jefatura cuando conoce una posible falta | COMP-IN | Jefaturas | Al asumir la jefatura; versión nueva | Sin vencimiento | [REC] | B | Por recibir de Axia Compliance |
+
+Las filas VS-1, PF-1 a PF-3, VH-1, VH-2, PA-1, TF-1, IN-1 e IN-2 solo existen si la Empresa publicó la política (POLCAP_CONDICION); VH-1 y VH-2, además, con VEHICULOS_ASIGNADOS = Sí o con la versión corta de COMP-VH para vehículo propio, y PA-1 con COMPLIANCE_PA_ACTIVA = Sí. Se imparten en un solo curso, con los dos POLCAP_ID en GC_TEMAS: PF-1 con VH-1, PA-1 con CP-4 e IN-2 con CP-4, para no duplicar.
 
 Las filas TI-1, EM-1, RJ-1, HJ-1, HJ-2C, HJ-2F y AN-1 dejan al usuario de cada empresa elegir si se imparten como un curso propio o como unidades de un curso de inducción. En los dos casos, el curso lleva en GC_TEMAS los POLCAP_ID que cubre y la constancia acredita a todos.
 
 ### 2.2 Precisiones sobre filas
 
 - **HJ-2C y HJ-2F** (21/12/2026). Sustituyen a HJ-2 de la v1.0, que no llegó a operar. Son dos filas porque cada modalidad tiene contenido propio y no vence: quien empieza con horario flexible y después pide días en casa recibe HJ-2C en ese momento. Un curso puede atender ambas filas con los dos POLCAP_ID en GC_TEMAS.
+- **TF-1 en fila propia** (23/12/2026). El contenido para jefaturas de COMP-TF (2, 3 y, con horario flexible, 5) no entra en HJ-1, porque HJ-1 solo se asigna donde se publica COMP-HJ y muchas empresas tendrán COMP-TF sin trabajo híbrido. HJ-1 conserva solo el trabajo híbrido. Decisión del usuario del 23/12/2026.
+- **HJ-2F en COMP-TF** (23/12/2026). Conserva su identificador porque no llegó a operar con COMP-HJ. El horario temporal por emergencia y la vía directa con Recursos Humanos no publican evento y no generan curso.
+- **IN-1 y CP-3.** IN-1 capacita al padrón de quienes pueden investigar faltas por COMP-IN; sin IN-1 Vigente o Por vencer, Axia Compliance saca a la persona de la lista para designar y Recursos Humanos pide a AEXIS que investigue. Si el caso es del protocolo, sigue rigiendo CP-3 (NOM-035, 8.2 g 2) y la captura manual de candidatas de 1.2. La repetición anual es decisión del usuario del 23/12/2026; Axia Compliance proponía cada dos años, igual que CI-1.
+- **CI-1** (23/12/2026). Su contenido pasa a COMP-IN 4, 6.3, 6.4 y 8.4 a 14, y de COMP-CI conserva 2 y 4 a 8. No cambia el identificador ni los destinatarios; cambia la tabla de 2.3.
+- **VH-1, versión corta.** Si la Empresa usa la versión corta de COMP-VH (el personal usa su propio vehículo), el mismo curso se imparte sin el checklist de entrega ni el aviso de fallas, y agrega la autorización previa, los tres documentos que se revisan (licencia, tarjeta de circulación y seguro) y llamar a la aseguradora propia en un accidente. VH-2 agrega no pedir ni permitir el uso de un vehículo propio sin autorización vigente.
 - **CP-2, «con la difusión».** La NOM-035 liga la sensibilización a la difusión de la política. Por eso se imparte a toda la plantilla cuando se publica la política por primera vez. ⚑ Se agrega el ingreso, porque quien entra después de la difusión no la recibiría nunca. Esto es una propuesta de Axia CYA y no cambia la fila de Axia Compliance.
 - **CP-4 y EM-2, «al asumir la función».** Se aplica el evento de cambio de puesto (1.3). Para quien ya es jefatura o RH cuando la empresa activa el catálogo, la primera carga es una necesidad común (§7.2 de la DNC).
 - **TI-1 y el teletrabajo.** Para las personas con TELETRABAJO = Sí, la obligación ya la cubre CAP-037-02 de la matriz de Axia NOMs. Si un mismo curso atiende CAP-037-02 y TI-1, lleva ambos en GC_TEMAS y la constancia cuenta para los dos. No se duplica el curso.
@@ -148,13 +179,23 @@ Una versión nueva de la política obliga a recapacitar solo cuando cambian apar
 |---|---|---|
 | TI-1 y TI-2 | COMPLIANCE_TIC_APARTADOS_CAMBIADOS | 3, 7, 9 o 10 |
 | EM-1 y EM-2 | COMPLIANCE_EM_APARTADOS_CAMBIADOS | 6 a 10 |
-| HJ-1, HJ-2C y HJ-2F | COMPLIANCE_HIB_APARTADOS_CAMBIADOS | 3, 5, 6, 7 u 8 |
+| HJ-1 y HJ-2C | COMPLIANCE_HIB_APARTADOS_CAMBIADOS | 3, 5, 6, 7 u 8 |
+| HJ-2F | COMPLIANCE_TF_APARTADOS_CAMBIADOS | COMP-TF 4 a 7 |
+| TF-1 | COMPLIANCE_TF_APARTADOS_CAMBIADOS | COMP-TF 2, 3 o 5 |
+| VS-1 | COMPLIANCE_VS_APARTADOS_CAMBIADOS | 2, 5 o 10 |
+| PF-1 y PF-2 | COMPLIANCE_PF_APARTADOS_CAMBIADOS | 3, 4 o 5 |
+| PF-3 | COMPLIANCE_PF_APARTADOS_CAMBIADOS | 2 a 6 |
+| VH-1 | COMPLIANCE_VH_APARTADOS_CAMBIADOS | 2 a 7 |
+| VH-2 | COMPLIANCE_VH_APARTADOS_CAMBIADOS | Por confirmar por Axia Compliance; mientras tanto, 2 a 7 |
+| PA-1 | COMPLIANCE_PA_APARTADOS_CAMBIADOS | 3 o 5 |
+| IN-1 | COMPLIANCE_IN_APARTADOS_CAMBIADOS | 5, 6, 7 u 8 |
+| IN-2 | COMPLIANCE_IN_APARTADOS_CAMBIADOS | Por confirmar por Axia Compliance |
 | AN-1 | COMPLIANCE_CE_APARTADOS_CAMBIADOS y COMPLIANCE_AN_APARTADOS_CAMBIADOS | Apartado 3 de COMP-CE o apartados 4 a 6 de COMP-AN |
 | AN-2 | COMPLIANCE_AN_APARTADOS_CAMBIADOS | 4 a 9 |
 | CP-1 y CP-2 | COMPLIANCE_PR_APARTADOS_CAMBIADOS y COMPLIANCE_CD_APARTADOS_CAMBIADOS | COMP-PR 3, 4, 5, 6 o 9; COMP-CD 2, 3, 5, 8 o 10 |
 | CP-3 | Ídem | COMP-PR 4, 6 bis, 6 ter, 7 u 8; COMP-CD 4, 6, 7, 8, 9 u 11 bis |
 | CP-4 | Ídem | COMP-PR 4, 5, 6, 7.1 o 7.2; COMP-CD 3, 8 o 10 |
-| CI-1 | COMPLIANCE_CI_APARTADOS_CAMBIADOS y COMPLIANCE_PR_APARTADOS_CAMBIADOS | COMP-CI 2 o 4 a 10; COMP-PR 7.5, 7.6 o 7.7 |
+| CI-1 | COMPLIANCE_CI_APARTADOS_CAMBIADOS, COMPLIANCE_PR_APARTADOS_CAMBIADOS y COMPLIANCE_IN_APARTADOS_CAMBIADOS | COMP-CI 2, 4, 5 o 6; COMP-PR 7.5, 7.6 o 7.7; COMP-IN 4, 6, 8, 9, 10, 11, 12 o 14 |
 | RJ-1 | COMPLIANCE_RJ_APARTADOS_CAMBIADOS | COMP-RJ 2, 3, 5 o 6 |
 | RJ-2 | COMPLIANCE_RJ_APARTADOS_CAMBIADOS | COMP-RJ 3, 4, 5 o 7 |
 
@@ -168,6 +209,25 @@ Se aplica la regla aprobada de la DNC (§7.4): A para capacitación derivada de 
 
 - **TI-1** es B aunque Axia Compliance cite una obligación, porque la obligación solo alcanza al teletrabajo y ahí la necesidad ya entra como A por CAP-037-02.
 - **RJ-1.** Verificado en el DOF el 19/12/2026 (nota 5807804): la Disposición Décima Primera, fracción III, obliga a capacitar a todas las personas trabajadoras en el uso del sistema de registro electrónico para registrar entrada y salida, generar incidencias y consultar su información. Las disposiciones entran en vigor el 1/01/2027, y el registro electrónico es exigible de forma escalonada por tamaño de empresa (transitorio segundo). El tamaño se cuenta **por centro de trabajo** (decisión del usuario del 22/12/2026, en Axia RH). Por eso RJ-1 es **A** para las personas de un centro que la consulta del módulo 9 de Axia RH (v1.3, sección 16, punto 8; por centro, con CENTRO_PLANTILLA_NUM) da como ya obligado, y para todas si la Empresa ya opera un sistema electrónico. Es **B** para las personas de centros todavía no obligados o «Exceptuados». Cuando la consulta cambia un centro a obligado, la DNC-5 sube a A las necesidades abiertas de sus personas. El calendario no se fija en este texto: lo da la tabla con vigencia del módulo 9.
+
+### 2.5 Capacitación que ajusta cada empresa (CYA-10 y CYA-21)
+
+Cada Empresa puede modificar el texto de sus políticas. El curso común no cambia, pero no puede enseñar una regla distinta de la que la persona firmó (decisiones MC-1 y MC-2 del usuario del 22/12/2026):
+
+1. **Aviso.** Cuando un cambio publicado por la Empresa afecta lo que enseña una fila, Axia Compliance avisa con la política, los apartados y el texto nuevo. El aviso entra como «cambio en el catálogo de Compliance» (1.3).
+2. **Nota de la Empresa.** El curso de esa Empresa muestra, en la unidad del apartado, una nota con su regla propia (POLCAP_NOTA_EMPRESA), tomada del texto que envió Axia Compliance. Axia CYA no la redacta ni la interpreta.
+3. **Preguntas.** Las preguntas de la fila que dependen de ese apartado se suspenden para esa Empresa y se avisa a Recursos Humanos para revisarlas, igual que en 1.5. Una pregunta suspendida no se usa en la evaluación ni en la DNC.
+4. **Repetición.** Sigue la regla de 2.3 con los apartados cambiados. La nota sola no genera versión nueva.
+5. **Vigencia que ajusta la Empresa.** En TI-1, POLCAP_VIGENCIA_MESES se lee de COMPLIANCE_TIC_AJUSTES, clave TI-15.1-b: 12 (base), 24 o sin vencimiento. El ingreso, la versión nueva y CAP-037-02 de teletrabajo no cambian. En EM-1, si la Empresa cambia COMP-EM 14.1 (por ejemplo, agrega una repetición), entra por el aviso de este apartado y Recursos Humanos fija la vigencia de esa Empresa; EM-2 no cambia. En las demás filas la capacitación es fija.
+
+### 2.6 Contenido que fija Axia Compliance (CYA-7 a CYA-22)
+
+El contenido de cada fila sale del encargo de Axia Compliance que la pidió (`axia-compliance/encargos-para-axia-cya.md`, CYA-7 a CYA-22) y de la política vigente. Axia CYA no lo reescribe. Además:
+
+- **Revisión cruzada (CYA-22).** Se agrega a CP-3 y CP-4 cuándo basta registrar una denuncia en el canal (COMP-CD 3) y quién puede ver un caso (COMP-CD 4); a TI-1, qué se puede hacer desde un teléfono propio (COMP-TI 7.6); a AN-1 y AN-2, que algo a cambio de una decisión no es un regalo (COMP-AN 5.6); a HJ-1, respetar sin preguntar la preferencia de que decida la dirección del área (COMP-HJ 3.1); y a PA-1, avisar a la Dirección ante un peligro si los hechos señalan a Recursos Humanos (COMP-PA 5.3). Estos ajustes entran en los grupos siguientes y no generan versión nueva por sí solos: los cursos se repiten solo con la regla de 2.3.
+- **PA-1.** No se enseña el doble reporte a Recursos Humanos y al Comité (5.3 de la v1.0, retirado): registrar en el canal basta. Se enseña cómo entregar el equipo para que la persona escriba su denuncia y cómo guardar la constancia sin comentar el caso. La prohibición de ofrecer condiciones de trabajo o preguntar por la afiliación o la actividad sindical va solo en el curso.
+- **TF-1.** Se consultan las reglas del rol, no cada rol semanal; el aviso de emergencia no se puede negar; el horario autorizado por Recursos Humanos se respeta sin preguntar el motivo.
+- **IN-2.** Usa el texto TXT-IN-RECIBIDO de Axia Compliance: no interrogar, conservar las pruebas y no comentar el caso.
 
 ---
 
@@ -198,6 +258,8 @@ COMP-AN 7.3 dice que el registro del expediente de inspección cumple el registr
 ## 4. Preguntas de comprobación que propone Axia CYA
 
 **Validadas por Axia Compliance el 19/12/2026** (corte «Encargo de Axia CYA sobre el catálogo de capacitaciones», CA3), con sus ajustes ya incorporados: EM-1 p. 2 y p. 5 nueva; EM-2 p. 1 y p. 6 nueva; HJ-1 pp. 4 a 6; HJ-2C y HJ-2F por modalidad; AN-1 p. 7 nueva; AN-2 p. 1. RJ-1 y RJ-2 sin cambios.
+
+**Filas de la v1.4.** Axia Compliance ofreció preparar las preguntas de PF-1, PF-2, VH-1, PA-1, TF-1, IN-1 e IN-2, y se le pidieron el 23/12/2026 (sección 6). Mientras no lleguen, Recursos Humanos captura las del curso, con el criterio de 1.5. Las guías no llevan preguntas.
 
 Axia Compliance no entregó preguntas para EM-1, EM-2, RJ-1, RJ-2, HJ-1, HJ-2 (hoy HJ-2C y HJ-2F), AN-1 ni AN-2. Para HJ (CYA-5) pidió expresamente que las propusiera Axia CYA. Se proponen con la respuesta correcta marcada (✓) y se envían a Axia Compliance para que las valide (sección 6). No citan cifras que dependen de la configuración: donde hace falta un valor, se usa la variable y la pregunta aparece solo si la condición se cumple (1.5).
 
@@ -294,6 +356,14 @@ Las preguntas 1 a 4 son de HJ-2C (quien inicia días en casa) y la 5 de HJ-2F (q
 | 10 | Curso con GC_REPSE_ACTIVIDADES = {2} y consulta de Axia REPSE por la actividad 2 | Lista de DC-3 no anuladas del periodo de las personas con REPSE_APLICA = Sí |
 | 11 | Visita registrada en el EXP-3 con Axia Compliance activa | Enlace con COMPLIANCE_TA_REGISTRO precargado; Axia CYA no muestra la casilla del pago |
 | 12 | Empresa sin Axia Compliance | Sin filas POLCAP; RH puede capturar necesidades organizacionales de políticas a mano |
+| 13 | Se marca a una persona con COMPLIANCE_VH_ROL = Conduce | Evento con función «conduce»; necesidades A de VH-1 y PF-1, atendidas por un solo curso; propuesta de grupo en 10 días hábiles; «Bloquea una función de Compliance» |
+| 14 | Una persona entra a COMPLIANCE_IN_INVESTIGADORES | Necesidad de IN-1 con vigencia de 12 meses; al vencer, POLCAP_VIGENCIA_ESTADO = Vencida y Axia Compliance la saca de la lista para designar |
+| 15 | Empresa con COMP-TF y sin COMP-HJ; cambio a un puesto de jefatura | Necesidad de TF-1; no se genera HJ-1 |
+| 16 | Una jefatura lee la guía VS-1 | Historial «Guía leída» con fecha y versión; sin DC-3; POLCAP_ULTIMA_CONSTANCIA = fecha de lectura |
+| 17 | La Empresa cambia COMP-TI 15.1 a 24 meses | La siguiente necesidad de TI-1 se calcula con 24 meses |
+| 18 | La Empresa cambia un apartado de COMP-EM que enseña EM-1 | Nota de la Empresa en su curso; preguntas de ese apartado suspendidas y aviso a RH; versión nueva solo si el apartado está en la lista de 2.3 |
+| 19 | COMP-PA con COMPLIANCE_PA_ACTIVA = No | Sin fila PA-1 |
+| 20 | COMP-IN versión nueva con COMPLIANCE_IN_APARTADOS_CAMBIADOS = {9} | Versión nueva de CI-1; IN-1 no cambia |
 
 ---
 
@@ -304,6 +374,7 @@ Escritos el 19/12/2026 en los archivos de encargos de Axia CYA:
 - **Axia Compliance** (`encargos-para-axia-compliance.md`; atendido el 19/12/2026, integrado en la v1.1): (1) apartados que exigen versión nueva para el canal y el protocolo, el Comité y COMP-RJ; (2) publicar los eventos «Designación en una función de Compliance» e «Inicio de modalidad híbrida»; (3) validar las preguntas de la sección 4; (4) confirmar CP-2 al ingreso, EM-2 sin vencimiento y AN-2 al ocupar el puesto (2.2).
 - **Axia RH** (`encargos-para-axia-rh.md`; atendido el 21/12/2026, integrado en la v1.1): (1) evento por cambio de SISTEMA_REGISTRO_NOMBRE; (2) dato, en la tabla con vigencia del módulo 9, de si la empresa ya está obligada al registro electrónico, y si opera uno.
 - **Axia Plataforma** (`encargos-para-axia-plataforma.md`; atendido el 19/12/2026, diccionario v1.26, 12.1): alta en el diccionario de las variables de la sección 7.
+- **Axia Compliance, 23/12/2026** (`encargos-para-axia-compliance.md`): (1) preguntas de comprobación de PF-1, PF-2, VH-1, PA-1, TF-1, IN-1 e IN-2, que ofreció preparar; (2) apartados que exigen versión nueva de VH-2 e IN-2; (3) publicar COMPLIANCE_EVENTO_FUNCION_INICIO y _FIN con las funciones nuevas de 1.3; (4) informe de dos decisiones del usuario: IN-1 anual y TF-1 en fila propia.
 - **Axia REPSE:** ninguno. La consulta de 3.1 se ofrece como está; si Axia REPSE necesita otro filtro, lo pide.
 
 ---
@@ -325,9 +396,12 @@ Escritos el 19/12/2026 en los archivos de encargos de Axia CYA:
 | POLCAP_REINTENTOS | Configuración propia de Axia CYA, por empresa | Entero | 0 a 5; 2 por omisión | Intentos de la evaluación |
 | POLCAP_ULTIMA_CONSTANCIA | Evento, por persona y POLCAP_ID | Fecha calculada | — | Entrega a Axia Compliance (1.6) |
 | POLCAP_VIGENCIA_ESTADO | Evento, por persona y POLCAP_ID | Lista calculada (la de GC_VIGENCIA_ESTADO) | — | Entrega a Axia Compliance (1.6) |
+| POLCAP_FORMA | Configuración propia de Axia CYA | Lista: Curso · Guía | Obligatoria; Curso por omisión | Guía: lectura confirmada, sin evaluación ni DC-3 (1.4) |
+| POLCAP_CONDICION | Configuración propia de Axia CYA | Condición sobre variables de otras líneas | Opcional | La fila solo existe si se cumple (por ejemplo, COMPLIANCE_PA_ACTIVA = Sí) (2.1) |
+| POLCAP_NOTA_EMPRESA | Configuración propia de Axia CYA, por empresa, POLCAP_ID y apartado | Texto que envía Axia Compliance | No editable por Axia CYA | Nota de la Empresa en su curso y suspensión de preguntas (2.5) |
 | GC_REPSE_ACTIVIDADES | Configuración propia de Axia CYA, por curso | Lista de REPSE_ACT_NUMERO | Solo con REPSE_EMPRESA = Sí; valores de REPSE_ACTIVIDADES | Consulta para Axia REPSE (3.1); no se imprime |
 | Enlace EXP-3 ↔ COMPLIANCE_TA_REGISTRO | Evento, por visita | Identificadores | Uno a uno | Precarga del registro de trato con autoridades (3.2) |
 
-Variables que se leen de otras líneas y **no** se crean aquí: PERSONA_JEFATURA, TELETRABAJO, SISTEMA_REGISTRO_NOMBRE, REPSE_EMPRESA, REPSE_APLICA, REPSE_ACTIVIDADES, REGISTRO_JORNADA_EXENTO, CENTRO_PLANTILLA_NUM, PUESTO_EXPUESTO_INTEGRIDAD, DENUNCIAS_ENLACE y DENUNCIAS_ENLACE_SUPLENTE (Axia RH); el evento y la consulta del módulo 9, sección 16, punto 8 (Axia RH; sus nombres no se entregaron y se toman de esa especificación); COMPLIANCE_EVENTO_FUNCION_INICIO, COMPLIANCE_EVENTO_FUNCION_FIN, COMPLIANCE_EVENTO_HIBRIDO_INICIO (diccionario v1.27, 13.9), las COMPLIANCE_*_APARTADOS_CAMBIADOS de 2.3, COMPLIANCE_* citadas en 1.2, PUESTOS_CRITICOS_SEGURIDAD, RIT_ALCOHOL_DEPOSITADO y PUESTOS_PRUEBA_DIARIA_ALCOHOL (Axia RH), COMPLIANCE_AUTORIDAD_ATIENDE, COMPLIANCE_REGALOS_UMBRAL_PESOS, DIAS_EN_CASA_EMPRESA, COMPLIANCE_HIB_FLEX, COMITE_INTEGRANTES y COMPLIANCE_TA_REGISTRO (Axia Compliance); CAP_ID (Axia NOMs). POLCAP_DISPARADORES usa los nombres de los eventos tal como están en el diccionario. El prefijo POLCAP_ se buscó en el diccionario único y en el repositorio el 19/12/2026 y no existe.
+Variables que se leen de otras líneas y **no** se crean aquí: PERSONA_JEFATURA, TELETRABAJO, SISTEMA_REGISTRO_NOMBRE, REPSE_EMPRESA, REPSE_APLICA, REPSE_ACTIVIDADES, REGISTRO_JORNADA_EXENTO, CENTRO_PLANTILLA_NUM, PUESTO_EXPUESTO_INTEGRIDAD, DENUNCIAS_ENLACE y DENUNCIAS_ENLACE_SUPLENTE (Axia RH); el evento y la consulta del módulo 9, sección 16, punto 8 (Axia RH; sus nombres no se entregaron y se toman de esa especificación); COMPLIANCE_EVENTO_FUNCION_INICIO, COMPLIANCE_EVENTO_FUNCION_FIN, COMPLIANCE_EVENTO_HIBRIDO_INICIO (diccionario v1.27, 13.9), las COMPLIANCE_*_APARTADOS_CAMBIADOS de 2.3, COMPLIANCE_* citadas en 1.2, PUESTOS_CRITICOS_SEGURIDAD, RIT_ALCOHOL_DEPOSITADO y PUESTOS_PRUEBA_DIARIA_ALCOHOL (Axia RH), COMPLIANCE_AUTORIDAD_ATIENDE, COMPLIANCE_REGALOS_UMBRAL_PESOS, DIAS_EN_CASA_EMPRESA, COMPLIANCE_HIB_FLEX, COMITE_INTEGRANTES, COMPLIANCE_TA_REGISTRO, COMPLIANCE_VH_ROL, COMPLIANCE_PF_PUESTOS, COMPLIANCE_IN_INVESTIGADORES, COMPLIANCE_PA_RECIBE, COMPLIANCE_PA_ACTIVA, COMPLIANCE_TIC_AJUSTES, TXT-IN-RECIBIDO y las COMPLIANCE_*_APARTADOS_CAMBIADOS de VS, PF, VH, PA, TF e IN (Axia Compliance); VEHICULOS_ASIGNADOS (Axia RH); CAP_ID (Axia NOMs). POLCAP_DISPARADORES usa los nombres de los eventos tal como están en el diccionario. El prefijo POLCAP_ se buscó en el diccionario único y en el repositorio el 19/12/2026 y no existe.
 
-**Pendientes de validación:** (1) las preguntas de la sección 4, aprobadas por el usuario, por validar por Axia Compliance; (2) el Protocolo de Inspección de septiembre de 2025 que cita Axia REPSE, que Axia CYA no verificó; (3) los nombres del evento y la consulta del módulo 9, hasta verlos en el diccionario; (4) el ajuste de la v1.2 a la pregunta 2 de EM-1, que sigue el texto de COMP-EM 7.3 bis y se informa a Axia Compliance.
+**Pendientes de validación:** (1) las preguntas de la sección 4, aprobadas por el usuario, por validar por Axia Compliance; (2) el Protocolo de Inspección de septiembre de 2025 que cita Axia REPSE, que Axia CYA no verificó; (3) los nombres del evento y la consulta del módulo 9, hasta verlos en el diccionario; (4) el ajuste de la v1.2 a la pregunta 2 de EM-1, que sigue el texto de COMP-EM 7.3 bis y se informa a Axia Compliance; (5) el Reglamento Federal de Seguridad y Salud en el Trabajo, art. 23, frs. VIII y IX, que cita Axia Compliance para PF-1 y VH-1, no verificado por Axia CYA; (6) COMPLIANCE_VH_ROL, COMPLIANCE_PF_PUESTOS, COMPLIANCE_IN_INVESTIGADORES, COMPLIANCE_PA_RECIBE, COMPLIANCE_TIC_AJUSTES y las listas de apartados de VH, TF e IN no estaban en el diccionario único al 23/12/2026 (v1.32); Axia Compliance pidió su alta a Axia Plataforma (por ejemplo, PL-30), y se toman los nombres de sus especificaciones. Las variables nuevas POLCAP_ de esta versión se buscaron en el diccionario y en el repositorio el 23/12/2026 y no existen.
