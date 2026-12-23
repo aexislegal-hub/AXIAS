@@ -188,7 +188,7 @@
 
 ### 2.9 Vehículo propio (COMPLIANCE_VH_PROPIO = Con autorización)
 
-1. La persona lo solicita en su portal, o la jefatura con su conformidad: vehículo, placas, licencia, tarjeta de circulación y póliza con daños a terceros, con vencimientos y archivos.
+1. La persona lo solicita en su portal, o la jefatura con su conformidad: vehículo, placas, licencia, tarjeta de circulación y póliza con daños a terceros, con vencimientos y archivos. La solicitud marca COMPLIANCE_VH_ROL = «Conduce», que envía la política a firma y el curso.
 2. El responsable revisa y autoriza o niega con motivo. No revisa la suya: la resuelve el Administrador de la Empresa.
 3. **COMPLIANCE_VH_PROPIO_VIGENTE** (calculada por persona y fecha): autorización sin revocar, los tres documentos vigentes, política firmada y capacitación. Avisos a 60 y 30 días de la licencia y a 30 de la póliza y la tarjeta.
 4. La autorización termina sola al vencer el primer documento y se recupera cuando el responsable valida el renovado.

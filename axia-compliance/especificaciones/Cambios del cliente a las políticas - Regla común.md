@@ -210,6 +210,6 @@ La Empresa vuelve al texto base cuando quiera: el cambio pasa a Sustituido en la
 
 ## 13. Pendientes
 
-- **Tablas de marcas.** COMP-VS y COMP-VT: hechas en el corte, sección VI; pasan a su especificación. COMP-VH: hecha, en su especificación, sección 17 (22/12/2026). COMP-PF: con su especificación. COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ y COMP-HJ: Nota de Cerebro en su especificación. Mientras tanto aplica 2.3.
+- **Tablas de marcas.** COMP-VS, COMP-PF y COMP-VH: hechas, en su especificación (22/12/2026). COMP-VT: hecha en el corte, sección VI; pasa a su especificación. COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ y COMP-HJ: Nota de Cerebro en su especificación. Mientras tanto aplica 2.3.
 - **Cobro (MC-6):** resuelto el 22/12/2026. Los cambios de texto se incluyen en el servicio; la solicitud de cambio no lleva cotización, cobro ni autorización de costo.
 - **Factibilidad** de la plantilla por numeral: programador.
