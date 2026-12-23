@@ -2,7 +2,7 @@
 
 Línea: Axia CYA (módulo 2, Constancias y reporte). **Versión 1.0 del 06/12/2026. Cerrado: aprobado por el usuario en revisión final el 06/12/2026.** Decisiones C1-A y C2 a C10 y reglas R1 a R9 (R3 con cambio: entidad y municipio del centro de trabajo).
 
-Convenciones: variables en MAYÚSCULAS_CON_GUION_BAJO y, en el texto, {{VARIABLE}}. Texto condicional: [SI condición] … [FIN SI]. Las marcas nunca se imprimen. «la Empresa»; «la Persona Trabajadora» en los documentos individuales; «las personas trabajadoras» en los colectivos. Arial. Los documentos que recibe el cliente no llevan marca AXIA ni AEXIS.
+Convenciones: variables en MAYÚSCULAS_CON_GUION_BAJO y, en el texto, {{VARIABLE}}. Texto condicional: [SI condición] … [FIN SI]. Las marcas nunca se imprimen. «la Empresa»; «la Persona Trabajadora» en los documentos individuales; «las personas trabajadoras» en los colectivos. Arial. Los documentos que recibe el cliente no llevan marca AXIA ni AEXIS. Cuerpo del texto justificado; títulos, subtítulos, tablas y bloques de firma conservan su alineación. La DC-3 y el DC-1 conservan el formato oficial.
 
 Fuentes cotejadas el 06/12/2026: Acuerdo STPS del 14/06/2013 (texto del DOF, arts. 7, 8, 24, 25, 26 y 27), su reforma del 16/11/2017 (solo cambió el art. 27 en cuanto a la forma de presentar los formatos), formato DC-1 oficial, formato DC-3 oficial, Guía Rápida del SIRCE y plantilla de carga masiva con sus catálogos (archivos aportados por el usuario), acuerdo de simplificación del 04/04/2025 y LFT, arts. 153-T, 153-U y 153-V.
 

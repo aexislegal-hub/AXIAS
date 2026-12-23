@@ -1,5 +1,7 @@
 # AXIA CYA — Constancias DC-3, DC-1 y aviso en el SIRCE — Especificación para programación
 
+> **Nota de Cerebro (23/12/2026), texto justificado** (decisión del usuario). El cuerpo de los documentos impresos va justificado: §0.5 y caso 31. Solo aplica a los CSI; la DC-3 y el DC-1 conservan el formato oficial.
+
 > **Nota de Cerebro (13/12/2026), corrida 5.** Rigen las respuestas N4.3 y N4.4 de `axia-cya/revision-corrida-5.md`.
 
 > **Nota de Cerebro (09/12/2026), corrida 4.** Rigen las respuestas N4.3 y N4.4 de `axia-cya/revision-corrida-4.md`, que prevalecen sobre esta especificación donde difieran.
@@ -31,7 +33,7 @@ Marcas: ⚑ regla de sistema que esta especificación propone para completar el 
 2. **Disponibilidad.** Solo para empresas que contratan Axia CYA y solo con gestión de cursos en operación (decisión del 06/12/2026: la línea sale completa y sin sustitutos). No hay captura manual de cursos en este módulo.
 3. **Datos compartidos.** Las variables de empresa, organigrama y alta se leen de Axia RH con su nombre canónico (`base-comun/diccionario-variables.md`); no se capturan ni se editan aquí.
 4. **Plantillas.** Variables `{{VARIABLE}}`; condiciones `[SI condición] … [FIN SI]`. Las marcas y los párrafos «Nota de uso» nunca se imprimen. Una condición falsa elimina su texto sin dejar líneas vacías dobles.
-5. **Formatos oficiales.** La DC-3 y el DC-1 reproducen el diseño, los textos y el reverso de los formatos oficiales (Acuerdo STPS del 14/06/2013, arts. 8 y 24, y art. 27 reformado el 16/11/2017), en tamaño carta. Logotipos: solo el de la Empresa y, en la DC-3, el del agente capacitador (art. 25); nunca AXIA ni AEXIS. Los CSI van en Arial 12, carta, PDF con la impresión del navegador sin encabezado ni pie.
+5. **Formatos oficiales.** La DC-3 y el DC-1 reproducen el diseño, los textos y el reverso de los formatos oficiales (Acuerdo STPS del 14/06/2013, arts. 8 y 24, y art. 27 reformado el 16/11/2017), en tamaño carta. Logotipos: solo el de la Empresa y, en la DC-3, el del agente capacitador (art. 25); nunca AXIA ni AEXIS. Los CSI van en Arial 12, carta, PDF con la impresión del navegador sin encabezado ni pie. En los CSI: cuerpo del texto justificado (párrafos, bases, numerales, incisos y listas); títulos y subtítulos conservan su alineación (decisión del usuario, 23/12/2026); también las tablas y los bloques de firma, por legibilidad (criterio del Cerebro). La DC-3 y el DC-1 no cambian.
 6. **Firma.**
    - DC-3: firma autógrafa sobre el PDF impreso, o firmas en imagen digitalizada de la Comisión con F-3 vigente (§4.1, paso 4). No se usa la firma electrónica de la plataforma en la DC-3 (modelo, 0.3).
    - CSI-1: registro de lectura en el sistema; impreso, firma autógrafa de la persona.
@@ -295,7 +297,7 @@ Alertas de plazo en §5. Vencido DC3_FECHA_LIMITE_ENTREGA en En firma del instru
 | 28 | Carga del acuse | Periodo Presentado; F-5 apartado 5 con fecha y folio |
 | 29 | Límite del aviso vencido sin acuse | Periodo Vencido; alerta a RH y acompañamiento |
 | 30 | Carga del DOC-2 firmado | DC-1 precargado; centro principal al frente y demás al reverso; integrantes con suplentes |
-| 31 | Cualquier documento generado | Sin marcas visibles, sin AXIA ni AEXIS; DC-3 y DC-1 con el diseño oficial |
+| 31 | Cualquier documento generado | Sin marcas visibles, sin AXIA ni AEXIS; CSI con el cuerpo justificado; DC-3 y DC-1 con el diseño oficial |
 
 ---
 

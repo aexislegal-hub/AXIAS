@@ -2,7 +2,7 @@
 
 Línea: Axia CYA (módulo 1, Comisión mixta). Versión 1.1 del 07/12/2026: aplica las decisiones del registro posteriores a la aprobación (ver «Cambios de la versión 1.1» al final). Cerrado: aprobado por el usuario el 06/12/2026; cambios de la versión 1.1 aprobados el 07/12/2026. Sustituye la redacción del documento de trabajo del 24-26/10/2026 («Comisión Mixta de Capacitación, Adiestramiento y Productividad — Revisión y modelo maestro»), que queda como antecedente.
 
-Convenciones: variables en MAYÚSCULAS_CON_GUION_BAJO y, dentro del texto, entre llaves dobles: {{VARIABLE}}. Texto condicional: [SI condición] … [FIN SI]. Las marcas nunca se imprimen. «la Empresa»; «las personas trabajadoras» en plural y minúscula; denominación legal de la comisión. Los documentos que recibe el cliente no llevan marca del sistema. Arial 12.
+Convenciones: variables en MAYÚSCULAS_CON_GUION_BAJO y, dentro del texto, entre llaves dobles: {{VARIABLE}}. Texto condicional: [SI condición] … [FIN SI]. Las marcas nunca se imprimen. «la Empresa»; «las personas trabajadoras» en plural y minúscula; denominación legal de la comisión. Los documentos que recibe el cliente no llevan marca del sistema. Arial 12. Cuerpo del texto justificado; títulos, subtítulos, tablas y bloques de firma conservan su alineación.
 
 ---
 

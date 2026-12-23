@@ -1,5 +1,7 @@
 # AXIA CYA — Comisión Mixta de Capacitación, Adiestramiento y Productividad — Especificación para programación
 
+> **Nota de Cerebro (23/12/2026), texto justificado** (decisión del usuario). El cuerpo de los documentos impresos va justificado: §0.5 y caso 22.
+
 > **Nota de Cerebro (13/12/2026), corrida 5.** Rigen las respuestas A4.4 de `axia-cya/revision-corrida-5.md`.
 
 > **Nota de Cerebro (09/12/2026), corrida 4.** Rigen las respuestas A4.1 (caso 1), A4.3 y A4.4 de `axia-cya/revision-corrida-4.md`, que prevalecen sobre esta especificación donde difieran.
@@ -22,7 +24,7 @@ Marcas: las reglas que en la versión 1.0 llevaban ⚑ quedaron aprobadas por el
 2. **Disponibilidad comercial.** El módulo solo existe para empresas que contratan Axia CYA (decisión del 06/12/2026). Sin Axia CYA no se genera ningún documento de este módulo (ver §6.3).
 3. **Datos compartidos.** Toda variable de empresa, organigrama o alta se lee de Axia RH con su nombre canónico del diccionario único (`base-comun/diccionario-variables.md`). Este módulo no la vuelve a capturar ni la edita.
 4. **Plantillas.** Variables `{{VARIABLE}}`; condiciones `[SI condición] … [FIN SI]`. Las marcas y todo párrafo marcado «Nota de uso» o «Nota de sistema» nunca se imprimen. Una condición falsa elimina su texto y el espacio que deja (sin líneas vacías dobles).
-5. **Formato de salida.** Arial 12 en el cuerpo; títulos en negrita del mismo tamaño o uno mayor; papel carta. PDF con la impresión del navegador, sin encabezado ni pie del navegador (regla transversal del 22/11/2026). Los documentos no llevan marca AEXIS ni AXIA.
+5. **Formato de salida.** Arial 12 en el cuerpo; títulos en negrita del mismo tamaño o uno mayor; papel carta. Cuerpo del texto justificado (párrafos, bases, numerales, incisos y listas); títulos y subtítulos conservan su alineación (decisión del usuario, 23/12/2026); también las tablas y los bloques de firma, por legibilidad (criterio del Cerebro). PDF con la impresión del navegador, sin encabezado ni pie del navegador (regla transversal del 22/11/2026). Los documentos no llevan marca AEXIS ni AXIA.
 6. **Firma.** La firma electrónica se rige por la especificación transversal de Axia Plataforma (`axia-plataforma/especificaciones/firma-electronica.md`, desde el 02/12/2026). En este módulo todos los documentos admiten firma autógrafa sobre el PDF impreso; la firma electrónica solo se ofrece si la empresa la tiene configurada. La inclusión de los tipos de documento de este módulo (§4) y el tratamiento de la firma digitalizada del F-3 están pedidos a Axia Plataforma.
 7. **Días hábiles.** Todo plazo en días hábiles se calcula con el calendario global de días inhábiles (diccionario único, sección 5).
 8. **Bitácora.** Cada creación, edición, generación de PDF, carga de documento firmado, cambio de estado y descarte queda en bitácora con usuario, fecha y hora.
@@ -390,7 +392,7 @@ Con DESIGNACION_OBRERA = Elección, la jornada de elección se genera en el kit 
 | 19 | Firma digitalizada activa; el firmante obrero termina su relación | Alerta de sustitución; al cargar el F-4 se revoca y elimina su imagen; DC-3 vuelve a firma autógrafa |
 | 20 | CMPCA_MOD_PRODUCTIVIDAD = No | Base 3 imprime los numerales 11 a 13 (el 13 sin la remisión a la Base 17); no se imprime la Base 17; F-5 imprime el apartado 7 completo |
 | 21 | Empresa sin Axia CYA con MOD_PRUEBA = Sí | Leyenda de §6.3 en Axia RH; ningún documento de este módulo |
-| 22 | Ningún documento generado | Sin marcas visibles, sin «Nota de uso», sin AEXIS ni AXIA; Arial 12, carta |
+| 22 | Ningún documento generado | Sin marcas visibles, sin «Nota de uso», sin AEXIS ni AXIA; Arial 12, carta; cuerpo justificado |
 | 23 | Empresa con 25 personas, MOD_PRUEBA = No | Leyenda «Recomendada para su empresa»; sin alerta |
 | 24 | F-1 ordinario | Precarga los puntos de los numerales 4, 11 y 12 (y 13 con el módulo de productividad) con su identificador; no se pueden quitar |
 | 25 | RH registra una visita de inspección | Aviso y acceso a la variante Comisión para coordinación y secretaría hasta la fecha límite; punto propuesto en la siguiente sesión |

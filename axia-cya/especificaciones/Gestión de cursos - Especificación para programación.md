@@ -1,5 +1,7 @@
 # AXIA CYA — Gestión de cursos — Especificación para programación
 
+> **Nota de Cerebro (23/12/2026), texto justificado** (decisión del usuario). El cuerpo de los documentos impresos va justificado: §0.4 y caso 31.
+
 > **Nota de Cerebro (19/12/2026), capacitaciones que piden otras líneas.** Rige `axia-cya/especificaciones/Capacitaciones que piden otras líneas - Axia CYA.md` (propuesta; reglas ⚑ por aprobar, mapa, punto 29). (1) **§4.1, punto 4:** GC_TEMAS admite POLCAP_ID; GC_VIGENCIA_MESES del curso = POLCAP_VIGENCIA_MESES. (2) **§4.8:** las preguntas de la fila son el instrumento por omisión; aprobación con POLCAP_APROBACION_PCT y POLCAP_REINTENTOS. (3) **§4.11:** el historial conserva la versión del curso; se entrega a Axia Compliance, por persona y POLCAP_ID, solo POLCAP_ULTIMA_CONSTANCIA, POLCAP_VIGENCIA_ESTADO y la versión. (4) **GC-1:** campo opcional GC_REPSE_ACTIVIDADES (solo con REPSE_EMPRESA = Sí), heredado al historial, que no se imprime en la DC-3, y consulta por actividad para Axia REPSE.
 
 > **Nota de Cerebro (23/12/2026), guías de las políticas.** Rige el catálogo POLCAP v1.4, 1.4. Una fila con POLCAP_FORMA = Guía (VS-1, PF-3 y VH-2) no es un curso: no abre grupo, no lleva evaluación ni DC-3 y no cuenta en el plan y programas. El historial registra «Guía leída» con fecha y versión, y esa fecha se entrega como POLCAP_ULTIMA_CONSTANCIA. También rige el 2.5: nota de la Empresa (POLCAP_NOTA_EMPRESA) en el curso y suspensión de las preguntas del apartado que la Empresa cambió.
@@ -39,7 +41,7 @@ Marcas: ⚑ regla de sistema que esta especificación propone para completar el 
 1. **Alcance.** Este módulo administra el catálogo de cursos (GC-1) y de agentes capacitadores (GC-2), la programación de grupos, la selección, el aviso, la negativa del art. 153-U (solo el registro), la asistencia (GC-3), la evaluación y la lista de resultados (GC-4), el cierre del curso, el expediente de la capacitación inicial (GC-5), la evaluación de satisfacción (GC-6), el historial por persona y tema, la vista «Mi capacitación», la capacitación externa y el historial imprimible (GC-7). No arma el plan, no emite constancias, no reporta al SIRCE y no imparte cursos (los cursos en la plataforma son etapa futura).
 2. **Disponibilidad.** Solo para empresas que contratan Axia CYA. La línea sale completa: constancias y SIRCE depende de este módulo y no tiene captura manual de cursos.
 3. **Datos compartidos.** Las variables de empresa, organigrama y alta se leen de Axia RH con su nombre canónico (`base-comun/diccionario-variables.md`); no se capturan ni se editan aquí.
-4. **Plantillas.** Variables `{{VARIABLE}}`; condiciones `[SI condición] … [FIN SI]`. Las marcas y los párrafos «Nota de uso» nunca se imprimen. Una condición falsa elimina su texto sin dejar líneas vacías dobles. Arial 12, carta, PDF con la impresión del navegador sin encabezado ni pie; GC-3 sincrónica, GC-4 y la tabla del GC-5 y del GC-7 en horizontal ⚑. Sin marca AXIA ni AEXIS.
+4. **Plantillas.** Variables `{{VARIABLE}}`; condiciones `[SI condición] … [FIN SI]`. Las marcas y los párrafos «Nota de uso» nunca se imprimen. Una condición falsa elimina su texto sin dejar líneas vacías dobles. Arial 12, carta, PDF con la impresión del navegador sin encabezado ni pie; GC-3 sincrónica, GC-4 y la tabla del GC-5 y del GC-7 en horizontal ⚑. Cuerpo del texto justificado (párrafos, bases, numerales, incisos y listas); títulos y subtítulos conservan su alineación (decisión del usuario, 23/12/2026); también las tablas y los bloques de firma, por legibilidad (criterio del Cerebro). Sin marca AXIA ni AEXIS.
 5. **Firma.**
    - GC-3 sincrónica y GC-4: firma autógrafa del instructor, tutor o representante del agente sobre el PDF, cargada como escaneo; o firma electrónica de la plataforma si la empresa la tiene configurada y el firmante tiene usuario ⚑.
    - GC-5: responsable del programa y un usuario de RH; enterado de la persona (firma autógrafa o electrónica) o negativa con dos testigos.
@@ -438,7 +440,7 @@ Botón que arma en un PDF, en este orden: índice; por cada curso cerrado del pe
 | 28 | DNC consulta un tema con registro externo reconocido y vigente | «Registro vigente»: la sección C no pregunta |
 | 29 | Baja de la persona | GC-7 generado y enviado a su correo; historial conservado |
 | 30 | Jefatura abre el historial de su equipo | Sin CURP; sin calificaciones |
-| 31 | Cualquier impreso | Sin marcas, sin AXIA ni AEXIS, Arial |
+| 31 | Cualquier impreso | Sin marcas, sin AXIA ni AEXIS, Arial, cuerpo justificado |
 | 32 | Falta marcada como justificada por comisión de trabajo antes del cierre (Nota de Cerebro 9) | Sin incidencia |
 | 33 | Grupo mixto de 2 sesiones (4 h) y 1 unidad asincrónica (2 h) en un curso de 6 h | Se programa; si las horas no suman 6, bloqueo |
 | 34 | Mixta: asistió a las 2 sesiones y no concluyó la unidad | No aprobada; incidencia «Curso no concluido en el plazo» por la unidad, salvo excusa |

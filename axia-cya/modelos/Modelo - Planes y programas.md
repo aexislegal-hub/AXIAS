@@ -12,7 +12,7 @@ Línea: Axia CYA (módulo 4, Planes y programas). Versión 3.3 del 07/12/2026 ·
 
 **Cambios de la versión 3.3 (decisión E10 del usuario en el expediente único, 06/12/2026; modifica la decisión 5):** la Empresa puede tener varios planes vigentes, por centro, por área o por tema, cada uno con su vigencia, etapas, vía del acuerdo y DC-2. Se agregan el alcance del plan (carátula, título e I.4), la remisión a los demás planes, la cobertura de todos los puestos entre planes (validación 12) y el plazo del primer plan por centro; el Anexo B y el apartado I.11 no van en los planes por tema.
 
-Convenciones: variables en MAYÚSCULAS_CON_GUION_BAJO y, dentro del texto, entre llaves dobles: {{VARIABLE}}. Texto condicional: [SI condición] … [FIN SI]. Las marcas, las notas de sistema y las notas de uso nunca se imprimen. «la Empresa»; «las personas trabajadoras» en los documentos colectivos y «la Persona Trabajadora» en la copia individual del PPC-3; denominación legal de la Comisión. Sin marca del sistema. Arial 12; carta. La Parte II y el Anexo A del PPC-1 se imprimen en orientación horizontal.
+Convenciones: variables en MAYÚSCULAS_CON_GUION_BAJO y, dentro del texto, entre llaves dobles: {{VARIABLE}}. Texto condicional: [SI condición] … [FIN SI]. Las marcas, las notas de sistema y las notas de uso nunca se imprimen. «la Empresa»; «las personas trabajadoras» en los documentos colectivos y «la Persona Trabajadora» en la copia individual del PPC-3; denominación legal de la Comisión. Sin marca del sistema. Arial 12; carta. La Parte II y el Anexo A del PPC-1 se imprimen en orientación horizontal. Cuerpo del texto justificado; títulos, subtítulos, tablas y bloques de firma conservan su alineación. El DC-2 conserva el formato oficial.
 
 ---
 
