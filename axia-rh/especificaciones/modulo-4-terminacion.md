@@ -1,9 +1,14 @@
 # AXIA RH — MÓDULO 4: TERMINACIÓN DE LA RELACIÓN DE TRABAJO Y PRECÁLCULO DE FINIQUITO
 
-Especificación para programación · Versión 1.7 · 21/12/2026 (notificación de terminación de temporada; sobre la 1.6 del 19/12/2026: validación del contador por correo sobre la 1.5 del 17/11/2026, con los encargos 12 a 15 del mapa agregados el 20 y 21/11/2026)
+Especificación para programación · Versión 1.8 · 22/12/2026 (vehículo, tarjeta, gastos de viaje y uniforme al terminar la relación; sin cambio de textos; en la 1.7, del 21/12/2026, notificación de terminación de temporada; sobre la 1.6 del 19/12/2026: validación del contador por correo sobre la 1.5 del 17/11/2026, con los encargos 12 a 15 del mapa agregados el 20 y 21/11/2026)
 Fuente: documento de trabajo «Axia RH — Módulo 4», registro de decisiones (4.8, 4.10, 4.12, 4.13 y 5.5), encargos del mapa del PMV al módulo 4 (15, 17 y 18/11/2026) y ajustes del usuario del 10 y 12/11/2026.
 
 **Aprobación final del usuario: 21/12/2026.** Comprende todo el documento, incluidas las notas y los cambios que dicen «aprobación provisional».
+
+> **Nota de Cerebro (22/12/2026, encargos RH-19 d, RH-22 c y RH-23 c de Axia Compliance; aplicados sin consulta por instrucción del usuario, posteriores a su aprobación final). Versión 1.8.** Ningún texto impreso cambia. En el cuerpo, 7.7, reglas 8 a 10. Nada de esto detiene el finiquito ni genera un descuento por sí solo.
+> 1. **Vehículo y tarjeta para viáticos.** Se listan en el acta de devolución con los demás bienes.
+> 2. **Gastos de viaje.** La pantalla de la baja muestra lo que falta por comprobar y lo que la Empresa debe reembolsar.
+> 3. **Uniforme.** Una prenda pendiente se anota en el acta y no abre sola una investigación.
 
 > **Nota de Cerebro (21/12/2026, encargos de Axia Compliance del 13 al 17/12/2026; aplicados sin consulta por instrucción del usuario, aprobación provisional).** Solo cambia el acta de devolución.
 > 1. **Acta de devolución (7.7).** Si la persona tuvo un dispositivo personal autorizado (COMP-TD), Axia Compliance abre la tarea de borrado del perfil de trabajo; su fecha llega como `DEV_PERFIL_BORRADO_FECHA` (S) y se imprime en el apartado II del acta (paquete, cambio 30). Sin fecha, el acta se genera sin la línea y RH recibe la alerta «Falta borrar el perfil de trabajo del dispositivo personal». No detiene el acta ni el pago.
@@ -860,6 +865,9 @@ La plantilla ya existe en el kit de contratación. Este módulo agrega estas reg
    - Autógrafa: firman en papel la Persona Trabajadora y quien recibe por la Empresa (`DEV_RECIBE`); se carga el escaneo.
    - Testigos solo si la persona se niega a firmar: constancia de negativa (7.1) con dos testigos y envío del acta a `TRAB_EMAIL`. Si rechaza la firma electrónica, el acta pasa a autógrafa.
    - La plantilla del kit imprime el bloque de testigos solo con negativa.
+8. **Vehículo y tarjeta (22/12/2026, RH-22 c y RH-23 c).** `DEV_BIENES` precarga el vehículo asignado con COMP-VR sin devolución registrada (descripción, placas y NIV, y valor de reposición) y la tarjeta para viáticos a cargo permanente, solo con sus últimos cuatro dígitos y sin valor de reposición. Al registrar la devolución se avisa a Axia Compliance para cerrar la COMP-VR y bloquear la tarjeta.
+9. **Gastos de viaje (22/12/2026, RH-23 c).** Con `COMPLIANCE_VT_ACTIVA` = Sí, la pantalla de la baja muestra tres datos: anticipos y cargos por comprobar, reembolsos pendientes a favor de la persona y tarjeta por devolver. Los reembolsos se pagan conforme a la política, a más tardar con el finiquito y como renglón separado: no son salario ni base de ninguna prestación. Lo no comprobado solo se descuenta si ya existe un acuerdo firmado (`DESCUENTO_ORIGEN` = Gastos de viaje reconocidos; especificación del RIT, 4.5) y dentro del tope legal; lo mismo vale para una multa de tránsito reconocida. Antes de generar el convenio y el recibo, aviso a RH, sin bloqueo: «Hay reembolsos pendientes a favor de la persona. Págalos o inclúyelos antes de firmar.»
+10. **Uniforme (22/12/2026, RH-19 d).** Las prendas de uniforme del resguardo se listan en `DEV_BIENES`. Una prenda sin devolver se anota y no abre por sí sola la investigación de la regla 2: RH decide si procede.
 
 ### 7.8 Convenio de pago a beneficiarios
 

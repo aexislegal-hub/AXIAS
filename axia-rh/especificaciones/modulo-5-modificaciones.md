@@ -1,6 +1,6 @@
 # AXIA RH — MÓDULO 5: MODIFICACIÓN DE CONDICIONES DE TRABAJO
 
-Especificación para programación · Versión 1.6 · 21/12/2026
+Especificación para programación · Versión 1.7 · 22/12/2026 (el acuerdo de horario flexible pasa a COMP-TS; sin cambio de textos; sobre la 1.6 del 21/12/2026)
 Fuente: modelo maestro del módulo 5 (Claude Doc, rev. 89, 19/12/2026: secciones 10 a 12), «Corte - Módulo 5» (19/12/2026, decisiones 30 a 34) y registro de decisiones 4.12 (19/12/2026); sobre la v1.3, cuya fuente fue: «AXIARH - Módulo 5 - Textos y reglas (borrador)», tercera versión, «Corte - Módulo 5» (01/12/2026), encargos del mapa del PMV del 18/11/2026, registro de decisiones del 01/12/2026 (decisiones P1 a P10 del diccionario único, impresión del navegador, encargos de Axia NOMs y retroalimentación de la primera corrida) y especificación v1.2 del 30/11/2026. El usuario dio por terminado el modelo maestro el 15/11/2026; sus aprobaciones siguen siendo provisionales hasta la revisión final.
 
 **Aprobación final del usuario: 21/12/2026.** Comprende todo el documento, incluidas las notas y los cambios que dicen «aprobación provisional».
@@ -17,6 +17,15 @@ Fuente: modelo maestro del módulo 5 (Claude Doc, rev. 89, 19/12/2026: secciones
 > **Nota de Cerebro (07/12/2026, encargo de Axia NOMs, NOM-017).** Los eventos que quedan Vigentes con cambio de puesto, de área o de lugar de prestación (renglón nuevo de `PERSONA_CENTRO_HISTORIAL`) se publican también a Axia NOMs. Con NOM-017 activa, un cambio de puesto agrega a `MOD_DOCUMENTOS_LISTA` la hoja de riesgos (NOM017-CR) y el registro de entrega (NOM017-RE) del puesto nuevo, en el mismo paquete de firma; sin análisis de riesgos firmado del puesto nuevo, el bloque dice «Todavía no aplica», abre el pendiente en Axia NOMs y no detiene el evento.
 
 > **Nota de Cerebro (09/12/2026, encargos de Axia NOMs del 07 y 08/12/2026, NOM-037; aprobados por el usuario en Axia NOMs).** (1) **Cambio definitivo del lugar de teletrabajo:** se documenta con MOD-1, apartado nuevo «Lugar de teletrabajo», que nace del pendiente que abre Axia NOMs con un aviso AV-2 definitivo y el nuevo lugar validado: «A partir del {{MOD_FECHA_EFECTOS}}, el lugar de prestación de los servicios en los días de teletrabajo es {{TELE_DOMICILIO_NUEVO}}, validado conforme al Anexo T2. Las demás condiciones de la modalidad no cambian.» Al quedar vigente, actualiza `TELE_DOMICILIO`. Un cambio temporal no lleva MOD-1. (2) **Fechas de la modalidad:** el MOD-1 con módulo T captura `TELE_FECHA_INICIO` (precarga `MOD_FECHA_EFECTOS`); con Axia NOMs y NOM-037 activas no puede ser anterior a la fecha en que `NOM037_PUEDE_INICIAR` = Sí, sin bloquear la firma del convenio. El regreso a presencial (MOD-2 o MOD-1) y el regreso urgente de M-T.9 llenan `TELE_FECHA_REGRESO`. (3) **Teletrabajo de hecho:** el pendiente de Axia NOMs (`NOM037_TELETRABAJO_DE_HECHO`) ofrece a RH el MOD-1 con módulo T o el comunicado de regreso a los días pactados.
+
+## Cambios de la versión 1.7 respecto de la 1.6 (22/12/2026)
+
+Encargo RH-26 d de Axia Compliance, aplicado sin consulta por instrucción del usuario; posterior a su aprobación final. Ningún documento cambia.
+
+| # | Sección | Cambio |
+| --- | --- | --- |
+| 1 | 2; 15 | El acuerdo temporal de horario flexible se firma en COMP-TS, parte C (antes COMP-HS, parte C). Los ya firmados valen hasta su fecha de término. El horario temporal por emergencia familiar sigue la misma regla: es acuerdo escrito y no cambia la versión de condiciones |
+| 2 | 2 | COMP-HS queda solo para días en casa; la tarea de convenio (3.1) no cambia |
 
 ## Cambios de la versión 1.6 respecto de la 1.5 (21/12/2026)
 
@@ -135,8 +144,8 @@ La 1.1 se corrió en el software (primera corrida de los módulos 1 a 5). Aplica
 | Paso de presencial a híbrido | MOD-1, módulo H | — |
 | Ajuste o revocación de días en casa del híbrido, sin rebasar el 40 % | MOD-2 | Con `TELE_AVISO_DIAS` y causa (`MOD_DIAS_CASA_CAUSA`); el regreso temporal a petición de la persona, sin plazo de aviso (1.6) |
 | Suspensión inmediata de los días en casa por incidente grave (COMP-HJ 8.4) | Ninguno de este módulo | La registra Axia Compliance (`COMPLIANCE_HIB_SUSPENSION`); la versión de condiciones no cambia (1.6) |
-| Horario flexible temporal (COMP-HS, parte C) | Ninguno de este módulo | Acuerdo escrito temporal; no cambia la versión de condiciones (1.6) |
-| Horario permanente distinto, semana comprimida o cambio de tipo de jornada | MOD-1, módulo de jornada | Aunque nazca de una solicitud COMP-HS (1.6) |
+| Horario flexible temporal, o horario temporal por emergencia familiar (COMP-TS, parte C; antes COMP-HS, parte C) | Ninguno de este módulo | Acuerdo escrito temporal; no cambia la versión de condiciones (1.6 y 1.7) |
+| Horario permanente distinto, semana comprimida o cambio de tipo de jornada | MOD-1, módulo de jornada | Aunque nazca de una solicitud COMP-TS o COMP-HS (1.6 y 1.7) |
 | Días en casa que rebasan el 40 %, o paso de presencial a teletrabajo | MOD-1, módulo T | Voluntario y por escrito |
 | Regreso de teletrabajo a presencial | MOD-2 (reversibilidad pactada) o MOD-1 (otro pacto) | Con `TELE_AVISO_DIAS` |
 | Cambio de puesto, funciones de distinta naturaleza o categoría superior | MOD-1 | Sin periodo de prueba ni de capacitación inicial |
@@ -765,5 +774,5 @@ Si cambian, afectan textos o alertas, no la estructura.
 | 31. Causa de operación | Reduce de 2 a 1 día en casa; causa «Presencia requerida por reorganización del área» | MOD-2 imprime la causa y el plazo de aviso |
 | 32. Regreso urgente temporal | Petición del lunes con efectos el martes, sin fecha de fin | MOD-2 temporal: sin plazo de aviso ni motivo; la versión de condiciones no cambia; RH no ve la opción elegida en este módulo |
 | 33. Convenio sin firma | COMP-HS autorizada el 1/03/2027; sin firma al 31/03/2027 | Tarea cancelada; solicitud Caducada; sin registro nuevo en las condiciones |
-| 34. Horario flexible | COMP-HS parte C autorizada por tres meses | Sin MOD-1 ni MOD-2; la versión no cambia; el módulo 9 lee el horario |
+| 34. Horario flexible | COMP-TS parte C autorizada por tres meses | Sin MOD-1 ni MOD-2; la versión no cambia; el módulo 9 lee el horario |
 | 35. Suspensión por incidente grave | Suspensión el 10/03/2027, reanudada el 17/03/2027 | Sin MOD-2; los días pactados de ese lapso se esperan presenciales en el módulo 9 |
