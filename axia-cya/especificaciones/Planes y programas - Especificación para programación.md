@@ -1,5 +1,7 @@
 # AXIA CYA — Planes y programas de capacitación, adiestramiento y productividad — Especificación para programación
 
+> **Nota de Cerebro (23/12/2026), texto justificado** (decisión del usuario). El cuerpo de los documentos impresos va justificado: §0.5 y caso 33. El DC-2 conserva el formato oficial.
+
 > **Nota de Cerebro (13/12/2026), corrida 5.** Rigen las respuestas §4 contra el caso 37 de `axia-cya/revision-corrida-5.md`.
 
 > **Nota de Cerebro (09/12/2026), corrida 4.** Rigen las respuestas A4.8 (caso 37), A4.13 y N4.6 de `axia-cya/revision-corrida-4.md`, que prevalecen sobre esta especificación donde difieran.
@@ -49,7 +51,7 @@ Marcas: ⚑ regla de sistema que esta especificación propone para completar el 
 2. **Disponibilidad comercial.** Solo existe para empresas que contratan Axia CYA.
 3. **Datos compartidos.** Toda variable de empresa, organigrama o alta se lee con su nombre canónico del diccionario único (`base-comun/diccionario-variables.md`). Este módulo no la captura ni la edita. Los datos que faltan se piden por encargo (§13).
 4. **Plantillas.** Variables `{{VARIABLE}}`; condiciones `[SI condición] … [FIN SI]`. Las marcas y todo párrafo marcado «Nota de uso» o «Nota de sistema» nunca se imprimen. Una condición falsa elimina su texto y el espacio que deja. Los apartados de la Parte I se numeran de forma consecutiva según los condicionales activos.
-5. **Formato de salida.** Arial 12 en el cuerpo; títulos en negrita del mismo tamaño o uno mayor; papel carta. La Parte II y el Anexo A del PPC-1 en orientación horizontal; el resto vertical. PDF con la impresión del navegador, sin encabezado ni pie del navegador. Sin marca AEXIS ni AXIA. El DC-2 se llena sobre el formato oficial, sin rediseñarlo (§6).
+5. **Formato de salida.** Arial 12 en el cuerpo; títulos en negrita del mismo tamaño o uno mayor; papel carta. Cuerpo del texto justificado (párrafos, bases, numerales, incisos y listas); títulos y subtítulos conservan su alineación (decisión del usuario, 23/12/2026); también las tablas y los bloques de firma, por legibilidad (criterio del Cerebro). La Parte II y el Anexo A del PPC-1 en orientación horizontal; el resto vertical. PDF con la impresión del navegador, sin encabezado ni pie del navegador. Sin marca AEXIS ni AXIA. El DC-2 se llena sobre el formato oficial, sin rediseñarlo (§6).
 6. **Firma.** Rige la especificación transversal de firma electrónica (Axia Plataforma). Todos los documentos admiten firma autógrafa sobre el PDF; la electrónica solo si la empresa la tiene configurada. Firmantes por documento en §5.4, §6, §8.5 y §9.3.
 7. **Plazos.** Los días hábiles se calculan con el calendario global de días inhábiles (diccionario único, sección 5). Los plazos legales (primer plan, centro nuevo) se toman de la tabla normativa con vigencia; los internos, de la configuración.
 8. **Bitácora.** Toda creación, edición, cambio de estado, vínculo de necesidad, justificación, entrega a la Comisión, notificación, generación de PDF, carga de documento firmado y aprobación queda en bitácora con usuario, fecha y hora.
@@ -465,7 +467,7 @@ Se conservan, sin borrado automático, todos los planes, modificaciones, DC-2, P
 | 41 | Centro nuevo con CENTRO_INICIO_OPERACIONES; RH crea un plan con alcance Centro dentro del plazo | Se cierran «Centro nuevo» y «Primer plan» del centro; el plazo se mide por centro |
 | 42 | Se aprueba un PPC-3 de un puesto presente en dos planes por Centro | Un PPC-4 automático en cada plan |
 | 43 | Plan por Tema que vence sin sucesor | Sin alerta «Siguiente plan» ni «Sin plan vigente» |
-| 33 | Cualquier impreso del módulo | Sin nombres de personas (salvo la copia individual del PPC-3); sin marcas; Arial 12; sin AEXIS ni AXIA |
+| 33 | Cualquier impreso del módulo | Sin nombres de personas (salvo la copia individual del PPC-3); sin marcas; Arial 12; cuerpo justificado, salvo el DC-2; sin AEXIS ni AXIA |
 
 ---
 

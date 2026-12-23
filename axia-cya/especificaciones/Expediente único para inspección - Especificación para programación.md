@@ -1,5 +1,7 @@
 # AXIA CYA — Expediente único para inspección — Especificación para programación
 
+> **Nota de Cerebro (23/12/2026), texto justificado** (decisión del usuario). El cuerpo de los documentos impresos va justificado: §0.6 y caso 29. Los documentos insertados no se modifican.
+
 > **Nota de Cerebro (21/12/2026), rubros de subcontratación (encargo de Axia REPSE del 19/12/2026, contradicción C3).** Donde dice Axia Compliance para los rubros 2 («Subcontratación») y 3 («Contrato de servicios especializados»), léase **Axia REPSE**. La D4 de Axia Compliance mandó el expediente de subcontratación a esa línea, y la decisión 41 de Axia Plataforma lo confirma.
 > 1. **EXP_LINEA_RESPONSABLE (§6.1):** 2 Subcontratación · Axia REPSE; 3 Contrato de servicios especializados · Axia REPSE. Los rubros 1 y 5 no cambian.
 > 2. **Con Axia REPSE contratada (LINEA_ESTADO):** el autodiagnóstico (EXP-2) calcula los rubros 2 y 3 con REPSE_PREPARACION, en lugar de «Fuera de Axia CYA». Rubro 2: indicadores 10, 15, 16 y 17. Rubro 3: indicadores 4 y 14. Resultado: «Cuenta» si todos cuentan; «No cuenta» si alguno no cuenta o queda en «Manifestación», con el motivo y el enlace que da Axia REPSE. Un indicador que Axia REPSE marca «Fuera de Axia REPSE» se muestra igual, con su línea. REPSE_PREPARACION solo llega al autodiagnóstico, nunca al exhibible (regla de separación de ambas líneas).
@@ -39,7 +41,7 @@ Versión 1.0 · 06/12/2026 · Fuente: «Modelo - Expediente único para inspecci
 3. **Nada se regenera.** Los documentos firmados se insertan tal como se cargaron (PDF o imagen firmada). Este módulo solo genera sus propios documentos (EXP-1 a EXP-4), la hoja de cláusulas (§5.2) y el calendario de avance que ya genera planes y programas.
 4. **Separación de salidas (E1).** Ninguna variable de calificación, motivo, faltante ni dato informativo (§6) puede llegar a una plantilla del EXP-1 o del EXP-4. La separación se implementa en el código (las plantillas exhibibles no tienen acceso a esas variables), no solo en la plantilla.
 5. **Plantillas.** Variables `{{VARIABLE}}`; condiciones `[SI condición] … [FIN SI]`. Las marcas y las «Notas de uso» nunca se imprimen. Una condición falsa elimina su texto sin dejar líneas vacías dobles.
-6. **Formato.** Arial 12; carta, vertical; PDF con la impresión del navegador sin encabezado ni pie del navegador. Pie propio: EXP_FOLIO y «Página n de m». Sin marca AXIA ni AEXIS. Los documentos insertados conservan su orientación.
+6. **Formato.** Arial 12; carta, vertical; PDF con la impresión del navegador sin encabezado ni pie del navegador. Cuerpo del texto justificado (párrafos, bases, numerales, incisos y listas); títulos y subtítulos conservan su alineación (decisión del usuario, 23/12/2026); también las tablas y los bloques de firma, por legibilidad (criterio del Cerebro). Pie propio: EXP_FOLIO y «Página n de m». Sin marca AXIA ni AEXIS. Los documentos insertados conservan su orientación.
 7. **Días hábiles.** Los plazos internos se calculan con el calendario global de días inhábiles (diccionario único, sección 5). **El plazo para observaciones ante la autoridad** (§8.3) se calcula con los días inhábiles de la autoridad del trabajo (tabla normativa con vigencia). Si el calendario global no distingue los días inhábiles de la autoridad de los de la Empresa, se pide a Axia Plataforma (encargo).
 8. **Folios.** DOC_FOLIO de Axia Plataforma con el tipo EXP y los subtipos 1 a 4. Una emisión (§7) tiene un solo EXP_FOLIO, aunque produzca varios archivos.
 9. **Bitácora.** Cálculo del autodiagnóstico, emisión de expedientes (con variante, centro, fecha de corte, archivos y huellas), generación de documentos a demanda, registro y cambios de la visita, accesos de la coordinación y la secretaría, con usuario, fecha y hora.
@@ -352,7 +354,7 @@ Emisiones (archivos y registro), copias del autodiagnóstico y visitas: sin borr
 | 26 | Emisión «Por sección» | Un archivo por sección con documentos, índice aparte, huella por archivo, un solo folio |
 | 27 | Se reexpide una DC-3 después de una emisión | La emisión anterior no cambia; la siguiente trae la nueva |
 | 28 | Jefatura o persona trabajadora | Sin acceso a ningún documento de este módulo |
-| 29 | Cualquier impreso | Arial; sin marcas; sin AXIA ni AEXIS; pie con folio y página |
+| 29 | Cualquier impreso | Arial; cuerpo justificado en los documentos propios; sin marcas; sin AXIA ni AEXIS; pie con folio y página |
 | 30 | Curso con fecha programada ayer, sin cerrar | No cuenta como vencido mientras no pase el plazo de cierre |
 | 31 | La coordinación abre la variante Comisión dos veces sin cambios en los documentos | Dos registros en la bitácora; una sola emisión |
 

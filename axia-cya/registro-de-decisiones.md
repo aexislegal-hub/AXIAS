@@ -344,3 +344,11 @@ Fuente: encargos de Axia Compliance (13/12/2026 a 18/12/2026) y de Axia REPSE (1
 - **K20. TF-1 en fila propia:** **decisión del usuario** del 23/12/2026. El contenido de trabajo flexible para jefaturas no va en HJ-1, que queda solo para trabajo híbrido; HJ-2F pasa a COMP-TF.
 - **K21. Diagrama y documentos de referencia** (CYA-23): los documentos generales de Axia CYA los agregan en su siguiente versión, con la revisión del usuario, empezando por las Bases de la comisión mixta (**aprobado por el usuario** el 23/12/2026; mapa, punto 31).
 - **K22. Catálogo POLCAP v1.5** (23/12/2026; CYA-24 a CYA-27 de Axia Compliance): preguntas de PF-1, PF-2, VH-1, PA-1, TF-1, IN-1 e IN-2 y cambios a CI-1, aprobadas por el usuario en Axia Compliance, se cargan desde su corte sin copiarse; opciones en orden aleatorio; apartados de VH por clave del modelo; IN-1 se revisa al designar; exclusiones y vencimientos no publican fin de función. Provisional.
+
+---
+
+## 12. Formato de los documentos
+
+- **T1. Cuerpo del texto justificado** (23/12/2026). En todos los documentos que genera Axia CYA, los párrafos, bases, numerales, incisos y listas van justificados; los títulos y subtítulos conservan su alineación. **Decisión del usuario** del 23/12/2026.
+- **T2. Alcance de T1** (23/12/2026, criterio del Cerebro). Las tablas y los bloques de firma conservan su alineación, porque justificar celdas angostas separa demasiado las palabras. El DC-1, el DC-2 y la DC-3 conservan el formato oficial de la STPS. Los documentos que se insertan en el expediente único no se modifican. Provisional.
+- Aplicado en las seis especificaciones (regla de formato, caso de prueba y Nota de Cerebro) y en las convenciones de los seis modelos. La regla general de la plataforma (reglas de pantallas y documentos, 1.2) no menciona la alineación: encargo a Axia Plataforma de la misma fecha.
