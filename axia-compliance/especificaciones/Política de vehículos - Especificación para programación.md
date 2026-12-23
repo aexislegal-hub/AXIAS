@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE VEHÍCULOS
 
-**Especificación para programación v1.0** · 22/12/2026 · Hilo 11 de Axia Compliance (políticas organizacionales)
+**Especificación para programación v1.1** · 22/12/2026 (v1.0 del mismo día) · Hilo 11 de Axia Compliance (políticas organizacionales)
 
 **Estado.** Aprobada por el usuario el 22/12/2026, con los puntos EV1 a EV4 (sección 13) y los textos de la sección 11, todos con la recomendación. Sale de los cuatro documentos aprobados en revisión final (COMP-VH, COMP-VR, COMP-VL y COMP-VG v1.0; PR 129) y del corte 6. Los ajustes de EV1 y EV2 ya están en `modelos/`: COMP-VH, COMP-VR y COMP-VL v1.1; COMP-VG sigue en v1.0. La redactó el hilo 11 y la integró ese mismo día con autorización del Cerebro (PR 143).
+
+**Cambios de la v1.1 (22/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-22 y RH-29).** Van marcados «(v1.1)». (1) El usuario aprobó el aviso de privacidad ajustado: COMPLIANCE_VH_GPS ya puede ser Sí, con activación por persona (1.3, 2.10, V2, V12, 15.2 y casos 4 y 42). (2) El daño de un vehículo sin asignación fija admite descuento solo con reconocimiento y acuerdo firmado (9.1, 15.3 y casos 18 y 43). Ningún texto impreso ni del sistema cambia.
 
 **Qué cubre y qué no.**
 - **Cubre:**
@@ -70,7 +72,7 @@
 | Necesita | De | Si no está |
 |---|---|---|
 | Registro de políticas y acuses, con alerta del transitorio quinto solo para quienes deben firmar | Axia RH (RH-22 a) | El tablero calcula las firmas por su cuenta (CMP-VH-02) |
-| Aviso de privacidad con el equipo de localización | Axia RH (RH-22 b, C15) | COMPLIANCE_VH_GPS = Sí queda bloqueada (V2). Axia RH avisará cuando el usuario apruebe el aviso ajustado |
+| Aviso de privacidad con el equipo de localización | Axia RH (RH-22 b, C15) | (v1.1) **Atendido:** texto aprobado por el usuario (paquete de contratación, cambio 43). Sin AVISO_GPS_FECHA de quien conduce, el equipo de su vehículo no se activa (V12) |
 | FD-5 con origen en estos registros, D4, INC-1 y ausencia Sí/No | Axia RH | Enlace a la pantalla que corresponda, con captura manual |
 | Constancia del curso por persona | Axia CYA (CYA-9) | La Empresa captura la fecha y carga la evidencia |
 | Firma electrónica de documentos con dos firmantes | Axia Plataforma (en pausa) | Se captura en el celular, se imprime, se firma y se carga el escaneo (reglas, 4.18) |
@@ -196,6 +198,12 @@
 6. Nadie puede crear un pendiente que obligue a la persona a pedir la autorización. Si el contrato pide vehículo propio, Consultoría recibe la alerta de revisar los gastos (LFT, art. 132, fr. III).
 
 ### 2.10 Equipo de localización (COMPLIANCE_VH_GPS = Sí; EV2 y EV4)
+
+**Activación (v1.1), en este orden:**
+- (a) la Empresa contesta Sí y elige quién consulta (V2). Con esa respuesta se imprime el texto de localización en el aviso de privacidad y en COMP-VH, apartado 11. **Todavía no se activa ningún equipo;**
+- (b) Axia RH publica el aviso ajustado con registro de lectura y guarda AVISO_GPS_FECHA de cada persona. En las contrataciones nuevas va en el paquete;
+- (c) quien conduce firma después la versión de COMP-VH con localización;
+- (d) el equipo se activa vehículo por vehículo, cuando quien lo conduce cumple (b) y (c) (V12). En un vehículo sin asignación fija se revisa en cada entrega.
 
 1. La plataforma **no** se conecta con el proveedor ni guarda recorridos. Registra quién consultó, cuándo y para qué, y los archivos que se agreguen a un caso.
 2. Antes de consultar al proveedor, la persona autorizada (COMPLIANCE_VH_GPS_CONSULTA) registra: vehículo, periodo consultado y motivo.
@@ -358,7 +366,7 @@ Alertas a RH a los 10 y 20 días naturales de la fecha base. Al abrirse un exped
 | # | Validación |
 |---|---|
 | V1 | No se genera COMP-VH sin COMPLIANCE_VH_RESPONSABLE y su teléfono, COMPLIANCE_VH_PROPIO y, con alcance «Vehículos de la Empresa», COMPLIANCE_VH_GPS contestada |
-| V2 | COMPLIANCE_VH_GPS = Sí exige que Axia RH haya publicado el aviso de privacidad ajustado, y al menos un puesto en COMPLIANCE_VH_GPS_CONSULTA. Con más de cinco puestos, alerta: «Elige los menos posibles» |
+| V2 | (v1.1) COMPLIANCE_VH_GPS = Sí exige al menos un puesto en COMPLIANCE_VH_GPS_CONSULTA. Con más de cinco puestos, alerta: «Elige los menos posibles» |
 | V3 | Rangos: _GPS_DIAS 30 a 180; _MESES_REGISTRO 24 a 60; _REVISION_MESES 1 a 12 o vacía |
 | V4 | Con alcance «Solo vehículo propio» no se piden GPS, catálogo ni revisión periódica. Si COMPLIANCE_PF_AUTOTRANSPORTE = Sí, alerta: «Revisa si la Empresa opera vehículos propios o arrendados» |
 | V5 | No se publica sin firma de la Empresa; COMPLIANCE_VH_FECHA no puede ser anterior a esa firma |
@@ -373,7 +381,7 @@ Alertas a RH a los 10 y 20 días naturales de la fecha base. Al abrirse un exped
 | V9 | Un vehículo tiene a lo sumo un COMP-VR vigente y un COMP-VL de entrega abierto |
 | V10 | Kilometraje no menor al último registrado y devolución no anterior a la entrega. Una corrección pide motivo |
 | V11 | Al menos cuatro fotografías en la entrega de COMP-VR (frente, atrás y ambos lados); en COMP-VL, al menos una por cada daño anotado |
-| V12 | Vehículo con equipo de localización: bloqueo si la persona no ha recibido el aviso de privacidad ajustado |
+| V12 (v1.1) | Vehículo con equipo de localización: bloqueo de la entrega si quien lo recibe no tiene AVISO_GPS_FECHA o no firmó, en esa fecha o después, la versión de COMP-VH con localización. Si ya lo tenía asignado, lo conserva, pero COMPLIANCE_VH_GPS_VEHICULO no admite Sí hasta que cumpla las dos cosas |
 | V13 | Guarda en el domicilio: exige quién autoriza, distinto de quien recibe. Al vencer COMPLIANCE_VR_GUARDA_HASTA, tarea al responsable; no se prorroga sola |
 | V14 | Placas y número de identificación no se repiten entre vehículos activos. Número de identificación distinto de 17 caracteres: alerta, no bloqueo |
 
@@ -447,11 +455,11 @@ Alertas a RH a los 10 y 20 días naturales de la fecha base. Al abrirse un exped
 ### 9.1 Axia RH
 - **Registro de políticas** (RH-22 a): solo personas con rol. Entrega la lista de quienes deben firmar, por persona y al día, y la versión, la fecha y la firma de cada una. Quien no está en la lista no puede ser sancionado por esta política (RIT v2.2, 5).
 - **Inventario** (RH-22 c): fila propuesta al firmar COMP-VR; al devolver, propone retirarla. EQUIPO_DESCRIPCION, tipo de bien «Vehículo»; placas y número de identificación en «Serie o identificador» (paquete de contratación, cambio 42).
-- **FD-5** (RH-22 e): botón «Enviar a RH» con EXP_ORIGEN = «Registro de vehículos», BIEN_DESCRIPCION, BIEN_IDENTIFICACION, BIEN_ESTADO_ENTREGA, RESGUARDO_FECHA, fotografías y fecha base. El importe es lo que la Empresa pagó, sin lo que cubrió la aseguradora (9.3).
+- **FD-5** (RH-22 e): botón «Enviar a RH» con EXP_ORIGEN = «Registro de vehículos», BIEN_DESCRIPCION, BIEN_IDENTIFICACION, BIEN_ESTADO_ENTREGA, RESGUARDO_FECHA, fotografías y fecha base. El importe es lo que la Empresa pagó, sin lo que cubrió la aseguradora (9.3): BIEN_IMPORTE_PAGADO, con comprobante. (v1.1) Desde un COMP-VL firmado se envía BIEN_DOCUMENTO = Entrega de vehículo: solo hay descuento si la persona reconoce en el FD-5 y firma el acuerdo (15.3). Aquí no se captura ni se muestra ese acuerdo.
 - **D4** (RH-22 f): 2.3, punto 4. **INC-1:** 2.8, punto 3; manda RT_FECHA_HORA y propone RT_LUGAR_TIPO = Otro lugar. No recibe lesión, diagnóstico ni incapacidad.
 - **Baja:** BAJA_FECHA y último día laborado; entrega el vehículo pendiente a DEV_BIENES.
 - **Expediente disciplinario:** la conducta la elige RH. Ayuda en pantalla: uso ajeno al trabajo, 35; no reportar una falla, 19; daño por negligencia, 20; incumplir la política firmada, 21.
-- **Lee:** VEHICULOS_ASIGNADOS, PERSONA_JEFATURA, PUESTO, AREA, horario, ausencia Sí/No (permisos, 10.2) y la fecha en que la persona recibió el aviso ajustado (AVISO_GPS_FECHA, nombre propuesto por Axia RH).
+- **Lee:** VEHICULOS_ASIGNADOS, PERSONA_JEFATURA, PUESTO, AREA, horario, ausencia Sí/No (permisos, 10.2) y la fecha en que la persona recibió el aviso ajustado (AVISO_GPS_FECHA).
 
 ### 9.2 Otras políticas de Axia Compliance
 - **COMP-PF:** lee COMPLIANCE_PF_AUTOTRANSPORTE, COMPLIANCE_PF_RETIRO_VIGENTE (Sí/No, sin motivo) y la conclusión de la revisión de RH tras un accidente (2.8, 6). Le entrega quién conduce en un momento dado: COMP-VL abierto o, si no hay, COMP-VR vigente (5.3).
@@ -632,8 +640,8 @@ El usuario aprobó además los textos de 11.2.
 | # | Choque | Propuesta |
 |---|---|---|
 | 15.1 | El corte y PL-20 generan la política solo con VEHICULOS_ASIGNADOS = Sí; COMPLIANCE_VT_ACTIVA contempla el vehículo propio sin esa condición | Resuelto con EV1: tercera fila de 1.1. PL-27 b) |
-| 15.2 | C15: el aviso de privacidad dice que no hay seguimiento continuo de la ubicación | RH-22 b): Axia RH tiene el ajuste propuesto y en espera de la aprobación del usuario. COMPLIANCE_VH_GPS = Sí queda bloqueada hasta que Axia RH avise y se publique (V2); después, por persona (V12) |
-| 15.3 | **Vehículo sin asignación fija y descuento por daños.** La autorización previa de la carta responsiva solo cubre los bienes de su inventario, y el módulo 4 pide resguardo con valor de reposición. Un vehículo entregado con COMP-VL no está ahí | Sin reconocimiento y acuerdo de la persona en FD-5 no se programa el descuento, aunque FD-3 determine negligencia; la recuperación se valora por otra vía con asesoría. No se agrega una autorización a COMP-VL. EV2 corrigió el 9.2. El RIT v2.2 (4.5) dice hoy que en ese caso FD-5 documenta los hechos sin descuento, aunque la persona reconozca: rige esa regla hasta que Axia RH conteste RH-29 b) |
+| 15.2 | C15: el aviso de privacidad dice que no hay seguimiento continuo de la ubicación | **Resuelto** (v1.1): el usuario aprobó el texto el 22/12/2026 y ya está en el aviso (2 g, 3 g y 5). La activación es por persona y vehículo (2.10 y V12) |
+| 15.3 | **Vehículo sin asignación fija y descuento por daños.** La autorización previa de la carta responsiva solo cubre los bienes de su inventario, y el módulo 4 pide resguardo con valor de reposición. Un vehículo entregado con COMP-VL no está ahí | Sin reconocimiento y acuerdo de la persona en FD-5 no se programa el descuento, aunque FD-3 determine negligencia; la recuperación se valora por otra vía con asesoría. No se agrega una autorización a COMP-VL. EV2 corrigió el 9.2. (v1.1) **Resuelto** en el RIT v2.5 (4.5 y FD-5), aprobado por el usuario: con reconocimiento en el FD-5 y acuerdo firmado sí hay descuento, hasta lo que la Empresa pagó en realidad |
 | 15.4 | Bitácora y conservación, 4.3, prevé «supresión automática» de los datos del GPS; esos datos están en el sistema del proveedor | 2.10: automática solo para archivos cargados; para el proveedor, confirmación semestral |
 | 15.5 | Notificaciones, 3, solo tiene como inmediata la falla que compromete la seguridad | Se pide agregar el accidente con persona trabajadora lesionada y la persona detenida. El aviso a la autoridad laboral tiene 72 horas y la asistencia de la aseguradora no puede esperar al turno |
 | 15.6 | Firma de COMP-VR y COMP-VL: dos firmantes, hoy en papel (reglas, 4.18) | La captura en el celular activa bloqueos y avisos desde que se guarda. El escaneo firmado se carga después; si falta a los dos días hábiles, tarea al responsable. Sin él, el sistema advierte que el estado del vehículo no está acreditado |
@@ -650,7 +658,7 @@ Calendario: días hábiles de lunes a viernes; 01/02/2027 y 15/03/2027 son desca
 | 1 | VEHICULOS_ASIGNADOS = Sí, propio «No se permite», sin GPS | COMP-VH con 4.6; sin apartados 11 y 12; el 13 pasa a ser 11 y el 14, 12. Con carátula; COMP-VR, COMP-VL y COMP-VG sin ella |
 | 2 | VEHICULOS_ASIGNADOS = No, propio «Con autorización» | Versión corta (11.4); COMPLIANCE_VT_ACTIVA forzada a Sí; sin catálogo ni formatos |
 | 3 | VEHICULOS_ASIGNADOS = No, propio vacía | Nada de este bloque; COMP-VT imprime que no se viaja en vehículo propio |
-| 4 | COMPLIANCE_VH_GPS = Sí sin aviso de privacidad ajustado publicado | Bloqueo V2 |
+| 4 (v1.1) | COMPLIANCE_VH_GPS = Sí; Ana, con A asignado, aún no recibe el aviso ajustado | La respuesta se guarda y se publica el aviso; el equipo de A no se activa (V12). Ana conserva A |
 | 5 | Entrega de A a Ana sin firma de la política y con póliza vencida | Bloqueo; TXT-VH-FALTA enumera las dos cosas |
 | 6 | Entrega de A completa | Vehículo Asignado; propuesta de fila de inventario con valor de reposición por capturar |
 | 7 | Licencia de Ana vence el 30/04/2027 | Avisos el 01/03 y el 31/03/2027; el 30/04 todavía puede conducir; desde el 01/05, no. Tarea a RH con enlace a D4 y conocimiento 01/05/2027 |
@@ -664,7 +672,7 @@ Calendario: días hábiles de lunes a viernes; 01/02/2027 y 15/03/2027 son desca
 | 15 | La siguiente persona recibe B | El rayón aparece en el estado inicial |
 | 16 | La Empresa conoce el rayón el 15/01/2027 | Alertas a RH el 25/01 y el 04/02; fecha límite 14/02/2027 |
 | 17 | RH abre FD-5 el 20/01 | Se detienen las alertas de esta línea; siguen las de Axia RH |
-| 18 | FD-3 determina negligencia en B; la persona no reconoció ni acordó | Sin descuento (15.3); RH recibe el aviso de valorar otra vía |
+| 18 (v1.1) | FD-3 determina negligencia en B; la persona no reconoció ni acordó | Sin descuento, aunque haya negligencia (15.3; RIT v2.5, 4.5); RH recibe el aviso de valorar otra vía |
 | 19 | Fotomulta por velocidad: B, 12/01/2027, 14:20; la Empresa la recibe el 20/04/2027 | Propone a quien tenía el checklist abierto a esa hora; límite para comunicar 27/04/2027 |
 | 20 | Multa que la Empresa recibe el 26/01/2027 | Límite para comunicar 03/02/2027 (el 01/02 no cuenta) |
 | 21 | Ana recibe una multa el viernes 29/01/2027 | Debe comunicarla a más tardar el martes 02/02/2027 |
@@ -688,6 +696,8 @@ Calendario: días hábiles de lunes a viernes; 01/02/2027 y 15/03/2027 son desca
 | 39 | Un cliente pide «descontar todo golpe no reportado» | No procede: crea un descuento automático contrario a la ley |
 | 40 | Luis avisó fatiga a las 11:00 y no regresó ese día; se intenta entregarle B a las 15:00 y al inicio de su siguiente jornada | A las 15:00, «Hoy no puede recibir un vehículo», sin motivo; en la siguiente jornada, sí se entrega |
 | 41 | Todos los documentos | Arial; sin marca AEXIS ni Axia; sin artículos del RIT; sin la palabra «acuerdo» respecto de multas |
+| 42 (v1.1) | Luis firmó COMP-VH con localización el 10/02/2027 y recibió el aviso el 12/02/2027; se le entrega B, con equipo | Bloqueo V12: la firma es anterior al aviso. Con una firma nueva, se entrega |
+| 43 (v1.1) | Luis reconoce en el FD-5 el daño de B y firma el acuerdo; reparación de $8,000, la aseguradora cubre $5,000 | Tope del descuento, $3,000, dentro de los límites de la ley; lo programa Axia RH. Nada de esto aparece en COMP-VL ni en el portal de vehículos |
 
 ---
 

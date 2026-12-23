@@ -1,10 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE PREVENCIÓN DE LA FATIGA
 
-**Especificación para programación v1.0** · 22/12/2026 · Hilo 10 de Axia Compliance (prevención de la fatiga)
+**Especificación para programación v1.1** · 22/12/2026 (v1.0 del mismo día) · Hilo 10 de Axia Compliance (prevención de la fatiga)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro el 22/12/2026: `modelos/Política de prevención de la fatiga (COMP-PF).md` v1.0 (corte 3, PR 128). Esta especificación sale de ese modelo. El usuario la aprobó ese mismo día, con EF1 y EF2 (sección 14), la tabla de la sección 11 y los textos de 12.2. La redactó el hilo 10 y la integró en `especificaciones/` con autorización del Cerebro (PR 141).
 
-**Relación con lo ya hecho por otras líneas (22/12/2026).** Axia Plataforma registró las variables del corte (diccionario v1.32, 13.12). Axia RH atendió RH-20: módulo 9 v1.6 (3.1, punto 14, y 3.4) y RIT v2.2 (4.2 y 5). Lo que esta especificación agrega o precisa va en RH-31, PL-29 y CYA-17.
+**Relación con lo ya hecho por otras líneas (22/12/2026).** Axia Plataforma registró las variables del corte (diccionario v1.32, 13.12). Axia RH atendió RH-20: módulo 9 v1.6 (3.1, punto 14, y 3.4) y RIT v2.2 (4.2 y 5). Lo que esta especificación agrega o precisa va en RH-31, PL-29 y CYA-17. **(v1.1, Nota de Cerebro del mismo día)** Axia RH atendió RH-31 en el módulo 9 v1.7 (3.1, punto 14, 3.4 y 4.2), el RIT v2.4 (4.2) y permisos v2.2 (10.2). Aceptó el tope diario: no se guarda una orden de horas extra que rebase el máximo de `TE_LIMITES`, salvo siniestro. Cambian 1.3 y 16.6; ninguna regla ni texto de esta política.
 
 **Qué cubre y qué no.**
 - **Cubre** lo propio de Axia Compliance:
@@ -76,9 +76,9 @@ COMP-PF se genera para toda Empresa; no tiene interruptor propio. El RIT la anun
 | Necesita | De | Si no está |
 |---|---|---|
 | Registro de políticas y acuses | Axia RH (RH-20 a) | El tablero calcula las firmas por su cuenta |
-| Capa «entrada recorrida por descanso» (JORNADA_ENTRADA_RECORRIDA) | Módulo 9 v1.6, 3.1, punto 14 (atendido); salida fija y día completo, RH-31 a | RH registra la entrada recorrida y corrige el retardo a mano (módulo 9, 7.3), con el registro como soporte |
-| Aviso al capturar `TE_ORDEN` y `ROL_PERIODO` | Módulo 9 v1.6, 3.4 (atendido); vista previa de la orden, RH-31 b | Sin aviso previo; el descanso incompleto se detecta al importar las marcas (5.3) |
-| Paso previo en el expediente de la conducta 25 | RIT v2.2, 4.2 (atendido); resultado y resumen, RH-31 c | Tarea manual a RH con TXT-PF-SUENO |
+| Capa «entrada recorrida por descanso» (JORNADA_ENTRADA_RECORRIDA) | Módulo 9 v1.7, 3.1, punto 14 (atendido, con salida fija y día completo) | RH registra la entrada recorrida y corrige el retardo a mano (módulo 9, 7.3), con el registro como soporte |
+| Aviso al capturar `TE_ORDEN` y `ROL_PERIODO` | Módulo 9 v1.7, 3.4 (atendido, con vista previa y tope diario de la orden) | Sin aviso previo; el descanso incompleto se detecta al importar las marcas (5.3) |
+| Paso previo en el expediente de la conducta 25 | RIT v2.4, 4.2 (atendido, con resultado y resumen) | Tarea manual a RH con TXT-PF-SUENO |
 | COMPLIANCE_VH_ROL | Especificación de vehículos | Solo cuentan (a) y (b) de la definición de tarea de riesgo |
 | CSH_MEDIDA y CSH-9 (propuestas de la comisión y respuesta) | Axia NOMs, NOM-019 | Sin Axia NOMs, la Empresa responde por escrito fuera de la plataforma |
 | Tabla de marcas y botón «Pedir un cambio» | Axia Plataforma (PL-22) | Solo opciones |
@@ -554,7 +554,7 @@ También aprobó los textos de 12.2 y la tabla de la sección 11.
 | 16.3 | RH-20 (d) pide mostrar los avisos en el expediente; COMP-PF 9.2 limita su consulta a la persona, su jefatura y RH, y el Comité también ve el expediente | RH los ve en la revisión previa; al expediente pasa solo el resumen (2.8) |
 | 16.4 | PL-18 pide una lista simple de puestos; la excepción y los cursos distinguen a quien conduce | Se agrega la tarea por puesto (13.2) |
 | 16.5 | Solo archivo no lee horarios | 1.1: sin aviso automático ni entrada recorrida |
-| 16.6 | El módulo 9 v1.6 (3.1, punto 14, y caso 30) deja que RH recorra también la salida. EF1, posterior, la mantiene en su hora | Rige EF1. La hora de salida que RH confirma es la de la jornada **anterior**, de la que se cuenta el descanso. Corrección pedida en RH-31 a |
+| 16.6 | El módulo 9 v1.6 (3.1, punto 14, y caso 30) deja que RH recorra también la salida. EF1, posterior, la mantiene en su hora | Rige EF1. La hora de salida que RH confirma es la de la jornada **anterior**, de la que se cuenta el descanso. **Resuelto** (v1.1): el módulo 9 v1.7 mantiene la salida |
 | 16.7 | COMP-IN v1.0 (investigación y resolución de faltas) se integró el 22/12/2026 | Sin contradicción. La revisión de 2.8 la hace Recursos Humanos antes de abrir cualquier procedimiento y no es una investigación. Si de ella resulta una posible falta, el caso sigue la ruta de COMP-IN 2.1 |
 
 ---

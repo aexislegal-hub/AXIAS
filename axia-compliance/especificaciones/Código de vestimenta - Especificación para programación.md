@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — CÓDIGO DE VESTIMENTA
 
-**Especificación para programación v1.0** · 22/12/2026 (v0.1 del mismo día) · Hilo 9 de Axia Compliance (código de vestimenta)
+**Especificación para programación v1.1** · 22/12/2026 (v1.0 del mismo día) · Hilo 9 de Axia Compliance (código de vestimenta)
 
 **Estado.** El modelo maestro está aprobado en revisión final (COMP-VS y COMP-VA v1.0, 22/12/2026; PR 124). Esta especificación sale de ese modelo. El usuario la aprobó el 22/12/2026 («Aprobados»), con los puntos propios EV1 a EV3 (sección 13) y los textos de 11.2, todos con la recomendación. La redactó el hilo 9 y se integró en `axia-compliance/especificaciones/` con autorización del Cerebro (PR 140). Lo demás aplica decisiones ya tomadas (W1 a W6, carátula, regla común de cambios del cliente).
+
+**Cambios de la v1.1 (22/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-19 y RH-28).** El aviso de privacidad para personas trabajadoras ya cubre las solicitudes de ajuste (paquete de contratación, cambio 45; aprobado por el usuario) y RH-19 está atendido: cambian 1.3, 15.1 y 15.3. El consentimiento se sigue pidiendo en la solicitud (TXT-VS-CONSENTIMIENTO). Ningún texto cambia.
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -75,7 +77,7 @@
 | Conducta 13 ligada a COMP-VS y bloqueada sin acuse | Axia RH (RH-19 b y e) | El botón «Iniciar procedimiento» (2.4) solo se muestra con acuse vigente (5.2) y abre el expediente sin conducta precargada |
 | Resguardo con prendas y devolución sin bloqueo del finiquito | Axia RH (RH-19 d) | Las tareas de 2.5 se muestran a RH como recordatorio, sin enlace al resguardo |
 | Variables de configuración y formulario COMP-VA | Axia Plataforma (PL-17) | Se programan con el nombre propuesto |
-| Aviso de privacidad que cubra los datos sensibles de COMP-VA | Axia RH (encargo nuevo, sección 14) | El consentimiento expreso de 2.2, paso 1, basta para enviar la solicitud; el aviso se actualiza en cuanto Axia RH lo atienda |
+| Aviso de privacidad que cubra los datos sensibles de COMP-VA | Axia RH (RH-28 c; atendido, v1.1) | COMP-VS se publica junto con el aviso ajustado, con registro de lectura; así queda siempre antes de la primera COMP-VA. A quien no lo haya leído se le muestra al abrir la solicitud, sin impedírsela. El consentimiento expreso de 2.2, paso 1, se pide siempre |
 | Guía para jefaturas | Axia CYA (CYA-7) | El indicador CMP-VS-05 se muestra «Sin dato» |
 | Tabla de marcas y «Pedir un cambio» | Axia Plataforma (PL-22) | Rige la regla común, 2.3: solo opciones y agregar |
 
@@ -450,9 +452,9 @@ Además, los textos de 11.2 (aprobados el 22/12/2026).
 
 | # | Choque | Propuesta |
 |---|---|---|
-| 15.1 | RH-19 (registro, conducta 13, resguardo) sigue pendiente en Axia RH | Reglas de respaldo de 1.3 mientras no se atienda |
+| 15.1 | RH-19 (registro, conducta 13, resguardo) sigue pendiente en Axia RH | **Resuelto** (v1.1): RIT v2.2, 4.1 y 5. Las reglas de respaldo de 1.3 quedan solo para cuando el módulo no esté programado |
 | 15.2 | El expediente disciplinario de Axia RH solo conoce antecedentes y pruebas; la orientación no es una medida del RIT | Se adjunta con la etiqueta «Prueba de conocimiento de la regla» y el módulo no la cuenta para graduar la medida (RH-28 a) |
-| 15.3 | El aviso de privacidad para personas trabajadoras no cubre los datos sensibles de COMP-VA, y el texto aprobado de COMP-VA no trae casilla de consentimiento | Consentimiento expreso en pantalla (TXT-VS-CONSENTIMIENTO, V7) sin cambiar el formato aprobado; encargo a Axia RH (RH-28 c). **C18** en el registro |
+| 15.3 | El aviso de privacidad para personas trabajadoras no cubre los datos sensibles de COMP-VA, y el texto aprobado de COMP-VA no trae casilla de consentimiento | Consentimiento expreso en pantalla (TXT-VS-CONSENTIMIENTO, V7) sin cambiar el formato aprobado; encargo a Axia RH (RH-28 c). **C18** en el registro. **Resuelto** (v1.1): aviso de Axia RH, 2 y 10; el consentimiento sigue en la solicitud |
 | 15.4 | La tabla de marcas del corte de la regla común (VI.1) trata 3.1 como un solo numeral con dos marcas | Se divide en dos claves (VS-EST y VS-EST-PR), como pide la regla común, 2.2. El texto impreso no cambia |
 
 ---

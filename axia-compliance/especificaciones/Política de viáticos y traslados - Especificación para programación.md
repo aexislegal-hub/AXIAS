@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE VIÁTICOS Y TRASLADOS
 
-**Especificación para programación v1.0** · 22/12/2026 · Hilo 12 de Axia Compliance (viáticos y traslados)
+**Especificación para programación v1.1** · 22/12/2026 (v1.0 del mismo día) · Hilo 12 de Axia Compliance (viáticos y traslados)
 
 **Estado.** El usuario aprobó en revisión final los modelos maestros (corte 4, 22/12/2026; PR 131): `modelos/Política de viáticos y traslados (COMP-VT).md` v1.0 y `modelos/Autorización y comprobación de gastos de viaje (COMP-VC).md` v1.0 (v1.0.1 con esta especificación). Esta especificación sale de esos modelos. El usuario la aprobó el 22/12/2026 («Aprobado»), con los puntos propios EV1 a EV3 (sección 13), los textos de 11.2 y la tabla de marcas de 11.3 (PR 142). La redactó el hilo 12 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro. Las decisiones VT1 a VT5 solo se aplican aquí.
+
+**Cambios de la v1.1 (22/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-23 y RH-30).** Axia RH ya tiene la capa «viaje autorizado» (módulo 9 v1.7, 3.1, punto 15), el aviso de privacidad con viajes y gastos (paquete de contratación, cambio 45) y las cláusulas M-C.7 y M-H.4 (cambio 43), estos dos aprobados por el usuario. Cambian 1.3, 9.1, 10, 15.2, 15.6 y 15.7. Ningún texto cambia.
 
 **Ajustes de integración posteriores a la aprobación** (para respetar lo que otras líneas ya registraron ese mismo día; no cambian ningún punto aprobado):
 - quien viaja y tendría que autorizarse o revisarse a sí mismo se suple con el **Administrador de la Empresa** y, si viaja el Administrador, con el representante legal o quien este designe (usuarios, 6). Se elimina la variable de puesto suplente que proponía la v0.1;
@@ -76,7 +78,7 @@
 | Necesita | De | Si no está |
 |---|---|---|
 | Registro de políticas y acuses por persona | Axia RH (RH-23 a) | El tablero calcula las firmas por su cuenta |
-| Días de viaje como capa de la jornada esperada | Axia RH, módulo 9 (sección 14) | Regla transitoria de 15.2 |
+| Días de viaje como capa de la jornada esperada | Axia RH, módulo 9 v1.7, 3.1, punto 15 (atendido, v1.1) | Regla transitoria de 15.2 |
 | TE_ORDEN | Axia RH, módulo 9 | La orden se carga como archivo y RH la captura |
 | Autorización vigente del vehículo propio | COMP-VH y su especificación | COMPLIANCE_VH_PROPIO vacía cuenta como «No se permite» |
 | Saldos y tarjeta en la baja | Axia RH, módulo 4 (RH-23 c y d) | Aviso a RH con la lista (7) |
@@ -440,7 +442,7 @@ Los viajes, destinos y saldos individuales no entran al tablero más que como co
 
 ### 9.1 Axia RH
 - **Registro de políticas:** versión, fecha y acuse. Esta línea entrega a Axia RH, por persona y al día, quién debe firmar (COMPLIANCE_VT_ALCANCE) y quién tiene acuse vigente (COMPLIANCE_VT_ACUSE_VIGENTE). Sin esa lista, Axia RH no asigna la firma ni ofrece la conducta 21 (RIT v2.2; respuesta de Axia RH del 22/12/2026, punto 1).
-- **Módulo 9:** recibe por persona los días de viaje autorizados, con salida, regreso y lugar. El efecto está en 15.2. Entrega TE_ORDEN y los días en casa registrados.
+- **Módulo 9:** recibe por persona los viajes en estado Autorizado o En viaje (COMPLIANCE_VC_ESTADO), con salida, regreso y lugar, **sin gastos ni hospedaje** (v1.1). El efecto está en 15.2. Entrega TE_ORDEN y los días en casa registrados.
 - **Trayecto como pasajero (VT3):** no se envía como jornada ni como hora extra (módulo 9, 4.1, punto 4). Si la persona registra tiempo trabajado durante el trayecto, el módulo 9 lo trata como a cualquier otro (RIT, art. 18): lo laborado se paga.
 - **Módulo 4 (baja; 7.7, reglas 8 y 9):** saldo por comprobar, reembolso pendiente y tarjeta por devolver. No bloquean el finiquito. El reembolso pendiente se paga a más tardar con el finiquito, como renglón separado. Al registrarse la devolución de la tarjeta, Axia RH avisa y aquí pasa a Devuelta.
 - **Prenómina (módulo 9, 8.1):** al pasar un COMP-VC a Cerrado o Cerrado sin comprobar se entrega lo entregado, lo comprobado y lo no comprobado, como dato informativo para el CFDI de nómina. Las claves las confirma el contador.
@@ -482,7 +484,7 @@ Ninguna. No hay curso ni requisito de NOM; basta la ayuda en pantalla.
 - **Sin ubicación en tiempo real** ni lectura de los metadatos de ubicación de las fotografías: se eliminan al cargarlas.
 - Junto al archivo: «Carga solo el comprobante. Tapa los datos de tu tarjeta personal y los de otras personas».
 - Cada consulta de RH, del área contable y de Consultoría a un COMP-VC queda en la bitácora.
-- **Aviso de privacidad integral.** El vigente (Axia RH, Kit 3.3, apartados 2 y 3) no menciona los itinerarios ni los gastos de viaje, y la cuenta bancaria solo aparece para pagar el salario. Se pide a Axia RH agregarlos (sección 14). El aviso ajustado se publica con registro de lectura antes del primer COMP-VC de la Empresa; mientras no exista, la pantalla 3.1 lo muestra a Consultoría como pendiente.
+- **Aviso de privacidad integral (v1.1).** El de Axia RH ya cubre los viajes, los gastos, la cuenta de reembolso y los últimos cuatro dígitos de la tarjeta (2 c, 2 d y 3 c), con COMPLIANCE_VT_ACTIVA = Sí. COMP-VT se publica junto con él, con registro de lectura; así queda siempre **antes del primer COMP-VC de la Empresa**. Si falta, la pantalla 3.1 lo muestra a Consultoría como pendiente y no se publica la política. A quien no lo haya leído se le muestra al abrir su primera solicitud, sin impedírsela.
 
 ---
 
@@ -696,12 +698,12 @@ La tabla ya está en el diccionario (5). Valores leídos el 22/12/2026 en los te
 | # | Choque | Propuesta |
 |---|---|---|
 | 15.1 | COMP-VC v1.0 imprimía {{FIRMA_SELLO_EMPRESA}} junto a la jefatura y al responsable; usuarios, 3, solo admite la firma del representante legal y de RH designado | **Resuelto** (EV2): COMP-VC v1.0.1 imprime la leyenda de aprobación |
-| 15.2 | El módulo 9 no tiene una capa para viajes: un día de viaje sin registros sería falta por confirmar (PN-01), y la entrada en otro horario, retardo (PN-03) | Capa nueva «viaje autorizado»: se espera registro desde cualquier lugar, sin PN-16-R; PN-01 a PN-04 pasan a «Revisión de RH» y nunca cuentan solas para una conducta. **Regla transitoria:** el sistema lista a RH los días de viaje del periodo antes de validar |
+| 15.2 | El módulo 9 no tiene una capa para viajes: un día de viaje sin registros sería falta por confirmar (PN-01), y la entrada en otro horario, retardo (PN-03) | Capa nueva «viaje autorizado»: se espera registro desde cualquier lugar, sin PN-16-R; PN-01 a PN-04 pasan a «Revisión de RH» y nunca cuentan solas para una conducta. **Regla transitoria:** el sistema lista a RH los días de viaje del periodo antes de validar. **Resuelto** (v1.1): módulo 9 v1.7, 3.1, punto 15. La regla transitoria solo queda mientras esa capa no esté programada |
 | 15.3 | RIT, art. 9, numeral 3: el personal REPSE registra cada llegada a una instalación y cada salida. COMP-VT 5.5 solo habla de la entrada y la salida del día en un viaje | No se contradicen: en los **traslados** de personal con REPSE_APLICA = Sí rige el RIT; 5.5 aplica a los viajes. La pantalla de registro lo recuerda |
 | 15.4 | Clientes con VEHICULOS_ASIGNADOS = No cuyo personal usa su vehículo | **Resuelto** en la especificación de vehículos (PR 143): COMPLIANCE_VH_PROPIO se puede elegir también en ese caso, con la versión corta de COMP-VH. Aquí, vacía = «No se permite» |
 | 15.5 | COMP-VT 7.3 acepta gastos sin comprobante «hasta el límite que fija la ley fiscal»; la persona pudo gastar más de buena fe | El excedente no se rechaza solo: pasa a segunda autorización y al contador (5.6). Es más favorable y no contradice el texto |
-| 15.6 | M-C.7 y M-H.4 del contrato no nombran esta política | Pedido en RH-23 g). Espera la aprobación del usuario en Axia RH. No bloquea |
-| 15.7 | El aviso de privacidad integral no menciona viajes ni gastos | Pedido en RH-30 b). Debe publicarse antes del primer COMP-VC de cada Empresa |
+| 15.6 | M-C.7 y M-H.4 del contrato no nombran esta política | **Resuelto** (v1.1): aprobado por el usuario y aplicado (RH-23 g; paquete, cambio 43). Los contratos firmados no cambian |
+| 15.7 | El aviso de privacidad integral no menciona viajes ni gastos | **Resuelto** (v1.1): RH-30 b; paquete, cambio 45. Se publica antes del primer COMP-VC de cada Empresa |
 
 ---
 
