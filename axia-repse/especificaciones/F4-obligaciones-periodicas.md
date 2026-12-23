@@ -1,8 +1,10 @@
 # AXIA REPSE — F4. Obligaciones periódicas de la prestadora
 
-Especificación para programación · versión 1.6 · 22/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
+Especificación para programación · versión 1.7 · 22/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final.**
 
 **Fuentes:** corte F4 (`axia-repse/cortes/Corte - F4 Obligaciones periódicas.md`, VI, con la nota de Cerebro del 18/12/2026); registro, D3, D4, D5, F4-1 a F4-6, F4-R (R1 a R8), C-1; corte F5, R5 y VI.5 (congruencia). **Lee primero** `00-base-comun-axia-repse.md` (lector de XML, envíos, tablas) y `F2-contratos.md`.
+
+**Nota de Cerebro (23/12/2026, C-18), versión 1.7:** respuestas de Axia RH y Axia Plataforma a los encargos de C-16: codificación de los archivos (3.4) y origen del administrador y del registro patronal del Cliente (3.4.2).
 
 **Nota de Cerebro (22/12/2026, C-16), versión 1.6:** sección 3.4 nueva, con los archivos de carga del ICSOE y del SISUB campo por campo, según los layouts oficiales que entregó el usuario. No cambian F4-1 a F4-6.
 
@@ -107,6 +109,8 @@ El día se recorre al siguiente hábil con la capa de la autoridad (IMSS para el
 
 Junto con la hoja de preparación (3.2), el botón **«Descargar archivos de carga»** genera los archivos listos para subir a cada portal. El responsable los revisa en la vista previa y los sube él mismo: la plataforma no presenta informes (F4-6).
 
+**Formato común** (reglas de pantallas y documentos v1.9, 1.14): ANSI (Windows-1252), sin BOM; los encabezados oficiales se copian tal cual, y el que lleva una coma va entre comillas. Se confirma con la primera carga real ◐. Al descargar se avisa: «Suba el archivo tal como se descargó. Si lo abre y lo guarda en Excel, se pierden los ceros a la izquierda». La descarga queda en la bitácora con la huella del archivo.
+
 #### 3.4.1 ICSOE (IMSS): carga masiva de personas trabajadoras
 
 Un archivo por contrato del periodo, con las personas asignadas a ese contrato en el cuatrimestre (7.2). Los datos del contrato se capturan en la pantalla del ICSOE con lo que muestra la hoja (3.2).
@@ -147,8 +151,8 @@ Se presenta **por RFC**, con todos los registros patronales de la Empresa en los
 | 7 | Registro patronal | CENTRO_REGISTRO_PATRONAL del centro cuyo domicilio es el fiscal; si ese registro no tiene personal REPSE, el que elija el responsable | 11 posiciones |
 | 8 a 16 | Domicilio fiscal | PATRON_DOMICILIO, por campos | Entre calles: NA si no se capturaron |
 | 17 | Representante legal | REP_NOMBRE del representante con poder de administración | Persona física: su nombre |
-| 18 | Administrador único | PATRON_ACTA_DATOS (encargo a Axia RH del 22/12/2026); mientras tanto, se captura en la hoja la primera vez y se precarga en los periodos siguientes | Si es el mismo que el representante, se repite. Persona física: NA |
-| 19 a 23 | Escritura, notario (nombre y número), fecha y folio mercantil | PATRON_ACTA_DATOS | Persona física: 0 · NA · 0000 · 31/12/9999 · 0000 |
+| 18 | Administrador único | PATRON_ACTA_DATOS, administrador único o presidente del consejo (campo aceptado por Axia RH el 22/12/2026) | Si es el mismo que el representante, se repite. Persona física: NA |
+| 19 a 23 | Escritura, notario (nombre y número), fecha y folio mercantil | PATRON_ACTA_DATOS, por campos | Persona física: 0 · NA · 0000 · 31/12/9999 · 0000 |
 | 24 | Aportaciones sin crédito | Suma de los dos bimestres, solo de las personas de los contratos (C3) | Propuesta del sistema si se cargó el SUA de los bimestres; si no, la captura el responsable |
 | 25 | Aportaciones con crédito | Igual, de las personas con INFONAVIT_CREDITO = Sí | Igual |
 | 26 | Amortizaciones | Suma de las deducciones por crédito de vivienda (tipo 010) de los XML de nómina de esas personas en los dos bimestres | Propuesta del sistema; el responsable la confirma |
@@ -167,7 +171,7 @@ Se presenta **por RFC**, con todos los registros patronales de la Empresa en los
 | 9 y 10 | Inicio y término | REPSE_CONTRATO_INICIO y REPSE_CONTRATO_FIN | DD/MM/AAAA |
 | 11 | Personas estimadas al mes | REPSE_CONTRATO_PERSONAS | Entero |
 | 12 y 13 | RFC y razón social del Cliente | CLIENTE_RFC y CLIENTE_RAZON_SOCIAL | Cliente extranjero: RFC genérico |
-| 14 | Registro patronal del Cliente | CLIENTE_REGISTRO_PATRONAL (opcional; encargo a Axia RH del 22/12/2026) | Sin dato: 12345678912, como indica el instructivo |
+| 14 | Registro patronal del Cliente | CLIENTE_REGISTRO_PATRONAL (opcional; Axia RH) | Vacía: el archivo pone 12345678912, como indica el instructivo; ese número no se captura como dato |
 | 15 a 23 | Domicilio fiscal del Cliente | CLIENTE_DOMICILIO_FISCAL, por campos | Código postal de 5 dígitos |
 | 24 y 25 | Correo y teléfono del Cliente | CLIENTE_CORREO_ENTREGAS y CLIENTE_TELEFONO | NA si falta el teléfono |
 
@@ -443,7 +447,7 @@ REPSE_APLICA, ASIGNACION_CONTRATOS, ASIGNACION_ACTIVIDAD, ASIGNACION_INICIO, ASI
 
 ## Impacto en el sistema
 
-- **Versión 1.6 (C-16):** variable nueva **REPSE_CONTRATO_NUM_SISUB** (sistema, del contrato); se leen CENTRO_REGISTRO_PATRONAL, PATRON_ACTA_DATOS, INFONAVIT_CREDITO, TRAB_NSS y TRAB_CURP de Axia RH; se piden a Axia RH CLIENTE_REGISTRO_PATRONAL (opcional) y el administrador único en PATRON_ACTA_DATOS. El lector de XML de nómina suma días de incapacidad y deducción por crédito de vivienda (base común, 5). REPSE_INFORMES suma el folio de envío y los PDF cargados.
+- **Versión 1.6 (C-16):** variable nueva **REPSE_CONTRATO_NUM_SISUB** (sistema, del contrato); se leen CENTRO_REGISTRO_PATRONAL, PATRON_ACTA_DATOS, INFONAVIT_CREDITO, TRAB_NSS y TRAB_CURP de Axia RH; Axia RH aceptó CLIENTE_REGISTRO_PATRONAL (opcional) y el administrador en PATRON_ACTA_DATOS (diccionario v1.31). El lector de XML de nómina suma días de incapacidad y deducción por crédito de vivienda (base común, 5). REPSE_INFORMES suma el folio de envío y los PDF cargados.
 - **Sin variables nuevas** respecto del corte F4 y del diccionario v1.27 (sección 14), hasta la versión 1.5.
 - **Se retira** la asignación provisional (versión 1.3, C-7): la asignación se lee de ASIGNACION_CONTRATOS, de Axia RH.
 - **Se amplían** REPSE_INFORMES y REPSE_PAQUETES con la asignación leída y, el segundo, con la versión del aviso de privacidad enviada. No son variables nuevas.

@@ -1,12 +1,14 @@
 # AXIA REPSE — Base común de la línea
 
-Especificación para programación · versión 1.5 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final** (instrucciones del proyecto, sección 12).
+Especificación para programación · versión 1.6 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final** (instrucciones del proyecto, sección 12).
 
 **Fuentes:** registro de decisiones de Axia REPSE (D1 a D8, C-1, C-2 y las decisiones de cada función); cortes F1 a F6, F3 y del autodiagnóstico (sección VI de cada uno, con sus notas de Cerebro); respuestas de Axia Plataforma del 19/12/2026 (`axia-plataforma/encargos-para-axia-repse.md`); especificaciones de Axia Plataforma vigentes (usuarios y perfiles v1.13, notificaciones v1.4, reglas de pantallas y documentos v1.6, calendario común v1.1, plan anual v1.6, bitácora y conservación v1.5); diccionario único v1.27, sección 14.
 
 **Nota de Cerebro (21/12/2026, C-7 a C-9), versión 1.3:** condiciones del aviso de privacidad en los envíos (7), asignación de personas leída de Axia RH (9) y estado de las dependencias (12).
 
 **Nota de Cerebro (21/12/2026, C-10 y C-12), versión 1.5:** las entregas que ninguna ley exige y llevan datos de personas solo incluyen a quien las autorizó (7 y 9).
+
+**Nota de Cerebro (23/12/2026, C-18), versión 1.6:** regla de diagrama y documentos de referencia (0) y estado de los encargos a Axia Plataforma (12).
 
 **Qué contiene:** lo que comparten todas las funciones de la línea, para que ninguna especificación lo repita: arquitectura, posiciones, responsables, permisos, semáforo, tablas con vigencia, notificaciones de autoridad, revisión mensual, lector de XML, envíos a externos, panel general, plan anual, calendario y conservación. Cada especificación de función remite aquí.
 
@@ -15,6 +17,7 @@ Especificación para programación · versión 1.5 · 21/12/2026 · Hilo «Redac
 ## 0. Convenciones
 
 - **Términos.** «La Empresa» es la usuaria de la plataforma. En posición de prestadora, su contraparte es **«el Cliente»**; en posición de contratante, **«el Proveedor»**. En los textos que se imprimen rigen «la Empresa» y «la Persona Trabajadora» (`base-comun/arquitectura-y-convenciones.md`). Arial en todos los documentos.
+- **Diagrama y documentos de referencia** (regla de la familia, decisión del usuario del 23/12/2026; `base-comun/arquitectura-y-convenciones.md`): **hoy ningún documento de esta línea los lleva.** Los contratos, convenios y anexos, los modelos de evidencia, los expedientes y carpetas, los correos y el informe del autodiagnóstico quedan fuera de la regla, y las guías de F3 y F6 son textos de pantalla. Si una guía se entrega algún día como documento impreso, lleva los dos anexos, con el formato único de Axia Compliance.
 - **Variables:** `{{MAYÚSCULAS_CON_GUION_BAJO}}`. **Condiciones:** `[SI condición] … [FIN SI]`. Las marcas nunca se imprimen.
 - **Niveles de captura:** **E** empresa · **O** organigrama · **A** alta · **V** evento · **P** configuración propia de Axia REPSE (por Empresa) · **T** tabla con vigencia administrada por AEXIS · **S** calculada por el sistema, no editable · **B** bitácora, no editable por nadie.
 - **Prefijo REPSE_ compartido** (diccionario 12.1): REPSE_FOLIO, REPSE_VIGENCIA, REPSE_ACTIVIDADES (REPSE_ACT_NUMERO, REPSE_ACT_DESCRIPCION), REPSE_EMPRESA, REPSE_APLICA y REPSE_LUGAR_TIPO son de Axia RH. Esta línea las lee y, con F1-1, las actualiza desde su captura, sin cambiar su dueño. Las demás REPSE_ de estas especificaciones son de Axia REPSE.
@@ -332,7 +335,7 @@ Con recurso o juicio, los plazos de CFF 30 corren desde que quede firme la resol
 | Axia RH | PATRON_OBJETO_SOCIAL | 20/12/2026 | **Atendido 21/12/2026** | — |
 | Axia RH | Datos del modelo CS-1 (C-4): PATRON_ACTA_DATOS, REP_PODER_DATOS, PATRON_CUENTA_COBRO, CLIENTE_ACTA_DATOS, CLIENTE_REP_PODER_DATOS, CLIENTE_CURP, CLIENTE_TELEFONO | 21/12/2026 | **Atendido 21/12/2026,** con esos nombres | — (F2, 1.4) |
 | Axia RH | Credencial del personal (P11) | Hilo 1 | Pendiente | Indicador 17 de F6 «Fuera de Axia REPSE · Axia RH» |
-| Axia Plataforma | Diccionario de F3, F6 y F7 y nombres de C-4; conservación C9 a C11; factibilidad F-1 a F-5; firma con varios firmantes | 19, 20 y 21/12/2026 | Pendiente | Validación manual con bitácora; firma autógrafa |
+| Axia Plataforma | Diccionario de F3, F6 y F7 y nombres de C-4; conservación C9 a C11; factibilidad F-1 a F-5; firma con varios firmantes | 19 al 22/12/2026 | **Encargos atendidos 21 y 22/12/2026** (diccionario v1.28 y v1.31). Quedan por confirmar o construir en la plataforma la factibilidad (corrida 7) y la firma con varios firmantes | Validación manual con bitácora; firma autógrafa |
 | Axia NOMs | Nombres canónicos del catálogo de proveedores; enlaces a la ruta de contratante del autodiagnóstico | 20/12/2026 | **Atendido 21/12/2026** (NOM-017 v1.3; autodiagnóstico NOMs v1.0) | — |
 | Axia Compliance | Cláusula de seguridad para contratistas (NOM-017) | 20/12/2026 | **Atendido 21/12/2026:** COMP-CN v1.0, en 11.1.10 de CC-1 y A12 de CC-2 (F3, 10) | — |
 | Axia CYA | Rubros 2 y 3 de su expediente remiten a Axia REPSE (C3) | 19/12/2026 | **Atendido 21/12/2026** | — |

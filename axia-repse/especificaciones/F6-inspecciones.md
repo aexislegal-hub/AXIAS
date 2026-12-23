@@ -22,7 +22,7 @@ Tres pestañas:
 | Generar expediente | Variante, alcance y formato (sección 2) |
 | Diligencias | Las registradas con su plazo; botón «Registrar visita o requerimiento» (sección 5) |
 
-Además: botón «Carpeta para un Cliente» en la ficha de cada contrato en posición Prestadora (sección 6) y «Carpeta del beneficiario» por centro de la Empresa (sección 7). **Guía breve de cómo atender una visita** (R3, R4), visible solo si se abre: pedir la credencial del inspector y la orden, verificarla con los teléfonos que trae (RGITAS 29), proponer dos testigos (RGITAS 30), asentar manifestaciones, no firmar lo que no se entiende sin asentarlo. Toda la pantalla funciona desde el teléfono.
+Además: botón «Carpeta para un Cliente» en la ficha de cada contrato en posición Prestadora (sección 6) y «Carpeta del beneficiario» por centro de la Empresa (sección 7). **Guía breve de cómo atender una visita** (R3, R4), visible solo si se abre: pedir la credencial del inspector y la orden, verificarla con los teléfonos que trae (RGITAS 29), proponer dos testigos (RGITAS 30), asentar manifestaciones, no firmar lo que no se entiende sin asentarlo. Es texto de pantalla, no un documento: no lleva diagrama ni documentos de referencia (base común, 0; C-18). Toda la pantalla funciona desde el teléfono.
 
 ---
 

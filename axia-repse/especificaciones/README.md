@@ -1,6 +1,6 @@
 # Especificaciones para programación — Axia REPSE
 
-Versión 1.6 de F4 (22/12/2026, C-16: archivos de carga del ICSOE y del SISUB); 1.5 de la base común; 1.4 de F5 y F6; 1.3 de F1; 1.7 de F2; 1.3 de F7 (22/12/2026, C-17); 1.2 de F3 (21/12/2026) · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final** (instrucciones del proyecto, sección 12). Las redacta el hilo a partir de las decisiones integradas por el Cerebro (registro, mapa y cortes de `axia-repse/`); el Cerebro las integra y, desde entonces, las mantiene.
+Versión 1.7 de F4 y 1.6 de la base común (23/12/2026, C-18); 1.4 de F5 y F6; 1.3 de F1; 1.7 de F2; 1.3 de F7 (22/12/2026, C-17); 1.2 de F3 (21/12/2026) · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final** (instrucciones del proyecto, sección 12). Las redacta el hilo a partir de las decisiones integradas por el Cerebro (registro, mapa y cortes de `axia-repse/`); el Cerebro las integra y, desde entonces, las mantiene.
 
 **Nota de Cerebro (21/12/2026, C-4).** El modelo de contrato de la prestadora (CS-1) es ahora el contrato base del usuario, aprobado por él. F2 lo transcribe completo; F3 lo refleja en CC-1, y la base común, F1, F4, F5 y F6 ajustan sus remisiones a cláusulas y anexos. Las decisiones de cada función no cambian.
 
@@ -11,6 +11,8 @@ Versión 1.6 de F4 (22/12/2026, C-16: archivos de carga del ICSOE y del SISUB); 
 **Nota de Cerebro (21/12/2026, C-10).** La cédula del SUA limitada se ofrece como entrega adicional al Cliente (F4, 4.5).
 
 **Nota de Cerebro (21/12/2026, C-12).** Lo que ninguna ley exige y lleva datos de personas (lista del personal, cédula limitada) solo incluye a quien lo autorizó en el aviso de privacidad de Axia RH (F4, 4.5; F5, 8). La carpeta para la inspección del Cliente ya no lleva la cédula completa del SUA (F6, 6). El Anexo C de CS-1 suma un párrafo aprobado por el usuario (F2, 10.1).
+
+**Nota de Cerebro (23/12/2026, C-18).** Ningún documento de esta línea lleva hoy diagrama ni documentos de referencia (base común, 0). F4 recoge las respuestas de Axia RH y Axia Plataforma sobre los archivos del ICSOE y del SISUB.
 
 ## Orden de lectura
 
@@ -23,10 +25,10 @@ Versión 1.6 de F4 (22/12/2026, C-16: archivos de carga del ICSOE y del SISUB); 
 
 | Archivo | Función | Prioridad | Versión | Orden de programación | Depende de |
 |---|---|---|---|---|---|
-| `00-base-comun-axia-repse.md` | Base común de la línea | — | 1.5 | 1 | Axia Plataforma (usuarios, notificaciones, calendario, plan anual, conservación, firma) |
+| `00-base-comun-axia-repse.md` | Base común de la línea | — | 1.6 | 1 | Axia Plataforma (usuarios, notificaciones, calendario, plan anual, conservación, firma) |
 | `F1-registro.md` | F1. Registro REPSE de la Empresa prestadora | A | 1.3 | 2 | Axia RH (F1-1, F1-2: atendidos) |
 | `F2-contratos.md` | F2. Contratos de servicios especializados (entidad única, dos posiciones; modelo y convenios de la prestadora) | A | 1.7 | 3 | F1; Axia RH (F2-9, F2-2, variables CLIENTE_: atendidos); catálogo de proveedores de F3 (sección 2) |
-| `F4-obligaciones-periodicas.md` | F4. Carga mensual, ICSOE y SISUB (archivos de carga oficiales, 3.4), paquete por Cliente y mes de cobro | A | 1.6 | 4 | F2; Axia RH (ASIGNACION_CONTRATOS y datos del aviso de privacidad: atendidos); Axia Plataforma (F-4, F-5) |
+| `F4-obligaciones-periodicas.md` | F4. Carga mensual, ICSOE y SISUB (archivos de carga oficiales, 3.4), paquete por Cliente y mes de cobro | A | 1.7 | 4 | F2; Axia RH (ASIGNACION_CONTRATOS y datos del aviso de privacidad: atendidos); Axia Plataforma (F-4, F-5) |
 | `F5-materialidad.md` | F5. Expediente por contrato y mes, dos posiciones | A | 1.4 | 5 | F2, F4 |
 | `F6-inspecciones.md` | F6. Variantes del expediente, tablero de preparación, diligencias, carpetas | B | 1.4 | 6 | F1 a F5; Axia CYA, Axia RH (P11), Axia NOMs |
 | `F3-contratante.md` | F3. Verificación de proveedores (posición de contratante; segunda etapa, D1) | A | 1.2 | 7 (el catálogo de proveedores, con F2) | F2, F5; Axia RH (PATRON_OBJETO_SOCIAL: atendido); Axia Compliance (cláusula de contratistas: atendido) |
