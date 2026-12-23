@@ -1,5 +1,7 @@
 # Corte - Módulo NOM-019 (23/12/2026, actualización 16)
 
+**Nota (23/12/2026, Cerebro):** El encargo de Axia Compliance sobre diagrama y documentos de referencia no cambia este módulo: sus documentos son actas, nombramientos, constancias, calendarios y avisos, que no los llevan (aprobado por el usuario (23/12/2026)).
+
 **Actualización 16 (23/12/2026, Cerebro):** Nota en la especificación, que sigue en v1.2, por el encargo de Axia Compliance del 22/12/2026. Las propuestas de la comisión sobre pausas y rotación de tareas son una CSH_MEDIDA con respuesta CSH-9, sin otro registro. Tras un accidente, la comisión recibe la conclusión y las correcciones de la revisión de Recursos Humanos sobre fatiga, nunca los avisos de una persona. Sin variables nuevas. Lo demás, igual que en la actualización 15.
 
 **Actualización 15 (21/12/2026, Cerebro):** El usuario dio la **aprobación final** a la especificación v1.2, a los modelos y a las decisiones de este módulo. Las marcas «provisional» junto a una aprobación o decisión de este corte son históricas. No cambia ningún contenido.

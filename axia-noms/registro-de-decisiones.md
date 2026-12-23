@@ -148,6 +148,7 @@ Fuente vigente: «Corte - Módulo NOM-035», act. 27 (23/12/2026; copia en `cort
 | 23/12/2026 | **Políticas de Axia Compliance como evidencia del capítulo 8:** trabajo flexible (D12 y D13), fatiga (D04 y D11) y puertas abiertas (D09, D17 y D22). Se muestran en N035-04 y como soporte de la acción; ninguna cambia un estado por sí sola, porque una política publicada no prueba que la medida se aplique en el centro. Puertas abiertas no acredita el mecanismo de quejas (N035-14) | **Aprobado por el usuario** (23/12/2026) |
 | 23/12/2026 | **Acción D13:** los casos de emergencia familiar y los mecanismos de protección se definen de común acuerdo con el personal, para todos los clientes (NOM-035, tabla del 10.2, cotejada en el DOF del 23/10/2018) | **Aprobado por el usuario** (23/12/2026) |
 | 23/12/2026 | **Carátula común de las políticas** (de Axia Compliance) en NOM035-PO y en NOM037-PT, para todos los clientes. El texto no cambia; las políticas firmadas la toman en su siguiente versión, sin acuse nuevo por ese motivo | **Aprobado por el usuario** (23/12/2026) |
+| 23/12/2026 | **Diagrama y documentos de referencia** (decisión DR-1 del usuario: «Referencias en todos; diagrama si aplica»; aplica a toda la línea). Referencias en NOM035-PO, NOM035-PR, NOM030-PR, NOM030-RI, NOM017-PU y NOM037-PT; diagrama solo en NOM030-RI, NOM017-PU y NOM037-PT, que tienen pasos y responsables. Las actas, constancias, formatos, avisos, informes, diagnósticos y calendarios no los llevan. Es buena práctica, no obligación. Los textos no cambian | aprobado por el usuario (23/12/2026) |
 | 23/12/2026 | **Especificación para programación v1.4** (corte act. 27) | **Aprobado por el usuario** (23/12/2026) |
 
 
@@ -499,3 +500,4 @@ Detalle de tipo, validación y uso: en el corte de cada módulo. Nombres compart
 - [x] (21/12/2026) Encargos de Axia NOMs a Axia Compliance, Axia Plataforma, Axia RH y Axia REPSE: todos atendidos. Cotejados con nuestras especificaciones, sin diferencias.
 - [x] (23/12/2026) Encargos de Axia Compliance (22 y 23/12) y de Axia RH (22/12): atendidos en la NOM-035 v1.4 y la NOM-030 v1.3, con notas en la NOM-017, la NOM-019 y la NOM-037.
 - [ ] (23/12/2026) Encargos nuestros: Axia Compliance, exponer CMP-TF, CMP-PF y CMP-PA y leer las pausas del diagnóstico; Axia Plataforma, registrar PAU_* y NOM030_PAUSAS_*. No bloquean.
+- [ ] (23/12/2026) Encargos nuestros por los anexos: Axia Compliance, usar en COMP-PO-035 la lista de NOM035-PO y publicar NOM037-PT con sus anexos; Axia Plataforma, los tres diagramas en la pieza común del generador. No bloquean.

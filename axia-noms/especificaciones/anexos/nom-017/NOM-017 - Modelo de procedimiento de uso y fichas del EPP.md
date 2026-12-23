@@ -104,6 +104,31 @@ ______________________________
 {{REP_NOMBRE}}
 Por {{PATRON_RAZON_SOCIAL}}
 
+#### Anexo 1. Diagrama del procedimiento
+
+Resume este procedimiento. Los números entre paréntesis remiten a sus numerales. Si difiere del texto, rige el texto.
+
+[Diagrama: `../diagramas/NOM017-PU.html`]
+
+#### Anexo 2. Documentos de referencia
+
+Se consultan en su texto vigente. Actualizar esta lista no modifica este procedimiento.
+
+| Documento | Para qué se usa y dónde |
+|---|---|
+| **Leyes y normas** | |
+| NOM-017-STPS-2024, Equipo de protección personal-Selección, uso y manejo en los centros de trabajo (DOF 28/03/2025) | Todo el procedimiento |
+| Reglamento Federal de Seguridad y Salud en el Trabajo (DOF 13/11/2014) | Entrega, supervisión, capacitación y registros del equipo (2, 3) |
+| Ley Federal del Trabajo (DOF 01/04/1970) | Obligación de proporcionar los instrumentos y materiales de trabajo (2 a) |
+| **Documentos de los fabricantes** | |
+| Información del fabricante de cada equipo | Uso, revisión, vida útil, limpieza, almacenamiento y disposición final (1, 4 a 11 y fichas) |
+| **Documentos de la Empresa** | |
+| Fichas de los equipos | Indicaciones de cada modelo (14) |
+| [SI NOM017_PU_REMITE_RIT]Reglamento Interior de Trabajo | Daño o pérdida por causa imputable a la Persona Trabajadora (3 d)[FIN SI] |
+| [SI NOM017_PU_QUIMICO_BIOLOGICO]Procedimientos de seguridad del centro para sustancias químicas y materiales infectocontagiosos | Descontaminación (8 a)[FIN SI] |
+
+> **Nota de Cerebro (23/12/2026, diagrama y documentos de referencia; decisión DR-1 del usuario).** Se agregan, después de la firma de la parte A, el Anexo 1 (diagrama) y el Anexo 2 (documentos de referencia). El recuadro de limpieza menciona la descontaminación solo con NOM017_PU_QUIMICO_BIOLOGICO, igual que el apartado 8. Los apartados 1 a 14 y las fichas no cambian; las fichas no llevan anexos. La traducción validada a otra lengua incluye los dos anexos. Regla común: `axia-compliance/modelos/Carátula de las políticas.md`, sección 4. Los anexos entran con la siguiente versión del documento; por sí solos no obligan a emitir de nuevo uno ya firmado.
+
 ---
 
 ## 3. Modelo NOM017-PU — Parte B: ficha por modelo

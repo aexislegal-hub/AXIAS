@@ -43,6 +43,8 @@ Convenciones: variables {{…}}; condiciones [SI …] … [FIN SI]; las marcas n
 > - DOC_MEMBRETE = Ninguno, para no repetir el logotipo. Sin logotipo cargado, la carátula sale con la razón social.
 > - Una política ya firmada no se vuelve a emitir por esto: la carátula entra con su siguiente versión y por sí sola no pide acuse nuevo.
 
+> **Nota de Cerebro (23/12/2026, diagrama y documentos de referencia; decisión DR-1 del usuario).** Se agrega el Anexo 1, documentos de referencia, después de la firma. No lleva diagrama: la política fija compromisos y responsabilidades y remite el trámite de las quejas al canal y al protocolo. Los apartados 1 a 10 no cambian. Regla común: `axia-compliance/modelos/Carátula de las políticas.md`, sección 4. Los anexos entran con la siguiente versión del documento; por sí solos no obligan a emitir de nuevo uno ya firmado.
+
 **POLÍTICA DE PREVENCIÓN DE RIESGOS PSICOSOCIALES DE {{PATRON_RAZON_SOCIAL}}**
 
 Versión {{NOM035_POLITICA_VERSION}} · Vigente desde el {{NOM035_POLITICA_FECHA}}
@@ -179,6 +181,23 @@ Para promover un entorno organizacional favorable, la Empresa realiza acciones q
 {{PATRON_RAZON_SOCIAL}}
 {{REP_NOMBRE}}
 {{FIRMA_SELLO_EMPRESA}}
+
+#### Anexo 1. Documentos de referencia
+
+Se consultan en su texto vigente. Actualizar esta lista no modifica esta política.
+
+| Documento | Para qué se usa y dónde |
+|---|---|
+| **Leyes y normas** | |
+| NOM-035-STPS-2018, Factores de riesgo psicosocial en el trabajo-Identificación, análisis y prevención (DOF 23/10/2018) | Toda la política; en especial, definiciones (1.3), prevención (3, 4), violencia laboral y quejas (5, 6), acontecimientos traumáticos severos (7) e información al personal (8) |
+| Ley Federal del Trabajo (DOF 01/04/1970) | Jornadas (4), protocolo contra la discriminación, la violencia y el acoso (5.2) |
+| **Guía no obligatoria** | |
+| Guía de referencia IV de la NOM-035-STPS-2018, Ejemplo de Política de prevención de riesgos psicosociales | Compromisos de la Empresa (2), responsabilidades y recursos (9) |
+| **Documentos de la Empresa** | |
+| Reglamento Interior de Trabajo | Jornadas (4) y medidas (6.2) |
+| Protocolo para prevenir la discriminación y atender la violencia laboral, el acoso y el hostigamiento sexual | Atención de esos casos (5.2, 6.2) |
+| [SI CANAL_DENUNCIAS_PLATAFORMA = Sí]Procedimiento del canal de denuncias | Presentación de quejas y denuncias (6.1)[FIN SI] |
+| Programa de intervención, cuando el resultado lo exige | Acciones, responsables y fechas (3.2, 9.1, 9.2) |
 
 ---
 

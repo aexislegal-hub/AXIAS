@@ -11,3 +11,5 @@ Copiados por Cerebro el 08/12/2026 desde los documentos del proyecto. Se program
 | `NOM-037 - Modelos de información de riesgos, avisos, mantenimiento y expediente.md` | NOM037-IR, NOM037-AV (AV-1 a AV-3), NOM037-PM y EXP-037 (apartados 1 a 4) |
 
 Los documentos de diseño («NOM-037 - Diagnóstico y diseño» y «NOM-037 - Revisión de sencillez y flujo») quedan en el proyecto: la especificación ya incorpora lo que se programa de ellos. Si hace falta alguno en el repositorio, Cerebro lo sube.
+
+**Nota de Cerebro (23/12/2026, diagrama y documentos de referencia).** NOM037-PT lleva diagrama (`../diagramas/NOM037-PT.html`) y documentos de referencia. Los demás, no. Regla común: `axia-compliance/modelos/Carátula de las políticas.md`, sección 4 (decisión DR-1 del usuario, 23/12/2026). Estado: aprobado por el usuario (23/12/2026).

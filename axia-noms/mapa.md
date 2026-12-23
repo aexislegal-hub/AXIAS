@@ -60,13 +60,13 @@ NOMs de producto y NOMs por sector.
 
 | Módulo | Estado | Último corte | Siguiente paso |
 |---|---|---|---|
-| NOM-035 | **Modelo definitivo; especificación para programación v1.4** (23/12/2026, aprobada por el usuario el mismo día; la v1.3 tiene aprobación final del 21/12/2026), con sus anexos, en el repositorio | 23/12/2026, act. 27 | Ninguno; lista para programación |
+| NOM-035 | **Modelo definitivo; especificación para programación v1.4** (23/12/2026, aprobada por el usuario el mismo día; la v1.3 tiene aprobación final del 21/12/2026), con sus anexos, en el repositorio | 23/12/2026, act. 28 (anexos) | Ninguno; lista para programación |
 | NOM-030 | **Especificación para programación v1.3** (23/12/2026, aprobada por el usuario el mismo día; tareas de riesgo y pausas; la v1.2 tiene aprobación final del 21/12/2026), con sus anexos, en el repositorio | 23/12/2026 | Ninguno; lista para programación |
 | Autodiagnóstico NOMs | **Especificación para programación v1.0 aprobada** (usuario, 21/12/2026), con el banco v1.2, en el repositorio | 21/12/2026, act. 6 | Lista para programación; preguntas de trabajo de pie (las define la ficha) |
-| NOM-019 | **Especificación para programación v1.2 aprobada** (18/12/2026; **aprobación final del usuario el 21/12/2026**; CSH-11 y CSH-12), con sus anexos, en el repositorio | 23/12/2026, act. 16 (nota sobre pausas) | Ninguno; lista para programación |
-| NOM-017 | **Modelo con aprobación final del usuario (21/12/2026); especificación para programación v1.4** (21/12/2026; aprobación final del usuario el 21/12/2026; cláusula COMP-CN y aviso de privacidad para el personal de contratistas), con sus anexos, en el repositorio | 23/12/2026, act. 21 (nota sobre vestimenta) | Ninguno; lista para programación |
+| NOM-019 | **Especificación para programación v1.2 aprobada** (18/12/2026; **aprobación final del usuario el 21/12/2026**; CSH-11 y CSH-12), con sus anexos, en el repositorio | 23/12/2026, act. 16 (notas sobre pausas y anexos) | Ninguno; lista para programación |
+| NOM-017 | **Modelo con aprobación final del usuario (21/12/2026); especificación para programación v1.4** (21/12/2026; aprobación final del usuario el 21/12/2026; cláusula COMP-CN y aviso de privacidad para el personal de contratistas), con sus anexos, en el repositorio | 23/12/2026, act. 22 (anexos de NOM017-PU) | Ninguno; lista para programación |
 | Ficha de trabajo de pie | Sin iniciar; puntos 1, 4 (destino) y 5 y estado del RIT ya resueltos en la NOM-030, la NOM-019 y Axia RH | — | Conversación propia, en paralelo; fecha límite 03/03/2027 |
-| NOM-037 | **Modelo completo y especificación para programación v1.2 aprobados** (21/12/2026; **aprobación final del usuario el mismo día**; lecturas de Axia RH y de la NOM-019), con sus anexos, en el repositorio | 23/12/2026, act. 10 (nota) | Ninguno; lista para programación |
+| NOM-037 | **Modelo completo y especificación para programación v1.2 aprobados** (21/12/2026; **aprobación final del usuario el mismo día**; lecturas de Axia RH y de la NOM-019), con sus anexos, en el repositorio | 23/12/2026, act. 11 (anexos de NOM037-PT) | Ninguno; lista para programación |
 | NOM-002 | Sin iniciar | — | Después de la NOM-037 |
 | Contrato AEXIS–cliente | Sin iniciar | — | Abrir cuando cierre la NOM-030 (apartado 6) |
 | Resto | Sin iniciar | — | Apartado 7 |
@@ -116,6 +116,7 @@ NOMs de producto y NOMs por sector.
 - NOM-030 → Axia Compliance (v1.2): MATRIZ_EXAMENES_PUESTO y NOM030_EM_PERIODICIDAD_PUESTO precargan COMPLIANCE_EM_PERIODICIDAD (solo obligaciones); CENTRO_MEDICINA_* precarga COMPLIANCE_SERVICIO_MEDICO_TIPO y _NOMBRE.
 - Axia Compliance → NOM-035 (v1.3): estados de CMP-CP-01 a 03 por empresa como evidencia de N035-04, N035-08 y N035-14 (no de N035-01); ruta de entorno como acción del programa validada por AEXIS.
 - Carátula común de las políticas (de Axia Compliance): la usan también NOM035-PO y NOM037-PT, con o sin Axia Compliance.
+- Anexos comunes de diagrama y documentos de referencia (de Axia Compliance, DR-1): los llevan NOM035-PO, NOM035-PR, NOM030-PR, NOM030-RI, NOM017-PU y NOM037-PT. COMP-PO-035 usa la lista de NOM035-PO, ajustada a sus numerales.
 - Axia Compliance → NOM-035 (v1.4): COMP-TF, COMP-PF y COMP-PA se muestran como evidencia del capítulo 8 en N035-04 y como soporte de las acciones D04, D09, D11, D12, D13, D17 y D22; no cambian ningún estado.
 - NOM-030 (v1.3) ↔ Axia Compliance: COMPLIANCE_PF_PUESTOS, los valores de COMP-PF y los puestos que conducen proponen el bloque «Tareas de riesgo y pausas»; NOM030_PAUSAS_PUESTO y NOM030_PAUSAS_DX precargan COMPLIANCE_PF_DIAGNOSTICO. Base: RIT, art. 11.
 - NOM-019 ↔ Axia Compliance: propuestas sobre pausas y rotaciones, solo como CSH_MEDIDA con respuesta CSH-9 (COMP-PF 8.4); la comisión no recibe avisos de fatiga por persona.
@@ -230,6 +231,7 @@ NOMs de producto y NOMs por sector.
 | NOM-035 | (22/12/2026, de Axia RH) SINDICALIZADO se elimina de la ficha de la Guía V y de las variables. (22/12/2026, de Axia Compliance) Evidencia de COMP-TF, COMP-PF y COMP-PA; D13 de común acuerdo con el personal **Atendido** (especificación v1.4, 23/12/2026). |
 | NOM-030 | (22/12/2026, de Axia Compliance) Registrar y exponer, por puesto, las pausas de la conducción, la maquinaria y los puestos críticos **Atendido** (especificación v1.3, 23/12/2026). |
 | NOM-019, NOM-017 y NOM-037 | (22 y 23/12/2026, de Axia Compliance) Propuestas sobre pausas como CSH_MEDIDA; consulta sobre vestimenta; cambio de nombre y alcance de COMP-HJ **Atendido** (Notas de Cerebro del 23/12/2026; sin versión nueva). |
+| Las cinco NOMs vigentes | (23/12/2026, de Axia Compliance) Diagrama y documentos de referencia en los documentos generales **Atendido** (anexos en seis documentos; Notas de Cerebro del 23/12/2026, sin versión nueva; aprobado por el usuario (23/12/2026)). |
 | NOM-036-1 (al abrirse) | (22/12/2026, de Axia Compliance) Las pausas que coinciden no se suman: se toma la más larga (COMP-PF 4.2). Las pausas por tareas repetitivas, cargas y posturas irán en la política de ergonomía de Axia Compliance; coordinarlas con el bloque «Tareas de riesgo y pausas» de la NOM-030 |
 | Conversaciones de NOM de los grupos B y C (al abrirse) | (18/12/2026, de la NOM-030 v1.2) Entregar sus filas de MATRIZ_EXAMENES_NOM cotejadas con su NOM (NOM-010, NOM-012, NOM-013, NOM-014, NOM-015, NOM-024 y las demás), con la forma de la sección 8 bis de la especificación de la NOM-030 |
 | Autodiagnóstico NOMs | (19/12/2026) Especificación para programación cuando el usuario la pida; exportar el banco al repositorio **Atendido** (especificación v1.0 con el banco v1.2, 21/12/2026). Las preguntas de trabajo de pie las define la ficha |
