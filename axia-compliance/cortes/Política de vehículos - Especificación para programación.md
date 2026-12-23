@@ -182,7 +182,7 @@
 3. **Con una persona trabajadora lesionada:** tarea inmediata a RH para abrir INC-1 con lugar y hora ya capturados. El plazo legal es el del módulo de permisos (72 horas desde el accidente) y no espera al registro de este evento.
 4. **Persona detenida:** aviso inmediato al responsable y a RH con la lista del 7.2: aseguradora, documentos del vehículo y contacto de emergencia.
 5. El vehículo queda Bloqueado hasta el alta del responsable; con robo total, hasta que se recupere o se dé de baja.
-6. **Revisión de causas:** estado del vehículo, tiempos de la ruta, descansos (lee si hubo COMPLIANCE_PF_AVISO ese día) y medidas. Sin ella no se cierra el evento.
+6. **Revisión de causas:** estado del vehículo, tiempos de la ruta, descansos y medidas. Sobre los descansos, el responsable no ve si hubo avisos de fatiga: RH los revisa con la especificación de COMP-PF (2.9) y aquí solo se registran su conclusión y las correcciones. Sin la revisión no se cierra el evento.
 7. Si puede haber negligencia, RH decide si abre FD-5. Con robo con violencia, el sistema no ofrece FD-5.
 8. **Accidente grave** (con alguna persona lesionada o pérdida total): tarea a Consultoría AEXIS y al Administrador para revisar la política (14.3), 30 días naturales.
 
@@ -294,7 +294,7 @@ COMPLIANCE_VH_HABILITADA(persona, fecha) = Sí si se cumple todo:
 3. firma vigente (5.1);
 4. capacitación: POLCAP_VIGENCIA_ESTADO Vigente o Por vencer. Cuando una versión nueva cambia los apartados 2 a 7, el curso nuevo sigue la misma regla de la firma nueva.
 
-Para entregar un vehículo hoy se agrega: sin ausencia registrada y sin aviso de fatiga «En atención», es decir, sin hora de regreso (COMPLIANCE_PF_AVISO). En ambos casos la pantalla solo dice «Hoy no puede recibir un vehículo», sin motivo.
+Para entregar un vehículo hoy se agrega: sin ausencia registrada y COMPLIANCE_PF_RETIRO_VIGENTE = No (Axia Compliance, fatiga: Sí desde el aviso hasta su hora de regreso y, sin ella, hasta el inicio de su siguiente jornada). En ambos casos la pantalla solo dice «Hoy no puede recibir un vehículo», sin motivo.
 
 ### 5.3 Quién conducía en una fecha y hora
 1. COMP-VL de entrega cuyo intervalo, de la entrega a la devolución, contiene la fecha y hora.
@@ -454,7 +454,7 @@ Alertas a RH a los 10 y 20 días naturales de la fecha base. Al abrirse un exped
 - **Lee:** VEHICULOS_ASIGNADOS, PERSONA_JEFATURA, PUESTO, AREA, horario, ausencia Sí/No (permisos, 10.2) y si la persona recibió el aviso ajustado.
 
 ### 9.2 Otras políticas de Axia Compliance
-- **COMP-PF:** lee COMPLIANCE_PF_AUTOTRANSPORTE y si la persona tiene un aviso de fatiga en atención (Sí/No). Le entrega quién conduce en un momento dado: COMP-VL abierto o, si no hay, COMP-VR vigente (5.3).
+- **COMP-PF:** lee COMPLIANCE_PF_AUTOTRANSPORTE, COMPLIANCE_PF_RETIRO_VIGENTE (Sí/No, sin motivo) y la conclusión de la revisión de RH tras un accidente (2.8, 6). Le entrega quién conduce en un momento dado: COMP-VL abierto o, si no hay, COMP-VR vigente (5.3).
 - **COMP-VT:** entrega COMPLIANCE_VH_PROPIO, COMPLIANCE_VH_PROPIO_VIGENTE por persona y fecha, y las placas autorizadas. Recibe las multas que aparezcan en una comprobación de gastos (paso 1 de 2.7).
 - **COMP-EM:** después de un accidente, enlace a sus reglas de prueba. No recibe ni muestra resultados.
 - **COMP-AN:** 5.4 remite a su canal.
@@ -479,7 +479,7 @@ Alertas a RH a los 10 y 20 días naturales de la fecha base. Al abrirse un exped
 |---|---|---|
 | Persona Trabajadora | Sus entregas, fallas, multas, accidentes, licencia y autorizaciones; las consultas de localización fuera de su jornada que se usen en un procedimiento | Lo de otras personas; el control interno de RH |
 | Jefatura | 3.7; entregas, fallas y accidentes de su equipo | Número e imagen de la licencia; motivo de suspensión; importe y pago de multas; localización, salvo designación |
-| Responsable de vehículos | Catálogo, licencias, entregas, fallas, multas, accidentes y vehículo propio | Reintegros, expedientes, lesiones y motivo de una ausencia |
+| Responsable de vehículos | Catálogo, licencias, entregas, fallas, multas, accidentes y vehículo propio | Reintegros, expedientes, lesiones, avisos de fatiga y motivo de una ausencia |
 | Puestos de COMPLIANCE_VH_GPS_CONSULTA | Registro de sus consultas | Las demás consultas |
 | RH | Todo lo de este bloque | Localización, salvo designación o que obre en un expediente |
 | Administrador de la Empresa | Configuración, tablero, catálogo y bitácora de consultas de localización | Imágenes de licencias y versiones de las personas |
@@ -608,7 +608,7 @@ Lleva la carátula común, el título «Política de vehículos» y la clave COM
 ## 12. Variables
 
 ### 12.1 Reutilizadas (sin cambios)
-VEHICULOS_ASIGNADOS, PATRON_RAZON_SOCIAL, REP_NOMBRE, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_TRAB, LUGAR_FIRMA, FECHA_FIRMA, DOC_FOLIO, DOC_FOLIO_TIPO, TRAB_NOMBRE, PUESTO, AREA, PERSONA_JEFATURA, BAJA_FECHA, CANAL_DENUNCIAS, ANIOS_CONSERVACION_DISCIPLINARIOS, DIAS_EMISION_POLITICAS, EQUIPO_DESCRIPCION, DEV_BIENES, BIEN_*, RESGUARDO_FECHA, SUSP_CONOCIMIENTO_FECHA, RT_FECHA_HORA, RT_LUGAR_TIPO, EXP_FECHA_LIMITE_NOTIFICACION (regla de cálculo), POLCAP_VIGENCIA_ESTADO, COMPLIANCE_PF_AUTOTRANSPORTE, COMPLIANCE_PF_AVISO, COMPLIANCE_VT_ACTIVA, COMPLIANCE_POL_HISTORIAL, COMPLIANCE_POL_REVISO_* y COMPLIANCE_CAMBIO_*.
+VEHICULOS_ASIGNADOS, PATRON_RAZON_SOCIAL, REP_NOMBRE, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_TRAB, LUGAR_FIRMA, FECHA_FIRMA, DOC_FOLIO, DOC_FOLIO_TIPO, TRAB_NOMBRE, PUESTO, AREA, PERSONA_JEFATURA, BAJA_FECHA, CANAL_DENUNCIAS, ANIOS_CONSERVACION_DISCIPLINARIOS, DIAS_EMISION_POLITICAS, EQUIPO_DESCRIPCION, DEV_BIENES, BIEN_*, RESGUARDO_FECHA, SUSP_CONOCIMIENTO_FECHA, RT_FECHA_HORA, RT_LUGAR_TIPO, EXP_FECHA_LIMITE_NOTIFICACION (regla de cálculo), POLCAP_VIGENCIA_ESTADO, COMPLIANCE_PF_AUTOTRANSPORTE, COMPLIANCE_PF_RETIRO_VIGENTE (la pide la especificación de fatiga), COMPLIANCE_VT_ACTIVA, COMPLIANCE_POL_HISTORIAL, COMPLIANCE_POL_REVISO_* y COMPLIANCE_CAMBIO_*.
 
 ### 12.2 Registradas en el diccionario (13.14)
 COMPLIANCE_VH_RESPONSABLE, _RESPONSABLE_TELEFONO, _GPS, _GPS_CONSULTA, _GPS_DIAS, _PROPIO, _MESES_REGISTRO, _REVISION_MESES, _VERSION, _FECHA, _DESCRIPCION, _PLACAS, _NIV, _ASEGURADORA, _ASEGURADORA_TELEFONO, _POLIZA, _POLIZA_VENCE, _LICENCIA_TIPO, _LICENCIA_NUMERO, _LICENCIA_VENCE, _FALLA, _MULTA, _SINIESTRO y _APARTADOS_CAMBIADOS; los campos COMPLIANCE_VR_* y COMPLIANCE_VL_* de los modelos.
@@ -734,7 +734,8 @@ Calendario: días hábiles de lunes a viernes; 01/02/2027 y 15/03/2027 son desca
 | 37 | Un cliente pide «que la Empresa pague todas las multas» | VH-8.3 es modificable: procede. COMP-VR y COMP-VL dejan de imprimir la frase sobre multas |
 | 38 | Un cliente pide «permitir uso personal los fines de semana» | VH-4.1 es fijo: no procede. Alternativa: cambiar antes el RIT y valorar el efecto en el salario |
 | 39 | Un cliente pide «descontar todo golpe no reportado» | No procede: crea un descuento automático contrario a la ley |
-| 40 | Todos los documentos | Arial; sin marca AEXIS ni Axia; sin artículos del RIT; sin la palabra «acuerdo» respecto de multas |
+| 40 | Luis avisó fatiga a las 11:00 y no regresó ese día; se intenta entregarle B a las 15:00 y al inicio de su siguiente jornada | A las 15:00, «Hoy no puede recibir un vehículo», sin motivo; en la siguiente jornada, sí se entrega |
+| 41 | Todos los documentos | Arial; sin marca AEXIS ni Axia; sin artículos del RIT; sin la palabra «acuerdo» respecto de multas |
 
 ---
 
