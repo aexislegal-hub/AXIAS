@@ -1,8 +1,8 @@
 # AXIA COMPLIANCE — CÓDIGO DE VESTIMENTA
 
-**Especificación para programación v0.1** · 22/12/2026 · Hilo 9 de Axia Compliance (código de vestimenta)
+**Especificación para programación v1.0** · 22/12/2026 (v0.1 del mismo día) · Hilo 9 de Axia Compliance (código de vestimenta)
 
-**Estado.** Borrador para el usuario. El modelo maestro está aprobado en revisión final (COMP-VS y COMP-VA v1.0, 22/12/2026; PR 124). El usuario aprobó el 22/12/2026 empezar las especificaciones de las políticas organizacionales. **Pendientes del usuario:** los puntos propios EV1 a EV3 (sección 13) y los textos de 11.2. Lo demás aplica decisiones ya tomadas (W1 a W6, carátula, regla común de cambios del cliente).
+**Estado.** El modelo maestro está aprobado en revisión final (COMP-VS y COMP-VA v1.0, 22/12/2026; PR 124). Esta especificación sale de ese modelo. El usuario la aprobó el 22/12/2026 («Aprobados»), con los puntos propios EV1 a EV3 (sección 13) y los textos de 11.2, todos con la recomendación. La redactó el hilo 9 y se integró en `axia-compliance/especificaciones/` con autorización del Cerebro (PR 140). Lo demás aplica decisiones ya tomadas (W1 a W6, carátula, regla común de cambios del cliente).
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -203,7 +203,7 @@ COMPLIANCE_VA_SUSPENSION (Sí/No, con fecha y usuario) solo existe En trámite y
 ## 5. Reglas de cálculo
 
 ### 5.1 Acuse vigente
-COMPLIANCE_VS_ACUSE_VIGENTE(persona) = Sí si la persona firmó la versión Publicada vigente. Excepción (EV3, recomendación): si la única diferencia con la versión anterior es la lista de puestos de 7.1, conserva su acuse quien firmó la anterior y no está en un puesto agregado o quitado.
+COMPLIANCE_VS_ACUSE_VIGENTE(persona) = Sí si la persona firmó la versión Publicada vigente. Excepción (EV3): si la única diferencia con la versión anterior es la lista de puestos de 7.1, conserva su acuse quien firmó la anterior y no está en un puesto agregado o quitado.
 
 ### 5.2 Conducta 13 y conducta 21
 - Axia RH solo ofrece la conducta 13 (no portar la vestimenta conforme al código) cuando COMPLIANCE_VS_ACUSE_VIGENTE = Sí (RH-19 e).
@@ -374,7 +374,7 @@ Sin integración de datos. Aviso del 22/12/2026: la ropa que es equipo de protec
 | COMP-VS | Código de vestimenta | `modelos/Código de vestimenta (COMP-VS).md`, con la carátula común | Sistema, por empresa y versión | Representante legal; firma de todas las personas (W6) | No; versión | 5.5 |
 | COMP-VA | Solicitud y respuesta de ajuste al código de vestimenta | `modelos/Solicitud y respuesta de ajuste al código de vestimenta (COMP-VA).md` | Sistema, por solicitud | Persona (solicitud y recibido); RH (respuesta) | COMP-VA | 5.5 |
 
-### 11.2 Textos del sistema (plantillas cerradas; **por aprobar por el usuario**)
+### 11.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 22/12/2026)
 
 | Clave | Texto |
 |---|---|
@@ -425,23 +425,23 @@ COMPLIANCE_VS_ESTANDAR, _DIA_LIBRE, _PUESTOS_UNIFORME, _APARIENCIA, _PUESTOS_ATE
 
 ---
 
-## 13. Puntos propios de la especificación (**por decidir por el usuario**)
+## 13. Puntos propios de la especificación (aprobados por el usuario el 22/12/2026, con la recomendación)
 
-| # | Punto | Opciones | Recomendación |
+| # | Punto | Opciones | Recomendación (aprobada) |
 |---|---|---|---|
 | **EV1** | **¿La persona ve sus orientaciones?** | (a) Sí: aviso en su portal y puede comentar en 5 días hábiles; (b) no: solo las ven quien las registró y RH | **(a).** La orientación sirve para probar que la persona conocía la regla. Si nunca se enteró de ella, no prueba nada, y una anotación oculta se parece a un expediente paralelo |
 | **EV2** | **Conservación de COMP-VA** (5.5) | (a) Autorizada: mientras dure el ajuste y 1 año después; no autorizada o cancelada: 1 año; (b) todo sigue al expediente laboral | **(a).** El año cubre el plazo general de prescripción de la LFT (art. 516) para defender una negativa; guardar más tiempo datos de religión o salud aumenta el riesgo sin beneficio |
 | **EV3** | **Firma cuando solo cambia la lista de puestos con uniforme** (5.1) | (a) Firman todas las personas en toda versión (W6 al pie de la letra); (b) si lo único que cambia es la lista de 7.1, firman solo las personas de los puestos agregados o quitados | **(b).** Cada puesto nuevo con uniforme obligaría a toda la plantilla a firmar otra vez un texto que no le cambió. Las demás versiones siguen pidiendo firma de todos, como decidiste en W6 |
 
-Además, los textos de 11.2.
+Además, los textos de 11.2 (aprobados el 22/12/2026).
 
 ---
 
-## 14. Encargos que derivan de esta especificación (los escribe el Cerebro al cerrarla; números al cierre)
+## 14. Encargos que derivan de esta especificación (escritos al cierre, 22/12/2026)
 
-- **Axia Plataforma:** variables de 12.3; pantallas 3.1 a 3.4; formulario de orientación sin campo de archivo; lista de palabras de V6 (mantenida por AEXIS); informe semestral con celdas «<3»; filas de conservación de 5.5; tabla de marcas de 5.6 en la plantilla (PL-22).
-- **Axia RH:** (a) apertura del expediente desde 2.4 con EXP_ORIGEN = «Código de vestimenta», conducta 13 precargada y las orientaciones como prueba de conocimiento, no como antecedente (15.2); (b) tareas de entrega y devolución de 2.5 en el resguardo; (c) **aviso de privacidad para personas trabajadoras:** agregar el tratamiento de datos sensibles de las solicitudes de ajuste al código de vestimenta (motivo y constancia médica), con consentimiento expreso (15.3); (d) lo pendiente de RH-19.
-- **Axia CYA:** disparadores de CYA-7 con COMPLIANCE_VS_APARTADOS_CAMBIADOS (2, 5 o 10).
+- **Axia Plataforma (PL-26):** variables de 12.3; pantallas 3.1 a 3.4; formulario de orientación sin campo de archivo; lista de palabras de V6 (mantenida por AEXIS); informe semestral con celdas «<3»; filas de conservación de 5.5; tabla de marcas de 5.6 en la plantilla (PL-22).
+- **Axia RH (RH-28):** (a) apertura del expediente desde 2.4 con EXP_ORIGEN = «Código de vestimenta», conducta 13 precargada y las orientaciones como prueba de conocimiento, no como antecedente (15.2); (b) tareas de entrega y devolución de 2.5 en el resguardo; (c) **aviso de privacidad para personas trabajadoras:** agregar el tratamiento de datos sensibles de las solicitudes de ajuste al código de vestimenta (motivo y constancia médica), con consentimiento expreso (15.3); (d) lo pendiente de RH-19.
+- **Axia CYA (CYA-14):** disparadores de CYA-7 con COMPLIANCE_VS_APARTADOS_CAMBIADOS (2, 5 o 10).
 - **Axia NOMs:** sin encargo nuevo (sigue el aviso del 22/12/2026).
 
 ---
@@ -451,8 +451,8 @@ Además, los textos de 11.2.
 | # | Choque | Propuesta |
 |---|---|---|
 | 15.1 | RH-19 (registro, conducta 13, resguardo) sigue pendiente en Axia RH | Reglas de respaldo de 1.3 mientras no se atienda |
-| 15.2 | El expediente disciplinario de Axia RH solo conoce antecedentes y pruebas; la orientación no es una medida del RIT | Se adjunta con la etiqueta «Prueba de conocimiento de la regla» y el módulo no la cuenta para graduar la medida (encargo a Axia RH, a) |
-| 15.3 | El aviso de privacidad para personas trabajadoras no cubre los datos sensibles de COMP-VA, y el texto aprobado de COMP-VA no trae casilla de consentimiento | Consentimiento expreso en pantalla (TXT-VS-CONSENTIMIENTO, V7) sin cambiar el formato aprobado; encargo a Axia RH (c). Contradicción nueva para el registro (número al cierre) |
+| 15.2 | El expediente disciplinario de Axia RH solo conoce antecedentes y pruebas; la orientación no es una medida del RIT | Se adjunta con la etiqueta «Prueba de conocimiento de la regla» y el módulo no la cuenta para graduar la medida (RH-28 a) |
+| 15.3 | El aviso de privacidad para personas trabajadoras no cubre los datos sensibles de COMP-VA, y el texto aprobado de COMP-VA no trae casilla de consentimiento | Consentimiento expreso en pantalla (TXT-VS-CONSENTIMIENTO, V7) sin cambiar el formato aprobado; encargo a Axia RH (RH-28 c). **C18** en el registro |
 | 15.4 | La tabla de marcas del corte de la regla común (VI.1) trata 3.1 como un solo numeral con dos marcas | Se divide en dos claves (VS-EST y VS-EST-PR), como pide la regla común, 2.2. El texto impreso no cambia |
 
 ---
