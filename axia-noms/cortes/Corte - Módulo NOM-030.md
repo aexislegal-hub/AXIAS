@@ -1,6 +1,6 @@
 # Corte - Módulo NOM-030 (16/11/2026, actualización 23/12/2026)
 
-**Actualización del 23/12/2026 (Cerebro):** Especificación v1.3, por aprobar por el usuario. Atiende el encargo de Axia Compliance del 22/12/2026 sobre prevención de la fatiga.
+**Actualización del 23/12/2026 (Cerebro):** Especificación v1.3, **aprobada por el usuario el 23/12/2026 (aprobación final)**. Atiende el encargo de Axia Compliance del 22/12/2026 sobre prevención de la fatiga.
 - **Decisiones nuevas:** (1) bloque «Tareas de riesgo y pausas» en el diagnóstico, por puesto y tarea (conducción, maquinaria, puesto crítico), con tiempo seguido máximo y duración de la pausa; se imprime como una fila DX y trae una acción sugerida que cita las políticas de fatiga y de vehículos cuando están vigentes. (2) No es obligación de la NOM-030: da base al art. 11 del RIT. Avisa y no bloquea. (3) Si el diagnóstico es más exigente que la política, rige el diagnóstico; las pausas que coinciden no se suman.
 - **Decisiones que cambian el registro:** ninguna anterior. Los textos de los modelos no cambian.
 - **Variables:** PAU_PUESTO, PAU_TAREA, PAU_TIEMPO_MAX, PAU_DURACION, PAU_ESTADO, PAU_FUENTE, NOM030_PAUSAS_PUESTO, NOM030_PAUSAS_DX y valor «Tareas de riesgo» de DX_ORIGEN.

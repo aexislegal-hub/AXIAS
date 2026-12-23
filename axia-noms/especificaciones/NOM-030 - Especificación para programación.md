@@ -1,6 +1,6 @@
 # AXIA NOMs — MÓDULO NOM-030: SERVICIOS PREVENTIVOS DE SEGURIDAD Y SALUD EN EL TRABAJO
 
-**Especificación para programación v1.3** · 23/12/2026 · Cerebro de Axia NOMs · **Por aprobar.** Sustituye a la v1.2 (18/12/2026; aprobación final del usuario el 21/12/2026), que queda en el historial (commit 7d8b518). Las marcas «provisional» junto a una aprobación o decisión anterior son históricas.
+**Especificación para programación v1.3** · 23/12/2026 · Cerebro de Axia NOMs · **Aprobada por el usuario el 23/12/2026 (aprobación final).** Sustituye a la v1.2 (18/12/2026; aprobación final del usuario el 21/12/2026), que queda en el historial (commit 7d8b518). Las marcas «provisional» junto a una aprobación o decisión anterior son históricas.
 
 **Cambios de la v1.3 (23/12/2026; encargos de Axia Compliance del 22/12/2026):**
 

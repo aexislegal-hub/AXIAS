@@ -1,6 +1,8 @@
 # Carátula de las políticas
 
-Hilo «Diseñar carátula de las políticas» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.0 · Estado: **diseño aprobado por el usuario el 22/12/2026**.
+Hilo «Diseñar carátula de las políticas» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 (23/12/2026) · Estado: **diseño aprobado por el usuario el 22/12/2026**; la sección 4, según su decisión DR-1 del 23/12/2026.
+
+**Cambios de la v1.1 (23/12/2026, Nota de Cerebro; DR-1):** nueva sección 4, anexos comunes. La carátula no cambia.
 
 **Origen:** corte 3 (`axia-compliance/cortes/Corte - Carátula de las políticas.md`, PR 130). Muestra visual en Word sobre COMP-PF: carpeta del proyecto, `caratula/revision/`.
 
@@ -92,3 +94,19 @@ Hilo «Diseñar carátula de las políticas» de Axia Compliance, con autorizaci
 3.18. **Formato.** Página carta; márgenes laterales de 2.5 cm; texto de 10.5 puntos; tablas con línea gris. Sin más color que el del logo. Título de 28 puntos; si tiene más de 60 caracteres, de 20 y a todo el ancho, con la mitad del espacio alrededor (probado con el título de COMP-PR y cinco versiones).
 
 3.19. **La carátula nunca pasa de una página.** Si las cinco versiones no caben, se imprimen las más recientes que quepan, sin partir filas, y la nota de versiones anteriores.
+
+## 4. Anexos comunes: diagrama y documentos de referencia
+
+Decisión DR-1 del usuario (23/12/2026): «Referencias en todos; diagrama si aplica». Corte: `axia-compliance/cortes/Corte - Diagrama y documentos de referencia.md`, con la lista de los documentos que llevan diagrama. Cada documento los recibe en su revisión final.
+
+4.1. **Dónde van.** Al final del texto, después de sus propios anexos y del bloque de firma, si lo hay. Primero el diagrama y luego las referencias, cada uno en página nueva. Los formatos, avisos y constancias no los llevan.
+
+4.2. **Diagrama.** Solo en documentos con pasos, plazos y responsables. Cada paso cita su numeral. No crea pasos, plazos ni excepciones, y no imprime variables: si el plazo es una variable, remite al numeral. Cabe en una página, con letra de 7.5 puntos o más, en grises. Archivos: `modelos/diagramas/`.
+
+4.3. **Documentos de referencia.** Tabla con el documento y para qué se usa, con su numeral. Solo entran fuentes usadas en el texto. Las leyes llevan su nombre oficial y la fecha de su publicación en el DOF, no la de su última reforma. Las guías no obligatorias van aparte, con ese título. El Reglamento se cita sin artículos.
+
+4.4. **Rige el texto.** Los dos anexos lo dicen con estas frases: «Resume este […]. Los números entre paréntesis remiten a sus numerales. Si difiere del texto, rige el texto.» y «Se consultan en su texto vigente. Actualizar esta lista no modifica este […].»
+
+4.5. **Cambios.** Si cambia un numeral que el diagrama cita, el diagrama se revisa en el mismo cambio. Un cambio solo en la lista de referencias genera versión nueva con apartados «Anexo de referencias»; no exige acuse nuevo ni, en COMP-PR, otro acuerdo.
+
+4.6. **ISO.** Ningún documento cita normas ISO ni dice que las cumple mientras no se haya cotejado con ellas.

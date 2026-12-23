@@ -60,8 +60,8 @@ NOMs de producto y NOMs por sector.
 
 | Módulo | Estado | Último corte | Siguiente paso |
 |---|---|---|---|
-| NOM-035 | **Modelo definitivo; especificación para programación v1.4** (23/12/2026, por aprobar por el usuario; la v1.3 tiene aprobación final del 21/12/2026), con sus anexos, en el repositorio | 23/12/2026, act. 27 | Aprobación del usuario |
-| NOM-030 | **Especificación para programación v1.3** (23/12/2026, por aprobar por el usuario; tareas de riesgo y pausas; la v1.2 tiene aprobación final del 21/12/2026), con sus anexos, en el repositorio | 23/12/2026 | Aprobación del usuario |
+| NOM-035 | **Modelo definitivo; especificación para programación v1.4** (23/12/2026, aprobada por el usuario el mismo día; la v1.3 tiene aprobación final del 21/12/2026), con sus anexos, en el repositorio | 23/12/2026, act. 27 | Ninguno; lista para programación |
+| NOM-030 | **Especificación para programación v1.3** (23/12/2026, aprobada por el usuario el mismo día; tareas de riesgo y pausas; la v1.2 tiene aprobación final del 21/12/2026), con sus anexos, en el repositorio | 23/12/2026 | Ninguno; lista para programación |
 | Autodiagnóstico NOMs | **Especificación para programación v1.0 aprobada** (usuario, 21/12/2026), con el banco v1.2, en el repositorio | 21/12/2026, act. 6 | Lista para programación; preguntas de trabajo de pie (las define la ficha) |
 | NOM-019 | **Especificación para programación v1.2 aprobada** (18/12/2026; **aprobación final del usuario el 21/12/2026**; CSH-11 y CSH-12), con sus anexos, en el repositorio | 23/12/2026, act. 16 (nota sobre pausas) | Ninguno; lista para programación |
 | NOM-017 | **Modelo con aprobación final del usuario (21/12/2026); especificación para programación v1.4** (21/12/2026; aprobación final del usuario el 21/12/2026; cláusula COMP-CN y aviso de privacidad para el personal de contratistas), con sus anexos, en el repositorio | 23/12/2026, act. 21 (nota sobre vestimenta) | Ninguno; lista para programación |
@@ -250,7 +250,7 @@ NOMs de producto y NOMs por sector.
 4. ~~NOM-017~~ — modelo completo y especificación v1.1 (06/12/2026).
 5. ~~NOM-037~~ — modelo completo y especificación v1.0 (08/12/2026); el usuario la adelantó a la NOM-002 el 07/12/2026.
 
-Al 19/12/2026 las cinco NOMs tienen especificación aprobada y registrada (NOM-035 v1.3, NOM-030 v1.2, NOM-019 v1.2, NOM-017 v1.2 y NOM-037 v1.1), con los encargos entre ellas atendidos. El 21/12/2026, Cerebro emitió la NOM-017 v1.3 y la NOM-037 v1.2 (aprobadas por el usuario ese día) con los encargos de Axia REPSE y Axia RH. El mismo 21/12/2026 el usuario dio la **aprobación final** a las cinco especificaciones vigentes; después se emitió la NOM-017 v1.4 (contratistas). El 23/12/2026 se emitieron la NOM-035 v1.4 y la NOM-030 v1.3 (por aprobar por el usuario).
+Al 19/12/2026 las cinco NOMs tienen especificación aprobada y registrada (NOM-035 v1.3, NOM-030 v1.2, NOM-019 v1.2, NOM-017 v1.2 y NOM-037 v1.1), con los encargos entre ellas atendidos. El 21/12/2026, Cerebro emitió la NOM-017 v1.3 y la NOM-037 v1.2 (aprobadas por el usuario ese día) con los encargos de Axia REPSE y Axia RH. El mismo 21/12/2026 el usuario dio la **aprobación final** a las cinco especificaciones vigentes; después se emitió la NOM-017 v1.4 (contratistas). El 23/12/2026 se emitieron la NOM-035 v1.4 y la NOM-030 v1.3, aprobadas por el usuario ese día.
 6. **NOM-002** — siguiente.
 7. NOM-001, NOM-026 y NOM-025.
 8. Grupo B restante y grupo C como filas de la matriz.

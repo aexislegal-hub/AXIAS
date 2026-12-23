@@ -2,7 +2,7 @@
 
 **Especificación para programación v1.4** · 23/12/2026 · Cerebro de Axia NOMs
 
-**Estado.** v1.4 emitida el 23/12/2026, **por aprobar**. Atiende los encargos de Axia RH y de Axia Compliance del 22 y 23/12/2026 y sustituye a la v1.3 (18/12/2026; aprobación final del usuario el 21/12/2026), que queda en el historial (commit 7d8b518).
+**Estado.** v1.4 emitida el 23/12/2026 y **aprobada por el usuario ese día (aprobación final)**. Atiende los encargos de Axia RH y de Axia Compliance del 22 y 23/12/2026 y sustituye a la v1.3 (18/12/2026; aprobación final del usuario el 21/12/2026), que queda en el historial (commit 7d8b518).
 
 **Cambios respecto de la v1.3** (23/12/2026):
 
