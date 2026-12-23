@@ -115,6 +115,7 @@ NOMs de producto y NOMs por sector.
 - Políticas de exámenes médicos y de alcohol y drogas (NOM-030, 5.4): debe exponer COMPLIANCE_POLITICA_ADICCIONES (atendido el 15/12/2026).
 - NOM-030 → Axia Compliance (v1.2): MATRIZ_EXAMENES_PUESTO y NOM030_EM_PERIODICIDAD_PUESTO precargan COMPLIANCE_EM_PERIODICIDAD (solo obligaciones); CENTRO_MEDICINA_* precarga COMPLIANCE_SERVICIO_MEDICO_TIPO y _NOMBRE.
 - Axia Compliance → NOM-035 (v1.3): estados de CMP-CP-01 a 03 por empresa como evidencia de N035-04, N035-08 y N035-14 (no de N035-01); ruta de entorno como acción del programa validada por AEXIS.
+- Carátula común de las políticas (de Axia Compliance): la usan también NOM035-PO y NOM037-PT, con o sin Axia Compliance.
 - Axia Compliance → NOM-035 (v1.4): COMP-TF, COMP-PF y COMP-PA se muestran como evidencia del capítulo 8 en N035-04 y como soporte de las acciones D04, D09, D11, D12, D13, D17 y D22; no cambian ningún estado.
 - NOM-030 (v1.3) ↔ Axia Compliance: COMPLIANCE_PF_PUESTOS, los valores de COMP-PF y los puestos que conducen proponen el bloque «Tareas de riesgo y pausas»; NOM030_PAUSAS_PUESTO y NOM030_PAUSAS_DX precargan COMPLIANCE_PF_DIAGNOSTICO. Base: RIT, art. 11.
 - NOM-019 ↔ Axia Compliance: propuestas sobre pausas y rotaciones, solo como CSH_MEDIDA con respuesta CSH-9 (COMP-PF 8.4); la comisión no recibe avisos de fatiga por persona.

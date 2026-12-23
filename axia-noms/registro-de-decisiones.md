@@ -147,6 +147,7 @@ Fuente vigente: «Corte - Módulo NOM-035», act. 27 (23/12/2026; copia en `cort
 | 23/12/2026 | **SINDICALIZADO se elimina** (encargo de Axia RH): en la Guía V, «Tipo de personal» solo propone Confianza, según CLASIFICACION; en los demás casos contesta la persona. Las tres opciones de la NOM se muestran siempre, también sin sindicato | Por aprobar por el usuario |
 | 23/12/2026 | **Políticas de Axia Compliance como evidencia del capítulo 8:** trabajo flexible (D12 y D13), fatiga (D04 y D11) y puertas abiertas (D09, D17 y D22). Se muestran en N035-04 y como soporte de la acción; ninguna cambia un estado por sí sola, porque una política publicada no prueba que la medida se aplique en el centro. Puertas abiertas no acredita el mecanismo de quejas (N035-14) | Por aprobar por el usuario |
 | 23/12/2026 | **Acción D13:** los casos de emergencia familiar y los mecanismos de protección se definen de común acuerdo con el personal, para todos los clientes (NOM-035, tabla del 10.2, cotejada en el DOF del 23/10/2018) | Por aprobar por el usuario |
+| 23/12/2026 | **Carátula común de las políticas** (de Axia Compliance) en NOM035-PO y en NOM037-PT, para todos los clientes. El texto no cambia; las políticas firmadas la toman en su siguiente versión, sin acuse nuevo por ese motivo | Por aprobar por el usuario |
 | 23/12/2026 | **Especificación para programación v1.4** (corte act. 27) | Por aprobar por el usuario |
 
 

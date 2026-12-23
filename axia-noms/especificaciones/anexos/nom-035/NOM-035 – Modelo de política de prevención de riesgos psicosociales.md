@@ -36,6 +36,13 @@ Convenciones: variables {{…}}; condiciones [SI …] … [FIN SI]; las marcas n
 
 ## B. Texto de la política
 
+> **Nota de Cerebro (23/12/2026, carátula).** La política se imprime con la carátula, el encabezado, el pie y el historial de cambios comunes (`axia-compliance/modelos/Carátula de las políticas.md`), con o sin Axia Compliance. El título y la línea de versión que siguen pasan a ella y el texto empieza en la página 2. **El texto no cambia.**
+> - Título: Política de prevención de riesgos psicosociales · Clave: NOM035-PO · Versión: {{NOM035_POLITICA_VERSION}} · Vigente desde: {{NOM035_POLITICA_FECHA}}, que sigue siendo la fecha de firma · Aplica a: todas las personas trabajadoras, en todos los centros de trabajo.
+> - Autoriza: el representante legal, que firma al final. «Revisó» no se imprime: este módulo no tiene ese paso y no se agrega.
+> - Desde la versión 2, quien prepara la nueva versión confirma un resumen del cambio de hasta 160 caracteres, que va en el historial.
+> - DOC_MEMBRETE = Ninguno, para no repetir el logotipo. Sin logotipo cargado, la carátula sale con la razón social.
+> - Una política ya firmada no se vuelve a emitir por esto: la carátula entra con su siguiente versión y por sí sola no pide acuse nuevo.
+
 **POLÍTICA DE PREVENCIÓN DE RIESGOS PSICOSOCIALES DE {{PATRON_RAZON_SOCIAL}}**
 
 Versión {{NOM035_POLITICA_VERSION}} · Vigente desde el {{NOM035_POLITICA_FECHA}}

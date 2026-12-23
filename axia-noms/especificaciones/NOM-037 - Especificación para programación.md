@@ -57,7 +57,7 @@ En el repositorio, los modelos y los dos documentos de diseño están en `anexos
 
 ---
 
-> **Nota de Cerebro (23/12/2026; avisos de Axia Compliance del 22 y 23/12/2026).** (1) El horario flexible salió de COMP-HJ y ahora está en la política de trabajo flexible (COMP-TF), con su solicitud COMP-TS. COMP-HJ queda solo para los días en casa y se llama «política de trabajo híbrido». Donde esta especificación diga que se pide horario flexible desde COMP-HJ, se lee COMP-TF, y no se crea COMP-TS. (2) Quien teletrabaja sigue pidiendo su horario flexible en el 6.4 de NOM037-PT; nada cambia. (3) COMP-TI v1.1, que da la evidencia de N037-21, pide firma nueva: la fila lee COMPLIANCE_TIC_ACUSE_VIGENTE, así que se pone al día sola cuando cada persona firma. La especificación sigue en v1.2.
+> **Nota de Cerebro (23/12/2026; avisos de Axia Compliance del 22 y 23/12/2026).** (1) El horario flexible salió de COMP-HJ y ahora está en la política de trabajo flexible (COMP-TF), con su solicitud COMP-TS. COMP-HJ queda solo para los días en casa y se llama «política de trabajo híbrido». Donde esta especificación diga que se pide horario flexible desde COMP-HJ, se lee COMP-TF, y no se crea COMP-TS. (2) Quien teletrabaja sigue pidiendo su horario flexible en el 6.4 de NOM037-PT; nada cambia. (3) COMP-TI v1.1, que da la evidencia de N037-21, pide firma nueva: la fila lee COMPLIANCE_TIC_ACUSE_VIGENTE, así que se pone al día sola cuando cada persona firma. (4) NOM037-PT se imprime con la carátula común de las políticas; reglas en la nota del apartado B del modelo. El texto no cambia y los acuses vigentes siguen valiendo. La especificación sigue en v1.2.
 
 ## 0. Convenciones
 
@@ -66,7 +66,7 @@ En el repositorio, los modelos y los dos documentos de diseño están en `anexos
   - Ninguna periodicidad ni plazo va en el código. Viven en la tabla de plazos con vigencia (6.1).
   - Las cifras de ley de la lactancia van en la tabla de cifras de la base común (LFT_LACTANCIA_*).
 - **PDF:** rige la regla general de Axia Plataforma. Arial 12, carta.
-- **Membrete:** DOC_MEMBRETE = Empresa. Ningún documento lleva la marca AEXIS ni Axia (C15).
+- **Membrete:** DOC_MEMBRETE = Empresa; en NOM037-PT, Ninguno, porque lleva la carátula común (23/12/2026). Ningún documento lleva la marca AEXIS ni Axia (C15).
 - **Unidad de cumplimiento:** el centro de adscripción de la persona (CT_DOMICILIO). Unidad de evidencia: la persona y cada lugar convenido.
 - **Instalaciones de clientes REPSE** (decisión del usuario del 09/12/2026, N3.1): la NOM-037 **no aplica** en un lugar con LUGAR_TIPO = «Instalación de cliente». Una instalación de cliente no es domicilio de teletrabajo: no activa la NOM, no se pregunta en su cuestionario de aplicabilidad y no puede registrarse como NOM037_LUGAR. Los días que la persona presta servicio en una instalación de cliente son presenciales para el cálculo de NOM037_TELETRABAJO_DE_HECHO.
 - **Experiencia:** rigen las corridas 1 y 2:

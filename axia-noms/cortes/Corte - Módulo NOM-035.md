@@ -1,7 +1,7 @@
 # Corte - Módulo NOM-035 (23/12/2026, act. 27)
 
 **Act. 27 (23/12/2026, Cerebro):** Especificación v1.4, por aprobar por el usuario. Atiende los encargos de Axia RH del 22/12/2026 y de Axia Compliance del 22 y 23/12/2026.
-- **Decisiones nuevas:** (1) SINDICALIZADO se elimina; «Tipo de personal» de la Guía V solo propone Confianza y en los demás casos contesta la persona, siempre con las tres opciones de la NOM. (2) Las políticas de trabajo flexible (COMP-TF), fatiga (COMP-PF) y puertas abiertas (COMP-PA) se muestran como evidencia en N035-04 y como soporte de las acciones D04, D09, D11, D12, D13, D17 y D22; ninguna cambia un estado por sí sola. (3) D13 pide definir de común acuerdo con el personal las emergencias familiares y los mecanismos de protección, para todos los clientes.
+- **Decisiones nuevas:** (1) SINDICALIZADO se elimina; «Tipo de personal» de la Guía V solo propone Confianza y en los demás casos contesta la persona, siempre con las tres opciones de la NOM. (2) Las políticas de trabajo flexible (COMP-TF), fatiga (COMP-PF) y puertas abiertas (COMP-PA) se muestran como evidencia en N035-04 y como soporte de las acciones D04, D09, D11, D12, D13, D17 y D22; ninguna cambia un estado por sí sola. (3) D13 pide definir de común acuerdo con el personal las emergencias familiares y los mecanismos de protección, para todos los clientes. (4) NOM035-PO se imprime con la carátula común de las políticas; su texto no cambia.
 - **Decisiones que cambian el registro:** ninguna anterior.
 - **Variables:** sin nuevas; lee CMP-TF-01, 03, 04 y 06, CMP-PF-01 y 07, y CMP-PA-01, 02 y 05. Se elimina la lectura de SINDICALIZADO.
 - **Dependencias:** Axia Compliance expone esos estados (no bloquea).

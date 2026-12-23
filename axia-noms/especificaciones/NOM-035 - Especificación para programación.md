@@ -12,7 +12,8 @@
 | 10, 14 y 15.2 | **Evidencia de tres políticas de Axia Compliance** para las medidas del capítulo 8: trabajo flexible (COMP-TF), prevención de la fatiga (COMP-PF) y puertas abiertas (COMP-PA). Se muestra en N035-04 y como soporte de acciones del programa; no cambia ningún estado por sí sola | Encargos de Axia Compliance del 22/12/2026 |
 | Catálogo de acciones | **D13** pide definir de común acuerdo con el personal los casos de emergencia familiar y los mecanismos de protección, para todos los clientes | Tabla del numeral 10.2 de la NOM; encargo de Axia Compliance del 22/12/2026 |
 | 3.12 | La versión propia de Axia Compliance (COMP-PO-035) va en su v1.4 y su variante en la v1.2.1. NOM035-PO no cambia | Aviso de Axia Compliance del 23/12/2026 |
-| 18 | Casos 59 a 65 | — |
+| 3.12 | NOM035-PO se imprime con la **carátula común** de las políticas. Su texto no cambia | Ofrecimiento de Axia Compliance del 22/12/2026 |
+| 18 | Casos 59 a 66 | — |
 
 **Estado de la v1.3.** Modelo aprobado por el usuario como definitivo (02/12/2026). La v1.3 atiende los encargos pendientes al 18/12/2026 (revisión «Encargos de Axia NOMs al 18/12/2026», sección D) y sustituye a la v1.2, que queda en el historial. Integra en el texto las notas de Cerebro del 08, 09 y 13/12/2026, que ya no se repiten como notas. La v1.3 la aprobó el usuario el 18/12/2026; **aprobación final el 21/12/2026**.
 
@@ -345,6 +346,7 @@ Modelo y reglas completos en «NOM-035 – Modelo de política de prevención de
 
 - **Generación:** una por empresa, en el paso 2 de la ruta («Ten tu política de prevención»), precargada con las variables de empresa.
 - **Firma:** representante legal (REP_NOMBRE, FIRMA_SELLO_EMPRESA). Cada firma crea una versión (NOM035_POLITICA_VERSION, NOM035_POLITICA_FECHA). Sin firma, N035-01 no pasa a «Cumple».
+- **Carátula (v1.4):** la común de las políticas, con las reglas de la nota del apartado B del modelo: título, clave, versión, vigencia e historial en la página 1; DOC_MEMBRETE = Ninguno. Desde la versión 2 se confirma un resumen del cambio de hasta 160 caracteres (COMPLIANCE_POL_HISTORIAL).
 - **Difusión por centro (NOM035_POLITICA_DIFUSION):** al menos un medio con evidencia: portal con acuse (con Axia RH; también al alta), cartel, folleto, boletín o correo, o la evaluación NOM-035.
   - **Personal en instalaciones de clientes:** recibe la política con la difusión de su centro de adscripción (sección 0). Si el centro tiene personas en esa situación y todos sus medios registrados son físicos del centro (cartel o folleto), el sistema advierte, sin bloquear: «Hay personas de este centro que trabajan en instalaciones de un cliente; el cartel o folleto no les llega. Agrega el portal, el correo o una entrega impresa». Es recomendación, no requisito de la fila N035-08.
 - **Enlace en «Antes de comenzar»** (3.5): con política firmada, la pantalla agrega «Antes de empezar, puede leer la política de prevención de riesgos psicosociales de la Empresa: [Leer la política].» El enlace abre la versión vigente en otra ventana, sin salir del cuestionario. Al cierre de cada evento se registra en NOM035_POLITICA_DIFUSION el medio «Evaluación NOM-035», las fechas y el número de personas que pasaron por la pantalla; no se registra quién abrió el enlace.
@@ -992,3 +994,4 @@ Cerrados en la v1.3: nombre canónico del medio de quejas (CANAL_DENUNCIAS, Axia
 | 63 | Programa con D04 en un área administrativa y COMP-PF publicada (v1.4) | COMP-PF se ofrece como soporte con la nota de que sus pausas cubren solo las tareas de riesgo; la acción pide además su propia evidencia |
 | 64 | COMP-PA publicada, con CMP-PA-05 en rojo (v1.4) | No se muestra en N035-04 ni se marca como faltante; N035-14 no cambia |
 | 65 | Cliente sin Axia Compliance con D13 en su programa (v1.4) | La acción pide la constancia del acuerdo con el personal y el lineamiento difundido, con evidencia cargada |
+| 66 | Empresa con NOM035-PO firmada antes de la carátula, sin logotipo; después firma la versión 2 (v1.4) | La versión 1 queda como se firmó. La 2 sale con carátula, la razón social en lugar del logotipo y las dos versiones en el historial; el cambio de carátula no pide otra difusión |
