@@ -49,6 +49,7 @@ Si la v1.1 ya está cargada, basta aplicar esta tabla. Lo que la corrida 2 (secc
 - Nombres de variables canónicos del diccionario único. Los textos usan `{{VARIABLE}}` y `[SI …] … [FIN SI]`; las marcas nunca se imprimen.
 - **Cifras.** Ningún plazo, periodicidad ni umbral se escribe en el código ni en los textos. Viven en la tabla de plazos con vigencia (sección 6.1) y en UMBRALES_NOM (el umbral de 15). Los textos imprimen fechas ya calculadas.
 - **PDF.** Rige la regla general de PROGRAMACION.md: impresión del navegador, con vista previa y «Descargar todos».
+- **Texto justificado (23/12/2026, decisión del usuario).** El cuerpo de todos los documentos se imprime justificado: párrafos, numerales, incisos, viñetas y notas, con el último renglón de cada párrafo a la izquierda. Los títulos y subtítulos conservan su formato. Tampoco se justifican las celdas de las tablas, los datos de identificación, los bloques de firma ni los diagramas. La vista previa se ve igual.
 - **Marca.**
   - Ningún documento de este módulo lleva marca AEXIS ni Axia.
   - CSH-10 se imprime sobre la hoja membretada de la Empresa (EMPRESA_MEMBRETE), como imagen de fondo en cada página.

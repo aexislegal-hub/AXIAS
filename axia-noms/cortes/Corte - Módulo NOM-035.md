@@ -1,5 +1,7 @@
 # Corte - Módulo NOM-035 (23/12/2026, act. 28)
 
+**Nota (23/12/2026, Cerebro):** Decisión del usuario: el cuerpo de los documentos se imprime justificado; los títulos y subtítulos conservan su formato. Quedó en el apartado 0 de la especificación, sin versión nueva y sin cambiar ningún texto. Dependencia: Axia Plataforma, que lo aplica en el generador de documentos.
+
 **Act. 28 (23/12/2026, Cerebro):** Anexos de diagrama y documentos de referencia, aprobados por el usuario (23/12/2026). Los llevan la política NOM035-PO (Anexo 1, referencias) y el programa NOM035-PR (referencias; los renglones de D01, D11, D14 y D29 dependen de que el programa lleve esas acciones). Sin diagrama: ninguno describe un procedimiento. Dependencia: Axia Compliance usa la misma lista en COMP-PO-035. Fuentes: títulos y fechas de publicación cotejados en el DOF el 23/12/2026. Regla común: `axia-compliance/modelos/Carátula de las políticas.md`, sección 4 (decisión DR-1 del usuario, 23/12/2026). Sin variables nuevas ni contradicciones; la especificación solo lleva una nota. Lo demás, igual.
 
 **Act. 27 (23/12/2026, Cerebro):** Especificación v1.4, **aprobada por el usuario el 23/12/2026 (aprobación final)**. Atiende los encargos de Axia RH del 22/12/2026 y de Axia Compliance del 22 y 23/12/2026.

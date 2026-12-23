@@ -1,5 +1,7 @@
 # Corte - Módulo NOM-019 (23/12/2026, actualización 16)
 
+**Nota (23/12/2026, Cerebro):** Decisión del usuario: el cuerpo de los documentos se imprime justificado; los títulos y subtítulos conservan su formato. Quedó en el apartado 0 de la especificación, sin versión nueva y sin cambiar ningún texto. Dependencia: Axia Plataforma, que lo aplica en el generador de documentos.
+
 **Nota (23/12/2026, Cerebro):** El encargo de Axia Compliance sobre diagrama y documentos de referencia no cambia este módulo: sus documentos son actas, nombramientos, constancias, calendarios y avisos, que no los llevan (aprobado por el usuario (23/12/2026)).
 
 **Actualización 16 (23/12/2026, Cerebro):** Nota en la especificación, que sigue en v1.2, por el encargo de Axia Compliance del 22/12/2026. Las propuestas de la comisión sobre pausas y rotación de tareas son una CSH_MEDIDA con respuesta CSH-9, sin otro registro. Tras un accidente, la comisión recibe la conclusión y las correcciones de la revisión de Recursos Humanos sobre fatiga, nunca los avisos de una persona. Sin variables nuevas. Lo demás, igual que en la actualización 15.
