@@ -1,6 +1,10 @@
 # AXIA PLATAFORMA — Usuarios, perfiles y accesos — Especificación funcional para programación
 
-Versión 1.18 · 22/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.20 · 22/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.20 (22/12/2026, encargo PL-24 de Axia Compliance): aviso de emergencia familiar en el portal (12 bis) y causa del horario temporal como dato sensible (7).
+
+Cambios de la v1.19 (22/12/2026, encargos PL-22 y PL-23 de Axia Compliance): cambios de la Empresa a sus políticas (2.1, 2.2, 2.4 bis, 6 y 14); denuncia recibida de otra persona (7.2, 9); registro de puertas abiertas (7.3 bis).
 
 Cambios de la v1.18 (22/12/2026, encargos PL-17 a PL-21 de Axia Compliance): funciones de vehículos y viáticos (4); viáticos propios (6); motivo y constancia del ajuste de vestimenta como dato sensible (7).
 
@@ -102,10 +106,10 @@ El nivel dice quién administra a quién: el nivel 0 crea al 1 y al Administrado
 - **Usuario maestro** (encargo de Axia NOMs): seguimiento en tiempo real de los eventos abiertos, las acciones vencidas y las periodicidades de todos los clientes y todas las líneas; mantenimiento de los catálogos de plataforma con versión y vigencia (por ejemplo, los de la NOM-035), con la misma mecánica de versiones que las plantillas; asignación de perfiles y consultores por cliente. La carga del membrete de AEXIS está en la especificación de reglas generales (1.9).
 - No captura ni edita documentos de los clientes; no firma por la Empresa.
 
-**Plantillas** (3). Solo Administración AEXIS carga y edita las plantillas de las líneas. Cada cambio crea una versión nueva con fecha de inicio de vigencia, motivo, revisión de la línea de origen y usuario que la cargó; la anterior se conserva. Cada documento generado guarda la versión de plantilla con la que se generó; para usar la nueva se regenera; los firmados no cambian. El contenido lo decide la línea; Consultoría y la Empresa no editan plantillas, salvo los ajustes que cada línea permita dentro de su documento.
+**Plantillas** (3). Solo Administración AEXIS carga y edita las plantillas de las líneas. Cada cambio crea una versión nueva con fecha de inicio de vigencia, motivo, revisión de la línea de origen y usuario que la cargó; la anterior se conserva. Cada documento generado guarda la versión de plantilla con la que se generó; para usar la nueva se regenera; los firmados no cambian. El contenido lo decide la línea; Consultoría y la Empresa no editan plantillas, salvo los ajustes que cada línea permita dentro de su documento. En Axia Compliance, esos ajustes son los de 2.4 bis.
 
 ### 2.2 Consultoría AEXIS (4)
-- Ve todos los módulos, documentos y datos de sus clientes asignados, incluidos los sensibles, y tiene las facultades del Administrador de la Empresa.
+- Ve todos los módulos, documentos y datos de sus clientes asignados, incluidos los sensibles, y tiene las facultades del Administrador de la Empresa. **Excepción** (22/12/2026): nunca acepta por la Empresa un cambio a sus políticas (2.4 bis).
 - Candados: (a) la Empresa la autoriza en el contrato de servicios con AEXIS (requisito comercial previo a la asignación; el sistema no lo verifica); (b) actúa siempre con su usuario; (c) no firma por la Empresa; (d) al terminar su asignación pierde el acceso a ese cliente y se cierran sus sesiones en él.
 - Resuelve lo que concierne al Administrador de la Empresa (12, 24).
 - Es el destinatario de las alertas internas que las líneas dirigen a AEXIS (por ejemplo, el «equipo de acompañamiento» de Axia CYA para las revisiones de la Comisión o del sindicato y las constancias habilitadas). Si el cliente no tiene Consultoría asignada, las recibe Administración AEXIS. Al cliente nunca se le muestra ese nombre interno.
@@ -120,6 +124,20 @@ El nivel dice quién administra a quién: el nivel 0 crea al 1 y al Administrado
 - No gestiona usuarios ni perfiles; ve la configuración de la empresa sin editarla.
 - Ve datos sensibles solo si está en DATOS_SENSIBLES_ACCESO.
 - **Permiso «Integridad»** (19/12/2026, Axia Compliance): los registros de integridad y anticorrupción (declaraciones de conflicto de interés, regalos, trato con autoridades, intermediarios y donativos) solo los ve RH con este permiso, que da el Administrador de la Empresa a personas concretas y queda en la bitácora. La jefatura ve solo la medida que le toca aplicar. El Comité los ve cuando le corresponde por procedimiento.
+
+### 2.4 bis Cambios de la Empresa a sus políticas [Decidida, 22/12/2026, encargo PL-22 de Axia Compliance; MC-1 y MC-2 del usuario]
+Rige `axia-compliance/especificaciones/Cambios del cliente a las políticas - Regla común.md`. Permisos:
+
+| Paso | Quién |
+|---|---|
+| Pedir o retirar un cambio | Administrador de la Empresa o RH |
+| Revisar, contestar las 11 preguntas y redactar | Consultoría AEXIS. Si Consultoría capturó la petición por la Empresa, la revisa otra persona de AEXIS |
+| Aceptar sin advertencia | Administrador de la Empresa |
+| Aceptar con advertencia | Solo el representante legal (REP_NOMBRE), que firma la constancia |
+| Marcar los numerales y cargar el texto base | Administración AEXIS |
+
+- La constancia de la advertencia la ven el Administrador, el representante legal, Consultoría y Administración AEXIS. No se imprime en la política ni va al expediente de inspección, al paquete pericial o al portal.
+- Una petición no suspende la política vigente ni sus obligaciones.
 
 ### 2.5 Perfil configurable (9, 14, 23)
 - Se arma por módulo y por acción: Ver · Capturar · Autorizar o validar · Descargar.
@@ -229,6 +247,7 @@ V ver · C capturar · A autorizar o validar · D descargar · — sin acceso. E
 | Editar el puesto o la línea de jefatura | El puesto que ocupa o uno que tenga su puesto en su línea de jefatura | Igual |
 | Autorizar, validar o resolver un permiso, vacaciones, terminación u otro evento | Su propia persona | El siguiente paso de la cadena o RH; si es RH, el Administrador o Consultoría |
 | Autorizar un viaje, revisar su comprobación o aprobar su reembolso (22/12/2026) | Su propio viaje | El Administrador de la Empresa; si viaja el Administrador, el representante legal o quien este designe |
+| Revisar un cambio a una política (22/12/2026) | La petición que esa misma persona de AEXIS capturó | Otra persona de AEXIS |
 | Validar o autorizar | Lo que él mismo capturó | Otro usuario con permiso de autorizar |
 | Firmar por la Empresa | Un documento en el que él es la Persona Trabajadora | Otro firmante o el representante (especificación de firma) |
 
@@ -251,7 +270,7 @@ Mensaje al bloquear: «No puedes realizar esta acción sobre tu propio expedient
 - **Jefatura en la NOM-035** (48): ve los resultados de su área solo si se alcanza el mínimo de respuestas que fija Axia NOMs, y no tiene lista de quién no ha contestado (tampoco en la bandeja).
 - **Expediente de inspección de la NOM-035** (49): sin respuestas ni fichas individuales. La misma regla aplica a la exportación por cancelación (13) y al paquete pericial (14), salvo que el juicio verse sobre esos datos y la Empresa decida ofrecerlos.
 
-**Catálogo de datos sensibles.** Cada línea marca en su especificación qué campos, documentos y evidencias son sensibles. A la fecha: evidencia, SUS-1 y tipo de los eventos D1 y D5 (permisos); causa y soporte de MOD-5 y dictamen de incapacidad parcial (modificación de condiciones); video y resultados de la verificación con INE (firma); expediente clínico; respuestas, fichas individuales, Guía I y NOM035_VALORACION (NOM-035); opinión médica y datos de salud de la NOM-030; motivo y constancia médica de la solicitud de ajuste de vestimenta (COMP-VA, 22/12/2026), que pueden revelar salud o creencias: los ven la persona y RH con DATOS_SENSIBLES_ACCESO, y la jefatura solo ve el ajuste autorizado y su vigencia. El aviso de fatiga (COMPLIANCE_PF_AVISO) no lleva datos de salud y no se usa en evaluaciones de desempeño.
+**Catálogo de datos sensibles.** Cada línea marca en su especificación qué campos, documentos y evidencias son sensibles. A la fecha: evidencia, SUS-1 y tipo de los eventos D1 y D5 (permisos); causa y soporte de MOD-5 y dictamen de incapacidad parcial (modificación de condiciones); video y resultados de la verificación con INE (firma); expediente clínico; respuestas, fichas individuales, Guía I y NOM035_VALORACION (NOM-035); opinión médica y datos de salud de la NOM-030; motivo y constancia médica de la solicitud de ajuste de vestimenta (COMP-VA, 22/12/2026), que pueden revelar salud o creencias: los ven la persona y RH con DATOS_SENSIBLES_ACCESO, y la jefatura solo ve el ajuste autorizado y su vigencia. El aviso de fatiga (COMPLIANCE_PF_AVISO) no lleva datos de salud y no se usa en evaluaciones de desempeño. La causa de un horario temporal y los comprobantes de una emergencia familiar (22/12/2026, COMP-TF) los ve solo RH con DATOS_SENSIBLES_ACCESO; la jefatura ve el horario y las fechas. En el caso de COMP-TF 3.7 la causa no se guarda: solo «Atendido por RH».
 
 **Reglas:**
 - Para quien no tiene acceso, el dato sensible se sustituye por su texto genérico (por ejemplo, «Suspensión» y las fechas) en pantallas, reportes, exportaciones y «Descargar todos»; nunca aparece vacío sin explicación ni se filtra por un reporte general.
@@ -316,6 +335,12 @@ La decisión 37 sigue en pie: las denuncias llegan a AEXIS, y ni el Administrado
    | 13 | COMPLIANCE_QUEJA_EXPECTATIVA | ¿Qué te gustaría que pasara? | Texto | No | Orienta las medidas; no obliga a la Empresa |
 
    - **No pregunta:** datos de salud, vida sexual, estado civil, vestimenta ni conducta previa de la persona afectada.
+   - **«La recibí de otra persona»** (22/12/2026, PL-23; sirve a COMP-PA, COMP-CD y COMP-PR aunque la Empresa no active COMP-PA). Aparece solo a jefaturas, RH y la Dirección (COMPLIANCE_QUEJA_RECIBIDA = Sí):
+     - las preguntas se refieren a quien contó los hechos, que queda como contacto (2) si acepta identificarse. Quien captura nunca figura como denunciante;
+     - si esa persona no quiere identificarse, el folio y la clave se muestran una sola vez, con la indicación de entregárselos;
+     - quién capturó (COMPLIANCE_QUEJA_REGISTRA) solo lo ve AEXIS;
+     - quien captura recibe una constancia con su nombre, la fecha, la hora y la huella, sin categoría, nombres ni hechos. No conserva copia ni ve el estado del folio;
+     - la fecha de recepción del canal es la de ese registro (3).
    - **Después de enviar:** quien se identificó desde el portal ve ahí su folio y su estado, no el texto; quien no, consulta con folio y clave (4). La queja no deja rastro en el historial general del portal, como «Apoyo confidencial» (12).
    - **Guías de entrevista** (Anexo 3 del modelo): son de la persona investigadora; no son pantalla de la plataforma. Si Axia Compliance las publica como documento de consulta, se muestran a COMPLIANCE_INVESTIGADOR_DESIGNADO dentro de su expediente.
 
@@ -380,6 +405,9 @@ Una línea lee datos de otra solo en la forma mínima que necesita:
 - Ninguna lectura entre líneas toca el canal de denuncias (7.2) ni los datos sensibles sin estar en DATOS_SENSIBLES_ACCESO.
 
 ---
+
+### 7.3 bis Registro de puertas abiertas [Decidida, 22/12/2026, encargo PL-23 de Axia Compliance]
+COMPLIANCE_PA_ASUNTO lo consultan la persona que planteó el asunto, quien responde y RH. Si el asunto se refiere a RH, el vencimiento va a la Dirección. No se liga al expediente laboral ni al disciplinario, no guarda si hubo una denuncia y no aparece en búsquedas ni reportes generales con nombres. El informe mensual a la Dirección va por tema y área, sin nombres; si el área identifica a la persona, por centro.
 
 ## 8. Alta, activación, cambio y baja de usuarios
 
@@ -530,6 +558,12 @@ El responsable externo de una NOM y cualquier otro externo con una función (por
 
 ---
 
+## 12 bis. Aviso de emergencia familiar [Decidida, 22/12/2026, encargo PL-24 de Axia Compliance]
+- Botón propio en el portal de la Persona Trabajadora. En ese momento no pide explicación ni archivos.
+- RH puede registrar un aviso que recibió por teléfono; queda quién lo registró.
+- Crea la solicitud de permiso. Mientras corre el plazo de comprobación, ese día no genera falta ni retardo automáticos. Esto depende de la parte de Axia RH (RH-26); hasta entonces, RH lo aplica a mano.
+- La jefatura recibe el aviso sin la causa.
+
 ## 13. Líneas por cliente (32 a 35)
 
 Líneas: Axia RH, Axia NOMs, Axia CYA, Axia Compliance y Axia REPSE (15/12/2026). LINEA_ESTADO, por empresa y línea:
@@ -552,7 +586,7 @@ Toda activación, suspensión, reactivación y cancelación queda en bitácora c
 
 ## 14. Acceso pericial (36)
 
-1. El Administrador de la Empresa o Consultoría seleccionan los documentos ofrecidos en un juicio y generan el **paquete pericial**: PDF original, hash, sellos, hoja de evidencias, bitácora de firma, puesta a disposición y consultas, y versión de plantilla.
+1. El Administrador de la Empresa o Consultoría seleccionan los documentos ofrecidos en un juicio y generan el **paquete pericial**: PDF original, hash, sellos, hoja de evidencias, bitácora de firma, puesta a disposición y consultas, y versión de plantilla. No incluye la constancia de advertencia de un cambio a una política (2.4 bis); si una autoridad la requiere, la entrega la Empresa.
 2. Si el perito o el actuario lo piden, generan un **acceso de consulta pericial** (ACCESO_PERICIAL): nombre del perito, juicio, documentos incluidos, fecha de vencimiento y quién lo otorgó. El sistema crea un usuario temporal de solo lectura con enlace de activación al correo del perito.
 3. En documentos de la NOM-035 el paquete no incluye datos individuales, salvo que el juicio verse sobre ellos y la Empresa decida ofrecerlos (49).
 4. El acceso pericial ve solo esos documentos y su bitácora; no ve datos de otras personas ni otras pantallas; no descarga salvo el paquete pericial. Cada consulta queda en la bitácora. Al vencer se desactiva solo; quien lo otorgó puede revocarlo antes.

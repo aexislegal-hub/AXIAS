@@ -1,6 +1,10 @@
 # AXIA PLATAFORMA — Reglas generales de pantallas y documentos — Especificación funcional para programación
 
-Versión 1.10 · 22/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.12 · 22/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.12 (22/12/2026, encargo PL-24 de Axia Compliance): folio COMP-TS (1.11).
+
+Cambios de la v1.11 (22/12/2026, encargo PL-22 de Axia Compliance): documentos con textos propios de la Empresa (1.16).
 
 Cambios de la v1.10 (22/12/2026, encargos PL-17 a PL-21 de Axia Compliance): carátula, historial y estado «Revisada» (1.15); formatos que se llenan en el celular o impresos (4.18); tipos de folio (1.11).
 
@@ -102,7 +106,7 @@ Ningún documento que genera el sistema, exhibible o interno, lleva «AXIA», «
 - Un folio nunca se reutiliza. Un documento anulado conserva su folio y su estado. Regenerar un documento antes de firmarlo conserva el folio (la versión queda en la bitácora); una reexpedición después de firmado lleva folio nuevo y la referencia al anterior (por ejemplo, DC3_REEXPIDE_FOLIO).
 - Los folios propios de evento que ya existen (EXP_FOLIO, MOD_FOLIO, DESIGNACION_FOLIO, etc.) siguen igual: identifican el expediente o el evento; DOC_FOLIO identifica cada documento.
 - **Tipos de Axia RH** (21/12/2026): CGA con 1 a 3 (cuadro general de antigüedades). El folio de la objeción, CGA_OBJ_FOLIO, identifica el evento.
-- **Tipos de Axia Compliance** (19/12/2026): COMP-IA, COMP-CI, COMP-TR, COMP-TD, COMP-DI, COMP-RG, COMP-RX, COMP-CC y COMP-AC (diccionario, 13.8). Desde el 22/12/2026, también COMP-VA, COMP-VR, COMP-VL y COMP-VC.
+- **Tipos de Axia Compliance** (19/12/2026): COMP-IA, COMP-CI, COMP-TR, COMP-TD, COMP-DI, COMP-RG, COMP-RX, COMP-CC y COMP-AC (diccionario, 13.8). Desde el 22/12/2026, también COMP-VA, COMP-VR, COMP-VL, COMP-VC y COMP-TS.
 - **Excepción: COMP-CN, cláusula de seguridad para contratistas** (21/12/2026; decisión del usuario en Axia Compliance). No imprime folio, porque se integra al contrato o a la documentación del contratista. Se identifica por contratista, centro, versión (COMPLIANCE_CN_VERSION), fecha y huella, y queda en la bitácora como cualquier documento.
 - **Tipos de Axia REPSE** (21/12/2026): CS-1, CS-3 a CS-6, CC-1, CC-2, EV-1 a EV-3 y REPSE-EM con subtipos CON, INS, LUG, REV y CLI (diccionario, 14).
 - **Fecha de generación** (19/12/2026, encargo de Axia REPSE, F5): todo documento guarda la fecha y hora en que el sistema lo generó, que nadie puede editar; la fecha que el usuario captura (la del hecho) se guarda aparte. En los modelos de evidencia de Axia REPSE (orden de servicio, reporte del periodo, acta de entrega-recepción) se imprimen las dos.
@@ -142,6 +146,15 @@ El diseño y las reglas están en `axia-compliance/modelos/Carátula de las pol�
 - **Fecha de vigencia:** se captura antes de «Listo para firma» y queda dentro de la huella. Si la firma llega después de esa fecha, el sistema pide otra, regenera el documento y pide revisarlo de nuevo.
 - **Historial:** una fila por versión; después de la firma nadie la edita.
 - **Copia pública** del canal y del protocolo: sin nombres.
+
+### 1.16 Documentos con textos propios de la Empresa [Decidida, 22/12/2026, encargo PL-22 de Axia Compliance]
+Hoy solo aplica a las políticas de Axia Compliance. Rige su regla común; la plataforma aporta:
+- **Plantilla por numeral:** cada numeral tiene una clave interna que no cambia, su marca (Fijo · Con opciones · Modificable) y el motivo. Sin marca, es fijo. Nadie edita el texto de forma libre.
+- **Generador:** inserta, sustituye u omite numerales; renumera y ajusta las remisiones. Si otro numeral remite al que se quita, no deja proponer el cambio hasta corregirlo. Las reglas sin apartado propio van al final, en «Reglas propias de la Empresa», antes de la firma.
+- **Comparación:** muestra el texto base y el propuesto, lado a lado, con las diferencias marcadas también con texto, no solo con color.
+- **Actualización del texto base:** prepara un borrador y compara numeral por numeral. **Una política publicada nunca cambia sola.** Una mejora no sustituye el texto propio de la Empresa si ella no contesta. Un cambio obligatorio queda «Por revisar» y, si vence su fecha, en rojo.
+- **Documento impreso:** no dice que se apartó de un modelo ni que hubo una advertencia.
+- **Versión de plantilla** (1.10): además de la versión, se guarda qué numerales son propios y desde qué versión.
 
 ## 2. Pantallas: lenguaje y captura
 
