@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — CANAL DE DENUNCIAS Y PROTOCOLO
 
-**Especificación para programación v1.4** · 22/12/2026 (v1.3, 22/12/2026; v1.2, 21/12/2026; v1.1, 15/12/2026) · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
+**Especificación para programación v1.5** · 22/12/2026 (v1.4 y v1.3, 22/12/2026; v1.2, 21/12/2026; v1.1, 15/12/2026) · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 8, 15/12/2026). Esta especificación sale de ese modelo. El usuario aprobó la v1.1 y su publicación en main el 15/12/2026. La redactó el hilo 1 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.5 (22/12/2026, Nota de Cerebro; especificación de COMP-IN aprobada por el usuario).** El detalle de lo marcado «(v1.4)» está en `Procedimiento de investigación y resolución de faltas - Especificación para programación.md`: bandeja «Reportes internos» (3.3), apoyo (2.4), «Posible coincidencia» y vínculo con un folio (2.5), límite del informe (5.2) y reportes que esa pantalla desvía al canal como borrador (2.2 y 9.2). COMPLIANCE_IN_VINCULO se guarda en el folio y nunca se muestra a la Empresa. Los folios, sus estados y el protocolo no cambian.
 
 **Cambios de la v1.4 (22/12/2026, Nota de Cerebro; procedimiento de investigación y resolución de faltas, COMP-IN, aprobado por el usuario).** Van marcados «(v1.4)». La ruta ordinaria se rige por COMP-IN: informe COMP-II en lugar del paquete de hechos impreso, seguimiento a los 30 días, y avisos y solicitudes de apoyo de los reportes internos. Las empresas sin COMP-IN, incluidas las que solo tienen Axia NOMs, siguen como en la v1.3. El protocolo no cambia. Variables: PL-25.
 

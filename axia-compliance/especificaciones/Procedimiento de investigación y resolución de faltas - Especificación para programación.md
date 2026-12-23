@@ -1,0 +1,665 @@
+# AXIA COMPLIANCE — PROCEDIMIENTO DE INVESTIGACIÓN Y RESOLUCIÓN DE FALTAS
+
+**Especificación para programación v1.0** · 22/12/2026 (v0.1 del mismo día) · Hilo «Unificar procedimiento de investigación» de Axia Compliance
+
+**Estado.** El modelo maestro está aprobado en revisión final (COMP-IN, COMP-AE, COMP-II y COMP-RA v1.0, 22/12/2026; PR 137). El usuario aprobó esta especificación el 22/12/2026 («Apruebo y fusiona»), con los puntos propios EN1 a EN5 (sección 13), los textos del sistema (11.2) y la tabla de marcas (11.3), todos con la recomendación. Lo demás aplica decisiones ya tomadas (IN-1 a IN-4, carátula, regla común de cambios del cliente). La redactó el hilo y se integró en `especificaciones/` con autorización del Cerebro (PR 146).
+
+**Qué cubre y qué no.**
+- **Cubre** lo que es propio de Axia Compliance:
+  - la configuración, generación, publicación y acuse de COMP-IN;
+  - el reporte interno, su aviso a Recursos Humanos, al Comité y a la Unidad de Atención, y la solicitud de apoyo;
+  - la investigación antes del aviso de hechos: designación, declaración de no conflicto, pruebas, entrevistas (COMP-AE), informe (COMP-II) y archivo;
+  - la unión de un reporte interno con un folio del canal por los mismos hechos;
+  - el seguimiento a los 30 días y el informe anual a la Dirección (COMP-RA).
+- **No repite:**
+  - el expediente disciplinario, los formatos FD-1 a FD-7, sus plazos y la fecha límite: Axia RH (`axia-rh/especificaciones/rit.md` v2.3, 4 y 6);
+  - la integración del Comité, la asignación, la recusación, la votación y la revisión de faltas leves: especificación del Comité v1.3;
+  - los folios del canal, su investigación y el protocolo: especificación del canal v1.5.
+- **Precedencia.**
+  - Accesos, perfiles, firma, bitácora, conservación y notificaciones: manda Axia Plataforma.
+  - Formatos FD y fecha límite: manda Axia RH.
+  - Carátula: manda `modelos/Carátula de las políticas.md`. Cambios del cliente: manda la regla común.
+  - Reporte interno, investigación previa al FD-1, archivo, seguimiento y COMP-RA: manda esta.
+  - Si chocan, el programador no elige: reporta a AEXIS. Los choques conocidos están en la sección 15.
+
+**Fuente normativa** (verificada en el corte, II.1; [PV] = por verificar).
+- LFT: art. 423, fr. X (derecho a ser oído); art. 517, fr. I (un mes para disciplinar); art. 47 (aviso de rescisión); art. 784.
+- LGRA, art. 25; CNPP, arts. 421 y 422 (control y debida investigación en la persona moral). COMP-IN es buena práctica: ninguna de estas normas obliga a tener un documento con este nombre.
+- LFPDPPP, art. 9 y principios de minimización y confidencialidad. Reglamento no publicado [PV].
+- RIT de Axia RH: arts. 74, 76 a 86 y Anexo C.
+
+**Documentos de diseño.** Explican el porqué; en el detalle, **manda esta especificación**.
+
+| Documento | Dónde |
+|---|---|
+| Corte 4, versión final | `cortes/Corte - Procedimiento de investigación y resolución de faltas.md` |
+| COMP-IN, COMP-AE, COMP-II, COMP-RA | `modelos/` |
+
+---
+
+## 0. Convenciones
+
+- **Caso interno:** expediente disciplinario de Axia RH con `EXP_ORIGEN` ≠ Canal de denuncias. No es un folio del canal. **Folio:** siempre es del canal.
+- **R:** fecha en que se registró el reporte interno. **LN:** `EXP_FECHA_LIMITE_NOTIFICACION` (RIT 4.3).
+- **Los tres datos:** nombre de la persona señalada, posible falta y fechas (hechos, conocimiento, reporte y LN). Son lo único que reciben el Comité y la Unidad de Atención con el aviso.
+- **UA:** Unidad de Atención (AEXIS). En lo que ve la Empresa se escribe «Unidad de Atención».
+- **Días hábiles:** los de la Empresa (calendario común de Axia Plataforma). **Días naturales:** no se recorren, porque LN tampoco se recorre.
+- **Persona habilitada:** integrante del Comité que puede ser asignado (especificación del Comité, 5.1).
+- Las remisiones «COMP-IN x.y» son a los numerales de la v1.0. Los nombres de variables están pedidos (PL-25 y PL-30) y pueden cambiar al registrarse.
+
+---
+
+## 1. Arquitectura
+
+### 1.1 Activación
+
+| Condición | Qué se genera |
+|---|---|
+| LINEA_ESTADO de Axia Compliance = Activa, CANAL_DENUNCIAS_PLATAFORMA = Sí y RIT de Axia RH vigente | Todo este bloque |
+| Las dos primeras, pero con otro reglamento | Nada, hasta que Consultoría AEXIS revise el texto. Sigue vigente la publicación anterior de COMP-CI, si existe |
+| Cliente que solo tiene Axia NOMs, o sin canal en la plataforma | Nada. El canal sigue como en su v1.3 |
+
+- **COMP-CI v1.3 y COMP-IN se publican juntos**, con la misma fecha de vigencia. El sistema no permite publicar uno sin el otro (V1).
+- **Casos en curso al publicar:** siguen con las reglas anteriores. Los pasos de esta especificación aplican a reportes registrados desde COMPLIANCE_IN_FECHA.
+- Si el RIT cambia los plazos de los arts. 76 a 86 o la escala del Anexo C, COMP-IN pasa a «Requiere versión nueva» y avisa a Consultoría (RH-27 h). Mientras, rige el RIT (COMP-IN 1.2).
+
+### 1.2 Bloques
+
+1. **Implantación:** publicación, acuse y personas investigadoras (2.1).
+2. **Caso interno:** del reporte al informe o al archivo (2.2 a 2.8). Vive dentro del expediente de Axia RH.
+3. **Casos que toma la UA:** apoyo, conflicto y mismos hechos por dos vías (2.4 y 2.5).
+4. **Cierre:** información, seguimiento y causas (2.9 y 2.10).
+5. **Informe anual** (2.11).
+
+### 1.3 Dependencias
+
+| Necesita | De | Si no está |
+|---|---|---|
+| Expediente disciplinario y FD-1 a FD-7 | Axia RH, RIT v2.3 | No se programan los bloques 2 a 4 |
+| Aviso, investigación y COMP-II dentro del expediente | Axia RH (RH-27) | COMP-II se genera aparte y RH lo adjunta |
+| Accesos de la UA y de la persona investigadora al caso interno | Axia Plataforma (PL-25 d) | La UA no ve casos internos; el apoyo se da sin acceso, por los medios que acuerden |
+| Curso para personas investigadoras internas | Axia CYA (CYA-13) | RH carga la constancia; sin ella no hay designación (V7) |
+| Firma con varios firmantes | Axia Plataforma, firma electrónica | COMP-RA se firma en papel y se carga |
+
+---
+
+## 2. Procesos
+
+### 2.1 Implantación (por empresa)
+
+| Paso | Qué hace | Quién | Evidencia |
+|---|---|---|---|
+| 1 | Revisa COMPLIANCE_DIAS_PAQUETE y la fecha de vigencia | Administrador de la Empresa o Consultoría | Variables con fecha y usuario |
+| 2 | Registra a las personas que pueden investigar, con su constancia de capacitación. Puede quedar vacío: TXT-IN-SININVESTIGADORES | RH | COMPLIANCE_IN_INVESTIGADORES |
+| 3 | «Revisada» y publicación junto con COMP-CI | Administrador de la Empresa | COMPLIANCE_IN_VERSION, _FECHA |
+| 4 | Registro de lectura de las personas trabajadoras activas; al ingreso, de las nuevas | Sistema | Acuse por persona y versión |
+| 5 | Revisión anual | Consultoría con el Administrador | COMPLIANCE_IN_REVISION_FECHA |
+
+### 2.2 Reporte interno (COMP-IN 5.1 y 5.3)
+
+Quién lo registra: jefaturas y RH, desde «Reportar una posible falta». Otra persona trabajadora lo cuenta a su jefatura o a RH, o usa el canal. Si el reporte llega por escrito, RH lo registra ese día y carga el escrito.
+
+**Las preguntas van en este orden, porque las tres primeras deciden si el reporte sigue aquí:**
+
+| # | Pregunta | Si la respuesta es… |
+|---|---|---|
+| 1 | ¿Se trata de violencia, acoso, hostigamiento sexual o discriminación? (Sí · No · No sé) | Sí o No sé: TXT-IN-PROTOCOLO y pasa al formulario del canal. Aquí no se guarda nada |
+| 2 | ¿Quién es la persona señalada? (persona con alta · externa · no se sabe) | Es de RH, de la Dirección o del Comité, o es enlace: TXT-IN-CANAL y pasa al canal (5.1). Aquí no se guarda nada |
+| 3 | ¿Cómo lo supiste? (Lo vi · Por registros o documentos · Me lo contaron) | Me lo contaron: TXT-IN-MECONTARON, que ofrece el canal y permite continuar. Con el RIT v2.3 depositado, el registro en el canal basta para cumplir el art. 81.1; con uno anterior, la jefatura registra los dos y opera 2.5 |
+| 4 | Posible falta, elegida del catálogo de conductas, o «No sé cuál» | Fija EXP_CONDUCTAS_CATALOGO y el nivel provisional |
+| 5 | ¿Están claros los hechos? (Sí · No) | Leve y Sí: FD-4, sin este procedimiento (COMP-IN 2.1; EN1). Si por reincidencia amerita suspensión, sigue aquí |
+| 6 | Qué pasó, cuándo y dónde; fecha en que lo supo la jefatura o alguien con mando | EXP_HECHOS, EXP_FECHA_HECHOS, EXP_FECHA_CONOCIMIENTO_JEFATURA |
+| 7 | Pruebas, y si alguna puede perderse | EXP_EVIDENCIA_LISTA; con Sí, tarea de conservación el mismo día (2.6) |
+| 8 | ¿Hay riesgo para alguien? | Sí: aviso inmediato a RH; propone un FD-6 |
+
+Al guardar, el sistema, sin que nadie más intervenga:
+1. abre el expediente, con LN calculada y `EXP_FECHA_AVISO_COMITE` = hoy;
+2. avisa a RH;
+3. entrega los tres datos al Comité (titulares habilitados) y a la UA, y registra COMPLIANCE_IN_AVISO;
+4. muestra a RH la pregunta TXT-IN-APOYO (COMPLIANCE_IN_APOYO).
+
+El reporte interno **no** crea un folio ni recibe acuse del canal. El nombre de quien contó los hechos no se escribe si no quiere: TXT-IN-MECONTARON lo advierte.
+
+### 2.3 Valoración inicial (COMP-IN 5.5)
+
+A más tardar el día hábil siguiente a R, RH confirma en una sola pantalla: ruta, LN, riesgo, pruebas por conservar, medida provisional y si el caso se resuelve con documentos o hay que entrevistar (COMPLIANCE_IN_TIPO). Con esa respuesta se calcula el límite del informe (5.2).
+
+Rutas posibles: Este procedimiento · Falta leve (FD-4) · Pasa al canal · Persona externa (2.8) · Daño o pérdida (FD-5 primero, RIT 4.1; si no lo reconoce, sigue aquí).
+
+Los expedientes que propone otra política (alcohol y drogas, vehículos, viáticos, vestimenta) entran a este paso con sus constancias ya cargadas y COMPLIANCE_IN_TIPO = Con documentos.
+
+### 2.4 Apoyo de la Unidad de Atención (COMP-IN 5.2; IN-2)
+
+| COMPLIANCE_IN_APOYO | Qué pasa | Acceso de la UA |
+|---|---|---|
+| No (por omisión) | La UA solo ve los tres datos en «Reportes internos» | Ninguno al expediente |
+| Orientación | Tarea a la UA: comunicarse a más tardar el día hábil siguiente. Registra fecha y tema, sin transcribir la conversación | Lectura, hasta que cualquiera de las dos partes cierra el apoyo |
+| Que investigue la Unidad de Atención | La UA acepta y asigna a una persona investigadora de su equipo | Lectura y captura de la investigación, hasta el cierre |
+
+- RH puede cambiar la respuesta cuando quiera. El sistema la sugiere si no hay persona investigadora (V7) o si el margen es corto (5.2).
+- La UA puede pulsar «Ofrecer apoyo». RH recibe TXT-IN-OFRECER y decide. Mientras no acepte, la UA no ve el expediente.
+- Nada de esto detiene la investigación ni mueve LN. El tablero no presenta a la UA como responsable del plazo.
+- Si la UA no se comunica a tiempo, escala a Administración AEXIS.
+
+### 2.5 Casos a cargo de la Unidad de Atención (COMP-IN 5.3)
+
+1. **Mismos hechos por dos vías.** Al recibir los tres datos, el sistema busca folios abiertos con la misma persona señalada en COMPLIANCE_FOLIO_PARTES, y al revés cuando entra un folio. Si encuentra alguno, muestra «Posible coincidencia» **solo a la UA**, que decide si los vincula (COMPLIANCE_IN_VINCULO).
+2. **Al vincular:**
+   - la UA se asigna el caso. RH ve «A cargo de la Unidad de Atención» y TXT-IN-ACARGO, los mismos textos que cuando RH lo pidió o hay un conflicto;
+   - RH y la persona investigadora interna dejan de capturar y no entrevistan a nadie más. Lo que ya reunieron pasa a la UA;
+   - se conserva la LN más próxima. Si la del folio es anterior, la UA la fija en COMPLIANCE_IN_LIMITE_AJUSTE y RH ve «Fecha fijada por la Unidad de Atención», sin causa;
+   - **no se abre otro expediente.** El COMP-II llega al que ya existe y `EXP_ORIGEN` sigue en Interno;
+   - ningún documento del expediente cita el folio, su fecha ni que hubo una denuncia. En el COMP-II, «Recepción» es la fecha del reporte interno.
+3. **Si el folio es de la ruta del protocolo,** los hechos siguen solo ahí. El expediente interno termina como «Pasó a otra ruta» o continúa con los hechos distintos (COMP-IN 2.2).
+4. **Conflicto posterior.** Si RH declara un conflicto, la UA toma el caso con el mismo texto.
+
+### 2.6 Investigación (COMP-IN 6 y 7)
+
+1. **Designar.** RH elige de una lista ya filtrada (5.3), a más tardar el día hábil siguiente a R.
+2. **Declarar.** Antes de ver el expediente, la persona acepta TXT-IN-NOCONFLICTO. Si tiene causa, RH designa a otra ese día. La causa va solo a la bitácora.
+3. **Plan.** Lista de hechos por aclarar, prueba prevista y a quién entrevistar. Es interno; no se imprime.
+4. **Conservar pruebas.** Cada una registra qué es, quién la entregó, cuándo, dónde está el original y si puede mostrarse a la persona señalada. Los archivos guardan su huella. Para equipos, correo o sistemas, el sistema pide la orden de COMP-TI y no ofrece otra vía.
+5. **Entrevistar.** Una COMP-AE por persona y entrevista (2.7).
+6. **Hechos nuevos.** Botón «Aparecieron otros hechos»: abre otro reporte (2.2), con sus tres primeras preguntas. Los del protocolo pasan al canal ese día.
+7. **Posible delito.** Casilla que avisa a la Dirección, por la Empresa. No cambia plazos ni textos que vea la persona señalada.
+
+### 2.7 Entrevistas (COMP-AE)
+
+- Se captura en pantalla durante o después de la entrevista, se imprime, la persona la lee y corrige, y firma a mano (EN2). Se carga el escaneo; el original se conserva.
+- La plataforma no graba ni pide audio o video.
+- El carácter «Persona señalada» exige explicar por qué es indispensable antes de la audiencia (COMP-IN 7.3) e imprime su bloque. No sustituye la audiencia.
+- En los casos de la UA, las actas quedan en su lado. A RH llega, con el COMP-II, solo lo que puede mostrarse. Un acta con carácter «Quien reportó» de una denuncia del canal no sale sin consentimiento.
+- Sirve para testigos del protocolo dentro del folio, nunca para la persona afectada (V11).
+
+### 2.8 Informe, archivo y paso a la audiencia (COMP-IN 8)
+
+**COMP-II.** La persona investigadora captura cada hecho con sus pruebas y su resultado. El formulario no tiene campo para la medida ni para quién denunció. Al firmar, avisa a RH y termina su acceso, salvo ampliación, aclaración (9.8) o prueba nueva.
+
+| Conclusión | Qué hace el sistema |
+|---|---|
+| **Hay elementos para citar a audiencia** | Precarga el FD-1 (9.1). Tarea a RH con límite de dos días naturales |
+| **Falta leve** | Pasa a FD-4, con los hechos precargados |
+| **No hay elementos** y la posible falta es leve | Se archiva |
+| **No hay elementos** y la posible falta es grave o muy grave, en un caso interno | RH asigna al menos dos personas habilitadas; declaran no conflicto y ven el COMP-II con TXT-IN-ARCHIVAR. Tienen tres días naturales para pedir, una sola vez, que se amplíe (EN5). Sin petición, se archiva solo al terminar el tercer día |
+| Igual, en un folio del canal | Archiva la UA. No pasa por el Comité |
+
+- La posible falta se toma del nivel más alto entre el reporte y el informe. Así, bajar el nivel en el informe no evita que el Comité lo vea.
+- **Ampliación:** la persona investigadora recupera el acceso y entrega un COMP-II complementario. LN no se mueve; el límite es el de 5.2 calculado ese día. Después, el archivo ya no vuelve al Comité.
+- **Archivado:** sale del expediente laboral, no cuenta como antecedente y no aparece en el historial de la persona. Queda en «Casos archivados», solo para RH.
+- **Persona externa:** COMP-II sin conducta ni audiencia. RH registra la medida que tomó la Empresa (acceso restringido, aviso a su empleador o contrato) y cierra.
+- **Fin de la relación de trabajo:** el sistema detiene FD-1 a FD-3 y pregunta si la investigación sigue y con cuál de los motivos de COMP-IN 7.8. Sin motivo, se archiva.
+
+Desde el FD-1 hasta el FD-3 rigen el RIT y la especificación del Comité. Esta especificación solo muestra esos pasos en la lista (3.2).
+
+### 2.9 Información y seguimiento (COMP-IN 13)
+
+1. **Al cierre,** quien reportó recibe TXT-IN-CIERRE. No hay campo libre. Si se entrevistó a la persona señalada y el caso se archivó, recibe TXT-IN-ARCHIVO.
+2. **A los 30 días naturales del cierre,** tarea a RH; a la UA en los folios y en los casos que ella tomó. Registra si la medida se cumplió y pregunta por represalias, por separado, a quien reportó, a quien declaró y a la persona señalada. Resultado: Sin novedad · Medida pendiente · Reporta represalia · Sin contacto.
+3. **Reporta represalia:** pasa al canal ese día, con prioridad. RH no conserva el relato.
+
+### 2.10 Causa y corrección (COMP-IN 14.1 y 14.2)
+
+- Al firmar el FD-3, el FD-7 o el archivo que vio, el Comité elige COMPLIANCE_IN_CAUSA y puede escribir qué corregir. Parte de lo que anotó la persona investigadora y puede cambiarlo. Es obligatoria para cerrar, pero no para notificar.
+- **«Puede repetirse»:** RH recibe la tarea de proponer la corrección a la Dirección y al área como mejora general. El aviso no cita el expediente, y el sistema muestra TXT-IN-MEJORA.
+
+### 2.11 Informe anual a la Dirección (COMP-RA)
+
+| Paso | Cuándo | Quién |
+|---|---|---|
+| 1. El sistema prepara el borrador: causas del año anterior, correcciones acordadas y su estado | Primer día hábil de febrero | Sistema |
+| 2. La UA puede agregar recomendaciones generales, sin decir si hubo casos | Hasta el día 15 | UA |
+| 3. El Comité completa propuestas, revisa TXT-IN-ANONIMO y firma | A más tardar el último día hábil de febrero | Al menos dos personas habilitadas |
+| 4. La Dirección contesta cada propuesta: Sí, con responsable y fecha; No, con su razón | 15 días hábiles desde la entrega | Representante legal o quien designe |
+| 5. Las propuestas adoptadas quedan con su seguimiento y entran al informe siguiente | Hasta cumplirse | Responsable de cada una |
+
+- **Periodo:** año calendario. El primero va desde COMPLIANCE_IN_FECHA hasta el 31 de diciembre.
+- **Sin casos o con menos de cinco,** el informe también se emite, solo con recomendaciones generales.
+- **Propuesta que se refiere a la Dirección:** se separa en un ejemplar que llega a COMPLIANCE_ORGANO_CONTACTO por enlace de un solo uso. La Dirección no ve que existe.
+
+---
+
+## 3. Pantallas
+
+### 3.1 «Reportar una posible falta» (jefaturas y RH)
+El formulario de 2.2, una pregunta a la vez. Al terminar, la jefatura ve «Reporte recibido» con la fecha, y nada más del caso, salvo que se le pida una prueba.
+
+### 3.2 Expediente: pestañas «Investigación» y «Ruta del caso» (RH y persona investigadora)
+- **Ruta del caso:** el Anexo 1 de COMP-IN como lista, con responsable, fecha límite, constancia y estado de cada paso. Los pasos que no aplican no se muestran.
+- **Investigación:** designación y declaración, plan, pruebas, entrevistas e informe.
+- **LN siempre visible,** con los días que faltan y, con margen corto, el calendario propuesto (5.2).
+- La persona investigadora no ve antecedentes disciplinarios: no los necesita y pueden influir en su informe.
+
+### 3.3 «Reportes internos» (UA)
+Lista por empresa: los tres datos, R, LN, apoyo pedido y «Posible coincidencia». Acciones: Ofrecer apoyo · Aceptar el caso · Vincular con un folio. No se mezcla con el tablero «Folios».
+
+### 3.4 «Comité»: avisos y archivos por revisar (integrantes)
+Los tres datos de cada aviso, sin abrir el expediente hasta ser asignado. Archivos por revisar, con los días que quedan. Causas por capturar. COMP-RA.
+
+### 3.5 «Seguimientos y mejoras» (RH)
+Seguimientos a 30 días, correcciones inmediatas y propuestas adoptadas.
+
+### 3.6 «Causas y mejoras» (Dirección)
+Solo COMP-RA y las propuestas por contestar. No enlaza a ningún expediente.
+
+### 3.7 Portal de la Persona Trabajadora
+COMP-IN y su registro de lectura; la citación a entrevista (lugar, fecha y hora; el motivo se le explica en persona) y, desde el FD-1, lo que ya prevé Axia RH. La persona señalada no ve que hay una investigación antes del FD-1 o de su citación.
+
+---
+
+## 4. Estados (COMPLIANCE_IN_ESTADO)
+
+| Estado | Entra cuando | Sale a | Color |
+|---|---|---|---|
+| Por valorar | Se guarda el reporte | Por designar; Falta leve; Pasó a otra ruta | Ámbar |
+| Por designar | Valoración hecha | En investigación | Ámbar; rojo si vence |
+| En investigación | Declaración aceptada | Con informe; Por archivar; Archivado; Falta leve; Pasó a otra ruta | Azul; rojo si vence el informe |
+| Por archivar | Informe sin elementos, falta grave o muy grave | En ampliación; Archivado | Ámbar |
+| En ampliación | El Comité lo pide | Con informe; Archivado; Falta leve | Azul |
+| Con informe | COMP-II con elementos | En audiencia y resolución | Ámbar |
+| En audiencia y resolución | FD-1 entregado | Concluido (con el FD-3 notificado o LN vencida) | Azul |
+| Falta leve | Conclusión o valoración | Concluido (con el FD-4) | Azul |
+| Pasó a otra ruta | Los hechos van al canal o al protocolo | — | Gris |
+| Archivado | 2.8 | Seguimiento | Gris |
+| Concluido | Resolución notificada y causa registrada | Seguimiento | Verde |
+| Seguimiento | 30 días naturales | Cerrado | Azul; ámbar si vence |
+| Cerrado | Resultado registrado | — | Gris |
+
+- **«A cargo de la Unidad de Atención»** es una marca, no un estado: se suma a cualquiera.
+- El folio del canal conserva sus propios estados.
+- **COMP-IN:** Borrador · Revisada · Publicada · Requiere versión nueva · Sustituida. **COMP-RA:** Borrador · Por firmar · Entregado · Contestado; ámbar o rojo si vence.
+
+---
+
+## 5. Reglas de cálculo
+
+### 5.1 Quién lleva el caso
+Va al canal si la persona señalada cumple alguna de estas condiciones: perfil de RH en la plataforma; REP_NOMBRE, Administrador de la Empresa o puesto marcado como Dirección; fila activa de COMITE_INTEGRANTES; DENUNCIAS_ENLACE o DENUNCIAS_ENLACE_SUPLENTE. En lo demás, RH.
+
+Si una persona adquiere esa condición con el caso abierto, RH recibe la propuesta de pasar la investigación a la UA.
+
+### 5.2 Límite del informe (COMPLIANCE_IN_LIMITE_INFORME)
+
+| Caso | Límite |
+|---|---|
+| Con documentos | R + COMPLIANCE_DIAS_PAQUETE días hábiles, sin pasar de LN − 15 días naturales |
+| Con entrevistas u otras pruebas | LN − 15 días naturales |
+| **Margen corto:** LN − 15 es igual o anterior a R (EN3) | Lo que ocurra primero entre R + 2 días hábiles y LN − 4 días naturales. Si LN − 4 ya pasó, el mismo día |
+| LN ya venció al registrar | No hay medida. TXT-IN-VENCIDO. La investigación sigue solo para corregir la causa o por otra responsabilidad |
+
+En los folios del canal, R es la fecha de recepción. Con margen corto, el sistema propone un calendario completo que cabe antes de LN: informe, FD-1 el mismo día, audiencia desde el día siguiente y FD-3 a más tardar en LN.
+
+### 5.3 Quién puede investigar
+De COMPLIANCE_IN_INVESTIGADORES, excluye: sin capacitación vigente; la persona señalada, la afectada y `EXP_REPORTA`; testigos y quienes entregaron pruebas de este caso, salvo que las entregaran por su puesto; su línea de jefatura hacia arriba y quien dependa de ella; integrantes del Comité. Lo que el sistema no conoce (parentesco, amistad, interés) queda en la declaración.
+
+### 5.4 Ampliación
+Tres días naturales desde que la primera persona asignada pudo ver el COMP-II. Si para entonces quedan menos de cuatro días para LN, el sistema muestra que la ampliación puede impedir la medida; no la bloquea.
+
+### 5.5 COMP-RA
+- **COMPLIANCE_RA_CASOS:** casos del año en que el Comité firmó FD-3, FD-7 o vio el archivo. No cuentan los del protocolo ni los folios que archivó la UA.
+- **Frecuencia:** número de casos con esa causa. Un caso puede tener varias. De 1 a 4 se imprime «menos de cinco»; las de cero no se listan.
+- **Con menos de cinco casos** no hay cifras ni causas, tampoco en pantalla ni en exportaciones.
+- El total de casos no se imprime ni se muestra a la Dirección: con él se podrían deducir las cifras ocultas.
+- **Entrega y respuesta:** último día hábil de febrero; entrega + 15 días hábiles.
+
+### 5.6 Ejemplos de control
+Días hábiles de lunes a viernes; inhábiles, 01/01, 01/02 y 15/03/2027. COMPLIANCE_DIAS_PAQUETE = 3.
+
+| Conocimiento | R | LN | Informe con documentos | Informe con entrevistas |
+|---|---|---|---|---|
+| Jueves 07/01/2027 | 07/01 | Sábado 06/02 | Martes 12/01 | Viernes 22/01 |
+| Lunes 28/12/2026 | 07/01 | Miércoles 27/01 | Martes 12/01 | Martes 12/01 |
+| Martes 15/12/2026 | 07/01 | Jueves 14/01 | Margen corto: domingo 10/01 | Domingo 10/01 |
+| Jueves 10/12/2026 | 07/01 | Sábado 09/01 | Margen corto: el mismo 07/01 | 07/01 |
+| Sábado 05/12/2026 | 07/01 | Lunes 04/01, vencida | TXT-IN-VENCIDO | — |
+| Domingo 31/01/2027 | 02/02 | Domingo 28/02 | Viernes 05/02 | Sábado 13/02 |
+
+Cierre el 03/02/2027 → seguimiento el viernes 05/03/2027. Informe anual de 2027 entregado el lunes 15/02 → respuesta a más tardar el lunes 08/03/2027.
+
+### 5.7 Conservación (TABLA_CONSERVACION)
+
+| Documento | Plazo | Inicio |
+|---|---|---|
+| COMP-IN y acuses | ANIOS_CONSERVACION_DISCIPLINARIOS años | Sustitución de la versión |
+| COMP-AE, COMP-II y pruebas de un caso resuelto | Los del expediente disciplinario | Fin de la relación |
+| Caso archivado completo | COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS años | Cierre |
+| Los tres datos en la bandeja de la UA, sin apoyo ni vínculo | Se eliminan al cerrar el caso; queda la constancia del aviso con fecha y hora | — |
+| COMP-RA y respuestas | COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS años, como COMP-IA | Fecha del informe |
+
+Lo ligado a un procedimiento o juicio se retiene hasta que concluya (CONS_RETENCION). Los originales en papel siguen los mismos plazos.
+
+---
+
+## 6. Validaciones
+
+| # | Regla | Efecto |
+|---|---|---|
+| V1 | Publicar COMP-IN sin COMP-CI v1.3 o posterior, o al revés; sin «Revisada» o sin fecha de vigencia | Bloqueo |
+| V2 | RIT de Axia RH no vigente | Bloqueo de la publicación |
+| V3 | Pregunta 1 en Sí o No sé, o persona señalada de 5.1 | No se guarda el reporte interno; pasa al canal |
+| V4 | EXP_FECHA_CONOCIMIENTO_JEFATURA vacía o posterior a hoy | Bloqueo (RIT 4.3) |
+| V5 | LN vencida al registrar | TXT-IN-VENCIDO; el FD-3 solo admite «Sin responsabilidad» (RIT 4.3) |
+| V6 | Persona excluida por 5.3 | No aparece en la lista |
+| V7 | Ninguna persona disponible | Propone «Que investigue la Unidad de Atención» con TXT-IN-SININVESTIGADORES |
+| V8 | Sin declaración de no conflicto | Sin acceso al expediente |
+| V9 | Consulta de equipos, correo o sistemas sin la orden de COMP-TI | No se ofrece cargar ese tipo de prueba |
+| V10 | Constancia médica o de alcohol y drogas distinta del dictamen de aptitud o del resultado confirmado | Bloqueo; se pide la constancia correcta |
+| V11 | COMP-AE a la persona afectada en la ruta del protocolo | No se ofrece |
+| V12 | COMP-AE sin firma ni constancia de negativa con dos testigos | No puede citarse en el COMP-II |
+| V13 | Hecho «Con respaldo» sin prueba ligada, o con pruebas que no pueden mostrarse | Bloqueo: pasa a «En parte» o «Sin respaldo» |
+| V14 | COMP-II de un folio, o de un caso vinculado, cuyo texto contiene el nombre de quien denunció o las palabras «denuncia», «denunció» o «folio» | Alerta a la UA y confirmación antes de entregar |
+| V15 | Texto del COMP-II con «es responsable», «culpable» o una medida del Anexo 2 | Alerta; pide revisar |
+| V16 | FD-1 sin COMP-II firmado, o sin persona investigadora designada (EN4) | No bloquea: RH escribe el motivo y continúa |
+| V17 | Segunda ampliación | No se ofrece |
+| V18 | FD-1 con el caso a cargo de la UA y sin su informe | Bloqueo para RH |
+| V19 | Quien investigó, asignado al Comité en ese caso, o al revés | Bloqueo (V-CI-6 de la especificación del Comité) |
+| V20 | COMP-RA con nombres del padrón de personal, puestos, áreas o fechas completas | Alerta que marca el texto; se confirma o corrige antes de firmar |
+| V21 | COMP-RA: propuesta «No» sin razón, o «Sí» sin responsable y fecha | Bloqueo de la respuesta |
+| V22 | Consultar causas o cifras por área, puesto o centro | No existe el filtro |
+
+---
+
+## 7. Plazos y avisos
+
+Los avisos por correo o mensaje solo dicen que hay un pendiente en la plataforma (notificaciones, 5.1). Los tres datos se ven dentro de la plataforma, nunca en el correo.
+
+| Evento | Aviso a | Cuándo |
+|---|---|---|
+| Reporte interno | RH, Comité y UA | En el momento |
+| Riesgo para alguien, o prueba que puede perderse | RH | En el momento |
+| Valoración y designación por vencer | RH; Administrador al vencer | El día hábil siguiente a R, a las 12:00; al vencer |
+| Apoyo pedido | UA; Administración AEXIS al vencer | En el momento; al cierre del día hábil siguiente |
+| Oferta de apoyo; caso aceptado | RH | En el momento |
+| Informe por vencer y vencido | Persona investigadora y RH | 3 días y 1 día antes (el hábil anterior, si cae en inhábil); el día del límite |
+| Margen corto | RH, con sugerencia de pedir apoyo | Al registrar |
+| Archivo por revisar | Integrantes asignados y RH | En el momento y un día antes de vencer |
+| FD-1 por entregar | RH | Al recibir el informe y al día siguiente |
+| LN | Los de RIT 4.3 (10, 5 y 2 días) | También a la UA, solo si lleva el caso |
+| Causa sin registrar | Integrantes que resolvieron | A los 3 días de notificado el FD-3 |
+| Seguimiento | RH o UA | El día 30, y a los 5 días hábiles si sigue pendiente |
+| COMP-RA | Comité; Dirección | 1 de febrero, 15 de febrero y último día hábil; al entregarse, a los 10 días hábiles y al vencer |
+| Capacitación de persona investigadora | Esa persona y RH | 30 días antes de vencer |
+| Registro de lectura pendiente | Persona | A los 5 y 10 días naturales; después, semanal |
+
+---
+
+## 8. Tablero de cumplimiento y plan anual
+
+**Categoría:** «Investigación y resolución de faltas».
+
+| ID | Obligación | Fuente | Cumple con | Regularizable (plan anual) | Referencia |
+|---|---|---|---|---|---|
+| CMP-IN-01 | Procedimiento publicado junto con COMP-CI | RIT, art. 79 | COMP-IN Publicada | Sí | 1 mes |
+| CMP-IN-02 | Procedimiento dado a conocer | COMP-IN 15.2 | 100 % de registros de lectura de la versión vigente; ámbar desde 90 % | Sí | 1 mes |
+| CMP-IN-03 | Quién puede investigar | COMP-IN 6.2 [REC] | Al menos una persona con capacitación vigente. Sin ninguna, ámbar: «Investiga la Unidad de Atención a petición de RH» | Sí | 2 meses |
+| CMP-IN-04 | Informe anual entregado y contestado | COMP-IN 14.3 [REC] | COMP-RA Contestado en plazo | No (operativa) | — |
+| CMP-IN-05 | Revisión anual | COMP-IN 15.2 [REC] | COMPLIANCE_IN_REVISION_FECHA en los últimos 12 meses | Sí | 1 mes |
+
+**Los casos no entran** al tablero ni al plan anual, ni como conteo: en un centro pequeño, un número basta para identificar a alguien. Los pendientes de cada caso se ven solo en la bandeja de quien lo lleva.
+
+---
+
+## 9. Integraciones
+
+### 9.1 Axia RH (RH-27)
+
+**Precarga del FD-1 desde COMP-II**
+
+| COMP-II | Expediente |
+|---|---|
+| Hechos «Con respaldo» y «En parte» | EXP_HECHOS, EXP_FECHA_HECHOS, EXP_LUGAR_HECHOS |
+| Pruebas que pueden mostrarse | EXP_EVIDENCIA_LISTA |
+| Conducta | EXP_CONDUCTAS_CATALOGO, y de ahí EXP_NIVEL |
+| Hechos «Sin respaldo», pendientes, causa y conclusión | No pasan al FD-1 |
+
+- RH puede ajustar la redacción del FD-1, pero no agregar un hecho que no esté en el informe sin una ampliación o un expediente nuevo.
+- Los folios del canal sin caso interno siguen como hoy: el enlace recibe el COMP-II y RH abre el expediente con `EXP_ORIGEN` = Canal de denuncias (RIT 4.1).
+- Axia RH devuelve el estado, la fecha del FD-3 y la baja de la persona.
+- **Lo que le contaron a una jefatura (C17):** el RIT v2.3 (22/12/2026) ya dice que reportarlo por el canal cumple. Si además lo reporta aquí, opera 2.5. El ajuste de COMP-PA 5.3 lo hace la especificación de puertas abiertas.
+- **Registro de políticas:** COMP-IN con registro de lectura. No cuenta para la alerta del transitorio quinto (RH-27 f).
+
+### 9.2 Comité y canal
+- **Del Comité** se leen las personas habilitadas, las exclusiones y la asignación. Se le entregan los avisos, los archivos por revisar y la persona investigadora de cada caso (V19).
+- **Del canal** se leen las partes del folio, solo para «Posible coincidencia». Se le entregan los reportes desviados por V3, con lo ya capturado como borrador, y las represalias.
+- **COMP-AN:** si la conducta es de corrupción, COMP-II muestra la casilla «posible responsabilidad de la persona moral» y avisa a la Dirección o, si está involucrada, a COMPLIANCE_ORGANO_CONTACTO.
+
+### 9.3 Axia CYA (CYA-13)
+Lee POLCAP_VIGENCIA_ESTADO del curso de personas investigadoras: Vigente o Por vencer habilitan; Vencida o sin registro excluyen. Sin Axia CYA, RH carga la constancia. Recibe COMPLIANCE_IN_APARTADOS_CAMBIADOS para saber si repite un curso.
+
+### 9.4 Axia NOMs
+Ninguna.
+
+---
+
+## 10. Privacidad y accesos
+
+| Quién | Ve | No ve |
+|---|---|---|
+| Quien reporta | La constancia de su reporte y TXT-IN-CIERRE | El expediente y la medida |
+| Persona señalada | Su citación; desde el FD-1, hechos y pruebas (RIT, art. 86) | Antes de eso, que hay una investigación. Nunca, quién denunció por el canal |
+| Persona investigadora | Solo su caso, desde su declaración hasta que entrega el informe | Antecedentes disciplinarios y otros casos |
+| RH | Los casos internos y los archivados | Que un caso está vinculado a un folio; los casos de 5.1 |
+| Comité | Los tres datos; el expediente de los casos asignados | Lo demás |
+| UA | Los tres datos; el expediente solo cuando apoya o investiga | Los demás expedientes |
+| Dirección y Administrador de la Empresa | COMP-RA y el tablero | Expedientes, avisos y causas por caso |
+| Consultoría AEXIS | Configuración, documentos y tablero | Los casos, salvo soporte con bitácora |
+
+- Cada consulta queda en la bitácora. Los intentos de RH de abrir un caso a cargo de la UA muestran el mismo texto, exista o no un folio.
+- **La marca de vínculo** no aparece en exportaciones, bitácoras de la Empresa, el paquete pericial ni el expediente de inspección.
+- **Encargo de datos:** el envío de los tres datos a la UA es una remisión a la persona encargada y debe estar en el contrato de servicios (PL-25 k). El aviso de privacidad debe cubrir a testigos (RH-27 i).
+- **Defensa en juicio:** el expediente completo se entrega como prevén el RIT y usuarios, 7.2 (8). En un caso vinculado, la UA revisa antes la entrega.
+
+---
+
+## 11. Documentos
+
+### 11.1 Catálogo
+
+| Código | Documento | Firma o acuse | Folio | Carátula |
+|---|---|---|---|---|
+| COMP-IN | Procedimiento de investigación y resolución de faltas | Registro de lectura por persona y versión | No; versión | **Sí**, con «Revisó» |
+| COMP-AE | Acta de entrevista | A mano: persona entrevistada y quien entrevistó; con negativa, dos testigos (EN2) | COMP-AE-AAAA-NNNN | No |
+| COMP-II | Informe de investigación | Quien investigó, con firma electrónica (EN2) | COMP-II-AAAA-NNNN; el complementario agrega «-A» | No |
+| COMP-RA | Informe anual de causas y mejoras | Dos integrantes del Comité y la Dirección; en papel mientras no haya firma con varios firmantes | COMP-RA-AAAA | No |
+
+- **Carátula:** sin variantes; datos en el modelo. DOC_MEMBRETE = Ninguno.
+- **Folios sin pistas:** el consecutivo de COMP-AE y COMP-II lo ven solo quienes ven el caso. COMP-II de un caso vinculado imprime el número del expediente, nunca el folio del canal.
+- **COMP-RA** se imprime en una de sus dos versiones del punto 1.
+
+### 11.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 22/12/2026)
+
+| Clave | Texto |
+|---|---|
+| TXT-IN-PROTOCOLO | «Esto se atiende por el canal de denuncias, para proteger a la persona afectada. Te llevamos ahí. No hagas preguntas ni avises a la persona señalada.» |
+| TXT-IN-CANAL | «Por el puesto de la persona señalada, este reporte lo atiende la Unidad de Atención. Te llevamos al canal; lo que escribiste no se guardó aquí.» |
+| TXT-IN-MECONTARON | «Si alguien te lo contó, puede registrarlo en el canal, incluso sin dar su nombre, o puedes ayudarle a hacerlo. Si sigues aquí, no escribas quién te lo contó sin su permiso.» |
+| TXT-IN-RECIBIDO | «Recibimos tu reporte el {{fecha y hora}}. Recursos Humanos sigue desde aquí. No interrogues a nadie, conserva las pruebas y no comentes el caso.» |
+| TXT-IN-APOYO | «¿Necesitas apoyo de la Unidad de Atención? Puede orientarte o hacer la investigación. Se comunica a más tardar el siguiente día hábil. El plazo del caso sigue corriendo.» |
+| TXT-IN-OFRECER | «La Unidad de Atención puede apoyarte en este caso. Si aceptas, podrá ver el expediente.» |
+| TXT-IN-ACARGO | «Este caso está a cargo de la Unidad de Atención. No entrevistes a nadie más. Recibirás su informe.» |
+| TXT-IN-SININVESTIGADORES | «Hoy nadie en tu Empresa puede investigar este caso: falta capacitación o hay una relación con las personas involucradas. Pide a la Unidad de Atención que lo investigue.» (en la implantación: «Aún no registras a quién puede investigar. Mientras tanto, lo hará la Unidad de Atención cuando se lo pidas.») |
+| TXT-IN-NOCONFLICTO | «Declaro que no estoy en ninguno de los casos del numeral 6.3 del procedimiento de investigación y resolución de faltas, que me apartaré si advierto alguno y que guardaré reserva.» Opciones: «Acepto» · «Tengo un conflicto» |
+| TXT-IN-MARGEN | «Quedan {{n}} días para notificar una medida. Este es el calendario que todavía cabe: {{fechas}}. Considera pedir apoyo hoy.» |
+| TXT-IN-VENCIDO | «El plazo para imponer una medida venció el {{LN}}. Puedes continuar para aclarar lo ocurrido y corregir la causa, pero no para sancionar.» |
+| TXT-IN-SININFORME | «Vas a entregar el aviso de hechos sin informe de investigación. Es posible, pero debilita el expediente. Escribe por qué.» |
+| TXT-IN-ARCHIVAR | «El informe propone archivar este caso. Si crees que falta aclarar algo, pide que se amplíe antes del {{fecha}}. Solo puede pedirse una vez. Si nadie lo pide, se archiva.» |
+| TXT-IN-CIERRE | «Terminamos de revisar lo que reportaste. {{Los hechos se acreditaron y se tomaron medidas · Los hechos se acreditaron en parte y se tomaron medidas · No hubo elementos suficientes para acreditarlos}}. Por respeto a las personas no damos más detalles. Si alguien toma represalias contra ti, avísanos o usa {{CANAL_DENUNCIAS}}.» |
+| TXT-IN-ARCHIVO | «La revisión sobre la que te entrevistamos concluyó y se archivó. No quedó ningún antecedente en tu expediente.» |
+| TXT-IN-MEJORA | «Escribe la mejora como una regla para todos. No menciones que hubo un caso, a quién involucró ni cuándo.» |
+| TXT-IN-ANONIMO | «Antes de firmar, revisa que nadie pueda saber de quién se habla. Marcamos palabras que podrían identificar a una persona.» |
+| TXT-IN-FIJO | «Este punto no se puede cambiar porque {{motivo}}. Si tu Empresa necesita algo distinto, coméntalo con tu consultor.» |
+
+### 11.3 Qué puede ajustar cada Empresa (tabla de marcas)
+
+COMP-IN, COMP-AE, COMP-II y COMP-RA están en el grupo **Solo opciones** de la regla común (sección 3): la Empresa cambia una opción, pero no agrega, cambia ni quita texto. Por eso el botón muestra TXT-IN-FIJO y no ofrece agregar una regla propia.
+
+| Clave | Texto de {{motivo}} |
+|---|---|
+| R | «repite su Reglamento Interior de Trabajo» |
+| D | «protege el derecho de la persona a ser escuchada y a un trato justo» |
+| I | «asegura que quien investiga y quien decide sean imparciales» |
+| C | «protege a quien denuncia o declara» |
+| O | «lo regula otro documento de su Empresa» |
+| P | «describe cómo funciona la plataforma» |
+
+La clave interna es «IN-» y el número de la v1.0.
+
+| Clave interna | Contenido | Marca | Motivo u opción |
+|---|---|---|---|
+| IN-1.1 a 1.3 | Objeto y relación con el Reglamento | Fijo | R |
+| IN-2.1 a 2.3 | Rutas; casos del protocolo; personas externas | Fijo | O |
+| IN-3 | Quién hace qué | Fijo | I |
+| IN-4.1, 4.5, 4.6 | Inocencia, trato digno, lo que consta | Fijo | D |
+| IN-4.2 a 4.4 | Reserva, represalias, identidad | Fijo | C |
+| IN-5.1, 5.2 | Reporte interno y aviso | Fijo | P |
+| IN-5.3 | Casos de la Unidad de Atención | Fijo | C |
+| IN-5.4 | Fecha límite | Fijo | R |
+| IN-5.5, 5.6 | Valoración y pruebas | Fijo | P |
+| IN-5.7 | Medidas provisionales | Fijo | D |
+| IN-6.1 a 6.4 | Quién investiga y conflictos | Fijo | I |
+| IN-7.1, 7.6 a 7.8 | Plan, varias personas, delito, fin de la relación | Fijo | R |
+| IN-7.2 a 7.5 | Entrevistas, persona señalada, pruebas, anónimos | Fijo | D |
+| IN-8.1-a | Días para el informe con documentos | **Con opciones** | COMPLIANCE_DIAS_PAQUETE, 1 a 5. También cambia la ruta ordinaria del canal |
+| IN-8.1-b | 15 días antes de la fecha límite | Fijo | R |
+| IN-8.2 a 8.4 | Contenido, conclusión y archivo | Fijo | I |
+| IN-9 | Audiencia (9.3, sindicato: se activa solo con SINDICATO) | Fijo | R |
+| IN-10 | Decisión | Fijo | R |
+| IN-11, 12 | Casos del protocolo; revisión de falta leve | Fijo | O |
+| IN-13.1 a 13.3 | Información, seguimiento, defensa | Fijo | C |
+| IN-13.4 | Conservación | **Con opciones** | ANIOS_CONSERVACION_DISCIPLINARIOS (en Axia RH) y COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS, dentro de sus rangos |
+| IN-14.1 a 14.6 | Retroalimentación sin personas identificables | Fijo | C |
+| IN-15.1, 15.2 | Plazos internos, difusión y revisión | Fijo | P |
+| IN-A1 | Anexo 1 | Fijo; toma el valor de 8.1 | P |
+| IN-A2 | Anexo 2 | Fijo; toma MESES_REINCIDENCIA del Reglamento | R |
+| COMP-AE, COMP-II, COMP-RA | Formatos completos | Fijo | P |
+
+---
+
+## 12. Variables
+
+### 12.1 Reutilizadas (sin cambios)
+PATRON_RAZON_SOCIAL, REP_NOMBRE, LINEA_ESTADO, CANAL_DENUNCIAS, CANAL_DENUNCIAS_PLATAFORMA, SINDICATO, DENUNCIAS_ENLACE, DENUNCIAS_ENLACE_SUPLENTE, COMITE_INTEGRANTES, PERSONA_JEFATURA, MESES_REINCIDENCIA, ANIOS_CONSERVACION_DISCIPLINARIOS, TESTIGO_1_NOMBRE, TESTIGO_2_NOMBRE, POLCAP_VIGENCIA_ESTADO, CONS_RETENCION; EXP_* y FD* del RIT. De esta línea: COMPLIANCE_DIAS_PAQUETE, COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS, COMPLIANCE_FOLIO_PARTES, COMPLIANCE_ORGANO_CONTACTO y las de la carátula.
+
+### 12.2 Del corte (VIII), ya pedidas en PL-25
+COMPLIANCE_IN_VERSION, _FECHA, _APARTADOS_CAMBIADOS, _REVISION_FECHA, _INVESTIGADOR, _DECLARACION, _AVISO, _APOYO, _LIMITE_INFORME y _SEGUIMIENTO; los campos COMPLIANCE_AE_*, COMPLIANCE_II_* y COMPLIANCE_RA_* que imprimen los formatos, y COMPLIANCE_RA_CASOS.
+
+### 12.3 Nuevas de esta especificación (se piden a Axia Plataforma)
+
+| Variable | Nivel | Tipo | Validación |
+|---|---|---|---|
+| COMPLIANCE_IN_INVESTIGADORES | Configuración propia | Lista: persona, fecha de alta y de fin, constancia | Personas con alta vigente, fuera del Comité; puede quedar vacía |
+| COMPLIANCE_IN_ACUSE | Evento, por persona y versión | Fecha y hora | Uno por persona y versión |
+| COMPLIANCE_IN_ESTADO | Evento (expediente) | Lista de la sección 4 | Transiciones de la sección 4 |
+| COMPLIANCE_IN_TIPO | Evento (expediente) | Con documentos · Con entrevistas u otras pruebas | Obligatoria en 2.3; puede cambiar una vez iniciada la investigación, con motivo |
+| COMPLIANCE_IN_COMO_SUPO | Evento (expediente) | Lo vi · Registros o documentos · Me lo contaron | Obligatoria |
+| COMPLIANCE_IN_PRUEBAS | Evento (expediente) | Tabla: descripción, quién entregó, fecha, ubicación del original, puede mostrarse (Sí/No), huella | V9, V10 y V13 |
+| COMPLIANCE_IN_PLAN | Evento (expediente) | Tabla: hecho, prueba prevista, persona por entrevistar | No se imprime |
+| COMPLIANCE_IN_ACARGO_UA | Evento (expediente) | Sí/No, fecha | La causa va solo a la bitácora de la UA |
+| COMPLIANCE_IN_VINCULO | Evento (**folio**, no expediente) | Expediente ligado, usuario y fecha | Solo la UA; nunca se expone a la Empresa |
+| COMPLIANCE_IN_LIMITE_AJUSTE | Evento (expediente) | Fecha | Solo la UA; anterior a la LN calculada |
+| COMPLIANCE_IN_APOYO_FECHA, _APOYO_FIN | Evento (expediente) | Fecha y hora | Contacto de la UA y fin del acceso |
+| COMPLIANCE_IN_AMPLIACION | Evento (expediente) | Solicitante, fecha, qué falta aclarar | Una por expediente (V17) |
+| COMPLIANCE_IN_SININFORME_MOTIVO | Evento (expediente) | Texto, mínimo 20 caracteres | Con V16 |
+| COMPLIANCE_IN_FIN_RELACION | Evento (expediente) | Se archiva · Sigue, con uno de los cuatro motivos de COMP-IN 7.8 | Con baja de la persona señalada |
+| COMPLIANCE_IN_CAUSA | Evento (expediente) | Selección múltiple: Regla que no se conocía · Capacitación · Supervisión · Control que no existe · Carga o condiciones de trabajo · Ninguna de la organización | «Ninguna» excluye a las demás |
+| COMPLIANCE_IN_CORRECCION | Evento (expediente) | Texto; «Puede repetirse» Sí/No | 2.10 |
+| COMPLIANCE_RA_ESTADO, COMPLIANCE_RA_FECHA_LIMITE | Evento y calculada, por año | Lista de la sección 4; fecha | 5.5 |
+| COMPLIANCE_RA_RESERVADA | Evento, por propuesta | Sí/No | Con Sí, sale solo en el ejemplar de COMPLIANCE_ORGANO_CONTACTO |
+
+Ninguna cambia el texto impreso de COMP-IN ni de sus formatos.
+
+---
+
+## 13. Puntos propios de la especificación (aprobados por el usuario el 22/12/2026, con la recomendación)
+
+| # | Punto | Opciones | Recomendación |
+|---|---|---|---|
+| **EN1** | **Qué reportes se avisan a la Unidad de Atención y al Comité** (2.2) | (a) Todos, salvo las faltas leves con hechos claros; (b) todos, incluidas esas | **(a).** COMP-IN 2.1 manda esas faltas leves a la ruta corta. Avisar cada falta menor llenaría la bandeja y entregaría datos que nadie necesita |
+| **EN2** | **Cómo se firman las actas y el informe** (2.7 y 11.1) | (a) El acta de entrevista a mano y escaneada; el informe con firma electrónica; (b) todo electrónico | **(a).** El acta puede tener que confirmarse en juicio y conviene el original con la firma de la persona, como los demás formatos del expediente. El informe es interno y con firma electrónica no pierde tiempo |
+| **EN3** | **Plazo del informe cuando la Empresa se enteró tarde** (5.2) | (a) Lo primero entre 2 días hábiles y 4 días antes de la fecha límite, con un calendario que todavía quepa; (b) pedir el informe de inmediato, sin calendario | **(a).** COMP-IN pide entregarlo 15 días antes, pero no dice qué hacer si esa fecha ya pasó. Cuatro días dejan espacio mínimo para el aviso, la audiencia y la resolución |
+| **EN4** | **Si falta el informe o la designación, ¿se bloquea el aviso de hechos?** (V16) | (a) No: RH explica el motivo y sigue; (b) sí | **(a).** Un bloqueo podría hacer que se pierda la fecha límite. COMP-IN 15.1 dice que un paso interno no invalida lo actuado si la persona fue escuchada en plazo |
+| **EN5** | **Quién puede pedir que se amplíe la investigación antes de archivar** (2.8) | (a) Cualquiera de los integrantes asignados; (b) la mayoría | **(a).** Es una sola vez y no mueve la fecha límite; basta una duda razonable para revisar antes de cerrar |
+
+---
+
+## 14. Encargos que derivan de esta especificación (escritos el 22/12/2026: PL-30, RH-32 y CYA-18)
+
+- **Axia Plataforma** (complementa PL-25):
+  - variables de 12.3 y folios de 11.1;
+  - bandeja «Reportes internos», accesos de la sección 10 y vista «Causas y mejoras»;
+  - «Posible coincidencia» y vínculo visible solo para la UA, excluidos de toda exportación de la Empresa;
+  - filas de conservación de 5.7, incluida la eliminación de los tres datos;
+  - COMP-AE en la lista de firma autógrafa y COMP-II con firma electrónica de quien investigó (EN2);
+  - regla común: el texto de «Numeral fijo» no ofrece «agregar una regla propia» en los documentos de «Solo opciones» (15.5).
+- **Axia RH** (complementa RH-27):
+  - preguntas de 2.2 como entrada única del reporte; precarga y límites de 9.1;
+  - aceptar COMPLIANCE_IN_LIMITE_AJUSTE como LN más próxima, sin mostrar la causa (15.2);
+  - los casos archivados, fuera del expediente laboral y del historial;
+  - los expedientes de otras políticas pasan por la valoración inicial (2.3).
+- **Axia CYA** (complementa CYA-13): el curso vence y excluye de la lista (V6); en el curso de jefaturas, usar TXT-IN-RECIBIDO.
+- **Axia NOMs:** ninguno.
+- **En esta línea (aplicado el 22/12/2026):** nota en la especificación del canal v1.5 y en la del Comité v1.3; texto de «Numeral fijo» en la regla común.
+
+---
+
+## 15. Choques con lo ya especificado
+
+| # | Choque | Propuesta |
+|---|---|---|
+| 15.1 | Usuarios, 7.2 (5), incluye «medida propuesta» en el informe de conclusión, sin distinguir ruta | Solo en el protocolo (PL-25 h). COMP-II no tiene ese campo |
+| 15.2 | RIT 4.3 calcula LN solo con la fecha de la jefatura cuando el origen es Interno. En un caso vinculado, la recepción en el canal puede ser anterior | COMPLIANCE_IN_LIMITE_AJUSTE, solo hacia una fecha más próxima. No se cambia `EXP_ORIGEN`, porque revelaría la denuncia |
+| 15.3 | RIT, art. 81.1, pide reportar al Comité «con la evidencia disponible»; COMP-IN 5.1 le entrega tres datos | El registro contiene la evidencia y el Comité la ve al ser asignado. RH-27 (g) pide precisarlo en una versión posterior del RIT |
+| 15.4 | En la especificación del Comité, los integrantes solo ven casos asignados | Se agrega el aviso con los tres datos, sin acceso al expediente. No cambia la asignación |
+| 15.5 | La regla común dice «Puedes agregar una regla propia» en todo numeral fijo, pero en su sección 3 este documento solo admite opciones | TXT-IN-FIJO aquí; corregido en la regla común, sección 10, el 22/12/2026. Aplica igual a COMP-CD y COMP-CI |
+| 15.6 | Usuarios, 7.2 (6), regula a una persona investigadora de la Empresa dentro de un **folio** (COMPLIANCE_INVESTIGADOR_DESIGNADO) | Son figuras distintas: COMPLIANCE_IN_INVESTIGADOR es solo del caso interno. No se fusionan los campos |
+
+---
+
+## 16. Casos de prueba
+
+Calendario de 5.6. COMPLIANCE_DIAS_PAQUETE = 3.
+
+| # | Caso | Resultado esperado |
+|---|---|---|
+| 1 | Publicar COMP-IN sin COMP-CI v1.3 | Bloqueo V1 |
+| 2 | Jefatura reporta acoso | TXT-IN-PROTOCOLO; pasa al canal; no queda rastro en RH |
+| 3 | Reporte contra una persona de RH | TXT-IN-CANAL; RH no recibe nada |
+| 4 | Falta leve con hechos claros, sin reincidencia | FD-4; sin aviso a la UA ni al Comité |
+| 5 | Posible falta grave, 07/01/2027 | Expediente; aviso a RH, Comité y UA con tres datos; LN 06/02 |
+| 6 | Correo del aviso anterior | Solo dice que hay un pendiente |
+| 7 | La UA intenta abrir el expediente con apoyo «No» | Sin acceso |
+| 8 | RH pide orientación el viernes 08/01 | La UA se comunica a más tardar el lunes 11/01; si no, escala a Administración AEXIS |
+| 9 | La UA pulsa «Ofrecer apoyo» y RH no contesta | La UA sigue sin acceso; el caso no se detiene |
+| 10 | RH designa a la jefatura de la persona señalada | No aparece en la lista |
+| 11 | Única persona capacitada, que presenció los hechos | V7: propone que investigue la UA |
+| 12 | Persona investigadora sin declaración | Sin acceso |
+| 13 | Folio abierto contra la misma persona | «Posible coincidencia» solo para la UA |
+| 14 | La UA vincula; el folio se recibió el 04/01 | RH ve «A cargo de la Unidad de Atención» y la LN del folio, 03/02, sin causa |
+| 15 | RH exporta el expediente y la bitácora del caso 14 | No aparecen el folio, el vínculo ni la palabra «denuncia» |
+| 16 | COMP-II del caso 14 con la frase «según la denuncia» | Alerta V14 |
+| 17 | Hecho «Con respaldo» sin prueba que pueda mostrarse | Bloqueo V13 |
+| 18 | Informe con elementos | FD-1 precargado sin los hechos «Sin respaldo»; tarea a dos días naturales |
+| 19 | Informe sin elementos, falta grave, visto por el Comité el 13/01 | Hasta el 16/01 para pedir ampliación; sin petición, se archiva |
+| 20 | Un solo integrante pide ampliar | Procede; LN no cambia; no se ofrece otra vez |
+| 21 | El reporte era por falta grave y el informe dice que sería leve y sin elementos | Pasa al Comité igualmente |
+| 22 | La jefatura lo supo el 15/12/2026 y reporta el 07/01/2027 | LN 14/01; informe a más tardar el 10/01; TXT-IN-MARGEN; alerta por la conducta 43 (RIT 4.3) |
+| 23 | Lo supo el 05/12/2026 | TXT-IN-VENCIDO; el FD-3 no admite sanción |
+| 24 | RH entrega el FD-1 sin informe | TXT-IN-SININFORME; motivo; continúa |
+| 25 | La persona señalada renuncia durante la investigación | Se detienen FD-1 a FD-3; pregunta si la investigación sigue y por qué |
+| 26 | Persona entrevistada que no firma | Dos testigos; el acta puede citarse |
+| 27 | Prueba: consulta del correo institucional sin orden | No se ofrece cargarla (V9) |
+| 28 | Caso archivado; la persona consulta su expediente | No aparece |
+| 29 | Seguimiento: quien declaró reporta represalia | Pasa al canal ese día, con prioridad; RH no conserva el relato |
+| 30 | Año con 4 casos | COMP-RA sin cifras ni causas, en documento, pantalla y exportación |
+| 31 | Año con 12 casos; una causa con 3 y otra con 7 | «menos de cinco» y «7»; no se muestra el total |
+| 32 | Propuesta del Comité que menciona «el almacén» | Alerta V20 |
+| 33 | La Dirección responde «No» sin razón | Bloqueo V21 |
+| 34 | Propuesta sobre la propia Dirección | Sale solo en el ejemplar de COMPLIANCE_ORGANO_CONTACTO |
+| 35 | La Empresa cambia 8.1 a 5 días | Opción aceptada; versión nueva con el apartado 8 y el Anexo 1; el canal usa el mismo valor |
+| 36 | La Empresa pide quitar 8.4 | TXT-IN-FIJO; no ofrece agregar |
+| 37 | Mismo integrante investigó y es asignado al Comité | Bloqueo V19 |
+
+---
+
+## Impacto en el sistema
+
+Las variables nuevas son las de 12.3: una de configuración (COMPLIANCE_IN_INVESTIGADORES) y las demás de evento o calculadas. Ninguna es de empresa, organigrama o alta (esas las decide Axia RH) y ninguna cambia el texto aprobado. Las del corte siguen pedidas en PL-25; las nuevas, en PL-30.
