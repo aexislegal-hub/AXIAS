@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Registro de decisiones
 
-Versión 1.44 · 23/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.45 · 23/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.45 (23/12/2026, hecho por el hilo «Revisar versión final del canal y protocolo» por encargo del Cerebro):** el usuario preguntó si se avisó a los demás del diagrama y las referencias. Se pide a las otras líneas aplicar la regla DR-1: encargos RH-37 y CYA-23, y a Axia NOMs y Axia REPSE; PL-37, ampliado. Sin cambios en los modelos.
 
 **Cambios de la v1.44 (23/12/2026, hecho por el hilo «Revisar versión final del canal y protocolo» con autorización del Cerebro):** el usuario revisó el texto del canal y del protocolo («El texto me parece bien») y pidió agregar diagrama y bibliografía. Decisión DR-1 (sección 3): referencias en todos los documentos y diagrama solo en los que describen un procedimiento. COMP-CD v1.4, COMP-PR v1.5, variante para Axia NOMs v1.3, carátula v1.1 (sección 4, regla común) y especificación del canal v1.8. Encargo PL-37. **El canal y el protocolo quedan definitivos**: el usuario terminó su revisión final el mismo día (tarjeta, «Sí, fusionar; quedan definitivos», PR 157). Detalle: `cortes/Corte - Diagrama y documentos de referencia.md`.
 
@@ -545,3 +547,4 @@ No son decisiones nuevas de esta línea: aplican lo que las otras líneas ya ten
 - [ ] Revisión cruzada: acuerdo nuevo del protocolo (COMP-PR v1.5, que ya incluye los cambios de la v1.4) en cada cliente que ya lo acordó.
 - [ ] Revisión final del usuario, documento por documento: terminados COMP-CD v1.4 y COMP-PR v1.5 (23/12/2026); faltan los demás, incluidos el aviso del canal, COMP-CC y COMP-AC.
 - [ ] Diagrama y referencias (DR-1): agregarlos a los demás documentos, cada uno en su revisión final.
+- [ ] Diagrama y referencias en las demás líneas: respuesta a RH-37, CYA-23, PL-37 y a los encargos a Axia NOMs y Axia REPSE. COMP-PO-035 usa la misma lista que NOM035-PO.
