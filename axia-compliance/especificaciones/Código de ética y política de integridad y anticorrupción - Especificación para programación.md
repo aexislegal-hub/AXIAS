@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — CÓDIGO DE ÉTICA Y POLÍTICA DE INTEGRIDAD Y ANTICORRUPCIÓN
 
-**Especificación para programación v1.3** · 23/12/2026 (v1.2 y v1.1, 22/12/2026; v1.0, 18/12/2026) · Hilo 8 de Axia Compliance (código de ética y anticorrupción)
+**Especificación para programación v1.4** · 23/12/2026 (v1.3, 23/12/2026; v1.2 y v1.1, 22/12/2026; v1.0, 18/12/2026) · Hilo 8 de Axia Compliance (código de ética y anticorrupción)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 18/12/2026; PR 33, fusionado). Esta especificación sale de ese modelo. El usuario la aprobó el 18/12/2026, con los puntos propios EI1 a EI4 (sección 13) y los textos de 11.2, todos con la recomendación. La redactó el hilo 8 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.4 (23/12/2026, Nota de Cerebro; revisión final del usuario, propuesta, por aprobar).** Van marcados «(v1.4)». COMP-CE v1.2 y COMP-AN v1.3: negativa a firmar (2.2, 5.1); declaración inicial del personal que ya trabajaba (2.3); regalos: comida de trabajo, autorización previa al dar, quién decide los de Recursos Humanos y la Dirección, entrega para donación (2.4, 5.2, 5.4); V5, V8 y V18; regla de votación (2.8) y remisiones que pasaron de COMP-CI a COMP-IN; textos TXT-AN-SP, TXT-AN-EFECTIVO, TXT-AN-CURSO y uno nuevo; tabla de marcas y remisiones internas (17); anexos de referencias. Sin variables nuevas: dos valores nuevos en catálogos que ya existen. Análisis: `cortes/Corte - Revisión final del código de ética y de la política anticorrupción.md`.
 
 **Cambios de la v1.3 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario).** Van marcados «(v1.3)». COMP-CE v1.1 (3.2 y 3.4), COMP-AN v1.2 (5.6) y COMP-DI v1.1 (pregunta 6): conducta de un regalo a cambio de una decisión (5.2) y remisión nueva de COMP-AN. COMP-CE y COMP-AN piden firma nueva. Sin variables nuevas.
 
@@ -26,7 +28,7 @@
 - **Precedencia.**
   - Accesos, perfiles, firma, folios, bitácora y conservación: mandan las especificaciones de Axia Plataforma.
   - Organigrama, alta, registro de políticas y expediente disciplinario: manda Axia RH.
-  - Funcionamiento del Comité (integración, excusa, quórum): manda COMP-CI.
+  - Funcionamiento del Comité (integración, excusa, quórum): mandan COMP-CI y COMP-IN; para los asuntos de integridad, COMP-AN 11.2 (v1.4).
   - Procedimiento, estados, plazos, validaciones y textos de estos documentos: manda esta.
   - Si chocan, el programador no elige: reporta a AEXIS. Los choques conocidos están en la sección 15.
 
@@ -48,7 +50,7 @@
 - **UMA.** Valor diario de la tabla de UMA con vigencia en la fecha del regalo o la atención (no en la fecha del registro).
 - **Puesto expuesto.** PUESTO_EXPUESTO_INTEGRIDAD = Sí del puesto de la persona en la fecha que corresponda (RH-18 b).
 - **RH.** Usuario con perfil de Recursos Humanos de la Empresa con el permiso «Integridad» (10).
-- **Comité.** Integrantes vigentes de COMITE_INTEGRANTES; cada asunto se asigna como un expediente del Comité (COMP-CI 5.1: declaración de no excusa antes de consultar).
+- **Comité.** Integrantes vigentes de COMITE_INTEGRANTES; cada asunto se asigna como un expediente del Comité (COMP-IN 6.4: declaración de no excusa antes de consultar) (v1.4).
 - **Órgano.** COMPLIANCE_ORGANO_CONTACTO: persona del órgano de administración o socio no involucrado. No es usuario de la plataforma: recibe un enlace de un solo uso por asunto (9.4).
 - **Arial** en todos los documentos generados. Ningún documento que recibe la Empresa lleva marca AEXIS ni Axia.
 
@@ -111,6 +113,7 @@
 | 4 | Acuse con firma (B2) de ambos por todas las personas | Cada persona en su portal | COMPLIANCE_CE_ACUSE y COMPLIANCE_AN_ACUSE por persona y versión |
 | 5 | Capacitación de ingreso a todas y anual a puestos expuestos (CYA-6) | Axia CYA | Constancia por persona |
 
+- **Negativa a firmar (v1.4; COMP-CE 6.1 y COMP-AN 13.1).** Recursos Humanos registra la negativa con fecha y dos testigos, con el bloque común de negativa de Axia RH; el documento queda a disposición de la persona en su portal. Desde ese día vale como acuse para 5.1 y CMP-IN-03. No genera falta por sí sola.
 - **Altas nuevas:** COMP-CE y COMP-AN llegan como pendientes de firma con el paquete de bienvenida, junto con COMP-DI de ingreso (2.3; EI1).
 - **Versión nueva:** cualquier cambio del cuestionario o de la configuración que cambie el texto impreso genera Borrador de versión nueva. El sistema guarda los apartados cambiados (COMPLIANCE_CE_APARTADOS_CAMBIADOS, COMPLIANCE_AN_APARTADOS_CAMBIADOS) para 5.1.
 - **Cambio de UMA:** no genera versión nueva (el texto remite a la UMA); solo recalcula COMPLIANCE_REGALOS_UMBRAL_PESOS.
@@ -120,7 +123,7 @@
 
 | Paso | Qué pasa | Quién | Plazo |
 |---|---|---|---|
-| 1 | Tarea de declaración: **ingreso** (toda alta), **anual** (puestos expuestos, el 1.º de COMPLIANCE_DI_MES_ANUAL) o **situación nueva** (la persona la inicia cuando quiera) | Sistema / persona | Ingreso: EI1. Anual: último día de COMPLIANCE_DI_MES_ANUAL. Situación nueva: 5 días hábiles desde que la persona advierte la situación (lo declara ella) |
+| 1 | Tarea de declaración: **ingreso** (toda alta), **inicial** (v1.4: quien ya trabajaba al publicarse la primera COMP-AN), **anual** (puestos expuestos, el 1.º de COMPLIANCE_DI_MES_ANUAL) o **situación nueva** (la persona la inicia cuando quiera) | Sistema / persona | Ingreso: EI1. Inicial: 10 días hábiles desde su primer acuse de COMP-AN. Anual: último día de COMPLIANCE_DI_MES_ANUAL. Situación nueva: 5 días hábiles desde que la persona advierte la situación (lo declara ella) |
 | 2 | La persona contesta las 6 preguntas (Sí/No) y, por cada Sí, el detalle; firma | Persona | — |
 | 3 | Todo «No»: estado Sin conflicto; se cierra | Sistema | — |
 | 4 | Algún «Sí»: estado En resolución; se muestra TXT-AN-DI-SI; tarea a quien resuelve (5.3) | Sistema | — |
@@ -128,7 +131,7 @@
 | 6 | Comunicación escrita a la persona (medida y fecha) y, si la medida toca a la jefatura, aviso TXT-AN-MEDIDA, sin el motivo | Sistema | Al registrar la medida |
 | 7 | Seguimiento: si la medida tiene vigencia, aviso a RH 15 días naturales antes de que venza | Sistema | — |
 
-- **Pregunta 4** (servidor público en los 12 meses anteriores) solo aparece en la declaración de ingreso. Con Sí, el sistema crea la marca COMPLIANCE_DI_EXSP_HASTA = FECHA_INICIO + 12 meses, que alimenta V17.
+- **Pregunta 4** (servidor público en los 12 meses anteriores) solo aparece en la declaración de ingreso y en la inicial de quien ingresó hace menos de 12 meses (v1.4). Con Sí, el sistema crea la marca COMPLIANCE_DI_EXSP_HASTA = FECHA_INICIO + 12 meses, que alimenta V17.
 - **Si RH no resuelve en plazo,** el asunto pasa solo al Comité (COMP-AN 6.5) con aviso a RH.
 - **Anual vencida:** aviso a la persona y a RH el día siguiente y cada 7 días naturales hasta que se presente; no bloquea nómina ni acceso; cuenta para CMP-IN-05.
 
@@ -137,15 +140,15 @@
 | Paso | Qué pasa | Quién | Plazo |
 |---|---|---|---|
 | 1 | La persona registra (recibido o dado): fecha, de o para quién (organización y persona), ¿servidor público?, relación, ¿decisión en curso en la que interviene?, descripción, valor estimado o «No sé», dónde está | Persona | 3 días hábiles desde la fecha de recepción o entrega (aviso si se registra después; no bloquea) |
-| 2 | El sistema clasifica (5.4): **Prohibido** (servidor público, efectivo o equivalente, decisión en curso), **Bajo umbral** o **Sobre umbral** (por valor o por suma de 12 meses de la misma fuente) | Sistema | Al guardar |
-| 3 | Prohibido: solo se ofrecen «Devolver» o «Donar»; TXT-AN-SP, TXT-AN-EFECTIVO o TXT-AN-CURSO; si es de un servidor público o a cambio de algo, enlace al canal | Sistema | — |
+| 2 | El sistema clasifica (5.4): **Prohibido** (servidor público, efectivo o equivalente, decisión en curso con la excepción de 5.4), **Bajo umbral** o **Sobre umbral** (por valor o por suma de 12 meses de la misma fuente) | Sistema | Al guardar |
+| 3 | Prohibido: solo se ofrece «Devolver» y, si la persona marca «No es posible devolverlo», «Entregar a Recursos Humanos para donar» (v1.4); TXT-AN-SP, TXT-AN-EFECTIVO o TXT-AN-CURSO; si es de un servidor público o a cambio de algo, enlace al canal | Sistema | — |
 | 4 | Bajo umbral: estado Sin trámite; se cierra | Sistema | — |
-| 5 | Sobre umbral: decide RH hasta 2 × umbral; por encima, el Comité. Opciones: devolver, compartir en el área, donar, conservar (con motivo; no en Prohibido) | RH o Comité | 5 días hábiles desde el registro (RH) o desde el turno (Comité) |
+| 5 | Sobre umbral: decide RH hasta 2 × umbral; por encima, el Comité. Opciones: devolver, compartir en el área, donar, conservar (con motivo; no en Prohibido). Si quien recibe tiene perfil de RH, decide el Comité; si es la Dirección o quien controla la Empresa, el Órgano, y con «Único socio» solo se registra (v1.4) | RH, Comité u Órgano | 5 días hábiles desde el registro (RH) o desde el turno (Comité) |
 | 6 | Constancia: carta de devolución (texto modelo de COMP-RG) o recibo de donación cargado | Persona o RH | 10 días hábiles desde la decisión |
 | 7 | Cierre | Sistema | Con constancia |
 
-- **Viajes y hospedaje pagados por terceros:** se registran **antes** como solicitud de autorización (tipo «Viaje u hospedaje»); decide RH o el Comité por el mismo umbral; sin autorización, aviso a RH si la fecha del viaje llega.
-- **Dar regalos:** mismo registro con «Dado»; para servidores públicos el sistema no permite guardar la opción (Prohibido), salvo «Agua o café durante una diligencia», que no requiere registro.
+- **Viajes y hospedaje pagados por terceros:** se registran **antes** como solicitud de autorización (tipo «Viaje u hospedaje»); decide quien corresponda según el paso 5; sin autorización, aviso a RH si la fecha del viaje llega.
+- **Dar regalos:** mismo registro con «Dado». Si pasa del umbral, por valor o por suma, se registra **antes** como solicitud de autorización, igual que un viaje (v1.4); para servidores públicos el sistema no permite guardar la opción (Prohibido), salvo «Agua o café durante una diligencia», que no requiere registro.
 
 ### 2.5 Trato con autoridades (COMP-AN 7)
 
@@ -166,7 +169,7 @@
 | 4 | Señal de alerta (catálogo de COMP-AN 8.3) registrada por cualquiera con acceso al registro: estado Suspendido; tarea al Comité | RH o el autorizador |
 | 5 | Renovación: aviso 30 días naturales antes del vencimiento; vencida, estado Verificación vencida | Sistema |
 
-- **V8:** quien autoriza no puede ser quien solicitó.
+- **V8:** quien autoriza no puede ser quien solicitó; en ese caso autoriza la Dirección (COMP-AN 8.1, v1.4). Si solicita la Dirección y ella misma es la autorizadora, autoriza el Órgano; con «Único socio», se registra con el motivo.
 - La plataforma no registra pagos. Si la Empresa usa la integración de cuentas por pagar (cuando exista), un pago a un intermediario Suspendido o con verificación vencida muestra TXT-AN-INTERM; sin integración, solo el tablero (CMP-IN-07).
 
 ### 2.7 Donativos y patrocinios (COMP-AN 9)
@@ -183,8 +186,8 @@
 ### 2.8 Consultas y excepciones del Comité (COMP-AN 11.1 a) a e))
 
 - Tipos de asunto: conflicto (de 2.3), regalo o viaje (de 2.4), excepción, donativo (de 2.7), intermediario con alerta (de 2.6).
-- Asignación como expediente del Comité: COMP-CI 5.1 (declaración de no excusa), 5.2 (válido con dos integrantes) y 5.3 (unanimidad con dos; mayoría con tres o más).
-- **Excusa automática (COMP-CI 4.1 e, v1.2):** quien resolvió un asunto de integridad queda marcado para el mismo hecho; si después se abre un expediente disciplinario ligado a ese hecho, el sistema no lo asigna a esa persona.
+- Asignación como expediente del Comité: declaración de no excusa (COMP-IN 6.4); al menos dos integrantes sin interés; unanimidad con dos, mayoría con tres o más. Sin acuerdo, se llama a otro integrante; si no lo hay, el asunto queda **No autorizado**. En un conflicto de interés, la abstención de 6.3 sigue y se aplica la medida más protectora de las propuestas; en un regalo recibido, se devuelve o se dona (COMP-AN 11.2, v1.4).
+- **Excusa automática (COMP-IN 6.3 e; antes, COMP-CI 4.1 e):** quien resolvió un asunto de integridad queda marcado para el mismo hecho; si después se abre un expediente disciplinario ligado a ese hecho, el sistema no lo asigna a esa persona.
 - **Excepciones** (11.1 c): el formulario no permite pedir excepción a COMP-AN 4 ni a 5.2 (V11).
 - **Asuntos de la Dirección o de quien controla la Empresa** (COMP-AN 6.5 y 11.3): van al Órgano (9.4), no al Comité.
 - Resolución por escrito con motivo; plazo de 5 días hábiles desde el turno; si vence, aviso a todos los integrantes y a RH cada día hábil.
@@ -232,7 +235,7 @@ Solo los asuntos asignados, después de la declaración de no excusa.
 Catálogo de medidas: reasignar la supervisión · excluir de decisiones determinadas · segunda autorización · cambio de funciones sin efecto en salario ni categoría · otra (texto). Ninguna medida puede modificar salario ni categoría (V12).
 
 ### 4.2 Regalo COMP-RG (COMPLIANCE_RG_ESTADO)
-Registrado → Sin trámite (bajo umbral) · Por decidir (RH o Comité) · Prohibido (solo devolver o donar) → Decidido → Cerrado (con constancia). Viaje u hospedaje: Solicitado → Autorizado · Negado.
+Registrado → Sin trámite (bajo umbral) · Por decidir (RH o Comité) · Prohibido (devolver o, si no se puede, entregar para donar) → Decidido → Cerrado (con constancia). Viaje u hospedaje, y regalo dado por encima del umbral (v1.4): Solicitado → Autorizado · Negado.
 
 ### 4.3 Intermediario (COMPLIANCE_INT_ESTADO)
 Solicitado → Autorizado · Negado; Autorizado → Verificación vencida · Suspendido · Baja; Suspendido → Autorizado (Comité) · Baja.
@@ -250,24 +253,31 @@ COMP-CE y COMP-AN: Borrador → Revisado (carátula) → Firmado por la Empresa 
 ### 5.1 Acuse vigente
 - COMPLIANCE_CE_ACUSE_VIGENTE(persona) = Sí si firmó la versión Publicada vigente, o una anterior y la vigente no cambió el apartado 3 (ni el mensaje cambia nada: solo lectura, PL-16).
 - COMPLIANCE_AN_ACUSE_VIGENTE(persona) = Sí si firmó la versión vigente, o una anterior y la vigente no cambió los apartados 4 a 9 (COMP-AN 13.1).
+- La constancia de negativa con dos testigos cuenta como firma de esa versión desde su fecha (v1.4).
+- Un cambio solo en el anexo de referencias no pide acuse (carátula, 4.5).
 - Si cambiaron solo otros apartados, la versión nueva llega como aviso con registro de lectura; el acuse firmado anterior sigue vigente.
 
 ### 5.2 Conductas en el expediente de Axia RH
 - **Conducta 41** (regalos): el sistema la ofrece solo si COMPLIANCE_AN_ACUSE_VIGENTE = Sí en la fecha de los hechos.
 - **Conducta 40** (omitir declaración): se ofrece siempre (la obligación de declarar es del RIT), y el expediente muestra si la persona tenía COMPLIANCE_AN_ACUSE_VIGENTE y si existía una COMP-DI pendiente o vencida.
 - **Conducta 21:** solo si COMPLIANCE_AN_ACUSE_VIGENTE (o COMPLIANCE_CE_ACUSE_VIGENTE, según la regla incumplida) = Sí y la conducta no está prevista en otro punto.
-- **Registro a tiempo** (COMP-AN 5.6): si existe un COMP-RG registrado en plazo sobre los mismos hechos y no es Prohibido, el expediente lo muestra como «Registrado de buena fe» y no se ofrece la conducta 41.
+- **Registro a tiempo** (COMP-AN 5.6): si existe un COMP-RG registrado en plazo sobre los mismos hechos y no es Prohibido, o es Prohibido, recibido, sin haberse pedido, y consta que se devolvió o se entregó (v1.4), el expediente lo muestra como «Registrado de buena fe» y no se ofrece la conducta 41.
+- **Conducta 59 por COMP-AN 4** (v1.4; 4.4): se sugiere solo por los incisos del 4.1. Por el 4.2 (pago sin comprobante o en efectivo) el sistema no sugiere conducta; RH la elige según los hechos.
+- **Conducta 40** solo por conflictos de 6.1 a) y b), no por las preguntas informativas (6.7, v1.4).
 - **Algo a cambio de una decisión** (v1.3; COMP-AN 5.6, última frase): si RH elige la conducta 59 por ese hecho, el sistema no propone además la 41 sobre el mismo hecho, y «Registrado de buena fe» no la excluye.
 
 ### 5.3 Quién resuelve una declaración
 - Por omisión, RH.
 - Comité si: (a) quien declara tiene perfil de RH o es la persona de RH que resolvería; (b) la declaración menciona a una persona de RH (selección en el detalle: «persona de la Empresa»); o (c) venció el plazo de RH.
 - Órgano si quien declara ocupa el puesto de Dirección General (PUESTO_DIRECCION_TECNICO = «Dirección o administración» y sin PERSONA_JEFATURA) o es REP_NOMBRE con control; con «Único socio», solo se registra (estado Resuelta, medida «Registro»).
-- Si quien declara integra el Comité, no se le asigna su propio asunto (COMP-CI 4.4).
+- Si quien declara integra el Comité, no se le asigna su propio asunto (COMP-AN 11.2).
+- Los regalos siguen la misma lista de casos especiales (2.4, paso 5; v1.4).
 
 ### 5.4 Clasificación de regalos
 - U = COMPLIANCE_REGALOS_UMBRAL_UMA × UMA diaria en la fecha del regalo (COMPLIANCE_REGALOS_UMBRAL_PESOS).
 - **Prohibido** si: servidor público = Sí; o tipo = efectivo o equivalente (tarjeta de regalo, vale, monedero, transferencia); o decisión en curso = Sí.
+- **Excepción (v1.4; COMP-AN 5.2 c):** tipo = «Comida de trabajo», con un particular, valor por persona ≤ U y decisión en curso distinta de concurso, auditoría o inspección: no es Prohibido; se clasifica por umbral. Por eso «decisión en curso» se captura con su tipo: negociación · concurso · auditoría · inspección · otra.
+- **No es regalo (v1.4; COMP-AN 2):** prestaciones y premios de la Empresa, ni detalles personales entre compañeras y compañeros. El formulario lo dice en su ayuda.
 - **Fuente:** organización si se capturó; si no, persona. Suma de 12 meses: registros de la misma fuente con fecha en los 365 días anteriores, incluido el actual, del mismo sentido (recibidos o dados).
 - **Sobre umbral** si valor > U o suma > U. **Comité** si valor > 2U o suma > 2U.
 - **Valor «No sé»** (EI2): se trata como sobre umbral y lo decide RH, que puede capturar un valor estimado.
@@ -297,7 +307,7 @@ Una retención por litigio, inspección o requerimiento (CONS_RETENCION) suspend
 | V2 | COMPLIANCE_CE_LAVADO = Sí sin COMPLIANCE_CE_LAVADO_RESPONSABLE | Bloquea generar COMP-CE |
 | V3 | Sin tabla de UMA vigente o COMPLIANCE_REGALOS_UMBRAL_UMA ≤ 0 | Bloquea publicar COMP-AN |
 | V4 | COMPLIANCE_INTERMEDIARIO_AUTORIZA_PUESTO vacío | Bloquea publicar COMP-AN |
-| V5 | COMPLIANCE_ORGANO_CONTACTO vacío sin «Único socio», o igual a la persona de la Dirección General | Bloquea publicar COMP-AN |
+| V5 | COMPLIANCE_ORGANO_CONTACTO vacío sin «Único socio», o igual a la persona de la Dirección General | Bloquea publicar COMP-AN. «Único socio» solo si esa persona dirige la Empresa; si la dirige otra, el contacto es el socio (v1.4) |
 | V6 | COMPLIANCE_ANIOS_CONSERVACION_INTEGRIDAD < 7 o < ANIOS_CONSERVACION_DISCIPLINARIOS | No se guarda |
 | V7 | COMP-DI con «Sí» sin detalle | No se firma |
 | V8 | El autorizador de un intermediario es quien lo solicitó | No se guarda; pide otro autorizador (suplente: la Dirección) |
@@ -310,6 +320,7 @@ Una retención por litigio, inspección o requerimiento (CONS_RETENCION) suspend
 | V15 | Quien resuelve un asunto tiene una COMP-DI resuelta que menciona a la persona del asunto | No se le asigna |
 | V16 | Registro de autoridad con «Me pidieron un pago» = Sí sin haber abierto el enlace al canal | Recordatorio a las 24 horas (no bloquea; la denuncia es voluntaria) |
 | V17 | Persona con COMPLIANCE_DI_EXSP_HASTA vigente registra un trámite ante la institución en que trabajó | Aviso a RH (COMP-AN 7.5) |
+| V18 (v1.4) | PUESTOS_EXPUESTOS_INTEGRIDAD vacío al generar COMP-AN | Aviso, sin bloquear: «La política se imprimirá sin puestos expuestos. Revise si alguno compra, vende a entes públicos, contrata o trata con autoridades.» El Anexo 1 dice «Ninguno a la fecha de esta versión» |
 
 ---
 
@@ -362,7 +373,7 @@ Ningún aviso lleva el contenido de una declaración, un regalo o un asunto (not
 ### 9.1 Axia RH
 - **Organigrama (RH-18 b):** lee PUESTO_EXPUESTO_INTEGRIDAD y PUESTOS_EXPUESTOS_INTEGRIDAD (anexo de COMP-AN).
 - **Alta (RH-18 e):** COMP-DI de ingreso en el paquete de bienvenida (EI1).
-- **Registro de políticas (RH-18 d):** COMP-CE y COMP-AN con versión, fecha y acuses firmados por persona; cuentan para el transitorio quinto.
+- **Registro de políticas (RH-18 d):** COMP-CE y COMP-AN con versión, fecha y acuses firmados por persona, incluidas las constancias de negativa (v1.4); cuentan para el transitorio quinto.
 - **Expediente disciplinario:** 5.2; botón «Abrir expediente disciplinario» desde una COMP-DI o un COMP-RG solo para RH, sin copiar la declaración como antecedente (solo los hechos que RH capture).
 - **Lee:** PERSONA_JEFATURA, DIRECTOR_AREA, PUESTO, AREA, PUESTO_DIRECCION_TECNICO, FECHA_INICIO, BAJA_FECHA, REP_NOMBRE.
 
@@ -372,7 +383,7 @@ Ningún aviso lleva el contenido de una declaración, un regalo o un asunto (not
 - El canal no lee COMP-DI ni COMP-RG. AEXIS puede pedir a RH un registro concreto para una investigación, y RH lo entrega con bitácora (mismo criterio que COMP-TI 10.9).
 
 ### 9.3 Axia CYA
-- CYA-6: curso de ingreso (todas) y curso anual (puestos expuestos). Versión nueva del curso de ingreso si cambia el apartado 3 de COMP-CE o los apartados 4 a 6 de COMP-AN; del anual, si cambian los apartados 4 a 9. Entrega por persona la fecha de la última constancia.
+- CYA-6: curso de ingreso (todas) y curso anual (puestos expuestos). Versión nueva del curso de ingreso si cambia el apartado 3 de COMP-CE o los apartados 4 a 6 de COMP-AN; del anual, si cambian los apartados 4 a 9. COMP-CE v1.2 y COMP-AN v1.3 cambian los dos cursos (CYA-28, v1.4). Entrega por persona la fecha de la última constancia.
 - **Nota de Cerebro (19/12/2026, encargo de Axia CYA del 19/12/2026; corte `axia-compliance/cortes/Corte - Encargo de Axia CYA sobre el catálogo de capacitaciones.md`):**
   - **Curso de puestos expuestos (AN-2) también al ocupar el puesto (CA4):** la primera vez al ocupar un puesto con PUESTO_EXPUESTO_INTEGRIDAD = Sí y después cada año. No cambia el texto de COMP-AN 13.2.
   - Lectura de constancias (CA6): Axia CYA entrega por persona y POLCAP_ID POLCAP_ULTIMA_CONSTANCIA, POLCAP_VIGENCIA_ESTADO y la versión del curso (POLCAP v1.0, 1.6). Donde esta especificación usa «la fecha de la última constancia» para habilitar, advertir o calcular un indicador, se lee POLCAP_VIGENCIA_ESTADO: Vigente o Por vencer = con capacitación; Vencida o sin registro = sin capacitación. Sin Axia CYA, vale la fecha que capture la Empresa con evidencia cargada.
@@ -417,7 +428,7 @@ Ningún aviso lleva el contenido de una declaración, un regalo o un asunto (not
 | COMP-RG | Registro de regalos y atenciones | `modelos/Registro de regalos y atenciones (COMP-RG).md` | Sistema, por registro | Sin firma; decisión firmada por RH o el Comité | COMP-RG | 5.6 |
 | — | Informe anual de integridad | Sin modelo de texto: estructura de 2.9 | Sistema, por empresa y año | Integrantes del Comité que lo emiten | No | 5.6 |
 
-### 11.2 Textos del sistema (plantillas cerradas; aprobados el 18/12/2026)
+### 11.2 Textos del sistema (plantillas cerradas; aprobados el 18/12/2026; TXT-AN-SP, TXT-AN-EFECTIVO, TXT-AN-CURSO y TXT-AN-DAR, propuestos en la v1.4)
 
 | Clave | Texto |
 |---|---|
@@ -426,9 +437,10 @@ Ningún aviso lleva el contenido de una declaración, un regalo o un asunto (not
 | TXT-AN-DI-SI | «Mientras Recursos Humanos resuelve, no intervengas en la decisión relacionada. A tu jefatura solo dile que tienes un impedimento, sin dar detalles.» |
 | TXT-AN-DI-PRIV | «No escribas montos, saldos ni patrimonio. Sobre otras personas, escribe solo lo necesario para entender la situación.» |
 | TXT-AN-MEDIDA | «Recursos Humanos definió una medida de organización para {{TRAB_NOMBRE}}: {{medida}}, desde el {{fecha}}. No se te informa el motivo.» |
-| TXT-AN-SP | «Los regalos y atenciones a servidores públicos, o de ellos, no se permiten, cualquiera que sea su valor. Devuélvelo. Si te lo pidieron o te lo dieron a cambio de algo, repórtalo por {{CANAL_DENUNCIAS}}.» |
-| TXT-AN-EFECTIVO | «El efectivo, las tarjetas de regalo, los vales y las transferencias no se pueden aceptar ni dar, cualquiera que sea su monto. Devuélvelo.» |
-| TXT-AN-CURSO | «No se aceptan regalos de quien tiene una negociación, concurso, auditoría, inspección o decisión en curso contigo. Devuélvelo con la carta de agradecimiento.» |
+| TXT-AN-SP | «Los regalos y atenciones a servidores públicos, o de ellos, no se permiten, cualquiera que sea su valor. Devuélvelo o, si no es posible, entrégalo a Recursos Humanos. Si te lo pidieron o te lo dieron a cambio de algo, repórtalo por {{CANAL_DENUNCIAS}}.» |
+| TXT-AN-EFECTIVO | «El efectivo, las tarjetas de regalo, los vales y las transferencias no se pueden aceptar ni dar, cualquiera que sea su monto. Devuélvelo o, si no es posible, entrégalo a Recursos Humanos.» |
+| TXT-AN-CURSO | «No se dan ni se aceptan regalos cuando hay una negociación, concurso, auditoría, inspección o decisión en curso en la que participas. Devuélvelo con la carta de agradecimiento o, si no es posible, entrégalo a Recursos Humanos.» |
+| TXT-AN-DAR (v1.4) | «Lo que quieres dar pasa del umbral. Necesita autorización antes de entregarse. Te avisaremos cuando se decida.» |
 | TXT-AN-SUMA | «Con este registro, lo recibido de {{fuente}} en los últimos doce meses suma más que el umbral. Recursos Humanos decidirá qué hacer.» |
 | TXT-AN-AUTORIDAD | «Registra la visita o el trámite a más tardar el siguiente día hábil. Si te pidieron un pago o un favor, repórtalo hoy mismo por {{CANAL_DENUNCIAS}}.» |
 | TXT-AN-INTERM | «{{intermediario}} no tiene verificación vigente. Antes de pagar, pide a {{COMPLIANCE_INTERMEDIARIO_AUTORIZA_PUESTO}} que la renueve.» |
@@ -452,9 +464,9 @@ COMPLIANCE_CE_VERSION, _FECHA, COMPLIANCE_AN_VERSION, _FECHA, COMPLIANCE_REGALOS
 | COMPLIANCE_CE_APARTADOS_CAMBIADOS, COMPLIANCE_AN_APARTADOS_CAMBIADOS | Evento, por versión | Lista | La llena el sistema |
 | COMPLIANCE_CE_REVISION_FECHA, COMPLIANCE_AN_REVISION_FECHA | Configuración propia | Fecha | Revisión sin cambios |
 | COMPLIANCE_ORGANO_UNICO_SOCIO | Configuración propia | Sí/No | Con Sí, COMPLIANCE_ORGANO_CONTACTO puede quedar vacío |
-| COMPLIANCE_DI_ESTADO, COMPLIANCE_DI_TIPO, COMPLIANCE_DI_RESPUESTAS, COMPLIANCE_DI_MEDIDA, COMPLIANCE_DI_RESUELVE | Evento, por declaración | Catálogos de 2.3 y 4.1 | 4.1; V7, V12 |
+| COMPLIANCE_DI_ESTADO, COMPLIANCE_DI_TIPO, COMPLIANCE_DI_RESPUESTAS, COMPLIANCE_DI_MEDIDA, COMPLIANCE_DI_RESUELVE | Evento, por declaración | Catálogos de 2.3 y 4.1 | 4.1; V7, V12. COMPLIANCE_DI_TIPO: ingreso · inicial (v1.4) · anual · situación nueva |
 | COMPLIANCE_DI_EXSP_HASTA | Calculada, por persona | Fecha | 2.3; V17 |
-| COMPLIANCE_RG_ESTADO, COMPLIANCE_RG_CLASIFICACION, COMPLIANCE_RG_FUENTE, COMPLIANCE_RG_VALOR, COMPLIANCE_RG_DECISION | Evento, por registro | Catálogos de 2.4 y 4.2; moneda o «No sé» | 5.4; V13 |
+| COMPLIANCE_RG_ESTADO, COMPLIANCE_RG_CLASIFICACION, COMPLIANCE_RG_FUENTE, COMPLIANCE_RG_VALOR, COMPLIANCE_RG_DECISION | Evento, por registro | Catálogos de 2.4 y 4.2; moneda o «No sé» | 5.4; V13. COMPLIANCE_RG_DECISION agrega «Entregado para donar» (v1.4) |
 | COMPLIANCE_TA_REGISTRO | Evento, por diligencia | Campos de 2.5 | 2.5; V16 |
 | COMPLIANCE_INT_ESTADO, COMPLIANCE_INT_VERIFICACION_VENCE | Evento, por intermediario | Catálogo 4.3; fecha | V8 |
 | COMPLIANCE_DON_ESTADO | Evento, por donativo | Catálogo 4.4 | V9, V10 |
@@ -518,7 +530,7 @@ Calendario: el 01/01/2027 es viernes. Días hábiles de lunes a viernes. **UMA d
 | 14 | Regalo recibido el 04/01/2027 de un proveedor, valor 250.00 | Bajo umbral; Sin trámite |
 | 15 | Segundo regalo del mismo proveedor el 20/06/2027, valor 100.00 | Suma 350.00 > 300.00: Por decidir (RH); TXT-AN-SUMA |
 | 16 | Regalo de 700.00 | > 2U: decide el Comité |
-| 17 | Tarjeta de regalo de 50.00 | Prohibido; TXT-AN-EFECTIVO; solo devolver o donar |
+| 17 | Tarjeta de regalo de 50.00 | Prohibido; TXT-AN-EFECTIVO; devolver o, si no es posible, entregar para donar |
 | 18 | Regalo de quien tiene una licitación en curso con la persona | Prohibido; TXT-AN-CURSO |
 | 19 | Comida ofrecida a un inspector | Prohibido; no se guarda «Dado» a servidor público; TXT-AN-SP |
 | 20 | Agua o café durante una inspección | No requiere registro |
@@ -533,11 +545,20 @@ Calendario: el 01/01/2027 es viernes. Días hábiles de lunes a viernes. **UMA d
 | 29 | Alerta «pagos a terceros» sobre un intermediario | Suspendido; tarea al Comité |
 | 30 | Donativo a una campaña | Bloqueo V9 |
 | 31 | Donativo pedido por un servidor público con trámite pendiente | Solo «Programa público oficial» (V10) |
-| 32 | Integrante del Comité que resolvió un regalo es asignado a un expediente disciplinario por los mismos hechos | No se asigna (2.8, COMP-CI 4.1 e) |
+| 32 | Integrante del Comité que resolvió un regalo es asignado a un expediente disciplinario por los mismos hechos | No se asigna (2.8, COMP-IN 6.3 e) |
 | 33 | Persona exservidora pública ingresada el 04/01/2027 registra un trámite ante su institución el 10/05/2027 | Aviso a RH (V17) |
 | 34 | COMP-AN publicada el 15/03/2027 | Borrador del informe anual el 01/03/2028 |
 | 35 | Informe anual con 2 regalos donados | Celda «<3» |
 | 36 | COMP-CE y COMP-AN generados | Solo imprimen lo que activa la configuración; sin citas de artículos del RIT; sin marca AEXIS ni Axia; Arial |
+| 37 (v1.4) | Comida de trabajo de 280.00 por persona pagada por un proveedor con el que se negocia un contrato | No es Prohibido; Bajo umbral |
+| 38 (v1.4) | La misma comida durante un concurso; o de 320.00 durante la negociación | Prohibido en los dos casos; TXT-AN-CURSO |
+| 39 (v1.4) | Tarjeta de regalo recibida sin pedirla, registrada en plazo y entregada a Recursos Humanos | «Registrado de buena fe»; no se ofrece la conducta 41 |
+| 40 (v1.4) | Persona que ya trabajaba firma COMP-AN el lunes 04/01/2027 | COMP-DI inicial con límite lunes 18/01/2027 |
+| 41 (v1.4) | Persona se niega a firmar COMP-AN; constancia con dos testigos el 05/01/2027 | Acuse vigente desde el 05/01/2027; cuenta para CMP-IN-03 |
+| 42 (v1.4) | Regalo de 350.00 recibido por una persona de Recursos Humanos | Decide el Comité, aunque no pase de 2U |
+| 43 (v1.4) | Único dueño que dirige la Empresa | COMP-AN 6.5 imprime el texto del único dueño; ningún espacio en blanco |
+| 44 (v1.4) | Regalo de 400.00 para un cliente | Solicitud antes de darlo; TXT-AN-DAR |
+| 45 (v1.4) | COMP-CE sin misión, visión ni valores y con CE-8 = Sí y sin consumidores | 1.3 no menciona el apartado 2; apartados y numerales corridos, también en el Anexo 1 |
 
 ---
 
@@ -591,7 +612,7 @@ El código se adapta sobre todo con el cuestionario y con reglas propias en el a
 |---|---|---|---|
 | AN-1.1 a AN-1.3 | Objeto, alcance y relación con otros documentos | Fijo | explican cómo se relaciona esta política con el Reglamento y el código de ética |
 | AN-2-a | Definiciones | Fijo | de ellas dependen las prohibiciones y los formularios de la plataforma |
-| AN-2-b | Puesto expuesto y anexo | Con opciones | PUESTO_EXPUESTO_INTEGRIDAD, en el organigrama |
+| AN-2-b | Puesto expuesto y Anexo 1 | Con opciones | PUESTO_EXPUESTO_INTEGRIDAD, en el organigrama |
 | AN-3.1, AN-3.2 | Recursos Humanos y el Comité | Fijo | la plataforma les asigna esas tareas |
 | AN-3.3 | Quién autoriza intermediarios | Con opciones | COMPLIANCE_INTERMEDIARIO_AUTORIZA_PUESTO |
 | AN-3.4 | Jefaturas | Fijo | aplica el Reglamento |
@@ -601,14 +622,15 @@ El código se adapta sobre todo con el cuestionario y con reglas propias en el a
 | AN-5.2-a | Nada a servidores públicos | Fijo | la ley lo prohíbe |
 | AN-5.2-b | Agua o café durante una diligencia | **Modificable** | Solo quitarla. Parámetro (17.3) |
 | AN-5.2-c | Efectivo, decisiones en curso, pedir regalos y dar a cambio de algo | Fijo | son los casos de mayor riesgo y la plataforma los rechaza |
-| AN-5.2-d | Devolver lo prohibido y registrarlo | Fijo | deja prueba de que la persona no se benefició. El plazo es el de AN-5.4-a |
+| AN-5.2-e (v1.4) | Comidas de trabajo con particulares durante una negociación | **Modificable** | Solo quitarlas. Parámetro (17.3) |
+| AN-5.2-d | Devolver o entregar lo prohibido y registrarlo | Fijo | deja prueba de que la persona no se benefició. El plazo es el de AN-5.4-a |
 | AN-5.3-a | Umbral | Con opciones | COMPLIANCE_REGALOS_UMBRAL_UMA (mayor que 0) |
 | AN-5.3-b | Recibir sin trámite lo que no pasa del umbral | **Modificable** | Solo para decir que la Empresa no acepta regalos. Parámetro (17.3) |
 | AN-5.3-c | Suma de doce meses | Fijo | evita dividir un regalo grande en varios chicos |
 | AN-5.4-a | Días para registrar | **Modificable** | Parámetro (17.3); cambia también el de 5.2 |
 | AN-5.4-b | Días para que decida Recursos Humanos | **Modificable** | Parámetro (17.3) |
 | AN-5.4-c | Qué se hace con el regalo | **Modificable** | Parámetro (17.3). «Devolver» siempre queda |
-| AN-5.4-d | El Comité decide lo que pasa del doble | Fijo | evita que una sola persona decida los casos importantes |
+| AN-5.4-d | El Comité decide lo que pasa del doble y lo de Recursos Humanos; lo de la Dirección, el órgano o los socios (v1.4) | Fijo | evita que una sola persona decida los casos importantes |
 | AN-5.4-e | Viajes y hospedaje pagados por terceros | Fijo | la plataforma pide autorizarlos antes del viaje |
 | AN-5.5-a | Regalos a clientes con cargo a la Empresa | **Modificable** | Puede prohibirlos o describir su presupuesto |
 | AN-5.5-b | Mismas reglas de valor y registro | Fijo | dar un regalo tiene el mismo riesgo que recibirlo |
@@ -650,6 +672,7 @@ El código se adapta sobre todo con el cuestionario y con reglas propias en el a
 |---|---|---|---|---|---|
 | CE-6.2-a | COMPLIANCE_CE_AJUSTES | Meses entre revisiones | 24 | 12 · 24 · 36 (con advertencia) | 2.2, revisión periódica |
 | AN-5.2-b | COMPLIANCE_AN_AJUSTES | Agua o café en una diligencia | Sí | Sí · No | 2.4 |
+| AN-5.2-e (v1.4) | COMPLIANCE_AN_AJUSTES | Comida de trabajo durante una negociación | Sí | Sí · No | 5.4, excepción |
 | AN-5.3-b | COMPLIANCE_AN_AJUSTES | Regalos recibidos por debajo del umbral | Sin trámite | Sin trámite · Se registran y se devuelven | 2.4, paso 4; 5.4 |
 | AN-5.4-a | COMPLIANCE_AN_AJUSTES | Días hábiles para registrar | 3 | 1 a 5 | 2.4, paso 1; 5.2 |
 | AN-5.4-b | COMPLIANCE_AN_AJUSTES | Días hábiles para decidir | 5 | 1 a 10 | 2.4, paso 5; CMP-IN-06 |
@@ -658,11 +681,11 @@ El código se adapta sobre todo con el cuestionario y con reglas propias en el a
 | AN-9.2-a | COMPLIANCE_AN_AJUSTES | Donativos y patrocinios | Con aprobación del Comité | Con aprobación del Comité · No se hacen | 2.7 |
 
 **Notas para el generador.**
-- Remisiones internas de COMP-CE: 1.2 → 3.3 y 3.4; 1.3 → 2, 3 y 5; 5.1 → 3. Ninguna apunta a un numeral que se pueda quitar.
-- Remisiones internas de COMP-AN: 1.2 → 4 y 8; 3.1 → 5; 3.2 y 3.5 → 11; 3.3 → 8; 5.6 → 5.2 y 4.4 (v1.3); 6.6 y 11.1 a) → 6.5; 7.4 → 7.2; 8.1 → 8.4; 11.1 b) → 5.4; 11.1 d) → 9.2; 11.1 e) → 8.3; 13.1 → 4 a 9; 13.3 → 11.1. Con «No se hacen» en AN-9.2-a, el 9.2 dice solo «La Empresa no hace donativos ni patrocinios»; salen 9.2-b, 9.3, 11.1 d) y sus menciones en 1.1 y 11.1 f), y se apaga el formulario de 2.7. Con «Se registran y se devuelven» en AN-5.3-b, el sistema trata como «Por devolver» todo regalo recibido, y el umbral sigue para los que da la Empresa.
+- Remisiones internas de COMP-CE: 1.2 → 3.3 y 3.4; 1.3 → 2 (solo si se imprime), 3 y 5; 5.1 y 6.1 → 3 (v1.4). Si el apartado 2 o el 3.10 no se imprimen, se renumeran los siguientes y con ellos estas remisiones y los numerales del Anexo 1. Ninguna apunta a un numeral que se pueda quitar.
+- Remisiones internas de COMP-AN: 1.2 → 4, 8 y 5.2 a); 2 → Anexo 1; 3.1 → 5; 3.2 y 3.5 → 11; 3.3 → 8; 4.4 → 4.1 y 4.2; 5.3 → 5.4; 5.4 → 6.5; 5.5 → 5.4 b); 5.6 → 5.2 y 4.4 (v1.3); 6.7 → 6.1; 7.1 → 8; 6.6 y 11.1 a) → 6.5; 7.4 → 7.2; 8.1 → 8.4; 11.1 b) → 5.4; 11.1 d) → 9.2; 11.1 e) → 8.3; 11.3 → 6.5; 13.1 → 4 a 9; 13.3 → 11.1. Con «No se hacen» en AN-9.2-a, el 9.2 dice solo «La Empresa no hace donativos ni patrocinios»; salen 9.2-b, 9.3, 11.1 d) y sus menciones en 1.1 y 11.1 f), y se apaga el formulario de 2.7. Con «Se registran y se devuelven» en AN-5.3-b, el sistema trata como «Por devolver» todo regalo recibido, y el umbral sigue para los que da la Empresa.
 - «Conservar» y «Compartir» siguen sin ofrecerse en los casos prohibidos (V13), aunque la Empresa los tenga activos. Un sorteo entre el personal se registra como «compartir».
 - **Firma nueva** (5.1): COMP-CE, si cambia el apartado 3; COMP-AN, si cambian los apartados 4 a 9; y siempre que la regla nueva imponga una obligación.
-- El apartado final «Reglas propias de la Empresa» va después del 6 (COMP-CE) o del 13 (COMP-AN), antes de la firma o del anexo.
+- El apartado final «Reglas propias de la Empresa» va después del 6 (COMP-CE) o del 13 (COMP-AN), antes de los anexos y de la firma. **Anexos de referencias** (v1.4): Anexo 1 de COMP-CE y Anexo 2 de COMP-AN, después de la firma; no se modifican a petición del cliente y su cambio no pide acuse.
 
 **Peticiones de prueba.**
 
@@ -690,6 +713,9 @@ El código se adapta sobre todo con el cuestionario y con reglas propias en el a
 | COMPLIANCE_ORGANO_UNICO_SOCIO | Configuración propia | Sí/No | V5 | Ninguno impreso; 5.3 |
 | COMPLIANCE_DI_* | Evento (declaración) | 4.1 | V7, V12, V14 | COMP-DI |
 | COMPLIANCE_DI_EXSP_HASTA | Calculada (persona) | Fecha | — | Ninguno; V17 |
+| COMPLIANCE_DI_TIPO (valor nuevo «inicial»), COMPLIANCE_RG_DECISION (valor nuevo «Entregado para donar») (v1.4) | Evento | Catálogo | 2.3; 2.4 | COMP-DI y COMP-RG |
+| COMPLIANCE_ORGANO_CONTACTO (v1.4) | Configuración propia | Sin cambio | V5 | COMP-AN 6.5: con contacto o texto del único dueño |
+| EMPRESA_MISION, EMPRESA_VISION, EMPRESA_VALORES (v1.4) | Empresa | Sin cambio | — | Además del apartado 2, la primera frase de COMP-CE 1.3 |
 | COMPLIANCE_RG_* | Evento (registro) | 4.2 | 5.4; V13 | COMP-RG |
 | COMPLIANCE_TA_REGISTRO | Evento (diligencia) | 2.5 | V16 | Ninguno impreso |
 | COMPLIANCE_INT_*, COMPLIANCE_DON_ESTADO | Evento | 4.3, 4.4 | V8 a V10 | Ninguno impreso |
