@@ -1,4 +1,6 @@
-# Corte - Módulo NOM-017 (21/12/2026, actualización 20)
+# Corte - Módulo NOM-017 (23/12/2026, actualización 21)
+
+**Actualización 21 (23/12/2026, Cerebro):** Nota en la especificación, que sigue en v1.4, por la consulta de Axia Compliance del 22/12/2026 sobre el código de vestimenta. El análisis no fija reglas generales de cabello, vello facial, joyería ni ajuste de respiradores, y la NOM-017-STPS-2024 no las trae (DOF 28/03/2025, revisado el 23/12/2026): las restricciones salen de la ficha de cada equipo y de la hoja de riesgos de la persona. Sin variables nuevas. Lo demás, igual que en la actualización 20.
 
 **Actualización 20 (21/12/2026, Cerebro):** Especificación v1.4, por el encargo de Axia Compliance del 21/12/2026 sobre contratistas. **Aprobada por el usuario el 21/12/2026 (aprobación final).** (1) La cláusula COMP-CN se ofrece al dar de alta al contratista y se muestra si está firmada, sin bloquear; con el contrato de Axia REPSE llega ya firmada. (2) Aviso de privacidad para el personal de contratistas, texto nuevo (3 bis del documento de avisos), que acompaña a la CT; es obligatorio, porque la Empresa recibe sus datos de su patrón. Corrige el criterio anterior, según el cual bastaba el contrato de servicios. Sin variables nuevas ni cambios en los documentos impresos o en la matriz.
 

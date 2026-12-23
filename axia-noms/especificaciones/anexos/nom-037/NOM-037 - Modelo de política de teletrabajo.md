@@ -351,7 +351,7 @@ La Empresa puede también darle información para acudir a {{NOM037_CANALIZACION
    - sugerencias (16.2);
    - comunicación de violencia familiar (13), que solo ve NOM037_CONTACTO_VF.
 6. **Revisión.** Pendiente para el responsable de la NOM-037 a los NOM037_POLITICA_REVISION_MESES meses de la fecha de vigencia, y al publicarse una reforma de la LFT, capítulo XII Bis, o de la NOM-037 (vigilancia normativa).
-7. **Axia Compliance.** Cuando exista su registro de políticas, la política pasa a su catálogo con el mismo contenido. NOM037_POLITICA se sustituye por la variable que Compliance exponga, sin cambiar el texto. Su futura política de trabajo híbrido y jornada flexible, a la que remite el RIT, art. 22.1, debe ser congruente con 6.4.
+7. **Axia Compliance.** Cuando exista su registro de políticas, la política pasa a su catálogo con el mismo contenido. NOM037_POLITICA se sustituye por la variable que Compliance exponga, sin cambiar el texto. Su política de trabajo híbrido (COMP-HJ, días en casa) y su política de trabajo flexible (COMP-TF, horarios) son congruentes con 6.4 (23/12/2026).
 
 ---
 

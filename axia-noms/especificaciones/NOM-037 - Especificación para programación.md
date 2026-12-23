@@ -57,6 +57,8 @@ En el repositorio, los modelos y los dos documentos de diseño están en `anexos
 
 ---
 
+> **Nota de Cerebro (23/12/2026; avisos de Axia Compliance del 22 y 23/12/2026).** (1) El horario flexible salió de COMP-HJ y ahora está en la política de trabajo flexible (COMP-TF), con su solicitud COMP-TS. COMP-HJ queda solo para los días en casa y se llama «política de trabajo híbrido». Donde esta especificación diga que se pide horario flexible desde COMP-HJ, se lee COMP-TF, y no se crea COMP-TS. (2) Quien teletrabaja sigue pidiendo su horario flexible en el 6.4 de NOM037-PT; nada cambia. (3) COMP-TI v1.1, que da la evidencia de N037-21, pide firma nueva: la fila lee COMPLIANCE_TIC_ACUSE_VIGENTE, así que se pone al día sola cuando cada persona firma. La especificación sigue en v1.2.
+
 ## 0. Convenciones
 
 - **Variables:** nombres canónicos del diccionario único. Los textos usan `{{VARIABLE}}` y `[SI …] … [FIN SI]`; las marcas nunca se imprimen.

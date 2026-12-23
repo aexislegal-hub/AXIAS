@@ -92,6 +92,8 @@ Documentos de diseño (en caso de duda sobre el porqué; **la especificación ma
 
 ---
 
+> **Nota de Cerebro (23/12/2026; consulta de Axia Compliance del 22/12/2026 sobre el código de vestimenta, COMP-VS).** El análisis de riesgos no fija reglas generales de cabello, vello facial, joyería ni ajuste de respiradores, y la NOM-017-STPS-2024 tampoco las trae (texto del DOF del 28/03/2025, revisado el 23/12/2026): pide equipo de la talla y las medidas de la persona, compatible con otros dispositivos y adecuado a sus características físicas (5.3). Una restricción de ese tipo solo existe para un equipo concreto: sale de la ficha del fabricante (EPP_NO_PROTEGE, EPP_USO, EPP_VERIFICACION), de las indicaciones de la Empresa (EPP_INDICACION_EMPRESA) y de la hoja de riesgos que recibe la persona. Si el equipo no le ajusta, se atiende con EPP_AJUSTE_PERSONA y un equipo alterno de igual protección. COMP-VS ya cede ante esas instrucciones y no necesita otra remisión. El cabello suelto o la joyería cerca de maquinaria no son materia del equipo de protección. La especificación sigue en v1.4.
+
 ## 0. Convenciones
 
 - **Variables.** Nombres canónicos del diccionario único. Los textos usan `{{VARIABLE}}` y `[SI …] … [FIN SI]`; las marcas nunca se imprimen.
