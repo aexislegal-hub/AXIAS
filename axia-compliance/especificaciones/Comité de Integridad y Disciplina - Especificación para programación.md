@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — COMITÉ DE INTEGRIDAD Y DISCIPLINA
 
-**Especificación para programación v1.4** · 23/12/2026 (v1.1 a v1.3, 22/12/2026; v1.0, 15/12/2026; pendiente 13.1 resuelto por el usuario el mismo día) · Hilo 2 de Axia Compliance (Comité de Integridad y Disciplina)
+**Especificación para programación v1.4.1** · 23/12/2026 (v1.4, 23/12/2026; v1.1 a v1.3, 22/12/2026; v1.0, 15/12/2026; pendiente 13.1 resuelto por el usuario el mismo día) · Hilo 2 de Axia Compliance (Comité de Integridad y Disciplina)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 2, versión final, 15/12/2026; PR 11 y PR 12). Esta especificación sale de ese modelo y el usuario la **aprobó el 15/12/2026**, con los textos del sistema de 11.2 y sin variante para clientes sin Axia Compliance (13.1). La redactó el hilo 2 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.4.1 (23/12/2026, Nota de Cerebro):** 9.3 remite a las preguntas del curso cotejadas con COMP-CI v1.4 y COMP-IN v1.3. Análisis: `cortes/Corte - Encargo de Axia CYA del 23-12-2026 (preguntas y eventos).md`, CB6.
 
 **Cambios de la v1.4 (23/12/2026, Nota de Cerebro; revisión final de COMP-CI v1.4 y COMP-IN v1.3, aprobada por el usuario el 23/12/2026 («Aprobados»; PR 167)).** Van marcados «(v1.4)»: firma del FD-3 cuando no hubo mayoría (2.4, 5.4 y V-CI-15); designación para un solo caso, sin publicarla (2.2, 2.3 y TXT-CI-DESIGNACION-CASO); quién no puede integrar el Comité (V-CI-6); personas sin capacitación previa (V-CI-4 bis); a quién se informa quién escucha el caso (2.4); versión nueva del curso con la numeración vigente (9.3); Anexo 2 (11.1), y casos 29 a 35. Análisis: `cortes/Corte - Revisión final del Comité y de la investigación.md`.
 
@@ -356,7 +358,7 @@ Los avisos nunca llevan el contenido del expediente (notificaciones 5.1).
 
 ### 9.3 Axia CYA (encargo CYA-1)
 
-- Curso «Comité de Integridad y Disciplina»: antes de actuar y cada 2 años; preguntas de comprobación del corte, VII.4.
+- Curso «Comité de Integridad y Disciplina»: antes de actuar y cada 2 años; preguntas de comprobación del corte, VII.4, con los cambios de las preguntas 1, 2, 4, 8 y 10 (v1.4.1; `cortes/Corte - Encargo de Axia CYA del 23-12-2026 (preguntas y eventos).md`, CB5 y CB6).
 - Entrega por persona la fecha de la última constancia.
 - **Nota de Cerebro (19/12/2026, encargo de Axia CYA del 19/12/2026; corte `axia-compliance/cortes/Corte - Encargo de Axia CYA sobre el catálogo de capacitaciones.md`):**
   - **Versión nueva del curso (CA1).** En cada versión de COMP-CI el sistema guarda COMPLIANCE_CI_APARTADOS_CAMBIADOS. El curso se repite en versión nueva solo si cambian los apartados 2 o 4 a 6 de COMP-CI; (v1.4) los apartados 6 o 9 a 12 de COMP-IN (COMPLIANCE_IN_APARTADOS_CAMBIADOS), que sustituyeron a los 4 a 8 de COMP-CI; o los numerales 7.5, 7.6 o 7.7 de COMP-PR (COMPLIANCE_PR_APARTADOS_CAMBIADOS).
