@@ -1,6 +1,6 @@
 # AXIA RH — MÓDULO 9: ANÁLISIS DE JORNADA Y VISOR DE PRE-NÓMINA
 
-Especificación para programación · Versión 1.6 · 22/12/2026 (entrada recorrida por descanso, aviso de descanso corto y gastos de viaje; en la 1.5, del mismo día, recomendación del registro electrónico según el total de la Empresa, en las tres etapas; en la 1.3, del mismo día, obligatoriedad del registro electrónico por centro de trabajo; sobre la 1.2 del 21/12/2026: tipo de cada día en casa, ventana de registro y disposiciones de la STPS; sobre la 1.1 del 21/11/2026)
+Especificación para programación · Versión 1.7 · 22/12/2026 (entrada recorrida sin mover la salida, vista previa y tope diario de la orden de tiempo extra, y viaje autorizado; en la 1.6, del mismo día, entrada recorrida por descanso, aviso de descanso corto y gastos de viaje; en la 1.5, del mismo día, recomendación del registro electrónico según el total de la Empresa, en las tres etapas; en la 1.3, del mismo día, obligatoriedad del registro electrónico por centro de trabajo; sobre la 1.2 del 21/12/2026: tipo de cada día en casa, ventana de registro y disposiciones de la STPS; sobre la 1.1 del 21/11/2026)
 Fuente: decisiones del usuario del 20/11/2026 en la conversación del módulo 9; «AXIARH - Registro de decisiones» (secciones 2, 4.1, 4.4, 4.9, 4.10, 4.14, 5.0 y 5.4, actualizado al 21/11/2026); «Axia RH - Mapa del PMV» (encargos del 21/11/2026); especificaciones del RIT v1.4, permisos v1.6 a v1.9, vacaciones v1.0 a v1.3, módulo 4 v1.4 y v1.5, módulo 5 v1.0 y módulos 6 y 8 v1.0; LFT compilada por la Cámara de Diputados (última reforma DOF 14-05-2026).
 
 **Aprobación final del usuario: 21/12/2026.** Comprende todo el documento, incluidas las notas y los cambios que dicen «aprobación provisional».
@@ -16,6 +16,18 @@ Fuente: decisiones del usuario del 20/11/2026 en la conversación del módulo 9;
 > **Nota de Cerebro (19/12/2026, encargo RH-13 de Axia Compliance y su complemento del 19/12/2026, y disposiciones de la STPS del registro electrónico de la jornada, DOF 16/12/2026; aplicados sin consulta por instrucción del usuario, aprobación provisional).** Cambios en el cuerpo, marcados «(19/12/2026)»: **(1) Ventana de registro (4.1):** con `RIT_VENTANA_REGISTRO` = Sí en la fecha del registro, una marca de entrada dentro de los minutos de la ventana antes de la hora de entrada pactada (incluida la del acuerdo de horario flexible, COMP-TS parte C) se computa desde esa hora, y una de salida dentro de los minutos posteriores a la hora de salida pactada, hasta esa hora, salvo `TE_ORDEN` que cubra ese tiempo. Los minutos son los de la versión depositada del RIT. Las marcas originales se conservan. **(2) «Registro fuera de la ventana» (subtipo de PN-09, 5):** marca de entrada anterior a la ventana o de salida posterior a ella, sin `TE_ORDEN`; con Axia Compliance activa y modo Conectado, la Plataforma pregunta a la persona (COMP-RJ 5, `COMPLIANCE_RJ_CONFIRMACION`), agrupado por periodo (ER3 de Axia Compliance). No se crea la pregunta con `TE_ORDEN`, con PN-05 o PN-07 ese día, ni para personas con `REGISTRO_JORNADA_EXENTO` = Sí; una pregunta se anula si después se carga una orden previa válida o el día se reclasifica como PN-05 o PN-07. Con «No», RH puede corregir con tipo «permanencia sin labor acreditada» y la respuesta como soporte (7.3); con «Sí» o sin respuesta, sigue PN-09 y se paga. Desde `COMPLIANCE_RJ_REGISTROS_EXPEDIENTE` respuestas «No» en 30 días naturales, con COMP-RJ acusada, expediente sugerido por la conducta 21; antes, recordatorio no disciplinario (lo calcula Axia Compliance). Con `RIT_VENTANA_REGISTRO` = No la ventana mide 0. **(3) Personas exentas:** desde la fecha de efectos de `REGISTRO_JORNADA_EXENTO` = Sí no se generan PN-01 a PN-04 ni la pregunta de (2); si registran por su cuenta, sus marcas se muestran y el tiempo extra sigue 4.2. **(4) Plazo de aclaración (7.1, 7.2; C11):** fecha límite por registro = la mayor entre la fecha del registro + `PLAZO_ACLARACION_STPS_DIAS` días hábiles (parámetro legal, 15; Disposición Sexta) y el cierre del periodo + `DIAS_ACLARACION_REGISTRO` días hábiles. Un registro no queda «Conforme» antes de su fecha límite, aunque el periodo ya esté exportado; una aclaración procedente posterior genera ajuste (8.3). **(5) Disposiciones de la STPS (11 y 16):** exportación para la autoridad con los datos de la Disposición Cuarta, en JSON o CSV y en PDF; registro manual y medio alterno con la fecha y hora en que se generó el registro, además de la de captura (Séptima, VI); indicador de obligatoriedad por tamaño (transitorio segundo). Fuente: `axia-compliance/especificaciones/Política de registro de jornada - Especificación para programación.md` (v1.0) y dof.gob.mx, nota 5807804, leída el 19/12/2026.
 
 > **Nota de Cerebro (21/12/2026, encargos de Axia Compliance del 16 y 17/12/2026 y de Axia CYA del 19/12/2026; aplicados sin consulta por instrucción del usuario, aprobación provisional).** Cambios en el cuerpo, marcados «(21/12/2026)»: **(1) Capas de la jornada esperada (3.1, puntos 10 a 12)** con Axia Compliance activa: horario flexible, cambios de lugar por día y medidas de la Empresa. **(2) Registro remoto sin autorización:** alerta «PN-16-R», sin bloquear el registro ni descontar tiempo. **(3) Día de retiro** por un posible estado de alcohol o drogas: tres estados de pago (3.1, punto 13). **(4) Consulta de la NOM-037** (nota del 09/12/2026): cada día remoto o en casa se entrega con su tipo; las medidas de la Empresa, el regreso urgente y la suspensión no cuentan como días en casa. **(5) Capacitación del registro (RJ-1):** evento al cambiar el sistema de registro y consulta de obligatoriedad a una fecha (16, punto 8). Sin Axia Compliance, (1) a (3) no operan. `REGISTRO_JORNADA_EXENTO` y `PUESTO_EXPUESTO_INTEGRIDAD` conservan sus nombres.
+
+## Cambios de la versión 1.7 respecto de la 1.6 (22/12/2026)
+
+Encargos RH-29 a RH-31 de Axia Compliance; aplicados sin consulta por instrucción del usuario, posteriores a su aprobación final. Ningún texto aprobado cambia. El cambio 3 opera también sin Axia Compliance; los demás, solo con esa línea activa.
+
+| # | Sección | Cambio |
+| --- | --- | --- |
+| 1 | 3.1, punto 14; 9; 14.2; 18 | **Corrige la 1.6:** la entrada recorrida ya no permite recorrer la salida del día. El día se paga completo y no se repone. Estados, tope de 60 minutos y caso en que la hora nueva alcanza la salida. Casos 29 y 30 corregidos; 35 y 36 nuevos |
+| 2 | 3.4 | Vista previa de la orden, textos aprobados, «Decidir después», quien conduce y clasificación del descanso real |
+| 3 | 4.2; 14.2; 18 | `TE_ORDEN`: momento de la orden y tope diario. No se guarda una orden que rebase el máximo del día, salvo Siniestro. Casos 37 y 38 |
+| 4 | 3.1, punto 15 (nuevo; el anterior 15 pasa a 16); 9; 14.2; 18 | Capa «viaje autorizado». Casos 39 y 40 |
+| 5 | 10 | Horario y ausencia Sí/No para Axia Compliance (vehículos) |
 
 ## Cambios de la versión 1.6 respecto de la 1.5 (22/12/2026)
 
@@ -187,12 +199,20 @@ En este orden; cada capa sustituye a la anterior para el día:
 11. (21/12/2026) **Cambios de lugar por día**, cada uno con su tipo: *día ocasional* en casa (`COMPLIANCE_HIB_OCASIONAL`); *intercambio* (`COMPLIANCE_HIB_INTERCAMBIO`: un día pasa a presencial y otro de la misma semana a casa); *regreso urgente* (`COMPLIANCE_HIB_URGENTE`), *regreso temporal* de MOD-2 (`MOD_DIAS_CASA_TEMPORAL`) y *suspensión* (`COMPLIANCE_HIB_SUSPENSION`): los días pactados pasan a presenciales en sus fechas. Los días en casa esperan registro remoto, sin ubicación.
 12. (21/12/2026) **Medida de la Empresa por causa ajena** (`COMPLIANCE_HIB_MEDIDA_EMPRESA`): quien confirmó que trabaja desde casa, día en casa; quien no tiene condiciones, «a disposición»: no es falta, no espera registro y se paga completo. Prevalece sobre 9 a 11. No sustituye una ausencia justificada (punto 6).
 13. (21/12/2026) **Día de retiro por seguridad** (`COMPLIANCE_ES_RETIRO`): Axia Compliance escribe el estado Pagado · Pendiente · Sin pago. Pendiente no es falta: el día se exporta sin descuento y con la leyenda «Pago pendiente de resultado». Solo pasa a Sin pago cuando el expediente disciplinario se resuelve con la conducta acreditada. Si el periodo ya se exportó, el importe se recupera como pago en exceso en los periodos siguientes (8.3), con aviso previo a la persona y dentro de los límites del art. 110, fr. I, LFT. Pagado cierra sin movimiento. A los 45 días naturales en Pendiente, alerta a RH.
-14. (22/12/2026, RH-20 b) **Entrada recorrida por descanso** (`JORNADA_ENTRADA_RECORRIDA`; COMP-PF 3.2), por persona y día laborable. La jefatura captura la hora de entrada nueva y la comunica a la persona por la Plataforma; RH recibe la tarea de confirmar la hora de salida.
-    - Sustituye la hora de entrada que resulte de 1 a 13. El retardo y la ventana de registro se miden desde la hora recorrida: llegar a ella no es retardo ni genera descuento, y el día se paga completo.
-    - Mientras RH no confirme, rige la hora de salida original. RH puede recorrerla, sin que la jornada del día dure más que la original ni cambie de tipo (3.3). Si la salida nueva deja un descanso corto antes de la jornada siguiente, se repite el aviso de 3.4.
-    - El tiempo extra se cuenta contra la jornada recorrida (4.2).
-    - No se aplica en días de ausencia justificada ni de descanso. Si se captura después de la entrada original, evita el retardo, pero nunca quita tiempo ya registrado.
-15. **Antes del alta y después de la baja:** sin jornada esperada.
+14. (22/12/2026, RH-20 b; corregido por RH-31 a, decisión EF1 del usuario) **Entrada recorrida por descanso** (`JORNADA_ENTRADA_RECORRIDA`; COMP-PF 3.2 y 3.4), por persona y día laborable. Última capa que cambia el horario, después del horario flexible.
+    - La jefatura captura la hora en que la persona salió o saldrá de la jornada anterior. El sistema propone la entrada nueva: esa hora + `COMPLIANCE_PF_HORAS_DESCANSO`. La jefatura puede poner una hora posterior, hasta 60 minutos después de la propuesta; para más tiempo, permiso. Al guardarla, la persona recibe el aviso (estado Comunicada).
+    - **Solo cambia la entrada; la salida del día se mantiene en su hora.** La jornada esperada baja en los minutos recorridos, el día se paga completo y no se repone. El retardo y la ventana de registro se miden desde la hora nueva; no hay PN-03 antes de ella más `TOLERANCIA_MIN`, y los minutos recorridos no generan PN-04.
+    - Lo que se trabaje después de la hora de salida es tiempo extra, sin compensarlo con los minutos recorridos, y necesita `TE_ORDEN`. Una marca anterior a la hora nueva sigue las reglas de la ventana de registro y de PN-09-V: lo laborado se paga.
+    - **Si la hora nueva es igual o posterior a la salida,** ese día no se esperan marcas: se paga completo, no es falta y no usa vacaciones ni permisos.
+    - Al importar las marcas, el sistema propone la hora real de salida de la jornada **anterior** y RH la confirma, de una en una o en grupo (Confirmada o Corregida). **La corrección de RH nunca genera un retardo hacia atrás:** vale la hora que se comunicó a la persona. Se puede anular solo antes de la hora nueva y con aviso a la persona (Anulada).
+    - No sustituye una ausencia justificada ni un descanso. Si se captura después de la entrada original, evita el retardo, pero nunca quita tiempo ya registrado.
+15. (22/12/2026, RH-30 a) **Viaje autorizado** (COMP-VC en estado Autorizado o En viaje; solo con `COMPLIANCE_VT_ACTIVA` = Sí), por persona y día, desde la salida hasta el regreso. Llega con fechas, horas y lugar. No cambia el horario ni el pago: cambia desde dónde se registra y cómo se tratan las incidencias.
+    - Se admite el registro desde cualquier lugar, sin PN-16-R.
+    - PN-01 a PN-04 de esos días pasan a «Revisión de RH»: no sugieren expediente ni cuentan solas para una conducta (tampoco para `RETARDOS_FALTA_GRAVE` ni para el patrón de ausentismo). RH confirma el día trabajado, lo corrige con soporte o confirma la incidencia. PN-02 sigue deteniendo los conceptos variables hasta la corrección.
+    - No sustituye una ausencia justificada, una suspensión ni un descanso. El trayecto como pasajero sigue la regla de 4.1, punto 4.
+    - Los traslados de personal con `REPSE_APLICA` = Sí no son viaje: rige el registro de cada llegada y salida (RIT, art. 9).
+    - Mientras el software no tenga esta capa, RH recibe la lista de días de viaje del periodo antes de validarlo.
+16. **Antes del alta y después de la baja:** sin jornada esperada.
 
 ### 3.2 Modo Solo archivo
 
@@ -213,9 +233,11 @@ RH captura o importa los horarios del corte (persona, días, entrada, salida, re
 Solo modo Conectado, con Axia Compliance activa y COMP-PF publicada.
 
 - **Cuándo:** al capturar una `TE_ORDEN` y al importar o cambiar un `ROL_PERIODO`; en el rol, como lista de personas y fechas.
-- **Cálculo:** descanso = inicio de la jornada siguiente − fin de la que termina. El inicio es el esperado (3.1). El fin es la marca de salida, si ya existe, o la salida esperada más las horas autorizadas de la orden.
-- **A quién:** puestos de `COMPLIANCE_PF_PUESTOS`; puestos con `PUESTO_CRITICO_SEGURIDAD` = Sí; y cualquier persona con tiempo extra en la jornada que termina. No a personas con `REGISTRO_JORNADA_EXENTO` = Sí.
-- **Qué dice:** si el descanso es menor que `COMPLIANCE_PF_HORAS_DESCANSO`: «[Persona] tendrá [horas] de descanso antes de su siguiente jornada. Para completar [COMPLIANCE_PF_HORAS_DESCANSO] horas debe entrar a las [hora].» Botones: «Recorrer la entrada» (3.1, punto 14), «Registrar excepción» (`COMPLIANCE_PF_EXCEPCION`, con los límites que fija Axia Compliance) y «Volver».
+- **Cálculo:** descanso = inicio de la jornada siguiente − fin de la que termina. El inicio es el esperado (3.1). El fin es la marca de salida, si ya existe, o la salida esperada más las horas autorizadas de la orden. (RH-31 b) Una orden «Antes de la entrada» resta sus horas al inicio de esa jornada y revisa el descanso anterior. Los días de descanso, vacaciones y permisos entre dos jornadas cuentan como descanso.
+- **A quién:** puestos de `COMPLIANCE_PF_PUESTOS`; puestos con `PUESTO_CRITICO_SEGURIDAD` = Sí; (RH-31 b) quien tenga `COMPLIANCE_VH_ROL` = Conduce; y cualquier persona con tiempo extra en la jornada que termina. No a personas con `REGISTRO_JORNADA_EXENTO` = Sí.
+- **Vista previa de la orden (RH-31 b).** Antes de guardar una `TE_ORDEN`, la jefatura ve las horas trabajadas ese día, las horas extra de esa semana, el descanso que quedará (TXT-PF-ORDEN) y si la persona avisó fatiga ese día. Si la avisó, debe contestar «¿Es para una tarea de riesgo?»; con Sí se muestra TXT-PF-ORDEN-FATIGA.
+- **Qué dice:** si el descanso es menor que `COMPLIANCE_PF_HORAS_DESCANSO`, TXT-PF-DESCANSO, con la entrada que lo completa. Los tres textos los mantiene Axia Compliance (especificación de fatiga, 12.2). Botones: «Recorrer la entrada» (3.1, punto 14), «Autorizar un descanso menor» (`COMPLIANCE_PF_EXCEPCION`, con los límites que fija Axia Compliance) y «Decidir después», que deja a la jefatura una tarea que vence al inicio de la jornada siguiente.
+- **Descanso real (RH-31 b).** Al clasificar cada importación, cada descanso queda como Completo · Con excepción (excepción válida y al menos 8 horas) · Incompleto. «Incompleto» no genera incidencia, sanción ni descuento a la persona; se entrega a Axia Compliance.
 - **Avisa, no bloquea** la orden ni el rol. Con una orden de tipo Siniestro, el aviso se muestra al registrar la salida, porque el descanso se cuenta desde que termina.
 
 ---
@@ -241,6 +263,8 @@ Solo modo Conectado, con Axia Compliance activa y COMP-PF publicada.
   - Orden capturada antes del inicio del tiempo extra, dentro de las horas autorizadas: «con orden» (PN-08).
   - Sin orden, orden capturada después o minutos que excedan las horas autorizadas: «sin orden previa» (PN-09).
   - Orden de tipo «Siniestro» (art. 65 LFT; art. 19 del RIT): se paga sencillo (art. 67) y no cuenta para los límites.
+  - (22/12/2026, RH-31 b) **Momento:** toda orden en día laborable dice «Antes de la entrada» o «Después de la salida». Solo cubre el tiempo de ese momento.
+  - (22/12/2026, RH-31 b) **Tope diario al guardar.** El sistema no guarda una orden con la que, sumadas las demás del día, el tiempo extra rebase el máximo diario de `TE_LIMITES` o la jornada más el tiempo extra pasen de la suma por día de esa tabla. Mensaje: «Con esta orden, [persona] rebasaría el máximo de horas que permite la ley en un día. Puedes autorizar hasta [horas].» En un día de descanso o de descanso obligatorio solo cuentan como tiempo extra las horas que excedan la jornada diaria pactada. Excepciones: Siniestro, y la orden capturada después de iniciado el tiempo, que se guarda porque documenta lo ya laborado. Si la orden rebasa el límite semanal, avisa sin bloquear. Fundamento: art. 17 del RIT. Nada de esto cambia el pago: lo laborado se paga siempre (4.3, paso 4).
 
 ### 4.3 Clasificación doble y triple (`TE_LIMITES`, X)
 
@@ -425,7 +449,9 @@ Aclaraciones procedentes, faltas descartadas o confirmadas después, incapacidad
 | Registro remoto sin autorización (PN-16-R; 21/12/2026) | Al clasificar | Jefatura y RH |
 | Día de retiro con pago pendiente (21/12/2026) | A los 45 días naturales | RH |
 | Descanso corto entre jornadas (22/12/2026) | Al capturar `TE_ORDEN` o `ROL_PERIODO` (3.4) | Jefatura |
-| Entrada recorrida: confirmar la hora de salida (22/12/2026) | Al capturarla; se repite al inicio de la jornada recorrida | RH |
+| Entrada recorrida: confirmar la hora de salida de la jornada anterior (22/12/2026) | Al importar las marcas de esa jornada | RH |
+| «Decidir después» sin resolver (22/12/2026) | 2 horas antes de la siguiente entrada | Jefatura |
+| Días de viaje por revisar (22/12/2026; 3.1, punto 15) | Al clasificar y antes de validar | RH |
 | Más de seis días seguidos (PN-17) | Al clasificar | RH |
 | Privacidad (PN-18) | Al importar | RH |
 | Turno o jornada sobre el máximo del año siguiente | `DIAS_AVISO_AJUSTE_HORARIO` antes del 1 de enero | RH (lo genera el RIT, 2.6) |
@@ -445,6 +471,7 @@ Aclaraciones procedentes, faltas descartadas o confirmadas después, incapacidad
 | Módulo 6 | Claves SAT por concepto para el cotejo | `PAGO_CLAVES_SAT` |
 | Módulo 8 | — | Cédula como evidencia del Fonacot esperado |
 | RIT | Expedientes sugeridos; alerta de conductas | `TOLERANCIA_MIN`, `RETARDOS_FALTA_GRAVE`, `DIAS_ACLARACION_REGISTRO`, `DIAS_RESPUESTA_NOMINA`, catálogo de conductas |
+| Axia Compliance (22/12/2026, RH-29 c, RH-30 y RH-31) | Horario esperado y ausencia Sí/No por persona y fecha, sin motivo; descanso real; horas, marcas y órdenes de las personas de 3.4; `JORNADA_ENTRADA_RECORRIDA` y su estado | Viajes autorizados; excepciones; `COMPLIANCE_VH_ROL`; aviso de fatiga Sí/No en el día |
 
 En modo «Solo archivo» no hay efectos en otros módulos.
 
@@ -506,9 +533,11 @@ Mecánica de vigencia, aprobación y monitor: módulo 4, 5.3 (tabla única de pa
 | RIT_VENTANA_REGISTRO (19/12/2026) | S (del RIT) | Sí/No con historial por fecha, y minutos de la versión depositada | Especificación del RIT, 8.2 | 4.1; PN-09-V |
 | COMPLIANCE_HIB_FLEX_BANDA_MIN, _OCASIONAL, _INTERCAMBIO, _URGENTE, _SUSPENSION, _MEDIDA_EMPRESA (21/12/2026) | De Axia Compliance, solo lectura | Eventos por persona y fecha; banda en minutos | Solo con la línea activa | 3.1 |
 | COMPLIANCE_ES_RETIRO (21/12/2026) | Evento de Axia Compliance | Fecha y estado (Pagado · Pendiente · Sin pago) | Lo escribe Axia Compliance | 3.1; 8.3 |
-| JORNADA_ENTRADA_RECORRIDA (22/12/2026) | V, por persona y fecha | Hora de entrada nueva (jefatura); fecha y hora en que se comunicó (B); hora de salida confirmada (RH); usuarios | Entrada nueva posterior a la original; la jornada no dura más que la original. Solo con Axia Compliance activa. No se imprime | 3.1, punto 14 |
+| JORNADA_ENTRADA_RECORRIDA (22/12/2026) | V, por persona y fecha | Hora de salida de la jornada anterior que se consideró; hora de entrada nueva (jefatura); fecha y hora en que se comunicó (B); hora de salida real de la jornada anterior (RH); estado (Comunicada · Confirmada · Corregida · Anulada); usuarios | Entrada nueva posterior a la original y no más de 60 minutos después de la que completa el descanso; la salida del día no cambia. Solo con Axia Compliance activa. No se imprime | 3.1, punto 14 |
 | COMPLIANCE_PF_HORAS_DESCANSO, COMPLIANCE_PF_PUESTOS, COMPLIANCE_PF_EXCEPCION (22/12/2026) | De Axia Compliance, solo lectura | Entero, lista de puestos y evento | Solo con la línea activa. COMPLIANCE_PF_PUESTOS no modifica PUESTO_CRITICO_SEGURIDAD | 3.4 |
 | COMPLIANCE_TS_TIPO (22/12/2026) | De Axia Compliance, solo lectura | Horario flexible · Horario temporal | Solo con la línea activa. La causa no se recibe | 3.1, punto 10 |
+| COMPLIANCE_VC_ESTADO, con salida, regreso y lugar (22/12/2026) | De Axia Compliance, solo lectura | Autorizado · En viaje | Solo con COMPLIANCE_VT_ACTIVA = Sí. No se reciben gastos ni hospedaje | 3.1, punto 15 |
+| COMPLIANCE_VH_ROL (22/12/2026) | De Axia Compliance, solo lectura | Conduce y otros | Solo con la línea activa | 3.4 |
 | REGISTRO_JORNADA_EXENTO (19/12/2026) | A | Sí/No con fecha de efectos | Especificación del RIT, 8.2 | PN-01 a PN-04; PN-09-V |
 | COMPLIANCE_RJ_CONFIRMACION (19/12/2026) | Evento de Axia Compliance, por registro | Estado, respuesta, fecha límite | Axia Compliance | PN-09-V; 7.3 |
 | FALLA_CHECADOR_PCT | E | Porcentaje | 50 | PN-07 |
@@ -521,7 +550,7 @@ Mecánica de vigencia, aprobación y monitor: módulo 4, 5.3 (tabla única de pa
 | JORNADA_MAXIMA | X | Tabla con vigencia | Solo aprobados | 3.3; PN-10 |
 | TE_LIMITES | X | Tabla con vigencia | Solo aprobados | 4.3 |
 | ROL_PERIODO | V | Archivo: persona, fecha, turno o descanso | Opcional | 3.1 |
-| TE_ORDEN | V | Persona, fecha, horas autorizadas, tipo (Extraordinaria · Siniestro), motivo, autorizador, fecha y hora de captura | Captura posterior al inicio = sin orden previa | 4.2 |
+| TE_ORDEN | V | Persona, fecha, momento (Antes de la entrada · Después de la salida; 22/12/2026), horas autorizadas, tipo (Extraordinaria · Siniestro), motivo, autorizador, fecha y hora de captura | Captura posterior al inicio = sin orden previa. Momento obligatorio en día laborable. (22/12/2026) Bloqueo si rebasa el tope diario, salvo Siniestro | 4.2; 3.4 |
 | PRENOMINA_ESTADO | S | Sección 6.2 | — | Flujo |
 | PRENOMINA_VERSION | S | Entero | — | 2.5 |
 | PRENOMINA_ARCHIVO_HASH | S | SHA-256 | Único por periodo | 2.3; 11 |
@@ -614,9 +643,15 @@ Datos comunes salvo indicación: año 2026; turno diurno de lunes a sábado, 09:
 | 26 | (22/12/2026) Empresa de 300 personas: centro A con 260, centro B con 32 y centro C con 8; consulta al 1/06/2027 | A: obligado desde el 1/05/2027. B: desde el 1/01/2030. C: «Exceptuado». Con el aviso de recomendación desde el 1/05/2027, porque la Empresa suma 300 |
 | 27 | (22/12/2026) Empresa de 120 personas en tres centros de 40 | Los tres: desde el 1/01/2030. Aviso de recomendación desde el 1/01/2029. Con un solo centro de 120, obligado desde el 1/01/2029 y sin aviso |
 | 28 | (22/12/2026) `COMPLIANCE_PF_HORAS_DESCANSO` 11; con tiempo extra autorizado, la persona sale a las 22:30 y su turno siguiente es de 07:00 a 15:30 | Aviso a la jefatura: 8.5 h de descanso; entrada que lo completa, 09:30. La orden se guarda aunque no recorra la entrada |
-| 29 | (22/12/2026) Mismo caso, entrada recorrida a las 09:30, sin confirmar la salida; entra 09:35 y sale 15:30 | Sin PN-03 ni PN-04; el día se paga completo |
-| 30 | (22/12/2026) Mismo caso, RH confirma la salida a las 18:00; sale a las 18:00 | 8 h laboradas; sin tiempo extra. RH no puede confirmar una salida posterior a las 18:00 |
+| 29 | (22/12/2026) Mismo caso, entrada recorrida a las 09:30; entra 09:35 y sale 15:30 | Sin PN-03 ni PN-04; el día se paga completo y no se repone |
+| 30 | (22/12/2026; corregido en la 1.7) Mismo caso; la persona sale a las 18:00 | La salida esperada sigue siendo 15:30. 2.5 h de tiempo extra: PN-08 con `TE_ORDEN`, PN-09 sin ella. RH no puede recorrer la salida |
 | 31 | (22/12/2026) Persona con `REGISTRO_JORNADA_EXENTO` = Sí en el mismo supuesto | Sin aviso |
 | 32 | (22/12/2026) Gastos de viaje: entregado $5,000.00, comprobado $4,200.00, sin acuerdo firmado | Renglón informativo con $800.00 no comprobado; ningún descuento |
 | 33 | (22/12/2026) Aviso de emergencia familiar a las 11:00; la persona sale a las 11:10 y el plazo de comprobación está abierto | Sin PN-04 ni falta; el tiempo queda «Pendiente de comprobar» en el módulo de permisos |
 | 34 | (22/12/2026) Horario temporal de 11:00 a 19:30 por 15 días naturales; entrada 11:05 | Sin PN-03; el resumen dice «Horario temporal», sin causa. Al día 16 rige el horario pactado |
+| 35 | (22/12/2026) Siniestro que termina a las 05:00; turno de 07:00 a 15:30; `COMPLIANCE_PF_HORAS_DESCANSO` 11 | Entrada nueva 16:00, posterior a la salida: no se esperan marcas; día pagado, sin falta |
+| 36 | (22/12/2026) Entrada comunicada a las 09:30; las marcas muestran que la persona salió a las 22:00 y no a las 22:30; entró 09:35 | RH corrige la salida anterior; sin retardo hacia atrás |
+| 37 | (22/12/2026) Turno de 8 h; la jefatura captura una orden de 5 h después de la salida | No se guarda: el máximo diario es 4. Con tipo Siniestro, sí se guarda |
+| 38 | (22/12/2026) Orden de 3 h capturada cuando la persona ya trabajó 5 h extra | Se guarda como documento de lo laborado; las 5 h se pagan; lo que exceda la orden queda en PN-09 |
+| 39 | (22/12/2026) Viaje autorizado del martes al jueves; el miércoles no hay marcas | «Revisión de RH»; sin descuento ni expediente sugerido |
+| 40 | (22/12/2026) Mismo viaje; el martes la persona registra su entrada desde otra ciudad a las 09:40 (turno 09:00) | Sin PN-16-R; el retardo queda en revisión de RH y no cuenta para la conducta 22 |
