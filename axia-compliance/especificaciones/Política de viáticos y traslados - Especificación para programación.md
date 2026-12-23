@@ -716,7 +716,7 @@ Calendario: el 1/01/2027 es viernes; el lunes 1/02/2027 es descanso obligatorio.
 | 3 | Viaje del lunes 18 al viernes 22/01/2027 | Límite: alimentos 5 × $600 = $3,000; hospedaje 4 × $1,500 = $6,000. Fecha límite: viernes 29/01/2027 |
 | 4 | El mismo viaje; el regreso real es el viernes 29/01/2027 | Fecha límite nueva: lunes 8/02/2027, porque el 1/02 no cuenta |
 | 5 | El mismo viaje; el regreso real es el miércoles 20/01/2027 | Se conserva el 29/01/2027, la fecha que la persona firmó |
-| 6 | La jefatura viaja y quiere autorizarse | No puede; pasa a COMPLIANCE_VT_AUTORIZA_PUESTO |
+| 6 | Una jefatura viaja y quiere autorizarse | No puede; autoriza su propia jefatura (PERSONA_JEFATURA) y, si no tiene o está vacante, quien ocupa COMPLIANCE_VT_AUTORIZA_PUESTO |
 | 7 | Viaja quien ocupa COMPLIANCE_VT_AUTORIZA_PUESTO y excede un límite | Primera: su jefatura; segunda: el Administrador de la Empresa |
 | 8 | Hospedaje presupuestado en $1,800, ciudad general | Segunda autorización |
 | 9 | Persona sin firma de la política | Sin anticipo ni tarjeta; el viaje sigue con pago directo |
