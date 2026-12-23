@@ -1,6 +1,6 @@
 # AXIA RH — MÓDULO 5: MODIFICACIÓN DE CONDICIONES DE TRABAJO
 
-Especificación para programación · Versión 1.7 · 22/12/2026 (el acuerdo de horario flexible pasa a COMP-TS; sin cambio de textos; sobre la 1.6 del 21/12/2026)
+Especificación para programación · Versión 1.8 · 23/12/2026 (pregunta de consulta al cambiar la jornada de varias personas de un área; sin cambio de textos; en la 1.7, del 22/12/2026, el acuerdo de horario flexible pasa a COMP-TS; sin cambio de textos; sobre la 1.6 del 21/12/2026)
 Fuente: modelo maestro del módulo 5 (Claude Doc, rev. 89, 19/12/2026: secciones 10 a 12), «Corte - Módulo 5» (19/12/2026, decisiones 30 a 34) y registro de decisiones 4.12 (19/12/2026); sobre la v1.3, cuya fuente fue: «AXIARH - Módulo 5 - Textos y reglas (borrador)», tercera versión, «Corte - Módulo 5» (01/12/2026), encargos del mapa del PMV del 18/11/2026, registro de decisiones del 01/12/2026 (decisiones P1 a P10 del diccionario único, impresión del navegador, encargos de Axia NOMs y retroalimentación de la primera corrida) y especificación v1.2 del 30/11/2026. El usuario dio por terminado el modelo maestro el 15/11/2026; sus aprobaciones siguen siendo provisionales hasta la revisión final.
 
 **Aprobación final del usuario: 21/12/2026.** Comprende todo el documento, incluidas las notas y los cambios que dicen «aprobación provisional».
@@ -17,6 +17,14 @@ Fuente: modelo maestro del módulo 5 (Claude Doc, rev. 89, 19/12/2026: secciones
 > **Nota de Cerebro (07/12/2026, encargo de Axia NOMs, NOM-017).** Los eventos que quedan Vigentes con cambio de puesto, de área o de lugar de prestación (renglón nuevo de `PERSONA_CENTRO_HISTORIAL`) se publican también a Axia NOMs. Con NOM-017 activa, un cambio de puesto agrega a `MOD_DOCUMENTOS_LISTA` la hoja de riesgos (NOM017-CR) y el registro de entrega (NOM017-RE) del puesto nuevo, en el mismo paquete de firma; sin análisis de riesgos firmado del puesto nuevo, el bloque dice «Todavía no aplica», abre el pendiente en Axia NOMs y no detiene el evento.
 
 > **Nota de Cerebro (09/12/2026, encargos de Axia NOMs del 07 y 08/12/2026, NOM-037; aprobados por el usuario en Axia NOMs).** (1) **Cambio definitivo del lugar de teletrabajo:** se documenta con MOD-1, apartado nuevo «Lugar de teletrabajo», que nace del pendiente que abre Axia NOMs con un aviso AV-2 definitivo y el nuevo lugar validado: «A partir del {{MOD_FECHA_EFECTOS}}, el lugar de prestación de los servicios en los días de teletrabajo es {{TELE_DOMICILIO_NUEVO}}, validado conforme al Anexo T2. Las demás condiciones de la modalidad no cambian.» Al quedar vigente, actualiza `TELE_DOMICILIO`. Un cambio temporal no lleva MOD-1. (2) **Fechas de la modalidad:** el MOD-1 con módulo T captura `TELE_FECHA_INICIO` (precarga `MOD_FECHA_EFECTOS`); con Axia NOMs y NOM-037 activas no puede ser anterior a la fecha en que `NOM037_PUEDE_INICIAR` = Sí, sin bloquear la firma del convenio. El regreso a presencial (MOD-2 o MOD-1) y el regreso urgente de M-T.9 llenan `TELE_FECHA_REGRESO`. (3) **Teletrabajo de hecho:** el pendiente de Axia NOMs (`NOM037_TELETRABAJO_DE_HECHO`) ofrece a RH el MOD-1 con módulo T o el comunicado de regreso a los días pactados.
+
+## Cambios de la versión 1.8 respecto de la 1.7 (23/12/2026)
+
+Encargo RH-34 e de Axia Compliance, aplicado sin consulta por instrucción del usuario; posterior a su aprobación final. Ningún documento cambia.
+
+| # | Sección | Cambio |
+| --- | --- | --- |
+| 1 | 3.1; 3.2; 9; 15 | Pregunta «¿Ya se consultó?» al cambiar la jornada de dos o más personas de un área en 30 días. Avisa, no bloquea. Casos 36 y 37 |
 
 ## Cambios de la versión 1.7 respecto de la 1.6 (22/12/2026)
 
@@ -181,8 +189,11 @@ Si un evento combina cambios de MOD-1 y de MOD-2 con la misma fecha de efectos, 
 
 **Tarea de convenio desde una solicitud (1.6).** Cuando una COMP-HS de días en casa queda autorizada, el sistema abre aquí la tarea: MOD-1 con módulo H si la persona no lo tiene, o MOD-2 si solo cambian los días. Precarga `TELE_DIAS`, `TELE_DOMICILIO` y `HIBRIDO_ORIGEN` = Solicitud de la Persona Trabajadora. Si hay equipo asignado, exige la carta responsiva con inventario. Al firmarse o emitirse, devuelve la fecha; sin firma a los 30 días naturales de la autorización, la tarea se cancela y la solicitud queda Caducada.
 
+**Consulta antes de cambiar horarios (1.8; RH-34 e).** Solo con Axia Compliance activa y COMP-TF publicada. Al cambiar `JORNADA_ID` de dos o más personas de la misma área en 30 días naturales, contando los eventos generados aquí y los de un lote (3.2), el sistema pregunta a RH «¿Ya se consultó?», una vez por área: «Sí» (elige la consulta) · «Es urgente» · «Sigue las mismas reglas» · «Es por una reforma». El plazo se ajusta en la configuración de la plataforma. **Avisa, no bloquea.** La respuesta queda en la bitácora y pasa a Axia Compliance (`COMPLIANCE_TF_CONSULTA`). La opinión de una persona en esa consulta nunca vale como firma del convenio: el cambio de horario sigue necesitando MOD-1 (2). Un horario flexible o temporal (COMP-TS) no cuenta, porque no cambia `JORNADA_ID`.
+
 ### 3.2 RH — Lote del catálogo
 
+- (1.8) Un lote que cambia la jornada de dos o más personas de un área muestra la pregunta de consulta de 3.1. En el lote de «Ajuste legal de jornada», la respuesta «Es por una reforma» viene propuesta.
 - Se abre al guardar un cambio en el organigrama o en el catálogo de jornadas que afecte a personas vigentes. Mensaje: «Este cambio aplica de inmediato a las altas nuevas. Para las N personas que ocupan el puesto o el turno se generará el documento que corresponde. Sus condiciones no cambian hasta que lo firmen o surta efectos».
 - Pide `MOD_FECHA_EFECTOS` y genera un evento por persona.
 - Tablero: generados, enviados, firmados, negativas, pendientes y «Condiciones anteriores vigentes», con filtros, exportación y «Descargar todos».
@@ -359,7 +370,7 @@ Destinatarios: **P** Persona Trabajadora · **RH** · **C** consultoría · **Ct
 | Módulo 9 | Jornada esperada por la versión de la persona y por la reasignación temporal; (1.4) el módulo 9 avisa a este módulo cuando registra a una persona en el horario o el centro de un MOD-1 no firmado (8) |
 | Axia Plataforma | (1.4) Paso de las personas y su expediente a la empresa sustituta, o su recepción cuando la Empresa es la sustituta, conservando `FECHA_INICIO`, la versión de condiciones y el historial (encargo del 19/12/2026, 13) |
 | Firma electrónica | Firmantes y estados (10) |
-| Axia Compliance | (1.6) Eventos Vigentes con cambio de puesto, con el puesto anterior y el nuevo y `MOD_FECHA_EFECTOS` (examen específico, atributos del puesto, integrantes del Comité); fecha de firma del convenio o de emisión del comunicado de cada COMP-HS o terminación. Un evento rechazado, vencido o cancelado no se publica |
+| Axia Compliance | (1.6) Eventos Vigentes con cambio de puesto, con el puesto anterior y el nuevo y `MOD_FECHA_EFECTOS` (examen específico, atributos del puesto, integrantes del Comité); fecha de firma del convenio o de emisión del comunicado de cada COMP-HS o terminación. Un evento rechazado, vencido o cancelado no se publica. (1.8) Respuesta a la pregunta de consulta (3.1) |
 | Axia REPSE | `ASIGNACION_CONTRATOS` (5): persona, contrato, actividad, lugar, inicio, fin y folio del oficio |
 | Todas las líneas Axia (Axia NOMs, entre otras) | `PERSONA_CENTRO_HISTORIAL` (5): renglones de cambio de centro, reasignación REPSE y reasignación temporal, con fecha, centro de adscripción y lugar de prestación de origen y de destino, tipo y documento |
 
@@ -776,3 +787,5 @@ Si cambian, afectan textos o alertas, no la estructura.
 | 33. Convenio sin firma | COMP-HS autorizada el 1/03/2027; sin firma al 31/03/2027 | Tarea cancelada; solicitud Caducada; sin registro nuevo en las condiciones |
 | 34. Horario flexible | COMP-TS parte C autorizada por tres meses | Sin MOD-1 ni MOD-2; la versión no cambia; el módulo 9 lee el horario |
 | 35. Suspensión por incidente grave | Suspensión el 10/03/2027, reanudada el 17/03/2027 | Sin MOD-2; los días pactados de ese lapso se esperan presenciales en el módulo 9 |
+| 36. Consulta previa | MOD-1 de horario para una persona del área el 1/03/2027 y para otra el 20/03/2027; COMP-TF publicada | La primera no genera pregunta; con la segunda, «¿Ya se consultó?». Los dos convenios se generan con cualquier respuesta |
+| 37. Reforma de la jornada | Lote de «Ajuste legal de jornada» para 12 personas | Pregunta por área con «Es por una reforma» propuesta; el lote no se detiene |
