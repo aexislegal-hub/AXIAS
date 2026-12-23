@@ -1,6 +1,6 @@
 # Corte: diagrama y documentos de referencia en los documentos de la línea
 
-Hilo «Revisar versión final del canal y protocolo» · 23/12/2026 · Corte 2 · Estado: alcance **decidido por el usuario** el 23/12/2026; anexos de COMP-CD y COMP-PR según la muestra que revisó, llevados a los modelos con autorización del Cerebro (PR 157). El usuario dio por definitivos los dos documentos el 23/12/2026.
+Hilo «Revisar versión final del canal y protocolo» · 23/12/2026 · Corte 3 · Estado: alcance **decidido por el usuario** el 23/12/2026; anexos de COMP-CD y COMP-PR según la muestra que revisó, llevados a los modelos con autorización del Cerebro (PR 157). El usuario dio por definitivos los dos documentos el 23/12/2026.
 
 **Encargo del usuario (23/12/2026):** «El texto me parece bien, pero sabes que, creo que para que estos documentos tengan mas formalidad, conforme a ISO, hay que agregar un diagrama del documento y bibliografía, no?». Se refiere a COMP-CD v1.3 y COMP-PR v1.4, que revisaba en Word.
 
@@ -115,6 +115,18 @@ Al pie: «La medida se notifica en el plazo que fija el Reglamento, contado desd
 
 - El texto de los dos documentos no cambia. Los anexos entran como COMP-CD v1.4 y COMP-PR v1.5; la variante para Axia NOMs pasa a v1.3.
 - **COMP-PR:** la v1.4 ya pide un acuerdo nuevo donde el protocolo se había acordado. Conviene que ese acuerdo se tome ya con los anexos, para no reunir dos veces a la Comisión o al sindicato.
+
+## VIII. Aviso a las demás líneas
+
+El usuario preguntó el 23/12/2026: «Le avisaste a los demás de que agreguen el diagrama y referencias?». Se entiende como las demás líneas de la familia.
+
+- **Axia RH (RH-37):** además, anota la regla en la base común. Propuesta: no agregar los anexos al RIT, porque surte efectos desde su depósito (LFT, art. 425) y lo formula la comisión mixta (art. 424, fr. I); cada cambio de la lista tendría que pasar por ese trámite.
+- **Axia NOMs:** políticas, programas y procedimientos. COMP-PO-035 usará la misma lista que NOM035-PO, y los anexos de NOM037-PT los hace Axia NOMs.
+- **Axia CYA (CYA-23):** documentos generales; los formatos oficiales no cambian.
+- **Axia REPSE:** solo documentos generales internos; los contratos no.
+- **Axia Plataforma (PL-37, ampliado):** pieza común del generador.
+
+Cada línea decide qué documentos entran y los aplica en su siguiente versión, con la revisión del usuario.
 
 ## Impacto en el sistema
 
