@@ -45,6 +45,8 @@ Convenciones: variables {{…}}; condiciones [SI …] … [FIN SI]; las marcas n
 > - DOC_MEMBRETE = Ninguno, para no repetir el logotipo. Sin logotipo cargado, la carátula sale con la razón social.
 > - Una política ya firmada no se vuelve a emitir por esto: la carátula entra con su siguiente versión y por sí sola no pide acuse nuevo.
 
+> **Nota de Cerebro (23/12/2026, diagrama y documentos de referencia; decisión DR-1 del usuario).** Se agregan, después de la firma, el Anexo 1 (diagrama del cambio de modalidad) y el Anexo 2 (documentos de referencia). Lleva diagrama porque la política contiene el proceso de cambio de modalidad (NOM-037, 5.6), con pasos y responsables. Como resume solo una parte del texto, la frase de entrada dice qué apartados resume. El Apéndice 1 de la norma no se cita: es informativo y la política no lo sigue. Los apartados 1 a 16 no cambian. Regla común: `axia-compliance/modelos/Carátula de las políticas.md`, sección 4. Los anexos entran con la siguiente versión del documento; por sí solos no obligan a emitir de nuevo uno ya firmado.
+
 **POLÍTICA DE TELETRABAJO DE {{PATRON_RAZON_SOCIAL}}**
 
 Versión {{NOM037_POLITICA_VERSION}} · Vigente desde el {{NOM037_POLITICA_FECHA}}
@@ -291,6 +293,32 @@ La Empresa puede también darle información para acudir a {{NOM037_CANALIZACION
 {{PATRON_RAZON_SOCIAL}}
 {{REP_NOMBRE}}
 {{FIRMA_SELLO_EMPRESA}}
+
+#### Anexo 1. Diagrama del cambio de modalidad
+
+Resume los apartados 3, 4, 10 y 12 de esta política. Los números entre paréntesis remiten a sus numerales. Si difiere del texto, rige el texto.
+
+[Diagrama: `../diagramas/NOM037-PT.html`]
+
+#### Anexo 2. Documentos de referencia
+
+Se consultan en su texto vigente. Actualizar esta lista no modifica esta política.
+
+| Documento | Para qué se usa y dónde |
+|---|---|
+| **Leyes y normas** | |
+| Ley Federal del Trabajo (DOF 01/04/1970) | Teletrabajo (1.1, 1.2), difusión a distancia (5.2), protocolo (7.2) y lactancia (8) |
+| NOM-037-STPS-2023, Teletrabajo-Condiciones de seguridad y salud en el trabajo (DOF 08/06/2023) | Toda la política; en especial, lugar de trabajo (3), cambio de modalidad (4, 12), avisos (9.2, 10) y violencia familiar (13) |
+| Ley Federal de Protección de Datos Personales en Posesión de los Particulares (DOF 20/03/2025) | Datos personales (14.2) |
+| **Documentos de la Empresa** | |
+| Contrato individual de trabajo o convenio de teletrabajo | Condiciones pactadas de la modalidad (3.1, 4.2 a 4.4, 6.1, 10.1, 11.1 y 12.1) |
+| [SI SINDICATO = Sí]Contrato colectivo de trabajo | Regulación de la modalidad (1.4, 5.2)[FIN SI] |
+| Reglamento Interior de Trabajo | [SI SINDICATO = No]Regulación de la modalidad (1.4), [FIN SI]tiempo extraordinario (6.3) y cumplimiento (15.1) |
+| Lista de verificación de las condiciones de seguridad y salud en el teletrabajo | Validación y revisión del lugar (3.3 a 3.6) |
+| Protocolo para prevenir la discriminación y atender la violencia laboral, el acoso y el hostigamiento sexual | Conductas por medios digitales (7.2) |
+| Programa de seguridad y salud en el trabajo | Exámenes médicos (9.1) |
+| Política de uso de tecnologías de la información | Protección de la información (11.2, 14.1) |
+| Aviso de privacidad para personas trabajadoras | Datos personales (14.2) |
 
 ---
 

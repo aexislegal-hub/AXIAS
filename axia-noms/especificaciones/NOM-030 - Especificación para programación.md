@@ -104,6 +104,8 @@ Los textos de los modelos no cambian.
 
 > **Nota de Cerebro (21/12/2026; sustituye a la del 19/12/2026).** TRAMO030 **lee PLANTILLA_CENTRO_ADSCRIPCION** (diccionario v1.27, 6) y ya no se calcula en el módulo. Axia Plataforma confirmó que su definición es la de esta especificación: CENTRO_PLANTILLA_NUM del centro, con las suspendidas incluidas, más las personas adscritas al centro (CT_DOMICILIO) que prestan servicios en una instalación de cliente (C38 del mapa, resuelta). TRAMO504 no cambia. La NOM-017 v1.3 ya confirmó ACC_EPP_REF y NOM030_DX_DISPONIBLE. Nada más cambia.
 
+> **Nota de Cerebro (23/12/2026; diagrama y documentos de referencia; aprobado por el usuario ese día).** El programa NOM030-PR lleva un anexo de documentos de referencia; el procedimiento NOM030-RI, el Anexo 2 (diagrama, `anexos/diagramas/NOM030-RI.html`) y el Anexo 3 (documentos de referencia), y su anexo de personas pasa a llamarse Anexo 1. El diagnóstico, las designaciones, el informe anual y el comunicado no llevan anexos. Textos: `anexos/nom-030/`. El diagrama es parte del documento: entra en su huella, lleva texto alternativo y sus marcas [SI …] se resuelven al generar. Un cambio solo en la lista de referencias genera versión nueva con apartados «Anexo de referencias», sin acuse nuevo. Si una marca del cliente cambia un numeral que el diagrama cita, se avisa a AEXIS antes de publicar. Un documento ya firmado no se vuelve a emitir por esto. Sin variables nuevas. Regla común: `axia-compliance/modelos/Carátula de las políticas.md`, sección 4 (decisión DR-1 del usuario, 23/12/2026).
+
 ## 0. Convenciones
 
 - **Variables.** Nombres canónicos del diccionario único. Los textos usan `{{VARIABLE}}` y `[SI …] … [FIN SI]`; las marcas nunca se imprimen.
