@@ -4,7 +4,7 @@
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 8, 15/12/2026). Esta especificación sale de ese modelo. El usuario aprobó la v1.1 y su publicación en main el 15/12/2026. La redactó el hilo 1 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
 
-**Cambios de la v1.6 (23/12/2026, Nota de Cerebro; aviso de privacidad del canal v1.2).** Van marcados «(v1.6)»: solicitudes de derechos sobre datos personales (10), sus plazos (7), V20 y casos 32 y 33. El aviso v1.2 es provisional hasta la revisión del usuario.
+**Cambios de la v1.6 (23/12/2026, Nota de Cerebro; aviso de privacidad del canal v1.2).** Van marcados «(v1.6)»: solicitudes de derechos sobre datos personales (10), sus plazos (7), V20 y casos 32 y 33. El usuario aprobó el aviso v1.2 el 23/12/2026.
 
 **Cambios de la v1.5 (22/12/2026, Nota de Cerebro; especificación de COMP-IN aprobada por el usuario).** El detalle de lo marcado «(v1.4)» está en `Procedimiento de investigación y resolución de faltas - Especificación para programación.md`: bandeja «Reportes internos» (3.3), apoyo (2.4), «Posible coincidencia» y vínculo con un folio (2.5), límite del informe (5.2) y reportes que esa pantalla desvía al canal como borrador (2.2 y 9.2). COMPLIANCE_IN_VINCULO se guarda en el folio y nunca se muestra a la Empresa. Los folios, sus estados y el protocolo no cambian.
 
