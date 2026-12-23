@@ -1,6 +1,6 @@
 # Corte: diagrama y documentos de referencia en los documentos de la línea
 
-Hilo «Revisar versión final del canal y protocolo» · 23/12/2026 · Corte 2 · Estado: alcance **decidido por el usuario** el 23/12/2026; anexos de COMP-CD y COMP-PR según la muestra que revisó, llevados a los modelos con autorización del Cerebro.
+Hilo «Revisar versión final del canal y protocolo» · 23/12/2026 · Corte 2 · Estado: alcance **decidido por el usuario** el 23/12/2026; anexos de COMP-CD y COMP-PR según la muestra que revisó, llevados a los modelos con autorización del Cerebro (PR 157). El usuario dio por definitivos los dos documentos el 23/12/2026.
 
 **Encargo del usuario (23/12/2026):** «El texto me parece bien, pero sabes que, creo que para que estos documentos tengan mas formalidad, conforme a ISO, hay que agregar un diagrama del documento y bibliografía, no?». Se refiere a COMP-CD v1.3 y COMP-PR v1.4, que revisaba en Word.
 
