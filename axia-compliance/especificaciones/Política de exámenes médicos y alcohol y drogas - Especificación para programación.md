@@ -16,7 +16,7 @@
 | 2.5, paso 1; 9.1; 9.2 y 14 | INC-1 es de Axia RH, con sus datos mínimos | Axia RH, 21/12/2026; Axia NOMs, 19/12/2026 |
 | 1.3, 2.1, 6.2, 7, 9.2, 11.2 y 12.3 | Precarga de la periodicidad por puesto y del servicio médico desde la NOM-030, advertencia por periodicidad mayor y avance por puesto | Axia NOMs, 19/12/2026 |
 
-**Cambios de la v1.3 (22/12/2026, Nota de Cerebro; pendiente de la aprobación del usuario).** Sección 17, nueva: qué puede cambiar cada cliente, conforme a la regla común de cambios del cliente. Los textos de la política no cambian.
+**Cambios de la v1.3 (22/12/2026, Nota de Cerebro; aprobada por el usuario el mismo día, PR 151).** Sección 17, nueva: qué puede cambiar cada cliente, conforme a la regla común de cambios del cliente. Los textos de la política no cambian.
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -576,7 +576,7 @@ Otros pendientes (no bloquean):
 
 ---
 
-## 17. Qué puede cambiar cada cliente (tabla de marcas; propuesta del 22/12/2026)
+## 17. Qué puede cambiar cada cliente (tabla de marcas; aprobada el 22/12/2026)
 
 Rige `Cambios del cliente a las políticas - Regla común.md`. COMP-EM entra al primer grupo (opciones, agregar, cambiar y quitar). COMP-EA y COMP-ES, solo opciones. El motivo completa la frase «Este punto no se puede cambiar porque…». Las letras después del guion dividen un numeral en frases.
 

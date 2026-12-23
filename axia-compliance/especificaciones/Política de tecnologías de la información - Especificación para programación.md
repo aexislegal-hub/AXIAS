@@ -8,7 +8,7 @@
 
 **Cambios de la v1.2 (22/12/2026, Nota de Cerebro; carátula de las políticas, aprobada por el usuario).** Van marcados «(carátula)». La fecha de vigencia se captura antes de la firma y la publicación ya no la escribe; paso «Revisada» antes de firmar. Reglas y formato: `modelos/Carátula de las políticas.md`. Variables: PL-19.
 
-**Cambios de la v1.3 (22/12/2026, Nota de Cerebro; pendiente de la aprobación del usuario).** Sección 17, nueva: qué puede cambiar cada cliente, conforme a la regla común de cambios del cliente. Variable nueva para que el sistema aplique lo que se cambie. Los textos de la política no cambian.
+**Cambios de la v1.3 (22/12/2026, Nota de Cerebro; aprobada por el usuario el mismo día, PR 151).** Sección 17, nueva: qué puede cambiar cada cliente, conforme a la regla común de cambios del cliente. Variable nueva para que el sistema aplique lo que se cambie. Los textos de la política no cambian.
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -452,7 +452,7 @@ Resueltos el 15/12/2026 (aprobación del usuario): acuse vigente sin firma nueva
 
 ---
 
-## 17. Qué puede cambiar cada cliente (tabla de marcas; propuesta del 22/12/2026)
+## 17. Qué puede cambiar cada cliente (tabla de marcas; aprobada el 22/12/2026)
 
 Rige `Cambios del cliente a las políticas - Regla común.md`. COMP-TI entra al primer grupo (opciones, agregar, cambiar y quitar). COMP-TR y COMP-TD, solo opciones. El motivo completa la frase «Este punto no se puede cambiar porque…». Las letras después del guion dividen un numeral en frases. Las claves «TI-2.1» no son los módulos de capacitación TI-1 y TI-2.
 

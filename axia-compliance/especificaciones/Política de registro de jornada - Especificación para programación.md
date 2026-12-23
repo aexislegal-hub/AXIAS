@@ -25,7 +25,7 @@
 | 2.3, 6 (V4), 9.1 y caso 15 | Puesto elegible para la exención: CLASIFICACION = Confianza o PUESTO_MANDO = Sí; la exención excluye también PN-04 |
 | 1.3 y 15 | Dependencias de RH-13 atendidas; C9 y C11 resueltas en el RIT |
 
-**Cambios de la v1.4 (22/12/2026, Nota de Cerebro; pendiente de la aprobación del usuario).** Sección 17, nueva: qué puede cambiar cada cliente, conforme a la regla común de cambios del cliente. Variable nueva para que el sistema aplique lo que se cambie. Los textos de la política no cambian.
+**Cambios de la v1.4 (22/12/2026, Nota de Cerebro; aprobada por el usuario el mismo día, PR 151).** Sección 17, nueva: qué puede cambiar cada cliente, conforme a la regla común de cambios del cliente. Variable nueva para que el sistema aplique lo que se cambie. Los textos de la política no cambian.
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -444,7 +444,7 @@ Calendario: el 01/01/2027 es viernes. Días hábiles de lunes a viernes. Turno d
 
 ---
 
-## 17. Qué puede cambiar cada cliente (tabla de marcas; propuesta del 22/12/2026)
+## 17. Qué puede cambiar cada cliente (tabla de marcas; aprobada el 22/12/2026)
 
 Rige `Cambios del cliente a las políticas - Regla común.md`. COMP-RJ entra al primer grupo (opciones, agregar, cambiar y quitar). COMP-RX, solo opciones. El motivo completa la frase «Este punto no se puede cambiar porque…». Las letras después del guion dividen un numeral en frases. Las claves «RJ-2.1» no son el módulo de capacitación RJ-2.
 

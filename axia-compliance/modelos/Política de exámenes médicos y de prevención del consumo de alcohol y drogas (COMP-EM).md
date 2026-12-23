@@ -1,6 +1,8 @@
 # Política de exámenes médicos y de prevención del consumo de alcohol y drogas (COMP-EM)
 
-Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.1 (21/12/2026) · Estado: **aprobada por el usuario en revisión final**: v1.0, el 15/12/2026; v1.1, el 21/12/2026.
+Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.1.1 (22/12/2026) · Estado: **aprobada por el usuario en revisión final**: v1.0, el 15/12/2026; v1.1, el 21/12/2026.
+
+**Cambios de la v1.1.1 (22/12/2026, Nota de Cerebro; aprobada por el usuario el mismo día, PR 151):** 3.1 e), errata: decía «no negarse a él no tiene consecuencia alguna». La regla no cambia y no exige acuse nuevo.
 
 **Origen:** corte 3, versión final, del hilo 4, sección VII.1 (`axia-compliance/cortes/Corte - Política de exámenes médicos y alcohol y drogas.md`, PR 18). El análisis, los escenarios, el impacto en el sistema y las decisiones M1 a M6 siguen en el corte.
 
@@ -57,7 +59,7 @@ c) **De retorno**, cuando la persona regrese de una incapacidad o ausencia por u
 d) **Específicos**, cuando la persona cambie a un puesto con riesgos distintos, cuando inicie una exposición nueva o cuando existan hechos objetivos y documentados que hagan dudar de su aptitud para trabajar con seguridad. En este último caso, Recursos Humanos registra por escrito el motivo antes de solicitar el examen.
 
 [SI COMPLIANCE_EM_EGRESO = Sí]
-e) **De egreso**, que la Empresa ofrece a quien termine su relación de trabajo. Es voluntario y no negarse a él no tiene consecuencia alguna.
+e) **De egreso**, que la Empresa ofrece a quien termine su relación de trabajo. Es voluntario y negarse a él no tiene consecuencia alguna.
 [FIN SI]
 
 3.2. Los exámenes se practican durante la jornada o, si no es posible, el tiempo que la persona dedique a ellos se considera tiempo de trabajo. La Empresa avisa la fecha con anticipación razonable, salvo en los exámenes de retorno y en los específicos que no admitan demora.

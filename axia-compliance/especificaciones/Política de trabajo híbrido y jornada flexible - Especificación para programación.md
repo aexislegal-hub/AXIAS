@@ -12,7 +12,7 @@
 
 **Cambios de la v1.4 (22/12/2026, Nota de Cerebro).** Se elimina el Anexo A, provisional. Las reglas del horario flexible están en `Política de trabajo flexible - Especificación para programación.md` v1.0 (aquí, «especificación de trabajo flexible»; PR 150). Las reglas de esta política no cambian. Las secciones 4.2, 5.3, 5.4 y 8.1 siguen siendo comunes a las dos políticas y aplican aunque la Empresa no tenga días en casa. En COMP-HS, por la Empresa firma RH designado o el representante legal (usuarios, 3).
 
-**Cambios de la v1.5 (22/12/2026, Nota de Cerebro; pendiente de la aprobación del usuario).** Sección 17, nueva: qué puede cambiar cada cliente, conforme a la regla común de cambios del cliente. Los textos de la política no cambian.
+**Cambios de la v1.5 (22/12/2026, Nota de Cerebro; aprobada por el usuario el mismo día, PR 151).** Sección 17, nueva: qué puede cambiar cada cliente, conforme a la regla común de cambios del cliente. Los textos de la política no cambian.
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -544,7 +544,7 @@ Calendario: el 01/01/2027 es viernes. Días hábiles de lunes a viernes. (v1.3) 
 
 ---
 
-## 17. Qué puede cambiar cada cliente (tabla de marcas; propuesta del 22/12/2026)
+## 17. Qué puede cambiar cada cliente (tabla de marcas; aprobada el 22/12/2026)
 
 Rige `Cambios del cliente a las políticas - Regla común.md`. COMP-HJ entra al primer grupo (opciones, agregar, cambiar y quitar). COMP-HS y COMP-HR, solo opciones. El motivo completa la frase «Este punto no se puede cambiar porque…». Las letras después del guion dividen un numeral en frases. Las reglas que comparte con la política de trabajo flexible llevan la misma marca en las dos.
 
