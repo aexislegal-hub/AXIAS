@@ -2,6 +2,8 @@
 
 Hilo 11 de Axia Compliance (punto 6 del mapa, «Políticas organizacionales», cuarta en el orden O1; ergonomía se pospone hasta el módulo de la NOM-036-1) · Corte 6, versión final · 22/12/2026 · Estado: **aprobado por el usuario en revisión final el 22/12/2026** («Están bien», sobre los Word de los cuatro documentos). Cierre hecho por el hilo con autorización del Cerebro el mismo día: COMP-VH, COMP-VR, COMP-VL y COMP-VG v1.0 en `modelos/`, C15, RH-22, PL-20, CYA-9, aviso a Axia NOMs, registro v1.27 y mapa v1.26.
 
+**Nota de Cerebro (22/12/2026):** la especificación para programación, aprobada ese día (PR 143), llevó COMP-VH, COMP-VR y COMP-VL a la v1.1 y agregó la versión corta para vehículo propio. El texto vigente es el de `modelos/`; este corte conserva el de la v1.0.
+
 **Cambios del corte 6 (22/12/2026):** el usuario aprobó los cuatro documentos. La redacción no cambia.
 
 **Cambios del corte 5 (22/12/2026), pedidos por el usuario:**
