@@ -1,6 +1,6 @@
 # Corte: revisión final del Comité y de la investigación
 
-Hilo «Revisar versión final de Comité e investigación» · 23/12/2026 · Corte 1 · Estado: **propuesta, pendiente de la aprobación del usuario.** COMP-CI v1.4 y COMP-IN v1.3 se publican juntos.
+Hilo «Revisar versión final de Comité e investigación» · 23/12/2026 · Corte 1, versión final · Estado: **aprobado por el usuario** el 23/12/2026 («Aprobados»); COMP-CI v1.4 y COMP-IN v1.3 quedan definitivos (PR 167) y se publican juntos.
 
 **Encargo del usuario (23/12/2026):** seguir su revisión final con los lineamientos del Comité (COMP-CI) y el procedimiento de investigación y resolución de faltas (COMP-IN).
 
@@ -71,9 +71,9 @@ Consultadas el 23/12/2026 en los PDF de la Cámara de Diputados: LFT, arts. 42, 
 - **FD-1, FD-2 y FD-3 de Axia RH:** encargo RH-39.
 - **RIT, arts. 79 a 81:** no mencionan las faltas leves con reincidencia que ameritan suspensión. El Anexo C permite deducirlo. RH-39 (g).
 
-## VII. Decisiones del usuario
+## VII. Decisiones del usuario (23/12/2026)
 
-1. Aprobar los cambios de COMP-CI v1.4 y COMP-IN v1.3, y darlos por definitivos.
+1. Aprobados los cambios de COMP-CI v1.4 y COMP-IN v1.3; quedan definitivos.
 2. COMP-IN sin diagrama.
 
 ## Impacto en el sistema

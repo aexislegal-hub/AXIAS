@@ -1,6 +1,6 @@
 # Procedimiento de investigación y resolución de faltas (COMP-IN)
 
-Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.3 (23/12/2026) · Estado: v1.0 **aprobada por el usuario en revisión final el 22/12/2026**; v1.1, **aprobada por el usuario en revisión final el 23/12/2026**; v1.2, aceptada por el usuario el 23/12/2026 (revisión cruzada); v1.3, **pendiente de la aprobación del usuario** en su revisión final documento por documento.
+Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.3 (23/12/2026) · Estado: v1.0 **aprobada por el usuario en revisión final el 22/12/2026**; v1.1, **aprobada por el usuario en revisión final el 23/12/2026**; v1.2, aceptada por el usuario el 23/12/2026 (revisión cruzada); v1.3, **definitiva**: el usuario terminó su revisión final el 23/12/2026 («Aprobados»; PR 167).
 
 **Cambios de la v1.3 (23/12/2026, Nota de Cerebro; revisión final):** 2.1 (daño o pérdida), 4.2, 5.3 (ya no explica por qué la Unidad de Atención toma un caso), 5.6, 5.7, 6.4, 6.5 (nuevo, casos sobre Recursos Humanos), 7.4, 7.7, 8.1 (hechos conocidos tarde, decisión EN3), 8.3, 9.1, 9.4, 9.7, 10.3, 10.6 (medida si la Empresa no rescinde), 11.1, 11.4, 12.4 (nuevo), 13.1, 15.1, Anexo 1 (numerales; hace las veces de diagrama), Anexo 2 y Anexo 3, documentos de referencia (DR-1). Ningún numeral se renumera. Análisis: `axia-compliance/cortes/Corte - Revisión final del Comité y de la investigación.md`.
 
@@ -18,7 +18,7 @@ Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autori
 
 ---
 
-[Condición de generación, no se imprime: la misma de COMP-CI y, además, RIT de Axia RH vigente con RIT_MODELO_VERSION ≥ 2.5, porque repite su ruta de reporte, sus plazos y su escala. Con una versión anterior no se publica: primero se deposita la v2.5 y, mientras tanto, sigue la publicación anterior de COMP-CI, si existe. Con otro reglamento, AEXIS revisa antes el texto. COMP-CI v1.3 y COMP-IN se publican juntos.]
+[Condición de generación, no se imprime: la misma de COMP-CI y, además, RIT de Axia RH vigente con RIT_MODELO_VERSION ≥ 2.5, porque repite su ruta de reporte, sus plazos y su escala. Con una versión anterior no se publica: primero se deposita la v2.5 y, mientras tanto, sigue la publicación anterior de COMP-CI, si existe. Con otro reglamento, AEXIS revisa antes el texto. COMP-CI (v1.3 o posterior) y COMP-IN se publican juntos.]
 
 [Carátula, encabezado y pie: `Carátula de las políticas.md`. El texto que sigue empieza en la página 2.
 - Título: Procedimiento de investigación y resolución de faltas

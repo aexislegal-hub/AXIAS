@@ -2,7 +2,7 @@
 
 Hilo «Diseñar carátula de las políticas» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.2 (23/12/2026) · Estado: **diseño aprobado por el usuario el 22/12/2026**; la sección 4, según su decisión DR-1 del 23/12/2026.
 
-**Cambios de la v1.2 (23/12/2026, Nota de Cerebro; pendiente de la aprobación del usuario):** 4.2, una tabla de la ruta puede hacer las veces de diagrama (COMP-IN, Anexo 1).
+**Cambios de la v1.2 (23/12/2026, Nota de Cerebro; aprobada por el usuario el 23/12/2026 («Aprobados»; PR 167)):** 4.2, una tabla de la ruta puede hacer las veces de diagrama (COMP-IN, Anexo 1).
 
 **Cambios de la v1.1 (23/12/2026, Nota de Cerebro; DR-1):** nueva sección 4, anexos comunes. La carátula no cambia.
 

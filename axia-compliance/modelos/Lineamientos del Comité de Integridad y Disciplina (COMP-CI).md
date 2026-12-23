@@ -1,6 +1,6 @@
 # Lineamientos del Comité de Integridad y Disciplina (COMP-CI)
 
-Hilo 2 de Axia Compliance (Comité de Integridad y Disciplina), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.4 (23/12/2026) · Estado: **aprobado por el usuario en revisión final el 15/12/2026**; v1.4, **pendiente de la aprobación del usuario** en su revisión final documento por documento.
+Hilo 2 de Axia Compliance (Comité de Integridad y Disciplina), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.4 (23/12/2026) · Estado: **aprobado por el usuario en revisión final el 15/12/2026**; v1.4, **definitiva**: el usuario terminó su revisión final el 23/12/2026 («Aprobados»; PR 167).
 
 **Cambios de la v1.4 (23/12/2026, Nota de Cerebro; revisión final):** 2.1 a), faltas leves que por reincidencia ameritan suspensión; 2.1 g), nuevo, funciones que le da COMP-IN; 2.2, el Comité no investiga ningún caso, no solo los del canal; 3.4, tampoco lo integra quien investiga reportes internos; 4, quién firma si no hubo mayoría; 6.1 y 6.4, igual que COMP-CC v1.8; 7, capacitación sobre COMP-IN; 8 y nota 4 del Anexo 1, las designaciones para un solo caso no se publican; Anexo 2, documentos de referencia (DR-1). Análisis: `axia-compliance/cortes/Corte - Revisión final del Comité y de la investigación.md`.
 
