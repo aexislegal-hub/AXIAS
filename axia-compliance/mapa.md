@@ -2,7 +2,7 @@
 
 Versión 1.52 · 23/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
 
-**Cambios de la v1.52 (23/12/2026):** cuatro encargos de Axia RH y Axia NOMs atendidos, y respuestas de Axia Plataforma integradas (5); COMP-PO-035 v1.5 con sus documentos de referencia y NOM037-PT con sus anexos (2).
+**Cambios de la v1.52 (23/12/2026):** cuatro encargos de Axia RH y Axia NOMs atendidos, y respuestas de Axia Plataforma integradas (5); COMP-PO-035 v1.5 con sus documentos de referencia, aprobados por el usuario (PR 175), y NOM037-PT con sus anexos (2).
 
 **Cambios de la v1.51 (23/12/2026):** revisión final de los formatos de la investigación (COMP-AE v1.2, COMP-II v1.1 y COMP-RA v1.1), aprobada por el usuario (2). El número 1.49 no se usó: se había reservado para este cambio, que se fusionó después de la v1.50.
 
@@ -125,7 +125,7 @@ Versión 1.52 · 23/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/202
 ## 2. Avance
 
 Al 13/12/2026:
-- Adoptadas: política de teletrabajo NOM037-PT (sin cambios; desde el 23/12/2026, con carátula, diagrama y documentos de referencia) y política de prevención de riesgos psicosociales NOM035-PO con versión propia (`modelos/Política de prevención de riesgos psicosociales - versión Compliance.md`; v1.5 del 23/12/2026, con documentos de referencia, por aprobar).
+- Adoptadas: política de teletrabajo NOM037-PT (sin cambios; desde el 23/12/2026, con carátula, diagrama y documentos de referencia) y política de prevención de riesgos psicosociales NOM035-PO con versión propia (`modelos/Política de prevención de riesgos psicosociales - versión Compliance.md`; v1.5 del 23/12/2026, con documentos de referencia, aprobados por el usuario; PR 175).
 - Los demás documentos del registro, sección 1, están **por diseñar**. No hay especificaciones ni cortes.
 - Hilo 1 (canal de denuncias y protocolo): corte 1 del 13/12/2026 en el PR 2, corte 7 del 13/12/2026 en el PR 2 (sin fusionar), con las piezas complementarias del protocolo. Decididas Q1 a Q6, Q8, Q9, Q10, persona consejera (P18) y subcomité de atención y seguimiento por caso (P19) (registro, sección 3). Encargos 13 a 27 escritos el 13/12/2026. Siguiente: respuestas de Axia RH, Axia Plataforma y Axia CYA, y revisión final del usuario; al fusionar el PR 2 se marca atendido el encargo de Axia NOMs del 08/12/2026 (mecanismo para clientes solo de Axia NOMs).
 - Hilo 2 (Comité de Integridad y Disciplina): **cerrado** el 15/12/2026. Lineamientos COMP-CI v1.0 en `modelos/`; decisiones K1 a K8 (registro, sección 3); encargos a Axia RH, Axia Plataforma y Axia CYA del 15/12/2026. Especificación para programación v1.0 aprobada el 15/12/2026 (`especificaciones/`), con sus encargos; sin variante para clientes sin Axia Compliance.

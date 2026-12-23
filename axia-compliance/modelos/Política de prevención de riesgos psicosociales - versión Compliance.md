@@ -1,6 +1,6 @@
 # Política de prevención de riesgos psicosociales — versión propia de Axia Compliance (COMP-PO-035)
 
-Cerebro de Axia Compliance · 13/12/2026 · Versión 1.5 (23/12/2026) · Estado: **aprobado por el usuario** (v1.0 y v1.1, 13/12/2026; carátula, 22/12/2026; v1.4, aceptada por el usuario el 23/12/2026 (revisión cruzada)). El Anexo 1 de la v1.5 se somete a su aprobación con el PR que lo agrega. El hilo del canal de denuncias y protocolo puede ajustar esta versión cuando cierre el procedimiento del canal; si lo hace, lo registra en su corte.
+Cerebro de Axia Compliance · 13/12/2026 · Versión 1.5 (23/12/2026) · Estado: **aprobado por el usuario** (v1.0 y v1.1, 13/12/2026; carátula, 22/12/2026; v1.4, aceptada por el usuario el 23/12/2026 (revisión cruzada)). Anexo 1 de la v1.5, aprobado por el usuario el 23/12/2026 («Si, me agrada»; PR 175). El hilo del canal de denuncias y protocolo puede ajustar esta versión cuando cierre el procedimiento del canal; si lo hace, lo registra en su corte.
 
 Decisión que atiende: adopción de la política NOM035-PO de Axia NOMs (encargo del 08/12/2026) con versión propia conforme a su regla F.8, para alinearla con las decisiones D1 y D3 de esta línea (registro, sección 3) y con el RIT, arts. 71 y 85. Aprobado por el usuario el 13/12/2026.
 

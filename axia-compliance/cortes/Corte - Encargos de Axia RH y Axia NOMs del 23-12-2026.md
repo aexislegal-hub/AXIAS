@@ -1,6 +1,6 @@
 # Corte — Encargos de Axia RH y Axia NOMs del 23/12/2026
 
-Cerebro de Axia Compliance, desde el hilo «Revisar encargos de plataforma pendientes» · Corte 1 · 23/12/2026 · Estado: aplicado. Los encargos de otras líneas llegan aprobados y ninguno contradice una decisión de esta línea. **Solo un texto impreso cambia: el Anexo 1 de COMP-PO-035 (EC7), que se somete a la aprobación del usuario.**
+Cerebro de Axia Compliance, desde el hilo «Revisar encargos de plataforma pendientes» · Corte 1 · 23/12/2026 · Estado: aplicado. Los encargos de otras líneas llegan aprobados y ninguno contradice una decisión de esta línea. **Solo un texto impreso cambia: el Anexo 1 de COMP-PO-035 (EC7), aprobado por el usuario el 23/12/2026 («Si, me agrada»; PR 175).**
 
 **Encargos que se atienden:**
 - `axia-rh/encargos-para-axia-compliance.md`: «Respuesta a RH-33 a RH-36» y «Respuesta a RH-38 a RH-40».
