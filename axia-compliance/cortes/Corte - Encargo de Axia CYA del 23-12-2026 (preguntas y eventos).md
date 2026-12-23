@@ -1,10 +1,10 @@
 # Corte — Encargo de Axia CYA del 23/12/2026: preguntas, repetición de cursos y eventos
 
-Hilo «Atender nuevo encargo de Axia CYA» de Axia Compliance · Corte 1 · 23/12/2026 · Estado: **preguntas por aprobar por el usuario**; lo demás aplica decisiones ya tomadas. Cierre hecho por el hilo con autorización del Cerebro.
+Hilo «Atender nuevo encargo de Axia CYA» de Axia Compliance · Corte 1 · 23/12/2026 · Estado: **las 49 preguntas, aprobadas por el usuario el 23/12/2026 (tarjeta, «Sí, aprobar y fusionar»; PR 168)**; lo demás aplica decisiones ya tomadas. Cierre hecho por el hilo con autorización del Cerebro.
 
 **Encargo que se atiende:** `axia-cya/encargos-para-axia-compliance.md`, fila del 23/12/2026, «Catálogo POLCAP v1.4: lo que falta de CYA-7 a CYA-23», puntos (1) a (4). Remite a `axia-cya/especificaciones/Capacitaciones que piden otras líneas - Axia CYA.md` v1.4 (en adelante, «POLCAP»), secciones 1.2, 1.3, 2.1 a 2.6 y 4.
 
-**Fuentes leídas (main, 23/12/2026, commit dda58b3):** POLCAP v1.4; `encargos-para-axia-cya.md` (CYA-7 a CYA-23); COMP-PF v1.0, COMP-VH v1.1 (completa y corta), COMP-PA v1.2, COMP-TF v1.1, COMP-IN v1.2, COMP-HJ v1.2 y COMP-EM v1.1.1; especificaciones de esas políticas; diccionario, 13.9 y 13.12 a 13.18. COMP-IN está en revisión final (v1.3, sin publicar): las preguntas de IN-1 e IN-2 valen con las dos versiones.
+**Fuentes leídas (main, 23/12/2026, commit dda58b3):** POLCAP v1.4; `encargos-para-axia-cya.md` (CYA-7 a CYA-23); COMP-PF v1.0, COMP-VH v1.1 (completa y corta), COMP-PA v1.2, COMP-TF v1.1, COMP-IN v1.2, COMP-HJ v1.2 y COMP-EM v1.1.1; especificaciones de esas políticas; diccionario, 13.9 y 13.12 a 13.18. Las preguntas de IN-1 e IN-2 se cotejaron además con COMP-IN v1.3, definitivo desde el 23/12/2026 (PR 167), y siguen siendo correctas.
 
 **Relación con el corte anterior:** `Corte - Encargo de Axia CYA sobre el catálogo de capacitaciones.md` (19/12/2026, CA1 a CA6 e Y1) sigue vigente. Este lo complementa. **Nomenclatura:** CB1 a CB5.
 
@@ -256,7 +256,7 @@ COMPLIANCE_EVENTO_FUNCION_INICIO y COMPLIANCE_EVENTO_FUNCION_FIN (persona, fecha
 | **HJ-1, pregunta 6** | **Se ajusta.** El horario flexible salió de COMP-HJ. Queda: «Fuera del horario de una persona con días en casa: a) puedes escribirle si es urgente y esperar respuesta. b) ✓ respetas su desconexión: no está obligada a atender comunicaciones de trabajo. c) puede contestar si quiere, y lo anotas en su evaluación.» La condición de las preguntas 4 y 5 ya no hace falta, porque COMP-HJ solo se genera con DIAS_EN_CASA_EMPRESA = Sí. El título de POLCAP 4.5 debe decir «Trabajo híbrido para jefaturas» |
 | **CI-1, pregunta 1** | **Se ajusta.** La respuesta b) cita el «Anexo C del Reglamento», y el usuario pidió no citar anexos ni artículos en lo que lee el personal. Queda: «solo con las medidas y los rangos de la escala del Reglamento» |
 
-No se revisaron las demás preguntas del catálogo, porque el encargo no lo pide. Las de CI-1 conviene cotejarlas otra vez cuando queden definitivos COMP-CI y COMP-IN.
+No se revisaron las demás preguntas del catálogo, porque el encargo no lo pide. Las de CI-1 conviene cotejarlas con COMP-CI v1.4 y COMP-IN v1.3, definitivos desde el 23/12/2026.
 
 ---
 
@@ -264,9 +264,9 @@ No se revisaron las demás preguntas del catálogo, porque el encargo no lo pide
 
 1. **Ningún texto impreso cambia.**
 2. **Especificaciones (Nota de Cerebro del 23/12/2026):** vehículos v1.2 (5.2, punto 4, y 9.3), puertas abiertas v1.0.2 (9.2) y trabajo flexible v1.2 (9.2).
-3. **Pendiente: especificación de COMP-IN, 9.3.** Otro hilo revisa COMP-IN y COMP-CI. Para no cruzarse con él, no se modificó. Texto para agregar cuando termine:
+3. **Especificación de COMP-IN v1.3.1, 9.3.** Nota agregada con autorización del Cerebro, después de cotejarla con COMP-IN v1.3 y su especificación. El texto de COMP-IN no cambia:
    > **Nota de Cerebro (23/12/2026, encargo de Axia CYA).** (a) Al dar de alta o de baja a una persona en COMPLIANCE_IN_INVESTIGADORES se publica COMPLIANCE_EVENTO_FUNCION_INICIO o _FIN con la función «padrón de investigación». La exclusión en un caso concreto (5.3), una constancia vencida y la designación nunca se publican. (b) El curso IN-1 vence a los 12 meses (decisión del usuario, 23/12/2026). (c) La vigencia se revisa al designar; si vence durante la investigación, la persona la termina. (d) El curso para jefaturas (IN-2) se repite si cambian los apartados 2, 4 o 5.
-4. **Encargos:** CYA-24 a Axia CYA y PL-40 a Axia Plataforma.
+4. **Encargos:** CYA-25 a Axia CYA y PL-41 a Axia Plataforma.
 
 ---
 
@@ -283,6 +283,5 @@ No se crean variables. Las preguntas leen variables que ya existen: COMPLIANCE_P
 
 ## IX. Pendientes
 
-1. Aprobación del usuario de las 49 preguntas y de los dos ajustes de CB5.
-2. Nota en la especificación de COMP-IN (VII.3).
-3. Respuesta de Axia CYA (CYA-24) y de Axia Plataforma (PL-40).
+1. Respuesta de Axia CYA (CYA-25) y de Axia Plataforma (PL-41).
+2. Cotejar las preguntas de CI-1 con COMP-CI v1.4 y COMP-IN v1.3.

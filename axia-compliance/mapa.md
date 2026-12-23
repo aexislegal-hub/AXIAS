@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.47 · 23/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.48 · 23/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
 
-**Cambios de la v1.47 (23/12/2026):** encargo de Axia CYA sobre el catálogo POLCAP v1.4 atendido (5); preguntas de siete cursos, pendientes de aprobación del usuario.
+**Cambios de la v1.48 (23/12/2026):** encargo de Axia CYA sobre el catálogo POLCAP v1.4 atendido (5); preguntas de siete cursos, aprobadas por el usuario el 23/12/2026 (tarjeta, «Sí, aprobar y fusionar»; PR 168).
+
+**Cambios de la v1.47 (23/12/2026):** revisión final del Comité (COMP-CI v1.4) y de la investigación (COMP-IN v1.3), aprobada por el usuario (2).
 
 **Cambios de la v1.46 (23/12/2026):** variante del protocolo sin Comité para clientes sin Axia Compliance ni Axia RH (variante v1.5, especificación del canal v1.10 y encargo PL-39), aprobada por el usuario el 23/12/2026 (tarjeta, «Sí, y ajustar también el plazo»; PR 163).
 
@@ -137,6 +139,7 @@ Al 13/12/2026:
 - Procedimiento de investigación y resolución de faltas: **cerrado** el 22/12/2026. COMP-IN y formatos COMP-AE, COMP-II y COMP-RA v1.0 en `modelos/`; decisiones IN-1 a IN-4 (registro, sección 3); COMP-CI v1.3, COMP-CD v1.2, COMP-AN v1.1 y COMP-CC v1.6; encargos a Axia RH (RH-27), Axia Plataforma (PL-25) y Axia CYA (CYA-13) del 22/12/2026; corte 4 en `cortes/` (PR 137). Especificación para programación v1.0 aprobada el 22/12/2026 (PR 146), con su tabla de marcas; decisiones EN1 a EN5; encargos RH-32, PL-30 y CYA-18. COMP-IN y COMP-AE v1.1 y aviso para personas externas, aprobados el 23/12/2026 (PR 152).
 - Revisión cruzada de los documentos: **aplicada** el 23/12/2026. 25 desajustes corregidos en 19 textos y sus especificaciones; decisiones RC-1 a RC-4 (registro, sección 3); encargos PL-36, RH-36, CYA-22 y aviso a Axia NOMs. Corte: `cortes/Corte - Revisión cruzada de los documentos.md`.
 - Revisión final del aviso del canal v1.4, COMP-CC v1.8 y COMP-AC v1.4: **definitivos** por decisión del usuario del 23/12/2026 (PR 161). Especificación del canal v1.9, variante v1.4 y encargos PL-38 y RH-38. Corte: `cortes/Corte - Revisión final del aviso, la carta y el acta del canal.md`.
+- Revisión final de COMP-CI v1.4 y COMP-IN v1.3: **definitivos** por decisión del usuario del 23/12/2026 (PR 167). Especificaciones del Comité v1.4 y de investigación v1.3; carátula v1.2; encargos RH-39, PL-40 y CYA-24. Corte: `cortes/Corte - Revisión final del Comité y de la investigación.md`.
 - Diagrama y documentos de referencia (DR-1): **hechos** el 23/12/2026 en COMP-CD v1.4 y COMP-PR v1.5, que quedan definitivos (PR 157); los demás documentos, en su revisión final (lista en el registro, sección 3). Especificación del canal v1.8 y encargo PL-37. Se pidió también a las demás líneas (RH-37, CYA-23, Axia NOMs y Axia REPSE). Corte: `cortes/Corte - Diagrama y documentos de referencia.md`.
 - Cambios del cliente a las políticas: **regla común v1.0** del 22/12/2026 (`especificaciones/Cambios del cliente a las políticas - Regla común.md`); decisiones MC-1 a MC-6 (registro, sección 3), todas aprobadas por el usuario; los cambios de texto se incluyen en el servicio (MC-6); encargos a Axia Plataforma (PL-22), Axia RH (RH-24), Axia CYA (CYA-10) y Axia NOMs (aviso); corte 2 en `cortes/` (PR 133). Toda especificación nueva lleva su tabla de marcas. Las de COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ y COMP-HJ se aprobaron el 22/12/2026 (PR 151), con los encargos PL-33 y CYA-21.
 
@@ -188,7 +191,7 @@ En el software existe ya una pestaña de Compliance con la gráfica «Cumplimien
 | Axia RH · 22/12/2026 | Textos aprobados por el usuario (dos encargos) y respuesta a RH-27 a RH-32: evidencia del reporte, testigos externos, GPS, daños de vehículos sin asignación, avisos de privacidad y viajes | **Atendido** 22/12/2026: COMP-IN y COMP-AE v1.1 (aprobados el 23/12/2026) y especificaciones v1.1 de investigación, vehículos, vestimenta, fatiga y viáticos; el detalle, en la columna de estado de cada encargo |
 | Axia Plataforma · 15 y 19/12/2026 | Línea Axia REPSE; respuestas a nuestros encargos; nombres de eventos | **Atendido** 21/12/2026 |
 | Axia CYA · 21/12/2026 | COMPLIANCE_RJ_APARTADOS_CAMBIADOS en el diccionario | **Atendido** 21/12/2026: ya está en la v1.27, fila 13.7 |
-| Axia CYA · 23/12/2026 | Catálogo POLCAP v1.4: preguntas de siete cursos, repetición de VH-2 e IN-2, y eventos de cuatro funciones | **Atendido** 23/12/2026: `cortes/Corte - Encargo de Axia CYA del 23-12-2026 (preguntas y eventos).md`; encargos CYA-24 y PL-40. Falta la aprobación de las preguntas por el usuario |
+| Axia CYA · 23/12/2026 | Catálogo POLCAP v1.4: preguntas de siete cursos, repetición de VH-2 e IN-2, y eventos de cuatro funciones | **Atendido** 23/12/2026: `cortes/Corte - Encargo de Axia CYA del 23-12-2026 (preguntas y eventos).md`; encargos CYA-25 y PL-41. Preguntas aprobadas por el usuario el 23/12/2026 (PR 168) |
 | Axia RH · 15 y 20/11/2026 | Documento del Comité; políticas a las que remite el RIT; política de registro de jornada | `axia-rh/registro-de-decisiones.md` y `axia-rh/mapa-del-pmv.md` |
 
 ---
