@@ -15,7 +15,7 @@ Especificación para programación · versión 1.3 · 22/12/2026 · Hilo «Redac
 ## 1. Motor común con Axia NOMs
 
 - Mismo motor, pantallas (sus secciones 3.1 a 3.7), envío del informe (4.0 y 6.2), aviso (3.6) y conservación (8) que el autodiagnóstico de Axia NOMs, con los cambios de esta especificación (AD-2).
-- **Registro común del prospecto** con AUTODIAG_PRODUCTO = REPSE (NOMs · REPSE). **[DEPENDE PLATAFORMA, encargo del 20/12/2026]**
+- **Registro común del prospecto** con AUTODIAG_PRODUCTO = REPSE (NOMs · REPSE). Atendido por Axia Plataforma el 21/12/2026 (diccionario v1.28, 15).
 - Las variables AUTODIAG_PROSPECTO, AUTODIAG_RESPUESTAS, AUTODIAG_CONTACTO_COMERCIAL, AUTODIAG_FECHA, AUTODIAG_NOMBRE, AUTODIAG_EMPRESA, AUTODIAG_CORREO, AUTODIAG_AVISO_VERSION y AUTODIAG_AVISO_URL valen para los dos productos; las dos últimas se guardan por producto, porque cada aviso tiene texto propio. También son comunes AUTODIAG_ENVIO_ESTADO, AUTODIAG_ENVIO_FECHA y AUTODIAG_LIMITE_DIARIO. AUTODIAG_PROSPECTO suma la aceptación expresa (Sí · No aplica) con fecha y hora cuando RP02 = Persona física.
 - **Enlaces de Axia NOMs** (pregunta I-T-1 y NOM-017, contratista de tipo «Servicios u obras especializadas») abren este autodiagnóstico con RP01 = «Contrata servicios u obras especializados de otras empresas» preseleccionada (R8). No pasan respuestas ni datos. Atendido por Axia NOMs el 21/12/2026.
 - Al enviar, las respuestas se guardan con REPSE_AUTODIAG_BANCO_VERSION; el informe es un PDF con huella que no se regenera con otra versión (R9, RR10).
