@@ -2,7 +2,7 @@
 
 Preparado por el Cerebro de Axia Plataforma el 19/12/2026. Reúne los encargos que las líneas dejaron a la plataforma del 15 al 19/12/2026 (42 por la mañana y 4 por la tarde) y los 24 del 19 al 21/12/2026. El 21/12/2026 se agregaron el cuadro general de antigüedades de Axia RH y las decisiones de la entrevista inicial del 06/12/2026, que faltaba integrar.
 
-**Todavía no se corre.** Falta el reporte de la corrida 6. Cuando llegue, sus respuestas se agregan en la sección 0 y se prepara el prompt.
+**Nota de Cerebro (23/12/2026).** El usuario pidió un prompt maestro para toda la familia: `axia-plataforma/especificaciones/prompt-maestro.md`. Esta corrida se carga con él, repartida en sus paquetes. El reporte de la corrida 6 ya no la detiene: el paquete 0 hace un inventario de lo cargado. Si el reporte llega, sus respuestas se agregan en la sección 0.
 
 ---
 
@@ -92,7 +92,7 @@ Mientras no haya respuesta, toda validación es manual y la bitácora registra q
 | Pendiente | Mientras tanto |
 |---|---|
 | Firma con varios firmantes | Papel y carga del escaneo para todo documento con dos o más firmantes (Nota de Cerebro de firma del 19/12/2026) |
-| Especificaciones para programación de Axia REPSE | La línea todavía trabaja por cortes. Entran solo las piezas comunes de la sección 2 |
+| Axia REPSE, posición de contratante (F3, salvo su catálogo de proveedores) | Segunda etapa. Nota de Cerebro (23/12/2026): la línea ya tiene sus especificaciones y la posición de prestadora sí entra (prompt maestro, paquete 7) |
 | Validación automática con fuentes externas | Manual, con bitácora (sección 3) |
 
 ---

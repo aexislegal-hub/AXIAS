@@ -10,7 +10,7 @@ Prioridad: **A** = sin esto alguna línea no funciona o queda expuesta en una in
 
 | # | Pendiente | De quién depende |
 |---|---|---|
-| 1 | Reporte de la corrida 6: completa la sección 0 de la corrida 7 y permite armar su prompt. **Pendiente por indicación del usuario (21/12/2026)** | Usuario y programador |
+| 1 | Reporte de la corrida 6. **Pendiente por indicación del usuario (21/12/2026)**; ya no detiene la corrida 7: el prompt maestro (`especificaciones/prompt-maestro.md`, 23/12/2026) empieza con un inventario de lo cargado | Usuario y programador |
 | 2 | Contrato de servicios AEXIS–cliente (registro, 7.8): condición para operar con clientes; fuera del proyecto. **Pendiente por indicación del usuario (21/12/2026)**; mientras tanto, cada punto nuevo que lo afecte se suma al registro, 7.8 | Usuario: quién lo redacta |
 | 3 | Proveedores de correo y SMS: sin ellos no salen códigos, avisos ni enlaces. **Pendiente por indicación del usuario (21/12/2026)** | Usuario, con el programador |
 | 4 | Revisión final de las especificaciones, cuyas aprobaciones son provisionales. **Pendiente por indicación del usuario (21/12/2026)** | Usuario |
@@ -42,7 +42,7 @@ Mientras tanto, los documentos con dos o más firmantes van en papel con carga d
 | Funciones comunes que proponen las líneas | Aprobadas por el usuario al encargarlas (criterio del 05/12/2026); gráfica, ruta, asistente, panel general y membretes ya en la especificación de reglas generales | Ninguna especificación pendiente | B |
 | Componentes de campo | **Especificación v1.3** (19/12/2026, `especificaciones/componentes-de-campo.md`) | Firma con trazo en tableta en el kiosco (conversación «Firma electrónica»); lenguas con borrador automático (AEXIS) | B |
 | Canal de denuncias (Axia Compliance) | Usuarios v1.10, 7.2 (puntos 0 a 15, 13 y 14/12/2026): formulario, seguimiento anónimo, persona de enlace, persona investigadora designada, persona consejera, carta compromiso, padrón y subcomité, acta de cierre, variante para clientes que solo tienen Axia NOMs, entrega de pruebas para la defensa | Textos de Axia Compliance en main; acta 6.11 de Axia RH con consejeras y padrón; firma con varios firmantes para el acta de cierre; contrato AEXIS–cliente | A |
-| Corrida 7 de la plataforma | Preparada sin prompt (19/12/2026, `especificaciones/corrida-7-funciones-de-plataforma.md`) | Reporte de la corrida 6 para completar su sección 0 y armar el prompt | A |
+| Corrida 7 de la plataforma | Preparada (`especificaciones/corrida-7-funciones-de-plataforma.md`); se carga con el prompt maestro de toda la familia (`especificaciones/prompt-maestro.md`, 23/12/2026) | Que el programador entregue el inventario (paquete 0) y conteste la F-7 | A |
 | Firma con varios firmantes | Pendiente de la conversación «Firma electrónica»; la esperan Axia RH, NOMs, CYA, Compliance y REPSE | Que el usuario abra esa conversación | A |
 | Línea Axia REPSE | Proyecto en marcha, con especificaciones F1 a F7 en `axia-repse/especificaciones/` | Nada de la plataforma; F-1 a F-4 y F-6 de la corrida 7 las contesta el programador | B |
 | Corrida 6 de la plataforma | Preparada (14/12/2026, `especificaciones/corrida-6-funciones-de-plataforma.md`; prompt en `prompt-corridas-6.md`) | Que el usuario la corra y el programador reporte | A |
