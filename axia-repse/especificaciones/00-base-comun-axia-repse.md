@@ -1,6 +1,6 @@
 # AXIA REPSE — Base común de la línea
 
-Especificación para programación · versión 1.6 · 21/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final** (instrucciones del proyecto, sección 12).
+Especificación para programación · versión 1.7 · 23/12/2026 · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final** (instrucciones del proyecto, sección 12).
 
 **Fuentes:** registro de decisiones de Axia REPSE (D1 a D8, C-1, C-2 y las decisiones de cada función); cortes F1 a F6, F3 y del autodiagnóstico (sección VI de cada uno, con sus notas de Cerebro); respuestas de Axia Plataforma del 19/12/2026 (`axia-plataforma/encargos-para-axia-repse.md`); especificaciones de Axia Plataforma vigentes (usuarios y perfiles v1.13, notificaciones v1.4, reglas de pantallas y documentos v1.6, calendario común v1.1, plan anual v1.6, bitácora y conservación v1.5); diccionario único v1.27, sección 14.
 
@@ -17,6 +17,7 @@ Especificación para programación · versión 1.6 · 21/12/2026 · Hilo «Redac
 ## 0. Convenciones
 
 - **Términos.** «La Empresa» es la usuaria de la plataforma. En posición de prestadora, su contraparte es **«el Cliente»**; en posición de contratante, **«el Proveedor»**. En los textos que se imprimen rigen «la Empresa» y «la Persona Trabajadora» (`base-comun/arquitectura-y-convenciones.md`). Arial en todos los documentos.
+- **Alineación** (usuario, 23/12/2026; C-19): el cuerpo de los documentos va justificado, incluidos los datos dentro de las tablas. Títulos, subtítulos, rótulos y encabezados de tabla y bloques de firma conservan la alineación de su modelo.
 - **Diagrama y documentos de referencia** (regla de la familia, decisión del usuario del 23/12/2026; `base-comun/arquitectura-y-convenciones.md`): **hoy ningún documento de esta línea los lleva.** Los contratos, convenios y anexos, los modelos de evidencia, los expedientes y carpetas, los correos y el informe del autodiagnóstico quedan fuera de la regla, y las guías de F3 y F6 son textos de pantalla. Si una guía se entrega algún día como documento impreso, lleva los dos anexos, con el formato único de Axia Compliance.
 - **Variables:** `{{MAYÚSCULAS_CON_GUION_BAJO}}`. **Condiciones:** `[SI condición] … [FIN SI]`. Las marcas nunca se imprimen.
 - **Niveles de captura:** **E** empresa · **O** organigrama · **A** alta · **V** evento · **P** configuración propia de Axia REPSE (por Empresa) · **T** tabla con vigencia administrada por AEXIS · **S** calculada por el sistema, no editable · **B** bitácora, no editable por nadie.
