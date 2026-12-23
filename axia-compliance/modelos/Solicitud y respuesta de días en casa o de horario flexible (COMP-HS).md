@@ -1,8 +1,10 @@
 # Solicitud y respuesta de días en casa (COMP-HS)
 
-Hilo 6 de Axia Compliance (trabajo híbrido y jornada flexible), con autorización del Cerebro de Axia Compliance · 16/12/2026 · Versión 1.1 (22/12/2026) · Estado: **aprobado por el usuario en revisión final el 16/12/2026; v1.1, aprobada el 22/12/2026**.
+Hilo 6 de Axia Compliance (trabajo híbrido y jornada flexible), con autorización del Cerebro de Axia Compliance · 16/12/2026 · Versión 1.2 (23/12/2026) · Estado: **aprobado por el usuario en revisión final el 16/12/2026; v1.1, aprobada el 22/12/2026**; v1.2, aceptada por el usuario el 23/12/2026 (revisión cruzada).
 
 **Origen:** corte 3, versión final, del hilo 6, sección VII.2 (`axia-compliance/cortes/Corte - Política de trabajo híbrido y jornada flexible.md`, PR 24). El análisis, los escenarios, el impacto en el sistema y las decisiones H1 a H6 siguen en el corte.
+
+**Cambio de la v1.2 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario el mismo día («Aplicar las 25»)):** la parte A imprime la casilla para que decida la dirección del área (EP1; COMP-HJ 3.1), que la pantalla ya guarda en COMPLIANCE_HIB_DECIDE_DIRECCION. Igual que COMP-TS. Hallazgo 16.
 
 **Convenciones:** Arial; «la Empresa»; «las personas trabajadoras»; sin marca AEXIS ni AXIA en lo que recibe la Empresa. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]` y las notas entre corchetes no se imprimen. Los nombres de variables nuevas están pedidos a Axia Plataforma (encargo del 16/12/2026, PL-12) y pueden cambiar al registrarse.
 
@@ -24,6 +26,8 @@ Fecha de la solicitud: {{COMPLIANCE_HIB_SOLICITUD_FECHA}}
 Solicito estos días en casa: {{COMPLIANCE_HIB_SOLICITUD_DIAS}}, a partir del {{COMPLIANCE_HIB_SOLICITUD_INICIO}}. Lugar: {{COMPLIANCE_HIB_SOLICITUD_LUGAR}}.
 
 Motivo (opcional): {{COMPLIANCE_HIB_SOLICITUD_MOTIVO}}
+
+☐ Prefiero que decida la dirección del área. No es necesario explicar por qué.
 
 Declaro que el lugar donde trabajaré tiene iluminación, ventilación, instalación eléctrica en buen estado y conexión suficiente para mi trabajo.
 

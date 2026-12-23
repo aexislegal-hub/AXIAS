@@ -1,8 +1,10 @@
 # Política de puertas abiertas (COMP-PA)
 
-Hilo 13 de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 · Estado: **aprobada por el usuario el 22/12/2026** (v1.0, en revisión final; ajustes de la v1.1, con la especificación para programación).
+Hilo 13 de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.2 (23/12/2026) · Estado: **aprobada por el usuario el 22/12/2026** (v1.0, en revisión final; ajustes de la v1.1, con la especificación para programación); v1.2, aceptada por el usuario el 23/12/2026 (revisión cruzada).
 
 **Origen:** corte 3, versión final, del hilo 13, sección VII.1 (`axia-compliance/cortes/Corte - Política de puertas abiertas.md`, PR 135 y PR 149). El análisis, los escenarios, el impacto en el sistema y las decisiones PA1 a PA4 siguen en el corte.
+
+**Cambio de la v1.2 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario el mismo día («Aplicar las 25»)):** 5.3, ante un peligro se avisa a la Dirección si los hechos señalan a alguien de Recursos Humanos. Hallazgo 13.
 
 **Cambios de la v1.1 (22/12/2026, PR 149):**
 - Se retira el 5.3 (doble reporte a Recursos Humanos y al Comité), porque el Reglamento ya da por cumplido el reporte con el registro en el canal (C17). Los numerales 5.4 y 5.5 pasan a 5.3 y 5.4.
@@ -97,7 +99,7 @@ c) le pregunta si quiere que aparezca su nombre. Si no quiere, registra los hech
 
 d) no conserva copia, no investiga, no entrevista a otras personas, no habla con la persona señalada ni propone que lo arreglen entre ellas.
 
-5.3. Si alguien está en peligro, lo primero es pedir ayuda a los servicios de emergencia y avisar a Recursos Humanos, solo con la información necesaria para proteger a la persona.
+5.3. Si alguien está en peligro, lo primero es pedir ayuda a los servicios de emergencia y avisar a Recursos Humanos, o a la Dirección si los hechos señalan a alguien de esa área, solo con la información necesaria para proteger a la persona.
 
 5.4. A partir del registro, los hechos se atienden conforme al procedimiento del canal de denuncias, con sus plazos, y ya no conforme a esta política.
 

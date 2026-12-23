@@ -1,12 +1,14 @@
 # Política de integridad y anticorrupción (COMP-AN)
 
-Hilo 8 de Axia Compliance (código de ética y anticorrupción), con autorización del Cerebro de Axia Compliance · 18/12/2026 · Versión 1.1 (22/12/2026) · Estado: **aprobado por el usuario en revisión final el 18/12/2026**.
+Hilo 8 de Axia Compliance (código de ética y anticorrupción), con autorización del Cerebro de Axia Compliance · 18/12/2026 · Versión 1.2 (23/12/2026) · Estado: **aprobado por el usuario en revisión final el 18/12/2026**; v1.2, aceptada por el usuario el 23/12/2026 (revisión cruzada).
 
 **Origen:** corte 3, versión final, del hilo 8, sección X (`axia-compliance/cortes/Corte - Código de ética y política de integridad y anticorrupción.md`, PR 33). El análisis, los escenarios, el impacto en el sistema y las decisiones B1 a B7 siguen en el corte.
 
 **Convenciones:** Arial; «la Empresa»; «las personas trabajadoras»; sin marca AEXIS ni AXIA en lo que recibe la Empresa. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]` y las notas entre corchetes en cursiva no se imprimen. Los nombres de variables nuevas se piden a Axia Plataforma (PL-15, 18/12/2026) y pueden cambiar al registrarse.
 
 **Acuse:** firma de todo el personal, versión por versión (B2); cambios de los apartados 4 a 9 piden firma nueva (13.1). **Folio:** sin folio. **Formatos:** COMP-DI (declaración de intereses) y COMP-RG (registro de regalos y atenciones), en esta carpeta. **Capacitación:** al ingreso (reglas básicas) y anual para puestos expuestos (B7; CYA-6). Su apartado 5 es la política de regalos del art. 73 del RIT (C12).
+
+**Cambios de la v1.2 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario el mismo día («Aplicar las 25»)):** 5.6, lo que se da o recibe a cambio de una decisión, o para influir en un servidor público, no es un regalo: rige 4.4 (conducta 59, no la 41). Pide firma nueva (13.1). Hallazgo 6.
 
 **Cambios de la v1.1 (22/12/2026, Nota de Cerebro; COMP-IN, aprobado por el usuario el mismo día):** 12.1, las denuncias se investigan conforme al procedimiento de investigación y resolución de faltas (antes, «conforme al procedimiento del canal de denuncias»). Es solo la remisión: no exige acuse nuevo.
 
@@ -88,7 +90,7 @@ c) los viajes y el hospedaje pagados por terceros requieren autorización previa
 
 5.5. **Dar regalos y atenciones** a clientes y otros particulares solo se hace con cargo a la Empresa, dentro del presupuesto que autorice y con las mismas reglas de valor y registro.
 
-5.6. Dar, recibir u ofrecer regalos o atenciones en contra de este apartado es la falta que el Reglamento prevé para los regalos y atenciones contrarios a esta política. Registrar a tiempo excluye la falta cuando la persona actuó de buena fe y no se trata de un caso del numeral 5.2.
+5.6. Dar, recibir u ofrecer regalos o atenciones en contra de este apartado es la falta que el Reglamento prevé para los regalos y atenciones contrarios a esta política. Registrar a tiempo excluye la falta cuando la persona actuó de buena fe y no se trata de un caso del numeral 5.2. Cuando algo se dé, se ofrezca o se reciba a cambio de una decisión o de un trato preferente, o se dé u ofrezca a un servidor público para influir en sus funciones, no se trata como un regalo: rige el numeral 4.4.
 
 #### 6. Conflictos de interés
 

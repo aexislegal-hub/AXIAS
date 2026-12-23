@@ -1,8 +1,10 @@
 # Política de prevención de riesgos psicosociales — versión propia de Axia Compliance (COMP-PO-035)
 
-Cerebro de Axia Compliance · 13/12/2026 · Versión 1.3 (22/12/2026) · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final). El hilo del canal de denuncias y protocolo puede ajustar esta versión cuando cierre el procedimiento del canal; si lo hace, lo registra en su corte.
+Cerebro de Axia Compliance · 13/12/2026 · Versión 1.4 (23/12/2026) · Estado: **aprobado por el usuario** (v1.0 y v1.1, 13/12/2026; carátula, 22/12/2026; v1.4, aceptada por el usuario el 23/12/2026 (revisión cruzada)). El hilo del canal de denuncias y protocolo puede ajustar esta versión cuando cierre el procedimiento del canal; si lo hace, lo registra en su corte.
 
 Decisión que atiende: adopción de la política NOM035-PO de Axia NOMs (encargo del 08/12/2026) con versión propia conforme a su regla F.8, para alinearla con las decisiones D1 y D3 de esta línea (registro, sección 3) y con el RIT, arts. 71 y 85. Aprobado por el usuario el 13/12/2026.
+
+**Cambios de la v1.4 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario el mismo día («Aplicar las 25»)):** 6.1, la queja también puede presentarse ante cualquier jefatura (COMP-CD 3); 6.2, con menos de 15 personas trabajadoras no hay subcomité y resuelven dos personas especialistas (COMP-PR 6 ter.5). Hallazgo 8. Aviso a Axia NOMs del 23/12/2026.
 
 **Cambios de la v1.3 (22/12/2026), Nota de Cerebro:** se imprime con la carátula común de la línea (`Carátula de las políticas.md`), aprobada por el usuario (A.5). El texto no cambia. Aviso a Axia NOMs del 22/12/2026.
 
@@ -22,16 +24,16 @@ Decisión que atiende: adopción de la política NOM035-PO de Axia NOMs (encargo
 
 ## B. Texto que sustituye
 
-**6.1.** Cualquier persona puede presentar una queja por prácticas contrarias al entorno organizacional favorable o denunciar un acto de violencia laboral por {{CANAL_DENUNCIAS}}, incluso de forma anónima. También puede presentarla por escrito ante Recursos Humanos o ante la comisión de seguridad e higiene. Quien la reciba la registra en ese canal el mismo día, sin revisarla, y no conserva copia.
+**6.1.** Cualquier persona puede presentar una queja por prácticas contrarias al entorno organizacional favorable o denunciar un acto de violencia laboral por {{CANAL_DENUNCIAS}}, incluso de forma anónima. También puede presentarla por escrito ante Recursos Humanos, ante la comisión de seguridad e higiene o ante cualquier jefatura. Quien la reciba la registra en ese canal el mismo día, sin revisarla, y no conserva copia.
 
 **6.2.** La queja se atiende así:
 - se acusa su recibo con un número de folio en un plazo máximo de {{DIAS_ACUSE_DENUNCIA}} días hábiles y se registra de forma confidencial;
-- si se refiere a violencia laboral, discriminación, acoso u hostigamiento sexual, se atiende conforme al protocolo de la Empresa: la investiga una persona investigadora capacitada, sin relación con los hechos ni con las personas involucradas, que puede pedir medidas de protección inmediatas para la persona afectada; un subcomité de atención y seguimiento, paritario y que se instala para cada caso, resuelve sobre los hechos;
+- si se refiere a violencia laboral, discriminación, acoso u hostigamiento sexual, se atiende conforme al protocolo de la Empresa: la investiga una persona investigadora capacitada, sin relación con los hechos ni con las personas involucradas, que puede pedir medidas de protección inmediatas para la persona afectada; [SI PLANTILLA_NUM ≥ 15]un subcomité de atención y seguimiento, paritario y que se instala para cada caso, resuelve sobre los hechos en los términos del protocolo[FIN SI][SI PLANTILLA_NUM < 15]dos personas especialistas, distintas de la que investigó, resuelven sobre los hechos[FIN SI];
 - las quejas por prácticas opuestas al entorno organizacional favorable que no constituyan una falta se analizan de forma confidencial y se atienden con acciones de prevención y control, sin efectos disciplinarios para nadie; la persona que se quejó recibe respuesta en {{COMPLIANCE_DIAS_RESPUESTA_ENTORNO}} días hábiles;
 - las demás denuncias se atienden conforme al procedimiento del canal de denuncias;
 - se escucha a las personas involucradas y se resuelve con base en lo que se pruebe;
 - las medidas de protección no son sanciones ni afectan el salario;
-- cuando se acrediten los hechos, se aplican las medidas del reglamento interior de trabajo y de la ley. En los casos del protocolo, el Comité de Integridad y Disciplina solo impone la medida que corresponda con base en lo que ese subcomité tenga por acreditado.
+- cuando se acrediten los hechos, se aplican las medidas del reglamento interior de trabajo y de la ley. En los casos del protocolo, el Comité de Integridad y Disciplina solo impone la medida que corresponda con base en los hechos que se tuvieron por acreditados conforme al protocolo.
 
 **9.2, numeral 3.** recibe las quejas que se presenten por escrito ante esa área, las registra el mismo día en el canal de denuncias sin revisarlas y no conserva copia;
 
@@ -56,4 +58,4 @@ Lo que **no** cambia: la decisión H.1 de Axia NOMs (sin Comité, investiga quie
 
 ## E. Impacto en el sistema
 
-No crea, cambia ni elimina variables propias. Usa CANAL_DENUNCIAS (nombre canónico, decisión D1), DIAS_ACUSE_DENUNCIA (Axia RH; 6.2, primer guion), COMPLIANCE_DIAS_RESPUESTA_ENTORNO (configuración propia de Axia Compliance; entero, días hábiles; 20, de 10 a 30; registro pedido a Axia Plataforma el 13/12/2026; 6.2) y las variables de NOM035-PO (NOM035_POLITICA_VERSION, NOM035_POLITICA_FECHA, NOM035_POLITICA_DIFUSION, NOM035_POLITICA_REVISION). La condición de A.3 (Axia Compliance contratado y CANAL_DENUNCIAS no vacío) se evalúa con el acceso por producto contratado de Axia Plataforma.
+No crea, cambia ni elimina variables propias. Usa PLANTILLA_NUM (Axia RH; v1.4, 6.2: con 15 o más imprime el subcomité; con menos, las dos personas especialistas), CANAL_DENUNCIAS (nombre canónico, decisión D1), DIAS_ACUSE_DENUNCIA (Axia RH; 6.2, primer guion), COMPLIANCE_DIAS_RESPUESTA_ENTORNO (configuración propia de Axia Compliance; entero, días hábiles; 20, de 10 a 30; registro pedido a Axia Plataforma el 13/12/2026; 6.2) y las variables de NOM035-PO (NOM035_POLITICA_VERSION, NOM035_POLITICA_FECHA, NOM035_POLITICA_DIFUSION, NOM035_POLITICA_REVISION). La condición de A.3 (Axia Compliance contratado y CANAL_DENUNCIAS no vacío) se evalúa con el acceso por producto contratado de Axia Plataforma.

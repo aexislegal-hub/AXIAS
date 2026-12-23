@@ -1,6 +1,8 @@
 # Procedimiento de investigación y resolución de faltas (COMP-IN)
 
-Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 · Estado: v1.0 **aprobada por el usuario en revisión final el 22/12/2026**; v1.1, **aprobada por el usuario en revisión final el 23/12/2026**.
+Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.2 (23/12/2026) · Estado: v1.0 **aprobada por el usuario en revisión final el 22/12/2026**; v1.1, **aprobada por el usuario en revisión final el 23/12/2026**; v1.2, aceptada por el usuario el 23/12/2026 (revisión cruzada).
+
+**Cambios de la v1.2 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario el mismo día («Aplicar las 25»)):** se publica solo con el RIT v2.5 o posterior depositado, porque 5.1 y 5.3 repiten su art. 81.1. En 5.3 la frase «Con ese registro cumplen su deber de reportar» queda fija. 3, la Unidad de Atención no resuelve «en los casos de este procedimiento», porque en el protocolo sí emite el acta de cierre en dos supuestos. Hallazgos 2 y 23.
 
 **Cambios de la v1.1 (22/12/2026, Nota de Cerebro; encargo de Axia RH del mismo día):** se iguala con el art. 81.1 del RIT v2.5, aprobado por el usuario. 5.1: la evidencia se entrega solo a Recursos Humanos y el Comité la recibe con el expediente. 5.3: la jefatura que recibe una denuncia de otra persona también la registra en el canal, y con eso cumple. Lo demás no cambia.
 
@@ -14,7 +16,7 @@ Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autori
 
 ---
 
-[Condición de generación, no se imprime: la misma de COMP-CI y, además, RIT de Axia RH vigente, porque repite sus plazos y su escala. Con otro reglamento, AEXIS revisa antes el texto. COMP-CI v1.3 y COMP-IN se publican juntos.]
+[Condición de generación, no se imprime: la misma de COMP-CI y, además, RIT de Axia RH vigente con RIT_MODELO_VERSION ≥ 2.5, porque repite su ruta de reporte, sus plazos y su escala. Con una versión anterior no se publica: primero se deposita la v2.5 y, mientras tanto, sigue la publicación anterior de COMP-CI, si existe. Con otro reglamento, AEXIS revisa antes el texto. COMP-CI v1.3 y COMP-IN se publican juntos.]
 
 [Carátula, encabezado y pie: `Carátula de las políticas.md`. El texto que sigue empieza en la página 2.
 - Título: Procedimiento de investigación y resolución de faltas
@@ -50,7 +52,7 @@ Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autori
 | Quién | Qué hace | Qué no hace |
 |---|---|---|
 | **Recursos Humanos** | Recibe los reportes internos, los avisa a la Unidad de Atención, designa a quien los investiga, entrega los avisos, cuida los plazos y resguarda el expediente | No decide las faltas graves ni muy graves |
-| **Unidad de Atención** | Es independiente de la estructura de la Empresa. Opera el canal de denuncias, investiga lo que llega por él y apoya a Recursos Humanos cuando lo necesita | No resuelve ni propone la medida. No revela quién denunció por el canal sin su consentimiento |
+| **Unidad de Atención** | Es independiente de la estructura de la Empresa. Opera el canal de denuncias, investiga lo que llega por él y apoya a Recursos Humanos cuando lo necesita | En los casos de este procedimiento, no resuelve ni propone la medida. No revela quién denunció por el canal sin su consentimiento |
 | **Persona investigadora** | Reúne las pruebas y entrega un informe | No resuelve ni propone la medida |
 | **Comité de Integridad y Disciplina** (el «Comité») | Escucha a la persona señalada, resuelve e impone la medida | No investiga ni pregunta quién denunció |
 | **La Empresa** | Aplica las medidas provisionales, decide si rescinde y corrige lo que facilitó la falta | No cambia los hechos que el Comité tuvo por acreditados |
@@ -75,7 +77,7 @@ Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autori
 
 5.2. **Aviso a la Unidad de Atención.** El mismo día, Recursos Humanos avisa a la Unidad de Atención por la Plataforma, con los mismos datos que recibe el Comité, e indica si necesita apoyo. Si lo pide, la Unidad de Atención se comunica a más tardar el día hábil siguiente y lo orienta sobre la ruta, los plazos, las pruebas y el informe. También puede ofrecerlo por iniciativa propia. El aviso no detiene la investigación ni la fecha límite.
 
-5.3. **Casos que investiga la Unidad de Atención.** Son las denuncias que llegan por el canal, conforme a su procedimiento, y los reportes contra alguien de Recursos Humanos, de la Dirección o del Comité, o contra el enlace de la Empresa con el canal. Quien reciba uno de estos reportes, y la jefatura a quien otra persona le presente una denuncia, los registran en el canal ese mismo día.[SI RIT_MODELO_VERSION del RIT vigente ≥ 2.3] Con ese registro cumplen su deber de reportar.[FIN SI] Si los hechos de un reporte interno también llegan por el canal, la Unidad de Atención se hace cargo de toda la investigación, con la fecha límite más próxima, y no explica a la Empresa la razón.
+5.3. **Casos que investiga la Unidad de Atención.** Son las denuncias que llegan por el canal, conforme a su procedimiento, y los reportes contra alguien de Recursos Humanos, de la Dirección o del Comité, o contra el enlace de la Empresa con el canal. Quien reciba uno de estos reportes, y la jefatura a quien otra persona le presente una denuncia, los registran en el canal ese mismo día. Con ese registro cumplen su deber de reportar. Si los hechos de un reporte interno también llegan por el canal, la Unidad de Atención se hace cargo de toda la investigación, con la fecha límite más próxima, y no explica a la Empresa la razón.
 
 5.4. **Fecha límite.** La medida se notifica dentro de los 30 días naturales siguientes a lo que ocurra primero: que la jefatura, o cualquier persona con mando sobre la persona señalada, conoció los hechos, o que el canal recibió la denuncia. Nunca se excede el plazo de prescripción que fija la ley. **La investigación no detiene este plazo.** Recursos Humanos o la Unidad de Atención calcula la fecha límite al abrir el caso y la anota en el expediente.
 

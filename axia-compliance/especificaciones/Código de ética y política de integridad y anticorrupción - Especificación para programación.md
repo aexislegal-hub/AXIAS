@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — CÓDIGO DE ÉTICA Y POLÍTICA DE INTEGRIDAD Y ANTICORRUPCIÓN
 
-**Especificación para programación v1.2** · 22/12/2026 (v1.1, 22/12/2026; v1.0, 18/12/2026) · Hilo 8 de Axia Compliance (código de ética y anticorrupción)
+**Especificación para programación v1.3** · 23/12/2026 (v1.2 y v1.1, 22/12/2026; v1.0, 18/12/2026) · Hilo 8 de Axia Compliance (código de ética y anticorrupción)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 18/12/2026; PR 33, fusionado). Esta especificación sale de ese modelo. El usuario la aprobó el 18/12/2026, con los puntos propios EI1 a EI4 (sección 13) y los textos de 11.2, todos con la recomendación. La redactó el hilo 8 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.3 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario).** Van marcados «(v1.3)». COMP-CE v1.1 (3.2 y 3.4), COMP-AN v1.2 (5.6) y COMP-DI v1.1 (pregunta 6): conducta de un regalo a cambio de una decisión (5.2) y remisión nueva de COMP-AN. COMP-CE y COMP-AN piden firma nueva. Sin variables nuevas.
 
 **Cambios de la v1.1 (22/12/2026, Nota de Cerebro; carátula de las políticas, aprobada por el usuario).** Van marcados «(carátula)». La fecha de vigencia se captura antes de la firma y la publicación ya no la escribe; paso «Revisada» antes de firmar. Reglas y formato: `modelos/Carátula de las políticas.md`. Variables: PL-19.
 
@@ -255,6 +257,7 @@ COMP-CE y COMP-AN: Borrador → Revisado (carátula) → Firmado por la Empresa 
 - **Conducta 40** (omitir declaración): se ofrece siempre (la obligación de declarar es del RIT), y el expediente muestra si la persona tenía COMPLIANCE_AN_ACUSE_VIGENTE y si existía una COMP-DI pendiente o vencida.
 - **Conducta 21:** solo si COMPLIANCE_AN_ACUSE_VIGENTE (o COMPLIANCE_CE_ACUSE_VIGENTE, según la regla incumplida) = Sí y la conducta no está prevista en otro punto.
 - **Registro a tiempo** (COMP-AN 5.6): si existe un COMP-RG registrado en plazo sobre los mismos hechos y no es Prohibido, el expediente lo muestra como «Registrado de buena fe» y no se ofrece la conducta 41.
+- **Algo a cambio de una decisión** (v1.3; COMP-AN 5.6, última frase): si RH elige la conducta 59 por ese hecho, el sistema no propone además la 41 sobre el mismo hecho, y «Registrado de buena fe» no la excluye.
 
 ### 5.3 Quién resuelve una declaración
 - Por omisión, RH.
@@ -656,7 +659,7 @@ El código se adapta sobre todo con el cuestionario y con reglas propias en el a
 
 **Notas para el generador.**
 - Remisiones internas de COMP-CE: 1.2 → 3.3 y 3.4; 1.3 → 2, 3 y 5; 5.1 → 3. Ninguna apunta a un numeral que se pueda quitar.
-- Remisiones internas de COMP-AN: 1.2 → 4 y 8; 3.1 → 5; 3.2 y 3.5 → 11; 3.3 → 8; 5.6 → 5.2; 6.6 y 11.1 a) → 6.5; 7.4 → 7.2; 8.1 → 8.4; 11.1 b) → 5.4; 11.1 d) → 9.2; 11.1 e) → 8.3; 13.1 → 4 a 9; 13.3 → 11.1. Con «No se hacen» en AN-9.2-a, el 9.2 dice solo «La Empresa no hace donativos ni patrocinios»; salen 9.2-b, 9.3, 11.1 d) y sus menciones en 1.1 y 11.1 f), y se apaga el formulario de 2.7. Con «Se registran y se devuelven» en AN-5.3-b, el sistema trata como «Por devolver» todo regalo recibido, y el umbral sigue para los que da la Empresa.
+- Remisiones internas de COMP-AN: 1.2 → 4 y 8; 3.1 → 5; 3.2 y 3.5 → 11; 3.3 → 8; 5.6 → 5.2 y 4.4 (v1.3); 6.6 y 11.1 a) → 6.5; 7.4 → 7.2; 8.1 → 8.4; 11.1 b) → 5.4; 11.1 d) → 9.2; 11.1 e) → 8.3; 13.1 → 4 a 9; 13.3 → 11.1. Con «No se hacen» en AN-9.2-a, el 9.2 dice solo «La Empresa no hace donativos ni patrocinios»; salen 9.2-b, 9.3, 11.1 d) y sus menciones en 1.1 y 11.1 f), y se apaga el formulario de 2.7. Con «Se registran y se devuelven» en AN-5.3-b, el sistema trata como «Por devolver» todo regalo recibido, y el umbral sigue para los que da la Empresa.
 - «Conservar» y «Compartir» siguen sin ofrecerse en los casos prohibidos (V13), aunque la Empresa los tenga activos. Un sorteo entre el personal se registra como «compartir».
 - **Firma nueva** (5.1): COMP-CE, si cambia el apartado 3; COMP-AN, si cambian los apartados 4 a 9; y siempre que la regla nueva imponga una obligación.
 - El apartado final «Reglas propias de la Empresa» va después del 6 (COMP-CE) o del 13 (COMP-AN), antes de la firma o del anexo.

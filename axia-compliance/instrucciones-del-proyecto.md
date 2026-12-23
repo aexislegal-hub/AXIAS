@@ -78,7 +78,7 @@ Analiza mi manera de redactar (estructura, nivel de detalle, relación con la op
 - El canal recibe denuncias de incumplimientos del RIT, las políticas y la ley, incluso anónimas, con confidencialidad, prohibición de represalias y acuse en DIAS_ACUSE_DENUNCIA días (RIT, art. 74).
 - **Las denuncias van directo a AEXIS** (decisión del usuario, Axia Plataforma, decisión 37). Ni el Administrador de la Empresa ni RH ven los expedientes. Si la persona involucrada es de AEXIS, la atiende otra persona de AEXIS. La obligación de implementar el protocolo y atender los casos sigue siendo de la Empresa.
 - La investigación respeta el derecho de audiencia, evita la revictimización y prevé medidas de protección sin efectos disciplinarios anticipados. También cuida los plazos de prescripción de la acción disciplinaria de la LFT.
-- Las quejas de violencia y acoso se tramitan por el protocolo, no por la ruta disciplinaria ordinaria, salvo para imponer la medida (RIT, arts. 71 y 85). Investiga el Comité de Integridad y Disciplina. La comisión de seguridad e higiene solo canaliza (NOM-035, C4 resuelta en Axia NOMs).
+- Las quejas de violencia y acoso se tramitan por el protocolo, no por la ruta disciplinaria ordinaria, salvo para imponer la medida (RIT, arts. 71 y 85). Investiga la persona investigadora que prevé el protocolo; el Comité de Integridad y Disciplina solo impone la medida. La comisión de seguridad e higiene solo canaliza (NOM-035, C4 resuelta en Axia NOMs).
 
 **Comité de Integridad y Disciplina.** Conoce de faltas graves y muy graves y de revisiones de faltas leves. Lo integra y regula un documento propio, con excusa de quien tenga relación con los hechos y sesión válida con dos integrantes. Alimenta COMITE_INTEGRANTES de Axia RH.
 

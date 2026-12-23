@@ -1,6 +1,6 @@
 # Orden y constancia de revisión o preservación de herramientas digitales (COMP-TR)
 
-Hilo 3 de Axia Compliance (tecnologías de la información), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.0 · Estado: **aprobado por el usuario en revisión final el 15/12/2026**.
+Hilo 3 de Axia Compliance (tecnologías de la información), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.0.1 (23/12/2026) · Estado: **aprobado por el usuario en revisión final el 15/12/2026**; la 1.0.1, aceptada por el usuario el 23/12/2026 (revisión cruzada), solo cambia la regla de generación.
 
 **Origen:** corte 3, versión final, del hilo 3, sección VII.2 (`axia-compliance/cortes/Corte - Política de tecnologías de la información.md`, PR 13). El análisis, los escenarios, el impacto en el sistema y las decisiones T1 a T5 siguen en el corte.
 
@@ -10,7 +10,7 @@ Hilo 3 de Axia Compliance (tecnologías de la información), con autorización d
 
 ---
 
-[Regla de generación: formulario de la plataforma; folio COMP-TR. La parte A la llena quien solicita; la B, quien autoriza; la C, quien ejecuta. En el caso e) la parte A la llena la persona investigadora en el expediente de AEXIS y la plataforma muestra a quien autoriza solo el folio, las herramientas, el periodo y los criterios.]
+[Regla de generación: formulario de la plataforma; folio COMP-TR. La parte A la llena quien solicita; la B, quien autoriza; la C, quien ejecuta. En el caso e) la parte A la llena la persona investigadora en el expediente de AEXIS y la plataforma muestra a quien autoriza solo el folio, la persona cuyas herramientas se revisan, las herramientas, el periodo y los criterios.]
 
 **ORDEN Y CONSTANCIA DE REVISIÓN O PRESERVACIÓN DE HERRAMIENTAS DIGITALES**
 

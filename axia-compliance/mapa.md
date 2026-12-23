@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.41 · 23/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.42 · 23/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.42 (23/12/2026):** revisión cruzada de los documentos, aceptada por el usuario (2 y 6).
 
 **Cambios de la v1.41 (23/12/2026):** aviso de privacidad del canal v1.2, aprobado por el usuario, y especificación del canal v1.6 (2).
 
@@ -123,6 +125,7 @@ Al 13/12/2026:
 - Trabajo flexible: **cerrada** el 22/12/2026. Política COMP-TF y formato COMP-TS v1.0 en `modelos/`; decisiones TF1 a TF3 (registro, sección 3); C16; encargos a Axia RH (RH-26), Axia Plataforma (PL-24), Axia CYA (CYA-12) y Axia NOMs (aviso y consulta) del 22/12/2026; corte 2 en `cortes/` (PR 136). Especificación para programación v1.0 **aprobada** el 22/12/2026, con COMP-TF y COMP-TS v1.0.1; decisiones ET1 a ET3; encargos RH-34, PL-32, CYA-20 y aviso a Axia NOMs (PR 150).
 - Hilo 13 (puertas abiertas): **cerrado** el 22/12/2026. Política COMP-PA v1.0 en `modelos/`, opcional por empresa y sin formatos; decisiones PA1 a PA4 (registro, sección 3); C17; encargos a Axia RH (RH-25), Axia Plataforma (PL-23), Axia CYA (CYA-11) y Axia NOMs (aviso) del 22/12/2026; corte 3 en `cortes/` (PR 135). Especificación para programación v1.0 **aprobada** el 22/12/2026, con COMP-PA v1.1; decisiones EPA1 a EPA4; encargos RH-33, PL-31 y CYA-19 (PR 149).
 - Procedimiento de investigación y resolución de faltas: **cerrado** el 22/12/2026. COMP-IN y formatos COMP-AE, COMP-II y COMP-RA v1.0 en `modelos/`; decisiones IN-1 a IN-4 (registro, sección 3); COMP-CI v1.3, COMP-CD v1.2, COMP-AN v1.1 y COMP-CC v1.6; encargos a Axia RH (RH-27), Axia Plataforma (PL-25) y Axia CYA (CYA-13) del 22/12/2026; corte 4 en `cortes/` (PR 137). Especificación para programación v1.0 aprobada el 22/12/2026 (PR 146), con su tabla de marcas; decisiones EN1 a EN5; encargos RH-32, PL-30 y CYA-18. COMP-IN y COMP-AE v1.1 y aviso para personas externas, aprobados el 23/12/2026 (PR 152).
+- Revisión cruzada de los documentos: **aplicada** el 23/12/2026. 25 desajustes corregidos en 19 textos y sus especificaciones; decisiones RC-1 a RC-4 (registro, sección 3); encargos PL-36, RH-36, CYA-22 y aviso a Axia NOMs. Corte: `cortes/Corte - Revisión cruzada de los documentos.md`.
 - Cambios del cliente a las políticas: **regla común v1.0** del 22/12/2026 (`especificaciones/Cambios del cliente a las políticas - Regla común.md`); decisiones MC-1 a MC-6 (registro, sección 3), todas aprobadas por el usuario; los cambios de texto se incluyen en el servicio (MC-6); encargos a Axia Plataforma (PL-22), Axia RH (RH-24), Axia CYA (CYA-10) y Axia NOMs (aviso); corte 2 en `cortes/` (PR 133). Toda especificación nueva lleva su tabla de marcas. Las de COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ y COMP-HJ se aprobaron el 22/12/2026 (PR 151), con los encargos PL-33 y CYA-21.
 
 En el software existe ya una pestaña de Compliance con la gráfica «Cumplimiento por categoría» (Axia NOMs, corrida 1, punto 11). Su contenido se revisa cuando esta línea defina su tablero.
@@ -179,7 +182,7 @@ En el software existe ya una pestaña de Compliance con la gráfica «Cumplimien
 
 ## 6. Contradicciones
 
-Registro, sección 4. Al 22/12/2026 no queda ninguna abierta: C14 a C18 se resolvieron ese día en Axia RH, con aprobación del usuario. C1 a C4 se resolvieron o cerraron en esta línea, y C5 a C13 las resolvió Axia RH entre el 13 y el 21/12/2026. Los cambios del RIT rigen para cada cliente desde que deposita la versión nueva.
+Registro, sección 4. Al 23/12/2026 no queda ninguna abierta: C19 (revisión cruzada, 25 desajustes) se resolvió ese día. C14 a C18 se resolvieron el 22/12/2026 en Axia RH, con aprobación del usuario. C1 a C4 se resolvieron o cerraron en esta línea, y C5 a C13 las resolvió Axia RH entre el 13 y el 21/12/2026. Los cambios del RIT rigen para cada cliente desde que deposita la versión nueva.
 
 ---
 

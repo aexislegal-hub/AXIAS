@@ -1,8 +1,10 @@
 # Política de trabajo flexible (COMP-TF)
 
-Hilo «Separar política de trabajo flexible» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.0.1 · Estado: **aprobado por el usuario el 22/12/2026** (v1.0; ajuste de la v1.0.1, con la especificación para programación).
+Hilo «Separar política de trabajo flexible» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 (23/12/2026) · Estado: **aprobado por el usuario el 22/12/2026** (v1.0; ajuste de la v1.0.1, con la especificación para programación); v1.1, aceptada por el usuario el 23/12/2026 (revisión cruzada).
 
 **Origen:** corte 2, versión final, sección VII.1 (`axia-compliance/cortes/Corte - Política de trabajo flexible.md`, PR 136). El análisis, los escenarios, el impacto en el sistema y las decisiones TF1 a TF3 siguen en el corte.
+
+**Cambio de la v1.1 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario el mismo día («Aplicar las 25»)):** 3.7, Recursos Humanos aplica el horario temporal «a más tardar al día siguiente» (antes, «el día hábil siguiente»), igual que COMP-HJ 8.1 y NOM037-PT. Hallazgo 11.
 
 **Cambio de la v1.0.1 (22/12/2026, PR 150):** 2.1, última frase nueva: el rol de cada periodo que siga reglas ya consultadas no requiere otra consulta (ET1).
 
@@ -77,7 +79,7 @@ Estos casos y los apoyos de este apartado se acordaron con las personas trabajad
 
 3.6. La persona comprueba la emergencia en el plazo que el Reglamento Interior de Trabajo fija para los permisos, con cualquier documento que muestre el hecho y su fecha. Si no existe un documento, basta una explicación por escrito que Recursos Humanos pueda verificar. No se piden diagnósticos ni detalles médicos.
 
-3.7. Quien necesite cambiar su horario porque vive una situación de violencia familiar lo pide directamente a Recursos Humanos, que aplica un horario temporal a más tardar el día hábil siguiente. No le pide pruebas ni detalles, y a la jefatura le informa solo el nuevo horario.
+3.7. Quien necesite cambiar su horario porque vive una situación de violencia familiar lo pide directamente a Recursos Humanos, que aplica un horario temporal a más tardar al día siguiente. No le pide pruebas ni detalles, y a la jefatura le informa solo el nuevo horario.
 
 [SI COMPLIANCE_HIB_FLEX = Sí]
 #### 4. Horario flexible

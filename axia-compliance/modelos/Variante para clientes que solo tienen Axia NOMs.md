@@ -1,6 +1,6 @@
 # Variante para clientes que solo tienen Axia NOMs
 
-Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.2 (18/12/2026) · Estado: **provisional** (las aprobaciones del usuario son provisionales hasta su revisión final).
+Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.2.1 (23/12/2026) · Estado: **aprobado por el usuario en revisión final el 15/12/2026**; la 1.2.1, aceptada por el usuario el 23/12/2026 (revisión cruzada), agrega al COMP-CD 4 el acceso limitado del subcomité.
 
 **Origen:** corte 7 del hilo 1, sección VII.4.4 (`axia-compliance/cortes/Corte - Canal de denuncias y protocolo.md`, PR 2). Se publica en main por el encargo de Axia Plataforma del 14/12/2026 para que la plataforma genere el documento. El análisis, los escenarios y el impacto en el sistema siguen en el corte.
 
@@ -18,7 +18,7 @@ Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización de
 
 | Numeral | Sustitución | Por qué |
 |---|---|---|
-| COMP-CD 4 | «… El canal lo opera, por encargo de la Empresa, una Unidad de Atención independiente de su estructura, que recibe las denuncias, acusa recibo y las clasifica. La atención y la investigación corresponden a la persona que designe la Dirección de la Empresa para cada caso, conforme al protocolo; esa persona solo tiene acceso al expediente del caso que se le asigna…» | Q1: AEXIS recibe y acusa; investiga quien designe la Dirección (usuarios 7.2 (1) y (6)) |
+| COMP-CD 4 | «… El canal lo opera, por encargo de la Empresa, una Unidad de Atención independiente de su estructura, que recibe las denuncias, acusa recibo y las clasifica. La atención y la investigación corresponden a la persona que designe la Dirección de la Empresa para cada caso, conforme al protocolo; esa persona solo tiene acceso al expediente del caso que se le asigna[SI PLANTILLA_NUM ≥ 15] y, en los casos del protocolo, quienes integren el subcomité conocen únicamente lo que el protocolo señala[FIN SI]…» | Q1: AEXIS recibe y acusa; investiga quien designe la Dirección (usuarios 7.2 (1) y (6)) |
 | COMP-CD 7.2 y 7.3 | «la Unidad de Atención» → «la persona que designe la Dirección» en el análisis y la verificación; la Unidad de Atención solo turna | Ídem |
 | COMP-PR 7.1 | El primer contacto y la valoración de riesgo los hace la Unidad de Atención; desde ahí, la persona designada | La valoración de riesgo no espera a la designación |
 | COMP-PR 7.3 | «Investiga la persona que designe la Dirección de la Empresa, capacitada en violencia laboral y perspectiva de género, sin relación … Si la persona señalada pertenece a la Dirección, la designación la hace el órgano de administración o los socios no involucrados.» Se omite «Por omisión, es la Unidad de Atención» | Sin AEXIS como investigador por omisión |

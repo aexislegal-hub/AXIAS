@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE REGISTRO DE JORNADA
 
-**Especificación para programación v1.4** · 22/12/2026 (v1.3 y v1.2, mismo día; v1.1, 21/12/2026; v1.0, 19/12/2026) · Hilo 5 de Axia Compliance (registro de jornada)
+**Especificación para programación v1.5** · 23/12/2026 (v1.4, v1.3 y v1.2, 22/12/2026; v1.1, 21/12/2026; v1.0, 19/12/2026) · Hilo 5 de Axia Compliance (registro de jornada)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 4, 18/12/2026; PR 21 y PR 36): `modelos/Política de registro de jornada (COMP-RJ).md` v1.0 (v1.1 desde el 21/12/2026, sin efecto en esta especificación). Esta especificación sale de ese modelo. El usuario la aprobó el 19/12/2026, con los puntos propios ER1 a ER6 (sección 13) y los textos de 11.2 y 11.3, todos con la recomendación. La redactó el hilo 5 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.5 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario).** Van marcados «(v1.5)». COMP-RJ v1.2, 8: la ubicación se imprime solo con REGISTRO_GEOLOC = Sí (Axia RH), con la aclaración de los días en casa. El uso del teléfono personal se rige por COMP-TI 7.6.
 
 **Cambios de la v1.3 (22/12/2026, Nota de Cerebro; carátula de las políticas, aprobada por el usuario).** Van marcados «(carátula)». La fecha de vigencia se captura antes de la firma y la publicación ya no la escribe; paso «Revisada» antes de firmar. Reglas y formato: `modelos/Carátula de las políticas.md`. Variables: PL-19.
 
@@ -37,7 +39,7 @@
 - **No cubre:**
   - la importación del checador, la jornada esperada, el cálculo del tiempo laborado y del tiempo extra, las incidencias PN-01 a PN-18, las aclaraciones y correcciones ni la prenómina: los hace el **módulo 9 de Axia RH**. Esta especificación le dice qué reglas aplicar (RH-13 c, d, e, g, h, i) y qué textos mostrar;
   - el sistema designado, la ubicación y los biométricos: los resuelven el contrato (6.5), el Anexo 3 y el aviso de privacidad (Axia RH);
-  - el uso del teléfono personal: COMP-TI, 7.1;
+  - el uso del teléfono personal: COMP-TI, 7.6 (v1.5);
   - el horario flexible: COMP-TF (22/12/2026; antes, COMP-HJ) su especificación, 9.1 (la ventana se mide contra el horario del día que entrega esa especificación al módulo 9).
 - **Precedencia.**
   - Accesos, perfiles, firma, bitácora y conservación: mandan las especificaciones de Axia Plataforma.
@@ -353,7 +355,7 @@ Los correos nunca llevan fechas, horas, respuestas ni explicaciones (notificacio
 ## 12. Variables
 
 ### 12.1 Reutilizadas (sin cambios)
-PATRON_RAZON_SOCIAL, REP_NOMBRE, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_TRAB, LUGAR_FIRMA, FECHA_FIRMA, DOC_FOLIO, DOC_FOLIO_TIPO, TRAB_NOMBRE, PUESTO, AREA, PERSONA_JEFATURA, DIRECTOR_AREA, BAJA_FECHA, CANAL_DENUNCIAS, SISTEMA_REGISTRO_NOMBRE, CHECADOR_REGISTRA_COMIDA, PRENOMINA_MODO, DIAS_ACLARACION_REGISTRO, REGISTRO_CONSERVACION_ANIOS, ANIOS_CONSERVACION_DISCIPLINARIOS, TE_ORDEN, EXP_FECHA_CONOCIMIENTO_JEFATURA, CLASIFICACION (Base · Confianza). (v1.1) PUESTO_MANDO y PLAZO_ACLARACION_STPS_DIAS (Axia RH). (v1.2) CENTRO_PLANTILLA_NUM y REGISTRO_ELECTRONICO_RECOMENDADO_FECHA (calculadas; Axia RH).
+PATRON_RAZON_SOCIAL, REP_NOMBRE, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_TRAB, LUGAR_FIRMA, FECHA_FIRMA, DOC_FOLIO, DOC_FOLIO_TIPO, TRAB_NOMBRE, PUESTO, AREA, PERSONA_JEFATURA, DIRECTOR_AREA, BAJA_FECHA, CANAL_DENUNCIAS, SISTEMA_REGISTRO_NOMBRE, CHECADOR_REGISTRA_COMIDA, PRENOMINA_MODO, REGISTRO_GEOLOC (v1.5), DIAS_ACLARACION_REGISTRO, REGISTRO_CONSERVACION_ANIOS, ANIOS_CONSERVACION_DISCIPLINARIOS, TE_ORDEN, EXP_FECHA_CONOCIMIENTO_JEFATURA, CLASIFICACION (Base · Confianza). (v1.1) PUESTO_MANDO y PLAZO_ACLARACION_STPS_DIAS (Axia RH). (v1.2) CENTRO_PLANTILLA_NUM y REGISTRO_ELECTRONICO_RECOMENDADO_FECHA (calculadas; Axia RH).
 
 ### 12.2 Del corte (VIII), ya pedidas en PL-11 y RH-13
 COMPLIANCE_RJ_VERSION, COMPLIANCE_RJ_FECHA, COMPLIANCE_RJ_VENTANA_MIN, COMPLIANCE_RJ_REGISTROS_EXPEDIENTE, RIT_VENTANA_REGISTRO, REGISTRO_JORNADA_EXENTO.
@@ -476,7 +478,8 @@ Casi todo es fijo porque el registro lo exige la Ley y la nómina se calcula con
 | RJ-7.1 | Responsabilidades de las personas | **Modificable** | Repite obligaciones de los apartados 3 a 5, que no cambian |
 | RJ-7.2 | Responsabilidades de las jefaturas | Fijo | otro punto de la política las aplica a las personas exentas |
 | RJ-7.3 | Recursos Humanos corrige y revisa por área | Fijo | la plataforma prepara esa revisión en cada periodo. El porcentaje de alerta se ajusta con COMPLIANCE_RJ_UMBRAL_EQUIPO_PCT, sin cambiar el texto |
-| RJ-8 | Datos personales | Fijo | los plazos y accesos los fijan la ley y el Reglamento |
+| RJ-8-a | Datos personales | Fijo | los plazos y accesos los fijan la ley y el Reglamento |
+| RJ-8-b (v1.5) | Ubicación de cada registro | Con opciones | REGISTRO_GEOLOC, en Axia RH; con No, se omite |
 | RJ-9-a | Cuándo se revisa | **Modificable** | Se pueden agregar fechas o causas. No procede quitar la revisión por cambios de la Ley o del Reglamento |
 | RJ-9-b | Acuse de cada versión | Fijo | sin acuse la política no se puede exigir |
 
