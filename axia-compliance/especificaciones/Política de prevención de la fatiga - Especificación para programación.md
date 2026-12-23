@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE PREVENCIÓN DE LA FATIGA
 
-**Especificación para programación v0.1 (propuesta)** · 22/12/2026 · Hilo 10 de Axia Compliance (prevención de la fatiga)
+**Especificación para programación v1.0** · 22/12/2026 · Hilo 10 de Axia Compliance (prevención de la fatiga)
 
-**Estado.** El usuario aprobó en revisión final el modelo maestro el 22/12/2026: `modelos/Política de prevención de la fatiga (COMP-PF).md` v1.0 (corte 3, PR 128), y ese mismo día autorizó empezar esta especificación. El usuario decidió EF1 y EF2 (sección 14) con la recomendación. Falta que apruebe la tabla de la sección 11 y los textos de 12.2. Al aprobarse, pasa a `especificaciones/`.
+**Estado.** El usuario aprobó en revisión final el modelo maestro el 22/12/2026: `modelos/Política de prevención de la fatiga (COMP-PF).md` v1.0 (corte 3, PR 128). Esta especificación sale de ese modelo. El usuario la aprobó ese mismo día, con EF1 y EF2 (sección 14), la tabla de la sección 11 y los textos de 12.2. La redactó el hilo 10 y la integró en `especificaciones/` con autorización del Cerebro (PR 141).
+
+**Relación con lo ya hecho por otras líneas (22/12/2026).** Axia Plataforma registró las variables del corte (diccionario v1.32, 13.12). Axia RH atendió RH-20: módulo 9 v1.6 (3.1, punto 14, y 3.4) y RIT v2.2 (4.2 y 5). Lo que esta especificación agrega o precisa va en RH-31, PL-29 y CYA-17.
 
 **Qué cubre y qué no.**
 - **Cubre** lo propio de Axia Compliance:
@@ -12,7 +14,7 @@
   - las reglas del descanso entre jornadas y de la entrada recorrida;
   - el tablero de la categoría «Prevención de la fatiga».
 - **No cubre:**
-  - la jornada esperada, las marcas, las horas extra y la prenómina: **módulo 9 de Axia RH**. Esta especificación le dice qué reglas aplicar (RH-20 y su complemento, sección 15);
+  - la jornada esperada, las marcas, las horas extra y la prenómina: **módulo 9 de Axia RH**. Esta especificación le dice qué reglas aplicar (RH-20 y RH-31, sección 15);
   - el expediente disciplinario: Axia RH;
   - licencias, revisión del vehículo y bitácora de la NOM-087: COMP-VH;
   - pruebas de alcohol y drogas y aptitud médica: COMP-EM;
@@ -74,10 +76,10 @@ COMP-PF se genera para toda Empresa; no tiene interruptor propio. El RIT la anun
 | Necesita | De | Si no está |
 |---|---|---|
 | Registro de políticas y acuses | Axia RH (RH-20 a) | El tablero calcula las firmas por su cuenta |
-| Capa «entrada recorrida por descanso» | Módulo 9 (RH-20 b) | RH registra la entrada recorrida y corrige el retardo a mano (módulo 9, 7.3), con el registro como soporte |
-| Aviso al capturar `TE_ORDEN` y `ROL_PERIODO` | Módulo 9 (RH-20 c) | Sin aviso previo; el descanso incompleto se detecta al importar las marcas (5.3) |
-| Paso previo en el expediente de la conducta 25 | Axia RH (RH-20 d) | Tarea manual a RH con TXT-PF-SUENO |
-| COMPLIANCE_VH_ROL | Especificación de vehículos (PR 143) | Solo cuentan (a) y (b) de la definición de tarea de riesgo |
+| Capa «entrada recorrida por descanso» (JORNADA_ENTRADA_RECORRIDA) | Módulo 9 v1.6, 3.1, punto 14 (atendido); salida fija y día completo, RH-31 a | RH registra la entrada recorrida y corrige el retardo a mano (módulo 9, 7.3), con el registro como soporte |
+| Aviso al capturar `TE_ORDEN` y `ROL_PERIODO` | Módulo 9 v1.6, 3.4 (atendido); vista previa de la orden, RH-31 b | Sin aviso previo; el descanso incompleto se detecta al importar las marcas (5.3) |
+| Paso previo en el expediente de la conducta 25 | RIT v2.2, 4.2 (atendido); resultado y resumen, RH-31 c | Tarea manual a RH con TXT-PF-SUENO |
+| COMPLIANCE_VH_ROL | Especificación de vehículos | Solo cuentan (a) y (b) de la definición de tarea de riesgo |
 | CSH_MEDIDA y CSH-9 (propuestas de la comisión y respuesta) | Axia NOMs, NOM-019 | Sin Axia NOMs, la Empresa responde por escrito fuera de la plataforma |
 | Tabla de marcas y botón «Pedir un cambio» | Axia Plataforma (PL-22) | Solo opciones |
 | Constancias | Axia CYA (CYA-8) | Fecha capturada, con evidencia cargada |
@@ -124,7 +126,7 @@ Solo en modo Conectado. Avisa; no bloquea.
 
 | Paso | Qué pasa | Quién | Evidencia |
 |---|---|---|---|
-| 1 | Captura la hora en que la persona salió o saldrá. El sistema propone la nueva entrada: esa hora + COMPLIANCE_PF_HORAS_DESCANSO | Jefatura | COMPLIANCE_PF_ENTRADA_RECORRIDA, Comunicada |
+| 1 | Captura la hora en que la persona salió o saldrá. El sistema propone la nueva entrada: esa hora + COMPLIANCE_PF_HORAS_DESCANSO | Jefatura | JORNADA_ENTRADA_RECORRIDA, Comunicada |
 | 2 | La persona recibe TXT-PF-ENTRADA. RH la ve en su bandeja | Sistema | Fecha y hora del aviso |
 | 3 | El módulo 9 espera a la persona a la hora nueva. No hay retardo antes de esa hora más TOLERANCIA_MIN | Módulo 9 | Capa «entrada recorrida por descanso» |
 | 4 | Al importar las marcas, el sistema propone la salida real y RH confirma, de una en una o en grupo | RH | Confirmada o Corregida |
@@ -216,7 +218,7 @@ Política y firma; «Mis avisos y descansos», con sus avisos, sus entradas reco
 | COMP-PF | Borrador → Revisada → Firmada por la Empresa → Publicada → Sustituida |
 | COMPLIANCE_PF_AVISO | En atención (sin hora de regreso) → Atendido · Anulado (solo RH, por captura equivocada, con motivo cerrado: Persona equivocada · Duplicado) |
 | COMPLIANCE_PF_AVISO_FALTANTE | Reportado → Registrado · No se encontró |
-| COMPLIANCE_PF_ENTRADA_RECORRIDA | Comunicada → Confirmada · Corregida · Anulada (solo antes de la hora nueva y con aviso a la persona) |
+| JORNADA_ENTRADA_RECORRIDA | Comunicada → Confirmada · Corregida · Anulada (solo antes de la hora nueva y con aviso a la persona) |
 | COMPLIANCE_PF_EXCEPCION | Registrada → Anulada (si el descanso real fue completo) |
 | Revisiones de 2.7 a 2.9 | Pendiente → Concluida; Vencida en rojo hasta concluirse |
 
@@ -331,7 +333,7 @@ Los correos dicen solo que hay algo por ver en la Plataforma: nunca mencionan fa
 ## 9. Integraciones
 
 ### 9.1 Axia RH
-- **Módulo 9.** Lee COMPLIANCE_PF_ENTRADA_RECORRIDA como la última capa de la jornada esperada, después del horario flexible y antes de «Antes del alta y después de la baja». No sustituye una ausencia justificada. Entrega horas, marcas, `TE_ORDEN` y `ROL_PERIODO`.
+- **Módulo 9.** Aplica JORNADA_ENTRADA_RECORRIDA (variable de Axia RH) como la última capa de la jornada esperada, después del horario flexible y antes de «Antes del alta y después de la baja». No sustituye una ausencia justificada. Entrega horas, marcas, `TE_ORDEN` y `ROL_PERIODO`.
 - **Efectos en el módulo 9:** sin PN-03 antes de la hora nueva; los minutos recorridos se pagan y no generan PN-04; el tiempo extra se mide contra la hora de salida habitual, no contra la jornada acortada.
 - **Registro de políticas:** versión, fecha y acuse por persona.
 - **Expediente disciplinario:** revisión previa de 2.8 para la conducta 25.
@@ -474,7 +476,7 @@ Rige `Cambios del cliente a las políticas - Regla común.md`. **Fijo** solo adm
 
 Los registros no se imprimen como formatos. RH los puede exportar conforme a la sección 10.
 
-### 12.2 Textos del sistema (plantillas cerradas; por aprobar)
+### 12.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 22/12/2026)
 
 | Clave | Texto |
 |---|---|
@@ -497,7 +499,7 @@ Los registros no se imprimen como formatos. RH los puede exportar conforme a la 
 ## 13. Variables
 
 ### 13.1 Reutilizadas
-PATRON_RAZON_SOCIAL, REP_NOMBRE, REP_CARACTER, FIRMA_SELLO_EMPRESA, LUGAR_FIRMA, FECHA_FIRMA, TRAB_NOMBRE, TRAB_CURP, USUARIO_CURP, PUESTO, AREA, PERSONA_JEFATURA, DIRECTOR_AREA, PUESTO_CRITICO_SEGURIDAD, PUESTOS_CRITICOS_SEGURIDAD, CANAL_DENUNCIAS, LINEA_ESTADO, PRENOMINA_MODO, TE_ORDEN, ROL_PERIODO, TOLERANCIA_MIN, REGISTRO_JORNADA_EXENTO, REGISTRO_CONSERVACION_ANIOS, ANIOS_CONSERVACION_DISCIPLINARIOS, ACCIDENTE_TIPO, EXP_FECHA_LIMITE_NOTIFICACION, BAJA_FECHA, CSH_MEDIDA, POLCAP_VIGENCIA_ESTADO, COMPLIANCE_POL_HISTORIAL, COMPLIANCE_POL_REVISO_*, COMPLIANCE_CAMBIO_*.
+JORNADA_ENTRADA_RECORRIDA (Axia RH, módulo 9 v1.6; guarda además la hora de salida que se consideró y el estado de la sección 4, RH-31 a), PATRON_RAZON_SOCIAL, REP_NOMBRE, REP_CARACTER, FIRMA_SELLO_EMPRESA, LUGAR_FIRMA, FECHA_FIRMA, TRAB_NOMBRE, TRAB_CURP, USUARIO_CURP, PUESTO, AREA, PERSONA_JEFATURA, DIRECTOR_AREA, PUESTO_CRITICO_SEGURIDAD, PUESTOS_CRITICOS_SEGURIDAD, CANAL_DENUNCIAS, LINEA_ESTADO, PRENOMINA_MODO, TE_ORDEN, ROL_PERIODO, TOLERANCIA_MIN, REGISTRO_JORNADA_EXENTO, REGISTRO_CONSERVACION_ANIOS, ANIOS_CONSERVACION_DISCIPLINARIOS, ACCIDENTE_TIPO, EXP_FECHA_LIMITE_NOTIFICACION, BAJA_FECHA, CSH_MEDIDA, POLCAP_VIGENCIA_ESTADO, COMPLIANCE_POL_HISTORIAL, COMPLIANCE_POL_REVISO_*, COMPLIANCE_CAMBIO_*.
 
 ### 13.2 Del corte, registradas en el diccionario v1.32 (13.12)
 
@@ -514,7 +516,6 @@ PATRON_RAZON_SOCIAL, REP_NOMBRE, REP_CARACTER, FIRMA_SELLO_EMPRESA, LUGAR_FIRMA,
 |---|---|---|---|
 | COMPLIANCE_PF_ACUSE | Evento, por persona y versión | Fecha y hora; versión | Una por persona y versión |
 | COMPLIANCE_PF_ACUSE_VIGENTE | Calculada, por persona y apartado | Sí/No | 5.5 |
-| COMPLIANCE_PF_ENTRADA_RECORRIDA | Evento, por persona y jornada | Salida considerada, entrada nueva, quién y cuándo la comunicó, salida confirmada por RH, estado | 2.3; una por jornada |
 | COMPLIANCE_PF_RETIRO_VIGENTE | Calculada, por persona | Sí/No | Sí desde un aviso de fatiga de esa persona hasta su hora de regreso; sin regreso, hasta el inicio de su siguiente jornada, aunque el aviso siga «En atención». La lee COMP-VH |
 | COMPLIANCE_PF_AVISO_FALTANTE | Evento | Fecha y hora aproximada, resultado, quién y cuándo | 2.6; hasta 30 días naturales (EF2) |
 | COMPLIANCE_PF_REVISION | Evento | Tipo (Tercer aviso · Dormir en la jornada · Accidente · Mensual), datos reunidos, respuestas cerradas, correcciones con responsable y fecha, estado | 2.7 a 2.10 |
@@ -522,25 +523,25 @@ PATRON_RAZON_SOCIAL, REP_NOMBRE, REP_CARACTER, FIRMA_SELLO_EMPRESA, LUGAR_FIRMA,
 
 ---
 
-## 14. Puntos que decide el usuario
+## 14. Puntos propios de la especificación (decididos por el usuario el 22/12/2026)
 
 | # | Punto | Opciones | Recomendación | Estado |
 |---|---|---|---|---|
 | **EF1** | **Salida cuando se recorre la entrada** (2.3) | (a) Sale a su hora habitual y el día se paga completo; (b) sale más tarde y completa sus horas, solo si lo acepta en la Plataforma | **(a).** Pasará pocas veces: solo con horas extra o cambios rápidos de turno. El horario está pactado en el contrato, así que mover la salida necesita el acuerdo de la persona, cada vez, y puede cambiar el tipo de jornada | **Decidido por el usuario (22/12/2026):** (a) |
 | **EF2** | **Aviso que no quedó registrado** (2.6) | (a) La persona lo reporta y RH lo revisa; (b) solo registra la jefatura | **(a).** Un aviso desatendido se puede probar con testigos aunque no esté en el sistema. Conviene que la Empresa lo sepa cuando todavía puede corregirlo. Riesgo: queda constancia del reporte, y si RH no lo revisa, prueba en contra | **Decidido por el usuario (22/12/2026):** (a) |
 
-Por aprobar: los textos de 12.2 y la tabla de la sección 11.
+También aprobó los textos de 12.2 y la tabla de la sección 11.
 
 **Valores operativos** que no requieren decisión y se pueden ajustar en la configuración de la plataforma: 3 días hábiles para revisar un aviso faltante, 5 para las revisiones de RH y 60 minutos de margen en la entrada recorrida.
 
 ---
 
-## 15. Encargos que derivan de esta especificación (se escriben al aprobarla)
+## 15. Encargos que derivan de esta especificación (escritos el 22/12/2026)
 
-- **Axia RH, complemento de RH-20:** (a) en `TE_ORDEN`, dato «Antes de la entrada» o «Después de la salida» y vista previa de 2.2; proponemos, además, que no se pueda guardar una orden que rebase el máximo diario de `TE_LIMITES`, salvo de tipo Siniestro, porque el art. 17 del RIT pide que la orden respete esos límites y hoy PN-10 avisa cuando ya ocurrió; (b) reglas de 2.3 y 9.1 para la capa: salida habitual, pago completo y día completo sin marcas; (c) revisión previa de 2.8 como requisito del FD-1 por la conducta 25, y solo su resumen en el expediente; (d) INC-1 abre la tarea de 2.9. El RIT no cambia.
-- **Axia Plataforma, complemento de PL-18:** variables de 13.3 y precisiones de 13.2; pantallas de la sección 3; accesos de la 10; filas de 5.6; tabla de marcas de la 11 con las claves PF-; avisos de la sección 7, con la entrada recorrida y la excepción como inmediatos; apagado de funciones al quitar PF-3.3-a, PF-5.6-b o PF-10.1-b.
-- **Axia CYA, complemento de CYA-8:** disparadores y repetición de 9.2.
-- **Axia NOMs, complemento del aviso:** 9.3, con CSH_MEDIDA como único registro de propuestas y la precarga de COMPLIANCE_PF_DIAGNOSTICO.
+- **Axia RH, RH-31** (complementa RH-20): salida fija y día completo; vista previa y límite diario en `TE_ORDEN`; resultado y resumen de la revisión previa; INC-1.
+- **Axia Plataforma, PL-29** (complementa PL-18): variables, pantallas, accesos, conservación, avisos inmediatos y tabla de marcas.
+- **Axia CYA, CYA-17** (complementa CYA-8): disparadores y repetición de 9.2.
+- **Axia NOMs, aviso** (complementa el del mismo día): 9.3.
 
 ---
 
@@ -553,7 +554,8 @@ Por aprobar: los textos de 12.2 y la tabla de la sección 11.
 | 16.3 | RH-20 (d) pide mostrar los avisos en el expediente; COMP-PF 9.2 limita su consulta a la persona, su jefatura y RH, y el Comité también ve el expediente | RH los ve en la revisión previa; al expediente pasa solo el resumen (2.8) |
 | 16.4 | PL-18 pide una lista simple de puestos; la excepción y los cursos distinguen a quien conduce | Se agrega la tarea por puesto (13.2) |
 | 16.5 | Solo archivo no lee horarios | 1.1: sin aviso automático ni entrada recorrida |
-| 16.6 | PR 137 (COMP-IN, en trámite) cambia quién sigue los procedimientos | La revisión de 2.8 ocurre antes del procedimiento y no depende de él. Revisar al integrarse |
+| 16.6 | El módulo 9 v1.6 (3.1, punto 14, y caso 30) deja que RH recorra también la salida. EF1, posterior, la mantiene en su hora | Rige EF1. La hora de salida que RH confirma es la de la jornada **anterior**, de la que se cuenta el descanso. Corrección pedida en RH-31 a |
+| 16.7 | COMP-IN v1.0 (investigación y resolución de faltas) se integró el 22/12/2026 | Sin contradicción. La revisión de 2.8 la hace Recursos Humanos antes de abrir cualquier procedimiento y no es una investigación. Si de ella resulta una posible falta, el caso sigue la ruta de COMP-IN 2.1 |
 
 ---
 
@@ -605,7 +607,7 @@ Calendario: el 11/01/2027 es lunes. COMPLIANCE_PF_HORAS_DESCANSO 11; HORAS_CONTI
 | Variable | Nivel | Tipo | Validación | Qué texto activa |
 |---|---|---|---|---|
 | COMPLIANCE_PF_ACUSE, _ACUSE_VIGENTE | Evento / calculada (persona, apartado) | Fecha y versión / Sí-No | 5.5 | Ninguno impreso; conducta 21 y CMP-PF-02 |
-| COMPLIANCE_PF_ENTRADA_RECORRIDA | Evento (persona y jornada) | Horas, usuario y estado | 2.3 | TXT-PF-ENTRADA, TXT-PF-ENTRADA-DIA; capa del módulo 9 |
+| JORNADA_ENTRADA_RECORRIDA (existente, Axia RH; se precisa) | Evento (persona y jornada) | Horas, usuario y estado | 2.3 | TXT-PF-ENTRADA, TXT-PF-ENTRADA-DIA; capa del módulo 9 |
 | COMPLIANCE_PF_RETIRO_VIGENTE | Calculada (persona) | Sí/No | 13.3 | Ninguno; entrega de vehículos |
 | COMPLIANCE_PF_AVISO_FALTANTE | Evento (persona) | Fecha, hora y resultado | 2.6 | TXT-PF-FALTANTE, TXT-PF-FALTANTE-NO |
 | COMPLIANCE_PF_REVISION | Evento | Tipo, respuestas cerradas y estado | 2.7 a 2.10 | TXT-PF-TERCERO, TXT-PF-SUENO, TXT-PF-SUENO-RIESGO; CMP-PF-08 |

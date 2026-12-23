@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.30 · 22/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.35 · 22/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.35 (22/12/2026):** especificación para programación de la política de fatiga aprobada y en `especificaciones/` (2 y 8). (Las v1.31 a v1.34 corresponden a los PR 137, 140, 143 y 142.)
 
 **Cambios de la v1.30 (22/12/2026):** política de trabajo flexible COMP-TF, independiente de la de trabajo híbrido (1, 2, 3 y 8); C16 (6); fuentes verificadas (7).
 
@@ -93,7 +95,7 @@ Al 13/12/2026:
 - Hilo 5 (registro de jornada): **cerrado** el 18/12/2026. Política COMP-RJ v1.0 en `modelos/`; decisiones J1 a J5 (registro, sección 3); C9 y C11; encargos a Axia RH (RH-13), Axia Plataforma (PL-11) y Axia CYA (CYA-4) del 18/12/2026. Especificación para programación v1.0 aprobada el 19/12/2026 (PR 44), con encargos complementarios del mismo día. Especificación v1.1 del 21/12/2026; COMP-RJ v1.1 del mismo día, sin el 2.3 (J6). Especificación v1.2 del 22/12/2026 (J7).
 - Hilo 7 (condiciones para contratistas): el anexo largo se **descartó** el 17/12/2026 (PR 30, sin fusionar). El 21/12/2026 el usuario pidió una cláusula breve: COMP-CN v1.0 en `modelos/`, **aprobada** ese mismo día.
 - Hilo 9 (código de vestimenta): **cerrado** el 22/12/2026. Código COMP-VS y formato COMP-VA v1.0 en `modelos/`; decisiones O1 y W1 a W6 (registro, sección 3); C14; encargos a Axia RH (RH-19), Axia Plataforma (PL-17), Axia CYA (CYA-7) y Axia NOMs (aviso) del 22/12/2026; corte 3 en `cortes/` (PR 124). Falta la especificación para programación.
-- Hilo 10 (prevención de la fatiga): **cerrado** el 22/12/2026. Política COMP-PF v1.0 en `modelos/`, sin formatos; decisiones F1 a F4 (registro, sección 3); encargos a Axia RH (RH-20), Axia Plataforma (PL-18), Axia CYA (CYA-8) y Axia NOMs (aviso) del 22/12/2026; corte 3 en `cortes/` (PR 128). Falta la especificación para programación.
+- Hilo 10 (prevención de la fatiga): **cerrado** el 22/12/2026. Política COMP-PF v1.0 en `modelos/`, sin formatos; decisiones F1 a F4 (registro, sección 3); encargos a Axia RH (RH-20), Axia Plataforma (PL-18), Axia CYA (CYA-8) y Axia NOMs (aviso) del 22/12/2026; corte 3 en `cortes/` (PR 128). **Especificación v1.0** aprobada el 22/12/2026 y en `especificaciones/` (PR 141), con EF1, EF2 y tabla de marcas; encargos RH-31, PL-29, CYA-17 y aviso a Axia NOMs.
 - Carátula de las políticas: **aprobada** el 22/12/2026 y aplicada a 12 documentos (`modelos/Carátula de las políticas.md` v1.0); decisiones CAR-1 a CAR-3 (registro, sección 3); encargos a Axia RH (RH-21), Axia Plataforma (PL-19) y Axia NOMs (aviso); corte 3 en `cortes/` (PR 130). Toda política nueva empieza su texto con los datos de la carátula. COMP-VH, COMP-VT y COMP-PA también la llevan.
 - Hilo 11 (vehículos): **cerrado** el 22/12/2026. Política COMP-VH y formatos COMP-VR, COMP-VL y COMP-VG v1.0 en `modelos/`; decisiones VH1 a VH4 (registro, sección 3); C15; encargos a Axia RH (RH-22), Axia Plataforma (PL-20), Axia CYA (CYA-9) y Axia NOMs (aviso) del 22/12/2026; corte 6 en `cortes/` (PR 129). Falta la especificación para programación.
 - Hilo 12 (viáticos y traslados): **cerrado** el 22/12/2026, con la fusión del PR 131, en la que el usuario da su revisión final. Política COMP-VT y formato COMP-VC v1.0 en `modelos/`; decisiones VT1 a VT5 (registro, sección 3); encargos a Axia RH (RH-23), Axia Plataforma (PL-21) y Axia REPSE (aviso) del 22/12/2026; corte 4 en `cortes/` (PR 131). Falta la especificación para programación.
@@ -207,7 +209,7 @@ Sin hilo propio (hechas por el Cerebro el 13/12/2026): adopción de la política
    - vehículos (solo con VEHICULOS_ASIGNADOS = Sí): **cerrada** el 22/12/2026 (hilo 11);
    - viáticos y traslados: **cerrada** el 22/12/2026 (hilo 12);
    - puertas abiertas, agregada por el usuario: **cerrada** el 22/12/2026 (hilo 13).
-   Siguen las **especificaciones para programación** de vestimenta, fatiga, vehículos, viáticos, puertas abiertas y trabajo flexible, cada una con su tabla de marcas (regla común de cambios del cliente), y las tablas de las seis políticas que ya tienen especificación.
+   Siguen las **especificaciones para programación** de vestimenta, vehículos, viáticos, puertas abiertas y trabajo flexible, cada una con su tabla de marcas (regla común de cambios del cliente), y las tablas de las seis políticas que ya tienen especificación.
 7. **Catálogo de políticas** para el registro de acuses de Axia RH, el catálogo de capacitaciones de Axia CYA, las obligaciones del plan anual y los plazos de conservación. *En espera: el usuario indicó el 21/12/2026 que aún no se inicia.*
 
 **Por qué importa el orden comercialmente:** con el transitorio quinto del RIT, un cliente que deposita su RIT tiene DIAS_EMISION_POLITICAS días (60 por omisión) para emitir y comunicar sus políticas. Tenerlas listas es lo que permite cumplir ese plazo.
