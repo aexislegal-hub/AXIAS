@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Registro de decisiones
 
-Versión 1.48 · 23/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.49 · 23/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.49 (23/12/2026, hecho por el hilo «Atender nuevo encargo de Axia CYA» con autorización del Cerebro; preguntas aprobadas por el usuario el 23/12/2026 (tarjeta, «Sí, aprobar y fusionar»; PR 168)):** atendido el encargo de Axia CYA del 23/12/2026. Preguntas de comprobación de siete cursos (fatiga, vehículos, puertas abiertas, trabajo flexible e investigación), apartados que exigen repetir VH-2 e IN-2, y eventos de cuatro funciones más. Especificaciones de vehículos v1.2, puertas abiertas v1.0.2 y trabajo flexible v1.2, y de investigación v1.3.1 (nota en 9.3). Encargos CYA-25 y PL-41. Ningún texto impreso cambia. Detalle: `cortes/Corte - Encargo de Axia CYA del 23-12-2026 (preguntas y eventos).md`.
 
 **Cambios de la v1.48 (23/12/2026, hecho por el hilo «Revisar versión final de Comité e investigación» con autorización del Cerebro):** el usuario terminó su revisión final («Aprobados», PR 167): quedan definitivos los lineamientos del Comité (COMP-CI v1.4) y el procedimiento de investigación (COMP-IN v1.3), con 26 correcciones, sus documentos de referencia y sin diagrama en COMP-IN. Carátula v1.2 (4.2); especificaciones del Comité v1.4 y de investigación v1.3; encargos RH-39, PL-40 y CYA-24. Ninguna decisión anterior cambia. Detalle: `cortes/Corte - Revisión final del Comité y de la investigación.md`.
 
@@ -473,6 +475,15 @@ Corte 2 (`cortes/Corte - Encargo de Axia CYA sobre el catálogo de capacitacione
 |---|---|---|
 | Y1 | **La designación de la persona investigadora por folio no se avisa a Axia CYA; se exige que ya tenga vigente el curso del protocolo (CP-3)** (decisión del usuario del 19/12/2026, opción recomendada) | Protege la confidencialidad del canal (decisión 37) y los plazos del protocolo (COMP-PR 7.3). Validación V18 del canal: bloqueo, y sigue investigando la Unidad de Atención; aviso en la variante solo NOMs. Encargos a Axia CYA y Axia Plataforma del 19/12/2026 |
 
+**Encargo del 23/12/2026** (`cortes/Corte - Encargo de Axia CYA del 23-12-2026 (preguntas y eventos).md`):
+
+| # | Decisión | Consecuencias que se registran |
+|---|---|---|
+| CB1 | **Preguntas de comprobación** de PF-1, PF-2, VH-1, PA-1, TF-1, IN-1 e IN-2 | **Aprobadas por el usuario** el 23/12/2026 (tarjeta, «Sí, aprobar y fusionar»; PR 168). 49 preguntas. CYA-25 |
+| CB4 | **La capacitación de quien investiga (IN-1) se repite cada año** y **el curso de trabajo flexible para jefaturas (TF-1) es una fila propia** (decisiones del usuario del 23/12/2026, tomadas en Axia CYA) | No cambian ningún texto. La vigencia de IN-1 se revisa al designar; si vence durante la investigación, la persona la termina |
+
+Criterios que se registran: (1) VH-2 se repite si cambian los apartados 2, 4, 5, 10 o 12 de COMP-VH (versión corta: 2, 3 o 5), e IN-2, si cambian 2, 4 o 5 de COMP-IN; (2) VH-1, en la versión corta, 2, 3 o 4; (3) los eventos de función incluyen padrón de investigación, recibe por puertas abiertas, conduce, y asigna o programa vehículos; la exclusión de una persona en un caso concreto nunca se publica, con el criterio de Y1.
+
 ### Encargos de las demás líneas atendidos el 21/12/2026
 
 No son decisiones nuevas de esta línea: aplican lo que las otras líneas ya tenían aprobado. Detalle, en la columna Estado de cada `encargos-para-axia-compliance.md`.
@@ -557,3 +568,4 @@ No son decisiones nuevas de esta línea: aplican lo que las otras líneas ya ten
 - [ ] Protocolo: en su próxima modificación, llevar a 6 ter.5 y 6 ter.6 la regla para cuando las dos personas que emiten el acta no coinciden (COMP-AC v1.4).
 - [ ] Diagrama y referencias (DR-1): agregarlos a los demás documentos, cada uno en su revisión final.
 - [ ] Diagrama y referencias en las demás líneas: respuesta a RH-37, CYA-23, PL-37 y a los encargos a Axia NOMs y Axia REPSE. COMP-PO-035 usa la misma lista que NOM035-PO.
+- [ ] Capacitaciones: cotejar las preguntas de CI-1 con COMP-CI v1.4 y COMP-IN v1.3, ya definitivos.

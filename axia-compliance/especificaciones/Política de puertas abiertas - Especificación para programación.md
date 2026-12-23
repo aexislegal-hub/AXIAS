@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE PUERTAS ABIERTAS
 
-**Especificación para programación v1.0.1** · 23/12/2026 (v1.0, 22/12/2026) · Hilo 13 de Axia Compliance (puertas abiertas)
+**Especificación para programación v1.0.2** · 23/12/2026 (v1.0.1 del mismo día; v1.0, 22/12/2026) · Hilo 13 de Axia Compliance (puertas abiertas)
 
 **Estado.** Aprobada por el usuario el 22/12/2026 («apruebo y autorizo»), con EPA1 a EPA4 (sección 14), los textos de 11.2 y la tabla de marcas (sección 12). Sale del modelo `modelos/Política de puertas abiertas (COMP-PA).md`, cuya v1.1 incorpora los dos ajustes de 11.3. La redactó el hilo 13 y la integró en `especificaciones/` con autorización del Cerebro (PR 149). Las remisiones «COMP-PA x.y» son a la v1.1.
+
+**Cambio de la v1.0.2 (23/12/2026, Nota de Cerebro; encargo de Axia CYA del mismo día).** Evento hacia Axia CYA para quienes reciben (9.2). Las reglas no cambian.
 
 **Cambio de la v1.0.1 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario).** COMP-PA v1.2, 5.3, ya dice lo que hace la pantalla en 2.6: si la persona señalada es de RH, se avisa a la Dirección. Las reglas no cambian.
 
@@ -342,6 +344,7 @@ No hay una validación que busque palabras como «acoso» en el resumen: daría 
 
 - Se dispara al publicar la política y al entrar en COMPLIANCE_PA_RECIBE. Se lee POLCAP_VIGENCIA_ESTADO: Vigente o Por vencer = con capacitación. La falta de constancia avisa y no bloquea.
 - **Ajuste al contenido de CYA-11:** ya no se enseña el doble reporte del 5.3 de la v1.0; se agrega el paso «La persona, ahora».
+- **Nota de Cerebro (v1.0.2, 23/12/2026; `axia-compliance/cortes/Corte - Encargo de Axia CYA del 23-12-2026 (preguntas y eventos).md`, CB1 y CB3).** Se publica COMPLIANCE_EVENTO_FUNCION_INICIO (persona, fecha y función «recibe por puertas abiertas») al enviar la política a firma de quienes reciben (2.1, paso 7), antes de publicarla al resto, y después cuando una persona entra en COMPLIANCE_PA_RECIBE. Se publica un solo evento aunque la persona reciba por más de una razón. COMPLIANCE_EVENTO_FUNCION_FIN se publica cuando ya no queda ninguna, o si la Empresa desactiva la política. Las preguntas de comprobación están en el corte.
 
 ### 9.3 Axia NOMs
 Política vigente, acuses y conteo mensual por tema y centro, sin nombres, con la regla de 5.5. Si CMP-PA-05 está en rojo, no se ofrece como evidencia: un registro con asuntos sin responder prueba lo contrario.

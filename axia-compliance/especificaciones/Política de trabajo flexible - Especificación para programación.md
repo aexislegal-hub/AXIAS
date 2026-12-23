@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE TRABAJO FLEXIBLE
 
-**Especificación para programación v1.1** · 23/12/2026 (v1.0, 22/12/2026) · Hilo «Especificar política de trabajo flexible para programación» de Axia Compliance
+**Especificación para programación v1.2** · 23/12/2026 (v1.1 del mismo día; v1.0, 22/12/2026) · Hilo «Especificar política de trabajo flexible para programación» de Axia Compliance
 
 **Estado.** Aprobada por el usuario el 22/12/2026 («si»), con ET1 a ET3 (sección 13), los textos y preguntas de 11.2 y la tabla de marcas de 11.3. Sale de los modelos `modelos/Política de trabajo flexible (COMP-TF).md` y `modelos/Solicitud y acuerdo de horario flexible (COMP-TS).md`, cuya v1.0.1 incorpora ET1 y ET3. Las decisiones TF1 a TF3, H1, H2, H4 a H6 y EP1 a EP4 solo se aplican aquí. La redactó el hilo y la integró en `especificaciones/` con autorización del Cerebro (PR 150). Sustituye al Anexo A de la especificación de COMP-HJ v1.3, que se eliminó.
+
+**Cambios de la v1.2 (23/12/2026, Nota de Cerebro; encargo de Axia CYA del mismo día).** El curso para jefaturas es una fila propia del catálogo, TF-1 (9.2). Las reglas no cambian.
 
 **Cambios de la v1.1 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario).** COMP-TF v1.1, 3.7: el plazo de la vía directa con RH es el día siguiente, aunque sea inhábil, no el día hábil siguiente (2.6, plazos y avisos; marcado «(v1.1)»).
 
@@ -447,6 +449,7 @@ El tablero muestra conteos, nunca nombres. La vía directa con RH no se cuenta: 
 - **HJ-2F:** COMP-TS publica COMPLIANCE_EVENTO_HIBRIDO_INICIO, modalidad «horario flexible», cuando queda Vigente el primer horario flexible de la persona. El horario temporal y la vía directa no publican nada.
 - **Jefaturas:** al asumir la función. Contenido de COMP-TF 2 y 3 y, con horario flexible, 5.
 - Curso nuevo si COMPLIANCE_TF_APARTADOS_CAMBIADOS incluye 2, 3 o 5 (jefaturas) o 4 a 7 (HJ-2F). Se lee POLCAP_VIGENCIA_ESTADO. La falta de constancia avisa y no bloquea.
+- **Nota de Cerebro (v1.2, 23/12/2026; `axia-compliance/cortes/Corte - Encargo de Axia CYA del 23-12-2026 (preguntas y eventos).md`, CB1, CB2 y CB4).** El curso para jefaturas es la fila **TF-1** del catálogo de Axia CYA, separada de HJ-1 (decisión del usuario, 23/12/2026). COMPLIANCE_TF_APARTADOS_CAMBIADOS guarda la clave del apartado (TF-1 a TF-10 de esta especificación), no el número impreso. Las preguntas de comprobación están en el corte.
 
 ### 9.3 Axia NOMs
 - CMP-TF-01, 03, 04 y 06 como evidencia del 8.2 e), en conteos y por centro cuando exista el dato. Falta que Axia NOMs confirme si la toma en N035-04 (aviso del 22/12/2026).
