@@ -1,6 +1,6 @@
 # Corte: revisión final de los formatos de la investigación
 
-Hilo «Revisar versión final de Comité e investigación» · 23/12/2026 · Corte 1 · Estado: **propuesta, pendiente de la aprobación del usuario.** COMP-AE v1.2, COMP-II v1.1 y COMP-RA v1.1.
+Hilo «Revisar versión final de Comité e investigación» · 23/12/2026 · Corte 1, versión final · Estado: **aprobado por el usuario** el 23/12/2026 («aprobados»; PR 169); quedan definitivos COMP-AE v1.2, COMP-II v1.1 y COMP-RA v1.1.
 
 **Encargo (23/12/2026):** seguir la revisión final del usuario con los tres formatos de COMP-IN: acta de entrevista, informe de investigación e informe anual de causas y mejoras.
 
@@ -50,9 +50,9 @@ Testigo externo que no firma, que no acepta que se muestre lo que declaró o que
 
 Leídos el 23/12/2026 en los PDF de la Cámara de Diputados: LFPDPPP, arts. 7, 8, 15 y 16 (última reforma, DOF 14/11/2025), y LFT, art. 802. El reglamento de la LFPDPPP sigue sin cotejarse porque no consta su publicación.
 
-## VII. Decisión del usuario
+## VII. Decisión del usuario (23/12/2026)
 
-Aprobar los tres formatos y darlos por definitivos, o pedir cambios.
+Aprobados los tres formatos; quedan definitivos. El informe conserva la causa, con la aclaración de la propuesta 13.
 
 ## Impacto en el sistema
 

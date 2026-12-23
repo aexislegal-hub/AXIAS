@@ -1,6 +1,6 @@
 # Informe anual de causas y mejoras (COMP-RA)
 
-Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 (23/12/2026) · Estado: v1.0 **aprobada por el usuario en revisión final el 22/12/2026**; v1.1, **pendiente de la aprobación del usuario** en su revisión final documento por documento.
+Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 (23/12/2026) · Estado: v1.0 **aprobada por el usuario en revisión final el 22/12/2026**; v1.1, **definitiva**: el usuario terminó su revisión final el 23/12/2026 («aprobados»; PR 169).
 
 **Cambios de la v1.1 (23/12/2026, Nota de Cerebro; revisión final):** ejemplar aparte para las recomendaciones sobre la propia Dirección (COMP-IN 14.6); explicación de las cifras; primer informe, sin correcciones anteriores; fecha para responder; cierre, que ya no contradice la columna de responsables. Análisis: `axia-compliance/cortes/Corte - Revisión final de los formatos de la investigación.md`.
 

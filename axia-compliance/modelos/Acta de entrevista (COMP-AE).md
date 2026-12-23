@@ -1,6 +1,6 @@
 # Acta de entrevista (COMP-AE)
 
-Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.2 (23/12/2026) · Estado: v1.0 **aprobada por el usuario en revisión final el 22/12/2026**; v1.1, **aprobada por el usuario en revisión final el 23/12/2026**; v1.2, **pendiente de la aprobación del usuario** en su revisión final documento por documento.
+Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.2 (23/12/2026) · Estado: v1.0 **aprobada por el usuario en revisión final el 22/12/2026**; v1.1, **aprobada por el usuario en revisión final el 23/12/2026**; v1.2, **definitiva**: el usuario terminó su revisión final el 23/12/2026 («aprobados»; PR 169).
 
 **Cambios de la v1.2 (23/12/2026, Nota de Cerebro; revisión final):** 1, excepción a la reserva (COMP-IN 4.2) y texto propio para la persona externa y para la persona señalada externa, que no tiene audiencia; 2, pregunta neutra; 5, no se pregunta a la persona señalada; aviso, medio de contacto; cierre, declaración libre y lectura en voz alta; encabezado. Análisis: `axia-compliance/cortes/Corte - Revisión final de los formatos de la investigación.md`.
 

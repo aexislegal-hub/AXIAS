@@ -1,6 +1,6 @@
 # Informe de investigación (COMP-II)
 
-Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 (23/12/2026) · Estado: v1.0 **aprobada por el usuario en revisión final el 22/12/2026**; v1.1, **pendiente de la aprobación del usuario** en su revisión final documento por documento.
+Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 (23/12/2026) · Estado: v1.0 **aprobada por el usuario en revisión final el 22/12/2026**; v1.1, **definitiva**: el usuario terminó su revisión final el 23/12/2026 («aprobados»; PR 169).
 
 **Cambios de la v1.1 (23/12/2026, Nota de Cerebro; revisión final):** textos para los casos en que no hay medida disciplinaria (COMP-IN 2.3 y 7.8); informe complementario (COMP-IN 8.4); pruebas a favor; declaración de quien investigó; 4, aclaración. Análisis: `axia-compliance/cortes/Corte - Revisión final de los formatos de la investigación.md`.
 
