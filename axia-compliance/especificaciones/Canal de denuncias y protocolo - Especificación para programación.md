@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — CANAL DE DENUNCIAS Y PROTOCOLO
 
-**Especificación para programación v1.7** · 23/12/2026 (v1.6, mismo día; v1.5, v1.4 y v1.3, 22/12/2026; v1.2, 21/12/2026; v1.1, 15/12/2026) · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
+**Especificación para programación v1.8** · 23/12/2026 (v1.7 y v1.6, mismo día; v1.5, v1.4 y v1.3, 22/12/2026; v1.2, 21/12/2026; v1.1, 15/12/2026) · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 8, 15/12/2026). Esta especificación sale de ese modelo. El usuario aprobó la v1.1 y su publicación en main el 15/12/2026. La redactó el hilo 1 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.8 (23/12/2026, Nota de Cerebro; decisión DR-1 del usuario).** Van marcados «(v1.8)». COMP-CD v1.4, COMP-PR v1.5 y variante v1.3 llevan un diagrama y una tabla de documentos de referencia como anexos (11.3); excepción en V7; casos 37 a 39. Sin variables nuevas.
 
 **Cambios de la v1.7 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario).** Van marcados «(v1.7)». COMP-CD v1.3, COMP-PR v1.4, COMP-CC v1.7, COMP-AC v1.3 y aviso v1.3. (1) V15 cubre también a Recursos Humanos, al Comité y al enlace, como ya decía COMP-PR 7.3. (2) COMP-CD 3 se imprime según RIT_MODELO_VERSION. (3) Las menciones al subcomité y los numerales 6 ter.1 a 6 ter.4 se imprimen solo con PLANTILLA_NUM ≥ 15. (4) COMPLIANCE_ACTA_POSIBLE_RESCISION también se imprime con «Acreditado en parte». Sin variables nuevas.
 
@@ -391,7 +393,7 @@ Personas mínimas recomendadas en el padrón = tamaño del subcomité + 4 por ca
 | V4 | Todas las personas consejeras del mismo sexo | Alerta |
 | V5 | Padrón sin mitades por origen (PLANTILLA_NUM ≥ 15) | Bloqueo (7.2 (12)) |
 | V6 | Padrón con menos de 40 % de un sexo | Alerta con constancia |
-| V7 | COMP-PR modificado sin acuerdo nuevo | Bloqueo: la versión nueva no se publica |
+| V7 | COMP-PR modificado sin acuerdo nuevo. (v1.8) Excepción: si solo cambió el Anexo 2, no se pide acuerdo ni firma nueva | Bloqueo: la versión nueva no se publica |
 | V8 | Revisión anual vencida (12 meses desde el último acuerdo o la última revisión) | Alerta y fila roja del tablero (8) |
 
 ### 6.2 Folio
@@ -570,6 +572,16 @@ Rige 7.2 sin excepción. Además:
 
 Textos aprobados por el usuario el 15/12/2026.
 
+### 11.3 Anexos: diagrama y documentos de referencia (v1.8)
+
+Regla común: `modelos/Carátula de las políticas.md`, sección 4.
+
+- **Diagramas.** Se imprimen los HTML de `modelos/diagramas/`, tal como están: `COMP-CD.html` y, en COMP-PR, `COMP-PR con Subcomité.html` con PLANTILLA_NUM ≥ 15 o `COMP-PR sin Subcomité.html` con PLANTILLA_NUM < 15. Miden 470 puntos de ancho, el del texto. No llevan variables. En la variante se cambian solo los textos de su tabla.
+- **Referencias.** Tabla del modelo. En COMP-CD, el renglón del procedimiento de investigación se imprime con COMPLIANCE_IN_VERSION ≠ vacío.
+- **Huella.** Los anexos son parte del documento y entran en su huella y en su acuse.
+- **Cambio solo en el Anexo 2:** versión nueva, sin acuse ni acuerdo nuevos (V7).
+- **Copia pública** (2.1, paso 7): lleva los anexos.
+
 ---
 
 ## 12. Variables
@@ -682,6 +694,9 @@ COMPLIANCE_PLANTILLA_TOTAL: se retira. Los modelos ya usan PLANTILLA_NUM (diccio
 | 34 (v1.7) | La persona señalada tiene perfil de RH y la Unidad de Atención intenta registrar una persona investigadora de la Empresa | Bloqueo (V15); investiga AEXIS y el subcomité se instala |
 | 35 (v1.7) | Empresa con 12 personas trabajadoras | COMP-PR no imprime 6 ter.1 a 6 ter.4 ni 6 ter.6; COMP-CD 4 y el aviso, 5, no mencionan al subcomité |
 | 36 (v1.7) | RIT depositado de la v2.3 | COMP-CD 3 imprime la frase anterior; al depositar la v2.5, el sistema propone una versión nueva de COMP-CD |
+| 37 (v1.8) | COMP-PR en una empresa con 12 personas trabajadoras | Anexo 1 sin Subcomité; al pie no aparece 6 ter.6 |
+| 38 (v1.8) | Se actualiza una ley en el Anexo 2 de COMP-PR ya acordado | Versión nueva con apartados «Anexo de referencias», sin acuerdo ni firma nueva |
+| 39 (v1.8) | COMP-CD sin COMP-IN vigente | El Anexo 2 no imprime el renglón del procedimiento de investigación |
 
 ---
 

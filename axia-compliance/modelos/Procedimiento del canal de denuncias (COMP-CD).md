@@ -1,10 +1,12 @@
 # Procedimiento del canal de denuncias (COMP-CD)
 
-Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.3 (23/12/2026) · Estado: **aprobado por el usuario en revisión final el 15/12/2026**; v1.3, aceptada por el usuario el 23/12/2026 (revisión cruzada).
+Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.4 (23/12/2026) · Estado: **aprobado por el usuario en revisión final el 15/12/2026**; v1.3, aceptada por el usuario el 23/12/2026 (revisión cruzada); v1.4, texto aceptado por el usuario el 23/12/2026 («El texto me parece bien»), con los anexos que pidió ese día (DR-1).
 
 **Origen:** corte 7 del hilo 1, sección VII.1 (`axia-compliance/cortes/Corte - Canal de denuncias y protocolo.md`, PR 2). Se publica en main por el encargo de Axia Plataforma del 14/12/2026 para que la plataforma genere el documento. El análisis, los escenarios y el impacto en el sistema siguen en el corte.
 
 **Nombres de variables:** los del diccionario v1.24 (encargo de Axia Plataforma del 14/12/2026): COMPLIANCE_FOLIO → EXP_FOLIO_CANAL; CC_* → COMPLIANCE_CC_*; ACTA_* → COMPLIANCE_ACTA_*; COMPLIANCE_PLANTILLA_TOTAL → PLANTILLA_NUM. REF_ART_84 se sustituyó por el número fijo del artículo del RIT (84); desde el 18/12/2026 el texto ya no cita números de artículo del RIT. Las referencias internas a P, Q y numerales remiten al corte.
+
+**Cambios de la v1.4 (23/12/2026, Nota de Cerebro; decisión DR-1 del usuario):** se agregan el Anexo 1 (diagrama) y el Anexo 2 (documentos de referencia). Los numerales 1 a 13 no cambian. Regla común: `Carátula de las políticas.md`, sección 4.
 
 **Cambios de la v1.3 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario el mismo día («Aplicar las 25»)):** 3, el registro en el canal cumple el reporte en los mismos casos que el RIT v2.5 (art. 81.1); con un RIT anterior, u otro reglamento, se imprime la frase anterior. 4, se reconoce el acceso limitado del subcomité (COMP-PR 6 ter.4), solo con 15 o más personas trabajadoras. Hallazgos 1 y 3.
 
@@ -63,3 +65,27 @@ También puede hacer consultas sobre las políticas de la Empresa.
 **12. Datos personales.** Los datos personales de las denuncias se tratan solo para atenderlas, conforme al aviso de privacidad del canal de denuncias, disponible en {{CANAL_DENUNCIAS}}, y se conservan durante {{COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS}} años después del cierre.
 
 **13. Difusión.** Este procedimiento se da a conocer a las personas trabajadoras con acuse y está disponible para cualquier persona en {{CANAL_DENUNCIAS}}.
+
+#### Anexo 1. Diagrama del procedimiento
+
+Resume este procedimiento. Los números entre paréntesis remiten a sus numerales. Si difiere del texto, rige el texto.
+
+[Diagrama: `diagramas/COMP-CD.html`]
+
+#### Anexo 2. Documentos de referencia
+
+Se consultan en su texto vigente. Actualizar esta lista no modifica este procedimiento.
+
+| Documento | Para qué se usa y dónde |
+|---|---|
+| **Leyes y normas** | |
+| Ley Federal del Trabajo (DOF 01/04/1970) | Plazo para imponer medidas disciplinarias (7.3) |
+| Ley Federal de Protección de Datos Personales en Posesión de los Particulares (DOF 20/03/2025) | Confidencialidad y datos personales (8, 12) |
+| Ley General de Responsabilidades Administrativas (DOF 18/07/2016) | Sistema de denuncia de la política de integridad (2, 7.3) |
+| NOM-035-STPS-2018, Factores de riesgo psicosocial en el trabajo-Identificación, análisis y prevención (DOF 23/10/2018) | Mecanismo seguro y confidencial para recibir quejas y denuncias (1, 7.2, 8) |
+| **Documentos de la Empresa** | |
+| Reglamento Interior de Trabajo | Conductas, medidas y procedimiento disciplinario (1, 7.3, 10) |
+| Protocolo para prevenir la discriminación y atender la violencia laboral, el acoso y el hostigamiento sexual | Atención de esos casos (4, 7.1) |
+| Política de prevención de riesgos psicosociales | Entorno organizacional (1, 7.2) |
+| [SI COMPLIANCE_IN_VERSION ≠ vacío]Procedimiento de investigación y resolución de faltas | Investigación de las demás faltas (7.3)[FIN SI] |
+| Aviso de privacidad del canal de denuncias | Datos personales (12) |

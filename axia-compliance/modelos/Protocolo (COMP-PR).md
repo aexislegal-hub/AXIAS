@@ -1,12 +1,14 @@
 # Protocolo (COMP-PR)
 
-Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.4 (23/12/2026) · Estado: **aprobado por el usuario en revisión final el 15/12/2026**; v1.4, aceptada por el usuario el 23/12/2026 (revisión cruzada).
+Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.5 (23/12/2026) · Estado: **aprobado por el usuario en revisión final el 15/12/2026**; v1.4, aceptada por el usuario el 23/12/2026 (revisión cruzada); v1.5, texto aceptado por el usuario el 23/12/2026 («El texto me parece bien»), con los anexos que pidió ese día (DR-1).
 
 **Origen:** corte 7 del hilo 1, sección VII.2 (`axia-compliance/cortes/Corte - Canal de denuncias y protocolo.md`, PR 2). Se publica en main por el encargo de Axia Plataforma del 14/12/2026 para que la plataforma genere el documento. El análisis, los escenarios y el impacto en el sistema siguen en el corte.
 
 **Nombres de variables:** los del diccionario v1.24 (encargo de Axia Plataforma del 14/12/2026): COMPLIANCE_FOLIO → EXP_FOLIO_CANAL; CC_* → COMPLIANCE_CC_*; ACTA_* → COMPLIANCE_ACTA_*; COMPLIANCE_PLANTILLA_TOTAL → PLANTILLA_NUM. REF_ART_84 se sustituyó por el número fijo del artículo del RIT (84); desde el 18/12/2026 el texto ya no cita números de artículo del RIT. Las referencias internas a P, Q y numerales remiten al corte.
 
 **Convenciones:** Arial; «la Empresa»; «las personas trabajadoras»; sin marca AEXIS ni AXIA en lo que recibe la Empresa. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]` y las notas entre corchetes en cursiva no se imprimen.
+
+**Cambios de la v1.5 (23/12/2026, Nota de Cerebro; decisión DR-1 del usuario):** se agregan el Anexo 1 (diagrama, en dos versiones según PLANTILLA_NUM) y el Anexo 2 (documentos de referencia). Los numerales 1 a 10 no cambian. Donde haya que tomar el acuerdo nuevo que pide la v1.4, se toma ya sobre la v1.5. Regla común: `Carátula de las políticas.md`, sección 4.
 
 **Cambios de la v1.4 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario el mismo día («Aplicar las 25»)):** 7.3, la Empresa tampoco designa a quien investiga si la persona señalada es de Recursos Humanos (igual que RIT, art. 81.1, y COMP-IN 5.3); 9, remite solo al numeral 10 de COMP-CD; 6 ter.2, el plazo corre desde la clasificación del caso; 6 bis.1 y 6 ter.1, las personas consejeras y el padrón se designan por acuerdo, sin atarlo al que aprobó el protocolo; 6 ter.1 a 6 ter.4 se imprimen solo con 15 o más personas trabajadoras, y 6 ter.5 aclara a quién se refieren las menciones al Subcomité. Hallazgos 9, 17, 20, 21 y 22. **Donde el protocolo ya se acordó, la v1.4 pide un acuerdo nuevo con las personas trabajadoras (numeral 10).**
 
@@ -97,5 +99,32 @@ Si la persona señalada reconoce los hechos, se asienta en el acta de audiencia 
 **9. Prohibición de represalias y denuncia falsa.** Rige el numeral 10 del procedimiento del canal de denuncias.
 
 **10. Revisión.** Este protocolo se revisa al menos una vez al año y cuando cambie la ley. Sus modificaciones se acuerdan con las personas trabajadoras en los mismos términos que el texto original y se difunden con acuse.
+
+#### Anexo 1. Diagrama del protocolo
+
+Resume este protocolo. Los números entre paréntesis remiten a sus numerales. Si difiere del texto, rige el texto.
+
+[SI PLANTILLA_NUM ≥ 15][Diagrama: `diagramas/COMP-PR con Subcomité.html`][FIN SI]
+[SI PLANTILLA_NUM < 15][Diagrama: `diagramas/COMP-PR sin Subcomité.html`][FIN SI]
+
+#### Anexo 2. Documentos de referencia
+
+Se consultan en su texto vigente. Actualizar esta lista no modifica este protocolo.
+
+| Documento | Para qué se usa y dónde |
+|---|---|
+| **Leyes, tratados y normas** | |
+| Ley Federal del Trabajo (DOF 01/04/1970) | Obligación de contar con el protocolo (1), definición de acoso sexual (3) y capacitación (5.4) |
+| Ley General de Acceso de las Mujeres a una Vida Libre de Violencias (DOF 01/02/2007) | Definiciones de hostigamiento sexual y de violencia laboral (3) |
+| Ley Federal para Prevenir y Eliminar la Discriminación (DOF 11/06/2003) | Definición de discriminación y motivos prohibidos (3, 5) |
+| Convenio 190 sobre la Eliminación de la Violencia y el Acoso en el Mundo del Trabajo, de la Organización Internacional del Trabajo (DOF 19/06/2023) | Alcance a personas externas (2, 7.9) |
+| NOM-035-STPS-2018, Factores de riesgo psicosocial en el trabajo-Identificación, análisis y prevención (DOF 23/10/2018) | Procedimiento de actuación y seguimiento ante la violencia laboral (1, 5, 7) |
+| **Guía no obligatoria** | |
+| Modelo de Protocolo para prevenir, atender y erradicar la violencia laboral en los centros de trabajo (Secretaría del Trabajo y Previsión Social, 2020) | Definición de acoso laboral (3), personas consejeras (6 bis), Subcomité (6 ter) y medidas (7) |
+| **Documentos de la Empresa** | |
+| Reglamento Interior de Trabajo | Conductas, medidas y plazo (1, 7.4 a 7.7) |
+| Procedimiento del canal de denuncias | Presentación de la queja y prohibición de represalias (6, 9) |
+| Lineamientos de integración y funcionamiento del Comité de Integridad y Disciplina | Imposición de la medida (7.7) |
+| Política de prevención de riesgos psicosociales | Prevención (1, 5) |
 
 *[Nota de redacción: la difusión del numeral 10 y del 13 de COMP-CD usa el acuse de Axia Plataforma: aviso con registro de lectura (reglas generales, 4.8). El procedimiento del canal (COMP-CD) se acusa con registro de lectura. El protocolo se acusa con **firma** (decisión del usuario, 13/12/2026, Q6), porque las conductas 52 a 55 y el derecho de defensa se apoyan en que la persona lo conocía.]*

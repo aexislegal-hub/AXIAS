@@ -1,6 +1,6 @@
 # Corte: diagrama y documentos de referencia en los documentos de la línea
 
-Hilo «Revisar versión final del canal y protocolo» · 23/12/2026 · Corte 1 · Estado: alcance **decidido por el usuario** el 23/12/2026; anexos de COMP-CD y COMP-PR hechos según la muestra entregada, pendientes de su confirmación final.
+Hilo «Revisar versión final del canal y protocolo» · 23/12/2026 · Corte 2 · Estado: alcance **decidido por el usuario** el 23/12/2026; anexos de COMP-CD y COMP-PR según la muestra que revisó, llevados a los modelos con autorización del Cerebro.
 
 **Encargo del usuario (23/12/2026):** «El texto me parece bien, pero sabes que, creo que para que estos documentos tengan mas formalidad, conforme a ISO, hay que agregar un diagrama del documento y bibliografía, no?». Se refiere a COMP-CD v1.3 y COMP-PR v1.4, que revisaba en Word.
 
@@ -20,7 +20,7 @@ Hilo «Revisar versión final del canal y protocolo» · 23/12/2026 · Corte 1 �
    - Las leyes llevan nombre oficial y fecha de publicación en el DOF. No llevan la fecha de su última reforma, que cambia.
    - Las guías no obligatorias van aparte, con ese título.
    - El RIT se cita por su nombre, sin artículos (regla del usuario, 18/12/2026).
-3. **Rige el texto.** Los dos anexos lo dicen. Además, actualizar la lista de referencias no modifica el documento. En COMP-PR esto evita pedir otro acuerdo con las personas trabajadoras (numeral 10) por un cambio en la lista.
+3. **Rige el texto.** Los dos anexos lo dicen. Además, actualizar la lista de referencias no modifica el documento: genera versión nueva, sin acuse nuevo. En COMP-PR esto evita pedir otro acuerdo con las personas trabajadoras (numeral 10) por un cambio en la lista.
 4. **Si cambia un numeral que el diagrama cita**, se revisa el diagrama en el mismo cambio.
 5. Los formatos, avisos y constancias no llevan anexos.
 
@@ -113,7 +113,7 @@ Al pie: «La medida se notifica en el plazo que fija el Reglamento, contado desd
 
 ## VII. Efecto en lo ya publicado
 
-- El texto de los dos documentos no cambia. Los anexos entran como versión nueva de cada modelo.
+- El texto de los dos documentos no cambia. Los anexos entran como COMP-CD v1.4 y COMP-PR v1.5; la variante para Axia NOMs pasa a v1.3.
 - **COMP-PR:** la v1.4 ya pide un acuerdo nuevo donde el protocolo se había acordado. Conviene que ese acuerdo se tome ya con los anexos, para no reunir dos veces a la Comisión o al sindicato.
 
 ## Impacto en el sistema

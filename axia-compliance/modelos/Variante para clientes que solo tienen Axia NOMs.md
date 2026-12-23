@@ -1,6 +1,6 @@
 # Variante para clientes que solo tienen Axia NOMs
 
-Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.2.1 (23/12/2026) · Estado: **aprobado por el usuario en revisión final el 15/12/2026**; la 1.2.1, aceptada por el usuario el 23/12/2026 (revisión cruzada), agrega al COMP-CD 4 el acceso limitado del subcomité.
+Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.3 (23/12/2026) · Estado: **aprobado por el usuario en revisión final el 15/12/2026**; la 1.2.1, aceptada por el usuario el 23/12/2026 (revisión cruzada), agrega al COMP-CD 4 el acceso limitado del subcomité; la 1.3 (Nota de Cerebro, DR-1) lleva a los anexos las sustituciones ya aprobadas.
 
 **Origen:** corte 7 del hilo 1, sección VII.4.4 (`axia-compliance/cortes/Corte - Canal de denuncias y protocolo.md`, PR 2). Se publica en main por el encargo de Axia Plataforma del 14/12/2026 para que la plataforma genere el documento. El análisis, los escenarios y el impacto en el sistema siguen en el corte.
 
@@ -26,6 +26,9 @@ Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización de
 | Referencias al Anexo C (COMP-CD; COMP-PR 7.4 y 7.6; acta de cierre) [SI Axia RH no activa] | «las conductas del catálogo del Reglamento» o «del catálogo de conductas del Reglamento Interior de Trabajo» (antes, «del Anexo C») → «las conductas del reglamento interior de trabajo de la Empresa». En el acta, la conducta (con su artículo) y la medida propuesta se capturan en texto conforme a ese reglamento, y se omiten COMPLIANCE_ACTA_NIVEL y COMPLIANCE_ACTA_POSIBLE_RESCISION | Sin el RIT de Axia RH no hay catálogo, nivel ni tabla de rescisión que citar (usuarios 7.2 (14)) |
 | COMP-PR 8 | El seguimiento a 30 y 90 días lo hace la persona designada | Ídem |
 | Aviso del canal, 5 | «… y, en su caso, la persona designada para atender e investigar el caso concreto…» | Coherencia con el acceso |
+| COMP-CD, Anexo 1 | En los recuadros 7.2 y 7.3, «La Unidad de Atención» → «La persona que designe la Dirección» | Coherencia con 7.2 y 7.3 |
+| COMP-PR, Anexo 1 | Segunda columna: «Unidad de Atención y persona designada». Recuadro 8: «La persona designada informa a ambas partes y da seguimiento a los 30 y 90 días». Con menos de 15 personas trabajadoras, tercera columna: «Persona designada y otra persona que designe la Dirección (6 ter.5)» | Coherencia con 7.1, 7.3, 6 ter.5 y 8 |
+| COMP-PR, Anexo 2 | Se omite el renglón de los lineamientos del Comité | COMP-CI no se genera sin Axia Compliance |
 
 **Riesgos que conviene que el cliente conozca (en la entrega, no en el documento):** la persona que designa la Dirección es de la Empresa, así que la independencia es menor; en casos contra la Dirección depende de que exista un órgano de administración no involucrado. Ofrecer la investigación de AEXIS como servicio adicional resuelve ambos riesgos.
 
