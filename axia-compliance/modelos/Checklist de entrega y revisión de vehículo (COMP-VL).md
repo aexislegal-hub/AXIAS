@@ -1,10 +1,12 @@
 # Checklist de entrega y revisión de vehículo (COMP-VL)
 
-Hilo 11 de Axia Compliance (políticas organizacionales), con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.0 · Estado: **aprobado por el usuario en revisión final el 22/12/2026**.
+Hilo 11 de Axia Compliance (políticas organizacionales), con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 · Estado: **aprobado por el usuario el 22/12/2026** (v1.0, en revisión final; ajustes de la v1.1, con la especificación para programación).
 
 **Origen:** corte 6, versión final, del hilo 11, sección VII.4 (`axia-compliance/cortes/Corte - Política de vehículos.md`, PR 129). Formato del 3.1 y el 3.2 de COMP-VH: cada entrega de un vehículo sin asignación fija y las revisiones periódicas de los asignados.
 
-**Convenciones:** las de COMP-VH. Sin carátula. Variables nuevas pedidas a Axia Plataforma (PL-20).
+**Cambios de la v1.1 (22/12/2026, decisión EV2 de la especificación, PR 143):** se agrega el párrafo de localización, solo si ese vehículo lleva equipo; la frase sobre multas se imprime mientras la Empresa conserve el texto base del numeral 8.3 de COMP-VH. El texto impreso no cambia en lo demás.
+
+**Convenciones:** las de COMP-VH. Sin carátula. Variables nuevas pedidas a Axia Plataforma (PL-20 y PL-27).
 
 ---
 
@@ -39,9 +41,13 @@ Golpes, rayones, fallas o faltantes al devolver: {{COMPLIANCE_VL_DEVOLUCION_ESTA
 Fotografías: {{COMPLIANCE_VL_FOTOS}}
 Resultado: ☐ Puede circular ☐ No circula hasta que se corrija: {{COMPLIANCE_VL_PENDIENTE}}
 
-Revisé el vehículo y su estado es el que se indica. Notificaré el mismo día cualquier falla, desperfecto o faltante; de lo contrario, seré responsable en los términos de la política de vehículos. Pagaré las multas que se deban a mi forma de conducir y reintegraré a la Empresa las que ella pague.
+[SI COMPLIANCE_VH_GPS_VEHICULO = Sí]
+Este vehículo lleva un equipo de localización, que se usa en los términos de la política de vehículos y del aviso de privacidad.
+[FIN SI]
+
+Revisé el vehículo y su estado es el que se indica. Notificaré el mismo día cualquier falla, desperfecto o faltante; de lo contrario, seré responsable en los términos de la política de vehículos.[SI el numeral VH-8.3 conserva su texto base] Pagaré las multas que se deban a mi forma de conducir y reintegraré a la Empresa las que ella pague.[FIN SI]
 
 **Entrega o revisión** · Por la Empresa: {{COMPLIANCE_VL_ENTREGA_POR}} · {{FIRMA_SELLO_EMPRESA}} · Quien conduce: {{FIRMA_SELLO_TRAB}}
 **Devolución** · Por la Empresa: {{COMPLIANCE_VL_DEVOLUCION_POR}} · {{FIRMA_SELLO_EMPRESA}} · Quien conduce: {{FIRMA_SELLO_TRAB}}
 
-[Notas de diseño, no se imprimen: se llena en el celular o impreso. En una revisión periódica no se usa la columna de devolución. «No» en seguro, llantas, frenos, dirección, luces o cinturones marca «No circula». El estado al devolver se propone como estado inicial de la siguiente entrega, y quien recibe lo confirma o lo corrige. En motocicleta se sustituyen refacción, cristales y cinturones por casco y cadena.]
+[Notas de diseño, no se imprimen: se llena en el celular o impreso. En una revisión periódica no se usa la columna de devolución. «No» en seguro, llantas, frenos, dirección, luces o cinturones marca «No circula». El estado al devolver se propone como estado inicial de la siguiente entrega, y quien recibe lo confirma o lo corrige. En motocicleta se sustituyen refacción, cristales y cinturones por casco y cadena. No lleva autorización de descuento: sin reconocimiento y acuerdo firmados no se descuenta el daño de un vehículo sin asignación fija (especificación, 15.3).]
