@@ -1,6 +1,8 @@
 # Carátula de las políticas
 
-Hilo «Diseñar carátula de las políticas» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 (23/12/2026) · Estado: **diseño aprobado por el usuario el 22/12/2026**; la sección 4, según su decisión DR-1 del 23/12/2026.
+Hilo «Diseñar carátula de las políticas» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.2 (23/12/2026) · Estado: **diseño aprobado por el usuario el 22/12/2026**; la sección 4, según su decisión DR-1 del 23/12/2026.
+
+**Cambios de la v1.2 (23/12/2026, Nota de Cerebro; pendiente de la aprobación del usuario):** 4.2, una tabla de la ruta puede hacer las veces de diagrama (COMP-IN, Anexo 1).
 
 **Cambios de la v1.1 (23/12/2026, Nota de Cerebro; DR-1):** nueva sección 4, anexos comunes. La carátula no cambia.
 
@@ -101,7 +103,7 @@ Decisión DR-1 del usuario (23/12/2026): «Referencias en todos; diagrama si apl
 
 4.1. **Dónde van.** Al final del texto, después de sus propios anexos y del bloque de firma, si lo hay. Primero el diagrama y luego las referencias, cada uno en página nueva. Los formatos, avisos y constancias no los llevan.
 
-4.2. **Diagrama.** Solo en documentos con pasos, plazos y responsables. Cada paso cita su numeral. No crea pasos, plazos ni excepciones, y no imprime variables: si el plazo es una variable, remite al numeral. Cabe en una página, con letra de 7.5 puntos o más, en grises. Archivos: `modelos/diagramas/`.
+4.2. **Diagrama.** Solo en documentos con pasos, plazos y responsables. Cada paso cita su numeral. No crea pasos, plazos ni excepciones, y no imprime variables: si el plazo es una variable, remite al numeral. Cabe en una página, con letra de 7.5 puntos o más, en grises. Archivos: `modelos/diagramas/`. Si el documento ya tiene un anexo de una página que resume la ruta con pasos, responsables, plazos y constancias, ese anexo hace las veces de diagrama: cita sus numerales y lleva la primera frase de 4.4. Es una tabla de texto y sí imprime variables. Hoy, solo COMP-IN (Anexo 1).
 
 4.3. **Documentos de referencia.** Tabla con el documento y para qué se usa, con su numeral. Solo entran fuentes usadas en el texto. Las leyes llevan su nombre oficial y la fecha de su publicación en el DOF, no la de su última reforma. Las guías no obligatorias van aparte, con ese título. El Reglamento se cita sin artículos.
 

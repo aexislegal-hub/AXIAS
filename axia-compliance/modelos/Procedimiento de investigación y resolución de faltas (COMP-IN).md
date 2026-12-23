@@ -1,6 +1,8 @@
 # Procedimiento de investigación y resolución de faltas (COMP-IN)
 
-Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.2 (23/12/2026) · Estado: v1.0 **aprobada por el usuario en revisión final el 22/12/2026**; v1.1, **aprobada por el usuario en revisión final el 23/12/2026**; v1.2, aceptada por el usuario el 23/12/2026 (revisión cruzada).
+Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.3 (23/12/2026) · Estado: v1.0 **aprobada por el usuario en revisión final el 22/12/2026**; v1.1, **aprobada por el usuario en revisión final el 23/12/2026**; v1.2, aceptada por el usuario el 23/12/2026 (revisión cruzada); v1.3, **pendiente de la aprobación del usuario** en su revisión final documento por documento.
+
+**Cambios de la v1.3 (23/12/2026, Nota de Cerebro; revisión final):** 2.1 (daño o pérdida), 4.2, 5.3 (ya no explica por qué la Unidad de Atención toma un caso), 5.6, 5.7, 6.4, 6.5 (nuevo, casos sobre Recursos Humanos), 7.4, 7.7, 8.1 (hechos conocidos tarde, decisión EN3), 8.3, 9.1, 9.4, 9.7, 10.3, 10.6 (medida si la Empresa no rescinde), 11.1, 11.4, 12.4 (nuevo), 13.1, 15.1, Anexo 1 (numerales; hace las veces de diagrama), Anexo 2 y Anexo 3, documentos de referencia (DR-1). Ningún numeral se renumera. Análisis: `axia-compliance/cortes/Corte - Revisión final del Comité y de la investigación.md`.
 
 **Cambios de la v1.2 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario el mismo día («Aplicar las 25»)):** se publica solo con el RIT v2.5 o posterior depositado, porque 5.1 y 5.3 repiten su art. 81.1. En 5.3 la frase «Con ese registro cumplen su deber de reportar» queda fija. 3, la Unidad de Atención no resuelve «en los casos de este procedimiento», porque en el protocolo sí emite el acta de cierre en dos supuestos. Hallazgos 2 y 23.
 
@@ -41,6 +43,7 @@ Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autori
 | Violencia laboral, acoso, hostigamiento sexual o discriminación | El protocolo de la Empresa en esas materias (el «protocolo»), de principio a fin. El Comité solo interviene al final, conforme al apartado 11 |
 | Una falta grave o muy grave, una falta leve que por reincidencia amerite suspensión, o un incumplimiento cuyos hechos no están claros | Este procedimiento |
 | Una falta leve con hechos claros | La jefatura o Recursos Humanos, por la ruta de faltas leves del Reglamento. El Comité solo la revisa si la persona lo pide, conforme al apartado 12 |
+| El daño o la pérdida de un bien de la Empresa, para definir quién responde | Primero, el acta de hechos por daño o pérdida. Si la persona no reconoce su responsabilidad, este procedimiento |
 | El ambiente de trabajo, sin una falta concreta | El procedimiento del canal de denuncias |
 
 2.2. Si durante un caso aparecen hechos de los que atiende el protocolo, se registran ese mismo día en {{CANAL_DENUNCIAS}} y nadie más pregunta sobre ellos. Los demás hechos siguen aquí.
@@ -61,7 +64,7 @@ Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autori
 
 4.1. **Presunción de inocencia.** Nadie es responsable de una falta hasta que se acredita, y ninguna medida se impone sin escuchar antes a la persona.
 
-4.2. **Reserva.** Solo conocen el caso quienes intervienen en él, y no lo comentan ni después de concluido.
+4.2. **Reserva.** Solo conocen el caso quienes intervienen en él, y no lo comentan ni después de concluido. Esto no impide a nadie defenderse, asesorarse, denunciar ni declarar ante una autoridad.
 
 4.3. **Sin represalias.** Se prohíben contra quien reporta de buena fe, contra quien declara y contra quien se defiende. Un reporte que no se acredita no es, por eso, un reporte falso.
 
@@ -77,15 +80,15 @@ Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autori
 
 5.2. **Aviso a la Unidad de Atención.** El mismo día, Recursos Humanos avisa a la Unidad de Atención por la Plataforma, con los mismos datos que recibe el Comité, e indica si necesita apoyo. Si lo pide, la Unidad de Atención se comunica a más tardar el día hábil siguiente y lo orienta sobre la ruta, los plazos, las pruebas y el informe. También puede ofrecerlo por iniciativa propia. El aviso no detiene la investigación ni la fecha límite.
 
-5.3. **Casos que investiga la Unidad de Atención.** Son las denuncias que llegan por el canal, conforme a su procedimiento, y los reportes contra alguien de Recursos Humanos, de la Dirección o del Comité, o contra el enlace de la Empresa con el canal. Quien reciba uno de estos reportes, y la jefatura a quien otra persona le presente una denuncia, los registran en el canal ese mismo día. Con ese registro cumplen su deber de reportar. Si los hechos de un reporte interno también llegan por el canal, la Unidad de Atención se hace cargo de toda la investigación, con la fecha límite más próxima, y no explica a la Empresa la razón.
+5.3. **Casos que investiga la Unidad de Atención.** Son las denuncias que llegan por el canal, conforme a su procedimiento, y los reportes contra alguien de Recursos Humanos, de la Dirección o del Comité, o contra el enlace de la Empresa con el canal. Quien reciba uno de estos reportes, y la jefatura a quien otra persona le presente una denuncia, los registran en el canal ese mismo día. Con ese registro cumplen su deber de reportar. La Unidad de Atención también puede hacerse cargo de la investigación de un reporte interno, sin explicar a la Empresa la razón. En ese caso confirma la fecha límite o fija una más próxima.
 
 5.4. **Fecha límite.** La medida se notifica dentro de los 30 días naturales siguientes a lo que ocurra primero: que la jefatura, o cualquier persona con mando sobre la persona señalada, conoció los hechos, o que el canal recibió la denuncia. Nunca se excede el plazo de prescripción que fija la ley. **La investigación no detiene este plazo.** Recursos Humanos o la Unidad de Atención calcula la fecha límite al abrir el caso y la anota en el expediente.
 
 5.5. **Valoración inicial.** A más tardar el día hábil siguiente, Recursos Humanos o la Unidad de Atención define la ruta, valora si hay riesgo para personas o pruebas y determina si basta la evidencia recibida o hay que investigar.
 
-5.6. **Pruebas que pueden perderse.** Ese mismo día se pide conservar videos, registros, documentos, fotografías del lugar y objetos. Se anota quién entregó cada prueba, cuándo y dónde se guarda. El contenido de equipos, correo y sistemas solo se preserva o revisa con la orden que prevé la política de uso de tecnologías de la información.
+5.6. **Pruebas que pueden perderse.** En cuanto se recibe el reporte, y a más tardar con la valoración inicial, se pide conservar videos, registros, documentos, fotografías del lugar y objetos. Se anota quién entregó cada prueba, cuándo y dónde se guarda. El contenido de equipos, correo y sistemas solo se preserva o revisa con la orden que prevé la política de uso de tecnologías de la información.
 
-5.7. **Medidas provisionales.** Si hace falta proteger a personas o pruebas, la Empresa puede reasignar temporalmente a la persona señalada de área, turno o funciones, o separarla del centro de trabajo con goce de salario. Lo hace por escrito, a más tardar el día hábil siguiente a que se le pida. No es una sanción, no afecta el salario ni prejuzga. Las condiciones de trabajo de quien denunció no se cambian sin su conformidad.
+5.7. **Medidas provisionales.** Si hace falta proteger a personas o pruebas, la Empresa puede reasignar temporalmente a la persona señalada de área, turno o funciones, o separarla del centro de trabajo con goce de salario. Lo hace por escrito, a más tardar el día hábil siguiente a que se le pida. No es una sanción, no afecta el salario ni prejuzga. Termina a más tardar cuando se notifica la resolución o se archiva el caso. Las condiciones de trabajo de quien reportó o denunció no se cambian sin su conformidad.
 
 #### 6. Persona investigadora y conflictos de interés
 
@@ -102,7 +105,9 @@ d) tenga amistad estrecha, enemistad o un interés personal o económico en el r
 e) haya intervenido antes en el mismo caso con otra función, incluidas las del protocolo, haya impuesto o registrado la medida que se revisa, o haya resuelto una consulta de integridad sobre los mismos hechos; o
 f) tenga cualquier otra circunstancia que afecte su imparcialidad.
 
-6.4. Antes de conocer el expediente, cada persona declara por escrito que no está en esos casos y que guardará reserva. Quien advierta un conflicto se aparta y se le sustituye ese mismo día. Los plazos no se reinician. Aportar pruebas por razón del puesto, como entregar un registro, no impide a Recursos Humanos dar apoyo administrativo.
+6.4. Antes de conocer el expediente, cada persona declara por escrito que no está en esos casos y que guardará reserva. Quien advierta un conflicto se aparta y se le sustituye ese mismo día. Los plazos no se reinician. Aportar pruebas por razón del puesto, como entregar un registro, no impide a Recursos Humanos dar apoyo administrativo. Dar ese apoyo o hacer la valoración inicial tampoco impide a una persona de Recursos Humanos integrar el Comité en el mismo caso.
+
+6.5. **Casos sobre Recursos Humanos.** Si la persona señalada es de Recursos Humanos, las tareas que este procedimiento encarga a esa área las hace otra persona que la Empresa designa y que no depende de la señalada. La persona señalada no tiene acceso al expediente: conoce los hechos y las pruebas por el aviso del numeral 9.1.
 
 #### 7. Investigación
 
@@ -112,45 +117,45 @@ f) tenga cualquier otra circunstancia que afecte su imparcialidad.
 
 7.3. **Persona señalada.** Se le escucha en la audiencia del apartado 9. La persona investigadora solo la entrevista antes si es indispensable para aclarar un dato. En ese caso le dice de qué se trata y que puede acompañarla una persona trabajadora de su confianza. La entrevista no sustituye la audiencia.
 
-7.4. **Pruebas.** Solo se usan pruebas obtenidas de forma lícita. Se conservan los originales. De los exámenes médicos y las pruebas de alcohol y drogas solo se usa la constancia de resultado, sin detalle clínico.
+7.4. **Pruebas.** Solo se usan pruebas obtenidas de forma lícita. Se conservan los originales. De los exámenes médicos y las pruebas de alcohol y drogas solo se usa la constancia de aptitud y de resultado, sin detalle clínico.
 
 7.5. **Denuncia anónima.** Basta para investigar, pero no basta por sí sola para acreditar un hecho.
 
 7.6. **Varias personas señaladas.** Se investiga en conjunto, pero cada una recibe su aviso, su audiencia y su resolución. Lo que una dice contra otra necesita respaldo de otra prueba.
 
-7.7. **Posible delito.** Recursos Humanos o la Unidad de Atención avisa a la Dirección, que decide con su asesoría si denuncia. El procedimiento sigue su curso. Nadie usa la posibilidad de denunciar para obtener un reconocimiento, un pago o una renuncia.
+7.7. **Posible delito.** Recursos Humanos o la Unidad de Atención avisa a la Dirección, que decide con su asesoría si denuncia. Si alguien de la Dirección está involucrado, avisa al órgano de administración o a los socios no involucrados. El procedimiento sigue su curso. Nadie usa la posibilidad de denunciar para obtener un reconocimiento, un pago o una renuncia.
 
 7.8. **Fin de la relación de trabajo.** Si la persona señalada deja la Empresa, ya no se impone medida disciplinaria. La investigación solo continúa si sirve para recuperar bienes, aclarar la participación de otras personas, atender una responsabilidad de la Empresa o corregir la causa.
 
 #### 8. Informe de investigación
 
-8.1. **Plazo.** Si los hechos constan en documentos o registros, el informe se entrega dentro de los {{COMPLIANCE_DIAS_PAQUETE}} días hábiles siguientes al reporte. Si hay que entrevistar o reunir más pruebas, se entrega en cuanto esté listo y **a más tardar 15 días naturales antes de la fecha límite**. Si a esa fecha la investigación no terminó, se entrega con las pruebas reunidas.
+8.1. **Plazo.** Si los hechos constan en documentos o registros, el informe se entrega dentro de los {{COMPLIANCE_DIAS_PAQUETE}} días hábiles siguientes al reporte. Si hay que entrevistar o reunir más pruebas, se entrega en cuanto esté listo y **a más tardar 15 días naturales antes de la fecha límite**. Si los hechos se conocieron tarde y esa fecha ya pasó, se entrega dentro de los dos días hábiles siguientes al reporte o cuatro días naturales antes de la fecha límite, lo que ocurra primero. Si al vencer el plazo la investigación no terminó, se entrega con las pruebas reunidas.
 
 8.2. **Contenido.** Los hechos, con fecha, hora y lugar; las pruebas que pueden mostrarse a la persona señalada; la conducta del catálogo del Reglamento que podría actualizarse; lo que no pudo comprobarse, y lo que facilitó la falta. No propone la medida ni afirma que la persona sea responsable, porque aún no se le escucha. Nunca dice quién denunció por el canal.
 
 8.3. **Conclusión.** El informe concluye que:
 
 a) hay elementos para citar a audiencia: sigue el apartado 9;
-b) se trata de una falta leve: pasa a la ruta de faltas leves; o
+b) se trata de una falta leve: pasa a la ruta de faltas leves, salvo que Recursos Humanos confirme que por reincidencia amerita suspensión, caso en que sigue el apartado 9; o
 c) no hay elementos: el caso se archiva.
 
 8.4. **Archivo.** En los reportes internos, Recursos Humanos entrega al Comité el informe que propone archivar una posible falta grave o muy grave. El Comité puede pedir, dentro de los tres días naturales siguientes, por una sola vez y sin mover la fecha límite, que se amplíe la investigación; si no lo pide, el caso se archiva. Las denuncias del canal las archiva la Unidad de Atención. Un caso archivado no es antecedente ni se agrega al expediente laboral de la persona.
 
 #### 9. Audiencia
 
-9.1. **Aviso de hechos.** Recursos Humanos lo entrega por escrito dentro de los dos días naturales siguientes a que recibe el informe. Dice los hechos, las conductas que podrían actualizarse, las pruebas y dónde consultarlas, la fecha de la audiencia y los derechos de la persona.
+9.1. **Aviso de hechos.** Recursos Humanos lo entrega por escrito dentro de los dos días naturales siguientes a que recibe el informe. Dice los hechos, las conductas que podrían actualizarse, las pruebas y dónde consultarlas, la fecha de la audiencia y los derechos de la persona. Al entregarlo, le informa qué integrantes del Comité la escucharán, para que pueda pedir que alguno no participe.
 
 9.2. **Fecha.** La audiencia se celebra entre 1 y 5 días naturales después del aviso, dentro de la jornada. Si cae en día de descanso, pasa al siguiente día laborable de la persona. Se reprograma una sola vez, por causa justificada y sin rebasar la fecha límite.
 
 9.3. **Derechos de la persona señalada.** Conocer antes las pruebas; dar su versión de forma oral o por escrito; presentar pruebas y testigos; acompañarse de una persona trabajadora de su confianza; pedir que un integrante del Comité no participe, y recibir copia del acta.[SI SINDICATO = Sí] Antes de entregar el aviso, Recursos Humanos verifica si el contrato colectivo pide avisar o citar al sindicato, y lo cumple.[FIN SI]
 
-9.4. **Integrantes.** Escuchan el caso al menos dos integrantes del Comité sin conflicto de interés. Si la persona señalada integra el Comité, se aparta de esa función mientras se atiende su caso, sin efectos en su salario ni en sus condiciones. Si tiene mando sobre todos los integrantes, la Empresa designa para el caso a personas que no dependan de ella, que pueden ser externas. Si controla la Empresa, el informe se dirige a su órgano de administración o a los socios no involucrados.
+9.4. **Integrantes.** Escuchan el caso al menos dos integrantes del Comité sin conflicto de interés. Si la persona señalada integra el Comité, se aparta de esa función mientras se atiende su caso, sin efectos en su salario ni en sus condiciones. Si tiene mando sobre todos los integrantes, la Empresa designa para el caso a personas que no dependan de ella, que pueden ser externas; la persona señalada no interviene en esa designación. Si controla la Empresa, el informe se dirige a su órgano de administración o a los socios no involucrados; si no los hay, se informa a quien reportó de los derechos que le da la ley.
 
 9.5. **Petición de que un integrante no participe.** Si la persona señalada invoca una causa del numeral 6.3 con un hecho verificable, se le sustituye sin más trámite. Si no, los demás integrantes lo resuelven en el acto y asientan sus razones. La petición no mueve los plazos.
 
 9.6. **Desarrollo.** El Comité lee los hechos y las pruebas, escucha a la persona, recibe sus pruebas y a sus testigos, y hace preguntas solo sobre los hechos. Levanta un acta que firman los asistentes; si alguien se niega, lo hacen constar dos testigos. Puede celebrarse por videollamada si la persona trabaja a distancia o lo acepta por escrito.
 
-9.7. **Si la persona no asiste.** Sin causa justificada, el Comité resuelve con lo que obre en el expediente. Si una incapacidad u otra causa justificada le impide asistir antes de la fecha límite, se le ofrece dar su versión y sus pruebas por escrito o, si lo acepta, por videollamada.
+9.7. **Si la persona no asiste.** Sin causa justificada, el Comité resuelve con lo que obre en el expediente. Si una incapacidad u otra causa justificada le impide asistir antes de la fecha límite, se le ofrece dar su versión y sus pruebas por escrito o, si lo acepta, por videollamada. Si puede hacerlo así y no lo hace, el Comité resuelve con lo que obre en el expediente. Si su salud tampoco se lo permite, no se impone medida y la Empresa valora con su asesoría, antes de la fecha límite, qué otra acción procede.
 
 9.8. **Pruebas nuevas.** Si en la audiencia surge algo que deba verificarse, la persona investigadora lo verifica de inmediato, sin mover los plazos. Si el resultado perjudica a la persona señalada, se le da a conocer y se le escucha antes de resolver. El Comité puede pedir que se aclare el informe, por conducto de Recursos Humanos o, en las denuncias del canal, del enlace.
 
@@ -160,25 +165,25 @@ c) no hay elementos: el caso se archiva.
 
 10.2. **Medida.** El Comité identifica la conducta del catálogo del Reglamento y elige la medida dentro del rango del Anexo 2. Considera la intención o la negligencia, el daño o el riesgo causado, los antecedentes, las circunstancias y la colaboración de la persona para aclarar los hechos. La conducta intentada y no consumada se califica en el nivel inferior.
 
-10.3. **Votación.** Resuelven quienes celebraron la audiencia; si alguien no puede continuar, quien lo sustituye revisa antes el acta y el expediente. Dos integrantes resuelven por unanimidad; tres o más, por mayoría. Si no hay acuerdo, Recursos Humanos llama ese mismo día a otro integrante sin conflicto. Si no es posible desempatar antes de la fecha en que debe notificarse la resolución, prevalece la opción más favorable a la persona. El voto en contra se asienta en el expediente.
+10.3. **Votación.** Resuelven quienes celebraron la audiencia; si alguien no puede continuar, quien lo sustituye revisa antes el acta y el expediente. Dos integrantes resuelven por unanimidad; tres o más, por mayoría. Si no hay acuerdo, Recursos Humanos llama ese mismo día a otro integrante sin conflicto, que revisa el acta y el expediente antes de votar. Si no es posible desempatar antes de la fecha en que debe notificarse la resolución, prevalece la opción más favorable a la persona. El voto en contra se asienta en el expediente.
 
 10.4. **Resolución.** Es por escrito y contiene los hechos, las pruebas, la respuesta a la defensa, la conducta, la medida y las razones. Se notifica dentro de los 5 días naturales siguientes a la audiencia y **nunca después de la fecha límite**. Vencida esa fecha, ya no se impone medida. Si la persona se niega a recibirla o a firmar, lo hacen constar dos testigos.
 
 10.5. **Suspensión.** Inicia a más tardar 10 días naturales después de notificada y se cuenta en días laborables de la persona.
 
-10.6. **Rescisión.** Si los hechos pueden ser causa legal de rescisión, el Comité lo propone y entrega el expediente a la Empresa con tiempo para decidir antes de la fecha límite. Solo la Empresa decide y entrega el aviso de rescisión que exige la ley. La resolución del Comité no es ese aviso.
+10.6. **Rescisión.** Si los hechos pueden ser causa legal de rescisión, el Comité lo propone y entrega el expediente a la Empresa con tiempo para decidir antes de la fecha límite. La misma resolución señala la medida que se aplica si la Empresa no rescinde, y desde cuándo; nunca se aplican las dos. Solo la Empresa decide y entrega el aviso de rescisión que exige la ley. La resolución del Comité no es ese aviso.
 
 10.7. **Daño o pérdida de bienes.** El Comité determina además si hubo negligencia. Un descuento solo procede en los casos y con los límites del Reglamento y de la ley.
 
 #### 11. Cuando el caso viene del protocolo
 
-11.1. La investigación y la audiencia ya se hicieron conforme al protocolo. El Comité recibe solo el acta de cierre. No conoce el expediente de la queja, no repite la audiencia y no pregunta quién la presentó.
+11.1. La investigación y la audiencia corresponden al protocolo. El Comité recibe solo el acta de cierre. No conoce el expediente de la queja, no repite la audiencia y no pregunta quién la presentó.
 
 11.2. El Comité no cambia los hechos ni la conducta que el acta tuvo por acreditados. Elige la medida dentro del rango de esa conducta y, si se aparta de la propuesta en el acta, explica por qué.
 
 11.3. Resuelve y notifica dentro de los tres días naturales siguientes a que recibe el acta y siempre antes de la fecha límite. Si el acta no tuvo por acreditados los hechos, el Comité no interviene.
 
-11.4. Se aplican también los numerales 6.3, 6.4, 9.4, 10.2, 10.3, 10.5 y 10.6. El seguimiento lo hace la Unidad de Atención conforme al protocolo.
+11.4. Se aplican también los numerales 6.3 a 6.5, 9.4, 10.2, 10.3, 10.5 y 10.6 y, salvo en el plazo de cinco días, el 10.4. El seguimiento lo hace la Unidad de Atención conforme al protocolo.
 
 #### 12. Revisión de una falta leve
 
@@ -188,9 +193,11 @@ c) no hay elementos: el caso se archiva.
 
 12.3. Resuelve por escrito dentro de los cinco días naturales siguientes a la petición. Puede confirmar la medida, cambiarla por una menor o revocarla; nunca agravarla. Mientras resuelve, la medida no cuenta como antecedente; si la revoca, no cuenta nunca.
 
+12.4. Se aplican también los numerales 6.3 a 6.5, 9.4 y 10.3.
+
 #### 13. Cierre y seguimiento
 
-13.1. **A quién se informa.** A quien reportó se le dice si los hechos se acreditaron y si se adoptaron medidas, sin detallar la medida impuesta a otra persona. Si se entrevistó a la persona señalada y el caso se archivó, se le informa que concluyó.
+13.1. **A quién se informa.** A quien reportó se le dice si los hechos se acreditaron y si se adoptaron medidas, sin detallar la medida impuesta a otra persona. Si el caso se archivó y a la persona señalada se le entrevistó o se le aplicó una medida provisional, se le informa que concluyó.
 
 13.2. **Seguimiento a los 30 días.** Recursos Humanos o, en las denuncias del canal, la Unidad de Atención verifica que la medida se cumplió y que no hay represalias contra quien reportó, declaró o se defendió. Si las hay, se registran en el canal y se atienden con prioridad, como un caso nuevo.
 
@@ -214,35 +221,38 @@ c) no hay elementos: el caso se archiva.
 
 #### 15. Plazos, difusión y revisión
 
-15.1. Los plazos para entregar el informe, designar, avisar y dar seguimiento ordenan el trabajo interno. Rebasar uno de ellos se justifica en el expediente y no invalida lo actuado, siempre que la persona haya sido escuchada y la medida se notifique en los plazos del Reglamento.
+15.1. Los plazos para entregar el informe, designar, avisar y dar seguimiento ordenan el trabajo interno. Rebasar uno de ellos se justifica en el expediente y no invalida lo actuado, siempre que la persona haya tenido la oportunidad de defenderse y la medida se notifique en los plazos del Reglamento.
 
 15.2. Este procedimiento se da a conocer a las personas trabajadoras con acuse y está disponible en la Plataforma. Se revisa al menos una vez al año y cuando cambien la ley o el Reglamento.
 
 #### Anexo 1. La ruta del caso en una página
 
+Resume este procedimiento. Los números entre paréntesis remiten a sus numerales. Si difiere del texto, rige el texto.
+
 | Paso | Quién | Plazo | Constancia |
 |---|---|---|---|
-| 1. Reporte o denuncia | Quien conoce los hechos | De inmediato; a más tardar al día siguiente | Registro en la Plataforma o folio del canal |
-| 2. Avisar a la Unidad de Atención | Recursos Humanos | El mismo día del reporte | Aviso en la Plataforma |
-| 3. Fecha límite, valoración inicial y conservación de pruebas | Recursos Humanos; en el canal, la Unidad de Atención | Día hábil siguiente | Fecha límite, ruta y lista de pruebas en el expediente |
-| 4. Medidas provisionales, si hacen falta | La Empresa | Día hábil siguiente a que se piden | Aviso de medida provisional (FD-6) |
-| 5. Designar a quien investiga | Recursos Humanos; en el canal, la Unidad de Atención | Día hábil siguiente al reporte | Declaración de no conflicto |
-| 6. Investigar | Persona investigadora | Hasta la entrega del informe | Actas de entrevista (COMP-AE) y pruebas |
-| 7. Informe | Persona investigadora | {{COMPLIANCE_DIAS_PAQUETE}} días hábiles si hay documentos; si no, a más tardar 15 días naturales antes de la fecha límite | Informe de investigación (COMP-II) |
-| 8. Aviso de hechos | Recursos Humanos | 2 días naturales desde el informe | Aviso firmado (FD-1) |
-| 9. Audiencia | Comité | De 1 a 5 días naturales después del aviso | Acta de audiencia (FD-2) |
-| 10. Resolución y notificación | Comité | 5 días naturales desde la audiencia; nunca después de la fecha límite | Resolución (FD-3) |
-| 11. Rescisión, si se propone | La Empresa | Antes de la fecha límite | Aviso de rescisión |
-| 12. Causa y corrección | Comité y Recursos Humanos | Al concluir el caso | Nota en el expediente |
-| 13. Informar y dar seguimiento | Recursos Humanos o Unidad de Atención | Al cierre y a los 30 días | Registro del seguimiento |
-| 14. Informe a la Dirección | Comité | Febrero de cada año | Informe anual (COMP-RA) y respuesta |
+| 1. Reporte o denuncia (5.1, 5.3) | Quien conoce los hechos | De inmediato; a más tardar al día siguiente | Registro en la Plataforma o folio del canal |
+| 2. Avisar a la Unidad de Atención (5.2) | Recursos Humanos | El mismo día del reporte | Aviso en la Plataforma |
+| 3. Fecha límite, valoración inicial y conservación de pruebas (5.4 a 5.6) | Recursos Humanos; en el canal, la Unidad de Atención | Día hábil siguiente | Fecha límite, ruta y lista de pruebas en el expediente |
+| 4. Medidas provisionales, si hacen falta (5.7) | La Empresa | Día hábil siguiente a que se piden | Aviso de medida provisional (FD-6) |
+| 5. Designar a quien investiga (6) | Recursos Humanos; en el canal, la Unidad de Atención | Día hábil siguiente al reporte | Declaración de no conflicto |
+| 6. Investigar (7) | Persona investigadora | Hasta la entrega del informe | Actas de entrevista (COMP-AE) y pruebas |
+| 7. Informe (8): audiencia, falta leve o archivo | Persona investigadora | {{COMPLIANCE_DIAS_PAQUETE}} días hábiles si bastan los documentos; si hay que investigar más, a más tardar 15 días naturales antes de la fecha límite. Si se conoció tarde, ver 8.1 | Informe de investigación (COMP-II) |
+| 8. Aviso de hechos (9.1) | Recursos Humanos | 2 días naturales desde el informe | Aviso firmado (FD-1) |
+| 9. Audiencia (9.2 a 9.8) | Comité | De 1 a 5 días naturales después del aviso | Acta de audiencia (FD-2) |
+| 10. Resolución y notificación (10) | Comité | 5 días naturales desde la audiencia; nunca después de la fecha límite | Resolución (FD-3) |
+| 11. Rescisión, si se propone (10.6) | La Empresa | Antes de la fecha límite | Aviso de rescisión |
+| 12. Causa y corrección (14.1, 14.2) | Comité y Recursos Humanos | Al concluir el caso | Nota en el expediente |
+| 13. Informar y dar seguimiento (13) | Recursos Humanos o Unidad de Atención | Al cierre y a los 30 días | Registro del seguimiento |
+| 14. Informe a la Dirección (14.3) | Comité | Febrero de cada año | Informe anual (COMP-RA) y respuesta |
 
 **Otros asuntos del Comité**
 
 | Asunto | Plazo | Constancia |
 |---|---|---|
-| Caso del protocolo | 3 días naturales desde el acta de cierre; nunca después de la fecha límite | Resolución (FD-3) |
-| Revisión de una falta leve | 5 días naturales desde la petición | Resolución de la revisión (FD-7) |
+| Informe que propone archivar una posible falta grave o muy grave (8.4) | 3 días naturales para pedir que se amplíe | Petición o archivo en el expediente |
+| Caso del protocolo (11) | 3 días naturales desde el acta de cierre; nunca después de la fecha límite | Resolución (FD-3) |
+| Revisión de una falta leve (12) | 5 días naturales desde la petición | Resolución de la revisión (FD-7) |
 
 #### Anexo 2. Medidas que puede imponer el Comité
 
@@ -254,6 +264,24 @@ Reproduce la escala del Reglamento; si difieren, rige el Reglamento.
 | Grave | Amonestación escrita o suspensión de 1 a 3 días | Suspensión de 4 a 8 días |
 | Muy grave | Suspensión de 4 a 8 días | Suspensión de 8 días |
 
-Si los hechos también son causa legal de rescisión, el Comité puede proponerla a la Empresa en lugar de otra medida.
+Si los hechos también son causa legal de rescisión, el Comité puede proponerla a la Empresa conforme al numeral 10.6.
 
-*[Notas, no se imprimen: (1) «Plataforma» es la de la Empresa. (2) 5.2: el aviso sale al registrar el reporte. (3) 5.3: la Unidad de Atención no explica por qué toma el caso, para no revelar que hubo una denuncia. (4) 11.3 y 12 vienen de COMP-CI v1.2, 7.3 y 8. (5) 15.1: ver corte, II.3. (6) 5.3, condición: un RIT depositado con un modelo anterior al 2.3 pide además el reporte a Recursos Humanos; la frase se imprime en la primera versión posterior al nuevo depósito.]*
+#### Anexo 3. Documentos de referencia
+
+Se consultan en su texto vigente. Actualizar esta lista no modifica este procedimiento.
+
+| Documento | Para qué se usa y dónde |
+|---|---|
+| **Leyes** | |
+| Ley Federal del Trabajo (DOF 01/04/1970) | Derecho a ser oído (4.1, 9), plazo para imponer medidas (5.4), aviso de rescisión (10.6) y límite de la suspensión (Anexo 2) |
+| Ley Federal de Protección de Datos Personales en Posesión de los Particulares (DOF 20/03/2025) | Reserva y datos personales (4.2, 13.4) |
+| Ley General de Responsabilidades Administrativas (DOF 18/07/2016) | Procesos disciplinarios y controles de la política de integridad (10, 14) |
+| **Documentos de la Empresa** | |
+| Reglamento Interior de Trabajo | Conductas, medidas, procedimiento y plazos (1.2, 5, 9, 10, 12, Anexo 2) |
+| Lineamientos de integración y funcionamiento del Comité de Integridad y Disciplina | Quién integra el Comité (3, 9.4) |
+| Protocolo para prevenir la discriminación y atender la violencia laboral, el acoso y el hostigamiento sexual | Casos que no se investigan aquí (2, 11) |
+| Procedimiento del canal de denuncias | Denuncias y quejas de ambiente de trabajo (2.1, 5.3) |
+| Política de uso de tecnologías de la información y protección de datos | Revisión de equipos, correo y sistemas (5.6) |
+| Política de exámenes médicos y de prevención del consumo de alcohol y drogas | Constancia de aptitud y de resultado (7.4) |
+
+*[Notas, no se imprimen: (1) «Plataforma» es la de la Empresa. (2) 5.2: el aviso sale al registrar el reporte. (3) 5.3: la Unidad de Atención no explica por qué toma el caso, para no revelar que hubo una denuncia; por eso el texto tampoco dice los supuestos. Son solo tres (especificación, 2.4 y 2.5): los mismos hechos llegaron por el canal, hay un conflicto de interés o Recursos Humanos lo pidió. IN-2 no cambia. (4) 11.3 y 12 vienen de COMP-CI v1.2, 7.3 y 8. (5) 15.1: ver corte, II.3. (6) 5.3, condición: un RIT depositado con un modelo anterior al 2.3 pide además el reporte a Recursos Humanos; la frase se imprime en la primera versión posterior al nuevo depósito.]*
