@@ -1,6 +1,8 @@
 # Autorización y comprobación de gastos de viaje (COMP-VC)
 
-Hilo 12 de Axia Compliance (políticas organizacionales), con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.0 · Estado: **vigente con la fusión del PR 131, en la que el usuario da su revisión final**.
+Hilo 12 de Axia Compliance (políticas organizacionales), con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.0.1 (22/12/2026; v1.0, mismo día) · Estado: **vigente; revisión final del usuario del 22/12/2026** (PR 131).
+
+**Cambio de la v1.0.1 (EV2, aprobado por el usuario el 22/12/2026):** quien autoriza y quien revisa aprueban con su usuario. El formato imprime «Aprobado en el sistema el {fecha y hora}» en lugar de la firma de la Empresa; en papel, su firma autógrafa. Ningún otro texto cambia. Reglas: `especificaciones/Política de viáticos y traslados - Especificación para programación.md`, 5.2, 11.1 y 12.3.
 
 **Origen:** corte 4, versión final, del hilo 12, sección VII.2 (`axia-compliance/cortes/Corte - Política de viáticos y traslados.md`, PR 131). Formato del 2.1 y del 7.1 de COMP-VT: la parte A se firma antes de salir y la parte B se completa al regresar.
 
@@ -40,9 +42,9 @@ Conducción o trabajo fuera de la jornada: ☐ No ☐ Sí, con orden de horas ex
 
 Usaré los recursos que se indican solo para los gastos autorizados de este viaje. A más tardar el {{COMPLIANCE_VC_FECHA_LIMITE}} presentaré la comprobación de todos los gastos[SI COMPLIANCE_VT_TARJETA = Sí], incluidos los que pague con la tarjeta de la Empresa,[FIN SI] y devolveré los importes que no haya gastado, que no compruebe o que no correspondan a gastos autorizados.
 
-Autoriza: {{COMPLIANCE_VC_AUTORIZA}} · {{FIRMA_SELLO_EMPRESA}}
+Autoriza: {{COMPLIANCE_VC_AUTORIZA}} · {{COMPLIANCE_VC_AUTORIZA_SELLO}}
 
-[SI COMPLIANCE_VC_AUTORIZA_2 ≠ vacío]Autoriza además: {{COMPLIANCE_VC_AUTORIZA_2}} · {{FIRMA_SELLO_EMPRESA}}[FIN SI]
+[SI COMPLIANCE_VC_AUTORIZA_2 ≠ vacío]Autoriza además: {{COMPLIANCE_VC_AUTORIZA_2}} · {{COMPLIANCE_VC_AUTORIZA_2_SELLO}}[FIN SI]
 
 Persona trabajadora: {{FIRMA_SELLO_TRAB}}
 
@@ -70,6 +72,6 @@ Declaro que hice estos gastos por motivo del viaje y que los comprobantes corres
 
 Persona trabajadora: {{FIRMA_SELLO_TRAB}}
 
-Revisa: {{COMPLIANCE_VC_REVISA}} · {{FIRMA_SELLO_EMPRESA}}
+Revisa: {{COMPLIANCE_VC_REVISA}} · {{COMPLIANCE_VC_REVISA_SELLO}}
 
 [Notas de diseño, no se imprimen: la firma de la parte A reconoce los recursos recibidos y cuándo deben comprobarse; no autoriza descuentos. Las columnas de tarjeta y de anticipo solo se imprimen si la Empresa usa esa forma de pago. De la tarjeta solo se guardan los últimos cuatro dígitos. La fecha límite la calcula el sistema con el regreso previsto y la recalcula si el regreso cambia. La parte B puede firmarse en la Plataforma. La tabla admite las filas que se necesiten.]

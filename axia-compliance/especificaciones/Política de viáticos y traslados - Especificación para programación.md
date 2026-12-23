@@ -1,8 +1,13 @@
 # AXIA COMPLIANCE — POLÍTICA DE VIÁTICOS Y TRASLADOS
 
-**Especificación para programación v0.1** · 22/12/2026 · Hilo 12 de Axia Compliance (viáticos y traslados)
+**Especificación para programación v1.0** · 22/12/2026 · Hilo 12 de Axia Compliance (viáticos y traslados)
 
-**Estado: propuesta, pendiente de aprobación del usuario.** Sale de los modelos que el usuario aprobó en revisión final el 22/12/2026 (corte 4, PR 131): `modelos/Política de viáticos y traslados (COMP-VT).md` v1.0 y `modelos/Autorización y comprobación de gastos de viaje (COMP-VC).md` v1.0. Por aprobar: los puntos propios EV1 a EV3 (sección 13), los textos de 11.2 y la tabla de marcas (sección 11.3). Las decisiones VT1 a VT5 ya están tomadas y aquí solo se aplican.
+**Estado.** El usuario aprobó en revisión final los modelos maestros (corte 4, 22/12/2026; PR 131): `modelos/Política de viáticos y traslados (COMP-VT).md` v1.0 y `modelos/Autorización y comprobación de gastos de viaje (COMP-VC).md` v1.0 (v1.0.1 con esta especificación). Esta especificación sale de esos modelos. El usuario la aprobó el 22/12/2026 («Aprobado»), con los puntos propios EV1 a EV3 (sección 13), los textos de 11.2 y la tabla de marcas de 11.3 (PR 142). La redactó el hilo 12 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro. Las decisiones VT1 a VT5 solo se aplican aquí.
+
+**Ajustes de integración posteriores a la aprobación** (para respetar lo que otras líneas ya registraron ese mismo día; no cambian ningún punto aprobado):
+- quien viaja y tendría que autorizarse o revisarse a sí mismo se suple con el **Administrador de la Empresa** y, si viaja el Administrador, con el representante legal o quien este designe (usuarios, 6). Se elimina la variable de puesto suplente que proponía la v0.1;
+- la tabla fiscal se llama VIATICOS_LIMITES_FISCALES y la edita Administración AEXIS con segunda aprobación (reglas de pantallas, 4.17);
+- el módulo 4 (v1.8), el módulo 9 (v1.6) y el RIT (v2.2) de Axia RH ya tienen lo que les toca de RH-23.
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -31,7 +36,7 @@
 
 ## 0. Convenciones
 
-- **Variables.** Las del corte (VIII) están pedidas en PL-21; las nuevas, en 12.3. Mientras no se registren, se programan con el nombre propuesto y el motor resuelve el alias. Las marcas `[SI …]` y las notas entre corchetes nunca se imprimen.
+- **Variables.** Las del corte (VIII) ya están en el diccionario (13.15); las nuevas de 12.3 se piden en PL-28. Mientras no se registren, se programan con el nombre propuesto y el motor resuelve el alias. Las marcas `[SI …]` y las notas entre corchetes nunca se imprimen.
 - **Días.** «Días hábiles» son los de la Empresa (notificaciones, 7.2). Una fecha límite en días hábiles empieza a contar el día hábil siguiente al hecho.
 - **Jefatura:** PERSONA_JEFATURA del puesto en la fecha de la solicitud. **Responsable:** quien ocupa COMPLIANCE_VT_RESPONSABLE. **RH:** perfil de Recursos Humanos. **Área contable:** perfil configurable con el módulo «Viáticos», en Ver y Descargar.
 - **Tipos de COMP-VC** (COMPLIANCE_VC_TIPO):
@@ -76,7 +81,7 @@
 | Autorización vigente del vehículo propio | COMP-VH y su especificación | COMPLIANCE_VH_PROPIO vacía cuenta como «No se permite» |
 | Saldos y tarjeta en la baja | Axia RH, módulo 4 (RH-23 c y d) | Aviso a RH con la lista (7) |
 | Generador por numeral, con clave y marca | Axia Plataforma (PL-22) | Solo opciones; no se ofrece «Pedir un cambio» |
-| Tabla fiscal con vigencia | Axia Plataforma (PL-21 d) | Sin avisos fiscales; la pantalla lo dice. No se bloquea ningún viaje |
+| VIATICOS_LIMITES_FISCALES | Axia Plataforma (diccionario, 5) | Sin avisos fiscales; la pantalla lo dice. No se bloquea ningún viaje |
 | Carátula e historial | Axia Plataforma (PL-19) | No se publica COMP-VT |
 
 ---
@@ -267,10 +272,11 @@ COMPLIANCE_VT_ACUSE_VIGENTE(persona) = Sí solo si firmó la versión Publicada 
 | Paso | Autoriza | Si es la misma persona que viaja, o el puesto está vacante |
 |---|---|---|
 | Primera autorización | PERSONA_JEFATURA | Quien ocupa COMPLIANCE_VT_AUTORIZA_PUESTO |
-| Segunda autorización (exceso de límite, extranjero) | Quien ocupa COMPLIANCE_VT_AUTORIZA_PUESTO | Quien ocupa COMPLIANCE_VT_AUTORIZA_SUPLENTE |
-| Revisión de la comprobación | Responsable | COMPLIANCE_VT_AUTORIZA_PUESTO y, si es quien viaja, el suplente |
+| Segunda autorización (exceso de límite, extranjero) | Quien ocupa COMPLIANCE_VT_AUTORIZA_PUESTO | Administrador de la Empresa |
+| Revisión de la comprobación y reembolso | Responsable | Administrador de la Empresa |
 
-- Nadie interviene en su propio COMP-VC. La excepción de las reglas generales, 4.13 («incluso quien elaboró el documento»), **no aplica** aquí.
+- Si viaja el Administrador, lo suple el representante legal o quien este designe (usuarios, 6). Lo mismo si la persona no tiene jefatura y ocupa ella misma COMPLIANCE_VT_AUTORIZA_PUESTO: autoriza el Administrador.
+- Nadie interviene en su propio COMP-VC. La excepción de las reglas de pantallas y documentos, 4.13 («incluso quien elaboró el documento»), **no aplica** aquí.
 - Si una misma persona puede dar las dos autorizaciones, se registra una sola con las dos calidades.
 
 ### 5.3 Límite por viaje
@@ -312,7 +318,7 @@ Por persona, el límite es el menor de:
 1. 20 % del total de viáticos que ella erogó en ese viaje, sin contar los pagos directos de la Empresa; y
 2. $15,000 menos lo ya aceptado sin comprobante en el ejercicio.
 
-Las dos cifras salen de la tabla fiscal (12.4). El excedente solo se aprueba con la segunda autorización y se marca para el contador. Si otro gasto del viaje se pagó en efectivo, aviso al contador: la regla fiscal pide que el resto se pague con tarjeta.
+Las dos cifras salen de VIATICOS_LIMITES_FISCALES (12.4). El excedente solo se aprueba con la segunda autorización y se marca para el contador. Si otro gasto del viaje se pagó en efectivo, aviso al contador: la regla fiscal pide que el resto se pague con tarjeta.
 
 ### 5.7 Moneda extranjera
 Con tarjeta, el importe en pesos del cargo. En efectivo, el tipo de cambio que el Banco de México publicó en el Diario Oficial para ese día o, si no hubo publicación, el último anterior. Lo captura la persona y lo confirma el responsable.
@@ -345,7 +351,7 @@ Lo ligado a un procedimiento o reclamación se retiene hasta que concluya (CONS_
 
 | # | Regla | Efecto |
 |---|---|---|
-| V1 | COMPLIANCE_VT_RESPONSABLE, _AUTORIZA_PUESTO y _AUTORIZA_SUPLENTE obligatorios y distintos entre sí | Bloqueo |
+| V1 | COMPLIANCE_VT_RESPONSABLE y COMPLIANCE_VT_AUTORIZA_PUESTO obligatorios y distintos entre sí | Bloqueo |
 | V2 | Rangos: _DIAS_AVISO 1 a 10; _DIAS_COMPROBACION 3 a 10; _DIAS_REVISION 1 a 5; _DIAS_REEMBOLSO 1 a 10; _PROPINA_MAX 0 a 15 | Bloqueo |
 | V3 | COMPLIANCE_VT_TARJETA y COMPLIANCE_VT_ANTICIPO contestadas; con tarjeta, teléfono de bloqueo | Bloqueo |
 | V4 | Límites de alimentos, hospedaje, transporte y lavandería mayores que 0; los del extranjero con COMPLIANCE_VT_EXTRANJERO = Sí; la tarifa con COMPLIANCE_VH_PROPIO = Con autorización; el importe alto si hay ciudades altas, y mayor que el general | Bloqueo |
@@ -433,12 +439,12 @@ Los viajes, destinos y saldos individuales no entran al tablero más que como co
 ## 9. Integraciones
 
 ### 9.1 Axia RH
-- **Registro de políticas:** versión, fecha y acuse de las personas del alcance (RH-23 a).
+- **Registro de políticas:** versión, fecha y acuse. Esta línea entrega a Axia RH, por persona y al día, quién debe firmar (COMPLIANCE_VT_ALCANCE) y quién tiene acuse vigente (COMPLIANCE_VT_ACUSE_VIGENTE). Sin esa lista, Axia RH no asigna la firma ni ofrece la conducta 21 (RIT v2.2; respuesta de Axia RH del 22/12/2026, punto 1).
 - **Módulo 9:** recibe por persona los días de viaje autorizados, con salida, regreso y lugar. El efecto está en 15.2. Entrega TE_ORDEN y los días en casa registrados.
-- **Trayecto como pasajero (VT3):** no se envía como jornada ni como hora extra. Si la persona registra tiempo trabajado durante el trayecto, el módulo 9 lo trata como a cualquier otro (RIT, art. 18): lo laborado se paga.
-- **Módulo 4 (baja):** saldo por comprobar, reembolso pendiente y tarjeta. No bloquean el finiquito (RH-23 c).
-- **Prenómina:** lo entregado, lo comprobado y lo no comprobado de cada persona, para el CFDI de nómina (RH-23 e). Las claves las confirma el contador.
-- **Descuentos:** solo con el acuerdo que RH captura en Axia RH (RH-23 b).
+- **Trayecto como pasajero (VT3):** no se envía como jornada ni como hora extra (módulo 9, 4.1, punto 4). Si la persona registra tiempo trabajado durante el trayecto, el módulo 9 lo trata como a cualquier otro (RIT, art. 18): lo laborado se paga.
+- **Módulo 4 (baja; 7.7, reglas 8 y 9):** saldo por comprobar, reembolso pendiente y tarjeta por devolver. No bloquean el finiquito. El reembolso pendiente se paga a más tardar con el finiquito, como renglón separado. Al registrarse la devolución de la tarjeta, Axia RH avisa y aquí pasa a Devuelta.
+- **Prenómina (módulo 9, 8.1):** al pasar un COMP-VC a Cerrado o Cerrado sin comprobar se entrega lo entregado, lo comprobado y lo no comprobado, como dato informativo para el CFDI de nómina. Las claves las confirma el contador.
+- **Descuentos:** solo con el acuerdo firmado que RH captura en Axia RH (DESCUENTO_ORIGEN = Gastos de viaje reconocidos), ligado al COMP-VC y vencido el plazo de comprobación.
 - **Expediente disciplinario:** «Abrir expediente» desde 3.5 lleva la fecha límite, la solicitud y los comprobantes. RH elige la conducta. No lleva la habitación ni la palabra «sospecha».
 - **INC-1:** un accidente durante el viaje se registra ahí; COMP-VC solo guarda la casilla «Emergencia».
 
@@ -470,13 +476,13 @@ Ninguna. No hay curso ni requisito de NOM; basta la ayuda en pantalla.
 | Quien da la segunda autorización | El viaje o gasto que autoriza | Lo demás |
 | RH | Todo lo de este bloque | — |
 | Área contable | Comprobantes, saldos y exportación | Impedimentos, habitación compartida y expedientes |
-| Administrador de la Empresa | Configuración, tablero, totales y vencidos | Habitación compartida |
+| Administrador de la Empresa | Configuración, tablero, totales y vencidos; y lo que autorice o revise en suplencia | Habitación compartida |
 | Consultoría AEXIS | Configuración, documentos y tablero | Comprobantes y destinos individuales, salvo soporte con bitácora |
 
 - **Sin ubicación en tiempo real** ni lectura de los metadatos de ubicación de las fotografías: se eliminan al cargarlas.
 - Junto al archivo: «Carga solo el comprobante. Tapa los datos de tu tarjeta personal y los de otras personas».
 - Cada consulta de RH, del área contable y de Consultoría a un COMP-VC queda en la bitácora.
-- **Aviso de privacidad integral.** El vigente (Axia RH, Kit 3.3, apartados 2 y 3) no menciona los itinerarios ni los gastos de viaje, y la cuenta bancaria solo aparece para pagar el salario. Se pide a Axia RH agregarlos (sección 14). El aviso ajustado se publica con registro de lectura antes del primer COMP-VC de la Empresa; mientras no exista, 3.1 lo muestra a Consultoría como pendiente.
+- **Aviso de privacidad integral.** El vigente (Axia RH, Kit 3.3, apartados 2 y 3) no menciona los itinerarios ni los gastos de viaje, y la cuenta bancaria solo aparece para pagar el salario. Se pide a Axia RH agregarlos (sección 14). El aviso ajustado se publica con registro de lectura antes del primer COMP-VC de la Empresa; mientras no exista, la pantalla 3.1 lo muestra a Consultoría como pendiente.
 
 ---
 
@@ -495,7 +501,7 @@ Ninguna. No hay curso ni requisito de NOM; basta la ayuda en pantalla.
 - **COMP-VC:** las columnas de tarjeta y de anticipo, el bloque de tarjeta y «Tarjeta devuelta» solo se imprimen con su forma de pago activa. En Traslados y Días en casa se omite la parte A y el título es «Comprobación de gastos».
 - **En papel:** COMP-VC se puede imprimir en blanco con folio. Quien lo captura después carga el documento firmado.
 
-### 11.2 Textos del sistema (por aprobar)
+### 11.2 Textos del sistema (aprobados el 22/12/2026)
 
 | Clave | Texto |
 |---|---|
@@ -623,7 +629,7 @@ Si la petición no cabe en estos valores, la respuesta 8 de la revisión es Sí:
 ### 12.1 Reutilizadas (sin cambios)
 PATRON_RAZON_SOCIAL, PATRON_RFC, REP_NOMBRE, REP_CARACTER, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_TRAB, LUGAR_FIRMA, FECHA_FIRMA, DOC_FOLIO, DOC_FOLIO_TIPO, DOC_MEMBRETE, TRAB_NOMBRE, PUESTO, AREA, PERSONA_JEFATURA, BAJA_FECHA, REPSE_EMPRESA, REPSE_APLICA, VEHICULOS_ASIGNADOS, HIBRIDO_APOYO_MODO, CANAL_DENUNCIAS, PAGO_CONSERVACION_ANIOS, ANIOS_CONSERVACION_DISCIPLINARIOS, TE_ORDEN, LINEA_ESTADO. De esta línea: las COMPLIANCE_POL_* de la carátula, las COMPLIANCE_CAMBIO_* de la regla común y COMPLIANCE_VH_PROPIO. COMPLIANCE_VH_PROPIO_VIGENTE la pide la especificación de vehículos.
 
-### 12.2 Del corte (VIII), ya pedidas en PL-21
+### 12.2 Del corte (VIII), ya en el diccionario (13.15, PL-21)
 COMPLIANCE_VT_ACTIVA, _RESPONSABLE, _AUTORIZA_PUESTO, _TARJETA, _ANTICIPO, _TARJETA_TELEFONO, _EXTRANJERO, _DIAS_AVISO, _DIAS_COMPROBACION, _DIAS_REVISION, _DIAS_REEMBOLSO, _PROPINA_MAX, _VERSION, _FECHA, _APARTADOS_CAMBIADOS; las del anexo (_ALIMENTOS_DIA, _HOSPEDAJE_NOCHE, _HOSPEDAJE_NOCHE_ALTA, _CIUDADES_ALTAS, _TRANSPORTE_DIA, _LAVANDERIA_SEMANA, _TARIFA_KM, _ALIMENTOS_DIA_EXT, _HOSPEDAJE_NOCHE_EXT, _LIMITES_FECHA), y los campos COMPLIANCE_VC_* que imprime COMP-VC.
 
 ### 12.3 Nuevas de esta especificación (se piden a Axia Plataforma)
@@ -631,7 +637,6 @@ COMPLIANCE_VT_ACTIVA, _RESPONSABLE, _AUTORIZA_PUESTO, _TARJETA, _ANTICIPO, _TARJ
 | Variable | Nivel | Tipo | Validación |
 |---|---|---|---|
 | COMPLIANCE_VT_PUESTOS | Configuración propia | Selección de puestos vigentes | Puede quedar vacía (V5) |
-| COMPLIANCE_VT_AUTORIZA_SUPLENTE | Configuración propia | Puesto | Obligatoria; V1 |
 | COMPLIANCE_VT_AJUSTES | Configuración propia, solo Consultoría | Tabla: clave del numeral y valor | Lista cerrada de 11.3; cambia solo con un cambio aceptado |
 | COMPLIANCE_VT_LIMITES_REVISION | Evento | Fecha y usuario | «Sin cambios» o edición nueva |
 | COMPLIANCE_VT_ACUSE | Evento, por persona y versión | Fecha y hora; versión | Una por persona y versión |
@@ -646,13 +651,13 @@ COMPLIANCE_VT_ACTIVA, _RESPONSABLE, _AUTORIZA_PUESTO, _TARJETA, _ANTICIPO, _TARJ
 | COMPLIANCE_VC_IMPEDIMENTO | Evento | Existió Sí/No y resolución (Otra fecha · Otra persona · Se confirma) | Sin causa ni texto libre |
 | COMPLIANCE_VC_URGENCIA, COMPLIANCE_VC_EMERGENCIA | Evento | Sí/No; la primera, con archivo del mensaje | 2.2 y 2.3 |
 | COMPLIANCE_VC_HABITACION_ACUERDO | Evento | Persona y aceptación | V16; 5.9 |
+| COMPLIANCE_VC_AUTORIZA_SELLO, COMPLIANCE_VC_AUTORIZA_2_SELLO, COMPLIANCE_VC_REVISA_SELLO | Calculadas, de COMPLIANCE_VC_PASO | Texto | «Aprobado en el sistema el {fecha y hora}», con el folio de la bitácora. En el formato impreso en blanco, línea para firma autógrafa |
 | COMPLIANCE_VC_KM | Evento | Número, mayor que 0 | Con vehículo propio |
 | COMPLIANCE_VC_SALDO | Calculada | Importe con signo | 5.5 |
 | COMPLIANCE_VC_VENCIDO_RESOLUCION | Evento, solo RH | Plazo nuevo · Acuerdo · Expediente · Cierre; motivo | 2.9 |
-| TABLA_VIATICOS_FISCAL (nombre a cargo de Axia Plataforma, PL-21 d) | Parámetro de plataforma, con vigencia | Tabla de 12.4 | Solo Consultoría la edita |
 
-### 12.4 Valores iniciales de la tabla fiscal
-Leídos el 22/12/2026 en los textos vigentes. Administración AEXIS los coteja al cargarlos y registra la fuente y la fecha. No se imprimen en ningún documento.
+### 12.4 Valores iniciales de VIATICOS_LIMITES_FISCALES
+La tabla ya está en el diccionario (5). Valores leídos el 22/12/2026 en los textos vigentes. Administración AEXIS los coteja al cargarlos, con segunda aprobación, y registra la fuente y la fecha. No se imprimen en ningún documento.
 
 | Concepto | Valor | Fuente |
 |---|---|---|
@@ -666,9 +671,9 @@ Leídos el 22/12/2026 en los textos vigentes. Administración AEXIS los coteja a
 
 ---
 
-## 13. Puntos propios de la especificación (por aprobar)
+## 13. Puntos propios de la especificación (aprobados el 22/12/2026, todos con la opción a)
 
-| # | Punto | Opciones | Recomendación |
+| # | Punto | Opciones | Opción aprobada y motivo |
 |---|---|---|---|
 | **EV1** | **Quién firma la política** (5.1) | (a) La Empresa marca los puestos que viajan y el sistema agrega a cualquier otra persona antes de su primer viaje; (b) todo el personal | **(a).** COMP-VT 12.2 la dirige a quien viaja o se traslada y a sus jefaturas. Pedirla a todos agrega firmas que no prueban nada |
 | **EV2** | **Cómo autorizan la jefatura y el responsable** (11.1) | (a) Aprueban con su usuario; el formato imprime nombre, puesto, fecha y hora; (b) firman por la Empresa | **(a).** En la plataforma solo firman por la Empresa el representante legal y RH designado. Exigirles firma detendría cada viaje. La persona que viaja sí firma |
@@ -676,21 +681,13 @@ Leídos el 22/12/2026 en los textos vigentes. Administración AEXIS los coteja a
 
 ---
 
-## 14. Encargos que derivan de esta especificación (los escribe el Cerebro al aprobarse)
+## 14. Encargos que derivan de esta especificación (22/12/2026)
 
-- **Axia Plataforma** (complementa PL-21):
-  - variables de 12.3 y tipo de folio COMP-VC;
-  - función calculada «Responsable de gastos de viaje», con los puestos que autorizan y su suplente (usuarios, 4), y módulo «Viáticos» para el perfil configurable;
-  - aprobación interna de COMP-VC sin la salvedad de quien elaboró (reglas generales, 4.13);
-  - lectura del XML del comprobante, eliminación de metadatos de ubicación e importación de estados de cuenta;
-  - bloqueo de números de tarjeta (V20) y filas de conservación de 5.9.
-- **Axia RH** (complementa RH-23):
-  - capa «viaje autorizado» en la jornada esperada (15.2);
-  - aviso de privacidad integral, solo con COMPLIANCE_VT_ACTIVA = Sí: agregar a los datos los viajes y traslados (fechas, destino, transporte y hospedaje), los gastos y sus comprobantes, los últimos cuatro dígitos de la tarjeta para viáticos y la cuenta en que se reembolsa; y a las finalidades, autorizar, pagar y comprobar los gastos de viaje. Aviso con registro de lectura a las personas ya contratadas;
-  - abrir un expediente desde un COMP-VC, y mostrar saldos en la baja.
-- **Axia REPSE:** los datos de 9.3 (aviso).
+- **Axia RH: RH-30** (complementa RH-23): (a) capa «viaje autorizado» en la jornada esperada; (b) aviso de privacidad integral; (c) lista de quienes firman y expediente desde un COMP-VC.
+- **Axia Plataforma: PL-28** (complementa PL-21): variables de 12.3, función y módulo, aprobación interna, lectura del XML, metadatos, tarjetas y conservación.
+- **Axia REPSE:** datos de 9.3 (aviso).
 - **Axia CYA y Axia NOMs:** ninguno.
-- **En esta línea:** COMP-VC v1.0.1, solo si se aprueba EV2: las tres líneas de quien autoriza y revisa imprimen la leyenda de aprobación en lugar de {{FIRMA_SELLO_EMPRESA}}. Ningún otro texto cambia.
+- **En esta línea:** COMP-VC v1.0.1 (EV2). Solo cambian las tres líneas de quien autoriza y revisa.
 
 ---
 
@@ -698,12 +695,13 @@ Leídos el 22/12/2026 en los textos vigentes. Administración AEXIS los coteja a
 
 | # | Choque | Propuesta |
 |---|---|---|
-| 15.1 | COMP-VC imprime {{FIRMA_SELLO_EMPRESA}} junto a la jefatura y al responsable; usuarios, 3, solo admite la firma del representante legal y de RH designado | EV2: aprobación interna con la leyenda «Autorizado en el sistema por {nombre}, {puesto}, el {fecha y hora}» |
+| 15.1 | COMP-VC v1.0 imprimía {{FIRMA_SELLO_EMPRESA}} junto a la jefatura y al responsable; usuarios, 3, solo admite la firma del representante legal y de RH designado | **Resuelto** (EV2): COMP-VC v1.0.1 imprime la leyenda de aprobación |
 | 15.2 | El módulo 9 no tiene una capa para viajes: un día de viaje sin registros sería falta por confirmar (PN-01), y la entrada en otro horario, retardo (PN-03) | Capa nueva «viaje autorizado»: se espera registro desde cualquier lugar, sin PN-16-R; PN-01 a PN-04 pasan a «Revisión de RH» y nunca cuentan solas para una conducta. **Regla transitoria:** el sistema lista a RH los días de viaje del periodo antes de validar |
 | 15.3 | RIT, art. 9, numeral 3: el personal REPSE registra cada llegada a una instalación y cada salida. COMP-VT 5.5 solo habla de la entrada y la salida del día en un viaje | No se contradicen: en los **traslados** de personal con REPSE_APLICA = Sí rige el RIT; 5.5 aplica a los viajes. La pantalla de registro lo recuerda |
-| 15.4 | Clientes con VEHICULOS_ASIGNADOS = No cuyo personal usa su vehículo | Lo resuelve la especificación de vehículos. Aquí, COMPLIANCE_VH_PROPIO vacía = «No se permite» |
+| 15.4 | Clientes con VEHICULOS_ASIGNADOS = No cuyo personal usa su vehículo | Lo resuelve la especificación de vehículos (PR 143): COMPLIANCE_VH_PROPIO se podrá elegir también en ese caso. Aquí, vacía = «No se permite» |
 | 15.5 | COMP-VT 7.3 acepta gastos sin comprobante «hasta el límite que fija la ley fiscal»; la persona pudo gastar más de buena fe | El excedente no se rechaza solo: pasa a segunda autorización y al contador (5.6). Es más favorable y no contradice el texto |
-| 15.6 | M-C.7 y M-H.4 del contrato no nombran esta política | Pedido en RH-23 g). No bloquea |
+| 15.6 | M-C.7 y M-H.4 del contrato no nombran esta política | Pedido en RH-23 g). Espera la aprobación del usuario en Axia RH. No bloquea |
+| 15.7 | El aviso de privacidad integral no menciona viajes ni gastos | Pedido en RH-30 b). Debe publicarse antes del primer COMP-VC de cada Empresa |
 
 ---
 
@@ -719,7 +717,7 @@ Calendario: el 1/01/2027 es viernes; el lunes 1/02/2027 es descanso obligatorio.
 | 4 | El mismo viaje; el regreso real es el viernes 29/01/2027 | Fecha límite nueva: lunes 8/02/2027, porque el 1/02 no cuenta |
 | 5 | El mismo viaje; el regreso real es el miércoles 20/01/2027 | Se conserva el 29/01/2027, la fecha que la persona firmó |
 | 6 | La jefatura viaja y quiere autorizarse | No puede; pasa a COMPLIANCE_VT_AUTORIZA_PUESTO |
-| 7 | Viaja quien ocupa COMPLIANCE_VT_AUTORIZA_PUESTO y excede un límite | Primera: su jefatura; segunda: el suplente |
+| 7 | Viaja quien ocupa COMPLIANCE_VT_AUTORIZA_PUESTO y excede un límite | Primera: su jefatura; segunda: el Administrador de la Empresa |
 | 8 | Hospedaje presupuestado en $1,800, ciudad general | Segunda autorización |
 | 9 | Persona sin firma de la política | Sin anticipo ni tarjeta; el viaje sigue con pago directo |
 | 10 | Vuelo de regreso a las 22:00 después de la jornada, como pasajera | No pide orden; no se envía jornada; TXT-VT-PASAJERO a la jefatura |
@@ -759,11 +757,11 @@ Calendario: el 1/01/2027 es viernes; el lunes 1/02/2027 es descanso obligatorio.
 
 | Variable | Nivel | Tipo | Validación | Qué texto activa |
 |---|---|---|---|---|
-| COMPLIANCE_VT_PUESTOS, _AUTORIZA_SUPLENTE | Configuración propia | Puestos | V1 y V5 | Ninguno impreso; 5.1 y 5.2 |
+| COMPLIANCE_VT_PUESTOS | Configuración propia | Puestos | V5 | Ninguno impreso; 5.1 |
 | COMPLIANCE_VT_AJUSTES | Configuración propia | Tabla cerrada | 11.3 | Los numerales modificados y sus reglas |
 | COMPLIANCE_VT_ALCANCE, _ACUSE, _ACUSE_VIGENTE | Calculada / evento | Sí/No / fecha y versión | 5.1 | Ninguno; tablero y conducta 21 |
 | COMPLIANCE_VT_LIMITES_REVISION | Evento | Fecha | 2.1 | Ninguno; CMP-VT-03 |
 | COMPLIANCE_VT_TARJETA_LISTA, _TARJETA_ESTADO, COMPLIANCE_VT_CARGO | Registro / evento | Tablas y lista | V20 y V27 | Bloque de tarjeta de COMP-VC |
 | COMPLIANCE_VC_TIPO | Evento | Lista | 0 | Parte A y título de COMP-VC |
 | COMPLIANCE_VC_ESTADO, _GASTO_ESTADO, _PASO, _SALDO, _CONDUCE, _IMPEDIMENTO, _URGENCIA, _EMERGENCIA, _HABITACION_ACUERDO, _KM, _VENCIDO_RESOLUCION | Evento / calculada | 12.3 | Sección 6 | Leyendas de aprobación y saldos de COMP-VC |
-| TABLA_VIATICOS_FISCAL | Plataforma, con vigencia | Tabla | 12.4 | Ninguno; avisos de 5.8 |
+| COMPLIANCE_VC_AUTORIZA_SELLO, _AUTORIZA_2_SELLO, _REVISA_SELLO | Calculadas | Texto | 12.3 | Leyenda de aprobación de COMP-VC v1.0.1 |
