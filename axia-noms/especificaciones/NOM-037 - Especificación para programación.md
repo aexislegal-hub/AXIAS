@@ -68,6 +68,7 @@ En el repositorio, los modelos y los dos documentos de diseño están en `anexos
   - Ninguna periodicidad ni plazo va en el código. Viven en la tabla de plazos con vigencia (6.1).
   - Las cifras de ley de la lactancia van en la tabla de cifras de la base común (LFT_LACTANCIA_*).
 - **PDF:** rige la regla general de Axia Plataforma. Arial 12, carta.
+- **Texto justificado (23/12/2026, decisión del usuario).** El cuerpo de todos los documentos se imprime justificado: párrafos, numerales, incisos, viñetas y notas, con el último renglón de cada párrafo a la izquierda. Los títulos y subtítulos conservan su formato. Tampoco se justifican las celdas de las tablas, los datos de identificación, los bloques de firma ni los diagramas. La vista previa se ve igual.
 - **Membrete:** DOC_MEMBRETE = Empresa; en NOM037-PT, Ninguno, porque lleva la carátula común (23/12/2026). Ningún documento lleva la marca AEXIS ni Axia (C15).
 - **Unidad de cumplimiento:** el centro de adscripción de la persona (CT_DOMICILIO). Unidad de evidencia: la persona y cada lugar convenido.
 - **Instalaciones de clientes REPSE** (decisión del usuario del 09/12/2026, N3.1): la NOM-037 **no aplica** en un lugar con LUGAR_TIPO = «Instalación de cliente». Una instalación de cliente no es domicilio de teletrabajo: no activa la NOM, no se pregunta en su cuestionario de aplicabilidad y no puede registrarse como NOM037_LUGAR. Los días que la persona presta servicio en una instalación de cliente son presenciales para el cálculo de NOM037_TELETRABAJO_DE_HECHO.

@@ -60,6 +60,7 @@ Estados: **provisional** (decisión tomada en una conversación, sujeta a revisi
 - (01/12/2026, base común) **Reglas de todo el sistema** (registro de Axia RH; hoy a cargo de Axia Plataforma): formato de moneda $1,000.00; ninguna pantalla pide un dato que el sistema ya tiene o puede calcular (se muestra precargado y, si procede, editable). Aplican a Axia NOMs.
 - (01/12/2026, base común) **Sin AUTORIDAD_INSPECCION.** La variable se eliminó en Axia RH; los documentos que se dirijan a la autoridad usan texto fijo («la Inspección del Trabajo competente») y, si hace falta el ámbito, COMPETENCIA.
 - (22/11/2026, base común) **PDF.** Rige la regla vigente de la base común: el PDF se genera con la impresión del navegador, sin encabezado ni pie. Sustituye la regla anterior de generarlo en el servidor; el usuario actualiza las instrucciones del proyecto (30/11/2026).
+- (23/12/2026, usuario) **Texto justificado.** El cuerpo de los documentos de la línea va justificado (párrafos, numerales, incisos, viñetas y notas; el último renglón, a la izquierda). Los títulos y subtítulos conservan su formato. Aprobado por el usuario el mismo día, con muestra: tampoco se justifican las celdas de las tablas (en columnas angostas se abren huecos entre palabras), los datos de identificación, los bloques de firma ni los diagramas. Es formato: no cambia ningún texto ni la versión de las especificaciones, y no obliga a emitir de nuevo un documento ya firmado. Está en el apartado 0 de las seis especificaciones; se pidió a Axia Plataforma como regla de su apartado 1.2.
 
 ---
 
@@ -501,3 +502,4 @@ Detalle de tipo, validación y uso: en el corte de cada módulo. Nombres compart
 - [x] (23/12/2026) Encargos de Axia Compliance (22 y 23/12) y de Axia RH (22/12): atendidos en la NOM-035 v1.4 y la NOM-030 v1.3, con notas en la NOM-017, la NOM-019 y la NOM-037.
 - [ ] (23/12/2026) Encargos nuestros: Axia Compliance, exponer CMP-TF, CMP-PF y CMP-PA y leer las pausas del diagnóstico; Axia Plataforma, registrar PAU_* y NOM030_PAUSAS_*. No bloquean.
 - [ ] (23/12/2026) Encargos nuestros por los anexos: Axia Compliance, usar en COMP-PO-035 la lista de NOM035-PO y publicar NOM037-PT con sus anexos; Axia Plataforma, los tres diagramas en la pieza común del generador. No bloquean.
+- [ ] (23/12/2026) Encargo nuestro a Axia Plataforma: texto justificado en el generador de documentos. No bloquea.

@@ -1,5 +1,7 @@
 # Corte - Módulo NOM-017 (23/12/2026, actualización 22)
 
+**Nota (23/12/2026, Cerebro):** Decisión del usuario: el cuerpo de los documentos se imprime justificado; los títulos y subtítulos conservan su formato. Quedó en el apartado 0 de la especificación, sin versión nueva y sin cambiar ningún texto. Dependencia: Axia Plataforma, que lo aplica en el generador de documentos.
+
 **Actualización 22 (23/12/2026, Cerebro):** Anexos de diagrama y documentos de referencia, aprobados por el usuario (23/12/2026). NOM017-PU lleva diagrama y referencias después de la firma de la parte A; las fichas, no. La descontaminación aparece en el diagrama solo con NOM017_PU_QUIMICO_BIOLOGICO. Fuentes: títulos y fechas de publicación cotejados en el DOF el 23/12/2026. Regla común: `axia-compliance/modelos/Carátula de las políticas.md`, sección 4 (decisión DR-1 del usuario, 23/12/2026). Sin variables nuevas ni contradicciones; la especificación solo lleva una nota. Lo demás, igual.
 
 **Actualización 21 (23/12/2026, Cerebro):** Nota en la especificación, que sigue en v1.4, por la consulta de Axia Compliance del 22/12/2026 sobre el código de vestimenta. El análisis no fija reglas generales de cabello, vello facial, joyería ni ajuste de respiradores, y la NOM-017-STPS-2024 no las trae (DOF 28/03/2025, revisado el 23/12/2026): las restricciones salen de la ficha de cada equipo y de la hoja de riesgos de la persona. Sin variables nuevas. Lo demás, igual que en la actualización 20.

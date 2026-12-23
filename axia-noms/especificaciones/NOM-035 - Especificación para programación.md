@@ -117,6 +117,7 @@ Fuentes adicionales de la v1.3 (cotejo del 18/12/2026, solo lectura del reposito
 - **Variables.** Nombres canónicos del diccionario único (v1.4). Los textos usan `{{VARIABLE}}` y `[SI …] … [FIN SI]`; las marcas nunca se imprimen.
 - **Cifras.** Ningún plazo, periodicidad ni umbral se escribe en el código ni en los textos. Viven en la configuración NOMs o en tablas de plataforma con vigencia (sección 7). Los textos imprimen fechas ya calculadas.
 - **PDF.** Rige la regla general de PROGRAMACION.md: impresión del navegador, sin encabezado ni pie del navegador, con vista previa y «Descargar todos».
+- **Texto justificado (23/12/2026, decisión del usuario).** El cuerpo de todos los documentos se imprime justificado: párrafos, numerales, incisos, viñetas y notas, con el último renglón de cada párrafo a la izquierda. Los títulos y subtítulos conservan su formato. Tampoco se justifican las celdas de las tablas, los datos de identificación, los bloques de firma ni los diagramas. La vista previa se ve igual.
 - **Marca (C15).**
   - Llevan la hoja membretada de AEXIS (AEXIS_MEMBRETE), como imagen de fondo en cada página: ficha individual, reporte del centro e informe 7.7.
   - Van sin marca y a nombre de la Empresa: política de prevención, programa, versión para el personal, constancias, textos T1 a T12 y expediente de inspección.

@@ -27,6 +27,7 @@ La consulta se hizo sobre el contenido de los textos publicados, no como cotejo 
 - **Trato:** de «usted». La versión pública habla de «su centro» y «su empresa»: el prospecto todavía no es «la Empresa» de un contrato.
 - **Marca (R14; C15):** la versión pública, el correo y el informe llevan la marca AEXIS (DOC_MEMBRETE = AEXIS). La marca Axia no aparece en ningún texto, dirección ni nombre de archivo.
 - **Arial** en pantallas e informe.
+- **Texto justificado (23/12/2026, decisión del usuario).** El cuerpo del informe (AUTODIAG-IN) y de los avisos de privacidad va justificado: párrafos, numerales, incisos, viñetas y notas, con el último renglón de cada párrafo a la izquierda. Los títulos y subtítulos conservan su formato. Tampoco se justifican las celdas de las tablas, los datos de identificación, los bloques de firma ni los diagramas. Las pantallas del cuestionario no cambian.
 - **Cifras.** Los umbrales salen de UMBRALES_NOM; la UMA y las multas, de sus tablas con vigencia. Las periodicidades que dicen los textos del banco («trimestrales», «cada dos años») viven en la fila del banco: si una norma cambia, se carga una fila nueva con vigencia, no se toca el código.
 - **Unidad:** un centro de trabajo de la empresa por cuestionario (R08).
 - **PDF del informe [E-13].** Se genera **en el servidor**, porque nadie está frente a la pantalla cuando se envía. Es una excepción a la regla general de impresión del navegador (reglas de pantallas y documentos, 1.1): misma plantilla, mismo resultado, sin encabezado ni pie del navegador.
