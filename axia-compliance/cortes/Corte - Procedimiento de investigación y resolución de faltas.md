@@ -598,4 +598,4 @@ Los nombres son propuestas, pedidas a Axia Plataforma (PL-25).
 - Efecto de una incapacidad en el plazo de un mes: no localicé criterio.
 - Contrato de servicios de AEXIS: hoy el texto de COMP-CD solo prevé «verificar los hechos indispensables» en la ruta ordinaria; COMP-IN dice «investigar», agrega un seguimiento, y el apoyo a RH es nuevo. Debe prever lo que señala II.5 y el tratamiento de datos personales de los avisos.
 - Aviso de privacidad para personas trabajadoras: ya prevé investigar incidencias (finalidad j). Confirmar con Axia RH que cubre a testigos.
-- Especificación para programación.
+- Especificación para programación: aprobada el 22/12/2026 y en `especificaciones/` (PR 146); en el detalle del sistema manda sobre la sección VIII.
