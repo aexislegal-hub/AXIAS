@@ -1,6 +1,6 @@
 # Especificaciones para programación — Axia REPSE
 
-Versión 1.7 de la base común y 1.8 de F2 (23/12/2026, C-19: cuerpo justificado); 1.7 de F4 (23/12/2026, C-18); 1.4 de F5 y F6; 1.3 de F1; 1.3 de F7 (22/12/2026, C-17); 1.2 de F3 (21/12/2026) · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final** (instrucciones del proyecto, sección 12). Las redacta el hilo a partir de las decisiones integradas por el Cerebro (registro, mapa y cortes de `axia-repse/`); el Cerebro las integra y, desde entonces, las mantiene.
+Versión 1.7 de la base común y 1.8 de F2 (23/12/2026, C-19: cuerpo justificado, tablas a la izquierda); 1.7 de F4 (23/12/2026, C-18); 1.4 de F5 y F6; 1.3 de F1; 1.3 de F7 (22/12/2026, C-17); 1.2 de F3 (21/12/2026) · Hilo «Redactar especificaciones para programación» de Axia REPSE. **Aprobaciones del usuario provisionales hasta su revisión final** (instrucciones del proyecto, sección 12). Las redacta el hilo a partir de las decisiones integradas por el Cerebro (registro, mapa y cortes de `axia-repse/`); el Cerebro las integra y, desde entonces, las mantiene.
 
 **Nota de Cerebro (21/12/2026, C-4).** El modelo de contrato de la prestadora (CS-1) es ahora el contrato base del usuario, aprobado por él. F2 lo transcribe completo; F3 lo refleja en CC-1, y la base común, F1, F4, F5 y F6 ajustan sus remisiones a cláusulas y anexos. Las decisiones de cada función no cambian.
 
