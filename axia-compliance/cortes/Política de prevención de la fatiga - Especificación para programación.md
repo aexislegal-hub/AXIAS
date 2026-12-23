@@ -42,7 +42,7 @@
 - **Fin de una jornada.** Para prever: hora de salida esperada del día más las horas de `TE_ORDEN`. Para revisar lo ocurrido: la marca de salida con la que el módulo 9 termina el cómputo.
 - **Inicio de la siguiente.** La hora de entrada esperada de la siguiente jornada (módulo 9, 3.1). Con banda de horario flexible, el inicio de la banda. Para revisar lo ocurrido: la hora en que el módulo 9 inicia el cómputo.
 - **Descanso.** Minutos entre el fin y el inicio, con fecha y hora, para que los turnos nocturnos se calculen bien.
-- **Persona con tarea de riesgo.** La que cumple al menos una: (a) su puesto está en COMPLIANCE_PF_PUESTOS; (b) su puesto tiene PUESTO_CRITICO_SEGURIDAD = Sí; (c) tiene un vehículo asignado con COMP-VR vigente.
+- **Persona con tarea de riesgo.** La que cumple al menos una: (a) su puesto está en COMPLIANCE_PF_PUESTOS; (b) su puesto tiene PUESTO_CRITICO_SEGURIDAD = Sí; (c) conduce vehículos por trabajo según la política de vehículos: COMPLIANCE_VH_ROL incluye «Conduce» y está vigente. Cubre los vehículos asignados, los que se entregan cada vez y el propio autorizado.
 - **Persona que conduce.** La de (a) con tarea «Conducir», o la de (c).
 - **Jefatura.** PERSONA_JEFATURA de la persona en la fecha del hecho. **RH:** usuario con perfil de Recursos Humanos de la Empresa.
 - **Arial.** Nada de lo que recibe la Empresa lleva marca AEXIS ni Axia.
@@ -77,7 +77,7 @@ COMP-PF se genera para toda Empresa; no tiene interruptor propio. El RIT la anun
 | Capa «entrada recorrida por descanso» | Módulo 9 (RH-20 b) | RH registra la entrada recorrida y corrige el retardo a mano (módulo 9, 7.3), con el registro como soporte |
 | Aviso al capturar `TE_ORDEN` y `ROL_PERIODO` | Módulo 9 (RH-20 c) | Sin aviso previo; el descanso incompleto se detecta al importar las marcas (5.3) |
 | Paso previo en el expediente de la conducta 25 | Axia RH (RH-20 d) | Tarea manual a RH con TXT-PF-SUENO |
-| COMP-VR vigente | Especificación de vehículos | Solo cuentan (a) y (b) de la definición de tarea de riesgo |
+| COMPLIANCE_VH_ROL | Especificación de vehículos (PR 143) | Solo cuentan (a) y (b) de la definición de tarea de riesgo |
 | CSH_MEDIDA y CSH-9 (propuestas de la comisión y respuesta) | Axia NOMs, NOM-019 | Sin Axia NOMs, la Empresa responde por escrito fuera de la plataforma |
 | Tabla de marcas y botón «Pedir un cambio» | Axia Plataforma (PL-22) | Solo opciones |
 | Constancias | Axia CYA (CYA-8) | Fecha capturada, con evidencia cargada |
@@ -357,7 +357,11 @@ Los correos dicen solo que hay algo por ver en la Plataforma: nunca mencionan fa
 - **NOM-035:** política vigente y conteos por centro, sin datos por persona.
 
 ### 9.4 Axia Compliance
-- **COMP-VH:** COMP-VR vigente define a quien conduce (0); COMPLIANCE_PF_AUTOTRANSPORTE la leen las dos políticas y se contesta una sola vez.
+- **COMP-VH:**
+  - lee de ella COMPLIANCE_VH_ROL para saber quién conduce (0); quién conducía en un momento dado lo resuelve la especificación de vehículos, 5.3;
+  - le entrega COMPLIANCE_PF_RETIRO_VIGENTE (Sí/No), sin motivo ni detalle: con Sí no se entrega un vehículo a la persona. Quien entrega no ve que hubo un aviso de fatiga;
+  - COMPLIANCE_PF_AUTOTRANSPORTE la leen las dos políticas y se contesta una sola vez;
+  - la bitácora de la NOM-087 vive allá: la plataforma la recibe y la conserva, no la genera.
 - **COMP-EM:** un aviso de fatiga no abre COMP-ES. Si dos personas observan otros signos, se captura COMP-ES aparte, sin citar el aviso.
 - **COMP-RJ:** la ventana de registro se mide contra la hora recorrida.
 
@@ -511,6 +515,7 @@ PATRON_RAZON_SOCIAL, REP_NOMBRE, REP_CARACTER, FIRMA_SELLO_EMPRESA, LUGAR_FIRMA,
 | COMPLIANCE_PF_ACUSE | Evento, por persona y versión | Fecha y hora; versión | Una por persona y versión |
 | COMPLIANCE_PF_ACUSE_VIGENTE | Calculada, por persona y apartado | Sí/No | 5.5 |
 | COMPLIANCE_PF_ENTRADA_RECORRIDA | Evento, por persona y jornada | Salida considerada, entrada nueva, quién y cuándo la comunicó, salida confirmada por RH, estado | 2.3; una por jornada |
+| COMPLIANCE_PF_RETIRO_VIGENTE | Calculada, por persona | Sí/No | Sí desde un aviso de fatiga de esa persona hasta su hora de regreso; sin regreso, hasta el inicio de su siguiente jornada, aunque el aviso siga «En atención». La lee COMP-VH |
 | COMPLIANCE_PF_AVISO_FALTANTE | Evento | Fecha y hora aproximada, resultado, quién y cuándo | 2.6; hasta 30 días naturales (EF2) |
 | COMPLIANCE_PF_REVISION | Evento | Tipo (Tercer aviso · Dormir en la jornada · Accidente · Mensual), datos reunidos, respuestas cerradas, correcciones con responsable y fecha, estado | 2.7 a 2.10 |
 | COMPLIANCE_PF_DIAGNOSTICO | Configuración propia | Sí · No · En proceso; fecha y archivo, obligatorios con Sí | CMP-PF-05; se precarga de la NOM-030 |
@@ -590,7 +595,8 @@ Calendario: el 11/01/2027 es lunes. COMPLIANCE_PF_HORAS_DESCANSO 11; HORAS_CONTI
 | 30 | «Pedir un cambio» en PF-5.5 | Muestra el motivo; solo ofrece agregar |
 | 31 | Modo Solo archivo | Avisos y excepciones funcionan; sin aviso automático; CMP-PF-07 en gris |
 | 32 | Jefatura intenta registrar una excepción para sí misma | Bloqueo V11 |
-| 33 | COMP-PF publicada | Carátula en la página 1, texto desde la 2; Arial; sin marca AEXIS ni Axia; sin marcas de condición ni claves PF- |
+| 33 | Aviso el 11/01 a las 15:00 marcado «No regresó ese día»; esa tarde se le quiere entregar un vehículo, y otra vez el 12/01 al iniciar su turno | COMPLIANCE_PF_RETIRO_VIGENTE = Sí el 11/01: no se entrega y no se muestra el motivo. El 12/01 = No |
+| 34 | COMP-PF publicada | Carátula en la página 1, texto desde la 2; Arial; sin marca AEXIS ni Axia; sin marcas de condición ni claves PF- |
 
 ---
 
@@ -600,6 +606,7 @@ Calendario: el 11/01/2027 es lunes. COMPLIANCE_PF_HORAS_DESCANSO 11; HORAS_CONTI
 |---|---|---|---|---|
 | COMPLIANCE_PF_ACUSE, _ACUSE_VIGENTE | Evento / calculada (persona, apartado) | Fecha y versión / Sí-No | 5.5 | Ninguno impreso; conducta 21 y CMP-PF-02 |
 | COMPLIANCE_PF_ENTRADA_RECORRIDA | Evento (persona y jornada) | Horas, usuario y estado | 2.3 | TXT-PF-ENTRADA, TXT-PF-ENTRADA-DIA; capa del módulo 9 |
+| COMPLIANCE_PF_RETIRO_VIGENTE | Calculada (persona) | Sí/No | 13.3 | Ninguno; entrega de vehículos |
 | COMPLIANCE_PF_AVISO_FALTANTE | Evento (persona) | Fecha, hora y resultado | 2.6 | TXT-PF-FALTANTE, TXT-PF-FALTANTE-NO |
 | COMPLIANCE_PF_REVISION | Evento | Tipo, respuestas cerradas y estado | 2.7 a 2.10 | TXT-PF-TERCERO, TXT-PF-SUENO, TXT-PF-SUENO-RIESGO; CMP-PF-08 |
 | COMPLIANCE_PF_DIAGNOSTICO | Configuración propia | Sí · No · En proceso | Archivo con Sí | CMP-PF-05 |
