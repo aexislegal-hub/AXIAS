@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.40 · 23/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.41 · 23/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.41 (23/12/2026):** aviso de privacidad del canal v1.2, aprobado por el usuario, y especificación del canal v1.6 (2).
 
 **Cambios de la v1.40 (22/12/2026):** encargos de Axia RH atendidos (5); C14, C15 y C18 resueltas (6); COMP-IN y COMP-AE v1.1 y aviso para personas entrevistadas externas, aprobados por el usuario el 23/12/2026 (2).
 

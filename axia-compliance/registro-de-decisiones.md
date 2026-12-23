@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Registro de decisiones
 
-Versión 1.41 · 23/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.42 · 23/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.42 (23/12/2026, hecho por el hilo «Atiende tus encargos» con autorización del Cerebro):** aviso de privacidad del canal de denuncias v1.2, apartado 8 (qué acompaña una solicitud de derechos, representante y reserva de la identificación), pedido por el usuario («Si, por favor») y **aprobado** en tarjeta el mismo día (PR 153). Especificación del canal v1.6 y encargo PL-35.
 
 **Cambios de la v1.41 (22/12/2026, hecho por el hilo «Atiende tus encargos» con autorización del Cerebro):** atendidos los tres encargos de Axia RH del 22/12/2026. (1) El usuario aprobó el aviso de privacidad para la localización de vehículos («aprobar»): COMPLIANCE_VH_GPS ya puede ser Sí, con activación por persona (VH2; C15 resuelta). (2) C14 y C18 resueltas. (3) COMP-IN v1.1 y COMP-AE v1.1, con un aviso de privacidad para personas entrevistadas que no trabajan en la Empresa: **aprobados por el usuario el 23/12/2026** (tarjeta «Sí, aprobar textos y fusionar», PR 152). Quien declara sin trabajar en la Empresa acepta o no que su declaración se dé a conocer a la persona señalada; si no acepta, no se usa como prueba. (4) Especificaciones de investigación, vehículos, vestimenta, fatiga y viáticos v1.1. (5) Encargos PL-34 y RH-35.
 
@@ -513,5 +515,5 @@ No son decisiones nuevas de esta línea: aplican lo que las otras líneas ya ten
 - [x] Procedimiento de investigación: especificación para programación de COMP-IN y sus formatos aprobada el 22/12/2026 (PR 146).
 - [ ] Procedimiento de investigación: cotejo literal en el Semanario Judicial de las tesis del corte (XI) y efecto de una incapacidad en el plazo de un mes.
 - [x] Procedimiento de investigación: revisión del usuario, aprobada el 23/12/2026, de COMP-IN v1.1 (5.1 y 5.3), COMP-AE v1.1 (aviso y puntos 6 y 7) y `modelos/Aviso de privacidad para entrevistas a personas externas.md`. Cotejo literal de la LFPDPPP hecho el 22/12/2026 (Cámara de Diputados; última reforma, DOF 14/11/2025).
-- [ ] Aviso de privacidad integral del canal de denuncias, apartado 8: no dice qué debe acompañar una solicitud de derechos ni que puede presentarla un representante (LFPDPPP, arts. 15, fr. V, y 28). Detectado en el cotejo del 22/12/2026; texto aprobado, no se cambia sin el usuario.
+- [x] Aviso de privacidad integral del canal de denuncias v1.2, apartado 8: aprobado por el usuario el 23/12/2026 (PR 153).
 - [ ] Contrato de servicios de AEXIS con el cliente: regular el canal de denuncias operado por AEXIS (pendiente de Axia Plataforma, corte de usuarios, sección 4, punto 12, inciso h).

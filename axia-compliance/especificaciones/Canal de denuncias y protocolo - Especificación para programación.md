@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — CANAL DE DENUNCIAS Y PROTOCOLO
 
-**Especificación para programación v1.5** · 22/12/2026 (v1.4 y v1.3, 22/12/2026; v1.2, 21/12/2026; v1.1, 15/12/2026) · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
+**Especificación para programación v1.6** · 23/12/2026 (v1.5, v1.4 y v1.3, 22/12/2026; v1.2, 21/12/2026; v1.1, 15/12/2026) · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 8, 15/12/2026). Esta especificación sale de ese modelo. El usuario aprobó la v1.1 y su publicación en main el 15/12/2026. La redactó el hilo 1 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.6 (23/12/2026, Nota de Cerebro; aviso de privacidad del canal v1.2).** Van marcados «(v1.6)»: solicitudes de derechos sobre datos personales (10), sus plazos (7), V20 y casos 32 y 33. El usuario aprobó el aviso v1.2 el 23/12/2026.
 
 **Cambios de la v1.5 (22/12/2026, Nota de Cerebro; especificación de COMP-IN aprobada por el usuario).** El detalle de lo marcado «(v1.4)» está en `Procedimiento de investigación y resolución de faltas - Especificación para programación.md`: bandeja «Reportes internos» (3.3), apoyo (2.4), «Posible coincidencia» y vínculo con un folio (2.5), límite del informe (5.2) y reportes que esa pantalla desvía al canal como borrador (2.2 y 9.2). COMPLIANCE_IN_VINCULO se guarda en el folio y nunca se muestra a la Empresa. Los folios, sus estados y el protocolo no cambian.
 
@@ -404,6 +406,7 @@ Personas mínimas recomendadas en el padrón = tamaño del subcomité + 4 por ca
 | V17 | Información de cierre a quien denunció que contenga la medida impuesta a otra persona | El texto se genera con plantilla cerrada (sección 11.2); no hay campo libre para la medida |
 | V18 | COMPLIANCE_INVESTIGADOR_DESIGNADO sin CP-3 Vigente o Por vencer (9.3, Nota de Cerebro del 19/12/2026) | Bloqueo: sigue investigando la Unidad de Atención. En la variante para clientes que solo tienen Axia NOMs, aviso que no bloquea (decisión Y1 del usuario, 19/12/2026) |
 | V19 (v1.2; antes, V18 repetida) | Folio anónimo: ningún campo de identificación de quien denunció en documentos ni en el tablero | Bloqueo |
+| V20 (v1.6) | Solicitud de derechos de quien denunció sin identificarse: copiar su nombre o su identificación al expediente del folio | Bloqueo |
 
 ---
 
@@ -426,6 +429,7 @@ Todos los avisos siguen notificaciones v1.3: sin contenido del folio, solo «Tie
 | Ampliación del padrón | Persona de enlace | Al pedirla y un día hábil antes de su fecha límite |
 | Revisión anual del protocolo | Consultoría AEXIS y Administrador de la Empresa | 30 días naturales antes y al vencer |
 | Carta compromiso pendiente (versión nueva) | Persona consejera o del padrón | Al publicarse la versión y cada 7 días naturales hasta firmar |
+| Solicitud de derechos por vencer (v1.6) | Unidad de Atención | 5 y 2 días hábiles antes de cada plazo, y el día (10) |
 
 ---
 
@@ -526,6 +530,12 @@ Rige 7.2 sin excepción. Además:
 | Persona Trabajadora y público | No | No | No | COMP-CD, COMP-PR sin listas internas y aviso del canal |
 
 - **Listas internas.** La versión publicada de COMP-PR imprime los nombres y medios de contacto de las personas consejeras (6 bis.1), porque las personas trabajadoras necesitan saber a quién acudir. No imprime el padrón: el padrón no se publica.
+- **Solicitudes de derechos sobre datos personales (v1.6; aviso, 8).**
+  - La página del canal ofrece «Solicitud sobre mis datos personales», aparte de «Denunciar». Pide nombre, medio para responder, folio (opcional), qué datos, qué pide, identificación y, si actúa un representante, el documento que lo acredita.
+  - Solo la ve la Unidad de Atención. Se guarda aparte: el folio registra únicamente que hubo una solicitud, su fecha y su resultado, sin nombre ni identificación (V20).
+  - Plazos (LFPDPPP, art. 31): 20 días hábiles para responder y 15 más para cumplir, ampliables una sola vez cada uno, con motivo. Si falta la identificación o algún dato, se pide por el mismo medio.
+  - La respuesta no revela quién denunció ni datos de otras personas (art. 33, fr. III). Si la presenta una persona señalada con un folio abierto, la revisan dos personas de la Unidad de Atención antes de enviarla.
+  - Si se refiere a la entrevista de una persona externa en un caso interno, rige la especificación del procedimiento de investigación, 10.
 - **Lo que no sale:** ninguna exportación del expediente, salvo la entrega para la defensa (7.2 (8)).
 
 ---
@@ -664,6 +674,8 @@ COMPLIANCE_PLANTILLA_TOTAL: se retira. Los modelos ya usan PLANTILLA_NUM (diccio
 | 29 (v1.2) | Folio de entorno en un centro con programa de la NOM-035; la Unidad de Atención propone una acción | La persona de enlace la recibe sin folio, fecha ni hechos; al cargarla queda «Por validar»; el folio se cierra con la respuesta a quien se quejó |
 | 30 (v1.2) | Área de 3 personas, por debajo del mínimo de la NOM-035 | El alcance por área no se ofrece: todo el centro |
 | 31 (v1.2) | La jefatura conoció los hechos 4 días antes de que se registraran en el canal | El límite del expediente (Axia RH) es anterior a LN; aviso a la persona de enlace al entregar el paquete |
+| 32 (v1.6) | Quien denunció sin identificarse pide la rectificación de un dato y acompaña su identificación | La atiende la Unidad de Atención; el folio sigue sin nombre (V20) y el tablero del enlace no muestra nada |
+| 33 (v1.6) | Un representante pide acceso sin acreditar la representación | Se le pide el documento por el mismo medio; no se entrega ningún dato |
 
 ---
 
