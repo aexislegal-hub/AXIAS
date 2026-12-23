@@ -1,16 +1,20 @@
 # Política de puertas abiertas (COMP-PA)
 
-Hilo 13 de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.0 · Estado: **aprobada por el usuario en revisión final el 22/12/2026**.
+Hilo 13 de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 · Estado: **aprobada por el usuario el 22/12/2026** (v1.0, en revisión final; ajustes de la v1.1, con la especificación para programación).
 
-**Origen:** corte 2, versión final, del hilo 13, sección VII.1 (`axia-compliance/cortes/Corte - Política de puertas abiertas.md`, PR 135). El análisis, los escenarios, el impacto en el sistema y las decisiones PA1 a PA4 siguen en el corte.
+**Origen:** corte 3, versión final, del hilo 13, sección VII.1 (`axia-compliance/cortes/Corte - Política de puertas abiertas.md`, PR 135 y PR 149). El análisis, los escenarios, el impacto en el sistema y las decisiones PA1 a PA4 siguen en el corte.
+
+**Cambios de la v1.1 (22/12/2026, PR 149):**
+- Se retira el 5.3 (doble reporte a Recursos Humanos y al Comité), porque el Reglamento ya da por cumplido el reporte con el registro en el canal (C17). Los numerales 5.4 y 5.5 pasan a 5.3 y 5.4.
+- 6.3: los asuntos sobre Recursos Humanos los consulta la Dirección, no esa área (EPA1).
 
 **Convenciones:** Arial; «la Empresa»; «las personas trabajadoras»; sin marca AEXIS ni AXIA en lo que recibe la Empresa. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]` y las notas entre corchetes no se imprimen. Los nombres de variables nuevas están pedidos a Axia Plataforma (encargo del 22/12/2026, PL-23) y pueden cambiar al registrarse.
 
-**Acuse:** firma de jefaturas, Recursos Humanos y la Dirección; registro de lectura de las demás personas; versión por versión. **Folio:** sin folio; se controla por versión y acuse. **Formatos:** ninguno; los asuntos pendientes son un registro de la Plataforma. **Capacitación:** CYA-11, solo para quienes reciben.
+**Acuse:** firma de jefaturas, Recursos Humanos y la Dirección; registro de lectura de las demás personas; versión por versión. **Folio:** sin folio; se controla por versión y acuse. **Formatos:** ninguno; los asuntos pendientes son un registro de la Plataforma. **Capacitación:** CYA-11 y CYA-19, solo para quienes reciben.
 
 ---
 
-[Condición de generación, no se imprime: COMPLIANCE_PA_ACTIVA = Sí, que exige CANAL_DENUNCIAS ≠ vacío.]
+[Condición de generación, no se imprime: COMPLIANCE_PA_ACTIVA = Sí, que exige CANAL_DENUNCIAS_PLATAFORMA = Sí (especificación, V1).]
 
 [Carátula, encabezado y pie: `modelos/Carátula de las políticas.md`. El texto que sigue empieza en la página 2.
 - Título: Política de puertas abiertas
@@ -93,11 +97,9 @@ c) le pregunta si quiere que aparezca su nombre. Si no quiere, registra los hech
 
 d) no conserva copia, no investiga, no entrevista a otras personas, no habla con la persona señalada ni propone que lo arreglen entre ellas.
 
-5.3. Si los hechos no son de violencia, acoso, hostigamiento sexual ni discriminación y pueden ser una falta grave o muy grave, la jefatura los reporta además a Recursos Humanos y al Comité de Integridad y Disciplina, a más tardar al día siguiente. No dice quién se los contó ni los reporta a quien esté señalado en ellos.
+5.3. Si alguien está en peligro, lo primero es pedir ayuda a los servicios de emergencia y avisar a Recursos Humanos, solo con la información necesaria para proteger a la persona.
 
-5.4. Si alguien está en peligro, lo primero es pedir ayuda a los servicios de emergencia y avisar a Recursos Humanos, solo con la información necesaria para proteger a la persona.
-
-5.5. A partir del registro, los hechos se atienden conforme al procedimiento del canal de denuncias, con sus plazos, y ya no conforme a esta política.
+5.4. A partir del registro, los hechos se atienden conforme al procedimiento del canal de denuncias, con sus plazos, y ya no conforme a esta política.
 
 #### 6. Registro de los asuntos pendientes
 
@@ -105,7 +107,7 @@ d) no conserva copia, no investiga, no entrevista a otras personas, no habla con
 
 6.2. No se anotan datos de salud ni de la vida privada, ni datos de otras personas que no sean necesarios. Las denuncias se registran solo en el canal.
 
-6.3. Consultan el registro la persona, quien debe responder y Recursos Humanos. No se usa para evaluar el desempeño. Se conserva {{COMPLIANCE_PA_MESES_REGISTRO}} meses desde la respuesta.
+6.3. Consultan el registro la persona, quien debe responder y Recursos Humanos. Si el asunto se refiere a Recursos Humanos, lo consulta la Dirección en su lugar. No se usa para evaluar el desempeño. Se conserva {{COMPLIANCE_PA_MESES_REGISTRO}} meses desde la respuesta.
 
 #### 7. Respeto y represalias
 
@@ -140,9 +142,9 @@ d) no conserva copia, no investiga, no entrevista a otras personas, no habla con
 ---
 
 [Notas de diseño, no se imprimen:
-- Correspondencia con el RIT: 1.1, art. 4; 2.6, art. 56; 3.6, art. 40; 4.1, arts. 13, 30, 74 y 80.4; 4.3, arts. 41 y 87; 5, arts. 74, 81.1 y 85 y conducta 43; 7.1, art. 38.4; 7.2, conducta 21, y 55 solo si hubo denuncia; 7.3, arts. 80 a 82; 9.1, art. 4.
-- Correspondencia con el canal: 5.2, COMP-CD 3, 5 y 8; 5.4, COMP-PR 7.2.
+- Correspondencia con el RIT: 1.1, art. 4; 2.6, art. 56; 3.6, art. 40; 4.1, arts. 13, 30, 74 y 80.4; 4.3, arts. 41 y 87; 5, arts. 74, 81.1 (RIT v2.5) y 85 y conducta 43; 7.1, art. 38.4; 7.2, conducta 21, y 55 solo si hubo denuncia; 7.3, arts. 80 a 82; 9.1, art. 4.
+- Correspondencia con el canal: 5.2, COMP-CD 3, 5 y 8; 5.3, COMP-PR 7.2.
 - PA1: condición de generación. PA2: 2.1 y 3.4. PA3: 6. PA4: 9.1.
-- 5.3 se elimina si Axia RH adopta C17 (RH-25 b).
+- v1.1: se retiró el 5.3 de la v1.0 al resolverse C17 (RH-25 b). 6.3, segunda frase: EPA1.
 - Si se omite el 2.4, el sistema renumera los siguientes y ajusta las remisiones.
 - Los plazos de 2.3 y 3.2 son compromisos de la Empresa, no requisitos legales.]

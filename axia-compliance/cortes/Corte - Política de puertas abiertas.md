@@ -1,6 +1,13 @@
 # Corte — Política de puertas abiertas
 
-Hilo 13 de Axia Compliance (política organizacional pedida por el usuario el 22/12/2026; no estaba en el mapa) · Corte 2, versión final · 22/12/2026 · Estado: **aprobado por el usuario en revisión final el 22/12/2026** («Si, aprobado», sobre el Word y los criterios PA1, PA2 y PA4; PA3, en tarjeta). Cierre hecho por el hilo con autorización del Cerebro el mismo día: COMP-PA v1.0 en `modelos/`, RH-25, PL-23, CYA-11, aviso a Axia NOMs, C17, registro v1.30 y mapa v1.29.
+Hilo 13 de Axia Compliance (política organizacional pedida por el usuario el 22/12/2026; no estaba en el mapa) · Corte 3, versión final · 22/12/2026 · Estado: v1.1 **aprobada por el usuario el 22/12/2026** («apruebo y autorizo») con la especificación para programación (PR 149); la v1.0 fue **aprobada por el usuario en revisión final el 22/12/2026** («Si, aprobado», sobre el Word y los criterios PA1, PA2 y PA4; PA3, en tarjeta). Cierre hecho por el hilo con autorización del Cerebro el mismo día: COMP-PA v1.0 en `modelos/`, RH-25, PL-23, CYA-11, aviso a Axia NOMs, C17, registro v1.30 y mapa v1.29.
+
+**Cambios del corte 3 (22/12/2026, con la especificación para programación):**
+- **Se retira el 5.3** (doble reporte a Recursos Humanos y al Comité). Aceptado por el usuario el 22/12/2026 («Si»). El RIT v2.5, art. 81.1 y conducta 43, ya dice que la jefatura cumple si reporta por el canal lo que otra persona le denunció; C17 queda resuelta. Los numerales 5.4 y 5.5 pasan a 5.3 y 5.4.
+- **6.3 (EPA1, aprobado por el usuario):** los asuntos sobre Recursos Humanos los consulta la Dirección, no esa área.
+- Si el RIT depositado de un cliente todavía pide los dos reportes, lo resuelve una pantalla, no el texto impreso (especificación, 2.6).
+- La especificación v1.0 está en `especificaciones/Política de puertas abiertas - Especificación para programación.md`. En procesos, marcas y pantallas rige ella; la sección VIII queda como antecedente.
+- El modelo en `modelos/` pasa a v1.1.
 
 **Cambios del corte 2 (22/12/2026):** aprobaciones registradas; la redacción de la política no cambia. La contradicción propuesta se numera C17; la C16 queda para el hilo de trabajo flexible, que ya la usa (PR 136). Encargos escritos (IX) y criterio para la tabla de marcas (VIII).
 
@@ -65,7 +72,7 @@ Hilo 13 de Axia Compliance (política organizacional pedida por el usuario el 22
 | LFT, art. 133, frs. XII y XIII | Prohibido realizar, permitir o tolerar hostigamiento o acoso sexual | La jefatura que oye y calla compromete a la Empresa: 5.2 | [V] [OBL] |
 | LFT, arts. 133, frs. IV, V, VII y XVII, y 357 | Prohibido intervenir en el sindicato, impedir la actividad sindical con represalias o restringir derechos; protección contra la injerencia | 4.3 | [V] [OBL] |
 | LFT, art. 517, fr. I | Un mes para disciplinar, desde el día siguiente al conocimiento de la falta | Registro el mismo día: 5.2 b) | [V] [OBL] |
-| RIT, arts. 74, 81.1 y 83; conducta 43; COMP-CD 3; COMP-PR 5.5 | Quien recibe una denuncia la registra ese mismo día sin investigar; la jefatura reporta las faltas graves a RH y al Comité al día siguiente | 5.2 y 5.3; C17 | Repositorio |
+| RIT, arts. 74, 81.1 y 83; conducta 43; COMP-CD 3; COMP-PR 5.5 | Quien recibe una denuncia la registra ese mismo día sin investigar; la jefatura reporta las faltas graves a RH y al Comité al día siguiente | 5.2; C17, resuelta en el RIT v2.3 | Repositorio |
 | RIT, art. 4 | Las políticas obligan desde su comunicación con acuse | 9.1. La política no está entre las que anuncia el RIT: no hay que emitirla dentro del plazo del transitorio quinto | Repositorio |
 
 ### II.2 Lo que debe poder probarse
@@ -121,8 +128,8 @@ COMP-CD 3 pide registrar **el mismo día** la denuncia que alguien entrega a una
 |---|---|---|
 | E1 | «Mi compañero me toca y me incomoda, pero no quiero que hagas nada» | Es denuncia (5.1). La jefatura explica que debe registrarla y que puede ir sin su nombre; la registra ese día. La Unidad de Atención decide si sigue sin su participación (COMP-PR 7.1) |
 | E2 | La persona cuenta un acoso y la persona señalada es quien la escucha | No acudirá con ella: el texto la manda a otro nivel (2.1) o al canal (4.1) |
-| E3 | Cuenta un robo en almacén | Canal ese mismo día. Además, reporte a RH y al Comité a más tardar al día siguiente, sin decir quién lo contó (5.3) |
-| E4 | La persona señalada es de RH o del Comité | El reporte del 5.3 se hace a quien no esté señalado. El canal manda la información a la suplente o al representante legal (usuarios, 7.2 (5)) |
+| E3 | Cuenta un robo en almacén | Canal ese mismo día, con lo que cumple también el Reglamento (corte 3) |
+| E4 | La persona señalada es de RH o del Comité | El canal manda la información a la suplente o al representante legal (usuarios, 7.2 (5)) |
 | E5 | No está claro si es denuncia: «mi jefe me grita» | Ante la duda, canal (5.1). Allá se clasifica como protocolo o como entorno |
 | E6 | «Me cargan más trabajo que a los demás» | Puerta abierta. Si dice que es por su sexo, su edad o por haber denunciado, es denuncia |
 | E7 | Queja del ambiente que la persona quiere hacer sin que la identifiquen | Canal, ruta de entorno, con respuesta en su propio plazo |
@@ -149,9 +156,10 @@ COMP-CD 3 pide registrar **el mismo día** la denuncia que alguien entrega a una
 | RIT | Trato, medidas y procedimiento; no cambia | — |
 | Axia CYA | Capacitación de quien recibe | — |
 
-**Contradicción C17 (registrada el 22/12/2026; no bloquea).** El art. 81.1 y la conducta 43 del RIT obligan a la jefatura a reportar toda falta grave «a Recursos Humanos y al Comité», salvo los casos del protocolo, en que basta el canal. COMP-CD 3 le ordena registrar en el canal cualquier denuncia que reciba, sin conservar copia. Entonces, ante una denuncia de robo, la jefatura que cumple con el canal debe además reportar por otra vía lo que el canal protege, y quedan dos caminos para los mismos hechos.
-- **Qué hace el texto hoy:** cumple los dos y cuida la identidad (5.3).
-- **Propuesta a Axia RH (RH-25 b):** que el registro en el canal también cumpla el 81.1 cuando la jefatura conoció los hechos por una denuncia. Al ajustarse el RIT, el 5.3 se elimina.
+**Contradicción C17 (registrada y resuelta el 22/12/2026).** El art. 81.1 y la conducta 43 del RIT v2.2 obligaban a la jefatura a reportar toda falta grave «a Recursos Humanos y al Comité», salvo los casos del protocolo, en que basta el canal. COMP-CD 3 le ordena registrar en el canal cualquier denuncia que reciba, sin conservar copia. Entonces, ante una denuncia de robo, la jefatura que cumple con el canal debe además reportar por otra vía lo que el canal protege, y quedan dos caminos para los mismos hechos.
+- **Qué hacía la v1.0:** cumplía los dos y cuidaba la identidad (5.3, retirado).
+- **Resuelta el 22/12/2026:** Axia RH aplicó la propuesta con aprobación del usuario (RIT v2.3; v2.5 vigente).
+- **Propuesta que se hizo a Axia RH (RH-25 b):** que el registro en el canal también cumpla el 81.1 cuando la jefatura conoció los hechos por una denuncia. Al ajustarse el RIT, el 5.3 se elimina.
 
 **Otros hilos:** los cambios que pida cada cliente siguen la regla común del 22/12/2026 (`especificaciones/Cambios del cliente a las políticas - Regla común.md`); COMP-PA entra en su primer grupo. El hilo del procedimiento de investigación (PR 137, sin aprobar) propone un registro único de los reportes internos: si se aprueba, revisar el 5.3 junto con C17. La retroalimentación del Comité tampoco es de este documento.
 
@@ -163,7 +171,7 @@ COMP-CD 3 pide registrar **el mismo día** la denuncia que alguien entrega a una
 
 ### VII.1 Política de puertas abiertas (COMP-PA)
 
-[Condición de generación, no se imprime: COMPLIANCE_PA_ACTIVA = Sí, que exige CANAL_DENUNCIAS ≠ vacío.]
+[Condición de generación, no se imprime: COMPLIANCE_PA_ACTIVA = Sí, que exige CANAL_DENUNCIAS_PLATAFORMA = Sí (especificación, V1).]
 
 [Carátula, encabezado y pie: `modelos/Carátula de las políticas.md`. El texto que sigue empieza en la página 2.
 - Título: Política de puertas abiertas
@@ -246,11 +254,9 @@ c) le pregunta si quiere que aparezca su nombre. Si no quiere, registra los hech
 
 d) no conserva copia, no investiga, no entrevista a otras personas, no habla con la persona señalada ni propone que lo arreglen entre ellas.
 
-5.3. Si los hechos no son de violencia, acoso, hostigamiento sexual ni discriminación y pueden ser una falta grave o muy grave, la jefatura los reporta además a Recursos Humanos y al Comité de Integridad y Disciplina, a más tardar al día siguiente. No dice quién se los contó ni los reporta a quien esté señalado en ellos.
+5.3. Si alguien está en peligro, lo primero es pedir ayuda a los servicios de emergencia y avisar a Recursos Humanos, solo con la información necesaria para proteger a la persona.
 
-5.4. Si alguien está en peligro, lo primero es pedir ayuda a los servicios de emergencia y avisar a Recursos Humanos, solo con la información necesaria para proteger a la persona.
-
-5.5. A partir del registro, los hechos se atienden conforme al procedimiento del canal de denuncias, con sus plazos, y ya no conforme a esta política.
+5.4. A partir del registro, los hechos se atienden conforme al procedimiento del canal de denuncias, con sus plazos, y ya no conforme a esta política.
 
 #### 6. Registro de los asuntos pendientes
 
@@ -258,7 +264,7 @@ d) no conserva copia, no investiga, no entrevista a otras personas, no habla con
 
 6.2. No se anotan datos de salud ni de la vida privada, ni datos de otras personas que no sean necesarios. Las denuncias se registran solo en el canal.
 
-6.3. Consultan el registro la persona, quien debe responder y Recursos Humanos. No se usa para evaluar el desempeño. Se conserva {{COMPLIANCE_PA_MESES_REGISTRO}} meses desde la respuesta.
+6.3. Consultan el registro la persona, quien debe responder y Recursos Humanos. Si el asunto se refiere a Recursos Humanos, lo consulta la Dirección en su lugar. No se usa para evaluar el desempeño. Se conserva {{COMPLIANCE_PA_MESES_REGISTRO}} meses desde la respuesta.
 
 #### 7. Respeto y represalias
 
@@ -293,10 +299,10 @@ d) no conserva copia, no investiga, no entrevista a otras personas, no habla con
 ---
 
 [Notas de diseño, no se imprimen:
-- Correspondencia con el RIT: 1.1, art. 4; 2.6, art. 56; 3.6, art. 40; 4.1, arts. 13, 30, 74 y 80.4; 4.3, arts. 41 y 87; 5, arts. 74, 81.1 y 85 y conducta 43; 7.1, art. 38.4; 7.2, conducta 21, y 55 solo si hubo denuncia; 7.3, arts. 80 a 82; 9.1, art. 4.
-- Correspondencia con el canal: 5.2, COMP-CD 3, 5 y 8; 5.4, COMP-PR 7.2.
+- Correspondencia con el RIT: 1.1, art. 4; 2.6, art. 56; 3.6, art. 40; 4.1, arts. 13, 30, 74 y 80.4; 4.3, arts. 41 y 87; 5, arts. 74, 81.1 (RIT v2.5) y 85 y conducta 43; 7.1, art. 38.4; 7.2, conducta 21, y 55 solo si hubo denuncia; 7.3, arts. 80 a 82; 9.1, art. 4.
+- Correspondencia con el canal: 5.2, COMP-CD 3, 5 y 8; 5.3, COMP-PR 7.2.
 - PA1: condición de generación. PA2: 2.1 y 3.4. PA3: 6. PA4: 9.1.
-- 5.3 se elimina si Axia RH adopta C17 (RH-25 b).
+- v1.1: se retiró el 5.3 de la v1.0 al resolverse C17 (RH-25 b). 6.3, segunda frase: EPA1.
 - Si se omite el 2.4, el sistema renumera los siguientes y ajusta las remisiones.
 - Los plazos de 2.3 y 3.2 son compromisos de la Empresa, no requisitos legales.]
 
@@ -350,5 +356,5 @@ Ninguna existe en el diccionario v1.31. Pedidas a Axia Plataforma (PL-23).
 ## XI. Pendientes de validación
 
 - Criterios judiciales sobre desde cuándo «conoce» la Empresa cuando quien se entera es una jefatura: no los busqué; el texto usa la regla más segura, que es la del Reglamento.
-- C17: respuesta de Axia RH (RH-25 b).
-- Tamaño mínimo de área para el informe mensual: lo define la especificación para programación.
+- C17: resuelta el 22/12/2026 (RIT v2.3).
+- Tamaño mínimo de área para el informe mensual: cinco personas (especificación, 5.5).
