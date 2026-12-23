@@ -6,7 +6,7 @@ Hilo «Diseñar carátula de las políticas» de Axia Compliance, con autorizaci
 
 **Qué es:** la única definición de la carátula, el encabezado, el pie y el historial de cambios de las políticas de la línea. Cada modelo solo guarda sus datos (título, clave, versión, vigencia y a quién aplica) en la nota con que empieza su texto. No se copia en cada modelo.
 
-**Dónde va:** COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ, COMP-HJ, COMP-VS, COMP-PF, COMP-VH, COMP-VT, COMP-PA, COMP-TF, COMP-PR, COMP-CD, COMP-CI (sin su Anexo 1, que se emite y se firma aparte) y COMP-PO-035. (COMP-VH y COMP-VT se agregaron el 22/12/2026, al cerrar los hilos 11 y 12, COMP-PA, al cerrar el hilo 13, y COMP-TF, el mismo día, al separarse de COMP-HJ.) **No va** en formatos, constancias, avisos de privacidad, cuestionarios ni en COMP-CN.
+**Dónde va:** COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ, COMP-HJ, COMP-VS, COMP-PF, COMP-VH, COMP-VT, COMP-PA, COMP-TF, COMP-PR, COMP-CD, COMP-IN, COMP-CI (sin su Anexo 1, que se emite y se firma aparte) y COMP-PO-035. (COMP-VH y COMP-VT se agregaron el 22/12/2026, al cerrar los hilos 11 y 12, COMP-PA, al cerrar el hilo 13, COMP-TF, el mismo día, al separarse de COMP-HJ, y COMP-IN, al aprobarse.) **No va** en formatos, constancias, avisos de privacidad, cuestionarios ni en COMP-CN.
 
 **Convenciones:** Arial; sin marca AEXIS ni AXIA. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]`, las repeticiones `[POR CADA …]` y las notas entre corchetes no se imprimen. `COMPLIANCE_xx_…` es el prefijo de cada documento. Los nombres nuevos están pedidos a Axia RH (RH-21) y a Axia Plataforma (PL-19), y pueden cambiar al registrarse.
 
@@ -61,9 +61,9 @@ Hilo «Diseñar carátula de las políticas» de Axia Compliance, con autorizaci
 
 3.3. **«Revisó».** Es el usuario de la Empresa que marca «Revisada» antes de la firma; el sistema toma su nombre, su puesto y la fecha. Se omite si es el mismo representante legal que firma.
 
-3.4. **«Autoriza».** Solo en los documentos que firma el representante legal. No lleva fecha, porque la firma aún no existe al generarlos; la fecha queda en el sello del final. En COMP-PR se imprime el acuerdo con las personas trabajadoras. En COMP-CD y COMP-CI, que nadie firma, se imprime siempre «Revisó».
+3.4. **«Autoriza».** Solo en los documentos que firma el representante legal. No lleva fecha, porque la firma aún no existe al generarlos; la fecha queda en el sello del final. En COMP-PR se imprime el acuerdo con las personas trabajadoras. En COMP-CD, COMP-CI y COMP-IN, que nadie firma, se imprime siempre «Revisó».
 
-3.5. **Columna «Autorizó» del historial:** quien firmó esa versión; en COMP-PR, «Acuerdo con las personas trabajadoras»; en COMP-CD y COMP-CI, quien la revisó.
+3.5. **Columna «Autorizó» del historial:** quien firmó esa versión; en COMP-PR, «Acuerdo con las personas trabajadoras»; en COMP-CD, COMP-CI y COMP-IN, quien la revisó.
 
 3.6. **«Elaboró» no existe.** No se agrega ni a petición de la Empresa con el nombre de quien no redactó el documento.
 
