@@ -113,6 +113,7 @@ Los textos de los modelos no cambian.
   - Viven en la tabla de plazos con vigencia (6.1) y en UMBRALES_NOM (umbrales de 100 y 300).
   - Los textos imprimen fechas ya calculadas.
 - **PDF.** Rige la regla general de PROGRAMACION.md: impresión del navegador, con vista previa y «Descargar todos».
+- **Texto justificado (23/12/2026, decisión del usuario).** El cuerpo de todos los documentos se imprime justificado: párrafos, numerales, incisos, viñetas y notas, con el último renglón de cada párrafo a la izquierda. Los títulos y subtítulos conservan su formato. Tampoco se justifican las celdas de las tablas, los datos de identificación, los bloques de firma ni los diagramas. La vista previa se ve igual.
 - **Marca (C15):**
   - Solo IA lleva membrete de AEXIS (AEXIS_MEMBRETE), y solo cuando el responsable del centro es AEXIS.
   - Ningún otro documento del módulo lleva marca AEXIS ni Axia.

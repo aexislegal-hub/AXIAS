@@ -1,5 +1,7 @@
 # Corte - Autodiagnóstico NOMs (21/12/2026, actualización 6)
 
+**Nota (23/12/2026, Cerebro):** Decisión del usuario: el cuerpo de los documentos se imprime justificado; los títulos y subtítulos conservan su formato. Quedó en el apartado 0 de la especificación, sin versión nueva y sin cambiar ningún texto. Dependencia: Axia Plataforma, que lo aplica en el generador de documentos.
+
 1. DOCUMENTO
 Autodiagnóstico de cumplimiento de NOMs de seguridad y salud en el trabajo de Axia NOMs. Pregunta que responde: «si hoy llega un inspector a este centro, ¿qué no podrías acreditar?». No compite con el ASINOM de la STPS (que solo identifica NOMs aplicables): pregunta por evidencia.
 Piezas:

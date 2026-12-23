@@ -2,7 +2,7 @@
 
 Versión 1.14 · 23/12/2026 · Responsable: Cerebro de Axia Plataforma
 
-Cambios de la v1.14 (23/12/2026, encargos de Axia CYA y Axia Compliance): cuerpo del texto justificado en todas las líneas (1.2); numeración corrida (1.13); folio de COMP-RA (1.11) y anexos que ya llevan otros documentos (1.17).
+Cambios de la v1.14 (23/12/2026, encargos de Axia CYA, Axia RH, Axia NOMs y Axia Compliance): cuerpo del texto justificado en todas las líneas (1.2); numeración corrida (1.13); folio de COMP-RA (1.11) y anexos que ya llevan otros documentos (1.17).
 
 Cambios de la v1.13 (23/12/2026, encargos de Axia Compliance y Axia NOMs): anexos comunes de diagrama y documentos de referencia (1.17, nueva); la carátula sirve también a NOM035-PO y NOM037-PT (1.15); ajustes de Consultoría y publicación bloqueada (1.16); COMP-VC con aprobación interna (4.13); viáticos: comprobantes, fotografías y tarjetas (4.18); folios COMP-AE, COMP-II y COMP-RA (1.11).
 
@@ -62,7 +62,11 @@ Este documento dice **qué** debe hacer el sistema. **Cómo** lo decide el progr
 
 ### 1.2 Formato [Decidida, 13/11/2026]
 - Arial en todos los documentos: 12 puntos en el cuerpo; títulos en negrita del mismo tamaño o uno mayor; papel carta.
-- **Alineación** (23/12/2026, encargo de Axia CYA; el usuario la pidió para esa línea y la plataforma la extiende a todas): párrafos, cláusulas, numerales, incisos y listas, justificados. Conservan la suya los títulos y subtítulos, las tablas, los bloques de firma, los formatos oficiales y los PDF que se insertan. Aplica a lo que se genere desde ahora; un documento firmado no cambia.
+- **Alineación: cuerpo justificado** (23/12/2026; decisión del usuario, encargos de Axia CYA, Axia RH y Axia NOMs). Una sola regla para toda la familia, en la plantilla común:
+  - **Se justifican** párrafos, cláusulas, artículos, numerales, incisos, viñetas y notas, con el último renglón de cada párrafo a la izquierda. También en la vista previa y en los informes que se generan en el servidor.
+  - **Conservan su alineación** los títulos y subtítulos, el encabezado, el pie y la carátula, el texto de las tablas, los datos de identificación, las casillas, los bloques de firma, los diagramas, los formatos oficiales y los PDF que se insertan.
+  - **Axia REPSE** registró que sus tablas sí se justifican (C-19). Se consultó al usuario; mientras responde, sus tablas siguen C-19.
+  - Es solo formato: no cambia ningún texto, no crea versión nueva ni pide firma, acuse o acuerdo, y lo ya firmado no se vuelve a emitir.
 - Única excepción al tamaño: el recibo de finiquito, que se ajusta para caber en una hoja.
 
 ### 1.3 Vista previa [Decidida, 01/12/2026]

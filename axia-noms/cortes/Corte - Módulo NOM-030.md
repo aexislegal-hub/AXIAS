@@ -1,5 +1,7 @@
 # Corte - Módulo NOM-030 (16/11/2026, actualización 23/12/2026)
 
+**Nota (23/12/2026, Cerebro):** Decisión del usuario: el cuerpo de los documentos se imprime justificado; los títulos y subtítulos conservan su formato. Quedó en el apartado 0 de la especificación, sin versión nueva y sin cambiar ningún texto. Dependencia: Axia Plataforma, que lo aplica en el generador de documentos.
+
 **Segunda actualización del 23/12/2026 (Cerebro):** Anexos de diagrama y documentos de referencia, aprobados por el usuario (23/12/2026). El programa NOM030-PR lleva referencias; el procedimiento NOM030-RI, diagrama y referencias, y su anexo de personas pasa a llamarse Anexo 1. NOM030-RI no estaba en la lista de partida del encargo: se agrega porque es un procedimiento con pasos y responsables. Fuentes: títulos y fechas de publicación cotejados en el DOF el 23/12/2026. Regla común: `axia-compliance/modelos/Carátula de las políticas.md`, sección 4 (decisión DR-1 del usuario, 23/12/2026). Sin variables nuevas ni contradicciones; la especificación solo lleva una nota. Lo demás, igual.
 
 **Actualización del 23/12/2026 (Cerebro):** Especificación v1.3, **aprobada por el usuario el 23/12/2026 (aprobación final)**. Atiende el encargo de Axia Compliance del 22/12/2026 sobre prevención de la fatiga.
