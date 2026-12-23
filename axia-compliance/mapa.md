@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.46 · 23/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.47 · 23/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.47 (23/12/2026):** encargo de Axia CYA sobre el catálogo POLCAP v1.4 atendido (5); preguntas de siete cursos, pendientes de aprobación del usuario.
 
 **Cambios de la v1.46 (23/12/2026):** variante del protocolo sin Comité para clientes sin Axia Compliance ni Axia RH (variante v1.5, especificación del canal v1.10 y encargo PL-39), aprobada por el usuario el 23/12/2026 (tarjeta, «Sí, y ajustar también el plazo»; PR 163).
 
@@ -186,6 +188,7 @@ En el software existe ya una pestaña de Compliance con la gráfica «Cumplimien
 | Axia RH · 22/12/2026 | Textos aprobados por el usuario (dos encargos) y respuesta a RH-27 a RH-32: evidencia del reporte, testigos externos, GPS, daños de vehículos sin asignación, avisos de privacidad y viajes | **Atendido** 22/12/2026: COMP-IN y COMP-AE v1.1 (aprobados el 23/12/2026) y especificaciones v1.1 de investigación, vehículos, vestimenta, fatiga y viáticos; el detalle, en la columna de estado de cada encargo |
 | Axia Plataforma · 15 y 19/12/2026 | Línea Axia REPSE; respuestas a nuestros encargos; nombres de eventos | **Atendido** 21/12/2026 |
 | Axia CYA · 21/12/2026 | COMPLIANCE_RJ_APARTADOS_CAMBIADOS en el diccionario | **Atendido** 21/12/2026: ya está en la v1.27, fila 13.7 |
+| Axia CYA · 23/12/2026 | Catálogo POLCAP v1.4: preguntas de siete cursos, repetición de VH-2 e IN-2, y eventos de cuatro funciones | **Atendido** 23/12/2026: `cortes/Corte - Encargo de Axia CYA del 23-12-2026 (preguntas y eventos).md`; encargos CYA-24 y PL-40. Falta la aprobación de las preguntas por el usuario |
 | Axia RH · 15 y 20/11/2026 | Documento del Comité; políticas a las que remite el RIT; política de registro de jornada | `axia-rh/registro-de-decisiones.md` y `axia-rh/mapa-del-pmv.md` |
 
 ---
