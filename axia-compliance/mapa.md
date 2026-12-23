@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.52 · 23/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.53 · 23/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.53 (23/12/2026):** revisión final del código de ética (COMP-CE v1.2) y de la política de integridad y anticorrupción (COMP-AN v1.3), definitivos por decisión del usuario; PR 176 (2 y 7).
 
 **Cambios de la v1.52 (23/12/2026):** cuatro encargos de Axia RH y Axia NOMs atendidos, y respuestas de Axia Plataforma integradas (5); COMP-PO-035 v1.5 con sus documentos de referencia, aprobados por el usuario (PR 175), y NOM037-PT con sus anexos (2).
 
@@ -147,6 +149,7 @@ Al 13/12/2026:
 - Revisión final del aviso del canal v1.4, COMP-CC v1.8 y COMP-AC v1.4: **definitivos** por decisión del usuario del 23/12/2026 (PR 161). Especificación del canal v1.9, variante v1.4 y encargos PL-38 y RH-38. Corte: `cortes/Corte - Revisión final del aviso, la carta y el acta del canal.md`.
 - Revisión final de COMP-CI v1.4 y COMP-IN v1.3: **definitivos** por decisión del usuario del 23/12/2026 (PR 167). Especificaciones del Comité v1.4 y de investigación v1.3; carátula v1.2; encargos RH-39, PL-40 y CYA-24. Corte: `cortes/Corte - Revisión final del Comité y de la investigación.md`.
 - Revisión final de COMP-AE v1.2, COMP-II v1.1 y COMP-RA v1.1: **definitivos** por decisión del usuario del 23/12/2026 (PR 169). Especificación de investigación v1.4; encargos RH-40, PL-42 y CYA-26. Corte: `cortes/Corte - Revisión final de los formatos de la investigación.md`.
+- Revisión final de COMP-CE v1.2 y COMP-AN v1.3: **definitivos** por decisión del usuario del 23/12/2026 (PR 176). Especificación v1.4 y encargos RH-41, PL-44 y CYA-28. Siguen los formatos COMP-DI y COMP-RG.
 - Diagrama y documentos de referencia (DR-1): **hechos** el 23/12/2026 en COMP-CD v1.4 y COMP-PR v1.5, que quedan definitivos (PR 157); los demás documentos, en su revisión final (lista en el registro, sección 3). Especificación del canal v1.8 y encargo PL-37. Se pidió también a las demás líneas (RH-37, CYA-23, Axia NOMs y Axia REPSE). Corte: `cortes/Corte - Diagrama y documentos de referencia.md`.
 - Cambios del cliente a las políticas: **regla común v1.0** del 22/12/2026 (`especificaciones/Cambios del cliente a las políticas - Regla común.md`); decisiones MC-1 a MC-6 (registro, sección 3), todas aprobadas por el usuario; los cambios de texto se incluyen en el servicio (MC-6); encargos a Axia Plataforma (PL-22), Axia RH (RH-24), Axia CYA (CYA-10) y Axia NOMs (aviso); corte 2 en `cortes/` (PR 133). Toda especificación nueva lleva su tabla de marcas. Las de COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ y COMP-HJ se aprobaron el 22/12/2026 (PR 151), con los encargos PL-33 y CYA-21.
 
@@ -234,7 +237,9 @@ Verificadas para la política de trabajo flexible el 22/12/2026 (DOF y Cámara d
 
 Verificadas para el procedimiento de investigación el 22/12/2026 (Cámara de Diputados): LFT, arts. 47, 132, fr. XXXI, 423, fr. X, 517, fr. I, y 784; LGRA, art. 25; CNPP, arts. 421 y 422; LFPDPPP, art. 9. Solo por resumen o fuente secundaria: tesis I.13o.T.19 L (11a.), registro 2029627; 2a./J. 65/2012; contradicción de criterios 78/2025 y criterio de 2025 sobre el art. 517.
 
-Por verificar: criterio de colegiados sobre investigación y prescripción; art. 994 LFT; cotejo literal del art. 25 de la LGRA; Convenio 190; LFPDPPP 2025 y su reglamento; CNPP, art. 222; CPF, art. 222.
+Verificadas para la revisión final de ética y anticorrupción el 23/12/2026 (Cámara de Diputados): LGRA, arts. 24, 25, 40, 52, 65 a 72, 74, 81, 88 y 89 (sin cambio; la reforma del «oficial de cumplimiento» sigue sin publicarse); CPF, arts. 11 Bis, 15, 221 y 222; CNPP, arts. 421 y 422; LFCE, art. 53; LFPIORPI, arts. 18 y 32; LGPP, art. 54; LFT, arts. 540 y 541; LFPDPPP, arts. 2, 7, 8, 9 y 15.
+
+Por verificar: criterio de colegiados sobre investigación y prescripción; art. 994 LFT; Convenio 190; LFPDPPP 2025 y su reglamento.
 
 ---
 
