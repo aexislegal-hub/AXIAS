@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — CANAL DE DENUNCIAS Y PROTOCOLO
 
-**Especificación para programación v1.8** · 23/12/2026 (v1.7 y v1.6, mismo día; v1.5, v1.4 y v1.3, 22/12/2026; v1.2, 21/12/2026; v1.1, 15/12/2026) · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
+**Especificación para programación v1.9** · 23/12/2026 (v1.8, v1.7 y v1.6, mismo día; v1.5, v1.4 y v1.3, 22/12/2026; v1.2, 21/12/2026; v1.1, 15/12/2026) · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 8, 15/12/2026). Esta especificación sale de ese modelo. El usuario aprobó la v1.1 y su publicación en main el 15/12/2026. La redactó el hilo 1 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.9 (23/12/2026, Nota de Cerebro; revisión final de tres documentos, aprobada por el usuario el mismo día).** Van marcados «(v1.9)». Aviso v1.4, COMP-CC v1.8, COMP-AC v1.4 y variante v1.4: audiencia en el acta (V21), acta sin medida disciplinaria (V22), desacuerdo entre dos firmantes (5.4), consentimiento para revelar la identidad y su retiro (10 y V23), versión del aviso (11.1), firma nueva de la carta solo para algunos caracteres (4.2 y 15.4) y casos 40 a 46. Variables: 12.3.
 
 **Cambios de la v1.8 (23/12/2026, Nota de Cerebro; decisión DR-1 del usuario).** Van marcados «(v1.8)». COMP-CD v1.4, COMP-PR v1.5 y variante v1.3 llevan un diagrama y una tabla de documentos de referencia como anexos (11.3); excepción en V7; casos 37 a 39. Sin variables nuevas.
 
@@ -333,7 +335,7 @@ Pestañas:
 |---|---|
 | COMP-PR | Borrador → Acordado (con COMPLIANCE_PROTOCOLO_ACUERDO_FECHA) → Publicado → Sustituido (por una versión nueva) |
 | COMP-CD y aviso del canal | Borrador → Publicado → Sustituido |
-| COMP-CC | Pendiente de firma → Vigente → No vigente para casos nuevos (versión nueva del texto) |
+| COMP-CC | Pendiente de firma → Vigente → No vigente para casos nuevos (versión nueva del texto). (v1.9) Cada versión dice qué caracteres firman de nuevo; las cartas de los demás siguen vigentes (15.4) |
 | COMP-AC | Borrador → Firmada (autógrafa) o Firmada (electrónica) |
 
 ---
@@ -373,6 +375,7 @@ PLANTILLA_NUM a la fecha de clasificación: < 15, sin subcomité; 15 a 100, tres
   1. la Unidad de Atención pide a la persona de enlace ampliar el padrón el mismo día hábil en que lo advierte, con una fecha límite que no puede ser posterior a COMPLIANCE_FECHA_LIMITE_INFORME;
   2. si a esa fecha no hay integración posible, firman dos personas de la Unidad de Atención distintas de la persona investigadora y **de distinto sexo** (obligatorio, a diferencia del caso anterior);
   3. el sistema bloquea la selección de dos personas del mismo sexo; la causa queda en el acta y en la bitácora.
+- **Sin acuerdo entre las dos personas** (v1.9; misma regla que COMP-IN 10.3): la Unidad de Atención llama ese mismo día a una tercera persona suya sin conflicto (en la variante, la designa la Dirección). Si no es posible antes de COMPLIANCE_FECHA_LIMITE_ACTA, prevalece la opción más favorable a la persona señalada y la diferencia se asienta como voto disidente. Las medidas de protección no dependen de ese desacuerdo.
 - **Variante solo Axia NOMs:** la persona designada por la Dirección y una segunda persona que designe la Dirección, sin relación con el caso. Con padrón insuficiente, además, de distinto sexo (variante v1.1).
 
 ### 5.5 Preparación del padrón (alerta de 3.1)
@@ -412,6 +415,9 @@ Personas mínimas recomendadas en el padrón = tamaño del subcomité + 4 por ca
 | V18 | COMPLIANCE_INVESTIGADOR_DESIGNADO sin CP-3 Vigente o Por vencer (9.3, Nota de Cerebro del 19/12/2026) | Bloqueo: sigue investigando la Unidad de Atención. En la variante para clientes que solo tienen Axia NOMs, aviso que no bloquea (decisión Y1 del usuario, 19/12/2026) |
 | V19 (v1.2; antes, V18 repetida) | Folio anónimo: ningún campo de identificación de quien denunció en documentos ni en el tablero | Bloqueo |
 | V20 (v1.6) | Solicitud de derechos de quien denunció sin identificarse: copiar su nombre o su identificación al expediente del folio | Bloqueo |
+| V21 (v1.9) | COMP-AC sin COMPLIANCE_ACTA_AUDIENCIA; «No asistió» sin EXP_PROTOCOLO_AVISO_FECHA o con causa justificada registrada; «No se celebró» sin causa | Bloqueo |
+| V22 (v1.9) | Conducta y medida disciplinaria en COMP-AC si COMPLIANCE_SENALADA_EXTERNA = Sí o la persona señalada tiene BAJA_FECHA; resultado distinto de «No acreditado» con «No se celebró» y persona señalada en activo | Bloqueo |
+| V23 (v1.9) | Entregar a la Empresa o a la persona señalada un documento con la identidad de quien denunció sin consentimiento vigente | Bloqueo, salvo orden de autoridad registrada |
 
 ---
 
@@ -541,6 +547,7 @@ Rige 7.2 sin excepción. Además:
   - Plazos (LFPDPPP, art. 31): 20 días hábiles para responder y 15 más para cumplir, ampliables una sola vez cada uno, con motivo. Si falta la identificación o algún dato, se pide por el mismo medio.
   - La respuesta no revela quién denunció ni datos de otras personas (art. 33, fr. III). Si la presenta una persona señalada con un folio abierto, la revisan dos personas de la Unidad de Atención antes de enviarla.
   - Si se refiere a la entrevista de una persona externa en un caso interno, rige la especificación del procedimiento de investigación, 10.
+- **Consentimiento para revelar la identidad (v1.9; aviso, 5 y 8).** Se registra en el folio con fecha (COMPLIANCE_IDENTIDAD_CONSENTIMIENTO), a petición de la Unidad de Atención y nunca preseleccionado. Quien denunció lo retira desde el portal o con folio y clave, sin identificación. El retiro no alcanza lo ya comunicado, que queda en la bitácora.
 - **Lo que no sale:** ninguna exportación del expediente, salvo la entrega para la defensa (7.2 (8)).
 
 ---
@@ -553,7 +560,7 @@ Rige 7.2 sin excepción. Además:
 |---|---|---|---|---|---|---|
 | COMP-CD | Procedimiento del canal de denuncias | `modelos/Procedimiento del canal de denuncias (COMP-CD).md` | Sistema, por empresa y versión | Registro de lectura de cada Persona Trabajadora | No; versión | Mientras esté vigente y el plazo de los expedientes que se atendieron con esa versión |
 | COMP-PR | Protocolo | `modelos/Protocolo (COMP-PR).md` | Sistema, por empresa y versión | Acuerdo (acta 6.11 o constancia del sindicato) y firma de cada Persona Trabajadora | No; versión | Igual que COMP-CD |
-| — | Aviso de privacidad del canal (simplificado e integral) | `modelos/Aviso de privacidad del canal de denuncias.md` | Sistema, por empresa y versión | Ninguna: se muestra antes de «Enviar» y en la página del canal | No; versión | Igual que COMP-CD |
+| — | Aviso de privacidad del canal (simplificado e integral) | `modelos/Aviso de privacidad del canal de denuncias.md` | Sistema, por empresa y versión | Ninguna: se muestra antes de «Enviar» y en la página del canal. (v1.9) El folio guarda la versión que se mostró | No; versión impresa en su apartado 9 (v1.9) | Igual que COMP-CD |
 | COMP-CC | Carta compromiso | `modelos/Carta compromiso (COMP-CC).md` | Sistema, por persona y versión del texto | Firma de la plataforma con código, autógrafa, o e.firma si la persona la tiene | COMP-CC | Mientras la persona tenga la función y COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS años más |
 | COMP-AC | Acta de cierre del subcomité | `modelos/Acta de cierre del subcomité (COMP-AC).md` | Unidad de Atención, por folio | Quienes integran el subcomité, o COMPLIANCE_ACTA_FIRMANTES | COMP-AC | La del expediente del folio (7.2 (7)) |
 | COMP-IA | Informe anual agregado a la Dirección | Sin modelo de texto: estructura de 3.4 | Unidad de Atención, por empresa y año | Ninguna | COMP-IA | COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS años |
@@ -613,6 +620,10 @@ COMPLIANCE_FECHA_RECEPCION, COMPLIANCE_FECHA_LIMITE_NOTIFICACION, COMPLIANCE_DIA
 | COMPLIANCE_PROTOCOLO_REVISION_FECHA | Configuración propia (empresa) | Fecha | ≤ hoy | CMP-CP-06; V8 |
 | COMPLIANCE_CD_VERSION | Configuración propia (empresa) | Texto | Versión publicada de COMP-CD | Acuses de COMP-CD |
 | COMPLIANCE_ENTORNO_PROPUESTA (v1.2) | Evento (folio de entorno) | Lista: acción del catálogo NOM035_CATALOGO_ACCIONES, descripción y alcance | Sin datos del folio ni de personas; la revisa la Unidad de Atención antes de entregarla | Tablero del enlace; acción del programa de la NOM-035 |
+| COMPLIANCE_ACTA_AUDIENCIA (v1.9) | Evento (folio) | Compareció · No asistió · No se celebró | Obligatoria; V21 y V22 | COMP-AC, 1; FD-3, antecedentes |
+| COMPLIANCE_ACTA_AUDIENCIA_CAUSA (v1.9) | Evento (folio) | Texto | Obligatoria con «No se celebró»; sin identidades | COMP-AC, 1 |
+| COMPLIANCE_IDENTIDAD_CONSENTIMIENTO (v1.9) | Evento (folio) | Sí/No, con fecha de otorgamiento y de retiro | Sin valor por omisión; vacío cuenta como No; V23 | Ninguno impreso; entrega de documentos |
+| COMPLIANCE_AVISO_VERSION y COMPLIANCE_AVISO_FECHA (v1.9) | Configuración propia (empresa) | Texto y fecha | Las fija la publicación del aviso | Aviso, 9; versión guardada en cada folio |
 
 ### 12.4 Cambio pedido
 
@@ -651,6 +662,7 @@ COMPLIANCE_PLANTILLA_TOTAL: se retira. Los modelos ya usan PLANTILLA_NUM (diccio
 1. **Plazo de instalación del subcomité.** Usuarios 7.2 (12) lo liga a COMPLIANCE_DIAS_SUBCOMITE. Manda COMP-PR 6 ter.2: 2 días hábiles fijos (encargo 2).
 2. **Padrón insuficiente.** 7.2 (12) dice «como con menos de 15», lo que permitiría dos personas del mismo sexo. Manda COMP-PR 6 ter.6: de distinto sexo, obligatorio (encargo 3).
 3. **Plazo del acta.** 7.2 (14) solo fija el tope de LN − 3. Esta especificación agrega el plazo de COMPLIANCE_DIAS_SUBCOMITE días hábiles desde el informe (COMP-PR 7.5). Se aplican los dos y vale el primero (5.1).
+4. **Cartas ya firmadas (v1.9).** Usuarios 7.2 (11) deja sin vigencia toda carta anterior con cada versión nueva; los modelos de COMP-CC v1.6 a v1.8 dicen que las firmadas siguen vigentes. Manda el modelo: cada versión lista los caracteres que firman de nuevo. En la v1.8, «Persona consejera» y «Servicio médico» (PL-38).
 
 ---
 
@@ -697,6 +709,13 @@ COMPLIANCE_PLANTILLA_TOTAL: se retira. Los modelos ya usan PLANTILLA_NUM (diccio
 | 37 (v1.8) | COMP-PR en una empresa con 12 personas trabajadoras | Anexo 1 sin Subcomité; al pie no aparece 6 ter.6 |
 | 38 (v1.8) | Se actualiza una ley en el Anexo 2 de COMP-PR ya acordado | Versión nueva con apartados «Anexo de referencias», sin acuerdo ni firma nueva |
 | 39 (v1.8) | COMP-CD sin COMP-IN vigente | El Anexo 2 no imprime el renglón del procedimiento de investigación |
+| 40 (v1.9) | La persona señalada recibió el aviso y no asistió a la audiencia | El acta dice que se le citó y no asistió; nunca que fue escuchada |
+| 41 (v1.9) | Persona señalada en activo, «No se celebró», y se intenta «Acreditado» | Bloqueo V22 |
+| 42 (v1.9) | Persona señalada externa, hechos acreditados | El acta no imprime conducta ni medida disciplinaria; remite al punto 6 |
+| 43 (v1.9) | Empresa con 12 personas; las dos personas firmantes no coinciden y no hay una tercera a tiempo | Prevalece lo más favorable a la persona señalada; voto disidente asentado |
+| 44 (v1.9) | Medida de protección sin fecha de fin | El punto 5 imprime solo «Vigencia: hasta el cierre del caso.» |
+| 45 (v1.9) | Quien denunció retira su consentimiento después de la entrega a la Empresa | Lo entregado no cambia; todo documento posterior sale sin su identidad (V23) |
+| 46 (v1.9) | Se publica COMP-CC v1.8 | Solo las personas consejeras y el servicio médico reciben la carta para firmar |
 
 ---
 
@@ -714,4 +733,7 @@ COMPLIANCE_PLANTILLA_TOTAL: se retira. Los modelos ya usan PLANTILLA_NUM (diccio
 | COMPLIANCE_PROTOCOLO_REVISION_FECHA | Configuración propia (empresa) | Fecha | ≤ hoy | CMP-CP-06 |
 | COMPLIANCE_CD_VERSION | Configuración propia (empresa) | Texto | Versión publicada | Acuses de COMP-CD |
 | COMPLIANCE_ENTORNO_PROPUESTA (v1.2) | Evento (folio) | Lista | Sin datos del folio | Ninguno impreso; NOM-035, 3.7 |
+| COMPLIANCE_ACTA_AUDIENCIA y COMPLIANCE_ACTA_AUDIENCIA_CAUSA (v1.9) | Evento (folio) | Catálogo y texto | V21 y V22 | COMP-AC, 1 |
+| COMPLIANCE_IDENTIDAD_CONSENTIMIENTO (v1.9) | Evento (folio) | Sí/No con fechas | V23 | Ninguno impreso |
+| COMPLIANCE_AVISO_VERSION y COMPLIANCE_AVISO_FECHA (v1.9) | Configuración propia (empresa) | Texto y fecha | Al publicar | Aviso, 9 |
 | COMPLIANCE_PLANTILLA_TOTAL | — | — | Se retira | Sustituida por PLANTILLA_NUM |
