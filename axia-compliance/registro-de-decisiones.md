@@ -512,5 +512,6 @@ No son decisiones nuevas de esta línea: aplican lo que las otras líneas ya ten
 - [x] Cambios del cliente: tablas de marcas de todas las políticas del primer grupo, hechas el 22/12/2026; COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ y COMP-HJ, aprobadas ese día (PR 151).
 - [x] Procedimiento de investigación: especificación para programación de COMP-IN y sus formatos aprobada el 22/12/2026 (PR 146).
 - [ ] Procedimiento de investigación: cotejo literal en el Semanario Judicial de las tesis del corte (XI) y efecto de una incapacidad en el plazo de un mes.
-- [ ] Procedimiento de investigación: revisión del usuario de COMP-IN v1.1 (5.1 y 5.3), COMP-AE v1.1 (aviso y punto 6) y `modelos/Aviso de privacidad para entrevistas a personas externas.md`; cotejo literal de la LFPDPPP, arts. 7, 8 y 14 a 16.
+- [ ] Procedimiento de investigación: revisión del usuario de COMP-IN v1.1 (5.1 y 5.3), COMP-AE v1.1 (aviso y puntos 6 y 7) y `modelos/Aviso de privacidad para entrevistas a personas externas.md`. Cotejo literal de la LFPDPPP hecho el 22/12/2026 (Cámara de Diputados; última reforma, DOF 14/11/2025).
+- [ ] Aviso de privacidad integral del canal de denuncias, apartado 8: no dice qué debe acompañar una solicitud de derechos ni que puede presentarla un representante (LFPDPPP, arts. 15, fr. V, y 28). Detectado en el cotejo del 22/12/2026; texto aprobado, no se cambia sin el usuario.
 - [ ] Contrato de servicios de AEXIS con el cliente: regular el canal de denuncias operado por AEXIS (pendiente de Axia Plataforma, corte de usuarios, sección 4, punto 12, inciso h).

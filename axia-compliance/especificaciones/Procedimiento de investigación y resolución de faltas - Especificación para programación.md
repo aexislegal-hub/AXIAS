@@ -4,7 +4,7 @@
 
 **Estado.** El modelo maestro está aprobado en revisión final (COMP-IN, COMP-AE, COMP-II y COMP-RA v1.0, 22/12/2026; PR 137). El usuario aprobó esta especificación el 22/12/2026 («Apruebo y fusiona»), con los puntos propios EN1 a EN5 (sección 13), los textos del sistema (11.2) y la tabla de marcas (11.3), todos con la recomendación. Lo demás aplica decisiones ya tomadas (IN-1 a IN-4, carátula, regla común de cambios del cliente). La redactó el hilo y se integró en `especificaciones/` con autorización del Cerebro (PR 146).
 
-**Cambios de la v1.1 (22/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-27 y RH-32).** Van marcados «(v1.1)». El RIT v2.5 ya dice lo que pedía RH-27 (g): la evidencia va solo a Recursos Humanos. COMP-IN v1.1 (5.1 y 5.3) y COMP-AE v1.1, con aviso de privacidad para personas externas, son provisionales hasta la revisión del usuario. Cambian 1.3, 2.7, 6 (V23), 9.1, 10, 12.3, 15.3 y los casos 38 a 40.
+**Cambios de la v1.1 (22/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-27 y RH-32).** Van marcados «(v1.1)». El RIT v2.5 ya dice lo que pedía RH-27 (g): la evidencia va solo a Recursos Humanos. COMP-IN v1.1 (5.1 y 5.3) y COMP-AE v1.1, con aviso de privacidad para personas externas, son provisionales hasta la revisión del usuario. Cambian 1.3, 2.7, 6 (V23 y V24), 9.1, 10, 12.3, 15.3 y los casos 38 a 41.
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -172,7 +172,7 @@ Los expedientes que propone otra política (alcohol y drogas, vehículos, viáti
 - El carácter «Persona señalada» exige explicar por qué es indispensable antes de la audiencia (COMP-IN 7.3) e imprime su bloque. No sustituye la audiencia.
 - En los casos de la UA, las actas quedan en su lado. A RH llega, con el COMP-II, solo lo que puede mostrarse. Un acta con carácter «Quien reportó» de una denuncia del canal no sale sin consentimiento.
 - Sirve para testigos del protocolo dentro del folio, nunca para la persona afectada (V11).
-- **Personas externas (v1.1).** Si la persona entrevistada no tiene alta vigente, COMPLIANCE_AE_EXTERNA = Sí: antes de la primera pregunta se le entrega el aviso integral (`modelos/Aviso de privacidad para entrevistas a personas externas.md`), impreso o con su enlace, y se guarda COMPLIANCE_AE_AVISO. El acta imprime el aviso simplificado y el punto 6. Con «No consiento», quien entrevista quita los datos sensibles antes de imprimir la versión que se firma; la anterior no se conserva.
+- **Personas externas (v1.1).** Si la persona entrevistada no tiene alta vigente, COMPLIANCE_AE_EXTERNA = Sí: antes de la primera pregunta se le entrega el aviso integral (`modelos/Aviso de privacidad para entrevistas a personas externas.md`), impreso o con su enlace, y se guarda COMPLIANCE_AE_AVISO. El acta imprime el aviso simplificado y los puntos 6 (salvo a la persona señalada) y 7. Con «No acepto» en el 6, el acta queda como «Solo orienta»: no se puede agregar a COMP-II ni al expediente disciplinario (V24); lo que declaró se busca por otra prueba. Con «No consiento» en el 7, quien entrevista quita los datos sensibles antes de imprimir la versión que se firma; la anterior no se conserva.
 
 ### 2.8 Informe, archivo y paso a la audiencia (COMP-IN 8)
 
@@ -359,6 +359,7 @@ Lo ligado a un procedimiento o juicio se retiene hasta que concluya (CONS_RETENC
 | V21 | COMP-RA: propuesta «No» sin razón, o «Sí» sin responsable y fecha | Bloqueo de la respuesta |
 | V22 | Consultar causas o cifras por área, puesto o centro | No existe el filtro |
 | V23 (v1.1) | COMP-AE de una persona externa sin COMPLIANCE_AE_AVISO, o con «No consiento» y sin confirmar «Quité los datos sensibles» | Bloqueo de la firma |
+| V24 (v1.1) | COMP-AE con COMPLIANCE_AE_TRANSFERENCIA = No acepta, elegida como prueba en COMP-II o en el expediente disciplinario | Bloqueo |
 
 ---
 
@@ -451,7 +452,8 @@ Ninguna.
 - Cada consulta queda en la bitácora. Los intentos de RH de abrir un caso a cargo de la UA muestran el mismo texto, exista o no un folio.
 - **La marca de vínculo** no aparece en exportaciones, bitácoras de la Empresa, el paquete pericial ni el expediente de inspección.
 - **Encargo de datos:** el envío de los tres datos a la UA es una remisión a la persona encargada y debe estar en el contrato de servicios (PL-25 k). (v1.1) El aviso de Axia RH cubre a los testigos que son personas trabajadoras (2 c); a los externos, el aviso propio de 2.7.
-- **Solicitudes de personas externas sobre sus datos (v1.1):** llegan al canal con el folio del acta. Si el caso es interno, la UA las pasa a RH ese mismo día. Si no, las atiende ella. A quien pregunta se le contesta igual en los dos casos.
+- **Solicitudes de personas externas sobre sus datos (v1.1):** llegan al canal con el folio del acta. Si el caso es interno, la UA las pasa a RH ese mismo día. Si no, las atiende ella. A quien pregunta se le contesta igual en los dos casos. Tarea con vencimiento a 20 días hábiles para responder y 15 más para cumplir, ampliables una sola vez con motivo (LFPDPPP, art. 31).
+- **Publicación (v1.1):** el aviso integral para personas externas se publica en la página pública del canal, junto a los demás documentos.
 - **Defensa en juicio:** el expediente completo se entrega como prevén el RIT y usuarios, 7.2 (8). En un caso vinculado, la UA revisa antes la entrega.
 
 ---
@@ -555,6 +557,7 @@ COMPLIANCE_IN_VERSION, _FECHA, _APARTADOS_CAMBIADOS, _REVISION_FECHA, _INVESTIGA
 | COMPLIANCE_AE_EXTERNA (v1.1) | Evento (acta), calculada | Sí/No | Sí cuando la persona entrevistada no tiene alta vigente. No se edita |
 | COMPLIANCE_AE_AVISO (v1.1) | Evento (acta) | Fecha y hora, y medio (Impreso · Enlace) | Obligatoria con _EXTERNA = Sí; anterior al inicio de la entrevista |
 | COMPLIANCE_AE_SENSIBLES (v1.1) | Evento (acta) | No incluyó · Consiente · No consiente | Solo con _EXTERNA = Sí; V23 |
+| COMPLIANCE_AE_TRANSFERENCIA (v1.1) | Evento (acta) | Acepta · No acepta | Obligatoria con _EXTERNA = Sí, salvo a la persona señalada; V24 |
 | COMPLIANCE_IN_INVESTIGADORES | Configuración propia | Lista: persona, fecha de alta y de fin, constancia | Personas con alta vigente, fuera del Comité; puede quedar vacía |
 | COMPLIANCE_IN_ACUSE | Evento, por persona y versión | Fecha y hora | Uno por persona y versión |
 | COMPLIANCE_IN_ESTADO | Evento (expediente) | Lista de la sección 4 | Transiciones de la sección 4 |
@@ -574,7 +577,7 @@ COMPLIANCE_IN_VERSION, _FECHA, _APARTADOS_CAMBIADOS, _REVISION_FECHA, _INVESTIGA
 | COMPLIANCE_RA_ESTADO, COMPLIANCE_RA_FECHA_LIMITE | Evento y calculada, por año | Lista de la sección 4; fecha | 5.5 |
 | COMPLIANCE_RA_RESERVADA | Evento, por propuesta | Sí/No | Con Sí, sale solo en el ejemplar de COMPLIANCE_ORGANO_CONTACTO |
 
-Ninguna cambia el texto impreso de COMP-IN ni de sus formatos, salvo COMPLIANCE_AE_EXTERNA, que imprime el aviso y el punto 6 de COMP-AE (v1.1).
+Ninguna cambia el texto impreso de COMP-IN ni de sus formatos, salvo COMPLIANCE_AE_EXTERNA, que imprime el aviso y los puntos 6 y 7 de COMP-AE (v1.1).
 
 ---
 
@@ -668,7 +671,8 @@ Calendario de 5.6. COMPLIANCE_DIAS_PAQUETE = 3.
 | 37 | Mismo integrante investigó y es asignado al Comité | Bloqueo V19 |
 | 38 (v1.1) | Entrevista a una persona proveedora, sin entregarle el aviso | No puede firmarse el acta (V23) |
 | 39 (v1.1) | La misma persona menciona su padecimiento y marca «No consiento» | Se quita el dato antes de firmar; no queda copia |
-| 40 (v1.1) | Entrevista a una persona trabajadora | El acta no imprime el aviso ni el punto 6 |
+| 40 (v1.1) | Entrevista a una persona trabajadora | El acta no imprime el aviso ni los puntos 6 y 7 |
+| 41 (v1.1) | Una clienta declara y marca «No acepto» en el 6 | El acta se firma, pero no puede agregarse a COMP-II (V24) |
 
 ---
 
@@ -676,4 +680,4 @@ Calendario de 5.6. COMPLIANCE_DIAS_PAQUETE = 3.
 
 Las variables nuevas son las de 12.3: una de configuración (COMPLIANCE_IN_INVESTIGADORES) y las demás de evento o calculadas. Ninguna es de empresa, organigrama o alta (esas las decide Axia RH) y ninguna cambia el texto aprobado. Las del corte siguen pedidas en PL-25; las nuevas, en PL-30.
 
-(v1.1) COMPLIANCE_AE_EXTERNA, _AVISO y _SENSIBLES (evento, por acta; 12.3): la primera activa el aviso y el punto 6 de COMP-AE. Pedidas en PL-34.
+(v1.1) COMPLIANCE_AE_EXTERNA, _AVISO, _TRANSFERENCIA y _SENSIBLES (evento, por acta; 12.3): la primera activa el aviso y los puntos 6 y 7 de COMP-AE. Pedidas en PL-34.
