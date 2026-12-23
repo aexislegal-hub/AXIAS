@@ -1,6 +1,6 @@
 # Corte: revisión final del código de ética y de la política de integridad y anticorrupción
 
-Hilo «Revisar versión final de ética y anticorrupción» · 23/12/2026 · Corte 1 · Estado: **propuesta, por aprobar** por el usuario; COMP-CE v1.2 y COMP-AN v1.3.
+Hilo «Revisar versión final de ética y anticorrupción» · 23/12/2026 · Corte 1, versión final · Estado: **aprobado por el usuario** el 23/12/2026 (tarjeta, «Sí, fusionar; quedan definitivos»); COMP-CE v1.2 y COMP-AN v1.3 quedan definitivos (PR 176).
 
 **Encargo del usuario (23/12/2026):** seguir su revisión final, documento por documento («prosigue»), con el código de ética (COMP-CE) y la política de integridad y anticorrupción (COMP-AN), que se aplican juntos.
 
@@ -85,7 +85,7 @@ Consultados el 23/12/2026 en los PDF de la Cámara de Diputados: LGRA, arts. 24,
 
 ## VII. Decisiones
 
-Pendientes del usuario: que COMP-CE v1.2 y COMP-AN v1.3 queden definitivos, y el punto 1 de COMP-AN.
+El usuario aprobó el 23/12/2026 que COMP-CE v1.2 y COMP-AN v1.3 queden definitivos, con el punto 1 de COMP-AN: se permiten las comidas de trabajo con particulares hasta el umbral, salvo durante un concurso, una auditoría o una inspección (precisa B4).
 
 ## Impacto en el sistema
 

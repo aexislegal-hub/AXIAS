@@ -4,7 +4,7 @@
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 18/12/2026; PR 33, fusionado). Esta especificación sale de ese modelo. El usuario la aprobó el 18/12/2026, con los puntos propios EI1 a EI4 (sección 13) y los textos de 11.2, todos con la recomendación. La redactó el hilo 8 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
 
-**Cambios de la v1.4 (23/12/2026, Nota de Cerebro; revisión final del usuario, propuesta, por aprobar).** Van marcados «(v1.4)». COMP-CE v1.2 y COMP-AN v1.3: negativa a firmar (2.2, 5.1); declaración inicial del personal que ya trabajaba (2.3); regalos: comida de trabajo, autorización previa al dar, quién decide los de Recursos Humanos y la Dirección, entrega para donación (2.4, 5.2, 5.4); V5, V8 y V18; regla de votación (2.8) y remisiones que pasaron de COMP-CI a COMP-IN; textos TXT-AN-SP, TXT-AN-EFECTIVO, TXT-AN-CURSO y uno nuevo; tabla de marcas y remisiones internas (17); anexos de referencias. Sin variables nuevas: dos valores nuevos en catálogos que ya existen. Análisis: `cortes/Corte - Revisión final del código de ética y de la política anticorrupción.md`.
+**Cambios de la v1.4 (23/12/2026, Nota de Cerebro; revisión final del usuario, aprobada el mismo día; PR 176).** Van marcados «(v1.4)». COMP-CE v1.2 y COMP-AN v1.3: negativa a firmar (2.2, 5.1); declaración inicial del personal que ya trabajaba (2.3); regalos: comida de trabajo, autorización previa al dar, quién decide los de Recursos Humanos y la Dirección, entrega para donación (2.4, 5.2, 5.4); V5, V8 y V18; regla de votación (2.8) y remisiones que pasaron de COMP-CI a COMP-IN; textos TXT-AN-SP, TXT-AN-EFECTIVO, TXT-AN-CURSO y uno nuevo; tabla de marcas y remisiones internas (17); anexos de referencias. Sin variables nuevas: dos valores nuevos en catálogos que ya existen. Análisis: `cortes/Corte - Revisión final del código de ética y de la política anticorrupción.md`.
 
 **Cambios de la v1.3 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario).** Van marcados «(v1.3)». COMP-CE v1.1 (3.2 y 3.4), COMP-AN v1.2 (5.6) y COMP-DI v1.1 (pregunta 6): conducta de un regalo a cambio de una decisión (5.2) y remisión nueva de COMP-AN. COMP-CE y COMP-AN piden firma nueva. Sin variables nuevas.
 
@@ -428,7 +428,7 @@ Ningún aviso lleva el contenido de una declaración, un regalo o un asunto (not
 | COMP-RG | Registro de regalos y atenciones | `modelos/Registro de regalos y atenciones (COMP-RG).md` | Sistema, por registro | Sin firma; decisión firmada por RH o el Comité | COMP-RG | 5.6 |
 | — | Informe anual de integridad | Sin modelo de texto: estructura de 2.9 | Sistema, por empresa y año | Integrantes del Comité que lo emiten | No | 5.6 |
 
-### 11.2 Textos del sistema (plantillas cerradas; aprobados el 18/12/2026; TXT-AN-SP, TXT-AN-EFECTIVO, TXT-AN-CURSO y TXT-AN-DAR, propuestos en la v1.4)
+### 11.2 Textos del sistema (plantillas cerradas; aprobados el 18/12/2026; TXT-AN-SP, TXT-AN-EFECTIVO, TXT-AN-CURSO y TXT-AN-DAR, de la v1.4, aprobados el 23/12/2026)
 
 | Clave | Texto |
 |---|---|

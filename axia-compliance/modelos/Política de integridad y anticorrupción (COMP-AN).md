@@ -1,6 +1,6 @@
 # Política de integridad y anticorrupción (COMP-AN)
 
-Hilo 8 de Axia Compliance (código de ética y anticorrupción), con autorización del Cerebro de Axia Compliance · 18/12/2026 · Versión 1.3 (23/12/2026) · Estado: **aprobado por el usuario en revisión final el 18/12/2026**; v1.2, aceptada por el usuario el 23/12/2026 (revisión cruzada); v1.3, **propuesta** en la revisión final del usuario (23/12/2026), por aprobar.
+Hilo 8 de Axia Compliance (código de ética y anticorrupción), con autorización del Cerebro de Axia Compliance · 18/12/2026 · Versión 1.3 (23/12/2026) · Estado: **aprobado por el usuario en revisión final el 18/12/2026**; v1.2, aceptada por el usuario el 23/12/2026 (revisión cruzada); v1.3, **definitivo** por decisión del usuario del 23/12/2026 (tarjeta, «Sí, fusionar; quedan definitivos»; PR 176).
 
 **Origen:** corte 3, versión final, del hilo 8, sección X (`axia-compliance/cortes/Corte - Código de ética y política de integridad y anticorrupción.md`, PR 33). El análisis, los escenarios, el impacto en el sistema y las decisiones B1 a B7 siguen en el corte.
 
