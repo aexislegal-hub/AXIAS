@@ -1,6 +1,6 @@
 # Acta de cierre del subcomité (COMP-AC)
 
-Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.4 (23/12/2026) · Estado: **aprobado por el usuario en revisión final el 15/12/2026**; v1.3, aceptada por el usuario el 23/12/2026 (revisión cruzada). La v1.4 es **propuesta de la revisión final, pendiente de aprobación del usuario**.
+Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.4 (23/12/2026) · Estado: **aprobado por el usuario en revisión final el 15/12/2026**; v1.3, aceptada por el usuario el 23/12/2026 (revisión cruzada). La v1.4 es **definitiva**: el usuario terminó su revisión final el 23/12/2026 (tarjeta, «Sí, fusionar; quedan definitivos»).
 
 **Origen:** corte 7 del hilo 1, sección VII.4.2 (`axia-compliance/cortes/Corte - Canal de denuncias y protocolo.md`, PR 2). Se publica en main por el encargo de Axia Plataforma del 14/12/2026 para que la plataforma genere el documento. El análisis, los escenarios y el impacto en el sistema siguen en el corte.
 

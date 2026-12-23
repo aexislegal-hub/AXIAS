@@ -4,7 +4,7 @@
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 8, 15/12/2026). Esta especificación sale de ese modelo. El usuario aprobó la v1.1 y su publicación en main el 15/12/2026. La redactó el hilo 1 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
 
-**Cambios de la v1.9 (23/12/2026, Nota de Cerebro; revisión final de tres documentos, pendiente de aprobación del usuario).** Van marcados «(v1.9)». Aviso v1.4, COMP-CC v1.8, COMP-AC v1.4 y variante v1.4: audiencia en el acta (V21), acta sin medida disciplinaria (V22), desacuerdo entre dos firmantes (5.4), consentimiento para revelar la identidad y su retiro (10 y V23), versión del aviso (11.1), firma nueva de la carta solo para algunos caracteres (4.2 y 15.4) y casos 40 a 46. Variables: 12.3.
+**Cambios de la v1.9 (23/12/2026, Nota de Cerebro; revisión final de tres documentos, aprobada por el usuario el mismo día).** Van marcados «(v1.9)». Aviso v1.4, COMP-CC v1.8, COMP-AC v1.4 y variante v1.4: audiencia en el acta (V21), acta sin medida disciplinaria (V22), desacuerdo entre dos firmantes (5.4), consentimiento para revelar la identidad y su retiro (10 y V23), versión del aviso (11.1), firma nueva de la carta solo para algunos caracteres (4.2 y 15.4) y casos 40 a 46. Variables: 12.3.
 
 **Cambios de la v1.8 (23/12/2026, Nota de Cerebro; decisión DR-1 del usuario).** Van marcados «(v1.8)». COMP-CD v1.4, COMP-PR v1.5 y variante v1.3 llevan un diagrama y una tabla de documentos de referencia como anexos (11.3); excepción en V7; casos 37 a 39. Sin variables nuevas.
 

@@ -1,6 +1,6 @@
 # Aviso de privacidad del canal de denuncias
 
-Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.4 (23/12/2026) · Estado: **aprobado por el usuario en revisión final**: v1.0, el 15/12/2026; v1.1, el 21/12/2026; v1.2, el 23/12/2026; v1.3, aceptada por el usuario el 23/12/2026 (revisión cruzada). La v1.4 es **propuesta de la revisión final, pendiente de aprobación del usuario**.
+Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.4 (23/12/2026) · Estado: **aprobado por el usuario en revisión final**: v1.0, el 15/12/2026; v1.1, el 21/12/2026; v1.2, el 23/12/2026; v1.3, aceptada por el usuario el 23/12/2026 (revisión cruzada). La v1.4 es **definitiva**: el usuario terminó su revisión final el 23/12/2026 (tarjeta, «Sí, fusionar; quedan definitivos»).
 
 **Cambios de la v1.4 (23/12/2026, Nota de Cerebro; revisión final):** (1) aviso integral, 3, y simplificado: dicen que las finalidades no requieren consentimiento (LFPDPPP, arts. 15, fr. III, y 16, fr. II). (2) Aviso integral, 8: cómo retirar el consentimiento para revelar la identidad (art. 7, último párrafo). (3) Aviso integral, 9: versión y fecha. Cotejo literal con la LFPDPPP vigente (Cámara de Diputados; última reforma, DOF 14/11/2025). Variables nuevas: COMPLIANCE_AVISO_VERSION y COMPLIANCE_AVISO_FECHA.
 

@@ -2,7 +2,7 @@
 
 Versión 1.46 · 23/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
 
-**Cambios de la v1.46 (23/12/2026, hecho por el hilo «Revisar versión final de documentos del canal» con autorización del Cerebro; pendiente de aprobación del usuario):** revisión final del aviso de privacidad del canal (v1.4), la carta compromiso (COMP-CC v1.8) y el acta de cierre (COMP-AC v1.4). Variante para Axia NOMs v1.4 y especificación del canal v1.9. Encargos PL-38 y RH-38. Ninguno de los tres lleva diagrama ni referencias (DR-1). Detalle: `cortes/Corte - Revisión final del aviso, la carta y el acta del canal.md`.
+**Cambios de la v1.46 (23/12/2026, hecho por el hilo «Revisar versión final de documentos del canal» con autorización del Cerebro):** el usuario terminó su revisión final (tarjeta, «Sí, fusionar; quedan definitivos»), PR 161: quedan definitivos el aviso de privacidad del canal (v1.4), la carta compromiso (COMP-CC v1.8) y el acta de cierre (COMP-AC v1.4), con las 13 correcciones del corte. Variante para Axia NOMs v1.4 y especificación del canal v1.9. Encargos PL-38 y RH-38. Ninguno de los tres lleva diagrama ni referencias (DR-1). Detalle: `cortes/Corte - Revisión final del aviso, la carta y el acta del canal.md`.
 
 **Cambios de la v1.45 (23/12/2026, hecho por el hilo «Revisar versión final del canal y protocolo» por encargo del Cerebro):** el usuario preguntó si se avisó a los demás del diagrama y las referencias. Se pide a las otras líneas aplicar la regla DR-1: encargos RH-37 y CYA-23, y a Axia NOMs y Axia REPSE; PL-37, ampliado. Sin cambios en los modelos.
 
@@ -547,7 +547,7 @@ No son decisiones nuevas de esta línea: aplican lo que las otras líneas ya ten
 - [ ] Contrato de servicios de AEXIS con el cliente: regular el canal de denuncias operado por AEXIS (pendiente de Axia Plataforma, corte de usuarios, sección 4, punto 12, inciso h).
 - [ ] Revisión cruzada: el usuario pega en el campo «Instrucciones del proyecto» la frase corregida de la sección 5 (`instrucciones-del-proyecto.md`).
 - [ ] Revisión cruzada: acuerdo nuevo del protocolo (COMP-PR v1.5, que ya incluye los cambios de la v1.4) en cada cliente que ya lo acordó.
-- [ ] Revisión final del usuario, documento por documento: terminados COMP-CD v1.4 y COMP-PR v1.5 (23/12/2026); faltan los demás, incluidos el aviso del canal, COMP-CC y COMP-AC.
+- [ ] Revisión final del usuario, documento por documento: terminados COMP-CD v1.4, COMP-PR v1.5, aviso del canal v1.4, COMP-CC v1.8 y COMP-AC v1.4 (23/12/2026); faltan los demás.
 - [ ] Variante para clientes que solo tienen Axia NOMs: COMP-PR 6 ter.2, 7.5 y 7.7 mencionan al Comité de Integridad y Disciplina, que las empresas sin el Reglamento de Axia RH no tienen. El acta ya lo resuelve (variante v1.4); falta la sustitución en el protocolo.
 - [ ] Protocolo: en su próxima modificación, llevar a 6 ter.5 y 6 ter.6 la regla para cuando las dos personas que emiten el acta no coinciden (COMP-AC v1.4).
 - [ ] Diagrama y referencias (DR-1): agregarlos a los demás documentos, cada uno en su revisión final.

@@ -1,6 +1,6 @@
 # Corte: revisión final del aviso, la carta y el acta del canal
 
-Hilo «Revisar versión final de documentos del canal» · 23/12/2026 · Corte 1 · Estado: **pendiente de aprobación del usuario**.
+Hilo «Revisar versión final de documentos del canal» · 23/12/2026 · Corte 1, versión final · Estado: **aprobado por el usuario** el 23/12/2026 (tarjeta, «Sí, fusionar; quedan definitivos»); los tres documentos quedan definitivos (PR 161).
 
 **Encargo del usuario (23/12/2026):** seguir su revisión final con el aviso de privacidad del canal, la carta compromiso (COMP-CC) y el acta de cierre (COMP-AC).
 

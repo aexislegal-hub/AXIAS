@@ -1,6 +1,6 @@
 # Variante para clientes que solo tienen Axia NOMs
 
-Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.4 (23/12/2026) · Estado: **aprobado por el usuario en revisión final el 15/12/2026**; la 1.2.1, aceptada por el usuario el 23/12/2026 (revisión cruzada), agrega al COMP-CD 4 el acceso limitado del subcomité; la 1.3 (Nota de Cerebro, DR-1) lleva a los anexos las sustituciones ya aprobadas; la 1.4, **pendiente de aprobación del usuario**, dice a quién propone la medida el acta de cierre, porque estas empresas no tienen Comité.
+Hilo 1 de Axia Compliance (canal de denuncias y protocolo), con autorización del Cerebro de Axia Compliance · 14/12/2026 · Versión 1.4 (23/12/2026) · Estado: **aprobado por el usuario en revisión final el 15/12/2026**; la 1.2.1, aceptada por el usuario el 23/12/2026 (revisión cruzada), agrega al COMP-CD 4 el acceso limitado del subcomité; la 1.3 (Nota de Cerebro, DR-1) lleva a los anexos las sustituciones ya aprobadas; la 1.4, aprobada por el usuario el 23/12/2026 con el acta de cierre, dice a quién propone la medida el acta de cierre, porque estas empresas no tienen Comité.
 
 **Origen:** corte 7 del hilo 1, sección VII.4.4 (`axia-compliance/cortes/Corte - Canal de denuncias y protocolo.md`, PR 2). Se publica en main por el encargo de Axia Plataforma del 14/12/2026 para que la plataforma genere el documento. El análisis, los escenarios y el impacto en el sistema siguen en el corte.
 
