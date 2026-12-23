@@ -1,8 +1,8 @@
 # AXIA COMPLIANCE — POLÍTICA DE VEHÍCULOS
 
-**Especificación para programación v1.0 (propuesta)** · 22/12/2026 · Hilo 11 de Axia Compliance (políticas organizacionales)
+**Especificación para programación v1.0** · 22/12/2026 · Hilo 11 de Axia Compliance (políticas organizacionales)
 
-**Estado.** El usuario aprobó en revisión final los cuatro documentos (COMP-VH, COMP-VR, COMP-VL y COMP-VG v1.0, 22/12/2026; PR 129). Esta especificación sale de ellos y del corte 6. **Faltan de aprobar** los puntos EV1 a EV4 (sección 13) y los textos de 11.2 a 11.4. Está escrita con la recomendación de cada punto. Al aprobarse pasa a `axia-compliance/especificaciones/` y se escriben los encargos de la sección 14.
+**Estado.** Aprobada por el usuario el 22/12/2026, con los puntos EV1 a EV4 (sección 13) y los textos de la sección 11, todos con la recomendación. Sale de los cuatro documentos aprobados en revisión final (COMP-VH, COMP-VR, COMP-VL y COMP-VG v1.0; PR 129) y del corte 6. Los ajustes de EV1 y EV2 ya están en `modelos/`: COMP-VH, COMP-VR y COMP-VL v1.1; COMP-VG sigue en v1.0. La redactó el hilo 11 y la integró ese mismo día con autorización del Cerebro (PR 143).
 
 **Qué cubre y qué no.**
 - **Cubre:**
@@ -30,7 +30,7 @@
 
 ## 0. Convenciones
 
-- **Variables.** Nombres del diccionario único v1.34 (13.14). Las nuevas están en 12.3 y se piden a Axia Plataforma; mientras no se registren, se programan con el nombre propuesto. `{{VARIABLE}}`, `[SI …] … [FIN SI]` y las notas entre corchetes nunca se imprimen.
+- **Variables.** Nombres del diccionario único v1.34 (13.14). Las nuevas están en 12.3 y se pidieron a Axia Plataforma (PL-27); mientras no se registren, se programan con el nombre propuesto. `{{VARIABLE}}`, `[SI …] … [FIN SI]` y las notas entre corchetes nunca se imprimen.
 - **Días.** «Días hábiles»: los de la Empresa (notificaciones, 7.2). «Días naturales» no descuentan nada. Salvo indicación, las fechas límite no se recorren.
 - **Vehículo asignado:** el que tiene COMP-VR vigente. **Vehículo sin asignación fija:** el que se entrega cada vez con COMP-VL.
 - **Responsable de vehículos:** quien ocupa el puesto COMPLIANCE_VH_RESPONSABLE (función calculada; usuarios, 4). **Jefatura que asigna:** persona con COMPLIANCE_VH_ROL = «Asigna o programa».
@@ -48,7 +48,7 @@
 |---|---|---|
 | Sí | No se permite | COMP-VH completa, con el numeral 4.6. COMP-VR, COMP-VL y COMP-VG |
 | Sí | Con autorización | COMP-VH completa, con el apartado 12. COMP-VR, COMP-VL y COMP-VG |
-| No | Con autorización | **Versión corta de COMP-VH** (11.4). Sin formatos ni guía |
+| No | Con autorización | **Versión corta de COMP-VH** (11.4; texto en el modelo). Sin formatos ni guía |
 | No | No se permite o vacía | Nada |
 
 - Todo lo anterior exige LINEA_ESTADO de Axia Compliance = Activa.
@@ -70,7 +70,7 @@
 | Necesita | De | Si no está |
 |---|---|---|
 | Registro de políticas y acuses, con alerta del transitorio quinto solo para quienes deben firmar | Axia RH (RH-22 a) | El tablero calcula las firmas por su cuenta (CMP-VH-02) |
-| Aviso de privacidad con el equipo de localización | Axia RH (RH-22 b, C15) | COMPLIANCE_VH_GPS = Sí queda bloqueada (V2) |
+| Aviso de privacidad con el equipo de localización | Axia RH (RH-22 b, C15) | COMPLIANCE_VH_GPS = Sí queda bloqueada (V2). Axia RH avisará cuando el usuario apruebe el aviso ajustado |
 | FD-5 con origen en estos registros, D4, INC-1 y ausencia Sí/No | Axia RH | Enlace a la pantalla que corresponda, con captura manual |
 | Constancia del curso por persona | Axia CYA (CYA-9) | La Empresa captura la fecha y carga la evidencia |
 | Firma electrónica de documentos con dos firmantes | Axia Plataforma (en pausa) | Se captura en el celular, se imprime, se firma y se carga el escaneo (reglas, 4.18) |
@@ -445,21 +445,22 @@ Alertas a RH a los 10 y 20 días naturales de la fecha base. Al abrirse un exped
 ## 9. Integraciones
 
 ### 9.1 Axia RH
-- **Registro de políticas** (RH-22 a): solo personas con rol. Entrega versión, fecha y firma de cada una.
-- **Inventario** (RH-22 c): fila propuesta al firmar COMP-VR; al devolver, propone retirarla. EQUIPO_DESCRIPCION, tipo de bien «Otro».
-- **FD-5** (RH-22 e): botón «Enviar a RH» con BIEN_DESCRIPCION, BIEN_IDENTIFICACION, BIEN_ESTADO_ENTREGA, RESGUARDO_FECHA, fotografías y fecha base. El importe es lo que la Empresa pagó, sin lo que cubrió la aseguradora (9.3).
+- **Registro de políticas** (RH-22 a): solo personas con rol. Entrega la lista de quienes deben firmar, por persona y al día, y la versión, la fecha y la firma de cada una. Quien no está en la lista no puede ser sancionado por esta política (RIT v2.2, 5).
+- **Inventario** (RH-22 c): fila propuesta al firmar COMP-VR; al devolver, propone retirarla. EQUIPO_DESCRIPCION, tipo de bien «Vehículo»; placas y número de identificación en «Serie o identificador» (paquete de contratación, cambio 42).
+- **FD-5** (RH-22 e): botón «Enviar a RH» con EXP_ORIGEN = «Registro de vehículos», BIEN_DESCRIPCION, BIEN_IDENTIFICACION, BIEN_ESTADO_ENTREGA, RESGUARDO_FECHA, fotografías y fecha base. El importe es lo que la Empresa pagó, sin lo que cubrió la aseguradora (9.3).
 - **D4** (RH-22 f): 2.3, punto 4. **INC-1:** 2.8, punto 3; manda RT_FECHA_HORA y propone RT_LUGAR_TIPO = Otro lugar. No recibe lesión, diagnóstico ni incapacidad.
 - **Baja:** BAJA_FECHA y último día laborado; entrega el vehículo pendiente a DEV_BIENES.
 - **Expediente disciplinario:** la conducta la elige RH. Ayuda en pantalla: uso ajeno al trabajo, 35; no reportar una falla, 19; daño por negligencia, 20; incumplir la política firmada, 21.
-- **Lee:** VEHICULOS_ASIGNADOS, PERSONA_JEFATURA, PUESTO, AREA, horario, ausencia Sí/No (permisos, 10.2) y si la persona recibió el aviso ajustado.
+- **Lee:** VEHICULOS_ASIGNADOS, PERSONA_JEFATURA, PUESTO, AREA, horario, ausencia Sí/No (permisos, 10.2) y la fecha en que la persona recibió el aviso ajustado (AVISO_GPS_FECHA, nombre propuesto por Axia RH).
 
 ### 9.2 Otras políticas de Axia Compliance
 - **COMP-PF:** lee COMPLIANCE_PF_AUTOTRANSPORTE, COMPLIANCE_PF_RETIRO_VIGENTE (Sí/No, sin motivo) y la conclusión de la revisión de RH tras un accidente (2.8, 6). Le entrega quién conduce en un momento dado: COMP-VL abierto o, si no hay, COMP-VR vigente (5.3).
 - **COMP-VT:** entrega COMPLIANCE_VH_PROPIO, COMPLIANCE_VH_PROPIO_VIGENTE por persona y fecha, y las placas autorizadas. Recibe las multas que aparezcan en una comprobación de gastos (paso 1 de 2.7).
 - **COMP-EM:** después de un accidente, enlace a sus reglas de prueba. No recibe ni muestra resultados.
 - **COMP-AN:** 5.4 remite a su canal.
+- **COMP-IN:** cuando RH abre un expediente desde un registro de vehículos, la investigación sigue ese procedimiento. La revisión de causas de 2.8 no la sustituye.
 
-### 9.3 Axia CYA (CYA-9)
+### 9.3 Axia CYA (CYA-9 y CYA-15)
 - Curso para rol «Conduce»: antes de conducir por primera vez y en cada versión que cambie los apartados 2 a 7. Guía breve para «Asigna o programa».
 - Disparador: asignar COMPLIANCE_VH_ROL. Lee POLCAP_VIGENCIA_ESTADO.
 - Con la versión corta, el curso aplica a quienes tienen autorizado su vehículo; se omiten el checklist y el aviso de fallas.
@@ -468,7 +469,7 @@ Alertas a RH a los 10 y 20 días naturales de la fecha base. Al abrirse un exped
 - Lectura: política publicada, porcentaje de capacitación y conteo de accidentes por centro, sin personas, para el diagnóstico de la NOM-030.
 
 ### 9.5 Axia Plataforma
-- Firma, folios COMP-VR y COMP-VL, catálogo, avisos, funciones calculadas, bitácora y conservación (PL-20, atendido).
+- Firma, folios COMP-VR y COMP-VL, catálogo, avisos, funciones calculadas, bitácora y conservación (PL-20, atendido; PL-27).
 - Bitácora de accesos: cada consulta de licencias, multas, accidentes y localización.
 
 ---
@@ -497,14 +498,14 @@ Alertas a RH a los 10 y 20 días naturales de la fecha base. Al abrirse un exped
 
 | Código | Documento | Modelo | Genera | Firma | Folio | Conservación |
 |---|---|---|---|---|---|---|
-| COMP-VH | Política de vehículos | `modelos/Política de vehículos (COMP-VH).md`; versión corta en 11.4 | Sistema, por empresa y versión | REP_NOMBRE; personas con rol | No; versión | 5.8 |
+| COMP-VH | Política de vehículos | `modelos/Política de vehículos (COMP-VH).md`; con la versión corta al final del archivo | Sistema, por empresa y versión | REP_NOMBRE; personas con rol | No; versión | 5.8 |
 | COMP-VR | Entrega y devolución de vehículo asignado | `modelos/Entrega y devolución de vehículo asignado (COMP-VR).md` | Sistema, por asignación | Quien entrega o recibe por la Empresa y la persona | COMP-VR | 5.8 |
 | COMP-VL | Checklist de entrega y revisión | `modelos/Checklist de entrega y revisión de vehículo (COMP-VL).md` | Sistema, por entrega o revisión | Igual | COMP-VL | 5.8 |
 | COMP-VG | Guía en caso de accidente o robo | `modelos/Guía en caso de accidente o robo (COMP-VG).md` | Sistema, por vehículo | Sin firma | Sin folio; fecha y placas | Mientras esté vigente |
 
 COMP-VR y COMP-VL conservan un solo folio de la entrega a la devolución. El folio se imprime en el pie, fuera del texto aprobado.
 
-### 11.2 Textos del sistema (por aprobar)
+### 11.2 Textos del sistema (aprobados el 22/12/2026)
 
 | Clave | Texto |
 |---|---|
@@ -524,81 +525,32 @@ COMP-VR y COMP-VL conservan un solo folio de la entrega a la devolución. El fol
 
 TXT-VH-MULTA-PAGO solo se envía después de V17. Si VH-8.3 se cambió o se quitó, se sustituye por el texto que se apruebe con ese cambio.
 
-### 11.3 Ajustes a los textos aprobados (por aprobar; EV2)
+### 11.3 Ajustes a los textos aprobados (EV2; aplicados en `modelos/`, v1.1)
 
-| Documento y numeral | Texto vigente | Texto propuesto | Por qué |
+| Documento y numeral | v1.0 | v1.1 | Por qué |
 |---|---|---|---|
-| COMP-VH 11.1, primera frase | «Los vehículos de la Empresa llevan un equipo de localización que registra su ubicación, recorrido, velocidad y encendido.» | «Los vehículos de la Empresa pueden llevar un equipo de localización que registra su ubicación, recorrido, velocidad y encendido. El formato o el checklist de entrega indica si el vehículo lo lleva.» | Si la Empresa solo equipó algunos, el texto vigente informa algo inexacto |
+| COMP-VH 11.1, primera frase | «Los vehículos de la Empresa llevan un equipo de localización que registra su ubicación, recorrido, velocidad y encendido.» | «Los vehículos de la Empresa pueden llevar un equipo de localización que registra su ubicación, recorrido, velocidad y encendido. El formato o el checklist de entrega indica si el vehículo lo lleva.» | Si la Empresa solo equipó algunos, el texto anterior informaba algo inexacto |
 | COMP-VR, párrafo de localización | Se imprime con COMPLIANCE_VH_GPS = Sí | Mismo texto; se imprime solo si **ese vehículo** lleva equipo (COMPLIANCE_VH_GPS_VEHICULO = Sí) | Igual |
-| COMP-VL, antes de «Revisé el vehículo…» | Sin mención | El mismo párrafo de COMP-VR, con la misma condición | Quien recibe un vehículo sin asignación fija hoy no se entera de que lleva equipo |
+| COMP-VL, antes de «Revisé el vehículo…» | Sin mención | El mismo párrafo de COMP-VR, con la misma condición | Quien recibe un vehículo sin asignación fija no se enteraba de que lleva equipo |
 | COMP-VH 9.2, última frase | «…cubre el costo conforme a la autorización que firmó con su inventario de herramientas y a la Ley Federal del Trabajo.» | «…cubre el costo conforme a lo que haya autorizado por escrito y a la Ley Federal del Trabajo.» | El vehículo sin asignación fija no está en el inventario de la persona, así que esa autorización no lo cubre (15.3) |
 | COMP-VR y COMP-VL, «Pagaré las multas que se deban a mi forma de conducir y reintegraré a la Empresa las que ella pague.» | Siempre se imprime | Sin cambio de texto; se imprime solo mientras el numeral VH-8.3 conserve su texto base | Si un cliente decide pagar él las multas, el formato no puede decir lo contrario |
 
-Las notas de diseño de los tres modelos se ajustan en el mismo cambio.
+Si una empresa ya hubiera publicado la v1.0, la v1.1 es una versión nueva y se firma (5.1).
 
-### 11.4 Versión corta de COMP-VH, «Solo vehículo propio» (por aprobar; EV1)
+### 11.4 Versión corta de COMP-VH, «Solo vehículo propio» (EV1)
 
-Lleva la carátula común, el título «Política de vehículos» y la clave COMP-VH. «Aplica a: Quienes usan su propio vehículo para el trabajo y las jefaturas que programan sus viajes». Los textos marcados «=» son idénticos al numeral indicado de la versión completa y se leen de ahí; no se copian.
+**Texto:** `modelos/Política de vehículos (COMP-VH).md`, «Versión corta: solo vehículo propio». Es la única copia. Lleva la carátula común, el título «Política de vehículos» y la clave COMP-VH.
 
-> **1. Para qué sirve y a quién aplica**
->
-> 1.1. Esta política establece cuándo se puede usar el vehículo propio para el trabajo, cómo se conduce y qué se hace ante un accidente o un robo. Desarrolla el Reglamento Interior de Trabajo y no lo modifica.
->
-> 1.2. Aplica a las personas trabajadoras que usen su propio vehículo para el trabajo y a las jefaturas que programen sus viajes. El trayecto habitual entre el domicilio y el trabajo no requiere autorización y no se rige por esta política.
->
-> 1.3. El responsable de vehículos es quien ocupa el puesto de {{COMPLIANCE_VH_RESPONSABLE}}. Revisa los documentos, autoriza el uso del vehículo propio y lleva los registros de esta política.
->
-> **2. Autorización**
->
-> 2.1. Nadie está obligado a usar su propio vehículo para el trabajo, salvo que lo haya acordado así en su contrato. Quien quiera hacerlo necesita la autorización previa del responsable de vehículos, que revisa la licencia, la tarjeta de circulación y un seguro vigente que cubra daños a terceros. La licencia debe ser del tipo que exija el vehículo.
->
-> 2.2. Antes de usarlo por primera vez para el trabajo, la persona firma esta política y recibe información sobre los riesgos de la conducción y capacitación en manejo seguro y en qué hacer en un accidente.
->
-> 2.3. La autorización termina cuando venza cualquiera de esos documentos y se recupera cuando el responsable de vehículos revise el documento renovado. La Plataforma avisa a la persona antes de cada vencimiento.
->
-> 2.4. La persona avisa el mismo día si su licencia vence, se extravía, o si la autoridad la suspende o cancela. Desde ese momento no conduce para el trabajo. Avisar no es una falta; conducir sin licencia vigente sí lo es.
->
-> 2.5. = 2.5 de la versión completa (alcohol, drogas, medicamentos y fatiga).
->
-> 2.6. = 12.2 (gastos).
->
-> 2.7. La Empresa no instala equipos de localización en el vehículo ni consulta su ubicación.
->
-> **3. Reglas al conducir**
->
-> 3.1 a 3.4. = 5.1 a 5.4.
->
-> **4. Accidentes y robo**
->
-> 4.1. = 7.1, con este inciso c): «llama a su aseguradora y a su jefatura en cuanto sea posible;».
->
-> 4.2. = 7.3 (riesgo de trabajo y pruebas).
->
-> 4.3. El accidente ocurrido durante el trabajo se registra en la Plataforma a más tardar el día hábil siguiente. La Empresa revisa sus causas, incluidos los tiempos de la ruta y los descansos, y corrige lo que dependa de ella.
->
-> 4.4. En un robo, la persona no se resiste. En cuanto esté en un lugar seguro llama al 911, a su aseguradora y a su jefatura.
->
-> **5. Responsabilidades de la Empresa y las jefaturas**
->
-> 5.1. **Responsable de vehículos:** revisar los documentos, autorizar por escrito y retirar la autorización cuando deje de cumplirse un requisito.
->
-> 5.2. **Jefaturas:** programar rutas realizables; no pedir ni permitir que se use un vehículo propio sin autorización vigente, y retirar de la conducción a quien avise que no puede conducir.
->
-> 5.3. **Recursos Humanos:** llevar los procedimientos por incumplimientos.
->
-> **6. Cumplimiento y datos**
->
-> 6.1. = 13.1.
->
-> 6.2. Los registros de licencias, autorizaciones y accidentes los consultan la persona, su jefatura, el responsable de vehículos y Recursos Humanos, en lo que necesiten para sus funciones. Se conservan {{COMPLIANCE_VH_MESES_REGISTRO}} meses; los relacionados con una reclamación o un procedimiento, hasta que concluya.
->
-> **7. Firma y revisión**
->
-> 7.1. Esta política se publica en la Plataforma y la firman quienes usen su propio vehículo para el trabajo y las jefaturas que programen sus viajes. Es obligatoria desde su firma. Cada nueva versión se comunica y se firma de nuevo.
->
-> 7.2. La Empresa la revisa cuando cambien la Ley o el Reglamento Interior de Trabajo, y después de un accidente grave.
->
-> {{LUGAR_FIRMA}}, a {{FECHA_FIRMA}} · {{PATRON_RAZON_SOCIAL}} · {{REP_NOMBRE}} · {{FIRMA_SELLO_EMPRESA}}
+Numerales con el mismo texto que la versión completa:
+
+| Versión corta | Versión completa |
+|---|---|
+| 2.5 | 2.5 (alcohol, drogas, medicamentos y fatiga) |
+| 2.6 | 12.2 (gastos) |
+| 3.1 a 3.4 | 5.1 a 5.4 (reglas al conducir) |
+| 4.1 | 7.1 (accidente), salvo el inciso c), «llama a su aseguradora» |
+| 4.2 | 7.3 (riesgo de trabajo y pruebas) |
+| 6.1 | 13.1 (incumplimiento y denuncia) |
 
 - Si después la Empresa pone VEHICULOS_ASIGNADOS = Sí, se genera la versión completa como versión siguiente, con firma nueva. Las autorizaciones vigentes se conservan.
 - Una licencia vencida solo termina la autorización. No ofrece D4, salvo que el contrato pida vehículo propio.
@@ -608,7 +560,7 @@ Lleva la carátula común, el título «Política de vehículos» y la clave COM
 ## 12. Variables
 
 ### 12.1 Reutilizadas (sin cambios)
-VEHICULOS_ASIGNADOS, PATRON_RAZON_SOCIAL, REP_NOMBRE, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_TRAB, LUGAR_FIRMA, FECHA_FIRMA, DOC_FOLIO, DOC_FOLIO_TIPO, TRAB_NOMBRE, PUESTO, AREA, PERSONA_JEFATURA, BAJA_FECHA, CANAL_DENUNCIAS, ANIOS_CONSERVACION_DISCIPLINARIOS, DIAS_EMISION_POLITICAS, EQUIPO_DESCRIPCION, DEV_BIENES, BIEN_*, RESGUARDO_FECHA, SUSP_CONOCIMIENTO_FECHA, RT_FECHA_HORA, RT_LUGAR_TIPO, EXP_FECHA_LIMITE_NOTIFICACION (regla de cálculo), POLCAP_VIGENCIA_ESTADO, COMPLIANCE_PF_AUTOTRANSPORTE, COMPLIANCE_PF_RETIRO_VIGENTE (la pide la especificación de fatiga), COMPLIANCE_VT_ACTIVA, COMPLIANCE_POL_HISTORIAL, COMPLIANCE_POL_REVISO_* y COMPLIANCE_CAMBIO_*.
+VEHICULOS_ASIGNADOS, PATRON_RAZON_SOCIAL, REP_NOMBRE, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_TRAB, LUGAR_FIRMA, FECHA_FIRMA, DOC_FOLIO, DOC_FOLIO_TIPO, TRAB_NOMBRE, PUESTO, AREA, PERSONA_JEFATURA, BAJA_FECHA, CANAL_DENUNCIAS, ANIOS_CONSERVACION_DISCIPLINARIOS, DIAS_EMISION_POLITICAS, EQUIPO_DESCRIPCION, DEV_BIENES, BIEN_*, EXP_ORIGEN, DESCUENTO_ORIGEN, RESGUARDO_FECHA, SUSP_CONOCIMIENTO_FECHA, RT_FECHA_HORA, RT_LUGAR_TIPO, EXP_FECHA_LIMITE_NOTIFICACION (regla de cálculo), POLCAP_VIGENCIA_ESTADO, COMPLIANCE_PF_AUTOTRANSPORTE, COMPLIANCE_PF_RETIRO_VIGENTE (la pide la especificación de fatiga), COMPLIANCE_VT_ACTIVA, COMPLIANCE_POL_HISTORIAL, COMPLIANCE_POL_REVISO_* y COMPLIANCE_CAMBIO_*.
 
 ### 12.2 Registradas en el diccionario (13.14)
 COMPLIANCE_VH_RESPONSABLE, _RESPONSABLE_TELEFONO, _GPS, _GPS_CONSULTA, _GPS_DIAS, _PROPIO, _MESES_REGISTRO, _REVISION_MESES, _VERSION, _FECHA, _DESCRIPCION, _PLACAS, _NIV, _ASEGURADORA, _ASEGURADORA_TELEFONO, _POLIZA, _POLIZA_VENCE, _LICENCIA_TIPO, _LICENCIA_NUMERO, _LICENCIA_VENCE, _FALLA, _MULTA, _SINIESTRO y _APARTADOS_CAMBIADOS; los campos COMPLIANCE_VR_* y COMPLIANCE_VL_* de los modelos.
@@ -621,7 +573,7 @@ COMPLIANCE_VH_RESPONSABLE, _RESPONSABLE_TELEFONO, _GPS, _GPS_CONSULTA, _GPS_DIAS
 | COMPLIANCE_VH_MULTA | Vehículo; fecha y hora de la infracción; lugar; autoridad; número; importe; causa (5.6); fecha en que la recibió la Empresa; fecha límite de pago; quién conducía (propuesto y confirmado); fecha de comunicación; versión de la persona; quién paga y motivo; pagos y comprobantes; impugnación y resultado; estado. Solo RH: reintegro y forma de cierre |
 | COMPLIANCE_VH_SINIESTRO | Vehículo; quien conducía; tipo; fecha, hora y lugar; ¿por trabajo?; ¿hubo personas lesionadas?; ¿alguna trabaja en la Empresa?; ¿persona detenida?; número de reporte de la aseguradora; autoridad; fotografías; causas revisadas y medidas; importe pagado por la Empresa e importe cubierto por la aseguradora; estado; INC-1 relacionado |
 
-### 12.3 Nuevas de esta especificación (se piden a Axia Plataforma)
+### 12.3 Nuevas de esta especificación (pedidas a Axia Plataforma, PL-27)
 
 | Variable | Nivel | Tipo | Validación |
 |---|---|---|---|
@@ -644,16 +596,16 @@ COMPLIANCE_VH_RESPONSABLE, _RESPONSABLE_TELEFONO, _GPS, _GPS_CONSULTA, _GPS_DIAS
 
 ---
 
-## 13. Puntos propios de la especificación (por aprobar)
+## 13. Puntos propios de la especificación (aprobados por el usuario el 22/12/2026)
 
-| # | Punto | Opciones | Recomendación |
+| # | Punto | Opciones | Resuelto |
 |---|---|---|---|
 | **EV1** | **Empresas sin vehículos cuyo personal usa el propio** (1.1 y 11.4) | (a) Generar una versión corta de la política, solo para vehículo propio; (b) no generar nada y que no puedan autorizarlo | **(a).** Con (b), COMP-VT les prohíbe viajar en vehículo propio y las ventas de campo quedan sin reglas de licencia, seguro ni accidentes, aunque la Empresa puede responder por un accidente de trabajo |
 | **EV2** | **Tres ajustes de texto** (11.3) | (a) Aplicarlos; (b) dejar los textos como están | **(a).** Evitan decir que todos los vehículos llevan localización cuando no es así, y remitir a una autorización que no cubre los vehículos sin asignación fija |
 | **EV3** | **Persona con vehículo asignado que no firma la versión nueva** (5.1) | (a) No recibe otros vehículos, pero conserva el asignado, con aviso a RH; (b) se le retira el vehículo desde la vigencia | **(a).** Retirarlo puede detener la operación por un trámite. La persona sigue obligada por la versión que firmó |
 | **EV4** | **Conexión con el proveedor de localización** (2.10) | (a) Sin conexión: la plataforma registra las consultas y sus motivos; (b) integrar a cada proveedor | **(a).** Hay muchos proveedores y guardar recorridos aumenta los datos por proteger. La conexión puede agregarse después |
 
-Además, los textos de 11.2.
+El usuario aprobó además los textos de 11.2.
 
 **Criterios de diseño que no requieren decisión:** la póliza cuenta hasta el día anterior a su vencimiento (2.2); el checklist prevalece sobre la asignación para saber quién conducía (5.3); el plazo legal se cuenta desde la fecha más temprana (5.7); mínimo de fotografías (V11).
 
@@ -666,11 +618,11 @@ Además, los textos de 11.2.
 
 ---
 
-## 14. Encargos que derivan (los escribe el Cerebro al aprobarse)
+## 14. Encargos que derivan (escritos el 22/12/2026)
 
-- **Axia Plataforma** (complementa PL-20): (a) variables de 12.3 y columnas de 12.2; (b) COMPLIANCE_VH_PROPIO disponible también con VEHICULOS_ASIGNADOS = No; (c) función «Asigna o programa vehículos»; (d) precisar la fila de conservación del GPS: la eliminación automática aplica solo a los archivos cargados sin caso (15.4); (e) aviso inmediato a RH y al responsable por accidente con persona trabajadora lesionada o persona detenida (15.5); (f) filas de conservación de 5.8; (g) avisos de la sección 7.
-- **Axia RH** (complementa RH-22): (a) registro de políticas también con la versión corta; (b) descuento por daños de un vehículo sin asignación fija (15.3); (c) exponer si la persona recibió el aviso ajustado, y horario y ausencia para 5.2 y 2.10; (d) alerta V22.
-- **Axia CYA** (complementa CYA-9): disparador por COMPLIANCE_VH_ROL, y contenido para vehículo propio.
+- **Axia Plataforma, PL-27** (complementa PL-20): (a) variables de 12.3 y columnas de 12.2; (b) COMPLIANCE_VH_PROPIO disponible también con VEHICULOS_ASIGNADOS = No; (c) función «Asigna o programa vehículos»; (d) precisar la fila de conservación del GPS: la eliminación automática aplica solo a los archivos cargados sin caso (15.4); (e) aviso inmediato a RH y al responsable por accidente con persona trabajadora lesionada o persona detenida (15.5); (f) filas de conservación de 5.8; (g) avisos de la sección 7.
+- **Axia RH, RH-29** (complementa RH-22): (a) registro de políticas también con la versión corta; (b) acuerdo de descuento por daños de un vehículo sin asignación fija, solo con reconocimiento firmado (15.3); (c) exponer si la persona recibió el aviso ajustado, y horario y ausencia para 5.2 y 2.10; (d) alerta V22.
+- **Axia CYA, CYA-15** (complementa CYA-9): disparador por COMPLIANCE_VH_ROL, y contenido para vehículo propio.
 - **Axia NOMs:** ninguno nuevo.
 
 ---
@@ -679,9 +631,9 @@ Además, los textos de 11.2.
 
 | # | Choque | Propuesta |
 |---|---|---|
-| 15.1 | El corte y PL-20 generan la política solo con VEHICULOS_ASIGNADOS = Sí; COMPLIANCE_VT_ACTIVA contempla el vehículo propio sin esa condición | EV1: se agrega la tercera fila de 1.1 |
-| 15.2 | C15: el aviso de privacidad dice que no hay seguimiento continuo de la ubicación | RH-22 b), pendiente. COMPLIANCE_VH_GPS = Sí queda bloqueada hasta que se publique (V2) |
-| 15.3 | **Vehículo sin asignación fija y descuento por daños.** La autorización previa de la carta responsiva solo cubre los bienes de su inventario, y el módulo 4 pide resguardo con valor de reposición. Un vehículo entregado con COMP-VL no está ahí | Sin reconocimiento y acuerdo de la persona en FD-5 no se programa el descuento, aunque FD-3 determine negligencia; la recuperación se valora por otra vía con asesoría. No se agrega una autorización a COMP-VL. EV2 corrige el 9.2. Encargo 14, RH b) |
+| 15.1 | El corte y PL-20 generan la política solo con VEHICULOS_ASIGNADOS = Sí; COMPLIANCE_VT_ACTIVA contempla el vehículo propio sin esa condición | Resuelto con EV1: tercera fila de 1.1. PL-27 b) |
+| 15.2 | C15: el aviso de privacidad dice que no hay seguimiento continuo de la ubicación | RH-22 b): Axia RH tiene el ajuste propuesto y en espera de la aprobación del usuario. COMPLIANCE_VH_GPS = Sí queda bloqueada hasta que Axia RH avise y se publique (V2); después, por persona (V12) |
+| 15.3 | **Vehículo sin asignación fija y descuento por daños.** La autorización previa de la carta responsiva solo cubre los bienes de su inventario, y el módulo 4 pide resguardo con valor de reposición. Un vehículo entregado con COMP-VL no está ahí | Sin reconocimiento y acuerdo de la persona en FD-5 no se programa el descuento, aunque FD-3 determine negligencia; la recuperación se valora por otra vía con asesoría. No se agrega una autorización a COMP-VL. EV2 corrigió el 9.2. El RIT v2.2 (4.5) dice hoy que en ese caso FD-5 documenta los hechos sin descuento, aunque la persona reconozca: rige esa regla hasta que Axia RH conteste RH-29 b) |
 | 15.4 | Bitácora y conservación, 4.3, prevé «supresión automática» de los datos del GPS; esos datos están en el sistema del proveedor | 2.10: automática solo para archivos cargados; para el proveedor, confirmación semestral |
 | 15.5 | Notificaciones, 3, solo tiene como inmediata la falla que compromete la seguridad | Se pide agregar el accidente con persona trabajadora lesionada y la persona detenida. El aviso a la autoridad laboral tiene 72 horas y la asistencia de la aseguradora no puede esperar al turno |
 | 15.6 | Firma de COMP-VR y COMP-VL: dos firmantes, hoy en papel (reglas, 4.18) | La captura en el celular activa bloqueos y avisos desde que se guarda. El escaneo firmado se carga después; si falta a los dos días hábiles, tarea al responsable. Sin él, el sistema advierte que el estado del vehículo no está acreditado |
