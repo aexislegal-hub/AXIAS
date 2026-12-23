@@ -1,4 +1,6 @@
-# Corte - Módulo NOM-037 (21/12/2026, actualización 9)
+# Corte - Módulo NOM-037 (23/12/2026, actualización 10)
+
+**Actualización 10 (23/12/2026, Cerebro):** Nota en la especificación, que sigue en v1.2, por los avisos de Axia Compliance del 22 y 23/12/2026. El horario flexible salió de COMP-HJ («política de trabajo híbrido») a la política de trabajo flexible (COMP-TF); quien teletrabaja lo sigue pidiendo en el 6.4 de NOM037-PT. COMP-TI v1.1 pide firma nueva y N037-21 se pone al día sola. NOM037-PT se imprime con la carátula común de las políticas (aprobado por el usuario el 23/12/2026); su texto no cambia. Sin variables nuevas. Lo demás, igual que en la actualización 9.
 
 **Actualización 9 (21/12/2026, Cerebro):** El usuario dio la **aprobación final** a la especificación v1.2, a los modelos y a las decisiones de este módulo. Las marcas «provisional» junto a una aprobación o decisión de este corte son históricas. No cambia ningún contenido.
 

@@ -1,6 +1,17 @@
 # AXIA NOMs — MÓDULO NOM-030: SERVICIOS PREVENTIVOS DE SEGURIDAD Y SALUD EN EL TRABAJO
 
-**Especificación para programación v1.2** · 18/12/2026 · Conversación NOM-030 · Aprobada por el usuario el 18/12/2026; **aprobación final el 21/12/2026** (las marcas «provisional» junto a una aprobación o decisión son históricas). Sustituye a la v1.1 (04/12/2026), que está en el repositorio.
+**Especificación para programación v1.3** · 23/12/2026 · Cerebro de Axia NOMs · **Aprobada por el usuario el 23/12/2026 (aprobación final).** Sustituye a la v1.2 (18/12/2026; aprobación final del usuario el 21/12/2026), que queda en el historial (commit 7d8b518). Las marcas «provisional» junto a una aprobación o decisión anterior son históricas.
+
+**Cambios de la v1.3 (23/12/2026; encargos de Axia Compliance del 22/12/2026):**
+
+| Sección | Cambio |
+|---|---|
+| 3.5 y 3.6 | **Tareas de riesgo y pausas:** el diagnóstico puede registrar, por puesto, la conducción, la maquinaria y los puestos críticos, con el tiempo seguido máximo y la duración de la pausa. Se corrige además un punto repetido de la lista (NOM-035) |
+| 3.0, 3.7, 5.2 y 12.3 | Pendiente, acción sugerida, reglas y revalidación de ese bloque |
+| 1, 8, 10, 13 y 14 | NOM030_PAUSAS_PUESTO y NOM030_PAUSAS_DX, que Axia Compliance lee para precargar COMPLIANCE_PF_DIAGNOSTICO; políticas de fatiga (COMP-PF) y de vehículos (COMP-VH) como medidas preventivas citables |
+| 17 | Casos 41 a 48 |
+
+Los textos de los modelos no cambian: el bloque se imprime como una fila del apartado 3 del DX. **No es una obligación de la NOM-030:** lo pide el reglamento interior de trabajo de Axia RH, art. 11, que fija las pausas con base en el diagnóstico. Por eso el sistema avisa y no bloquea la firma.
 
 Estado: modelo aprobado por el usuario el 02/12/2026; aprobación final el 21/12/2026. Incluye el encargo del mapa de Axia NOMs del 02/12/2026 para la NOM-030:
 - TRAMO030 y TRAMO504 con el conteo de Axia RH;
@@ -145,6 +156,12 @@ Los textos de los modelos no cambian.
   - (v1.2) Solo cuentan las personas que trabajan en el centro (lugar de prestación titular). El personal en instalaciones de clientes no se suma: el diagnóstico no tiene apartado para ellas (N3.1).
 - **NOM030_RUTA_PASO** (centro, v1.2): estado de cada paso de la ruta (3.0), con el semáforo único de la línea. Lo leen el tablero, la bandeja y los bloqueos de otras NOMs.
 - **NOM030_DX_DISPONIBLE** (centro y área, v1.2): «Sí» cuando el área tiene un diagnóstico firmado vigente o una visita de confirmación cerrada (NOM030_VISITA) que la recorrió; si no, «No». Es lo que bloquea el paso 3 de la NOM-017 («Analiza los riesgos»); el paso 4 de esta ruta se completa solo con el DX firmado.
+- **NOM030_PAUSAS_PUESTO** (centro, puesto y tarea, v1.3): pausas del bloque «Tareas de riesgo y pausas» del **DX firmado vigente** (3.5): tarea, tiempo seguido máximo, duración de la pausa y estado. Sin nombres.
+- **NOM030_PAUSAS_DX** (centro, v1.3):
+  - «No aplica»: ningún puesto del centro tiene tareas de riesgo;
+  - «Sí»: el DX firmado vigente trae todos los puestos con tareas de riesgo en «Determinado»;
+  - «En proceso»: el bloque ya se empezó, pero el DX no está firmado, alguna fila está «Por determinar» o apareció un puesto que el DX firmado no contempla;
+  - «No»: hay puestos con tareas de riesgo y el bloque está vacío, o el DX firmado no imprime el apartado 3.
 
 ---
 
@@ -195,6 +212,7 @@ El estado de cada paso se expone en NOM030_RUTA_PASO. Para la NOM-017 se expone 
 | Elige la modalidad de medicina del trabajo | RH, AEXIS | Modalidad guardada |
 | Captura el diagnóstico; programa la visita de confirmación; firma el diagnóstico | Responsable, AEXIS | Diagnóstico firmado |
 | (v1.2) Indica qué puestos están expuestos para los exámenes que exige una NOM | Responsable, AEXIS | Bloque EXP_* sin filas «Por determinar» |
+| (v1.3) Indica las pausas de las tareas de riesgo (solo si el centro tiene puestos con esas tareas) | Responsable, AEXIS | NOM030_PAUSAS_DX = Sí o No aplica |
 | (v1.2) Revisa los aspectos que agregó el análisis de equipo de protección | Responsable | Nueva versión del DX firmada |
 | Emite o renueva el programa; registra el avance de una acción (responsable de ejecución); valida evidencia | Responsable; responsable de ejecución | Programa vigente; acción concluida |
 | Atiende un riesgo grave; autoriza la reanudación | Puestos de RI, responsable | Evento cerrado |
@@ -264,6 +282,15 @@ Además:
      - prioridad sugerida (propuesta): Alta si el uso del EPP es transitorio (T), porque el equipo cubre por ahora un control que falta; Media en los demás casos;
      - evidencia: enlace al NOM017-AR firmado.
      El diagnóstico pasa a «Por revisar». El responsable edita la redacción y la prioridad, pero no elimina la fila mientras el análisis vigente tenga ese riesgo. Si el riesgo ya está en una fila DX del área, el sistema propone ligarlo a ella en lugar de duplicarlo.
+   - **Tareas de riesgo y pausas (v1.3; encargo de Axia Compliance del 22/12/2026).** Bloque por puesto y tarea, para que las pausas del reglamento interior de trabajo (art. 11) y de la política de prevención de la fatiga tengan su base en el diagnóstico:
+     - PAU_PUESTO (puesto del organigrama del centro); PAU_TAREA: Conducción de vehículos · Maquinaria o equipo que pueda causar una lesión grave · Puesto crítico para la seguridad; PAU_TIEMPO_MAX (minutos seguidos que se permiten sin pausa); PAU_DURACION (minutos mínimos de la pausa); PAU_ESTADO (Determinado / Por determinar); PAU_FUENTE (Organigrama / Axia Compliance / Captura / Visita de confirmación / Propuesta de la comisión);
+     - **puestos que se proponen:** los que tienen PUESTO_CRITICO_SEGURIDAD = Sí; con Axia Compliance activa, también los de COMPLIANCE_PF_PUESTOS con su tarea y los de las personas con COMPLIANCE_VH_ROL que incluye «Conduce», mostrados como puestos y sin decir quién. El responsable agrega, quita y confirma. Un puesto puede tener más de una tarea, cada una en su fila;
+     - **valores que se proponen:** con Axia Compliance activa, los de COMP-PF (COMPLIANCE_PF_HORAS_CONTINUAS, convertida a minutos, y COMPLIANCE_PF_MINUTOS_CONDUCCION o _MINUTOS_PAUSA). Sin ella, los campos llegan vacíos: la NOM-030 no los fija, así que el sistema no los sugiere como si fueran obligatorios;
+     - **más exigente:** si el diagnóstico pide pausas más largas o más frecuentes que COMP-PF, rigen las del diagnóstico (COMP-PF 4.5). Si son menos exigentes, el sistema lo advierte sin bloquear: «La política de prevención de la fatiga pide más; se aplica la política»;
+     - **las pausas que coinciden no se suman:** si una persona tiene pausas por varias causas al mismo tiempo, se toma la más larga (COMP-PF 4.2);
+     - **impresión:** una sola fila DX con origen «Tareas de riesgo» (valor nuevo de DX_ORIGEN); área: las de esos puestos; elemento: Proceso; condición: «Puestos con tareas que requieren pausas:», seguida de cada puesto con su tarea y «pausa de al menos [PAU_DURACION] minutos por cada [PAU_TIEMPO_MAX] minutos seguidos como máximo» o «por determinar»; riesgo sugerido: «Accidentes por fatiga o pérdida de atención»; prioridad: Media. La redacción y la prioridad son editables;
+     - si el centro tiene estos puestos y NOM030_DIAG_COMPLETO = No, el sistema propone cambiarlo a Sí, porque de otro modo la fila no se imprime. El responsable puede mantener No; NOM030_PAUSAS_DX queda entonces en «No»;
+     - sin nombres ni avisos de fatiga de nadie: solo puestos.
 2. **Requisitos:** se generan de la instancia de la matriz (REQ_* y NA_*). No se capturan.
    - **Teletrabajo (v1.2; encargo de la NOM-037).** Con NOM037_REQUIERE = Sí, las filas de la NOM-037 se imprimen como **una sola fila REQ**: norma NOM-037-STPS-2023; requisito «Condiciones de seguridad y salud en los lugares de teletrabajo»; por qué aplica, «El centro tiene personas en teletrabajo adscritas a él»; estado, el peor de las filas N037 activas del centro; evidencia, «Expediente de teletrabajo (EXP-037)». No se crean filas DX por persona ni por domicilio, y la visita de confirmación no recorre domicilios: el lugar de teletrabajo se verifica en el módulo de la NOM-037.
 3. **Exámenes que exige una NOM (v1.2; encargo de Axia Compliance del 15/12/2026).** Bloque del evento del diagnóstico, **sin texto impreso propio** (los modelos no cambian). Por cada fila de MATRIZ_EXAMENES_NOM (sección 8 bis) cuya NOM esté activa en el centro, el responsable indica los puestos expuestos:
@@ -272,7 +299,6 @@ Además:
    - se confirma en la visita como cualquier otra fila;
    - el bloque no contiene nombres ni datos de salud: solo puestos.
 4. **NOM-035:** se agregan sus resultados agregados si hay evaluación vigente y el grupo alcanza NOM035_GRUPO_MIN.
-3. **NOM-035:** se agregan sus resultados agregados si hay evaluación vigente y el grupo alcanza NOM035_GRUPO_MIN.
 5. **Estado Preliminar:** se puede imprimir con la leyenda, pero no se firma.
 6. **Visita de confirmación (3.6):** el responsable confirma o ajusta cada fila, también las del bloque de exámenes. Cada diferencia con lo declarado crea una fila con origen «Visita de confirmación».
 7. **Prioridad** por fila (Alta / Media / Baja) y numeración DX-n.
@@ -286,7 +312,8 @@ Además:
   - respuestas «No sé» del cuestionario;
   - requisitos «Por determinar»;
   - aspectos del diagnóstico anterior;
-  - (v1.2) puestos del bloque de exámenes, sobre todo los «Por determinar».
+  - (v1.2) puestos del bloque de exámenes, sobre todo los «Por determinar»;
+  - (v1.3) puestos con tareas de riesgo: si la tarea existe y si las pausas se pueden cumplir.
 - **Por punto:** Confirmado / Diferente (con descripción y fotografía) / No se pudo verificar.
 - Las fotografías se toman en la aplicación y no se guardan en la galería. Aviso de no fotografiar rostros.
 - **Cierre:** fecha, áreas recorridas, personas de AEXIS y del centro que participaron.
@@ -314,6 +341,11 @@ Además:
   - mientras el análisis vigente tenga ese riesgo con uso T, la acción no se elimina: solo se edita (texto, responsable, fechas);
   - al pasar la acción a «Concluida», el sistema avisa a la NOM-017 para revisar el análisis: el uso T cambia a C o R, o el equipo deja de requerirse. La NOM-030 no cambia el análisis;
   - si la acción pasa a «Vencida», el aviso de acción vencida va también al responsable de la NOM-017, porque el equipo transitorio sigue en uso.
+- **Tareas de riesgo y pausas (v1.3).** Una acción ligada a la fila DX «Tareas de riesgo», con origen Diagnóstico, editable:
+  - texto sugerido: «Aplicar las pausas que indica el diagnóstico en las tareas de riesgo, organizar los relevos y verificar que se cumplan»;
+  - con COMP-PF publicada se agrega «, conforme a la política de prevención de la fatiga»; si además hay puestos de conducción y COMP-VH está publicada, «y a la política de vehículos». COMP-VH no cubre montacargas ni maquinaria: para esos puestos no se cita;
+  - responsable de ejecución sugerido: la jefatura del área; término sugerido: el fin de vigencia del programa;
+  - evidencia sugerida: «Programa de trabajo con pausas y relevos».
 - **Exámenes que exige una NOM (v1.2; encargos de Axia Compliance del 15/12/2026 y de la NOM-037 del 07/12/2026).** Por cada fila del bloque de exámenes del DX (EXP_*) con puestos expuestos, una acción en el apartado 3 (SAL_*), editable:
   - acción sugerida: «Practicar [examen de la fila] a las personas de los puestos [EXP_PUESTOS], incluidas las que están en teletrabajo»;
   - fuente (SAL_FUENTE): «STPS, [NOM] y numeral» de la fila del catálogo; así queda probado el «que dicten las autoridades» del 7.1 b);
@@ -415,6 +447,8 @@ Borrador → Pendiente de firma → Firmado → Entregado (acuses) → No vigent
 5. (v1.1) Con BIPEDESTACION_CENTRO = Sí, NOM030_DIAG_COMPLETO no puede ser «No» y la fila DX de trabajo de pie es obligatoria.
 6. (v1.2) Mientras el análisis vigente de la NOM-017 tenga un riesgo con AR_REQUIERE = Sí, su fila DX «Análisis de EPP» no se elimina.
 7. (v1.2) El bloque de exámenes no impide firmar: una fila «Por determinar» se firma así y genera el pendiente del 3.0. Se exige que cada fila tenga estado.
+8. (v1.3) El bloque «Tareas de riesgo y pausas» nunca impide firmar. Si hay puestos con esas tareas y el bloque está vacío o con filas «Por determinar», el sistema lo advierte al firmar: «El reglamento interior de trabajo fija las pausas con base en este diagnóstico. Todavía faltan las de [puestos].» La primera parte solo se muestra si el centro usa el reglamento de Axia RH.
+9. (v1.3) PAU_ESTADO = Determinado exige PAU_TIEMPO_MAX y PAU_DURACION, los dos enteros mayores que cero.
 
 ### 5.3 Programa
 1. Cobertura completa: cada aspecto DX, cada requisito no cumplido y cada «Por determinar» tiene al menos una acción.
@@ -555,7 +589,7 @@ El plan es común a todo el software y lo diseña Axia Plataforma. Esta sección
 | Con | Qué recibe la NOM-030 | Qué entrega |
 |---|---|---|
 | Axia RH | CENTRO_PLANTILLA_NUM, PLANTILLA_NUM, PERSONA_CENTRO_HISTORIAL (bajas y cambios de centro), CT_DOMICILIO y lugar de tipo «Instalación de cliente» (v1.2, N3.1), organigrama (puestos, áreas y actividades), alta (persona, turno, contacto, TELETRABAJO_ACTIVO), INC-1 | Nada que capturar en Axia RH |
-| NOM-019 | CSH_INTEGRANTES (derivan CSH_INTEGRANTE_NOMBRE, CSH_INTEGRANTE_REPRESENTACION y CSH_CONSTITUIDA); hallazgos de las actas de recorrido (insumo del inciso a); medidas «Aceptada» o «Alternativa» (CSH_MEDIDA), que crean ACC con origen «Comisión» y comparten estado; reportes QR de riesgo grave | NOM030_DIAG_FECHA; aspectos del diagnóstico por área para la lista del recorrido; NOM030_RI_PUESTOS_AVISO; acuses de la comisión dentro de DX y PR; ligas visita–recorrido (P12) |
+| NOM-019 | CSH_INTEGRANTES (derivan CSH_INTEGRANTE_NOMBRE, CSH_INTEGRANTE_REPRESENTACION y CSH_CONSTITUIDA); hallazgos de las actas de recorrido (insumo del inciso a); medidas «Aceptada» o «Alternativa» (CSH_MEDIDA), que crean ACC con origen «Comisión» y comparten estado; reportes QR de riesgo grave | NOM030_DIAG_FECHA; aspectos del diagnóstico por área para la lista del recorrido; NOM030_RI_PUESTOS_AVISO; acuses de la comisión dentro de DX y PR; ligas visita–recorrido (P12). (v1.3) Una propuesta de la comisión sobre pausas o rotaciones llega como CSH_MEDIDA, igual que las demás; si se acepta, el sistema propone actualizar el bloque de tareas de riesgo |
 | NOM-035 | NOM035_EVALUACION_VIGENTE, NOM035_FECHA_EVALUACION, distribución por nivel del centro (NOM035_NIVEL, NOM035_PROPORCION) con NOM035_GRUPO_MIN; NOM035_PROGRAMA_VIGENTE y NOM035_PROGRAMA_FECHA | Nada. El responsable de la NOM-030 nunca ve datos individuales |
 | NOM-002 (por diseñar) | Plan de atención a emergencias y directorio del centro (los cita RI); acciones de emergencia para EM_* | Peligros circundantes (PC_*) |
 | NOM-017 (v1.2, encargo del 06/12/2026; C25) | Al firmarse NOM017-AR: aspectos con DX_ORIGEN «Análisis de EPP» (DX «Por revisar»); acciones definitivas creadas en línea para el uso T (ACC_EPP_REF); NOM017_CALZADO_PUESTO, que precarga BIP_CALZADO; NOM017_CT y NOM017_SV como evidencia de N030-25 | NOM030_DX_DISPONIBLE (bloquea su paso 3); NOM030_RESPONSABLE (bloquea su paso 4); DX_* y AG_* del área para precargar su análisis; NOM030_VISITA; puestos de pie con BIP_*; aviso de acción concluida o vencida con ACC_EPP_REF; acciones del programa que determinan EPP |
@@ -563,9 +597,17 @@ El plan es común a todo el software y lo diseña Axia Plataforma. Esta sección
 | Autodiagnóstico | AUTODIAG_RESPUESTAS → PERFIL_SST_CENTRO e instancia de la matriz (nada entra como «Cumple», R13) | — |
 | Ficha de trabajo de pie (v1.1; por diseñar en su conversación) | De Axia RH, por la ficha: PUESTO_BIPEDESTACION, PUESTO_ASIENTO_EN_PUESTO, HAY_BIPEDESTACION | **Punto 1:** NOM030_BIPEDESTACION_DX_PR = Sí cuando el DX y el PR vigentes están firmados y contienen la fila de trabajo de pie y su acción; con eso la ficha da el punto por cumplido, sin captura doble. **Punto 4:** NOM030_DESTINO_CANALIZACION, el destino de la canalización médica según CENTRO_MEDICINA_MODALIDAD (servicio médico del centro, propio o del proveedor contratado, o la institución pública de seguridad social); sin datos de salud |
 | NOM-037 (v1.2, encargo del 07/12/2026) | NOM037_REQUIERE y estado de las filas N037 | Fila única «Teletrabajo» en los requisitos del DX (3.5); acciones de exámenes que alcanzan a las personas en teletrabajo (3.7), evidencia de N037-13 en lo que toca a exámenes |
-| Axia Compliance | COMPLIANCE_POLITICA_ADICCIONES (atendido el 15/12/2026: Sí cuando COMP-EM tiene versión vigente emitida y comunicada); (v1.2, encargo, no bloquea) avance de sus exámenes periódicos por puesto, como conteo sin nombres | Remisión en el apartado 3 de PR. (v1.2) MATRIZ_EXAMENES_PUESTO y NOM030_EM_PERIODICIDAD_PUESTO para precargar COMPLIANCE_EM_PERIODICIDAD (8 bis); equivalencia de CENTRO_MEDICINA_MODALIDAD con COMPLIANCE_SERVICIO_MEDICO_TIPO y precarga de COMPLIANCE_SERVICIO_MEDICO_NOMBRE (3.1) |
+| Axia Compliance | COMPLIANCE_POLITICA_ADICCIONES (atendido el 15/12/2026: Sí cuando COMP-EM tiene versión vigente emitida y comunicada); (v1.2, encargo, no bloquea) avance de sus exámenes periódicos por puesto, como conteo sin nombres | Remisión en el apartado 3 de PR. (v1.2) MATRIZ_EXAMENES_PUESTO y NOM030_EM_PERIODICIDAD_PUESTO para precargar COMPLIANCE_EM_PERIODICIDAD (8 bis); equivalencia de CENTRO_MEDICINA_MODALIDAD con COMPLIANCE_SERVICIO_MEDICO_TIPO y precarga de COMPLIANCE_SERVICIO_MEDICO_NOMBRE (3.1). (v1.3) NOM030_PAUSAS_PUESTO y NOM030_PAUSAS_DX para precargar COMPLIANCE_PF_DIAGNOSTICO (ver abajo) |
 | Axia CYA | Constancias de capacitación del responsable interno, suplente y enlace (4.7) | Asignación del curso al designar (encargo) |
 | Axia Plataforma | Firma electrónica, perfiles, notificaciones, calendario común, membrete, plan anual, bitácora | Tipos de documento y firmantes (9.3); (v1.2) catálogo MATRIZ_EXAMENES_NOM y equivalencia de PL-7 |
+
+**Pausas y COMPLIANCE_PF_DIAGNOSTICO (v1.3).** Esa variable es de Axia Compliance y es por empresa; este módulo solo la precarga y Axia Compliance puede corregirla:
+- «Sí», cuando todos los centros con tareas de riesgo tienen NOM030_PAUSAS_DX = Sí; con la fecha del DX firmado más reciente entre ellos y el enlace a cada uno;
+- «En proceso», cuando al menos un centro está en «Sí» o «En proceso» y no se cumple lo anterior;
+- «No», cuando ninguno lo ha empezado;
+- sin precarga, cuando ningún centro tiene tareas de riesgo.
+
+COMP-PF y COMP-VH vigentes se pueden citar como medidas preventivas de esas tareas (3.7). Citar la política no sustituye el registro de las pausas en el diagnóstico.
 
 **INC-1 para las pruebas por accidente (respuesta al encargo de Axia Compliance del 16/12/2026).** El aviso de accidente INC-1 **no es de Axia NOMs: es de Axia RH** (módulo de permisos y licencias), igual que se resolvió para la DNC de Axia CYA (decisión del usuario del 06/12/2026; `interfaz-con-axia-cya.md`, sección 2). La NOM-030 solo lo lee (revalidación del motor, 12.3) y la NOM-019 abre con él su investigación, sin copiar datos sensibles. Por eso:
 - Axia Compliance debe leer INC-1 directamente de Axia RH; el Cerebro redirige esa parte del encargo a Axia RH.
@@ -687,7 +729,7 @@ Si un firmante firma de forma autógrafa, el documento completo se firma así: u
 | INTEGRANTE_CSH | DX y PR vigentes del centro | Acusa recibo y deja observaciones |
 | Puestos de RI | Eventos de riesgo grave del centro | Suspende y autoriza la reanudación |
 | Persona trabajadora | CO-2 y RI | Acusa recibo; reporta riesgos (QR de la NOM-019) |
-| Axia Compliance (lectura entre líneas, v1.2) | MATRIZ_EXAMENES_PUESTO y NOM030_EM_PERIODICIDAD_PUESTO, sin nombres; CENTRO_MEDICINA_MODALIDAD con su subtipo y proveedor | Nada en este módulo |
+| Axia Compliance (lectura entre líneas, v1.2) | MATRIZ_EXAMENES_PUESTO y NOM030_EM_PERIODICIDAD_PUESTO, sin nombres; CENTRO_MEDICINA_MODALIDAD con su subtipo y proveedor; (v1.3) NOM030_PAUSAS_PUESTO y NOM030_PAUSAS_DX, sin nombres | Nada en este módulo |
 
 **Ningún perfil de este módulo ve:** expediente clínico, resultados individuales de exámenes ni de la NOM-035, salarios ni expediente laboral.
 - La opinión médica del RFSST 49, fr. II es sobre programas, no sobre personas, así que no es dato sensible.
@@ -738,7 +780,7 @@ Las filas N030-01 a N030-26 son las de «NOM-030 - Diagnóstico y diseño», 4.3
 
 ### 12.3 Revalidación
 - Con cada revisión anual del diagnóstico.
-- **Por evento:** cambio de domicilio del centro; alta de un proceso, maquinaria o sustancia; riesgo grave; INC-1; cambio de TRAMO030; nueva versión de una fila del catálogo; (v1.1) cambio de BIPEDESTACION_CENTRO o de la lista de puestos de pie del centro; (v1.2) firma de un análisis de riesgos de la NOM-017 del centro; nueva versión de una fila de MATRIZ_EXAMENES_NOM que cambie su población o disparador; cambio de puesto o de actividades en el organigrama que toque el bloque de exámenes.
+- **Por evento:** cambio de domicilio del centro; alta de un proceso, maquinaria o sustancia; riesgo grave; INC-1; cambio de TRAMO030; nueva versión de una fila del catálogo; (v1.1) cambio de BIPEDESTACION_CENTRO o de la lista de puestos de pie del centro; (v1.2) firma de un análisis de riesgos de la NOM-017 del centro; nueva versión de una fila de MATRIZ_EXAMENES_NOM que cambie su población o disparador; cambio de puesto o de actividades en el organigrama que toque el bloque de exámenes; (v1.3) puesto nuevo del centro con tareas de riesgo, o que deja de tenerlas. Un cambio en los valores de COMP-PF no pone el diagnóstico en «Por revisar»: solo se muestra la comparación.
 
 Cualquier cambio de respuesta pone el diagnóstico en «Por revisar».
 
@@ -757,6 +799,8 @@ PATRON_RAZON_SOCIAL, PATRON_TIPO_PERSONA, REP_NOMBRE, PUESTO_BIPEDESTACION, PUES
 
 (v1.2) Además: CT_DOMICILIO y REPSE_LUGAR_TIPO (centro de adscripción e instalación de cliente, N3.1), TELETRABAJO_ACTIVO (personas en teletrabajo) y ACTIVIDADES_PRINCIPALES (precarga del bloque de exámenes), de Axia RH. No se pide ninguna variable nueva a Axia RH.
 
+(v1.3) Además: PUESTO_CRITICO_SEGURIDAD, del organigrama de Axia RH.
+
 No se usa AUTORIDAD_INSPECCION.
 
 ### 13.2 De otras líneas y módulos
@@ -767,6 +811,7 @@ No se usa AUTORIDAD_INSPECCION.
 - COMPLIANCE_POLITICA_ADICCIONES (Axia Compliance; definida el 15/12/2026).
 - (v1.2) NOM017_CALZADO_PUESTO, NOM017-AR (AR_REQUIERE, AR_CONSECUENCIA, uso T/C/R), NOM017_CT y NOM017_SV (NOM-017).
 - (v1.2) NOM037_REQUIERE y estado de las filas N037 (NOM-037).
+- (v1.3) De Axia Compliance: COMPLIANCE_PF_PUESTOS, COMPLIANCE_PF_HORAS_CONTINUAS, COMPLIANCE_PF_MINUTOS_CONDUCCION, COMPLIANCE_PF_MINUTOS_PAUSA y COMPLIANCE_VH_ROL (solo los puestos); hacia Axia Compliance, COMPLIANCE_PF_DIAGNOSTICO (la precarga este módulo).
 - (v1.2) Hacia Axia Compliance: COMPLIANCE_EM_PERIODICIDAD, COMPLIANCE_SERVICIO_MEDICO_TIPO y COMPLIANCE_SERVICIO_MEDICO_NOMBRE (las precarga este módulo; son de Compliance).
 
 ### 13.3 Del módulo
@@ -777,6 +822,7 @@ Definición completa (nivel, tipo y validación) en el apartado «Impacto en el 
 | Sistema | TRAMO030, TRAMO504, BIPEDESTACION_CENTRO (v1.1), NOM030_RUTA_PASO y NOM030_DX_DISPONIBLE (v1.2) | Esta especificación, 1 |
 | Exámenes por puesto (v1.2) | MATRIZ_EXAMENES_NOM (catálogo de plataforma, con vigencia; campos EXN_*); EXP_EXN, EXP_PUESTOS, EXP_ESTADO, EXP_FUENTE (evento del diagnóstico, por fila del catálogo); MATRIZ_EXAMENES_PUESTO (derivada, centro y puesto, sin nombres); NOM030_EM_PERIODICIDAD_PUESTO (derivada, puesto, nivel empresa: meses, «Sin periodicidad fijada por las NOMs» o vacío) | Esta especificación, 3.5 y 8 bis |
 | Diagnóstico, trabajo de pie (v1.1) | BIP_TIEMPO_PIE, BIP_PISO, BIP_ESPACIO, BIP_CALZADO (evento del diagnóstico, por puesto de pie; texto o catálogo editable; los captura la Empresa y se confirman en la visita) | Esta especificación, 3.5 |
+| Diagnóstico, tareas de riesgo (v1.3) | PAU_PUESTO, PAU_TAREA, PAU_TIEMPO_MAX, PAU_DURACION, PAU_ESTADO, PAU_FUENTE (evento del diagnóstico, por puesto y tarea); NOM030_PAUSAS_PUESTO (derivada, centro, puesto y tarea, sin nombres); NOM030_PAUSAS_DX (sistema, centro: Sí / En proceso / No / No aplica) | Esta especificación, 1 y 3.5 |
 | Hacia la ficha de trabajo de pie (v1.1) | NOM030_BIPEDESTACION_DX_PR (sistema, centro: Sí/No), NOM030_DESTINO_CANALIZACION (derivada, centro: texto) | Esta especificación, 8 |
 | Configuración (empresa) | NOM030_ALERTA_DIAS, NOM030_DIAS_AJUSTE_TRAMO, NOM030_DIAS_COMUNICACION | Diagnóstico y diseño, 10 |
 | Configuración (centro) | NOM030_MODALIDAD, NOM030_RESPONSABLE, NOM030_CONTRATO_FECHA, NOM030_APOYO_EXTERNO, NOM030_EJECUCION_EXTERNO (nueva, Sí/No, No por omisión; aprobada el 02/12/2026), NOM030_DIAGNOSTICO_ALCANCE, NOM030_DIAG_COMPLETO, PERFIL_SST_CENTRO, CENTRO_PASST_SAST, CENTRO_RECIBE_CONTRATISTAS, CENTRO_MEDICINA_MODALIDAD, (v1.2, nombres de campos que ya existían) CENTRO_MEDICINA_SUBTIPO, CENTRO_MEDICINA_PROVEEDOR, CENTRO_MEDICINA_MEDICO y CENTRO_MEDICINA_CONTRATO, NOM030_RI_PUESTOS_AUTORIZADOS, NOM030_RI_PUESTOS_AVISO, CO2_CONSULTA | Diagnóstico y diseño, 10; modelos |
@@ -789,7 +835,7 @@ Definición completa (nivel, tipo y validación) en el apartado «Impacto en el 
 | Comunicación | CSH_ACUSE_FECHA, CSH_ACUSE_OBSERVA, CO2_RIESGOS, CO2_ACCIONES, CO2_FECHA_ACUSE | Modelos de diagnóstico, programa y CO-2 |
 | Plan anual | MATRIZ_MES_REGULARIZACION (nueva, por fila de la instancia) | Esta especificación, 7 |
 | Catálogos de plataforma | MATRIZ_OBLIGACIONES, CUESTIONARIO_APLICABILIDAD, ACCIONES_AUTORIDAD_SALUD, CATALOGO_PELIGROS_EXTERNOS, MATRIZ_EXAMENES_NOM (v1.2) | Diagnóstico y diseño; modelos; esta especificación, 8 bis |
-| Catálogo de DX_ORIGEN (v1.2) | Declarado por la Empresa · Visita de confirmación · Recorrido de la comisión · Estudio de tercero · Riesgo grave · Puestos de pie (Axia RH) · **Análisis de EPP** (nuevo) | Esta especificación, 3.5 |
+| Catálogo de DX_ORIGEN (v1.2) | Declarado por la Empresa · Visita de confirmación · Recorrido de la comisión · Estudio de tercero · Riesgo grave · Puestos de pie (Axia RH) · Análisis de EPP · **Tareas de riesgo** (v1.3) | Esta especificación, 3.5 |
 | Tabla de plazos | Claves de la sección 6.1 | Esta especificación |
 
 ### 13.4 Eliminadas (no programar)
@@ -808,6 +854,8 @@ Definición completa (nivel, tipo y validación) en el apartado «Impacto en el 
 | Axia Plataforma (v1.2) | Registrar las variables de 13.3 marcadas v1.2; catálogo MATRIZ_EXAMENES_NOM con su carga inicial (8 bis.1) y su administración por AEXIS; equivalencia de PL-7 (3.1); aviso de cambio de precarga hacia Axia Compliance | No |
 | NOM-017 (v1.2) | Confirmar en su v1.2: la acción en línea del uso T se crea en el borrador del programa con ACC_EPP_REF; recibe el aviso de acción concluida o vencida; lee NOM030_DX_DISPONIBLE para su paso 3 | No |
 | Axia Compliance (v1.2) | **Atendido el 21/12/2026** (exámenes médicos v1.1, 9.2). Leer MATRIZ_EXAMENES_PUESTO y NOM030_EM_PERIODICIDAD_PUESTO; leer INC-1 de Axia RH, no de Axia NOMs; (opcional) exponer el avance de sus exámenes periódicos por puesto, sin nombres, como evidencia de las acciones SAL de exámenes; considerar la advertencia de 8 bis.2 | No |
+| Axia Compliance (v1.3) | Leer NOM030_PAUSAS_PUESTO y NOM030_PAUSAS_DX con la regla de la sección 8; exponer COMPLIANCE_PF_PUESTOS, los valores de COMP-PF, el estado de COMP-PF y COMP-VH, y los puestos (no las personas) que conducen según COMPLIANCE_VH_ROL | No (sin ellos, el bloque se captura a mano) |
+| Axia Plataforma (v1.3) | Registrar PAU_*, NOM030_PAUSAS_PUESTO y NOM030_PAUSAS_DX, y el valor «Tareas de riesgo» de DX_ORIGEN | No |
 | Axia RH (v1.2, por conducto del Cerebro) | La parte del encargo de Axia Compliance sobre INC-1 para pruebas por accidente: que Axia RH exponga el aviso a Axia Compliance | No |
 | Conversaciones de cada NOM de los grupos B y C | Entregar sus filas de MATRIZ_EXAMENES_NOM, cotejadas, con su especificación | No |
 | Ficha de trabajo de pie (v1.1) | Leer NOM030_BIPEDESTACION_DX_PR (punto 1) y NOM030_DESTINO_CANALIZACION (punto 4); no repetir el aspecto ni la acción | No |
@@ -888,3 +936,11 @@ Para el repositorio: el Cerebro copia esos documentos junto con esta especificac
 | 38 | Persona en teletrabajo con un puesto de manejo manual de cargas | Cuenta en MATRIZ_EXAMENES_PUESTO del puesto; la acción SAL la alcanza |
 | 39 | Interna con proveedor privado «Clínica X» | COMPLIANCE_SERVICIO_MEDICO_TIPO precargado «Proveedor privado» y COMPLIANCE_SERVICIO_MEDICO_NOMBRE «Clínica X», editables en Compliance |
 | 40 | Axia Compliance pide las personas de un INC-1 | Axia NOMs no las expone; Compliance las lee de Axia RH |
+| 41 | Empresa con Axia Compliance: un puesto de chofer en COMPLIANCE_PF_PUESTOS (Conducir) y uno con PUESTO_CRITICO_SEGURIDAD = Sí (v1.3) | El bloque propone los dos puestos con su tarea y los valores de COMP-PF, editables; al firmar, una fila DX «Tareas de riesgo» y una acción sugerida que cita la política de prevención de la fatiga y la de vehículos |
+| 42 | Cliente sin Axia Compliance con un puesto crítico (v1.3) | El puesto se propone; los minutos llegan vacíos; sin capturarlos la fila queda «Por determinar» y el DX se firma con advertencia |
+| 43 | El responsable captura para el montacargas una pausa más larga que la de COMP-PF (v1.3) | NOM030_PAUSAS_PUESTO la expone y Axia Compliance muestra que rige la del diagnóstico; la acción del programa no cita la política de vehículos |
+| 44 | Captura una pausa más corta que la de COMP-PF (v1.3) | Advertencia sin bloqueo: se aplica la política |
+| 45 | Empresa con dos centros con tareas de riesgo; uno con DX firmado y pausas determinadas, el otro sin empezar (v1.3) | NOM030_PAUSAS_DX = Sí y No; COMPLIANCE_PF_DIAGNOSTICO se precarga «En proceso» |
+| 46 | Centro de 30 personas con un puesto de chofer y NOM030_DIAG_COMPLETO = No (v1.3) | El sistema propone cambiar a Sí; si el responsable mantiene No, el DX se firma, la fila no se imprime y NOM030_PAUSAS_DX = No |
+| 47 | Centro sin puestos con tareas de riesgo (v1.3) | NOM030_PAUSAS_DX = No aplica; sin pendiente ni fila |
+| 48 | Se agrega al organigrama un puesto que opera maquinaria y el responsable lo confirma (v1.3) | DX «Por revisar»; NOM030_PAUSAS_DX pasa a «En proceso» hasta firmar la versión nueva |

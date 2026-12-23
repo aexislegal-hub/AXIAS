@@ -40,6 +40,8 @@ Si la v1.1 ya está cargada, basta aplicar esta tabla. Lo que la corrida 2 (secc
 
 > **Nota de Cerebro (21/12/2026; sustituye a la del 19/12/2026).** (1) CSH_PLANTILLA_CENTRO **lee PLANTILLA_CENTRO_ADSCRIPCION** (diccionario v1.27, 6) y ya no se calcula en el módulo. Axia Plataforma confirmó que su definición es la de esta especificación: CENTRO_PLANTILLA_NUM del centro, con las suspendidas incluidas, más las personas adscritas al centro (CT_DOMICILIO) que prestan servicios en una instalación de cliente (C38 del mapa, resuelta). (2) CSH-11 y CSH-12 tienen varios firmantes: van en papel con escaneo mientras la plataforma no tenga esa firma, igual que CSH-1 a CSH-10. (3) La NOM-017 v1.3 y la NOM-037 v1.2 ya confirmaron lo que pedía la sección de dependencias (CSH_MED_EPP, CSH_PUB_DISTANCIA_*, CSH-11 y CSH-12). Nada más cambia.
 
+> **Nota de Cerebro (23/12/2026; encargo de Axia Compliance del 22/12/2026 sobre prevención de la fatiga).** (1) Las propuestas de la comisión sobre pausas y rotación de tareas se registran como cualquier otra medida (CSH_MEDIDA) y la Empresa las contesta con CSH-9. No hay otro registro: esa respuesta es también la que pide la política de prevención de la fatiga (COMP-PF, 8.4). Si la medida se acepta, la NOM-030 propone actualizar su bloque de tareas de riesgo (NOM-030 v1.3, 3.5). (2) Cuando Recursos Humanos revisa si la fatiga influyó en un accidente, la comisión recibe solo la conclusión y las correcciones. Nunca recibe los avisos de fatiga de una persona. La investigación de la comisión (CSH-6) no cambia. La especificación sigue en v1.2.
+
 ## 0. Convenciones
 
 - Nombres de variables canónicos del diccionario único. Los textos usan `{{VARIABLE}}` y `[SI …] … [FIN SI]`; las marcas nunca se imprimen.

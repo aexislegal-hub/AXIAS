@@ -19,13 +19,14 @@ La Guía V no es obligatoria, pero las Guías II y III la usan para los datos ge
 | Departamento, sección o área | Texto | Organigrama | Carga; si no, la persona |
 | Tipo de puesto | Operativo, Profesional o técnico, Supervisor, Gerente | Organigrama (PUESTO\_TIPO\_NOM035) | La persona |
 | Tipo de contratación | Por obra o proyecto, Por tiempo determinado (temporal), Tiempo indeterminado, Honorarios | Contrato (A indeterminado, B obra, C determinado; D temporada se registra como tiempo indeterminado) | Carga; si no, la persona |
-| Tipo de personal | Sindicalizado, Confianza, Ninguno | Sindicalizado si lo es; si no, Confianza o Ninguno según la clasificación del puesto | La persona |
+| Tipo de personal | Sindicalizado, Confianza, Ninguno | Confianza, si así lo indica la clasificación del puesto; en los demás casos, la persona | La persona |
 | Tipo de jornada | Fijo nocturno (entre las 20:00 y 6:00 hrs), Fijo mixto, Fijo diurno (entre las 6:00 y 20:00 hrs) | Catálogo de turnos | La persona |
 | Realiza rotación de turnos | Sí / No | Precargado si el puesto tiene más de un turno; la persona confirma | La persona |
 | Tiempo en el puesto actual | Menos de 6 meses, Entre 6 meses y 1 año, Entre 1 a 4, 5 a 9, 10 a 14, 15 a 19, 20 a 24 años, 25 años o más | Alta y modificaciones | Fecha de ingreso, si se cargó; la persona confirma |
 | Tiempo de experiencia laboral | Los mismos rangos | La persona (expediente) | La persona |
 
 - Lo que viene del sistema o de la carga aparece en solo lectura, con la opción «no es correcto», igual que en el formulario de actualización.
+- «Tipo de personal» muestra siempre las tres opciones de la NOM, también si la Empresa no tiene sindicato (23/12/2026). La respuesta se usa solo en la evaluación y no pasa al expediente de la persona.
 - «Honorarios» se conserva porque es opción de la NOM, pero quien presta servicios por honorarios no es persona trabajadora: si aparece en la plantilla, el sistema avisa a AEXIS antes de abrir los accesos.
 - Los rangos de edad y de tiempo se calculan a la fecha de aplicación.
 
@@ -98,7 +99,7 @@ Este resultado alimenta el informe (7.7 e), la versión para el personal (5.7 e 
 | NOM035\_DOMINIOS\_ALERTA (nueva) | Sistema, por centro | Dominios y categorías en medio o más | Acciones recomendadas en el borrador del programa |
 | NOM035\_HONORARIOS\_ALERTA (nueva) | Sistema, por persona | Sí/No | Aviso a AEXIS antes de abrir los accesos |
 | PUESTO\_TIPO\_NOM035, TRAB\_ESTADO\_CIVIL, TRAB\_ESCOLARIDAD, TRAB\_EXPERIENCIA\_LABORAL | Alta y organigrama (atendidos por Axia RH el 17/11/2026) | Opciones de la Guía V | Ficha de la Guía V |
-| TRAB\_SEXO, TRAB\_EDAD, SINDICALIZADO, CLASIFICACION, JORNADA\_TIPO, TIPO\_RELACION, PUESTO, AREA, FECHA\_INICIO y PERSONA\_CENTRO\_HISTORIAL (Axia RH) | Existentes | — | Tipo de personal, tipo de jornada y rotación |
+| TRAB\_SEXO, TRAB\_EDAD, CLASIFICACION, JORNADA\_TIPO, TIPO\_RELACION, PUESTO, AREA, FECHA\_INICIO y PERSONA\_CENTRO\_HISTORIAL (Axia RH) | Existentes | — | Tipo de personal, tipo de jornada y rotación |
 
 **Pendiente de tu decisión**
 

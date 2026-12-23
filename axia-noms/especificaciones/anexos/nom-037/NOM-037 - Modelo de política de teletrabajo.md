@@ -38,6 +38,13 @@ Convenciones: variables {{…}}; condiciones [SI …] … [FIN SI]; las marcas n
 
 ## B. Texto de la política
 
+> **Nota de Cerebro (23/12/2026, carátula).** La política se imprime con la carátula, el encabezado, el pie y el historial de cambios comunes (`axia-compliance/modelos/Carátula de las políticas.md`), con o sin Axia Compliance. El título y la línea de versión que siguen pasan a ella y el texto empieza en la página 2. **El texto no cambia.**
+> - Título: Política de teletrabajo · Clave: NOM037-PT · Versión: {{NOM037_POLITICA_VERSION}} · Vigente desde: {{NOM037_POLITICA_FECHA}}, que sigue siendo la fecha de firma · Aplica a: todas las personas trabajadoras de los centros que tienen personas en teletrabajo.
+> - Autoriza: el representante legal, que firma al final. «Revisó» no se imprime: este módulo no tiene ese paso y no se agrega.
+> - Desde la versión 2, quien prepara la nueva versión confirma un resumen del cambio de hasta 160 caracteres, que va en el historial.
+> - DOC_MEMBRETE = Ninguno, para no repetir el logotipo. Sin logotipo cargado, la carátula sale con la razón social.
+> - Una política ya firmada no se vuelve a emitir por esto: la carátula entra con su siguiente versión y por sí sola no pide acuse nuevo.
+
 **POLÍTICA DE TELETRABAJO DE {{PATRON_RAZON_SOCIAL}}**
 
 Versión {{NOM037_POLITICA_VERSION}} · Vigente desde el {{NOM037_POLITICA_FECHA}}
@@ -351,7 +358,7 @@ La Empresa puede también darle información para acudir a {{NOM037_CANALIZACION
    - sugerencias (16.2);
    - comunicación de violencia familiar (13), que solo ve NOM037_CONTACTO_VF.
 6. **Revisión.** Pendiente para el responsable de la NOM-037 a los NOM037_POLITICA_REVISION_MESES meses de la fecha de vigencia, y al publicarse una reforma de la LFT, capítulo XII Bis, o de la NOM-037 (vigilancia normativa).
-7. **Axia Compliance.** Cuando exista su registro de políticas, la política pasa a su catálogo con el mismo contenido. NOM037_POLITICA se sustituye por la variable que Compliance exponga, sin cambiar el texto. Su futura política de trabajo híbrido y jornada flexible, a la que remite el RIT, art. 22.1, debe ser congruente con 6.4.
+7. **Axia Compliance.** Cuando exista su registro de políticas, la política pasa a su catálogo con el mismo contenido. NOM037_POLITICA se sustituye por la variable que Compliance exponga, sin cambiar el texto. Su política de trabajo híbrido (COMP-HJ, días en casa) y su política de trabajo flexible (COMP-TF, horarios) son congruentes con 6.4 (23/12/2026).
 
 ---
 
