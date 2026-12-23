@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — CANAL DE DENUNCIAS Y PROTOCOLO
 
-**Especificación para programación v1.3** · 22/12/2026 (v1.2, 21/12/2026; v1.1, 15/12/2026) · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
+**Especificación para programación v1.4** · 22/12/2026 (v1.3, 22/12/2026; v1.2, 21/12/2026; v1.1, 15/12/2026) · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 8, 15/12/2026). Esta especificación sale de ese modelo. El usuario aprobó la v1.1 y su publicación en main el 15/12/2026. La redactó el hilo 1 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.4 (22/12/2026, Nota de Cerebro; procedimiento de investigación y resolución de faltas, COMP-IN, aprobado por el usuario).** Van marcados «(v1.4)». La ruta ordinaria se rige por COMP-IN: informe COMP-II en lugar del paquete de hechos impreso, seguimiento a los 30 días, y avisos y solicitudes de apoyo de los reportes internos. Las empresas sin COMP-IN, incluidas las que solo tienen Axia NOMs, siguen como en la v1.3. El protocolo no cambia. Variables: PL-25.
 
 **Cambios de la v1.3 (22/12/2026, Nota de Cerebro; carátula de las políticas, aprobada por el usuario).** Van marcados «(carátula)». COMP-CD y COMP-PR llevan carátula, con fecha de vigencia propia (COMPLIANCE_CD_FECHA y COMPLIANCE_PR_FECHA); la copia pública se imprime sin nombres. Reglas y formato: `modelos/Carátula de las políticas.md`. Variables: PL-19.
 
@@ -204,6 +206,13 @@ La variante se decide **al generar cada documento** y queda fija en su versión.
 - Con verificación preliminar (corrupción, o cuando la Unidad de Atención la marque), el plazo se extiende, pero nunca después de LN − 15 días naturales, para que quepan el FD-1, la audiencia y el FD-3.
 - Con el paquete entregado, RH abre el expediente disciplinario con origen en el canal. El folio se cierra cuando la Empresa registra el resultado (FD-3 notificado, o la decisión de no sancionar). Si no lo registra en LN + 5 días naturales, la Unidad de Atención cierra con «Entregado a la Empresa, sin resultado registrado».
 - **Corrupción, regalos o conflictos de interés:** si los hechos pueden generar responsabilidad de la persona moral, la Unidad de Atención lo marca y el paquete lo dice. Si la persona señalada está en la Dirección, rige lo dicho para el protocolo: la entrega va fuera del tablero. *Nota de Cerebro (18/12/2026, cierre del hilo 8): se marca «posible responsabilidad de la persona moral» cuando los hechos son de los descritos en COMP-AN 4.1 (soborno, tráfico de influencias, información falsa ante autoridad, colusión, beneficio indebido entre particulares o registros falsos) y se cometieron en nombre o en beneficio de la Empresa. Si la persona señalada está en la Dirección, el aviso a la Empresa va a COMPLIANCE_ORGANO_CONTACTO.*
+
+*(v1.4)* **Ordinaria con COMP-IN vigente** (COMPLIANCE_IN_VERSION ≠ vacío). Se agrega a lo anterior:
+- El paquete de hechos se entrega como COMP-II, sin medida propuesta y sin decir quién denunció (COMP-IN 8.2). Con entrevistas o más pruebas, el plazo es LN − 15 días naturales, aunque no haya verificación preliminar (8.1).
+- **Reportes internos:** los investiga Recursos Humanos en el expediente disciplinario, no en un folio. La Unidad de Atención recibe solo tres datos (nombre de la persona señalada, posible falta y fechas) y si RH pide apoyo (COMPLIANCE_IN_APOYO); si lo pide, se comunica a más tardar el día hábil siguiente (5.2). Ve el expediente solo si apoya o investiga.
+- **Mismos hechos por las dos vías:** la Unidad de Atención vincula el folio con el reporte interno, se asigna la investigación y conserva la LN más próxima. El vínculo solo lo ve ella; RH ve «A cargo de la Unidad de Atención», sin motivo (5.3).
+- **Persona señalada de RH, de la Dirección o del Comité, o persona de enlace:** el reporte se dirige al canal y no se abre a RH (5.3).
+- **Seguimiento:** tarea de la Unidad de Atención a los 30 días naturales del cierre (13.2). Una represalia abre un folio vinculado, con prioridad.
 
 **Consulta:** la Unidad de Atención responde por el mismo canal y cierra. No hay acuse de admisión distinto de la respuesta, si la respuesta sale dentro de DIAS_ACUSE_DENUNCIA.
 
