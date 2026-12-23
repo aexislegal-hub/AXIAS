@@ -1,12 +1,14 @@
 # Política de trabajo flexible (COMP-TF)
 
-Hilo «Separar política de trabajo flexible» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.0 · Estado: **aprobado por el usuario el 22/12/2026**.
+Hilo «Separar política de trabajo flexible» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.0.1 · Estado: **aprobado por el usuario el 22/12/2026** (v1.0; ajuste de la v1.0.1, con la especificación para programación).
 
 **Origen:** corte 2, versión final, sección VII.1 (`axia-compliance/cortes/Corte - Política de trabajo flexible.md`, PR 136). El análisis, los escenarios, el impacto en el sistema y las decisiones TF1 a TF3 siguen en el corte.
 
+**Cambio de la v1.0.1 (22/12/2026, PR 150):** 2.1, última frase nueva: el rol de cada periodo que siga reglas ya consultadas no requiere otra consulta (ET1).
+
 **Convenciones:** Arial; «la Empresa»; «las personas trabajadoras»; sin marca AEXIS ni AXIA en lo que recibe la Empresa. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]` y las notas entre corchetes no se imprimen. Si se omiten apartados condicionados, el sistema renumera los siguientes y ajusta las remisiones. Los nombres de variables nuevas están pedidos a Axia Plataforma (encargo del 22/12/2026, PL-24) y a Axia RH (RH-26) y pueden cambiar al registrarse.
 
-**Acuse:** firma de las jefaturas y de quien tenga un horario flexible (en el COMP-TS de su autorización); registro de lectura del resto, versión por versión. Es obligatoria desde el acuse. **Folio:** sin folio; se controla por versión y acuse. **Formatos:** COMP-TS (solicitud y acuerdo de horario flexible) y COMP-HR (recordatorio de condiciones, común con COMP-HJ). **Capacitación:** jefaturas y quien inicia un horario flexible (CYA-12). **Relación con COMP-HJ:** el horario flexible salió de esa política el 22/12/2026; COMP-HJ solo regula los días en casa. **Teletrabajo:** su horario flexible se rige por NOM037-PT.
+**Acuse:** firma de las jefaturas y de quien tenga un horario flexible (en el COMP-TS de su autorización); registro de lectura del resto, versión por versión. Es obligatoria desde el acuse. **Folio:** sin folio; se controla por versión y acuse. **Formatos:** COMP-TS (solicitud y acuerdo de horario flexible) y COMP-HR (recordatorio de condiciones, común con COMP-HJ). **Capacitación:** jefaturas y quien inicia un horario flexible (CYA-12 y CYA-20). **Relación con COMP-HJ:** el horario flexible salió de esa política el 22/12/2026; COMP-HJ solo regula los días en casa. **Teletrabajo:** su horario flexible se rige por NOM037-PT.
 
 ---
 
@@ -39,7 +41,7 @@ Hilo «Separar política de trabajo flexible» de Axia Compliance, con autorizac
 
 #### 2. Participación en los horarios
 
-2.1. Cuando las condiciones del trabajo lo permitan, la jefatura escucha a las personas antes de definir o cambiar los horarios, los turnos, los roles o los descansos de su área. Les explica la propuesta y sus razones, y les da al menos tres días hábiles para opinar.
+2.1. Cuando las condiciones del trabajo lo permitan, la jefatura escucha a las personas antes de definir o cambiar los horarios, los turnos, los roles o los descansos de su área. Les explica la propuesta y sus razones, y les da al menos tres días hábiles para opinar. El rol de cada periodo que siga reglas ya consultadas no requiere una nueva consulta.
 
 2.2. Después les comunica la decisión, qué propuestas se adoptaron y por qué no se adoptaron las demás. La propuesta, las opiniones y la decisión se registran en la Plataforma.
 

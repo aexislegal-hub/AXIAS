@@ -1,8 +1,10 @@
 # Solicitud y acuerdo de horario flexible (COMP-TS)
 
-Hilo «Separar política de trabajo flexible» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.0 · Estado: **aprobado por el usuario el 22/12/2026**.
+Hilo «Separar política de trabajo flexible» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.0.1 · Estado: **aprobado por el usuario el 22/12/2026** (v1.0; ajustes de la v1.0.1, con la especificación para programación).
 
 **Origen:** corte 2, versión final, sección VII.2 (`axia-compliance/cortes/Corte - Política de trabajo flexible.md`, PR 136). El análisis, los escenarios, el impacto en el sistema y las decisiones TF1 a TF3 siguen en el corte.
+
+**Cambios de la v1.0.1 (22/12/2026, PR 150; ET3):** solo para el horario temporal, título, texto de la negativa y segundo párrafo de la parte C. El texto para horario flexible no cambia. Además, se precisa en la regla final quién firma por la Empresa.
 
 **Convenciones:** Arial; «la Empresa»; «las personas trabajadoras»; sin marca AEXIS ni AXIA en lo que recibe la Empresa. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]` y las notas entre corchetes no se imprimen. Si se omiten apartados condicionados, el sistema renumera los siguientes y ajusta las remisiones. Los nombres de variables nuevas están pedidos a Axia Plataforma (encargo del 22/12/2026, PL-24) y a Axia RH (RH-26) y pueden cambiar al registrarse.
 
@@ -10,7 +12,7 @@ Hilo «Separar política de trabajo flexible» de Axia Compliance, con autorizac
 
 ---
 
-**SOLICITUD Y ACUERDO DE HORARIO FLEXIBLE**
+**SOLICITUD Y ACUERDO DE HORARIO [SI COMPLIANCE_TS_TIPO = Horario flexible]FLEXIBLE[FIN SI][SI COMPLIANCE_TS_TIPO = Horario temporal]TEMPORAL[FIN SI]**
 
 {{PATRON_RAZON_SOCIAL}} · Folio: {{COMPLIANCE_TS_FOLIO}}
 
@@ -41,8 +43,11 @@ Se autoriza lo solicitado.
 [SI COMPLIANCE_HIB_RESPUESTA = Autorizada con ajustes]
 Se autoriza con estos ajustes: {{COMPLIANCE_HIB_RESPUESTA_AJUSTES}}.
 [FIN SI]
-[SI COMPLIANCE_HIB_RESPUESTA = Negada]
+[SI COMPLIANCE_HIB_RESPUESTA = Negada y COMPLIANCE_TS_TIPO = Horario flexible]
 No se autoriza, porque no se cumple este criterio de la política: {{COMPLIANCE_HIB_RESPUESTA_CRITERIO}}. Razón: {{COMPLIANCE_HIB_RESPUESTA_MOTIVO}}. Puede solicitarlo de nuevo a partir del {{COMPLIANCE_HIB_NUEVA_SOLICITUD_FECHA}}, o antes si cambian las circunstancias. Puede pedir a Recursos Humanos que revise esta respuesta.
+[FIN SI]
+[SI COMPLIANCE_HIB_RESPUESTA = Negada y COMPLIANCE_TS_TIPO = Horario temporal]
+No se autoriza este horario. Razón: {{COMPLIANCE_HIB_RESPUESTA_MOTIVO}}. Se le propone: {{COMPLIANCE_HIB_RESPUESTA_AJUSTES}}. Puede pedir a Recursos Humanos que revise hoy mismo esta respuesta.
 [FIN SI]
 
 [SI COMPLIANCE_HIB_RESPUESTA ≠ Negada]
@@ -50,11 +55,11 @@ No se autoriza, porque no se cumple este criterio de la política: {{COMPLIANCE_
 
 Las partes acuerdan que, del {{COMPLIANCE_HIB_FLEX_INICIO}} al {{COMPLIANCE_HIB_FLEX_FIN}}, la Persona Trabajadora laborará en este horario: {{COMPLIANCE_HIB_FLEX_HORARIO}}. No cambian la duración de su jornada, sus pausas, sus días de descanso ni su salario. Al terminar ese plazo vuelve a su horario pactado, salvo que se renueve.
 
-Este acuerdo es temporal y no modifica su contrato. La Persona Trabajadora puede terminarlo cuando lo decida; la Empresa, en los casos y con el aviso que señala la política de trabajo flexible.
+Este acuerdo es temporal y no modifica su contrato. La Persona Trabajadora puede terminarlo cuando lo decida[SI COMPLIANCE_TS_TIPO = Horario flexible]; la Empresa, en los casos y con el aviso que señala la política de trabajo flexible[FIN SI].
 
 La Persona Trabajadora declara que recibió y conoce la política de trabajo flexible, versión {{COMPLIANCE_TF_VERSION}}.
 [FIN SI]
 
 {{FIRMA_SELLO_TRAB}} [SI COMPLIANCE_HIB_RESPUESTA ≠ Negada]{{FIRMA_SELLO_EMPRESA}}[FIN SI]
 
-[Regla, no se imprime: la parte A la firma la persona al enviarla; la B la emite la Plataforma; la C la firman las dos partes. La negativa no requiere firma de la persona. En el horario temporal decide la jefatura o RH, sin visto bueno, y no procede la negativa en el caso de COMP-TF 3.7.]
+[Regla, no se imprime: la parte A la firma la persona al enviarla; la B la emite la Plataforma; la C la firman la persona y, por la Empresa, RH designado o el representante legal, que no puede ser quien capturó la respuesta. La negativa no requiere firma de la persona. En el horario temporal decide la jefatura o RH, sin visto bueno, y no procede la negativa en el caso de COMP-TF 3.7.]
