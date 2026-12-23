@@ -12,4 +12,4 @@ Copiados por Cerebro el 08/12/2026 desde los documentos del proyecto. Se program
 
 Los documentos de diseño («NOM-037 - Diagnóstico y diseño» y «NOM-037 - Revisión de sencillez y flujo») quedan en el proyecto: la especificación ya incorpora lo que se programa de ellos. Si hace falta alguno en el repositorio, Cerebro lo sube.
 
-**Nota de Cerebro (23/12/2026, diagrama y documentos de referencia).** NOM037-PT lleva diagrama (`../diagramas/NOM037-PT.html`) y documentos de referencia. Los demás, no. Regla común: `axia-compliance/modelos/Carátula de las políticas.md`, sección 4 (decisión DR-1 del usuario, 23/12/2026). Estado: por revisar por el usuario (23/12/2026).
+**Nota de Cerebro (23/12/2026, diagrama y documentos de referencia).** NOM037-PT lleva diagrama (`../diagramas/NOM037-PT.html`) y documentos de referencia. Los demás, no. Regla común: `axia-compliance/modelos/Carátula de las políticas.md`, sección 4 (decisión DR-1 del usuario, 23/12/2026). Estado: aprobado por el usuario (23/12/2026).

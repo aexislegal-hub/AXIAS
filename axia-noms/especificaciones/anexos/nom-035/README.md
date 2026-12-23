@@ -26,4 +26,4 @@ Exportados de sus documentos y hojas de Claude y subidos por el usuario el 02/12
 
 Si se corrige una pieza, se sube de nuevo con la versión en el nombre y se anota aquí.
 
-**Nota de Cerebro (23/12/2026, diagrama y documentos de referencia).** NOM035-PO y el programa NOM035-PR llevan documentos de referencia, sin diagrama. Los demás, no. Regla común: `axia-compliance/modelos/Carátula de las políticas.md`, sección 4 (decisión DR-1 del usuario, 23/12/2026). Estado: por revisar por el usuario (23/12/2026).
+**Nota de Cerebro (23/12/2026, diagrama y documentos de referencia).** NOM035-PO y el programa NOM035-PR llevan documentos de referencia, sin diagrama. Los demás, no. Regla común: `axia-compliance/modelos/Carátula de las políticas.md`, sección 4 (decisión DR-1 del usuario, 23/12/2026). Estado: aprobado por el usuario (23/12/2026).

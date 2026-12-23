@@ -20,6 +20,6 @@ Línea de normas oficiales mexicanas de seguridad y salud en el trabajo. Usa la 
 
 - **Especificaciones para programación aprobadas, con aprobación final del usuario el 21/12/2026:** NOM-035 v1.3, NOM-030 v1.2, NOM-019 v1.2, NOM-017 v1.3 y NOM-037 v1.2, con sus anexos de textos (`especificaciones/`). La NOM-017 pasó ese día a la **v1.4** (contratistas; aprobación final del usuario el 21/12/2026).
 - **Versiones del 23/12/2026, aprobadas por el usuario ese día:** NOM-035 v1.4 y NOM-030 v1.3, con los encargos de Axia Compliance y Axia RH del 22 y 23/12/2026.
-- **Diagrama y documentos de referencia** (23/12/2026, por revisar por el usuario (23/12/2026)): anexos en NOM035-PO, NOM035-PR, NOM030-PR, NOM030-RI, NOM017-PU y NOM037-PT, sin versión nueva de las especificaciones.
+- **Diagrama y documentos de referencia** (23/12/2026, aprobado por el usuario (23/12/2026)): anexos en NOM035-PO, NOM035-PR, NOM030-PR, NOM030-RI, NOM017-PU y NOM037-PT, sin versión nueva de las especificaciones.
 - **Autodiagnóstico NOMs:** especificación para programación v1.0 aprobada por el usuario el 21/12/2026, con el banco de preguntas v1.2 completo (`especificaciones/`).
 - **Siguiente:** ficha de trabajo de pie (antes del 03/03/2027) y NOM-002 (`mapa.md`, apartados 6 y 7).
