@@ -414,7 +414,7 @@ Los avisos por correo o mensaje solo dicen que hay un pendiente en la plataforma
 - RH puede ajustar la redacción del FD-1, pero no agregar un hecho que no esté en el informe sin una ampliación o un expediente nuevo.
 - Los folios del canal sin caso interno siguen como hoy: el enlace recibe el COMP-II y RH abre el expediente con `EXP_ORIGEN` = Canal de denuncias (RIT 4.1).
 - Axia RH devuelve el estado, la fecha del FD-3 y la baja de la persona.
-- **Lo que le contaron a una jefatura (C17):** el RIT v2.3 (22/12/2026) ya dice que reportarlo por el canal cumple. Si además lo reporta aquí, opera 2.5. El ajuste de COMP-PA 5.3 lo hace la especificación de puertas abiertas.
+- **Lo que le contaron a una jefatura (C17):** el RIT v2.3 (22/12/2026) ya dice que reportarlo por el canal cumple. Si además lo reporta aquí, opera 2.5. COMP-PA v1.1 ya no pide el doble reporte (22/12/2026).
 - **Registro de políticas:** COMP-IN con registro de lectura. No cuenta para la alerta del transitorio quinto (RH-27 f).
 
 ### 9.2 Comité y canal

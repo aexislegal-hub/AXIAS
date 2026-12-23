@@ -1,8 +1,8 @@
 # AXIA COMPLIANCE — POLÍTICA DE PUERTAS ABIERTAS
 
-**Especificación para programación v0.1** · 22/12/2026 · Hilo 13 de Axia Compliance (puertas abiertas)
+**Especificación para programación v1.0** · 22/12/2026 · Hilo 13 de Axia Compliance (puertas abiertas)
 
-**Estado: propuesta, sin aprobar.** Sale del modelo aprobado en revisión final el 22/12/2026 (`modelos/Política de puertas abiertas (COMP-PA).md` v1.0) con los dos ajustes de la v1.1 (sección 11.3): retirar el 5.3, que el usuario ya aceptó, y precisar el 6.3, que está pendiente (EPA1). Esperan su decisión: EPA1 a EPA4 (sección 14), los textos de 11.2 y la tabla de marcas (sección 12). Al aprobarse pasa a `especificaciones/` como v1.0. Las remisiones «COMP-PA x.y» son a la v1.1, que está en el corte 3, VII.1.
+**Estado.** Aprobada por el usuario el 22/12/2026 («apruebo y autorizo»), con EPA1 a EPA4 (sección 14), los textos de 11.2 y la tabla de marcas (sección 12). Sale del modelo `modelos/Política de puertas abiertas (COMP-PA).md`, cuya v1.1 incorpora los dos ajustes de 11.3. La redactó el hilo 13 y la integró en `especificaciones/` con autorización del Cerebro (PR 149). Las remisiones «COMP-PA x.y» son a la v1.1.
 
 **Qué cubre y qué no.**
 - **Cubre** lo propio de Axia Compliance:
@@ -385,7 +385,7 @@ Firma, bitácora de cada consulta de un asunto por RH, conservación (5.6), car�
 
 Sin formatos impresos.
 
-### 11.2 Textos del sistema (plantillas cerradas; propuestas, pendientes de aprobación)
+### 11.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 22/12/2026)
 
 | Clave | Texto |
 |---|---|
@@ -414,7 +414,7 @@ Sin formatos impresos.
 | Numeral | v1.0 | v1.1 | Estado |
 |---|---|---|---|
 | 5.3 | «Si los hechos no son de violencia […] la jefatura los reporta además a Recursos Humanos y al Comité de Integridad y Disciplina, a más tardar al día siguiente. […]» | Se retira. 5.4 y 5.5 pasan a 5.3 y 5.4 | **Aceptado por el usuario (22/12/2026, «Si»)** |
-| 6.3 | «Consultan el registro la persona, quien debe responder y Recursos Humanos. No se usa para evaluar el desempeño. […]» | «Consultan el registro la persona, quien debe responder y Recursos Humanos. **Si el asunto se refiere a Recursos Humanos, lo consulta la Dirección en su lugar.** No se usa para evaluar el desempeño. […]» | Pendiente (EPA1) |
+| 6.3 | «Consultan el registro la persona, quien debe responder y Recursos Humanos. No se usa para evaluar el desempeño. […]» | «Consultan el registro la persona, quien debe responder y Recursos Humanos. **Si el asunto se refiere a Recursos Humanos, lo consulta la Dirección en su lugar.** No se usa para evaluar el desempeño. […]» | **Aprobado por el usuario (22/12/2026)** (EPA1) |
 
 La v1.0 no se ha publicado en ninguna empresa: nadie tiene que firmar de nuevo.
 
@@ -512,26 +512,26 @@ PATRON_RAZON_SOCIAL, REP_NOMBRE, FIRMA_SELLO_EMPRESA, LUGAR_FIRMA, FECHA_FIRMA, 
 
 ---
 
-## 14. Puntos propios de la especificación (pendientes del usuario)
+## 14. Puntos propios de la especificación (aprobados por el usuario el 22/12/2026, con la recomendación)
 
 | # | Punto | Opciones | Recomendación | Estado |
 |---|---|---|---|---|
-| **EPA1** | **Asuntos sobre Recursos Humanos.** La v1.0 dice que RH consulta todo el registro, también lo que se diga de esa área | (a) Esos asuntos los consulta y los vigila la Dirección; RH no los ve; (b) RH ve todo, como hoy | **(a).** Con (b), quien va con la Dirección para hablar de RH es leído por RH. Cuesta una frase en el 6.3 | Pendiente |
-| **EPA2** | **Llevar el asunto a otro nivel desde el portal** | (a) La persona lo hace con un botón y, si nadie registró su asunto, lo escribe ella; (b) lo pide de palabra | **(a).** Con (b), si la jefatura no lo registró, no hay asunto, plazo ni forma de saberlo. Riesgo: queda escrito que no se le atendió, y si la Dirección tampoco responde, es prueba en contra | Pendiente |
-| **EPA3** | **Peticiones de conversación sin atender** | (a) Avisa a la persona para que elija a otra, y RH ve solo cuántas dejó sin atender cada jefatura; (b) RH ve también quién las pidió | **(a).** Quien pidió hablar no dijo de qué: dar su nombre a RH lo obliga a explicarse. Costo: RH sabe qué jefatura falla, pero no a quién buscar | Pendiente |
-| **EPA4** | **La persona escribe su denuncia en el equipo de quien la escuchó** | (a) Se ofrece, y quien la escuchó recibe constancia sin ver lo escrito; (b) solo registra quien la escuchó o la persona desde su teléfono | **(a).** Hoy, si la persona la registra sola, la jefatura no puede probar que cumplió. Los hechos llegan con las palabras de quien los vivió. Exige un ajuste al formulario del canal | Pendiente |
+| **EPA1** | **Asuntos sobre Recursos Humanos.** La v1.0 dice que RH consulta todo el registro, también lo que se diga de esa área | (a) Esos asuntos los consulta y los vigila la Dirección; RH no los ve; (b) RH ve todo, como hoy | **(a).** Con (b), quien va con la Dirección para hablar de RH es leído por RH. Cuesta una frase en el 6.3 | **Aprobada por el usuario (22/12/2026):** (a) |
+| **EPA2** | **Llevar el asunto a otro nivel desde el portal** | (a) La persona lo hace con un botón y, si nadie registró su asunto, lo escribe ella; (b) lo pide de palabra | **(a).** Con (b), si la jefatura no lo registró, no hay asunto, plazo ni forma de saberlo. Riesgo: queda escrito que no se le atendió, y si la Dirección tampoco responde, es prueba en contra | **Aprobada por el usuario (22/12/2026):** (a) |
+| **EPA3** | **Peticiones de conversación sin atender** | (a) Avisa a la persona para que elija a otra, y RH ve solo cuántas dejó sin atender cada jefatura; (b) RH ve también quién las pidió | **(a).** Quien pidió hablar no dijo de qué: dar su nombre a RH lo obliga a explicarse. Costo: RH sabe qué jefatura falla, pero no a quién buscar | **Aprobada por el usuario (22/12/2026):** (a) |
+| **EPA4** | **La persona escribe su denuncia en el equipo de quien la escuchó** | (a) Se ofrece, y quien la escuchó recibe constancia sin ver lo escrito; (b) solo registra quien la escuchó o la persona desde su teléfono | **(a).** Hoy, si la persona la registra sola, la jefatura no puede probar que cumplió. Los hechos llegan con las palabras de quien los vivió. Exige un ajuste al formulario del canal | **Aprobada por el usuario (22/12/2026):** (a) |
 
-También esperan aprobación los textos de 11.2 y la tabla de la sección 12.
+También aprobó los textos de 11.2 y la tabla de la sección 12.
 
 **Valores operativos** que no requieren decisión y se pueden ajustar en la configuración de la plataforma: 30 días naturales para borrar peticiones, 5 días hábiles para una corrección, 5 y 10 días hábiles para la revisión mensual y 80 % de jefaturas con firma para publicar.
 
 ---
 
-## 15. Encargos que derivarían de esta especificación (se escriben al aprobarse)
+## 15. Encargos que derivan de esta especificación (escritos el 22/12/2026)
 
-- **Axia RH** (complementa RH-25): COMPLIANCE_PA_RECIBE como lista de quienes firman; conducta 21 solo a quien recibe y firmó; RIT_ESTADO, RIT_MODELO_VERSION y RIT_FECHA_DEPOSITO disponibles para 5.4; versión publicada del aviso de privacidad con el inciso 3 q) para V3. El RIT no cambia. Su encargo del 22/12/2026 (punto 1, COMP-PA 5.3) queda atendido con la v1.1.
-- **Axia Plataforma** (complementa PL-23): variables de 13.2 y 13.3; pantallas y accesos (usuarios, 7.3 bis: RH no ve los asuntos que se refieren a RH); formulario del canal con «La persona, ahora» y bloqueo de la sesión (usuarios, 7.2 (9)); avisos de la sección 7; conservación de peticiones e informe; tabla de marcas.
-- **Axia CYA** (complementa CYA-11): disparador por COMPLIANCE_PA_RECIBE y ajuste del contenido (9.2).
+- **Axia RH, RH-33** (complementa RH-25): COMPLIANCE_PA_RECIBE como lista de quienes firman; conducta 21 solo a quien recibe y firmó; RIT_ESTADO, RIT_MODELO_VERSION y RIT_FECHA_DEPOSITO disponibles para 5.4; versión publicada del aviso de privacidad con el inciso 3 q) para V3. El RIT no cambia. Su encargo del 22/12/2026 (punto 1, COMP-PA 5.3) queda atendido con la v1.1.
+- **Axia Plataforma, PL-31** (complementa PL-23): variables de 13.2 y 13.3; pantallas y accesos (usuarios, 7.3 bis: RH no ve los asuntos que se refieren a RH); formulario del canal con «La persona, ahora» y bloqueo de la sesión (usuarios, 7.2 (9)); avisos de la sección 7; conservación de peticiones e informe; tabla de marcas.
+- **Axia CYA, CYA-19** (complementa CYA-11): disparador por COMPLIANCE_PA_RECIBE y ajuste del contenido (9.2).
 - **Axia NOMs:** ninguno nuevo. El aviso del 22/12/2026 sigue vigente, con la condición de 9.3.
 
 ---
@@ -541,9 +541,9 @@ También esperan aprobación los textos de 11.2 y la tabla de la sección 12.
 | # | Choque | Propuesta |
 |---|---|---|
 | 16.1 | C17: el RIT pedía el reporte a RH y al Comité además del canal | Resuelto en el RIT v2.3 (art. 81.1 y conducta 43; vigente, v2.5). Se retira el 5.3. Con un RIT anterior depositado, lo resuelve la pantalla (2.6, paso 5), igual que la especificación de COMP-IN, 2.2, pregunta 3 |
-| 16.2 | Usuarios, 7.3 bis, permite a RH consultar todos los asuntos; solo el vencimiento de los que se refieren a RH va a la Dirección | EPA1: RH no los ve. Ajuste en el encargo a Axia Plataforma |
-| 16.3 | Diccionario, 13.17: COMPLIANCE_PA_ACTIVA solo exige CANAL_DENUNCIAS con texto. Un canal externo cumpliría, pero no da el folio ni la clave que promete el 5.2 | V1: exige el canal de la Plataforma |
-| 16.4 | Usuarios, 7.2 (9): la constancia solo se da a quien captura por otra persona | EPA4: también cuando la persona escribe en ese equipo |
+| 16.2 | Usuarios, 7.3 bis, permite a RH consultar todos los asuntos; solo el vencimiento de los que se refieren a RH va a la Dirección | EPA1: RH no los ve. Ajuste pedido en PL-31 |
+| 16.3 | Diccionario, 13.17: COMPLIANCE_PA_ACTIVA solo exige CANAL_DENUNCIAS con texto. Un canal externo cumpliría, pero no da el folio ni la clave que promete el 5.2 | V1: exige el canal de la Plataforma (PL-31) |
+| 16.4 | Usuarios, 7.2 (9): la constancia solo se da a quien captura por otra persona | EPA4: también cuando la persona escribe en ese equipo (PL-31) |
 | 16.5 | COMP-CD 3 y COMP-PA 5.2 piden registrar el mismo día; el RIT da hasta el día siguiente | No se contradicen: la política es más estricta. Un registro al día siguiente incumple la política, no la conducta 43 |
 | 16.6 | COMP-PA 6.1 dice que anota quien recibe; en 2.4 puede escribir la persona | El 6.1 es la obligación de quien recibe; el 3.4 da a la persona el derecho de llevar su asunto aunque nadie lo haya anotado. El texto no cambia |
 

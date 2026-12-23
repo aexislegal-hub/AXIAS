@@ -1,13 +1,13 @@
 # Corte — Política de puertas abiertas
 
-Hilo 13 de Axia Compliance (política organizacional pedida por el usuario el 22/12/2026; no estaba en el mapa) · Corte 3 · 22/12/2026 · Estado: v1.1 **propuesta**; la v1.0 fue **aprobada por el usuario en revisión final el 22/12/2026** («Si, aprobado», sobre el Word y los criterios PA1, PA2 y PA4; PA3, en tarjeta). Cierre hecho por el hilo con autorización del Cerebro el mismo día: COMP-PA v1.0 en `modelos/`, RH-25, PL-23, CYA-11, aviso a Axia NOMs, C17, registro v1.30 y mapa v1.29.
+Hilo 13 de Axia Compliance (política organizacional pedida por el usuario el 22/12/2026; no estaba en el mapa) · Corte 3, versión final · 22/12/2026 · Estado: v1.1 **aprobada por el usuario el 22/12/2026** («apruebo y autorizo») con la especificación para programación (PR 149); la v1.0 fue **aprobada por el usuario en revisión final el 22/12/2026** («Si, aprobado», sobre el Word y los criterios PA1, PA2 y PA4; PA3, en tarjeta). Cierre hecho por el hilo con autorización del Cerebro el mismo día: COMP-PA v1.0 en `modelos/`, RH-25, PL-23, CYA-11, aviso a Axia NOMs, C17, registro v1.30 y mapa v1.29.
 
 **Cambios del corte 3 (22/12/2026, con la especificación para programación):**
 - **Se retira el 5.3** (doble reporte a Recursos Humanos y al Comité). Aceptado por el usuario el 22/12/2026 («Si»). El RIT v2.5, art. 81.1 y conducta 43, ya dice que la jefatura cumple si reporta por el canal lo que otra persona le denunció; C17 queda resuelta. Los numerales 5.4 y 5.5 pasan a 5.3 y 5.4.
-- **6.3, propuesto y pendiente del usuario (EPA1):** los asuntos sobre Recursos Humanos los consulta la Dirección, no esa área.
+- **6.3 (EPA1, aprobado por el usuario):** los asuntos sobre Recursos Humanos los consulta la Dirección, no esa área.
 - Si el RIT depositado de un cliente todavía pide los dos reportes, lo resuelve una pantalla, no el texto impreso (especificación, 2.6).
-- La especificación está en `cortes/Política de puertas abiertas - Especificación para programación.md`. En procesos, marcas y pantallas rige ella; la sección VIII queda como antecedente.
-- El modelo en `modelos/` sigue en v1.0 hasta que el usuario apruebe la v1.1.
+- La especificación v1.0 está en `especificaciones/Política de puertas abiertas - Especificación para programación.md`. En procesos, marcas y pantallas rige ella; la sección VIII queda como antecedente.
+- El modelo en `modelos/` pasa a v1.1.
 
 **Cambios del corte 2 (22/12/2026):** aprobaciones registradas; la redacción de la política no cambia. La contradicción propuesta se numera C17; la C16 queda para el hilo de trabajo flexible, que ya la usa (PR 136). Encargos escritos (IX) y criterio para la tabla de marcas (VIII).
 
@@ -171,7 +171,7 @@ COMP-CD 3 pide registrar **el mismo día** la denuncia que alguien entrega a una
 
 ### VII.1 Política de puertas abiertas (COMP-PA)
 
-[Condición de generación, no se imprime: COMPLIANCE_PA_ACTIVA = Sí, que exige CANAL_DENUNCIAS ≠ vacío.]
+[Condición de generación, no se imprime: COMPLIANCE_PA_ACTIVA = Sí, que exige CANAL_DENUNCIAS_PLATAFORMA = Sí (especificación, V1).]
 
 [Carátula, encabezado y pie: `modelos/Carátula de las políticas.md`. El texto que sigue empieza en la página 2.
 - Título: Política de puertas abiertas
