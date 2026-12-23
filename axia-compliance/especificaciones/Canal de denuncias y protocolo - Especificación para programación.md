@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — CANAL DE DENUNCIAS Y PROTOCOLO
 
-**Especificación para programación v1.9** · 23/12/2026 (v1.8, v1.7 y v1.6, mismo día; v1.5, v1.4 y v1.3, 22/12/2026; v1.2, 21/12/2026; v1.1, 15/12/2026) · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
+**Especificación para programación v1.10** · 23/12/2026 (v1.9, v1.8, v1.7 y v1.6, mismo día; v1.5, v1.4 y v1.3, 22/12/2026; v1.2, 21/12/2026; v1.1, 15/12/2026) · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 8, 15/12/2026). Esta especificación sale de ese modelo. El usuario aprobó la v1.1 y su publicación en main el 15/12/2026. La redactó el hilo 1 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.10 (23/12/2026, Nota de Cerebro; variante v1.5, pendiente de aprobación del usuario).** Van marcados «(v1.10)»: sin Axia Compliance ni Axia RH, el protocolo no menciona al Comité y decide la Dirección (1.1 y 2.3); caso 47. Sin variables nuevas.
 
 **Cambios de la v1.9 (23/12/2026, Nota de Cerebro; revisión final de tres documentos, aprobada por el usuario el mismo día).** Van marcados «(v1.9)». Aviso v1.4, COMP-CC v1.8, COMP-AC v1.4 y variante v1.4: audiencia en el acta (V21), acta sin medida disciplinaria (V22), desacuerdo entre dos firmantes (5.4), consentimiento para revelar la identidad y su retiro (10 y V23), versión del aviso (11.1), firma nueva de la carta solo para algunos caracteres (4.2 y 15.4) y casos 40 a 46. Variables: 12.3.
 
@@ -95,7 +97,7 @@
 |---|---|---|
 | LINEA_ESTADO de Axia Compliance = Activa y CANAL_DENUNCIAS_PLATAFORMA = Sí | COMP-CD, COMP-PR, aviso del canal, COMP-CC, COMP-AC y COMP-PO-035 | Modelos sin sustituciones |
 | LINEA_ESTADO de Axia Compliance ≠ Activa, la de Axia NOMs = Activa y CANAL_DENUNCIAS_PLATAFORMA = Sí | Los mismos, salvo COMP-PO-035 (la política la genera Axia NOMs con NOM035-PO) | Variante para clientes que solo tienen Axia NOMs (sustituciones de su tabla) |
-| Además, LINEA_ESTADO de Axia RH ≠ Activa | — | Se aplica también la fila «Referencias al Anexo C» de la variante: el texto remite al reglamento interior de trabajo de la Empresa, el acta captura conducta y medida en texto y no hay botón «Abrir expediente disciplinario» |
+| Además, LINEA_ESTADO de Axia RH ≠ Activa | — | Se aplica también la fila «Referencias al Anexo C» de la variante: el texto remite al reglamento interior de trabajo de la Empresa, el acta captura conducta y medida en texto y no hay botón «Abrir expediente disciplinario». (v1.10) También las filas de COMP-PR 6 ter.2, 7.5, 7.7 y Anexo 1 con [SI Axia RH no activa]: no hay Comité y la medida la impone la Dirección |
 | CANAL_DENUNCIAS_PLATAFORMA = No | Nada de este bloque | Los modelos suponen la Unidad de Atención. La Empresa que tiene un canal propio fuera de la plataforma queda fuera de esta versión (pendiente 13.1) |
 
 La variante se decide **al generar cada documento** y queda fija en su versión. Si una línea cambia de estado, el sistema avisa a Consultoría AEXIS que hay que generar una versión nueva. No la genera solo, porque el protocolo nuevo exige un acuerdo nuevo (2.1, paso 3).
@@ -185,7 +187,7 @@ La variante se decide **al generar cada documento** y queda fija en su versión.
 | P10 | Ampliación (una vez, a petición del subcomité) | No mueve las fechas límite | COMPLIANCE_ACTA_AMPLIACION y fechas |
 | P11 | Acta de cierre (COMP-AC) | Dentro de COMPLIANCE_DIAS_SUBCOMITE días hábiles desde el informe y nunca después de LN − 3 días naturales (7.2 (14)) | COMPLIANCE_ACTA_* |
 | P12 | Entrega a la persona de enlace (contenido mínimo y paquete de hechos) y botón «Abrir expediente disciplinario» | Con la firma del acta | EXP_PROTOCOLO_ACTA_CIERRE_FECHA, que toma COMPLIANCE_ACTA_CIERRE_FECHA (v1.2) |
-| P13 | El Comité impone y notifica la medida (FD-3) sin modificar los hechos | Dentro de LN | Axia RH |
+| P13 | El Comité impone y notifica la medida (FD-3) sin modificar los hechos. (v1.10) Sin Axia Compliance ni Axia RH, la impone la Dirección, fuera de la plataforma; la persona de enlace registra solo la fecha de notificación. La Unidad de Atención excluye a mano del subcomité a quien vaya a decidir | Dentro de LN | Axia RH; (v1.10) sin ella, bitácora del folio |
 | P14 | Cierre, información a las partes y seguimiento a 30 y 90 días | — | 2.2, pasos 5 y 6 |
 
 **Casos especiales del protocolo:**
@@ -716,6 +718,7 @@ COMPLIANCE_PLANTILLA_TOTAL: se retira. Los modelos ya usan PLANTILLA_NUM (diccio
 | 44 (v1.9) | Medida de protección sin fecha de fin | El punto 5 imprime solo «Vigencia: hasta el cierre del caso.» |
 | 45 (v1.9) | Quien denunció retira su consentimiento después de la entrega a la Empresa | Lo entregado no cambia; todo documento posterior sale sin su identidad (V23) |
 | 46 (v1.9) | Se publica COMP-CC v1.8 | Solo las personas consejeras y el servicio médico reciben la carta para firmar |
+| 47 (v1.10) | Empresa con Axia NOMs, sin Axia Compliance ni Axia RH | COMP-PR y su diagrama no mencionan al Comité; 7.7 dice que decide la Dirección. Con Axia RH activa, conservan al Comité |
 
 ---
 

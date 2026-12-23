@@ -1,6 +1,6 @@
 # Corte: revisión final del aviso, la carta y el acta del canal
 
-Hilo «Revisar versión final de documentos del canal» · 23/12/2026 · Corte 1, versión final · Estado: **aprobado por el usuario** el 23/12/2026 (tarjeta, «Sí, fusionar; quedan definitivos»); los tres documentos quedan definitivos (PR 161).
+Hilo «Revisar versión final de documentos del canal» · 23/12/2026 · Corte 2 (VII, pendiente de aprobación del usuario; I a VI, versión final) · Estado: **aprobado por el usuario** el 23/12/2026 (tarjeta, «Sí, fusionar; quedan definitivos»); los tres documentos quedan definitivos (PR 161).
 
 **Encargo del usuario (23/12/2026):** seguir su revisión final con el aviso de privacidad del canal, la carta compromiso (COMP-CC) y el acta de cierre (COMP-AC).
 
@@ -48,6 +48,18 @@ LFPDPPP, arts. 7, 9, 15, 16, 35 y 36: cotejo literal con el PDF de la Cámara de
 - **COMP-PR 6 ter.2, 7.5 y 7.7, en la variante para clientes que solo tienen Axia NOMs,** mencionan al Comité, que las empresas sin el Reglamento de Axia RH no tienen.
 - **FD-3 de Axia RH** repite que la persona fue escuchada: encargo RH-38.
 
+## VII. Protocolo sin Comité para clientes que solo tienen Axia NOMs (corte 2)
+
+**Problema.** COMP-PR 6 ter.2, 7.5 y 7.7 y su diagrama dan al Comité de Integridad y Disciplina la decisión de la medida. El Comité nace del Reglamento de Axia RH; una empresa que solo tiene Axia NOMs no lo tiene. El protocolo quedaría sin quien decida, y la medida sería impugnable.
+
+**Alcance.** Solo sin Axia Compliance ni Axia RH. Con Axia RH, su Reglamento prevé el Comité.
+
+**Solución.** Decide la Dirección. No interviene quien investigó ni quien tenga relación con los hechos o las personas; si se trata de la Dirección, decide el órgano de administración o los socios no involucrados, como ya dice la variante en 7.3. Textos: variante v1.5.
+
+**Acuerdo nuevo.** Sí, donde ya se hubiera acordado esa variante: la LFT, art. 132, fr. XXXI, pide implementar el protocolo en acuerdo con las personas trabajadoras, y COMP-PR 10 lo pide para toda modificación. No, en las empresas con Axia Compliance o con Axia RH, porque su texto no cambia. COMP-PR ya pide acuerdo nuevo desde la v1.4, así que basta uno solo para los dos cambios.
+
+**Detectado y no aplicado:** 7.5 toma el plazo «que fija el Reglamento». Sin Axia RH, el reglamento de la Empresa puede no fijarlo. La LFT, art. 517, fr. I, da un mes para disciplinar. Propuesta: «dentro del plazo que fija la ley o, si es menor, el Reglamento». Cotejo literal de los dos artículos con el PDF de la Cámara de Diputados (última reforma, DOF 14/05/2026) el 23/12/2026.
+
 ## Impacto en el sistema
 
 | Variable | Nivel | Tipo | Validación | Qué texto activa |
@@ -57,4 +69,4 @@ LFPDPPP, arts. 7, 9, 15, 16, 35 y 36: cotejo literal con el PDF de la Cámara de
 | COMPLIANCE_IDENTIDAD_CONSENTIMIENTO | Evento (folio) | Sí/No, con fechas de otorgamiento y retiro | V23 | Ninguno impreso |
 | COMPLIANCE_AVISO_VERSION y COMPLIANCE_AVISO_FECHA | Configuración propia (empresa) | Texto y fecha | Al publicar el aviso | Aviso, 9 |
 
-Reutilizadas con uso nuevo en COMP-AC: COMPLIANCE_ACTA_FIRMANTES, COMPLIANCE_SENALADA_EXTERNA, PLANTILLA_NUM y BAJA_FECHA.
+Reutilizadas con uso nuevo en COMP-AC: COMPLIANCE_ACTA_FIRMANTES, COMPLIANCE_SENALADA_EXTERNA, PLANTILLA_NUM y BAJA_FECHA. El apartado VII no crea variables: usa LINEA_ESTADO.
