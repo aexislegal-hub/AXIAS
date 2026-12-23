@@ -1,12 +1,12 @@
 # Corte — Encargo de Axia CYA del 23/12/2026: preguntas, repetición de cursos y eventos
 
-Hilo «Atender nuevo encargo de Axia CYA» de Axia Compliance · Corte 1 · 23/12/2026 · Estado: **las 49 preguntas, aprobadas por el usuario el 23/12/2026 (tarjeta, «Sí, aprobar y fusionar»; PR 168)**; lo demás aplica decisiones ya tomadas. Cierre hecho por el hilo con autorización del Cerebro.
+Hilo «Atender nuevo encargo de Axia CYA» de Axia Compliance · Corte 2 · 23/12/2026 · Estado: **las 49 preguntas, aprobadas por el usuario el 23/12/2026 (tarjeta, «Sí, aprobar y fusionar»; PR 168)**; lo demás aplica decisiones ya tomadas. **CB6 (corte 2): cuatro preguntas del curso del Comité, aprobadas por el usuario el 23/12/2026 (tarjeta, «Sí, aprobar y fusionar»; PR 170).** Cierre hecho por el hilo con autorización del Cerebro.
 
 **Encargo que se atiende:** `axia-cya/encargos-para-axia-compliance.md`, fila del 23/12/2026, «Catálogo POLCAP v1.4: lo que falta de CYA-7 a CYA-23», puntos (1) a (4). Remite a `axia-cya/especificaciones/Capacitaciones que piden otras líneas - Axia CYA.md` v1.4 (en adelante, «POLCAP»), secciones 1.2, 1.3, 2.1 a 2.6 y 4.
 
 **Fuentes leídas (main, 23/12/2026, commit dda58b3):** POLCAP v1.4; `encargos-para-axia-cya.md` (CYA-7 a CYA-23); COMP-PF v1.0, COMP-VH v1.1 (completa y corta), COMP-PA v1.2, COMP-TF v1.1, COMP-IN v1.2, COMP-HJ v1.2 y COMP-EM v1.1.1; especificaciones de esas políticas; diccionario, 13.9 y 13.12 a 13.18. Las preguntas de IN-1 e IN-2 se cotejaron además con COMP-IN v1.3, definitivo desde el 23/12/2026 (PR 167), y siguen siendo correctas.
 
-**Relación con el corte anterior:** `Corte - Encargo de Axia CYA sobre el catálogo de capacitaciones.md` (19/12/2026, CA1 a CA6 e Y1) sigue vigente. Este lo complementa. **Nomenclatura:** CB1 a CB5.
+**Relación con el corte anterior:** `Corte - Encargo de Axia CYA sobre el catálogo de capacitaciones.md` (19/12/2026, CA1 a CA6 e Y1) sigue vigente. Este lo complementa. **Nomenclatura:** CB1 a CB6.
 
 ---
 
@@ -256,7 +256,38 @@ COMPLIANCE_EVENTO_FUNCION_INICIO y COMPLIANCE_EVENTO_FUNCION_FIN (persona, fecha
 | **HJ-1, pregunta 6** | **Se ajusta.** El horario flexible salió de COMP-HJ. Queda: «Fuera del horario de una persona con días en casa: a) puedes escribirle si es urgente y esperar respuesta. b) ✓ respetas su desconexión: no está obligada a atender comunicaciones de trabajo. c) puede contestar si quiere, y lo anotas en su evaluación.» La condición de las preguntas 4 y 5 ya no hace falta, porque COMP-HJ solo se genera con DIAS_EN_CASA_EMPRESA = Sí. El título de POLCAP 4.5 debe decir «Trabajo híbrido para jefaturas» |
 | **CI-1, pregunta 1** | **Se ajusta.** La respuesta b) cita el «Anexo C del Reglamento», y el usuario pidió no citar anexos ni artículos en lo que lee el personal. Queda: «solo con las medidas y los rangos de la escala del Reglamento» |
 
-No se revisaron las demás preguntas del catálogo, porque el encargo no lo pide. Las de CI-1 conviene cotejarlas con COMP-CI v1.4 y COMP-IN v1.3, definitivos desde el 23/12/2026.
+No se revisaron las demás preguntas del catálogo, porque el encargo no lo pide. Las de CI-1 se cotejaron después, en CB6.
+
+---
+
+## VI bis. CB6. Cotejo de las preguntas del curso del Comité (CI-1)
+
+**Qué se hizo.** Las diez preguntas de `Corte - Comité de Integridad y Disciplina.md`, VII.4, se escribieron el 15/12/2026, antes de COMP-IN. Se compararon una por una con COMP-CI v1.4 y COMP-IN v1.3, definitivos, y con COMP-PR v1.5, 7.6 y 7.7. Ninguna respuesta marcada pasa a ser falsa. Cinco coinciden, una ya se había ajustado (CB5) y cuatro se corrigen.
+
+| # | Tema | Resultado | Fuente |
+|---|---|---|---|
+| 1 | Medidas que puede imponer | Coincide, con el ajuste de CB5 («la escala del Reglamento») | COMP-IN 10.2 y Anexo 2 |
+| 2 | La jefatura de la persona señalada integra el Comité | **Se corrige.** Decía «excusarse antes de la audiencia». Ahora se aparta antes de conocer el expediente: esperar a la audiencia le permitiría leer las pruebas | COMP-IN 6.3 b) y 6.4 |
+| 3 | Piden que una integrante no participe | Coincide | COMP-IN 9.5 |
+| 4 | Dos integrantes no se ponen de acuerdo | **Se completa.** Quien desempata revisa antes el acta y el expediente | COMP-IN 10.3 |
+| 5 | Caso del protocolo | Coincide | COMP-IN 11.1 y 11.2; COMP-PR 7.7 |
+| 6 | Revisión de una amonestación | Coincide | COMP-IN 12.3 |
+| 7 | Denuncia anónima como única prueba | Coincide | COMP-IN 7.5 |
+| 8 | Aclaraciones en un caso del canal | **Se corrige.** Solo se piden en los casos que no son del protocolo (especificación del Comité, 2.7). La pregunta no lo distinguía y podía enseñar a pedirlas en un caso de acoso | COMP-IN 9.8; COMP-CI 2.2 |
+| 9 | Copias del expediente | Coincide | COMP-CI 6.2 |
+| 10 | Posible rescisión | **Se completa.** La resolución señala además la medida que se aplica si la Empresa no rescinde. Si falta, el caso puede quedar sin medida al vencer la fecha límite | COMP-IN 10.6; COMP-CI 2.1 e) y 2.2 |
+
+**Preguntas que cambian (texto listo para usar):**
+
+2. La jefatura de la persona señalada integra el Comité. Debe: a) participar porque conoce mejor el caso; b) ✓ decirlo y apartarse antes de conocer el expediente; c) participar, pero sin votar.
+
+4. Sesionan dos integrantes y no se ponen de acuerdo: a) decide quien tenga más antigüedad; b) se deja vencer el plazo; c) ✓ se llama ese mismo día a otro integrante, que revisa el acta y el expediente antes de votar; si no es posible a tiempo, se resuelve lo más favorable a la persona trabajadora.
+
+8. Por el canal de denuncias llegó un caso de robo y el informe tiene un punto que no está claro. El Comité puede: a) preguntar a la persona señalada quién cree que denunció; b) consultar el expediente de la denuncia; c) ✓ pedir que se aclare el informe, por conducto de la persona de enlace y sin preguntar quién denunció.
+
+10. Los hechos acreditados pueden ser causa de rescisión. El Comité: a) rescinde la relación; b) ✓ lo propone y señala qué medida se aplica si la Empresa no rescinde; la Empresa decide; c) no puede mencionarlo.
+
+**No se agregan preguntas.** Lo demás que pide CYA-24 (sin posibilidad de defensa no hay medida; la designación para un caso no se comenta) va en el contenido del curso.
 
 ---
 
@@ -266,7 +297,8 @@ No se revisaron las demás preguntas del catálogo, porque el encargo no lo pide
 2. **Especificaciones (Nota de Cerebro del 23/12/2026):** vehículos v1.2 (5.2, punto 4, y 9.3), puertas abiertas v1.0.2 (9.2) y trabajo flexible v1.2 (9.2).
 3. **Especificación de COMP-IN v1.3.1, 9.3.** Nota agregada con autorización del Cerebro, después de cotejarla con COMP-IN v1.3 y su especificación. El texto de COMP-IN no cambia:
    > **Nota de Cerebro (23/12/2026, encargo de Axia CYA).** (a) Al dar de alta o de baja a una persona en COMPLIANCE_IN_INVESTIGADORES se publica COMPLIANCE_EVENTO_FUNCION_INICIO o _FIN con la función «padrón de investigación». La exclusión en un caso concreto (5.3), una constancia vencida y la designación nunca se publican. (b) El curso IN-1 vence a los 12 meses (decisión del usuario, 23/12/2026). (c) La vigencia se revisa al designar; si vence durante la investigación, la persona la termina. (d) El curso para jefaturas (IN-2) se repite si cambian los apartados 2, 4 o 5.
-4. **Encargos:** CYA-25 a Axia CYA y PL-41 a Axia Plataforma.
+4. **Encargos:** CYA-25 y CYA-27 a Axia CYA, y PL-41 a Axia Plataforma.
+5. **Especificación del Comité v1.4.1, 9.3 (corte 2):** remite a CB6 para las preguntas vigentes. COMP-CI y COMP-IN no cambian.
 
 ---
 
@@ -283,5 +315,4 @@ No se crean variables. Las preguntas leen variables que ya existen: COMPLIANCE_P
 
 ## IX. Pendientes
 
-1. Respuesta de Axia CYA (CYA-25) y de Axia Plataforma (PL-41).
-2. Cotejar las preguntas de CI-1 con COMP-CI v1.4 y COMP-IN v1.3.
+1. Respuesta de Axia CYA (CYA-25 y CYA-27) y de Axia Plataforma (PL-41).
