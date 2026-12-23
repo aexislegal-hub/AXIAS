@@ -1,8 +1,8 @@
 # AXIA COMPLIANCE — PROCEDIMIENTO DE INVESTIGACIÓN Y RESOLUCIÓN DE FALTAS
 
-**Especificación para programación v0.1** · 22/12/2026 · Hilo «Unificar procedimiento de investigación» de Axia Compliance
+**Especificación para programación v1.0** · 22/12/2026 (v0.1 del mismo día) · Hilo «Unificar procedimiento de investigación» de Axia Compliance
 
-**Estado: propuesta, pendiente de aprobación del usuario.** El modelo maestro está aprobado en revisión final (COMP-IN, COMP-AE, COMP-II y COMP-RA v1.0, 22/12/2026; PR 137). Falta aprobar los puntos propios (sección 13), los textos del sistema (11.2) y la tabla de marcas (11.3). Lo demás aplica decisiones ya tomadas (IN-1 a IN-4, carátula, regla común de cambios del cliente). Se guarda en `cortes/` y pasa a `especificaciones/` cuando se apruebe.
+**Estado.** El modelo maestro está aprobado en revisión final (COMP-IN, COMP-AE, COMP-II y COMP-RA v1.0, 22/12/2026; PR 137). El usuario aprobó esta especificación el 22/12/2026 («Apruebo y fusiona»), con los puntos propios EN1 a EN5 (sección 13), los textos del sistema (11.2) y la tabla de marcas (11.3), todos con la recomendación. Lo demás aplica decisiones ya tomadas (IN-1 a IN-4, carátula, regla común de cambios del cliente). La redactó el hilo y se integró en `especificaciones/` con autorización del Cerebro (PR 146).
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -12,9 +12,9 @@
   - la unión de un reporte interno con un folio del canal por los mismos hechos;
   - el seguimiento a los 30 días y el informe anual a la Dirección (COMP-RA).
 - **No repite:**
-  - el expediente disciplinario, los formatos FD-1 a FD-7, sus plazos y la fecha límite: Axia RH (`axia-rh/especificaciones/rit.md` v2.2, 4 y 6);
-  - la integración del Comité, la asignación, la recusación, la votación y la revisión de faltas leves: especificación del Comité v1.2;
-  - los folios del canal, su investigación y el protocolo: especificación del canal v1.4.
+  - el expediente disciplinario, los formatos FD-1 a FD-7, sus plazos y la fecha límite: Axia RH (`axia-rh/especificaciones/rit.md` v2.3, 4 y 6);
+  - la integración del Comité, la asignación, la recusación, la votación y la revisión de faltas leves: especificación del Comité v1.3;
+  - los folios del canal, su investigación y el protocolo: especificación del canal v1.5.
 - **Precedencia.**
   - Accesos, perfiles, firma, bitácora, conservación y notificaciones: manda Axia Plataforma.
   - Formatos FD y fecha límite: manda Axia RH.
@@ -45,7 +45,7 @@
 - **UA:** Unidad de Atención (AEXIS). En lo que ve la Empresa se escribe «Unidad de Atención».
 - **Días hábiles:** los de la Empresa (calendario común de Axia Plataforma). **Días naturales:** no se recorren, porque LN tampoco se recorre.
 - **Persona habilitada:** integrante del Comité que puede ser asignado (especificación del Comité, 5.1).
-- Las remisiones «COMP-IN x.y» son a los numerales de la v1.0. Los nombres de variables están pedidos (PL-25) o se piden aquí (12.3) y pueden cambiar al registrarse.
+- Las remisiones «COMP-IN x.y» son a los numerales de la v1.0. Los nombres de variables están pedidos (PL-25 y PL-30) y pueden cambiar al registrarse.
 
 ---
 
@@ -75,7 +75,7 @@
 
 | Necesita | De | Si no está |
 |---|---|---|
-| Expediente disciplinario y FD-1 a FD-7 | Axia RH, RIT v2.2 | No se programan los bloques 2 a 4 |
+| Expediente disciplinario y FD-1 a FD-7 | Axia RH, RIT v2.3 | No se programan los bloques 2 a 4 |
 | Aviso, investigación y COMP-II dentro del expediente | Axia RH (RH-27) | COMP-II se genera aparte y RH lo adjunta |
 | Accesos de la UA y de la persona investigadora al caso interno | Axia Plataforma (PL-25 d) | La UA no ve casos internos; el apoyo se da sin acceso, por los medios que acuerden |
 | Curso para personas investigadoras internas | Axia CYA (CYA-13) | RH carga la constancia; sin ella no hay designación (V7) |
@@ -105,7 +105,7 @@ Quién lo registra: jefaturas y RH, desde «Reportar una posible falta». Otra p
 |---|---|---|
 | 1 | ¿Se trata de violencia, acoso, hostigamiento sexual o discriminación? (Sí · No · No sé) | Sí o No sé: TXT-IN-PROTOCOLO y pasa al formulario del canal. Aquí no se guarda nada |
 | 2 | ¿Quién es la persona señalada? (persona con alta · externa · no se sabe) | Es de RH, de la Dirección o del Comité, o es enlace: TXT-IN-CANAL y pasa al canal (5.1). Aquí no se guarda nada |
-| 3 | ¿Cómo lo supiste? (Lo vi · Por registros o documentos · Me lo contaron) | Me lo contaron: TXT-IN-MECONTARON, que ofrece el canal y permite continuar |
+| 3 | ¿Cómo lo supiste? (Lo vi · Por registros o documentos · Me lo contaron) | Me lo contaron: TXT-IN-MECONTARON, que ofrece el canal y permite continuar. Con el RIT v2.3 depositado, el registro en el canal basta para cumplir el art. 81.1; con uno anterior, la jefatura registra los dos y opera 2.5 |
 | 4 | Posible falta, elegida del catálogo de conductas, o «No sé cuál» | Fija EXP_CONDUCTAS_CATALOGO y el nivel provisional |
 | 5 | ¿Están claros los hechos? (Sí · No) | Leve y Sí: FD-4, sin este procedimiento (COMP-IN 2.1; EN1). Si por reincidencia amerita suspensión, sigue aquí |
 | 6 | Qué pasó, cuándo y dónde; fecha en que lo supo la jefatura o alguien con mando | EXP_HECHOS, EXP_FECHA_HECHOS, EXP_FECHA_CONOCIMIENTO_JEFATURA |
@@ -414,7 +414,7 @@ Los avisos por correo o mensaje solo dicen que hay un pendiente en la plataforma
 - RH puede ajustar la redacción del FD-1, pero no agregar un hecho que no esté en el informe sin una ampliación o un expediente nuevo.
 - Los folios del canal sin caso interno siguen como hoy: el enlace recibe el COMP-II y RH abre el expediente con `EXP_ORIGEN` = Canal de denuncias (RIT 4.1).
 - Axia RH devuelve el estado, la fecha del FD-3 y la baja de la persona.
-- **Política de puertas abiertas:** COMP-PA 5.3 no cambia. Si la jefatura registra en el canal lo que le contaron y además lo reporta aquí, opera 2.5.
+- **Lo que le contaron a una jefatura (C17):** el RIT v2.3 (22/12/2026) ya dice que reportarlo por el canal cumple. Si además lo reporta aquí, opera 2.5. El ajuste de COMP-PA 5.3 lo hace la especificación de puertas abiertas.
 - **Registro de políticas:** COMP-IN con registro de lectura. No cuenta para la alerta del transitorio quinto (RH-27 f).
 
 ### 9.2 Comité y canal
@@ -465,7 +465,7 @@ Ninguna.
 - **Folios sin pistas:** el consecutivo de COMP-AE y COMP-II lo ven solo quienes ven el caso. COMP-II de un caso vinculado imprime el número del expediente, nunca el folio del canal.
 - **COMP-RA** se imprime en una de sus dos versiones del punto 1.
 
-### 11.2 Textos del sistema (por aprobar)
+### 11.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 22/12/2026)
 
 | Clave | Texto |
 |---|---|
@@ -569,7 +569,7 @@ Ninguna cambia el texto impreso de COMP-IN ni de sus formatos.
 
 ---
 
-## 13. Puntos propios de la especificación (por aprobar)
+## 13. Puntos propios de la especificación (aprobados por el usuario el 22/12/2026, con la recomendación)
 
 | # | Punto | Opciones | Recomendación |
 |---|---|---|---|
@@ -581,15 +581,15 @@ Ninguna cambia el texto impreso de COMP-IN ni de sus formatos.
 
 ---
 
-## 14. Encargos que derivan de esta especificación (los escribe el Cerebro al aprobarse)
+## 14. Encargos que derivan de esta especificación (escritos el 22/12/2026: PL-30, RH-32 y CYA-18)
 
 - **Axia Plataforma** (complementa PL-25):
   - variables de 12.3 y folios de 11.1;
   - bandeja «Reportes internos», accesos de la sección 10 y vista «Causas y mejoras»;
   - «Posible coincidencia» y vínculo visible solo para la UA, excluidos de toda exportación de la Empresa;
   - filas de conservación de 5.7, incluida la eliminación de los tres datos;
-  - COMP-AE en la lista de firma autógrafa y COMP-II con firma electrónica de quien investigó, si se aprueba EN2;
-  - regla común: el texto de «Numeral fijo» no debe ofrecer «agregar una regla propia» en los documentos de «Solo opciones» (15.5).
+  - COMP-AE en la lista de firma autógrafa y COMP-II con firma electrónica de quien investigó (EN2);
+  - regla común: el texto de «Numeral fijo» no ofrece «agregar una regla propia» en los documentos de «Solo opciones» (15.5).
 - **Axia RH** (complementa RH-27):
   - preguntas de 2.2 como entrada única del reporte; precarga y límites de 9.1;
   - aceptar COMPLIANCE_IN_LIMITE_AJUSTE como LN más próxima, sin mostrar la causa (15.2);
@@ -597,7 +597,7 @@ Ninguna cambia el texto impreso de COMP-IN ni de sus formatos.
   - los expedientes de otras políticas pasan por la valoración inicial (2.3).
 - **Axia CYA** (complementa CYA-13): el curso vence y excluye de la lista (V6); en el curso de jefaturas, usar TXT-IN-RECIBIDO.
 - **Axia NOMs:** ninguno.
-- **En esta línea:** nota en la especificación del canal (2.5 y 9.2) y en la del Comité (archivo por revisar, causa y COMP-RA).
+- **En esta línea (aplicado el 22/12/2026):** nota en la especificación del canal v1.5 y en la del Comité v1.3; texto de «Numeral fijo» en la regla común.
 
 ---
 
@@ -607,9 +607,9 @@ Ninguna cambia el texto impreso de COMP-IN ni de sus formatos.
 |---|---|---|
 | 15.1 | Usuarios, 7.2 (5), incluye «medida propuesta» en el informe de conclusión, sin distinguir ruta | Solo en el protocolo (PL-25 h). COMP-II no tiene ese campo |
 | 15.2 | RIT 4.3 calcula LN solo con la fecha de la jefatura cuando el origen es Interno. En un caso vinculado, la recepción en el canal puede ser anterior | COMPLIANCE_IN_LIMITE_AJUSTE, solo hacia una fecha más próxima. No se cambia `EXP_ORIGEN`, porque revelaría la denuncia |
-| 15.3 | RIT, art. 81.1, pide reportar al Comité «con la evidencia disponible»; COMP-IN 5.1 le entrega tres datos | El registro contiene la evidencia y el Comité la ve al ser asignado. RH-27 (g) pide precisarlo en la próxima versión del RIT |
+| 15.3 | RIT, art. 81.1, pide reportar al Comité «con la evidencia disponible»; COMP-IN 5.1 le entrega tres datos | El registro contiene la evidencia y el Comité la ve al ser asignado. RH-27 (g) pide precisarlo en una versión posterior del RIT |
 | 15.4 | En la especificación del Comité, los integrantes solo ven casos asignados | Se agrega el aviso con los tres datos, sin acceso al expediente. No cambia la asignación |
-| 15.5 | La regla común dice «Puedes agregar una regla propia» en todo numeral fijo, pero en su sección 3 este documento solo admite opciones | TXT-IN-FIJO aquí, y encargo para corregir el texto común. Aplica igual a COMP-CD y COMP-CI |
+| 15.5 | La regla común dice «Puedes agregar una regla propia» en todo numeral fijo, pero en su sección 3 este documento solo admite opciones | TXT-IN-FIJO aquí; corregido en la regla común, sección 10, el 22/12/2026. Aplica igual a COMP-CD y COMP-CI |
 | 15.6 | Usuarios, 7.2 (6), regula a una persona investigadora de la Empresa dentro de un **folio** (COMPLIANCE_INVESTIGADOR_DESIGNADO) | Son figuras distintas: COMPLIANCE_IN_INVESTIGADOR es solo del caso interno. No se fusionan los campos |
 
 ---
@@ -662,4 +662,4 @@ Calendario de 5.6. COMPLIANCE_DIAS_PAQUETE = 3.
 
 ## Impacto en el sistema
 
-Las variables nuevas son las de 12.3: una de configuración (COMPLIANCE_IN_INVESTIGADORES) y las demás de evento o calculadas. Ninguna es de empresa, organigrama o alta (esas las decide Axia RH) y ninguna cambia el texto aprobado. Las del corte siguen pedidas en PL-25; las nuevas se piden a Axia Plataforma cuando el usuario apruebe esta especificación.
+Las variables nuevas son las de 12.3: una de configuración (COMPLIANCE_IN_INVESTIGADORES) y las demás de evento o calculadas. Ninguna es de empresa, organigrama o alta (esas las decide Axia RH) y ninguna cambia el texto aprobado. Las del corte siguen pedidas en PL-25; las nuevas, en PL-30.

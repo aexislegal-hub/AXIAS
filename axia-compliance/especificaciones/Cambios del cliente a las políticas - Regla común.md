@@ -168,7 +168,7 @@ La Empresa vuelve al texto base cuando quiera: el cambio pasa a Sustituido en la
 
 - **Botón:** «Pedir un cambio».
 - **Ayuda:** «Esta política es una propuesta. Cuéntanos qué necesitas cambiar y por qué. Revisamos que sea válido, lo redactamos y tú decides si se publica.»
-- **Numeral fijo:** «Este punto no se puede cambiar porque {{motivo}}. Puedes agregar una regla propia.»
+- **Numeral fijo:** «Este punto no se puede cambiar porque {{motivo}}. Puedes agregar una regla propia.» En los documentos de «Solo opciones» (sección 3), la segunda frase es: «Si tu Empresa necesita algo distinto, coméntalo con tu consultor.» *(Nota de Cerebro, 22/12/2026; aprobado con la especificación de COMP-IN.)*
 - **Ya hay una opción:** «Puedes ajustarlo ahora mismo, sin revisión: {{opción}}.»
 - **Procede:** «Tu cambio está listo. Compara los textos y acéptalo para incluirlo en la siguiente versión.»
 - **Procede con advertencia:** «Puedes incluirlo, pero considera esto: {{advertencia}}. Te sugerimos: {{alternativa}}.»
