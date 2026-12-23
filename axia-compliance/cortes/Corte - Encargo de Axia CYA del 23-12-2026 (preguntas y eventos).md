@@ -1,6 +1,6 @@
 # Corte — Encargo de Axia CYA del 23/12/2026: preguntas, repetición de cursos y eventos
 
-Hilo «Atender nuevo encargo de Axia CYA» de Axia Compliance · Corte 2 · 23/12/2026 · Estado: **las 49 preguntas, aprobadas por el usuario el 23/12/2026 (tarjeta, «Sí, aprobar y fusionar»; PR 168)**; lo demás aplica decisiones ya tomadas. **CB6 (corte 2): cuatro preguntas del curso del Comité, por aprobar por el usuario.** Cierre hecho por el hilo con autorización del Cerebro.
+Hilo «Atender nuevo encargo de Axia CYA» de Axia Compliance · Corte 2 · 23/12/2026 · Estado: **las 49 preguntas, aprobadas por el usuario el 23/12/2026 (tarjeta, «Sí, aprobar y fusionar»; PR 168)**; lo demás aplica decisiones ya tomadas. **CB6 (corte 2): cuatro preguntas del curso del Comité, aprobadas por el usuario el 23/12/2026 (tarjeta, «Sí, aprobar y fusionar»; PR 170).** Cierre hecho por el hilo con autorización del Cerebro.
 
 **Encargo que se atiende:** `axia-cya/encargos-para-axia-compliance.md`, fila del 23/12/2026, «Catálogo POLCAP v1.4: lo que falta de CYA-7 a CYA-23», puntos (1) a (4). Remite a `axia-cya/especificaciones/Capacitaciones que piden otras líneas - Axia CYA.md` v1.4 (en adelante, «POLCAP»), secciones 1.2, 1.3, 2.1 a 2.6 y 4.
 
@@ -315,5 +315,4 @@ No se crean variables. Las preguntas leen variables que ya existen: COMPLIANCE_P
 
 ## IX. Pendientes
 
-1. Aprobación del usuario de las cuatro preguntas de CB6.
-2. Respuesta de Axia CYA (CYA-25 y CYA-27) y de Axia Plataforma (PL-41).
+1. Respuesta de Axia CYA (CYA-25 y CYA-27) y de Axia Plataforma (PL-41).

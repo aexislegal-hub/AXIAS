@@ -27,6 +27,8 @@ Cambios de la v1.5 (encargos 6 y 7 del mapa y armonización con el registro del 
 >
 > Todos los de dos firmantes van en papel con carga del escaneo mientras no exista la firma con varios firmantes.
 
+> **Nota de Cerebro (23/12/2026, encargos PL-28, PL-30 y PL-32 de Axia Compliance).** Solo registra tipos; no decide nada de lo que está en pausa. **COMP-AE**, acta de entrevista: siempre a mano y escaneada. **COMP-II**, informe de investigación: firma electrónica de quien investigó. **COMP-RA**, informe anual de causas: en papel mientras no haya firma con varios firmantes. **COMP-TS, parte C:** por la Empresa firma RH designado o el representante legal, nunca quien capturó la respuesta. **COMP-VC:** sin firma de la Empresa (reglas, 4.13).
+
 > **Nota de Cerebro (19/12/2026, encargos de Axia NOMs, Axia Compliance y Axia REPSE).** Tipos que se registran:
 > - **Axia NOMs, NOM-019 v1.2:** CSH-11, acta de sesión de la comisión (todos los integrantes presentes; sin acuse); CSH-12, acta de hechos (representante de la Empresa y dos testigos).
 > - **Axia Compliance:** Anexo 1 de los lineamientos del Comité (COMP-CI), firma el representante legal con e.firma; COMP-TR parte C, sello de quien ejecuta (FIRMA_SELLO_EJECUTA); respuestas de confirmación del registro de jornada (COMP-RX), firma de la Persona Trabajadora con código de un solo uso, una por respuesta; acuerdo de horario flexible (COMP-HS), Persona Trabajadora y quien decide; COMP-EA, formato en blanco que se firma en papel y se carga escaneado.

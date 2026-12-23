@@ -2,7 +2,7 @@
 
 Versión 1.50 · 23/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
 
-**Cambios de la v1.50 (23/12/2026):** preguntas del curso del Comité cotejadas con COMP-CI v1.4 y COMP-IN v1.3; cuatro cambian, pendientes de aprobación del usuario (5).
+**Cambios de la v1.50 (23/12/2026):** preguntas del curso del Comité cotejadas con COMP-CI v1.4 y COMP-IN v1.3; cuatro cambian, aprobadas por el usuario el 23/12/2026 (tarjeta, «Sí, aprobar y fusionar»; PR 170) (5).
 
 **Cambios de la v1.48 (23/12/2026):** encargo de Axia CYA sobre el catálogo POLCAP v1.4 atendido (5); preguntas de siete cursos, aprobadas por el usuario el 23/12/2026 (tarjeta, «Sí, aprobar y fusionar»; PR 168).
 
@@ -193,7 +193,7 @@ En el software existe ya una pestaña de Compliance con la gráfica «Cumplimien
 | Axia RH · 22/12/2026 | Textos aprobados por el usuario (dos encargos) y respuesta a RH-27 a RH-32: evidencia del reporte, testigos externos, GPS, daños de vehículos sin asignación, avisos de privacidad y viajes | **Atendido** 22/12/2026: COMP-IN y COMP-AE v1.1 (aprobados el 23/12/2026) y especificaciones v1.1 de investigación, vehículos, vestimenta, fatiga y viáticos; el detalle, en la columna de estado de cada encargo |
 | Axia Plataforma · 15 y 19/12/2026 | Línea Axia REPSE; respuestas a nuestros encargos; nombres de eventos | **Atendido** 21/12/2026 |
 | Axia CYA · 21/12/2026 | COMPLIANCE_RJ_APARTADOS_CAMBIADOS en el diccionario | **Atendido** 21/12/2026: ya está en la v1.27, fila 13.7 |
-| Axia CYA · 23/12/2026 | Catálogo POLCAP v1.4: preguntas de siete cursos, repetición de VH-2 e IN-2, y eventos de cuatro funciones | **Atendido** 23/12/2026: `cortes/Corte - Encargo de Axia CYA del 23-12-2026 (preguntas y eventos).md`; encargos CYA-25 y PL-41. Preguntas aprobadas por el usuario el 23/12/2026 (PR 168). Preguntas del curso del Comité: CB6 y CYA-27, pendientes de aprobación del usuario |
+| Axia CYA · 23/12/2026 | Catálogo POLCAP v1.4: preguntas de siete cursos, repetición de VH-2 e IN-2, y eventos de cuatro funciones | **Atendido** 23/12/2026: `cortes/Corte - Encargo de Axia CYA del 23-12-2026 (preguntas y eventos).md`; encargos CYA-25 y PL-41. Preguntas aprobadas por el usuario el 23/12/2026 (PR 168). Preguntas del curso del Comité: CB6 y CYA-27, aprobadas por el usuario el 23/12/2026 (PR 170) |
 | Axia RH · 15 y 20/11/2026 | Documento del Comité; políticas a las que remite el RIT; política de registro de jornada | `axia-rh/registro-de-decisiones.md` y `axia-rh/mapa-del-pmv.md` |
 
 ---
