@@ -1,13 +1,13 @@
 # AXIA RH — MÓDULO 2: REGLAMENTO INTERIOR DE TRABAJO Y FORMATOS DISCIPLINARIOS
 
-Especificación para programación · Versión 2.2 · 22/12/2026 (cambios 24 y 25: políticas nuevas, vehículos, viáticos, fatiga, trabajo flexible y artículos que cambian en cada versión; sin cambio de textos; en la 2.1, del 21/12/2026, cambios 14 a 23: ventana de registro, políticas, Comité y protocolo, alcohol, horario flexible, verificaciones legales y tabla I del art. 31; sobre la 1.9 del 03/12/2026, cambios 1 a 13)
+Especificación para programación · Versión 2.3 · 22/12/2026 (cambio 26: textos aprobados por el usuario en los arts. 8, 22, 49 y 81 y en la conducta 43, y acta nueva sobre emergencias familiares; en la 2.2, del mismo día, cambios 24 y 25: políticas nuevas, vehículos, viáticos, fatiga, trabajo flexible y artículos que cambian en cada versión; sin cambio de textos; en la 2.1, del 21/12/2026, cambios 14 a 23: ventana de registro, políticas, Comité y protocolo, alcohol, horario flexible, verificaciones legales y tabla I del art. 31; sobre la 1.9 del 03/12/2026, cambios 1 a 13)
 Fuente: «Modelo maestro — Reglamento Interior de Trabajo» (pestaña principal, rev. 1388, y pestaña «Formatos», rev. 39), «Modelo maestro — Acta de integración de la CMRIT» (rev. 36), «AXIARH - Registro de decisiones» (actualizado al 02/11/2026), «Corte - RIT» y «Corte - Módulo de permisos y licencias» y «Corte - Firma electrónica» (12/11/2026), y encargos del mapa del 13/11/2026.
 
 > **Nota de Cerebro (21/11/2026, decisiones P1 a P10 del diccionario único, aplicadas por Cerebro con autorización del usuario).** `MOD_PRUEBA` es una pregunta de la configuración de la empresa, no un dato del paquete (decisión P6). `REGISTRO_PATRONAL` es el `CENTRO_REGISTRO_PATRONAL` del catálogo de centros (decisión P1). Los textos del RIT no cambian.
 
 ## Cambios respecto de la versión 1.9 (21/12/2026)
 
-Si la 1.9 ya está cargada con los cambios 1 a 13, aplicar solo esta tabla. La numeración sigue la de la 1.9: otros documentos citan estos cambios como «v1.9, cambio 14» a «v1.9, cambio 22», y son los mismos. El texto aprobado no cambia con el número de versión. `RIT_MODELO_VERSION` guarda 2.0; «modelo 1.9 o posterior» lo incluye.
+Si la 1.9 ya está cargada con los cambios 1 a 13, aplicar solo esta tabla. La numeración sigue la de la 1.9: otros documentos citan estos cambios como «v1.9, cambio 14» a «v1.9, cambio 22», y son los mismos. El texto aprobado no cambia con el número de versión. `RIT_MODELO_VERSION` guarda 2.3 desde el cambio 26 (antes 2.0); «modelo 1.9 o posterior» lo incluye.
 
 | # | Sección | Cambio |
 | --- | --- | --- |
@@ -23,6 +23,7 @@ Si la 1.9 ya está cargada con los cambios 1 a 13, aplicar solo esta tabla. La n
 | 23 | 5 (prueba diaria de alcohol) | (21/12/2026, encargo de Axia Compliance por decisión del usuario del mismo día, S7) **La plataforma no opera la prueba diaria de alcohol.** La Empresa la aplica y la registra por su cuenta, conforme a la política; sin pantalla, avisos ni registro. Se quita de la regla lo que describía una pantalla. `PUESTO_PRUEBA_DIARIA_ALCOHOL`, `PUESTOS_PRUEBA_DIARIA_ALCOHOL` y `RIT_ALCOHOL_DEPOSITADO` se conservan, porque imprimen el texto. **El texto aprobado del Reglamento no cambia**; `RIT_MODELO_VERSION` sigue en 2.0 |
 | 24 | 3.1; 4.1; 4.2; 4.5; 5; 8.2; 8.3; 9.1; 10 | (Nota de Cerebro, 22/12/2026, encargos RH-19, RH-20, RH-22 a RH-25 de Axia Compliance; aplicado sin consulta por instrucción del usuario; posterior a su aprobación final) Solo reglas internas: **el texto aprobado del Reglamento, los formatos y el acta no cambia**; `RIT_MODELO_VERSION` sigue en 2.0. **(a) Registro de políticas:** entran COMP-VS, COMP-PF, COMP-VH, COMP-VT y COMP-PA, cada una con quién firma y si cuenta para la alerta del transitorio quinto. **(b) Conducta 13:** ligada a COMP-VS; no se ofrece sin acuse firmado. **(c) Conducta 25:** antes de abrir el expediente, RH ve horas, descansos y avisos de fatiga. **(d) FD-5:** puede nacer de un registro de vehículos. **(e) Acuerdo de descuento:** dos orígenes nuevos, que exigen acuerdo firmado (`DESCUENTO_ORIGEN`). **(f)** `RIT_ARTICULOS_MODIFICADOS`: artículos que cambian en cada versión depositada. Los ajustes de texto que piden RH-19 c (art. 49) y RH-25 b (art. 81.1 y conducta 43) **no están aplicados**: esperan la aprobación del usuario |
 | 25 | 3.1; 5; 6.11; 8.2; 10 | (Nota de Cerebro, 22/12/2026, encargo RH-26 de Axia Compliance; aplicado sin consulta por instrucción del usuario; posterior a su aprobación final) Solo reglas internas; ningún texto impreso cambia. **(a) Registro de políticas:** entra COMP-TF (trabajo flexible) y COMP-HJ queda solo para días en casa. **(b)** `RIT_POLITICA_NOMBRE_ANTERIOR`: indica si el Reglamento depositado todavía cita la «política de trabajo híbrido y jornada flexible»; nadie tiene que depositar de nuevo solo por el nombre. **(c)** El acuerdo de horario flexible pasa de COMP-HS a COMP-TS, parte C. **(d)** Evidencia del acuerdo sobre emergencias familiares. El nombre nuevo en los arts. 8 y 22.1 y el acta de ese acuerdo **no están aplicados**: esperan la aprobación del usuario |
+| 26 | 5; 6.1, arts. 8, 22, 49 y 81 y conducta 43; 6.13 (nueva); 8.2 | (22/12/2026, **aprobado por el usuario**, posterior a su aprobación final; propuesta: https://claude.ai/artifact/KjWQm24x6VE2ssb45j4gYj) **(a) Arts. 8 y 22.1:** «política de trabajo flexible» y «política de trabajo híbrido», en lugar del nombre anterior. **(b) Art. 49:** el equipo de seguridad se exige en las áreas y tareas que lo requieren, no durante toda la jornada. **(c) Art. 81.1 y conducta 43:** la jefatura que recibe una denuncia la reporta por el canal, y con eso cumple; el plazo no cambia. **(d) 6.13:** acta del acuerdo sobre emergencias familiares, con las variables `TF_ACTA_*`. `RIT_MODELO_VERSION` pasa a 2.3. Igual en el maestro (rev. 1481; Formatos, rev. 109). Entra en la primera versión que se deposite |
 
 ## Cambios respecto de la versión 1.8 (disposiciones de bipedestación, DOF 03/12/2026)
 
@@ -524,7 +525,7 @@ Aplica con o sin Axia Compliance, salvo donde se indica. Fuente: `axia-complianc
 | Registro de políticas (art. 4) (19/12/2026, RH-13 j y RH-18 d) | Una fila por política y versión: clave, nombre, línea que la emite, versión, fecha de publicación, tipo de acuse (firma o lectura) y acuse por persona y versión con fecha. La línea dueña aporta la regla de «acuse vigente» (p. ej., Axia Compliance, `COMPLIANCE_RJ_ACUSE_VIGENTE`). Con acuse con firma, versión por versión: COMP-RJ, COMP-CE y COMP-AN; (21/12/2026) también COMP-PR (protocolo), COMP-TI (tecnologías de la información) y COMP-EM (exámenes médicos, alcohol y drogas). COMP-CD (canal de denuncias) lleva acuse de lectura. COMP-HJ (trabajo híbrido y jornada flexible) lleva firma de las jefaturas y de quien tenga días en casa u horario flexible, y lectura del resto. En cada alta nueva, las políticas vigentes quedan como pendientes en el portal, con el paquete de bienvenida. La persona ve en su portal las políticas vigentes y sus acuses. Sin acuse vigente de la política incumplida no se ofrece la conducta 21. (22/12/2026, RH-19, RH-20, RH-22, RH-23 y RH-25) Entran cinco más; ver la regla siguiente |
 | Registro de políticas: vestimenta, fatiga, vehículos, viáticos y puertas abiertas (22/12/2026) | Versión por versión. **COMP-VS** (código de vestimenta) y **COMP-PF** (prevención de la fatiga): firman todas las personas. **COMP-VH** (vehículos), solo con `VEHICULOS_ASIGNADOS` = Sí: firman quienes conducen y las jefaturas que asignan vehículos o programan viajes. **COMP-VT** (viáticos y traslados), solo con `COMPLIANCE_VT_ACTIVA` = Sí, forzosa con `REPSE_EMPRESA` = Sí: firman quienes viajan o se trasladan por trabajo y las jefaturas que lo autorizan. **COMP-PA** (puertas abiertas), solo con `COMPLIANCE_PA_ACTIVA` = Sí: firman jefaturas, Recursos Humanos y la Dirección; las demás personas, lectura. La lista de quienes deben firmar COMP-VH y COMP-VT la aporta Axia Compliance; cuando una persona entra en ella después del alta, la política le queda pendiente en el portal. En la alerta del transitorio quinto, COMP-VH y COMP-VT cuentan solo a quienes deben firmarlas; COMP-PA no cuenta, porque el Reglamento no la anuncia. La conducta 21 exige el acuse que corresponde a cada persona: quien no debe firmar COMP-VH o COMP-VT no puede ser sancionado por ellas |
 | Registro de políticas: trabajo flexible (22/12/2026, RH-26) | **COMP-TF**, con Axia Compliance activa, versión por versión: firman las jefaturas y quien tenga un horario flexible (al firmar su COMP-TS); las demás personas, lectura. Cuenta para la alerta del transitorio quinto. **COMP-HJ** pasa a llamarse «Política de trabajo híbrido», solo se da de alta con `DIAS_EN_CASA_EMPRESA` = Sí y la firman las jefaturas y quien tenga días en casa. Los acuses de una versión anterior de COMP-HJ se conservan y no valen como acuse de COMP-TF |
-| Acuerdo sobre emergencias familiares (22/12/2026, RH-26 f) | Los casos y los apoyos de COMP-TF, apartado 3, se acuerdan con las personas trabajadoras. La evidencia es el acta de la sesión de la Comisión del RIT o, con `SINDICATO` = Sí, la constancia del sindicato titular. Se carga aquí, se liga a la versión del apartado y su fecha se entrega a Axia Compliance (`COMPLIANCE_TF_ACUERDO_FECHA`). Mientras se aprueba el modelo del acta, la Empresa carga la suya. Sin evidencia, alerta ámbar, sin bloqueo |
+| Acuerdo sobre emergencias familiares (22/12/2026, RH-26 f) | Los casos y los apoyos de COMP-TF, apartado 3, se acuerdan con las personas trabajadoras. La evidencia es el acta de la sesión de la Comisión del RIT o, con `SINDICATO` = Sí, la constancia del sindicato titular. Se carga aquí, se liga a la versión del apartado y su fecha se entrega a Axia Compliance (`COMPLIANCE_TF_ACUERDO_FECHA`). El acta se genera en 6.13; la Empresa puede cargar una propia. Sin evidencia, alerta ámbar, sin bloqueo |
 | Prueba diaria de alcohol (art. 60.1 d) (21/12/2026) | `PUESTO_PRUEBA_DIARIA_ALCOHOL` solo se puede activar en puestos con `PUESTO_CRITICO_SEGURIDAD` = Sí, para que un positivo confirmado tenga la consecuencia del art. 60.4 y de la conducta 34. La política de Axia Compliance imprime la prueba diaria y la confirmación en aire espirado solo con `RIT_ALCOHOL_DEPOSITADO` = Sí. La Empresa aplica la prueba diaria y la registra por su cuenta: la plataforma no la opera ni la guarda (S7 de Axia Compliance, 21/12/2026) |
 | Horario flexible (art. 8) (21/12/2026) | Con `COMPLIANCE_HIB_FLEX` = Sí y el párrafo depositado, trabajar en horario distinto del pactado sin autorización es incumplimiento de la política (conducta 21). Mientras no se deposite, el acuerdo COMP-TS parte C vale como acuerdo escrito (art. 40). (22/12/2026, RH-26) Los acuerdos firmados en COMP-HS, parte C, valen hasta su fecha de término |
 | Ventana de registro (art. 9) (19/12/2026, RH-13) | `RIT_VENTANA_REGISTRO` = Sí desde la fecha de depósito de una versión que imprime el párrafo de la ventana. Con Sí, `COMPLIANCE_RJ_VENTANA_MIN` queda bloqueada en la configuración de Axia Compliance: para cambiarla se genera una versión nueva del RIT, y el valor nuevo rige para el módulo 9 y COMP-RJ desde su depósito. Un RIT depositado sin el párrafo con `COMPLIANCE_RJ_VENTANA_MIN` > 0: alerta «Ventana de registro: modifique y deposite el RIT» (recomendación: junto con el art. 54) |
@@ -595,7 +596,7 @@ Artículo 8. Horarios. Las horas de entrada y salida, el tiempo para comidas, lo
 
 Los horarios nunca excederán la jornada máxima que establezca la Ley en cada momento. Cuando una reforma legal reduzca la jornada máxima, los horarios del Anexo B se entenderán reducidos de pleno derecho desde la entrada en vigor de la reducción, {{REGLA_AJUSTE_JORNADA}}, sin disminución del salario ni de las prestaciones. La Empresa comunicará los horarios ajustados con al menos {{DIAS_AVISO_AJUSTE_HORARIO}} días naturales de anticipación, sin que ello requiera modificar este Reglamento.
 
-[SI COMPLIANCE_HIB_FLEX = Sí]Las personas trabajadoras pueden solicitar un horario flexible conforme a la política de trabajo híbrido y jornada flexible de la Empresa. Sin esa autorización se labora en el horario pactado.[FIN SI]
+[SI COMPLIANCE_HIB_FLEX = Sí]Las personas trabajadoras pueden solicitar un horario flexible conforme a la política de trabajo flexible de la Empresa. Sin esa autorización se labora en el horario pactado.[FIN SI]
 
 Artículo 9. Inicio y término de la jornada. La jornada inicia con el registro de entrada y termina con el de salida, en el centro de trabajo asignado o en el lugar de la comisión encomendada. El tiempo que la persona trabajadora destine dentro de las instalaciones a colocarse o retirarse uniforme o equipo de protección obligatorio forma parte de la jornada.
 
@@ -656,7 +657,7 @@ Artículo 21. Suspensión colectiva. La suspensión de las relaciones de trabajo
 
 Artículo 22. Días en casa. Este artículo aplica a quienes laboren parte o toda su jornada desde su domicilio, en teletrabajo o en trabajo híbrido, conforme a su contrato.
 
-1. Política aplicable. La solicitud, la autorización, las obligaciones, el cambio y la revocación de los días en casa se rigen por la política de trabajo híbrido y jornada flexible de la Empresa. Sin autorización conforme a esa política, no se labora en casa ni con horario distinto al pactado.[SI COMPLIANCE_HIB_FLEX = Sí] El horario flexible se rige por el artículo 8.[FIN SI]
+1. Política aplicable. La solicitud, la autorización, las obligaciones, el cambio y la revocación de los días en casa se rigen por la política de trabajo híbrido de la Empresa. Sin autorización conforme a esa política, no se labora en casa ni con horario distinto al pactado.[SI COMPLIANCE_HIB_FLEX = Sí] El horario flexible se rige por el artículo 8.[FIN SI]
 2. Registro de jornada. En días en casa, la entrada y la salida se registran en el sistema electrónico de la Empresa, sin captura de ubicación. Las horas extra requieren la orden previa del artículo 17.
 3. Contacto y desconexión. La persona trabajadora atiende los medios de contacto designados durante su jornada y, fuera de ella, tiene derecho a la desconexión, conforme a su contrato.
 4. Herramientas e información. Usa el equipo y las cuentas asignados conforme a la carta responsiva y a la política de uso de tecnologías, y protege la información de la Empresa en su domicilio.
@@ -794,7 +795,7 @@ Artículo 47. Limpieza. Cada persona trabajadora deja limpios y ordenados su ár
 
 Artículo 48. Mantenimiento. La Empresa mantendrá un programa {{PERIODICIDAD_MANTENIMIENTO}} de revisión y mantenimiento de herramientas, equipo y maquinaria, con bitácora de revisiones, reparaciones y sustituciones.
 
-Artículo 49. Uniformes y vestimenta. El uso del uniforme y la vestimenta se rige por el código de vestimenta. Cuando el uniforme o el equipo sea necesario por seguridad, su uso es obligatorio durante toda la jornada.
+Artículo 49. Uniformes y vestimenta. El uso del uniforme y la vestimenta se rige por el código de vestimenta. Cuando el uniforme o el equipo sea necesario por seguridad, su uso es obligatorio en las áreas y tareas que lo requieran, durante todo el tiempo que la persona trabajadora permanezca en ellas o las realice.
 
 [SI VEHICULOS_ASIGNADOS = Sí]
 
@@ -974,7 +975,7 @@ Artículo 80. Ruta para faltas leves.
 
 Artículo 81. Ruta para faltas graves y muy graves.
 
-1. Reporte. La jefatura inmediata, o quien conozca los hechos, los reporta de inmediato a Recursos Humanos y al Comité, a más tardar al día siguiente de conocerlos, con la evidencia disponible. El reporte tardío de la jefatura es una falta conforme al Anexo C.[SI CANAL_DENUNCIAS ≠ vacío] Cuando los hechos sean de los que atiende el protocolo del artículo 71, el reporte se hace por el canal de denuncias, con lo que se cumple este numeral.[FIN SI]
+1. Reporte. La jefatura inmediata, o quien conozca los hechos, los reporta de inmediato a Recursos Humanos y al Comité, a más tardar al día siguiente de conocerlos, con la evidencia disponible. El reporte tardío de la jefatura es una falta conforme al Anexo C.[SI CANAL_DENUNCIAS ≠ vacío] Cuando los hechos sean de los que atiende el protocolo del artículo 71, o la jefatura los conozca por una denuncia que otra persona le presente, el reporte se hace por el canal de denuncias, con lo que se cumple este numeral.[FIN SI]
 2. Aviso de hechos. Recursos Humanos entrega a la persona trabajadora el aviso de hechos (formato FD-1), con los hechos, las conductas del Anexo C que podrían actualizarse, la fecha de la audiencia (entre 1 y 5 días naturales después de la entrega del aviso) y su derecho a presentar pruebas y testigos y a acompañarse de una persona trabajadora de su confianza.
 3. Audiencia. El Comité escucha a la persona, recibe sus pruebas y levanta el acta de audiencia (formato FD-2), que firman los asistentes. Si la persona se niega a firmar, lo hacen constar dos testigos. Si no asiste sin causa justificada, habiendo recibido el aviso, el Comité resuelve con lo que obre en el expediente.
 4. Resolución. El Comité resuelve por escrito, en el formato FD-3, indicando hechos, pruebas, conducta, medida y razones, y la notifica dentro de los 5 días naturales siguientes a la audiencia. Si impone una suspensión, señala su duración, que se cuenta en días laborables del turno de la persona, y la suspensión inicia a más tardar 10 días naturales después de la notificación.
@@ -1103,7 +1104,7 @@ Faltas graves
 | 40 | Omitir la declaración de un conflicto de interés |
 | 41 | Dar, recibir u ofrecer regalos o atenciones contrarios a la política |
 | 42 | Presentar una denuncia falsa a sabiendas |
-| 43 | Siendo jefatura, no reportar a Recursos Humanos y al Comité una falta grave o muy grave de inmediato, a más tardar al día siguiente de conocerla[SI CANAL_DENUNCIAS ≠ vacío] o, si los hechos son de los que atiende el protocolo del artículo 71, no reportarlos en ese plazo por el canal de denuncias[FIN SI] |
+| 43 | Siendo jefatura, no reportar a Recursos Humanos y al Comité una falta grave o muy grave de inmediato, a más tardar al día siguiente de conocerla[SI CANAL_DENUNCIAS ≠ vacío] o, si los hechos son de los que atiende el protocolo del artículo 71 o los conoció por una denuncia, no reportarlos en ese plazo por el canal de denuncias[FIN SI] |
 
 Faltas muy graves
 
@@ -1699,6 +1700,44 @@ La persona trabajadora se negó a firmar de recibido. Lo hacen constar {{TESTIGO
 
 ---
 
+### 6.13 Acta de sesión de la Comisión del RIT: acuerdo sobre emergencias familiares (22/12/2026, aprobada por el usuario)
+
+Acredita que los casos de emergencia familiar y sus apoyos (COMP-TF, apartado 3) se acordaron con las personas trabajadoras. Solo con Axia Compliance activa. Con `SINDICATO` = Sí no se genera: se carga la constancia del sindicato titular. Firma autógrafa (regla 9 del acta de integración). El apartado 3 de la política, en la versión acordada, se agrega como anexo.
+
+```text
+ACTA DE SESIÓN DE LA COMISIÓN MIXTA DEL REGLAMENTO INTERIOR DE TRABAJO
+ACUERDO SOBRE EMERGENCIAS FAMILIARES
+
+| Empresa                        | {{RAZON_SOCIAL}}                                                                        |
+| Lugar, fecha y hora            | {{TF_ACTA_LUGAR}}, {{TF_ACTA_FECHA}}, de {{TF_ACTA_HORA_INICIO}} a {{TF_ACTA_HORA_CIERRE}} horas |
+| Asunto                         | Casos de emergencia familiar y apoyos, política de trabajo flexible, versión {{COMPLIANCE_TF_VERSION}} |
+| Integrantes presentes          | {{TF_ACTA_ASISTENTES}}                                                                  |
+
+1. Quórum. Está presente al menos una persona de cada representación, por lo que hay quórum conforme a la regla 4 del acta de integración de la Comisión.
+
+2. Presentación. La representación de la Empresa presentó los casos que se consideran emergencia familiar y los apoyos correspondientes, previstos en la política de trabajo flexible, versión {{COMPLIANCE_TF_VERSION}}, cuyo texto se entregó con la convocatoria.
+
+3. Observaciones. [SI TF_ACTA_OBSERVACIONES ≠ vacío]La representación de las personas trabajadoras manifestó: {{TF_ACTA_OBSERVACIONES}}.[FIN SI][SI TF_ACTA_OBSERVACIONES = vacío]La representación de las personas trabajadoras no formuló observaciones.[FIN SI]
+
+[SI TF_ACTA_RESULTADO = Acuerdo]
+4. Acuerdo. Las dos representaciones acuerdan los casos y los apoyos en los términos del texto que se agrega como anexo de esta acta. Cualquier cambio a ese texto requiere un nuevo acuerdo.
+[FIN SI]
+[SI TF_ACTA_RESULTADO = Sin acuerdo]
+4. Falta de acuerdo. No se alcanzó acuerdo. Las posturas de las representaciones son: {{TF_ACTA_POSTURAS}}. El asunto se tratará en una nueva sesión, conforme a la regla 5 del acta de integración.
+[FIN SI]
+
+Leída esta acta, la firman las personas presentes.
+
+| Representación          | Nombre                          | Cargo                          | Firma |
+| Empresa                 | {{REP_EMPRESA_NOMBRE}}          | {{REP_EMPRESA_CARGO}}          |       |
+| Personas trabajadoras   | {{REP_TRABAJADORES_NOMBRE}}     | {{REP_TRABAJADORES_CARGO}}     |       |
+```
+
+- Firmas: una fila por integrante presente (`TF_ACTA_ASISTENTES`), propietario o suplente en funciones.
+- Con `TF_ACTA_RESULTADO` = Acuerdo y la casilla «firmado por todos» (0.1, regla 3), el sistema escribe `COMPLIANCE_TF_ACUERDO_FECHA` = `TF_ACTA_FECHA`, para la versión del apartado 3 que se agregó como anexo.
+
+---
+
 ## 7. Diferencias de esta especificación respecto del texto del maestro
 
 Son ajustes de impresión, no de contenido. El maestro conserva su redacción.
@@ -1881,6 +1920,9 @@ Son ajustes de impresión, no de contenido. El maestro conserva su redacción.
 | PR_ACTA_LUGAR, PR_ACTA_FECHA, PR_ACTA_HORA_INICIO, PR_ACTA_HORA_CIERRE, PR_ACTA_ASISTENTES (13/12/2026) | V | Texto, fecha, hora, selección de integrantes | Al menos un integrante de cada representación (regla 4) | Acta 6.11 |
 | PR_ACTA_TIPO / PR_ACTA_RESULTADO / PR_ACTA_OBSERVACIONES / PR_ACTA_POSTURAS (13/12/2026) | V | Opción / opción / texto / texto | Adopción · Modificación · Designaciones (21/12/2026) / Acuerdo · Sin acuerdo / opcional / obligatorio con Sin acuerdo | Acta 6.11 |
 | COMPLIANCE_PROTOCOLO_VERSION / COMPLIANCE_PROTOCOLO_ACUERDO_FECHA (13/12/2026) | S | Texto / fecha | De Axia Compliance. Con PR_ACTA_RESULTADO = Acuerdo, el sistema escribe COMPLIANCE_PROTOCOLO_ACUERDO_FECHA = PR_ACTA_FECHA; con SINDICATO = Sí, la fecha de la constancia del sindicato | Acta 6.11; versión final del protocolo |
+| TF_ACTA_LUGAR, TF_ACTA_FECHA, TF_ACTA_HORA_INICIO, TF_ACTA_HORA_CIERRE, TF_ACTA_ASISTENTES (22/12/2026) | V | Texto, fecha, hora, selección de integrantes | Al menos un integrante de cada representación (regla 4) | Acta 6.13 |
+| TF_ACTA_RESULTADO / TF_ACTA_OBSERVACIONES / TF_ACTA_POSTURAS (22/12/2026) | V | Opción / texto / texto | Acuerdo · Sin acuerdo / opcional / obligatorio con Sin acuerdo | Acta 6.13 |
+| COMPLIANCE_TF_VERSION / COMPLIANCE_TF_ACUERDO_FECHA (22/12/2026) | S | Texto / fecha | De Axia Compliance. El sistema escribe la fecha al quedar firmada el acta; con SINDICATO = Sí, la de la constancia del sindicato | Acta 6.13 |
 | COMPLIANCE_PERSONAS_CONSEJERAS (campos CONSEJERA_*) / COMPLIANCE_PADRON_SUBCOMITE (campos PADRON_*) (21/12/2026) | E (Axia Compliance) | Listas | Validaciones de 6.11; PADRON_ORIGEN: Personas trabajadoras · Empresa. Las escribe el acta firmada | Acta 6.11 |
 
 ### 8.4 Variables eliminadas (no programar)
@@ -1893,7 +1935,7 @@ Son ajustes de impresión, no de contenido. El maestro conserva su redacción.
 | MODULO_PAGO_DIAS_ESPERA | Sustituida por PAGO_DIAS_ESPERA |
 | REP_PATRONAL_1/2, REP_TRABAJADORES_1/2 | Sustituidas por las filas repetibles REP_EMPRESA_* y REP_TRABAJADORES_* |
 | TURNO_1_*, TURNO_2_*, TURNO_3_* | Sustituidas por las filas TURNO_* del catálogo de jornadas |
-| DIAS_RESPUESTA_DIAS_EN_CASA, TELE_AVISO_DIAS | Pasan a la política de trabajo híbrido y jornada flexible; el RIT no las imprime |
+| DIAS_RESPUESTA_DIAS_EN_CASA, TELE_AVISO_DIAS | Pasan a las políticas de trabajo híbrido y de trabajo flexible; el RIT no las imprime |
 | EXP_FECHA_CONOCIMIENTO | Sustituida por EXP_FECHA_CONOCIMIENTO_JEFATURA |
 | DIA_PAGO | Sustituida por DIA_PAGO_SEMANAL, DIAS_PAGO_QUINCENAL y DIAS_PAGO_RESUMEN |
 | ANEXO_COMITE, INTEGRANTES_COMITE, COMITE_PUESTO, COMITE_CARACTER | La integración del Comité sale del RIT (documento propio) |
