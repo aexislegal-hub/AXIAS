@@ -121,6 +121,11 @@ Regla general: las condiciones de trabajo vienen preestablecidas por la empresa 
 - (13/11/2026, decisión del usuario) **Arial en todos los documentos de todos los módulos** (12 puntos en el cuerpo; títulos en negrita del mismo tamaño o uno mayor; papel carta). Única excepción: el ajuste del recibo de finiquito para que quepa en una hoja.
 - (02/12/2026) La generación del PDF y las reglas de documentos de todo el sistema las decide desde esta fecha Axia Plataforma (`axia-plataforma/registro-de-decisiones.md`); las convenciones de redacción de esta sección siguen en Axia RH.
 - (22/11/2026, decisión del usuario; sustituye la del 13/11/2026) **El PDF se genera con la impresión del navegador**, en todos los módulos, como lo decidió, programó y probó el programador. Lo que digan las especificaciones sobre generar el PDF en el servidor (RIT 0 «Impresión», permisos 0, módulo 5, vacaciones y aguinaldo, kit de PTU) queda sustituido por esta regla; el resultado debe seguir saliendo sin encabezado ni pie del navegador (fecha, título, URL o número de página).
+- (23/12/2026, decisión del usuario; DR-1 de Axia Compliance) **Diagrama y documentos de referencia, en toda la familia.** Los documentos generales llevan al final una tabla de documentos de referencia; el diagrama, solo los que describen un procedimiento.
+  - **Formato único:** `axia-compliance/modelos/Carátula de las políticas.md`, sección 4. Los dos anexos dicen que rige el texto; actualizar la lista no modifica el documento.
+  - **No los llevan:** contratos y documentos individuales, formatos, actas (con sus estatutos o bases), constancias, avisos ni formatos oficiales.
+  - **Cuándo:** en la siguiente versión de cada documento, con la revisión del usuario; no reabre lo ya aprobado.
+  - Es buena práctica, no obligación legal. Ningún documento cita normas ISO mientras no se haya cotejado con ellas.
 - (12/11/2026) Las cifras legales que cambian (UMA, tarifas del ISR, subsidio, salarios mínimos, cuotas del IMSS, exenciones, duraciones de permisos y vacaciones) viven en tablas globales con fecha de vigencia que administra AEXIS; se activan solo con aprobación humana y un monitor de fuentes oficiales alerta al administrador (módulo 4, 5.3). Ningún texto ni código las fija.
 
 ---
