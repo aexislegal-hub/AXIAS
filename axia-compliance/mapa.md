@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.51 · 23/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.52 · 23/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.52 (23/12/2026):** cuatro encargos de Axia RH y Axia NOMs atendidos, y respuestas de Axia Plataforma integradas (5); COMP-PO-035 v1.5 con sus documentos de referencia y NOM037-PT con sus anexos (2).
 
 **Cambios de la v1.51 (23/12/2026):** revisión final de los formatos de la investigación (COMP-AE v1.2, COMP-II v1.1 y COMP-RA v1.1), aprobada por el usuario (2). El número 1.49 no se usó: se había reservado para este cambio, que se fusionó después de la v1.50.
 
@@ -123,7 +125,7 @@ Versión 1.51 · 23/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/202
 ## 2. Avance
 
 Al 13/12/2026:
-- Adoptadas: política de teletrabajo NOM037-PT (sin cambios) y política de prevención de riesgos psicosociales NOM035-PO con versión propia (`modelos/Política de prevención de riesgos psicosociales - versión Compliance.md`).
+- Adoptadas: política de teletrabajo NOM037-PT (sin cambios; desde el 23/12/2026, con carátula, diagrama y documentos de referencia) y política de prevención de riesgos psicosociales NOM035-PO con versión propia (`modelos/Política de prevención de riesgos psicosociales - versión Compliance.md`; v1.5 del 23/12/2026, con documentos de referencia, por aprobar).
 - Los demás documentos del registro, sección 1, están **por diseñar**. No hay especificaciones ni cortes.
 - Hilo 1 (canal de denuncias y protocolo): corte 1 del 13/12/2026 en el PR 2, corte 7 del 13/12/2026 en el PR 2 (sin fusionar), con las piezas complementarias del protocolo. Decididas Q1 a Q6, Q8, Q9, Q10, persona consejera (P18) y subcomité de atención y seguimiento por caso (P19) (registro, sección 3). Encargos 13 a 27 escritos el 13/12/2026. Siguiente: respuestas de Axia RH, Axia Plataforma y Axia CYA, y revisión final del usuario; al fusionar el PR 2 se marca atendido el encargo de Axia NOMs del 08/12/2026 (mecanismo para clientes solo de Axia NOMs).
 - Hilo 2 (Comité de Integridad y Disciplina): **cerrado** el 15/12/2026. Lineamientos COMP-CI v1.0 en `modelos/`; decisiones K1 a K8 (registro, sección 3); encargos a Axia RH, Axia Plataforma y Axia CYA del 15/12/2026. Especificación para programación v1.0 aprobada el 15/12/2026 (`especificaciones/`), con sus encargos; sin variante para clientes sin Axia Compliance.
@@ -197,6 +199,9 @@ En el software existe ya una pestaña de Compliance con la gráfica «Cumplimien
 | Axia Plataforma · 15 y 19/12/2026 | Línea Axia REPSE; respuestas a nuestros encargos; nombres de eventos | **Atendido** 21/12/2026 |
 | Axia CYA · 21/12/2026 | COMPLIANCE_RJ_APARTADOS_CAMBIADOS en el diccionario | **Atendido** 21/12/2026: ya está en la v1.27, fila 13.7 |
 | Axia CYA · 23/12/2026 | Catálogo POLCAP v1.4: preguntas de siete cursos, repetición de VH-2 e IN-2, y eventos de cuatro funciones | **Atendido** 23/12/2026: `cortes/Corte - Encargo de Axia CYA del 23-12-2026 (preguntas y eventos).md`; encargos CYA-25 y PL-41. Preguntas aprobadas por el usuario el 23/12/2026 (PR 168). Preguntas del curso del Comité: CB6 y CYA-27, aprobadas por el usuario el 23/12/2026 (PR 170) |
+| Axia RH · 23/12/2026 | Respuesta a RH-33 a RH-36 (aviso de privacidad publicado, consulta de horarios, ubicación, solicitudes externas y horario autorizado) y a RH-38 a RH-40 (nombres del FD-3 y audiencia) | **Atendido** 23/12/2026: `cortes/Corte - Encargos de Axia RH y Axia NOMs del 23-12-2026.md`, EC1 a EC5 y EC9 |
+| Axia NOMs · 23/12/2026 | Evidencia para la NOM-035, pausas del diagnóstico de la NOM-030 y carátula; anexos de NOM035-PO y NOM037-PT | **Atendido** 23/12/2026: el mismo corte, EC6 y EC7 |
+| Axia Plataforma · 23/12/2026 | Respuestas a PL-22 y PL-25 a PL-41, en nuestro archivo de encargos. Solo pedían confirmar la conservación de las peticiones no incorporadas y ajustar los folios | **Atendido** 23/12/2026: el mismo corte, EC8; encargo PL-43 |
 | Axia RH · 15 y 20/11/2026 | Documento del Comité; políticas a las que remite el RIT; política de registro de jornada | `axia-rh/registro-de-decisiones.md` y `axia-rh/mapa-del-pmv.md` |
 
 ---

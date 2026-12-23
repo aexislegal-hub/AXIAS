@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE PREVENCIÓN DE LA FATIGA
 
-**Especificación para programación v1.1** · 22/12/2026 (v1.0 del mismo día) · Hilo 10 de Axia Compliance (prevención de la fatiga)
+**Especificación para programación v1.2** · 23/12/2026 (v1.1 y v1.0, 22/12/2026) · Hilo 10 de Axia Compliance (prevención de la fatiga)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro el 22/12/2026: `modelos/Política de prevención de la fatiga (COMP-PF).md` v1.0 (corte 3, PR 128). Esta especificación sale de ese modelo. El usuario la aprobó ese mismo día, con EF1 y EF2 (sección 14), la tabla de la sección 11 y los textos de 12.2. La redactó el hilo 10 y la integró en `especificaciones/` con autorización del Cerebro (PR 141).
+
+**Cambios de la v1.2 (23/12/2026, Nota de Cerebro; encargo de Axia NOMs del mismo día).** Van marcados «(v1.2)». COMPLIANCE_PF_DIAGNOSTICO se calcula con las pausas que registra cada centro en la NOM-030 y se puede corregir (8, 9.3 y 13.3); datos que se exponen a la NOM-030 y a la NOM-035 (9.3); casos 35 a 38. Ningún texto cambia.
 
 **Relación con lo ya hecho por otras líneas (22/12/2026).** Axia Plataforma registró las variables del corte (diccionario v1.32, 13.12). Axia RH atendió RH-20: módulo 9 v1.6 (3.1, punto 14, y 3.4) y RIT v2.2 (4.2 y 5). Lo que esta especificación agrega o precisa va en RH-31, PL-29 y CYA-17. **(v1.1, Nota de Cerebro del mismo día)** Axia RH atendió RH-31 en el módulo 9 v1.7 (3.1, punto 14, 3.4 y 4.2), el RIT v2.4 (4.2) y permisos v2.2 (10.2). Aceptó el tope diario: no se guarda una orden de horas extra que rebase el máximo de `TE_LIMITES`, salvo siniestro. Cambian 1.3 y 16.6; ninguna regla ni texto de esta política.
 
@@ -319,7 +321,7 @@ Los correos dicen solo que hay algo por ver en la Plataforma: nunca mencionan fa
 | CMP-PF-02 | Acuses | RIT, art. 4 [OBL para exigirla] | 100 % de las personas activas firmaron la versión vigente; ámbar desde 90 % | Sí | 1 mes |
 | CMP-PF-03 | Capacitación de quienes conducen | RFSST, art. 23, frs. VIII y IX [OBL] | 100 % con constancia vigente; sin tramo ámbar | Sí | 1 mes |
 | CMP-PF-04 | Capacitación de las demás tareas de riesgo y de jefaturas | COMP-PF 10.1 [REC] | 100 %; ámbar desde 90 % | Sí | 2 meses |
-| CMP-PF-05 | Pausas en el diagnóstico de seguridad y salud | RIT, art. 11 [OBL por el RIT] | COMPLIANCE_PF_DIAGNOSTICO = Sí; ámbar con «En proceso» | Sí | 3 meses |
+| CMP-PF-05 | Pausas en el diagnóstico de seguridad y salud | RIT, art. 11 [OBL por el RIT] | COMPLIANCE_PF_DIAGNOSTICO = Sí; ámbar con «En proceso». (v1.2) Se precarga por centro (9.3) | Sí | 3 meses |
 | CMP-PF-06 | Avisos atendidos y registrados | LFT, art. 490, fr. IV; F3 [REC] | Sin avisos «En atención» de días anteriores ni avisos faltantes vencidos | No (operativa) | — |
 | CMP-PF-07 | Descansos | F1 [EST] | Sin descansos incompletos el mes anterior; ámbar si los hay; rojo si alguno fue menor de 8 horas | No (operativa) | — |
 | CMP-PF-08 | Revisiones de RH | COMP-PF 5.6, 7.1 y 8.3 [REC] | Ninguna vencida | No (operativa) | — |
@@ -355,8 +357,21 @@ Los correos dicen solo que hay algo por ver en la Plataforma: nunca mencionan fa
 
 ### 9.3 Axia NOMs
 - **NOM-019:** las propuestas de la comisión sobre pausas y rotaciones entran como CSH_MEDIDA y se responden con CSH-9; esa respuesta cumple COMP-PF 8.4. No se crea otro registro.
-- **NOM-030:** si el diagnóstico registra las tareas y pausas, precarga COMPLIANCE_PF_DIAGNOSTICO = Sí. Si pide pausas más largas o frecuentes, muestra a Consultoría que rigen esas (COMP-PF 4.5).
-- **NOM-035:** política vigente y conteos por centro, sin datos por persona.
+- **NOM-030 (v1.2; NOM-030 v1.3, 1, 3.5 y 8).**
+  - **Precarga de COMPLIANCE_PF_DIAGNOSTICO,** que es por empresa, con NOM030_PAUSAS_DX de cada centro. Los centros en «No aplica» no cuentan:
+
+| Centros con tareas de riesgo | Valor |
+|---|---|
+| Todos en «Sí» | Sí, con la fecha del diagnóstico firmado más reciente y el enlace a cada uno, que hace las veces del archivo |
+| Alguno en «Sí» o «En proceso», sin cumplir lo anterior | En proceso |
+| Ninguno lo ha empezado | No |
+| Ningún centro tiene tareas de riesgo | Sin precarga; CMP-PF-05 «No aplica» |
+
+  - **Corrección.** Consultoría AEXIS puede cambiar el valor con un motivo; queda en la bitácora. Si después cambia el dato de la NOM-030, el sistema muestra la diferencia y pregunta; no sustituye lo corregido. Sin corrección, el valor se actualiza solo: si un diagnóstico firmado deja de contemplar un puesto nuevo, pasa a «En proceso».
+  - **Pausas más exigentes.** Se leen de NOM030_PAUSAS_PUESTO. Si el diagnóstico pide pausas más largas o frecuentes, se muestra a Consultoría que rigen esas (COMP-PF 4.5); si pide menos, se aplica la política. El texto no se cambia solo.
+  - **Se le expone,** en solo lectura: COMPLIANCE_PF_PUESTOS con su tarea; COMPLIANCE_PF_HORAS_CONTINUAS, _MINUTOS_CONDUCCION y _MINUTOS_PAUSA, y si COMP-PF está Publicada. Son puestos y valores, nunca personas. Los puestos que conducen según COMPLIANCE_VH_ROL los entrega la especificación de vehículos (9.4).
+  - Sin Axia NOMs, se captura a mano, con fecha y archivo.
+- **NOM-035 (v1.2; NOM-035 v1.4, 14):** por empresa y sin nombres, estado y fecha de CMP-PF-01 (la de publicación) y de CMP-PF-07 (la del último mes calculado). En modo Solo archivo, CMP-PF-07 se envía como «Sin datos», nunca como «Cumple». Apoyan las acciones D04 y D11; no cambian por sí solas el estado de N035-04.
 
 ### 9.4 Axia Compliance
 - **COMP-VH:**
@@ -519,7 +534,7 @@ JORNADA_ENTRADA_RECORRIDA (Axia RH, módulo 9 v1.6; guarda además la hora de sa
 | COMPLIANCE_PF_RETIRO_VIGENTE | Calculada, por persona | Sí/No | Sí desde un aviso de fatiga de esa persona hasta su hora de regreso; sin regreso, hasta el inicio de su siguiente jornada, aunque el aviso siga «En atención». La lee COMP-VH |
 | COMPLIANCE_PF_AVISO_FALTANTE | Evento | Fecha y hora aproximada, resultado, quién y cuándo | 2.6; hasta 30 días naturales (EF2) |
 | COMPLIANCE_PF_REVISION | Evento | Tipo (Tercer aviso · Dormir en la jornada · Accidente · Mensual), datos reunidos, respuestas cerradas, correcciones con responsable y fecha, estado | 2.7 a 2.10 |
-| COMPLIANCE_PF_DIAGNOSTICO | Configuración propia | Sí · No · En proceso; fecha y archivo, obligatorios con Sí | CMP-PF-05; se precarga de la NOM-030 |
+| COMPLIANCE_PF_DIAGNOSTICO | Configuración propia | Sí · No · En proceso; fecha y archivo, obligatorios con Sí; (v1.2) con la precarga, el enlace a los diagnósticos hace las veces del archivo; motivo, obligatorio al corregirla | CMP-PF-05; se precarga de la NOM-030 (9.3) |
 
 ---
 
@@ -599,6 +614,10 @@ Calendario: el 11/01/2027 es lunes. COMPLIANCE_PF_HORAS_DESCANSO 11; HORAS_CONTI
 | 32 | Jefatura intenta registrar una excepción para sí misma | Bloqueo V11 |
 | 33 | Aviso el 11/01 a las 15:00 marcado «No regresó ese día»; esa tarde se le quiere entregar un vehículo, y otra vez el 12/01 al iniciar su turno | COMPLIANCE_PF_RETIRO_VIGENTE = Sí el 11/01: no se entrega y no se muestra el motivo. El 12/01 = No |
 | 34 | COMP-PF publicada | Carátula en la página 1, texto desde la 2; Arial; sin marca AEXIS ni Axia; sin marcas de condición ni claves PF- |
+| 35 (v1.2) | Tres centros: dos con NOM030_PAUSAS_DX = Sí y uno en «No aplica» | COMPLIANCE_PF_DIAGNOSTICO = Sí, con la fecha del diagnóstico más reciente y dos enlaces |
+| 36 (v1.2) | Un centro en «Sí» y otro en «No» | «En proceso»; CMP-PF-05 en ámbar |
+| 37 (v1.2) | Consultoría corrige a «No» con motivo; después el segundo centro pasa a «Sí» | Se muestra la diferencia y se pregunta; el valor no cambia solo |
+| 38 (v1.2) | Modo Solo archivo | A la NOM-035 se envía CMP-PF-07 «Sin datos» |
 
 ---
 
@@ -611,5 +630,5 @@ Calendario: el 11/01/2027 es lunes. COMPLIANCE_PF_HORAS_DESCANSO 11; HORAS_CONTI
 | COMPLIANCE_PF_RETIRO_VIGENTE | Calculada (persona) | Sí/No | 13.3 | Ninguno; entrega de vehículos |
 | COMPLIANCE_PF_AVISO_FALTANTE | Evento (persona) | Fecha, hora y resultado | 2.6 | TXT-PF-FALTANTE, TXT-PF-FALTANTE-NO |
 | COMPLIANCE_PF_REVISION | Evento | Tipo, respuestas cerradas y estado | 2.7 a 2.10 | TXT-PF-TERCERO, TXT-PF-SUENO, TXT-PF-SUENO-RIESGO; CMP-PF-08 |
-| COMPLIANCE_PF_DIAGNOSTICO | Configuración propia | Sí · No · En proceso | Archivo con Sí | CMP-PF-05 |
+| COMPLIANCE_PF_DIAGNOSTICO | Configuración propia; (v1.2) precargada de la NOM-030 | Sí · No · En proceso | Archivo o enlace con Sí; motivo al corregir | Ninguno impreso; CMP-PF-05 |
 | COMPLIANCE_PF_PUESTOS (cambia) | Configuración propia | Puestos con tarea, o «Ningún puesto» | V2 | Ninguno impreso; 5.1, V6 y cursos |

@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE VIÁTICOS Y TRASLADOS
 
-**Especificación para programación v1.1** · 22/12/2026 (v1.0 del mismo día) · Hilo 12 de Axia Compliance (viáticos y traslados)
+**Especificación para programación v1.2** · 23/12/2026 (v1.1 y v1.0, 22/12/2026) · Hilo 12 de Axia Compliance (viáticos y traslados)
 
 **Estado.** El usuario aprobó en revisión final los modelos maestros (corte 4, 22/12/2026; PR 131): `modelos/Política de viáticos y traslados (COMP-VT).md` v1.0 y `modelos/Autorización y comprobación de gastos de viaje (COMP-VC).md` v1.0 (v1.0.1 con esta especificación). Esta especificación sale de esos modelos. El usuario la aprobó el 22/12/2026 («Aprobado»), con los puntos propios EV1 a EV3 (sección 13), los textos de 11.2 y la tabla de marcas de 11.3 (PR 142). La redactó el hilo 12 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro. Las decisiones VT1 a VT5 solo se aplican aquí.
+
+**Cambios de la v1.2 (23/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-33 a RH-36).** Van marcados «(v1.2)». La publicación junto con el aviso de privacidad se comprueba en AVISO_PRIVACIDAD_PUBLICACION (2.1, 10 y 12.1); caso nuevo. Ningún texto cambia.
 
 **Cambios de la v1.1 (22/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-23 y RH-30).** Axia RH ya tiene la capa «viaje autorizado» (módulo 9 v1.7, 3.1, punto 15), el aviso de privacidad con viajes y gastos (paquete de contratación, cambio 45) y las cláusulas M-C.7 y M-H.4 (cambio 43), estos dos aprobados por el usuario. Cambian 1.3, 9.1, 10, 15.2, 15.6 y 15.7. Ningún texto cambia.
 
@@ -99,7 +101,7 @@
 | 3 | Generación de COMP-VT en Borrador, con carátula y anexo | Sistema | Borrador |
 | 4 | Fecha de vigencia (COMPLIANCE_VT_FECHA), resumen del cambio desde la versión 2 y «Revisada» | Administrador de la Empresa | COMPLIANCE_POL_REVISO_NOMBRE, _PUESTO y _FECHA |
 | 5 | Firma de la Empresa. Si llega después de la fecha de vigencia, el sistema pide otra y regenera | REP_NOMBRE | Firmada por la Empresa |
-| 6 | Publicación en el portal | Sistema | Publicada |
+| 6 | Publicación en el portal. (v1.2) Si la versión vigente de AVISO_PRIVACIDAD_PUBLICACION no incluye «viajes y gastos», el aviso ajustado se publica en el mismo acto | Sistema | Publicada |
 | 7 | Firma de quienes están en el alcance (5.1) | Cada persona | COMPLIANCE_VT_ACUSE por persona y versión |
 
 - **Altas y cambios de puesto:** si el puesto está en el alcance, COMP-VT llega como pendiente de firma.
@@ -484,7 +486,7 @@ Ninguna. No hay curso ni requisito de NOM; basta la ayuda en pantalla.
 - **Sin ubicación en tiempo real** ni lectura de los metadatos de ubicación de las fotografías: se eliminan al cargarlas.
 - Junto al archivo: «Carga solo el comprobante. Tapa los datos de tu tarjeta personal y los de otras personas».
 - Cada consulta de RH, del área contable y de Consultoría a un COMP-VC queda en la bitácora.
-- **Aviso de privacidad integral (v1.1).** El de Axia RH ya cubre los viajes, los gastos, la cuenta de reembolso y los últimos cuatro dígitos de la tarjeta (2 c, 2 d y 3 c), con COMPLIANCE_VT_ACTIVA = Sí. COMP-VT se publica junto con él, con registro de lectura; así queda siempre **antes del primer COMP-VC de la Empresa**. Si falta, la pantalla 3.1 lo muestra a Consultoría como pendiente y no se publica la política. A quien no lo haya leído se le muestra al abrir su primera solicitud, sin impedírsela.
+- **Aviso de privacidad integral (v1.1).** El de Axia RH ya cubre los viajes, los gastos, la cuenta de reembolso y los últimos cuatro dígitos de la tarjeta (2 c, 2 d y 3 c), con COMPLIANCE_VT_ACTIVA = Sí. COMP-VT se publica junto con él, con registro de lectura; así queda siempre **antes del primer COMP-VC de la Empresa**. Si falta, la pantalla 3.1 lo muestra a Consultoría como pendiente y no se publica la política. (v1.2) El sistema lo comprueba en AVISO_PRIVACIDAD_PUBLICACION. A quien no lo haya leído se le muestra al abrir su primera solicitud, sin impedírsela.
 
 ---
 
@@ -629,7 +631,7 @@ Si la petición no cabe en estos valores, la respuesta 8 de la revisión es Sí:
 ## 12. Variables
 
 ### 12.1 Reutilizadas (sin cambios)
-PATRON_RAZON_SOCIAL, PATRON_RFC, REP_NOMBRE, REP_CARACTER, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_TRAB, LUGAR_FIRMA, FECHA_FIRMA, DOC_FOLIO, DOC_FOLIO_TIPO, DOC_MEMBRETE, TRAB_NOMBRE, PUESTO, AREA, PERSONA_JEFATURA, BAJA_FECHA, REPSE_EMPRESA, REPSE_APLICA, VEHICULOS_ASIGNADOS, HIBRIDO_APOYO_MODO, CANAL_DENUNCIAS, PAGO_CONSERVACION_ANIOS, ANIOS_CONSERVACION_DISCIPLINARIOS, TE_ORDEN, LINEA_ESTADO. De esta línea: las COMPLIANCE_POL_* de la carátula, las COMPLIANCE_CAMBIO_* de la regla común y COMPLIANCE_VH_PROPIO. COMPLIANCE_VH_PROPIO_VIGENTE la pide la especificación de vehículos.
+PATRON_RAZON_SOCIAL, PATRON_RFC, REP_NOMBRE, REP_CARACTER, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_TRAB, LUGAR_FIRMA, FECHA_FIRMA, DOC_FOLIO, DOC_FOLIO_TIPO, DOC_MEMBRETE, TRAB_NOMBRE, PUESTO, AREA, PERSONA_JEFATURA, BAJA_FECHA, REPSE_EMPRESA, REPSE_APLICA, VEHICULOS_ASIGNADOS, HIBRIDO_APOYO_MODO, CANAL_DENUNCIAS, PAGO_CONSERVACION_ANIOS, ANIOS_CONSERVACION_DISCIPLINARIOS, TE_ORDEN, LINEA_ESTADO, AVISO_PRIVACIDAD_PUBLICACION (v1.2). De esta línea: las COMPLIANCE_POL_* de la carátula, las COMPLIANCE_CAMBIO_* de la regla común y COMPLIANCE_VH_PROPIO. COMPLIANCE_VH_PROPIO_VIGENTE la pide la especificación de vehículos.
 
 ### 12.2 Del corte (VIII), ya en el diccionario (13.15, PL-21)
 COMPLIANCE_VT_ACTIVA, _RESPONSABLE, _AUTORIZA_PUESTO, _TARJETA, _ANTICIPO, _TARJETA_TELEFONO, _EXTRANJERO, _DIAS_AVISO, _DIAS_COMPROBACION, _DIAS_REVISION, _DIAS_REEMBOLSO, _PROPINA_MAX, _VERSION, _FECHA, _APARTADOS_CAMBIADOS; las del anexo (_ALIMENTOS_DIA, _HOSPEDAJE_NOCHE, _HOSPEDAJE_NOCHE_ALTA, _CIUDADES_ALTAS, _TRANSPORTE_DIA, _LAVANDERIA_SEMANA, _TARIFA_KM, _ALIMENTOS_DIA_EXT, _HOSPEDAJE_NOCHE_EXT, _LIMITES_FECHA), y los campos COMPLIANCE_VC_* que imprime COMP-VC.
@@ -752,6 +754,7 @@ Calendario: el 1/01/2027 es viernes; el lunes 1/02/2027 es descanso obligatorio.
 | 37 | Viaje en vehículo propio el 5/03/2027; la autorización vence el 10/03 y la comprobación se envía el 12/03 | Los kilómetros se pagan |
 | 38 | COMP-VT con tarjeta, anticipo y extranjero en Sí | Carátula en la página 1, texto desde la 2, anexo con todas sus filas activas, sin marcas AEXIS ni Axia, sin etiquetas visibles |
 | 39 | Correo de cualquier aviso | Sin destino, fechas del viaje, importes ni nombres de terceros |
+| 40 (v1.2) | AVISO_PRIVACIDAD_PUBLICACION no incluye «viajes y gastos» | El aviso ajustado y COMP-VT se publican en el mismo acto. Si ya lo incluye, solo se publica la política |
 
 ---
 

@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE PUERTAS ABIERTAS
 
-**Especificación para programación v1.0.2** · 23/12/2026 (v1.0.1 del mismo día; v1.0, 22/12/2026) · Hilo 13 de Axia Compliance (puertas abiertas)
+**Especificación para programación v1.0.3** · 23/12/2026 (v1.0.2 y v1.0.1 del mismo día; v1.0, 22/12/2026) · Hilo 13 de Axia Compliance (puertas abiertas)
 
 **Estado.** Aprobada por el usuario el 22/12/2026 («apruebo y autorizo»), con EPA1 a EPA4 (sección 14), los textos de 11.2 y la tabla de marcas (sección 12). Sale del modelo `modelos/Política de puertas abiertas (COMP-PA).md`, cuya v1.1 incorpora los dos ajustes de 11.3. La redactó el hilo 13 y la integró en `especificaciones/` con autorización del Cerebro (PR 149). Las remisiones «COMP-PA x.y» son a la v1.1.
+
+**Cambio de la v1.0.3 (23/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-33 a RH-36 y encargo de Axia NOMs del mismo día).** Van marcados «(v1.0.3)». V3 lee AVISO_PRIVACIDAD_PUBLICACION (1.3, 6, 9.1 y 13.1), y se precisa lo que se expone a la NOM-035 (9.3). Las reglas no cambian.
 
 **Cambio de la v1.0.2 (23/12/2026, Nota de Cerebro; encargo de Axia CYA del mismo día).** Evento hacia Axia CYA para quienes reciben (9.2). Las reglas no cambian.
 
@@ -77,7 +79,7 @@
 | «La recibí de otra persona» y su constancia | Axia Plataforma: usuarios, 7.2 (9) (atendido, PL-23) | No se publica COMP-PA |
 | Entregar la pantalla a la persona para que ella escriba (2.6; EPA4) | Axia Plataforma | Quien recibe registra por ella, o la persona usa el canal desde su teléfono, sin constancia para quien la escuchó |
 | Registro de políticas y acuses | Axia RH (RH-25 a, atendido) | El tablero calcula los acuses por su cuenta |
-| Aviso de privacidad con la finalidad de puertas abiertas (3 q) | Axia RH (paquete, cambio 43) | V3: no se abre el registro |
+| Aviso de privacidad con la finalidad de puertas abiertas (3 q) | Axia RH (paquete, cambios 43 y 46): AVISO_PRIVACIDAD_PUBLICACION (v1.0.3) | V3: no se abre el registro |
 | PERSONA_JEFATURA y PUESTO_MANDO | Axia RH, organigrama | La persona solo ve «Recursos Humanos» y «Dirección»; aviso a RH para completar el organigrama |
 | Curso para quienes reciben | Axia CYA (CYA-11) | Fecha capturada, con evidencia cargada |
 | Tabla de marcas y «Pedir un cambio» | Axia Plataforma (PL-22) | Solo opciones |
@@ -273,7 +275,7 @@ Un juicio, una inspección o una retención detiene la eliminación (bitácora y
 |---|---|---|
 | V1 | COMPLIANCE_PA_ACTIVA = Sí con CANAL_DENUNCIAS_PLATAFORMA = No o CANAL_DENUNCIAS vacío | Bloqueo |
 | V2 | Rangos: DIAS_CITA, 1 a 5; DIAS_RESPUESTA, 5 a 15; MESES_REGISTRO, 12 a 36, enteros; DIRECCION_ESPACIO, hasta 120 caracteres; COMPLIANCE_PA_DIRECCION, de 1 a 3 personas activas o el representante legal | Bloqueo al guardar |
-| V3 | El aviso de privacidad vigente de la Empresa no incluye la finalidad de puertas abiertas, o no se ha puesto a disposición del personal activo | No se abren 2.2 a 2.5. La política puede estar en firma |
+| V3 | El aviso de privacidad vigente de la Empresa no incluye la finalidad de puertas abiertas, o no se ha puesto a disposición del personal activo. (v1.0.3) Se lee en AVISO_PRIVACIDAD_PUBLICACION: la versión vigente debe incluir «puertas abiertas» y tener fecha de publicación | No se abren 2.2 a 2.5. La política puede estar en firma |
 | V4 | Publicar al resto sin la firma de al menos una persona de RH (si la Empresa la tiene) y una de la Dirección, y del 80 % de las jefaturas | Bloqueo. Quien falte sigue como pendiente. Con otra versión no se repite |
 | V5 | Asunto: persona, fecha no futura, tema, resumen (hasta 300 caracteres), «¿Se refiere a Recursos Humanos?» y quien responde, obligatorios | No se guarda |
 | V6 | Fecha de conversación fuera de la jornada de la persona, en su descanso, vacaciones o incapacidad | Advertencia: «Está fuera de su jornada. Elige otra hora». Bloquea en días de vacaciones, incapacidad o descanso, sin decir el motivo de la ausencia |
@@ -333,7 +335,7 @@ No hay una validación que busque palabras como «acoso» en el resumen: daría 
 - **Registro de políticas:** COMP-PA con versión, fecha, tipo de acuse y acuses. Le entrega la lista de quienes deben firmar, por persona y al día (COMPLIANCE_PA_RECIBE).
 - **Conducta 21:** solo a quien recibe y firmó el apartado incumplido (5.3). La fuente de la prueba es el registro de RH, sin el resumen del asunto.
 - **Conducta 43:** no cambia. Quien registró en el canal lo que le contaron cumplió; su prueba es la constancia de 2.6, que ella misma presenta si se le reclama. RH no puede buscar constancias.
-- **Lee:** PERSONA_JEFATURA, PUESTO_MANDO, AREA, JORNADA_ID, ausencias (solo «no disponible»), BAJA_FECHA, RIT_ESTADO, RIT_MODELO_VERSION, RIT_FECHA_DEPOSITO y la versión publicada del aviso de privacidad.
+- **Lee:** PERSONA_JEFATURA, PUESTO_MANDO, AREA, JORNADA_ID, ausencias (solo «no disponible»), BAJA_FECHA, RIT_ESTADO, RIT_MODELO_VERSION, RIT_FECHA_DEPOSITO y AVISO_PRIVACIDAD_PUBLICACION (v1.0.3).
 - **No escribe** en el expediente laboral ni en el disciplinario.
 
 ### 9.2 Axia CYA (CYA-11)
@@ -348,6 +350,8 @@ No hay una validación que busque palabras como «acoso» en el resumen: daría 
 
 ### 9.3 Axia NOMs
 Política vigente, acuses y conteo mensual por tema y centro, sin nombres, con la regla de 5.5. Si CMP-PA-05 está en rojo, no se ofrece como evidencia: un registro con asuntos sin responder prueba lo contrario.
+
+(v1.0.3) Se exponen a la NOM-035, por empresa, el estado y la fecha de CMP-PA-01, 02 y 05 (NOM-035 v1.4, 14). Aquella especificación solo los muestra con los tres en «Cumple», así que un ámbar en CMP-PA-05 tampoco se ofrece. Con COMPLIANCE_PA_ACTIVA = No no se envía nada: la política es opcional y su ausencia no es un faltante.
 
 ### 9.4 Axia Compliance
 - **Canal:** entrada desde 2.6 y desde el portal. El canal no informa a este bloque qué pasó.
@@ -493,7 +497,7 @@ Rige `Cambios del cliente a las políticas - Regla común.md`. **Fijo** solo adm
 ## 13. Variables
 
 ### 13.1 Reutilizadas
-PATRON_RAZON_SOCIAL, REP_NOMBRE, FIRMA_SELLO_EMPRESA, LUGAR_FIRMA, FECHA_FIRMA, TRAB_NOMBRE, TRAB_CURP, USUARIO_CURP, PERSONA_JEFATURA, PUESTO_MANDO, AREA, JORNADA_ID, BAJA_FECHA, LINEA_ESTADO, CANAL_DENUNCIAS, CANAL_DENUNCIAS_PLATAFORMA, RIT_ESTADO, RIT_MODELO_VERSION, RIT_FECHA_DEPOSITO, ANIOS_CONSERVACION_DISCIPLINARIOS, POLCAP_VIGENCIA_ESTADO, COMPLIANCE_QUEJA_RECIBIDA, COMPLIANCE_QUEJA_REGISTRA, COMPLIANCE_QUEJA_CONSTANCIA, COMPLIANCE_POL_HISTORIAL, COMPLIANCE_POL_REVISO_*, COMPLIANCE_CAMBIO_*.
+PATRON_RAZON_SOCIAL, REP_NOMBRE, FIRMA_SELLO_EMPRESA, LUGAR_FIRMA, FECHA_FIRMA, TRAB_NOMBRE, TRAB_CURP, USUARIO_CURP, PERSONA_JEFATURA, PUESTO_MANDO, AREA, JORNADA_ID, BAJA_FECHA, LINEA_ESTADO, CANAL_DENUNCIAS, CANAL_DENUNCIAS_PLATAFORMA, RIT_ESTADO, RIT_MODELO_VERSION, RIT_FECHA_DEPOSITO, AVISO_PRIVACIDAD_PUBLICACION (v1.0.3), ANIOS_CONSERVACION_DISCIPLINARIOS, POLCAP_VIGENCIA_ESTADO, COMPLIANCE_QUEJA_RECIBIDA, COMPLIANCE_QUEJA_REGISTRA, COMPLIANCE_QUEJA_CONSTANCIA, COMPLIANCE_POL_HISTORIAL, COMPLIANCE_POL_REVISO_*, COMPLIANCE_CAMBIO_*.
 
 ### 13.2 Del corte, registradas en el diccionario (13.17)
 
