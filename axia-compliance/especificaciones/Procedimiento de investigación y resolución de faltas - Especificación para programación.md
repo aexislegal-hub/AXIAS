@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — PROCEDIMIENTO DE INVESTIGACIÓN Y RESOLUCIÓN DE FALTAS
 
-**Especificación para programación v1.3.1** · 23/12/2026 (v1.3 y v1.2, 23/12/2026; v1.1 y v1.0, 22/12/2026) · Hilo «Unificar procedimiento de investigación» de Axia Compliance
+**Especificación para programación v1.4** · 23/12/2026 (v1.2 a v1.3.1, 23/12/2026; v1.1 y v1.0, 22/12/2026) · Hilo «Unificar procedimiento de investigación» de Axia Compliance
 
 **Estado.** El modelo maestro está aprobado en revisión final (COMP-IN, COMP-AE, COMP-II y COMP-RA v1.0, 22/12/2026; PR 137). El usuario aprobó esta especificación el 22/12/2026 («Apruebo y fusiona»), con los puntos propios EN1 a EN5 (sección 13), los textos del sistema (11.2) y la tabla de marcas (11.3), todos con la recomendación. Lo demás aplica decisiones ya tomadas (IN-1 a IN-4, carátula, regla común de cambios del cliente). La redactó el hilo y se integró en `especificaciones/` con autorización del Cerebro (PR 146).
+
+**Cambios de la v1.4 (23/12/2026, Nota de Cerebro; revisión final de COMP-AE v1.2, COMP-II v1.1 y COMP-RA v1.1, aprobada por el usuario el 23/12/2026 («aprobados»; PR 169)).** Van marcados «(v1.4)»: actas de personas externas que no firman, lectura en voz alta y firma por videollamada (2.7); informe sin medida disciplinaria e informe complementario (2.8); ejemplar para el órgano de administración (2.11); reglas de COMP-RA (5.5); V12, V14, V20, V24, V29 y V30; variables (12.3), y casos 54 a 62. COMP-IN no cambia. Análisis: `cortes/Corte - Revisión final de los formatos de la investigación.md`.
 
 **Cambios de la v1.3.1 (23/12/2026, Nota de Cerebro; encargo de Axia CYA del 23/12/2026):** nota en 9.3 sobre los avisos del padrón de investigación y la vigencia del curso. COMP-IN no cambia. Análisis: `cortes/Corte - Encargo de Axia CYA del 23-12-2026 (preguntas y eventos).md`.
 
@@ -183,6 +185,13 @@ Los expedientes que propone otra política (alcohol y drogas, vehículos, viáti
 - En los casos de la UA, las actas quedan en su lado. A RH llega, con el COMP-II, solo lo que puede mostrarse. Un acta con carácter «Quien reportó» de una denuncia del canal no sale sin consentimiento.
 - Sirve para testigos del protocolo dentro del folio, nunca para la persona afectada (V11).
 - **Personas externas (v1.1).** Si la persona entrevistada no tiene alta vigente, COMPLIANCE_AE_EXTERNA = Sí: antes de la primera pregunta se le entrega el aviso integral (`modelos/Aviso de privacidad para entrevistas a personas externas.md`), impreso o con su enlace, y se guarda COMPLIANCE_AE_AVISO. El acta imprime el aviso simplificado y los puntos 6 (salvo a la persona señalada) y 7. Con «No acepto» en el 6, el acta queda como «Solo orienta»: no se puede agregar a COMP-II ni al expediente disciplinario (V24); lo que declaró se busca por otra prueba. Con «No consiento» en el 7, quien entrevista quita los datos sensibles antes de imprimir la versión que se firma; la anterior no se conserva.
+- (v1.4) **Persona externa que no firma:** la constancia de dos testigos no suple su aceptación. El sistema guarda COMPLIANCE_AE_TRANSFERENCIA = No acepta y COMPLIANCE_AE_SENSIBLES = No consiente. El acta solo orienta (V24) y se quitan los datos sensibles.
+- (v1.4) **Medio de contacto** (COMPLIANCE_AE_CONTACTO): se pide a toda persona externa, para citarla si hay que confirmar el acta o contestar una solicitud sobre sus datos. No se imprime, no aparece en exportaciones para la persona señalada y sigue la conservación del acta.
+- (v1.4) **Persona que no puede leer** (COMPLIANCE_AE_LEIDA = Sí): se le lee el acta completa ante dos testigos sin relación con los hechos, que firman. Si no sabe o no puede firmar, pone su huella digital, que vale como firma (LFT, art. 802).
+- (v1.4) **Testigos de una negativa:** hacen constar solo que la persona no quiso firmar. No leen el acta.
+- (v1.4) **Por videollamada:** el acta se envía por la plataforma; la persona la imprime, la firma, manda la imagen ese día y entrega el original después. Con la imagen ya puede citarse; la falta del original queda como pendiente de RH o de la UA.
+- (v1.4) **Qué se imprime en «Caso»:** el número de expediente. Solo en un folio sin caso interno se imprime el folio. En un caso vinculado nunca se imprime el folio (2.5).
+- (v1.4) **Numeración:** los puntos que se imprimen se numeran corridos. El 6 conserva su número cuando el 1 lo cita, porque en ese caso se imprimen todos los anteriores.
 
 ### 2.8 Informe, archivo y paso a la audiencia (COMP-IN 8)
 
@@ -199,6 +208,8 @@ Los expedientes que propone otra política (alcohol y drogas, vehículos, viáti
 - La posible falta se toma del nivel más alto entre el reporte y el informe. Así, bajar el nivel en el informe no evita que el Comité lo vea.
 - **Ampliación:** la persona investigadora recupera el acceso y entrega un COMP-II complementario. LN no se mueve; el límite es el de 5.2 calculado ese día. Después, el archivo ya no vuelve al Comité.
 - **Archivado:** sale del expediente laboral, no cuenta como antecedente y no aparece en el historial de la persona. Queda en «Casos archivados», solo para RH.
+- (v1.4) **Informe sin medida disciplinaria** (COMPLIANCE_II_SIN_MEDIDA ≠ No): la persona no trabaja en la Empresa, terminó la relación, venció LN o no se identificó a la persona. COMP-II no pide conducta, sustituye la fecha límite por la causa y ofrece dos conclusiones: hay elementos, y la Empresa decide lo que proceda, o se propone archivar. No precarga el FD-1 ni el FD-4 (V29). Con «Hay elementos», RH recibe la tarea de registrar lo que decidió la Empresa. Si la situación cambia antes de firmar (por ejemplo, se identifica a la persona), el formulario vuelve a sus opciones ordinarias.
+- (v1.4) **Informe complementario:** COMPLIANCE_II_COMPLEMENTA guarda el folio del informe original y se imprime con lo que pidió el Comité. Los dos se conservan; el FD-1 se precarga del complementario y, en lo que no toca, del original.
 - **Persona externa:** COMP-II sin conducta ni audiencia. RH registra la medida que tomó la Empresa (acceso restringido, aviso a su empleador o contrato) y cierra.
 - **Fin de la relación de trabajo:** el sistema detiene FD-1 a FD-3 y pregunta si la investigación sigue y con cuál de los motivos de COMP-IN 7.8. Sin motivo, se archiva.
 
@@ -244,6 +255,7 @@ En lo demás, desde el FD-1 hasta el FD-3 rigen el RIT y la especificación del 
 
 - **Periodo:** año calendario. El primero va desde COMPLIANCE_IN_FECHA hasta el 31 de diciembre.
 - **Sin casos o con menos de cinco,** el informe también se emite, solo con recomendaciones generales.
+- (v1.4) **Dos ejemplares** (COMPLIANCE_RA_EJEMPLAR): el de la Dirección, con los puntos 1 a 3, y el del órgano de administración, que solo lleva las propuestas marcadas con COMPLIANCE_RA_RESERVADA y solo se genera si hay alguna. Lleva el folio con «-A», que la Dirección no ve, ni como salto en la numeración. Lo contesta el órgano de administración o los socios no involucrados, en el mismo plazo.
 - **Propuesta que se refiere a la Dirección:** se separa en un ejemplar que llega a COMPLIANCE_ORGANO_CONTACTO por enlace de un solo uso. La Dirección no ve que existe.
 
 ---
@@ -326,7 +338,7 @@ Tres días naturales desde que la primera persona asignada pudo ver el COMP-II. 
 
 ### 5.5 COMP-RA
 - **COMPLIANCE_RA_CASOS:** casos del año en que el Comité firmó FD-3, FD-7 o vio el archivo. No cuentan los del protocolo ni los folios que archivó la UA.
-- **Frecuencia:** número de casos con esa causa. Un caso puede tener varias. De 1 a 4 se imprime «menos de cinco»; las de cero no se listan.
+- **Frecuencia:** número de casos con esa causa. Un caso puede tener varias. De 1 a 4 se imprime «menos de cinco»; las de cero no se listan. (v1.4) «Ninguna de la organización» no es una causa y no se lista. Si es la única del año, el 1 se imprime como si hubiera menos de cinco casos.
 - **Con menos de cinco casos** no hay cifras ni causas, tampoco en pantalla ni en exportaciones.
 - El total de casos no se imprime ni se muestra a la Dirección: con él se podrían deducir las cifras ocultas.
 - **Entrega y respuesta:** último día hábil de febrero; entrega + 15 días hábiles.
@@ -374,23 +386,25 @@ Lo ligado a un procedimiento o juicio se retiene hasta que concluya (CONS_RETENC
 | V9 | Consulta de equipos, correo o sistemas sin la orden de COMP-TI | No se ofrece cargar ese tipo de prueba |
 | V10 | Constancia médica o de alcohol y drogas distinta del dictamen de aptitud o del resultado confirmado | Bloqueo; se pide la constancia correcta |
 | V11 | COMP-AE a la persona afectada en la ruta del protocolo | No se ofrece |
-| V12 | COMP-AE sin firma ni constancia de negativa con dos testigos | No puede citarse en el COMP-II |
+| V12 | COMP-AE sin firma ni constancia de negativa con dos testigos; (v1.4) o con COMPLIANCE_AE_LEIDA = Sí y sin los dos testigos | No puede citarse en el COMP-II |
 | V13 | Hecho «Con respaldo» sin prueba ligada, o con pruebas que no pueden mostrarse | Bloqueo: pasa a «En parte» o «Sin respaldo» |
-| V14 | COMP-II de un folio, o de un caso vinculado, cuyo texto contiene el nombre de quien denunció o las palabras «denuncia», «denunció» o «folio» | Alerta a la UA y confirmación antes de entregar |
+| V14 | COMP-II de un folio, o de un caso vinculado, cuyo texto capturado contiene el nombre de quien denunció o las palabras «denuncia», «denunció» o «folio» | Alerta a la UA y confirmación antes de entregar |
 | V15 | Texto del COMP-II con «es responsable», «culpable» o una medida del Anexo 2 | Alerta; pide revisar |
 | V16 | FD-1 sin COMP-II firmado, o sin persona investigadora designada (EN4) | No bloquea: RH escribe el motivo y continúa |
 | V17 | Segunda ampliación | No se ofrece |
 | V18 | FD-1 con el caso a cargo de la UA y sin su informe | Bloqueo para RH |
 | V19 | Quien investigó, asignado al Comité en ese caso, o al revés | Bloqueo (V-CI-6 de la especificación del Comité) |
-| V20 | COMP-RA con nombres del padrón de personal, puestos, áreas o fechas completas | Alerta que marca el texto; se confirma o corrige antes de firmar |
+| V20 | COMP-RA con nombres del padrón de personal, puestos, áreas o fechas completas, (v1.4) salvo en las columnas de responsable y fecha y en las firmas | Alerta que marca el texto; se confirma o corrige antes de firmar |
 | V21 | COMP-RA: propuesta «No» sin razón, o «Sí» sin responsable y fecha | Bloqueo de la respuesta |
 | V22 | Consultar causas o cifras por área, puesto o centro | No existe el filtro |
 | V23 (v1.1) | COMP-AE de una persona externa sin COMPLIANCE_AE_AVISO, o con «No consiento» y sin confirmar «Quité los datos sensibles» | Bloqueo de la firma |
-| V24 (v1.1) | COMP-AE con COMPLIANCE_AE_TRANSFERENCIA = No acepta, elegida como prueba en COMP-II o en el expediente disciplinario | Bloqueo |
+| V24 (v1.1) | COMP-AE con COMPLIANCE_AE_TRANSFERENCIA = No acepta, elegida como prueba en COMP-II o en el expediente disciplinario; (v1.4) también el acta sin firma de una persona externa, salvo la señalada | Bloqueo |
 | V25 (v1.3) | Persona señalada de RH, con el informe entregado o una medida provisional por aplicar, y sin COMPLIANCE_IN_RH_SUSTITUTO; o sustituta que es la señalada o depende de ella | Pide designar a REP_NOMBRE; la persona excluida no aparece en la lista |
 | V26 (v1.3) | FD-3 con «Propuesta de rescisión» sin la medida que se aplica si la Empresa no rescinde | Bloqueo para generar el FD-3 |
 | V27 (v1.3) | Aviso de rescisión y medida disciplinaria aplicados por los mismos hechos | Bloqueo de la segunda |
 | V28 (v1.3) | FD-3 con una medida cuando EXP_AUDIENCIA_IMPEDIMENTO dice que la persona no pudo defenderse | Bloqueo |
+| V29 (v1.4) | FD-1, FD-4 o conclusión ordinaria con COMPLIANCE_II_SIN_MEDIDA ≠ No | No se ofrecen |
+| V30 (v1.4) | COMP-II sin pruebas a favor registradas | Pregunta a quien investigó: «¿Encontraste algo a favor de la persona señalada?» Con «Sí», pide anotarlo; con «No», guarda la respuesta. No bloquea ni se imprime |
 
 ---
 
@@ -458,7 +472,7 @@ Los avisos por correo o mensaje solo dicen que hay un pendiente en la plataforma
 ### 9.2 Comité y canal
 - **Del Comité** se leen las personas habilitadas, las exclusiones y la asignación. Se le entregan los avisos, los archivos por revisar y la persona investigadora de cada caso (V19).
 - **Del canal** se leen las partes del folio, solo para «Posible coincidencia». Se le entregan los reportes desviados por V3, con lo ya capturado como borrador, y las represalias.
-- **COMP-AN:** si la conducta es de corrupción, COMP-II muestra la casilla «posible responsabilidad de la persona moral» y avisa a la Dirección o, si está involucrada, a COMPLIANCE_ORGANO_CONTACTO.
+- **COMP-AN:** si la conducta es de corrupción, COMP-II muestra en pantalla la casilla «posible responsabilidad de la persona moral», (v1.4) que nunca se imprime, y avisa a la Dirección o, si está involucrada, a COMPLIANCE_ORGANO_CONTACTO.
 
 ### 9.3 Axia CYA (CYA-13)
 Lee POLCAP_VIGENCIA_ESTADO del curso de personas investigadoras: Vigente o Por vencer habilitan; Vencida o sin registro excluyen. Sin Axia CYA, RH carga la constancia. Recibe COMPLIANCE_IN_APARTADOS_CAMBIADOS para saber si repite un curso.
@@ -596,6 +610,11 @@ COMPLIANCE_IN_VERSION, _FECHA, _APARTADOS_CAMBIADOS, _REVISION_FECHA, _INVESTIGA
 | COMPLIANCE_AE_AVISO (v1.1) | Evento (acta) | Fecha y hora, y medio (Impreso · Enlace) | Obligatoria con _EXTERNA = Sí; anterior al inicio de la entrevista |
 | COMPLIANCE_AE_SENSIBLES (v1.1) | Evento (acta) | No incluyó · Consiente · No consiente | Solo con _EXTERNA = Sí; V23 |
 | COMPLIANCE_AE_TRANSFERENCIA (v1.1) | Evento (acta) | Acepta · No acepta | Obligatoria con _EXTERNA = Sí, salvo a la persona señalada; V24 |
+| COMPLIANCE_AE_CONTACTO (v1.4) | Evento (acta) | Correo o teléfono | Obligatoria con _EXTERNA = Sí. No se imprime |
+| COMPLIANCE_AE_LEIDA (v1.4) | Evento (acta) | Sí/No; No por omisión | Con Sí, exige dos testigos (V12) |
+| COMPLIANCE_II_SIN_MEDIDA (v1.4) | Evento (informe), calculada | No · la persona no trabaja en la Empresa · terminó la relación de trabajo · venció la fecha límite · no se identificó a la persona | De la pregunta 2 de 2.2, COMPLIANCE_SENALADA_EXTERNA en los folios, BAJA_FECHA y LN. Si concurren varias, se imprime la primera de esta lista. No se edita |
+| COMPLIANCE_II_COMPLEMENTA (v1.4) | Evento (informe) | Folio de COMP-II | Solo con COMPLIANCE_IN_AMPLIACION |
+| COMPLIANCE_RA_EJEMPLAR (v1.4) | Evento, por ejemplar; calculada | Dirección · Órgano de administración | El segundo, solo si hay propuestas con COMPLIANCE_RA_RESERVADA = Sí |
 | COMPLIANCE_IN_RH_SUSTITUTO (v1.3) | Evento (expediente) | Persona y fecha de designación | Alta vigente; no es la señalada ni depende de ella; no integra el Comité en ese caso; V25 |
 | COMPLIANCE_IN_INVESTIGADORES | Configuración propia | Lista: persona, fecha de alta y de fin, constancia | Personas con alta vigente, fuera del Comité; puede quedar vacía |
 | COMPLIANCE_IN_ACUSE | Evento, por persona y versión | Fecha y hora | Uno por persona y versión |
@@ -616,7 +635,7 @@ COMPLIANCE_IN_VERSION, _FECHA, _APARTADOS_CAMBIADOS, _REVISION_FECHA, _INVESTIGA
 | COMPLIANCE_RA_ESTADO, COMPLIANCE_RA_FECHA_LIMITE | Evento y calculada, por año | Lista de la sección 4; fecha | 5.5 |
 | COMPLIANCE_RA_RESERVADA | Evento, por propuesta | Sí/No | Con Sí, sale solo en el ejemplar de COMPLIANCE_ORGANO_CONTACTO |
 
-Ninguna cambia el texto impreso de COMP-IN ni de sus formatos, salvo COMPLIANCE_AE_EXTERNA, que imprime el aviso y los puntos 6 y 7 de COMP-AE (v1.1).
+Ninguna cambia el texto impreso de COMP-IN ni de sus formatos, salvo COMPLIANCE_AE_EXTERNA, que imprime el aviso y los puntos 6 y 7 de COMP-AE (v1.1), y las marcadas (v1.4), excepto COMPLIANCE_AE_CONTACTO.
 
 ---
 
@@ -724,6 +743,15 @@ Calendario de 5.6. COMPLIANCE_DIAS_PAQUETE = 3.
 | 51 (v1.3) | Informe «Falta leve» y RH confirma reincidencia que amerita suspensión | Sigue al FD-1; no se ofrece el FD-4 |
 | 52 (v1.3) | Medida provisional abierta y caso archivado | El FD-6 se cierra; la persona recibe TXT-IN-ARCHIVO |
 | 53 (v1.3) | Posible delito en que participa alguien de la Dirección | Aviso a COMPLIANCE_ORGANO_CONTACTO; la Dirección no lo recibe |
+| 54 (v1.4) | Testigo externo que no quiere firmar, con dos testigos de la negativa | El acta se guarda y solo orienta; no puede agregarse a COMP-II (V24) |
+| 55 (v1.4) | Testigo que trabaja en la Empresa y no quiere firmar, con dos testigos | El acta puede citarse, como en el caso 26 |
+| 56 (v1.4) | Persona que no puede leer | Lectura completa ante dos testigos; firma o huella |
+| 57 (v1.4) | Persona señalada que trabaja en la Empresa | El acta no imprime el punto 5 y dice que la entrevista no sustituye su audiencia |
+| 58 (v1.4) | Informe sobre un proveedor | «Medida disciplinaria: no procede»; sin conducta; dos conclusiones; no se ofrece el FD-1 |
+| 59 (v1.4) | La persona señalada renuncia antes del informe y la investigación sigue para recuperar bienes | Igual que el 58, con la causa «terminó la relación de trabajo» |
+| 60 (v1.4) | El Comité pide ampliar | El complementario imprime el folio del original y lo que se pidió |
+| 61 (v1.4) | Informe anual con una propuesta sobre la Dirección | Dos ejemplares; la Dirección solo ve el suyo, sin señal del otro |
+| 62 (v1.4) | Primer informe anual | «No hay correcciones acordadas en informes anteriores»; imprime la fecha para contestar |
 
 ---
 
@@ -734,3 +762,5 @@ Las variables nuevas son las de 12.3: una de configuración (COMPLIANCE_IN_INVES
 (v1.1) COMPLIANCE_AE_EXTERNA, _AVISO, _TRANSFERENCIA y _SENSIBLES (evento, por acta; 12.3): la primera activa el aviso y los puntos 6 y 7 de COMP-AE. Pedidas en PL-34.
 
 (v1.3) COMPLIANCE_IN_RH_SUSTITUTO (evento, expediente; 12.3): dirige las tareas de RH; no se imprime. Se piden a Axia RH, con el nombre que decida, tres campos del expediente: la medida si la Empresa no rescinde (FD-3), la decisión de la Empresa con su fecha, y EXP_AUDIENCIA_IMPEDIMENTO (FD-2). Encargos PL-40 y RH-39.
+
+(v1.4) COMPLIANCE_AE_CONTACTO, COMPLIANCE_AE_LEIDA, COMPLIANCE_II_SIN_MEDIDA, COMPLIANCE_II_COMPLEMENTA y COMPLIANCE_RA_EJEMPLAR (evento; 12.3): salvo la primera, activan textos de COMP-AE, COMP-II y COMP-RA. COMPLIANCE_AE_ACOMPANANTE, COMPLIANCE_AE_CARACTER, COMPLIANCE_IN_AMPLIACION, COMPLIANCE_RA_PREVIA y COMPLIANCE_RA_FECHA_LIMITE ya existían y tienen uso nuevo en el texto. Encargos PL-42, RH-40 y CYA-26.

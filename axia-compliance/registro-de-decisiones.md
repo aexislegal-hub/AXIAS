@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Registro de decisiones
 
-Versión 1.51 · 23/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.52 · 23/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.52 (23/12/2026, hecho por el hilo «Revisar versión final de Comité e investigación» con autorización del Cerebro):** el usuario terminó su revisión final («aprobados», PR 169): quedan definitivos los formatos de la investigación: acta de entrevista (COMP-AE v1.2), informe de investigación (COMP-II v1.1) e informe anual de causas y mejoras (COMP-RA v1.1), con 18 correcciones. Especificación de investigación v1.4; encargos RH-40, PL-42 y CYA-26. COMP-IN no cambia. Detalle: `cortes/Corte - Revisión final de los formatos de la investigación.md`. El número 1.50 no se usó: se había reservado para este cambio, que se fusionó después de la v1.51.
 
 **Cambios de la v1.51 (23/12/2026, hecho por el hilo «Atender nuevo encargo de Axia CYA» con autorización del Cerebro; aprobado por el usuario el 23/12/2026 (tarjeta, «Sí, aprobar y fusionar»; PR 170)):** cotejo de las diez preguntas del curso del Comité (CI-1) con COMP-CI v1.4 y COMP-IN v1.3. Se corrigen la 2 y la 8, y se completan la 4 y la 10. Especificación del Comité v1.4.1 (9.3) y encargo CYA-27. Ningún texto impreso cambia. Detalle: `cortes/Corte - Encargo de Axia CYA del 23-12-2026 (preguntas y eventos).md`, CB6.
 
@@ -567,7 +569,7 @@ No son decisiones nuevas de esta línea: aplican lo que las otras líneas ya ten
 - [ ] Revisión cruzada: acuerdo nuevo del protocolo (COMP-PR v1.5, que ya incluye los cambios de la v1.4) en cada cliente que ya lo acordó.
 - [ ] Revisión final del usuario, documento por documento: terminados COMP-CD v1.4, COMP-PR v1.5, aviso del canal v1.4, COMP-CC v1.8, COMP-AC v1.4, COMP-CI v1.4 y COMP-IN v1.3 (23/12/2026); faltan los demás.
 - [ ] Variante para clientes que solo tienen Axia NOMs v1.5: acuerdo nuevo del protocolo y firma en cada empresa sin Axia RH que ya la hubiera acordado. Es el mismo acuerdo que pide COMP-PR desde la v1.4.
-- [ ] Formatos COMP-AE, COMP-II y COMP-RA: en su revisión final, llevar a COMP-AE, 1, la excepción a la reserva de COMP-IN 4.2.
+- [x] Formatos COMP-AE v1.2, COMP-II v1.1 y COMP-RA v1.1: **definitivos** por decisión del usuario del 23/12/2026 (PR 169). COMP-AE, 1, ya lleva la excepción a la reserva de COMP-IN 4.2.
 - [ ] Protocolo: en su próxima modificación, llevar a 6 ter.5 y 6 ter.6 la regla para cuando las dos personas que emiten el acta no coinciden (COMP-AC v1.4).
 - [ ] Diagrama y referencias (DR-1): agregarlos a los demás documentos, cada uno en su revisión final.
 - [ ] Diagrama y referencias en las demás líneas: respuesta a RH-37, CYA-23, PL-37 y a los encargos a Axia NOMs y Axia REPSE. COMP-PO-035 usa la misma lista que NOM035-PO.
