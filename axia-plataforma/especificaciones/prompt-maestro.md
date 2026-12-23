@@ -21,7 +21,7 @@ Vas a poner el software de Axia al día con todo lo que está decidido en el rep
 - **Textos que se imprimen.** En Axia CYA y Axia Compliance están en `modelos/`; en Axia NOMs, en `especificaciones/anexos/`; en Axia RH y Axia REPSE, en sus especificaciones. Se programan literalmente. No corrijas la redacción jurídica. Las marcas `{{…}}` y `[SI …]` nunca se imprimen.
 - **Lo ya programado** se verifica contra la especificación y se ajusta; no se rehace. Si la especificación trae tabla de cambios y sabes qué versión está cargada, aplica las filas posteriores. Si no lo sabes, compara con el texto completo.
 - **Contradicciones.** Si dos especificaciones chocan, no elijas: deja ese punto sin programar, repórtalo con las secciones exactas y sigue con lo demás.
-- **Variables.** Usa los nombres de `base-comun/diccionario-variables.md` (v1.35 o posterior). Hay una excepción: algunas variables aprobadas el 23/12/2026 en la especificación de investigación v1.4 (12.3) y en el RIT v2.8 (8.3) todavía no están en el diccionario. Usa el nombre que les da su especificación y anótalas en tu reporte.
+- **Variables.** Usa los nombres de `base-comun/diccionario-variables.md` (v1.36 o posterior). Si una especificación usa una variable que no está en el diccionario, usa el nombre que le da esa especificación y anótala en tu reporte.
 - **Pantallas.** Las reglas generales de la plataforma aplican aunque la especificación de la línea no las mencione.
 - **PDF.** Se usa la impresión del navegador, salvo los informes de los autodiagnósticos, que se generan en el servidor (reglas generales, 1.1).
 - **Cifras legales.** Viven en tablas con vigencia y aprobación humana, nunca en el código ni en los textos.
