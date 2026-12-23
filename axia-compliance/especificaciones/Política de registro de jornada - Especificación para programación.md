@@ -1,6 +1,6 @@
 # AXIA COMPLIANCE — POLÍTICA DE REGISTRO DE JORNADA
 
-**Especificación para programación v1.3** · 22/12/2026 (v1.2, mismo día; v1.1, 21/12/2026; v1.0, 19/12/2026) · Hilo 5 de Axia Compliance (registro de jornada)
+**Especificación para programación v1.4** · 22/12/2026 (v1.3 y v1.2, mismo día; v1.1, 21/12/2026; v1.0, 19/12/2026) · Hilo 5 de Axia Compliance (registro de jornada)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 4, 18/12/2026; PR 21 y PR 36): `modelos/Política de registro de jornada (COMP-RJ).md` v1.0 (v1.1 desde el 21/12/2026, sin efecto en esta especificación). Esta especificación sale de ese modelo. El usuario la aprobó el 19/12/2026, con los puntos propios ER1 a ER6 (sección 13) y los textos de 11.2 y 11.3, todos con la recomendación. La redactó el hilo 5 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
 
@@ -24,6 +24,8 @@
 | 2.2 y 11.2 | Sin cambio en la pregunta ni en sus respuestas: el usuario retiró el ajuste sobre uniforme y equipo de protección (J6, 21/12/2026) |
 | 2.3, 6 (V4), 9.1 y caso 15 | Puesto elegible para la exención: CLASIFICACION = Confianza o PUESTO_MANDO = Sí; la exención excluye también PN-04 |
 | 1.3 y 15 | Dependencias de RH-13 atendidas; C9 y C11 resueltas en el RIT |
+
+**Cambios de la v1.4 (22/12/2026, Nota de Cerebro; pendiente de la aprobación del usuario).** Sección 17, nueva: qué puede cambiar cada cliente, conforme a la regla común de cambios del cliente. Variable nueva para que el sistema aplique lo que se cambie. Los textos de la política no cambian.
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -442,6 +444,67 @@ Calendario: el 01/01/2027 es viernes. Días hábiles de lunes a viernes. Turno d
 
 ---
 
+## 17. Qué puede cambiar cada cliente (tabla de marcas; propuesta del 22/12/2026)
+
+Rige `Cambios del cliente a las políticas - Regla común.md`. COMP-RJ entra al primer grupo (opciones, agregar, cambiar y quitar). COMP-RX, solo opciones. El motivo completa la frase «Este punto no se puede cambiar porque…». Las letras después del guion dividen un numeral en frases. Las claves «RJ-2.1» no son el módulo de capacitación RJ-2.
+
+Casi todo es fijo porque el registro lo exige la Ley y la nómina se calcula con él.
+
+| Clave | Contenido | Marca | Motivo en pantalla, variable o nota |
+|---|---|---|---|
+| RJ-1.1 | Para qué sirve | Fijo | explica cómo se relaciona esta política con el Reglamento |
+| RJ-1.2-a | A quién aplica | Fijo | la Ley pide registrar la jornada de las personas trabajadoras |
+| RJ-1.2-b | Personas exentas | Con opciones | REGISTRO_JORNADA_EXENTO, por persona (2.3). Solo puestos que las disposiciones permiten (V4) |
+| RJ-1.3 | El registro refleja el tiempo real | Fijo | es la prueba de la jornada para la persona y la Empresa |
+| RJ-2.1-a | Registro personal de entrada y salida | Fijo | así lo pide el Reglamento |
+| RJ-2.1-b | Sistema de registro | Con opciones | SISTEMA_REGISTRO_NOMBRE, en Axia RH |
+| RJ-2.2 | Registro de comida y de salidas autorizadas | Con opciones | CHECADOR_REGISTRA_COMIDA, en Axia RH |
+| RJ-2.3 | Jornada fuera del centro de trabajo | Fijo | aplica el Reglamento y el contrato |
+| RJ-2.4 | Capacitación | Fijo | las disposiciones sobre el registro electrónico la exigen |
+| RJ-3.1 | Minutos antes y después | Con opciones | COMPLIANCE_RJ_VENTANA_MIN (0 a 30). Si el Reglamento depositado ya trae los minutos, se cambian con una versión nueva del Reglamento (V9) |
+| RJ-3.2 | Qué pasa en esos minutos | Fijo | es la regla del Reglamento. Pedir trabajo en ese tiempo obliga a pagarlo |
+| RJ-3.3-a | Dónde se espera al llegar antes | **Modificable** | Se puede señalar otro lugar. Parámetro (abajo). No procede dejarlo sin lugar: la persona debe poder registrar a tiempo |
+| RJ-3.3-b | Permanencia fuera de ese tiempo | Fijo | el Reglamento pide autorización |
+| RJ-3.4 | Orden de tiempo extraordinario | Fijo | el Reglamento la exige antes del tiempo extra |
+| RJ-4.1 a RJ-4.5 | Lo que nadie puede hacer | Fijo | protege el pago del tiempo trabajado |
+| RJ-5.1 a RJ-5.3 | Registros fuera del horario | Fijo | la plataforma hace la pregunta y calcula el plazo así |
+| RJ-5.4-a | Primero solo hay un recordatorio | Fijo | así lo aplica la plataforma antes de llegar a una falta |
+| RJ-5.4-b | Registros que abren un expediente | Con opciones | COMPLIANCE_RJ_REGISTROS_EXPEDIENTE (2 o más) |
+| RJ-6.1-a | Avisar un olvido el mismo día | **Modificable** | Se puede dar más tiempo o precisar el medio. No procede quitar el derecho a aclarar después |
+| RJ-6.1-b | Recursos Humanos corrige con soporte | Fijo | así lo pide el Reglamento |
+| RJ-6.2, RJ-6.3 | Fallas y registro manual | Fijo | aplica el Reglamento y conserva la hora real |
+| RJ-7.1 | Responsabilidades de las personas | **Modificable** | Repite obligaciones de los apartados 3 a 5, que no cambian |
+| RJ-7.2 | Responsabilidades de las jefaturas | Fijo | otro punto de la política las aplica a las personas exentas |
+| RJ-7.3 | Recursos Humanos corrige y revisa por área | Fijo | la plataforma prepara esa revisión en cada periodo. El porcentaje de alerta se ajusta con COMPLIANCE_RJ_UMBRAL_EQUIPO_PCT, sin cambiar el texto |
+| RJ-8 | Datos personales | Fijo | los plazos y accesos los fijan la ley y el Reglamento |
+| RJ-9-a | Cuándo se revisa | **Modificable** | Se pueden agregar fechas o causas. No procede quitar la revisión por cambios de la Ley o del Reglamento |
+| RJ-9-b | Acuse de cada versión | Fijo | sin acuse la política no se puede exigir |
+
+**El texto y el sistema deben decir lo mismo.** Un solo numeral tiene parámetro:
+
+| Clave | Variable | Parámetro | Valor base | Valores admitidos | Dónde se aplica |
+|---|---|---|---|---|---|
+| RJ-3.3-a | COMPLIANCE_RJ_AJUSTES | Lugar de espera | las áreas comunes | Texto de hasta 60 caracteres, con artículo | TXT-RJ-RECORDATORIO, en lugar de «las áreas comunes» |
+
+**Notas para el generador.**
+- Remisiones internas: 1.2 → 4 y 7.2; 5.1 → 3.1; 7.2 → 5.2. Ninguna apunta a un numeral modificable.
+- Las variables de Axia RH (sistema, comida y exención) no se capturan aquí: la pantalla lleva a su lugar.
+- **Firma nueva** (5.1): si cambian los apartados 3, 4 o 5, y siempre que la regla nueva imponga una obligación.
+- El apartado final «Reglas propias de la Empresa» va después del 9 y antes de la firma.
+
+**Peticiones de prueba.**
+
+| Petición | Resultado |
+|---|---|
+| «Que esperen en la caseta, no en el comedor» | Procede (RJ-3.3-a); cambia también el recordatorio |
+| «Que lleguen 15 minutos antes para preparar su puesto» | No procede (RJ-3.2): es tiempo de trabajo. Alternativa: orden de tiempo extraordinario o cambio de horario |
+| «Descontar el día a quien olvide registrar» | No procede: la Ley limita los descuentos y el tiempo trabajado se paga |
+| «Que el olvido se avise a más tardar al día siguiente» | Procede (RJ-6.1-a) |
+| «Eximir del registro a todo el personal administrativo» | No procede: solo los puestos de V4. Alternativa: eximir por persona a quien cumpla |
+| «Que no se pague lo que no confirmen en tres días» | No procede (RJ-5.2): la falta de respuesta no quita el derecho al pago |
+
+---
+
 ## Impacto en el sistema
 
 | Variable | Nivel | Tipo | Validación | Qué texto activa |
@@ -451,3 +514,4 @@ Calendario: el 01/01/2027 es viernes. Días hábiles de lunes a viernes. Turno d
 | COMPLIANCE_RJ_CONFIRMACION | Evento (registro) | Estado y respuesta | 4.1 | TXT-RJ-PREGUNTA, TXT-RJ-RECORDATORIO, TXT-RJ-JEFATURA |
 | COMPLIANCE_RJ_UMBRAL_EQUIPO_PCT | Configuración propia (empresa) | Porcentaje | 1 a 100; 10 | TXT-RJ-EQUIPO |
 | COMPLIANCE_RJ_EXENCION_RIESGO | Evento (persona) | Aceptación | 2.3 | TXT-RJ-EXENCION-RIESGO; habilita COMP-RX |
+| COMPLIANCE_RJ_AJUSTES (v1.4) | Configuración propia (empresa), solo Consultoría | Tabla: clave del numeral y valor | Lista cerrada de 17; cambia solo con un cambio aceptado | COMP-RJ 3.3 y TXT-RJ-RECORDATORIO |

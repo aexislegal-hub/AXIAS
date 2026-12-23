@@ -1,6 +1,6 @@
 # AXIA COMPLIANCE — POLÍTICA DE TRABAJO HÍBRIDO
 
-**Especificación para programación v1.4** · 22/12/2026 (v1.3 y v1.2, 22/12/2026; v1.1, 21/12/2026; v1.0, 17/12/2026) · Hilo 6 de Axia Compliance (trabajo híbrido y jornada flexible)
+**Especificación para programación v1.5** · 22/12/2026 (v1.4, v1.3 y v1.2, 22/12/2026; v1.1, 21/12/2026; v1.0, 17/12/2026) · Hilo 6 de Axia Compliance (trabajo híbrido y jornada flexible)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 16/12/2026; PR 24 y PR 25). Esta especificación sale de ese modelo. El usuario la aprobó el 17/12/2026, con los puntos propios EP1 a EP4 (sección 13) y los textos de 11.2, todos con la recomendación. La redactó el hilo 6 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
 
@@ -11,6 +11,8 @@
 **Cambios de la v1.3 (22/12/2026, Nota de Cerebro; política de trabajo flexible independiente, aprobada por el usuario).** Van marcados «(v1.3)». El horario flexible sale de COMP-HJ y COMP-HS y pasa a COMP-TF y COMP-TS; esta especificación queda solo para los días en casa. Origen: `cortes/Corte - Política de trabajo flexible.md`, VII.3 y VII.4 (PR 136). El archivo conserva su nombre para no romper referencias.
 
 **Cambios de la v1.4 (22/12/2026, Nota de Cerebro).** Se elimina el Anexo A, provisional. Las reglas del horario flexible están en `Política de trabajo flexible - Especificación para programación.md` v1.0 (aquí, «especificación de trabajo flexible»; PR 150). Las reglas de esta política no cambian. Las secciones 4.2, 5.3, 5.4 y 8.1 siguen siendo comunes a las dos políticas y aplican aunque la Empresa no tenga días en casa. En COMP-HS, por la Empresa firma RH designado o el representante legal (usuarios, 3).
+
+**Cambios de la v1.5 (22/12/2026, Nota de Cerebro; pendiente de la aprobación del usuario).** Sección 17, nueva: qué puede cambiar cada cliente, conforme a la regla común de cambios del cliente. Los textos de la política no cambian.
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -539,6 +541,82 @@ Calendario: el 01/01/2027 es viernes. Días hábiles de lunes a viernes. (v1.3) 
 | 29 | Versión nueva que solo cambia el apartado 11 | Acuses siguen vigentes (EP4); CMP-HJ-02 no baja |
 | 30 | Informe semestral con un área de 2 mujeres | Celdas de esa área como «<3» |
 | 31 | COMP-HJ publicada | El apartado 7 (remisión a la política de trabajo flexible) solo con COMPLIANCE_HIB_FLEX = Sí; sin él, 8 a 11 se imprimen como 7 a 10 (v1.3); sin marca AEXIS ni Axia; Arial |
+
+---
+
+## 17. Qué puede cambiar cada cliente (tabla de marcas; propuesta del 22/12/2026)
+
+Rige `Cambios del cliente a las políticas - Regla común.md`. COMP-HJ entra al primer grupo (opciones, agregar, cambiar y quitar). COMP-HS y COMP-HR, solo opciones. El motivo completa la frase «Este punto no se puede cambiar porque…». Las letras después del guion dividen un numeral en frases. Las reglas que comparte con la política de trabajo flexible llevan la misma marca en las dos.
+
+| Clave | Contenido | Marca | Motivo en pantalla, variable o nota |
+|---|---|---|---|
+| HJ-1.1 | Para qué sirve | Fijo | explica cómo se relaciona esta política con el Reglamento |
+| HJ-1.2 | A quién aplica | Fijo | el Reglamento remite a esta política para todos los días en casa |
+| HJ-1.3 | Teletrabajo | Fijo | la Ley fija el límite del 40 % |
+| HJ-1.4 | Pedir es para todas las personas; mismos criterios | Fijo | evita diferencias que la Ley prohíbe |
+| HJ-2.1, HJ-2.2 | Días pactados y ocasionales | Fijo | de estas definiciones dependen el contrato y el registro de jornada |
+| HJ-2.3 | Intercambio | **Modificable** | Solo se quita junto con el 6.2 |
+| HJ-3.1-a | Decide la jefatura con Recursos Humanos | Fijo | la plataforma asigna así las solicitudes |
+| HJ-3.1-b | Decide la dirección del área | Fijo | protege a quien tiene un conflicto con su jefatura |
+| HJ-3.2-a | Funciones, equipo, espacio y necesidades presenciales | **Modificable** | Se pueden precisar, quitar o agregar criterios objetivos del puesto. Debe quedar al menos uno. La lista para negar (V8) toma los del texto publicado |
+| HJ-3.2-b | Periodo de prueba | Con opciones | COMPLIANCE_HIB_PERIODO_PRUEBA |
+| HJ-3.3 | Lo que nunca se considera | Fijo | la Ley prohíbe esas diferencias |
+| HJ-3.4 | Ajuste razonable | Fijo | es un derecho que no depende de esta política |
+| HJ-4.1 | Cómo se pide | Fijo | describe el formulario de la plataforma |
+| HJ-4.2-a | Plazo de respuesta | Con opciones | DIAS_RESPUESTA_DIAS_EN_CASA (1 a 15); común con trabajo flexible |
+| HJ-4.2-b | Respuesta por escrito, con criterio | Fijo | es la prueba de que se decidió con criterios iguales |
+| HJ-4.2-c | Meses para volver a pedir | Con opciones | COMPLIANCE_HIB_MESES_NUEVA_SOLICITUD (1 a 6); común con trabajo flexible |
+| HJ-4.3 | Falta de respuesta | Fijo | así lo aplica la plataforma |
+| HJ-4.4 | Revisión y denuncia | Fijo | es un derecho de la persona |
+| HJ-5.1 | Se pactan por escrito | Fijo | cambian el contrato |
+| HJ-5.2 | Declaración del espacio; sin fotografías ni visitas | Fijo | cuida la seguridad de la persona y la privacidad de su casa |
+| HJ-5.3 | Horario, registro, horas extra y desconexión | Fijo | aplica la Ley, el contrato y el Reglamento |
+| HJ-5.4 | Tope del 40 % | Fijo | arriba de ese límite la Ley exige las reglas del teletrabajo |
+| HJ-5.5-a | Solo desde el lugar convenido | Fijo | así lo dice el contrato |
+| HJ-5.5-b | Trabajar unos días desde otro lugar | **Modificable** | Se puede permitir sin tantas firmas, limitar en días o prohibir. No procede permitirlo sin aviso |
+| HJ-5.5-c | Trabajar desde otro país | **Modificable** | Se puede prohibir. Quitar la revisión previa procede con advertencia: puede generar obligaciones de impuestos y de seguridad social en ese país |
+| HJ-6.1-a | Cuántos días ocasionales | Con opciones | COMPLIANCE_HIB_OCASIONALES_MES (0 a 4; 0 omite el numeral) |
+| HJ-6.1-b | Reglas de los días ocasionales | Fijo | evitan que se vuelvan días pactados sin contrato, y la plataforma las aplica |
+| HJ-6.2 | Intercambios | **Modificable** | Solo quitarlo. Sale también el 2.3 y se apaga 2.6 |
+| HJ-6.3-a | Causas y anticipación de la convocatoria | **Modificable** | Se puede fijar un plazo o precisar las causas. No se puede quitar: el 8.3 remite a ella |
+| HJ-6.3-b | El traslado cuenta como jornada | Fijo | es tiempo a disposición de la Empresa |
+| HJ-6.4 | Contingencias | Fijo | protege el salario de quien no puede trabajar en casa |
+| HJ-7.1 | Horario flexible | Con opciones | COMPLIANCE_HIB_FLEX. Se regula en la política de trabajo flexible |
+| HJ-8.1-a | Días de aviso para regresar | Con opciones | TELE_AVISO_DIAS, en Axia RH; el mismo que 8.2 y 8.3 |
+| HJ-8.1-b | Regreso inmediato por seguridad o violencia | Fijo | protege la seguridad de la persona |
+| HJ-8.2-a | Causas de la operación | **Modificable** | Se pueden quitar o agregar causas objetivas y documentadas. La lista de 2.9 toma las del texto publicado |
+| HJ-8.2-b | Se aplican igual a todas las personas | Fijo | evita diferencias que la Ley prohíbe |
+| HJ-8.3-a | Condiciones de la modalidad y recordatorio previo | Fijo | sin ese paso la terminación podría impugnarse |
+| HJ-8.3-b | Días para explicar y meses del recordatorio | Con opciones | COMPLIANCE_HIB_DIAS_EXPLICACION (2 a 5) y _MESES_RECORDATORIO (1 a 6); comunes con trabajo flexible |
+| HJ-8.4 | Suspensión por incidente grave | Fijo | limita la suspensión al tiempo de la aclaración, y la plataforma la controla |
+| HJ-8.5 | No es sanción | Fijo | las faltas solo se regulan en el Reglamento |
+| HJ-9.1, HJ-9.3 | Responsabilidades de jefaturas y personas | **Modificable** | Repiten obligaciones de los apartados 3 a 8, que no cambian |
+| HJ-9.2 | Recursos Humanos: visto bueno y revisión semestral | Fijo | la plataforma asigna esas tareas, y la revisión detecta un trato desigual |
+| HJ-10.1, HJ-10.2 | Cumplimiento | Fijo | las faltas solo se regulan en el Reglamento, y la política protege contra represalias |
+| HJ-11.1 | Publicación, firma y lectura | Fijo | sin acuse la política no se puede exigir |
+| HJ-11.2-a | Cuándo se revisa | **Modificable** | Se pueden agregar fechas o causas |
+| HJ-11.2-b | Acuse de cada versión | Fijo | sin acuse la política no se puede exigir |
+
+No hay numerales con parámetro. Los criterios (HJ-3.2-a) y las causas (HJ-8.2-a) se toman del texto publicado; una solicitud ya presentada se decide con los de su fecha.
+
+**Notas para el generador.**
+- Remisiones internas: 4.2 y 9.1 → 3; 6.1 → 5.3; 8.3 → 6.3; 8.4 → 8.3; 11.2 → 9.2. Solo la de 8.3 apunta a un numeral modificable, y por eso HJ-6.3-a se cambia pero no se quita. Si COMPLIANCE_HIB_FLEX = No, se renumera y se ajustan.
+- Con el 6.2 fuera, el portal no ofrece «pedir intercambio». Los intercambios ya aceptados se cumplen.
+- Un criterio nuevo se revisa contra HJ-3.3: no procede si en los hechos deja fuera a un grupo protegido (pregunta 5).
+- **Firma o lectura nueva** (5.1): si cambian los apartados 3 a 8, y siempre que la regla nueva imponga una obligación.
+- El apartado final «Reglas propias de la Empresa» va después del 11 y antes de la firma.
+
+**Peticiones de prueba.**
+
+| Petición | Resultado |
+|---|---|
+| «Que los lunes y viernes nadie trabaje en casa» | Procede como criterio (HJ-3.2-a), si se explica por las necesidades presenciales. No cambia los días ya pactados: eso va por 8.2 o por convenio |
+| «Solo para personal administrativo» | Procede si la lista se basa en las funciones y no impide pedirlo (HJ-1.4) |
+| «Solo para quien tenga un año de antigüedad» | Procede con advertencia: la antigüedad no dice si el puesto puede hacerse a distancia y no aplica a los ajustes razonables. Alternativa: la opción del periodo de prueba |
+| «Dar preferencia a las madres» | No procede así: distingue por sexo. Alternativa: preferencia por responsabilidades de cuidado, sin importar el sexo (3.3 ya lo permite) |
+| «Pedir foto del espacio de trabajo» | No procede (HJ-5.2) |
+| «Avisar las juntas presenciales con 48 horas» | Procede (HJ-6.3-a), con la salvedad de urgencia |
+| «Quitar los días en casa sin recordatorio previo» | No procede (HJ-8.3-a) |
 
 ---
 

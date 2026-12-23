@@ -1,12 +1,14 @@
 # AXIA COMPLIANCE — POLÍTICA DE USO DE TECNOLOGÍAS DE LA INFORMACIÓN Y PROTECCIÓN DE DATOS
 
-**Especificación para programación v1.2** · 22/12/2026 (v1.1, 21/12/2026; v1.0, 15/12/2026) · Hilo 3 de Axia Compliance (tecnologías de la información)
+**Especificación para programación v1.3** · 22/12/2026 (v1.2, 22/12/2026; v1.1, 21/12/2026; v1.0, 15/12/2026) · Hilo 3 de Axia Compliance (tecnologías de la información)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 15/12/2026; PR 13 y PR 14). Esta especificación sale de ese modelo. El usuario la aprobó el 15/12/2026, con los cuatro puntos propios de la especificación (5.1, 5.3, alerta de vulneraciones y textos de 11.2). La redactó el hilo 3 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
 
 **Cambios de la v1.1 (21/12/2026, Nota de Cerebro).** Van marcados «(v1.1)»: COMPLIANCE_TIC_CANALES en lugar de TELE_CANALES y TELETRABAJO_EMPRESA definida (V14, 12.1 a 12.3; Axia Plataforma, 19/12/2026); fecha de borrado del perfil para el acta de devolución (2.4 y 9.1) y cita del artículo de herramientas digitales con REF_ART_51 (0 y 9.1) (Axia RH, 21/12/2026); COMPLIANCE_TIC_ACUSE_VIGENTE por persona para la NOM-037 (8, 9.2 y 14; Axia NOMs, 19/12/2026); nombres de los eventos hacia Axia CYA (9.3; Axia Plataforma, 19/12/2026).
 
 **Cambios de la v1.2 (22/12/2026, Nota de Cerebro; carátula de las políticas, aprobada por el usuario).** Van marcados «(carátula)». La fecha de vigencia se captura antes de la firma y la publicación ya no la escribe; paso «Revisada» antes de firmar. Reglas y formato: `modelos/Carátula de las políticas.md`. Variables: PL-19.
+
+**Cambios de la v1.3 (22/12/2026, Nota de Cerebro; pendiente de la aprobación del usuario).** Sección 17, nueva: qué puede cambiar cada cliente, conforme a la regla común de cambios del cliente. Variable nueva para que el sistema aplique lo que se cambie. Los textos de la política no cambian.
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -450,6 +452,98 @@ Resueltos el 15/12/2026 (aprobación del usuario): acuse vigente sin firma nueva
 
 ---
 
+## 17. Qué puede cambiar cada cliente (tabla de marcas; propuesta del 22/12/2026)
+
+Rige `Cambios del cliente a las políticas - Regla común.md`. COMP-TI entra al primer grupo (opciones, agregar, cambiar y quitar). COMP-TR y COMP-TD, solo opciones. El motivo completa la frase «Este punto no se puede cambiar porque…». Las letras después del guion dividen un numeral en frases. Las claves «TI-2.1» no son los módulos de capacitación TI-1 y TI-2.
+
+Las reglas de uso y de seguridad se pueden adaptar. Los límites de la revisión (apartados 9 a 11) no, porque de ellos depende que lo encontrado sirva como prueba.
+
+| Clave | Contenido | Marca | Motivo en pantalla, variable o nota |
+|---|---|---|---|
+| TI-1.1 a TI-1.3 | Objeto, alcance y relación con otros documentos | Fijo | explican cómo se relaciona esta política con el Reglamento y el contrato |
+| TI-1.4 | Definiciones | Fijo | de ellas depende qué se puede revisar y qué no |
+| TI-2.1 | Responsable de tecnologías | Con opciones | COMPLIANCE_TIC_RESPONSABLE |
+| TI-2.2 | Quién puede ordenar una revisión | Con opciones | COMPLIANCE_TIC_AUTORIZA_REVISION_* y _SUPLENTE_*. Siempre dos personas (V2) |
+| TI-2.3 | Contacto de datos personales | Fijo | es el de su aviso de privacidad. Se cambia en ese aviso |
+| TI-2.4 | Reglas técnicas | Fijo | las obligaciones solo pueden estar en una política con acuse |
+| TI-3.1-a | Correo y mensajería, solo para el trabajo | Fijo | de esta regla depende que la Empresa pueda revisarlos |
+| TI-3.1-b | Cuáles son los canales | Con opciones | COMPLIANCE_TIC_CANALES |
+| TI-3.2-a | Uso personal de los equipos | Con opciones | COMPLIANCE_TIC_USO_PERSONAL |
+| TI-3.2-b | Uso breve y en las pausas; sin guardar archivos personales | **Modificable** | Se puede precisar, por ejemplo, con sitios o momentos |
+| TI-3.2-c | Nunca por el correo ni la mensajería institucional | Fijo | de esta regla depende que la Empresa pueda revisarlos |
+| TI-3.2-d | Contenidos y actividades no permitidos | Fijo | evita contenidos ilícitos o que afecten a otras personas. Se pueden agregar otros |
+| TI-3.2-e | Uso excesivo; los controles siguen activos | Fijo | aplica el Reglamento y avisa a la persona de los controles |
+| TI-3.3-a | Programas, configuración y equipos ajenos | **Modificable** | Se puede exceptuar a puestos técnicos. Quitarlo procede con advertencia: aumenta el riesgo de un incidente |
+| TI-3.3-b | Software con licencia | Fijo | usar programas sin licencia es ilegal |
+| TI-3.4 | Acoso y discriminación | Fijo | la Ley los prohíbe |
+| TI-4.1-a | Credenciales personales e intransferibles | Fijo | así lo pide el Reglamento |
+| TI-4.1-b | Segundo factor, bloqueo de sesión y aviso | **Modificable** | — |
+| TI-4.2 | Correo institucional en servicios personales | Fijo | el correo es solo para el trabajo |
+| TI-5.1 | Acceso solo a lo necesario | Fijo | la ley de datos personales limita el acceso |
+| TI-5.2 | Dónde se guarda y a quién se envía | Fijo | aplica la carta responsiva y la asignación de correo |
+| TI-5.3 | Datos personales | Fijo | lo pide la ley de datos personales |
+| TI-5.4-a | Documentos impresos | **Modificable** | Se puede precisar. Quitar la destrucción segura procede con advertencia |
+| TI-5.4-b | Borrado de información digital | Fijo | evita perder información que la Empresa debe conservar |
+| TI-5.5 | Lo que no infringe la política | Fijo | protege derechos de la persona |
+| TI-6.1 | Herramientas autorizadas | Con opciones | COMPLIANCE_TIC_IA_AUTORIZADAS |
+| TI-6.2-a | Datos sensibles y decisiones sobre personas | Fijo | protege datos personales y evita decisiones automáticas |
+| TI-6.2-b | Revisar el resultado antes de usarlo | **Modificable** | Quitarlo procede con advertencia: estas herramientas pueden dar datos falsos |
+| TI-6.3 | Cómo se pide otra herramienta | **Modificable** | Puede señalar otro procedimiento |
+| TI-7.1 | Nadie está obligado a usar sus dispositivos | Fijo | la Empresa debe dar las herramientas de trabajo |
+| TI-7.2-a | Autorización escrita y voluntaria | Fijo | es la prueba del consentimiento |
+| TI-7.2-b | Modalidad de acceso | Con opciones | COMPLIANCE_TIC_DISPOSITIVOS_PERSONALES. «No se permiten» omite 7.2 a 7.4 y ajusta el 7.1 |
+| TI-7.3, TI-7.4 | Retirar la autorización; mensajería personal | Fijo | protegen la vida privada de la persona |
+| TI-7.5-a | Teléfono personal durante la jornada | Con opciones | COMPLIANCE_TIC_REGLAS_DISPOSITIVOS |
+| TI-7.5-b | Emergencias y responsabilidades familiares | Fijo | impedirlo afectaría sobre todo a quienes cuidan de otras personas |
+| TI-8.1-a | Conexión segura | **Modificable** | Quitarla procede con advertencia: expone la información en redes públicas |
+| TI-8.1-b | Pantalla, uso por otras personas e impresión | **Modificable** | — |
+| TI-8.1-c | Reglas de seguridad del cliente | **Modificable** | Quitarla procede con advertencia si algún contrato con clientes lo exige |
+| TI-8.2 | Cámara y micrófono | Fijo | la Ley limita su uso |
+| TI-9.1 | Controles automáticos | Con opciones | COMPLIANCE_TIC_CONTROLES. Se declara solo lo que existe. El registro de correo se cambia en Axia RH (CORREO_AUDITORIA y CORREO_RETENCION_MESES) |
+| TI-9.2 | Lo que la Empresa no hace | Fijo | protege la vida privada de la persona |
+| TI-9.3 | Una alerta no es una sanción | Fijo | las faltas solo se regulan en el Reglamento |
+| TI-9.4 | Avisar un control nuevo | Fijo | lo que registre un control que no se avisó puede no valer como prueba |
+| TI-10.1 a TI-10.10 | Revisión del contenido | Fijo | sin esos límites, lo que se encuentre puede no valer como prueba |
+| TI-11.1, TI-11.2 | Preservación | Fijo | separa guardar de leer, que tienen reglas distintas |
+| TI-12.1-a | Reportar de inmediato, sin borrar rastros | Fijo | permite contener el incidente a tiempo |
+| TI-12.1-b | Por dónde se reporta | Con opciones | COMPLIANCE_TIC_INCIDENTES_MEDIO |
+| TI-12.2, TI-12.3 | Atención del incidente; reportar no se sanciona | Fijo | la ley pide avisar las vulneraciones y la regla protege a quien reporta |
+| TI-13 | Requerimientos de autoridad | Fijo | limita lo que se entrega a lo que pide la autoridad |
+| TI-14.1, TI-14.2 | Cumplimiento | Fijo | las faltas solo se regulan en el Reglamento |
+| TI-15.1-a | Capacitación al ingreso y con cambios relevantes | Fijo | es la prueba de que la persona conocía las reglas |
+| TI-15.1-b | Capacitación anual | **Modificable** | Parámetro (abajo). Quitarla procede con advertencia. La capacitación de teletrabajo no cambia: la exige su norma |
+| TI-15.2 | Publicación y firma | Fijo | sin la firma la política no se puede exigir |
+| TI-15.3-a | Cada cuánto se revisa | Con opciones | COMPLIANCE_TIC_REVISION_MESES |
+| TI-15.3-b | Otras causas de revisión; sugerencias | Fijo | la política debe coincidir con la ley y con los controles activos |
+
+**El texto y el sistema deben decir lo mismo.** Un solo numeral tiene parámetro. Consultoría lo ajusta al incorporar el cambio y Axia CYA lo lee para el curso:
+
+| Clave | Variable | Parámetro | Valor base | Valores admitidos |
+|---|---|---|---|---|
+| TI-15.1-b | COMPLIANCE_TIC_AJUSTES | Meses entre capacitaciones | 12 | 12 · 24 · Sin repetición (con advertencia) |
+
+Los demás numerales modificables no tienen efecto en el sistema.
+
+**Notas para el generador.**
+- Remisiones internas: 2.1 → 10; 2.2 → 10 y 11; 3.2 → 9; 5.5 → 2.3; 9.3 → 10; 10.2 → 2.2 y 11; 10.3 y 10.9 → 10.1; 11.1 → 2.2; 11.2 → 10; 13 → 10.8. Ninguna apunta a un numeral modificable.
+- Si la petición agrega un control, una cámara o un registro de actividad, se captura primero en COMPLIANCE_TIC_CONTROLES y se revisa el aviso de privacidad (pregunta 6).
+- **Firma nueva** (5.1): si cambian los apartados 3, 7, 9 o 10, y siempre que la regla nueva imponga una obligación.
+- El apartado final «Reglas propias de la Empresa» va después del 15 y antes de la firma.
+
+**Peticiones de prueba.**
+
+| Petición | Resultado |
+|---|---|
+| «Prohibir todo uso personal del equipo» | Ya existe la opción; sin revisión |
+| «Que sistemas pueda instalar programas sin pedir permiso» | Procede (TI-3.3-a) |
+| «Que la jefatura pueda revisar el correo de su equipo» | No procede (TI-10.2): lo encontrado podría no valer como prueba |
+| «Revisar el WhatsApp personal cuando haya sospecha» | No procede (TI-7.4): son comunicaciones privadas |
+| «Contraseñas de 14 caracteres cada 90 días» | No requiere cambio: es una regla técnica (2.4) que publica el responsable de tecnologías |
+| «Prohibir el celular en toda la jornada, sin excepciones» | No procede sin las excepciones de emergencia y familiares (TI-7.5-b). Alternativa: la opción del 7.5 y las áreas prohibidas por seguridad |
+| «Grabar la pantalla del personal de atención a clientes» | No procede (TI-9.2) |
+
+---
+
 ## Impacto en el sistema
 
 | Variable | Nivel | Tipo | Validación | Qué texto activa |
@@ -461,3 +555,4 @@ Resueltos el 15/12/2026 (aprobación del usuario): acuse vigente sin firma nueva
 | COMPLIANCE_TD_ESTADO | Evento (autorización) | Catálogo | 4.2 | COMP-TD; tareas de borrado |
 | COMPLIANCE_TIC_INCIDENTE_* | Evento (incidente) | Varios | V18 | TXT-TI-INCIDENTE; alertas de 7 |
 | Funciones «Responsable de TI» y «Autoriza revisiones de TI» | Calculadas (usuario) | — | COMP-CC vigente | Accesos de 10 |
+| COMPLIANCE_TIC_AJUSTES (v1.3) | Configuración propia (empresa), solo Consultoría | Tabla: clave del numeral y valor | Lista cerrada de 17; cambia solo con un cambio aceptado | COMP-TI 15.1; la vigencia del curso en Axia CYA |

@@ -1,10 +1,12 @@
 # AXIA COMPLIANCE — CÓDIGO DE ÉTICA Y POLÍTICA DE INTEGRIDAD Y ANTICORRUPCIÓN
 
-**Especificación para programación v1.1** · 22/12/2026 (v1.0, 18/12/2026) · Hilo 8 de Axia Compliance (código de ética y anticorrupción)
+**Especificación para programación v1.2** · 22/12/2026 (v1.1, 22/12/2026; v1.0, 18/12/2026) · Hilo 8 de Axia Compliance (código de ética y anticorrupción)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 18/12/2026; PR 33, fusionado). Esta especificación sale de ese modelo. El usuario la aprobó el 18/12/2026, con los puntos propios EI1 a EI4 (sección 13) y los textos de 11.2, todos con la recomendación. La redactó el hilo 8 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
 
 **Cambios de la v1.1 (22/12/2026, Nota de Cerebro; carátula de las políticas, aprobada por el usuario).** Van marcados «(carátula)». La fecha de vigencia se captura antes de la firma y la publicación ya no la escribe; paso «Revisada» antes de firmar. Reglas y formato: `modelos/Carátula de las políticas.md`. Variables: PL-19.
+
+**Cambios de la v1.2 (22/12/2026, Nota de Cerebro; pendiente de la aprobación del usuario).** Sección 17, nueva: qué puede cambiar cada cliente, conforme a la regla común de cambios del cliente. Dos variables nuevas para que el sistema aplique lo que se cambie. Los textos de la política no cambian.
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -536,6 +538,145 @@ Calendario: el 01/01/2027 es viernes. Días hábiles de lunes a viernes. **UMA d
 
 ---
 
+## 17. Qué puede cambiar cada cliente (tabla de marcas; propuesta del 22/12/2026)
+
+Rige `Cambios del cliente a las políticas - Regla común.md`. COMP-CE y COMP-AN entran al primer grupo (opciones, agregar, cambiar y quitar). COMP-DI y COMP-RG, solo opciones. El motivo completa la frase «Este punto no se puede cambiar porque…». Las letras después del guion dividen un numeral en frases. Las claves «CE-3.1» no son las preguntas CE-1 a CE-10 del cuestionario.
+
+### 17.1 Código de ética (COMP-CE)
+
+El código se adapta sobre todo con el cuestionario y con reglas propias en el apartado 3. Lo que queda fijo son las reglas de conducta, porque aplican la ley o el Reglamento.
+
+| Clave | Contenido | Marca | Motivo en pantalla, variable o nota |
+|---|---|---|---|
+| CE-0 | Mensaje de la Dirección | Con opciones | COMPLIANCE_CE_MENSAJE y _MENSAJE_FIRMA; vacío lo omite |
+| CE-1.1 | Para qué sirve | **Modificable** | Se puede redactar con palabras propias. No procede decir que el código es voluntario |
+| CE-1.2-a | A quién aplica, incluidas la Dirección y las jefaturas | Fijo | un código que no obliga a la Dirección pierde valor ante el personal y la autoridad |
+| CE-1.2-b | Terceros que actúan en nombre de la Empresa | Fijo | la Empresa puede responder por lo que hagan en su nombre |
+| CE-1.3 | Qué orienta y qué obliga | Fijo | evita que un valor o un mensaje se use como sanción o como promesa |
+| CE-2-a | Misión y visión | Con opciones | EMPRESA_MISION y EMPRESA_VISION; vacías se omiten |
+| CE-2-b | Valores | Con opciones | EMPRESA_VALORES y EMPRESA_VALORES_DESCRIPCION; vacíos se omiten |
+| CE-3.1 | Respeto, igualdad y no discriminación | Fijo | la Ley prohíbe la discriminación y la violencia |
+| CE-3.2 | Trabajo seguro | Fijo | la Ley obliga a cumplir las medidas de seguridad |
+| CE-3.3-a | Beneficios indebidos | Fijo | la ley los prohíbe |
+| CE-3.3-b | Servidores públicos de otros países | Con opciones | COMPLIANCE_CE_EXTRANJERO |
+| CE-3.3-c | Regalos y conflictos de interés | Fijo | se regulan en la política de integridad y anticorrupción |
+| CE-3.4-a | Trato con autoridades | Fijo | la ley prohíbe dar beneficios a servidores públicos |
+| CE-3.4-b | Concursos y contratos públicos | Con opciones | COMPLIANCE_CE_GOBIERNO |
+| CE-3.5-a | Registros veraces | Fijo | alterar registros puede ser un delito |
+| CE-3.5-b | Empresas del mismo grupo | Con opciones | COMPLIANCE_CE_GRUPO |
+| CE-3.6 | Bienes e información | Fijo | aplica el Reglamento y la protección de datos personales |
+| CE-3.7-a | No acordar precios, clientes ni posturas con competidores | Fijo | la ley de competencia lo prohíbe |
+| CE-3.7-b | Elegir proveedores y clientes con criterios objetivos | **Modificable** | — |
+| CE-3.8-a | Libertad de participar en política | Fijo | es un derecho de la persona |
+| CE-3.8-b | La Empresa no hace aportaciones políticas | Fijo | la plataforma no permite registrarlas y la política de integridad las prohíbe |
+| CE-3.9 | Hablar a tiempo y sin represalias | Fijo | protege a quien denuncia |
+| CE-3.10 | Trato a consumidores | Con opciones | COMPLIANCE_CE_CONSUMIDORES |
+| CE-3.11 | Recursos de procedencia ilícita | Con opciones | COMPLIANCE_CE_LAVADO y _LAVADO_RESPONSABLE. La respuesta depende de la actividad real de la Empresa, no de su preferencia |
+| CE-4.1 | Con quién se consultan las dudas | Con opciones | COMPLIANCE_CE_CONSULTAS |
+| CE-4.2 | Canal de denuncias | Fijo | el Reglamento garantiza ese canal y su confidencialidad |
+| CE-4.3 | Acudir a la autoridad | Fijo | es un derecho de la persona |
+| CE-4.4 | Reporte de las jefaturas | Fijo | así lo pide el Reglamento |
+| CE-5.1 a CE-5.3 | Consecuencias | Fijo | las faltas y sus medidas solo se regulan en el Reglamento |
+| CE-6.1-a | Entrega, firma y explicación | Fijo | sin la firma el código no se puede exigir |
+| CE-6.1-b | Otras lenguas y formatos | Con opciones | COMPLIANCE_CE_FORMATOS |
+| CE-6.2-a | Cada cuánto se revisa | **Modificable** | Parámetro (17.3). Más de dos años procede con advertencia: un código sin revisar pesa menos como prueba de una política de integridad |
+| CE-6.2-b | Lo revisa el Comité y propone a la Dirección | Fijo | es una función del Comité que la plataforma le asigna |
+
+### 17.2 Política de integridad y anticorrupción (COMP-AN)
+
+| Clave | Contenido | Marca | Motivo en pantalla, variable o nota |
+|---|---|---|---|
+| AN-1.1 a AN-1.3 | Objeto, alcance y relación con otros documentos | Fijo | explican cómo se relaciona esta política con el Reglamento y el código de ética |
+| AN-2-a | Definiciones | Fijo | de ellas dependen las prohibiciones y los formularios de la plataforma |
+| AN-2-b | Puesto expuesto y anexo | Con opciones | PUESTO_EXPUESTO_INTEGRIDAD, en el organigrama |
+| AN-3.1, AN-3.2 | Recursos Humanos y el Comité | Fijo | la plataforma les asigna esas tareas |
+| AN-3.3 | Quién autoriza intermediarios | Con opciones | COMPLIANCE_INTERMEDIARIO_AUTORIZA_PUESTO |
+| AN-3.4 | Jefaturas | Fijo | aplica el Reglamento |
+| AN-3.5 | Dirección | **Modificable** | Siempre debe decir quién aprueba la política |
+| AN-4.1 a AN-4.4 | Prohibiciones absolutas | Fijo | aplican la ley. Se pueden agregar prohibiciones |
+| AN-5.1 | Principio | Fijo | es la base para decidir los casos dudosos |
+| AN-5.2-a | Nada a servidores públicos | Fijo | la ley lo prohíbe |
+| AN-5.2-b | Agua o café durante una diligencia | **Modificable** | Solo quitarla. Parámetro (17.3) |
+| AN-5.2-c | Efectivo, decisiones en curso, pedir regalos y dar a cambio de algo | Fijo | son los casos de mayor riesgo y la plataforma los rechaza |
+| AN-5.2-d | Devolver lo prohibido y registrarlo | Fijo | deja prueba de que la persona no se benefició. El plazo es el de AN-5.4-a |
+| AN-5.3-a | Umbral | Con opciones | COMPLIANCE_REGALOS_UMBRAL_UMA (mayor que 0) |
+| AN-5.3-b | Recibir sin trámite lo que no pasa del umbral | **Modificable** | Solo para decir que la Empresa no acepta regalos. Parámetro (17.3) |
+| AN-5.3-c | Suma de doce meses | Fijo | evita dividir un regalo grande en varios chicos |
+| AN-5.4-a | Días para registrar | **Modificable** | Parámetro (17.3); cambia también el de 5.2 |
+| AN-5.4-b | Días para que decida Recursos Humanos | **Modificable** | Parámetro (17.3) |
+| AN-5.4-c | Qué se hace con el regalo | **Modificable** | Parámetro (17.3). «Devolver» siempre queda |
+| AN-5.4-d | El Comité decide lo que pasa del doble | Fijo | evita que una sola persona decida los casos importantes |
+| AN-5.4-e | Viajes y hospedaje pagados por terceros | Fijo | la plataforma pide autorizarlos antes del viaje |
+| AN-5.5-a | Regalos a clientes con cargo a la Empresa | **Modificable** | Puede prohibirlos o describir su presupuesto |
+| AN-5.5-b | Mismas reglas de valor y registro | Fijo | dar un regalo tiene el mismo riesgo que recibirlo |
+| AN-5.6 | Falta y registro a tiempo | Fijo | aplica el Reglamento y protege a quien registra de buena fe |
+| AN-6.1 | Qué se declara | Fijo | aplica el Reglamento y limita los datos personales que se piden |
+| AN-6.2-a | Declaración de ingreso y de situación nueva | Fijo | la plataforma la pide en esos momentos |
+| AN-6.2-b | Mes de la declaración anual | Con opciones | COMPLIANCE_DI_MES_ANUAL |
+| AN-6.3, AN-6.4 | Abstención y resolución | Fijo | protegen el salario y la categoría, y la plataforma controla el plazo |
+| AN-6.5-a | Casos que resuelve el Comité | Fijo | nadie resuelve un asunto en el que tiene interés |
+| AN-6.5-b | A quién declara la Dirección | Con opciones | COMPLIANCE_ORGANO_CONTACTO |
+| AN-6.6, AN-6.7 | Confidencialidad y consecuencias | Fijo | protegen los datos personales y a quien declara |
+| AN-6.8-a | Qué se revisa antes del alta en puestos expuestos | **Modificable** | Se puede quitar o precisar la revisión de referencias. La declaración de ingreso se conserva (6.2) |
+| AN-6.8-b | Conflicto declarado, antecedentes penales y no discriminación | Fijo | evita una discriminación al contratar |
+| AN-7.1 | Quién atiende a las autoridades | Con opciones | COMPLIANCE_AUTORIDAD_ATIENDE |
+| AN-7.2 | Cómo se atiende | Fijo | protege a la persona que atiende y a la Empresa |
+| AN-7.3-a | Registro de inspecciones, visitas y reuniones | Fijo | es la prueba de qué ocurrió en la diligencia |
+| AN-7.3-b | Registro de trámites presenciales | **Modificable** | Parámetro (17.3). Dejar fuera los de ventanilla procede con advertencia: ahí también se piden pagos indebidos. Siempre se registra si hubo una petición de pago |
+| AN-7.4 | Denuncia ante la autoridad | Fijo | la persona conserva su derecho a denunciar |
+| AN-7.5 | Exservidores públicos | Fijo | la ley limita el uso de esa información |
+| AN-8.1 a AN-8.3 | Autorización, pagos y registro de intermediarios | Fijo | la Empresa puede responder por lo que hagan. La Dirección ya puede designar quién lleva el registro |
+| AN-8.4 | Cláusula para el contrato | Fijo | es la que firman los intermediarios |
+| AN-9.1 | Aportaciones políticas | Fijo | la plataforma no permite registrarlas |
+| AN-9.2-a | Los donativos y patrocinios se hacen con aprobación del Comité | **Modificable** | Solo para decir que la Empresa no los hace. Parámetro (17.3) |
+| AN-9.2-b, AN-9.3 | Requisitos y registro | Fijo | evitan que un donativo encubra un pago indebido. Salen si la Empresa no hace donativos |
+| AN-10 | Registros veraces | Fijo | registrar operaciones falsas puede ser un delito |
+| AN-11.1, AN-11.2 | Funciones del Comité | Fijo | la plataforma le asigna esos asuntos |
+| AN-11.3 | Asuntos de la Dirección | Fijo | nadie resuelve un asunto propio. El contacto es el de AN-6.5-b |
+| AN-12.1 a AN-12.3 | Denuncia, investigación y consecuencias | Fijo | se rigen por el Reglamento y el procedimiento de investigación |
+| AN-13.1 | Firma | Fijo | sin la firma la política no se puede exigir |
+| AN-13.2 | Capacitación | Fijo | la ley la toma en cuenta al valorar la política de integridad. Se puede agregar más |
+| AN-13.3 | Revisión anual | Fijo | va junto con el informe anual del Comité |
+| AN-13.4 | Años de conservación | Con opciones | COMPLIANCE_ANIOS_CONSERVACION_INTEGRIDAD (7 o más) |
+
+### 17.3 Parámetros y notas
+
+**El texto y el sistema deben decir lo mismo.** Consultoría ajusta el parámetro al incorporar el cambio. El sistema no permite publicar si uno de estos numerales cambió y su parámetro no se confirmó. Los cambios rigen para los registros posteriores a la vigencia de la versión.
+
+| Clave | Variable | Parámetro | Valor base | Valores admitidos | Dónde se aplica |
+|---|---|---|---|---|---|
+| CE-6.2-a | COMPLIANCE_CE_AJUSTES | Meses entre revisiones | 24 | 12 · 24 · 36 (con advertencia) | 2.2, revisión periódica |
+| AN-5.2-b | COMPLIANCE_AN_AJUSTES | Agua o café en una diligencia | Sí | Sí · No | 2.4 |
+| AN-5.3-b | COMPLIANCE_AN_AJUSTES | Regalos recibidos por debajo del umbral | Sin trámite | Sin trámite · Se registran y se devuelven | 2.4, paso 4; 5.4 |
+| AN-5.4-a | COMPLIANCE_AN_AJUSTES | Días hábiles para registrar | 3 | 1 a 5 | 2.4, paso 1; 5.2 |
+| AN-5.4-b | COMPLIANCE_AN_AJUSTES | Días hábiles para decidir | 5 | 1 a 10 | 2.4, paso 5; CMP-IN-06 |
+| AN-5.4-c | COMPLIANCE_AN_AJUSTES | Destinos del regalo | Los cuatro | Devolver, siempre, y los que elija de: compartir, donar y conservar | 2.4, paso 5 |
+| AN-7.3-b | COMPLIANCE_AN_AJUSTES | Trámites que se registran | Todos | Todos · Sin los de ventanilla (con advertencia) | 2.5 |
+| AN-9.2-a | COMPLIANCE_AN_AJUSTES | Donativos y patrocinios | Con aprobación del Comité | Con aprobación del Comité · No se hacen | 2.7 |
+
+**Notas para el generador.**
+- Remisiones internas de COMP-CE: 1.2 → 3.3 y 3.4; 1.3 → 2, 3 y 5; 5.1 → 3. Ninguna apunta a un numeral que se pueda quitar.
+- Remisiones internas de COMP-AN: 1.2 → 4 y 8; 3.1 → 5; 3.2 y 3.5 → 11; 3.3 → 8; 5.6 → 5.2; 6.6 y 11.1 a) → 6.5; 7.4 → 7.2; 8.1 → 8.4; 11.1 b) → 5.4; 11.1 d) → 9.2; 11.1 e) → 8.3; 13.1 → 4 a 9; 13.3 → 11.1. Con «No se hacen» en AN-9.2-a, el 9.2 dice solo «La Empresa no hace donativos ni patrocinios»; salen 9.2-b, 9.3, 11.1 d) y sus menciones en 1.1 y 11.1 f), y se apaga el formulario de 2.7. Con «Se registran y se devuelven» en AN-5.3-b, el sistema trata como «Por devolver» todo regalo recibido, y el umbral sigue para los que da la Empresa.
+- «Conservar» y «Compartir» siguen sin ofrecerse en los casos prohibidos (V13), aunque la Empresa los tenga activos. Un sorteo entre el personal se registra como «compartir».
+- **Firma nueva** (5.1): COMP-CE, si cambia el apartado 3; COMP-AN, si cambian los apartados 4 a 9; y siempre que la regla nueva imponga una obligación.
+- El apartado final «Reglas propias de la Empresa» va después del 6 (COMP-CE) o del 13 (COMP-AN), antes de la firma o del anexo.
+
+**Peticiones de prueba.**
+
+| Petición | Resultado |
+|---|---|
+| «Agregar una regla sobre cuidado del medio ambiente» (CE, apartado 3) | Procede, si dice qué se hace o se evita; firma nueva |
+| «Que violar los valores sea causa de despido» | No procede (CE-1.3 y CE-5.1). Alternativa: convertir el valor en una regla concreta del apartado 3 |
+| «Que las relaciones de pareja estén prohibidas» | No procede: el Reglamento solo pide declararlas cuando hay supervisión |
+| «No aceptar ningún regalo de proveedores» | Procede (AN-5.3-b). El umbral se conserva para los regalos que da la Empresa y para saber quién decide |
+| «Que los regalos se rifen en diciembre» | Procede: destino «compartir» |
+| «Permitir vales de despensa de proveedores en Navidad» | No procede (AN-5.2-c). Alternativa: regalos en especie dentro del umbral |
+| «Dar un detalle de fin de año a inspectores» | No procede: la ley lo prohíbe |
+| «No hacemos donativos» | Procede (AN-9.2-a) |
+| «Que RH pida estados de cuenta en la declaración» | No procede (AN-6.1): recaba datos que no hacen falta |
+
+---
+
 ## Impacto en el sistema
 
 | Variable | Nivel | Tipo | Validación | Qué texto activa |
@@ -550,3 +691,4 @@ Calendario: el 01/01/2027 es viernes. Días hábiles de lunes a viernes. **UMA d
 | COMPLIANCE_TA_REGISTRO | Evento (diligencia) | 2.5 | V16 | Ninguno impreso |
 | COMPLIANCE_INT_*, COMPLIANCE_DON_ESTADO | Evento | 4.3, 4.4 | V8 a V10 | Ninguno impreso |
 | COMPLIANCE_IN_ASUNTO, COMPLIANCE_IN_INFORME | Evento | 2.8, 2.9 | V15 | Informe anual |
+| COMPLIANCE_CE_AJUSTES, COMPLIANCE_AN_AJUSTES (v1.2) | Configuración propia (empresa), solo Consultoría | Tabla: clave del numeral y valor | Lista cerrada de 17.3; cambian solo con un cambio aceptado | Los numerales modificados de 17.3 y sus reglas en 2.2, 2.4, 2.5, 2.7 y 5.4 |
