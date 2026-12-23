@@ -1,8 +1,10 @@
 # Política de uso de tecnologías de la información y protección de datos (COMP-TI)
 
-Hilo 3 de Axia Compliance (tecnologías de la información), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.0.1 (21/12/2026) · Estado: **aprobado por el usuario en revisión final el 15/12/2026**; la 1.0.1 solo cambia el nombre de una variable, sin tocar el texto.
+Hilo 3 de Axia Compliance (tecnologías de la información), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.1 (23/12/2026) · Estado: **aprobado por el usuario en revisión final el 15/12/2026**; la 1.0.1 (21/12/2026) solo cambió el nombre de una variable; v1.1, aceptada por el usuario el 23/12/2026 (revisión cruzada).
 
 **Origen:** corte 3, versión final, del hilo 3, sección VII.1 (`axia-compliance/cortes/Corte - Política de tecnologías de la información.md`, PR 13). El análisis, los escenarios, el impacto en el sistema y las decisiones T1 a T5 siguen en el corte.
+
+**Cambios de la v1.1 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario el mismo día («Aplicar las 25»)):** 7.6, nuevo, y su salvedad en 7.1 («No se permiten») y 7.2: el portal, el canal y el registro de jornada pueden usarse desde un dispositivo propio, sin COMP-TD y con otro medio para quien no quiera (aplica J3). 9.2, la ubicación del registro de jornada, solo con REGISTRO_GEOLOC = Sí. 10.9, quien autoriza conoce a la persona cuyas herramientas se revisan. Piden firma nueva (apartados 7, 9 y 10). Si se omiten numerales condicionados, el sistema renumera y ajusta las remisiones a 7.6. Hallazgos 4, 5 y 10.
 
 **Cambio de la 1.0.1 (21/12/2026, Nota de Cerebro; encargo de Axia Plataforma del 19/12/2026):** en 3.1, `TELE_CANALES` → `COMPLIANCE_TIC_CANALES` (diccionario, 13.3). El texto aprobado no cambia.
 
@@ -105,7 +107,7 @@ Para obtener otra información de la Empresa con el fin de ejercer un derecho, l
 
 7.1. Nadie está obligado a usar su teléfono, computadora o cuentas personales para el trabajo, y negarse nunca es motivo de sanción ni de trato distinto.
 
-7.2. El acceso a las herramientas digitales desde un dispositivo personal requiere la autorización escrita de {{COMPLIANCE_TIC_RESPONSABLE}} en el formato de autorización de dispositivo personal, que la persona firma voluntariamente.
+7.2. Salvo en los casos del numeral 7.6, el acceso a las herramientas digitales desde un dispositivo personal requiere la autorización escrita de {{COMPLIANCE_TIC_RESPONSABLE}} en el formato de autorización de dispositivo personal, que la persona firma voluntariamente.
 [SI COMPLIANCE_TIC_DISPOSITIVOS_PERSONALES = Con perfil de trabajo]
 La información de la Empresa se maneja solo dentro del perfil de trabajo que se instala en el dispositivo. La Empresa solo ve el estado de seguridad de ese perfil (versión del sistema, cifrado y bloqueo); nunca ve ni copia las fotografías, mensajes, aplicaciones, contactos, archivos personales ni la ubicación del dispositivo. En caso de pérdida, robo, retiro de la autorización o terminación de la relación, la Empresa borra solo el perfil de trabajo.
 [FIN SI]
@@ -120,12 +122,14 @@ El acceso se hace solo por el navegador, sin descargar ni guardar información d
 [SI COMPLIANCE_TIC_DISPOSITIVOS_PERSONALES = No se permiten]
 #### 7. Dispositivos personales
 
-7.1. No se accede a las herramientas digitales desde dispositivos personales. Nadie está obligado a usar su teléfono, computadora o cuentas personales para el trabajo. El uso de aplicaciones de mensajería en dispositivos personales para comunicaciones de trabajo solo procede con el consentimiento de la persona, y la Empresa no revisa dispositivos ni cuentas personales en ningún caso.
+7.1. Salvo en los casos del numeral 7.6, no se accede a las herramientas digitales desde dispositivos personales. Nadie está obligado a usar su teléfono, computadora o cuentas personales para el trabajo. El uso de aplicaciones de mensajería en dispositivos personales para comunicaciones de trabajo solo procede con el consentimiento de la persona, y la Empresa no revisa dispositivos ni cuentas personales en ningún caso.
 [FIN SI]
 
 [SI COMPLIANCE_TIC_REGLAS_DISPOSITIVOS = Sí]
 7.5. Durante la jornada, el uso del teléfono personal con fines no laborales se limita a las pausas, a emergencias y a la atención de responsabilidades familiares que no puedan esperar. En las áreas donde la Empresa lo prohíba por seguridad, no se usa en ningún caso.
 [FIN SI]
+
+7.6. La persona puede usar su propio dispositivo, si así lo quiere y sin autorización previa, para consultar y firmar sus documentos, enviar solicitudes y avisos, usar el canal de denuncias y registrar su jornada. La Empresa da otro medio a quien no quiera hacerlo. En estos casos la Empresa no instala controles en el dispositivo ni accede a su contenido.
 
 #### 8. Trabajo fuera del centro de trabajo
 
@@ -144,7 +148,7 @@ El acceso se hace solo por el navegador, sin descargar ni guardar información d
 {{COMPLIANCE_TIC_CONTROLES}}
 [SI CORREO_AUDITORIA = Sí]Los registros de actividad del correo se conservan por {{CORREO_RETENCION_MESES}} meses como mínimo.[FIN SI]
 
-9.2. La Empresa **no** graba las pulsaciones del teclado ni la pantalla, no activa la cámara ni el micrófono para vigilar, no sigue la ubicación de las personas a través de las herramientas digitales y no accede a dispositivos ni cuentas personales. La función de localización de un equipo de la Empresa solo se activa cuando se reporta su pérdida o robo.
+9.2. La Empresa **no** graba las pulsaciones del teclado ni la pantalla, no activa la cámara ni el micrófono para vigilar, no sigue la ubicación de las personas a través de las herramientas digitales y no accede a dispositivos ni cuentas personales. La función de localización de un equipo de la Empresa solo se activa cuando se reporta su pérdida o robo.[SI REGISTRO_GEOLOC = Sí] El registro de jornada puede guardar la ubicación únicamente en el momento de cada registro, conforme a la política de registro de jornada y al aviso de privacidad.[FIN SI]
 
 9.3. Una alerta o un bloqueo automático no es una sanción ni una imputación. Si una alerta indica un posible incumplimiento, se atiende conforme al apartado 10.
 
@@ -173,7 +177,7 @@ El acceso se hace solo por el navegador, sin descargar ni guardar información d
 
 10.8. **Constancia.** Quien ejecuta deja constancia de qué se revisó, cuándo, qué se obtuvo y el valor que permite verificar su integridad, y la entrega con el resultado.
 
-10.9. **Denuncias.** En el caso del inciso e), la persona que investiga la denuncia solicita la revisión con el folio, las herramientas, el periodo y los criterios; la persona del apartado 2.2 la autoriza sin conocer los hechos; y {{COMPLIANCE_TIC_RESPONSABLE}} entrega el resultado directamente a quien investiga, sin conservar copia. Quien autoriza y quien ejecuta guardan reserva sobre la existencia misma de la revisión.
+10.9. **Denuncias.** En el caso del inciso e), la persona que investiga la denuncia solicita la revisión con el folio, la persona cuyas herramientas se revisan, las herramientas, el periodo y los criterios; la persona del apartado 2.2 la autoriza sin conocer los hechos; y {{COMPLIANCE_TIC_RESPONSABLE}} entrega el resultado directamente a quien investiga, sin conservar copia. Quien autoriza y quien ejecuta guardan reserva sobre la existencia misma de la revisión.
 
 10.10. **Uso y conocimiento de la persona.** El resultado solo se usa para el motivo de la orden. Si se utiliza en un procedimiento disciplinario, se pone a disposición de la persona trabajadora, junto con la orden y la constancia, para que sea escuchada conforme al Reglamento Interior de Trabajo. En el caso del inciso b), la Empresa avisa a la persona antes de la revisión o, si no es posible, a más tardar el día hábil siguiente. En los demás casos le avisa cuando se concluya el asunto, salvo que el aviso comprometa una investigación en curso o lo impida la autoridad.
 

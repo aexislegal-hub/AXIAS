@@ -1,8 +1,10 @@
 # Política de trabajo híbrido (COMP-HJ)
 
-Hilo 6 de Axia Compliance (trabajo híbrido y jornada flexible), con autorización del Cerebro de Axia Compliance · 16/12/2026 · Versión 1.1 (22/12/2026) · Estado: **aprobado por el usuario en revisión final el 16/12/2026; v1.1, aprobada el 22/12/2026**.
+Hilo 6 de Axia Compliance (trabajo híbrido y jornada flexible), con autorización del Cerebro de Axia Compliance · 16/12/2026 · Versión 1.2 (23/12/2026) · Estado: **aprobado por el usuario en revisión final el 16/12/2026; v1.1, aprobada el 22/12/2026**; v1.2, aceptada por el usuario el 23/12/2026 (revisión cruzada).
 
 **Origen:** corte 3, versión final, del hilo 6, sección VII.1 (`axia-compliance/cortes/Corte - Política de trabajo híbrido y jornada flexible.md`, PR 24). El análisis, los escenarios, el impacto en el sistema y las decisiones H1 a H6 siguen en el corte.
+
+**Cambios de la v1.2 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario el mismo día («Aplicar las 25»)):** 3.1, la persona puede preferir que decida la dirección del área, sin explicarlo (EP1, igual que COMP-TF 5.1); 8.1, en violencia familiar se pide directamente a Recursos Humanos, que no informa la causa a la jefatura. Hallazgos 11 y 16.
 
 **Convenciones:** Arial; «la Empresa»; «las personas trabajadoras»; sin marca AEXIS ni AXIA en lo que recibe la Empresa. Las variables `{{...}}`, las condiciones `[SI …] … [FIN SI]` y las notas entre corchetes no se imprimen. Los nombres de variables nuevas están pedidos a Axia Plataforma (encargo del 16/12/2026, PL-12) y pueden cambiar al registrarse.
 
@@ -42,7 +44,7 @@ Hilo 6 de Axia Compliance (trabajo híbrido y jornada flexible), con autorizaci�
 
 #### 3. Quién decide y con qué criterios
 
-3.1. Decide la jefatura inmediata, con el visto bueno de Recursos Humanos. Si entre la persona y su jefatura hay una queja o denuncia en trámite, decide la dirección del área con Recursos Humanos.
+3.1. Decide la jefatura inmediata, con el visto bueno de Recursos Humanos. Si entre la persona y su jefatura hay una queja o denuncia en trámite, o si la persona lo prefiere y así lo marca en su solicitud, decide la dirección del área con Recursos Humanos. Nadie tiene que explicar esa preferencia.
 
 3.2. Para decidir se consideran solo estos criterios:
 - que las funciones del puesto, o una parte identificable de ellas, puedan realizarse a distancia sin afectar la atención a personas, la operación de equipos ni la seguridad;
@@ -106,7 +108,7 @@ Si la persona necesita trabajar en casa con regularidad, lo pide como días pact
 
 #### 8. Ajuste y terminación de los días en casa
 
-8.1. **A petición de la persona.** La persona puede pedir el regreso a la modalidad presencial, o menos días en casa, con {{TELE_AVISO_DIAS}} días de aviso. No necesita aviso si en su lugar de trabajo ya no puede trabajar con seguridad o si vive una situación de violencia familiar: en esos casos la Empresa lo autoriza a más tardar al día siguiente, sin pedirle pruebas ni detalles, y solo registra la medida y su fecha.
+8.1. **A petición de la persona.** La persona puede pedir el regreso a la modalidad presencial, o menos días en casa, con {{TELE_AVISO_DIAS}} días de aviso. No necesita aviso si en su lugar de trabajo ya no puede trabajar con seguridad o si vive una situación de violencia familiar: en esos casos la Empresa lo autoriza a más tardar al día siguiente, sin pedirle pruebas ni detalles, y solo registra la medida y su fecha. En caso de violencia familiar, la persona lo pide directamente a Recursos Humanos, que a la jefatura le informa solo el cambio de lugar de trabajo.
 
 8.2. **Por causas de la operación.** La Empresa puede reducir o dejar sin efecto los días en casa, con {{TELE_AVISO_DIAS}} días de aviso, cuando:
 - cambian las funciones de la persona o su equipo de trabajo;

@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE EXÁMENES MÉDICOS Y DE PREVENCIÓN DEL CONSUMO DE ALCOHOL Y DROGAS
 
-**Especificación para programación v1.3** · 22/12/2026 (v1.2, 22/12/2026; v1.1, 21/12/2026; v1.0, 16/12/2026) · Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas)
+**Especificación para programación v1.4** · 23/12/2026 (v1.3 y v1.2, 22/12/2026; v1.1, 21/12/2026; v1.0, 16/12/2026) · Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 15/12/2026; PR 18 y PR 19). Esta especificación sale de ese modelo. El usuario la aprobó el 16/12/2026: S1 a S5 (S1, S2 y S3 con sus ajustes), S6 (prueba diaria de alcohol, encargo RH-14) y los textos de 11.2. La redactó el hilo 4 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.4 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario).** Van marcados «(v1.4)». COMP-ES v1.0.1: el registro va solo a Recursos Humanos; el Comité recibe el aviso con tres datos y conoce el registro con el expediente (2.4, paso 5, y 2.7). El texto impreso no cambia.
 
 **Cambios de la v1.2 (22/12/2026, Nota de Cerebro; carátula de las políticas, aprobada por el usuario).** Van marcados «(carátula)». La fecha de vigencia se captura antes de la firma y la publicación ya no la escribe; paso «Revisada» antes de firmar. Reglas y formato: `modelos/Carátula de las políticas.md`. Variables: PL-19.
 
@@ -146,7 +148,7 @@ Pasos del examen:
 2. El sistema valida (V11 a V14) y genera el folio COMP-ES y una prueba con motivo «Sospecha razonable», estado Ordenada, ligada al folio.
 3. Aviso inmediato a RH autorizado (sin la descripción de los signos en el correo), que lleva a la persona o avisa al servicio médico.
 4. Si se marca retiro por seguridad (COMPLIANCE_ES_RETIRO), el sistema registra en Axia RH el día como «Retiro por seguridad, pago pendiente de resultado» (5.4).
-5. El COMP-ES queda como reporte al Comité (RIT, art. 81.1) con la fecha y hora de captura; el sistema crea o propone el expediente (2.7).
+5. (v1.4) El COMP-ES queda como reporte a Recursos Humanos (RIT, art. 81.1), con la fecha y hora de captura. Si los hechos pueden ser una falta grave o muy grave, el Comité recibe ese día solo el nombre de la persona, la posible falta y las fechas (COMP-IN 5.1). El sistema propone el expediente (2.7).
 
 ### 2.5 Prueba y resultado
 
@@ -185,7 +187,7 @@ Estados en 4.1. Pasos:
 | Resultado «Negativo o justificado» o «Sin resultado válido» | Si había propuesta por 34, se descarta; si era por 50, sigue con los hechos de COMP-ES y el resultado adjunto | Sin cambio |
 
 - RH decide si abre el expediente; el sistema no lo abre solo. Abierto, el expediente sigue la ruta del RIT (arts. 81 a 83) en Axia RH; esta línea solo entrega COMP-ES y COMP-EA.
-- El Comité nunca recibe más que COMP-ES y COMP-EA.
+- El Comité nunca recibe más que COMP-ES y COMP-EA, y solo con el expediente que se le asigna (v1.4).
 
 ### 2.8 Ayuda (COMP-EM 11)
 

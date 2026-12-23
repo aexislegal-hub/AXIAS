@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE USO DE TECNOLOGÍAS DE LA INFORMACIÓN Y PROTECCIÓN DE DATOS
 
-**Especificación para programación v1.3** · 22/12/2026 (v1.2, 22/12/2026; v1.1, 21/12/2026; v1.0, 15/12/2026) · Hilo 3 de Axia Compliance (tecnologías de la información)
+**Especificación para programación v1.4** · 23/12/2026 (v1.3 y v1.2, 22/12/2026; v1.1, 21/12/2026; v1.0, 15/12/2026) · Hilo 3 de Axia Compliance (tecnologías de la información)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 15/12/2026; PR 13 y PR 14). Esta especificación sale de ese modelo. El usuario la aprobó el 15/12/2026, con los cuatro puntos propios de la especificación (5.1, 5.3, alerta de vulneraciones y textos de 11.2). La redactó el hilo 3 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.4 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario).** Van marcados «(v1.4)». COMP-TI v1.1 y COMP-TR v1.0.1: usos sin COMP-TD desde un dispositivo propio (7.6; 2.4), ubicación del registro de jornada (9.2) y persona revisada en la ruta e) (10.9; 2.3 ya lo decía). Pide firma nueva por los apartados 7, 9 y 10 (5.1). Sin variables nuevas.
 
 **Cambios de la v1.1 (21/12/2026, Nota de Cerebro).** Van marcados «(v1.1)»: COMPLIANCE_TIC_CANALES en lugar de TELE_CANALES y TELETRABAJO_EMPRESA definida (V14, 12.1 a 12.3; Axia Plataforma, 19/12/2026); fecha de borrado del perfil para el acta de devolución (2.4 y 9.1) y cita del artículo de herramientas digitales con REF_ART_51 (0 y 9.1) (Axia RH, 21/12/2026); COMPLIANCE_TIC_ACUSE_VIGENTE por persona para la NOM-037 (8, 9.2 y 14; Axia NOMs, 19/12/2026); nombres de los eventos hacia Axia CYA (9.3; Axia Plataforma, 19/12/2026).
 
@@ -130,6 +132,8 @@
 - La bitácora registra la orden sin el motivo (bitácora y conservación, 2.4); el Administrador de la Empresa no ve el vínculo con el folio.
 
 ### 2.4 Dispositivos personales (COMP-TD)
+
+*(v1.4)* **Usos sin COMP-TD** (COMP-TI 7.6), con cualquier valor de COMPLIANCE_TIC_DISPOSITIVOS_PERSONALES: portal de la persona (documentos, acuses, firmas, solicitudes y avisos), canal de denuncias y registro de jornada (J3). El sistema no los bloquea por el tipo de dispositivo, no exige autorización y no instala nada en él. Quien no quiera usar su dispositivo tiene otro medio: equipo de la Empresa, papel o el medio alterno del módulo 9. Los demás sistemas de la Empresa siguen la configuración y los pasos siguientes.
 
 1. La Persona Trabajadora solicita en su portal: dispositivo y herramientas.
 2. El responsable de TI autoriza o niega (motivo obligatorio si niega).
@@ -366,7 +370,7 @@ Los correos nunca llevan el contenido de una orden, un resultado ni un incidente
 ## 12. Variables
 
 ### 12.1 Reutilizadas (sin cambios)
-PATRON_RAZON_SOCIAL, REP_NOMBRE, REP_CARACTER, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_TRAB, LUGAR_FIRMA, FECHA_FIRMA, DOC_FOLIO, DOC_FOLIO_TIPO, TRAB_NOMBRE, PUESTO, PERSONA_JEFATURA, INTRANET, INTRANET_NOMBRE, CORREO_INSTITUCIONAL, CORREO_AUDITORIA, CORREO_RETENCION_MESES, AVISO_CORREO_DATOS, CANAL_DENUNCIAS, EQUIPO_DESCRIPCION, PUESTO_SISTEMAS, NIVEL_ACCESO_INFO, EXP_FOLIO_CANAL, ANIOS_CONSERVACION_DISCIPLINARIOS, COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS, COMPLIANCE_CC_CARACTER (opción nueva, PL-5), PLANTILLA_NUM, LINEA_ESTADO.
+PATRON_RAZON_SOCIAL, REP_NOMBRE, REP_CARACTER, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_TRAB, LUGAR_FIRMA, FECHA_FIRMA, DOC_FOLIO, DOC_FOLIO_TIPO, TRAB_NOMBRE, PUESTO, PERSONA_JEFATURA, REGISTRO_GEOLOC (v1.4), INTRANET, INTRANET_NOMBRE, CORREO_INSTITUCIONAL, CORREO_AUDITORIA, CORREO_RETENCION_MESES, AVISO_CORREO_DATOS, CANAL_DENUNCIAS, EQUIPO_DESCRIPCION, PUESTO_SISTEMAS, NIVEL_ACCESO_INFO, EXP_FOLIO_CANAL, ANIOS_CONSERVACION_DISCIPLINARIOS, COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS, COMPLIANCE_CC_CARACTER (opción nueva, PL-5), PLANTILLA_NUM, LINEA_ESTADO.
 
 ### 12.2 Definidas por Axia Plataforma (v1.1; respuesta del 19/12/2026 a PL-5)
 - TELETRABAJO_EMPRESA (COMP-TI 1.3 y 8.2): calculada, diccionario, sección 6.
@@ -449,6 +453,8 @@ Resueltos el 15/12/2026 (aprobación del usuario): acuse vigente sin firma nueva
 | 22 | Orden de revisión vinculada a un expediente disciplinario | Orden, constancia y resultado aparecen en el expediente de Axia RH para la audiencia |
 | 23 | El Administrador de la Empresa consulta las órdenes | Ve las que solicitó y conteos; no ve órdenes de caso e) |
 | 24 | COMP-TI publicada | Imprime responsables, controles y herramientas configurados; sin marca AEXIS ni Axia; Arial |
+| 25 (v1.4) | COMPLIANCE_TIC_DISPOSITIVOS_PERSONALES = No se permiten y una persona firma un acuse y registra su entrada desde su teléfono | Se aceptan los dos, sin COMP-TD |
+| 26 (v1.4) | REGISTRO_GEOLOC = No | COMP-TI 9.2 y COMP-RJ 8 no mencionan la ubicación del registro |
 
 ---
 
@@ -491,16 +497,18 @@ Las reglas de uso y de seguridad se pueden adaptar. Los límites de la revisión
 | TI-6.3 | Cómo se pide otra herramienta | **Modificable** | Puede señalar otro procedimiento |
 | TI-7.1 | Nadie está obligado a usar sus dispositivos | Fijo | la Empresa debe dar las herramientas de trabajo |
 | TI-7.2-a | Autorización escrita y voluntaria | Fijo | es la prueba del consentimiento |
-| TI-7.2-b | Modalidad de acceso | Con opciones | COMPLIANCE_TIC_DISPOSITIVOS_PERSONALES. «No se permiten» omite 7.2 a 7.4 y ajusta el 7.1 |
+| TI-7.2-b | Modalidad de acceso | Con opciones | COMPLIANCE_TIC_DISPOSITIVOS_PERSONALES. «No se permiten» omite 7.2 a 7.4 y ajusta el 7.1. El 7.6 no cambia (v1.4) |
 | TI-7.3, TI-7.4 | Retirar la autorización; mensajería personal | Fijo | protegen la vida privada de la persona |
 | TI-7.5-a | Teléfono personal durante la jornada | Con opciones | COMPLIANCE_TIC_REGLAS_DISPOSITIVOS |
 | TI-7.5-b | Emergencias y responsabilidades familiares | Fijo | impedirlo afectaría sobre todo a quienes cuidan de otras personas |
+| TI-7.6 (v1.4) | Portal, canal y registro de jornada desde un dispositivo propio | Fijo | de eso dependen los acuses y el registro de jornada, y siempre es voluntario |
 | TI-8.1-a | Conexión segura | **Modificable** | Quitarla procede con advertencia: expone la información en redes públicas |
 | TI-8.1-b | Pantalla, uso por otras personas e impresión | **Modificable** | — |
 | TI-8.1-c | Reglas de seguridad del cliente | **Modificable** | Quitarla procede con advertencia si algún contrato con clientes lo exige |
 | TI-8.2 | Cámara y micrófono | Fijo | la Ley limita su uso |
 | TI-9.1 | Controles automáticos | Con opciones | COMPLIANCE_TIC_CONTROLES. Se declara solo lo que existe. El registro de correo se cambia en Axia RH (CORREO_AUDITORIA y CORREO_RETENCION_MESES) |
-| TI-9.2 | Lo que la Empresa no hace | Fijo | protege la vida privada de la persona |
+| TI-9.2-a | Lo que la Empresa no hace | Fijo | protege la vida privada de la persona |
+| TI-9.2-b (v1.4) | Ubicación del registro de jornada | Con opciones | REGISTRO_GEOLOC, en Axia RH; con No, se omite la frase |
 | TI-9.3 | Una alerta no es una sanción | Fijo | las faltas solo se regulan en el Reglamento |
 | TI-9.4 | Avisar un control nuevo | Fijo | lo que registre un control que no se avisó puede no valer como prueba |
 | TI-10.1 a TI-10.10 | Revisión del contenido | Fijo | sin esos límites, lo que se encuentre puede no valer como prueba |
@@ -525,7 +533,7 @@ Las reglas de uso y de seguridad se pueden adaptar. Los límites de la revisión
 Los demás numerales modificables no tienen efecto en el sistema.
 
 **Notas para el generador.**
-- Remisiones internas: 2.1 → 10; 2.2 → 10 y 11; 3.2 → 9; 5.5 → 2.3; 9.3 → 10; 10.2 → 2.2 y 11; 10.3 y 10.9 → 10.1; 11.1 → 2.2; 11.2 → 10; 13 → 10.8. Ninguna apunta a un numeral modificable.
+- Remisiones internas: 2.1 → 10; 2.2 → 10 y 11; 3.2 → 9; 5.5 → 2.3; 7.1 y 7.2 → 7.6 (v1.4); 9.3 → 10; 10.2 → 2.2 y 11; 10.3 y 10.9 → 10.1; 11.1 → 2.2; 11.2 → 10; 13 → 10.8. Ninguna apunta a un numeral modificable.
 - Si la petición agrega un control, una cámara o un registro de actividad, se captura primero en COMPLIANCE_TIC_CONTROLES y se revisa el aviso de privacidad (pregunta 6).
 - **Firma nueva** (5.1): si cambian los apartados 3, 7, 9 o 10, y siempre que la regla nueva imponga una obligación.
 - El apartado final «Reglas propias de la Empresa» va después del 15 y antes de la firma.
@@ -540,7 +548,7 @@ Los demás numerales modificables no tienen efecto en el sistema.
 | «Revisar el WhatsApp personal cuando haya sospecha» | No procede (TI-7.4): son comunicaciones privadas |
 | «Contraseñas de 14 caracteres cada 90 días» | No requiere cambio: es una regla técnica (2.4) que publica el responsable de tecnologías |
 | «Prohibir el celular en toda la jornada, sin excepciones» | No procede sin las excepciones de emergencia y familiares (TI-7.5-b). Alternativa: la opción del 7.5 y las áreas prohibidas por seguridad |
-| «Grabar la pantalla del personal de atención a clientes» | No procede (TI-9.2) |
+| «Grabar la pantalla del personal de atención a clientes» | No procede (TI-9.2-a) |
 
 ---
 

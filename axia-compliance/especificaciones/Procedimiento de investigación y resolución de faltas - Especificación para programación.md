@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — PROCEDIMIENTO DE INVESTIGACIÓN Y RESOLUCIÓN DE FALTAS
 
-**Especificación para programación v1.1** · 22/12/2026 (v1.0 del mismo día) · Hilo «Unificar procedimiento de investigación» de Axia Compliance
+**Especificación para programación v1.2** · 23/12/2026 (v1.1 y v1.0, 22/12/2026) · Hilo «Unificar procedimiento de investigación» de Axia Compliance
 
 **Estado.** El modelo maestro está aprobado en revisión final (COMP-IN, COMP-AE, COMP-II y COMP-RA v1.0, 22/12/2026; PR 137). El usuario aprobó esta especificación el 22/12/2026 («Apruebo y fusiona»), con los puntos propios EN1 a EN5 (sección 13), los textos del sistema (11.2) y la tabla de marcas (11.3), todos con la recomendación. Lo demás aplica decisiones ya tomadas (IN-1 a IN-4, carátula, regla común de cambios del cliente). La redactó el hilo y se integró en `especificaciones/` con autorización del Cerebro (PR 146).
+
+**Cambios de la v1.2 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario).** Van marcados «(v1.2)». COMP-IN v1.2 se publica solo con RIT_MODELO_VERSION ≥ 2.5 (1.1, V2, 2.2 y 9.1). Desaparece la regla para un RIT anterior.
 
 **Cambios de la v1.1 (22/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-27 y RH-32).** Van marcados «(v1.1)». El RIT v2.5 ya dice lo que pedía RH-27 (g): la evidencia va solo a Recursos Humanos. COMP-IN v1.1 (5.1 y 5.3) y COMP-AE v1.1, con aviso de privacidad para personas externas, fueron aprobados por el usuario el 23/12/2026. Cambian 1.3, 2.7, 6 (V23 y V24), 9.1, 10, 12.3, 15.3 y los casos 38 a 41.
 
@@ -57,7 +59,8 @@
 
 | Condición | Qué se genera |
 |---|---|
-| LINEA_ESTADO de Axia Compliance = Activa, CANAL_DENUNCIAS_PLATAFORMA = Sí y RIT de Axia RH vigente | Todo este bloque |
+| LINEA_ESTADO de Axia Compliance = Activa, CANAL_DENUNCIAS_PLATAFORMA = Sí y RIT de Axia RH vigente con RIT_MODELO_VERSION ≥ 2.5 (v1.2) | Todo este bloque |
+| Las dos primeras, con RIT de Axia RH anterior a la v2.5 (v1.2) | Nada, hasta depositar la v2.5. Sigue vigente la publicación anterior de COMP-CI, si existe, y los reportes van como dice el RIT depositado |
 | Las dos primeras, pero con otro reglamento | Nada, hasta que Consultoría AEXIS revise el texto. Sigue vigente la publicación anterior de COMP-CI, si existe |
 | Cliente que solo tiene Axia NOMs, o sin canal en la plataforma | Nada. El canal sigue como en su v1.3 |
 
@@ -107,7 +110,7 @@ Quién lo registra: jefaturas y RH, desde «Reportar una posible falta». Otra p
 |---|---|---|
 | 1 | ¿Se trata de violencia, acoso, hostigamiento sexual o discriminación? (Sí · No · No sé) | Sí o No sé: TXT-IN-PROTOCOLO y pasa al formulario del canal. Aquí no se guarda nada |
 | 2 | ¿Quién es la persona señalada? (persona con alta · externa · no se sabe) | Es de RH, de la Dirección o del Comité, o es enlace: TXT-IN-CANAL y pasa al canal (5.1). Aquí no se guarda nada |
-| 3 | ¿Cómo lo supiste? (Lo vi · Por registros o documentos · Me lo contaron) | Me lo contaron: TXT-IN-MECONTARON, que ofrece el canal y permite continuar. Con el RIT v2.3 depositado, el registro en el canal basta para cumplir el art. 81.1; con uno anterior, la jefatura registra los dos y opera 2.5 |
+| 3 | ¿Cómo lo supiste? (Lo vi · Por registros o documentos · Me lo contaron) | Me lo contaron: TXT-IN-MECONTARON, que ofrece el canal y permite continuar. El registro en el canal basta para cumplir el art. 81.1 (v1.2) |
 | 4 | Posible falta, elegida del catálogo de conductas, o «No sé cuál» | Fija EXP_CONDUCTAS_CATALOGO y el nivel provisional |
 | 5 | ¿Están claros los hechos? (Sí · No) | Leve y Sí: FD-4, sin este procedimiento (COMP-IN 2.1; EN1). Si por reincidencia amerita suspensión, sigue aquí |
 | 6 | Qué pasó, cuándo y dónde; fecha en que lo supo la jefatura o alguien con mando | EXP_HECHOS, EXP_FECHA_HECHOS, EXP_FECHA_CONOCIMIENTO_JEFATURA |
@@ -337,7 +340,7 @@ Lo ligado a un procedimiento o juicio se retiene hasta que concluya (CONS_RETENC
 | # | Regla | Efecto |
 |---|---|---|
 | V1 | Publicar COMP-IN sin COMP-CI v1.3 o posterior, o al revés; sin «Revisada» o sin fecha de vigencia | Bloqueo |
-| V2 | RIT de Axia RH no vigente | Bloqueo de la publicación |
+| V2 | RIT de Axia RH no vigente o con RIT_MODELO_VERSION < 2.5 (v1.2) | Bloqueo de la publicación |
 | V3 | Pregunta 1 en Sí o No sé, o persona señalada de 5.1 | No se guarda el reporte interno; pasa al canal |
 | V4 | EXP_FECHA_CONOCIMIENTO_JEFATURA vacía o posterior a hoy | Bloqueo (RIT 4.3) |
 | V5 | LN vencida al registrar | TXT-IN-VENCIDO; el FD-3 solo admite «Sin responsabilidad» (RIT 4.3) |
@@ -419,7 +422,7 @@ Los avisos por correo o mensaje solo dicen que hay un pendiente en la plataforma
 - RH puede ajustar la redacción del FD-1, pero no agregar un hecho que no esté en el informe sin una ampliación o un expediente nuevo.
 - Los folios del canal sin caso interno siguen como hoy: el enlace recibe el COMP-II y RH abre el expediente con `EXP_ORIGEN` = Canal de denuncias (RIT 4.1).
 - Axia RH devuelve el estado, la fecha del FD-3 y la baja de la persona.
-- **Evidencia (v1.1):** el RIT v2.5 (art. 81.1) la entrega solo a Recursos Humanos; el Comité la recibe con el expediente. Con un RIT anterior basta el registro en la Plataforma, que ya la contiene.
+- **Evidencia (v1.1):** el RIT v2.5 (art. 81.1) la entrega solo a Recursos Humanos; el Comité la recibe con el expediente. (v1.2) COMP-IN no se publica con un RIT anterior.
 - **Lo que le contaron a una jefatura (C17):** el RIT v2.3 (22/12/2026) ya dice que reportarlo por el canal cumple. Si además lo reporta aquí, opera 2.5. COMP-PA v1.1 ya no pide el doble reporte (22/12/2026).
 - **Registro de políticas:** COMP-IN con registro de lectura. No cuenta para la alerta del transitorio quinto (RH-27 f).
 
@@ -673,6 +676,7 @@ Calendario de 5.6. COMPLIANCE_DIAS_PAQUETE = 3.
 | 39 (v1.1) | La misma persona menciona su padecimiento y marca «No consiento» | Se quita el dato antes de firmar; no queda copia |
 | 40 (v1.1) | Entrevista a una persona trabajadora | El acta no imprime el aviso ni los puntos 6 y 7 |
 | 41 (v1.1) | Una clienta declara y marca «No acepto» en el 6 | El acta se firma, pero no puede agregarse a COMP-II (V24) |
+| 42 (v1.2) | Publicar COMP-IN con el RIT v2.4 depositado | Bloqueo (V2): primero se deposita la v2.5 |
 
 ---
 

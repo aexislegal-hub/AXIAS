@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE TRABAJO HÍBRIDO
 
-**Especificación para programación v1.5** · 22/12/2026 (v1.4, v1.3 y v1.2, 22/12/2026; v1.1, 21/12/2026; v1.0, 17/12/2026) · Hilo 6 de Axia Compliance (trabajo híbrido y jornada flexible)
+**Especificación para programación v1.6** · 23/12/2026 (v1.5, v1.4, v1.3 y v1.2, 22/12/2026; v1.1, 21/12/2026; v1.0, 17/12/2026) · Hilo 6 de Axia Compliance (trabajo híbrido y jornada flexible)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 16/12/2026; PR 24 y PR 25). Esta especificación sale de ese modelo. El usuario la aprobó el 17/12/2026, con los puntos propios EP1 a EP4 (sección 13) y los textos de 11.2, todos con la recomendación. La redactó el hilo 6 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.6 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario).** COMP-HJ v1.2 y COMP-HS v1.2: la política explica la casilla de EP1 (3.1) y el formato la imprime (parte A; COMPLIANCE_HIB_DECIDE_DIRECCION); en violencia familiar la persona lo pide directamente a RH (8.1), como ya opera 2.8. Las reglas no cambian.
 
 **Cambios de la v1.1 (21/12/2026, Nota de Cerebro).** Van marcados «(v1.1)»: RH-15 a RH-17 atendidos por Axia RH, con lo que el bloqueo V14 vive en el módulo 5 y las reglas transitorias se retiran al programarse (1.3, 5.2, 15.1 a 15.3 y casos 13 y 23); datos que recibe el módulo 5 en un regreso urgente (2.8 y 9.1) (Axia RH, 21/12/2026); condiciones de la marca de conflicto (5.3, 13 y 15.4), firma de COMP-HS (1.3) y nombre del evento hacia Axia CYA (9.3) (Axia Plataforma, 19/12/2026).
 

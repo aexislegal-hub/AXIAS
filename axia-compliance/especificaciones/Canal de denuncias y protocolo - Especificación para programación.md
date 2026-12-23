@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — CANAL DE DENUNCIAS Y PROTOCOLO
 
-**Especificación para programación v1.6** · 23/12/2026 (v1.5, v1.4 y v1.3, 22/12/2026; v1.2, 21/12/2026; v1.1, 15/12/2026) · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
+**Especificación para programación v1.7** · 23/12/2026 (v1.6, mismo día; v1.5, v1.4 y v1.3, 22/12/2026; v1.2, 21/12/2026; v1.1, 15/12/2026) · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 8, 15/12/2026). Esta especificación sale de ese modelo. El usuario aprobó la v1.1 y su publicación en main el 15/12/2026. La redactó el hilo 1 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.7 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario).** Van marcados «(v1.7)». COMP-CD v1.3, COMP-PR v1.4, COMP-CC v1.7, COMP-AC v1.3 y aviso v1.3. (1) V15 cubre también a Recursos Humanos, al Comité y al enlace, como ya decía COMP-PR 7.3. (2) COMP-CD 3 se imprime según RIT_MODELO_VERSION. (3) Las menciones al subcomité y los numerales 6 ter.1 a 6 ter.4 se imprimen solo con PLANTILLA_NUM ≥ 15. (4) COMPLIANCE_ACTA_POSIBLE_RESCISION también se imprime con «Acreditado en parte». Sin variables nuevas.
 
 **Cambios de la v1.6 (23/12/2026, Nota de Cerebro; aviso de privacidad del canal v1.2).** Van marcados «(v1.6)»: solicitudes de derechos sobre datos personales (10), sus plazos (7), V20 y casos 32 y 33. El usuario aprobó el aviso v1.2 el 23/12/2026.
 
@@ -76,7 +78,7 @@
   - Toda fecha límite que caiga en día inhábil **no se recorre**, salvo que esta especificación diga lo contrario: el plazo legal del art. 517 de la LFT no se recorre.
 - **Unidad de Atención.** Es el término de los textos para el equipo de AEXIS que opera el canal (Administración y Consultoría AEXIS con función en el canal, 7.2 (5)). Ningún documento que recibe la Empresa lleva marca AEXIS ni Axia.
 - **FR y LN.** FR es COMPLIANCE_FECHA_RECEPCION y LN es COMPLIANCE_FECHA_LIMITE_NOTIFICACION (7.2 (3)).
-- **Admisión.** La «admisión» de COMP-PR 6 ter.2 y de 7.2 (12) es la clasificación del folio (COMPLIANCE_FECHA_CLASIFICACION).
+- **Admisión.** La «admisión» de 7.2 (12) es la clasificación del folio (COMPLIANCE_FECHA_CLASIFICACION). (v1.7) COMP-PR 6 ter.2 ya lo dice así.
 - **Arial** en todos los documentos generados.
 
 ---
@@ -189,6 +191,7 @@ La variante se decide **al generar cada documento** y queda fija en su versión.
   - el informe no va al tablero del enlace: la Unidad de Atención lo dirige al órgano de administración o a los socios no involucrados, fuera del tablero, y registra en la bitácora la entrega y a quién se hizo;
   - si no hay órgano independiente, el folio se cierra con las medidas de protección posibles y la información de derechos a la persona afectada;
   - en la variante (solo Axia NOMs), quien designa a la persona investigadora es el órgano de administración o los socios no involucrados (7.2 (15)).
+- **Persona señalada de Recursos Humanos, del Comité o enlace del canal** (v1.7; COMP-PR 7.3): investiga siempre AEXIS y se bloquea COMPLIANCE_INVESTIGADOR_DESIGNADO (V15). El subcomité sí se instala, con las exclusiones de 6 ter.2, y lo demás sigue igual. COMPLIANCE_SENALADA_DIRECCION no se marca por este motivo.
 - **Persona señalada externa** (COMP-PR 7.9): el subcomité sí se instala. El acta no propone conducta del Anexo C ni medida disciplinaria; propone medidas al alcance de la Empresa (restricción de acceso o contacto, aviso a su empleador o contratante, derechos del contrato). No hay botón de expediente.
 - **Baja de la persona señalada durante el folio:** la investigación sigue hasta el acta para decidir medidas de no repetición. El botón de expediente no se ofrece y el acta lo hace constar.
 - **Persona afectada que no quiere seguir el protocolo** (COMP-PR 7.1): se registra su decisión. El folio se cierra salvo que haya riesgo para otras personas o hechos que la Empresa deba atender de oficio. En ese caso sigue, sin entrevistarla, y la Unidad de Atención deja constancia del motivo.
@@ -401,7 +404,7 @@ Personas mínimas recomendadas en el padrón = tamaño del subcomité + 4 por ca
 | V12 | Informe después de COMPLIANCE_FECHA_LIMITE_INFORME | Permitido, con alerta roja y causa en la bitácora |
 | V13 | Acta después de LN − 3 | Bloqueo salvo confirmación (7.2 (14)) |
 | V14 | Medida de protección que cambia condiciones de la persona afectada o de quien denunció sin conformidad | Bloqueo |
-| V15 | COMPLIANCE_INVESTIGADOR_DESIGNADO con COMPLIANCE_SENALADA_DIRECCION = Sí | Bloqueo (en la variante, rige 2.3) |
+| V15 (v1.7) | COMPLIANCE_INVESTIGADOR_DESIGNADO con COMPLIANCE_SENALADA_DIRECCION = Sí, o si la persona señalada tiene perfil de RH en la plataforma, es fila activa de COMITE_INTEGRANTES o es DENUNCIAS_ENLACE o DENUNCIAS_ENLACE_SUPLENTE (mismas condiciones que la especificación de COMP-IN, 5.1) | Bloqueo. El motivo solo lo ve la Unidad de Atención. En la variante, rige 2.3 si es de la Dirección; en los demás casos designa la Dirección y V15 no aplica |
 | V16 | Integrante del Comité de Integridad con relación con los hechos | Alerta a la Unidad de Atención para que pida la excusa (COMP-PR 7.7); la excusa la registra Axia RH |
 | V17 | Información de cierre a quien denunció que contenga la medida impuesta a otra persona | El texto se genera con plantilla cerrada (sección 11.2); no hay campo libre para la medida |
 | V18 | COMPLIANCE_INVESTIGADOR_DESIGNADO sin CP-3 Vigente o Por vencer (9.3, Nota de Cerebro del 19/12/2026) | Bloqueo: sigue investigando la Unidad de Atención. En la variante para clientes que solo tienen Axia NOMs, aviso que no bloquea (decisión Y1 del usuario, 19/12/2026) |
@@ -676,6 +679,9 @@ COMPLIANCE_PLANTILLA_TOTAL: se retira. Los modelos ya usan PLANTILLA_NUM (diccio
 | 31 (v1.2) | La jefatura conoció los hechos 4 días antes de que se registraran en el canal | El límite del expediente (Axia RH) es anterior a LN; aviso a la persona de enlace al entregar el paquete |
 | 32 (v1.6) | Quien denunció sin identificarse pide la rectificación de un dato y acompaña su identificación | La atiende la Unidad de Atención; el folio sigue sin nombre (V20) y el tablero del enlace no muestra nada |
 | 33 (v1.6) | Un representante pide acceso sin acreditar la representación | Se le pide el documento por el mismo medio; no se entrega ningún dato |
+| 34 (v1.7) | La persona señalada tiene perfil de RH y la Unidad de Atención intenta registrar una persona investigadora de la Empresa | Bloqueo (V15); investiga AEXIS y el subcomité se instala |
+| 35 (v1.7) | Empresa con 12 personas trabajadoras | COMP-PR no imprime 6 ter.1 a 6 ter.4 ni 6 ter.6; COMP-CD 4 y el aviso, 5, no mencionan al subcomité |
+| 36 (v1.7) | RIT depositado de la v2.3 | COMP-CD 3 imprime la frase anterior; al depositar la v2.5, el sistema propone una versión nueva de COMP-CD |
 
 ---
 

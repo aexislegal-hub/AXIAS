@@ -1,6 +1,6 @@
 # Registro de sospecha razonable y orden de prueba (COMP-ES)
 
-Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.0 · Estado: **aprobado por el usuario en revisión final el 15/12/2026**.
+Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.0.1 (23/12/2026) · Estado: **aprobado por el usuario en revisión final el 15/12/2026**; la 1.0.1, aceptada por el usuario el 23/12/2026 (revisión cruzada), solo cambia la regla de generación.
 
 **Origen:** corte 3, versión final, del hilo 4, sección VII.2 (`axia-compliance/cortes/Corte - Política de exámenes médicos y alcohol y drogas.md`, PR 18). El análisis, los escenarios, el impacto en el sistema y las decisiones M1 a M6 siguen en el corte.
 
@@ -49,4 +49,4 @@ Hora en que se le informó a la persona trabajadora: {{COMPLIANCE_ES_HORA_AVISO}
 
 **6. Retiro por seguridad.** ☐ No aplica ☐ Se retiró a la persona del trabajo por seguridad; forma en que se retiró (sin conducir; acompañada o con aviso a quien designó): {{COMPLIANCE_ES_RETIRO}}
 
-[Regla de generación: este registro no contiene ningún resultado de prueba. Se envía a Recursos Humanos y, si los hechos pueden constituir una falta grave o muy grave, sirve como reporte al Comité (RIT, art. 81.1) en el mismo día. Solo lo ven Recursos Humanos con DATOS_SENSIBLES_ACCESO, el Comité en el procedimiento y la persona trabajadora.]
+[Regla de generación: este registro no contiene ningún resultado de prueba. Se envía a Recursos Humanos el mismo día. Si los hechos pueden constituir una falta grave o muy grave, el Comité recibe ese día solo el nombre de la persona, la posible falta y las fechas, y conoce este registro con el expediente (RIT, art. 81.1; COMP-IN 5.1). Solo lo ven Recursos Humanos con DATOS_SENSIBLES_ACCESO, el Comité en el procedimiento y la persona trabajadora.]

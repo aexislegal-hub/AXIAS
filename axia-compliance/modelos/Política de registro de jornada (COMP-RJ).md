@@ -1,8 +1,10 @@
 # Política de registro de jornada (COMP-RJ)
 
-Hilo 5 de Axia Compliance (registro de jornada), con autorización del Cerebro de Axia Compliance · 18/12/2026 · Versión 1.1 (21/12/2026) · Estado: **aprobado por el usuario en revisión final el 18/12/2026**; el cambio de la v1.1 lo ordenó el usuario el 21/12/2026.
+Hilo 5 de Axia Compliance (registro de jornada), con autorización del Cerebro de Axia Compliance · 18/12/2026 · Versión 1.2 (23/12/2026) · Estado: **aprobado por el usuario en revisión final el 18/12/2026**; el cambio de la v1.1 lo ordenó el usuario el 21/12/2026; v1.2, aceptada por el usuario el 23/12/2026 (revisión cruzada).
 
 **Origen:** corte 4, versión final, del hilo 5, sección VII.1 (`axia-compliance/cortes/Corte - Política de registro de jornada.md`, PR 21). El análisis, las disposiciones de la STPS (DOF 16/12/2026), los escenarios, el impacto en el sistema y las decisiones J1 a J5 siguen en el corte.
+
+**Cambio de la v1.2 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario el mismo día («Aplicar las 25»)):** 8, la ubicación se menciona solo si la Empresa la captura (REGISTRO_GEOLOC, de Axia RH) y se aclara que no se captura en los días en casa (RIT, art. 22.2; módulo 9). Hallazgo 5.
 
 **Cambio de la v1.1 (21/12/2026, Nota de Cerebro; decisión del usuario, J6):** se quitó el 2.3 (uniforme y equipo de protección personal) y 2.4 y 2.5 pasaron a ser 2.3 y 2.4. Ningún otro apartado los citaba. La política ya no menciona ese tiempo; rige el RIT, art. 9, que no cambia y lo cuenta como jornada.
 
@@ -105,7 +107,7 @@ Hilo 5 de Axia Compliance (registro de jornada), con autorización del Cerebro d
 
 #### 8. Datos personales
 
-Los registros, la ubicación de cada registro y los datos biométricos se tratan conforme al aviso de privacidad para personas trabajadoras y a su contrato. Los registros solo los consultan la persona, su jefatura respecto de su equipo y Recursos Humanos, y se conservan durante los plazos que fija el Reglamento Interior de Trabajo.
+Los registros[SI REGISTRO_GEOLOC = Sí], la ubicación de cada registro, que no se captura en los días en casa,[FIN SI] y los datos biométricos se tratan conforme al aviso de privacidad para personas trabajadoras y a su contrato. Los registros solo los consultan la persona, su jefatura respecto de su equipo y Recursos Humanos, y se conservan durante los plazos que fija el Reglamento Interior de Trabajo.
 
 #### 9. Revisión
 

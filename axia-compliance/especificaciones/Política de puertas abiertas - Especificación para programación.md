@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE PUERTAS ABIERTAS
 
-**Especificación para programación v1.0** · 22/12/2026 · Hilo 13 de Axia Compliance (puertas abiertas)
+**Especificación para programación v1.0.1** · 23/12/2026 (v1.0, 22/12/2026) · Hilo 13 de Axia Compliance (puertas abiertas)
 
 **Estado.** Aprobada por el usuario el 22/12/2026 («apruebo y autorizo»), con EPA1 a EPA4 (sección 14), los textos de 11.2 y la tabla de marcas (sección 12). Sale del modelo `modelos/Política de puertas abiertas (COMP-PA).md`, cuya v1.1 incorpora los dos ajustes de 11.3. La redactó el hilo 13 y la integró en `especificaciones/` con autorización del Cerebro (PR 149). Las remisiones «COMP-PA x.y» son a la v1.1.
+
+**Cambio de la v1.0.1 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario).** COMP-PA v1.2, 5.3, ya dice lo que hace la pantalla en 2.6: si la persona señalada es de RH, se avisa a la Dirección. Las reglas no cambian.
 
 **Qué cubre y qué no.**
 - **Cubre** lo propio de Axia Compliance:

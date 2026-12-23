@@ -1,6 +1,6 @@
 # Política de viáticos y traslados (COMP-VT)
 
-Hilo 12 de Axia Compliance (políticas organizacionales), con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.0 · Estado: **vigente con la fusión del PR 131, en la que el usuario da su revisión final**.
+Hilo 12 de Axia Compliance (políticas organizacionales), con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.0 · Estado: **aprobado por el usuario en revisión final el 22/12/2026** (PR 131, fusionado).
 
 **Origen:** corte 4, versión final, del hilo 12, sección VII.1 (`axia-compliance/cortes/Corte - Política de viáticos y traslados.md`, PR 131). El análisis, los escenarios, el impacto en el sistema y las decisiones VT1 a VT5 siguen en el corte.
 

@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE TRABAJO FLEXIBLE
 
-**Especificación para programación v1.0** · 22/12/2026 · Hilo «Especificar política de trabajo flexible para programación» de Axia Compliance
+**Especificación para programación v1.1** · 23/12/2026 (v1.0, 22/12/2026) · Hilo «Especificar política de trabajo flexible para programación» de Axia Compliance
 
 **Estado.** Aprobada por el usuario el 22/12/2026 («si»), con ET1 a ET3 (sección 13), los textos y preguntas de 11.2 y la tabla de marcas de 11.3. Sale de los modelos `modelos/Política de trabajo flexible (COMP-TF).md` y `modelos/Solicitud y acuerdo de horario flexible (COMP-TS).md`, cuya v1.0.1 incorpora ET1 y ET3. Las decisiones TF1 a TF3, H1, H2, H4 a H6 y EP1 a EP4 solo se aplican aquí. La redactó el hilo y la integró en `especificaciones/` con autorización del Cerebro (PR 150). Sustituye al Anexo A de la especificación de COMP-HJ v1.3, que se eliminó.
+
+**Cambios de la v1.1 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario).** COMP-TF v1.1, 3.7: el plazo de la vía directa con RH es el día siguiente, aunque sea inhábil, no el día hábil siguiente (2.6, plazos y avisos; marcado «(v1.1)»).
 
 **Relación con lo ya hecho por otras líneas (22/12/2026).** Axia Plataforma registró las variables (diccionario v1.34, 13.18) y el aviso de emergencia (usuarios, 12 bis; notificaciones, 3 y 10). Axia RH atendió RH-26: RIT v2.3 (arts. 8 y 22.1, registro de políticas y acta 6.13), permisos v2.1 (3.5), módulo 5 v1.7 y módulo 9 v1.6 (3.1, puntos 6 y 10). Lo que esta especificación agrega va en RH-34, PL-32 y CYA-20 (sección 14).
 
@@ -191,7 +193,7 @@ COMP-TF se genera para toda Empresa (TF1); no tiene interruptor propio. Cuenta p
 |---|---|---|
 | 1 | Toca «Necesito cambiar mi horario y tratarlo solo con Recursos Humanos». Captura el horario que necesita, desde cuándo y cómo y a qué hora prefiere que la contacten. Puede ir también en persona o por teléfono. **No se pide la causa** | Persona |
 | 2 | El portal muestra TXT-TF-APOYO | Sistema |
-| 3 | RH la contacta como pidió y registra el horario a más tardar el día hábil siguiente | RH |
+| 3 | RH la contacta como pidió y registra el horario a más tardar al día siguiente, aunque sea inhábil (v1.1) | RH |
 | 4 | El horario rige sin esperar la firma y se publica al módulo 9. La jefatura recibe TXT-TF-JEFATURA, con el horario y las fechas | Sistema |
 | 5 | Firma de la parte C cuando la persona pueda, sin plazo que la presione | Persona y RH designado |
 
@@ -317,7 +319,7 @@ Avisos sin respuesta y «No me dejaron salir», al inicio; vía directa, en una 
 | Comprobación de una emergencia | La del módulo de permisos: 10 días hábiles desde el fin del evento |
 | Respuesta a un horario temporal | El mismo día. Si se pide cuando ya terminó la jornada de quien decide, antes de que empiece la siguiente jornada de la persona |
 | Firma del horario temporal | Respuesta + 2 días hábiles |
-| Vía directa con RH | Día hábil siguiente |
+| Vía directa con RH | Día natural siguiente (v1.1) |
 | Respuesta a un horario flexible | Solicitud + DIAS_RESPUESTA_DIAS_EN_CASA días naturales; escalada, + 3 días hábiles |
 | Volver a solicitar | Respuesta + COMPLIANCE_HIB_MESES_NUEVA_SOLICITUD meses; puede adelantarse, no retrasarse |
 | Fin del horario flexible | ≤ inicio + COMPLIANCE_HIB_FLEX_VIGENCIA_MESES, menos un día |
@@ -393,7 +395,7 @@ Los comprobantes de la emergencia siguen la fila del permiso (Axia RH). Un juici
 | «No me dejaron salir» | RH | **De inmediato** | Tarea en rojo |
 | Autorización de la emergencia | Persona | De inmediato | TXT-TF-AUTORIZADA |
 | Vía directa con RH | RH | De inmediato | «Tienes una petición de horario por atender hoy o mañana», sin nombre en el correo |
-| Vía directa sin atender | Otro usuario de RH o el Administrador de la Empresa, solo «Petición de horario vencida» | Al vencer el día hábil siguiente | Alerta roja |
+| Vía directa sin atender | Otro usuario de RH o el Administrador de la Empresa, solo «Petición de horario vencida» | Al vencer el día natural siguiente (v1.1) | Alerta roja |
 | Horario temporal por responder | Jefatura y RH | De inmediato, dentro del turno | Tarea del día |
 | Firma pendiente del horario temporal | Persona y RH | A los 2 días hábiles | Recordatorio |
 | Fin del horario temporal | Persona y jefatura | 2 días naturales antes | «Tu horario temporal termina el {{fecha}}» |
