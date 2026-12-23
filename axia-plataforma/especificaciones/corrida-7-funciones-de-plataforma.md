@@ -41,7 +41,7 @@ Pendiente.
 5. **Sorteo verificable** (componentes 8 ter).
 6. **PLANTILLA_CENTRO_ADSCRIPCION y TELETRABAJO_EMPRESA** (diccionario, 6). La NOM-035, la NOM-019 y la NOM-030 dejan de calcular su conteo por su cuenta y leen el común.
 7. **Ajustes al canal de denuncias** (usuarios 7.2, 12, 14, 16 y 17).
-8. **Eventos de Axia Compliance hacia Axia CYA** (diccionario 13.9) y validación V18 del canal, que lee POLCAP_VIGENCIA_ESTADO.
+8. **Eventos de Axia Compliance hacia Axia CYA** (diccionario 13.9) y validación V18 del canal, que lee POLCAP_VIGENCIA_ESTADO. Desde el 23/12/2026, cuatro funciones más; un caso concreto nunca dispara un evento.
 9. **REP_CORREO:** confirmación por enlace y avisos de usuarios 8.7.
 10. **Generador de documentos** (reglas 1.13) e informes de los autodiagnósticos en el servidor (reglas 1.1).
 11. **Retención propuesta por una línea** (bitácora 5.4) y lecturas entre líneas (usuarios 7.3).
