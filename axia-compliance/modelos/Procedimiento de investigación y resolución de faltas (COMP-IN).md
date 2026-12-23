@@ -1,6 +1,8 @@
 # Procedimiento de investigación y resolución de faltas (COMP-IN)
 
-Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.0 · Estado: **aprobado por el usuario en revisión final el 22/12/2026**.
+Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 · Estado: v1.0 **aprobada por el usuario en revisión final el 22/12/2026**; v1.1, **aprobada por el usuario en revisión final el 23/12/2026**.
+
+**Cambios de la v1.1 (22/12/2026, Nota de Cerebro; encargo de Axia RH del mismo día):** se iguala con el art. 81.1 del RIT v2.5, aprobado por el usuario. 5.1: la evidencia se entrega solo a Recursos Humanos y el Comité la recibe con el expediente. 5.3: la jefatura que recibe una denuncia de otra persona también la registra en el canal, y con eso cumple. Lo demás no cambia.
 
 **Origen:** corte 4, versión final, sección VII.1 (`axia-compliance/cortes/Corte - Procedimiento de investigación y resolución de faltas.md`, PR 137). El análisis, los escenarios, el impacto en el sistema y las decisiones IN-1 a IN-4 siguen en el corte.
 
@@ -69,11 +71,11 @@ Hilo «Unificar procedimiento de investigación» de Axia Compliance, con autori
 
 #### 5. Recepción y primeras medidas
 
-5.1. **Reporte interno.** Quien conozca los hechos los reporta de inmediato, a más tardar al día siguiente, a Recursos Humanos y al Comité, con la evidencia que tenga. Un solo registro en la Plataforma avisa a ambos; también puede hacerse por escrito. El aviso al Comité contiene solo el nombre de la persona señalada, la posible falta y las fechas.
+5.1. **Reporte interno.** Quien conozca los hechos los reporta de inmediato, a más tardar al día siguiente, a Recursos Humanos y al Comité. Un solo registro en la Plataforma avisa a ambos; también puede hacerse por escrito. La evidencia se entrega solo a Recursos Humanos, y el Comité la recibe con el expediente. Mientras tanto, el aviso al Comité contiene solo el nombre de la persona señalada, la posible falta y las fechas.
 
 5.2. **Aviso a la Unidad de Atención.** El mismo día, Recursos Humanos avisa a la Unidad de Atención por la Plataforma, con los mismos datos que recibe el Comité, e indica si necesita apoyo. Si lo pide, la Unidad de Atención se comunica a más tardar el día hábil siguiente y lo orienta sobre la ruta, los plazos, las pruebas y el informe. También puede ofrecerlo por iniciativa propia. El aviso no detiene la investigación ni la fecha límite.
 
-5.3. **Casos que investiga la Unidad de Atención.** Son las denuncias que llegan por el canal, conforme a su procedimiento, y los reportes contra alguien de Recursos Humanos, de la Dirección o del Comité, o contra el enlace de la Empresa con el canal. Quien reciba uno de estos reportes lo registra en el canal ese mismo día. Si los hechos de un reporte interno también llegan por el canal, la Unidad de Atención se hace cargo de toda la investigación, con la fecha límite más próxima, y no explica a la Empresa la razón.
+5.3. **Casos que investiga la Unidad de Atención.** Son las denuncias que llegan por el canal, conforme a su procedimiento, y los reportes contra alguien de Recursos Humanos, de la Dirección o del Comité, o contra el enlace de la Empresa con el canal. Quien reciba uno de estos reportes, y la jefatura a quien otra persona le presente una denuncia, los registran en el canal ese mismo día.[SI RIT_MODELO_VERSION del RIT vigente ≥ 2.3] Con ese registro cumplen su deber de reportar.[FIN SI] Si los hechos de un reporte interno también llegan por el canal, la Unidad de Atención se hace cargo de toda la investigación, con la fecha límite más próxima, y no explica a la Empresa la razón.
 
 5.4. **Fecha límite.** La medida se notifica dentro de los 30 días naturales siguientes a lo que ocurra primero: que la jefatura, o cualquier persona con mando sobre la persona señalada, conoció los hechos, o que el canal recibió la denuncia. Nunca se excede el plazo de prescripción que fija la ley. **La investigación no detiene este plazo.** Recursos Humanos o la Unidad de Atención calcula la fecha límite al abrir el caso y la anota en el expediente.
 
@@ -252,4 +254,4 @@ Reproduce la escala del Reglamento; si difieren, rige el Reglamento.
 
 Si los hechos también son causa legal de rescisión, el Comité puede proponerla a la Empresa en lugar de otra medida.
 
-*[Notas, no se imprimen: (1) «Plataforma» es la de la Empresa. (2) 5.2: el aviso sale al registrar el reporte. (3) 5.3: la Unidad de Atención no explica por qué toma el caso, para no revelar que hubo una denuncia. (4) 11.3 y 12 vienen de COMP-CI v1.2, 7.3 y 8. (5) 15.1: ver corte, II.3.]*
+*[Notas, no se imprimen: (1) «Plataforma» es la de la Empresa. (2) 5.2: el aviso sale al registrar el reporte. (3) 5.3: la Unidad de Atención no explica por qué toma el caso, para no revelar que hubo una denuncia. (4) 11.3 y 12 vienen de COMP-CI v1.2, 7.3 y 8. (5) 15.1: ver corte, II.3. (6) 5.3, condición: un RIT depositado con un modelo anterior al 2.3 pide además el reporte a Recursos Humanos; la frase se imprime en la primera versión posterior al nuevo depósito.]*

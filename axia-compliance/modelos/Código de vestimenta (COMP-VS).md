@@ -162,6 +162,6 @@ b) cuando lo exijan la seguridad o la higiene de la tarea, como el trabajo cerca
 - W3 (usuario): 5.2 es la base común; 5.3 solo con «Cubrir en atención a terceros».
 - W4 (usuario): ninguna mención del costo; sin venta de piezas extra; sin número de juegos.
 - J6 (usuario): no se menciona si el tiempo de cambio de uniforme es jornada.
-- 6.1 dice «durante toda la tarea» en lugar del «durante toda la jornada» del RIT (C14); es la lectura más favorable y la que se ejecuta.
+- 6.1 dice «durante toda la tarea» igual que el RIT, art. 49, desde su v2.3 (C14, resuelta). Con un RIT anterior, que dice «durante toda la jornada», es la lectura más favorable y la que se ejecuta.
 - 10.3: la orientación no es una de las medidas del RIT; si se usara para agravar una medida, sería una medida fuera del catálogo. Solo acredita conocimiento.
 - Antes de que la persona firme el código, la Plataforma solo permite registrar orientaciones; no ofrece iniciar el procedimiento por la conducta 13 (transitorio quinto).]
