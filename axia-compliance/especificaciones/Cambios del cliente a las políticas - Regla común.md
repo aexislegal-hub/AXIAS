@@ -210,6 +210,6 @@ La Empresa vuelve al texto base cuando quiera: el cambio pasa a Sustituido en la
 
 ## 13. Pendientes
 
-- **Tablas de marcas.** COMP-VS, COMP-PF, COMP-VH, COMP-VT, COMP-PA y COMP-TF: hechas, en su especificación (22/12/2026). COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ y COMP-HJ: Nota de Cerebro en su especificación. Mientras tanto aplica 2.3.
+- **Tablas de marcas.** Hechas el 22/12/2026, en la especificación de cada política: COMP-VS, COMP-PF, COMP-VH, COMP-VT, COMP-PA, COMP-TF, COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ y COMP-HJ (estas seis, PR 151). Toda política nueva lleva la suya; mientras no la tenga, aplica 2.3.
 - **Cobro (MC-6):** resuelto el 22/12/2026. Los cambios de texto se incluyen en el servicio; la solicitud de cambio no lleva cotización, cobro ni autorización de costo.
 - **Factibilidad** de la plantilla por numeral: programador.

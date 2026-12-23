@@ -1,6 +1,6 @@
 # AXIA COMPLIANCE — POLÍTICA DE EXÁMENES MÉDICOS Y DE PREVENCIÓN DEL CONSUMO DE ALCOHOL Y DROGAS
 
-**Especificación para programación v1.2** · 22/12/2026 (v1.1, 21/12/2026; v1.0, 16/12/2026) · Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas)
+**Especificación para programación v1.3** · 22/12/2026 (v1.2, 22/12/2026; v1.1, 21/12/2026; v1.0, 16/12/2026) · Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 15/12/2026; PR 18 y PR 19). Esta especificación sale de ese modelo. El usuario la aprobó el 16/12/2026: S1 a S5 (S1, S2 y S3 con sus ajustes), S6 (prueba diaria de alcohol, encargo RH-14) y los textos de 11.2. La redactó el hilo 4 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
 
@@ -15,6 +15,8 @@
 | 2.7 y 12.1 | EXP_FECHA_CONOCIMIENTO no existe: EXP_FECHA_CONOCIMIENTO_JEFATURA | Axia RH, 19/12/2026 |
 | 2.5, paso 1; 9.1; 9.2 y 14 | INC-1 es de Axia RH, con sus datos mínimos | Axia RH, 21/12/2026; Axia NOMs, 19/12/2026 |
 | 1.3, 2.1, 6.2, 7, 9.2, 11.2 y 12.3 | Precarga de la periodicidad por puesto y del servicio médico desde la NOM-030, advertencia por periodicidad mayor y avance por puesto | Axia NOMs, 19/12/2026 |
+
+**Cambios de la v1.3 (22/12/2026, Nota de Cerebro; aprobada por el usuario el mismo día, PR 151).** Sección 17, nueva: qué puede cambiar cada cliente, conforme a la regla común de cambios del cliente. Los textos de la política no cambian.
 
 **Qué cubre y qué no.**
 - **Cubre** lo que es propio de Axia Compliance:
@@ -571,6 +573,74 @@ Otros pendientes (no bloquean):
 | 32 (v1.1) | Segunda prueba en aire a las 06:45 | No se admite como confirmación (40 minutos); se pide sangre o laboratorio; sin ella, «Sin resultado válido» y día pagado |
 | 35 (v1.1) | Puesto con NOM030_EM_PERIODICIDAD_PUESTO = 12; el servicio médico captura 24 | Advertencia TXT-EM-PERIODICIDAD; se guarda si se confirma |
 | 36 (v1.1) | INC-1 con tres personas señaladas; solo una operaba el equipo | Se eligen una por una; el sistema no muestra la lesión ni la incapacidad |
+
+---
+
+## 17. Qué puede cambiar cada cliente (tabla de marcas; aprobada el 22/12/2026)
+
+Rige `Cambios del cliente a las políticas - Regla común.md`. COMP-EM entra al primer grupo (opciones, agregar, cambiar y quitar). COMP-EA y COMP-ES, solo opciones. El motivo completa la frase «Este punto no se puede cambiar porque…». Las letras después del guion dividen un numeral en frases.
+
+Es la política con menos margen: trata datos de salud y aplica casi por completo la Ley y el Reglamento. La Empresa la adapta con sus opciones y con reglas propias que den más a la persona.
+
+| Clave | Contenido | Marca | Motivo en pantalla, variable o nota |
+|---|---|---|---|
+| EM-1.1 a EM-1.3 | Objeto, alcance y propósito | Fijo | explican cómo se relaciona esta política con el Reglamento |
+| EM-1.4-a | Servicio médico y laboratorio | Con opciones | COMPLIANCE_SERVICIO_MEDICO_NOMBRE y COMPLIANCE_LABORATORIO_NOMBRE |
+| EM-1.4-b | Sustancias | Fijo | de esta definición depende qué se puede analizar |
+| EM-1.4-c | Puestos críticos para la seguridad | Con opciones | PUESTO_CRITICO_SEGURIDAD, en el organigrama. La lista debe coincidir con la del Reglamento depositado |
+| EM-2.1 a EM-2.4 | Autonomía del servicio médico y confidencialidad | Fijo | protege datos de salud |
+| EM-3.1-a | Exámenes de ingreso, periódicos, de retorno y específicos | Fijo | aplica el Reglamento y evita exámenes sin justificación. La frecuencia la fija el servicio médico |
+| EM-3.1-b | Examen de egreso | Con opciones | COMPLIANCE_EM_EGRESO |
+| EM-3.2-a | Los exámenes cuentan como tiempo de trabajo | Fijo | es un derecho de la persona |
+| EM-3.2-b | Anticipación del aviso | **Modificable** | Se puede fijar un número de días. No procede quitar el aviso. La plataforma avisa al programar; cumplir los días corresponde a Recursos Humanos |
+| EM-3.3, EM-3.4 | Resultados y oposición al médico | Fijo | son derechos de la persona |
+| EM-4 | Lo que nunca se solicita | Fijo | evita una discriminación y protege datos de salud. Pedir un certificado de no embarazo lo prohíbe la Ley |
+| EM-5.1, EM-5.2 | Constancia de aptitud y sus efectos | Fijo | protege datos de salud y evita una discriminación |
+| EM-6.1-a | Embriaguez, drogas y consumo en el trabajo | Fijo | la Ley lo prohíbe |
+| EM-6.1-b | Eventos de la Empresa con alcohol | Con opciones | COMPLIANCE_EM_EVENTOS_ALCOHOL |
+| EM-6.2-a | Aviso de medicamentos al servicio médico | Fijo | la Ley lo pide y protege datos de salud |
+| EM-6.2-b | Contacto del servicio médico | Con opciones | COMPLIANCE_SERVICIO_MEDICO_CONTACTO |
+| EM-6.3 | Vida privada | Fijo | la Empresa no interviene en la vida privada |
+| EM-7.1-a | Pruebas aleatorias solo en puestos críticos y al azar | Fijo | el Reglamento las limita a esos puestos y la plataforma hace el sorteo |
+| EM-7.1-b | Cada cuánto y a cuántas personas | Con opciones | COMPLIANCE_AD_ALEATORIAS_PERIODICIDAD y _PORCENTAJE (10 a 100) |
+| EM-7.2 a EM-7.4 | Sospecha, accidente y denuncias | Fijo | fuera de esos casos la prueba podría impugnarse |
+| EM-7.3 bis | Prueba diaria de alcohol | Fijo | sale del Reglamento depositado. Los puestos se cambian ahí |
+| EM-8.1 a EM-8.3 | Quién y cómo aplica la prueba | Fijo | sin ese procedimiento el resultado no sirve como prueba |
+| EM-8.4-a | Confirmación | Fijo | el Reglamento la exige |
+| EM-8.4-b | Días para confirmar | Con opciones | COMPLIANCE_AD_DIAS_CONFIRMACION (1 a 10) |
+| EM-8.5-a | Contraanálisis a cargo de la Empresa | Fijo | es la defensa de la persona frente al resultado |
+| EM-8.5-b | Días para pedirlo | Con opciones | COMPLIANCE_AD_DIAS_CONTRAANALISIS (1 a 5) |
+| EM-9.1 a EM-9.4 | Resultados y efectos | Fijo | aplican el Reglamento y protegen el salario |
+| EM-10.1 a EM-10.3 | Negativa | Fijo | aplica el Reglamento |
+| EM-11.1, EM-11.2 | Pedir ayuda | Fijo | protege a quien reconoce un problema de salud |
+| EM-11.3 | Prevención de adicciones | **Modificable** | Se pueden describir las acciones propias. Quitarlo no elimina la obligación del programa de seguridad y salud |
+| EM-12.1 a EM-12.4 | Datos de salud | Fijo | lo pide la ley de datos personales |
+| EM-13.1, EM-13.2 | Cumplimiento | Fijo | las faltas solo se regulan en el Reglamento |
+| EM-14.1-a | Capacitación al ingreso y con cambios relevantes | **Modificable** | Se puede agregar una repetición. Quitarla procede con advertencia. Se avisa a Axia CYA |
+| EM-14.1-b | Capacitación de las jefaturas | Fijo | una sospecha mal documentada invalida la prueba |
+| EM-14.2 | Publicación y firma | Fijo | sin la firma la política no se puede exigir |
+| EM-14.3-a | Cada cuánto se revisa | Con opciones | COMPLIANCE_EM_REVISION_MESES (6 a 24) |
+| EM-14.3-b | Otras causas de revisión | Fijo | la política debe coincidir con la ley y con quien practica los exámenes |
+
+No hay numerales con parámetro: los modificables no tienen efecto en el sistema.
+
+**Notas para el generador.**
+- Remisiones internas: 2.2 → 5, 9 y 7.3 bis; 6.1 y 13.2 → 6.2; 6.2 → 5; 8.2 → 6.2 y 7.3 bis; 8.1, 9.1 y 9.2 → 7.3 bis; 9.3 → 11; 10.1 → 7; 10.2 → 9.2; 13.2 → 11.1. La de 9.3 usa 11.1 y 11.2, que son fijos: quitar EM-11.3 no la afecta.
+- Una regla propia no puede crear un caso nuevo de prueba, un examen distinto ni un destinatario nuevo de resultados: contradice el Reglamento (pregunta 2) o usa datos de salud (pregunta 6).
+- **Firma nueva** (5.1): si cambian los apartados 6 a 10, y siempre que la regla nueva imponga una obligación.
+- El apartado final «Reglas propias de la Empresa» va después del 14 y antes de la firma.
+
+**Peticiones de prueba.**
+
+| Petición | Resultado |
+|---|---|
+| «Avisar los exámenes con cinco días» | Procede (EM-3.2-b) |
+| «Pruebas aleatorias a todo el personal» | No procede (EM-7.1-a): el Reglamento las limita a puestos críticos. Alternativa: revisar si otros puestos cumplen la definición de puesto crítico |
+| «Que un positivo sea despido inmediato» | No procede (EM-9.4): la medida depende de los hechos y del procedimiento del Reglamento |
+| «Que RH reciba el resultado completo del laboratorio» | No procede (EM-2.2): son datos de salud que la Empresa no necesita |
+| «Pedir prueba de embarazo en puestos con químicos» | No procede (EM-4). Alternativa: el servicio médico orienta de forma confidencial y se protege a quien avise su embarazo |
+| «Ofrecer un chequeo médico anual gratuito» | Procede como regla propia, voluntario y con resultados solo para la persona |
+| «Que el costo del contraanálisis lo pague quien lo pide» | No procede (EM-8.5-a) |
 
 ---
 
