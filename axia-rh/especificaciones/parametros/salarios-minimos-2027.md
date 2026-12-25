@@ -2,6 +2,8 @@
 
 Cerebro de Axia RH · 07/12/2026 · Fuente: tabla oficial de la CONASAMI «Salarios mínimos vigentes a partir del 1º de enero de 2027», entregada por el usuario el 07/12/2026. Carga aprobada por el usuario. Al publicarse la resolución en el DOF, el administrador de AEXIS coteja las cifras (alerta 5.3 del módulo 4) y, si difieren, corrige la versión antes del 01/01/2027.
 
+**Cotejado con el DOF (25/12/2026).** La resolución se publicó el 21/12/2026 (SIDOF, nota 5808309). Coinciden los salarios generales de las dos zonas y los 61 profesionales; no hay nada que corregir.
+
 ## 1. Salarios mínimos generales (pesos diarios)
 
 | Zona | 2026 | Monto Independiente de Recuperación | Aumento por fijación | 2027 | Incremento total |

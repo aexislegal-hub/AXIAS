@@ -1113,9 +1113,10 @@ Se elimina la dependencia con los formatos disciplinarios del RIT (el aviso de r
 ## 10. Pendientes que no bloquean la programación
 
 - ~~Plazo de aviso de baja ante Infonavit.~~ Verificado (21/12/2026): 5 días hábiles, por ley. El de Fonacot quedó en 5 días hábiles por convenio.
-- (21/12/2026) Prima de antigüedad en mutuo consentimiento: se trata como retiro voluntario; con menos de 15 años solo procede si se pacta (registros 243325, aislada, y 220700, jurisprudencia de colegiado). Periodo de prueba: sin criterio localizado. Contradicción 165/2025: no localizada, no confirmada.
+- (21/12/2026) Prima de antigüedad en mutuo consentimiento: se trata como retiro voluntario; con menos de 15 años solo procede si se pacta (registros 243325, aislada, y 220700, jurisprudencia de colegiado). Periodo de prueba: sin criterio localizado. (25/12/2026) Contradicción 165/2025: trata del inicio de la prescripción de dos meses del despido; el proyecto publicado por la Suprema Corte la declara improcedente y, según la prensa, así se resolvió. Sin efecto en este módulo.
 - Verificaciones legales en curso (prima de antigüedad en casos opcionales; transitorios de la reforma de jornada; criterio de la SCJN sobre el aviso de rescisión). Si cambian, afectan valores por omisión y textos, no la estructura.
-- Parámetros 2027: tarifa, subsidio y salarios mínimos en diciembre de 2026; UMA en enero de 2027 (alerta 5.3).
+- Parámetros 2027: tarifa y subsidio, sin publicar en el DOF al 24/12/2026; UMA en enero de 2027 (alerta 5.3). (25/12/2026) Salarios mínimos 2027 cotejados con el DOF del 21/12/2026 (`parametros/salarios-minimos-2027.md`). El decreto del subsidio (DOF 31/12/2025) no tiene fecha de término: sus valores siguen mientras no se modifique.
+- (25/12/2026) LFT, arts. 501, 503 y 892 a 899, cotejados (última reforma DOF 14-05-2026). LISR del paquete 2027 (DOF 13-11-2026): no reforma los arts. 93 a 96 ni el 152; el cálculo de 4.7 no cambia.
 
 ---
 

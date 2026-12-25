@@ -548,8 +548,7 @@ Sugerir la firma electrónica (FIRMA_MODALIDAD = Electrónica), por el tipo de r
 No se valida ni se pide justificar la aptitud del puesto para teletrabajo: es una decisión organizacional de la Empresa.
 
 #### 4.5. Pendientes de verificación
-Texto íntegro de los arts. 330-B, 330-E, 330-G y 330-K (contenido exacto del contrato, reversibilidad y comparación de salario).
-Vigencia y contenido de la NOM-037-STPS-2023.
+(25/12/2026) Cotejados en el texto de la Cámara de Diputados (última reforma DOF 14-05-2026) los arts. 330-B, 330-E, 330-G y 330-K, y en el DOF del 08/06/2023 el campo de aplicación de la NOM-037-STPS-2023. No obligan a cambiar el texto del módulo.
 Tratamiento salarial y fiscal de la compensación mensual fija (M-T.4): si se pacta como monto fijo sin comprobación, puede ser cuestionada como pago de salario.
 Alcance de la visita de la Empresa o de la autoridad al domicilio de teletrabajo.
 Referencias del convenio de teletrabajo aportado (arts. 330-F fr. V y 330-J, seguridad y salud) y naturaleza de la opinión de la Comisión Mixta en el cambio de modalidad: confirmar contra el texto oficial.
@@ -611,7 +610,7 @@ Riesgo 3: un accidente ocurrido en casa durante la jornada puede ser riesgo de t
 Cerrado (09/12/2026, Axia NOMs): la NOM-037 no aplica al trabajo híbrido, que no excede del umbral de teletrabajo.
 Cerrado (09/12/2026, Axia NOMs, cotejado el 07/12/2026): el art. 330-A mide el «tiempo» de la jornada; el sistema calcula por días y permite ajustar el porcentaje cuando las jornadas diarias son desiguales.
 Tratamiento salarial y fiscal del apoyo de monto fijo (M-H.4), igual que en M-T.4.
-Alcance de la cláusula CL_CENTRO del contrato base (todo lugar de prestación es centro de trabajo para seguridad y salud) respecto del domicilio de la Persona Trabajadora.
+Cerrado (25/12/2026): la cláusula CL_CENTRO del contrato base no convierte el domicilio en centro de trabajo (la NOM-037, 4.18, define el lugar de teletrabajo como ajeno a él; lectura propia). Un accidente en casa puede ser riesgo de trabajo.
 
 
 ### 6. REGLAS GENERALES DE LA BIBLIOTECA

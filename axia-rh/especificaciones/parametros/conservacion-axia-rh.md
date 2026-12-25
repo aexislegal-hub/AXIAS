@@ -16,10 +16,10 @@ Axia Plataforma carga estas filas en `TABLA_CONSERVACION` sin cambiarlas (bitác
 | LFT, art. 805 | Si no se conservan, se presumen ciertos los hechos de la demanda sobre esos documentos | Ídem |
 | LFT, arts. 516 a 519 | Prescripción: un año en general; un mes para disciplinar y descontar; dos meses para el despido; dos años para indemnizaciones por riesgo de trabajo (desde que se determina el grado de incapacidad) y para los beneficiarios en caso de muerte por riesgo de trabajo | Ídem |
 | LFT, art. 784 | La Empresa prueba, entre otros, ingreso, antigüedad, faltas, causa de rescisión, jornada, pagos y vacaciones | Ídem |
-| CFF, art. 30 | La contabilidad y la documentación relacionada se conservan cinco años desde que se presentaron o debieron presentarse las declaraciones con ellas relacionadas; si los efectos se prolongan, desde la declaración del último ejercicio en que se produjeron | Texto del artículo consultado en fuentes secundarias; cotejar con la publicación oficial vigente |
-| LSS, art. 15, fr. II | Nóminas y listas de raya con días trabajados y salarios: cinco años siguientes al de su fecha | Ídem |
-| RACERF, arts. 32 y 34 | Revisión anual de la siniestralidad (febrero) y registro pormenorizado de los riesgos de trabajo hasta su terminación | Ídem; el reglamento no fija un plazo propio de conservación |
-| LFPDPPP | Los datos se conservan solo el tiempo necesario para sus finalidades y las obligaciones legales; después, bloqueo y supresión (aviso de privacidad, apartado 7) | Sin cita de artículo: confirmar la numeración de la ley vigente |
+| CFF, art. 30 | La contabilidad y la documentación relacionada se conservan cinco años desde que se presentaron o debieron presentarse las declaraciones con ellas relacionadas; si los efectos se prolongan, desde la declaración del último ejercicio en que se produjeron | Cotejado en el texto de la Cámara de Diputados, última reforma DOF 09-04-2026 (25/12/2026) |
+| LSS, art. 15, fr. II | Nóminas y listas de raya con días trabajados y salarios: cinco años siguientes al de su fecha | Cotejado en el texto de la Cámara de Diputados, última reforma DOF 15-01-2026 (25/12/2026) |
+| RACERF, arts. 32 y 34 | Revisión anual de la siniestralidad (febrero) y registro pormenorizado de los riesgos de trabajo hasta su terminación | Fuentes secundarias, por cotejar; el reglamento no fija un plazo propio de conservación |
+| LFPDPPP | Los datos se conservan solo el tiempo necesario para sus finalidades y las obligaciones legales; después, bloqueo y supresión (aviso de privacidad, apartado 7) | Art. 10 (supresión, previo bloqueo, al concluir el plazo de conservación) y art. 2, fr. III (bloqueo); texto de la Cámara de Diputados, última reforma DOF 14-11-2025 (25/12/2026) |
 
 ---
 
@@ -84,8 +84,8 @@ Axia Plataforma carga estas filas en `TABLA_CONSERVACION` sin cambiarlas (bitác
 
 ## 5. Pendientes de validación
 
-1. Cotejar CFF 30 y LSS 15, fr. II, con la publicación oficial vigente.
-2. Confirmar la numeración vigente de la LFPDPPP para citar el principio de calidad y el bloqueo.
+1. ~~Cotejar CFF 30 y LSS 15, fr. II, con la publicación oficial vigente.~~ Hecho (25/12/2026): los plazos no cambian.
+2. ~~Confirmar la numeración vigente de la LFPDPPP para citar el principio de calidad y el bloqueo.~~ Hecho (25/12/2026): arts. 5 y 10, y 2, fr. III.
 3. **Bloqueo después de la baja.** El aviso de privacidad (apartado 7) dice que, terminada la relación, los datos «quedan bloqueados y solo se usan» para fines legales. La plataforma solo pasa a «Bloqueado» al cumplirse el plazo. Hoy se cumple en lo esencial porque la persona dada de baja pierde el portal y su expediente solo se usa para obligaciones y defensa, pero no hay restricción de acceso propia. **Resuelto (07/12/2026, decisión del usuario):** al cerrarse la baja en el módulo 4 (cierre con la evidencia de pago o «Cerrar seguimiento»), el expediente de Axia RH de la persona pasa a acceso restringido: solo lo ven RH, Consultoría, el Administrador de la Empresa y Administración AEXIS, y cada consulta queda en la bitácora; las jefaturas y los demás perfiles dejan de verlo. Las estadísticas sin nombres no cambian. En un reingreso, el expediente de la relación anterior sigue restringido (encargo a Axia Plataforma).
 
 ---
