@@ -1,5 +1,7 @@
 # AXIA CYA — Comisión Mixta de Capacitación, Adiestramiento y Productividad — Especificación para programación
 
+> **Nota de Cerebro (25/12/2026), diagrama y documentos de referencia (en revisión del usuario; no programar hasta su aprobación).** Las Bases llevan los Apéndices 1 y 2 del modelo v1.2: §4.2 y casos 29 a 31.
+
 > **Nota de Cerebro (23/12/2026), texto justificado** (decisión del usuario). El cuerpo de los documentos impresos va justificado: §0.5 y caso 22.
 
 > **Nota de Cerebro (13/12/2026), corrida 5.** Rigen las respuestas A4.4 de `axia-cya/revision-corrida-5.md`.
@@ -188,7 +190,8 @@ Para cada documento: disparador, pantalla de captura, validaciones, firmantes, s
 - **Paso 4 · Cargos.** Automático: Coordinación = INTEGRANTE_EMPRESA_CMPCA_1; Secretaría = INTEGRANTE_TRAB_CMPCA_1; los demás propietarios, Vocal. El usuario puede elegir cuál propietario de la Empresa coordina y cuál de las personas trabajadoras ocupa la secretaría, pero no puede asignar la coordinación a la representación obrera ni la secretaría a la de la Empresa.
 - **Paso 5 · Datos del acta.** LUGAR_INSTALACION, FECHA_INSTALACION (no anterior a la designación ni al nombramiento), HORA_INSTALACION, HORA_CIERRE_INSTALACION (posterior a la de inicio), FECHA_PRIMERA_SESION (posterior a FECHA_INSTALACION), PLAN_VIGENTE (Sí/No), con No FECHA_LIMITE_PLAN, con Sí VIGENCIA_PLAN (si existe el módulo de planes, se lee de ahí y no se captura).
 - **Numeración de antecedentes.** NUM_ANTECEDENTE = número romano siguiente al último antecedente impreso (II si solo se imprimió I; III si se imprimió II).
-- **Bases (Anexo Único).** Se imprimen completas con estas condiciones: Base 3 numeral 13 `[SI CMPCA_MOD_PRODUCTIVIDAD = Sí]`; Base 4, 7 y 12 `[SI REPRESENTANTES_SUPLENTES = Sí]`; Base 7 por SINDICATO y DESIGNACION_OBRERA; Base 11 `[SI CMPCA_MODALIDAD_SESIONES = Híbrida]`; Base 15 completa (las dos reglas, sin condición por PLANTILLA_NUM; decisión del 07/12/2026), con su párrafo de firma digitalizada `[SI CMPCA_FIRMA_DC3 = Digitalizada]`; Base 17 completa `[SI CMPCA_MOD_PRODUCTIVIDAD = Sí]`. Las Bases 3 (numerales 1 a 12), 1, 2, 5, 6, 8 a 10, 13, 14, 16, 18 a 20 y el transitorio se imprimen siempre.
+- **Bases (Anexo Único).** Se imprimen completas con estas condiciones: en el numeral 13 de la Base 3, solo la remisión a la Base 17 `[SI CMPCA_MOD_PRODUCTIVIDAD = Sí]`; Base 4, 7 y 12 `[SI REPRESENTANTES_SUPLENTES = Sí]`; Base 7 por SINDICATO y DESIGNACION_OBRERA; Base 11 `[SI CMPCA_MODALIDAD_SESIONES = Híbrida]`; Base 15 completa (las dos reglas, sin condición por PLANTILLA_NUM; decisión del 07/12/2026), con su párrafo de firma digitalizada `[SI CMPCA_FIRMA_DC3 = Digitalizada]`; Base 17 completa `[SI CMPCA_MOD_PRODUCTIVIDAD = Sí]`. Las Bases 3 (numerales 1 a 13; corregido el 25/12/2026 conforme al modelo v1.1), 1, 2, 5, 6, 8 a 10, 13, 14, 16, 18 a 20 y el transitorio se imprimen siempre.
+- **Apéndices de las Bases (25/12/2026).** Después del transitorio, cada uno en página nueva. **Apéndice 1:** el HTML `axia-cya/modelos/diagramas/Bases de Funcionamiento.html`, insertado tal como está, en una página y con su texto alternativo; se imprime siempre, sin variables ni condiciones. **Apéndice 2:** la tabla del modelo; el renglón de D-01 y D-02 `[SI SINDICATO = No Y DESIGNACION_OBRERA = Elección]` y el del acuerdo de productividad `[SI CMPCA_MOD_PRODUCTIVIDAD = Sí]`. Los dos forman parte del acta que se firma y entran en su huella. Un cambio solo en el Apéndice 2 no pide acta, acuerdo ni firma nuevos: se aplica a las actas que se generen después. Las Comisiones ya instaladas conservan sus Bases y reciben los apéndices en su siguiente renovación o reforma.
 - **Firma:** todas las personas integrantes, propietarias y suplentes. Sin firma de REP_NOMBRE en el acta (firma el nombramiento, Anexo B).
 - **Efectos al cargar el acta firmada:** Comisión pasa a Instalada; se guardan FECHA_INSTALACION y la fecha de vencimiento del cargo (FECHA_INSTALACION + CMPCA_DURACION_CARGO_ANIOS años); se cierra la alerta de §1.4; se genera el aviso «Elabore y firme el DC-1 con fecha de constitución {{FECHA_INSTALACION}}» con enlace al módulo de DC-1; se programa la primera sesión en el calendario.
 
@@ -399,6 +402,9 @@ Con DESIGNACION_OBRERA = Elección, la jornada de elección se genera en el kit 
 | 26 | Integrante vocal abre el expediente de la Comisión | Ve todo en solo lectura, salvo los F-2 |
 | 27 | F-2 con F2_EMITIDA = No | Imprime apartados 1 y 2 y la constancia como apartado 3; firman F2_FIRMANTE_RH y la coordinación; sin firmas de las representaciones |
 | 28 | Comisión integrada por MOD_PRUEBA, curso que termina con 40 personas | El módulo de constancias asigna la autentificación a la Empresa; la Base 15 impresa ya prevé ese caso |
+| 29 | Acta nueva, SINDICATO = No, Designación, CMPCA_MOD_PRODUCTIVIDAD = No | Apéndice 1 en una sola página; Apéndice 2 sin los renglones de D-01 y D-02 ni del acuerdo de productividad |
+| 30 | Igual que 29, con Elección y CMPCA_MOD_PRODUCTIVIDAD = Sí | El Apéndice 2 imprime los dos renglones |
+| 31 | Comisión instalada antes de los apéndices | No se regenera el acta firmada ni se pide otra firma |
 
 ---
 
@@ -435,3 +441,4 @@ Variables nuevas que define esta especificación (las del modelo están en su ap
 
 - **v1.0 (06/12/2026).** Primera versión, con reglas ⚑ por confirmar. El Cerebro le agregó las Notas de Cerebro 1 a 17 el mismo día.
 - **v1.1 (07/12/2026).** Integra en el cuerpo las Notas de Cerebro 1 a 17 (firma en Axia Plataforma, calendario global, PERIODO_FIN, accesos, regla de orden con la terminación, apartados del F-2, reglas operativas aprobadas, DOC_FOLIO, puntos del orden del día de DNC, productividad, planes y visita de inspección, CMPCA_PLANTILLA_RECOMENDADA, línea completa, C1-A y gestión de cursos), y los efectos 1 y 2 del corte del expediente único (acceso a la variante Comisión hasta la fecha límite; identificador de origen de los puntos del F-1). Agrega el apartado 5 y el bloque de firmas del F-2 sin opinión, F2_FIRMANTE_RH, la fila por programa del F-5 y la Base 15 sin condición, aprobados por el usuario el 07/12/2026. Quita las marcas ⚑.
+- **v1.2 (25/12/2026; en revisión del usuario).** Apéndices 1 y 2 de las Bases (§4.2, casos 29 a 31). Corrige §4.2: el numeral 13 de la Base 3 se imprime siempre, como dice el modelo v1.1.

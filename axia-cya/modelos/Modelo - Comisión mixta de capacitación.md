@@ -1,6 +1,6 @@
 # Modelo - Comisión Mixta de Capacitación, Adiestramiento y Productividad
 
-Línea: Axia CYA (módulo 1, Comisión mixta). Versión 1.1 del 07/12/2026: aplica las decisiones del registro posteriores a la aprobación (ver «Cambios de la versión 1.1» al final). Cerrado: aprobado por el usuario el 06/12/2026; cambios de la versión 1.1 aprobados el 07/12/2026. Sustituye la redacción del documento de trabajo del 24-26/10/2026 («Comisión Mixta de Capacitación, Adiestramiento y Productividad — Revisión y modelo maestro»), que queda como antecedente.
+Línea: Axia CYA (módulo 1, Comisión mixta). Versión 1.2 del 25/12/2026: agrega a las Bases los Apéndices 1 (diagrama) y 2 (documentos de referencia), **en revisión del usuario**; el texto de las Bases no cambia (ver «Cambios de la versión 1.2» al final). Versión 1.1 del 07/12/2026: aplica las decisiones del registro posteriores a la aprobación. Cerrado: aprobado por el usuario el 06/12/2026; cambios de la versión 1.1 aprobados el 07/12/2026. Sustituye la redacción del documento de trabajo del 24-26/10/2026 («Comisión Mixta de Capacitación, Adiestramiento y Productividad — Revisión y modelo maestro»), que queda como antecedente.
 
 Convenciones: variables en MAYÚSCULAS_CON_GUION_BAJO y, dentro del texto, entre llaves dobles: {{VARIABLE}}. Texto condicional: [SI condición] … [FIN SI]. Las marcas nunca se imprimen. «la Empresa»; «las personas trabajadoras» en plural y minúscula; denominación legal de la comisión. Los documentos que recibe el cliente no llevan marca del sistema. Arial 12. Cuerpo del texto justificado; títulos, subtítulos, tablas y bloques de firma conservan su alineación.
 
@@ -200,6 +200,32 @@ Se cierra el acta a las {{HORA_CIERRE_INSTALACION}} horas. Firman todas las pers
 **Base 20. Reformas.** Estas Bases se reforman por acuerdo de ambas representaciones, que conste en acta.
 
 **TRANSITORIO ÚNICO.** Estas Bases rigen desde la firma del acta de integración e instalación.
+
+### Apéndice 1. Diagrama de las Bases
+
+Resume estas Bases. Los números entre paréntesis remiten a la Base correspondiente. Si difiere del texto, rige el texto.
+
+[Diagrama: `diagramas/Bases de Funcionamiento.html`]
+
+### Apéndice 2. Documentos de referencia
+
+Se consultan en su texto vigente. Actualizar esta lista no modifica estas Bases.
+
+| Documento | Para qué se usa y en qué Base |
+| --- | --- |
+| **Leyes y acuerdos** | |
+| Ley Federal del Trabajo (DOF 01/04/1970) | Funciones de la Comisión (3), opinión sobre los periodos de prueba y de capacitación inicial (14) y autentificación de constancias (15) |
+| Acuerdo por el que se dan a conocer los criterios administrativos, requisitos y formatos para realizar los trámites y solicitar los servicios en materia de capacitación, adiestramiento y productividad de los trabajadores (DOF 14/06/2013) | Integración bipartita y paritaria (1, 4), funciones (3), constancias y su lista (3, 15), y documentación que se conserva (16) |
+| Ley Federal de Protección de Datos Personales en Posesión de los Particulares (DOF 20/03/2025) | Datos personales y confidencialidad (16, 18) |
+| **Documentos de la Empresa** | |
+| Reglamento Interior de Trabajo | Materias que no corresponden a la Comisión (2) |
+| Plan y programas de capacitación, adiestramiento y productividad | Formulación y seguimiento (3) y plazo de conservación del archivo (16) |
+| Perfil de puesto | Evaluación final que recibe la Comisión para su opinión (14) |
+| [SI SINDICATO = No Y DESIGNACION_OBRERA = Elección] Convocatoria y acta de la jornada de elección (D-01 y D-02) | Sustitución de representantes de las personas trabajadoras (7) [FIN SI] |
+| [SI CMPCA_MOD_PRODUCTIVIDAD = Sí] Acuerdo de productividad aplicable | Resolución de objeciones al reparto de beneficios (17) [FIN SI] |
+| Aviso de privacidad para personas trabajadoras | Tratamiento de los datos personales (16) |
+
+> Nota de sistema (no se imprime): se llaman «Apéndice» y no «Anexo» porque las Bases ya son el Anexo Único del acta, que tiene además los Anexos A y B. Cada apéndice empieza en página nueva, después del transitorio, y forma parte del acta que se firma. Un cambio solo en el Apéndice 2 no es una reforma en los términos de la Base 20. Si se reforma una Base que cita el diagrama, el diagrama se revisa en el mismo cambio. Las Comisiones ya instaladas no firman de nuevo: reciben los apéndices en su siguiente renovación o reforma.
 
 ---
 
@@ -474,3 +500,14 @@ Aplicación de las decisiones del registro posteriores a la aprobación del mode
 | 6 | F-5, apartado 3, y acta de instalación, acuerdo SÉPTIMO: una fila por programa vigente | Corte del expediente único, E10 | Aprobado el 07/12/2026, con los nombres PLAN_FOLIO_N y PLAN_ALCANCE_N (depende de que «Planes y programas» admita varios programas) |
 
 Sin cambio de texto: puntos de productividad y de visita de inspección en el F-1 (Notas de Cerebro 11 y 12), puntos del plan en el orden del día (Nota 13), plan aprobado con constancia (Nota 14) y acceso a los F-2 (Nota 9). Son reglas del sistema y están en la especificación.
+
+---
+
+## Cambios de la versión 1.2 (25/12/2026)
+
+| # | Cambio | Fuente | Estado |
+| --- | --- | --- | --- |
+| 1 | Bases: Apéndice 1, diagrama de una página con dos partes (A, sesiones y acuerdos; B, opinión de la Base 14) | Encargo CYA-23 de Axia Compliance; registro, K21; mapa, punto 31; petición del usuario del 23/12/2026 | En revisión del usuario |
+| 2 | Bases: Apéndice 2, documentos de referencia | Los mismos | En revisión del usuario |
+
+El texto de las Bases 1 a 20, el acta, el oficio y los formatos F-1 a F-5 no cambian. **Impacto en el sistema:** ninguna variable nueva; SINDICATO, DESIGNACION_OBRERA y CMPCA_MOD_PRODUCTIVIDAD activan además un renglón del Apéndice 2.
