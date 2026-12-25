@@ -1,6 +1,6 @@
 # Corte — Encargos de Axia RH del 25/12/2026
 
-Cerebro de Axia Compliance, desde el hilo «Atender encargos nuevos de Axia RH» · Corte 1 · 25/12/2026 · Estado: aplicado, salvo dos frases por aprobar. Los encargos llegan aprobados y ninguno contradice una decisión de esta línea. **Solo un texto impreso cambia: COMP-IN 5.1 (ER2-b), por aprobar del usuario.**
+Cerebro de Axia Compliance, desde el hilo «Atender encargos nuevos de Axia RH» · Corte 1 · 25/12/2026 · Estado: aplicado. Los encargos llegan aprobados y ninguno contradice una decisión de esta línea. **Solo un texto impreso cambia: COMP-IN 5.1 (ED2, b), con dos frases aprobadas por el usuario el 25/12/2026 (PR 201).**
 
 **Encargos que se atienden** (`axia-rh/encargos-para-axia-compliance.md`): «Respuesta a RH-41», «RIT, arts. 79 y 80: faltas leves con reincidencia» y «COMP-HJ: el 40 % se mide por horas».
 
@@ -25,7 +25,7 @@ Cerebro de Axia Compliance, desde el hilo «Atender encargos nuevos de Axia RH»
 
 **a) Especificación de investigación (corregida, v1.5).** La pregunta 5 de 2.2 mandaba esos casos a la ruta completa: reporte, aviso al Comité y a la Unidad de Atención, investigación e informe. Ahora siguen desde el FD-1, y no se pide el motivo por no tener informe.
 
-**b) COMP-IN 5.1 (texto impreso, por aprobar).**
+**b) COMP-IN 5.1 (texto impreso, aprobado por el usuario el 25/12/2026).**
 
 - **Problema.** COMP-IN 2.1 incluye estos casos en el procedimiento, y 5.1 dice sin excepción que «quien conozca los hechos los reporta de inmediato […] a Recursos Humanos y al Comité». Leídos juntos, exigen el reporte.
 - **Riesgo.** La persona suspendida podría alegar que la Empresa se saltó un paso de su propio procedimiento, y a una jefatura se le podría reprochar un reporte que el Reglamento no le pide. El numeral 1.2 (si algo difiere, rige el Reglamento) atenúa el riesgo, pero no lo quita.
