@@ -801,7 +801,7 @@ Definición completa (nivel, tipo, validación y qué activa) en el apartado «I
 
 1. Estado de la NOM-113-STPS-2009 y la NOM-116-STPS-2009 en PLATIICA antes de cargarlas en NOM_PRODUCTO_EPP. La NOM-115-STPS-2009 está vigente.
 2. Firma con trazo en tableta solo en el RE (decidida el 06/12/2026): pendiente de que Axia Plataforma la incorpore; mientras tanto, FES o papel.
-3. ~~Cotejo literal de los arts. 9 y 14 a 17 de la LFPDPPP~~: hecho el 25/12/2026 (nota de Cerebro, sin versión nueva). Cambia el texto de los tres avisos; pendiente de aprobación del usuario. Si ya se programaron, se sustituye el texto y se crea versión nueva (NOM017_AVISO_VIS_VERSION).
+3. ~~Cotejo literal de los arts. 9 y 14 a 17 de la LFPDPPP~~: hecho el 25/12/2026 (nota de Cerebro, sin versión nueva). Cambia el texto de los tres avisos; aprobado por el usuario el 25/12/2026. Si ya se programaron, se sustituye el texto y se crea versión nueva (NOM017_AVISO_VIS_VERSION).
 
 Resuelto el 21/12/2026: REPSE_PROVEEDORES y sus campos están en el diccionario (v1.28, 14).
 

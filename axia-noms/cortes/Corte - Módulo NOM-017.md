@@ -1,6 +1,6 @@
 # Corte - Módulo NOM-017 (25/12/2026, actualización 23)
 
-**Actualización 23 (25/12/2026, Cerebro):** Cotejo literal de los avisos de privacidad con la LFPDPPP (PDF vigente de la Cámara de Diputados; última reforma, DOF 14/11/2025). **Pendiente de aprobación del usuario.** Sin variables nuevas; la especificación sigue en v1.4.
+**Actualización 23 (25/12/2026, Cerebro):** Cotejo literal de los avisos de privacidad con la LFPDPPP (PDF vigente de la Cámara de Diputados; última reforma, DOF 14/11/2025). **Aprobado por el usuario el 25/12/2026 (aprobación final).** Sin variables nuevas; la especificación sigue en v1.4.
 
 | Artículo | Qué dice | Resultado |
 |---|---|---|
@@ -367,7 +367,7 @@ Anteriores, sin cambio salvo lo dicho arriba:
 7. PENDIENTES
 - ~~Registro de REPSE_PROVEEDORES en el diccionario~~: hecho (v1.28, 21/12/2026).
 - Firma con trazo en tableta en NOM017-RE (Axia Plataforma; mientras tanto, FES o papel).
-- ~~Cotejo literal de los arts. 9 y 14 a 17 de la LFPDPPP 2025~~: hecho el 25/12/2026 (act. 23); falta que el usuario apruebe los textos corregidos.
+- ~~Cotejo literal de los arts. 9 y 14 a 17 de la LFPDPPP 2025~~: hecho el 25/12/2026 (act. 23); textos corregidos aprobados por el usuario ese día.
 - Estado de la NOM-113 y la NOM-116 en PLATIICA.
 - ~~Revisión final de la línea~~: aprobación final del usuario el 21/12/2026.
 
