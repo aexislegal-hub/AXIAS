@@ -1,4 +1,17 @@
-# Corte - Módulo NOM-017 (23/12/2026, actualización 22)
+# Corte - Módulo NOM-017 (25/12/2026, actualización 23)
+
+**Actualización 23 (25/12/2026, Cerebro):** Cotejo literal de los avisos de privacidad con la LFPDPPP (PDF vigente de la Cámara de Diputados; última reforma, DOF 14/11/2025). **Pendiente de aprobación del usuario.** Sin variables nuevas; la especificación sigue en v1.4.
+
+| Artículo | Qué dice | Resultado |
+|---|---|---|
+| 9 | Siete supuestos sin consentimiento; fr. I, que una disposición jurídica lo disponga; fr. IV, relación jurídica entre la persona titular y el responsable | **Precisado.** Visitantes: ninguno aplica, todo va con consentimiento. Contratistas: solo la fr. I, para supervisar y acreditar (RFSST 7, fr. XX y XXI) |
+| 14 | Informar, a través del aviso, la existencia y características principales del tratamiento | Coincide. Es, con el 15, la base del aviso a contratistas |
+| 15, fr. I, II, V y VI | Identidad y domicilio; datos y cuáles son sensibles; medios ARCO; cómo se comunican los cambios | Coinciden los avisos integrales |
+| 15, fr. III | Finalidades, «distinguiendo aquéllas que requieren el consentimiento» | **Faltaba** en los tres avisos. Corregido |
+| 15, fr. IV | Medios para limitar «el uso o divulgación» | Decían solo «el uso». Corregido |
+| 16, fr. II | Simplificado: al menos las fr. I a IV del 15 y el sitio del integral | **Faltaba** distinguir el consentimiento y la finalidad de acreditar ante la autoridad. Corregido |
+| 17 | Si los datos no se obtienen directamente de la persona, darle a conocer «el cambio en el aviso de privacidad» | **Cita corregida:** lo citábamos como base del deber de informar, que es de los arts. 14 y 15. El texto del aviso ya cubre los cambios |
+| 7 y 35 (relacionados) | El aviso establece cómo revocar el consentimiento; indica si se acepta la transferencia | **Faltaban** en el de contratistas. Corregidos |
 
 **Nota (23/12/2026, Cerebro):** Decisión del usuario: el cuerpo de los documentos se imprime justificado; los títulos y subtítulos conservan su formato. Quedó en el apartado 0 de la especificación, sin versión nueva y sin cambiar ningún texto. Dependencia: Axia Plataforma, que lo aplica en el generador de documentos.
 
@@ -354,7 +367,7 @@ Anteriores, sin cambio salvo lo dicho arriba:
 7. PENDIENTES
 - ~~Registro de REPSE_PROVEEDORES en el diccionario~~: hecho (v1.28, 21/12/2026).
 - Firma con trazo en tableta en NOM017-RE (Axia Plataforma; mientras tanto, FES o papel).
-- Cotejo literal de los arts. 9 y 14 a 17 de la LFPDPPP 2025 (no bloquea).
+- ~~Cotejo literal de los arts. 9 y 14 a 17 de la LFPDPPP 2025~~: hecho el 25/12/2026 (act. 23); falta que el usuario apruebe los textos corregidos.
 - Estado de la NOM-113 y la NOM-116 en PLATIICA.
 - ~~Revisión final de la línea~~: aprobación final del usuario el 21/12/2026.
 
