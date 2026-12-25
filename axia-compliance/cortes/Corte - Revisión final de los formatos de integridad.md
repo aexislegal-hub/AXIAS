@@ -1,6 +1,6 @@
 # Corte: revisión final de los formatos de integridad
 
-Hilo «Revisar versión final de ética y anticorrupción» · 25/12/2026 · Corte 1 · Estado: **por aprobar por el usuario**. Formatos: declaración de intereses (COMP-DI v1.2) y registro de regalos y atenciones (COMP-RG v1.1).
+Hilo «Revisar versión final de ética y anticorrupción» · 25/12/2026 · Corte 1, versión final · Estado: **aprobado por el usuario** el 25/12/2026 (tarjeta, «Sí, fusionar; quedan definitivos»; PR 186). Formatos: declaración de intereses (COMP-DI v1.2) y registro de regalos y atenciones (COMP-RG v1.1).
 
 **Encargo (23/12/2026):** seguir la revisión final con los dos formatos de COMP-AN, que debían ajustarse a su versión 1.3, definitiva.
 
@@ -52,9 +52,9 @@ Persona que ya trabajaba; exservidora pública; pareja en la misma línea de man
 
 LFPDPPP, arts. 2, 8, 9 y 12, en el PDF de la Cámara de Diputados. El aviso de privacidad para personas trabajadoras de Axia RH ya cubre la declaración y el registro (inciso k y finalidad p); no necesita cambios.
 
-## VII. Pendiente
+## VII. Decisión del usuario (25/12/2026)
 
-Aprobación del usuario. Las declaraciones ya firmadas siguen vigentes; no se piden de nuevo.
+Aprobados los dos formatos, con las 17 propuestas; quedan definitivos. Las declaraciones ya firmadas siguen vigentes; no se piden de nuevo.
 
 ## Impacto en el sistema
 

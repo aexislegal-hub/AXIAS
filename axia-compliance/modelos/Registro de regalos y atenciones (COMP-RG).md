@@ -1,6 +1,6 @@
 # Registro de regalos y atenciones (COMP-RG)
 
-Hilo 8 de Axia Compliance (código de ética y anticorrupción), con autorización del Cerebro de Axia Compliance · 18/12/2026 · Versión 1.1 (25/12/2026) · Estado: **aprobado por el usuario en revisión final el 18/12/2026**; v1.1, **propuesta** en la revisión final del usuario (25/12/2026), por aprobar.
+Hilo 8 de Axia Compliance (código de ética y anticorrupción), con autorización del Cerebro de Axia Compliance · 18/12/2026 · Versión 1.1 (25/12/2026) · Estado: **aprobado por el usuario en revisión final el 18/12/2026**; v1.1, **definitiva** por decisión del usuario (25/12/2026; tarjeta, «Sí, fusionar; quedan definitivos»; PR 186).
 
 **Cambios de la v1.1 (25/12/2026, Nota de Cerebro; revisión final; ajuste a COMP-AN v1.3):** cuatro trámites, con las dos solicitudes previas; qué es; qué hay en curso; si lo pidió y si fue a cambio de algo; «No sé» en el valor (EI2); decisión según el caso y según quien registra; atención que ya ocurrió; carta completa y su variante para la donación. Análisis: `axia-compliance/cortes/Corte - Revisión final de los formatos de integridad.md`.
 
