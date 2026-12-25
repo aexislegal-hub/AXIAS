@@ -1,6 +1,6 @@
 # AXIA RH — MÓDULO 2: REGLAMENTO INTERIOR DE TRABAJO Y FORMATOS DISCIPLINARIOS
 
-Especificación para programación · Versión 2.9 · 25/12/2026 (cambio 32: firma y negativa del código de ética y de la política anticorrupción, y conductas 40, 41 y 59; sin cambio de textos; en la 2.8, del 23/12/2026, cambio 31: textos aprobados por el usuario en FD-1, FD-2 y FD-3; en la 2.7, del mismo día, cambio 30: Comité, inasistencia a la audiencia e informes sin medida; sin cambio de textos; en la 2.6, del mismo día, cambio 29: puertas abiertas, trabajo flexible y revisión cruzada de Axia Compliance; sin cambio de textos; en la 2.5, del 22/12/2026, cambio 28: textos aprobados por el usuario en el art. 81, la conducta 43 y el FD-5; en la 2.4, del mismo día, cambio 27: investigación antes del FD-1, orígenes nuevos del expediente y versión corta de la política de vehículos; sin cambio de textos; en la 2.3, del mismo día, cambio 26: textos aprobados por el usuario en los arts. 8, 22, 49 y 81 y en la conducta 43, y acta nueva sobre emergencias familiares; en la 2.2, del mismo día, cambios 24 y 25: políticas nuevas, vehículos, viáticos, fatiga, trabajo flexible y artículos que cambian en cada versión; sin cambio de textos; en la 2.1, del 21/12/2026, cambios 14 a 23: ventana de registro, políticas, Comité y protocolo, alcohol, horario flexible, verificaciones legales y tabla I del art. 31; sobre la 1.9 del 03/12/2026, cambios 1 a 13)
+Especificación para programación · Versión 3.0 · 25/12/2026 (cambio 33: textos aprobados por el usuario en los arts. 79 y 80, faltas leves con reincidencia; en la 2.9, del mismo día, cambio 32: firma y negativa del código de ética y de la política anticorrupción, y conductas 40, 41 y 59; sin cambio de textos; en la 2.8, del 23/12/2026, cambio 31: textos aprobados por el usuario en FD-1, FD-2 y FD-3; en la 2.7, del mismo día, cambio 30: Comité, inasistencia a la audiencia e informes sin medida; sin cambio de textos; en la 2.6, del mismo día, cambio 29: puertas abiertas, trabajo flexible y revisión cruzada de Axia Compliance; sin cambio de textos; en la 2.5, del 22/12/2026, cambio 28: textos aprobados por el usuario en el art. 81, la conducta 43 y el FD-5; en la 2.4, del mismo día, cambio 27: investigación antes del FD-1, orígenes nuevos del expediente y versión corta de la política de vehículos; sin cambio de textos; en la 2.3, del mismo día, cambio 26: textos aprobados por el usuario en los arts. 8, 22, 49 y 81 y en la conducta 43, y acta nueva sobre emergencias familiares; en la 2.2, del mismo día, cambios 24 y 25: políticas nuevas, vehículos, viáticos, fatiga, trabajo flexible y artículos que cambian en cada versión; sin cambio de textos; en la 2.1, del 21/12/2026, cambios 14 a 23: ventana de registro, políticas, Comité y protocolo, alcohol, horario flexible, verificaciones legales y tabla I del art. 31; sobre la 1.9 del 03/12/2026, cambios 1 a 13)
 Fuente: «Modelo maestro — Reglamento Interior de Trabajo» (pestaña principal, rev. 1388, y pestaña «Formatos», rev. 39), «Modelo maestro — Acta de integración de la CMRIT» (rev. 36), «AXIARH - Registro de decisiones» (actualizado al 02/11/2026), «Corte - RIT» y «Corte - Módulo de permisos y licencias» y «Corte - Firma electrónica» (12/11/2026), y encargos del mapa del 13/11/2026.
 
 > **Nota de Cerebro (21/11/2026, decisiones P1 a P10 del diccionario único, aplicadas por Cerebro con autorización del usuario).** `MOD_PRUEBA` es una pregunta de la configuración de la empresa, no un dato del paquete (decisión P6). `REGISTRO_PATRONAL` es el `CENTRO_REGISTRO_PATRONAL` del catálogo de centros (decisión P1). Los textos del RIT no cambian.
@@ -30,6 +30,7 @@ Si la 1.9 ya está cargada con los cambios 1 a 13, aplicar solo esta tabla. La n
 | 30 | 4.3; 4.8; 4.9; 6.4 (reglas); 8.3; 10; 11.2 | (Nota de Cerebro, 23/12/2026, encargos RH-39 y RH-40 de Axia Compliance; aplicado sin consulta por instrucción del usuario; posterior a su aprobación final) Solo reglas internas: **el texto aprobado del Reglamento, los formatos y las actas no cambia**; `RIT_MODELO_VERSION` sigue en 2.5. **(a) Inasistencia a la audiencia:** se registra por qué (`EXP_AUDIENCIA_IMPEDIMENTO`); si la salud impide toda defensa, no hay medida. **(b) Firmas del FD-3:** si se aplicó la opción más favorable, firman todos los que votaron. **(c) Integrantes:** se asignan antes de entregar el FD-1; designación «Para el caso» con su propio texto y sin publicarla; quien investiga no integra el Comité; motivo si se asigna a quien nunca se capacitó. **(d) Persona señalada de Recursos Humanos:** sus tareas y accesos en ese caso pasan a otra persona. **(e) Informe sin medida disciplinaria** e **informe complementario.** Los ajustes de texto que piden RH-38 y RH-39 (a), (b) y (c) en FD-1, FD-2 y FD-3 se aprobaron después: cambio 31 |
 | 31 | 4.3; 4.4; 6.2 (FD-1); 6.3 (FD-2); 6.4 (FD-3); 8.1; 8.3 | (23/12/2026, **aprobado por el usuario**, posterior a su aprobación final; propuesta: https://claude.ai/artifact/Exb63a8145K5LafNYarUzv; encargos RH-38 y RH-39 de Axia Compliance) El articulado del RIT no cambia; `RIT_MODELO_VERSION` sigue en 2.5. **(a) FD-3, antecedentes:** distingue si la persona asistió a la audiencia, en la ruta ordinaria (`FD2_INASISTENCIA`) y en la del protocolo (`COMPLIANCE_ACTA_AUDIENCIA`). **(b) FD-3, propuesta de rescisión:** imprime la medida que se aplica si la Empresa no rescinde y una sola fecha límite para decidir; nunca se aplican las dos. **(c) FD-1:** nombra a los integrantes que escucharán a la persona y su derecho a pedir que alguno no participe. **(d) FD-2:** bloque de inasistencia justificada. Igual en el maestro (Formatos, rev. 121) |
 | 32 | 4.2; 5; 10 | (Nota de Cerebro, 25/12/2026, encargo RH-41 de Axia Compliance; aplicado sin consulta por instrucción del usuario; posterior a su aprobación final) Solo reglas internas: **el texto aprobado del Reglamento, los formatos y las actas no cambia**; `RIT_MODELO_VERSION` sigue en 2.5. **(a) Registro de políticas:** COMP-CE v1.2 y COMP-AN v1.3 se firman por todas las personas y sustituyen a las versiones 1.1 y 1.2 del cambio 29: una sola firma por política. **(b) Negativa a firmar:** en esas dos políticas, la constancia con dos testigos cuenta como acuse desde su fecha. **(c) Conductas 40, 41 y 59:** cuándo las ofrece o las sugiere el sistema. **(d) Declaración inicial de intereses:** plazo para quienes ya trabajaban |
+| 33 | 4.1; 4.4; 6.1, arts. 79 y 80; 8.3; 11.1; 11.2 | (25/12/2026, **aprobado por el usuario**, posterior a su aprobación final; encargo RH-39 g de Axia Compliance) **(a) Art. 79:** el Comité conoce también de las faltas leves que por reincidencia ameriten suspensión. **(b) Art. 80, párrafo final nuevo:** Recursos Humanos verifica los antecedentes antes de aplicar una medida; si la falta amerita suspensión, se sigue el art. 81 desde su numeral 2 y la falta sigue siendo leve. Los arts. 81 y 83, el Anexo C y los formatos no cambian. **(c) Regla interna:** el cambio de ruta deja de ser automático; lo confirma Recursos Humanos (4.4). `RIT_MODELO_VERSION` pasa a 2.6. Igual en el maestro (rev. 1487). Entra en la primera versión que se deposite |
 
 ## Cambios respecto de la versión 1.8 (disposiciones de bipedestación, DOF 03/12/2026)
 
@@ -406,6 +407,7 @@ Orden de impresión: dictamen, Reglamento, firmas, Anexo A (centros de trabajo, 
 | Tipo (`EXP_TIPO`) y nivel (`EXP_NIVEL`) | Formatos, en orden |
 | --- | --- |
 | Disciplinario, falta leve | FD-4. Revisión opcional ante el Comité dentro de 3 días naturales (regla b de 0), que se resuelve en el FD-7 (4.8; 21/12/2026) |
+| (25/12/2026) Disciplinario, falta leve que por reincidencia amerita suspensión (art. 80, párrafo final) | FD-1 → FD-2 → FD-3, si Recursos Humanos lo confirma (4.4). `EXP_NIVEL` sigue en Leve; no se genera FD-4 ni procede la revisión del FD-7 |
 | Disciplinario, falta grave o muy grave | FD-1 → FD-2 → FD-3 |
 | Daño o pérdida de bienes | FD-5. Si `FD5_RECONOCE` = No (o hay negativa a firmar): FD-1 → FD-2 → FD-3 con el bloque de daño |
 | (13/12/2026) Origen «Canal de denuncias», ruta ordinaria (`EXP_RUTA_PROTOCOLO` = No) | FD-1 → FD-2 → FD-3, con los datos del paquete de hechos de AEXIS |
@@ -480,10 +482,11 @@ Un expediente tiene un solo folio (`EXP_FOLIO`) para todos sus formatos.
 
 | Nivel | Sin reincidencia | Con reincidencia |
 | --- | --- | --- |
-| Leve (FD-4) | Sin medida · Amonestación verbal registrada · Amonestación escrita | Suspensión de 1 a 2 días: FD-4 no la admite; el sistema cambia la ruta a FD-1 → FD-3 |
+| Leve (FD-4) | Sin medida · Amonestación verbal registrada · Amonestación escrita | (25/12/2026) Recursos Humanos confirma si amerita suspensión. Con Sí, FD-1 → FD-2 → FD-3: Sin responsabilidad · Amonestación escrita · Suspensión de 1 a 2 días. Con No, FD-4, con las medidas de la columna anterior |
 | Grave (FD-3) | Sin responsabilidad · Amonestación escrita · Suspensión de 1 a 3 días | Sin responsabilidad · Suspensión de 4 a 8 días |
 | Muy grave (FD-3) | Sin responsabilidad · Suspensión de 4 a 8 días | Sin responsabilidad · Suspensión de 8 días |
 
+- **Falta leve con reincidencia (25/12/2026; art. 80, párrafo final).** Antes de generar el FD-4, el sistema revisa los antecedentes; en faltas leves, el plazo de reincidencia se cuenta desde `FD4_FECHA` o, si hubo resolución del Comité, desde `FD3_FECHA_NOTIFICACION`. Si hay reincidencia, detiene el FD-4, aunque lo capture la jefatura, y pasa el caso a RH con el folio y la fecha del antecedente. RH confirma si amerita suspensión y la bitácora guarda quién, cuándo y su respuesta. Con Sí, sigue el art. 81 desde el FD-1: no se exige el reporte del art. 81.1 ni se propone la conducta 43 por no haberlo hecho. El plazo del art. 83 no se reinicia. Con un FD-4 ya notificado por los mismos hechos, no se ofrece el FD-1: nunca hay dos medidas por el mismo hecho.
 - «Propuesta de rescisión» se ofrece en FD-3, en cualquier nivel, solo si alguna conducta del expediente está en la tabla de correspondencia (sección 9).
 - `EXP_POSIBLE_RESCISION` (párrafo de FD-1) se marca en automático con la misma regla; RH puede desmarcarla.
 - Con «Propuesta de rescisión», el sistema notifica internamente a `RESCISION_RESPONSABLE` con la fecha límite; el formato no lo nombra. El aviso de rescisión no se genera en este módulo.
@@ -1025,7 +1028,7 @@ Artículo 77. Medidas disciplinarias. Las únicas medidas disciplinarias son:
 
 Artículo 78. Cómo se gradúa la medida. El Anexo C clasifica cada conducta como leve, grave o muy grave y fija el rango de medidas aplicable. Dentro del rango se consideran: la intención o la negligencia; el daño o riesgo causado; los antecedentes de la persona; las circunstancias, como provocación previa o causas personales acreditadas; y su colaboración para aclarar los hechos. La reincidencia en una conducta del mismo nivel dentro de {{MESES_REINCIDENCIA}} meses permite aplicar el rango previsto para la reincidencia. La conducta intentada y no consumada se califica en el nivel inferior al de la consumada.
 
-Artículo 79. Comité de Integridad y Disciplina. El Comité conoce de las faltas graves y muy graves y de las revisiones de faltas leves. La Empresa lo integra y regula su funcionamiento en un documento propio, que da a conocer a las personas trabajadoras. Quien tenga relación directa con los hechos o con las personas involucradas se excusa y es sustituido por quien designe la Empresa.
+Artículo 79. Comité de Integridad y Disciplina. El Comité conoce de las faltas graves y muy graves, de las faltas leves que por reincidencia ameriten suspensión y de las revisiones de faltas leves. La Empresa lo integra y regula su funcionamiento en un documento propio, que da a conocer a las personas trabajadoras. Quien tenga relación directa con los hechos o con las personas involucradas se excusa y es sustituido por quien designe la Empresa.
 
 Artículo 80. Ruta para faltas leves.
 
@@ -1033,6 +1036,8 @@ Artículo 80. Ruta para faltas leves.
 2. Registra en el formato de falta leve (FD-4) el hecho, la versión de la persona y lo acordado.
 3. Si procede, aplica una amonestación verbal registrada o una amonestación escrita. La persona firma de enterada; si se niega, lo hacen constar dos testigos.
 4. La persona afectada puede pedir al Comité, dentro de los 3 días naturales siguientes, que revise la medida. Si el plazo vence en un día de descanso de la persona, se extiende a su siguiente día laborable.
+
+Antes de aplicar una medida, Recursos Humanos verifica los antecedentes de la persona trabajadora. Si por reincidencia la falta amerita una suspensión, en lugar de los numerales 2 a 4 se sigue el procedimiento del artículo 81, a partir de su numeral 2. La falta conserva su calificación de leve.
 
 Artículo 81. Ruta para faltas graves y muy graves.
 
@@ -1964,7 +1969,7 @@ Son ajustes de impresión, no de contenido. El maestro conserva su redacción.
 | FD3_MEDIDA_ALTERNA_INICIO, FD3_RESCISION_LIMITE (23/12/2026) | S | Fecha | Suspensión: FD3_SUSPENSION_INICIO; amonestación: día siguiente a EXP_FECHA_LIMITE_NOTIFICACION. Límite: regla de 4.4 | FD-3, punto 5 |
 | FD3_NEGLIGENCIA | V | Sí/No | Solo con EXP_TIPO = Daño | Bloque de daño de FD-3 |
 | FD3_FECHA_NOTIFICACION | V | Fecha | ≤ EXP_FECHA_LIMITE_NOTIFICACION | FD-3; inicio del cómputo de reincidencia |
-| FD4_FECHA, FD4_ACUERDO, FD4_MEDIDA | V | Fecha, texto, opción | Solo medidas leves sin reincidencia | FD-4 |
+| FD4_FECHA, FD4_ACUERDO, FD4_MEDIDA | V | Fecha, texto, opción | Solo medidas leves; con reincidencia, solo si RH confirmó que no amerita suspensión (4.4) | FD-4 |
 | FD5_LUGAR, FD5_FECHA, FD5_HORA, FD5_TIPO, FD5_FECHA_DETECCION, FD5_HECHOS, FD5_EVIDENCIA | V | Texto, fecha, opción | FD5_TIPO: Daño · Pérdida | FD-5 |
 | FD5_TIPO_MINUSCULA (nueva) | S | Texto | Minúscula de FD5_TIPO | FD-5 |
 | FD5_RECONOCE | V | Sí/No | No abre FD-1 | FD-5; acuerdo de descuento |
@@ -2130,12 +2135,12 @@ Para las conductas 23 y 44, el sistema solo marca la posible rescisión si el hi
 
 ## 11. Pendientes
 
-### 11.1 Propuestas de programación que debe confirmar el usuario
+### 11.1 Propuestas de programación, confirmadas por el usuario (01/12/2026)
 
-No están en el maestro ni en el registro; se incluyen para que el programa no quede sin regla.
+Ya son reglas. No están en el maestro porque son de programación.
 
 1. Alertas del plazo a 10, 5 y 2 días naturales, y cierre del expediente al vencer (4.3).
-2. Falta leve con reincidencia: como FD-4 no admite suspensión, el sistema cambia la ruta a FD-1 → FD-3 (4.4).
+2. ~~Falta leve con reincidencia: el sistema cambia la ruta a FD-1 → FD-3.~~ Resuelto (25/12/2026): ruta en el art. 80, aprobada por el usuario; la confirma RH (4.4).
 3. Variable `EXP_TENTATIVA` para la conducta intentada (4.2).
 4. Conducta 21 seleccionable solo si la política tiene acuse (sección 5).
 5. `[RECUADRO_MANUSCRITO]` de 15 renglones (sección 0).
@@ -2148,13 +2153,13 @@ Detectados al preparar esta especificación. No se cambiaron en el maestro porqu
 | --- | --- | --- |
 | 59 | Se quitaron los tipos de examen y la regla de que RH solo recibe el dictamen de aptitud | Tres variables quedan sin uso (8.4). El registro (4.4) y el aviso de privacidad del kit siguen diciendo que RH solo recibe el dictamen |
 | 61 | ~~Fija «2 años» después de la terminación~~ Resuelto (Nota de Cerebro, 30/11/2026): sin plazo propio; remite a la norma sanitaria | — |
-| 79 a 81 (23/12/2026, RH-39 g) | No dicen que las faltas leves que por reincidencia ameritan suspensión siguen el procedimiento del Comité; se deduce del Anexo C | Sin urgencia: agregarlo en la siguiente versión del modelo, con la aprobación del usuario |
-| Catálogo de conductas, conductas 20, 21 y 25 | Nivel variable dentro del texto («grave si…», «muy grave en…») | Se programó con casillas (4.2); confirmar |
+| 79 a 81 (23/12/2026, RH-39 g) | ~~No dicen que las faltas leves que por reincidencia ameritan suspensión siguen el procedimiento del Comité~~ Resuelto (25/12/2026): arts. 79 y 80, aprobados por el usuario (cambio 33) | — |
+| Catálogo de conductas, conductas 20, 21 y 25 | Nivel variable dentro del texto («grave si…», «muy grave en…») | Se programó con casillas (4.2); confirmado por el usuario (01/12/2026) |
 
 ### 11.3 Verificaciones legales que no bloquean la programación
 
 - ~~Fracciones del art. 47 de la tabla de la sección 9.~~ Cotejadas (21/12/2026); se precisaron las conductas 53 y 60.
-- Disposiciones de la STPS del registro electrónico de jornada (vigencia 1/01/2027): pueden cambiar el art. 13, el medio alterno y el plazo de aclaración.
+- ~~Disposiciones de la STPS del registro electrónico de jornada.~~ Publicadas (DOF 16/12/2026) e incorporadas con RH-13. La Disposición Sexta dice «15 días» sin precisar; los 15 días hábiles del sistema cubren las dos lecturas (25/12/2026).
 - ~~Frecuencia de descansos por bipedestación (art. 54).~~ Resuelto (03/12/2026): las disposiciones del DOF 03/12/2026 fijan un máximo de dos horas y media de pie y descansos de al menos 10 minutos; las cifras se validan en 2.5. Confirmar el cómputo de la entrada en vigor (90 días desde el 03/12/2026).
 - ~~Plazo de conservación del expediente clínico (art. 61).~~ Resuelto el 30/11/2026 (Nota de Cerebro).
 - ~~Requisitos vigentes del depósito ante el CFCRL.~~ Confirmados (21/12/2026): lista en 3.1.

@@ -301,7 +301,7 @@ Del módulo 11: `AGUINALDO_MONTO`, `AGUINALDO_VALIDADO`, `AGUINALDO_FECHA_PAGO`.
 | PAGO_EVIDENCIA | V | Archivo + tipo (XML CFDI · PDF CFDI · Layout de dispersión · Comprobante bancario · Recibo firmado) + hash | Un archivo puede respaldar un lote | Estado; paquete |
 | PAGO_LOTE | V | Identificador, fecha, medio, total, comprobante global | Cuadre 4.2, paso 4 | Registro en grupo |
 | PAGO_TOLERANCIA | E | Moneda | 1.00 por omisión | Cotejo 4.3 y 4.4 |
-| PAGO_CLAVES_SAT | X | Tabla con vigencia: concepto, clave de percepción del catálogo del SAT | Única tabla de claves de la plataforma (v1.1); iniciales Aguinaldo 002, PTU 003, por cotejar con el catálogo oficial | Cotejo del XML; `CONCEPTO_CLAVE_NOMINA` del módulo 9 |
+| PAGO_CLAVES_SAT | X | Tabla con vigencia: concepto, clave de percepción del catálogo del SAT | Única tabla de claves de la plataforma (v1.1); iniciales Aguinaldo 002, PTU 003, confirmadas en documento del SAT (25/12/2026) | Cotejo del XML; `CONCEPTO_CLAVE_NOMINA` del módulo 9 |
 | CFDI_REGISTRADO | S | Sí/No | Sí con al menos un UUID válido (v1.1) | D-14 (folio fiscal) |
 | PAGO_EVIDENCIA_DIAS | E | Entero (días hábiles) | 5 por omisión | Alertas de Pago declarado, CFDI pendiente y D-14 sin firma |
 | PAGO_ALERTAS_AGUINALDO | E | Lista de días antes de AGUINALDO_FECHA_PAGO | 10 y 3 hábiles por omisión | 5.1 |
@@ -569,8 +569,8 @@ No se programa. La Empresa no recibe del finiquito pagos voluntarios del crédit
 
 - ~~Confirmar la fecha límite real de entero.~~ Confirmada (21/12/2026) con el calendario oficial; falta aprobar en el sistema los valores de `FONACOT_CALENDARIO` (sección 11).
 - Confirmar los plazos de `FONACOT_PLAZOS` con el convenio que firmó cada cliente (persona física y persona moral).
-- Cotejar con el catálogo oficial vigente del SAT (complemento de nómina 1.2, con la actualización de 2026) las claves iniciales de `PAGO_CLAVES_SAT`: 002 gratificación anual (aguinaldo) y 003 PTU. (21/12/2026) Una guía de llenado del SAT usa la 002 como aguinaldo, pero es de la versión anterior del CFDI; la 003 no se pudo leer en fuente oficial. Siguen no confirmadas.
-- LSS, art. 15, fr. II: 5 años, confirmado en el texto oficial (21/12/2026). CFF, art. 30: 5 años desde que se presentó o debió presentarse la declaración, leído en una fuente no oficial; falta el cotejo en el texto oficial.
+- Cotejar con el catálogo oficial vigente del SAT (complemento de nómina 1.2, con la actualización de 2026) las claves iniciales de `PAGO_CLAVES_SAT`: 002 gratificación anual (aguinaldo) y 003 PTU. (21/12/2026) Una guía de llenado del SAT usa la 002 como aguinaldo, pero es de la versión anterior del CFDI; la 003 no se pudo leer en fuente oficial. **(25/12/2026)** Confirmadas las dos en un documento del SAT (Apéndice 6, matriz de percepciones y deducciones para el prellenado de la declaración anual; sin fecha a la vista): 002 «Gratificación Anual (Aguinaldo)» y 003 «Participación de los Trabajadores en las Utilidades PTU».
+- LSS, art. 15, fr. II: 5 años, confirmado en el texto oficial (21/12/2026). CFF, art. 30: 5 años desde que se presentó o debió presentarse la declaración, confirmado en el texto oficial (25/12/2026; última reforma DOF 09-04-2026).
 - Verificar con el contador si el CFDI de nómina se puede emitir después de la dispersión y en qué plazo (la alerta «CFDI pendiente» usa `PAGO_EVIDENCIA_DIAS`).
 - Fase posterior: verificación del estado del CFDI ante el SAT.
 
