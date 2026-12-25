@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Reglas generales de pantallas y documentos — Especificación funcional para programación
 
-Versión 1.14 · 23/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.15 · 25/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.15 (25/12/2026, encargos de Axia CYA y Axia Compliance): apéndices de las Bases, del PPC-1 y de la DNC-1 (1.17); la regla del texto justificado queda igual en las cinco líneas (1.2).
 
 Cambios de la v1.14 (23/12/2026, encargos de Axia CYA, Axia RH, Axia NOMs y Axia Compliance): cuerpo del texto justificado en todas las líneas (1.2); numeración corrida (1.13); folio de COMP-RA (1.11) y anexos que ya llevan otros documentos (1.17).
 
@@ -176,6 +178,11 @@ Las reglas de contenido están en `axia-compliance/modelos/Carátula de las pol�
 - **Cambio solo en la lista de referencias:** versión nueva sin acuse, lectura, firma ni acuerdo nuevos.
 - **Cambio de la Empresa a un numeral que cita el diagrama:** avisa a Consultoría AEXIS antes de publicar.
 - **Quién los lleva hoy:** COMP-CD, COMP-PR, COMP-CI (Anexo 2) y COMP-IN (Anexo 3; su Anexo 1 hace las veces de diagrama, no hay HTML); en Axia NOMs, referencias en NOM035-PO, NOM035-PR, NOM030-PR, NOM030-RI, NOM017-PU y NOM037-PT, y diagrama en NOM030-RI, NOM017-PU y NOM037-PT, también para clientes que solo tienen Axia NOMs. También COMP-PO-035, COMP-CE y COMP-AN, solo referencias. Los demás los reciben en su revisión final.
+- **Axia CYA (25/12/2026)**, con la misma pieza y el nombre «Apéndice»:
+  - **Bases de la comisión mixta:** Apéndice 1, el diagrama, en una sola página y con su texto alternativo; Apéndice 2, las referencias. Van después del transitorio de las Bases, dentro del acta que se firma, y no al final de ella.
+  - **PPC-1 y DNC-1:** solo las referencias, al final, en página nueva y vertical.
+  - Los renglones condicionales de cada tabla los define la especificación de la línea.
+  - **Huella y cambios:** los apéndices entran en la huella del documento. Un cambio solo en la lista de referencias se aplica a los documentos que se generen después: no pide firma, acuerdo ni aprobación nuevos, ni regenera los ya firmados o aprobados.
 - **Documentos de la plataforma:** hoy ninguno los lleva. El único que genera, el acta de eliminación (ELI), es una constancia.
 
 ## 2. Pantallas: lenguaje y captura
