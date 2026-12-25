@@ -1,4 +1,6 @@
-# Corte - Módulo NOM-030 (16/11/2026, actualización 23/12/2026)
+# Corte - Módulo NOM-030 (16/11/2026, actualización 25/12/2026)
+
+**Actualización del 25/12/2026 (Cerebro):** Aviso de Axia Compliance del 23/12/2026. En la precarga de COMPLIANCE_PF_DIAGNOSTICO no cuentan los centros en «No aplica», y un valor corregido por Axia Compliance no se sobrescribe (sección 8, caso 49). Los encargos de la v1.3 a Axia Compliance y a Axia Plataforma quedaron atendidos. Sin variables nuevas ni contradicciones; la especificación sigue en v1.3. Lo demás, igual.
 
 **Nota (23/12/2026, Cerebro):** Decisión del usuario: el cuerpo de los documentos se imprime justificado; los títulos y subtítulos conservan su formato. Quedó en el apartado 0 de la especificación, sin versión nueva y sin cambiar ningún texto. Dependencia: Axia Plataforma, que lo aplica en el generador de documentos.
 

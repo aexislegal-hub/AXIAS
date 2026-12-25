@@ -106,6 +106,8 @@ Los textos de los modelos no cambian.
 
 > **Nota de Cerebro (23/12/2026; diagrama y documentos de referencia; aprobado por el usuario ese día).** El programa NOM030-PR lleva un anexo de documentos de referencia; el procedimiento NOM030-RI, el Anexo 2 (diagrama, `anexos/diagramas/NOM030-RI.html`) y el Anexo 3 (documentos de referencia), y su anexo de personas pasa a llamarse Anexo 1. El diagnóstico, las designaciones, el informe anual y el comunicado no llevan anexos. Textos: `anexos/nom-030/`. El diagrama es parte del documento: entra en su huella, lleva texto alternativo y sus marcas [SI …] se resuelven al generar. Un cambio solo en la lista de referencias genera versión nueva con apartados «Anexo de referencias», sin acuse nuevo. Si una marca del cliente cambia un numeral que el diagrama cita, se avisa a AEXIS antes de publicar. Un documento ya firmado no se vuelve a emitir por esto. Sin variables nuevas. Regla común: `axia-compliance/modelos/Carátula de las políticas.md`, sección 4 (decisión DR-1 del usuario, 23/12/2026).
 
+> **Nota de Cerebro (25/12/2026; aviso de Axia Compliance del 23/12/2026).** Axia Compliance adoptó la regla de precarga de COMPLIANCE_PF_DIAGNOSTICO de la sección 8 y ya lee NOM030_PAUSAS_PUESTO y NOM030_PAUSAS_DX. Se precisan dos puntos en la sección 8: los centros en «No aplica» no cuentan y un valor corregido por Axia Compliance no se sobrescribe (caso 49). Axia Plataforma registró las variables de la v1.3 (diccionario v1.35). La especificación sigue en v1.3.
+
 ## 0. Convenciones
 
 - **Variables.** Nombres canónicos del diccionario único. Los textos usan `{{VARIABLE}}` y `[SI …] … [FIN SI]`; las marcas nunca se imprimen.
@@ -609,6 +611,8 @@ El plan es común a todo el software y lo diseña Axia Plataforma. Esta sección
 - «En proceso», cuando al menos un centro está en «Sí» o «En proceso» y no se cumple lo anterior;
 - «No», cuando ninguno lo ha empezado;
 - sin precarga, cuando ningún centro tiene tareas de riesgo.
+- (25/12/2026) Los centros con NOM030_PAUSAS_DX = No aplica no cuentan en ninguno de esos valores.
+- (25/12/2026) Si Axia Compliance corrigió el valor, la precarga no lo sobrescribe: Axia Compliance muestra la diferencia y pregunta. Sin corrección, el valor se actualiza solo.
 
 COMP-PF y COMP-VH vigentes se pueden citar como medidas preventivas de esas tareas (3.7). Citar la política no sustituye el registro de las pausas en el diagnóstico.
 
@@ -857,8 +861,8 @@ Definición completa (nivel, tipo y validación) en el apartado «Impacto en el 
 | Axia Plataforma (v1.2) | Registrar las variables de 13.3 marcadas v1.2; catálogo MATRIZ_EXAMENES_NOM con su carga inicial (8 bis.1) y su administración por AEXIS; equivalencia de PL-7 (3.1); aviso de cambio de precarga hacia Axia Compliance | No |
 | NOM-017 (v1.2) | Confirmar en su v1.2: la acción en línea del uso T se crea en el borrador del programa con ACC_EPP_REF; recibe el aviso de acción concluida o vencida; lee NOM030_DX_DISPONIBLE para su paso 3 | No |
 | Axia Compliance (v1.2) | **Atendido el 21/12/2026** (exámenes médicos v1.1, 9.2). Leer MATRIZ_EXAMENES_PUESTO y NOM030_EM_PERIODICIDAD_PUESTO; leer INC-1 de Axia RH, no de Axia NOMs; (opcional) exponer el avance de sus exámenes periódicos por puesto, sin nombres, como evidencia de las acciones SAL de exámenes; considerar la advertencia de 8 bis.2 | No |
-| Axia Compliance (v1.3) | Leer NOM030_PAUSAS_PUESTO y NOM030_PAUSAS_DX con la regla de la sección 8; exponer COMPLIANCE_PF_PUESTOS, los valores de COMP-PF, el estado de COMP-PF y COMP-VH, y los puestos (no las personas) que conducen según COMPLIANCE_VH_ROL | No (sin ellos, el bloque se captura a mano) |
-| Axia Plataforma (v1.3) | Registrar PAU_*, NOM030_PAUSAS_PUESTO y NOM030_PAUSAS_DX, y el valor «Tareas de riesgo» de DX_ORIGEN | No |
+| Axia Compliance (v1.3) | **Atendido el 23/12/2026** (política de fatiga v1.2, 9.3; vehículos v1.3). Leer NOM030_PAUSAS_PUESTO y NOM030_PAUSAS_DX con la regla de la sección 8; exponer COMPLIANCE_PF_PUESTOS, los valores de COMP-PF, el estado de COMP-PF y COMP-VH, y los puestos (no las personas) que conducen según COMPLIANCE_VH_ROL | No (sin ellos, el bloque se captura a mano) |
+| Axia Plataforma (v1.3) | **Atendido el 23/12/2026** (diccionario v1.35, 15). Registrar PAU_*, NOM030_PAUSAS_PUESTO y NOM030_PAUSAS_DX, y el valor «Tareas de riesgo» de DX_ORIGEN | No |
 | Axia RH (v1.2, por conducto del Cerebro) | La parte del encargo de Axia Compliance sobre INC-1 para pruebas por accidente: que Axia RH exponga el aviso a Axia Compliance | No |
 | Conversaciones de cada NOM de los grupos B y C | Entregar sus filas de MATRIZ_EXAMENES_NOM, cotejadas, con su especificación | No |
 | Ficha de trabajo de pie (v1.1) | Leer NOM030_BIPEDESTACION_DX_PR (punto 1) y NOM030_DESTINO_CANALIZACION (punto 4); no repetir el aspecto ni la acción | No |
@@ -947,3 +951,4 @@ Para el repositorio: el Cerebro copia esos documentos junto con esta especificac
 | 46 | Centro de 30 personas con un puesto de chofer y NOM030_DIAG_COMPLETO = No (v1.3) | El sistema propone cambiar a Sí; si el responsable mantiene No, el DX se firma, la fila no se imprime y NOM030_PAUSAS_DX = No |
 | 47 | Centro sin puestos con tareas de riesgo (v1.3) | NOM030_PAUSAS_DX = No aplica; sin pendiente ni fila |
 | 48 | Se agrega al organigrama un puesto que opera maquinaria y el responsable lo confirma (v1.3) | DX «Por revisar»; NOM030_PAUSAS_DX pasa a «En proceso» hasta firmar la versión nueva |
+| 49 | Empresa con tres centros: uno con NOM030_PAUSAS_DX = Sí y dos en «No aplica»; después Consultoría AEXIS corrige el valor en Axia Compliance y cambia el diagnóstico (25/12/2026) | COMPLIANCE_PF_DIAGNOSTICO se precarga «Sí»; tras la corrección no se sobrescribe: Axia Compliance muestra la diferencia y pregunta |

@@ -1,6 +1,8 @@
 # AXIA — Diccionario único de variables (familia Axia)
 
-Versión 1.36 · 23/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+Versión 1.37 · 25/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde el 05/12/2026 (decisión del usuario; hasta la v1.8, Cerebro de Axia RH). Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.37 (25/12/2026, encargo de Axia RH, cambio 47 del paquete):** PI_ACTIVAR activa sola la cláusula de propiedad intelectual (P5) y PUESTO_PI queda para el Anexo A del convenio; PORC_TIEMPO_DOMICILIO se calcula por horas, sin ajuste manual. Sin variables nuevas.
 
 **Cambios de la v1.36 (23/12/2026, encargos PL-42 a PL-44 de Axia Compliance y uno de Axia RH):** formatos de la investigación (13.19); origen de las consultas de horario (13.18), precarga del diagnóstico de fatiga (13.12), valores nuevos de integridad (13.6 y 13.16); expediente disciplinario del RIT v2.8 (6.1).
 
@@ -167,7 +169,7 @@ Versión 1.36 · 23/12/2026 · Responsable: **Cerebro de Axia Plataforma** desde
 |---|---|---|---|
 | PERFIL_AVISO_DIAS | Entero | 15; > 0 | PAQ, M5 |
 | PERFIL_ORIGEN | Empresa · Sistema | Solo con PERFIL_MODALIDAD = Perfil de puesto; con Sistema exige aprobación | PAQ |
-| PI_ACTIVAR | Sí/No | P5: la Empresa usa la cláusula de propiedad intelectual; la cláusula se imprime solo con PI_ACTIVAR = Sí y PUESTO_PI con filas. Validar con especialista antes de activarla | PAQ |
+| PI_ACTIVAR | Sí/No | P5: la Empresa usa la cláusula de propiedad intelectual; la cláusula se imprime con solo PI_ACTIVAR = Sí (25/12/2026; antes exigía además PUESTO_PI con filas). Validar con especialista antes de activarla | PAQ |
 | PI_CATALOGO | Tabla | Opcional; alimenta PUESTO_PI | PAQ |
 | CONV_PENA | Sí/No | No | PAQ |
 | CONV_PENA_MONTO, CONV_PENA_DIAS | Moneda / entero | > 0; obligatorias con CONV_PENA = Sí | PAQ |
@@ -359,7 +361,7 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | NIVEL_ACCESO_INFO | General · Calificado | Obligatoria | PAQ, M4 |
 | PUESTO_SISTEMAS | Tabla | Opcional; con filas activa la carta responsiva | PAQ, M4 |
 | PUESTO_INFO_CATEGORIAS | Tabla (21/12/2026): categoría (incisos a) a g) del convenio de confidencialidad), descripción y secreto industrial Sí/No | Mínimo una fila con nivel Calificado. Migración: el texto capturado pasa a una fila «Por clasificar» que RH completa antes de generar un Anexo A nuevo | PAQ, PER, M5 |
-| PUESTO_PI | Selección de PI_CATALOGO | P5: con PI_ACTIVAR = Sí y filas, activa la cláusula de propiedad intelectual del contrato | PAQ |
+| PUESTO_PI | Selección de PI_CATALOGO | Propiedad intelectual a la que accede el puesto; se imprime en el Anexo A del convenio. Desde el 25/12/2026 ya no condiciona la cláusula del contrato (P5) | PAQ |
 | PERFIL_CLAVE, PERFIL_FECHA, PERFIL_OBJETIVO, PERFIL_FUNCIONES, PERFIL_CONEXAS, PERFIL_REQUISITOS, PERFIL_INDICADORES, PERFIL_RIESGOS, PERFIL_CAPACITACION | Varios | Lineamientos de perfiles; sin criterios discriminatorios. (07/12/2026) PERFIL_RIESGOS se precarga del análisis de riesgos vigente de la NOM-017 | PAQ, NOM (PERFIL_RIESGOS) |
 | PERFIL_CAPACITACION (06/12/2026) | Lista de temas | Lista estructurada de temas de capacitación del puesto, no texto libre; el perfil de puesto la imprime como lista | PAQ, CYA (mapa del puesto en la DNC) |
 | PUESTO_OCUPACION_SIRCE (06/12/2026) | Clave del catálogo de ocupaciones del SIRCE | Al crear o editar un puesto, el sistema propone las tres ocupaciones más parecidas al nombre y RH elige; para los puestos existentes, confirmación en lote con la primera preseleccionada. Obligatoria solo para generar la DC-3; no afecta documentos de Axia RH | CYA (DC-3, SIRCE) |
@@ -496,7 +498,7 @@ Derivadas del catálogo: NUM_CENTROS_TRABAJO, CENTRO_MUNICIPIO_ESTADO (municipio
 | SALARIO_PERSONA_LETRA | «… pesos NN/100 M.N.» | PAQ / M5 | PAQ, M5 |
 | DIA_PAGO | Texto por persona, de PERIODICIDAD y DIA_PAGO_SEMANAL o DIAS_PAGO_QUINCENAL | PAQ | PAQ |
 | PERIODICIDADES_PAGO_EMPRESA / DIAS_PAGO_RESUMEN | Periodicidades usadas por los puestos | RIT | RIT, PER |
-| TELETRABAJO_ACTIVO / HIBRIDO_ACTIVO / DIAS_EN_CASA_ACTIVO / PORC_TIEMPO_DOMICILIO | Modalidad calculada | PAQ | PAQ, M5, M9, RIT |
+| TELETRABAJO_ACTIVO / HIBRIDO_ACTIVO / DIAS_EN_CASA_ACTIVO / PORC_TIEMPO_DOMICILIO | Modalidad calculada. **PORC_TIEMPO_DOMICILIO (25/12/2026):** por horas: horas de jornada de los días TELE_DIAS ÷ HORAS_SEMANA × 100, con el horario de cada día; sin ajuste manual; se compara con 40 sin redondear (mayor de 40, TELETRABAJO_ACTIVO; mayor de 0 y hasta 40, HIBRIDO_ACTIVO; nunca ambos); se imprime con un decimal, o sin decimales si es entero | PAQ | PAQ, M5, M9, RIT |
 | PLANTILLA_NUM | Función por fecha de corte: personas con relación de trabajo vigente (FECHA_INICIO igual o anterior y sin BAJA_FECHA anterior), incluidas las suspendidas | Sistema | RIT, CYA, NOM (TRAMO504), Axia Compliance |
 | CENTRO_PLANTILLA_NUM | El mismo conteo por centro del catálogo y por instalación del cliente REPSE, según el lugar de prestación titular de PERSONA_CENTRO_HISTORIAL a la fecha de corte (el RIT cuenta por centro de adscripción) | Sistema | NOM (TRAMO030 y plantilla de la NOM-035); módulo 9 (fecha del registro electrónico por centro, 22/12/2026); Axia Compliance (CMP-RJ-07); CYA (RJ-1) |
 | REGISTRO_ELECTRONICO_RECOMENDADO_FECHA (22/12/2026) | Fecha de la etapa del registro electrónico de la jornada que corresponde a PLANTILLA_NUM, según la tabla del módulo 9 (sección 13); vacía con 10 personas o menos. Es recomendación: no bloquea ni se captura (módulo 9 v1.5, 16, punto 7) | Calculada, Empresa | Módulo 9; Axia Compliance (CMP-RJ-07) |
@@ -647,7 +649,7 @@ El usuario aprobó las diez propuestas. Cerebro las aplicó directamente; las co
 | P2 | COMPETENCIA es la única fuente del ámbito federal o local; AUTORIDAD_INSPECCION guarda solo el nombre de la autoridad. (01/12/2026) AUTORIDAD_INSPECCION eliminada: PTU e INC-1 usan texto fijo | Diccionario 1.1; permisos (INC-1) y PTU (D-03), sin la variable desde el 01/12/2026 |
 | P3 | Zona de salario mínimo por centro (CENTRO_ZONA_SM) y por instalación del cliente (CLIENTE_INSTALACION_ZONA_SM), sin valor por omisión | Diccionario 2.1, 2.3 y 4.2; variables del paquete (SALARIO_PERSONA) |
 | P4 | El salario base del puesto se llama PUESTO_SALARIO_BASE | Diccionario 3; variables del paquete (SALARIO_PERSONA) |
-| P5 | La cláusula de propiedad intelectual se imprime con PI_ACTIVAR = Sí y PUESTO_PI con filas | Diccionario 1.5 y 3; variables del paquete (columna «Activa»). Texto completo del paquete (cláusula décima quinta), aplicado por Cerebro el 22/11/2026 |
+| P5 | La cláusula de propiedad intelectual se imprime con solo PI_ACTIVAR = Sí (decisión del usuario del 25/12/2026; antes, además, con PUESTO_PI con filas) | Diccionario 1.5 y 3; variables del paquete (columna «Activa»). Texto completo del paquete (cláusula décima quinta), aplicado por Cerebro el 22/11/2026 |
 | P6 | MOD_PRUEBA es pregunta de la empresa, sin valor por omisión, con alerta frente a PRUEBA_OPCION | Diccionario 1.5; RIT; variables del paquete (PRUEBA_OPCION) |
 | P7 | REPSE_EMPRESA calculada (folio y vigencia); REPSE_APLICA se pregunta en el alta y solo aparece con REPSE_EMPRESA = Sí | Diccionario 1.2 y 4.2; variables del paquete |
 | P8 | PORTAL_DESCARGA se captura una vez en la empresa. (05/12/2026) Eliminada | Diccionario 1.3; firma electrónica (3.1); variables del paquete |
@@ -676,7 +678,7 @@ SALARIO, SALARIO_LETRA, CENTAVOS y SALARIO_DIARIO como base de cálculo (sustitu
 | CENTRO_ZONA_SM (P3; nueva) | Catálogo de centros | General · Zona Libre de la Frontera Norte | Obligatoria, sin valor por omisión | Validación del salario mínimo; SALARIO_TOPADO |
 | CLIENTE_INSTALACION_ZONA_SM (P3; nueva) | Catálogo de clientes REPSE, por instalación | General · Zona Libre de la Frontera Norte | Obligatoria, sin valor por omisión | Validación del salario mínimo de quien trabaja en la instalación |
 | PUESTO_SALARIO_BASE (P4; nombre nuevo de un dato existente) | Organigrama | Moneda | ≥ salario mínimo de la zona | Precarga de SALARIO_PERSONA |
-| PI_ACTIVAR + PUESTO_PI (P5; cambia la condición) | Empresa + organigrama | Sí/No + tabla | — | Cláusula de propiedad intelectual: [SI PI_ACTIVAR = Sí Y PUESTO_PI tiene filas] |
+| PI_ACTIVAR + PUESTO_PI (P5; cambia la condición) | Empresa + organigrama | Sí/No + tabla | — | Cláusula de propiedad intelectual: [SI PI_ACTIVAR = Sí] desde el 25/12/2026; PUESTO_PI, solo Anexo A del convenio |
 | MOD_PRUEBA (P6; nueva) | Empresa | Sí/No | Sin valor por omisión; alerta con PRUEBA_OPCION ≠ No aplica y MOD_PRUEBA = No | Art. 41 del RIT; activación de la comisión de capacitación |
 | REPSE_APLICA (P7; cambia de empresa a alta) | Alta | Sí/No | Visible solo con REPSE_EMPRESA = Sí | Módulo R, oficio de asignación y fila REPSE del Anexo 3 |
 | PORTAL_DESCARGA (P8; eliminada el 05/12/2026) | — | — | — | Nada: la cláusula 22.4 pacta la puesta a disposición en el portal |
