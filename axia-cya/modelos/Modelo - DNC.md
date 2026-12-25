@@ -1,6 +1,6 @@
 # Modelo - Diagnóstico de necesidades de capacitación (DNC)
 
-Línea: Axia CYA (módulo 3, DNC). Versión 2 del 06/12/2026: sustituye el borrador del mismo día. Incorpora R1 a R4 (tres niveles de análisis, cuestionario por secciones, preguntas de conocimiento, datos de otras líneas) y los módulos de preguntas de RH. Ajustes del 06/12/2026 por comentarios del usuario: plazo de la consulta en días naturales (15 o 30); envío solo por el software (usuario del sistema y correo), sin formato en papel; prioridad A para políticas que deriven de una obligación legal; evaluaciones registradas como fuente; teletrabajo según la matriz de Axia NOMs; cuestionario personalizable por empresa, con comprobación de valores en la sección F; datos exactos por área y puesto, sin agrupar áreas pequeñas; sin datos de denuncias; valores técnicos confirmados; detalles técnicos decididos por el usuario. **Cerrado: aprobado por el usuario en revisión final el 06/12/2026.** Decisiones en «Corte - DNC».
+Línea: Axia CYA (módulo 3, DNC). Versión 2.1 del 25/12/2026: agrega a la DNC-1 el apéndice «Documentos de referencia» (encargo CYA-23; registro, K21), **aprobado por el usuario el 25/12/2026**; el texto del diagnóstico no cambia y no hay variables nuevas. Versión 2 del 06/12/2026: sustituye el borrador del mismo día. Incorpora R1 a R4 (tres niveles de análisis, cuestionario por secciones, preguntas de conocimiento, datos de otras líneas) y los módulos de preguntas de RH. Ajustes del 06/12/2026 por comentarios del usuario: plazo de la consulta en días naturales (15 o 30); envío solo por el software (usuario del sistema y correo), sin formato en papel; prioridad A para políticas que deriven de una obligación legal; evaluaciones registradas como fuente; teletrabajo según la matriz de Axia NOMs; cuestionario personalizable por empresa, con comprobación de valores en la sección F; datos exactos por área y puesto, sin agrupar áreas pequeñas; sin datos de denuncias; valores técnicos confirmados; detalles técnicos decididos por el usuario. **Cerrado: aprobado por el usuario en revisión final el 06/12/2026.** Decisiones en «Corte - DNC».
 
 Convenciones: variables en MAYÚSCULAS_CON_GUION_BAJO y, dentro del texto, entre llaves dobles: {{VARIABLE}}. Texto condicional: [SI condición] … [FIN SI]. Las marcas nunca se imprimen. «la Empresa»; «las personas trabajadoras» en los documentos colectivos y «la Persona Trabajadora» en los individuales. Los documentos que recibe el cliente no llevan marca del sistema. Arial 12. Cuerpo del texto justificado; títulos, subtítulos, tablas y bloques de firma conservan su alineación. ⚑ = regla o valor por confirmar.
 
@@ -270,6 +270,25 @@ Origen: Organización, NOM, Perfil, Actividades, Sistemas, Atributo del puesto, 
 | Aprobó por la Empresa | {{DNC_APRUEBA}} | {{PUESTO_DNC_APRUEBA}} | |
 
 *Anexos: DNC-4 (si existe Comisión); relación de DNC-5 del periodo anterior integradas.*
+
+### Apéndice. Documentos de referencia
+
+Se consultan en su texto vigente. Actualizar esta lista no modifica este diagnóstico.
+
+| Documento | Para qué se usa y en qué apartado |
+| --- | --- |
+| **Leyes, acuerdos y normas** | |
+| NOM-035-STPS-2018, Factores de riesgo psicosocial en el trabajo-Identificación, análisis y prevención (DOF 23/10/2018) | Obligación de detectar las necesidades de capacitación (I), consulta a las personas trabajadoras (IV) y relación entre la capacitación y las tareas (V) |
+| Acuerdo por el que se dan a conocer los criterios administrativos, requisitos y formatos para realizar los trámites y solicitar los servicios en materia de capacitación, adiestramiento y productividad de los trabajadores (DOF 14/06/2013) | Necesidades de todos los puestos y niveles (I) |
+| Ley Federal de Protección de Datos Personales en Posesión de los Particulares (DOF 20/03/2025) | Respuestas y evaluaciones individuales (XI) |
+| **Documentos de la Empresa** | |
+| Perfiles de puesto | Lo que exige cada puesto (II) |
+| Reglamento Interior de Trabajo y políticas de la Empresa | Actualización del diagnóstico cuando se reforman (X) |
+| Plan y programas de capacitación, adiestramiento y productividad | Destino de las necesidades detectadas (IX) |
+| [SI existe Comisión instalada] Bases de Funcionamiento de la Comisión Mixta de Capacitación, Adiestramiento y Productividad | Participación de la Comisión (VIII) [FIN SI] |
+| Aviso de privacidad para personas trabajadoras | Tratamiento de los datos personales (XI) |
+
+> Nota de sistema (no se imprime): en página nueva, después de los anexos. No lleva diagrama: es un informe de resultados y su método ya está en el apartado II. No repite la tabla de fuentes de información del apartado II, que da la fecha o versión de cada una. Un cambio solo en esta lista no pide aprobar de nuevo el diagnóstico: entra en el siguiente. Las DNC-0 y DNC-2 a DNC-5 no lo llevan.
 
 ---
 

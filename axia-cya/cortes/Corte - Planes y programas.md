@@ -29,3 +29,6 @@
 - Modelo v3.2 y especificación v1.2 aprobados por el usuario: el plan existe aunque la comisión no sesione o el sindicato no firme (aprobación por la Empresa con constancia de solicitud oportuna tras PPC_PLAZO_CONSTANCIA_DIAS = 20 días hábiles). Variantes «sin sesión» y «sin firma» en I.1 y en el PPC-4; constancia después de las firmas.
 - Reglas ⚑ nuevas aprobadas: el botón de constancia exige registro de lectura o acuse físico; punto «Revisión del plan aprobado con constancia» en la siguiente sesión ordinaria.
 - Integración del Cerebro: especificación v1.2 en `especificaciones/` con Nota de Cerebro 9 (la línea sale completa: sin sustitutos de gestión de cursos) y 10; Nota 14 en la especificación de la comisión; encargos a Axia RH (sin el tope ni el fin del periodo) y a Axia Plataforma (lectura de la entrega y acuse físico).
+
+## Integración del Cerebro (25/12/2026)
+Apéndice «Documentos de referencia» en el PPC-1 (modelo v3.4, especificación v1.4), aprobado por el usuario (registro, K24). El texto no cambia.
