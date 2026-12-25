@@ -2135,9 +2135,9 @@ Para las conductas 23 y 44, el sistema solo marca la posible rescisión si el hi
 
 ## 11. Pendientes
 
-### 11.1 Propuestas de programación que debe confirmar el usuario
+### 11.1 Propuestas de programación, confirmadas por el usuario (01/12/2026)
 
-No están en el maestro ni en el registro; se incluyen para que el programa no quede sin regla.
+Ya son reglas. No están en el maestro porque son de programación.
 
 1. Alertas del plazo a 10, 5 y 2 días naturales, y cierre del expediente al vencer (4.3).
 2. ~~Falta leve con reincidencia: el sistema cambia la ruta a FD-1 → FD-3.~~ Resuelto (25/12/2026): ruta en el art. 80, aprobada por el usuario; la confirma RH (4.4).
@@ -2154,12 +2154,12 @@ Detectados al preparar esta especificación. No se cambiaron en el maestro porqu
 | 59 | Se quitaron los tipos de examen y la regla de que RH solo recibe el dictamen de aptitud | Tres variables quedan sin uso (8.4). El registro (4.4) y el aviso de privacidad del kit siguen diciendo que RH solo recibe el dictamen |
 | 61 | ~~Fija «2 años» después de la terminación~~ Resuelto (Nota de Cerebro, 30/11/2026): sin plazo propio; remite a la norma sanitaria | — |
 | 79 a 81 (23/12/2026, RH-39 g) | ~~No dicen que las faltas leves que por reincidencia ameritan suspensión siguen el procedimiento del Comité~~ Resuelto (25/12/2026): arts. 79 y 80, aprobados por el usuario (cambio 33) | — |
-| Catálogo de conductas, conductas 20, 21 y 25 | Nivel variable dentro del texto («grave si…», «muy grave en…») | Se programó con casillas (4.2); confirmar |
+| Catálogo de conductas, conductas 20, 21 y 25 | Nivel variable dentro del texto («grave si…», «muy grave en…») | Se programó con casillas (4.2); confirmado por el usuario (01/12/2026) |
 
 ### 11.3 Verificaciones legales que no bloquean la programación
 
 - ~~Fracciones del art. 47 de la tabla de la sección 9.~~ Cotejadas (21/12/2026); se precisaron las conductas 53 y 60.
-- Disposiciones de la STPS del registro electrónico de jornada (vigencia 1/01/2027): pueden cambiar el art. 13, el medio alterno y el plazo de aclaración.
+- ~~Disposiciones de la STPS del registro electrónico de jornada.~~ Publicadas (DOF 16/12/2026) e incorporadas con RH-13. La Disposición Sexta dice «15 días» sin precisar; los 15 días hábiles del sistema cubren las dos lecturas (25/12/2026).
 - ~~Frecuencia de descansos por bipedestación (art. 54).~~ Resuelto (03/12/2026): las disposiciones del DOF 03/12/2026 fijan un máximo de dos horas y media de pie y descansos de al menos 10 minutos; las cifras se validan en 2.5. Confirmar el cómputo de la entrada en vigor (90 días desde el 03/12/2026).
 - ~~Plazo de conservación del expediente clínico (art. 61).~~ Resuelto el 30/11/2026 (Nota de Cerebro).
 - ~~Requisitos vigentes del depósito ante el CFCRL.~~ Confirmados (21/12/2026): lista en 3.1.
