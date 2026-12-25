@@ -1,6 +1,6 @@
 # Modelo - Planes y programas de capacitación, adiestramiento y productividad
 
-Línea: Axia CYA (módulo 4, Planes y programas). Versión 3.4 del 25/12/2026 · **v3.2 aprobada por el usuario el 06/12/2026 y v3.3 (decisión E10 del expediente único, varios planes por empresa), el 07/12/2026. La v3.4 agrega el apéndice de documentos de referencia y está en revisión del usuario.** Fuente de decisiones: «Corte - Planes y programas» (07/12/2026, duodécima versión). Especificación para programación: «Especificación - Planes y programas» v1.3 (07/12/2026).
+Línea: Axia CYA (módulo 4, Planes y programas). Versión 3.4 del 25/12/2026 · **v3.2 aprobada por el usuario el 06/12/2026 y v3.3 (decisión E10 del expediente único, varios planes por empresa), el 07/12/2026. La v3.4 agrega el apéndice de documentos de referencia, aprobado por el usuario el 25/12/2026.** Fuente de decisiones: «Corte - Planes y programas» (07/12/2026, duodécima versión). Especificación para programación: «Especificación - Planes y programas» v1.3 (07/12/2026).
 
 **Cambios de la versión 2:** (1) el usuario aprobó la firma del sindicato cuando no hay Comisión, el orden por omisión de los criterios de selección y los valores técnicos; (2) DC-2 cotejado con el formato oficial, anverso y reverso; (3) apartado de productividad obligatorio (Acuerdo STPS, arts. 10, fr. VII, y 12, fr. III); (4) cursos de proveedores de bienes o servicios, de instructores extranjeros o en el extranjero (Acuerdo STPS, art. 10, fr. VIII).
 

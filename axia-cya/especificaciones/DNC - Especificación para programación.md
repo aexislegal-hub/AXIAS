@@ -1,6 +1,6 @@
 # AXIA CYA — Diagnóstico de necesidades de capacitación (DNC) — Especificación para programación
 
-> **Nota de Cerebro (25/12/2026), documentos de referencia (en revisión del usuario; no programar hasta su aprobación).** La DNC-1 lleva el apéndice del modelo v2.1: §8.2 y caso 26.
+> **Nota de Cerebro (25/12/2026), documentos de referencia (aprobados por el usuario el 25/12/2026).** La DNC-1 lleva el apéndice del modelo v2.1: §8.2 y caso 26.
 
 > **Nota de Cerebro (23/12/2026), texto justificado** (decisión del usuario). El cuerpo de los documentos impresos va justificado: §0.5 y caso 24.
 
@@ -12,7 +12,7 @@
 
 > **Nota de Cerebro (09/12/2026), corrida 4.** Rigen las respuestas A4.5, A4.6, A4.7 y N4.5 de `axia-cya/revision-corrida-4.md`, que prevalecen sobre esta especificación donde difieran.
 
-Versión 1.0 · 06/12/2026 · Fuente: «Modelo - DNC» (cerrado y aprobado por el usuario en revisión final el 06/12/2026) y «Corte - DNC» de la misma fecha. Si este documento y el modelo difieren en el texto que se imprime, manda el modelo; si difieren en una regla del sistema, manda esta especificación y la diferencia se reporta al Cerebro.
+Versión 1.1 · 25/12/2026 (agrega el apéndice de la DNC-1, modelo v2.1) · Fuente: «Modelo - DNC» (cerrado y aprobado por el usuario en revisión final el 06/12/2026) y «Corte - DNC» de la misma fecha. Si este documento y el modelo difieren en el texto que se imprime, manda el modelo; si difieren en una regla del sistema, manda esta especificación y la diferencia se reporta al Cerebro.
 
 Marcas: ⚑ regla de sistema que esta especificación propone para completar el flujo y que no decidió el usuario; queda por confirmar en la revisión del programador o del Cerebro. «Ver §» remite a otra sección de este documento.
 
