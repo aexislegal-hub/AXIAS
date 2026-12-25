@@ -1,5 +1,7 @@
 # AXIA CYA — Planes y programas de capacitación, adiestramiento y productividad — Especificación para programación
 
+> **Nota de Cerebro (25/12/2026), documentos de referencia (en revisión del usuario; no programar hasta su aprobación).** El PPC-1 lleva el apéndice del modelo v3.4: §4.1 y caso 44.
+
 > **Nota de Cerebro (23/12/2026), texto justificado** (decisión del usuario). El cuerpo de los documentos impresos va justificado: §0.5 y caso 33. El DC-2 conserva el formato oficial.
 
 > **Nota de Cerebro (13/12/2026), corrida 5.** Rigen las respuestas §4 contra el caso 37 de `axia-cya/revision-corrida-5.md`.
@@ -193,6 +195,8 @@ Al pulsar «Nuevo plan», el sistema crea el borrador con:
 4. **Plan anterior:** los planes General, Centro o Área que comprendían los pares centro–área del alcance el día anterior a PPC_FECHA_INICIO (carátula); con alcance Tema, ninguno.
 5. **Bandeja de necesidades** (§4.2), **cursos sugeridos** (§4.2), **objetivos sugeridos** (§4.3) y **acciones de productividad sugeridas** (§4.3).
 6. **Programas de capacitación inicial vigentes** (Anexo B) de los puestos del plan, si MOD_PRUEBA = Sí y el alcance no es Tema.
+
+**Apéndice «Documentos de referencia» (25/12/2026).** Se imprime al final del PPC-1, en página nueva y vertical, después del último anexo; renglones condicionales: `[SI PPC_DNC_FOLIO con dato]` y `[SI PPC_VIA_ACUERDO = Comisión]`. Entra en la huella del plan firmado. Un cambio solo en la lista no genera PPC-4 ni pide acuerdo o firma. El DC-2, el PPC-3 y el PPC-4 no lo llevan.
 
 ### 4.2 Bandeja de necesidades y cursos sugeridos
 
@@ -468,6 +472,7 @@ Se conservan, sin borrado automático, todos los planes, modificaciones, DC-2, P
 | 42 | Se aprueba un PPC-3 de un puesto presente en dos planes por Centro | Un PPC-4 automático en cada plan |
 | 43 | Plan por Tema que vence sin sucesor | Sin alerta «Siguiente plan» ni «Sin plan vigente» |
 | 33 | Cualquier impreso del módulo | Sin nombres de personas (salvo la copia individual del PPC-3); sin marcas; Arial 12; cuerpo justificado, salvo el DC-2; sin AEXIS ni AXIA |
+| 44 | PPC-1 vía Empresa, con DNC aprobada | Apéndice vertical en página nueva, con el renglón de la DNC y su folio, sin el de las Bases |
 
 ---
 

@@ -1,6 +1,6 @@
 # Modelo - Planes y programas de capacitación, adiestramiento y productividad
 
-Línea: Axia CYA (módulo 4, Planes y programas). Versión 3.3 del 07/12/2026 · **v3.2 aprobada por el usuario el 06/12/2026. La v3.3 aplica la decisión E10 del expediente único (varios planes por empresa) y está pendiente de aprobación del usuario.** Fuente de decisiones: «Corte - Planes y programas» (07/12/2026, duodécima versión). Especificación para programación: «Especificación - Planes y programas» v1.3 (07/12/2026).
+Línea: Axia CYA (módulo 4, Planes y programas). Versión 3.4 del 25/12/2026 · **v3.2 aprobada por el usuario el 06/12/2026 y v3.3 (decisión E10 del expediente único, varios planes por empresa), el 07/12/2026. La v3.4 agrega el apéndice de documentos de referencia y está en revisión del usuario.** Fuente de decisiones: «Corte - Planes y programas» (07/12/2026, duodécima versión). Especificación para programación: «Especificación - Planes y programas» v1.3 (07/12/2026).
 
 **Cambios de la versión 2:** (1) el usuario aprobó la firma del sindicato cuando no hay Comisión, el orden por omisión de los criterios de selección y los valores técnicos; (2) DC-2 cotejado con el formato oficial, anverso y reverso; (3) apartado de productividad obligatorio (Acuerdo STPS, arts. 10, fr. VII, y 12, fr. III); (4) cursos de proveedores de bienes o servicios, de instructores extranjeros o en el extranjero (Acuerdo STPS, art. 10, fr. VIII).
 
@@ -11,6 +11,8 @@ Línea: Axia CYA (módulo 4, Planes y programas). Versión 3.3 del 07/12/2026 ·
 **Cambios de la versión 3.2 (decisión 15 precisada por el usuario, 06/12/2026):** el plan existe aunque la Comisión no sesione o el sindicato no firme. Variantes de I.1 «sin sesión» y «sin firma», constancia de solicitud oportuna, firmas condicionadas al resultado y variante equivalente en el PPC-4.
 
 **Cambios de la versión 3.3 (decisión E10 del usuario en el expediente único, 06/12/2026; modifica la decisión 5):** la Empresa puede tener varios planes vigentes, por centro, por área o por tema, cada uno con su vigencia, etapas, vía del acuerdo y DC-2. Se agregan el alcance del plan (carátula, título e I.4), la remisión a los demás planes, la cobertura de todos los puestos entre planes (validación 12) y el plazo del primer plan por centro; el Anexo B y el apartado I.11 no van en los planes por tema.
+
+**Cambios de la versión 3.4 (encargo CYA-23; registro, K21):** apéndice «Documentos de referencia» al final del PPC-1. El texto del plan no cambia. **Impacto en el sistema:** ninguna variable nueva; PPC_DNC_FOLIO y PPC_VIA_ACUERDO activan además un renglón cada una.
 
 Convenciones: variables en MAYÚSCULAS_CON_GUION_BAJO y, dentro del texto, entre llaves dobles: {{VARIABLE}}. Texto condicional: [SI condición] … [FIN SI]. Las marcas, las notas de sistema y las notas de uso nunca se imprimen. «la Empresa»; «las personas trabajadoras» en los documentos colectivos y «la Persona Trabajadora» en la copia individual del PPC-3; denominación legal de la Comisión. Sin marca del sistema. Arial 12; carta. La Parte II y el Anexo A del PPC-1 se imprimen en orientación horizontal. Cuerpo del texto justificado; títulos, subtítulos, tablas y bloques de firma conservan su alineación. El DC-2 conserva el formato oficial.
 
@@ -284,6 +286,25 @@ Encabezado: meses y semanas de la vigencia; una columna por curso en la semana d
 | Puesto | Versión | Fecha de aprobación | Duración del programa | Folio |
 | --- | --- | --- | --- | --- |
 | {{PUESTO}} | {{PPC3_VERSION}} | {{PPC3_FECHA_APROBACION}} | {{PPC3_SEMANAS}} semanas | {{PPC3_FOLIO}} |
+
+### Apéndice. Documentos de referencia
+
+Se consultan en su texto vigente. Actualizar esta lista no modifica este plan.
+
+| Documento | Para qué se usa y en qué apartado |
+| --- | --- |
+| **Leyes, acuerdos y normas** | |
+| Ley Federal del Trabajo (DOF 01/04/1970) | Obligación de capacitar y formulación del plan (I.1), horario (I.8) y obligaciones de las personas capacitadas (I.9) |
+| Acuerdo por el que se dan a conocer los criterios administrativos, requisitos y formatos para realizar los trámites y solicitar los servicios en materia de capacitación, adiestramiento y productividad de los trabajadores (DOF 14/06/2013) | Formulación y contenido del plan (I.1, I.4), agentes capacitadores (I.7), constancias (I.10) y productividad (I.12) |
+| Normas oficiales mexicanas aplicables a los centros de trabajo comprendidos | Capacitación que exigen (I.5); se identifican en cada curso de la Parte II |
+| Ley Federal de Protección de Datos Personales en Posesión de los Particulares (DOF 20/03/2025) | Datos de las personas capacitadas («Conservación y datos personales») |
+| **Documentos de la Empresa** | |
+| [SI PPC_DNC_FOLIO con dato] Diagnóstico de necesidades de capacitación {{PPC_DNC_FOLIO}} | Necesidades que atienden los programas (I.5) [FIN SI] |
+| [SI PPC_VIA_ACUERDO = Comisión] Bases de Funcionamiento de la Comisión Mixta de Capacitación, Adiestramiento y Productividad | Formulación del plan (I.1), productividad (I.12) y vigilancia de su ejecución («Seguimiento y modificaciones») [FIN SI] |
+| Reglamento Interior de Trabajo | Incumplimiento de las obligaciones de las personas capacitadas (I.9) |
+| Aviso de privacidad para personas trabajadoras | Tratamiento de los datos personales («Conservación y datos personales») |
+
+> Nota de sistema: en página nueva y vertical, después del último anexo que se imprima. No lleva diagrama: el plan fija reglas y programas, y el Anexo A ya muestra su ejecución en el tiempo. Forma parte del plan que se firma. Un cambio solo en esta lista no genera PPC-4 ni pide acuerdo o firma: entra en el plan siguiente. El DC-2, el PPC-3 y el PPC-4 no lo llevan.
 
 ---
 
