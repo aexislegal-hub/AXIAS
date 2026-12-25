@@ -274,7 +274,7 @@ El contrato no contiene datos de personas trabajadoras salvo el nombre del coord
 
 ## 10. Textos
 
-*Nota de Cerebro (21/12/2026, C-4): el usuario desechó el CS-1 de la versión 1.0 y aprobó como modelo de la prestadora su propio contrato base adaptado (versión 4, 21/12/2026). 10.1 lo transcribe completo. El mismo día aprobó tres correcciones: 5.1.3 remite a la CARÁTULA, 32.1 (y el párrafo final) admite la firma electrónica avanzada y se corrigen erratas en II.1, 5.1.3, 8.2, 9.2 y 23.1. El archivo de origen es `axia-repse/Contrato de servicios especializados v7 - limpio.docx` de los archivos del proyecto (la versión 6 agregó el párrafo final del Anexo C, C-12; la 7 solo justifica los datos de las tablas, con el mismo texto, C-19). 10.2 se ajusta a él; 10.3 se eliminó (C-5). El texto anterior queda en el historial del repositorio.*
+*Nota de Cerebro (21/12/2026, C-4): el usuario desechó el CS-1 de la versión 1.0 y aprobó como modelo de la prestadora su propio contrato base adaptado (versión 4, 21/12/2026). 10.1 lo transcribe completo. El mismo día aprobó tres correcciones: 5.1.3 remite a la CARÁTULA, 32.1 (y el párrafo final) admite la firma electrónica avanzada y se corrigen erratas en II.1, 5.1.3, 8.2, 9.2 y 23.1. El archivo de origen es `axia-repse/Contrato de servicios especializados v6 - limpio.docx` de los archivos del proyecto (la versión 6 agrega el párrafo final del Anexo C, C-12, y ya cumple la alineación de C-19; la versión 7 quedó sin efecto). 10.2 se ajusta a él; 10.3 se eliminó (C-5). El texto anterior queda en el historial del repositorio.*
 
 Arial; sin marca AEXIS ni AXIA; genéricos, sin giros. Los plazos contractuales son del contrato y quedan fijos en el texto. En los textos de esta sección, «EL PRESTADOR» es la Empresa y «EL CLIENTE» es el Cliente: es la denominación del contrato del usuario y se conserva.
 
@@ -717,7 +717,7 @@ Se cargan como archivo y se insertan. Mientras no se entreguen, el anexo dice: �
 
 ### 10.2 Convenios
 
-*Nota de Cerebro (21/12/2026, C-6): textos aprobados por el usuario el 21/12/2026. Sustituyen los convenios de una hoja de la versión 1.0. El archivo de origen es `axia-repse/Convenios v3.docx` de los archivos del proyecto (la versión 3 solo justifica los datos de las tablas, con el mismo texto de la 2, C-19).*
+*Nota de Cerebro (21/12/2026, C-6): textos aprobados por el usuario el 21/12/2026. Sustituyen los convenios de una hoja de la versión 1.0. El archivo de origen es `axia-repse/Convenios v2.docx` de los archivos del proyecto (ya cumple la alineación de C-19; la versión 3 quedó sin efecto).*
 
 Los tres convenios empiezan con el antecedente del contrato original y de sus convenios anteriores, y terminan con el bloque de firmas de la carátula. El de prórroga y el modificatorio repiten completos los servicios, los lugares, el personal y el precio, aunque no cambien (decisión del usuario).
 

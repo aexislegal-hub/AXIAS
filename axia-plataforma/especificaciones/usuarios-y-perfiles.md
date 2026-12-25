@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Usuarios, perfiles y accesos — Especificación funcional para programación
 
-Versión 1.21 · 23/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.22 · 23/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.22 (23/12/2026, encargos PL-42 y PL-43 de Axia Compliance): dos ejemplares del informe anual de causas (7.4), lecturas de Axia NOMs (7.3) y fecha límite de las solicitudes que pasan a RH (7.2, 18).
 
 Cambios de la v1.21 (23/12/2026, encargos PL-25 a PL-40 de Axia Compliance): investigación interna (7.4, nueva); en el canal (7.2), informe sin medida propuesta en la ruta ordinaria (5), «¿Quién va a escribir?» (9), vigencia de la carta compromiso (11), protocolo sin Comité (12), audiencia en el acta (14), solicitudes de derechos (18) y consentimiento de identidad (19); RH no ve los asuntos de puertas abiertas sobre RH (7.3 bis); emergencia familiar y vía directa con RH (12 bis); funciones de vehículos (4) y módulo «Viáticos» (2.5); plazos ARCO en días hábiles (7.1).
 
@@ -406,7 +408,7 @@ La decisión 37 sigue en pie: las denuncias llegan a AEXIS, y ni el Administrado
 18. **Solicitudes sobre datos personales** (23/12/2026; PL-34 y PL-35; especificación del canal, 10). La página pública del canal tiene el botón «Solicitud sobre mis datos personales», aparte de «Denunciar».
    - Solo la ve la Unidad de Atención (COMPLIANCE_DERECHOS_SOLICITUD). **No entra a la bandeja de 7.1**, que ve la Empresa: revelaría quién denunció. El folio solo registra que hubo solicitud, la fecha y el resultado.
    - Usa los plazos de ARCO_PLAZOS, con una tarea por cada vencimiento.
-   - Sirve también a las personas externas entrevistadas, con el folio del acta. Si el caso es interno, la Unidad de Atención la pasa a RH ese mismo día. A quien pregunta se le contesta igual en los dos casos.
+   - Sirve también a las personas externas entrevistadas, con el folio del acta. Si el caso es interno, la Unidad de Atención la pasa a RH ese mismo día, con la fecha límite, que se cuenta desde que llegó al canal. A quien pregunta se le contesta igual en los dos casos.
    - En esa misma página se publica el aviso de privacidad integral para personas externas.
 
 19. **Consentimiento para revelar la identidad** (23/12/2026; PL-38; COMPLIANCE_IDENTIDAD_CONSENTIMIENTO). Se registra en el folio con fecha y nunca va preseleccionado. Quien denunció lo retira desde el portal o con folio y clave. Sin consentimiento vigente, el sistema bloquea la entrega de cualquier documento con su identidad, salvo orden de autoridad registrada. El retiro no alcanza lo ya comunicado, que queda en la bitácora.
@@ -418,6 +420,7 @@ La decisión 37 sigue en pie: las denuncias llegan a AEXIS, y ni el Administrado
 ### 7.3 Lecturas entre líneas [Decidida, 21/12/2026, encargo de Axia Compliance]
 Una línea lee datos de otra solo en la forma mínima que necesita:
 - **Agregados, sin datos personales:** estado y fecha de una obligación (por ejemplo, CMP-CP-01 a CMP-CP-03 y CMP-TI-01 de Axia Compliance para Axia NOMs) y avances por centro y puesto. En los avances, **los puestos con menos de 3 personas se agrupan** para que nadie quede identificado (por ejemplo, el avance de exámenes periódicos).
+- **De Axia Compliance a Axia NOMs, por empresa y sin nombres** (23/12/2026, PL-43): la NOM-035 lee estado y fecha de CMP-TF-01, 03, 04 y 06, CMP-PF-01 y 07, y CMP-PA-01, 02 y 05; la NOM-030 lee COMPLIANCE_PF_PUESTOS, los valores de COMP-PF y los puestos que conducen. «Sin datos» nunca se muestra como «Cumple».
 - **Por persona, solo lo indispensable y declarado:** hoy, COMPLIANCE_TIC_ACUSE_VIGENTE de quien tiene TELETRABAJO_ACTIVO = Sí. Cualquier otra lectura por persona se pide por encargo a la plataforma.
 - **Precargas:** una línea puede precargar un dato de otra (por ejemplo, NOM030_EM_PERIODICIDAD_PUESTO y CENTRO_MEDICINA_* de Axia NOMs en Axia Compliance). Si el dato de origen cambia, la línea que lo precargó recibe un aviso; no se sobrescribe lo que su usuario ya confirmó.
 - Ninguna lectura entre líneas toca el canal de denuncias (7.2) ni los datos sensibles sin estar en DATOS_SENSIBLES_ACCESO.
@@ -437,7 +440,7 @@ Investiga RH, y AEXIS apoya si se le pide (IN-2 del usuario). Manda la especific
 - **Persona señalada de RH:** ni ella ni quienes dependen de ella ven el caso en listas, búsquedas, contadores o bitácoras, **aunque tengan además otro perfil, incluido el de Administrador de la Empresa** (precisión de la plataforma). El representante legal designa a quien hará las tareas de RH en ese caso (COMPLIANCE_IN_RH_SUSTITUTO). El acceso nace de la designación, no lo da el Administrador, y solo sirve para ese expediente.
 - **Designación del Comité para un solo caso:** no genera ni publica un Anexo 1 ni avisa al personal.
 - **Posible delito con alguien de la Dirección:** el aviso va a COMPLIANCE_ORGANO_CONTACTO.
-- **Dirección y Administrador:** ven el informe anual de causas (COMP-RA) en «Causas y mejoras», sin enlace a expedientes. Las causas y cifras se ocultan con menos de cinco casos, también en pantalla y en exportación, y no hay filtros por área, puesto ni centro.
+- **Dirección y Administrador:** ven el informe anual de causas (COMP-RA) en «Causas y mejoras», sin enlace a expedientes. Las causas y cifras se ocultan con menos de cinco casos, también en pantalla y en exportación, y no hay filtros por área, puesto ni centro. El ejemplar reservado para el órgano de administración, si lo hay, la Dirección no lo ve, ni como salto en los folios.
 - Cada consulta queda en la bitácora.
 
 ## 8. Alta, activación, cambio y baja de usuarios
