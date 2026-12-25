@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — PROCEDIMIENTO DE INVESTIGACIÓN Y RESOLUCIÓN DE FALTAS
 
-**Especificación para programación v1.4.1** · 23/12/2026 (v1.2 a v1.4, 23/12/2026; v1.1 y v1.0, 22/12/2026) · Hilo «Unificar procedimiento de investigación» de Axia Compliance
+**Especificación para programación v1.5** · 25/12/2026 (v1.2 a v1.4.1, 23/12/2026; v1.1 y v1.0, 22/12/2026) · Hilo «Unificar procedimiento de investigación» de Axia Compliance
 
 **Estado.** El modelo maestro está aprobado en revisión final (COMP-IN, COMP-AE, COMP-II y COMP-RA v1.0, 22/12/2026; PR 137). El usuario aprobó esta especificación el 22/12/2026 («Apruebo y fusiona»), con los puntos propios EN1 a EN5 (sección 13), los textos del sistema (11.2) y la tabla de marcas (11.3), todos con la recomendación. Lo demás aplica decisiones ya tomadas (IN-1 a IN-4, carátula, regla común de cambios del cliente). La redactó el hilo y se integró en `especificaciones/` con autorización del Cerebro (PR 146).
+
+**Cambios de la v1.5 (25/12/2026, Nota de Cerebro; encargo de Axia RH del 25/12/2026, RIT v3.0, arts. 79 y 80).** Van marcados «(v1.5)». Una falta leve con hechos claros que por reincidencia amerita suspensión sigue desde el aviso de hechos: sin reporte interno, sin avisos, sin investigación y sin informe (2.2, 4, V16, 9.1 y casos 64 a 66). Antes, la pregunta 5 de 2.2 la mandaba a la ruta completa. COMP-IN v1.4, 5.1, lo dice (aprobado por el usuario el 25/12/2026). Sin variables nuevas. Análisis: `cortes/Corte - Encargos de Axia RH del 25-12-2026.md`.
 
 **Cambios de la v1.4.1 (23/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-33 a RH-36, y de Axia Plataforma a PL-25).** Van marcados «(v1.4.1)». La solicitud de una persona externa pasa a RH con su fecha límite (10 y caso 63), y los folios de COMP-AE y COMP-II llevan cinco dígitos, como todos (11.1). Con la respuesta de Axia RH a RH-38 a RH-40 (RIT v2.8), nombres definitivos de los campos de la rescisión y de la inasistencia, y sin FD-2 cuando la salud impide toda defensa (2.8 bis, V26 a V28 y caso 49). Ningún texto cambia.
 
@@ -120,7 +122,7 @@ Quién lo registra: jefaturas y RH, desde «Reportar una posible falta». Otra p
 | 2 | ¿Quién es la persona señalada? (persona con alta · externa · no se sabe) | Es de RH, de la Dirección o del Comité, o es enlace: TXT-IN-CANAL y pasa al canal (5.1). Aquí no se guarda nada |
 | 3 | ¿Cómo lo supiste? (Lo vi · Por registros o documentos · Me lo contaron) | Me lo contaron: TXT-IN-MECONTARON, que ofrece el canal y permite continuar. El registro en el canal basta para cumplir el art. 81.1 (v1.2) |
 | 4 | Posible falta, elegida del catálogo de conductas, o «No sé cuál» | Fija EXP_CONDUCTAS_CATALOGO y el nivel provisional |
-| 5 | ¿Están claros los hechos? (Sí · No) | Leve y Sí: FD-4, sin este procedimiento (COMP-IN 2.1; EN1). Si por reincidencia amerita suspensión, sigue aquí |
+| 5 | ¿Están claros los hechos? (Sí · No) | Leve y Sí: FD-4, sin este procedimiento (COMP-IN 2.1; EN1), también si hay reincidencia (v1.5; ver abajo) |
 | 6 | Qué pasó, cuándo y dónde; fecha en que lo supo la jefatura o alguien con mando | EXP_HECHOS, EXP_FECHA_HECHOS, EXP_FECHA_CONOCIMIENTO_JEFATURA |
 | 7 | Pruebas, y si alguna puede perderse | EXP_EVIDENCIA_LISTA; con Sí, tarea de conservación el mismo día (2.6) |
 | 8 | ¿Hay riesgo para alguien? | Sí: aviso inmediato a RH; propone un FD-6 |
@@ -132,6 +134,13 @@ Al guardar, el sistema, sin que nadie más intervenga:
 4. muestra a RH la pregunta TXT-IN-APOYO (COMPLIANCE_IN_APOYO).
 
 El reporte interno **no** crea un folio ni recibe acuse del canal. El nombre de quien contó los hechos no se escribe si no quiere: TXT-IN-MECONTARON lo advierte.
+
+**Falta leve con hechos claros y reincidencia** (v1.5; COMP-IN 5.1, último párrafo; RIT, art. 80 y 4.4). No la decide esta pantalla:
+1. Antes de generar el FD-4, Axia RH revisa los antecedentes. Si hay reincidencia, lo detiene y Recursos Humanos confirma si amerita suspensión.
+2. Con «Sí», el expediente pasa a «En audiencia y resolución» y RH prepara el FD-1, con límite de dos días naturales desde esa confirmación y nunca después de LN, que no se reinicia.
+3. No se pide el reporte del art. 81.1 ni se envían los tres datos al Comité o a la UA. No se designa a quien investigue ni se genera COMP-II. Tampoco se propone la conducta 43. El Comité conoce el caso cuando se le asigna (especificación del Comité, 2.4).
+4. Con «No», sigue el FD-4.
+5. Si los hechos **no** están claros, el reporte y la investigación siguen como en cualquier caso y la reincidencia se confirma al final (2.8).
 
 ### 2.3 Valoración inicial (COMP-IN 5.5)
 
@@ -301,7 +310,7 @@ COMP-IN y su registro de lectura; la citación a entrevista (lugar, fecha y hora
 | En ampliación | El Comité lo pide | Con informe; Archivado; Falta leve | Azul |
 | Con informe | COMP-II con elementos | En audiencia y resolución | Ámbar |
 | En audiencia y resolución | FD-1 entregado | Concluido (con el FD-3 notificado o LN vencida) | Azul |
-| Falta leve | Conclusión o valoración | Concluido (con el FD-4) | Azul |
+| Falta leve | Conclusión o valoración | Concluido (con el FD-4); En audiencia y resolución, si RH confirma que por reincidencia amerita suspensión (v1.5) | Azul |
 | Pasó a otra ruta | Los hechos van al canal o al protocolo | — | Gris |
 | Archivado | 2.8 | Seguimiento | Gris |
 | Concluido | Resolución notificada y causa registrada | Seguimiento | Verde |
@@ -392,7 +401,7 @@ Lo ligado a un procedimiento o juicio se retiene hasta que concluya (CONS_RETENC
 | V13 | Hecho «Con respaldo» sin prueba ligada, o con pruebas que no pueden mostrarse | Bloqueo: pasa a «En parte» o «Sin respaldo» |
 | V14 | COMP-II de un folio, o de un caso vinculado, cuyo texto capturado contiene el nombre de quien denunció o las palabras «denuncia», «denunció» o «folio» | Alerta a la UA y confirmación antes de entregar |
 | V15 | Texto del COMP-II con «es responsable», «culpable» o una medida del Anexo 2 | Alerta; pide revisar |
-| V16 | FD-1 sin COMP-II firmado, o sin persona investigadora designada (EN4) | No bloquea: RH escribe el motivo y continúa |
+| V16 | FD-1 sin COMP-II firmado, o sin persona investigadora designada (EN4) | No bloquea: RH escribe el motivo y continúa. (v1.5) No aplica a la falta leve con hechos claros y reincidencia: el FD-1 toma los hechos del FD-4 detenido y no se pide motivo |
 | V17 | Segunda ampliación | No se ofrece |
 | V18 | FD-1 con el caso a cargo de la UA y sin su informe | Bloqueo para RH |
 | V19 | Quien investigó, asignado al Comité en ese caso, o al revés | Bloqueo (V-CI-6 de la especificación del Comité) |
@@ -469,6 +478,7 @@ Los avisos por correo o mensaje solo dicen que hay un pendiente en la plataforma
 - Axia RH devuelve el estado, la fecha del FD-3 y la baja de la persona.
 - **Evidencia (v1.1):** el RIT v2.5 (art. 81.1) la entrega solo a Recursos Humanos; el Comité la recibe con el expediente. (v1.2) COMP-IN no se publica con un RIT anterior.
 - **Lo que le contaron a una jefatura (C17):** el RIT v2.3 (22/12/2026) ya dice que reportarlo por el canal cumple. Si además lo reporta aquí, opera 2.5. COMP-PA v1.1 ya no pide el doble reporte (22/12/2026).
+- **Falta leve con reincidencia (v1.5):** Axia RH detiene el FD-4 y RH confirma (RIT 4.4). Esos expedientes no llevan `EXP_FECHA_AVISO_COMITE` ni COMP-II (RH-44).
 - **Registro de políticas:** COMP-IN con registro de lectura. No cuenta para la alerta del transitorio quinto (RH-27 f).
 
 ### 9.2 Comité y canal
@@ -755,6 +765,9 @@ Calendario de 5.6. COMPLIANCE_DIAS_PAQUETE = 3.
 | 61 (v1.4) | Informe anual con una propuesta sobre la Dirección | Dos ejemplares; la Dirección solo ve el suyo, sin señal del otro |
 | 62 (v1.4) | Primer informe anual | «No hay correcciones acordadas en informes anteriores»; imprime la fecha para contestar |
 | 63 (v1.4.1) | La UA recibe el 04/01/2027 una solicitud de copia de una persona externa que declaró en un caso interno | La pasa a RH ese día con la fecha límite: 20 días hábiles desde el 04/01/2027 |
+| 64 (v1.5) | Falta leve con hechos claros; hay otra medida por falta leve dentro del plazo de reincidencia y RH confirma suspensión el 07/01/2027 | Se detiene el FD-4; FD-1 a más tardar el 09/01/2027; sin aviso al Comité ni a la UA, sin COMP-II y sin pedir motivo |
+| 65 (v1.5) | El mismo caso; la jefatura no hizo el reporte del art. 81.1 | No se propone la conducta 43 |
+| 66 (v1.5) | El mismo caso; RH contesta que no amerita suspensión | Sigue el FD-4 |
 
 ---
 
