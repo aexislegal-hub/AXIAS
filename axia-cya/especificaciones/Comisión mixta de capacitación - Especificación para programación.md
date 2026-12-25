@@ -1,6 +1,6 @@
 # AXIA CYA — Comisión Mixta de Capacitación, Adiestramiento y Productividad — Especificación para programación
 
-> **Nota de Cerebro (25/12/2026), diagrama y documentos de referencia (en revisión del usuario; no programar hasta su aprobación).** Las Bases llevan los Apéndices 1 y 2 del modelo v1.2: §4.2 y casos 29 a 31.
+> **Nota de Cerebro (25/12/2026), diagrama y documentos de referencia (aprobados por el usuario el 25/12/2026).** Las Bases llevan los Apéndices 1 y 2 del modelo v1.2: §4.2 y casos 29 a 31.
 
 > **Nota de Cerebro (23/12/2026), texto justificado** (decisión del usuario). El cuerpo de los documentos impresos va justificado: §0.5 y caso 22.
 
@@ -8,7 +8,7 @@
 
 > **Nota de Cerebro (09/12/2026), corrida 4.** Rigen las respuestas A4.1 (caso 1), A4.3 y A4.4 de `axia-cya/revision-corrida-4.md`, que prevalecen sobre esta especificación donde difieran.
 
-Versión 1.1 · 07/12/2026 · Fuente: «Modelo - Comisión mixta de capacitación» v1.1 (07/12/2026; modelo aprobado por el usuario el 06/12/2026) y su corte del 07/12/2026. La versión 1.1 integra en el cuerpo las Notas de Cerebro 1 a 17 de la versión 1.0 y los efectos del expediente único para inspección (ver §11, historial). Si este documento y el modelo difieren en el texto que se imprime, manda el modelo; si difieren en una regla del sistema, manda esta especificación y la diferencia se reporta al Cerebro.
+Versión 1.2 · 25/12/2026 · Fuente: «Modelo - Comisión mixta de capacitación» v1.2 (25/12/2026; modelo aprobado por el usuario el 06/12/2026) y su corte del 07/12/2026. La versión 1.1 integra en el cuerpo las Notas de Cerebro 1 a 17 de la versión 1.0 y los efectos del expediente único para inspección (ver §11, historial). Si este documento y el modelo difieren en el texto que se imprime, manda el modelo; si difieren en una regla del sistema, manda esta especificación y la diferencia se reporta al Cerebro.
 
 Marcas: las reglas que en la versión 1.0 llevaban ⚑ quedaron aprobadas por el usuario el 06/12/2026 y ya no se marcan. «Ver §» remite a otra sección de este documento.
 
@@ -441,4 +441,4 @@ Variables nuevas que define esta especificación (las del modelo están en su ap
 
 - **v1.0 (06/12/2026).** Primera versión, con reglas ⚑ por confirmar. El Cerebro le agregó las Notas de Cerebro 1 a 17 el mismo día.
 - **v1.1 (07/12/2026).** Integra en el cuerpo las Notas de Cerebro 1 a 17 (firma en Axia Plataforma, calendario global, PERIODO_FIN, accesos, regla de orden con la terminación, apartados del F-2, reglas operativas aprobadas, DOC_FOLIO, puntos del orden del día de DNC, productividad, planes y visita de inspección, CMPCA_PLANTILLA_RECOMENDADA, línea completa, C1-A y gestión de cursos), y los efectos 1 y 2 del corte del expediente único (acceso a la variante Comisión hasta la fecha límite; identificador de origen de los puntos del F-1). Agrega el apartado 5 y el bloque de firmas del F-2 sin opinión, F2_FIRMANTE_RH, la fila por programa del F-5 y la Base 15 sin condición, aprobados por el usuario el 07/12/2026. Quita las marcas ⚑.
-- **v1.2 (25/12/2026; en revisión del usuario).** Apéndices 1 y 2 de las Bases (§4.2, casos 29 a 31). Corrige §4.2: el numeral 13 de la Base 3 se imprime siempre, como dice el modelo v1.1.
+- **v1.2 (25/12/2026; aprobada por el usuario).** Apéndices 1 y 2 de las Bases (§4.2, casos 29 a 31). Corrige §4.2: el numeral 13 de la Base 3 se imprime siempre, como dice el modelo v1.1.

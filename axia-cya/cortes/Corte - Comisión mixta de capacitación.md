@@ -84,3 +84,6 @@ No quedan decisiones de esta conversación pendientes de aprobación. El modelo 
 3. Contradicción 3: sin efecto, porque el modelo ya no cita apartados. El contrato de Axia RH (versión final) numera la cláusula tercera desde 3.1.
 4. Contradicción 4: encargo a Axia RH del 06/12/2026.
 5. Contradicción 5: pendiente en el registro (sección 5).
+
+## Integración del Cerebro (25/12/2026)
+Modelo y especificación v1.2: Apéndice 1 (diagrama) y Apéndice 2 (documentos de referencia) de las Bases, aprobados por el usuario el 25/12/2026 (registro, K23). El texto de las Bases no cambia.

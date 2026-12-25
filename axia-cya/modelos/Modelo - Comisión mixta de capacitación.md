@@ -1,6 +1,6 @@
 # Modelo - Comisión Mixta de Capacitación, Adiestramiento y Productividad
 
-Línea: Axia CYA (módulo 1, Comisión mixta). Versión 1.2 del 25/12/2026: agrega a las Bases los Apéndices 1 (diagrama) y 2 (documentos de referencia), **en revisión del usuario**; el texto de las Bases no cambia (ver «Cambios de la versión 1.2» al final). Versión 1.1 del 07/12/2026: aplica las decisiones del registro posteriores a la aprobación. Cerrado: aprobado por el usuario el 06/12/2026; cambios de la versión 1.1 aprobados el 07/12/2026. Sustituye la redacción del documento de trabajo del 24-26/10/2026 («Comisión Mixta de Capacitación, Adiestramiento y Productividad — Revisión y modelo maestro»), que queda como antecedente.
+Línea: Axia CYA (módulo 1, Comisión mixta). Versión 1.2 del 25/12/2026: agrega a las Bases los Apéndices 1 (diagrama) y 2 (documentos de referencia), **aprobados por el usuario el 25/12/2026**; el texto de las Bases no cambia (ver «Cambios de la versión 1.2» al final). Versión 1.1 del 07/12/2026: aplica las decisiones del registro posteriores a la aprobación. Cerrado: aprobado por el usuario el 06/12/2026; cambios de la versión 1.1 aprobados el 07/12/2026. Sustituye la redacción del documento de trabajo del 24-26/10/2026 («Comisión Mixta de Capacitación, Adiestramiento y Productividad — Revisión y modelo maestro»), que queda como antecedente.
 
 Convenciones: variables en MAYÚSCULAS_CON_GUION_BAJO y, dentro del texto, entre llaves dobles: {{VARIABLE}}. Texto condicional: [SI condición] … [FIN SI]. Las marcas nunca se imprimen. «la Empresa»; «las personas trabajadoras» en plural y minúscula; denominación legal de la comisión. Los documentos que recibe el cliente no llevan marca del sistema. Arial 12. Cuerpo del texto justificado; títulos, subtítulos, tablas y bloques de firma conservan su alineación.
 
@@ -507,7 +507,7 @@ Sin cambio de texto: puntos de productividad y de visita de inspección en el F-
 
 | # | Cambio | Fuente | Estado |
 | --- | --- | --- | --- |
-| 1 | Bases: Apéndice 1, diagrama de una página con dos partes (A, sesiones y acuerdos; B, opinión de la Base 14) | Encargo CYA-23 de Axia Compliance; registro, K21; mapa, punto 31; petición del usuario del 23/12/2026 | En revisión del usuario |
-| 2 | Bases: Apéndice 2, documentos de referencia | Los mismos | En revisión del usuario |
+| 1 | Bases: Apéndice 1, diagrama de una página con dos partes (A, sesiones y acuerdos; B, opinión de la Base 14) | Encargo CYA-23 de Axia Compliance; registro, K21; mapa, punto 31; petición del usuario del 23/12/2026 | Aprobado el 25/12/2026 |
+| 2 | Bases: Apéndice 2, documentos de referencia | Los mismos | Aprobado el 25/12/2026 |
 
 El texto de las Bases 1 a 20, el acta, el oficio y los formatos F-1 a F-5 no cambian. **Impacto en el sistema:** ninguna variable nueva; SINDICATO, DESIGNACION_OBRERA y CMPCA_MOD_PRODUCTIVIDAD activan además un renglón del Apéndice 2.
