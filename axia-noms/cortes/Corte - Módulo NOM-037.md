@@ -1,4 +1,6 @@
-# Corte - Módulo NOM-037 (23/12/2026, actualización 11)
+# Corte - Módulo NOM-037 (25/12/2026, actualización 12)
+
+**Actualización 12 (25/12/2026, Cerebro):** NOM037_TELETRABAJO_DE_HECHO se mide por horas y no por días, para seguir la decisión del usuario del 25/12/2026 sobre PORC_TIEMPO_DOMICILIO (Axia RH, cambio 47; LFT, 330-A). Los días que cuentan y los que no cuentan siguen igual. Dependencias: Axia RH, horas de cada día en la consulta mensual del módulo 9 (mientras, sigue por días); Axia Plataforma, definición en el diccionario. Sin variables nuevas ni cambios en los modelos; la especificación sigue en v1.2. Lo demás, igual.
 
 **Nota (23/12/2026, Cerebro):** Decisión del usuario: el cuerpo de los documentos se imprime justificado; los títulos y subtítulos conservan su formato. Quedó en el apartado 0 de la especificación, sin versión nueva y sin cambiar ningún texto. Dependencia: Axia Plataforma, que lo aplica en el generador de documentos.
 
@@ -117,6 +119,7 @@ De la revisión de sencillez: se eliminan NOM037_DIAS_VALIDACION y NOM037_DIAS_M
 
 7. PENDIENTES
 Ninguno del usuario en esta conversación.
+No bloquean (25/12/2026): Axia RH, horas de cada día en la consulta del módulo 9; Axia Plataforma, definición por horas en el diccionario.
 No bloquea: dato de la comisión mixta de capacitación para N037-16 (Axia CYA). Atendido por Axia Compliance el 21/12/2026: COMPLIANCE_TIC_ACUSE_VIGENTE por persona; la versión, la fecha y los acuses de NOM037-PT se leen de este módulo. Las copias del RIT y del módulo 9 en el repositorio de Axia RH ya traen RIT_TELETRABAJO_DEPOSITADO y el tipo de día (PR 78, 21/12/2026); cotejadas con la v1.2, coinciden, y el encargo quedó atendido.
 Verificación cerrada (08/12/2026): no hay criterios ni guías de la STPS sobre la NOM-037 posteriores a 2023 (confirmado por el usuario).
 

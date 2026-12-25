@@ -61,6 +61,8 @@ En el repositorio, los modelos y los dos documentos de diseño están en `anexos
 
 > **Nota de Cerebro (23/12/2026; diagrama y documentos de referencia; aprobado por el usuario ese día).** La política NOM037-PT lleva el Anexo 1 (diagrama del cambio de modalidad, `anexos/diagramas/NOM037-PT.html`) y el Anexo 2 (documentos de referencia). Axia Compliance la adopta tal cual, con sus anexos. La lista de verificación, la validación, la información de riesgos, los avisos y el programa de mantenimiento, que es un calendario con su registro, no los llevan. Textos: `anexos/nom-037/`, política (B). El diagrama es parte del documento: entra en su huella, lleva texto alternativo y sus marcas [SI …] se resuelven al generar. Un cambio solo en la lista de referencias genera versión nueva con apartados «Anexo de referencias», sin acuse nuevo. Si una marca del cliente cambia un numeral que el diagrama cita, se avisa a AEXIS antes de publicar. Un documento ya firmado no se vuelve a emitir por esto. Sin variables nuevas. Regla común: `axia-compliance/modelos/Carátula de las políticas.md`, sección 4 (decisión DR-1 del usuario, 23/12/2026).
 
+> **Nota de Cerebro (25/12/2026; el 40 % se mide por horas).** El usuario decidió ese día que PORC_TIEMPO_DOMICILIO se calcule por horas, porque el art. 330-A de la LFT habla de más del 40 % del **tiempo**, no de los días (Axia RH, paquete de contratación, cambio 47). NOM037_TELETRABAJO_DE_HECHO mide lo mismo y sigue la misma regla: compara horas, no días (sección 1; 3.4; casos 48, 51, 53 y 54). Los días que cuentan y los que no cuentan son los mismos de antes. Mientras la consulta mensual del módulo 9 no entregue las horas de cada día, el cálculo sigue por días; con jornadas iguales el resultado es idéntico. Sin variables nuevas ni cambios en los modelos. La especificación sigue en v1.2.
+
 ## 0. Convenciones
 
 - **Variables:** nombres canónicos del diccionario único. Los textos usan `{{VARIABLE}}` y `[SI …] … [FIN SI]`; las marcas nunca se imprimen.
@@ -125,10 +127,11 @@ En el repositorio, los modelos y los dos documentos de diseño están en `anexos
 - **NOM037_ESTADO_LUGAR** (persona y lugar), con las reglas de 4.3: Sin validar · En revisión · Apto · Apto con medidas · Medidas vencidas · No apto · No procede por negativa de fotografías · Comprobación vencida.
 - **NOM037_PUEDE_INICIAR** (persona): Sí si su lugar principal está en Apto o Apto con medidas. Es la única condición que bloquea TELE_FECHA_INICIO (P5).
 - **NOM037_PREPARACION** (persona): cinco marcas de «Prepara a cada persona»: lugar, hoja de riesgos, política, silla y equipo, cursos. Ver 3.7.
-- **NOM037_TELETRABAJO_DE_HECHO** (persona y mes calendario cerrado): Sí cuando la proporción de días en casa del mes supera el umbral de UMBRALES_NOM y TELETRABAJO_ACTIVO = No.
-  - **Numerador:** días en casa que el módulo 9 de Axia RH entrega por su tipo (RH-16): días pactados (TELE_DIAS), días ocasionales autorizados, días que pasan a casa por intercambio y registros remotos sin autorización (V16 de COMP-HJ).
+- **NOM037_TELETRABAJO_DE_HECHO** (persona y mes calendario cerrado): Sí cuando la proporción de **horas** en casa del mes supera el umbral de UMBRALES_NOM y TELETRABAJO_ACTIVO = No. Se compara sin redondear (25/12/2026).
+  - **Numerador:** horas de jornada de los días en casa que el módulo 9 de Axia RH entrega por su tipo (RH-16): días pactados (TELE_DIAS), días ocasionales autorizados, días que pasan a casa por intercambio y registros remotos sin autorización (V16 de COMP-HJ).
   - **No cuentan:** los días de una medida de la Empresa por causa ajena (COMP-HJ 2.7), igual que en el tope del 40 % de COMP-HJ (5.5) (**decisión del usuario del 18/12/2026**); los días presenciales por regreso urgente o suspensión; los días en una instalación de cliente.
-  - **Denominador:** días laborables esperados del mes según el módulo 9 (sin descansos, días de descanso obligatorio, vacaciones, permisos ni incapacidades).
+  - **Denominador:** horas de jornada de los días laborables esperados del mes según el módulo 9 (sin descansos, días de descanso obligatorio, vacaciones, permisos ni incapacidades).
+  - **Horas de cada día (25/12/2026):** las del horario pactado para ese día, con la misma regla de horas diarias de HORAS_SEMANA. El tiempo extra no cuenta. Mientras la consulta del módulo 9 no entregue las horas, cada día vale lo mismo (cálculo por días).
   - **Fuente (v1.2):** la consulta mensual del módulo 9 de Axia RH, que entrega cada día con su tipo (Axia RH, 21/12/2026). Un registro remoto que llegue sin tipo cuenta como día en casa, igual que hasta ahora, para no ocultar un teletrabajo de hecho; el desglose de la alerta lo muestra como «sin tipo».
   - Cliente sin el módulo 9 de Axia RH: no hay consulta y no se calcula; no se genera la alerta.
 - **NOM037_PROXIMA_COMPROBACION** (persona y lugar): mes calendario de la última validación más PERIODICIDAD_NOM037_COMPROBACION (C16).
@@ -221,7 +224,7 @@ Al terminar: «Listo. Siguiente: confirma quién teletrabaja».
 
 - **Muestra solo las excepciones:** personas con TELETRABAJO_ACTIVO = Sí con algún dato del 5.1 faltante en Axia RH, con «Completar en Axia RH».
 - El listado completo (NOM037-LT) está en «Documentos», con sus versiones.
-- **Alertas de teletrabajo de hecho** del mes cerrado (P13). No se avisa a la persona ni a su jefatura. La alerta muestra el porcentaje del mes y el desglose por tipo de día (pactados, ocasionales, intercambios, remotos sin autorización), sin las causas. Los días en una instalación de cliente nunca cuentan como días en casa.
+- **Alertas de teletrabajo de hecho** del mes cerrado (P13). No se avisa a la persona ni a su jefatura. La alerta muestra el porcentaje del mes, por horas y con un decimal (sin decimales si es entero), y el desglose por tipo de día (pactados, ocasionales, intercambios, remotos sin autorización), sin las causas. Los días en una instalación de cliente nunca cuentan como días en casa.
 - **Datos del listado, todos de Axia RH:**
   - TRAB_NOMBRE;
   - TRAB_SEXO, con el rótulo «Género» (D3);
@@ -672,7 +675,7 @@ NOM037_DIAS_VALIDACION, NOM037_DIAS_MEDIDAS, NOM037_DIAS_ATENCION_AVISO, NOM037_
 4. Regla de T1: con TELETRABAJO_ACTIVO = Sí, silla o negativa firmada con motivos.
 5. TELE_FECHA_INICIO y TELE_FECHA_REGRESO. El inicio queda condicionado a NOM037_PUEDE_INICIAR, sin bloquear el alta ni la firma.
 6. INC-1 con «Lugar de teletrabajo» y aviso a la comisión. El aviso de un familiar lo captura RH.
-7. Módulo 9: días en casa por persona y mes, **con su tipo** (pactado, ocasional, intercambio, medida de la Empresa, regreso urgente o suspensión, registro remoto sin autorización). Atendido por Axia RH (21/12/2026; RH-16).
+7. Módulo 9: días en casa por persona y mes, **con su tipo** (pactado, ocasional, intercambio, medida de la Empresa, regreso urgente o suspensión, registro remoto sin autorización). Atendido por Axia RH (21/12/2026; RH-16). Se agregan las horas de jornada de cada día (encargo del 25/12/2026).
 8. Aviso de privacidad (Anexo 4):
    - datos del lugar, respuestas de la lista y fotografías como requisito;
    - su comunicación a la comisión (5.12).
@@ -794,8 +797,10 @@ Los criterios, mapas de cumplimiento, notas y decisiones de esos documentos no s
 | 45 | Persona del centro que presta servicio todo el mes en una instalación de cliente REPSE | No activa la NOM; esos días no cuentan como días en casa; la instalación no se ofrece como lugar de teletrabajo |
 | 46 | Cliente con Axia Compliance: COMP-TI publicada, una persona en teletrabajo sin acuse vigente | N037-21 «Pendiente» aunque CMP-TI-02 esté en ámbar por encima del 90 %; «Cumple» cuando esa persona firma |
 | 47 | Cliente sin Axia Compliance | N037-21 «Cumple» con NOM037-PT vigente y el acuse de todas las personas en teletrabajo; no se genera otro documento |
-| 48 | Persona sin teletrabajo con 4 días pactados, 2 ocasionales y una medida de la Empresa de 10 días en un mes de 20 días laborables | 6/20 = 30 %, sin alerta: la medida de la Empresa no cuenta (decisión del usuario del 18/12/2026) |
+| 48 | Persona sin teletrabajo con 4 días pactados, 2 ocasionales y una medida de la Empresa de 10 días en un mes de 20 días laborables, con jornadas iguales | 6/20 = 30 %, sin alerta: la medida de la Empresa no cuenta (decisión del usuario del 18/12/2026) |
 | 49 | Persona en teletrabajo pide horario flexible desde COMP-HJ | Va a NOM037_FLEX_SOLICITUD (6.4 de NOM037-PT); no se crea COMP-HS |
 | 50 | (v1.2) Cliente con el RIT en Axia RH; la versión depositada no trae el artículo de teletrabajo | RIT_TELETRABAJO_DEPOSITADO = No; N037-19 «Pendiente» con enlace al RIT; pasa a «Cumple» al depositarse una versión que lo traiga |
-| 51 | (v1.2) Persona sin teletrabajo, mes de 20 días laborables: 6 pactados, 2 ocasionales, 1 intercambio a casa y 3 por medida de la Empresa por causa ajena | 9/20 = 45 %: alerta. Los 3 de la medida no cuentan |
+| 51 | (v1.2) Persona sin teletrabajo, mes de 20 días laborables con jornadas iguales: 6 pactados, 2 ocasionales, 1 intercambio a casa y 3 por medida de la Empresa por causa ajena | 9/20 = 45 %: alerta. Los 3 de la medida no cuentan |
 | 52 | (v1.2) Centro sin sindicato, con personas en teletrabajo y sin comisión mixta de capacitación; última CSH-1 B enviada por portal dentro del periodo de candidaturas | N037-16 «Cumple» sin captura |
+| 53 | (25/12/2026) Persona sin teletrabajo que trabaja 9 horas de lunes a jueves y 4 el viernes; mes de cuatro semanas (20 días, 160 horas), con 4 lunes pactados y 4 martes ocasionales en casa | 72/160 = 45 %: alerta, aunque por días sería 8/20 = 40 % |
+| 54 | (25/12/2026) La misma persona, con 4 lunes pactados, 4 viernes ocasionales y 1 viernes con registro remoto sin autorización, en un mes de cinco viernes (21 días, 164 horas) | 56/164 = 34.1 %: sin alerta, aunque por días sería 9/21 = 42.9 % |
