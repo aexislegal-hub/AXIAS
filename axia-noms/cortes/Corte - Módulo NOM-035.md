@@ -1,4 +1,6 @@
-# Corte - Módulo NOM-035 (23/12/2026, act. 28)
+# Corte - Módulo NOM-035 (25/12/2026, act. 29)
+
+**Act. 29 (25/12/2026, Cerebro):** Aviso de Axia Compliance del 23/12/2026. La sección 14 dice qué fecha se muestra de cada fila CMP-TF, CMP-PF y CMP-PA, y que CMP-PF-07 «Sin datos» no se muestra como «Cumple» ni sirve de soporte de una acción (caso 67). Nuestros encargos del 23/12/2026 a Axia Compliance y a Axia Plataforma quedaron atendidos. Decisión del usuario (23/12/2026): no hace falta un procedimiento de evaluación con diagrama. Sin variables nuevas ni contradicciones; la especificación sigue en v1.4. Lo demás, igual.
 
 **Nota (23/12/2026, Cerebro):** Decisión del usuario: el cuerpo de los documentos se imprime justificado; los títulos y subtítulos conservan su formato. Quedó en el apartado 0 de la especificación, sin versión nueva y sin cambiar ningún texto. Dependencia: Axia Plataforma, que lo aplica en el generador de documentos.
 
