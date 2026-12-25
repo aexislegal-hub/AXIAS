@@ -357,7 +357,7 @@ Asistente de la experiencia, sección 7.
   - **No bloquea** la CT, el acuse ni el ingreso: comunicar los riesgos es obligación de la Empresa (5.8; RFSST 7, fr. XX) aunque el contratista no firme. Con «Sin firmar» se avisa a quien contrata (6.3). Es una medida contractual recomendable, no un requisito de la NOM.
   - **Con el contrato de Axia REPSE** (F3, cláusula 11.1.10 o A12), el estado llega ya como «Firmada en el contrato»; no se pide la hoja.
   - **Sin Axia Compliance** no se ofrece. Si el contrato de Axia REPSE ya la trae, se muestra su estado.
-- **Aviso de privacidad para el personal de contratistas (v1.4; obligatorio).** La Empresa recibe del contratista el nombre y las constancias de personas que no son sus trabajadoras, así que debe informarles cómo los trata (LFPDPPP, arts. 14 y 17). El aviso va entre los documentos que se entregan con la CT, que el contratista se obliga a dar a conocer a todo su personal en el acuse, y queda disponible en NOM017_AVISO_VIS_CONSULTA. La cláusula COMP-CN hace que el patrón también informe, pero no sustituye este aviso.
+- **Aviso de privacidad para el personal de contratistas (v1.4; obligatorio).** La Empresa recibe del contratista el nombre y las constancias de personas que no son sus trabajadoras, así que debe informarles cómo los trata (LFPDPPP, arts. 14 y 15; el art. 17 pide además darles a conocer sus cambios). El aviso va entre los documentos que se entregan con la CT, que el contratista se obliga a dar a conocer a todo su personal en el acuse, y queda disponible en NOM017_AVISO_VIS_CONSULTA. La cláusula COMP-CN hace que el patrón también informe, pero no sustituye este aviso.
 - **Contratista de servicios u obras especializadas (CT_TIPO):** se elige del catálogo único de proveedores de Axia REPSE (REPSE_PROVEEDORES), del que se leen REPSE_PROVEEDOR_RAZON_SOCIAL y REPSE_PROVEEDOR_FOLIO; este módulo no lleva catálogo propio (v1.3).
   - **Si la Empresa no tiene Axia REPSE,** se capturan aquí, en esa misma tabla, REPSE_PROVEEDOR_RAZON_SOCIAL, REPSE_PROVEEDOR_RFC y REPSE_PROVEEDOR_FOLIO, sin verificación. Con un RFC que ya existe no se crea otro proveedor: se ofrece usar el que está. Al contratar Axia REPSE, el catálogo se completa sin recaptura.
   - **Contratistas ya capturados con la v1.2:** su razón social y su folio pasan al catálogo; el RFC se pide la siguiente vez que se abra el contratista. Las CT ya firmadas no cambian.
@@ -801,7 +801,7 @@ Definición completa (nivel, tipo, validación y qué activa) en el apartado «I
 
 1. Estado de la NOM-113-STPS-2009 y la NOM-116-STPS-2009 en PLATIICA antes de cargarlas en NOM_PRODUCTO_EPP. La NOM-115-STPS-2009 está vigente.
 2. Firma con trazo en tableta solo en el RE (decidida el 06/12/2026): pendiente de que Axia Plataforma la incorpore; mientras tanto, FES o papel.
-3. Cotejo literal de los arts. 9, 14, 15, 16 y 17 de la LFPDPPP (DOF 20/03/2025, última reforma 14/11/2025) para los avisos de visitantes y del personal de contratistas. Siguen la estructura del aviso de candidatos de Axia RH, ya en uso. El contenido de los arts. 14 a 17 se consultó el 21/12/2026, sin cotejo literal.
+3. ~~Cotejo literal de los arts. 9 y 14 a 17 de la LFPDPPP~~: hecho el 25/12/2026 (nota de Cerebro, sin versión nueva). Cambia el texto de los tres avisos; aprobado por el usuario el 25/12/2026. Si ya se programaron, se sustituye el texto y se crea versión nueva (NOM017_AVISO_VIS_VERSION).
 
 Resuelto el 21/12/2026: REPSE_PROVEEDORES y sus campos están en el diccionario (v1.28, 14).
 
