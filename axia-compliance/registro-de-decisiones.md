@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Registro de decisiones
 
-Versión 1.55 · 23/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.56 · 25/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.56 (25/12/2026, hecho por el hilo «Revisar versión final de ética y anticorrupción» con autorización del Cerebro):** revisión final de la declaración de intereses (COMP-DI v1.2) y del registro de regalos y atenciones (COMP-RG v1.1), **propuestos, por aprobar por el usuario**: 17 correcciones para ajustarlos a COMP-AN v1.3 y a la LFPDPPP. Especificación v1.5 y encargo PL-46. Detalle: `cortes/Corte - Revisión final de los formatos de integridad.md`.
 
 **Cambios de la v1.55 (23/12/2026, hecho por el hilo «Justificar texto de los documentos» a petición del Cerebro):** el usuario pidió que el cuerpo de los textos vaya justificado, sin cambiar títulos ni subtítulos. Decisión TJ-1 (sección 3): regla común en la carátula v1.4, 3.20, y encargo PL-45. Se corrigieron los Word vigentes de la carpeta del proyecto. Ningún texto ni versión de documento cambia.
 
@@ -583,7 +585,7 @@ No son decisiones nuevas de esta línea: aplican lo que las otras líneas ya ten
 - [ ] Revisión cruzada: acuerdo nuevo del protocolo (COMP-PR v1.5, que ya incluye los cambios de la v1.4) en cada cliente que ya lo acordó.
 - [ ] Revisión final del usuario, documento por documento: terminados COMP-CD v1.4, COMP-PR v1.5, aviso del canal v1.4, COMP-CC v1.8, COMP-AC v1.4, COMP-CI v1.4, COMP-IN v1.3, COMP-AE v1.2, COMP-II v1.1, COMP-RA v1.1, COMP-CE v1.2 y COMP-AN v1.3 (23/12/2026); faltan los demás.
 - [ ] COMP-CE v1.2 y COMP-AN v1.3 (definitivos desde el 23/12/2026): una sola firma del personal en cada cliente.
-- [ ] COMP-DI y COMP-RG: ajustarlos a COMP-AN v1.3 en su revisión final (corte de la revisión final de ética, VI).
+- [ ] COMP-DI v1.2 y COMP-RG v1.1: ajustados a COMP-AN v1.3 el 25/12/2026; falta la aprobación del usuario.
 - [ ] COMP-TI y COMP-EM: prever la negativa a firmar, en su revisión final.
 - [ ] Variante para clientes que solo tienen Axia NOMs v1.5: acuerdo nuevo del protocolo y firma en cada empresa sin Axia RH que ya la hubiera acordado. Es el mismo acuerdo que pide COMP-PR desde la v1.4.
 - [x] Formatos COMP-AE v1.2, COMP-II v1.1 y COMP-RA v1.1: **definitivos** por decisión del usuario del 23/12/2026 (PR 169). COMP-AE, 1, ya lleva la excepción a la reserva de COMP-IN 4.2.
