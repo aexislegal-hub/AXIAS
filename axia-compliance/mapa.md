@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.55 · 25/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.57 · 25/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.57 (25/12/2026):** revisión final de COMP-TI v1.2, COMP-TR v1.1 y COMP-TD v1.1, por aprobar por el usuario; especificación v1.6 y encargos PL-48, RH-43 y CYA-30 (2 y 7). El número 1.56 corresponde a la revisión final de COMP-EM.
 
 **Cambios de la v1.55 (25/12/2026):** COMP-DI v1.2 y COMP-RG v1.1, definitivos por decisión del usuario; especificación v1.5 y encargo PL-46; PR 186 (2).
 
@@ -155,6 +157,7 @@ Al 13/12/2026:
 - Revisión final de COMP-AE v1.2, COMP-II v1.1 y COMP-RA v1.1: **definitivos** por decisión del usuario del 23/12/2026 (PR 169). Especificación de investigación v1.4; encargos RH-40, PL-42 y CYA-26. Corte: `cortes/Corte - Revisión final de los formatos de la investigación.md`.
 - Revisión final de COMP-CE v1.2 y COMP-AN v1.3: **definitivos** por decisión del usuario del 23/12/2026 (PR 176). Especificación v1.4 y encargos RH-41, PL-44 y CYA-28. 
 - Revisión final de COMP-DI v1.2 y COMP-RG v1.1: **definitivos** por decisión del usuario del 25/12/2026 (PR 186). Especificación v1.5 y encargo PL-46. Corte: `cortes/Corte - Revisión final de los formatos de integridad.md`.
+- Revisión final de COMP-TI v1.2, COMP-TR v1.1 y COMP-TD v1.1: **propuesta** el 25/12/2026, por aprobar por el usuario. Especificación v1.6 y encargos PL-48, RH-43, CYA-30 y aviso a Axia NOMs. Corte: `cortes/Corte - Revisión final de la política de tecnologías de la información.md`.
 - Diagrama y documentos de referencia (DR-1): **hechos** el 23/12/2026 en COMP-CD v1.4 y COMP-PR v1.5, que quedan definitivos (PR 157); los demás documentos, en su revisión final (lista en el registro, sección 3). Especificación del canal v1.8 y encargo PL-37. Se pidió también a las demás líneas (RH-37, CYA-23, Axia NOMs y Axia REPSE). Corte: `cortes/Corte - Diagrama y documentos de referencia.md`.
 - Texto justificado (TJ-1): **decidido** por el usuario el 23/12/2026. Regla común en `modelos/Carátula de las políticas.md` v1.4, 3.20; encargo PL-45, por atender. Word vigentes ya corregidos.
 - Cambios del cliente a las políticas: **regla común v1.0** del 22/12/2026 (`especificaciones/Cambios del cliente a las políticas - Regla común.md`); decisiones MC-1 a MC-6 (registro, sección 3), todas aprobadas por el usuario; los cambios de texto se incluyen en el servicio (MC-6); encargos a Axia Plataforma (PL-22), Axia RH (RH-24), Axia CYA (CYA-10) y Axia NOMs (aviso); corte 2 en `cortes/` (PR 133). Toda especificación nueva lleva su tabla de marcas. Las de COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ y COMP-HJ se aprobaron el 22/12/2026 (PR 151), con los encargos PL-33 y CYA-21.
@@ -244,6 +247,8 @@ Verificadas para la política de trabajo flexible el 22/12/2026 (DOF y Cámara d
 Verificadas para el procedimiento de investigación el 22/12/2026 (Cámara de Diputados): LFT, arts. 47, 132, fr. XXXI, 423, fr. X, 517, fr. I, y 784; LGRA, art. 25; CNPP, arts. 421 y 422; LFPDPPP, art. 9. Solo por resumen o fuente secundaria: tesis I.13o.T.19 L (11a.), registro 2029627; 2a./J. 65/2012; contradicción de criterios 78/2025 y criterio de 2025 sobre el art. 517.
 
 Verificadas para la revisión final de ética y anticorrupción el 23/12/2026 (Cámara de Diputados): LGRA, arts. 24, 25, 40, 52, 65 a 72, 74, 81, 88 y 89 (sin cambio; la reforma del «oficial de cumplimiento» sigue sin publicarse); CPF, arts. 11 Bis, 15, 221 y 222; CNPP, arts. 421 y 422; LFCE, art. 53; LFPIORPI, arts. 18 y 32; LGPP, art. 54; LFT, arts. 540 y 541; LFPDPPP, arts. 2, 7, 8, 9 y 15.
+
+Verificadas para la revisión final de tecnologías de la información el 25/12/2026 (Cámara de Diputados y DOF): LFPDPPP, arts. 2, 5, 8 a 13, 15, 18 a 20 y 33; LFT, arts. 47, 132, 134, 330-E, 330-F, 330-I y 516 a 518; Constitución, art. 16; NOM-037-STPS-2023, 5.9, 6.6 y 8.1 c). Por publicación oficial de la SCJN, sin el texto literal: 2a./J. 17/2025 (11a.), registro 2030393. Sin publicar: reglamento de la LFPDPPP de 2025 y reforma de desconexión digital.
 
 Por verificar: criterio de colegiados sobre investigación y prescripción; art. 994 LFT; Convenio 190; LFPDPPP 2025 y su reglamento.
 
