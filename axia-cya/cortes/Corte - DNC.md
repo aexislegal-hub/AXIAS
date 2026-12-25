@@ -90,3 +90,6 @@ Dependencias que no son decisiones del usuario: tipos DNC0 a DNC5 en DOC_FOLIO y
 2. Especificación v1.0 copiada a `especificaciones/DNC - Especificación para programación.md` con Nota de Cerebro (TELETRABAJO ya existe; encargos escritos; DNC_APRUEBA de RH).
 3. Encargos nuevos de la especificación: correspondencia falta ↔ tema del RIT y sugerencias al perfil (Axia RH); periodicidad en la matriz y evidencia del numeral 8.2 i) (Axia NOMs); palabras sensibles, bancos, función de integrante y procedimiento de derechos de acceso (Axia Plataforma).
 4. Reglas ⚑: decisiones 12 y 13 del mapa, pendientes del usuario.
+
+## Integración del Cerebro (25/12/2026)
+Apéndice «Documentos de referencia» en la DNC-1 (modelo v2.1, especificación v1.1), aprobado por el usuario (registro, K24). El texto no cambia.

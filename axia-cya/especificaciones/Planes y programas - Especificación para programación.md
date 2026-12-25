@@ -1,12 +1,14 @@
 # AXIA CYA — Planes y programas de capacitación, adiestramiento y productividad — Especificación para programación
 
+> **Nota de Cerebro (25/12/2026), documentos de referencia (aprobados por el usuario el 25/12/2026).** El PPC-1 lleva el apéndice del modelo v3.4: §4.1 y caso 44.
+
 > **Nota de Cerebro (23/12/2026), texto justificado** (decisión del usuario). El cuerpo de los documentos impresos va justificado: §0.5 y caso 33. El DC-2 conserva el formato oficial.
 
 > **Nota de Cerebro (13/12/2026), corrida 5.** Rigen las respuestas §4 contra el caso 37 de `axia-cya/revision-corrida-5.md`.
 
 > **Nota de Cerebro (09/12/2026), corrida 4.** Rigen las respuestas A4.8 (caso 37), A4.13 y N4.6 de `axia-cya/revision-corrida-4.md`, que prevalecen sobre esta especificación donde difieran.
 
-Versión 1.3 · 07/12/2026 · Fuente: «Modelo - Planes y programas» v3.3 (v3.2 aprobada por el usuario el 06/12/2026; v3.3 con la decisión E10, aprobada por el usuario el 07/12/2026) y «Corte - Planes y programas» del 07/12/2026. Si este documento y el modelo difieren en el texto que se imprime, manda el modelo; si difieren en una regla del sistema, manda esta especificación y la diferencia se reporta al Cerebro.
+Versión 1.4 · 25/12/2026 (agrega el apéndice del PPC-1) · Fuente: «Modelo - Planes y programas» v3.4 (v3.2 aprobada por el usuario el 06/12/2026; v3.3 con la decisión E10, aprobada por el usuario el 07/12/2026) y «Corte - Planes y programas» del 07/12/2026. Si este documento y el modelo difieren en el texto que se imprime, manda el modelo; si difieren en una regla del sistema, manda esta especificación y la diferencia se reporta al Cerebro.
 
 > **Cambio de la v1.3 (07/12/2026, decisión E10 del usuario en el expediente único; corte del expediente, sección 4, punto 5):** la Empresa puede tener varios planes vigentes, por centro, área o tema, cada uno con su vigencia, etapas, vía del acuerdo, DC-2 y PPC-4 (§0.10, §1, §3, §4, §6, §7, §8.2, §9, §10, §12 y §14). Se incorporan al cuerpo las notas de Cerebro 9 y 11. Aprobada por el usuario el 07/12/2026.
 >
@@ -193,6 +195,8 @@ Al pulsar «Nuevo plan», el sistema crea el borrador con:
 4. **Plan anterior:** los planes General, Centro o Área que comprendían los pares centro–área del alcance el día anterior a PPC_FECHA_INICIO (carátula); con alcance Tema, ninguno.
 5. **Bandeja de necesidades** (§4.2), **cursos sugeridos** (§4.2), **objetivos sugeridos** (§4.3) y **acciones de productividad sugeridas** (§4.3).
 6. **Programas de capacitación inicial vigentes** (Anexo B) de los puestos del plan, si MOD_PRUEBA = Sí y el alcance no es Tema.
+
+**Apéndice «Documentos de referencia» (25/12/2026).** Se imprime al final del PPC-1, en página nueva y vertical, después del último anexo; renglones condicionales: `[SI PPC_DNC_FOLIO con dato]` y `[SI PPC_VIA_ACUERDO = Comisión]`. Entra en la huella del plan firmado. Un cambio solo en la lista no genera PPC-4 ni pide acuerdo o firma. El DC-2, el PPC-3 y el PPC-4 no lo llevan.
 
 ### 4.2 Bandeja de necesidades y cursos sugeridos
 
@@ -468,6 +472,7 @@ Se conservan, sin borrado automático, todos los planes, modificaciones, DC-2, P
 | 42 | Se aprueba un PPC-3 de un puesto presente en dos planes por Centro | Un PPC-4 automático en cada plan |
 | 43 | Plan por Tema que vence sin sucesor | Sin alerta «Siguiente plan» ni «Sin plan vigente» |
 | 33 | Cualquier impreso del módulo | Sin nombres de personas (salvo la copia individual del PPC-3); sin marcas; Arial 12; cuerpo justificado, salvo el DC-2; sin AEXIS ni AXIA |
+| 44 | PPC-1 vía Empresa, con DNC aprobada | Apéndice vertical en página nueva, con el renglón de la DNC y su folio, sin el de las Bases |
 
 ---
 

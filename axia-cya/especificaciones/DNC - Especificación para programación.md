@@ -1,5 +1,7 @@
 # AXIA CYA — Diagnóstico de necesidades de capacitación (DNC) — Especificación para programación
 
+> **Nota de Cerebro (25/12/2026), documentos de referencia (aprobados por el usuario el 25/12/2026).** La DNC-1 lleva el apéndice del modelo v2.1: §8.2 y caso 26.
+
 > **Nota de Cerebro (23/12/2026), texto justificado** (decisión del usuario). El cuerpo de los documentos impresos va justificado: §0.5 y caso 24.
 
 > **Nota de Cerebro (21/12/2026), catálogo POLCAP v1.1.** Rige la v1.1 de `axia-cya/especificaciones/Capacitaciones que piden otras líneas - Axia CYA.md`. Los eventos de §8.4 se llaman COMPLIANCE_EVENTO_FUNCION_INICIO (con la función), COMPLIANCE_EVENTO_HIBRIDO_INICIO (con la modalidad) y el evento del módulo 9 de Axia RH por cambio de SISTEMA_REGISTRO_NOMBRE (por centro). Se agrega COMPLIANCE_EVENTO_FUNCION_FIN, que cierra la necesidad abierta de esa función con la justificación «La persona dejó la función». La persona investigadora designada no genera evento (decisión Y1 del usuario): RH captura a las candidatas a mano. HJ-2 se divide en HJ-2C y HJ-2F.
@@ -10,7 +12,7 @@
 
 > **Nota de Cerebro (09/12/2026), corrida 4.** Rigen las respuestas A4.5, A4.6, A4.7 y N4.5 de `axia-cya/revision-corrida-4.md`, que prevalecen sobre esta especificación donde difieran.
 
-Versión 1.0 · 06/12/2026 · Fuente: «Modelo - DNC» (cerrado y aprobado por el usuario en revisión final el 06/12/2026) y «Corte - DNC» de la misma fecha. Si este documento y el modelo difieren en el texto que se imprime, manda el modelo; si difieren en una regla del sistema, manda esta especificación y la diferencia se reporta al Cerebro.
+Versión 1.1 · 25/12/2026 (agrega el apéndice de la DNC-1, modelo v2.1) · Fuente: «Modelo - DNC» (cerrado y aprobado por el usuario en revisión final el 06/12/2026) y «Corte - DNC» de la misma fecha. Si este documento y el modelo difieren en el texto que se imprime, manda el modelo; si difieren en una regla del sistema, manda esta especificación y la diferencia se reporta al Cerebro.
 
 Marcas: ⚑ regla de sistema que esta especificación propone para completar el flujo y que no decidió el usuario; queda por confirmar en la revisión del programador o del Cerebro. «Ver §» remite a otra sección de este documento.
 
@@ -344,6 +346,7 @@ RH ve las respuestas abiertas (B, F, G3, H1, I, módulos, DNC-3 «otras necesida
 - **Disparador:** botón «Generar diagnóstico» en estado En integración (sin Comisión) o tras el resultado de la Comisión (con Comisión).
 - **Requisitos para generar:** DNC-0 terminada; discrepancias resueltas; respuestas abiertas clasificadas o marcadas ⚑.
 - **Apartados calculados:** carátula (DNC_PERSONAS_TOTAL = personas activas del alcance al envío; DNC_PUESTOS_TOTAL); II (tabla de fuentes con versión: PERFIL_VERSION por puesto en resumen, versión de la matriz, versión del RIT, versión del cuestionario); III (fuentes activas sin datos y su sustituto; DNC_AREAS_SIN_JEFATURA); IV (DNC_CONSULTA_ENVIADAS, DNC_CONSULTA_RESPUESTAS, DNC_CONSULTA_ASISTIDAS); V (texto propuesto por el sistema con la nota de uso del modelo; editable, obligatorio); VI (si existe ciclo anterior aprobado: totales de A y B atendidas, justificadas y pendientes; las pendientes se copian a este ciclo como necesidades con origen «Diagnóstico anterior» ⚑); VII.A a VII.C (necesidades con número exacto de personas, sin nombres); VII.D (con MOD_PRUEBA = Sí); VIII (con Comisión instalada); IX y X; XI.
+- **Apéndice «Documentos de referencia» (25/12/2026).** Al final, en página nueva; el renglón de las Bases, solo con Comisión instalada. Entra en la huella de la versión aprobada. Un cambio solo en la lista no pide aprobación nueva y no regenera los diagnósticos aprobados.
 - **Firma:** DNC_ELABORA y DNC_APRUEBA, usuarios de RH; pueden ser la misma persona. Firma electrónica o autógrafa sobre el PDF.
 - **Efectos al firmarse:** estado Aprobada; DNC_FECHA_CIERRE; DNC_FECHA_SIGUIENTE; las necesidades pasan a planes y programas (§10.2); se abre el seguimiento de necesidades sin atender; la versión del cuestionario y el mapa quedan congelados en el ciclo.
 
@@ -469,6 +472,7 @@ La función «Integrante de comisión mixta» de Axia Plataforma debe incluir la
 | 23 | Expediente para inspección | Incluye DNC-1, constancia de la consulta sin contenido, DNC-4, F-1 y DNC-5; no incluye DNC-0 ni respuestas |
 | 24 | Cualquier documento impreso | Sin nombres de personas en necesidades; sin marcas; Arial 12; carta; cuerpo justificado; sin AEXIS ni AXIA |
 | 25 | Cliente con Axia NOMs sin Axia CYA | Aviso con acuse en Axia NOMs; ningún documento de este módulo |
+| 26 | DNC-1 de una empresa sin Comisión | Apéndice en página nueva, sin el renglón de las Bases |
 
 ---
 
