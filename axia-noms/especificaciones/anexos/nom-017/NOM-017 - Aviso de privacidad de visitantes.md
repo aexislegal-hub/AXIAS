@@ -1,12 +1,14 @@
 # NOM-017 — Avisos de privacidad de visitantes (préstamo de equipo de protección personal) y del personal de contratistas
 
+> **Cambio del 25/12/2026: cotejo literal con la LFPDPPP** (texto vigente de la Cámara de Diputados, última reforma DOF 14/11/2025). **Aprobado por el usuario el 25/12/2026 (aprobación final).** (1) Los tres avisos dicen qué finalidades requieren consentimiento (art. 15, fr. III; también en el simplificado, art. 16, fr. II). (2) El simplificado agrega la finalidad de acreditar ante la autoridad, que solo estaba en el integral. (3) El del personal de contratistas agrega cómo revocar el consentimiento (art. 7, último párrafo) y si se acepta la comunicación a su patrón (art. 35, segundo párrafo). (4) «Limitar el uso o la divulgación», como dice el art. 15, fr. IV. (5) Se precisa la cita del art. 17. Sin variables nuevas; cada aviso crea versión nueva (NOM017_AVISO_VIS_VERSION).
+
 > **Cambio del 21/12/2026 con la especificación v1.4** (encargo de Axia Compliance). Se agrega el apartado 3 bis, aviso para el personal de contratistas. Los avisos de visitantes (apartados 2 y 3) no cambian. Sin variables nuevas. **Aprobado por el usuario el 21/12/2026 (aprobación final).**
 
 > **Cambio del 21/12/2026, posterior a la aprobación final.** Solo cambia el aviso simplificado (apartado 2): agrega el domicilio de la Empresa, qué datos se tratan y cómo limitar su uso, que la Ley pide también en el aviso simplificado (art. 16, fr. II, en relación con el art. 15, fr. I, II y IV). El aviso integral (apartado 3) no cambia. Sin variables nuevas.
 
 Conversación NOM-017 · 06/12/2026 · Estado: **aprobación final del usuario el 21/12/2026** (las marcas «provisional» junto a una aprobación o decisión son históricas). Antes: **aprobado por el usuario el 06/12/2026 (provisional)**, con la condición de basarse en los avisos que ya usa la familia; se ajustó al aviso de candidatos de Axia RH antes de registrarlo. Pedido por el usuario el 06/12/2026. Se usa solo si el centro activa el registro de visitantes (NOM017_VISITANTES_REGISTRO = Sí).
 
-**Fuente.** Ley Federal de Protección de Datos Personales en Posesión de los Particulares, nueva ley DOF 20/03/2025, última reforma DOF 14/11/2025: art. 15 (contenido del aviso, fr. I a VI), art. 16 (aviso simplificado cuando los datos se obtienen por medios electrónicos) y art. 9 (supuestos sin consentimiento). **Consulté el texto vigente de la Cámara de Diputados, pero no lo cotejé literalmente.** Pendiente: cotejo literal con el PDF de la ley.
+**Fuente.** Ley Federal de Protección de Datos Personales en Posesión de los Particulares, nueva ley DOF 20/03/2025, última reforma DOF 14/11/2025: art. 15 (contenido del aviso, fr. I a VI), art. 16 (aviso simplificado cuando los datos se obtienen por medios electrónicos) y art. 9 (supuestos sin consentimiento). **Cotejado literalmente el 25/12/2026** con el PDF vigente de la Cámara de Diputados: arts. 9 y 14 a 17 y, por su relación con ellos, 7, 35 y 36. Resultado en el corte, actualización 23.
 
 ---
 
@@ -23,14 +25,14 @@ Conversación NOM-017 · 06/12/2026 · Estado: **aprobación final del usuario e
    - **Aviso simplificado** en la pantalla del acceso, antes de capturar datos.
    - **Aviso integral** en AVISO_URL o impreso en la recepción.
 4. **Registrarse es voluntario y el equipo no depende de ello.** La obligación del 5.5 a) es proporcionar el equipo al visitante, no registrarlo. Sin registro, el préstamo se anota sin datos personales («Visitante sin registro»).
-5. **Datos mínimos y no sensibles; sin finalidad voluntaria.** A diferencia del aviso de candidatos, no hay bolsa de trabajo ni otra finalidad voluntaria. Por eso no lleva el apartado 5 de finalidad voluntaria ni casillas de consentimiento; el consentimiento es continuar con el registro después de ver el simplificado, y la plataforma guarda la versión mostrada con fecha y hora.
+5. **Datos mínimos y no sensibles; sin finalidad adicional.** A diferencia del aviso de candidatos, no hay bolsa de trabajo ni otra finalidad voluntaria. Por eso no lleva el apartado 5 de finalidad voluntaria ni casillas de consentimiento. Todas las finalidades requieren consentimiento: registrarse no lo exige ninguna norma ni hay relación jurídica previa con el visitante, así que no aplican las excepciones del art. 9. Se otorga al continuar con el registro después de ver el simplificado; los avisos lo dicen, y la plataforma guarda la versión mostrada con fecha y hora.
 6. **Plazo de conservación** en la variable NOM017_VIS_PLAZO_CONSERVACION, que se imprime, igual que CAND_PLAZO_CONSERVACION. Sale de CONSERVACION_NOM017_VISITANTES (propuesta: 12 meses, alineada con el 9.5).
 
 ---
 
 ## 2. Aviso simplificado (pantalla del acceso)
 
-{{PATRON_RAZON_SOCIAL}}, con domicilio en {{PATRON_DOMICILIO}}, tratará los datos que nos proporcione en este registro (su nombre, la empresa o institución que representa, los datos de su visita y del equipo que se le presta, y su firma) para prestarle el equipo de protección personal obligatorio en el área que visita, registrar su devolución y atender cualquier incidente durante su visita. No le pedimos datos sensibles. Registrarse es voluntario: si no desea hacerlo, le proporcionamos el equipo de todos modos. Para limitar el uso de sus datos, escriba a {{AVISO_CORREO_DATOS}}. Consulte el aviso de privacidad integral para visitantes en {{NOM017_AVISO_VIS_CONSULTA}} o solicítelo en ese mismo correo.
+{{PATRON_RAZON_SOCIAL}}, con domicilio en {{PATRON_DOMICILIO}}, tratará los datos que nos proporcione en este registro (su nombre, la empresa o institución que representa, los datos de su visita y del equipo que se le presta, y su firma) para prestarle el equipo de protección personal obligatorio en el área que visita, registrar su devolución, acreditar ante la autoridad del trabajo que lo proporcionamos y atender cualquier incidente o accidente durante su visita. Este uso requiere su consentimiento, que otorga al continuar con el registro. No le pedimos datos sensibles. Registrarse es voluntario: si no desea hacerlo, le proporcionamos el equipo de todos modos. Para limitar el uso o la divulgación de sus datos, escriba a {{AVISO_CORREO_DATOS}}. Consulte el aviso de privacidad integral para visitantes en {{NOM017_AVISO_VIS_CONSULTA}} o solicítelo en ese mismo correo.
 
 [Botón] Continuar con el registro · [Botón] Continuar sin registrarme
 
@@ -58,7 +60,7 @@ Directamente de usted, en la pantalla de registro del acceso al centro de trabaj
 - b) Acreditar ante la autoridad del trabajo que la Empresa dispone de equipo de protección personal para visitantes y lo proporciona.
 - c) Atender cualquier incidente durante su visita y, en su caso, investigar un accidente.
 
-La Empresa no trata sus datos para otras finalidades. Registrarse es voluntario: si no desea hacerlo, la Empresa le proporciona igualmente el equipo de protección personal que requiere el área que visita.
+Estas finalidades requieren su consentimiento, que otorga al continuar con el registro después de conocer el aviso de privacidad simplificado. La Empresa no trata sus datos para otras finalidades. Registrarse es voluntario: si no desea hacerlo, la Empresa le proporciona igualmente el equipo de protección personal que requiere el área que visita.
 
 ##### 5. Comunicación de datos a terceros
 La Empresa comunicará sus datos sin requerir su consentimiento en los supuestos de excepción que prevé la Ley, como el requerimiento de una autoridad competente en una inspección o en la investigación de un accidente. Podrá apoyarse en proveedores de servicios tecnológicos que traten los datos por su cuenta, obligados a guardar confidencialidad y a usarlos solo para prestar el servicio contratado.
@@ -70,7 +72,7 @@ La Empresa conservará sus datos durante {{NOM017_VIS_PLAZO_CONSERVACION}} conta
 Podrá ejercerlos mediante solicitud al correo o domicilio del apartado 1, con su nombre y medio para recibir la respuesta, copia de su identificación o del documento que acredite la representación, y la descripción de los datos y del derecho que ejerce. La Empresa responderá por el mismo medio dentro de los plazos de la Ley.
 
 ##### 8. Revocación, limitación y cambios
-Podrá revocar su consentimiento o limitar el uso de sus datos por los mismos medios. Los cambios a este aviso se publicarán en {{NOM017_AVISO_VIS_CONSULTA}} y se mostrarán en la pantalla de registro antes de su siguiente visita; una finalidad nueva requerirá nuevamente su consentimiento. Si considera vulnerado su derecho a la protección de datos personales, puede acudir ante la Secretaría Anticorrupción y Buen Gobierno.
+Podrá revocar su consentimiento o limitar el uso o la divulgación de sus datos por los mismos medios. Los cambios a este aviso se publicarán en {{NOM017_AVISO_VIS_CONSULTA}} y se mostrarán en la pantalla de registro antes de su siguiente visita; una finalidad nueva requerirá nuevamente su consentimiento. Si considera vulnerado su derecho a la protección de datos personales, puede acudir ante la Secretaría Anticorrupción y Buen Gobierno.
 
 ---
 
@@ -100,6 +102,8 @@ De su patrón, que entrega a la Empresa la lista de su personal y las constancia
 - d) Acreditar ante la autoridad del trabajo el cumplimiento de las obligaciones de la Empresa en materia de seguridad y salud en el trabajo.
 [SI CT_TIPO = Servicios u obras especializadas]- e) Comprobar que su patrón cumple las obligaciones relacionadas con los servicios u obras especializados que presta a la Empresa.[FIN SI]
 
+Las finalidades b) y d) no requieren su consentimiento, porque con ellas la Empresa cumple obligaciones que le imponen las disposiciones de seguridad y salud en el trabajo. Las demás finalidades, y la comunicación a su patrón que describe el apartado 5, sí lo requieren; se entiende que lo otorga si, después de conocer este aviso, no manifiesta lo contrario.
+
 La Empresa no trata sus datos para otras finalidades.
 
 ##### 5. Comunicación de datos a terceros
@@ -111,8 +115,8 @@ La Empresa conservará sus datos mientras duren los trabajos y, después, solo d
 ##### 7. Derechos de acceso, rectificación, cancelación y oposición (ARCO)
 Podrá ejercerlos mediante solicitud al correo o domicilio del apartado 1, con su nombre y medio para recibir la respuesta, copia de su identificación o del documento que acredite la representación, y la descripción de los datos y del derecho que ejerce. La Empresa responderá por el mismo medio dentro de los plazos de la Ley.
 
-##### 8. Limitación y cambios
-Podrá limitar el uso de sus datos por los mismos medios. Los cambios a este aviso se publicarán en {{NOM017_AVISO_VIS_CONSULTA}} y se entregarán a su patrón con la siguiente comunicación. Si considera vulnerado su derecho a la protección de datos personales, puede acudir ante la Secretaría Anticorrupción y Buen Gobierno.
+##### 8. Revocación, limitación y cambios
+Podrá negar o revocar su consentimiento, o limitar el uso o la divulgación de sus datos, por los mismos medios. Los cambios a este aviso se publicarán en {{NOM017_AVISO_VIS_CONSULTA}} y se entregarán a su patrón con la siguiente comunicación; una finalidad nueva requerirá su consentimiento cuando la Ley lo exija. Si considera vulnerado su derecho a la protección de datos personales, puede acudir ante la Secretaría Anticorrupción y Buen Gobierno.
 
 ---
 
@@ -122,10 +126,15 @@ Podrá limitar el uso de sus datos por los mismos medios. Los cambios a este avi
 2. **Dónde consultar el integral (NOM017_AVISO_VIS_CONSULTA):** AVISO_URL si la Empresa la tiene; si no, «la recepción del centro de trabajo», donde se tiene impreso.
 3. **Correo.** Se reutiliza AVISO_CORREO_DATOS (configuración de la empresa en Axia RH), el mismo que usan los avisos del paquete de contratación. Así los derechos se atienden en un solo canal.
 4. **Contenido del simplificado (21/12/2026).** Al obtenerse los datos por medios electrónicos, el simplificado lleva al menos lo de las fr. I a IV del art. 15 (identidad y domicilio del responsable, datos que se tratan, finalidades y medios para limitar su uso) y dice dónde consultar el integral (art. 16, fr. II). En esto se aparta del simplificado de candidatos de Axia RH, que no lleva el domicilio. **Obligatorio.**
-5. **Personal de contratistas (corregido el 21/12/2026).** No es visitante (sección 1 de los modelos CT-SV-EXP) y no usa los avisos de los apartados 2 y 3: tiene el suyo, en el 3 bis. Antes, esta nota decía que ese tratamiento lo cubría el contrato de servicios. No basta: el contrato obliga al contratista, pero quien decide para qué usa los datos es la Empresa, y ella debe informarlo a cada persona (LFPDPPP, art. 14; art. 17 cuando los datos no se obtienen directamente de ella). **Obligatorio.**
+5. **Personal de contratistas (corregido el 21/12/2026).** No es visitante (sección 1 de los modelos CT-SV-EXP) y no usa los avisos de los apartados 2 y 3: tiene el suyo, en el 3 bis. Antes, esta nota decía que ese tratamiento lo cubría el contrato de servicios. No basta: el contrato obliga al contratista, pero quien decide para qué usa los datos es la Empresa, y ella debe informarlo a cada persona (LFPDPPP, arts. 14 y 15). El art. 17 no es la base de ese deber: pide, cuando los datos no se obtienen directamente de la persona, darle a conocer **el cambio** en el aviso; se atiende en el apartado 8 (corregido el 25/12/2026). **Obligatorio.**
 6. **Por qué un texto aparte y no el de visitantes.** El de visitantes dice que registrarse es voluntario, que los datos los da la propia persona y que solo se presta equipo. Nada de eso es cierto para el personal de contratistas.
 7. **Constancias.** La constancia de habilidades laborales (DC-3) trae la CURP y el puesto; por eso el 3 bis los menciona.
 8. **Conservación en el 3 bis.** No imprime una cifra porque el plazo depende del tipo de contratista: CONSERVACION_NOM017 desde CT_FIN y, con servicios u obras especializadas, el del expediente del Proveedor en Axia REPSE.
+9. **Consentimiento en el 3 bis (25/12/2026).** **Obligatorio** distinguirlo (art. 15, fr. III).
+   - **Sin consentimiento, b) y d):** las dispone una norma (art. 9, fr. I). Supervisar a todo contratista que trabaje en las instalaciones es obligación del RFSST, art. 7, fr. XX; el 5.10 b) de la NOM-017 la repite para servicios u obras especializados. Facilitar la inspección es el art. 7, fr. XXI.
+   - **Con consentimiento tácito, a), c), e) y la comunicación al patrón:** la fr. IV del art. 9 no alcanza, porque la relación jurídica de la persona es con su patrón y no con la Empresa; por lo mismo no aplica con claridad el art. 36, fr. VII. El tácito basta, porque no se piden datos sensibles, financieros ni patrimoniales (arts. 7 y 8).
+   - **Si la persona se niega o revoca:** RH lo atiende en AVISO_CORREO_DATOS. La Empresa sigue tratando lo necesario para b) y d), y acuerda con el contratista quién realiza los trabajos.
+10. **Medidas compensatorias (art. 17, tercer párrafo).** No se usan: proceden en términos de un reglamento, y no localicé uno nuevo publicado al 25/12/2026. El aviso llega a cada persona por su patrón, que se obliga a ello en el acuse de la CT.
 
 ---
 
