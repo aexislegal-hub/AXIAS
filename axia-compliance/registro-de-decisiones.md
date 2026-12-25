@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Registro de decisiones
 
-Versión 1.54 · 23/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.55 · 23/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.55 (23/12/2026, hecho por el hilo «Justificar texto de los documentos» a petición del Cerebro):** el usuario pidió que el cuerpo de los textos vaya justificado, sin cambiar títulos ni subtítulos. Decisión TJ-1 (sección 3): regla común en la carátula v1.4, 3.20, y encargo PL-45. Se corrigieron los Word vigentes de la carpeta del proyecto. Ningún texto ni versión de documento cambia.
 
 **Cambios de la v1.54 (23/12/2026, hecho por el hilo «Revisar versión final de ética y anticorrupción» con autorización del Cerebro):** revisión final del código de ética (COMP-CE v1.2) y de la política de integridad y anticorrupción (COMP-AN v1.3), **definitivos** por decisión del usuario (tarjeta, «Sí, fusionar; quedan definitivos»; PR 176): 32 correcciones y sus documentos de referencia. Precisa B4: se permiten las comidas de trabajo con particulares hasta el umbral, salvo durante un concurso, una auditoría o una inspección. Especificación v1.4; encargos RH-41, PL-44 y CYA-28. Detalle: `cortes/Corte - Revisión final del código de ética y de la política anticorrupción.md`.
 
@@ -134,7 +136,7 @@ Versión 1.54 · 23/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/1
 | **Política de puertas abiertas** (opcional por empresa; exige el canal de la Plataforma) | Sin remisión del RIT; NOM-035, 8.1 c) y 8.2, a) 3 y c) 3 | Axia RH (registro de políticas), Axia NOMs (evidencia de la NOM-035), Axia CYA | **Cerrada** el 22/12/2026 (revisión final del usuario): política COMP-PA v1.1 en `modelos/`; sin formatos; corte 3 en `cortes/Corte - Política de puertas abiertas.md` (PR 135); decisiones PA1 a PA4 (sección 3); C17; encargos RH-25, PL-23, CYA-11 y aviso a Axia NOMs del 22/12/2026. Firma de jefaturas, RH y la Dirección; lectura del resto. Especificación para programación v1.0 aprobada el 22/12/2026 (`especificaciones/Política de puertas abiertas - Especificación para programación.md`, PR 149); decisiones EPA1 a EPA4; encargos RH-33, PL-31 y CYA-19. **COMP-PA v1.2** y especificación v1.0.1 (23/12/2026, revisión cruzada). Especificación v1.0.3 (23/12/2026) |
 | **Política organizacional pendiente** (ergonomía y pausas activas) | RIT, art. 11.2 | Axia RH | Por diseñar; conviene después del módulo de la NOM-036-1 de Axia NOMs (O1) |
 | **Cláusula del contrato con contratistas** (NOM-017: portar el equipo, recibir NOM017-CT, lista de su personal, impedir el ingreso o suspender la actividad) | NOM-017, 5.8 y 5.10 b) | Axia NOMs, Axia REPSE | **Cerrada** el 21/12/2026 (revisión final del usuario): cláusula breve COMP-CN v1.0 (`modelos/Cláusula de seguridad para contratistas (COMP-CN).md`). Sustituye al anexo largo descartado el 17/12/2026 (PR 30, sin fusionar). El expediente de subcontratación es de la línea Axia REPSE |
-| **Carátula de las políticas** (logo, versión, vigencia, quién revisa y autoriza, historial de cambios) | Identificar qué versión rige y cuál conoció cada persona | Todas las políticas de la línea; Axia Plataforma (generador) | **Aprobada** el 22/12/2026: `modelos/Carátula de las políticas.md` v1.3 (sección 4, anexos comunes, DR-1; la llevan también NOM035-PO y NOM037-PT); corte 3 en `cortes/Corte - Carátula de las políticas.md` (PR 130) |
+| **Carátula de las políticas** (logo, versión, vigencia, quién revisa y autoriza, historial de cambios) | Identificar qué versión rige y cuál conoció cada persona | Todas las políticas de la línea; Axia Plataforma (generador) | **Aprobada** el 22/12/2026: `modelos/Carátula de las políticas.md` v1.4 (3.20, texto justificado, TJ-1; sección 4, anexos comunes, DR-1; la llevan también NOM035-PO y NOM037-PT); corte 3 en `cortes/Corte - Carátula de las políticas.md` (PR 130) |
 | **Cambios del cliente a las políticas** (regla común) | Que cada Empresa adapte su texto sin perder validez, acuse ni ejecución | Todas las políticas de la línea; Axia Plataforma | **Regla v1.0** del 22/12/2026 (v1.0.1, 23/12/2026, conservación de lo no incorporado): `especificaciones/Cambios del cliente a las políticas - Regla común.md`; corte 2 en `cortes/Corte - Cambios del cliente a las políticas.md` (PR 133). Tablas de marcas de todas las políticas del primer grupo, hechas el 22/12/2026; las seis últimas, en el PR 151; encargos PL-33 y CYA-21 |
 | **Registro de políticas vigentes y sus acuses** | RIT, art. 4 y transitorio quinto | Axia RH (alerta de DIAS_EMISION_POLITICAS; conducta 21) | Lo lleva Axia RH; esta línea entrega el catálogo |
 
@@ -475,6 +477,14 @@ Corte 2 (`cortes/Corte - Diagrama y documentos de referencia.md`). El usuario lo
 |---|---|---|
 | DR-1 | **Referencias en todos los documentos; diagrama solo en los que describen un procedimiento** | Regla común en `modelos/Carátula de las políticas.md`, sección 4. Hechos: COMP-CD, COMP-PR, COMP-CI (solo referencias) y COMP-IN (referencias, sin diagrama: su Anexo 1 resume la ruta y hace las veces de diagrama). COMP-PO-035 (solo referencias, v1.5; PR 175). **Con diagrama, en su revisión final:** COMP-EM, COMP-TI (solo el 10), COMP-HJ, COMP-TF, COMP-VT y COMP-PA. **Solo referencias:** COMP-CE y COMP-AN (hechos el 23/12/2026), COMP-RJ, COMP-VS, COMP-PF y COMP-VH. Es buena práctica, no obligación legal ni de ISO; los documentos no citan normas ISO |
 
+### Decisión sobre el texto justificado
+
+El usuario lo pidió el 23/12/2026 en el hilo «Justificar texto de los documentos».
+
+| # | Decisión | Consecuencias que se registran |
+|---|---|---|
+| TJ-1 | **El cuerpo de los textos va justificado; los títulos y subtítulos conservan su formato** | Regla común en `modelos/Carátula de las políticas.md` v1.4, 3.20, para todos los documentos de la línea; encargo PL-45. **Criterio de esta línea, no decisión expresa del usuario aquí:** el texto de las tablas y los renglones de datos, casillas y firmas quedan a la izquierda, para no abrir huecos entre las palabras; es lo mismo que el usuario aprobó con muestra en Axia NOMs el 23/12/2026. Solo formato: sin versión nueva, firma, acuse ni acuerdo |
+
 ### Decisiones del encargo de Axia CYA sobre el catálogo de capacitaciones
 
 Corte 2 (`cortes/Corte - Encargo de Axia CYA sobre el catálogo de capacitaciones.md`, PR 50). Los demás puntos del encargo (CA1 a CA6) aplican encargos ya aprobados y no contradicen decisiones de esta línea.
@@ -579,5 +589,6 @@ No son decisiones nuevas de esta línea: aplican lo que las otras líneas ya ten
 - [x] Formatos COMP-AE v1.2, COMP-II v1.1 y COMP-RA v1.1: **definitivos** por decisión del usuario del 23/12/2026 (PR 169). COMP-AE, 1, ya lleva la excepción a la reserva de COMP-IN 4.2.
 - [ ] Protocolo: en su próxima modificación, llevar a 6 ter.5 y 6 ter.6 la regla para cuando las dos personas que emiten el acta no coinciden (COMP-AC v1.4).
 - [ ] Diagrama y referencias (DR-1): agregarlos a los demás documentos, cada uno en su revisión final.
+- [ ] Texto justificado (TJ-1): que Axia Plataforma lo aplique en el generador (PL-45). No bloquea.
 - [ ] Diagrama y referencias en las demás líneas: respuesta a RH-37, CYA-23, PL-37 y a los encargos a Axia NOMs y Axia REPSE. Axia RH y Axia NOMs ya respondieron (23/12/2026); COMP-PO-035 v1.5 usa la misma lista que NOM035-PO.
 - [x] Capacitaciones: cotejar las preguntas de CI-1 con COMP-CI v1.4 y COMP-IN v1.3 (23/12/2026; corte del encargo de Axia CYA del 23/12/2026, CB6).

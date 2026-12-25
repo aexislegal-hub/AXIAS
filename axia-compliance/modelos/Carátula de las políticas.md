@@ -1,6 +1,8 @@
 # Carátula de las políticas
 
-Hilo «Diseñar carátula de las políticas» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.3 (23/12/2026) · Estado: **diseño aprobado por el usuario el 22/12/2026**; la sección 4, según su decisión DR-1 del 23/12/2026.
+Hilo «Diseñar carátula de las políticas» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.4 (23/12/2026) · Estado: **diseño aprobado por el usuario el 22/12/2026**; la sección 4, según su decisión DR-1 del 23/12/2026, y el texto justificado (3.20), según su decisión TJ-1 del mismo día.
+
+**Cambios de la v1.4 (23/12/2026, Nota de Cerebro; TJ-1):** nueva regla 3.20, texto justificado, para todos los documentos de la línea. La carátula no cambia.
 
 **Cambios de la v1.3 (23/12/2026, Nota de Cerebro; encargo de Axia NOMs del mismo día):** la llevan también NOM035-PO y NOM037-PT, cuyo texto es de Axia NOMs (Dónde va, 3.2, 3.3 y 4.2). El diseño no cambia.
 
@@ -98,6 +100,16 @@ Hilo «Diseñar carátula de las políticas» de Axia Compliance, con autorizaci
 3.18. **Formato.** Página carta; márgenes laterales de 2.5 cm; texto de 10.5 puntos; tablas con línea gris. Sin más color que el del logo. Título de 28 puntos; si tiene más de 60 caracteres, de 20 y a todo el ancho, con la mitad del espacio alrededor (probado con el título de COMP-PR y cinco versiones).
 
 3.19. **La carátula nunca pasa de una página.** Si las cinco versiones no caben, se imprimen las más recientes que quepan, sin partir filas, y la nota de versiones anteriores.
+
+3.20. **Texto justificado** (v1.4; decisión TJ-1 del usuario, 23/12/2026). Vale para todos los documentos de la línea, también para los que no llevan carátula: formatos, constancias, avisos, cuestionarios y COMP-CN.
+
+a) Se imprime justificado el cuerpo: párrafos, numerales, incisos, viñetas y notas. El último renglón de cada párrafo queda a la izquierda.
+
+b) Conservan su alineación los títulos y subtítulos, el encabezado, el pie y la carátula con su historial de cambios.
+
+c) Tampoco se justifican el texto de las tablas, los renglones de datos, casillas o firmas, ni los diagramas: se abrirían huecos entre las palabras.
+
+d) Es solo formato. No cambia ningún texto ni la versión de los documentos, y no pide firma, acuse ni acuerdo nuevos. Lo ya firmado no se vuelve a emitir.
 
 ## 4. Anexos comunes: diagrama y documentos de referencia
 
