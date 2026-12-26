@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — CÓDIGO DE VESTIMENTA
 
-**Especificación para programación v1.2** · 23/12/2026 (v1.1 y v1.0, 22/12/2026) · Hilo 9 de Axia Compliance (código de vestimenta)
+**Especificación para programación v1.3** · 26/12/2026 (v1.2, 23/12/2026; v1.1 y v1.0, 22/12/2026) · Hilo 9 de Axia Compliance (código de vestimenta)
 
 **Estado.** El modelo maestro está aprobado en revisión final (COMP-VS y COMP-VA v1.0, 22/12/2026; PR 124). Esta especificación sale de ese modelo. El usuario la aprobó el 22/12/2026 («Aprobados»), con los puntos propios EV1 a EV3 (sección 13) y los textos de 11.2, todos con la recomendación. La redactó el hilo 9 y se integró en `axia-compliance/especificaciones/` con autorización del Cerebro (PR 140). Lo demás aplica decisiones ya tomadas (W1 a W6, carátula, regla común de cambios del cliente).
+
+**Cambios de la v1.3 (26/12/2026, Nota de Cerebro; revisión final, aprobada por el usuario el 26/12/2026; PR 207).** Van marcados «(v1.3)». COMP-VS v1.1 y COMP-VA v1.1: negativa a firmar y qué cambios piden firma (2.1, 5.1, V15); día casual solo con estándar Formal o Casual de negocios (V13); causas para negar un ajuste (2.2, V8); orientación que se agrega a un procedimiento (2.3); contenido que agrede o discrimina, al canal (2.4 y V14); constancia de la devolución (2.5); documentos de referencia (11.1); casos 25 a 38. Corrige la lista de 2.3: el 5.2 b) es de seguridad o higiene y no lleva orientación. Pide firma nueva (apartados 3 a 7 y 9). Análisis: `cortes/Corte - Revisión final del código de vestimenta.md`.
 
 **Cambios de la v1.2 (23/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-33 a RH-36).** Van marcados «(v1.2)». La publicación junto con el aviso de privacidad se comprueba en AVISO_PRIVACIDAD_PUBLICACION (1.3, 2.1 y 12.1); caso nuevo. Ningún texto cambia.
 
@@ -31,10 +33,11 @@
   - Si chocan, el programador no elige: reporta a AEXIS. Los choques conocidos están en la sección 15.
 
 **Fuente normativa** (verificada en el corte del hilo 9; [PV] = por verificar).
-- LFT: arts. 3o., 56, 110, 132, fr. III, 133, fr. I, 516 y 517, fr. I (última reforma DOF 14/05/2026) [S].
-- LFPED, art. 1, frs. I y III (DOF 08/12/2023): discriminación es la distinción que «no sea objetiva, racional ni proporcional», con la apariencia física entre los motivos [V].
+- LFT: arts. 56, 110, 132, frs. III y VI, 133, frs. I, IV, V y XIV, 134, frs. II y VI, 135, fr. X, 423, fr. X, y 517, fr. I (última reforma DOF 14/05/2026) [V: 26/12/2026]; arts. 3o. y 516 [S].
+- LGIPD, art. 2, fr. II: ajustes razonables que no impongan una carga desproporcionada o indebida [V: 26/12/2026].
+- LFPED, art. 1, frs. I, III y III Bis, y art. 9, frs. XVI, XXII Ter y XXV (última reforma DOF 14/11/2025, cotejada el 26/12/2026): discriminación es la distinción que «no sea objetiva, racional ni proporcional», con la apariencia física entre los motivos [V].
 - SCJN, Primera Sala, ADR 4865/2018 (30/10/2019): tatuaje protegido; restricción válida de contenido de odio con actuación gradual [V].
-- LFPDPPP (2025), arts. 8 y 9: los datos sobre religión, salud e identidad de género son sensibles y requieren consentimiento expreso [S: cotejado por Axia RH al resolver C8].
+- LFPDPPP (2025), arts. 2, fr. VI, 8, 9 y 12: los datos sobre religión, salud, origen étnico e identidad de género son sensibles y requieren consentimiento expreso y por escrito [V: 26/12/2026].
 - NOM-017-STPS-2024 (equipo de protección) [S].
 - RIT de Axia RH v2.1: arts. 4, 44 a 46, 27, 49, 73 y 74, transitorio quinto; conductas 13, 21, 29, 30, 36 y 39.
 
@@ -43,7 +46,7 @@
 ## 0. Convenciones
 
 - **Variables.** Nombres canónicos del diccionario único v1.31. Las del corte del hilo 9 (sección VIII) están pedidas a Axia Plataforma (PL-17, 22/12/2026); las nuevas de esta especificación están en 12.3. Mientras no se registren, se programan con el nombre propuesto.
-- **Textos.** `{{VARIABLE}}` y `[SI …] … [FIN SI]`. Las marcas y las notas entre corchetes de los modelos nunca se imprimen. Los numerales que se citan son los de COMP-VS v1.0.
+- **Textos.** `{{VARIABLE}}` y `[SI …] … [FIN SI]`. Las marcas y las notas entre corchetes de los modelos nunca se imprimen. Los numerales que se citan son los de COMP-VS v1.1 (v1.3); son los mismos de la v1.0.
 - **Días.** «Días hábiles» son los de la Empresa (notificaciones de Axia Plataforma). «Mes» es mes calendario.
 - **Jefatura.** PERSONA_JEFATURA del puesto de la persona en la fecha del hecho. **Dirección del área:** DIRECTOR_AREA. **RH:** usuario con perfil de Recursos Humanos de la Empresa.
 - **Arial** en todos los documentos generados. Ningún documento que recibe la Empresa lleva marca AEXIS ni Axia.
@@ -91,12 +94,13 @@
 
 | Paso | Qué pasa | Quién | Evidencia |
 |---|---|---|---|
-| 1 | Configuración: COMPLIANCE_VS_ESTANDAR, COMPLIANCE_VS_DIA_LIBRE, COMPLIANCE_VS_PUESTOS_UNIFORME, COMPLIANCE_VS_APARIENCIA (al elegir «Cubrir en atención a terceros», TXT-VS-APARIENCIA y COMPLIANCE_VS_PUESTOS_ATENCION obligatoria), COMPLIANCE_VS_DIAS_RESPUESTA_AJUSTE y COMPLIANCE_VS_MESES_ORIENTACION | Consultoría AEXIS con el Administrador de la Empresa | Variables con fecha y usuario; si eligió la segunda opción de apariencia, quién vio TXT-VS-APARIENCIA y cuándo |
+| 1 | Configuración: COMPLIANCE_VS_ESTANDAR, COMPLIANCE_VS_DIA_LIBRE (v1.3: solo con Formal o Casual de negocios, V13), COMPLIANCE_VS_PUESTOS_UNIFORME, COMPLIANCE_VS_APARIENCIA (al elegir «Cubrir en atención a terceros», TXT-VS-APARIENCIA y COMPLIANCE_VS_PUESTOS_ATENCION obligatoria), COMPLIANCE_VS_DIAS_RESPUESTA_AJUSTE y COMPLIANCE_VS_MESES_ORIENTACION | Consultoría AEXIS con el Administrador de la Empresa | Variables con fecha y usuario; si eligió la segunda opción de apariencia, quién vio TXT-VS-APARIENCIA y cuándo |
 | 2 | Generación de COMP-VS en Borrador, con la carátula | Sistema | Documento en Borrador |
 | 3 | Fecha de vigencia (COMPLIANCE_VS_FECHA), resumen del cambio desde la versión 2, «Revisada» y firma del representante legal (carátula, 3.2 a 3.4) | Administrador de la Empresa; firma REP_NOMBRE | COMPLIANCE_POL_REVISO_*; estado Firmada por la Empresa |
 | 4 | Publicación en el portal de todas las Personas Trabajadoras activas. (v1.2) Si la versión vigente de AVISO_PRIVACIDAD_PUBLICACION no incluye «ajustes de vestimenta», el aviso ajustado se publica en el mismo acto | Sistema | Estado Publicada |
-| 5 | Acuse con firma de todas las personas, versión por versión (W6; excepción de EV3) | Cada persona en su portal | COMPLIANCE_VS_ACUSE por persona y versión |
+| 5 | Acuse con firma de todas las personas (W6; excepción de EV3; v1.3: qué cambios piden firma, 5.1) o constancia de negativa (v1.3) | Cada persona en su portal; RH, la constancia | COMPLIANCE_VS_ACUSE por persona y versión |
 
+- **Negativa a firmar (v1.3; COMP-VS 12.1).** RH la registra con fecha y dos testigos, con el bloque común de negativa de Axia RH (RIT, 4.6); el documento queda a disposición de la persona en su portal. Vale como acuse desde su fecha, nunca hacia atrás (5.1). Negarse no es falta ni abre expediente. Si la persona firma después, se conservan los dos registros y rige la primera fecha.
 - **Altas nuevas:** COMP-VS llega como pendiente de firma con el paquete de bienvenida.
 - **Versión nueva:** todo cambio de configuración que cambie el texto impreso genera un Borrador de versión nueva (COMPLIANCE_VS_VERSION + 1) y guarda los apartados que cambiaron (COMPLIANCE_VS_APARTADOS_CAMBIADOS). Lo mismo con los cambios aceptados por la regla común. Todas las variables de configuración de 2.1 se imprimen (apartados 3, 5, 7, 8.3 y 10.3), así que cualquier cambio de configuración genera versión.
 - **Puesto nuevo o dado de baja en el organigrama:** si estaba en una de las listas, el sistema avisa a RH y al Administrador que la lista impresa ya no coincide, y propone el Borrador. No lo genera solo.
@@ -108,26 +112,28 @@
 | 1 | Solicitud en el portal: motivo (lista cerrada de COMP-VA), ajuste (texto, hasta 300 caracteres, con TXT-VS-MOTIVO), duración (temporal con fecha o permanente) y, si el motivo es Salud, constancia médica (archivo obligatorio). Antes de enviar, la persona acepta TXT-VS-CONSENTIMIENTO; sin aceptarlo no se envía | Persona Trabajadora |
 | 2 | El sistema fija la fecha límite (5.4), asigna la respuesta a RH (V9) y marca el ajuste «En trámite». La jefatura ve en «Vestimenta del equipo» el ajuste pedido, sin el motivo (TXT-VS-AJUSTE-EQUIPO) | Sistema |
 | 3 | Mientras está En trámite, la persona puede usar el ajuste (COMP-VS 8.3). Si la jefatura considera que choca con una regla de seguridad, lo informa a RH desde la misma pantalla; RH puede marcar «Suspendido por seguridad mientras se responde» (COMPLIANCE_VA_SUSPENSION), lo que se notifica a la persona y a la jefatura | Jefatura y RH |
-| 4 | Respuesta: Autorizado · Autorizado con alternativa (texto obligatorio) · No autorizado (regla de seguridad o higiene y motivo, obligatorios). Firma de RH | RH |
+| 4 | Respuesta: Autorizado · Autorizado con alternativa (texto obligatorio) · No autorizado (v1.3: causa, explicación y alternativas revisadas, obligatorias). Firma de RH | RH |
 | 5 | La persona firma de recibido. Sin firma en 5 días hábiles, la respuesta surte efecto igual y queda la constancia de notificación | Persona Trabajadora |
 | 6 | Ajuste temporal: vence el día indicado; 5 días antes, aviso a la persona (TXT-VS-VENCE). Para seguir, presenta una solicitud nueva | Sistema |
 
 - **Sin respuesta en plazo:** el día límite, aviso a RH; al vencer, aviso al Administrador de la Empresa. El ajuste sigue «En trámite» y la persona puede seguir usándolo (8.3). No hay autorización ni negativa tácitas.
 - **Cancelación:** la persona puede retirar su solicitud mientras está En trámite. La baja de la persona cancela las que estén En trámite.
-- **Solicitud presentada en papel:** RH la captura con el escaneo firmado; el consentimiento queda en el papel (COMP-VA no lo trae impreso: ver 15.3).
+- **Solicitud presentada en papel:** RH la captura con el escaneo firmado; (v1.3) COMP-VA ya trae impreso el consentimiento y la firma lo acredita.
+- **Cambio de puesto o de tareas (v1.3):** si la persona tiene un ajuste permanente, tarea a RH para revisar si choca con las reglas de seguridad del puesto nuevo. Mientras tanto, el ajuste sigue vigente.
 
 ### 2.3 Orientación (COMP-VS 10.1 a 10.3 y 10.7)
 
 | Paso | Qué pasa | Quién |
 |---|---|---|
 | 1 | Si se corrigió en el momento, no se registra nada (10.2) | Jefatura |
-| 2 | Si no se pudo corregir y no es de seguridad ni de higiene, registro el mismo día: persona, numeral del código (lista: 3.1, 3.2, 4.1, 4.2, 4.3, 4.4, 5.2 a, 5.2 b, 5.3, 7.3, 7.5, 9.1, 9.2, 9.3), descripción breve (hasta 300 caracteres, con TXT-VS-ORIENTACION) y si la persona se negó a corregir. **Sin campo de archivo ni de imagen** (10.7) | PERSONA_JEFATURA, DIRECTOR_AREA o RH |
+| 2 | Si no se pudo corregir y no es de seguridad ni de higiene, registro el mismo día: persona, numeral del código (lista: 3.1, 3.2, 4.1, 4.2, 4.3, 4.4, 5.2 a, 5.3, 7.3, 7.5, 9.1, 9.2, 9.3), descripción breve (hasta 300 caracteres, con TXT-VS-ORIENTACION) y si la persona se negó a corregir. **Sin campo de archivo ni de imagen** (10.7) | PERSONA_JEFATURA, DIRECTOR_AREA o RH |
 | 3 | Si la persona tiene un ajuste Autorizado, Autorizado con alternativa o En trámite, el sistema muestra TXT-VS-AJUSTE-AVISO y pide confirmar que la orientación no se refiere al ajuste (V5) | Sistema |
 | 4 | Aviso a la persona en su portal (TXT-VS-AVISO-PERSONA) con la regla y la descripción; puede agregar un comentario en 5 días hábiles, que se guarda con la orientación (EV1) | Sistema y Persona Trabajadora |
 | 5 | La orientación queda Vigente por COMPLIANCE_VS_MESES_ORIENTACION meses y luego se borra (5.5) | Sistema |
 
 - **Antes de que la persona firme el código:** se puede registrar la orientación, pero no pasa a RH como reincidencia ni habilita el procedimiento (5.2; transitorio quinto).
-- **Seguridad o higiene (6.2):** no se registra aquí. La jefatura da la prenda u otra tarea. Si la persona se niega, el caso es de equipo de protección y va por la ruta del RIT (conducta 29), fuera de este bloque.
+- **Seguridad o higiene de la tarea (6.2 y 5.2 b; v1.3):** no se registra aquí. La jefatura da la prenda u otra tarea, sin descuento. Si la persona se niega, el caso es de equipo de protección y va por la ruta del RIT (conducta 29, o 30 si es cabello, joyas o ropa suelta cerca de maquinaria), fuera de este bloque.
+- **Otra tarea ese día (v1.3; 10.3):** es decisión de la jefatura; no se registra como cambio de puesto ni afecta el salario.
 
 ### 2.4 Reincidencia y negativa (COMP-VS 10.6)
 
@@ -135,18 +141,21 @@
 |---|---|
 | Segunda orientación por el mismo numeral mientras la primera está Vigente | La orientación nueva queda «Turnada a RH» y RH recibe TXT-VS-REINCIDENCIA |
 | Orientación con «Se negó a corregir» = Sí | Igual, el mismo día |
-| Negativa a cubrir un contenido del 5.2 a | Igual; además, RH ve TXT-VS-CONTENIDO (puede iniciar el procedimiento sin segunda orientación; si el contenido agrede a una persona, ella puede usar el canal) |
+| Negativa a cubrir un contenido del 5.2 a | (v1.3) El sistema pregunta a la jefatura si el contenido agrede o discrimina a otras personas. **Sí:** muestra TXT-VS-CANAL-JEFATURA con el enlace al canal; la orientación pasa a «Se atiende por el canal» y no se turna a RH. **No:** igual que la fila anterior, con TXT-VS-CONTENIDO |
 
-RH resuelve con uno de dos botones:
+RH resuelve con uno de tres botones (v1.3):
 - **«Iniciar procedimiento»** (solo con COMPLIANCE_VS_ACUSE_VIGENTE = Sí; si no, TXT-VS-SINACUSE): abre el expediente disciplinario de Axia RH con EXP_ORIGEN = «Código de vestimenta», la conducta 13 precargada (RH puede cambiarla) y EXP_FECHA_CONOCIMIENTO_JEFATURA = fecha de la orientación turnada. Las orientaciones vigentes se adjuntan como **prueba de que la persona conocía la regla**, nunca como antecedente disciplinario ni para graduar la medida. La orientación pasa a «Procedimiento iniciado».
+- **«Se atiende por el canal» (v1.3):** si RH advierte que el contenido agrede o discrimina a otras personas. No guarda el folio de la denuncia ni abre expediente. El sistema no permite un expediente de la conducta 13 por esa misma orientación.
 - **«No iniciar»**, con una nota breve obligatoria. La orientación pasa a «Sin procedimiento» y sigue su plazo.
+
+(v1.3) No resuelve quien registró la orientación ni la persona orientada: lo hace otro usuario de RH o, si no hay, el Administrador de la Empresa, que en ese caso ve solo esa orientación (V14).
 
 Sin resolución de RH en 5 días hábiles, aviso al Administrador de la Empresa con la fecha límite de prescripción que calcule Axia RH.
 
 ### 2.5 Uniforme (COMP-VS 7.2 y 7.6)
 
 - **Entrega:** cuando una persona entra a un puesto de COMPLIANCE_VS_PUESTOS_UNIFORME (alta o cambio de puesto), tarea a RH «Entregar uniforme y firmar resguardo» (TXT-VS-ENTREGA), enlazada al resguardo de Axia RH.
-- **Devolución:** al registrarse la baja, o el cambio a un puesto fuera de la lista, tarea a RH «Recibir uniforme» (TXT-VS-DEVOLUCION). La tarea **no bloquea el finiquito ni genera descuento**; si queda abierta, se registra como pendiente del resguardo.
+- **Devolución:** al registrarse la baja, o el cambio a un puesto fuera de la lista, tarea a RH «Recibir uniforme» (TXT-VS-DEVOLUCION). (v1.3) Al cerrarla, la persona recibe la constancia que emite el resguardo de Axia RH. La tarea **no bloquea el finiquito ni genera descuento**; si queda abierta, se registra como pendiente del resguardo.
 - **Nada de este bloque calcula costos, cobros ni descuentos** (W4).
 
 ### 2.6 Flexibilización temporal (COMP-VS 11)
@@ -196,8 +205,9 @@ COMPLIANCE_VA_SUSPENSION (Sí/No, con fecha y usuario) solo existe En trámite y
 
 | Estado | Entra cuando | Sale a |
 |---|---|---|
-| Vigente | Se registra | Turnada a RH; Vencida |
-| Turnada a RH | Reincidencia o negativa (2.4) | Procedimiento iniciado; Sin procedimiento |
+| Vigente | Se registra | Turnada a RH; Se atiende por el canal (v1.3); Vencida |
+| Turnada a RH | Reincidencia o negativa (2.4) | Procedimiento iniciado; Sin procedimiento; Se atiende por el canal (v1.3) |
+| Se atiende por el canal (v1.3) | La jefatura o RH señala que el contenido agrede o discrimina a otras personas | Vencida |
 | Procedimiento iniciado | RH abre el expediente | — (la copia sigue al expediente) |
 | Sin procedimiento | RH decide no iniciar | Vencida |
 | Vencida | Pasan COMPLIANCE_VS_MESES_ORIENTACION meses desde el registro | Se borra (5.5) |
@@ -207,7 +217,11 @@ COMPLIANCE_VA_SUSPENSION (Sí/No, con fecha y usuario) solo existe En trámite y
 ## 5. Reglas de cálculo
 
 ### 5.1 Acuse vigente
-COMPLIANCE_VS_ACUSE_VIGENTE(persona) = Sí si la persona firmó la versión Publicada vigente. Excepción (EV3): si la única diferencia con la versión anterior es la lista de puestos de 7.1, conserva su acuse quien firmó la anterior y no está en un puesto agregado o quitado.
+(v1.3) COMPLIANCE_VS_ACUSE_VIGENTE(persona) = Sí si la persona firmó la versión Publicada vigente, **o** una anterior y desde entonces ninguna versión cambió los apartados 3 a 7 o 9 ni agregó una obligación en otro (COMP-VS 12.1). Si una versión agrega una obligación en otro apartado, lo dice COMPLIANCE_CAMBIO_OBLIGA (regla común, 6.5) o lo marca Consultoría al publicarla. Un cambio de razón social o de la lista de referencias no pide firma (carátula, 3.13 y 4.5).
+
+- **Excepción (EV3):** si lo único que cambió en esos apartados es la lista de puestos de 7.1, conserva su acuse quien firmó la anterior y no está en un puesto agregado o quitado.
+- **Constancia de negativa (v1.3):** esta regla la admite. Con fecha, dos testigos y archivo cuenta como acuse de esa versión desde su fecha, también para las conductas 13 y 21, CMP-VS-02 y el transitorio quinto. En pantallas, tablero y exportaciones nunca aparece como firma.
+- Los apartados se identifican por su clave de plantilla, no por el número impreso: si no se imprime el 7, los siguientes se renumeran.
 
 ### 5.2 Conducta 13 y conducta 21
 - Axia RH solo ofrece la conducta 13 (no portar la vestimenta conforme al código) cuando COMPLIANCE_VS_ACUSE_VIGENTE = Sí (RH-19 e).
@@ -287,11 +301,14 @@ Las opciones (cambiar una variable dentro de su rango) siempre se pueden usar, a
 | V5 | Orientación a una persona con ajuste vigente o en trámite | Aviso TXT-VS-AJUSTE-AVISO y confirmación obligatoria |
 | V6 | Descripción de la orientación con palabras de salud, embarazo, religión u orientación sexual (lista mantenida por AEXIS) | Aviso TXT-VS-DESCRIPCION; no bloquea |
 | V7 | COMP-VA por Salud sin constancia, o sin aceptar TXT-VS-CONSENTIMIENTO | Bloqueo del envío |
-| V8 | «No autorizado» sin regla de seguridad o higiene y motivo; «Autorizado con alternativa» sin alternativa | Bloqueo |
+| V8 | (v1.3) «No autorizado» sin causa, explicación o alternativas revisadas; «Autorizado con alternativa» sin alternativa | Bloqueo |
 | V9 | Quien responde un COMP-VA es quien lo pidió | Reasignación (5.3) |
 | V10 | «Iniciar procedimiento» sin acuse vigente | Bloqueo con TXT-VS-SINACUSE |
 | V11 | Aviso de flexibilización sin fecha de fin, con más de 6 meses o encimado con otro vigente | Bloqueo |
 | V12 | Ajuste temporal con fecha anterior a la solicitud | Bloqueo |
+| V13 (v1.3) | COMPLIANCE_VS_DIA_LIBRE con estándar Casual o Libre con mínimos | No se ofrece; si ya estaba capturada, se conserva sin imprimirse y se avisa |
+| V14 (v1.3) | Quien resuelve una orientación turnada es quien la registró o la persona orientada | Reasignación (2.4) |
+| V15 (v1.3) | Constancia de negativa sin fecha, con fecha futura, sin dos testigos distintos entre sí y de la persona, o sin archivo | Bloqueo |
 
 ---
 
@@ -322,7 +339,7 @@ Las opciones (cambiar una variable dentro de su rango) siempre se pueden usar, a
 | ID | Obligación | Fuente | Cumple con | Regularizable (plan anual) | Referencia del plan |
 |---|---|---|---|---|---|
 | CMP-VS-01 | Código publicado | RIT, arts. 49 y 73; transitorio quinto [OBL para aplicar la conducta 13] | COMP-VS Publicado | Sí | 1 mes |
-| CMP-VS-02 | Firmas | RIT, art. 73 [OBL]; W6 | 100 % de personas con COMPLIANCE_VS_ACUSE_VIGENTE; ámbar desde 90 % | Sí | 1 mes |
+| CMP-VS-02 | Firmas | RIT, art. 73 [OBL]; W6 | 100 % de personas con COMPLIANCE_VS_ACUSE_VIGENTE (cuenta la constancia de negativa, v1.3); ámbar desde 90 % | Sí | 1 mes |
 | CMP-VS-03 | Ajustes respondidos en plazo | COMP-VS 8.3 | Ningún COMP-VA En trámite con la fecha límite vencida | No (operativa) | — |
 | CMP-VS-04 | Revisión semestral | COMP-VS 12.3 [REC] | Informe del último semestre marcado como revisado por RH | Sí | 1 mes |
 | CMP-VS-05 | Guía para jefaturas | CYA-7 [REC] | Dato de Axia CYA | No (la programa Axia CYA) | — |
@@ -334,7 +351,7 @@ Los ajustes, motivos y orientaciones **no entran** al tablero más que como cont
 ## 9. Integraciones
 
 ### 9.1 Axia RH
-- **Registro de políticas (RH-19 a):** COMP-VS con versión, fecha y acuses por persona; cuenta para el transitorio quinto y para la conducta 21.
+- **Registro de políticas (RH-19 a):** COMP-VS con versión, fecha y acuses por persona, incluidas las constancias de negativa (v1.3); cuenta para el transitorio quinto y para la conducta 21.
 - **Expediente disciplinario (RH-19 b y e):** recibe la apertura de 2.4 (EXP_ORIGEN, conducta 13 precargada, EXP_FECHA_CONOCIMIENTO_JEFATURA y las orientaciones como prueba de conocimiento); lee COMPLIANCE_VS_ACUSE_VIGENTE.
 - **Resguardo (RH-19 d):** recibe las tareas de 2.5; la devolución pendiente no bloquea el finiquito.
 - **Lee:** PUESTO, AREA, TRAB_SEXO, PERSONA_JEFATURA, DIRECTOR_AREA, el organigrama vigente, BAJA_FECHA y RIT_ESTADO.
@@ -375,7 +392,7 @@ Sin integración de datos. Aviso del 22/12/2026: la ropa que es equipo de protec
 
 | Código | Documento | Modelo | Genera | Firma o acuse | Folio | Conservación |
 |---|---|---|---|---|---|---|
-| COMP-VS | Código de vestimenta | `modelos/Código de vestimenta (COMP-VS).md`, con la carátula común | Sistema, por empresa y versión | Representante legal; firma de todas las personas (W6) | No; versión | 5.5 |
+| COMP-VS | Código de vestimenta | `modelos/Código de vestimenta (COMP-VS).md`, con la carátula común y su Anexo 1, documentos de referencia (v1.3) | Sistema, por empresa y versión | Representante legal; firma de todas las personas (W6; 5.1) o constancia de negativa (v1.3) | No; versión | 5.5 |
 | COMP-VA | Solicitud y respuesta de ajuste al código de vestimenta | `modelos/Solicitud y respuesta de ajuste al código de vestimenta (COMP-VA).md` | Sistema, por solicitud | Persona (solicitud y recibido); RH (respuesta) | COMP-VA | 5.5 |
 
 ### 11.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 22/12/2026)
@@ -391,8 +408,9 @@ Sin integración de datos. Aviso del 22/12/2026: la ropa que es equipo de protec
 | TXT-VS-DESCRIPCION | «Tu descripción menciona un dato personal sensible. Revísala: describe solo la prenda o el detalle.» |
 | TXT-VS-AVISO-PERSONA | «Tu jefatura registró una orientación sobre el código de vestimenta ({{numeral}}): {{descripción}}. No es una sanción. Se borra el {{fecha}}. Si quieres, puedes agregar un comentario.» |
 | TXT-VS-REINCIDENCIA | «{{TRAB_NOMBRE}} tiene una orientación sobre el mismo punto del código, o se negó a corregir. Decide si inicias el procedimiento del Reglamento o no.» |
-| TXT-VS-CONTENIDO | «La negativa se refiere a un contenido ofensivo o discriminatorio. Puedes iniciar el procedimiento sin esperar una segunda orientación. Si el contenido agrede a una persona, ella puede usar el canal de denuncias.» |
-| TXT-VS-SINACUSE | «Esta persona no ha firmado la versión vigente del código. Mientras no la firme, solo se registran orientaciones.» |
+| TXT-VS-CONTENIDO (v1.3) | «La negativa se refiere a un contenido ofensivo. Puedes iniciar el procedimiento sin esperar una segunda orientación. Si el contenido agrede o discrimina a otras personas, no lo inicies aquí: elige “Se atiende por el canal”.» |
+| TXT-VS-CANAL-JEFATURA (v1.3) | «Reporta este caso hoy en el canal de denuncias. Se atenderá conforme al protocolo; no abras otro procedimiento ni lo comentes con otras personas.» |
+| TXT-VS-SINACUSE | «Esta persona no tiene acuse del código. Mientras no lo firme, o no conste su negativa ante dos testigos, solo se registran orientaciones.» (v1.3) |
 | TXT-VS-VENCE | «Tu ajuste al código de vestimenta termina el {{fecha}}. Si lo sigues necesitando, presenta una solicitud nueva.» |
 | TXT-VS-ENTREGA | «{{TRAB_NOMBRE}} entra a un puesto con uniforme. Entrega el uniforme y registra el resguardo firmado.» |
 | TXT-VS-DEVOLUCION | «{{TRAB_NOMBRE}} deja un puesto con uniforme. Recibe el uniforme y actualiza el resguardo. Esto no detiene el finiquito.» |
@@ -413,19 +431,23 @@ COMPLIANCE_VS_ESTANDAR, _DIA_LIBRE, _PUESTOS_UNIFORME, _APARIENCIA, _PUESTOS_ATE
 
 | Variable | Nivel | Tipo | Validación | Qué activa |
 |---|---|---|---|---|
-| COMPLIANCE_VS_ACUSE | Evento (persona y versión) | Fecha, versión y huella | Firma electrónica o escaneo | 5.1 |
+| COMPLIANCE_VS_ACUSE | Evento (persona y versión) | Fecha, versión y huella; (v1.3) tipo: Firma · Constancia de negativa | Firma electrónica o escaneo; V15 | 5.1 |
 | COMPLIANCE_VS_ACUSE_VIGENTE | Calculada (persona) | Sí/No | 5.1 (EV3) | 5.2; RH-19 e; CMP-VS-02 |
 | COMPLIANCE_VS_APARTADOS_CAMBIADOS | Evento (versión) | Lista de apartados | Calculada | Historial de la carátula; 9.3 |
 | COMPLIANCE_VS_APARIENCIA_AVISO | Evento (empresa) | Usuario, fecha y hora | Obligatorio para elegir la segunda opción | V2; 5.5 |
 | COMPLIANCE_VS_ORIENTACION | Evento (persona) | Numeral, descripción (≤ 300), se negó (Sí/No), quién, fecha, comentario de la persona (≤ 300) | V4 a V6 | 2.3; 2.4 |
 | COMPLIANCE_VS_ORIENTACION_ESTADO | Evento (orientación) | Catálogo de 4.3 | 4.3 | 2.4 |
-| COMPLIANCE_VS_ORIENTACION_RESOLUCION | Evento (orientación turnada) | Iniciar · No iniciar, nota, usuario y fecha | V10 | Expediente de Axia RH |
+| COMPLIANCE_VS_ORIENTACION_RESOLUCION | Evento (orientación turnada) | Iniciar · No iniciar · Se atiende por el canal (v1.3), nota, usuario y fecha | V10 | Expediente de Axia RH |
 | COMPLIANCE_VS_FLEX_AVISO | Evento (empresa) | Inicio, fin, causa y regla | V11 | 2.6; TXT-VS-FLEX |
 | COMPLIANCE_VS_REVISION_SEMESTRE | Evento (empresa) | Semestre, usuario y fecha | — | CMP-VS-04 |
 | COMPLIANCE_VA_ESTADO | Evento (solicitud) | Catálogo de 4.2 | 4.2 | COMP-VA; avisos |
 | COMPLIANCE_VA_CONSENTIMIENTO | Evento (solicitud) | Fecha, hora y huella | V7 | 2.2, paso 1 |
 | COMPLIANCE_VA_CONSTANCIA | Evento (solicitud) | Archivo | Obligatoria con motivo Salud | 2.2; 10 |
 | COMPLIANCE_VA_SUSPENSION | Evento (solicitud) | Sí/No, usuario y fecha | Solo En trámite | 2.2, paso 3 |
+| COMPLIANCE_VA_CAUSA_NEGATIVA (v1.3) | Evento (solicitud) | Seguridad o higiene · Derechos de otras personas · Carga desproporcionada | Obligatoria con No autorizado (V8) | COMP-VA, respuesta |
+| COMPLIANCE_VA_ALTERNATIVAS_REVISADAS (v1.3) | Evento (solicitud) | Texto (≤ 300) | Obligatorio con No autorizado (V8) | COMP-VA, respuesta |
+
+COMP-VA imprime DOC_FOLIO, de tipo COMP-VA, ya registrado (v1.3).
 
 ---
 
@@ -456,7 +478,7 @@ Además, los textos de 11.2 (aprobados el 22/12/2026).
 |---|---|---|
 | 15.1 | RH-19 (registro, conducta 13, resguardo) sigue pendiente en Axia RH | **Resuelto** (v1.1): RIT v2.2, 4.1 y 5. Las reglas de respaldo de 1.3 quedan solo para cuando el módulo no esté programado |
 | 15.2 | El expediente disciplinario de Axia RH solo conoce antecedentes y pruebas; la orientación no es una medida del RIT | Se adjunta con la etiqueta «Prueba de conocimiento de la regla» y el módulo no la cuenta para graduar la medida (RH-28 a) |
-| 15.3 | El aviso de privacidad para personas trabajadoras no cubre los datos sensibles de COMP-VA, y el texto aprobado de COMP-VA no trae casilla de consentimiento | Consentimiento expreso en pantalla (TXT-VS-CONSENTIMIENTO, V7) sin cambiar el formato aprobado; encargo a Axia RH (RH-28 c). **C18** en el registro. **Resuelto** (v1.1): aviso de Axia RH, 2 y 10; el consentimiento sigue en la solicitud |
+| 15.3 | El aviso de privacidad para personas trabajadoras no cubre los datos sensibles de COMP-VA, y el texto aprobado de COMP-VA no trae casilla de consentimiento | Consentimiento expreso en pantalla (TXT-VS-CONSENTIMIENTO, V7) sin cambiar el formato aprobado; encargo a Axia RH (RH-28 c). **C18** en el registro. **Resuelto** (v1.1): aviso de Axia RH, 2 y 10; el consentimiento sigue en la solicitud. (v1.3) COMP-VA v1.1 ya lo trae impreso, también para la solicitud en papel |
 | 15.4 | La tabla de marcas del corte de la regla común (VI.1) trata 3.1 como un solo numeral con dos marcas | Se divide en dos claves (VS-EST y VS-EST-PR), como pide la regla común, 2.2. El texto impreso no cambia |
 
 ---
@@ -475,25 +497,39 @@ Calendario: el 01/02/2027 es lunes. Días hábiles de lunes a viernes. COMPLIANC
 | 6 | Persona pide ajuste por Salud sin constancia | Bloqueo V7 |
 | 7 | Ajuste por religión enviado el lunes 01/02 | Fecha límite: lunes 08/02; la jefatura ve solo el ajuste |
 | 8 | La jefatura informa que el ajuste choca con seguridad; RH marca la suspensión | Aviso a la persona y a la jefatura; la suspensión se borra con la respuesta |
-| 9 | RH responde «No autorizado» sin regla de seguridad | Bloqueo V8 |
+| 9 | RH responde «No autorizado» sin causa o sin alternativas revisadas (v1.3) | Bloqueo V8 |
 | 10 | Ajuste temporal hasta el 26/02 | Aviso el 21/02; Vencido el 26/02 |
 | 11 | Orientación a una persona con ajuste vigente | Aviso TXT-VS-AJUSTE-AVISO y confirmación |
 | 12 | La jefatura intenta adjuntar una foto | No existe el campo |
 | 13 | Segunda orientación por el 4.1 dentro de los 12 meses | Turnada a RH con TXT-VS-REINCIDENCIA |
 | 14 | RH pulsa «Iniciar procedimiento» y la persona no ha firmado la versión vigente | Bloqueo V10 con TXT-VS-SINACUSE |
 | 15 | RH inicia el procedimiento con acuse vigente | Expediente con conducta 13 precargada, fecha de conocimiento de la orientación y orientaciones como prueba de conocimiento |
-| 16 | Negativa a cubrir un tatuaje con contenido ofensivo | Turnada el mismo día con TXT-VS-CONTENIDO; RH puede iniciar sin segunda orientación |
+| 16 | Negativa a cubrir un tatuaje con contenido obsceno, que no agrede a nadie en particular (v1.3) | Turnada el mismo día con TXT-VS-CONTENIDO; RH puede iniciar sin segunda orientación |
 | 17 | Orientación sin turnar a los 12 meses | Vencida y borrada |
 | 18 | Baja de una persona con uniforme | Tarea «Recibir uniforme»; el finiquito no se bloquea; ningún descuento |
 | 19 | Aviso de flexibilización sin fecha de fin | Bloqueo V11 |
 | 20 | El Administrador abre una solicitud de ajuste individual | No tiene acceso |
-| 21 | La Empresa pide cambiar el 10.5 («Nadie es enviado a su casa») | Numeral fijo: muestra el motivo y solo ofrece agregar |
+| 21 | La Empresa pide cambiar el 10.5 (no enviar a casa ni descontar) | Numeral fijo: muestra el motivo y solo ofrece agregar |
 | 22 | La Empresa pide agregar «no se permiten tatuajes visibles en la cara» en el apartado 5 | Revisión: pregunta 5 en Sí; prohibición general: No procede, con la alternativa de la segunda opción de apariencia |
 | 23 | Persona que es RH pide un ajuste | Responde otro usuario de RH o el Administrador (V9) |
 | 24 (v1.2) | AVISO_PRIVACIDAD_PUBLICACION no incluye «ajustes de vestimenta» | El aviso ajustado y COMP-VS se publican en el mismo acto. Si ya lo incluye, solo se publica el código |
+| 25 (v1.3) | Persona se niega a firmar; constancia con dos testigos el 02/02/2027 | Acuse tipo «Constancia de negativa» desde el 02/02/2027; no se propone expediente por negarse; la conducta 13 queda disponible por hechos posteriores |
+| 26 (v1.3) | Constancia con un solo testigo | Bloqueo V15 |
+| 27 (v1.3) | Versión nueva por cambio de razón social, o solo de la lista de referencias | Sin firma nueva; aviso |
+| 28 (v1.3) | Versión nueva que solo cambia los días de respuesta (8.3) | Aviso, sin firma |
+| 29 (v1.3) | Versión nueva que agrega una obligación en el apartado 10 | Firma de todas las personas |
+| 30 (v1.3) | Estándar Formal con viernes casual | El 3.2 describe la vestimenta casual |
+| 31 (v1.3) | Estándar Casual con días casuales capturados antes | El 3.2 no se imprime; aviso V13 |
+| 32 (v1.3) | Negativa a cubrir un símbolo de odio | La jefatura contesta Sí; TXT-VS-CANAL-JEFATURA; la orientación pasa a «Se atiende por el canal»; sin expediente de la conducta 13 |
+| 33 (v1.3) | La orientación turnada la registró la misma persona de RH que la va a resolver | Reasignación V14 |
+| 34 (v1.3) | Ajuste negado por carga desproporcionada, con alternativas revisadas | Se guarda; COMP-VA imprime causa, explicación y alternativas |
+| 35 (v1.3) | Persona con ajuste permanente cambia a un puesto con maquinaria | Tarea a RH para revisarlo; el ajuste sigue vigente mientras tanto |
+| 36 (v1.3) | Jefatura intenta registrar una orientación por el 5.2 b) | No está en la lista; el sistema remite al 6.2 |
+| 37 (v1.3) | Solicitud en papel firmada | Se acepta sin pedir el consentimiento otra vez en pantalla |
+| 38 (v1.3) | Empresa sin puestos con uniforme | No se imprimen 3.3 ni el apartado 7; se renumeran los siguientes, las remisiones, el 12.1 y el Anexo 1 |
 
 ---
 
 ## Impacto en el sistema
 
-Variables nuevas: las de 12.3, todas de nivel evento o calculadas, salvo COMPLIANCE_VS_APARIENCIA_AVISO y COMPLIANCE_VS_FLEX_AVISO y COMPLIANCE_VS_REVISION_SEMESTRE, que son eventos de empresa. Ninguna cambia el texto impreso de COMP-VS ni de COMP-VA. No se proponen variables de empresa, organigrama ni alta (esas las decide Axia RH). Las del corte siguen pedidas en PL-17. El registro de todas se pide a Axia Plataforma al cerrar la especificación.
+Variables nuevas: las de 12.3, todas de nivel evento o calculadas, salvo COMPLIANCE_VS_APARIENCIA_AVISO y COMPLIANCE_VS_FLEX_AVISO y COMPLIANCE_VS_REVISION_SEMESTRE, que son eventos de empresa. Ninguna cambia el texto impreso de COMP-VS ni de COMP-VA, salvo COMPLIANCE_VA_CAUSA_NEGATIVA y COMPLIANCE_VA_ALTERNATIVAS_REVISADAS (v1.3), que se imprimen en COMP-VA. No se proponen variables de empresa, organigrama ni alta (esas las decide Axia RH). Las del corte siguen pedidas en PL-17. El registro de todas se pide a Axia Plataforma al cerrar la especificación; las de la v1.3, en PL-57.
