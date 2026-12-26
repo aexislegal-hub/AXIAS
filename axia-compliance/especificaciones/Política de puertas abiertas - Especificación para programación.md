@@ -4,7 +4,7 @@
 
 **Estado.** Aprobada por el usuario el 22/12/2026 («apruebo y autorizo»), con EPA1 a EPA4 (sección 14), los textos de 11.2 y la tabla de marcas (sección 12). Sale del modelo `modelos/Política de puertas abiertas (COMP-PA).md`, cuya v1.1 incorpora los dos ajustes de 11.3. La redactó el hilo 13 y la integró en `especificaciones/` con autorización del Cerebro (PR 149). Las remisiones «COMP-PA x.y» son a la v1.3, que conserva los numerales de la v1.1.
 
-**Cambios de la v1.1 (26/12/2026, Nota de Cerebro; revisión final del usuario, por aprobar).** Van marcados «(v1.1)». COMP-PA v1.3: negativa a firmar (2.1, 5.3, V4 y V13); quien no puede atender una petición (2.2); reserva del nombre (2.3); denuncia contra quien la escucha, sin clave en su pantalla (2.6 y V14); registro anotado por error (2.5); asuntos sobre Recursos Humanos en la revisión mensual (2.7); eliminación, juicio y autoridad (5.6 y V12); TXT-PA-NOPUEDE, TXT-PA-SENALADO y TXT-PA-SINFIRMA, y ajuste a TXT-PA-DENUNCIA; dos anexos (11.4); tabla de marcas (12); casos 32 a 43. EPA1 a EPA4 no cambian. Análisis: `cortes/Corte - Revisión final de la política de puertas abiertas.md`.
+**Cambios de la v1.1 (26/12/2026, Nota de Cerebro; revisión final del usuario, aprobada ese día; PR 208).** Van marcados «(v1.1)». COMP-PA v1.3: negativa a firmar (2.1, 5.3, V4 y V13); quien no puede atender una petición (2.2); reserva del nombre (2.3); denuncia contra quien la escucha, sin clave en su pantalla (2.6 y V14); registro anotado por error (2.5); asuntos sobre Recursos Humanos en la revisión mensual (2.7); eliminación, juicio y autoridad (5.6 y V12); TXT-PA-NOPUEDE, TXT-PA-SENALADO y TXT-PA-SINFIRMA, y ajuste a TXT-PA-DENUNCIA; dos anexos (11.4); tabla de marcas (12); casos 32 a 43. EPA1 a EPA4 no cambian. Análisis: `cortes/Corte - Revisión final de la política de puertas abiertas.md`.
 
 **Cambio de la v1.0.3 (23/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-33 a RH-36 y encargo de Axia NOMs del mismo día).** Van marcados «(v1.0.3)». V3 lee AVISO_PRIVACIDAD_PUBLICACION (1.3, 6, 9.1 y 13.1), y se precisa lo que se expone a la NOM-035 (9.3). Las reglas no cambian.
 
@@ -407,7 +407,7 @@ Firma, bitácora de cada consulta de un asunto por RH, conservación (5.6), car�
 
 Sin formatos impresos.
 
-### 11.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 22/12/2026; los marcados v1.1 y el ajuste a TXT-PA-DENUNCIA, por aprobar)
+### 11.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 22/12/2026; los marcados v1.1 y el ajuste a TXT-PA-DENUNCIA, el 26/12/2026)
 
 | Clave | Texto |
 |---|---|
@@ -451,7 +451,7 @@ La v1.0 no se ha publicado en ninguna empresa: nadie tiene que firmar de nuevo.
 
 ---
 
-## 12. Qué puede cambiar cada cliente (tabla de marcas; ajustes de la v1.1, por aprobar)
+## 12. Qué puede cambiar cada cliente (tabla de marcas; ajustes de la v1.1, el 26/12/2026)
 
 Rige `Cambios del cliente a las políticas - Regla común.md`. **Fijo** solo admite agregar una regla que dé más a la persona o precise cómo se cumple. **Con opciones** se cambia sin revisión. **Modificable** se puede cambiar, quitar o completar, con revisión de AEXIS. El motivo completa la frase «Este punto no se puede cambiar porque…». Las letras después del guion dividen un numeral en frases. Las claves «PA-1.1» no son las decisiones PA1 a PA4.
 
@@ -572,7 +572,7 @@ También aprobó los textos de 11.2 y la tabla de la sección 12.
 - **Axia CYA, CYA-19** (complementa CYA-11): disparador por COMPLIANCE_PA_RECIBE y ajuste del contenido (9.2).
 - **Axia NOMs:** ninguno nuevo. El aviso del 22/12/2026 sigue vigente, con la condición de 9.3.
 
-- **(v1.1, 26/12/2026) Axia Plataforma, PL-56; Axia RH, RH-51; Axia CYA, CYA-37.** Se atienden cuando el usuario apruebe COMP-PA v1.3.
+- **(v1.1, 26/12/2026) Axia Plataforma, PL-56; Axia RH, RH-51; Axia CYA, CYA-37.** COMP-PA v1.3, aprobada el 26/12/2026.
 
 ---
 

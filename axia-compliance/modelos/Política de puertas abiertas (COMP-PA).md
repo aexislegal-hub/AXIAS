@@ -1,6 +1,6 @@
 # Política de puertas abiertas (COMP-PA)
 
-Hilo 13 de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.3 (26/12/2026) · Estado: **aprobada por el usuario el 22/12/2026** (v1.0, en revisión final; ajustes de la v1.1, con la especificación para programación); v1.2, aceptada por el usuario el 23/12/2026 (revisión cruzada); v1.3, **propuesta** en la revisión final del usuario (26/12/2026), por aprobar.
+Hilo 13 de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.3 (26/12/2026) · Estado: **aprobada por el usuario el 22/12/2026** (v1.0, en revisión final; ajustes de la v1.1, con la especificación para programación); v1.2, aceptada por el usuario el 23/12/2026 (revisión cruzada); v1.3, **definitiva** por decisión del usuario (26/12/2026; tarjeta, «Sí, fusionar; queda definitiva»; PR 208).
 
 **Origen:** corte 3, versión final, del hilo 13, sección VII.1 (`axia-compliance/cortes/Corte - Política de puertas abiertas.md`, PR 135 y PR 149). El análisis, los escenarios, el impacto en el sistema y las decisiones PA1 a PA4 siguen en el corte.
 

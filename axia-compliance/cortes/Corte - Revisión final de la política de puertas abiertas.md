@@ -1,6 +1,6 @@
 # Corte: revisión final de la política de puertas abiertas
 
-Hilo «Revisar versión final de puertas abiertas» · 26/12/2026 · Corte 1 · Estado: **propuesto, por aprobar por el usuario**. Documento: política de puertas abiertas (COMP-PA v1.3). No tiene formatos.
+Hilo «Revisar versión final de puertas abiertas» · 26/12/2026 · Corte 1, versión final · Estado: **aprobado por el usuario** el 26/12/2026 (tarjeta, «Sí, fusionar; queda definitiva»; PR 208). Documento: política de puertas abiertas (COMP-PA v1.3). No tiene formatos.
 
 **Encargo (26/12/2026):** seguir la revisión final con las ocho políticas que faltan («Revisar todas y pedirme el visto bueno»). Puntos ya detectados: prever la negativa a firmar y agregar el diagrama y los documentos de referencia (DR-1).
 
@@ -80,9 +80,9 @@ Jefatura que se niega a firmar; jefatura nueva sin curso; denuncia contra quien 
 - **Axia Plataforma, usuarios 7.2 (9):** quien registra por una persona anónima ve la clave, aunque los hechos lo señalen. Aplica a cualquier denuncia recibida de otra persona, no solo a las de puertas abiertas (PL-56).
 - **COMP-CD 3** no dice qué hacer cuando la persona que recibe una denuncia es la señalada. La Plataforma lo resuelve con PL-56; conviene llevarlo al texto en su próxima modificación.
 
-## VIII. Decisión del usuario
+## VIII. Decisión del usuario (26/12/2026)
 
-Pendiente. Si aprueba, COMP-PA v1.3 queda definitiva. La política no se ha publicado en ninguna empresa, así que nadie tiene que volver a firmar.
+Aprobada con las 26 propuestas. COMP-PA v1.3 queda definitiva. La política no se ha publicado en ninguna empresa, así que nadie tiene que volver a firmar.
 
 ## Impacto en el sistema
 
