@@ -6,6 +6,7 @@ Versión 1.66 · 26/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/202
 
 **Cambios de la v1.65 (26/12/2026):** revisión final de COMP-PA v1.3, definitiva por decisión del usuario; especificación v1.1 y encargos PL-56, RH-51 y CYA-37; PR 208 (2 y 7). Los números 1.59 a 1.64 y 1.66 los usan las revisiones finales de las otras siete políticas.
 
+**Cambios de la v1.63 (26/12/2026):** revisión final de COMP-VH, COMP-VR y COMP-VL v1.2 y COMP-VG v1.1, definitivos por decisión del usuario del 26/12/2026; especificación v1.4 y encargos PL-54, RH-49 y CYA-35; PR 212 (2 y 7). Los números 1.59 a 1.62 y 1.64 a 1.66 los usan las otras revisiones finales que se hacen al mismo tiempo.
 **Cambios de la v1.64 (26/12/2026):** revisión final de COMP-VT v1.1 y COMP-VC v1.1, definitivos por decisión del usuario; especificación v1.3 y encargos RH-50 y PL-55; PR 210 (2 y 7).
 
 **Cambios de la v1.62 (26/12/2026):** COMP-PF v1.1, definitiva por decisión del usuario del 26/12/2026; especificación v1.3 y encargos RH-48, PL-53 y CYA-34; PR 206 (2). Los números 1.59 a 1.61 y 1.63 a 1.66 los usan los otros hilos de la revisión final.
@@ -176,6 +177,7 @@ Al 13/12/2026:
 - Revisión final de COMP-PF v1.1: **definitiva** por decisión del usuario del 26/12/2026 (PR 206). Especificación v1.3 y encargos RH-48, PL-53 y CYA-34. Corte: `cortes/Corte - Revisión final de la política de prevención de la fatiga.md`.
 - Revisión final de COMP-EM v1.2, COMP-ES v1.1 y COMP-EA v1.2: **definitivos** por decisión del usuario del 26/12/2026 (PR 203). Especificación v1.5 y encargos RH-42, PL-47 y CYA-29. Corte: `cortes/Corte - Revisión final de exámenes médicos y alcohol y drogas.md`.
 - Revisión final de COMP-TI v1.2, COMP-TR v1.1 y COMP-TD v1.1: **definitivos** por decisión del usuario del 26/12/2026 (PR 202). Especificación v1.6 y encargos PL-48, RH-43, CYA-30 y aviso a Axia NOMs. Corte: `cortes/Corte - Revisión final de la política de tecnologías de la información.md`.
+- Revisión final de COMP-VH, COMP-VR y COMP-VL v1.2 y COMP-VG v1.1: **definitivos** por decisión del usuario del 26/12/2026 (PR 212). Especificación v1.4 y encargos PL-54, RH-49 y CYA-35. Corte: `cortes/Corte - Revisión final de la política de vehículos.md`.
 - Revisión final de COMP-RJ v1.3: **definitiva** por decisión del usuario del 26/12/2026 (PR 205). Especificación v1.7 y encargos PL-50, RH-45 y CYA-31. Corte: `cortes/Corte - Revisión final de la política de registro de jornada.md`.
 - Revisión final de COMP-PA v1.3: **definitiva** por decisión del usuario del 26/12/2026 (PR 208). Especificación v1.1 y encargos PL-56, RH-51, CYA-37 y aviso a Axia NOMs. Corte: `cortes/Corte - Revisión final de la política de puertas abiertas.md`.
 - Revisión final de COMP-VS v1.1 y COMP-VA v1.1: **definitivos** por decisión del usuario del 26/12/2026 (PR 207). Especificación v1.3 y encargos RH-52, PL-57 y CYA-38. Corte: `cortes/Corte - Revisión final del código de vestimenta.md`.
@@ -273,6 +275,8 @@ Verificadas para el procedimiento de investigación el 22/12/2026 (Cámara de Di
 Verificadas para la revisión final de ética y anticorrupción el 23/12/2026 (Cámara de Diputados): LGRA, arts. 24, 25, 40, 52, 65 a 72, 74, 81, 88 y 89 (sin cambio; la reforma del «oficial de cumplimiento» sigue sin publicarse); CPF, arts. 11 Bis, 15, 221 y 222; CNPP, arts. 421 y 422; LFCE, art. 53; LFPIORPI, arts. 18 y 32; LGPP, art. 54; LFT, arts. 540 y 541; LFPDPPP, arts. 2, 7, 8, 9 y 15.
 
 Verificadas para la revisión final de tecnologías de la información el 25/12/2026 (Cámara de Diputados y DOF): LFPDPPP, arts. 2, 5, 8 a 13, 15, 18 a 20 y 33; LFT, arts. 47, 132, 134, 330-E, 330-F, 330-I y 516 a 518; Constitución, art. 16; NOM-037-STPS-2023, 5.9, 6.6 y 8.1 c). Por publicación oficial de la SCJN, sin el texto literal: 2a./J. 17/2025 (11a.), registro 2030393. Sin publicar: reglamento de la LFPDPPP de 2025 y reforma de desconexión digital.
+
+Verificadas para la revisión final de vehículos el 26/12/2026 (Cámara de Diputados): LFT, arts. 42, 43, 110, 134, 135, 176, 474, 504 y 517; LGMSV, art. 49; Ley de Caminos, Puentes y Autotransporte Federal, arts. 36 y 63 Bis; LFPDPPP, arts. 8, 9 y 36; CPF, art. 341; LISR, art. 27, fr. III; Constitución, art. 20, B, fr. II. Por vigilar: la norma que sustituiría a la NOM-087-SCT-2-2017 (proyecto, DOF 17/10/2024; sin versión definitiva localizada).
 
 Verificadas para la revisión final de registro de jornada el 26/12/2026 (Cámara de Diputados y DOF): LFT, arts. 33, 58, 65 a 68, 132, fr. XXXIV, 784, 804, 805 y 994, fr. IV Bis; LFPDPPP, art. 8; disposiciones de la STPS sobre el registro electrónico (DOF 16/12/2026), sin modificación ni criterio localizados.
 

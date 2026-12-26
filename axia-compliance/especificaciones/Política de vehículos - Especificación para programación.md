@@ -1,8 +1,18 @@
 # AXIA COMPLIANCE — POLÍTICA DE VEHÍCULOS
 
-**Especificación para programación v1.3** · 23/12/2026 (v1.2 del mismo día; v1.1 y v1.0, 22/12/2026) · Hilo 11 de Axia Compliance (políticas organizacionales)
+**Especificación para programación v1.4** · 26/12/2026 (v1.3 y v1.2, 23/12/2026; v1.1 y v1.0, 22/12/2026) · Hilo 11 de Axia Compliance (políticas organizacionales)
 
 **Estado.** Aprobada por el usuario el 22/12/2026, con los puntos EV1 a EV4 (sección 13) y los textos de la sección 11, todos con la recomendación. Sale de los cuatro documentos aprobados en revisión final (COMP-VH, COMP-VR, COMP-VL y COMP-VG v1.0; PR 129) y del corte 6. Los ajustes de EV1 y EV2 ya están en `modelos/`: COMP-VH, COMP-VR y COMP-VL v1.1; COMP-VG sigue en v1.0. La redactó el hilo 11 y la integró ese mismo día con autorización del Cerebro (PR 143).
+
+**Cambios de la v1.4 (26/12/2026, Nota de Cerebro; revisión final del usuario, aprobada el 26/12/2026; PR 212).** Van marcados «(v1.4)». COMP-VH, COMP-VR y COMP-VL v1.2 y COMP-VG v1.1:
+- Firma: la constancia de negativa vale como acuse, y solo piden firma nueva los cambios de ciertos apartados (2.1, 5.1, V12 y EV3).
+- Personas: mayoría de edad y licencia sin vencimiento (2.3 y 5.2).
+- Entregas: observaciones de quien recibe, devolución sin quien reciba o sin firma, y vehículo rentado para un viaje (2.4, 2.5, 2.13 y 5.3).
+- Eventos: aviso a RH el mismo día por lesiones, detención, robo sin violencia y multas por la licencia (2.7, 2.8 y 5.6).
+- Quien es responsable no se entrega ni se autoriza a sí mismo (2.9, V8 y V13).
+- Localización: requerimientos y juicios (2.10 y V20).
+- Documentos de referencia (11.5), variables (12.4), casos 44 a 59 y tabla de marcas (17).
+Análisis: `cortes/Corte - Revisión final de la política de vehículos.md`.
 
 **Cambios de la v1.3 (23/12/2026, Nota de Cerebro; encargo de Axia NOMs del mismo día).** Va marcado «(v1.3)»: puestos que conducen, para la NOM-030 (9.4). Ningún texto cambia.
 
@@ -26,7 +36,8 @@
 - **Precedencia.** En accesos, firma, folios, avisos, bitácora y conservación mandan las especificaciones de Axia Plataforma. En estados, plazos, validaciones y textos de estos documentos manda esta. Si chocan, el programador no elige: reporta a AEXIS. Los choques conocidos están en la sección 15.
 
 **Fuente normativa** (cotejo en el corte, II.1; [S] = fuente secundaria; [PV] = por verificar).
-- LFT (última reforma DOF 14/05/2026): arts. 42, fr. VII, 43, fr. IV, 110, fr. I, 132, fr. III, 134, frs. VI y XII, 135, frs. I y IX, 474, 504 y 517, fr. I.
+- LFT (última reforma DOF 14/05/2026): arts. 42, frs. III, IV y VII, 43, frs. II y IV, 110, fr. I, 132, fr. III, 134, frs. VI y XII, 135, frs. I y IX, 176, fr. VI, 474, 504, fr. V, y 517, fr. I (v1.4: cotejados el 26/12/2026 en el texto de la Cámara de Diputados, salvo el 132).
+- (v1.4) Constitución, art. 20, B, fr. II (derecho a guardar silencio); Código Penal Federal, art. 341 (auxilio a la persona atropellada); LISR, art. 27, fr. III (combustible sin efectivo).
 - Reglamento Federal de Seguridad y Salud en el Trabajo, art. 23, frs. V, VIII y IX [S].
 - Ley General de Movilidad y Seguridad Vial, art. 49. Ley de Caminos, Puentes y Autotransporte Federal, arts. 36 y 63 Bis. NOM-087-SCT-2-2017, solo en los servicios a los que aplica.
 - LFPDPPP (DOF 20/03/2025), para el equipo de localización; su aplicación es interpretación de esta línea. Reglamento de tránsito y código civil de cada entidad [PV por cliente].
@@ -78,6 +89,7 @@
 | Registro de políticas y acuses, con alerta del transitorio quinto solo para quienes deben firmar | Axia RH (RH-22 a) | El tablero calcula las firmas por su cuenta (CMP-VH-02) |
 | Aviso de privacidad con el equipo de localización | Axia RH (RH-22 b, C15) | (v1.1) **Atendido:** texto aprobado por el usuario (paquete de contratación, cambio 43). Sin AVISO_GPS_FECHA de quien conduce, el equipo de su vehículo no se activa (V12) |
 | FD-5 con origen en estos registros, D4, INC-1 y ausencia Sí/No | Axia RH | Enlace a la pantalla que corresponda, con captura manual |
+| (v1.4) Valor «Constancia de negativa» en el acuse de esta política | Axia RH (RH-49) | Se carga el archivo de la constancia y el responsable de RH la marca |
 | Constancia del curso por persona | Axia CYA (CYA-9) | La Empresa captura la fecha y carga la evidencia |
 | Firma electrónica de documentos con dos firmantes | Axia Plataforma (en pausa) | Se captura en el celular, se imprime, se firma y se carga el escaneo (reglas, 4.18) |
 | Carátula de las políticas | `modelos/Carátula de las políticas.md` | — |
@@ -96,13 +108,13 @@
 | 4 | Fecha de vigencia y, desde la versión 2, resumen del cambio; «Revisada» | Usuario de la Empresa que revisa | COMPLIANCE_VH_FECHA, COMPLIANCE_POL_HISTORIAL, COMPLIANCE_POL_REVISO_* |
 | 5 | Firma por la Empresa | REP_NOMBRE | Firmada por la Empresa |
 | 6 | Carga del catálogo de vehículos (2.2) y marca de quién conduce y quién asigna o programa (2.3) | Responsable de vehículos y RH | Tablas |
-| 7 | Publicación en el portal de quienes tienen rol y firma de cada uno | Sistema; cada persona | COMPLIANCE_VH_ACUSE |
+| 7 | Publicación en el portal de quienes tienen rol y firma de cada uno. (v1.4) Si alguien se niega: constancia con fecha, dos testigos y archivo | Sistema; cada persona; RH | COMPLIANCE_VH_ACUSE, con su tipo |
 | 8 | Capacitación antes de conducir por primera vez | Axia CYA | Constancia |
 | 9 | Impresión de COMP-VG, una por vehículo | Responsable de vehículos | Casilla en COMP-VR y COMP-VL |
 
 - **La carátula común** va solo en COMP-VH. Los formatos y la guía no la llevan.
 - **Vehículos ya entregados antes de la política:** el sistema pide levantar COMP-VR o COMP-VL con el estado del día en que se hace. No se fecha hacia atrás.
-- **Versión nueva:** la genera cualquier cambio que altere el texto impreso. COMPLIANCE_VH_VERSION + 1 y COMPLIANCE_VH_APARTADOS_CAMBIADOS. El teléfono del responsable, la revisión periódica, el catálogo y las personas no la generan. Cambiar la persona que ocupa el puesto responsable tampoco, porque el texto dice el puesto.
+- **Versión nueva:** la genera cualquier cambio que altere el texto impreso. COMPLIANCE_VH_VERSION + 1 y COMPLIANCE_VH_APARTADOS_CAMBIADOS. (v1.4) Consultoría marca si agrega una obligación; con eso y los apartados cambiados, el sistema decide si pide firma o solo aviso (5.1). El teléfono del responsable, la revisión periódica, el catálogo y las personas no la generan. Cambiar la persona que ocupa el puesto responsable tampoco, porque el texto dice el puesto.
 - **COMP-VG** se regenera sola cuando cambian la aseguradora, la póliza, sus teléfonos, las placas o el teléfono del responsable, y crea la tarea «Cambia la guía del vehículo {{placas}}».
 
 ### 2.2 Catálogo de vehículos
@@ -116,10 +128,11 @@
 ### 2.3 Personas que conducen
 
 1. RH o el responsable marca COMPLIANCE_VH_ROL: «Conduce», «Asigna o programa» o ambos. Se puede marcar a todas las personas de un puesto y después ajustar.
-2. Al marcar «Conduce», el sistema pide la licencia (tipo, número, vencimiento e imagen) y envía la política a firma y el curso a Axia CYA. Al marcar «Asigna o programa», la política y la guía para jefaturas.
+2. (v1.4) Solo se marca «Conduce» a personas mayores de edad; con menos de 18 años, bloqueo (V23). Al marcar «Conduce», el sistema pide la licencia (tipo, número, vencimiento e imagen) y envía la política a firma y el curso a Axia CYA. Al marcar «Asigna o programa», la política y la guía para jefaturas.
 3. **Persona habilitada para conducir** (COMPLIANCE_VH_HABILITADA, calculada; 5.2): licencia, firma y capacitación en orden.
 4. **Licencia vencida, extraviada, suspendida o cancelada:** la reporta la persona o la detecta el sistema. La persona deja de estar habilitada; el responsable recoge el vehículo o lo reasigna. RH recibe la tarea «Propón otras tareas o abre la suspensión por falta de documentos», con enlace a D4 y con SUSP_CONOCIMIENTO_FECHA propuesta igual a la fecha en que la Empresa lo supo. En vencimientos, el primer día sin licencia vigente. D4 sigue sus propias reglas (visto bueno de Consultoría y reubicación antes de suspender). **El sistema nunca propone una sanción por el aviso.**
-5. La jefatura ve si la persona está habilitada y qué le falta, no el motivo de una suspensión de licencia ni el número de esta.
+5. **(v1.4) Licencia sin vencimiento.** Si la licencia no tiene fecha de vencimiento, se marca COMPLIANCE_VH_LICENCIA_PERMANENTE = Sí y no se pide fecha. No hay avisos de 60 y 30 días. En su lugar, cada 12 meses desde la última revisión, el responsable confirma que sigue vigente (consulta a la autoridad o comprobante). Sin confirmar en 30 días naturales, alerta; no bloquea. Los formatos imprimen «sin vencimiento».
+6. La jefatura ve si la persona está habilitada y qué le falta, no el motivo de una suspensión de licencia ni el número de esta.
 
 ### 2.4 Entrega de vehículo asignado (COMP-VR)
 
@@ -128,13 +141,13 @@
 | 1 | Elige vehículo Disponible y persona. El sistema muestra lo que falta (V6) | Responsable o jefatura que asigna |
 | 2 | Captura estado, kilometraje, combustible, documentos, daños y fotografías. Se propone el último estado conocido; quien entrega lo confirma o corrige | Quien entrega |
 | 3 | Elige dónde se guarda. En el domicilio: quién lo autoriza y, si aplica, hasta cuándo | Responsable o jefatura |
-| 4 | La persona revisa el vehículo y agrega fallas o faltantes antes de firmar | Persona Trabajadora |
+| 4 | La persona revisa el vehículo y agrega fallas o faltantes antes de firmar. (v1.4) Se imprimen junto con los de quien entrega y se guardan con su autor. Si no firma, no hay entrega: el registro queda «No entregado», con el motivo | Persona Trabajadora |
 | 5 | Firma. La fecha y la hora de entrega son las del paso 4 | Ambas partes |
 | 6 | Propone a RH la fila del inventario de la carta responsiva: descripción, placas y número de identificación, estado y **valor de reposición** | Sistema; confirma RH |
 
 - **Una sola entrega por asignación.** Las revisiones posteriores usan COMP-VL con motivo «Revisión periódica».
 - **Devolución:** se captura en el mismo registro: fecha, kilometraje, faltantes, daños nuevos, fotografías y comentarios de la persona. El sistema compara con la entrega, las revisiones y las fallas notificadas (5.4).
-- **Sin la persona** (incapacidad, abandono, fallecimiento): «Recoge la Empresa», con dos testigos y sin su firma. Con incapacidad, el sistema no muestra la opción «La persona lo entrega conduciendo».
+- **Sin la persona** (incapacidad, abandono, fallecimiento): «Recoge la Empresa», con dos testigos y sin su firma. (v1.4) También cuando está presente y no quiere firmar. Se guarda COMPLIANCE_VR_DEVOLUCION_SIN_FIRMA y se imprime la constancia. El documento dice solo «no estuvo presente» o «no quiso firmar», nunca la causa de la ausencia. Con incapacidad, el sistema no muestra la opción «La persona lo entrega conduciendo».
 - **Vacaciones, licencias o incapacidad:** Axia RH informa ausencia Sí/No, sin motivo. El responsable recibe la opción de pedir la devolución o recoger el vehículo. No es obligatorio.
 - **Préstamo temporal de un vehículo asignado** a otra persona habilitada: con COMP-VL. Mientras esté abierto, ese checklist dice quién conduce (5.3).
 
@@ -147,8 +160,10 @@
 | 3 | El sistema calcula el resultado (5.5): Puede circular o No circula | Sistema |
 | 4 | Firma de la entrega | Ambas partes |
 | 5 | Devolución: segunda columna, fotografías y firma | Ambas partes |
+| 5 bis (v1.4) | **Nadie puede recibir:** quien conduce marca «Lo dejé y no había quien lo recibiera», con kilometraje, lugar y al menos cuatro fotografías. El vehículo queda «Por revisar» y no se entrega a nadie. El responsable lo revisa al inicio del día hábil siguiente y captura COMPLIANCE_VL_DEVOLUCION_REVISADA; quien conducía firma ese resultado o se levanta la constancia de dos testigos | Quien conduce; responsable |
 
 - En motocicleta (COMPLIANCE_VH_TIPO = Motocicleta) se sustituyen la llanta de refacción por la cadena, y cristales y cinturones por el casco.
+- (v1.4) En el paso 5 bis, la entrega termina para 5.3 a la hora en que quien conduce dejó el vehículo, no a la de la revisión. Lo que aparezca en la revisión y no se vea en sus fotografías se le pregunta (5.4); no se le atribuye por omisión, porque estuvo fuera de su custodia.
 - **Checklist abierto:** si al terminar el día siguiente a la entrega no hay devolución ni fecha de regreso prevista posterior, se avisa al responsable y a quien conduce.
 - **Revisión periódica** de vehículos asignados: cada COMPLIANCE_VH_REVISION_MESES meses, por mes calendario (notificaciones, 7.2), desde la entrega o la última revisión. Vacía: sin recordatorio. Solo usa la primera columna.
 - **Revisión antes del primer viaje del día** (6.1): en vehículos asignados solo se registra si hay una falla, desde el portal. No se crea un registro diario vacío.
@@ -173,7 +188,7 @@
 | 5 | Se define quién paga según la causa (5.6) | RH, con lo que propone el sistema | — |
 | 6a | Paga la Empresa: comprobante y cierre | Responsable | Fecha límite de pago |
 | 6b | Paga la persona directamente a la autoridad y carga el comprobante | Persona Trabajadora | Fecha límite de pago |
-| 6c | La Empresa la paga para evitar recargos: queda «Por reintegrar» | RH | — |
+| 6c | La Empresa la paga para evitar recargos: queda «Por reintegrar», (v1.4) sin los recargos causados por comunicarla después de los cinco días hábiles o pagarla tarde | RH | — |
 | 7 | Impugnación: la Empresa entrega los documentos del vehículo. Si se anula, se registra a quién corresponde la devolución: a quien pagó | Persona o Empresa | — |
 
 - **Control interno de RH** (pantalla solo de RH, no se imprime ni se comunica): «Por reintegrar» se cierra con el comprobante del reintegro o con un acuerdo de Axia RH de origen «Multa de tránsito reconocida» (RH-22 d). Ningún importe pasa a la nómina desde este registro.
@@ -183,20 +198,20 @@
 
 ### 2.8 Accidentes y robo
 
-1. Reporte desde el portal o por la jefatura: tipo (Accidente · Robo total · Robo de partes u objetos · Otro), fecha, hora, lugar, si conducía por trabajo, si hubo personas lesionadas (Sí/No y si alguna trabaja en la Empresa), número de reporte de la aseguradora, autoridad que intervino, si la persona fue detenida y fotografías. Límite: el día hábil siguiente.
+1. Reporte desde el portal o por la jefatura: tipo (Accidente · Robo total · Robo de partes u objetos · Otro), fecha, hora, lugar, si conducía por trabajo, si hubo personas lesionadas (Sí/No y si alguna trabaja en la Empresa), número de reporte de la aseguradora, autoridad que intervino, si la persona fue detenida y fotografías. Límite: el día hábil siguiente. (v1.4) En un robo sin violencia, el plazo corre desde que se notó. El tipo «Robo» pide decir si hubo violencia o amenaza.
 2. **Sin datos de salud:** no hay campo para lesiones, atención médica ni alcohol. Ayuda: «No escribas lesiones ni diagnósticos».
-3. **Con una persona trabajadora lesionada:** tarea inmediata a RH para abrir INC-1 con lugar y hora ya capturados. El plazo legal es el del módulo de permisos (72 horas desde el accidente) y no espera al registro de este evento.
-4. **Persona detenida:** aviso inmediato al responsable y a RH con la lista del 7.2: aseguradora, documentos del vehículo y contacto de emergencia.
+3. **Con una persona trabajadora lesionada:** tarea inmediata a RH para abrir INC-1 con lugar y hora ya capturados. El plazo legal es el del módulo de permisos (72 horas desde el accidente) y no espera al registro de este evento. (v1.4) La jefatura tiene el botón «Hay una persona trabajadora lesionada», que avisa a RH el mismo día sin llenar lo demás (COMP-VH 7.4).
+4. **Persona detenida:** aviso inmediato al responsable y a RH con la lista del 7.2: aseguradora, documentos del vehículo y contacto de emergencia. (v1.4) RH recibe la tarea «Registra la ausencia por detención» con las reglas de Axia RH (LFT, arts. 42, frs. III y IV, y 43, fr. II); mientras se resuelve, no se marca como falta injustificada.
 5. El vehículo queda Bloqueado hasta el alta del responsable; con robo total, hasta que se recupere o se dé de baja.
 6. **Revisión de causas:** estado del vehículo, tiempos de la ruta, descansos y medidas. Sobre los descansos, el responsable no ve si hubo avisos de fatiga: RH los revisa con la especificación de COMP-PF (2.9) y aquí solo se registran su conclusión y las correcciones. Sin la revisión no se cierra el evento.
-7. Si puede haber negligencia, RH decide si abre FD-5. Con robo con violencia, el sistema no ofrece FD-5.
+7. Si puede haber negligencia, RH decide si abre FD-5. Con robo con violencia, el sistema no ofrece FD-5. (v1.4) En un robo sin violencia tampoco lo propone: RH lo abre solo con hechos concretos, por ejemplo, llaves puestas.
 8. **Accidente grave** (con alguna persona lesionada o pérdida total): tarea a Consultoría AEXIS y al Administrador para revisar la política (14.3), 30 días naturales.
 
 ### 2.9 Vehículo propio (COMPLIANCE_VH_PROPIO = Con autorización)
 
-1. La persona lo solicita en su portal, o la jefatura con su conformidad: vehículo, placas, licencia, tarjeta de circulación y póliza con daños a terceros, con vencimientos y archivos. La solicitud marca COMPLIANCE_VH_ROL = «Conduce», que envía la política a firma y el curso.
-2. El responsable revisa y autoriza o niega con motivo. No revisa la suya: la resuelve el Administrador de la Empresa.
-3. **COMPLIANCE_VH_PROPIO_VIGENTE** (calculada por persona y fecha): autorización sin revocar, los tres documentos vigentes, política firmada y capacitación. Avisos a 60 y 30 días de la licencia y a 30 de la póliza y la tarjeta.
+1. La persona lo solicita en su portal, o la jefatura con su conformidad: vehículo, placas, licencia, tarjeta de circulación y póliza con daños a terceros, con vencimientos y archivos. (v1.4) El responsable confirma que la póliza no excluye el uso para el trabajo; sin confirmarlo no puede autorizar. La solicitud marca COMPLIANCE_VH_ROL = «Conduce», que envía la política a firma y el curso.
+2. El responsable revisa y autoriza o niega con motivo. No revisa la suya: (v1.4) la resuelve su jefatura o la persona que esta designe (COMP-VH 10.1); si no hay, el Administrador de la Empresa.
+3. **COMPLIANCE_VH_PROPIO_VIGENTE** (calculada por persona y fecha): autorización sin revocar, los tres documentos vigentes, política firmada (v1.4: para la primera autorización cuenta la firma, no la constancia de negativa, porque es un uso voluntario) y capacitación. Avisos a 60 y 30 días de la licencia y a 30 de la póliza y la tarjeta.
 4. La autorización termina sola al vencer el primer documento y se recupera cuando el responsable valida el renovado.
 5. COMP-VT lee el valor **a la fecha del viaje**, no a la del pago. Los kilómetros, la tarifa y el pago son de COMP-VT.
 6. Nadie puede crear un pendiente que obligue a la persona a pedir la autorización. Si el contrato pide vehículo propio, Consultoría recibe la alerta de revisar los gastos (LFT, art. 132, fr. III).
@@ -212,7 +227,7 @@
 1. La plataforma **no** se conecta con el proveedor ni guarda recorridos. Registra quién consultó, cuándo y para qué, y los archivos que se agreguen a un caso.
 2. Antes de consultar al proveedor, la persona autorizada (COMPLIANCE_VH_GPS_CONSULTA) registra: vehículo, periodo consultado y motivo.
    - Durante la jornada: seguridad, rutas o mantenimiento.
-   - Fuera de la jornada, solo: robo, emergencia, accidente, falta de devolución o reporte concreto de uso indebido, con una explicación obligatoria.
+   - Fuera de la jornada, solo: robo, emergencia, accidente, falta de devolución, reporte concreto de uso indebido o (v1.4) requerimiento de autoridad o defensa en un procedimiento o juicio, con el número del asunto y una explicación obligatoria. A la autoridad o al juicio va solo lo necesario.
 3. El sistema calcula «fuera de la jornada» con el horario de quien tenía el vehículo. Sin horario conocido, lo trata como fuera de la jornada.
 4. Un archivo del proveedor solo se carga ligado a un accidente, una multa, una falla, un expediente o un requerimiento de autoridad. Si no se liga, se elimina a los COMPLIANCE_VH_GPS_DIAS días de su fecha.
 5. Cada seis meses, el responsable confirma que el proveedor elimina los datos a los COMPLIANCE_VH_GPS_DIAS días, con evidencia (CMP-VH-08).
@@ -228,6 +243,13 @@ La persona lleva la bitácora que exige la NOM-087, impresa o electrónica, dura
 - El finiquito no se detiene por un vehículo, una multa o un daño pendientes.
 - Al cerrarse la baja terminan el rol, la autorización del vehículo propio y las funciones.
 - Si es la persona responsable de vehículos, el Administrador recibe la alerta de designar a otra; mientras tanto, atiende sus pendientes.
+
+### 2.13 Vehículo rentado para un viaje (v1.4; COMP-VH 2.1 c) y 3.7)
+
+1. Se registra en el viaje de COMP-VT o, sin esa política, desde «Mi vehículo»: arrendadora, placas, fechas y horas, contrato y fotografías al recibirlo y al devolverlo (COMPLIANCE_VH_RENTADO). No entra al catálogo de vehículos ni genera COMP-VR, COMP-VL ni COMP-VG.
+2. La persona debe estar habilitada (5.2) al inicio de la renta. El sistema pide confirmar que figura como conductora en el contrato.
+3. Accidentes, robos y multas usan los mismos registros (2.7 y 2.8), con el vehículo rentado como origen.
+4. Una renta de más de 30 días naturales avisa al responsable: probablemente es un vehículo de la Empresa y debe entrar al catálogo. Es un aviso, no un bloqueo.
 
 ---
 
@@ -263,6 +285,7 @@ Quién puede conducir hoy, vehículos asignados y entregas abiertas de su equipo
 | Estado | Entra cuando | Sale a |
 |---|---|---|
 | Disponible | Alta con póliza vigente; devolución sin falla de seguridad; alta del responsable | Asignado · En uso · Bloqueado · Baja |
+| Por revisar (v1.4) | Devuelto sin quien lo recibiera (2.5, 5 bis) | Disponible · Bloqueado |
 | Asignado | COMP-VR firmado | Disponible · Bloqueado |
 | En uso | COMP-VL de entrega firmado | Disponible (o Asignado, si era préstamo) · Bloqueado |
 | Bloqueado | Póliza vencida, falla de seguridad, accidente o robo | El estado que corresponda a su entrega, al resolverse **todas** las causas |
@@ -294,15 +317,17 @@ El bloqueo no borra quién tiene el vehículo: se muestra «Asignado a {{persona
 ## 5. Reglas de cálculo
 
 ### 5.1 Firma vigente
-- COMPLIANCE_VH_ACUSE_VIGENTE = Sí si la persona firmó la versión Publicada. A diferencia de otras políticas, **toda versión nueva se firma** (COMP-VH, 14.2), sin importar qué apartados cambien.
-- **Cambio de versión (EV3).** Hasta el día anterior a COMPLIANCE_VH_FECHA cuenta la firma de la versión previa. Desde esa fecha, quien no firmó la nueva no recibe otros vehículos. El que ya tiene asignado **no se le retira por esa causa**; se avisa a la persona, a su jefatura y a RH. A esa persona se le aplica la última versión que firmó.
+- **(v1.4)** COMPLIANCE_VH_ACUSE_VIGENTE = Sí si la persona tiene acuse de la versión Publicada **o** de una anterior y las posteriores no pidieron firma nueva. Sustituye la regla de firmar toda versión, que chocaba con la carátula (3.13 y 4.5).
+- **(v1.4) Piden firma nueva** los cambios en los apartados 2 a 10 y 12 (en la versión corta, 2 a 5) y cualquiera que agregue una obligación, incluidas la primera activación del 11 o del 12 y el paso de una versión a la otra. Los demás se comunican con aviso, con registro de lectura; por ejemplo: razón social, referencias, puestos que consultan la localización y meses de conservación. Se compara por la clave del apartado, no por el número impreso.
+- **(v1.4) Esta regla admite la «Constancia de negativa»** del registro de políticas de Axia RH. Con fecha, dos testigos y archivo, cuenta como acuse de esa versión desde su fecha, sin efecto anterior. COMPLIANCE_VH_ACUSE guarda el tipo: «Firma» o «Constancia de negativa»; en pantallas, tablero y exportaciones la constancia nunca aparece como firma. No sustituye la firma de COMP-VR ni de COMP-VL, sin la cual no hay entrega.
+- **Cambio de versión (EV3).** Hasta el día anterior a COMPLIANCE_VH_FECHA cuenta la firma de la versión previa. Desde esa fecha, si la versión pide firma, quien no tiene acuse de la nueva no recibe otros vehículos. El que ya tiene asignado **no se le retira por esa causa**; se avisa a la persona, a su jefatura y a RH. A esa persona se le aplica la última versión que firmó. (v1.4) EV3 cubre a quien todavía no firma; si se niega, se levanta la constancia y desde ese día le obliga la versión nueva.
 - Si entre la publicación y la vigencia hay menos de cinco días hábiles, el sistema lo advierte sin bloquear.
-- **Primera versión:** sin firma no se entrega ningún vehículo. Los que ya estaban en uso se tratan como en el punto anterior.
+- **Primera versión:** sin firma o constancia no se entrega ningún vehículo. Los que ya estaban en uso se tratan como en el punto anterior.
 
 ### 5.2 Persona habilitada para conducir
 COMPLIANCE_VH_HABILITADA(persona, fecha) = Sí si se cumple todo:
-1. rol «Conduce» y relación vigente;
-2. licencia vigente ese día (vale el día de su vencimiento) y sin reporte de extravío, suspensión o cancelación;
+1. rol «Conduce», relación vigente y (v1.4) 18 años cumplidos;
+2. licencia vigente ese día (vale el día de su vencimiento; v1.4, la licencia sin vencimiento está vigente mientras no se reporte lo contrario) y sin reporte de extravío, suspensión o cancelación;
 3. firma vigente (5.1);
 4. capacitación: POLCAP_VIGENCIA_ESTADO Vigente o Por vencer. Cuando una versión nueva cambia los apartados 2 a 7 (en la versión corta, 2 a 4; v1.2), el curso nuevo sigue la misma regla de la firma nueva.
 
@@ -311,6 +336,7 @@ Para entregar un vehículo hoy se agrega: sin ausencia registrada y COMPLIANCE_P
 ### 5.3 Quién conducía en una fecha y hora
 1. COMP-VL de entrega cuyo intervalo, de la entrega a la devolución, contiene la fecha y hora.
 2. Si no hay, COMP-VR vigente en ese momento.
+2 bis. (v1.4) Si las placas son de un vehículo rentado, COMPLIANCE_VH_RENTADO cuyas fechas y horas contienen la de la infracción.
 3. Si no hay ninguno, «No se puede determinar».
 
 El checklist prevalece sobre la asignación. Es una **propuesta**: el responsable la confirma y la persona puede decir que no conducía. No se toma del equipo de localización.
@@ -330,8 +356,8 @@ El checklist prevalece sobre la asignación. Es una **propuesta**: el responsabl
 | Causa | Propone |
 |---|---|
 | Placas, tarjeta, verificación, seguro o estado del vehículo; carga; ruta o instrucción de la Empresa; no se puede determinar quién conducía | La Empresa |
-| Velocidad, teléfono, estacionamiento prohibido, señales o semáforo, cinturón o casco, otra por la forma de conducir | Quien conducía |
-| Licencia de la persona, alcohol o drogas, otra | Sin propuesta: decide RH con motivo |
+| Velocidad, teléfono, estacionamiento prohibido, señales o semáforo, cinturón o casco, otra por la forma de conducir; (v1.4) no llevar la licencia | Quien conducía |
+| Alcohol o drogas, licencia de un tipo distinto del que exige el vehículo, otra | Sin propuesta: decide RH con motivo |
 
 - Si la persona dice que siguió una ruta o instrucción de la Empresa, RH debe contestarlo antes de definir.
 - Si el numeral VH-8.3 se cambió o se quitó (sección 17), la segunda fila propone lo que diga el texto de la Empresa.
@@ -381,12 +407,12 @@ Alertas a RH a los 10 y 20 días naturales de la fecha base. Al abrirse un exped
 |---|---|
 | V6 | **Bloqueo** si falta: persona habilitada (5.2), póliza vigente o vehículo Disponible. La pantalla enumera todo lo que falta a la vez |
 | V7 | La licencia no corresponde al vehículo: quien entrega confirma «La licencia permite conducir este vehículo» en la primera entrega de cada persona y tipo de vehículo. Sin confirmar, bloqueo |
-| V8 | Quien entrega por la Empresa no es quien recibe. Si el responsable recibe, entrega el Administrador de la Empresa o una jefatura que asigna |
+| V8 | Quien entrega por la Empresa no es quien recibe. Si el responsable recibe, entrega (v1.4) su jefatura o la persona que esta designe (COMP-VH 10.1); si no hay, el Administrador de la Empresa. Igual en devoluciones y revisiones |
 | V9 | Un vehículo tiene a lo sumo un COMP-VR vigente y un COMP-VL de entrega abierto |
 | V10 | Kilometraje no menor al último registrado y devolución no anterior a la entrega. Una corrección pide motivo |
 | V11 | Al menos cuatro fotografías en la entrega de COMP-VR (frente, atrás y ambos lados); en COMP-VL, al menos una por cada daño anotado |
-| V12 (v1.1) | Vehículo con equipo de localización: bloqueo de la entrega si quien lo recibe no tiene AVISO_GPS_FECHA o no firmó, en esa fecha o después, la versión de COMP-VH con localización. Si ya lo tenía asignado, lo conserva, pero COMPLIANCE_VH_GPS_VEHICULO no admite Sí hasta que cumpla las dos cosas |
-| V13 | Guarda en el domicilio: exige quién autoriza, distinto de quien recibe. Al vencer COMPLIANCE_VR_GUARDA_HASTA, tarea al responsable; no se prorroga sola |
+| V12 (v1.1) | Vehículo con equipo de localización: bloqueo de la entrega si quien lo recibe no tiene AVISO_GPS_FECHA o no firmó, en esa fecha o después, la versión de COMP-VH con localización (v1.4: también vale la constancia de negativa). Si ya lo tenía asignado, lo conserva, pero COMPLIANCE_VH_GPS_VEHICULO no admite Sí hasta que cumpla las dos cosas |
+| V13 | Guarda en el domicilio: exige quién autoriza, distinto de quien recibe (v1.4: para el responsable, como en V8). Al vencer COMPLIANCE_VR_GUARDA_HASTA, tarea al responsable; no se prorroga sola |
 | V14 | Placas y número de identificación no se repiten entre vehículos activos. Número de identificación distinto de 17 caracteres: alerta, no bloqueo |
 
 ### 6.3 Eventos y datos
@@ -401,6 +427,11 @@ Alertas a RH a los 10 y 20 días naturales de la fecha base. Al abrirse un exped
 | V20 | Consulta de localización fuera de la jornada sin motivo de la lista y explicación: no se registra ni se marca como autorizada |
 | V21 | Si Axia RH cambia VEHICULOS_ASIGNADOS a No con vehículos activos: alerta a Consultoría; los registros siguen abiertos hasta la devolución |
 | V22 | Si VEHICULOS_ASIGNADOS pasa a Sí y el RIT depositado no incluye el artículo de vehículos: alerta a Consultoría. La política se emite; el RIT se ajusta en su siguiente versión |
+| V23 (v1.4) | Persona menor de 18 años: no admite el rol «Conduce». Mensaje: «La ley no permite que una persona menor de edad maneje vehículos de motor» |
+| V24 (v1.4) | COMPLIANCE_VH_LICENCIA_VENCE es obligatoria con COMPLIANCE_VH_LICENCIA_PERMANENTE = No y se oculta con Sí |
+| V25 (v1.4) | Constancia de devolución sin firma: dos testigos distintos entre sí, de quien recibe por la Empresa y de quien conducía; al menos una fotografía |
+| V26 (v1.4) | Un vehículo «Por revisar» (2.5, 5 bis) no se entrega hasta capturar la revisión |
+| V27 (v1.4) | Combustible pagado en efectivo en un gasto por reembolsar: aviso, con las reglas de COMP-VT. No impide reembolsar a la persona un gasto autorizado |
 
 ---
 
@@ -420,6 +451,8 @@ Alertas a RH a los 10 y 20 días naturales de la fecha base. Al abrirse un exped
 | Multa por comunicar | Responsable | Al recibirla y al cuarto día hábil |
 | Multa por pagar por la persona | Persona y RH | Cinco días naturales antes de la fecha límite |
 | Accidente con persona trabajadora lesionada, o persona detenida | RH y responsable | Al reportarse (15.5) |
+| (v1.4) Vehículo dejado sin quien lo reciba | Responsable | Al reportarse; de nuevo al inicio del día hábil siguiente si no lo ha revisado |
+| (v1.4) Licencia sin vencimiento por confirmar | Responsable | Cada 12 meses y a los 30 días naturales |
 | Accidente sin registrar causas | Responsable | A los 10 días hábiles |
 | Plazo legal de un mes | RH | 10 y 20 días naturales (5.7) |
 | Guarda en domicilio por terminar | Responsable | 5 días antes |
@@ -439,7 +472,7 @@ Alertas a RH a los 10 y 20 días naturales de la fecha base. Al abrirse un exped
 | ID | Obligación | Fuente | Cumple con | Plan anual | Referencia |
 |---|---|---|---|---|---|
 | CMP-VH-01 | Publica la política de vehículos | RIT, arts. 4 y 50 [OBL para exigirla] | COMP-VH Publicada | Sí | 1 mes |
-| CMP-VH-02 | Completa las firmas | RIT, art. 4 [OBL para exigirla] | 100 % de personas con rol con firma vigente; ámbar desde 90 % | Sí | 1 mes |
+| CMP-VH-02 | Completa las firmas | RIT, art. 4 [OBL para exigirla] | 100 % de personas con rol con acuse vigente (5.1; v1.4, las constancias de negativa se cuentan aparte); ámbar desde 90 % | Sí | 1 mes |
 | CMP-VH-03 | Capacita a quienes conducen | Reglamento Federal de Seguridad y Salud en el Trabajo, art. 23, frs. VIII y IX [OBL; S] | 100 % de personas con rol «Conduce»; ámbar desde 90 % | Sí | Vigente |
 | CMP-VH-04 | Regulariza las licencias | Reglamento de tránsito [OBL]; COMP-VH 2.1 | Ninguna persona con vehículo asignado o en uso sin licencia vigente | No (operativa) | — |
 | CMP-VH-05 | Renueva los seguros | Ley de Caminos, Puentes y Autotransporte Federal, art. 63 Bis, en vías federales [OBL]; COMP-VH 6.3 en las demás | Ningún vehículo en circulación con póliza vencida | No (operativa) | — |
@@ -457,7 +490,7 @@ Alertas a RH a los 10 y 20 días naturales de la fecha base. Al abrirse un exped
 ## 9. Integraciones
 
 ### 9.1 Axia RH
-- **Registro de políticas** (RH-22 a): solo personas con rol. Entrega la lista de quienes deben firmar, por persona y al día, y la versión, la fecha y la firma de cada una. Quien no está en la lista no puede ser sancionado por esta política (RIT v2.2, 5).
+- **Registro de políticas** (RH-22 a): solo personas con rol. Entrega la lista de quienes deben firmar, por persona y al día, y la versión, la fecha y la firma de cada una. Quien no está en la lista no puede ser sancionado por esta política (RIT v2.2, 5). (v1.4) El acuse lleva su tipo; esta política admite «Constancia de negativa» (5.1; RH-49).
 - **Inventario** (RH-22 c): fila propuesta al firmar COMP-VR; al devolver, propone retirarla. EQUIPO_DESCRIPCION, tipo de bien «Vehículo»; placas y número de identificación en «Serie o identificador» (paquete de contratación, cambio 42).
 - **FD-5** (RH-22 e): botón «Enviar a RH» con EXP_ORIGEN = «Registro de vehículos», BIEN_DESCRIPCION, BIEN_IDENTIFICACION, BIEN_ESTADO_ENTREGA, RESGUARDO_FECHA, fotografías y fecha base. El importe es lo que la Empresa pagó, sin lo que cubrió la aseguradora (9.3): BIEN_IMPORTE_PAGADO, con comprobante. (v1.1) Desde un COMP-VL firmado se envía BIEN_DOCUMENTO = Entrega de vehículo: solo hay descuento si la persona reconoce en el FD-5 y firma el acuerdo (15.3). Aquí no se captura ni se muestra ese acuerdo.
 - **D4** (RH-22 f): 2.3, punto 4. **INC-1:** 2.8, punto 3; manda RT_FECHA_HORA y propone RT_LUGAR_TIPO = Otro lugar. No recibe lesión, diagnóstico ni incapacidad.
@@ -467,7 +500,7 @@ Alertas a RH a los 10 y 20 días naturales de la fecha base. Al abrirse un exped
 
 ### 9.2 Otras políticas de Axia Compliance
 - **COMP-PF:** lee COMPLIANCE_PF_AUTOTRANSPORTE, COMPLIANCE_PF_RETIRO_VIGENTE (Sí/No, sin motivo) y la conclusión de la revisión de RH tras un accidente (2.8, 6). Le entrega quién conduce en un momento dado: COMP-VL abierto o, si no hay, COMP-VR vigente (5.3).
-- **COMP-VT:** entrega COMPLIANCE_VH_PROPIO, COMPLIANCE_VH_PROPIO_VIGENTE por persona y fecha, y las placas autorizadas. Recibe las multas que aparezcan en una comprobación de gastos (paso 1 de 2.7).
+- **COMP-VT:** (v1.4) recibe del viaje los datos del vehículo rentado (2.13); entrega COMPLIANCE_VH_PROPIO, COMPLIANCE_VH_PROPIO_VIGENTE por persona y fecha, y las placas autorizadas. Recibe las multas que aparezcan en una comprobación de gastos (paso 1 de 2.7).
 - **COMP-EM:** después de un accidente, enlace a sus reglas de prueba. No recibe ni muestra resultados.
 - **COMP-AN:** 5.4 remite a su canal.
 - **COMP-IN:** cuando RH abre un expediente desde un registro de vehículos, la investigación sigue ese procedimiento. La revisión de causas de 2.8 no la sustituye.
@@ -480,6 +513,7 @@ Alertas a RH a los 10 y 20 días naturales de la fecha base. Al abrirse un exped
   - **Eventos.** Al marcar COMPLIANCE_VH_ROL se publica COMPLIANCE_EVENTO_FUNCION_INICIO (persona, fecha y función «conduce» o «asigna o programa vehículos»), uno por cada rol. Al terminar el rol se publica COMPLIANCE_EVENTO_FUNCION_FIN. La solicitud de vehículo propio (2.9) también publica el inicio; si se niega y la persona no conduce otro vehículo, se termina el rol y se publica el fin.
   - **Repetición.** Curso (VH-1): versión completa, 2 a 7; versión corta, 2, 3 o 4. Guía para quien asigna o programa (VH-2): versión completa, 2, 4, 5, 10 o 12; versión corta, 2, 3 o 5. COMPLIANCE_VH_APARTADOS_CAMBIADOS guarda la clave del apartado en el modelo, no el número impreso. Pasar de una versión a la otra cuenta como cambio de todos los apartados.
   - **Preguntas de comprobación** del curso: en el corte.
+- **(v1.4) Revisión final (CYA-35).** El curso agrega: retirarse del lugar si hay peligro y avisar dónde está; derecho a guardar silencio y a un abogado; firma de los formatos y devolución cuando nadie recibe; multas solo por medios oficiales. La guía para jefaturas agrega: avisar a RH el mismo día si hay una persona trabajadora lesionada. La repetición no cambia de regla.
 
 ### 9.4 Axia NOMs
 - Lectura: política publicada, porcentaje de capacitación y conteo de accidentes por centro, sin personas, para el diagnóstico de la NOM-030.
@@ -537,6 +571,9 @@ COMP-VR y COMP-VL conservan un solo folio de la entrega a la devolución. El fol
 | TXT-VH-ACCIDENTE | «Primero ponte a salvo. Si hay personas lesionadas, llama al 911. Después llama a la aseguradora: {{teléfono}}. Registra el accidente cuando estés en un lugar seguro.» |
 | TXT-VH-GPS-CONFIG | «Usa la localización solo para cuidar a las personas y al vehículo, organizar rutas, dar mantenimiento y aclarar hechos concretos. Antes de activarla, quienes conducen deben recibir el aviso de privacidad ajustado.» |
 | TXT-VH-VERSION | «Hay una versión nueva de la política de vehículos. Entra en vigor el {{fecha}}. Fírmala antes para seguir recibiendo vehículos.» |
+| TXT-VH-VERSION-AVISO (v1.4; aprobado el 26/12/2026) | «La política de vehículos tiene una versión nueva desde el {{fecha}}. Cambió: {{resumen}}. No necesitas firmarla.» |
+| TXT-VH-SINRECEPCION (v1.4; aprobado el 26/12/2026) | «Toma fotografías del frente, la parte de atrás y los dos lados, y anota el kilometraje y dónde lo dejaste. El responsable lo revisará al inicio del siguiente día hábil.» |
+| TXT-VH-RENTADO (v1.4; aprobado el 26/12/2026) | «Antes de salir, revisa el vehículo, pide a la arrendadora que anote los daños y toma fotografías. Haz lo mismo al devolverlo. Carga aquí el contrato y las fotografías.» |
 | TXT-VH-PROPIO | «Usar tu vehículo para el trabajo es voluntario, salvo que lo hayas acordado en tu contrato. La Empresa no instala equipos de localización en él ni consulta su ubicación.» |
 | TXT-VH-PROPIO-VENCE | «Tu autorización para usar tu vehículo termina el {{fecha}}, porque vence tu {{documento}}. Carga el documento renovado para conservarla.» |
 
@@ -568,9 +605,13 @@ Numerales con el mismo texto que la versión completa:
 | 4.1 | 7.1 (accidente), salvo el inciso c), «llama a su aseguradora» |
 | 4.2 | 7.3 (riesgo de trabajo y pruebas) |
 | 6.1 | 13.1 (incumplimiento y denuncia) |
+| 4.3 y 7.1 (v1.4) | 7.4 y 14.2, con las diferencias que anota el modelo |
 
 - Si después la Empresa pone VEHICULOS_ASIGNADOS = Sí, se genera la versión completa como versión siguiente, con firma nueva. Las autorizaciones vigentes se conservan.
 - Una licencia vencida solo termina la autorización. No ofrece D4, salvo que el contrato pida vehículo propio.
+
+### 11.5 Documentos de referencia (v1.4; DR-1)
+COMP-VH lleva «Anexo 1. Documentos de referencia» en sus dos versiones, en página nueva después de la firma, sin diagrama. Las filas condicionadas siguen su `[SI …]`. Si se omite el 11 o el 12, el generador ajusta los numerales. Un cambio solo en la lista genera versión sin firma nueva (carátula, 4.5). Los formatos y la guía no llevan anexo.
 
 ---
 
@@ -611,6 +652,20 @@ COMPLIANCE_VH_RESPONSABLE, _RESPONSABLE_TELEFONO, _GPS, _GPS_CONSULTA, _GPS_DIAS
 | COMPLIANCE_VH_BITACORA | Evento, por persona y viaje | Vehículo, fechas, archivo y revisión | Solo con COMPLIANCE_PF_AUTOTRANSPORTE = Sí; el archivo no se reemplaza |
 | COMPLIANCE_VH_FECHA_LIMITE | Calculada, por evento | Fecha | 5.7 |
 
+### 12.4 Nuevas de la v1.4 (pedidas a Axia Plataforma, PL-54)
+
+| Variable | Nivel | Tipo | Validación |
+|---|---|---|---|
+| COMPLIANCE_VH_LICENCIA_PERMANENTE | Por persona | Sí/No | Obligatoria con rol «Conduce»; omisión, No; V24 |
+| COMPLIANCE_VH_LICENCIA_REVISADA | Por persona | Fecha y evidencia | Solo con la anterior = Sí; 2.3, 5 |
+| COMPLIANCE_VH_ACUSE (existente; cambia) | Evento | Se agrega el tipo: Firma · Constancia de negativa, con testigos y archivo | 5.1; mismos valores que COMP-CE, COMP-AN, COMP-EM y COMP-TI |
+| COMPLIANCE_VR_DEVOLUCION_SIN_FIRMA, COMPLIANCE_VL_DEVOLUCION_SIN_FIRMA | Evento | no estuvo presente · no quiso firmar · vacío | V25 |
+| COMPLIANCE_VR_TESTIGO_1 y _2, COMPLIANCE_VL_TESTIGO_1 y _2, cada una con _PUESTO | Evento | Persona y puesto | Con la anterior distinta de vacío; V25 |
+| COMPLIANCE_VL_DEVOLUCION_REVISADA | Evento | Fecha y hora | Solo en 2.5, 5 bis; no anterior a la devolución |
+| COMPLIANCE_VH_RENTADO | Evento, por persona y viaje | Tabla: arrendadora, placas, inicio y fin, ¿figura en el contrato?, archivos y viaje relacionado | 2.13 |
+
+REP_CARACTER se reutiliza. COMPLIANCE_VH_ESTADO agrega «Por revisar» (4.1).
+
 ---
 
 ## 13. Puntos propios de la especificación (aprobados por el usuario el 22/12/2026)
@@ -619,7 +674,7 @@ COMPLIANCE_VH_RESPONSABLE, _RESPONSABLE_TELEFONO, _GPS, _GPS_CONSULTA, _GPS_DIAS
 |---|---|---|---|
 | **EV1** | **Empresas sin vehículos cuyo personal usa el propio** (1.1 y 11.4) | (a) Generar una versión corta de la política, solo para vehículo propio; (b) no generar nada y que no puedan autorizarlo | **(a).** Con (b), COMP-VT les prohíbe viajar en vehículo propio y las ventas de campo quedan sin reglas de licencia, seguro ni accidentes, aunque la Empresa puede responder por un accidente de trabajo |
 | **EV2** | **Tres ajustes de texto** (11.3) | (a) Aplicarlos; (b) dejar los textos como están | **(a).** Evitan decir que todos los vehículos llevan localización cuando no es así, y remitir a una autorización que no cubre los vehículos sin asignación fija |
-| **EV3** | **Persona con vehículo asignado que no firma la versión nueva** (5.1) | (a) No recibe otros vehículos, pero conserva el asignado, con aviso a RH; (b) se le retira el vehículo desde la vigencia | **(a).** Retirarlo puede detener la operación por un trámite. La persona sigue obligada por la versión que firmó |
+| **EV3** | **Persona con vehículo asignado que no firma la versión nueva** (5.1) | (a) No recibe otros vehículos, pero conserva el asignado, con aviso a RH; (b) se le retira el vehículo desde la vigencia | **(a).** Retirarlo puede detener la operación por un trámite. La persona sigue obligada por la versión que firmó. (v1.4) Si se niega, la constancia de negativa la obliga a la nueva (5.1) |
 | **EV4** | **Conexión con el proveedor de localización** (2.10) | (a) Sin conexión: la plataforma registra las consultas y sus motivos; (b) integrar a cada proveedor | **(a).** Hay muchos proveedores y guardar recorridos aumenta los datos por proteger. La conexión puede agregarse después |
 
 El usuario aprobó además los textos de 11.2.
@@ -641,6 +696,7 @@ El usuario aprobó además los textos de 11.2.
 - **Axia RH, RH-29** (complementa RH-22): (a) registro de políticas también con la versión corta; (b) acuerdo de descuento por daños de un vehículo sin asignación fija, solo con reconocimiento firmado (15.3); (c) exponer si la persona recibió el aviso ajustado, y horario y ausencia para 5.2 y 2.10; (d) alerta V22.
 - **Axia CYA, CYA-15** (complementa CYA-9): disparador por COMPLIANCE_VH_ROL, y contenido para vehículo propio.
 - **Axia NOMs:** ninguno nuevo.
+- **(v1.4)** Axia Plataforma, PL-54; Axia RH, RH-49; Axia CYA, CYA-35.
 
 ---
 
@@ -707,6 +763,22 @@ Calendario: días hábiles de lunes a viernes; 01/02/2027 y 15/03/2027 son desca
 | 41 | Todos los documentos | Arial; sin marca AEXIS ni Axia; sin artículos del RIT; sin la palabra «acuerdo» respecto de multas |
 | 42 (v1.1) | Luis firmó COMP-VH con localización el 10/02/2027 y recibió el aviso el 12/02/2027; se le entrega B, con equipo | Bloqueo V12: la firma es anterior al aviso. Con una firma nueva, se entrega |
 | 43 (v1.1) | Luis reconoce en el FD-5 el daño de B y firma el acuerdo; reparación de $8,000, la aseguradora cubre $5,000 | Tope del descuento, $3,000, dentro de los límites de la ley; lo programa Axia RH. Nada de esto aparece en COMP-VL ni en el portal de vehículos |
+| 44 (v1.4) | Ana se niega a firmar la política el 04/03/2027; constancia con dos testigos | Acuse tipo «Constancia de negativa» desde el 04/03/2027; con curso y licencia puede recibir vehículo; el tablero la cuenta aparte |
+| 45 (v1.4) | Ana no quiere firmar el COMP-VR de A | No hay entrega; A sigue Disponible; el registro queda «No entregado» |
+| 46 (v1.4) | La versión 3 solo cambia la razón social y el Anexo 1 | Versión nueva con TXT-VH-VERSION-AVISO; nadie firma; los acuses de la versión 2 siguen vigentes |
+| 47 (v1.4) | La versión 4 cambia el apartado 6 y Luis solo tiene acuse de la 2 | Pide firma; la firma de la 4 es la vigente |
+| 48 (v1.4) | La Empresa activa por primera vez la localización | Agrega obligaciones: pide firma, y V12 exige además el aviso de privacidad |
+| 49 (v1.4) | Se marca «Conduce» a una persona de 17 años | Bloqueo V23 |
+| 50 (v1.4) | Licencia de Luis sin vencimiento, revisada el 10/01/2027 | COMP-VL imprime «sin vencimiento»; sin avisos de 60 y 30 días; confirmación el 10/01/2028 |
+| 51 (v1.4) | Luis devuelve B el viernes 19/03/2027 a las 20:00 y no hay quien reciba | B «Por revisar»; no se entrega el fin de semana; revisión el lunes 22/03; para 5.3, Luis lo tuvo hasta las 20:00 del viernes |
+| 52 (v1.4) | En esa revisión aparece un golpe que no está en las fotografías de Luis | Se le pregunta con TXT-VH-DANO; no se le atribuye por omisión |
+| 53 (v1.4) | Ana devuelve A y no quiere firmar | Constancia con dos testigos; el impreso dice «no quiso firmar» y no se imprime su línea de firma |
+| 54 (v1.4) | Viaje con vehículo rentado del 05/04 al 07/04/2027; fotomulta el 06/04 | Se propone a quien rentó; mismos plazos de 2.7; sin checklist |
+| 55 (v1.4) | Multa por no llevar la licencia | Propone a quien conducía |
+| 56 (v1.4) | La Empresa comunica una multa al octavo día hábil y paga con recargos | «Por reintegrar» solo el importe sin esos recargos |
+| 57 (v1.4) | Accidente un viernes a las 21:00 con una persona trabajadora lesionada | La jefatura avisa a RH el mismo viernes; el registro completo puede esperar al lunes |
+| 58 (v1.4) | El responsable de vehículos quiere usar B y guardarlo en su casa | Entrega y autoriza su jefatura o la persona que esta designe |
+| 59 (v1.4) | Un juez pide la ubicación de A de un domingo | Consulta permitida con el número del asunto; se entrega solo el periodo pedido |
 
 ---
 
@@ -727,7 +799,7 @@ Calendario: días hábiles de lunes a viernes; 01/02/2027 y 15/03/2027 son desca
 | VH-1.3a | Qué es un vehículo de la Empresa | Fijo | define a qué vehículos se aplican los formatos y los bloqueos |
 | VH-1.3b | Responsable de vehículos | Con opciones | COMPLIANCE_VH_RESPONSABLE |
 | **2. Quién puede conducir** | | | |
-| VH-2.1 | Licencia, firma, capacitación y entrega | Fijo | la licencia y la capacitación son obligatorias, y sin entrega no se sabe quién conducía |
+| VH-2.1 | Mayoría de edad, licencia, firma, capacitación y entrega | Fijo | la edad, la licencia y la capacitación son obligatorias, y sin entrega no se sabe quién conducía |
 | VH-2.2 | Revisión de la licencia y avisos | Fijo | describe lo que la plataforma revisa y avisa |
 | VH-2.3 | Aviso si la licencia deja de servir | Fijo | protege a quien avisa y evita que conduzca sin licencia |
 | VH-2.4 | Otras tareas o suspensión | Fijo | aplica la Ley Federal del Trabajo |
@@ -743,6 +815,8 @@ Calendario: días hábiles de lunes a viernes; 01/02/2027 y 15/03/2027 son desca
 | VH-3.4c | No pedir a quien está incapacitado que conduzca | Fijo | protege su salud |
 | VH-3.5a | Limpieza, objetos personales y combustible | Modificable | — |
 | VH-3.5b | Dentro de la jornada y a cargo de la Empresa | Fijo | es tiempo y gasto de trabajo |
+| VH-3.6 (v1.4) | Firma de los formatos y constancia | Fijo | sin firma ni testigos no se prueba en qué estado estaba el vehículo |
+| VH-3.7 (v1.4) | Vehículo rentado para un viaje | Modificable | — |
 | **4. Uso permitido** | | | |
 | VH-4.1 | Solo para el trabajo | Fijo | tu reglamento interior limita el uso al trabajo; primero habría que cambiarlo |
 | VH-4.2a | Dónde se guarda y guarda en el domicilio | Modificable | — |
@@ -757,7 +831,7 @@ Calendario: días hábiles de lunes a viernes; 01/02/2027 y 15/03/2027 son desca
 | VH-5.1b | No dejar objetos a la vista (inciso d, segunda parte) | Modificable | — |
 | VH-5.2 | Rutas con tiempo suficiente | Fijo | protege a quien conduce y cuida a la Empresa en un accidente |
 | VH-5.3 | Pausas y descansos | Fijo | se cambian en la política de prevención de la fatiga |
-| VH-5.4 | No dar dinero a autoridades | Fijo | es un delito y lo prohíbe tu política de integridad |
+| VH-5.4 | No dar dinero a autoridades y pagar multas por medios oficiales | Fijo | es un delito y lo prohíbe tu política de integridad |
 | VH-5.5 | Bitácora de horas de servicio | Fijo | lo exige una norma oficial mexicana. Se activa con COMPLIANCE_PF_AUTOTRANSPORTE |
 | **6. Revisión y mantenimiento** | | | |
 | VH-6.1a | Revisión antes del primer viaje | Fijo | previene accidentes |
@@ -767,6 +841,7 @@ Calendario: días hábiles de lunes a viernes; 01/02/2027 y 15/03/2027 son desca
 | VH-6.4a | Presentarlo a servicio y no repararlo sin autorización; cambios sencillos | Modificable | — |
 | VH-6.4b | No intercambiar piezas ni placas | Fijo | lo prohíben las reglas de tránsito y afecta el seguro |
 | VH-6.5a | Medio de pago de combustible y casetas | Modificable | — |
+| VH-6.5c (v1.4) | Combustible sin efectivo | Modificable | — (si se quita, la Empresa no puede deducir el combustible pagado en efectivo) |
 | VH-6.5b | Reembolso de lo autorizado | Fijo | los gastos del trabajo son de la Empresa |
 | **7. Accidentes y robo** | | | |
 | VH-7.1 | Qué hacer en un accidente | Fijo | protege la vida, los derechos de la persona y la cobertura del seguro |
@@ -809,7 +884,7 @@ Calendario: días hábiles de lunes a viernes; 01/02/2027 y 15/03/2027 son desca
 | 1 a 10, 13 y 14 | No | Sí |
 | 11 y 12 | Sí, con su opción | Sí, cuando están activos |
 
-Los modificables son once: 3.4b, 3.5a, 4.2a, 4.4a, 5.1b, 6.1b, 6.4a, 6.5a, 8.1a, 8.3 y 8.4b.
+Los modificables son trece (v1.4): 3.4b, 3.5a, 3.7, 4.2a, 4.4a, 5.1b, 6.1b, 6.4a, 6.5a, 6.5c, 8.1a, 8.3 y 8.4b.
 
 ### 17.3 Versión corta (11.4)
 
@@ -823,6 +898,7 @@ COMP-VR, COMP-VL y COMP-VG solo admiten opciones, como fija la regla común (sec
 |---|---|
 | VH-8.3 | Frase sobre multas en COMP-VR y COMP-VL; TXT-VH-MULTA-PAGO; fila 2 de 5.6 |
 | VH-4.2a | «Guarda al terminar la jornada» en COMP-VR; V13; numeral 11.3 (domicilio) |
+| VH-3.7 (v1.4) | 2.13 y TXT-VH-RENTADO |
 | VH-3.5a | «Limpio y sin objetos personales» en COMP-VL |
 | VH-8.1a | Plazo del paso 1 de 2.7 |
 | Cualquiera de los apartados 2 a 7 | Curso de Axia CYA |
@@ -845,3 +921,9 @@ Si el cambio aceptado exige que un formato diga otra cosa, Consultoría no lo pr
 | COMPLIANCE_VH_PROPIO_REGISTRO, _PROPIO_VIGENTE | Evento / calculada (persona) | 12.3 | 2.9 | Ninguno impreso; las lee COMP-VT |
 | COMPLIANCE_VH_GPS_CONSULTA_REGISTRO, _GPS_ELIMINACION_FECHA | Evento | 12.3 | 2.10 | Ninguno impreso; CMP-VH-08 |
 | COMPLIANCE_VH_BITACORA, COMPLIANCE_VH_FECHA_LIMITE | Evento / calculada | 12.3 | 2.11 y 5.7 | Ninguno impreso; avisos |
+| (v1.4) COMPLIANCE_VH_LICENCIA_PERMANENTE | Por persona | Sí/No | V24 | «sin vencimiento» en COMP-VR y COMP-VL |
+| (v1.4) COMPLIANCE_VR_DEVOLUCION_SIN_FIRMA, COMPLIANCE_VL_DEVOLUCION_SIN_FIRMA y sus testigos | Evento | Lista; persona y puesto | V25 | Constancia de devolución sin firma |
+| (v1.4) COMPLIANCE_VL_DEVOLUCION_REVISADA | Evento | Fecha y hora | 2.5 | Párrafo de devolución sin quien reciba |
+| (v1.4) COMPLIANCE_VH_LICENCIA_REVISADA, COMPLIANCE_VH_RENTADO | Persona / evento | 12.4 | 2.3 y 2.13 | Ninguno impreso |
+| (v1.4) COMPLIANCE_VH_ACUSE (tipo) | Evento | Firma · Constancia de negativa | 5.1 | Ninguno impreso |
+| (v1.4) COMPLIANCE_VH_PROPIO, COMPLIANCE_VH_GPS, COMPLIANCE_PF_AUTOTRANSPORTE, COMPLIANCE_VT_ACTIVA, CANAL_DENUNCIAS (existentes) | Configuración | — | — | Además, filas del Anexo 1 y, la primera, apartado 12 en el 14.2 |
