@@ -1,6 +1,6 @@
 # Autorización de uso de dispositivo personal (COMP-TD)
 
-Hilo 3 de Axia Compliance (tecnologías de la información), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.1 (25/12/2026) · Estado: **aprobado por el usuario en revisión final el 15/12/2026** (v1.0); v1.1, **propuesta** en la revisión final del usuario (25/12/2026), por aprobar.
+Hilo 3 de Axia Compliance (tecnologías de la información), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.1 (25/12/2026) · Estado: **aprobado por el usuario en revisión final el 15/12/2026** (v1.0); v1.1, **definitiva** por decisión del usuario (26/12/2026; tarjeta, «Sí, fusionar; quedan definitivos»; PR 202).
 
 **Cambios de la v1.1 (25/12/2026, Nota de Cerebro; revisión final):** puntos 4 a 6, nuevos: el acceso no obliga a trabajar fuera de la jornada; vigencia y retiro, también por la Empresa; datos técnicos conforme al aviso de privacidad. Sin variables nuevas. Las autorizaciones firmadas siguen vigentes. Análisis: `axia-compliance/cortes/Corte - Revisión final de la política de tecnologías de la información.md`.
 

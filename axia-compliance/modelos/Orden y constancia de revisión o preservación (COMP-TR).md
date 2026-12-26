@@ -1,6 +1,6 @@
 # Orden y constancia de revisión o preservación de herramientas digitales (COMP-TR)
 
-Hilo 3 de Axia Compliance (tecnologías de la información), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.1 (25/12/2026) · Estado: **aprobado por el usuario en revisión final el 15/12/2026**; la 1.0.1, aceptada por el usuario el 23/12/2026 (revisión cruzada), solo cambia la regla de generación; v1.1, **propuesta** en la revisión final del usuario (25/12/2026), por aprobar.
+Hilo 3 de Axia Compliance (tecnologías de la información), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.1 (25/12/2026) · Estado: **aprobado por el usuario en revisión final el 15/12/2026**; la 1.0.1, aceptada por el usuario el 23/12/2026 (revisión cruzada), solo cambia la regla de generación; v1.1, **definitiva** por decisión del usuario (26/12/2026; tarjeta, «Sí, fusionar; quedan definitivos»; PR 202).
 
 **Cambios de la v1.1 (25/12/2026, Nota de Cerebro; revisión final; ajuste a COMP-TI v1.2):** tipo «Consulta de registros de actividad» (9.5); orden de origen, acuse de la política y fecha límite; quién ejecuta, en la orden; declaración propia en el caso e), porque quien autoriza no conoce los hechos; la preservación dice dónde queda la copia, en lugar de «no conserva copia»; las líneas que no aplican no se imprimen; el aviso, conforme al 10.10. Variables nuevas: COMPLIANCE_TR_ACUSE, COMPLIANCE_TR_FECHA_LIMITE y COMPLIANCE_TR_RESGUARDO. Análisis: `axia-compliance/cortes/Corte - Revisión final de la política de tecnologías de la información.md`.
 

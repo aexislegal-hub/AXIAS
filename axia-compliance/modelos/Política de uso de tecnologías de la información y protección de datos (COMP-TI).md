@@ -1,6 +1,6 @@
 # Política de uso de tecnologías de la información y protección de datos (COMP-TI)
 
-Hilo 3 de Axia Compliance (tecnologías de la información), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.2 (25/12/2026) · Estado: **aprobado por el usuario en revisión final el 15/12/2026**; la 1.0.1 (21/12/2026) solo cambió el nombre de una variable; v1.1, aceptada por el usuario el 23/12/2026 (revisión cruzada); v1.2, **propuesta** en la revisión final del usuario (25/12/2026), por aprobar.
+Hilo 3 de Axia Compliance (tecnologías de la información), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.2 (25/12/2026) · Estado: **aprobado por el usuario en revisión final el 15/12/2026**; la 1.0.1 (21/12/2026) solo cambió el nombre de una variable; v1.1, aceptada por el usuario el 23/12/2026 (revisión cruzada); v1.2, **definitiva** por decisión del usuario (26/12/2026; tarjeta, «Sí, fusionar; quedan definitivos»; PR 202).
 
 **Origen:** corte 3, versión final, del hilo 3, sección VII.1 (`axia-compliance/cortes/Corte - Política de tecnologías de la información.md`, PR 13). El análisis, los escenarios, el impacto en el sistema y las decisiones T1 a T5 siguen en el corte.
 

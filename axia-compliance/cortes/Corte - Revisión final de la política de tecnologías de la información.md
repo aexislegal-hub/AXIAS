@@ -1,6 +1,6 @@
 # Corte: revisión final de la política de tecnologías de la información
 
-Hilo «Revisar versión final de tecnologías de la información» · 25/12/2026 · Corte 1 · Estado: **propuesto, por aprobar por el usuario**. Documentos: política de uso de tecnologías de la información y protección de datos (COMP-TI v1.2), orden y constancia de revisión o preservación (COMP-TR v1.1) y autorización de uso de dispositivo personal (COMP-TD v1.1).
+Hilo «Revisar versión final de tecnologías de la información» · 25/12/2026 · Corte 1, versión final · Estado: **aprobado por el usuario** el 26/12/2026 (tarjeta, «Sí, fusionar; quedan definitivos»; PR 202). Documentos: política de uso de tecnologías de la información y protección de datos (COMP-TI v1.2), orden y constancia de revisión o preservación (COMP-TR v1.1) y autorización de uso de dispositivo personal (COMP-TD v1.1).
 
 **Encargo (25/12/2026):** seguir la revisión final con esta política y sus formatos. Punto ya detectado: prever la negativa a firmar.
 
@@ -94,9 +94,9 @@ Negativa a firmar; responsable de tecnologías o su jefatura como persona revisa
 
 COMP-EM tiene el mismo vacío de la negativa a firmar la política; se corrige en su propia revisión final, con la misma redacción.
 
-## VIII. Decisión del usuario
+## VIII. Decisión del usuario (26/12/2026)
 
-Pendiente: aprobar los tres textos y la fusión.
+Aprobados los tres textos, con las 30 propuestas, incluidas la orden para consultar registros de actividad (9.5) y la eliminación a los 12 meses (11.2). Quedan definitivos. La política pide una sola firma del personal; las autorizaciones de dispositivo ya firmadas siguen vigentes.
 
 ## Impacto en el sistema
 

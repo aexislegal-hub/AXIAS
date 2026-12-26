@@ -4,7 +4,7 @@
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 15/12/2026; PR 13 y PR 14). Esta especificación sale de ese modelo. El usuario la aprobó el 15/12/2026, con los cuatro puntos propios de la especificación (5.1, 5.3, alerta de vulneraciones y textos de 11.2). La redactó el hilo 3 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
 
-**Cambios de la v1.6 (25/12/2026, Nota de Cerebro; revisión final del usuario, por aprobar).** Van marcados «(v1.6)». COMP-TI v1.2, COMP-TR v1.1 y COMP-TD v1.1: negativa a firmar (2.1, 5.1); quién ordena y quién ejecuta si hay conflicto (2.2, 2.3, V7, V8 y V19); consulta de registros de actividad (2.2 y V9 a V13); límites para negar lo que pide el canal (2.3 y V20); otros hechos (2.2 y 10); preservación urgente y eliminación (2.7 y 5.4); fecha límite y resguardo; TXT-TI-SINACUSE; diagrama y documentos de referencia (11.3); casos 28 a 40; tabla de marcas (17). Corrige la cita de la LFT, art. 330-F: es la fracción V. Pide la misma firma que ya pedía la v1.4. Análisis: `cortes/Corte - Revisión final de la política de tecnologías de la información.md`.
+**Cambios de la v1.6 (25/12/2026, Nota de Cerebro; revisión final del usuario, aprobada el 26/12/2026; PR 202).** Van marcados «(v1.6)». COMP-TI v1.2, COMP-TR v1.1 y COMP-TD v1.1: negativa a firmar (2.1, 5.1); quién ordena y quién ejecuta si hay conflicto (2.2, 2.3, V7, V8 y V19); consulta de registros de actividad (2.2 y V9 a V13); límites para negar lo que pide el canal (2.3 y V20); otros hechos (2.2 y 10); preservación urgente y eliminación (2.7 y 5.4); fecha límite y resguardo; TXT-TI-SINACUSE; diagrama y documentos de referencia (11.3); casos 28 a 40; tabla de marcas (17). Corrige la cita de la LFT, art. 330-F: es la fracción V. Pide la misma firma que ya pedía la v1.4. Análisis: `cortes/Corte - Revisión final de la política de tecnologías de la información.md`.
 
 **Cambios de la v1.5 (23/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-33 a RH-36).** Va marcado «(v1.5)»: Axia RH avisa cada cambio de REGISTRO_GEOLOC y el sistema prepara la versión nueva (2.1 y 9.1); caso 27. Ningún texto cambia.
 
@@ -389,7 +389,7 @@ Los correos nunca llevan el contenido de una orden, un resultado ni un incidente
 | COMP-TD | Autorización de uso de dispositivo personal | `modelos/Autorización de uso de dispositivo personal (COMP-TD).md` | Sistema, por solicitud | Persona Trabajadora y responsable de TI | COMP-TD | 5.3 |
 | COMP-CC | Carta compromiso, carácter «Revisión de herramientas digitales» | `modelos/Carta compromiso (COMP-CC).md` v1.3 | Sistema, por persona y versión | La de COMP-CC | COMP-CC | La de COMP-CC |
 
-### 11.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 15/12/2026; TXT-TI-SINACUSE, v1.6, por aprobar)
+### 11.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 15/12/2026; TXT-TI-SINACUSE, v1.6, el 26/12/2026)
 
 | Clave | Texto |
 |---|---|
@@ -518,7 +518,7 @@ Resueltos el 15/12/2026 (aprobación del usuario): acuse vigente sin firma nueva
 
 ---
 
-## 17. Qué puede cambiar cada cliente (tabla de marcas; aprobada el 22/12/2026; ajustes de la v1.6, por aprobar)
+## 17. Qué puede cambiar cada cliente (tabla de marcas; aprobada el 22/12/2026; ajustes de la v1.6, el 26/12/2026)
 
 Rige `Cambios del cliente a las políticas - Regla común.md`. COMP-TI entra al primer grupo (opciones, agregar, cambiar y quitar). COMP-TR y COMP-TD, solo opciones. El motivo completa la frase «Este punto no se puede cambiar porque…». Las letras después del guion dividen un numeral en frases. Las claves «TI-2.1» no son los módulos de capacitación TI-1 y TI-2.
 
