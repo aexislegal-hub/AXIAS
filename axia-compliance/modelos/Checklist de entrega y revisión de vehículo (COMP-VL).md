@@ -1,6 +1,6 @@
 # Checklist de entrega y revisión de vehículo (COMP-VL)
 
-Hilo 11 de Axia Compliance (políticas organizacionales), con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.2 (26/12/2026) · Estado: v1.0 y v1.1, **aprobadas por el usuario el 22/12/2026**; v1.2, **en revisión final, por aprobar por el usuario**.
+Hilo 11 de Axia Compliance (políticas organizacionales), con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.2 (26/12/2026) · Estado: v1.0 y v1.1, **aprobadas por el usuario el 22/12/2026**; v1.2, **definitiva** por decisión del usuario (26/12/2026; tarjeta, «Sí, fusionar; quedan definitivos»; PR 212).
 
 **Origen:** corte 6, versión final, del hilo 11, sección VII.4 (`axia-compliance/cortes/Corte - Política de vehículos.md`, PR 129). Formato del 3.1 y el 3.2 de COMP-VH: cada entrega de un vehículo sin asignación fija y las revisiones periódicas de los asignados.
 

@@ -1,6 +1,6 @@
 # Corte: revisión final de la política de vehículos
 
-Hilo «Revisar versión final de vehículos» · 26/12/2026 · Corte 1 · Estado: **propuesto, por aprobar por el usuario**. Documentos: política de vehículos (COMP-VH v1.2, con su versión corta), entrega y devolución de vehículo asignado (COMP-VR v1.2), guía en caso de accidente o robo (COMP-VG v1.1) y checklist de entrega y revisión (COMP-VL v1.2).
+Hilo «Revisar versión final de vehículos» · 26/12/2026 · Corte 1, versión final · Estado: **aprobado por el usuario** el 26/12/2026 (tarjeta, «Sí, fusionar; quedan definitivos»; PR 212). Documentos: política de vehículos (COMP-VH v1.2, con su versión corta), entrega y devolución de vehículo asignado (COMP-VR v1.2), guía en caso de accidente o robo (COMP-VG v1.1) y checklist de entrega y revisión (COMP-VL v1.2).
 
 **Encargo (26/12/2026):** revisión final de la política y sus documentos, con la regla de anexos (solo referencias) y la revisión de la negativa a firmar.
 
@@ -107,12 +107,11 @@ Negativa a firmar la política, la entrega y la devolución; versión que solo c
 
 ## VII. Detectado en otros documentos (sin modificar)
 
-- **COMP-VT 4.2** solo se imprime con VEHICULOS_ASIGNADOS = Sí. Una empresa sin vehículos que renta uno para un viaje se queda sin regla. Conviene verlo en la revisión final de viáticos.
-- **COMP-VT** también pide firmar de nuevo cada versión; se corrige en su propia revisión final. COMP-PF ya se corrigió (v1.1, 26/12/2026).
+- **COMP-VT** no regulaba los vehículos rentados en una empresa sin vehículos propios y pedía firmar de nuevo cada versión. Las dos cosas ya están corregidas en su revisión final (v1.1, 26/12/2026; PR 210). COMP-PF también se corrigió (v1.1, PR 206).
 
-## VIII. Decisión del usuario
+## VIII. Decisión del usuario (26/12/2026)
 
-Pendiente.
+Aprobados los cuatro textos, con las 33 propuestas, incluidas la de los datos de localización (11.4) y la de la multa por no llevar la licencia (8.3). Quedan definitivos. Quienes conducen y las jefaturas que asignan o programan firman una sola vez la versión nueva.
 
 ## Impacto en el sistema
 

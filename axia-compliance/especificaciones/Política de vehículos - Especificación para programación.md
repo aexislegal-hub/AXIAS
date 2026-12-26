@@ -4,7 +4,7 @@
 
 **Estado.** Aprobada por el usuario el 22/12/2026, con los puntos EV1 a EV4 (sección 13) y los textos de la sección 11, todos con la recomendación. Sale de los cuatro documentos aprobados en revisión final (COMP-VH, COMP-VR, COMP-VL y COMP-VG v1.0; PR 129) y del corte 6. Los ajustes de EV1 y EV2 ya están en `modelos/`: COMP-VH, COMP-VR y COMP-VL v1.1; COMP-VG sigue en v1.0. La redactó el hilo 11 y la integró ese mismo día con autorización del Cerebro (PR 143).
 
-**Cambios de la v1.4 (26/12/2026, Nota de Cerebro; revisión final, por aprobar por el usuario).** Van marcados «(v1.4)». COMP-VH, COMP-VR y COMP-VL v1.2 y COMP-VG v1.1:
+**Cambios de la v1.4 (26/12/2026, Nota de Cerebro; revisión final del usuario, aprobada el 26/12/2026; PR 212).** Van marcados «(v1.4)». COMP-VH, COMP-VR y COMP-VL v1.2 y COMP-VG v1.1:
 - Firma: la constancia de negativa vale como acuse, y solo piden firma nueva los cambios de ciertos apartados (2.1, 5.1, V12 y EV3).
 - Personas: mayoría de edad y licencia sin vencimiento (2.3 y 5.2).
 - Entregas: observaciones de quien recibe, devolución sin quien reciba o sin firma, y vehículo rentado para un viaje (2.4, 2.5, 2.13 y 5.3).
@@ -571,9 +571,9 @@ COMP-VR y COMP-VL conservan un solo folio de la entrega a la devolución. El fol
 | TXT-VH-ACCIDENTE | «Primero ponte a salvo. Si hay personas lesionadas, llama al 911. Después llama a la aseguradora: {{teléfono}}. Registra el accidente cuando estés en un lugar seguro.» |
 | TXT-VH-GPS-CONFIG | «Usa la localización solo para cuidar a las personas y al vehículo, organizar rutas, dar mantenimiento y aclarar hechos concretos. Antes de activarla, quienes conducen deben recibir el aviso de privacidad ajustado.» |
 | TXT-VH-VERSION | «Hay una versión nueva de la política de vehículos. Entra en vigor el {{fecha}}. Fírmala antes para seguir recibiendo vehículos.» |
-| TXT-VH-VERSION-AVISO (v1.4; por aprobar) | «La política de vehículos tiene una versión nueva desde el {{fecha}}. Cambió: {{resumen}}. No necesitas firmarla.» |
-| TXT-VH-SINRECEPCION (v1.4; por aprobar) | «Toma fotografías del frente, la parte de atrás y los dos lados, y anota el kilometraje y dónde lo dejaste. El responsable lo revisará al inicio del siguiente día hábil.» |
-| TXT-VH-RENTADO (v1.4; por aprobar) | «Antes de salir, revisa el vehículo, pide a la arrendadora que anote los daños y toma fotografías. Haz lo mismo al devolverlo. Carga aquí el contrato y las fotografías.» |
+| TXT-VH-VERSION-AVISO (v1.4; aprobado el 26/12/2026) | «La política de vehículos tiene una versión nueva desde el {{fecha}}. Cambió: {{resumen}}. No necesitas firmarla.» |
+| TXT-VH-SINRECEPCION (v1.4; aprobado el 26/12/2026) | «Toma fotografías del frente, la parte de atrás y los dos lados, y anota el kilometraje y dónde lo dejaste. El responsable lo revisará al inicio del siguiente día hábil.» |
+| TXT-VH-RENTADO (v1.4; aprobado el 26/12/2026) | «Antes de salir, revisa el vehículo, pide a la arrendadora que anote los daños y toma fotografías. Haz lo mismo al devolverlo. Carga aquí el contrato y las fotografías.» |
 | TXT-VH-PROPIO | «Usar tu vehículo para el trabajo es voluntario, salvo que lo hayas acordado en tu contrato. La Empresa no instala equipos de localización en él ni consulta su ubicación.» |
 | TXT-VH-PROPIO-VENCE | «Tu autorización para usar tu vehículo termina el {{fecha}}, porque vence tu {{documento}}. Carga el documento renovado para conservarla.» |
 
