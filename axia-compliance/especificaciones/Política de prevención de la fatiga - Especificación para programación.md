@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE PREVENCIÓN DE LA FATIGA
 
-**Especificación para programación v1.2** · 23/12/2026 (v1.1 y v1.0, 22/12/2026) · Hilo 10 de Axia Compliance (prevención de la fatiga)
+**Especificación para programación v1.3** · 26/12/2026 (v1.2, 23/12/2026; v1.1 y v1.0, 22/12/2026) · Hilo 10 de Axia Compliance (prevención de la fatiga)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro el 22/12/2026: `modelos/Política de prevención de la fatiga (COMP-PF).md` v1.0 (corte 3, PR 128). Esta especificación sale de ese modelo. El usuario la aprobó ese mismo día, con EF1 y EF2 (sección 14), la tabla de la sección 11 y los textos de 12.2. La redactó el hilo 10 y la integró en `especificaciones/` con autorización del Cerebro (PR 141).
+
+**Cambios de la v1.3 (26/12/2026, Nota de Cerebro; revisión final del usuario, por aprobar).** Van marcados «(v1.3)». COMP-PF v1.1: negativa a firmar y qué cambios piden firma nueva (2.1, 5.5, 8, 16.2); máximos legales en la orden (2.2); excepción bloqueada tras un aviso (V13); urgencia médica, retiro con pago, relevo y hospedaje de quien conduce (2.5); descanso en ruta (2.8); entrega de registros (10); documentos de referencia (12.1); textos TXT-PF-ORDEN-FATIGA, TXT-PF-SINACUSE y TXT-PF-URGENCIA; casos 39 a 50; tabla de marcas (11). F1 a F4, EF1 y EF2 no cambian. Encargos RH-48, PL-53 y CYA-34. Análisis: `cortes/Corte - Revisión final de la política de prevención de la fatiga.md`.
 
 **Cambios de la v1.2 (23/12/2026, Nota de Cerebro; encargo de Axia NOMs del mismo día).** Van marcados «(v1.2)». COMPLIANCE_PF_DIAGNOSTICO se calcula con las pausas que registra cada centro en la NOM-030 y se puede corregir (8, 9.3 y 13.3); datos que se exponen a la NOM-030 y a la NOM-035 (9.3); casos 35 a 38. Ningún texto cambia.
 
@@ -30,7 +32,8 @@
   - Si chocan, el programador no elige: reporta a AEXIS. Los choques conocidos están en la sección 16.
 
 **Fuente normativa** (verificada en el corte el 22/12/2026).
-- LFT: arts. 59, 61, 63 a 69, 132, frs. XVI y XVII, 475 Bis, 490, frs. II a IV, y 519.
+- LFT: arts. 59, 61, 63 a 69, 132, frs. XVI y XVII, 475 Bis, 490, frs. II a IV, y 519. (v1.3) También 42, 166, 170, fr. IV, 474 y 509; leídos el 26/12/2026 en la Cámara de Diputados (última reforma DOF 14/05/2026).
+- (v1.3) LFPDPPP, art. 36, fr. VI (última reforma DOF 14/11/2025).
 - Reglamento Federal de Seguridad y Salud en el Trabajo: arts. 23, frs. V, VIII y IX, y 43.
 - NOM-035-STPS-2018, 7.2 d) y 8.2. NOM-087-SCT-2-2017, solo con COMPLIANCE_PF_AUTOTRANSPORTE = Sí.
 - RIT de Axia RH: arts. 4, 11, 16 a 19 y 30; conductas 21, 25, 26, 31, 46 y 47.
@@ -100,12 +103,14 @@ COMP-PF se genera para toda Empresa; no tiene interruptor propio. El RIT la anun
 | 4 | Captura de la vigencia (COMPLIANCE_PF_FECHA) y, desde la versión 2, del resumen del cambio; «Revisada» | Administrador de la Empresa | COMPLIANCE_POL_REVISO_NOMBRE, _PUESTO y _FECHA |
 | 5 | Firma del representante legal. Si llega después de la fecha de vigencia, el sistema pide otra y regenera | REP_NOMBRE | Firmada por la Empresa |
 | 6 | Publicación en el portal de todas las personas activas | Sistema | Publicada |
-| 7 | Acuse con firma de **todas** las personas activas | Cada persona | COMPLIANCE_PF_ACUSE |
+| 7 | Acuse con firma de **todas** las personas activas. (v1.3) Desde la versión 2, solo si procede firma nueva (5.5); si no, aviso | Cada persona | COMPLIANCE_PF_ACUSE |
 | 8 | Capacitación (9.2) | Axia CYA | Constancia por persona |
 
 - **Altas nuevas:** la política llega como pendiente de firma con el paquete de bienvenida.
+- **Negativa a firmar (v1.3; COMP-PF 10.2).** RH la registra con fecha y dos testigos, con el bloque común de negativa de Axia RH (RIT, 4.6); el documento queda a disposición de la persona en su portal. El acuse de esa versión se guarda con el tipo «Constancia de negativa» y vale desde su fecha, nunca hacia atrás (5.5). No es falta ni genera propuesta de expediente. Si la persona firma después, se guardan los dos y rige la fecha del primero.
+- **Paso a COMP-PF v1.1 (v1.3):** cambia los apartados 2 a 6 y pide una sola firma nueva a quien ya hubiera firmado. Mientras no firme o no exista la constancia, le obliga el texto que ya firmó.
 - **Versión nueva** (COMPLIANCE_PF_VERSION + 1). La abre en Borrador un cambio de valor en una variable impresa o un cambio de texto aceptado. Las variables impresas son HORAS_DESCANSO, HORAS_CONTINUAS, MINUTOS_CONDUCCION, MINUTOS_PAUSA, AUTOTRANSPORTE, MESES_REGISTRO, PUESTOS_CRITICOS_SEGURIDAD y CANAL_DENUNCIAS. El sistema llena COMPLIANCE_PF_APARTADOS_CAMBIADOS y propone el resumen para la carátula.
-- **PUESTOS_CRITICOS_SEGURIDAD cambia en el organigrama.** El borrador espera: la Empresa decide cuándo emitirlo, para no pedir la firma de todo el personal por cada puesto. Las protecciones y la capacitación se aplican al puesto desde el cambio, sin esperar la versión. El tablero muestra «Texto por actualizar» (CMP-PF-01 en ámbar).
+- **PUESTOS_CRITICOS_SEGURIDAD cambia en el organigrama.** El borrador espera: la Empresa decide cuándo emitirlo. (v1.3) Si solo se agregan puestos, firman quienes los ocupan y las demás personas reciben aviso; si solo se quitan, aviso a todas (COMP-PF 10.2). Las protecciones y la capacitación se aplican al puesto desde el cambio, sin esperar la versión. El tablero muestra «Texto por actualizar» (CMP-PF-01 en ámbar).
 - **Un cambio en COMPLIANCE_PF_PUESTOS** no se imprime y no genera versión.
 - **Revisión** (COMP-PF 10.3): tarea a Consultoría y al Administrador cuando se deposita un RIT nuevo, cuando se actualiza el diagnóstico de seguridad y salud o cuando la revisión de un accidente (2.9) indica que la fatiga influyó. Termina en «Sin cambios», con fecha, o en versión nueva.
 
@@ -117,12 +122,12 @@ Solo en modo Conectado. Avisa; no bloquea.
 |---|---|
 | 1 | La jefatura captura una `TE_ORDEN`, o RH importa un `ROL_PERIODO` o cambia un turno |
 | 2 | El sistema calcula el descanso anterior y el posterior de cada persona de 5.1 |
-| 3 | En `TE_ORDEN`, antes de guardar, muestra: horas trabajadas ese día y horas extra de esa semana, descanso que le quedará y si avisó fatiga ese día (TXT-PF-ORDEN) |
+| 3 | En `TE_ORDEN`, antes de guardar, muestra: horas trabajadas ese día y horas extra de esa semana, descanso que le quedará y si hubo un aviso sobre su fatiga ese día, suyo o de otra persona (TXT-PF-ORDEN). (v1.3) El módulo 9 no guarda una orden que rebase los máximos por día de `TE_LIMITES`, salvo Siniestro, y avisa si rebasa el semanal (módulo 9, 4.2). Que la persona pueda laborar horas extra (menores de edad, embarazo o lactancia) lo valida Axia RH (RIT, art. 17); la pantalla nunca muestra el motivo |
 | 4 | Si el descanso es menor que COMPLIANCE_PF_HORAS_DESCANSO, muestra TXT-PF-DESCANSO, con la hora de entrada que lo completa, y tres botones: «Recorrer la entrada» (2.3), «Autorizar un descanso menor» (2.4) y «Decidir después» |
 | 5 | «Decidir después» deja una tarea a la jefatura, que vence al inicio de la siguiente jornada. Si llega sin resolverse, el caso pasa al resumen mensual como descanso incompleto |
 
 - En `ROL_PERIODO`, el resultado es una sola lista con los descansos cortos del archivo, no un aviso por persona.
-- Si la persona avisó fatiga ese día, la orden pide contestar «¿Es para una tarea de riesgo?». Con Sí muestra TXT-PF-ORDEN-FATIGA.
+- Si hubo un aviso sobre la fatiga de la persona ese día (v1.3: lo haya dado ella u otra), la orden pide contestar «¿Es para una tarea de riesgo?». Con Sí muestra TXT-PF-ORDEN-FATIGA.
 
 ### 2.3 Entrada recorrida (COMP-PF 3.2 y 3.4)
 
@@ -141,7 +146,7 @@ Solo en modo Conectado. Avisa; no bloquea.
 
 ### 2.4 Excepción al descanso (COMP-PF 3.3)
 
-La jefatura captura persona, jornada que termina, jornada que inicia, motivo (Falta de relevo · Falla o emergencia operativa · Otra causa imprevista) y contesta «¿Va a conducir en esa jornada?». Quien autoriza es el usuario que captura. El sistema aplica V4 a V7 y guarda COMPLIANCE_PF_EXCEPCION. La persona recibe TXT-PF-EXCEPCION. Si se bloquea, la pantalla ofrece recorrer la entrada.
+La jefatura captura persona, jornada que termina, jornada que inicia, motivo (Falta de relevo · Falla o emergencia operativa · Otra causa imprevista) y contesta «¿Va a conducir en esa jornada?». Quien autoriza es el usuario que captura. El sistema aplica V4 a V7 y V13 (v1.3) y guarda COMPLIANCE_PF_EXCEPCION. La persona recibe TXT-PF-EXCEPCION. Si se bloquea, la pantalla ofrece recorrer la entrada.
 
 ### 2.5 Aviso de fatiga (COMP-PF 5.1 a 5.5)
 
@@ -156,7 +161,11 @@ La jefatura captura persona, jornada que termina, jornada que inicia, motivo (Fa
 - No hay campo de texto libre. La pantalla muestra TXT-PF-NO-CAUSAS.
 - Si quien avisó es otra persona, el registro guarda solo «Otra persona», sin nombre.
 - Un registro hecho otro día se acepta y queda marcado «Registrado después», con su fecha real. No se bloquea: un registro tardío vale más que ninguno.
-- La medida «Permiso» no crea el permiso: enlaza al módulo de permisos (RIT, arts. 16 y 30).
+- La medida «Permiso» no crea el permiso: enlaza al módulo de permisos (RIT, arts. 16 y 30). Es solo para cuando la persona prefiere irse.
+- **Medida «Retiro con pago» (v1.3; COMP-PF 5.4).** Cuando la persona no se recupera y no hay otra tarea segura. La jefatura captura la hora. El día se paga completo; no es permiso, falta ni salida anticipada. El módulo 9 lo recibe como Sí/No por persona y fecha, sin motivo. Al guardarlo, la pantalla recuerda que nadie con fatiga conduce un vehículo de la Empresa y que, si llegó en el suyo, se le ofrece avisar a alguien o pedirle un transporte.
+- **Primero la salud (v1.3; COMP-PF 5.2).** La captura empieza con TXT-PF-URGENCIA. Si se pidió atención médica, solo se marca Sí, sin signos ni diagnóstico.
+- **Quien conduce fuera de su localidad (v1.3; COMP-PF 5.2).** La pantalla pregunta «¿Necesita dormir antes de continuar?». Con Sí, la jefatura elige «Se envía relevo» u «Hospedaje autorizado». Si COMPLIANCE_VT_ACTIVA = Sí, el hospedaje enlaza con el viaje como gasto autorizado; el enlace no dice el motivo.
+- **Aviso a quien esté a cargo del turno o a RH (v1.3; COMP-PF 5.1).** Quien lo recibe hace lo mismo que la jefatura y puede registrarlo; se guarda «Recibido por: Jefatura · A cargo del turno · RH».
 - El aviso no genera un expediente, no alimenta evaluaciones ni COMP-ES y no cambia PUESTO_CRITICO_SEGURIDAD.
 
 ### 2.6 Aviso que no quedó registrado (EF2)
@@ -173,8 +182,8 @@ Con tres avisos de la misma persona en 30 días naturales (5.4), se crea la tare
 |---|---|
 | 1 | RH elige la conducta 25 en un expediente. Antes de generar el FD-1, aparece «Revisión previa» |
 | 2 | El sistema muestra las horas trabajadas ese día y en los siete anteriores, el último descanso y los avisos de fatiga de ese periodo. En modo Solo archivo, RH los captura |
-| 3 | RH contesta «¿Estaba en una pausa concedida por fatiga, en el lugar indicado?» y elige el resultado |
-| 4 | **Sí:** «No es falta»; el expediente por la conducta 25 no se abre. **No:** «Se inicia» o «No se inicia» |
+| 3 | RH contesta «¿Estaba en una pausa concedida por fatiga, en el lugar indicado?» y elige el resultado. (v1.3) Para quien conduce, segunda pregunta: «¿Se detuvo por fatiga en un lugar seguro y avisó en cuanto pudo?» (COMP-PF 6.1) |
+| 4 | **Sí** en cualquiera de las dos (v1.3): «No es falta»; el expediente por la conducta 25 no se abre. **No:** «Se inicia» o «No se inicia» |
 
 - Si la jornada rebasó 12 horas, si el descanso previo fue menor de 8 horas o si hubo un aviso sin atender, muestra TXT-PF-SUENO-RIESGO. Avisa; decide RH.
 - Al expediente pasa solo un resumen: fecha de la revisión, horas de ese día, descanso previo, «Hubo aviso previo: Sí/No» y resultado. Los registros de aviso no se adjuntan, porque COMP-PF 9.2 limita quién los consulta. Si la persona los ofrece como prueba, RH los agrega a petición suya.
@@ -182,7 +191,7 @@ Con tres avisos de la misma persona en 30 días naturales (5.4), se crea la tare
 
 ### 2.9 Revisión después de un accidente (COMP-PF 7)
 
-- **Se abre** con un INC-1 con ACCIDENTE_TIPO = En el trabajo, o a mano por RH ante un incidente grave. Vence a 5 días hábiles.
+- **Se abre** con un INC-1 con ACCIDENTE_TIPO = En el trabajo, o a mano por RH ante un incidente que pudo causar una lesión grave (v1.3). Vence a 5 días hábiles.
 - RH elige a las personas que intervinieron. El sistema reúne sus horas, descansos y avisos de los siete días anteriores.
 - RH marca si la fatiga pudo influir (Sí · No · No se sabe) y qué se corrige (Horarios o turnos · Horas extra · Relevos · Pausas · Capacitación · Ninguna corrección). Con Sí exige al menos una corrección, con responsable y fecha.
 - Los avisos y excepciones de esas personas en ese periodo quedan ligados al accidente y cambian su conservación (5.6).
@@ -249,8 +258,10 @@ Al clasificar cada importación, el sistema repite 5.2 con las marcas y clasific
 - Al crear la tarea de 2.7, el conteo vuelve a cero para esa persona.
 
 ### 5.5 Acuse
-- **Toda versión nueva se firma de nuevo por todas las personas** (COMP-PF 10.2). No aplica la regla de otras políticas de firmar solo si cambian ciertos apartados.
-- COMPLIANCE_PF_ACUSE_VIGENTE(persona, apartado) = Sí si firmó la versión vigente, o si firmó una anterior y ese apartado no cambió desde entonces. Así, mientras llega la firma nueva, lo que la persona ya había firmado se le puede seguir exigiendo.
+- **(v1.3; sustituye la regla de firmar toda versión)** Pide firma nueva la versión que cambia los apartados 2 a 6 o agrega una obligación en otro (COMP-PF 10.2). Consultoría marca si agrega una obligación al publicarla. Los demás cambios, incluidos el Anexo 1, el representante legal y la razón social, se comunican con aviso. Si solo se agregan puestos críticos, firman quienes los ocupan.
+- COMPLIANCE_PF_ACUSE_VIGENTE(persona, apartado) = Sí si firmó la versión vigente, o si firmó una anterior y ese apartado no cambió desde entonces.
+- **Constancia de negativa (v1.3).** Con fecha, dos testigos y archivo, cuenta como acuse de esa versión desde su fecha, nunca hacia atrás. Vale para CMP-PF-02 y la conducta 21. COMPLIANCE_PF_ACUSE guarda el tipo: «Firma» o «Constancia de negativa», los mismos valores que COMP-CE, COMP-AN, COMP-EM y COMP-TI. En pantallas, tablero y exportaciones nunca aparece como firma.
+- Para el efecto de la regla anterior, «firmó» incluye la constancia (v1.3). Así, mientras llega la firma nueva, lo que la persona ya había firmado se le puede seguir exigiendo.
 - Para la conducta 21 cuenta el acuse del apartado incumplido, en la fecha de los hechos.
 
 ### 5.6 Conservación (TABLA_CONSERVACION)
@@ -284,6 +295,9 @@ Un juicio, una inspección o una retención detiene la eliminación (bitácora y
 | V10 | El FD-1 por la conducta 25 no se genera sin la revisión previa concluida | Bloqueo |
 | V11 | Nadie registra, confirma ni resuelve lo que se refiere a sí mismo (compara USUARIO_CURP con TRAB_CURP). Si la persona es jefatura, lo hace su propia jefatura; si es de RH, otro usuario de RH o el Administrador | Bloqueo |
 | V12 | No se publica COMP-PF sin firma de la Empresa ni con un cambio de texto «Por aceptar» incluido en el borrador | Bloqueo |
+| V13 (v1.3) | Excepción al descanso para una persona sobre cuya fatiga hubo un aviso en la jornada que termina | Bloqueo; solo entrada recorrida |
+| V14 (v1.3) | Constancia de negativa: fecha no futura, dos testigos distintos entre sí, de la persona y de su jefatura, y archivo | No se guarda |
+| V15 (v1.3) | Medida «Retiro con pago»: hora de retiro obligatoria, y sin hora de regreso ese día | No se guarda |
 
 ---
 
@@ -318,7 +332,7 @@ Los correos dicen solo que hay algo por ver en la Plataforma: nunca mencionan fa
 | ID | Obligación | Fuente | Cumple con | Regularizable (plan anual) | Referencia |
 |---|---|---|---|---|---|
 | CMP-PF-01 | Política publicada y actualizada | RIT, arts. 4 y 11.3, y transitorio quinto [OBL por el RIT] | COMP-PF Publicada; ámbar con «Texto por actualizar» | Sí | 1 mes |
-| CMP-PF-02 | Acuses | RIT, art. 4 [OBL para exigirla] | 100 % de las personas activas firmaron la versión vigente; ámbar desde 90 % | Sí | 1 mes |
+| CMP-PF-02 | Acuses | RIT, art. 4 [OBL para exigirla] | 100 % de las personas activas con acuse de la última versión que les pide firma, incluida la constancia de negativa (v1.3, 5.5); ámbar desde 90 % | Sí | 1 mes |
 | CMP-PF-03 | Capacitación de quienes conducen | RFSST, art. 23, frs. VIII y IX [OBL] | 100 % con constancia vigente; sin tramo ámbar | Sí | 1 mes |
 | CMP-PF-04 | Capacitación de las demás tareas de riesgo y de jefaturas | COMP-PF 10.1 [REC] | 100 %; ámbar desde 90 % | Sí | 2 meses |
 | CMP-PF-05 | Pausas en el diagnóstico de seguridad y salud | RIT, art. 11 [OBL por el RIT] | COMPLIANCE_PF_DIAGNOSTICO = Sí; ámbar con «En proceso». (v1.2) Se precarga por centro (9.3) | Sí | 3 meses |
@@ -340,13 +354,14 @@ Los correos dicen solo que hay algo por ver en la Plataforma: nunca mencionan fa
 - **Registro de políticas:** versión, fecha y acuse por persona.
 - **Expediente disciplinario:** revisión previa de 2.8 para la conducta 25.
 - **Permisos:** INC-1 y ACCIDENTE_TIPO abren la tarea de 2.9.
+- **Retiro con pago (v1.3, RH-48):** el módulo 9 recibe Sí/No por persona y fecha y la hora. No genera PN-04 ni cuenta para la conducta 24; la jornada se paga completa. No recibe el motivo.
 - **Lee:** PERSONA_JEFATURA, DIRECTOR_AREA, AREA, PUESTO, PUESTO_CRITICO_SEGURIDAD, REGISTRO_JORNADA_EXENTO, PRENOMINA_MODO, TOLERANCIA_MIN y BAJA_FECHA.
 
 ### 9.2 Axia CYA (CYA-8)
 
 | Curso | Destinatarios | Se repite |
 |---|---|---|
-| Fatiga al conducir (unido al de manejo seguro, CYA-9) | Personas que conducen | Versión que cambie los apartados 3, 4 o 5 |
+| Fatiga al conducir (unido al de manejo seguro, CYA-9) | Personas que conducen, antes de hacerlo por primera vez (v1.3) | Versión que cambie los apartados 3, 4 o 5; (v1.3) también el 6 |
 | Fatiga en otras tareas de riesgo | Las demás personas con tarea de riesgo | Igual |
 | Guía para jefaturas | Jefaturas | Versión que cambie los apartados 2 a 6 |
 
@@ -400,7 +415,7 @@ Firma, bitácora de cada consulta de avisos por RH, conservación (5.6), carátu
 | Consultoría AEXIS | Configuración, documento, cambios de texto y tablero | Registros por persona, salvo soporte con bitácora |
 
 - Los registros no se exportan a evaluaciones de desempeño, ascensos, bonos ni al reclutamiento. No hay reporte por persona fuera de 2.7 a 2.9.
-- Un requerimiento de autoridad o un juicio se atiende con una exportación que hace RH, con motivo y bitácora.
+- Un requerimiento de autoridad o un juicio se atiende con una exportación que hace RH, con motivo y bitácora. (v1.3; COMP-PF 9.3) Solo esos dos motivos permiten entregarlos a un tercero; RH elige los registros indispensables y la pantalla no preselecciona todos.
 - La finalidad está cubierta por el aviso de privacidad integral, apartado de finalidades, inciso e): prevenir riesgos de trabajo y cumplir la normativa de seguridad y salud. No se guarda información de salud.
 
 ---
@@ -415,32 +430,34 @@ Rige `Cambios del cliente a las políticas - Regla común.md`. **Fijo** solo adm
 | PF-1.2 | A quién aplica | Fijo | los límites de jornada y el aviso de fatiga protegen a todo el personal |
 | PF-1.3-a | Qué es fatiga | Fijo | de esta definición depende cuándo se debe atender un aviso |
 | PF-1.3-b | Conducir y operar maquinaria como tareas de riesgo | Fijo | el Reglamento las menciona expresamente |
-| PF-1.3-c | Puestos críticos | Con opciones | Se cambian en el organigrama (Axia RH), no aquí |
+| PF-1.3-c | Puestos críticos | Con opciones | Se cambian en el organigrama (Axia RH), no aquí. (v1.3) Quienes ocupan un puesto agregado firman |
 | PF-1.3-d | El trayecto al trabajo no es tarea de riesgo | **Modificable** | Incluirlo obliga a la Empresa a controlar algo fuera de la jornada: procede con advertencia |
 | PF-2.1 | Máximo de horas al día | Fijo | es un límite de la Ley Federal del Trabajo |
 | PF-2.2-a | Qué verifica la jefatura antes de ordenar horas extra | Fijo | el Reglamento pide respetar esos límites en cada orden |
-| PF-2.2-b | Sin horas extra de riesgo tras un aviso | Fijo | protege a quien ya avisó que no puede trabajar con seguridad |
+| PF-2.2-b | Sin horas extra de riesgo tras un aviso | Fijo | protege a la persona sobre cuya fatiga ya hubo un aviso |
 | PF-2.3-a | Avisar que no llegó el relevo y buscar sustituto | **Modificable** | Puede describir su propio sistema de relevos |
 | PF-2.3-b | Continuar con orden y solo hasta el máximo; después, cubrir o detener | Fijo | es un límite de la Ley Federal del Trabajo |
 | PF-2.4 | Siniestro o riesgo inminente | Fijo | es la única excepción que permite la Ley |
 | PF-3.1-a | Horas de descanso | Con opciones | COMPLIANCE_PF_HORAS_DESCANSO (10 a 12) |
 | PF-3.1-b | A quién aplica el descanso | Fijo | la plataforma calcula el descanso de estas personas. Se puede agregar a otras; para ellas lo vigila la jefatura |
-| PF-3.2 | Programar, recorrer la entrada y no contar retardo | Fijo | así lo aplica el registro de jornada, y la demora la causa la Empresa |
+| PF-3.2 | Programar, recorrer la entrada, no contar retardo y pagar el día completo (v1.3) | Fijo | así lo aplica el registro de jornada, y la demora la causa la Empresa |
 | PF-3.3-a | Que exista la excepción | **Modificable** | Solo quitarla: la plataforma apaga la excepción (2.4) |
 | PF-3.3-b | Condiciones de la excepción | Fijo | evitan que la excepción se vuelva costumbre. Si se quita PF-3.3-a, sale completa |
 | PF-3.4 | Descanso completo tras siniestro o urgencia | Fijo | compensa el único caso en que se rebasan los límites |
-| PF-4.1 | Horas seguidas y minutos de pausa | Con opciones | COMPLIANCE_PF_HORAS_CONTINUAS, _MINUTOS_CONDUCCION y _MINUTOS_PAUSA |
+| PF-4.1 | Horas seguidas y minutos de pausa | Con opciones | COMPLIANCE_PF_HORAS_CONTINUAS, _MINUTOS_CONDUCCION y _MINUTOS_PAUSA. (v1.3) Cómo se cuentan las horas es fijo |
 | PF-4.2-a | La comida cuenta como pausa | **Modificable** | Quitarlo da más pausas y cuesta más tiempo de trabajo |
 | PF-4.2-b | Las pausas que coinciden no se suman | Fijo | de esta regla dependen otras políticas y el Reglamento |
+| PF-4.2-c (v1.3) | Reposos por lactancia, completos y aparte | Fijo | es un derecho que da la Ley Federal del Trabajo |
 | PF-4.3 | Qué no se hace durante la pausa | Fijo | sin esto la pausa no sirve para descansar |
 | PF-4.4-a | Cambiar de tarea sustituye la pausa | **Modificable** | — |
 | PF-4.4-b | Relevos donde la tarea no puede quedar sola | **Modificable** | Puede describir su propio sistema de relevos |
 | PF-4.5 | Las pausas no se acumulan; rige el diagnóstico si pide más | Fijo | lo establece el Reglamento |
 | PF-4.6 | Autotransporte federal | Con opciones | COMPLIANCE_PF_AUTOTRANSPORTE. Con Sí, el texto es fijo: lo exige una norma oficial mexicana |
-| PF-5.1 | Avisar, sin explicar causas; detenerse en lugar seguro | Fijo | es un derecho que reconoce el Reglamento y protege datos de salud |
-| PF-5.2 | Qué hace la jefatura | Fijo | la Ley sanciona no atender un peligro del que se avisó |
-| PF-5.3 | Registro el mismo día, sin datos de salud | Fijo | es la prueba de que se atendió, y la plataforma lo registra así |
-| PF-5.4 | Retiro con permiso; no conducir vehículo de la Empresa | Fijo | aplica el Reglamento y evita un accidente al salir |
+| PF-5.1 | Avisar, sin explicar causas; detenerse en lugar seguro; a quién avisar si la jefatura no contesta (v1.3) | Fijo | es un derecho que reconoce el Reglamento y protege datos de salud |
+| PF-5.2 | Qué hace la jefatura; urgencia médica (v1.3) | Fijo | la Ley sanciona no atender un peligro del que se avisó |
+| PF-5.2-b (v1.3) | Relevo u hospedaje de quien conduce fuera de su localidad | **Modificable** | Se puede precisar quién lo autoriza y hasta qué monto; no dejarlo sin salida |
+| PF-5.3 | Registro el mismo día, sin datos de salud; aviso que no aparece (v1.3) | Fijo | es la prueba de que se atendió, y la plataforma lo registra así |
+| PF-5.4 | Retiro con permiso; retiro con pago (v1.3); no conducir vehículo de la Empresa | Fijo | aplica el Reglamento y la Ley Federal del Trabajo, y evita un accidente al salir |
 | PF-5.5 | Sin sanción, represalia ni prueba por avisar | Fijo | el Reglamento prohíbe sancionar el aviso |
 | PF-5.6-a | Revisión de RH al tercer aviso | Fijo | la plataforma cuenta los avisos y crea la revisión |
 | PF-5.6-b | Ofrecer valoración médica voluntaria | **Modificable** | Se puede quitar si la Empresa no tiene servicio médico; nunca volverse obligatoria (COMP-EM) |
@@ -448,25 +465,27 @@ Rige `Cambios del cliente a las políticas - Regla común.md`. **Fijo** solo adm
 | PF-6.1 | Dormir en una pausa concedida no es falta | Fijo | no se puede sancionar un descanso que la Empresa concedió |
 | PF-6.2 | En lo demás, el Reglamento, con revisión previa | Fijo | las faltas solo se regulan en el Reglamento |
 | PF-7.1-a | Revisar horas, descansos y avisos tras un accidente | Fijo | la Ley sanciona no corregir la causa de un accidente |
-| PF-7.1-b | Hacerlo también en incidentes graves | **Modificable** | Se puede precisar qué es un incidente grave |
+| PF-7.1-b | Hacerlo también en incidentes que pudieron causar una lesión grave (v1.3) | **Modificable** | Se pueden poner ejemplos propios |
+| PF-7.1-c (v1.3) | Conclusión y correcciones a la comisión, sin registros por persona | Fijo | la comisión investiga los accidentes y no necesita datos de cada persona |
 | PF-8.1, PF-8.2 | Responsabilidades de las personas y las jefaturas | **Modificable** | Repiten obligaciones de los apartados 2 a 5, que no cambian |
 | PF-8.3 | Revisión mensual de RH | Fijo | la plataforma prepara el resumen cada mes |
 | PF-8.4 | Propuestas de la comisión y respuesta por escrito | Fijo | la Ley sanciona no atender lo que recomienda la comisión |
 | PF-9.1 | Incumplimiento y canal | Fijo | las faltas solo se regulan en el Reglamento |
 | PF-9.2-a | Quién consulta los registros y para qué no se usan | Fijo | protege datos personales |
 | PF-9.2-b | Cuánto se conservan | Con opciones | COMPLIANCE_PF_MESES_REGISTRO (24 a 60) |
-| PF-10.1-a | Capacitación de quienes conducen | Fijo | la exige el reglamento federal de seguridad y salud en el trabajo |
+| PF-9.3 (v1.3) | Entrega de registros a un procedimiento o a un tercero | Fijo | protege datos personales y permite a la Empresa defenderse |
+| PF-10.1-a | Capacitación de quienes conducen, antes de la primera vez (v1.3) | Fijo | la exige el reglamento federal de seguridad y salud en el trabajo |
 | PF-10.1-b | Capacitación de las demás personas | **Modificable** | — |
-| PF-10.2 | Publicación y firma | Fijo | sin firma la política no se puede exigir |
+| PF-10.2 | Publicación, firma y negativa a firmar (v1.3) | Fijo | sin firma o constancia de negativa la política no se puede exigir |
 | PF-10.3 | Cuándo se revisa | **Modificable** | Se pueden agregar fechas o causas propias |
 
 **Notas para el generador.**
-- Remisiones internas: 1.2 → 3 y 4; 2.1 → 2.4; 2.3-b → 2.1; 3.4 → 3.1. Ninguna apunta a un numeral modificable. Si se renumera, el sistema las ajusta.
-- Al quitar PF-3.3-a sale todo el 3.3, se apagan 2.4, V4 a V7 y TXT-PF-EXCEPCION, y todo descanso corto se resuelve con la entrada recorrida.
+- Remisiones internas: 1.2 → 3 y 4; 2.1 → 2.4; 2.3-b → 2.1; 3.4 → 3.1; (v1.3) 3.4 → 3.2 y 3.3; 5.2 → 4.1; 9.1 → 2.1; 9.3 → 6.2; 10.2 → 2 a 6; Anexo 1 → los que cita. Solo la de 3.4 a 3.3 apunta a uno modificable. Si se renumera, el sistema las ajusta.
+- Al quitar PF-3.3-a sale todo el 3.3 y, en el 3.4, «sin la excepción de 3.3 y» (v1.3); se apagan 2.4, V4 a V7, V13 y TXT-PF-EXCEPCION, y todo descanso corto se resuelve con la entrada recorrida.
 - Al quitar PF-5.6-b, la tarea de 2.7 y TXT-PF-TERCERO no mencionan la valoración.
 - Al quitar PF-10.1-b, CMP-PF-04 muestra «No aplica» y los cursos quedan como sugeridos.
 - El apartado final «Reglas propias de la Empresa» va después del 10 y antes de la firma.
-- Una regla propia que obligue a las personas no cambia el acuse: aquí toda versión se firma.
+- (v1.3) Una regla propia que obligue a las personas agrega una obligación: esa versión pide firma nueva (5.5).
 
 **Peticiones de prueba.**
 
@@ -477,6 +496,7 @@ Rige `Cambios del cliente a las políticas - Regla común.md`. **Fijo** solo adm
 | «Descontar el tiempo en que entraron más tarde por descanso» | No procede: el retraso lo causa una orden de la Empresa. Alternativa: programar las horas extra de modo que quepa el descanso |
 | «Tres avisos de fatiga, acta administrativa» | No procede: contradice el Reglamento. Alternativa: la revisión de RH al tercer aviso |
 | «No tenemos médico, quiten la valoración» | Procede; sale PF-5.6-b |
+| «Que el retiro por fatiga sea sin pago» (v1.3) | No procede: sin incapacidad no hay causa legal para suspender el salario. Alternativa: asignar otra tarea segura; si la persona prefiere irse, es un permiso |
 | «Turnos de 24 por 24 horas» | No procede: rebasa el máximo diario de la Ley |
 
 ---
@@ -487,20 +507,24 @@ Rige `Cambios del cliente a las políticas - Regla común.md`. **Fijo** solo adm
 
 | Código | Documento | Modelo | Genera | Firma o acuse | Folio | Conservación |
 |---|---|---|---|---|---|---|
-| COMP-PF | Política de prevención de la fatiga | `modelos/Política de prevención de la fatiga (COMP-PF).md` | Sistema, por empresa y versión, con carátula común | Representante legal; firma de todas las personas activas en cada versión | No; versión | 5.6 |
+| COMP-PF | Política de prevención de la fatiga | `modelos/Política de prevención de la fatiga (COMP-PF).md` | Sistema, por empresa y versión, con carátula común | Representante legal; firma de todas las personas activas, conforme a 5.5 (v1.3) | No; versión | 5.6 |
+
+**Anexo 1, documentos de referencia (v1.3).** En página nueva, después del bloque de firma. Sin diagrama (DR-1). El renglón de la NOM-087 solo sale con COMPLIANCE_PF_AUTOTRANSPORTE = Sí. Actualizarlo genera versión con apartados «Anexo de referencias» y no pide firma.
 
 Los registros no se imprimen como formatos. RH los puede exportar conforme a la sección 10.
 
-### 12.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 22/12/2026)
+### 12.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 22/12/2026; los marcados v1.3, por aprobar)
 
 | Clave | Texto |
 |---|---|
 | TXT-PF-ORDEN | «Hoy lleva {{horas}} horas de trabajo y esta semana {{horas}} horas extra. Con esta orden descansará {{horas}} horas antes de su siguiente jornada.» |
-| TXT-PF-ORDEN-FATIGA | «{{TRAB_NOMBRE}} avisó fatiga hoy. La política no permite ordenarle horas extra en una tarea de riesgo. Asigna a otra persona.» |
+| TXT-PF-ORDEN-FATIGA | (v1.3) «Hoy se registró un aviso sobre la fatiga de {{TRAB_NOMBRE}}. La política no permite ordenarle horas extra en una tarea de riesgo. Asigna a otra persona.» |
 | TXT-PF-DESCANSO | «{{TRAB_NOMBRE}} tendría {{horas}} horas de descanso y la política pide {{COMPLIANCE_PF_HORAS_DESCANSO}}. Para completarlas, su entrada sería el {{fecha}} a las {{hora}}.» |
 | TXT-PF-ENTRADA | «Para que completes tu descanso, el {{fecha}} entras a las {{hora}}. No es retardo y tu día se paga completo. Tu hora de salida no cambia.» |
 | TXT-PF-ENTRADA-DIA | «Para que completes tu descanso, el {{fecha}} no te presentes a trabajar. Tu día se paga completo.» (cuando la hora nueva es igual o posterior a la salida) |
 | TXT-PF-EXCEPCION | «Tu jefatura autorizó, por una causa imprevista, un descanso de {{horas}} horas antes de tu jornada del {{fecha}}. No puede repetirse esta semana. Si llegas con fatiga, avisa: nunca es motivo de sanción.» |
+| TXT-PF-URGENCIA (v1.3) | «Si la persona se desvaneció, está desorientada, habla con dificultad o tienes duda, pide primero atención médica. El registro puede esperar.» |
+| TXT-PF-SINACUSE (v1.3) | «Esta persona no tiene acuse vigente de la política de prevención de la fatiga. Mientras no la firme, o conste ante dos testigos que se negó a firmarla, no se le puede atribuir el incumplimiento de esta política. Lo que prevé el Reglamento sí se le aplica.» |
 | TXT-PF-NO-CAUSAS | «No preguntes ni anotes causas, padecimientos ni medicamentos. Registra solo qué pasó y qué hiciste.» |
 | TXT-PF-REGISTRADO | «Quedó registrado tu aviso del {{fecha}} a las {{hora}}. No afecta tu evaluación ni es motivo de sanción.» |
 | TXT-PF-FALTANTE | «¿Avisaste fatiga y no aparece aquí? Dinos qué día y a qué hora. No tienes que explicar por qué. Recursos Humanos lo revisará.» |
@@ -522,14 +546,14 @@ JORNADA_ENTRADA_RECORRIDA (Axia RH, módulo 9 v1.6; guarda además la hora de sa
 |---|---|
 | COMPLIANCE_PF_HORAS_DESCANSO, _HORAS_CONTINUAS, _MINUTOS_CONDUCCION, _MINUTOS_PAUSA, _AUTOTRANSPORTE, _MESES_REGISTRO, _VERSION, _FECHA, _APARTADOS_CAMBIADOS | Sin cambio (V1) |
 | COMPLIANCE_PF_PUESTOS | **Cambia:** cada puesto lleva su tarea (Conducir · Maquinaria · Ambas), porque la excepción y el curso dependen de si conduce. Se agrega la casilla «Ningún puesto», para distinguir una lista vacía de una sin contestar |
-| COMPLIANCE_PF_AVISO | Quién avisó: La persona · Otra persona · Lo observó la jefatura (sin nombre). Tarea: Conducir · Maquinaria · Puesto crítico · Otra. Medida: Pausa · Otra tarea · Se detuvo la tarea · Permiso. Se agregan estado, fecha de captura y quién capturó |
+| COMPLIANCE_PF_AVISO | Quién avisó: La persona · Otra persona · Lo observó la jefatura (sin nombre). Tarea: Conducir · Maquinaria · Puesto crítico · Otra. Medida: Pausa · Otra tarea · Se detuvo la tarea · Permiso · Retiro con pago (v1.3). (v1.3) También: atención médica (Sí/No), quién lo recibió y, al conducir fuera de su localidad, Se envía relevo · Hospedaje autorizado. Se agregan estado, fecha de captura y quién capturó |
 | COMPLIANCE_PF_EXCEPCION | Motivos: Falta de relevo · Falla o emergencia operativa · Otra causa imprevista. Se agrega «¿Va a conducir?» |
 
 ### 13.3 Nuevas de esta especificación
 
 | Variable | Nivel | Tipo | Validación |
 |---|---|---|---|
-| COMPLIANCE_PF_ACUSE | Evento, por persona y versión | Fecha y hora; versión | Una por persona y versión |
+| COMPLIANCE_PF_ACUSE | Evento, por persona y versión | Fecha y hora; versión; (v1.3) tipo: Firma · Constancia de negativa | Una por persona, versión y tipo (v1.3); con constancia, V14 |
 | COMPLIANCE_PF_ACUSE_VIGENTE | Calculada, por persona y apartado | Sí/No | 5.5 |
 | COMPLIANCE_PF_RETIRO_VIGENTE | Calculada, por persona | Sí/No | Sí desde un aviso de fatiga de esa persona hasta su hora de regreso; sin regreso, hasta el inicio de su siguiente jornada, aunque el aviso siga «En atención». La lee COMP-VH |
 | COMPLIANCE_PF_AVISO_FALTANTE | Evento | Fecha y hora aproximada, resultado, quién y cuándo | 2.6; hasta 30 días naturales (EF2) |
@@ -557,6 +581,7 @@ También aprobó los textos de 12.2 y la tabla de la sección 11.
 - **Axia Plataforma, PL-29** (complementa PL-18): variables, pantallas, accesos, conservación, avisos inmediatos y tabla de marcas.
 - **Axia CYA, CYA-17** (complementa CYA-8): disparadores y repetición de 9.2.
 - **Axia NOMs, aviso** (complementa el del mismo día): 9.3.
+- **(v1.3, 26/12/2026)** RH-48, PL-53 y CYA-34.
 
 ---
 
@@ -565,7 +590,7 @@ También aprobó los textos de 12.2 y la tabla de la sección 11.
 | # | Choque | Propuesta |
 |---|---|---|
 | 16.1 | Módulo 9, 4.2: el tiempo extra es lo laborado menos la jornada esperada. Si la capa acorta la jornada, llegar antes de la hora recorrida generaría tiempo extra | Se paga lo laborado, como siempre. La marca anterior a la hora nueva sigue las reglas de la ventana de registro y de PN-09-V |
-| 16.2 | COMP-PF 10.2 pide firmar cada versión; COMP-RJ, COMP-TI, COMP-EM y COMP-HJ solo piden firma nueva si cambian ciertos apartados | Rige el texto aprobado de cada política (5.5). Vestimenta, vehículos y viáticos dicen lo mismo que COMP-PF. Unificarlas exigiría cambiar el texto; no lo propongo aquí |
+| 16.2 | COMP-PF 10.2 pide firmar cada versión; COMP-RJ, COMP-TI, COMP-EM y COMP-HJ solo piden firma nueva si cambian ciertos apartados | Rige el texto aprobado de cada política (5.5). Vestimenta, vehículos y viáticos dicen lo mismo que COMP-PF. Unificarlas exigiría cambiar el texto; no lo propongo aquí. **(v1.3) Resuelto para COMP-PF:** 10.2 sigue la regla de COMP-EM y COMP-TI, porque firmar toda versión chocaba con la carátula, 3.13 y 4.5 |
 | 16.3 | RH-20 (d) pide mostrar los avisos en el expediente; COMP-PF 9.2 limita su consulta a la persona, su jefatura y RH, y el Comité también ve el expediente | RH los ve en la revisión previa; al expediente pasa solo el resumen (2.8) |
 | 16.4 | PL-18 pide una lista simple de puestos; la excepción y los cursos distinguen a quien conduce | Se agrega la tarea por puesto (13.2) |
 | 16.5 | Solo archivo no lee horarios | 1.1: sin aviso automático ni entrada recorrida |
@@ -605,8 +630,8 @@ Calendario: el 11/01/2027 es lunes. COMPLIANCE_PF_HORAS_DESCANSO 11; HORAS_CONTI
 | 23 | Revisión previa con jornada de 13 horas; RH elige «Se inicia» | TXT-PF-SUENO-RIESGO; se permite; al expediente pasa solo el resumen |
 | 24 | INC-1 en el trabajo el 18/01/2027 con dos personas | Tarea a RH con horas, descansos y avisos del 11 al 17/01; esos registros cambian de conservación |
 | 25 | INC-1 en trayecto | Sin tarea |
-| 26 | Se marca crítico el puesto «Vigilante» | Descanso y curso desde ese día; borrador en espera; CMP-PF-01 en ámbar; nadie firma todavía |
-| 27 | Versión 2 cambia MESES_REGISTRO; una persona firmó la 1 y no la 2, y continúa conduciendo después de avisar fatiga | Apartado 5 sin cambios: el acuse de la versión 1 basta para la conducta 21. CMP-PF-02 la cuenta como pendiente |
+| 26 | Se marca crítico el puesto «Vigilante» | Descanso y curso desde ese día; borrador en espera; CMP-PF-01 en ámbar; nadie firma todavía. (v1.3) Al publicarse, firman quienes ocupan «Vigilante» |
+| 27 | Versión 2 cambia MESES_REGISTRO; una persona firmó la 1, y continúa conduciendo después de avisar fatiga | Apartado 5 sin cambios: el acuse de la versión 1 basta para la conducta 21. (v1.3) La versión 2 solo pide aviso; CMP-PF-02 no baja |
 | 28 | AUTOTRANSPORTE = Sí con 20 minutos al conducir | Pide al menos 30 (V3); imprime 4.6 |
 | 29 | El cliente quita la excepción (PF-3.3-a) | Versión nueva sin 3.3; el 3.4 pasa a 3.3; desaparece «Autorizar un descanso menor» |
 | 30 | «Pedir un cambio» en PF-5.5 | Muestra el motivo; solo ofrece agregar |
@@ -618,6 +643,18 @@ Calendario: el 11/01/2027 es lunes. COMPLIANCE_PF_HORAS_DESCANSO 11; HORAS_CONTI
 | 36 (v1.2) | Un centro en «Sí» y otro en «No» | «En proceso»; CMP-PF-05 en ámbar |
 | 37 (v1.2) | Consultoría corrige a «No» con motivo; después el segundo centro pasa a «Sí» | Se muestra la diferencia y se pregunta; el valor no cambia solo |
 | 38 (v1.2) | Modo Solo archivo | A la NOM-035 se envía CMP-PF-07 «Sin datos» |
+| 39 (v1.3) | Una persona se niega a firmar COMP-PF; constancia con dos testigos el 11/01/2027 | Acuse vigente desde el 11/01/2027, tipo «Constancia de negativa»; cuenta para CMP-PF-02; sin propuesta de expediente |
+| 40 (v1.3) | La misma constancia, con un solo testigo | No se guarda (V14) |
+| 41 (v1.3) | Versión que solo actualiza el Anexo 1 | Aviso; nadie firma |
+| 42 (v1.3) | Una compañera avisa que un prensista se está durmiendo; esa tarde se le quiere ordenar horas extra en la prensa | TXT-PF-ORDEN-FATIGA para el prensista, no para la compañera |
+| 43 (v1.3) | Aviso de fatiga el lunes; la jefatura pide una excepción de 9 horas para el martes | Bloqueo V13; ofrece recorrer la entrada |
+| 44 (v1.3) | No se recupera y no hay otra tarea; «Retiro con pago» a las 17:00, turno hasta las 21:00 | Sin PN-04 ni permiso; el día se paga completo; el módulo 9 no recibe el motivo |
+| 45 (v1.3) | La persona prefiere irse aunque hay otra tarea | «Permiso»; sigue las reglas del módulo de permisos |
+| 46 (v1.3) | Repartidor se detiene a las 23:40 en otra ciudad, avisa y necesita dormir | «Se envía relevo» u «Hospedaje autorizado»; el gasto no dice el motivo |
+| 47 (v1.3) | Conductor dormido en el vehículo, estacionado en un lugar seguro; avisó en cuanto tuvo señal | «No es falta» en la revisión previa (2.8) |
+| 48 (v1.3) | Tres avisos el mismo día sobre la misma persona | Cuentan como uno; sin tarea de 2.7 |
+| 49 (v1.3) | Demanda por un accidente; la Empresa necesita probar que atendió el aviso | RH exporta solo los registros necesarios, con motivo y bitácora |
+| 50 (v1.3) | COMP-PF con AUTOTRANSPORTE = No | Sin 4.6 y sin el renglón de la NOM-087 en el Anexo 1 |
 
 ---
 
@@ -625,7 +662,8 @@ Calendario: el 11/01/2027 es lunes. COMPLIANCE_PF_HORAS_DESCANSO 11; HORAS_CONTI
 
 | Variable | Nivel | Tipo | Validación | Qué texto activa |
 |---|---|---|---|---|
-| COMPLIANCE_PF_ACUSE, _ACUSE_VIGENTE | Evento / calculada (persona, apartado) | Fecha y versión / Sí-No | 5.5 | Ninguno impreso; conducta 21 y CMP-PF-02 |
+| COMPLIANCE_PF_AVISO (cambia, v1.3) | Evento | Medida «Retiro con pago»; atención médica Sí/No; quién lo recibió; relevo u hospedaje | V8 y V15 | Ninguno impreso; módulo 9 (Sí/No y hora) |
+| COMPLIANCE_PF_ACUSE, _ACUSE_VIGENTE | Evento / calculada (persona, apartado) | Fecha, versión y tipo (v1.3) / Sí-No | 5.5; V14 (v1.3) | Ninguno impreso; conducta 21 y CMP-PF-02 |
 | JORNADA_ENTRADA_RECORRIDA (existente, Axia RH; se precisa) | Evento (persona y jornada) | Horas, usuario y estado | 2.3 | TXT-PF-ENTRADA, TXT-PF-ENTRADA-DIA; capa del módulo 9 |
 | COMPLIANCE_PF_RETIRO_VIGENTE | Calculada (persona) | Sí/No | 13.3 | Ninguno; entrega de vehículos |
 | COMPLIANCE_PF_AVISO_FALTANTE | Evento (persona) | Fecha, hora y resultado | 2.6 | TXT-PF-FALTANTE, TXT-PF-FALTANTE-NO |
