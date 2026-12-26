@@ -6,6 +6,8 @@ Versión 1.66 · 26/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/202
 
 **Cambios de la v1.65 (26/12/2026):** revisión final de COMP-PA v1.3, definitiva por decisión del usuario; especificación v1.1 y encargos PL-56, RH-51 y CYA-37; PR 208 (2 y 7). Los números 1.59 a 1.64 y 1.66 los usan las revisiones finales de las otras siete políticas.
 
+**Cambios de la v1.64 (26/12/2026):** revisión final de COMP-VT v1.1 y COMP-VC v1.1, definitivos por decisión del usuario; especificación v1.3 y encargos RH-50 y PL-55; PR 210 (2 y 7).
+
 **Cambios de la v1.62 (26/12/2026):** COMP-PF v1.1, definitiva por decisión del usuario del 26/12/2026; especificación v1.3 y encargos RH-48, PL-53 y CYA-34; PR 206 (2). Los números 1.59 a 1.61 y 1.63 a 1.66 los usan los otros hilos de la revisión final.
 
 **Cambios de la v1.59 (26/12/2026):** revisión final de COMP-RJ v1.3, definitiva por decisión del usuario del 26/12/2026; especificación v1.7 y encargos PL-50, RH-45 y CYA-31; PR 205 (2 y 7).
@@ -175,6 +177,7 @@ Al 13/12/2026:
 - Revisión final de COMP-RJ v1.3: **definitiva** por decisión del usuario del 26/12/2026 (PR 205). Especificación v1.7 y encargos PL-50, RH-45 y CYA-31. Corte: `cortes/Corte - Revisión final de la política de registro de jornada.md`.
 - Revisión final de COMP-PA v1.3: **definitiva** por decisión del usuario del 26/12/2026 (PR 208). Especificación v1.1 y encargos PL-56, RH-51, CYA-37 y aviso a Axia NOMs. Corte: `cortes/Corte - Revisión final de la política de puertas abiertas.md`.
 - Revisión final de COMP-VS v1.1 y COMP-VA v1.1: **definitivos** por decisión del usuario del 26/12/2026 (PR 207). Especificación v1.3 y encargos RH-52, PL-57 y CYA-38. Corte: `cortes/Corte - Revisión final del código de vestimenta.md`.
+- Revisión final de COMP-VT v1.1 y COMP-VC v1.1: **definitivos** por decisión del usuario del 26/12/2026 (PR 210). Especificación v1.3 y encargos RH-50 y PL-55. Corte: `cortes/Corte - Revisión final de viáticos y traslados.md`.
 - Diagrama y documentos de referencia (DR-1): **hechos** el 23/12/2026 en COMP-CD v1.4 y COMP-PR v1.5, que quedan definitivos (PR 157); los demás documentos, en su revisión final (lista en el registro, sección 3). Especificación del canal v1.8 y encargo PL-37. Se pidió también a las demás líneas (RH-37, CYA-23, Axia NOMs y Axia REPSE). Corte: `cortes/Corte - Diagrama y documentos de referencia.md`.
 - Texto justificado (TJ-1): **decidido** por el usuario el 23/12/2026. Regla común en `modelos/Carátula de las políticas.md` v1.4, 3.20; encargo PL-45, por atender. Word vigentes ya corregidos.
 - Cambios del cliente a las políticas: **regla común v1.0** del 22/12/2026 (`especificaciones/Cambios del cliente a las políticas - Regla común.md`); decisiones MC-1 a MC-6 (registro, sección 3), todas aprobadas por el usuario; los cambios de texto se incluyen en el servicio (MC-6); encargos a Axia Plataforma (PL-22), Axia RH (RH-24), Axia CYA (CYA-10) y Axia NOMs (aviso); corte 2 en `cortes/` (PR 133). Toda especificación nueva lleva su tabla de marcas. Las de COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ y COMP-HJ se aprobaron el 22/12/2026 (PR 151), con los encargos PL-33 y CYA-21.
@@ -273,6 +276,8 @@ Verificadas para la revisión final de registro de jornada el 26/12/2026 (Cámar
 Verificadas para la revisión final de puertas abiertas el 26/12/2026 (Cámara de Diputados y DOF): LFT, arts. 51, 58, 133, 357 y 516 a 518; LFPDPPP, arts. 10, 12 y 36; LFPED, arts. 1, 9 y 15 Quáter (última reforma, DOF 14/11/2025); NOM-035-STPS-2018, 8.1 y 8.2.
 
 Verificadas para la revisión final del código de vestimenta el 26/12/2026 (Cámara de Diputados y DOF): LFT, arts. 56, 110, 132 a 135, 357, 423 y 517; LFPED, arts. 1 y 9 (última reforma DOF 14/11/2025); LGIPD, art. 2, fr. II; LFPDPPP, arts. 2, 7, 8, 9 y 12; NOM-017-STPS-2024, título y publicación (DOF 28/03/2025). Por resumen oficial de la SCJN: ADR 4865/2018.
+
+Verificadas para la revisión final de viáticos y traslados el 26/12/2026 (Cámara de Diputados y DOF): LFT, arts. 28, 30, 47, 58, 59, 63 a 66, 68, 69, 71, 73 a 75, 82, 84, 110, 132, 134, 474, 475 Bis, 487, 516, 517, 784 y 804; LISR, arts. 27, fr. III, 28, fr. V, y 93, fr. XVII; su Reglamento, arts. 57, 58 y 152; CFF, arts. 20, 29-A y 30; Resolución Miscelánea Fiscal para 2026, regla 2.7.5.3 (DOF 28/12/2025). Solo en fuente secundaria: tesis 2018878 y claves del CFDI de nómina.
 
 Por verificar: criterio de colegiados sobre investigación y prescripción; art. 994 LFT; Convenio 190; LFPDPPP 2025 y su reglamento.
 
