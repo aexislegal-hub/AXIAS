@@ -1,6 +1,6 @@
 # Corte: revisión final de viáticos y traslados
 
-Hilo «Revisar versión final de viáticos» · 26/12/2026 · Corte 1 · Estado: **por aprobar por el usuario** (PR 210, sin fusionar). Documentos: política (COMP-VT v1.1) y autorización y comprobación de gastos de viaje (COMP-VC v1.1).
+Hilo «Revisar versión final de viáticos» · 26/12/2026 · Corte 1, versión final · Estado: **aprobado por el usuario** el 26/12/2026 (tarjeta, «Sí, fusionar; quedan definitivos»; PR 210). Documentos: política (COMP-VT v1.1) y autorización y comprobación de gastos de viaje (COMP-VC v1.1).
 
 **Encargo (26/12/2026):** revisión final con el método de las anteriores, en paralelo con otras siete políticas y sin fusionar nada hasta que el usuario lo apruebe. Punto señalado: solo obliga con la firma y pide firmar de nuevo cada versión, contra la carátula (3.13 y 4.5).
 
@@ -76,9 +76,9 @@ Persona que no firma la política; que firma la política y no la autorización;
 - **Sin cotejo literal:** tesis 2018878. El Semanario Judicial no permitió la consulta automática. No se cita en ningún documento.
 - **RIT, contrato y aviso de privacidad:** no necesitan cambios. Sin encargos de otras líneas pendientes para estos documentos.
 
-## VII. Decisión que se pide al usuario
+## VII. Decisión del usuario (26/12/2026)
 
-Aprobar COMP-VT v1.1 y COMP-VC v1.1 como definitivos y fusionar el PR 210.
+Aprobados los dos documentos, con sus 26 propuestas; quedan definitivos. La política pide firma nueva a quien ya firmó la v1.0, porque cambian los apartados 2 a 8. Los COMP-VC ya firmados siguen vigentes.
 
 ## Impacto en el sistema
 

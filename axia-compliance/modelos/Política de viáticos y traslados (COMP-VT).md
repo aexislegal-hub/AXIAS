@@ -1,6 +1,6 @@
 # Política de viáticos y traslados (COMP-VT)
 
-Hilo 12 de Axia Compliance (políticas organizacionales), con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 (26/12/2026) · Estado: **v1.1, propuesta en la revisión final, por aprobar por el usuario**. Aprobada antes: v1.0, el 22/12/2026 (PR 131).
+Hilo 12 de Axia Compliance (políticas organizacionales), con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 (26/12/2026) · Estado: **definitiva** por decisión del usuario (26/12/2026; tarjeta, «Sí, fusionar; quedan definitivos»; PR 210). Aprobada antes: v1.0, el 22/12/2026 (PR 131).
 
 **Cambios de la v1.1 (26/12/2026, Nota de Cerebro; revisión final):** 1.2 y 1.3, a quién aplica y qué distingue un traslado de un viaje; 2.2, suplencia; 2.4, 2.6 y 2.7, impedimentos, cancelación y cambios; 3.2, 3.4 y 3.7; 4.2, vehículo rentado cuando no hay política de vehículos; 4.4; 5.1, 5.2, 5.3 y 5.5; 6.2, 6.4 y 6.7; 7.1, 7.3, 7.4, 7.5 y 7.7; 7.9, nuevo, terminación de la relación de trabajo; 8.2; 9.2; 11.2, desde cuándo se conserva; 12.2, negativa a firmar y qué cambios piden firma; firma con el carácter del representante; Anexo 1 (título) y Anexos 2 y 3, diagrama y documentos de referencia (DR-1). Los numerales que ya existían conservan su número. Pide firma nueva a quien ya firmó la v1.0 (apartados 2 a 8). Análisis: `cortes/Corte - Revisión final de viáticos y traslados.md`.
 

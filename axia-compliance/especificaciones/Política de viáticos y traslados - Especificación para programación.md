@@ -4,7 +4,7 @@
 
 **Estado.** El usuario aprobó en revisión final los modelos maestros (corte 4, 22/12/2026; PR 131): `modelos/Política de viáticos y traslados (COMP-VT).md` v1.0 y `modelos/Autorización y comprobación de gastos de viaje (COMP-VC).md` v1.0 (v1.0.1 con esta especificación). Esta especificación sale de esos modelos. El usuario la aprobó el 22/12/2026 («Aprobado»), con los puntos propios EV1 a EV3 (sección 13), los textos de 11.2 y la tabla de marcas de 11.3 (PR 142). La redactó el hilo 12 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro. Las decisiones VT1 a VT5 solo se aplican aquí.
 
-**Cambios de la v1.3 (26/12/2026, Nota de Cerebro; revisión final de COMP-VT v1.1 y COMP-VC v1.1; por aprobar por el usuario).** Van marcados «(v1.3)». Los numerales que se citan son los de COMP-VT v1.1; los que ya existían no cambiaron. Decisiones VT1 a VT5 y EV1 a EV3, sin cambio.
+**Cambios de la v1.3 (26/12/2026, Nota de Cerebro; revisión final de COMP-VT v1.1 y COMP-VC v1.1, aprobada por el usuario el 26/12/2026; PR 210).** Van marcados «(v1.3)». Los numerales que se citan son los de COMP-VT v1.1; los que ya existían no cambiaron. Decisiones VT1 a VT5 y EV1 a EV3, sin cambio.
 
 | Tema | Secciones |
 |---|---|
@@ -539,7 +539,7 @@ Ninguna. No hay curso ni requisito de NOM; basta la ayuda en pantalla.
 - **COMP-VC:** las columnas de tarjeta y de anticipo, el bloque de tarjeta y «Tarjeta devuelta» solo se imprimen con su forma de pago activa. En Traslados y Días en casa se omite la parte A, las otras dos salen sin letra y el título es «Comprobación de gastos». (v1.3) El nombre, el puesto y el área salen siempre. El compromiso de devolver sale solo con COMPLIANCE_VC_RECURSOS = Sí. La parte C se agrega al resolver y la persona recibe la hoja completa. Nunca lleva constancia de negativa.
 - **En papel:** COMP-VC se puede imprimir en blanco con folio. Quien lo captura después carga el documento firmado.
 
-### 11.2 Textos del sistema (aprobados el 22/12/2026; los marcados «(v1.3)», por aprobar)
+### 11.2 Textos del sistema (aprobados el 22/12/2026; los marcados «(v1.3)», el 26/12/2026)
 
 | Clave | Texto |
 |---|---|

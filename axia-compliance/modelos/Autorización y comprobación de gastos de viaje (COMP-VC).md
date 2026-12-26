@@ -1,6 +1,6 @@
 # Autorización y comprobación de gastos de viaje (COMP-VC)
 
-Hilo 12 de Axia Compliance (políticas organizacionales), con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 (26/12/2026) · Estado: **v1.1, propuesta en la revisión final, por aprobar por el usuario**. Aprobadas antes: v1.0 y v1.0.1, el 22/12/2026 (PR 131 y PR 142).
+Hilo 12 de Axia Compliance (políticas organizacionales), con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 (26/12/2026) · Estado: **definitivo** por decisión del usuario (26/12/2026; tarjeta, «Sí, fusionar; quedan definitivos»; PR 210). Aprobadas antes: v1.0 y v1.0.1, el 22/12/2026 (PR 131 y PR 142).
 
 **Cambios de la v1.1 (26/12/2026, Nota de Cerebro; revisión final):** los datos de la persona salen siempre, también en traslados y días en casa; parte C, nueva, para la revisión de la Empresa, que ya no queda antes de la firma de la persona; el compromiso de devolver solo se imprime si se entregan recursos; urgencia, kilómetros, efectivo retirado con la tarjeta, periodo, quién ordenó cada traslado, quién confirma el trabajo y quién aprueba un exceso; el vehículo propio, solo donde se permite. Análisis: `cortes/Corte - Revisión final de viáticos y traslados.md`.
 
