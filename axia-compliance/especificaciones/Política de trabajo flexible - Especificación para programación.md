@@ -4,7 +4,7 @@
 
 **Estado.** Aprobada por el usuario el 22/12/2026 («si»), con ET1 a ET3 (sección 13), los textos y preguntas de 11.2 y la tabla de marcas de 11.3. Sale de los modelos `modelos/Política de trabajo flexible (COMP-TF).md` y `modelos/Solicitud y acuerdo de horario flexible (COMP-TS).md`, cuya v1.0.1 incorpora ET1 y ET3. Las decisiones TF1 a TF3, H1, H2, H4 a H6 y EP1 a EP4 solo se aplican aquí. La redactó el hilo y la integró en `especificaciones/` con autorización del Cerebro (PR 150). Sustituye al Anexo A de la especificación de COMP-HJ v1.3, que se eliminó.
 
-**Cambios de la v1.4 (26/12/2026, Nota de Cerebro; revisión final del usuario, por aprobar).** Van marcados «(v1.4)». COMP-TF v1.2 y COMP-TS v1.1: negativa a firmar o a leer y forma del acuse (2.1, 5.1 y 5.5); acuerdo nuevo con el personal (2.1); guardia para los avisos de emergencia (2.4, V21 y sección 7); emergencia sin comprobar (2.4 y V20); renovación y reserva de la vía directa (2.6); quién revisa una respuesta y en qué plazo (2.7, 2.9, 5.3 y V19); recordatorio sin efecto y nueva solicitud después de una terminación (2.9); la banda no cambia el tipo de jornada (V10); firmas de COMP-TS (11.1); dos diagramas y documentos de referencia (11.1); tabla de marcas (11.3). Una variable nueva, COMPLIANCE_TF_GUARDIA (12.3). Casos 50 a 62. TF1 a TF3 y ET1 a ET3 no cambian. Análisis: `cortes/Corte - Revisión final de la política de trabajo flexible.md`.
+**Cambios de la v1.4 (26/12/2026, Nota de Cerebro; revisión final del usuario, aprobada el 26/12/2026; PR 209).** Van marcados «(v1.4)». COMP-TF v1.2 y COMP-TS v1.1: negativa a firmar o a leer y forma del acuse (2.1, 5.1 y 5.5); acuerdo nuevo con el personal (2.1); guardia para los avisos de emergencia (2.4, V21 y sección 7); emergencia sin comprobar (2.4 y V20); renovación y reserva de la vía directa (2.6); quién revisa una respuesta y en qué plazo (2.7, 2.9, 5.3 y V19); recordatorio sin efecto y nueva solicitud después de una terminación (2.9); la banda no cambia el tipo de jornada (V10); firmas de COMP-TS (11.1); dos diagramas y documentos de referencia (11.1); tabla de marcas (11.3). Una variable nueva, COMPLIANCE_TF_GUARDIA (12.3). Casos 50 a 62. TF1 a TF3 y ET1 a ET3 no cambian. Análisis: `cortes/Corte - Revisión final de la política de trabajo flexible.md`.
 
 **Cambios de la v1.3 (23/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-33 a RH-36 y encargo de Axia NOMs del mismo día).** Van marcados «(v1.3)». (1) Qué hace el sistema con cada respuesta a «¿Ya se consultó?», que ahora preguntan los módulos 9 y 5 (2.2, 9.1 y 12.2). (2) La jefatura recibe los mismos avisos por todo horario que no decidió, sea flexible o temporal; texto del sistema nuevo, TXT-TF-JEFATURA-FIN (2.6, 3.3, 7 y 11.2). (3) Evidencia para la NOM-035 (9.3). Casos 46 a 49. Ningún texto impreso cambia.
 
@@ -532,7 +532,7 @@ Firma de COMP-TF y COMP-TS, folio COMP-TS, bitácora de cada consulta de una sol
 
 En una negativa no se imprime ninguna firma después de la parte B (v1.4). La jefatura no firma por la Empresa (usuarios, 3): aprueba con su usuario y el formato imprime su nombre y fecha en «Decide». Quien firma por la Empresa no puede ser quien capturó la respuesta (usuarios, regla «Nadie resuelve lo suyo»); ve el COMP-TS, que solo dice «horario temporal», y no COMPLIANCE_TS_ORIGEN.
 
-### 11.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 22/12/2026; TXT-TF-NOCOMPROBADA y la última frase de TXT-TF-RH-DIRECTO, v1.4, por aprobar)
+### 11.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 22/12/2026; TXT-TF-NOCOMPROBADA y la última frase de TXT-TF-RH-DIRECTO, v1.4, el 26/12/2026)
 
 | Clave | Texto |
 |---|---|
@@ -571,7 +571,7 @@ En una negativa no se imprime ninguna firma después de la parte B (v1.4). La je
 | 4 | Si tuvieras una emergencia familiar, ¿sabes cómo avisar? | Sí · No |
 | 5 | ¿Qué cambio propones? (opcional; no escribas nombres ni datos de salud) | Texto de hasta 300 caracteres |
 
-### 11.3 Qué puede cambiar cada cliente (tabla de marcas; aprobada el 22/12/2026; ajustes de la v1.4, por aprobar)
+### 11.3 Qué puede cambiar cada cliente (tabla de marcas; aprobada el 22/12/2026; ajustes de la v1.4, el 26/12/2026)
 
 Rige `Cambios del cliente a las políticas - Regla común.md`. COMP-TF entra al primer grupo (opciones, agregar, cambiar y quitar). COMP-TS y COMP-HR, solo opciones. El motivo completa la frase «Este punto no se puede cambiar porque…». Las letras después del guion dividen un numeral en frases. **«Con acuerdo»** quiere decir que el cambio se publica solo con un acuerdo nuevo del personal (V4).
 

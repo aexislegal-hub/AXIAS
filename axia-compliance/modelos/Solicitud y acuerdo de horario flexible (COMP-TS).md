@@ -1,6 +1,6 @@
 # Solicitud y acuerdo de horario flexible (COMP-TS)
 
-Hilo «Separar política de trabajo flexible» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 (26/12/2026) · Estado: **aprobado por el usuario el 22/12/2026** (v1.0; ajustes de la v1.0.1, con la especificación para programación); v1.1, **propuesta** en la revisión final del usuario (26/12/2026), por aprobar.
+Hilo «Separar política de trabajo flexible» de Axia Compliance, con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 (26/12/2026) · Estado: **aprobado por el usuario el 22/12/2026** (v1.0; ajustes de la v1.0.1, con la especificación para programación); v1.1, **definitiva** por decisión del usuario (26/12/2026; tarjeta, «Sí, fusionar; quedan definitivos»; PR 209).
 
 **Origen:** corte 2, versión final, sección VII.2 (`axia-compliance/cortes/Corte - Política de trabajo flexible.md`, PR 136). El análisis, los escenarios, el impacto en el sistema y las decisiones TF1 a TF3 siguen en el corte.
 

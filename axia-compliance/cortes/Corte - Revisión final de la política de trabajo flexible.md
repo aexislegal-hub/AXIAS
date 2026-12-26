@@ -1,6 +1,6 @@
 # Corte: revisión final de la política de trabajo flexible
 
-Hilo «Revisar versión final de trabajo flexible» · 26/12/2026 · Corte 1 · Estado: **propuesto, por aprobar por el usuario**. Documentos: política de trabajo flexible (COMP-TF v1.2) y solicitud y acuerdo de horario flexible (COMP-TS v1.1).
+Hilo «Revisar versión final de trabajo flexible» · 26/12/2026 · Corte 1, versión final · Estado: **aprobado por el usuario** el 26/12/2026 (tarjeta, «Sí, fusionar; quedan definitivos»; PR 209). Documentos: política de trabajo flexible (COMP-TF v1.2) y solicitud y acuerdo de horario flexible (COMP-TS v1.1).
 
 **Encargo (26/12/2026):** seguir la revisión final con esta política y su formato, comprobar si el acuse prevé la negativa a firmar y si hay encargos nuevos que la afecten, y coordinar con la revisión de trabajo híbrido lo que comparten.
 
@@ -87,9 +87,9 @@ Negativa a firmar; persona que no lee ni se niega; emergencia sin acuse; aviso a
 
 COMP-HJ, COMP-HS y COMP-HR comparten cinco textos con estos: quién decide, motivos prohibidos, revisión de una respuesta, recordatorio sin efecto y negativa a firmar. Se acordó con el hilo que los revisa que digan lo mismo. Las reglas comunes de sistema quedan en la especificación de COMP-HJ (4.2 y 5.3).
 
-## VIII. Decisión del usuario
+## VIII. Decisión del usuario (26/12/2026)
 
-Pendiente: aprobar los dos textos y la fusión.
+Aprobados los dos textos, con las 25 propuestas. Quedan definitivos. Cada empresa que ya acordó con su personal los casos de emergencia familiar necesita un acuerdo nuevo. Los acuerdos de horario ya firmados siguen vigentes.
 
 ## Impacto en el sistema
 
