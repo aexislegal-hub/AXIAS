@@ -103,7 +103,7 @@
 | 7 | Capacitación al ingreso y anual (decisión T5) | Axia CYA | Constancia por persona |
 
 - **Altas nuevas:** COMP-TI llega como pendiente de firma al portal con el paquete de contratación (Anexo 3 de Axia RH, que ya la lista). El acuse del Anexo 3 cuenta como acuse firmado de la versión vigente si FIRMA_MODALIDAD lo firmó.
-- **Negativa a firmar (v1.6; COMP-TI 15.2).** Recursos Humanos la registra con fecha y dos testigos, con el bloque común de negativa de Axia RH (RIT, 4.6); el documento queda a disposición de la persona en su portal. El acuse de esa versión se guarda con forma «Constancia de negativa» y vale desde su fecha, nunca hacia atrás (5.1). No genera falta por sí sola. Si la persona firma después, se conservan las dos constancias y rige la primera fecha.
+- **Negativa a firmar (v1.6; COMP-TI 15.2).** Recursos Humanos la registra con fecha y dos testigos, con el bloque común de negativa de Axia RH (RIT, 4.6); el documento queda a disposición de la persona en su portal. El acuse de esa versión se guarda con el tipo «Constancia de negativa» y vale desde su fecha, nunca hacia atrás (5.1). No genera falta por sí sola. Si la persona firma después, se conservan las dos constancias y rige la primera fecha.
 - **Versión nueva:** cualquier cambio de las variables del paso 1 que cambie el texto impreso genera Borrador de versión nueva (COMPLIANCE_TIC_VERSION + 1). Los cambios que no cambian el texto (por ejemplo, el nombre de la persona suplente) también generan versión nueva, porque 2.2 imprime nombres; el sistema lo avisa antes de guardar.
 - **Cambio de REGISTRO_GEOLOC (v1.5):** con el evento de Axia RH, y si COMP-TI está publicada, se genera el Borrador en automático (cambia el 9.2) y se avisa a Consultoría AEXIS y al Administrador, junto con el de COMP-RJ. Pide firma nueva, porque cambia el apartado 9 (5.1).
 
@@ -227,7 +227,7 @@
 COMPLIANCE_TIC_ACUSE_VIGENTE(persona) = Sí si la persona firmó la versión Publicada vigente **o** una versión anterior y la vigente no cambió los apartados 3, 7, 9 o 10 ni agregó una obligación en otro (COMP-TI 15.2, v1.6). Cada versión nueva guarda qué apartados cambiaron (COMPLIANCE_TIC_APARTADOS_CAMBIADOS), para no exigir firma nueva por un cambio de nombre en 2.2. [Aprobado por el usuario el 15/12/2026.]
 
 - **Esta regla admite la «Constancia de negativa» (v1.6)** del registro de políticas de Axia RH (RIT, especificación, registro de políticas). Con fecha, dos testigos y archivo, cuenta como acuse de esa versión desde su fecha. Vale para V9, CMP-TI-02, la conducta 21 y COMPLIANCE_TIC_ACUSE_VIGENTE que lee Axia NOMs. Nunca convierte en exigible algo anterior a esa fecha.
-- **COMPLIANCE_TIC_ACUSE distingue la forma (v1.6):** «Firma» o «Constancia de negativa», los mismos valores que COMP-CE y COMP-AN. COMP-TR imprime la forma, la versión y la fecha.
+- **COMPLIANCE_TIC_ACUSE distingue el tipo (v1.6):** «Firma» o «Constancia de negativa», los mismos valores que COMP-CE y COMP-AN. COMP-TR imprime el tipo, la versión y la fecha. En pantallas, tablero y exportaciones, la constancia nunca aparece como firma.
 - **Consultoría marca si una versión agrega una obligación (v1.6)** al publicarla; con Sí, pide firma nueva aunque el apartado no sea 3, 7, 9 o 10.
 
 ### 5.2 Aviso a la persona revisada (COMP-TI 10.10)
@@ -423,7 +423,7 @@ PATRON_RAZON_SOCIAL, REP_NOMBRE, REP_CARACTER, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_
 
 | Variable | Nivel | Tipo | Validación |
 |---|---|---|---|
-| COMPLIANCE_TIC_ACUSE | Evento, por persona y versión | Forma (Firma · Constancia de negativa) (v1.6); fecha y hora; versión | Una vigente por persona y versión; con constancia, V22 |
+| COMPLIANCE_TIC_ACUSE | Evento, por persona y versión | Fecha y hora; versión; (v1.6) tipo: Firma · Constancia de negativa | Una por persona, versión y tipo (v1.6); con constancia, V22 |
 | COMPLIANCE_TIC_ACUSE_VIGENTE | Calculada, por persona | Sí/No | 5.1 |
 | COMPLIANCE_TIC_APARTADOS_CAMBIADOS | Evento, por versión | Lista de apartados | La llena el sistema al comparar versiones |
 | COMPLIANCE_TIC_REVISION_FECHA | Configuración propia (empresa) | Fecha | ≤ hoy; «Sin cambios» o versión nueva |
@@ -431,7 +431,7 @@ PATRON_RAZON_SOCIAL, REP_NOMBRE, REP_CARACTER, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_
 | COMPLIANCE_TR_TIPO, COMPLIANCE_TR_CASO | Evento, por orden | Preservación · Revisión · Consulta de registros (v1.6; se imprime «Consulta de registros de actividad») / a · b · c · d · e | V9 a V11 |
 | COMPLIANCE_TR_ORDEN_ORIGEN | Evento, por orden | Folio COMP-TR | Orden de la que deriva: una preservación u otra en la que aparecieron otros hechos (v1.6) |
 | COMPLIANCE_TIC_PRESERVACION_MESES (v1.6) | Configuración propia (empresa) | Entero, meses | De 6 a 24; 12 por omisión. Menos de 12, con advertencia: la mayoría de las acciones laborales prescribe en un año |
-| COMPLIANCE_TR_ACUSE (v1.6) | Calculada, por orden | Texto: forma, versión y fecha, o «Sin acuse vigente» | Se congela al firmar la parte B |
+| COMPLIANCE_TR_ACUSE (v1.6) | Calculada, por orden | Texto: tipo, versión y fecha, o «Sin acuse vigente» | Se congela al firmar la parte B |
 | COMPLIANCE_TR_FECHA_LIMITE (v1.6) | Evento, por orden | Fecha, opcional | V21 |
 | COMPLIANCE_TR_RESGUARDO (v1.6) | Evento, por orden | Texto: dónde queda la copia preservada | Obligatorio con tipo Preservación |
 | COMPLIANCE_TR_OTROS_HECHOS (v1.6) | Evento, por orden | Sí/No, con descripción y casilla de violencia, acoso, hostigamiento sexual o discriminación | Nunca se imprime; 2.2 |
@@ -502,7 +502,7 @@ Resueltos el 15/12/2026 (aprobación del usuario): acuse vigente sin firma nueva
 | 25 (v1.4) | COMPLIANCE_TIC_DISPOSITIVOS_PERSONALES = No se permiten y una persona firma un acuse y registra su entrada desde su teléfono | Se aceptan los dos, sin COMP-TD |
 | 26 (v1.4) | REGISTRO_GEOLOC = No | COMP-TI 9.2 y COMP-RJ 8 no mencionan la ubicación del registro |
 | 27 (v1.5) | REGISTRO_GEOLOC cambia con COMP-TI publicada | Borrador automático de COMP-TI y de COMP-RJ, con aviso; COMP-TI pide firma nueva |
-| 28 (v1.6) | Persona se niega a firmar COMP-TI; constancia con dos testigos el 05/01/2027 | Acuse vigente desde el 05/01/2027, forma «Constancia de negativa»; cuenta para CMP-TI-02; no se propone expediente por negarse |
+| 28 (v1.6) | Persona se niega a firmar COMP-TI; constancia con dos testigos el 05/01/2027 | Acuse vigente desde el 05/01/2027, tipo «Constancia de negativa»; cuenta para CMP-TI-02; no se propone expediente por negarse |
 | 29 (v1.6) | Orden de revisión, caso d), firmada el 08/01/2027 sobre la persona del caso 28 | Procede; COMP-TR imprime «Constancia de negativa, versión 2, 05/01/2027» |
 | 30 (v1.6) | Constancia de negativa con un solo testigo | No se guarda (V22) |
 | 31 (v1.6) | Consulta de registros de actividad de una persona, caso d), sin acuse vigente | Bloqueo V9 |
@@ -618,7 +618,7 @@ Los demás numerales modificables no tienen efecto en el sistema.
 
 | Variable | Nivel | Tipo | Validación | Qué texto activa |
 |---|---|---|---|---|
-| COMPLIANCE_TIC_ACUSE, COMPLIANCE_TIC_ACUSE_VIGENTE | Evento / calculada (persona) | Forma (v1.6), fecha y versión / Sí-No | 5.1; V22 | Ninguno impreso; V9 y CMP-TI-02 |
+| COMPLIANCE_TIC_ACUSE, COMPLIANCE_TIC_ACUSE_VIGENTE | Evento / calculada (persona) | Fecha, versión y tipo (v1.6) / Sí-No | 5.1; V22 | Ninguno impreso; V9 y CMP-TI-02 |
 | COMPLIANCE_TIC_APARTADOS_CAMBIADOS | Evento (versión) | Lista | Calculada al comparar versiones | Ninguno; 5.1 y Axia CYA |
 | COMPLIANCE_TIC_REVISION_FECHA | Configuración propia (empresa) | Fecha | ≤ hoy | CMP-TI-05 |
 | COMPLIANCE_TR_ESTADO, _TIPO, _CASO, _ORDEN_ORIGEN, _EXPEDIENTE | Evento (orden) | Catálogos / folios | 4.1; V8 a V11 | COMP-TR |

@@ -49,7 +49,7 @@ La estructura es sólida: separa controles automáticos, preservación y revisi�
 | 1 | En una denuncia, quien autoriza declara sobre hechos que no conoce | Declaración propia de ese caso | Error |
 | 2 | La preservación decía que no se conserva copia | Dice que se guardó sin leerla y dónde | Error |
 | 3 | Pedía el aviso a la persona en una denuncia | Lo decide quien investiga | Error |
-| 4 | Sin acuse de la política | Forma, versión y fecha del acuse | Recomendable |
+| 4 | Sin acuse de la política | Tipo, versión y fecha del acuse | Recomendable |
 | 5 | Sin consulta de registros | Tercer tipo de orden (9.5) | Consecuencia |
 | 6 | La orden no decía quién ejecuta | Se agrega (10.3) | Error |
 | 7 | Sin fecha límite | Renglón opcional | Recomendable (LFT, art. 517) |
@@ -103,7 +103,7 @@ Pendiente: aprobar los tres textos y la fusión.
 | Variable | Nivel | Tipo | Validación | Qué texto activa |
 |---|---|---|---|---|
 | COMPLIANCE_TIC_PRESERVACION_MESES | Configuración propia (empresa) | Entero | 6 a 24; 12 por omisión; menos de 12, con advertencia | COMP-TI 11.2; tarea de eliminación |
-| COMPLIANCE_TIC_ACUSE | Evento (persona y versión) | Agrega la forma: Firma · Constancia de negativa | Dos testigos, archivo y fecha ≤ hoy | COMP-TR, parte A; acuse vigente |
+| COMPLIANCE_TIC_ACUSE | Evento (persona y versión) | Agrega el tipo: Firma · Constancia de negativa | Dos testigos, archivo y fecha ≤ hoy | COMP-TR, parte A; acuse vigente |
 | COMPLIANCE_TR_TIPO | Evento (orden) | Agrega «Consulta de registros» | V9 a V13 | COMP-TR |
 | COMPLIANCE_TR_ACUSE | Calculada (orden) | Texto | Se congela al firmar la orden | COMP-TR, parte A |
 | COMPLIANCE_TR_FECHA_LIMITE | Evento (orden) | Fecha, opcional | ≥ fecha de la solicitud | COMP-TR, parte A |
