@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — CÓDIGO DE ÉTICA Y POLÍTICA DE INTEGRIDAD Y ANTICORRUPCIÓN
 
-**Especificación para programación v1.5** · 25/12/2026 (v1.4 y v1.3, 23/12/2026; v1.2 y v1.1, 22/12/2026; v1.0, 18/12/2026) · Hilo 8 de Axia Compliance (código de ética y anticorrupción)
+**Especificación para programación v1.6** · 25/12/2026 (v1.5, 25/12/2026; v1.4 y v1.3, 23/12/2026; v1.2 y v1.1, 22/12/2026; v1.0, 18/12/2026) · Hilo 8 de Axia Compliance (código de ética y anticorrupción)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 18/12/2026; PR 33, fusionado). Esta especificación sale de ese modelo. El usuario la aprobó el 18/12/2026, con los puntos propios EI1 a EI4 (sección 13) y los textos de 11.2, todos con la recomendación. La redactó el hilo 8 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.6 (25/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-41).** Van marcados «(v1.6)». El acuse distingue la firma de la constancia de negativa (2.2, 5.1, 8 y 12.3), y la constancia también abre el plazo de la declaración inicial (2.3). Conducta 40: RH indica el inciso. Conducta 41: qué datos de COMP-RG lee el expediente y cuándo consta que el regalo se devolvió o se entregó (5.2 y 9.1). Casos 52 a 55. Ningún texto impreso cambia. Sin variables nuevas. Análisis: `cortes/Corte - Encargos de Axia RH del 25-12-2026.md`.
 
 **Cambios de la v1.5 (25/12/2026, Nota de Cerebro; revisión final del usuario, aprobada el mismo día; PR 186).** Van marcados «(v1.5)». COMP-DI v1.2 y COMP-RG v1.1: hoja de resolución y aceptación expresa del uso de los datos (2.3); trámite, tipo de regalo y preguntas nuevas del registro (2.4, 5.4); decisión según el caso; TXT-AN-DI-ANUAL; variables de evento nuevas (12.3) y V19 a V21. Análisis: `cortes/Corte - Revisión final de los formatos de integridad.md`.
 
@@ -112,10 +114,10 @@
 | 1 | Generación de COMP-CE y COMP-AN en Borrador | Sistema | Documentos en Borrador |
 | 2 | Captura de la fecha de vigencia (COMPLIANCE_CE_FECHA y COMPLIANCE_AN_FECHA), con el resumen del cambio desde la versión 2; revisión («Revisada») y firma de la Empresa (representante legal) (carátula) | Administrador de la Empresa; firma REP_NOMBRE | COMPLIANCE_POL_REVISO_NOMBRE, _PUESTO y _FECHA; estado Firmado por la Empresa |
 | 3 | Publicación en el portal de todas las Personas Trabajadoras activas | Sistema | Estado Publicado |
-| 4 | Acuse con firma (B2) de ambos por todas las personas | Cada persona en su portal | COMPLIANCE_CE_ACUSE y COMPLIANCE_AN_ACUSE por persona y versión |
+| 4 | Acuse con firma (B2) de ambos por todas las personas | Cada persona en su portal | COMPLIANCE_CE_ACUSE y COMPLIANCE_AN_ACUSE por persona y versión, con tipo (v1.6) |
 | 5 | Capacitación de ingreso a todas y anual a puestos expuestos (CYA-6) | Axia CYA | Constancia por persona |
 
-- **Negativa a firmar (v1.4; COMP-CE 6.1 y COMP-AN 13.1).** Recursos Humanos registra la negativa con fecha y dos testigos, con el bloque común de negativa de Axia RH; el documento queda a disposición de la persona en su portal. Desde ese día vale como acuse para 5.1 y CMP-IN-03. No genera falta por sí sola.
+- **Negativa a firmar (v1.4; COMP-CE 6.1 y COMP-AN 13.1).** Recursos Humanos registra la negativa con fecha y dos testigos, con el bloque común de negativa de Axia RH; el documento queda a disposición de la persona en su portal. Desde ese día vale como acuse para 5.1 y CMP-IN-03. No genera falta por sí sola. (v1.6) El acuse de esa versión se guarda con el tipo «Constancia de negativa»; los testigos y el archivo quedan en el registro de políticas de Axia RH. Si la persona firma después, se guardan los dos y rige la fecha del primero.
 - **Altas nuevas:** COMP-CE y COMP-AN llegan como pendientes de firma con el paquete de bienvenida, junto con COMP-DI de ingreso (2.3; EI1).
 - **Versión nueva:** cualquier cambio del cuestionario o de la configuración que cambie el texto impreso genera Borrador de versión nueva. El sistema guarda los apartados cambiados (COMPLIANCE_CE_APARTADOS_CAMBIADOS, COMPLIANCE_AN_APARTADOS_CAMBIADOS) para 5.1.
 - **Cambio de UMA:** no genera versión nueva (el texto remite a la UMA); solo recalcula COMPLIANCE_REGALOS_UMBRAL_PESOS.
@@ -125,7 +127,7 @@
 
 | Paso | Qué pasa | Quién | Plazo |
 |---|---|---|---|
-| 1 | Tarea de declaración: **ingreso** (toda alta), **inicial** (v1.4: quien ya trabajaba al publicarse la primera COMP-AN), **anual** (puestos expuestos, el 1.º de COMPLIANCE_DI_MES_ANUAL) o **situación nueva** (la persona la inicia cuando quiera) | Sistema / persona | Ingreso: EI1. Inicial: 10 días hábiles desde su primer acuse de COMP-AN. Anual: último día de COMPLIANCE_DI_MES_ANUAL. Situación nueva: 5 días hábiles desde que la persona advierte la situación (lo declara ella) |
+| 1 | Tarea de declaración: **ingreso** (toda alta), **inicial** (v1.4: quien ya trabajaba al publicarse la primera COMP-AN), **anual** (puestos expuestos, el 1.º de COMPLIANCE_DI_MES_ANUAL) o **situación nueva** (la persona la inicia cuando quiera) | Sistema / persona | Ingreso: EI1. Inicial: 10 días hábiles desde su primer acuse de COMP-AN, también si es una constancia de negativa; el acuse de una versión posterior no abre otro plazo (v1.6). Anual: último día de COMPLIANCE_DI_MES_ANUAL. Situación nueva: 5 días hábiles desde que la persona advierte la situación (lo declara ella) |
 | 2 | La persona contesta las preguntas (Sí/No) y, por cada Sí, el detalle; firma. La 1 pide el nombre, nunca si es pareja o pariente. Antes de firmar se muestra el párrafo del uso de los datos; la firma lo acepta (v1.5) | Persona | — |
 | 3 | Todo «No»: estado Sin conflicto; se cierra | Sistema | — |
 | 4 | Algún «Sí»: estado En resolución; se muestra TXT-AN-DI-SI; tarea a quien resuelve (5.3) | Sistema | — |
@@ -257,7 +259,7 @@ COMP-CE y COMP-AN: Borrador → Revisado (carátula) → Firmado por la Empresa 
 ### 5.1 Acuse vigente
 - COMPLIANCE_CE_ACUSE_VIGENTE(persona) = Sí si firmó la versión Publicada vigente, o una anterior y la vigente no cambió el apartado 3 (ni el mensaje cambia nada: solo lectura, PL-16).
 - COMPLIANCE_AN_ACUSE_VIGENTE(persona) = Sí si firmó la versión vigente, o una anterior y la vigente no cambió los apartados 4 a 9 (COMP-AN 13.1).
-- La constancia de negativa con dos testigos cuenta como firma de esa versión desde su fecha (v1.4).
+- La constancia de negativa con dos testigos cuenta como firma de esa versión desde su fecha (v1.4), nunca hacia atrás. El sistema no la muestra como firma: en pantallas, tablero y exportaciones dice «Constancia de negativa» (v1.6).
 - Un cambio solo en el anexo de referencias no pide acuse (carátula, 4.5).
 - Si cambiaron solo otros apartados, la versión nueva llega como aviso con registro de lectura; el acuse firmado anterior sigue vigente.
 
@@ -267,7 +269,9 @@ COMP-CE y COMP-AN: Borrador → Revisado (carátula) → Firmado por la Empresa 
 - **Conducta 21:** solo si COMPLIANCE_AN_ACUSE_VIGENTE (o COMPLIANCE_CE_ACUSE_VIGENTE, según la regla incumplida) = Sí y la conducta no está prevista en otro punto.
 - **Registro a tiempo** (COMP-AN 5.6): si existe un COMP-RG registrado en plazo sobre los mismos hechos y no es Prohibido, o es Prohibido, recibido, sin haberse pedido, y consta que se devolvió o se entregó (v1.4), el expediente lo muestra como «Registrado de buena fe» y no se ofrece la conducta 41.
 - **Conducta 59 por COMP-AN 4** (v1.4; 4.4): se sugiere solo por los incisos del 4.1. Por el 4.2 (pago sin comprobante o en efectivo) el sistema no sugiere conducta; RH la elige según los hechos.
-- **Conducta 40** solo por conflictos de 6.1 a) y b), no por las preguntas informativas (6.7, v1.4).
+- **Conducta 40** solo por conflictos de 6.1 a) y b), no por las preguntas informativas (6.7, v1.4). (v1.6) Al elegirla, RH indica en el expediente cuál de los dos incisos se omitió; sin ese dato no se guarda.
+- **Qué lee el expediente de COMP-RG para la conducta 41** (v1.6): COMPLIANCE_RG_ESTADO, _CLASIFICACION, _DECISION, _FECHA (la del registro), _TRAMITE, _SOLICITADO y _A_CAMBIO, y la fecha en que el regalo se recibió o se dio, para saber si se registró en plazo. COMPLIANCE_RG_SOLICITADO es obligatoria con trámite «Recibido»: sin ella no se guarda el registro.
+- **Cuándo consta que se devolvió o se entregó** (v1.6): con «Devolver», cuando se carga la constancia y el registro pasa a Cerrado; con «Entregado para donar», cuando Recursos Humanos confirma que lo recibió, aunque falte la constancia de la donación, que ya no depende de la persona.
 - **Algo a cambio de una decisión** (v1.3; COMP-AN 5.6, última frase): si RH elige la conducta 59 por ese hecho, el sistema no propone además la 41 sobre el mismo hecho, y «Registrado de buena fe» no la excluye.
 
 ### 5.3 Quién resuelve una declaración
@@ -361,7 +365,7 @@ Ningún aviso lleva el contenido de una declaración, un regalo o un asunto (not
 |---|---|---|---|---|---|
 | CMP-IN-01 | Código de ética publicado | RIT, art. 73 [OBL para sancionar]; LGRA, art. 25, fr. II [EST] | COMP-CE Publicado | Sí | 1 mes |
 | CMP-IN-02 | Política de integridad y anticorrupción publicada | RIT, arts. 69 y 73 [OBL para la conducta 41]; LGRA, art. 25 [EST] | COMP-AN Publicada | Sí | 1 mes |
-| CMP-IN-03 | Acuses firmados | RIT, art. 4 [OBL]; B2 | 100 % con ambos acuses vigentes; ámbar desde 90 % | Sí | 1 mes |
+| CMP-IN-03 | Acuses firmados | RIT, art. 4 [OBL]; B2 | 100 % con ambos acuses vigentes; ámbar desde 90 %. Las constancias de negativa cuentan y se muestran aparte (v1.6) | Sí | 1 mes |
 | CMP-IN-04 | Declaraciones de ingreso | COMP-AN 6.2 a) [REC] | Ninguna de ingreso Vencida | Sí | 1 mes |
 | CMP-IN-05 | Declaraciones anuales de puestos expuestos | COMP-AN 6.2 b); LGRA, art. 25, fr. VII [EST] | 100 % presentadas al cierre del mes; ámbar desde 90 % | Sí | 1 mes |
 | CMP-IN-06 | Conflictos y regalos resueltos en plazo | COMP-AN 5.4 y 6.4 | Ninguno vencido | No (operativa) | — |
@@ -381,7 +385,7 @@ Ningún aviso lleva el contenido de una declaración, un regalo o un asunto (not
 - **Organigrama (RH-18 b):** lee PUESTO_EXPUESTO_INTEGRIDAD y PUESTOS_EXPUESTOS_INTEGRIDAD (anexo de COMP-AN).
 - **Alta (RH-18 e):** COMP-DI de ingreso en el paquete de bienvenida (EI1).
 - **Registro de políticas (RH-18 d):** COMP-CE y COMP-AN con versión, fecha y acuses firmados por persona, incluidas las constancias de negativa (v1.4); cuentan para el transitorio quinto.
-- **Expediente disciplinario:** 5.2; botón «Abrir expediente disciplinario» desde una COMP-DI o un COMP-RG solo para RH, sin copiar la declaración como antecedente (solo los hechos que RH capture).
+- **Expediente disciplinario:** 5.2; botón «Abrir expediente disciplinario» desde una COMP-DI o un COMP-RG solo para RH, sin copiar la declaración como antecedente (solo los hechos que RH capture). (v1.6) Lee de COMP-RG los datos de 5.2, y de COMP-DI, COMPLIANCE_DI_ESTADO y COMPLIANCE_DI_TIPO.
 - **Lee:** PERSONA_JEFATURA, DIRECTOR_AREA, PUESTO, AREA, PUESTO_DIRECCION_TECNICO, FECHA_INICIO, BAJA_FECHA, REP_NOMBRE.
 
 ### 9.2 Canal de denuncias
@@ -466,7 +470,7 @@ COMPLIANCE_CE_VERSION, _FECHA, COMPLIANCE_AN_VERSION, _FECHA, COMPLIANCE_REGALOS
 
 | Variable | Nivel | Tipo | Validación |
 |---|---|---|---|
-| COMPLIANCE_CE_ACUSE, COMPLIANCE_AN_ACUSE | Evento, por persona y versión | Fecha y hora; versión | Una por persona y versión |
+| COMPLIANCE_CE_ACUSE, COMPLIANCE_AN_ACUSE | Evento, por persona y versión | Fecha y hora; versión; (v1.6) tipo: Firma · Constancia de negativa | Una por persona, versión y tipo (v1.6); «Constancia de negativa» exige dos testigos y el archivo en Axia RH |
 | COMPLIANCE_CE_ACUSE_VIGENTE, COMPLIANCE_AN_ACUSE_VIGENTE | Calculada, por persona | Sí/No | 5.1 |
 | COMPLIANCE_CE_APARTADOS_CAMBIADOS, COMPLIANCE_AN_APARTADOS_CAMBIADOS | Evento, por versión | Lista | La llena el sistema |
 | COMPLIANCE_CE_REVISION_FECHA, COMPLIANCE_AN_REVISION_FECHA | Configuración propia | Fecha | Revisión sin cambios |
@@ -576,6 +580,10 @@ Calendario: el 01/01/2027 es viernes. Días hábiles de lunes a viernes. **UMA d
 | 49 (v1.5) | Solicitud de viaje pagado por un proveedor durante un concurso | No se envía (V19) |
 | 50 (v1.5) | Regalo de 100.00 que la persona pidió a un proveedor | Prohibido; no lleva «Registrado de buena fe» |
 | 51 (v1.5) | Regalo dado de 400.00 sin folio de solicitud autorizada | Se guarda; tarea a RH |
+| 52 (v1.6) | Persona que ya trabajaba se niega a firmar COMP-AN; constancia con dos testigos el lunes 04/01/2027 | Acuse con tipo «Constancia de negativa»; COMP-DI inicial con límite lunes 18/01/2027 |
+| 53 (v1.6) | La misma persona firma el 11/01/2027 | Se guardan los dos acuses; vigente desde el 04/01/2027; el límite de la COMP-DI no cambia |
+| 54 (v1.6) | RH elige la conducta 40 porque la persona no dijo que un pariente es servidor público | No se guarda: el hecho no es del inciso a) ni del b) |
+| 55 (v1.6) | Vale recibido sin pedirlo, registrado en plazo y entregado a Recursos Humanos, que aún no lo dona | «Registrado de buena fe»; no se ofrece la conducta 41 |
 
 ---
 
@@ -724,7 +732,7 @@ El código se adapta sobre todo con el cuestionario y con reglas propias en el a
 
 | Variable | Nivel | Tipo | Validación | Qué texto activa |
 |---|---|---|---|---|
-| COMPLIANCE_CE_ACUSE, COMPLIANCE_AN_ACUSE y sus _VIGENTE | Evento / calculada (persona) | Fecha y versión / Sí-No | 5.1 | Ninguno impreso; 5.2 y CMP-IN-03 |
+| COMPLIANCE_CE_ACUSE, COMPLIANCE_AN_ACUSE y sus _VIGENTE | Evento / calculada (persona) | Fecha, versión y tipo (v1.6) / Sí-No | 5.1 | Ninguno impreso; 5.2 y CMP-IN-03 |
 | COMPLIANCE_CE_APARTADOS_CAMBIADOS, COMPLIANCE_AN_APARTADOS_CAMBIADOS | Evento (versión) | Lista | Calculada | Ninguno; 5.1 y Axia CYA |
 | COMPLIANCE_CE_REVISION_FECHA, COMPLIANCE_AN_REVISION_FECHA | Configuración propia | Fecha | — | Ninguno; tablero |
 | COMPLIANCE_ORGANO_UNICO_SOCIO | Configuración propia | Sí/No | V5 | Ninguno impreso; 5.3 |

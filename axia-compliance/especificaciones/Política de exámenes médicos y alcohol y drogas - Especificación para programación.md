@@ -275,7 +275,7 @@ Por valorar (solo retorno) → Por programar → Programado → Practicado → C
 ## 5. Reglas de cálculo
 
 ### 5.1 Acuse vigente
-(v1.5) «Firmó» incluye la «Constancia de negativa» del registro de políticas, con fecha y dos testigos, desde su fecha y solo para esa versión. Actualizar el Anexo 1 o el Anexo 2 no cambia los apartados 6 a 10 ni pide aviso (carátula, 4). COMPLIANCE_EM_ACUSE_VIGENTE(persona) = Sí si la persona firmó la versión Publicada vigente **o** una anterior y la vigente no cambió los apartados 6, 7, 8, 9 o 10 (COMPLIANCE_EM_APARTADOS_CAMBIADOS). Mismo criterio que COMP-TI 5.1.
+(v1.5) «Firmó» incluye la «Constancia de negativa» del registro de políticas, con fecha y dos testigos, desde su fecha y solo para esa versión. En pantallas, tablero y exportaciones dice «Constancia de negativa», nunca firma; si la persona firma después, se guardan los dos y rige la fecha del primero (igual que COMP-CE y COMP-AN). Actualizar el Anexo 1 o el Anexo 2 no cambia los apartados 6 a 10 ni pide aviso (carátula, 4). COMPLIANCE_EM_ACUSE_VIGENTE(persona) = Sí si la persona firmó la versión Publicada vigente **o** una anterior y la vigente no cambió los apartados 6, 7, 8, 9 o 10 (COMPLIANCE_EM_APARTADOS_CAMBIADOS). Mismo criterio que COMP-TI 5.1.
 
 ### 5.2 Aptitud vigente
 COMPLIANCE_EM_APTITUD_VIGENTE(persona) = la categoría de la COMP-EA más reciente que no esté sustituida y, si es «No apto temporal», cuya fecha de revaloración no haya pasado. Si pasó sin nueva constancia: «Revaloración vencida» (alerta, sección 7). La jefatura ve solo este valor y COMPLIANCE_EA_RESTRICCIONES.
@@ -504,7 +504,7 @@ COMPLIANCE_POLITICA_ADICCIONES, COMPLIANCE_EM_VERSION, COMPLIANCE_EM_FECHA, COMP
 |---|---|---|---|
 | COMPLIANCE_SERVICIO_MEDICO_TIPO | Configuración propia, por centro | Personal propio · Proveedor privado · Institución pública | Obligatoria; con Axia NOMs se precarga de CENTRO_MEDICINA_MODALIDAD y CENTRO_MEDICINA_SUBTIPO (9.2); activa la carta COMP-CC salvo Institución pública (S2) |
 | COMPLIANCE_AD_DIAS_AVISO_SORTEO | Configuración propia | Entero, días hábiles; 5 por omisión, de 1 a 10 | Aviso del día de pruebas a RH autorizado (S3) |
-| COMPLIANCE_EM_ACUSE | Evento, por persona y versión | Fecha y hora de firma; versión | Una por persona y versión |
+| COMPLIANCE_EM_ACUSE | Evento, por persona y versión | Fecha y hora; versión; (v1.5) tipo: Firma · Constancia de negativa | Una por persona, versión y tipo; «Constancia de negativa» exige dos testigos y el archivo en Axia RH (v1.5) |
 | COMPLIANCE_EM_ACUSE_VIGENTE | Calculada, por persona | Sí/No | 5.1 |
 | COMPLIANCE_EM_APARTADOS_CAMBIADOS | Evento, por versión | Lista de apartados | La llena el sistema al comparar versiones |
 | COMPLIANCE_EM_REVISION_FECHA | Configuración propia (empresa) | Fecha | ≤ hoy |

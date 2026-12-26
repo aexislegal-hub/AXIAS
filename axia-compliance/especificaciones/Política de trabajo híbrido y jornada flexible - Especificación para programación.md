@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE TRABAJO HÍBRIDO
 
-**Especificación para programación v1.6** · 23/12/2026 (v1.5, v1.4, v1.3 y v1.2, 22/12/2026; v1.1, 21/12/2026; v1.0, 17/12/2026) · Hilo 6 de Axia Compliance (trabajo híbrido y jornada flexible)
+**Especificación para programación v1.7** · 25/12/2026 (v1.6, 23/12/2026; v1.5, v1.4, v1.3 y v1.2, 22/12/2026; v1.1, 21/12/2026; v1.0, 17/12/2026) · Hilo 6 de Axia Compliance (trabajo híbrido y jornada flexible)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 16/12/2026; PR 24 y PR 25). Esta especificación sale de ese modelo. El usuario la aprobó el 17/12/2026, con los puntos propios EP1 a EP4 (sección 13) y los textos de 11.2, todos con la recomendación. La redactó el hilo 6 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.7 (25/12/2026, Nota de Cerebro; decisión del usuario del 25/12/2026, encargo de Axia RH, paquete, cambio 47).** Van marcados «(v1.7)». El 40 % se mide por horas y no por días (LFT, art. 330-A: «tiempo»): solicitud (2.2, 2.3 y V7), tope del mes (5.5 y V13) e intercambio, que con jornadas desiguales sí mueve el porcentaje (2.6 y V18). Se retira el ajuste manual de PORC_TIEMPO_DOMICILIO. Casos 6, 14, 15 y 17 corregidos y 32 a 36 nuevos. COMP-HJ no cambia: ya habla de «tiempo de la jornada». Sin variables nuevas. Análisis: `cortes/Corte - Encargos de Axia RH del 25-12-2026.md`.
 
 **Cambios de la v1.6 (23/12/2026, Nota de Cerebro; revisión cruzada, aceptada por el usuario).** COMP-HJ v1.2 y COMP-HS v1.2: la política explica la casilla de EP1 (3.1) y el formato la imprime (parte A; COMPLIANCE_HIB_DECIDE_DIRECCION); en violencia familiar la persona lo pide directamente a RH (8.1), como ya opera 2.8. Las reglas no cambian.
 
@@ -113,7 +115,7 @@
 | Paso | Qué pasa | Quién |
 |---|---|---|
 | 1 | Parte A en el portal: días, fecha de inicio, lugar, motivo opcional con TXT-HJ-MOTIVO, declaración del espacio y casilla «Prefiero que decida la dirección del área» (sin explicación) | Persona Trabajadora |
-| 2 | El sistema valida (6.2), calcula PORC_TIEMPO_DOMICILIO de los días pedidos, asigna a quien decide (5.3) y fija la fecha límite (5.4) | Sistema |
+| 2 | El sistema valida (6.2), calcula PORC_TIEMPO_DOMICILIO de los días pedidos, por horas (v1.7), asigna a quien decide (5.3) y fija la fecha límite (5.4) | Sistema |
 | 3 | Parte B: Autorizada · Autorizada con ajustes · Negada; criterio de la lista cerrada si es Negada, explicación, fecha para volver a solicitar (calculada, editable hacia antes) | Quien decide |
 | 4 | Visto bueno de RH | RH |
 | 5 | Si vence el plazo sin parte B: pasa a RH, que responde dentro de 3 días hábiles; la demora queda registrada | Sistema; RH |
@@ -132,7 +134,7 @@
 | 4 | El sistema pasa COMP-HS a Vigente y lee de Axia RH los días pactados de la versión de condiciones | Sistema |
 
 - Si el convenio no se firma en 30 días naturales desde la parte B, la solicitud pasa a Caducada y la persona puede volver a pedir sin esperar (TXT-HJ-CADUCA).
-- Si los días pedidos más los pactados superan el 40 %, la solicitud no se crea: TXT-HJ-TELETRABAJO (6.2, V7).
+- Si los días pedidos más los pactados que se conservan superan el 40 % de las horas de la semana (v1.7), la solicitud no se crea: TXT-HJ-TELETRABAJO (6.2, V7).
 
 ### 2.4 Horario flexible
 
@@ -152,7 +154,7 @@
 
 ### 2.6 Intercambio (COMP-HJ 6.2)
 
-La persona con días pactados elige un día en casa de la semana y un día presencial de la misma semana de cómputo del módulo 9; la jefatura acepta o rechaza en el portal. No cambia TELE_DIAS. No cuenta para el tope de ocasionales ni cambia el porcentaje del mes. Se publica como capa de la jornada esperada.
+La persona con días pactados elige un día en casa de la semana y un día presencial de la misma semana de cómputo del módulo 9; la jefatura acepta o rechaza en el portal. No cambia TELE_DIAS. No cuenta para el tope de ocasionales. (v1.7) Con jornadas iguales no cambia el porcentaje del mes; si el día que pasa a casa tiene más horas que el que se cambia, sí, y se valida con 5.5 (V18). Se publica como capa de la jornada esperada.
 
 ### 2.7 Medida de la Empresa por causa ajena (COMP-HJ 6.4)
 
@@ -283,7 +285,15 @@ El sistema solo ofrece la conducta 21 del Anexo C (incumplir una política) en e
 - Explicación del COMP-HR: fecha de emisión + COMPLIANCE_HIB_DIAS_EXPLICACION días hábiles. Vencimiento: fecha de emisión + COMPLIANCE_HIB_MESES_RECORDATORIO meses.
 
 ### 5.5 Tope del 40 % del mes
-Por persona y mes: (días en casa pactados esperados en el mes + días ocasionales autorizados) ÷ días laborables esperados ≤ 0.40. No cuentan los intercambios (solo mueven días) ni las medidas de la Empresa (2.7). Si la persona tiene jornadas desiguales y Axia RH ajustó PORC_TIEMPO_DOMICILIO a mano, el tope usa ese porcentaje para los días pactados y suma los ocasionales en proporción a los días laborables.
+(v1.7) Se mide en **horas**, por persona y mes:
+
+(horas de los días en casa pactados que se esperan en el mes + horas de los días ocasionales autorizados, con el que se pide) ÷ horas de todos los días laborables esperados del mes ≤ 40 %
+
+- **Horas de cada día:** las pactadas para ese día según su turno, con la regla de horas diarias de HORAS_SEMANA (módulo 9 v1.9, 3.1). No se promedia la semana. No las cambian el tiempo extra, los retardos, el horario flexible, la reducción por lactancia ni la entrada recorrida.
+- **Se compara sin redondear.** 40 % exacto se permite; más de 40 % se bloquea.
+- **Intercambio:** cuenta con las horas del día que de verdad se trabaja en casa.
+- **Medidas de la Empresa (2.7):** no suman horas en casa.
+- **Son dos medidas.** PORC_TIEMPO_DOMICILIO es la de la semana pactada (horas de TELE_DIAS ÷ HORAS_SEMANA × 100); la calcula Axia RH y nadie la ajusta a mano. La de esta sección es la del mes, con los ocasionales. Con jornadas iguales, medir por horas o por días da lo mismo.
 
 ### 5.6 Conservación (TABLA_CONSERVACION; encargo PL-14 d) (EP3)
 
@@ -313,7 +323,7 @@ Por persona y mes: (días en casa pactados esperados en el mes + días ocasional
 |---|---|
 | V5 | No se envía una solicitud con COMPLIANCE_HIB_ACUSE_VIGENTE = No: el portal pide primero leer o firmar la versión vigente |
 | V6 | Periodo de prueba (5.4) con COMPLIANCE_HIB_PERIODO_PRUEBA = Sí: bloqueo con TXT-HJ-PRUEBA. No aplica a la vía de ajustes razonables (RIT, art. 68), que RH registra aparte |
-| V7 | Días en casa: los días pedidos deben estar dentro de los días laborados de la carátula; si el porcentaje resultante supera 40 %, bloqueo con TXT-HJ-TELETRABAJO |
+| V7 | Días en casa: los días pedidos deben estar dentro de los días laborados de la carátula; si PORC_TIEMPO_DOMICILIO, calculado por horas y sin redondear (v1.7), supera 40, bloqueo con TXT-HJ-TELETRABAJO |
 | V8 | Negativa: criterio obligatorio de la lista cerrada (COMP-HJ 3.2) y explicación de al menos 50 caracteres; la explicación no puede contener las palabras de la lista de motivos prohibidos de COMP-HJ 3.3 (embarazo, hijos, hija, hijo, casada, edad, discapacidad, sindicato, denuncia, queja); si las contiene, aviso a quien decide con TXT-HJ-CRITERIO y no se guarda |
 | V9 | Una solicitud abierta (Enviada, Escalada o Convenio pendiente) por persona; antes de COMPLIANCE_HIB_NUEVA_SOLICITUD_FECHA, la persona solo puede volver a pedir marcando «Cambiaron mis circunstancias» |
 | V10, V11 | (v1.3) Pasan a la especificación de trabajo flexible, con el mismo número |
@@ -322,12 +332,12 @@ Por persona y mes: (días en casa pactados esperados en el mes + días ocasional
 ### 6.3 Día a día y terminación
 | # | Validación |
 |---|---|
-| V13 | Día ocasional: bloqueo si rebasa COMPLIANCE_HIB_OCASIONALES_MES en el mes o el tope de 5.5; fecha ≥ hoy (salvo la regla de «fuera de tiempo» de 2.5) |
+| V13 | Día ocasional: bloqueo si rebasa COMPLIANCE_HIB_OCASIONALES_MES en el mes o el tope de 5.5, en horas (v1.7; TXT-HJ-TELETRABAJO); fecha ≥ hoy (salvo la regla de «fuera de tiempo» de 2.5) |
 | V14 | Comunicado de terminación por falta de condiciones: solo con un COMP-HR en estado Repetido del mismo tipo de condición y con el plazo de explicación vencido |
 | V15 | El COMP-HR y la causa de operación no se pueden registrar por quien tenga marca de conflicto con la persona (5.3) |
 | V16 | Registro remoto en el módulo 9 en un día sin día pactado, ocasional, intercambio, medida ni comisión: alerta a la jefatura y a RH (TXT-HJ-SINAUT), sin bloquear el registro ni descontar el tiempo |
 | V17 | Regreso urgente: sin texto libre; no se puede rechazar |
-| V18 | Intercambio: ambos días en la misma semana de cómputo del módulo 9; el día presencial no puede ser día de descanso |
+| V18 | Intercambio: ambos días en la misma semana de cómputo del módulo 9; el día presencial no puede ser día de descanso. (v1.7) Bloqueo con TXT-HJ-TELETRABAJO si con el cambio el mes pasa del tope de 5.5 |
 
 ---
 
@@ -385,7 +395,7 @@ Por área y por sexo (TRAB_SEXO), del semestre cerrado: (v1.3) un solo informe p
 - **Módulo 5 (RH-17 a):** recibe la tarea de convenio (2.3) y la de terminación con causa (2.9); devuelve la fecha de firma o emisión. Lee COMPLIANCE_HIB_RECORDATORIO_ESTADO para V14. (v1.1) El bloqueo V14 lo ejecuta el módulo 5 v1.6. En un regreso urgente recibe los datos de 2.8, paso 3.
 - **Registro de políticas (RH-17 b):** COMP-HJ con versión, fecha y acuses por persona y tipo; cuenta para el transitorio quinto. Al publicarse, se apaga la alerta del módulo H (paquete, 5.4).
 - **Expediente disciplinario:** botón «Abrir expediente disciplinario» desde un hecho de 2.9, sin copiar el COMP-HR como antecedente; conducta 21 según 5.2.
-- **Lee:** PERSONA_JEFATURA, DIRECTOR_AREA, AREA, TRAB_SEXO, TELE_DIAS, PORC_TIEMPO_DOMICILIO, DIAS_EN_CASA_ACTIVO, TELETRABAJO_ACTIVO, la jornada de la versión de condiciones, ROL_PERIODO, PRUEBA_OPCION y su fin, BAJA_FECHA.
+- **Lee:** PERSONA_JEFATURA, DIRECTOR_AREA, AREA, TRAB_SEXO, TELE_DIAS, PORC_TIEMPO_DOMICILIO, DIAS_EN_CASA_ACTIVO, TELETRABAJO_ACTIVO, la jornada de la versión de condiciones con las horas de cada día (v1.7), ROL_PERIODO, PRUEBA_OPCION y su fin, BAJA_FECHA.
 
 ### 9.2 Axia NOMs
 - La consulta para la NOM-037 del módulo 9 distingue los días ocasionales y las medidas de la Empresa por su tipo; NOM037_TELETRABAJO_DE_HECHO puede excluir las medidas (aviso del 16/12/2026).
@@ -522,14 +532,14 @@ Calendario: el 01/01/2027 es viernes. Días hábiles de lunes a viernes. (v1.3) 
 | 3 | Persona que no ha leído la versión vigente intenta solicitar | Bloqueo V5; el portal abre la política |
 | 4 | Persona en periodo de prueba que termina el 15/02/2027 intenta solicitar el 20/01/2027 | Bloqueo V6 con TXT-HJ-PRUEBA, fecha 16/02/2027 |
 | 5 | Solicitud el lunes 04/01/2027 con DIAS_RESPUESTA_DIAS_EN_CASA = 5 | Fecha límite sábado 09/01/2027 (no se recorre); recordatorio al 60 % el 07/01/2027; si vence, escalada a RH con límite miércoles 13/01/2027 |
-| 6 | Persona con 5 días laborados pide 3 días en casa | 60 %: bloqueo V7 con TXT-HJ-TELETRABAJO |
+| 6 | Persona con 5 días laborados de 8 horas pide 3 días en casa | 60 %: bloqueo V7 con TXT-HJ-TELETRABAJO |
 | 7 | Negativa cuya explicación dice «tiene hijos pequeños» | V8: no se guarda; aviso con TXT-HJ-CRITERIO |
 | 8 | Negativa del 04/01/2027 con COMPLIANCE_HIB_MESES_NUEVA_SOLICITUD = 3 | Nueva solicitud posible desde el 04/04/2027; antes solo con «Cambiaron mis circunstancias» |
 | 9 | Días en casa autorizados sin convenio firmado en 30 días | Caducada; TXT-HJ-CADUCA; CMP-HJ-03 en ámbar mientras estuvo pendiente más de 30 días |
-| 14 | Febrero de 2027, 20 días laborables; persona con 1 día pactado por semana (4 días) pide 2 ocasionales | 6/20 = 30 %: se autorizan; un tercero se bloquea por COMPLIANCE_HIB_OCASIONALES_MES |
-| 15 | Febrero de 2027; persona con 2 días pactados por semana (8 días) pide un ocasional | 9/20 = 45 %: bloqueo V13 por el tope de 5.5 |
+| 14 | Febrero de 2027, 19 días laborables de 8 horas (el lunes 01/02 es descanso obligatorio); persona con los miércoles pactados (4 días) pide 2 ocasionales | 48/152 = 31.6 %: se autorizan; un tercero se bloquea por COMPLIANCE_HIB_OCASIONALES_MES |
+| 15 | Febrero de 2027, igual que el 14; persona con martes y jueves pactados (8 días) pide un ocasional | 72/152 = 47.4 %: bloqueo V13 por el tope de 5.5 |
 | 16 | Persona pide ocasional los martes 3 semanas seguidas | Aviso a RH con TXT-HJ-PATRON |
-| 17 | Intercambio del martes en casa por el jueves presencial de la misma semana | Se acepta; no cambia TELE_DIAS ni el porcentaje; el módulo 9 espera presencia el martes y registro remoto el jueves |
+| 17 | Intercambio del martes en casa por el jueves presencial de la misma semana, con jornadas iguales | Se acepta; no cambia TELE_DIAS ni el porcentaje; el módulo 9 espera presencia el martes y registro remoto el jueves |
 | 18 | Contingencia: RH registra medida para un centro del 08/03 al 19/03/2027; una persona marca «No tengo condiciones» | Esos días «a disposición»: sin falta ni descuento; no cuentan como ocasionales |
 | 19 | Regreso urgente con «Otra situación personal urgente» | Aplica al día siguiente sin autorización; la jefatura ve solo la fecha; RH ve medida y opción; se muestra TXT-HJ-APOYO; no hay campo de hechos |
 | 20 | Recordatorio el miércoles 10/02/2027 por no registrar jornada en casa; COMPLIANCE_HIB_DIAS_EXPLICACION = 3 | Plazo de explicación lunes 15/02/2027; vence el 10/05/2027 |
@@ -543,6 +553,11 @@ Calendario: el 01/01/2027 es viernes. Días hábiles de lunes a viernes. (v1.3) 
 | 29 | Versión nueva que solo cambia el apartado 11 | Acuses siguen vigentes (EP4); CMP-HJ-02 no baja |
 | 30 | Informe semestral con un área de 2 mujeres | Celdas de esa área como «<3» |
 | 31 | COMP-HJ publicada | El apartado 7 (remisión a la política de trabajo flexible) solo con COMPLIANCE_HIB_FLEX = Sí; sin él, 8 a 11 se imprimen como 7 a 10 (v1.3); sin marca AEXIS ni Axia; Arial |
+| 32 (v1.7) | Persona con 9 horas de lunes a jueves y 4 el viernes (40 a la semana) pide lunes y martes en casa | 18/40 = 45 %: bloqueo V7, aunque por días sería 2/5 = 40 % |
+| 33 (v1.7) | La misma persona pide lunes y viernes | 13/40 = 32.5 %: procede |
+| 34 (v1.7) | La misma persona en abril de 2027 (22 días, 173 horas), con los lunes pactados (36 horas), 3 ocasionales autorizados de 9 horas y COMPLIANCE_HIB_OCASIONALES_MES = 4; pide un jueves más | 72/173 = 41.6 %: bloqueo V13, aunque por días sería 8/22 = 36.4 %. Si pide un viernes, 67/173 = 38.7 %: se puede autorizar |
+| 35 (v1.7) | La misma persona en abril de 2027, con miércoles y viernes pactados (56 horas) y un ocasional de 9 horas (65/173 = 37.6 %); quiere cambiar un viernes en casa por el jueves de esa semana | 70/173 = 40.5 %: bloqueo V18 |
+| 36 (v1.7) | Horas en casa de 16 sobre 40 a la semana | 40 % exacto: procede como trabajo híbrido |
 
 ---
 
