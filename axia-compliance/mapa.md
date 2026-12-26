@@ -4,7 +4,7 @@ Versión 1.65 · 26/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/202
 
 **Cambios de la v1.65 (26/12/2026):** revisión final de COMP-PA v1.3, definitiva por decisión del usuario; especificación v1.1 y encargos PL-56, RH-51 y CYA-37; PR 208 (2 y 7). Los números 1.59 a 1.64 y 1.66 los usan las revisiones finales de las otras siete políticas.
 
-**Cambios de la v1.64 (26/12/2026):** revisión final de COMP-VT v1.1 y COMP-VC v1.1, por aprobar por el usuario; especificación v1.3 y encargos RH-50 y PL-55; PR @@PR@@ (2 y 7).
+**Cambios de la v1.64 (26/12/2026):** revisión final de COMP-VT v1.1 y COMP-VC v1.1, por aprobar por el usuario; especificación v1.3 y encargos RH-50 y PL-55; PR 210 (2 y 7).
 
 **Cambios de la v1.59 (26/12/2026):** revisión final de COMP-RJ v1.3, definitiva por decisión del usuario del 26/12/2026; especificación v1.7 y encargos PL-50, RH-45 y CYA-31; PR 205 (2 y 7).
 
@@ -171,7 +171,7 @@ Al 13/12/2026:
 - Revisión final de COMP-TI v1.2, COMP-TR v1.1 y COMP-TD v1.1: **definitivos** por decisión del usuario del 26/12/2026 (PR 202). Especificación v1.6 y encargos PL-48, RH-43, CYA-30 y aviso a Axia NOMs. Corte: `cortes/Corte - Revisión final de la política de tecnologías de la información.md`.
 - Revisión final de COMP-RJ v1.3: **definitiva** por decisión del usuario del 26/12/2026 (PR 205). Especificación v1.7 y encargos PL-50, RH-45 y CYA-31. Corte: `cortes/Corte - Revisión final de la política de registro de jornada.md`.
 - Revisión final de COMP-PA v1.3: **definitiva** por decisión del usuario del 26/12/2026 (PR 208). Especificación v1.1 y encargos PL-56, RH-51, CYA-37 y aviso a Axia NOMs. Corte: `cortes/Corte - Revisión final de la política de puertas abiertas.md`.
-- Revisión final de COMP-VT v1.1 y COMP-VC v1.1: **por aprobar** por el usuario (26/12/2026, PR @@PR@@). Especificación v1.3 y encargos RH-50 y PL-55. Corte: `cortes/Corte - Revisión final de viáticos y traslados.md`.
+- Revisión final de COMP-VT v1.1 y COMP-VC v1.1: **por aprobar** por el usuario (26/12/2026, PR 210). Especificación v1.3 y encargos RH-50 y PL-55. Corte: `cortes/Corte - Revisión final de viáticos y traslados.md`.
 - Diagrama y documentos de referencia (DR-1): **hechos** el 23/12/2026 en COMP-CD v1.4 y COMP-PR v1.5, que quedan definitivos (PR 157); los demás documentos, en su revisión final (lista en el registro, sección 3). Especificación del canal v1.8 y encargo PL-37. Se pidió también a las demás líneas (RH-37, CYA-23, Axia NOMs y Axia REPSE). Corte: `cortes/Corte - Diagrama y documentos de referencia.md`.
 - Texto justificado (TJ-1): **decidido** por el usuario el 23/12/2026. Regla común en `modelos/Carátula de las políticas.md` v1.4, 3.20; encargo PL-45, por atender. Word vigentes ya corregidos.
 - Cambios del cliente a las políticas: **regla común v1.0** del 22/12/2026 (`especificaciones/Cambios del cliente a las políticas - Regla común.md`); decisiones MC-1 a MC-6 (registro, sección 3), todas aprobadas por el usuario; los cambios de texto se incluyen en el servicio (MC-6); encargos a Axia Plataforma (PL-22), Axia RH (RH-24), Axia CYA (CYA-10) y Axia NOMs (aviso); corte 2 en `cortes/` (PR 133). Toda especificación nueva lleva su tabla de marcas. Las de COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ y COMP-HJ se aprobaron el 22/12/2026 (PR 151), con los encargos PL-33 y CYA-21.
