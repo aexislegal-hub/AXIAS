@@ -13,6 +13,8 @@ Versión 1.66 · 26/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/202
 
 **Cambios de la v1.61 (26/12/2026):** revisión final de COMP-TF v1.2 y COMP-TS v1.1, definitivos por decisión del usuario; especificación v1.4 y encargos PL-52, RH-47 y CYA-33; PR 209 (2 y 7).
 
+**Cambios de la v1.60 (26/12/2026):** revisión final de COMP-HJ v1.3, COMP-HS v1.3 y COMP-HR v1.2, definitivos por decisión del usuario del 26/12/2026; especificación v1.8 y encargos PL-51, RH-46 y CYA-32; PR 211 (2 y 7). El número 1.59 corresponde a la revisión final de otra política, que se trabaja en paralelo.
+
 **Cambios de la v1.59 (26/12/2026):** revisión final de COMP-RJ v1.3, definitiva por decisión del usuario del 26/12/2026; especificación v1.7 y encargos PL-50, RH-45 y CYA-31; PR 205 (2 y 7).
 
 **Cambios de la v1.58 (25/12/2026):** tres encargos de Axia RH atendidos (5); COMP-IN v1.4, definitiva, con dos frases aprobadas por el usuario el 25/12/2026 (PR 201), y especificaciones de ética v1.6, investigación v1.5 y trabajo híbrido v1.7 (2). Los números 1.56 y 1.57 los usan los hilos de COMP-EM y COMP-TI.
@@ -183,6 +185,7 @@ Al 13/12/2026:
 - Revisión final de COMP-VS v1.1 y COMP-VA v1.1: **definitivos** por decisión del usuario del 26/12/2026 (PR 207). Especificación v1.3 y encargos RH-52, PL-57 y CYA-38. Corte: `cortes/Corte - Revisión final del código de vestimenta.md`.
 - Revisión final de COMP-VT v1.1 y COMP-VC v1.1: **definitivos** por decisión del usuario del 26/12/2026 (PR 210). Especificación v1.3 y encargos RH-50 y PL-55. Corte: `cortes/Corte - Revisión final de viáticos y traslados.md`.
 - Revisión final de COMP-TF v1.2 y COMP-TS v1.1: **definitivos** por decisión del usuario del 26/12/2026 (PR 209). Especificación v1.4 y encargos PL-52, RH-47, CYA-33 y aviso a Axia NOMs. Corte: `cortes/Corte - Revisión final de la política de trabajo flexible.md`.
+- Revisión final de COMP-HJ v1.3, COMP-HS v1.3 y COMP-HR v1.2: **definitivos** por decisión del usuario del 26/12/2026 (PR 211). Especificación v1.8 y encargos PL-51, RH-46 y CYA-32. Corte: `cortes/Corte - Revisión final de la política de trabajo híbrido.md`.
 - Diagrama y documentos de referencia (DR-1): **hechos** el 23/12/2026 en COMP-CD v1.4 y COMP-PR v1.5, que quedan definitivos (PR 157); los demás documentos, en su revisión final (lista en el registro, sección 3). Especificación del canal v1.8 y encargo PL-37. Se pidió también a las demás líneas (RH-37, CYA-23, Axia NOMs y Axia REPSE). Corte: `cortes/Corte - Diagrama y documentos de referencia.md`.
 - Texto justificado (TJ-1): **decidido** por el usuario el 23/12/2026. Regla común en `modelos/Carátula de las políticas.md` v1.4, 3.20; encargo PL-45, por atender. Word vigentes ya corregidos.
 - Cambios del cliente a las políticas: **regla común v1.0** del 22/12/2026 (`especificaciones/Cambios del cliente a las políticas - Regla común.md`); decisiones MC-1 a MC-6 (registro, sección 3), todas aprobadas por el usuario; los cambios de texto se incluyen en el servicio (MC-6); encargos a Axia Plataforma (PL-22), Axia RH (RH-24), Axia CYA (CYA-10) y Axia NOMs (aviso); corte 2 en `cortes/` (PR 133). Toda especificación nueva lleva su tabla de marcas. Las de COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ y COMP-HJ se aprobaron el 22/12/2026 (PR 151), con los encargos PL-33 y CYA-21.
@@ -287,6 +290,8 @@ Verificadas para la revisión final del código de vestimenta el 26/12/2026 (Cá
 Verificadas para la revisión final de viáticos y traslados el 26/12/2026 (Cámara de Diputados y DOF): LFT, arts. 28, 30, 47, 58, 59, 63 a 66, 68, 69, 71, 73 a 75, 82, 84, 110, 132, 134, 474, 475 Bis, 487, 516, 517, 784 y 804; LISR, arts. 27, fr. III, 28, fr. V, y 93, fr. XVII; su Reglamento, arts. 57, 58 y 152; CFF, arts. 20, 29-A y 30; Resolución Miscelánea Fiscal para 2026, regla 2.7.5.3 (DOF 28/12/2025). Solo en fuente secundaria: tesis 2018878 y claves del CFDI de nómina.
 
 Verificadas para la revisión final de trabajo flexible el 26/12/2026 (Cámara de Diputados y DOF): LFT, arts. 56, 58 a 61, 63, 330-A y 330-G; LFPED, art. 1; LFPDPPP, arts. 2 y 8; NOM-035-STPS-2018, 8.2 e) y 10.2. Sin publicar: reforma de desconexión digital.
+
+Verificadas para la revisión final de trabajo híbrido el 26/12/2026 (Cámara de Diputados): LFT, arts. 3o., 39-A, 42, 57, 58, 132, 133, 330-A, 330-E, 330-G a 330-I, 427, 429, 473 y 474; LFPED, arts. 1 y 9; LFPDPPP. Sin publicar: reforma de desconexión digital.
 
 Por verificar: criterio de colegiados sobre investigación y prescripción; art. 994 LFT; Convenio 190; LFPDPPP 2025 y su reglamento.
 
