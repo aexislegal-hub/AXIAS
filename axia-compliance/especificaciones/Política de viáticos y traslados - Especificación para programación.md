@@ -1,8 +1,22 @@
 # AXIA COMPLIANCE — POLÍTICA DE VIÁTICOS Y TRASLADOS
 
-**Especificación para programación v1.2** · 23/12/2026 (v1.1 y v1.0, 22/12/2026) · Hilo 12 de Axia Compliance (viáticos y traslados)
+**Especificación para programación v1.3** · 26/12/2026 (v1.2, 23/12/2026; v1.1 y v1.0, 22/12/2026) · Hilo 12 de Axia Compliance (viáticos y traslados)
 
 **Estado.** El usuario aprobó en revisión final los modelos maestros (corte 4, 22/12/2026; PR 131): `modelos/Política de viáticos y traslados (COMP-VT).md` v1.0 y `modelos/Autorización y comprobación de gastos de viaje (COMP-VC).md` v1.0 (v1.0.1 con esta especificación). Esta especificación sale de esos modelos. El usuario la aprobó el 22/12/2026 («Aprobado»), con los puntos propios EV1 a EV3 (sección 13), los textos de 11.2 y la tabla de marcas de 11.3 (PR 142). La redactó el hilo 12 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro. Las decisiones VT1 a VT5 solo se aplican aquí.
+
+**Cambios de la v1.3 (26/12/2026, Nota de Cerebro; revisión final de COMP-VT v1.1 y COMP-VC v1.1; por aprobar por el usuario).** Van marcados «(v1.3)». Los numerales que se citan son los de COMP-VT v1.1; los que ya existían no cambiaron. Decisiones VT1 a VT5 y EV1 a EV3, sin cambio.
+
+| Tema | Secciones |
+|---|---|
+| Negativa a firmar; firma nueva solo por los apartados 2 a 8 o una obligación nueva | 2.1, 2.2, 5.1, 9.1, 11.3, 12.3 |
+| Traslado y viaje se distinguen con tres preguntas | 0, 2.2, 6.2 (V28), 12.3 |
+| Suplencia, cambios y cancelación en el texto | 2.3, 5.2 |
+| Plazos de traslados, días en casa, resolución y revisión de Recursos Humanos; comprobación tardía | 2.5, 2.6, 5.4, 7 |
+| Terminación de la relación de trabajo | 2.6, 9.1 |
+| Vehículo rentado sin política de vehículos | 2.2, 6.2 (V29), 9.2, 11.3 |
+| COMP-VC en tres partes: la C es de la Empresa | 0, 2.4, 11.1, 12.3 |
+| Conservación desde la declaración anual | 5.9 |
+| Diagrama y documentos de referencia; el anexo de límites es el Anexo 1 | 11.1, 11.3 |
 
 **Cambios de la v1.2 (23/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-33 a RH-36).** Van marcados «(v1.2)». La publicación junto con el aviso de privacidad se comprueba en AVISO_PRIVACIDAD_PUBLICACION (2.1, 10 y 12.1); caso nuevo. Ningún texto cambia.
 
@@ -34,7 +48,7 @@
 - LFT, arts. 58, 66 y 68 (jornada y máximo de 12 horas diarias); 110, fr. I (descuentos); 516 y 517, fr. I (un año para reclamar; un mes para descontar o disciplinar); 784 y 804.
 - LISR, arts. 27, fr. III, 28, fr. V, y 93, fr. XVII; su Reglamento, arts. 57, 58 y 152. CFF, art. 20 (tipo de cambio) y 30 (conservación).
 - RIT de Axia RH, arts. 4, 9, 17, 18, 27 y 28, y conductas 5, 14, 19, 21, 26, 35 y 59.
-- Solo en fuente secundaria [PV]: regla 2.7.5.3 de la Resolución Miscelánea Fiscal y claves del CFDI de nómina. Por eso el sistema exporta importes, no claves.
+- (v1.3) Resolución Miscelánea Fiscal para 2026, regla 2.7.5.3 (DOF 28/12/2025): leída en el DOF. El CFDI de nómina que refleja los viáticos hace las veces de la constancia y del comprobante. La regla no señala las claves; estas siguen solo en fuente secundaria [PV]. Por eso el sistema exporta importes, no claves. La regla cambia cada año: se coteja al publicarse la de cada ejercicio.
 
 ---
 
@@ -44,10 +58,11 @@
 - **Días.** «Días hábiles» son los de la Empresa (notificaciones, 7.2). Una fecha límite en días hábiles empieza a contar el día hábil siguiente al hecho.
 - **Jefatura:** PERSONA_JEFATURA del puesto en la fecha de la solicitud. **Responsable:** quien ocupa COMPLIANCE_VT_RESPONSABLE. **RH:** perfil de Recursos Humanos. **Área contable:** perfil configurable con el módulo «Viáticos», en Ver y Descargar.
 - **Tipos de COMP-VC** (COMPLIANCE_VC_TIPO):
-  - **Viaje:** usa las partes A y B.
-  - **Traslados:** solo la parte B; una por persona y semana (lunes a domingo).
-  - **Días en casa:** solo la parte B; una por persona y mes; solo con HIBRIDO_APOYO_MODO = Reembolso.
+  - **Viaje:** usa las partes A, B y C (v1.3).
+  - **Traslados:** solo las partes B y C, sin letra; una por persona y semana (lunes a domingo).
+  - **Días en casa:** solo las partes B y C, sin letra; una por persona y mes; solo con HIBRIDO_APOYO_MODO = Reembolso.
 - **Recursos:** el anticipo depositado más el efectivo retirado con la tarjeta. **Cargos:** los pagos hechos con la tarjeta. **Gasto propio:** lo que la persona pagó con su dinero.
+- **Viaje o traslado (v1.3; COMP-VT 1.3).** Quien captura contesta tres preguntas: ¿pasará la noche fuera?, ¿usará avión o autobús foráneo?, ¿saldrá o regresará fuera de su jornada? Con un Sí es Viaje; con tres No es Traslado y no pide autorización previa. Si un traslado termina con la noche fuera, se convierte en Viaje con urgencia (2.2).
 - Arial en todos los documentos. Ningún documento que recibe la Empresa lleva marca AEXIS ni Axia.
 
 ---
@@ -102,10 +117,11 @@
 | 4 | Fecha de vigencia (COMPLIANCE_VT_FECHA), resumen del cambio desde la versión 2 y «Revisada» | Administrador de la Empresa | COMPLIANCE_POL_REVISO_NOMBRE, _PUESTO y _FECHA |
 | 5 | Firma de la Empresa. Si llega después de la fecha de vigencia, el sistema pide otra y regenera | REP_NOMBRE | Firmada por la Empresa |
 | 6 | Publicación en el portal. (v1.2) Si la versión vigente de AVISO_PRIVACIDAD_PUBLICACION no incluye «viajes y gastos», el aviso ajustado se publica en el mismo acto | Sistema | Publicada |
-| 7 | Firma de quienes están en el alcance (5.1) | Cada persona | COMPLIANCE_VT_ACUSE por persona y versión |
+| 7 | Firma de quienes están en el alcance (5.1). (v1.3) Si alguien se niega: constancia ante dos testigos | Cada persona; en la negativa, RH | COMPLIANCE_VT_ACUSE por persona, versión y tipo |
 
 - **Altas y cambios de puesto:** si el puesto está en el alcance, COMP-VT llega como pendiente de firma.
-- **Versión nueva:** la genera todo cambio de configuración que modifique el texto impreso, o un cambio aceptado de la Empresa (11.3). Todas las personas del alcance firman de nuevo (COMP-VT 12.2). No la generan el cambio de quien ocupa un puesto ni el de los límites.
+- **Negativa a firmar (v1.3; COMP-VT 12.2):** RH la registra con fecha, dos testigos y archivo, con el bloque común de negativa del RIT. Vale desde su fecha, nunca hacia atrás; no genera falta. Si la persona firma después, se conservan las dos y rige la primera fecha.
+- **Versión nueva:** la genera todo cambio de configuración que modifique el texto impreso, o un cambio aceptado de la Empresa (11.3). (v1.3) Firman de nuevo las personas del alcance solo si cambió alguno de los apartados 2 a 8 o se agregó una obligación en otro, como al activar los viajes al extranjero; en los demás casos (razón social, puesto responsable en 1.3, referencias) basta el aviso con registro de lectura. Sustituye la regla de firmar cada versión. No la generan el cambio de quien ocupa un puesto ni el de los límites.
 - **Cambio de límites (COMP-VT 12.1 y 12.2):** no genera versión ni pide firma.
   1. El Administrador captura los importes y una fecha de vigencia que no puede ser anterior al día siguiente.
   2. El sistema emite una edición nueva del anexo, la publica y avisa a las personas del alcance, con registro de lectura.
@@ -126,8 +142,11 @@
 | 7 | Registro del depósito del anticipo o habilitación de la tarjeta, a más tardar el día hábil anterior a la salida | Responsable |
 
 - **Impedimento:** el viaje regresa a la jefatura para cambiar la fecha o a la persona, o para confirmarlo después de hablar con ella. El sistema solo guarda que existió y qué se resolvió. No genera ninguna falta ni sugerencia de expediente.
-- **Sin firma de la política o de la parte A:** no se entrega anticipo ni tarjeta. El viaje no se bloquea: la Empresa paga directamente, y lo que la persona gaste con su dinero se le reembolsa.
+- **Sin acuse ni constancia de la política, o sin firma de la parte A (COMP-VT 6.4; v1.3):** no se entrega anticipo ni tarjeta. El viaje no se bloquea: la Empresa paga directamente, y lo que la persona gaste con su dinero se le reembolsa.
 - **Urgencia (COMP-VT 2.5):** la jefatura registra el viaje a más tardar el día hábil siguiente a la autorización, con la captura del mensaje. Queda como «Autorizado por urgencia». Vencido ese plazo, el registro sigue abierto, con aviso a RH; los gastos no se rechazan por esa causa.
+- **Quien no puede adelantar un gasto (v1.3; COMP-VT 6.2):** opción «No puedo adelantar este gasto» en la solicitud, sin pedir la causa. El concepto pasa a pago directo de la Empresa y avisa al responsable.
+- **Vehículo rentado (v1.3; COMP-VT 4.2):** con VEHICULOS_ASIGNADOS = Sí rige COMP-VH. En los demás casos la autorización lo incluye y pide confirmar seguro de daños a terceros y licencia vigente (V29); las fotografías de recepción y devolución se adjuntan a la comprobación.
+- **Negativa a viajar (v1.3; COMP-VT 2.4):** el sistema no la califica. Si la jefatura confirma el viaje después del impedimento y la persona no viaja, avisa a RH, que la escucha y decide.
 - **Habitación compartida:** se elige a la otra persona y cada una responde en su portal. Si alguna no acepta o no contesta antes de la autorización, el viaje sigue con habitación individual. La jefatura solo ve el resultado «Individual», nunca quién no aceptó.
 
 ### 2.3 Cambios y cancelación
@@ -135,12 +154,12 @@
 | Caso | Qué hace el sistema |
 |---|---|
 | Cambia el destino, las fechas o el presupuesto antes de salir | Nueva autorización. La anterior queda en la bitácora |
-| El regreso se retrasa | La persona o su jefatura captura el regreso efectivo; se recalcula la fecha límite (5.4) y se avisa. Si el gasto adicional excede el presupuesto, pasa por autorización, sin suspender el pago de lo indispensable |
+| El regreso se retrasa (COMP-VT 2.7) | La persona o su jefatura captura el regreso efectivo; se recalcula la fecha límite (5.4) y se avisa. Si el gasto adicional excede el presupuesto, pasa por autorización, sin suspender el pago de lo indispensable |
 | El regreso se retrasa por accidente, enfermedad o delito | Casilla «Emergencia», sin datos de salud. Los gastos adicionales de regreso no se comparan con los límites (COMP-VT 8.2) |
 | Se cancela | Motivo de lista: Decisión de la Empresa · Causa de fuerza mayor · Causa personal justificada · Causa personal por revisar. Los recursos se devuelven en tres días hábiles. Los cargos por cancelar los paga la Empresa; en el último caso, RH escucha a la persona antes de decidir |
 | La persona prolonga su estancia por motivos personales | Se captura la fecha en que termina el trabajo. Para los límites y el plazo cuenta esa fecha |
 
-### 2.4 Comprobación (COMP-VC, parte B)
+### 2.4 Comprobación (COMP-VC, partes B y C)
 
 | Paso | Qué pasa | Quién |
 |---|---|---|
@@ -150,14 +169,16 @@
 | 4 | Muestra el saldo provisional (5.5) y, si hay importe por devolver, los datos de la cuenta de la Empresa | Sistema |
 | 5 | Firma y envía | Quien viaja |
 
-- La jefatura confirma en su bandeja que el trabajo se realizó (COMP-VT 10.2). Si no contesta en el plazo de revisión, la comprobación sigue y la omisión queda registrada.
+- La jefatura confirma en su bandeja que el trabajo se realizó (COMP-VT 10.2). Si no contesta en el plazo de revisión, la comprobación sigue y la omisión queda registrada. (v1.3) La parte C imprime «Confirmado en el sistema el {fecha y hora}» o «Sin confirmar».
+- **La parte B se cierra con la firma de la persona (v1.3).** Lo que captura la Empresa después (gastos aprobados y no aceptados, saldo, devolución y reembolso) va en la parte C y no altera lo firmado. Si la persona corrige un gasto, firma otra vez la parte B; se conservan las dos.
 - **Sin comprobante fiscal (COMP-VT 7.3):** exige evidencia y una explicación breve. No se admite en hospedaje ni en boletos de avión.
 
 ### 2.5 Revisión
 
 1. El responsable aprueba, rechaza o pide aclarar **gasto por gasto**, en COMPLIANCE_VT_DIAS_REVISION días hábiles. Rechazar y pedir aclaración exigen una razón.
 2. La persona tiene tres días hábiles para responder o corregir.
-3. El responsable resuelve en un plazo igual al de revisión. Sin respuesta de la persona, resuelve con lo que hay.
+3. El responsable resuelve en un plazo igual al de revisión, contado desde la respuesta o desde que vence el plazo para darla (COMP-VT 7.5). Sin respuesta de la persona, resuelve con lo que hay.
+   - **Desacuerdo (v1.3):** la persona puede pedir la revisión de RH dentro de tres días hábiles, con «No estoy de acuerdo». El gasto pasa a «En aclaración con RH», sale del saldo y no se cobra mientras tanto. RH resuelve con motivo en COMPLIANCE_VT_DIAS_REVISION días hábiles. Si RH es quien viaja, resuelve el Administrador de la Empresa. No pedirla no extingue el derecho a reclamar.
 4. Un gasto por encima del límite sin autorización previa se puede aprobar con la explicación de COMP-VT 3.4 y la segunda autorización (5.2).
 5. Si el gasto parece falso, ajeno o repetido, el responsable usa «Turnar a RH». El sistema no califica la conducta ni avisa a la persona que hay una sospecha; el gasto queda «En aclaración con RH» y el resto de la comprobación continúa.
 
@@ -170,7 +191,8 @@
 | Cero | Se cierra |
 
 - Los saldos de viajes distintos no se compensan entre sí, salvo que la persona lo acepte en ese momento.
-- **Comprobación tardía (COMP-VT 7.7):** nunca se rechaza por tardía. El reembolso pasa al siguiente ciclo.
+- **Comprobación tardía (COMP-VT 7.7; v1.3):** nunca se rechaza por tardía. La revisión y el reembolso usan los mismos plazos, contados desde la entrega. Sustituye «el siguiente ciclo», que no estaba definido.
+- **Terminación de la relación de trabajo (COMP-VT 7.9; v1.3):** la comprobación vence el último día laborado; si no es posible, en el plazo de 5.4. Lo aprobado se paga a más tardar con el finiquito, en renglón separado; lo que se apruebe después, en COMPLIANCE_VT_DIAS_REEMBOLSO. La persona conserva el acceso para comprobar hasta que se cierre.
 
 ### 2.7 Traslados y días en casa
 
@@ -269,7 +291,7 @@ COMPLIANCE_VT_ALCANCE(persona) = Sí si se cumple alguna:
 
 Con REPSE_EMPRESA = Sí, el sistema propone marcados en COMPLIANCE_VT_PUESTOS los puestos con personal REPSE. La Empresa puede desmarcar los que no se trasladan entre instalaciones.
 
-COMPLIANCE_VT_ACUSE_VIGENTE(persona) = Sí solo si firmó la versión Publicada vigente. En la alerta del transitorio quinto y para la conducta 21 cuentan solo las personas del alcance. La conducta 59 no depende de este acuse.
+COMPLIANCE_VT_ACUSE_VIGENTE(persona) = Sí si tiene acuse de la versión Publicada vigente **o** de una anterior, cuando ninguna posterior cambió los apartados 2 a 8 ni agregó una obligación en otro (v1.3; COMP-VT 12.2). Se calcula con COMPLIANCE_VT_APARTADOS_CAMBIADOS. **La constancia de negativa cuenta como acuse** desde su fecha, si tiene dos testigos y archivo; tipos «Firma» y «Constancia de negativa», los mismos valores que COMP-CE, COMP-AN, COMP-EM y COMP-TI. En pantallas, tablero y exportaciones, la constancia nunca aparece como firma. En la alerta del transitorio quinto y para la conducta 21 cuentan solo las personas del alcance. La conducta 59 no depende de este acuse.
 
 ### 5.2 Quién autoriza
 
@@ -280,6 +302,7 @@ COMPLIANCE_VT_ACUSE_VIGENTE(persona) = Sí solo si firmó la versión Publicada 
 | Revisión de la comprobación y reembolso | Responsable | Administrador de la Empresa |
 
 - Si viaja el Administrador, lo suple el representante legal o quien este designe (usuarios, 6). Lo mismo si la persona no tiene jefatura y ocupa ella misma COMPLIANCE_VT_AUTORIZA_PUESTO: autoriza el Administrador.
+- (v1.3) COMP-VT 2.2 lo dice en el texto: otra persona que la Empresa designa. Esta tabla es esa designación.
 - Nadie interviene en su propio COMP-VC. La excepción de las reglas de pantallas y documentos, 4.13 («incluso quien elaboró el documento»), **no aplica** aquí.
 - Si una misma persona puede dar las dos autorizaciones, se registra una sola con las dos calidades.
 
@@ -289,7 +312,7 @@ COMPLIANCE_VT_ACUSE_VIGENTE(persona) = Sí solo si firmó la versión Publicada 
 |---|---|
 | Alimentos | Importe por día × días naturales entre la salida y el regreso, ambos incluidos. Al comprobar se compara **cada día** |
 | Hospedaje | Importe por noche × noches; importe alto si el destino está en COMPLIANCE_VT_CIUDADES_ALTAS. Al comprobar se compara cada noche |
-| Transporte en la localidad | Importe por día × días |
+| Transporte en la localidad | Importe por día × días. Al comprobar se compara cada día (v1.3; COMP-VT 3.2) |
 | Lavandería | Solo con más de cinco noches: importe × semanas o fracción |
 | Vehículo propio | Tarifa × kilómetros de la ruta autorizada |
 | Extranjero | Importes del extranjero, en pesos |
@@ -305,6 +328,9 @@ La propina se acepta hasta COMPLIANCE_VT_PROPINA_MAX % del consumo antes de prop
 | Comprobación de traslados | Domingo de la semana + COMPLIANCE_VT_DIAS_COMPROBACION días hábiles |
 | Comprobación de días en casa | Último día del mes + COMPLIANCE_VT_DIAS_COMPROBACION días hábiles |
 | Aclaración | 3 días hábiles desde que se pide |
+| Resolución (v1.3) | COMPLIANCE_VT_DIAS_REVISION desde la respuesta o desde que venció su plazo |
+| Revisión de RH (v1.3) | 3 días hábiles para pedirla; COMPLIANCE_VT_DIAS_REVISION para resolver |
+| Terminación (v1.3) | Último día laborado; si no es posible, el plazo del viaje, de la semana o del mes |
 | Revisión y reembolso | COMPLIANCE_VT_DIAS_REVISION desde el envío; COMPLIANCE_VT_DIAS_REEMBOLSO desde la aprobación |
 | Cancelación y cargo personal | 3 días hábiles desde la cancelación o el cargo |
 | Mes para actuar | Un mes calendario desde la fecha límite. Es informativo: RH confirma desde cuándo se conoció el hecho |
@@ -325,7 +351,7 @@ Por persona, el límite es el menor de:
 Las dos cifras salen de VIATICOS_LIMITES_FISCALES (12.4). El excedente solo se aprueba con la segunda autorización y se marca para el contador. Si otro gasto del viaje se pagó en efectivo, aviso al contador: la regla fiscal pide que el resto se pague con tarjeta.
 
 ### 5.7 Moneda extranjera
-Con tarjeta, el importe en pesos del cargo. En efectivo, el tipo de cambio que el Banco de México publicó en el Diario Oficial para ese día o, si no hubo publicación, el último anterior. Lo captura la persona y lo confirma el responsable.
+Con tarjeta, el importe en pesos del cargo. En efectivo, el de la compra de la moneda, si la persona carga el comprobante (v1.3; COMP-VT 9.2; CFF, art. 20). Si no, el tipo de cambio que el Banco de México publicó en el Diario Oficial para ese día o, si no hubo publicación, el último anterior. Lo captura la persona y lo confirma el responsable.
 
 ### 5.8 Avisos fiscales
 Son informativos, no bloquean ni reducen lo que se paga a la persona, y solo los ven el responsable, el Administrador y el área contable:
@@ -340,10 +366,12 @@ Son informativos, no bloquean ni reducen lo que se paga a la persona, y solo los
 
 | Documento | Plazo | Inicio |
 |---|---|---|
-| COMP-VT, ediciones del anexo y acuses | PAGO_CONSERVACION_ANIOS años, nunca menos que ANIOS_CONSERVACION_DISCIPLINARIOS | Cierre fiscal del ejercicio en que se sustituye |
-| COMP-VC, comprobantes, autorizaciones, cargos y saldos | PAGO_CONSERVACION_ANIOS años | Cierre fiscal del ejercicio del viaje |
-| Registro de tarjetas | Igual que COMP-VC | Cierre fiscal del ejercicio de la devolución |
+| COMP-VT, ediciones del anexo y acuses | PAGO_CONSERVACION_ANIOS años, nunca menos que ANIOS_CONSERVACION_DISCIPLINARIOS | Declaración anual del ejercicio en que se sustituye |
+| COMP-VC, comprobantes, autorizaciones, cargos y saldos | PAGO_CONSERVACION_ANIOS años | Declaración anual del ejercicio del viaje |
+| Registro de tarjetas | Igual que COMP-VC | Declaración anual del ejercicio de la devolución |
 | Respuestas sobre habitación compartida | Las aceptadas, igual que COMP-VC. Las no aceptadas se eliminan al autorizar el viaje | — |
+
+**Inicio (v1.3; COMP-VT 11.2; CFF, art. 30):** la fecha en que la Empresa presentó la declaración anual de ese ejercicio o, si no se captura, la fecha límite legal para presentarla. Nunca el 31 de diciembre.
 
 Lo ligado a un procedimiento o reclamación se retiene hasta que concluya (CONS_RETENCION).
 
@@ -376,8 +404,10 @@ Lo ligado a un procedimiento o reclamación se retiene hasta que concluya (CONS_
 | V14 | El viaje toca el día de descanso semanal o un descanso obligatorio | Aviso a quien autoriza con TXT-VT-DESCANSO; no bloquea |
 | V15 | Más de 30 días seguidos en el mismo destino | Aviso a RH: valorar una asignación o un cambio de condiciones |
 | V16 | Habitación compartida: dos aceptaciones; nunca entre una persona y alguien de su línea de jefatura | No se ofrece |
-| V17 | Comprobación vencida o política sin firma | No se ofrecen anticipo ni tarjeta; TXT-VT-SINANTICIPO |
+| V17 | Comprobación vencida, política sin acuse ni constancia, o parte A sin firma (v1.3) | No se ofrecen anticipo ni tarjeta; TXT-VT-SINANTICIPO |
 | V18 | Presupuesto o gasto por encima del límite | Segunda autorización |
+| V28 (v1.3) | Las tres preguntas de la sección 0, contestadas | Sin ellas no se crea el registro; deciden COMPLIANCE_VC_TIPO |
+| V29 (v1.3) | Vehículo rentado con VEHICULOS_ASIGNADOS ≠ Sí: casillas de seguro de daños a terceros y licencia vigente de quien conduce | Sin ellas no pasa a Autorizado, salvo urgencia; entonces se confirman antes de recibir el vehículo |
 
 ### 6.3 Comprobación y tarjetas
 
@@ -410,11 +440,14 @@ El sistema no consulta al SAT si el comprobante está vigente. Si Axia Plataform
 | Comprobación vencida | Quien viaja; RH | El día límite al cierre; el día hábil siguiente (COMP-VT 10.3) |
 | Mes para actuar | RH | A los 10 y 20 días naturales de la fecha límite |
 | Comprobación por revisar; aclaración por responder | Responsable; quien viaja | En el momento y un día hábil antes de vencer |
+| Gasto resuelto en contra (v1.3) | Quien viaja | En el momento: TXT-VT-DESACUERDO |
+| Desacuerdo por revisar (v1.3) | RH | En el momento y un día hábil antes de vencer |
 | Reembolso por vencer y vencido | Responsable; Administrador al vencer | Un día hábil antes; el día siguiente |
 | Reembolso con 30 días naturales de atraso | Administrador y Consultoría | Una vez, y después cada mes. La persona tiene un año para reclamarlo |
 | Cargo sin gasto | Quien tiene la tarjeta | Al importar el estado de cuenta |
 | Tarjeta reportada | Responsable y Administrador | En el momento |
-| Baja con saldos o tarjeta | RH y responsable | El día en que se captura la baja |
+| Baja con saldos o tarjeta | RH, responsable y, desde la v1.3, la persona, con lo que le falta por comprobar | El día en que se captura la baja |
+| Emergencia registrada (v1.3; COMP-VT 8.2) | RH | En el momento, sin datos de salud |
 | Límites sin revisar | Administrador | A los 11 y 12 meses |
 | Edición nueva del anexo | Personas del alcance | Al publicarse |
 | Firma pendiente de COMP-VT | Persona | A los 5 y 10 días naturales; después, semanal |
@@ -430,7 +463,7 @@ Los correos solo dicen que hay un pendiente en la plataforma. Nunca llevan desti
 | ID | Obligación | Fuente | Cumple con | Regularizable (plan anual) | Referencia |
 |---|---|---|---|---|---|
 | CMP-VT-01 | Política publicada | RIT, arts. 4 y 9 [OBL con REPSE_EMPRESA = Sí]; en las demás, [REC] | COMP-VT Publicada | Sí | 1 mes |
-| CMP-VT-02 | Acuses | RIT, art. 4 [OBL para exigirla] | 100 % del alcance con acuse vigente; ámbar desde 90 % | Sí | 1 mes |
+| CMP-VT-02 | Acuses | RIT, art. 4 [OBL para exigirla] | 100 % del alcance con acuse vigente (cuenta la constancia de negativa, v1.3); ámbar desde 90 % | Sí | 1 mes |
 | CMP-VT-03 | Límites revisados | COMP-VT 12.1 | Revisión en los últimos 12 meses | Sí | 1 mes |
 | CMP-VT-04 | Comprobaciones al día | COMP-VT 7 | Ninguna vencida; ámbar si hay alguna; rojo si alguna pasa de un mes sin resolución de RH | No (operativa) | — |
 | CMP-VT-05 | Reembolsos en plazo | COMP-VT 7.6 | Ninguno vencido | No (operativa) | — |
@@ -443,19 +476,19 @@ Los viajes, destinos y saldos individuales no entran al tablero más que como co
 ## 9. Integraciones
 
 ### 9.1 Axia RH
-- **Registro de políticas:** versión, fecha y acuse. Esta línea entrega a Axia RH, por persona y al día, quién debe firmar (COMPLIANCE_VT_ALCANCE) y quién tiene acuse vigente (COMPLIANCE_VT_ACUSE_VIGENTE). Sin esa lista, Axia RH no asigna la firma ni ofrece la conducta 21 (RIT v2.2; respuesta de Axia RH del 22/12/2026, punto 1).
+- **Registro de políticas:** versión, fecha y acuse, con su tipo (v1.3; RH-50). Esta línea entrega a Axia RH, por persona y al día, quién debe firmar (COMPLIANCE_VT_ALCANCE) y quién tiene acuse vigente (COMPLIANCE_VT_ACUSE_VIGENTE). Sin esa lista, Axia RH no asigna la firma ni ofrece la conducta 21 (RIT v2.2; respuesta de Axia RH del 22/12/2026, punto 1).
 - **Módulo 9:** recibe por persona los viajes en estado Autorizado o En viaje (COMPLIANCE_VC_ESTADO), con salida, regreso y lugar, **sin gastos ni hospedaje** (v1.1). El efecto está en 15.2. Entrega TE_ORDEN y los días en casa registrados.
 - **Trayecto como pasajero (VT3):** no se envía como jornada ni como hora extra (módulo 9, 4.1, punto 4). Si la persona registra tiempo trabajado durante el trayecto, el módulo 9 lo trata como a cualquier otro (RIT, art. 18): lo laborado se paga.
-- **Módulo 4 (baja; 7.7, reglas 8 y 9):** saldo por comprobar, reembolso pendiente y tarjeta por devolver. No bloquean el finiquito. El reembolso pendiente se paga a más tardar con el finiquito, como renglón separado. Al registrarse la devolución de la tarjeta, Axia RH avisa y aquí pasa a Devuelta.
+- **Módulo 4 (baja; 7.7, reglas 8 y 9):** saldo por comprobar, reembolso pendiente y tarjeta por devolver. No bloquean el finiquito. El reembolso pendiente se paga a más tardar con el finiquito, como renglón separado; ahora lo dice también COMP-VT 7.9 (v1.3). Al registrarse la devolución de la tarjeta, Axia RH avisa y aquí pasa a Devuelta.
 - **Prenómina (módulo 9, 8.1):** al pasar un COMP-VC a Cerrado o Cerrado sin comprobar se entrega lo entregado, lo comprobado y lo no comprobado, como dato informativo para el CFDI de nómina. Las claves las confirma el contador.
 - **Descuentos:** solo con el acuerdo firmado que RH captura en Axia RH (DESCUENTO_ORIGEN = Gastos de viaje reconocidos), ligado al COMP-VC y vencido el plazo de comprobación.
 - **Expediente disciplinario:** «Abrir expediente» desde 3.5 lleva la fecha límite, la solicitud y los comprobantes. RH elige la conducta. No lleva la habitación ni la palabra «sospecha».
 - **INC-1:** un accidente durante el viaje se registra ahí; COMP-VC solo guarda la casilla «Emergencia».
 
 ### 9.2 Otras políticas de esta línea
-- **COMP-VH:** entrega COMPLIANCE_VH_PROPIO y COMPLIANCE_VH_PROPIO_VIGENTE por persona (nombre propuesto por esa especificación). Se lee **a la fecha del viaje**: si la autorización vence después, los kilómetros recorridos se pagan.
+- **COMP-VH:** entrega COMPLIANCE_VH_PROPIO y COMPLIANCE_VH_PROPIO_VIGENTE por persona (nombre propuesto por esa especificación). Se lee **a la fecha del viaje**: si la autorización vence después, los kilómetros recorridos se pagan. (v1.3) Los vehículos rentados siguen COMP-VH solo con VEHICULOS_ASIGNADOS = Sí; en los demás casos, COMP-VT 4.2.
 - **COMP-PF:** el aviso de descanso entre jornadas usa su regla (RH-20 c); aquí no se repite.
-- **COMP-AN:** los gastos con clientes o autoridades se dirigen a su registro de regalos y atenciones; no se capturan en COMP-VC.
+- **COMP-AN:** los gastos con clientes o autoridades se dirigen a su registro de regalos y atenciones; no se capturan en COMP-VC. (v1.3) Un viaje que ofrece pagar un tercero sigue COMP-AN 5.4 c) y su registro.
 - **COMP-CD:** COMP-VT 11.1 imprime CANAL_DENUNCIAS. Ningún dato de una denuncia llega a este bloque.
 
 ### 9.3 Axia REPSE
@@ -496,16 +529,17 @@ Ninguna. No hay curso ni requisito de NOM; basta la ayuda en pantalla.
 
 | Código | Documento | Firma o aprobación | Folio | Carátula |
 |---|---|---|---|---|
-| COMP-VT | Política de viáticos y traslados, con su anexo | Representante legal; personas del alcance | No; versión | **Sí** |
+| COMP-VT | Política de viáticos y traslados, con tres anexos: límites, diagrama y documentos de referencia (v1.3) | Representante legal; personas del alcance | No; versión | **Sí** |
 | Anexo suelto | Edición nueva de los límites, entre versiones | Aprueba el Administrador; registro de lectura | No; fecha de vigencia | No; título, razón social y fecha |
-| COMP-VC | Autorización y comprobación de gastos de viaje | Persona Trabajadora, partes A y B. Quien autoriza y quien revisa: aprobación con su usuario (EV2) | COMP-VC-AAAA-NNNNN | No |
+| COMP-VC | Autorización y comprobación de gastos de viaje | Persona Trabajadora, partes A y B. Quien autoriza, confirma, aprueba un exceso y revisa: aprobación con su usuario (EV2) | COMP-VC-AAAA-NNNNN | No |
 
-- **Carátula de COMP-VT:** la de `modelos/Carátula de las políticas.md`, sin variantes. Título «Política de viáticos y traslados»; clave COMP-VT; versión COMPLIANCE_VT_VERSION; vigencia COMPLIANCE_VT_FECHA; aplica a «Quienes viajan o se trasladan por encargo de la Empresa y las jefaturas que lo autorizan». El historial toma los apartados de COMPLIANCE_VT_APARTADOS_CAMBIADOS; el anexo cuenta como «Anexo». El texto empieza en la página 2. DOC_MEMBRETE = Ninguno.
-- **Numeración.** Al omitirse 1.5, 4.2, 6.5 a 6.8 o el apartado 9, el sistema renumera y ajusta las remisiones («apartado 7» en 1.5 y 6.6). El numeral 4.3 siempre se imprime, en una de sus dos versiones.
-- **COMP-VC:** las columnas de tarjeta y de anticipo, el bloque de tarjeta y «Tarjeta devuelta» solo se imprimen con su forma de pago activa. En Traslados y Días en casa se omite la parte A y el título es «Comprobación de gastos».
+- **Carátula de COMP-VT:** la de `modelos/Carátula de las políticas.md`, sin variantes. Título «Política de viáticos y traslados»; clave COMP-VT; versión COMPLIANCE_VT_VERSION; vigencia COMPLIANCE_VT_FECHA; aplica a «Quienes viajan o se trasladan por encargo de la Empresa y quienes autorizan o revisan sus gastos» (v1.3). El historial toma los apartados de COMPLIANCE_VT_APARTADOS_CAMBIADOS; el de límites cuenta como «Anexo 1». El texto empieza en la página 2. DOC_MEMBRETE = Ninguno.
+- **Numeración.** Al omitirse 1.5, 6.5 a 6.8 o el apartado 9, el sistema renumera y ajusta las remisiones, también en los Anexos 2 y 3. Los numerales 4.2 (v1.3) y 4.3 siempre se imprimen, en una de sus dos versiones. Los que cita el diagrama no cambian con ninguna combinación.
+- **Anexo 2, diagrama (v1.3; DR-1):** `modelos/diagramas/COMP-VT.html`, una página, sin variables. **Anexo 3, documentos de referencia:** los renglones condicionados salen solo con su condición. Los dos van después del Anexo 1, cada uno en página nueva. Actualizar el Anexo 3 no genera versión ni pide acuse.
+- **COMP-VC:** las columnas de tarjeta y de anticipo, el bloque de tarjeta y «Tarjeta devuelta» solo se imprimen con su forma de pago activa. En Traslados y Días en casa se omite la parte A, las otras dos salen sin letra y el título es «Comprobación de gastos». (v1.3) El nombre, el puesto y el área salen siempre. El compromiso de devolver sale solo con COMPLIANCE_VC_RECURSOS = Sí. La parte C se agrega al resolver y la persona recibe la hoja completa. Nunca lleva constancia de negativa.
 - **En papel:** COMP-VC se puede imprimir en blanco con folio. Quien lo captura después carga el documento firmado.
 
-### 11.2 Textos del sistema (aprobados el 22/12/2026)
+### 11.2 Textos del sistema (aprobados el 22/12/2026; los marcados «(v1.3)», por aprobar)
 
 | Clave | Texto |
 |---|---|
@@ -514,7 +548,7 @@ Ninguna. No hay curso ni requisito de NOM; basta la ayuda en pantalla.
 | TXT-VT-DESCANSO | «Este viaje toca un día de descanso de {{TRAB_NOMBRE}}. Si es posible, programa la salida en un día laborable. Si va a trabajar o a conducir ese día, captura antes la orden.» |
 | TXT-VT-PASAJERO | «Durante el trayecto como pasajera, la persona dispone de su tiempo. No le envíes trabajo ni esperes respuesta. Si necesitas que trabaje, autorízalo antes.» (a la jefatura, al autorizar un viaje fuera de la jornada) |
 | TXT-VT-EXTRANJERO | «La política de tu Empresa no incluye viajes al extranjero. Pide al Administrador que los active.» |
-| TXT-VT-SINANTICIPO | «Este viaje se pagará directamente por la Empresa. {{Tienes una comprobación pendiente desde el {{fecha}} · Falta tu firma de la política}}. Al resolverlo podrás recibir recursos de nuevo.» |
+| TXT-VT-SINANTICIPO | «Este viaje se pagará directamente por la Empresa. {{Tienes una comprobación pendiente desde el {{fecha}} · Falta tu firma de la política · Falta tu firma de la autorización}}. Al resolverlo podrás recibir recursos de nuevo.» |
 | TXT-VT-REGRESO | «Ya puedes comprobar tu viaje. Tienes hasta el {{COMPLIANCE_VC_FECHA_LIMITE}}. Si algo te lo impide, avísanos antes de esa fecha.» |
 | TXT-VT-VENCIDA | «Tu comprobación venció el {{COMPLIANCE_VC_FECHA_LIMITE}}. Envíala en cuanto puedas o explica qué te falta. Los gastos autorizados se te pagarán aunque la entregues tarde.» |
 | TXT-VT-REPETIDO | «Este comprobante ya está registrado. Revisa si lo cargaste antes. Si crees que es un error, avisa al responsable de gastos de viaje.» |
@@ -522,6 +556,8 @@ Ninguna. No hay curso ni requisito de NOM; basta la ayuda en pantalla.
 | TXT-VT-DEVOLVER | «Hay {{importe}} por devolver a la Empresa. Deposítalo antes del {{fecha}} y carga el comprobante.» |
 | TXT-VT-TARJETA | «Llama ahora al {{COMPLIANCE_VT_TARJETA_TELEFONO}} para bloquear la tarjeta. Ya registramos tu aviso: {{fecha y hora}}.» |
 | TXT-VT-HABITACION | «{{Nombre}} y tú pueden compartir habitación en este viaje, en camas separadas. Es voluntario. Si prefieres una habitación individual, elígela: nadie sabrá tu respuesta.» |
+| TXT-VT-DESACUERDO (v1.3) | «No se aceptó un gasto: {{razón}}. Si no estás de acuerdo, puedes pedir a Recursos Humanos que lo revise antes del {{fecha}}. Mientras lo revisa, no tienes que depositar ese importe.» |
+| TXT-VT-ADELANTO (v1.3) | «Si no puedes adelantar este gasto, márcalo aquí y la Empresa lo pagará directamente. No necesitas explicar por qué.» |
 | TXT-VT-LIMITES | «Cambiaron los límites de gasto desde el {{fecha}}. Tus viajes ya autorizados conservan los anteriores.» |
 
 ### 11.3 Qué puede modificar cada Empresa (tabla de marcas)
@@ -541,7 +577,7 @@ Rige la regla común. Los cambios de texto **se incluyen en el servicio** (decis
 | O | «lo regula otra política o documento de su Empresa» |
 | P | «describe cómo funciona la plataforma» |
 
-La clave interna es «VT-» y el número del modelo v1.0, con letra si el numeral se divide. No cambia aunque cambie el número impreso.
+La clave interna es «VT-» y el número del modelo v1.0 (los nuevos, el de la v1.1), con letra si el numeral se divide. No cambia aunque cambie el número impreso.
 
 | Clave interna | Contenido | Marca | Motivo u opción |
 |---|---|---|---|
@@ -555,31 +591,39 @@ La clave interna es «VT-» y el número del modelo v1.0, con letra si el numera
 | VT-2.2-b | Segunda autorización | Con opciones | COMPLIANCE_VT_AUTORIZA_PUESTO; COMPLIANCE_VT_EXTRANJERO |
 | VT-2.3 | Traslado sin autorización formal | Modificable | — |
 | VT-2.4-a | Días de aviso | Con opciones | COMPLIANCE_VT_DIAS_AVISO |
-| VT-2.4-b | Impedimento, sin detalles médicos | Fijo | D |
+| VT-2.4-b | Impedimento, sin detalles médicos ni falta por avisarlo | Fijo | D |
+| VT-2.4-c (v1.3) | Negativa sin causa justificada | Fijo | R |
 | VT-2.5 | Urgencias | Modificable | — |
 | VT-2.6-a | Plazo para devolver si se cancela | Modificable | — |
-| VT-2.6-b | La Empresa paga los cargos por cancelar | Fijo | D |
+| VT-2.6-b | La Empresa paga los cargos por cancelar, salvo causa acreditada después de escuchar a la persona | Fijo | D |
+| VT-2.7-a (v1.3) | Los cambios se autorizan antes | Modificable | — |
+| VT-2.7-b (v1.3) | La Empresa cubre el retraso ajeno a la persona | Fijo | D |
 | VT-3.1-a, -b, -e | Transporte; hospedaje; otros gastos indispensables | Fijo | D |
 | VT-3.1-c | Alimentos | Modificable | Quitar los alimentos de los viajes no procede (pregunta 4) |
 | VT-3.1-d | Lavandería | Modificable | — |
-| VT-3.2 | Gasto real con comprobante | Fijo | S |
+| VT-3.2-a | Gasto real con comprobante | Fijo | S |
+| VT-3.2-b (v1.3) | El límite de un día no se suma al siguiente | Modificable | — |
 | VT-3.3, 3.4 | Opción más económica; sin opciones dentro del límite | Modificable | — |
 | VT-3.5-a, -b | Alcohol, compras personales, mejoras | Modificable | — |
 | VT-3.5-c | Propinas | Con opciones | COMPLIANCE_VT_PROPINA_MAX |
 | VT-3.5-d | Multas | Fijo | O |
 | VT-3.6 | Prolongar la estancia | Modificable | — |
-| VT-3.7 | Atenciones a clientes y autoridades | Fijo | O |
+| VT-3.7 | Atenciones a clientes y autoridades; viajes que paga un tercero | Fijo | O |
 | VT-4.1 | Medios de transporte y taxis | Modificable | — |
-| VT-4.2 | Vehículos de la Empresa o rentados | Fijo | O |
+| VT-4.2-a | Vehículos de la Empresa o rentados, con política de vehículos | Fijo | O |
+| VT-4.2-b (v1.3) | Vehículos rentados, sin política de vehículos | Fijo | G |
 | VT-4.3 | Vehículo propio | Con opciones | COMPLIANCE_VH_PROPIO; COMPLIANCE_VT_TARIFA_KM |
 | VT-4.4-a | Hospedaje formal, limpio y seguro | Fijo | G |
 | VT-4.4-b | Habitación individual o compartida con aceptación | Modificable | Quitar la aceptación procede solo con advertencia |
+| VT-4.4-d (v1.3) | No explicar la preferencia por habitación individual | Fijo | G |
 | VT-4.4-c | Una jefatura no comparte con su equipo | Fijo | G |
 | VT-5.1 a 5.5 | Tiempo de viaje | Fijo | R |
 | VT-6.1 | Formas de pago | Con opciones | COMPLIANCE_VT_TARJETA; COMPLIANCE_VT_ANTICIPO |
 | VT-6.2 | Recursos antes de la salida; depósito separado | Fijo | S |
+| VT-6.2-b (v1.3) | Pago directo a quien no puede adelantar un gasto | Fijo | D |
 | VT-6.3 | Pagos con tarjeta o transferencia | Fijo | F |
 | VT-6.4-a | Sin recursos nuevos con comprobación vencida | Modificable | — |
+| VT-6.4-c (v1.3) | Sin recursos si falta el acuse o la firma de la autorización | Fijo | S |
 | VT-6.4-b | Pago directo de lo indispensable | Fijo | D |
 | VT-6.5-a | Uso personal e intransferible de la tarjeta | Fijo | F |
 | VT-6.5-b | Retiro de efectivo | Modificable | — |
@@ -588,21 +632,24 @@ La clave interna es «VT-» y el número del modelo v1.0, con letra si el numera
 | VT-6.7 | Robo, extravío o clonación | Fijo | G |
 | VT-6.8 | Devolución de la tarjeta | Modificable | — |
 | VT-7.1-a | Plazo para comprobar | Con opciones | COMPLIANCE_VT_DIAS_COMPROBACION |
-| VT-7.1-b | Traslados, una vez por semana | Modificable | — |
+| VT-7.1-b | Traslados, una vez por semana; el plazo corre desde el fin del periodo | Modificable | — |
 | VT-7.2, 7.3 | Comprobantes fiscales y su falta | Fijo | F |
 | VT-7.4 | Devolver lo no comprobado | Fijo | S |
 | VT-7.5-a | Plazo de revisión | Con opciones | COMPLIANCE_VT_DIAS_REVISION |
 | VT-7.5-b | Razón del rechazo y plazo para responder | Fijo | D |
 | VT-7.6 | Reembolso | Con opciones | COMPLIANCE_VT_DIAS_REEMBOLSO |
+| VT-7.5-c (v1.3) | Plazo para resolver y revisión de Recursos Humanos | Fijo | D |
 | VT-7.7 | Comprobación tardía | Fijo | D |
 | VT-7.8 | Comprobantes falsos | Fijo | R |
+| VT-7.9 (v1.3) | Terminación de la relación de trabajo | Fijo | D |
 | VT-8.1 a 8.4 | Seguridad y emergencias | Fijo | G |
 | VT-9 | Viajes al extranjero | Con opciones, completo | COMPLIANCE_VT_EXTRANJERO |
 | VT-10.1 a 10.3 | Responsabilidades | Fijo | P |
 | VT-11.1 | Incumplimiento y denuncia | Fijo | R |
 | VT-11.2 | Consulta y conservación | Fijo | D |
 | VT-12.1 a 12.3 | Límites, firma y revisión | Fijo | R |
-| VT-ANEXO | Límites de gasto | Con opciones | Variables del anexo; solo se comunica |
+| VT-ANEXO | Límites de gasto (Anexo 1) | Con opciones | Variables del anexo; solo se comunica |
+| VT-ANEXO-2, VT-ANEXO-3 (v1.3) | Diagrama y documentos de referencia | Fijo | P |
 
 **Ajustes frente a la tabla del corte de cambios del cliente, VI.2** (la regla común, 2.2, pide dividir los numerales que mezclan una preferencia con una protección):
 - pasan a Fijo las frases que protegen a la persona o cumplen un requisito: 2.6-b, 3.1-a, -b y -e, 3.5-d, 4.4-a y -c, 6.4-b y 6.6-a;
@@ -643,7 +690,7 @@ COMPLIANCE_VT_ACTIVA, _RESPONSABLE, _AUTORIZA_PUESTO, _TARJETA, _ANTICIPO, _TARJ
 | COMPLIANCE_VT_PUESTOS | Configuración propia | Selección de puestos vigentes | Puede quedar vacía (V5) |
 | COMPLIANCE_VT_AJUSTES | Configuración propia, solo Consultoría | Tabla: clave del numeral y valor | Lista cerrada de 11.3; cambia solo con un cambio aceptado |
 | COMPLIANCE_VT_LIMITES_REVISION | Evento | Fecha y usuario | «Sin cambios» o edición nueva |
-| COMPLIANCE_VT_ACUSE | Evento, por persona y versión | Fecha y hora; versión | Una por persona y versión |
+| COMPLIANCE_VT_ACUSE | Evento, por persona, versión y tipo (v1.3) | Fecha y hora; versión; tipo (Firma · Constancia de negativa); en la constancia, dos testigos y archivo | Una por persona, versión y tipo; testigos distintos entre sí y de la persona |
 | COMPLIANCE_VT_ALCANCE, COMPLIANCE_VT_ACUSE_VIGENTE | Calculadas, por persona | Sí/No | 5.1 |
 | COMPLIANCE_VT_TARJETA_LISTA | Registro, por tarjeta | Tabla: banco, cuatro dígitos, límite, persona a cargo, entrega, devolución, reporte | V20; una persona a cargo |
 | COMPLIANCE_VT_TARJETA_ESTADO | Evento, por tarjeta | Lista de 4.3 | — |
@@ -657,6 +704,13 @@ COMPLIANCE_VT_ACTIVA, _RESPONSABLE, _AUTORIZA_PUESTO, _TARJETA, _ANTICIPO, _TARJ
 | COMPLIANCE_VC_HABITACION_ACUERDO | Evento | Persona y aceptación | V16; 5.9 |
 | COMPLIANCE_VC_AUTORIZA_SELLO, COMPLIANCE_VC_AUTORIZA_2_SELLO, COMPLIANCE_VC_REVISA_SELLO | Calculadas, de COMPLIANCE_VC_PASO | Texto | «Aprobado en el sistema el {fecha y hora}», con el folio de la bitácora. En el formato impreso en blanco, línea para firma autógrafa |
 | COMPLIANCE_VC_KM | Evento | Número, mayor que 0 | Con vehículo propio |
+| COMPLIANCE_VC_RECURSOS (v1.3) | Calculada | Sí/No | Sí con anticipo mayor que 0 o tarjeta a cargo para el viaje |
+| COMPLIANCE_VC_TOTAL_RETIROS (v1.3) | Calculada | Importe | Suma de COMPLIANCE_VT_CARGO de tipo Retiro de efectivo |
+| COMPLIANCE_VC_PERIODO (v1.3) | Calculada | Texto | Semana o mes; solo Traslados y Días en casa |
+| COMPLIANCE_VC_GASTO_ORDEN (v1.3) | Evento, por gasto | Persona u orden de servicio | Obligatoria en Traslados (2.7, paso 3) |
+| COMPLIANCE_VC_CONFIRMA, _CONFIRMA_SELLO (v1.3) | Calculadas, de COMPLIANCE_VC_PASO | Texto | Jefatura que confirma el trabajo; «Sin confirmar» si no contestó |
+| COMPLIANCE_VC_EXCESO, _EXCESO_SELLO (v1.3) | Calculadas, de COMPLIANCE_VC_PASO | Texto | Quien da la segunda autorización al comprobar (2.5, punto 4, y 5.6) |
+| COMPLIANCE_VC_SIN_ADELANTO (v1.3) | Evento, por concepto | Sí/No | Sin causa |
 | COMPLIANCE_VC_SALDO | Calculada | Importe con signo | 5.5 |
 | COMPLIANCE_VC_VENCIDO_RESOLUCION | Evento, solo RH | Plazo nuevo · Acuerdo · Expediente · Cierre; motivo | 2.9 |
 
@@ -692,6 +746,7 @@ La tabla ya está en el diccionario (5). Valores leídos el 22/12/2026 en los te
 - **Axia REPSE:** datos de 9.3 (aviso).
 - **Axia CYA y Axia NOMs:** ninguno.
 - **En esta línea:** COMP-VC v1.0.1 (EV2). Solo cambian las tres líneas de quien autoriza y revisa.
+- **De la v1.3 (26/12/2026):** RH-50 (registro de políticas, negativa, REPSE y baja) y PL-55 (diccionario, generador y COMP-VC en tres partes). Axia CYA, Axia NOMs y Axia REPSE: ninguno.
 
 ---
 
@@ -705,6 +760,8 @@ La tabla ya está en el diccionario (5). Valores leídos el 22/12/2026 en los te
 | 15.4 | Clientes con VEHICULOS_ASIGNADOS = No cuyo personal usa su vehículo | **Resuelto** en la especificación de vehículos (PR 143): COMPLIANCE_VH_PROPIO se puede elegir también en ese caso, con la versión corta de COMP-VH. Aquí, vacía = «No se permite» |
 | 15.5 | COMP-VT 7.3 acepta gastos sin comprobante «hasta el límite que fija la ley fiscal»; la persona pudo gastar más de buena fe | El excedente no se rechaza solo: pasa a segunda autorización y al contador (5.6). Es más favorable y no contradice el texto |
 | 15.6 | M-C.7 y M-H.4 del contrato no nombran esta política | **Resuelto** (v1.1): aprobado por el usuario y aplicado (RH-23 g; paquete, cambio 43). Los contratos firmados no cambian |
+| 15.8 (v1.3) | COMP-VT v1.0, 12.2, pedía firma en cada versión. La carátula (3.13 y 4.5) genera versión por un cambio de razón social o de referencias sin pedir acuse nuevo | **Resuelto** en COMP-VT v1.1, 12.2 |
+| 15.9 (v1.3) | RIT, art. 9, numeral 4: en REPSE, el traslado ordenado que prolonga la jornada sigue las reglas de horas extra. COMP-VT 5.3 podía leerse en contra si el cliente está en otra localidad | **Resuelto** en COMP-VT v1.1, 5.2 y 5.3: prevalece el RIT, aunque el registro sea de tipo Viaje. El módulo 9 lo trata como traslado |
 | 15.7 | El aviso de privacidad integral no menciona viajes ni gastos | **Resuelto** (v1.1): RH-30 b; paquete, cambio 45. Se publica antes del primer COMP-VC de cada Empresa |
 
 ---
@@ -739,12 +796,12 @@ Calendario: el 1/01/2027 es viernes; el lunes 1/02/2027 es descanso obligatorio.
 | 22 | Igual que el 20, con $14,200 acumulados en el año | Límite: $800; $700 pasan a segunda autorización |
 | 23 | Consumo de $400 y propina de $60 | Se aceptan $440 |
 | 24 | Fecha límite 29/01/2027 sin envío | Aviso a la persona el 29/01 y a RH el 2/02. Alertas el 8/02 y el 18/02. Mes: 28/02/2027. Sin expediente ni descuento |
-| 25 | Envía la comprobación dos meses tarde | Se acepta y se paga en el siguiente ciclo |
+| 25 | Envía la comprobación dos meses tarde | Se acepta; se revisa en 3 días hábiles y se paga en los 5 siguientes a la aprobación (v1.3) |
 | 26 | Escribe el número completo de la tarjeta en un comentario | Bloqueo; no se guarda (V20) |
 | 27 | Reporta la tarjeta robada a las 15:10; cargo a las 15:40 | El cargo no se le atribuye y sale del saldo |
 | 28 | Baja con anticipo pendiente y tarjeta a cargo | Aviso el mismo día; el finiquito no se bloquea ni se descuenta |
 | 29 | Suben los límites el 1/03/2027; viaje autorizado el 26/02 | Usa los anteriores; anexo nuevo con registro de lectura, sin firma ni versión nueva |
-| 30 | Versión 2 de la política | Todas las personas del alcance firman de nuevo; historial con el apartado y el resumen |
+| 30 | Versión 2 de la política, con cambio en el apartado 7 (v1.3) | Las personas del alcance firman de nuevo; historial con el apartado y el resumen |
 | 31 | Pide 10 días para comprobar | Se ofrece la opción; no hay petición |
 | 32 | Pide pagar la comida en traslados de más de seis horas | Procede; texto nuevo y parámetro «Desde 6 horas»; versión nueva; sin costo en pantalla |
 | 33 | Aceptado el cambio 32, Consultoría no ajusta el parámetro | No se puede publicar |
@@ -755,6 +812,18 @@ Calendario: el 1/01/2027 es viernes; el lunes 1/02/2027 es descanso obligatorio.
 | 38 | COMP-VT con tarjeta, anticipo y extranjero en Sí | Carátula en la página 1, texto desde la 2, anexo con todas sus filas activas, sin marcas AEXIS ni Axia, sin etiquetas visibles |
 | 39 | Correo de cualquier aviso | Sin destino, fechas del viaje, importes ni nombres de terceros |
 | 40 (v1.2) | AVISO_PRIVACIDAD_PUBLICACION no incluye «viajes y gastos» | El aviso ajustado y COMP-VT se publican en el mismo acto. Si ya lo incluye, solo se publica la política |
+| 41 (v1.3) | Versión 3, que solo cambia la razón social | Versión nueva con aviso; COMPLIANCE_VT_ACUSE_VIGENTE sigue en Sí |
+| 42 (v1.3) | Persona que se niega a firmar; RH carga la constancia con dos testigos el 10/02/2027 | Acuse vigente desde el 10/02/2027, tipo «Constancia de negativa»; sin falta. Un hecho del 5/02 no se sanciona por esta política |
+| 43 (v1.3) | La misma persona no firma la parte A | Sin anticipo ni tarjeta; pago directo; sin constancia y sin falta |
+| 44 (v1.3) | Visita a otra ciudad, en auto y dentro de la jornada | Traslado; sin autorización previa; comprobación semanal |
+| 45 (v1.3) | La misma visita, en avión | Viaje, aunque regrese el mismo día |
+| 46 (v1.3) | Persona REPSE que va de un cliente a otro en otra ciudad y rebasa su jornada como pasajera | El tiempo excedente se rige por el RIT (horas extra); TXT-VT-PASAJERO no se muestra |
+| 47 (v1.3) | VEHICULOS_ASIGNADOS = No y vehículo rentado | COMP-VT imprime el 4.2 propio; V29 pide seguro y licencia |
+| 48 (v1.3) | Gasto de $900 rechazado; la persona pide la revisión de RH al segundo día hábil | Sale del saldo; no se cobra. RH resuelve en 3 días hábiles; si lo confirma, 3 días hábiles para depositar |
+| 49 (v1.3) | Sin tarjeta ni anticipo; un gasto propio de $300 no se acepta | Saldo: no se reembolsa. No se pide depósito |
+| 50 (v1.3) | Baja el 15/02/2027 con un reembolso aprobado y un viaje sin comprobar | El reembolso se paga con el finiquito; el viaje vence el 15/02 o, si no es posible, en su plazo; el finiquito no se bloquea |
+| 51 (v1.3) | Traslados: gastos de lunes a viernes | COMP-VC con nombre, puesto, área y periodo; sin parte A; cada gasto dice quién lo ordenó |
+| 52 (v1.3) | Todas las combinaciones de condiciones de COMP-VT (512) y COMP-VC (768) | Sin marcas visibles, espacios en blanco ni remisiones a un numeral omitido |
 
 ---
 
@@ -770,3 +839,9 @@ Calendario: el 1/01/2027 es viernes; el lunes 1/02/2027 es descanso obligatorio.
 | COMPLIANCE_VC_TIPO | Evento | Lista | 0 | Parte A y título de COMP-VC |
 | COMPLIANCE_VC_ESTADO, _GASTO_ESTADO, _PASO, _SALDO, _CONDUCE, _IMPEDIMENTO, _URGENCIA, _EMERGENCIA, _HABITACION_ACUERDO, _KM, _VENCIDO_RESOLUCION | Evento / calculada | 12.3 | Sección 6 | Leyendas de aprobación y saldos de COMP-VC |
 | COMPLIANCE_VC_AUTORIZA_SELLO, _AUTORIZA_2_SELLO, _REVISA_SELLO | Calculadas | Texto | 12.3 | Leyenda de aprobación de COMP-VC v1.0.1 |
+| COMPLIANCE_VT_ACUSE, tipo (v1.3) | Evento | Firma · Constancia de negativa | 5.1 | Ninguno; COMP-VT 12.2 |
+| COMPLIANCE_VC_RECURSOS (v1.3) | Calculada | Sí/No | 12.3 | Compromiso de la parte A |
+| COMPLIANCE_VC_TOTAL_RETIROS, _PERIODO, _GASTO_ORDEN, _CONFIRMA, _CONFIRMA_SELLO, _EXCESO, _EXCESO_SELLO (v1.3) | Calculadas / evento | 12.3 | 12.3 | Partes B y C de COMP-VC v1.1 |
+| COMPLIANCE_VC_SIN_ADELANTO (v1.3) | Evento | Sí/No | 12.3 | Ninguno; pago directo (COMP-VT 6.2) |
+| VEHICULOS_ASIGNADOS ≠ Sí (v1.3, ya existe) | Empresa (Axia RH) | Lista | V29 | COMP-VT 4.2, segunda versión |
+| HIBRIDO_APOYO_MODO = Reembolso (v1.3, ya existe) | Empresa (Axia RH) | Lista | — | COMP-VT 1.2, 1.5 y 7.1 y un renglón del Anexo 3 |
