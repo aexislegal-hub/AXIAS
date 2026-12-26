@@ -39,7 +39,7 @@ La política es útil: criterios cerrados, respuesta por escrito, recordatorio a
 | 12 | 5.1 | No decía que la autorización vence | 30 días naturales; equipo y apoyo, conforme al contrato | Error |
 | 13 | 6.1 a 6.3 | Lugar, límite y uso de las convocatorias | Se precisan | Recomendable |
 | 14 | 6.4 | Equipo y cómputo en contingencias; podía leerse como renuncia a la suspensión colectiva | Se precisan (LFT, arts. 427 y 429) | Recomendable |
-| 15 | 8.3 | Explicar no tenía efecto; «el hecho se repite» era ambiguo | Queda sin efecto; misma condición; cuándo pedir de nuevo | Error |
+| 15 | 8.3 | Explicar no tenía efecto; «el hecho se repite» era ambiguo; exigía registrar la jornada a quien está exento | Queda sin efecto; misma condición; solo si está obligada (COMP-RJ 1.2); cuándo pedir de nuevo | Error |
 | 16 | 8.5 | Apoyo de gastos y equipo al terminar | El apoyo termina y el equipo se devuelve | Estratégico |
 | 17 | 10.2 y 10.3 (nuevo) | Evaluación desfavorable; quién ve los motivos | Se agregan | Recomendable; la reserva es obligatoria |
 | 18 | 3.4 y 3.5 (nuevo) | Ajuste razonable sujeto a esperas; varias personas piden el mismo día; el 3.2 cierra los criterios y el 3.3 agregaba otro a favor | Sin esperas; repartir o turnarse, y ahí la preferencia por responsabilidades de cuidado | Error; recomendable |

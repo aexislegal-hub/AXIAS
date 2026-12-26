@@ -212,6 +212,7 @@ No cuenta para el tope de ocasionales ni para el 40 % del mes (5.5). Se puede re
 - **Nunca** se registra la terminación como medida disciplinaria ni en el expediente disciplinario. Si el hecho también es falta del Anexo C, el botón «Abrir expediente disciplinario» crea el expediente en Axia RH por separado (RIT, arts. 80 y 81), sin copiar el COMP-HR como antecedente.
 - **Convocatorias (v1.8; COMP-HJ 6.3).** Si a una persona se le convoca en más de la mitad de sus días en casa durante dos meses calendario seguidos, aviso a RH: corresponde ajustar los días por 8.2, con su causa y aviso.
 - **Al terminar (v1.8; COMP-HJ 8.3 y 8.5).** Se avisa a Axia RH para detener el apoyo de gastos y recoger el equipo entregado solo para los días en casa. Con la causa de falta de condiciones, se calcula COMPLIANCE_HIB_NUEVA_SOLICITUD_FECHA (5.4).
+- **Personas exentas de registrar su jornada (v1.8; COMP-RJ 1.2).** Con REGISTRO_JORNADA_EXENTO = Sí, la condición «registrar la jornada» no se ofrece en el COMP-HR.
 - **Represalia (E13 del corte):** si quien registra un COMP-HR o una causa de operación tiene marca de conflicto con la persona (5.3), el sistema lo bloquea y lo dirige a DIRECTOR_AREA con RH.
 
 ### 2.10 Revisión semestral de RH (COMP-HJ 9.2)

@@ -126,7 +126,7 @@ Si la persona necesita trabajar en casa con regularidad, lo pide como días pact
 
 Estas causas se aplican igual a todas las personas que estén en la misma situación.
 
-8.3. **Por falta de las condiciones de la modalidad.** Son condiciones de la modalidad: registrar la jornada, atender los canales de comunicación durante la jornada, trabajar desde el lugar autorizado, proteger la información conforme a la política de uso de tecnologías de la información y presentarse a las convocatorias del numeral 6.3. Cuando una de ellas no se cumpla:
+8.3. **Por falta de las condiciones de la modalidad.** Son condiciones de la modalidad: registrar la jornada, si la persona está obligada a hacerlo; atender los canales de comunicación durante la jornada; trabajar desde el lugar autorizado; proteger la información conforme a la política de uso de tecnologías de la información; y presentarse a las convocatorias del numeral 6.3. Cuando una de ellas no se cumpla:
 1. la Empresa envía a la persona un recordatorio escrito con el hecho concreto;
 2. la persona puede dar su explicación, en la Plataforma o por escrito ante Recursos Humanos, dentro de los {{COMPLIANCE_HIB_DIAS_EXPLICACION}} días hábiles siguientes. Si la explicación justifica el hecho, el recordatorio queda sin efecto;
 3. si la persona vuelve a incumplir la misma condición dentro de los {{COMPLIANCE_HIB_MESES_RECORDATORIO}} meses siguientes, la Empresa puede reducir o dejar sin efecto los días en casa con {{TELE_AVISO_DIAS}} días de aviso.
