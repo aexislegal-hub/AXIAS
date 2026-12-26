@@ -135,7 +135,7 @@ e) si los hechos señalan a quien los escucha, este no los discute ni se defiend
 
 9.1. Las jefaturas, Recursos Humanos y la Dirección firman esta política y reciben capacitación sobre los apartados 3 y 5 antes de aplicarla o al asumir su cargo. Las demás personas trabajadoras la reciben en la Plataforma, con registro de lectura. Obliga a cada persona desde su firma o su lectura registrada.
 
-Si alguien que debe firmar se niega, la entrega se hace constar ante dos testigos y la política lo obliga desde ese día. A quien todavía no firma o no recibe la capacitación, eso no le impide escuchar ni lo libera de registrar una denuncia. Los cambios en los apartados 3, 5 o 7, y los que agreguen una obligación, requieren una nueva firma de quienes deben firmar; los demás se comunican con registro de lectura.
+Si alguien que debe firmar se niega, la entrega se hace constar ante dos testigos y la política lo obliga desde ese día. A quien todavía no firma o no recibe la capacitación, eso no le impide escuchar ni lo libera de registrar una denuncia. Los cambios en los apartados 3, 5 o 7, y los que agreguen una obligación, requieren una nueva firma de quienes deben firmar; los demás se comunican con aviso.
 
 9.2. El incumplimiento de esta política se atiende conforme al Reglamento Interior de Trabajo.
 

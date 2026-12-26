@@ -250,7 +250,7 @@ Se ofrecen los cuatro, sin quien coincida con la propia persona ni niveles repet
 
 ### 5.3 Acuse
 - **Firman** quienes reciben; **leen** las demás (PA4).
-- **(v1.1; COMP-PA 9.1)** Pide firma nueva a quienes reciben, y lectura a las demás, la versión que cambie los apartados 3, 5 o 7 o que agregue una obligación. Las demás piden lectura a todas; entre ellas, las que solo cambien el plazo de 2.3, el 2.4 o los meses de 6.3. Un cambio solo en los anexos no pide acuse (carátula, 4.5). Si el cambio está en otro apartado, Consultoría contesta «¿Agrega una obligación para quienes reciben?».
+- **(v1.1; COMP-PA 9.1)** Pide firma nueva a quienes reciben, y lectura a las demás, la versión que cambie los apartados 3, 5 o 7 o que agregue una obligación. Las demás se avisan, y el aviso pide lectura a todas; entre ellas, las que solo cambien el plazo de 2.3, el 2.4 o los meses de 6.3. Un cambio solo en los anexos o en la razón social se avisa y no pide firma ni lectura (carátula, 3.13 y 4.5). Si el cambio está en otro apartado, Consultoría contesta «¿Agrega una obligación para quienes reciben?».
 - Una regla propia de la Empresa que imponga una obligación nueva pide firma a quienes obliga (regla común, 6.5).
 - (v1.1) La constancia de negativa cuenta como la firma, desde su fecha. En pantallas, tablero y exportaciones nunca aparece como firma.
 - COMPLIANCE_PA_ACUSE_VIGENTE(persona, apartado) = Sí si tiene el acuse que le corresponde en la versión vigente, o en una anterior cuando ese apartado no cambió. Lo usa la conducta 21, en la fecha de los hechos.
