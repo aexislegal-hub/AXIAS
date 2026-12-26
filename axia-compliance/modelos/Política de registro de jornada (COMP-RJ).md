@@ -1,6 +1,6 @@
 # Política de registro de jornada (COMP-RJ)
 
-Hilo 5 de Axia Compliance (registro de jornada), con autorización del Cerebro de Axia Compliance · 18/12/2026 · Versión 1.3 (26/12/2026) · Estado: **aprobado por el usuario en revisión final el 18/12/2026**; el cambio de la v1.1 lo ordenó el usuario el 21/12/2026; v1.2, aceptada por el usuario el 23/12/2026 (revisión cruzada); v1.3, **propuesta** en la revisión final del usuario (26/12/2026), por aprobar.
+Hilo 5 de Axia Compliance (registro de jornada), con autorización del Cerebro de Axia Compliance · 18/12/2026 · Versión 1.3 (26/12/2026) · Estado: **aprobado por el usuario en revisión final el 18/12/2026**; el cambio de la v1.1 lo ordenó el usuario el 21/12/2026; v1.2, aceptada por el usuario el 23/12/2026 (revisión cruzada); v1.3, **definitiva** por decisión del usuario (26/12/2026; tarjeta, «Sí, fusionar; quedan definitivos»; PR 205).
 
 **Origen:** corte 4, versión final, del hilo 5, sección VII.1 (`axia-compliance/cortes/Corte - Política de registro de jornada.md`, PR 21). El análisis, las disposiciones de la STPS (DOF 16/12/2026), los escenarios, el impacto en el sistema y las decisiones J1 a J5 siguen en el corte.
 

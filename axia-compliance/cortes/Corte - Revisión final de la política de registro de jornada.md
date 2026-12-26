@@ -1,6 +1,6 @@
 # Corte: revisión final de la política de registro de jornada
 
-Hilo «Revisar versión final de registro de jornada» · 26/12/2026 · Corte 1 · Estado: **propuesto, por aprobar por el usuario**. Documento: política de registro de jornada (COMP-RJ v1.3). No tiene formatos; la comunicación de exención (COMP-RX), cuyo texto está en la especificación, no cambia.
+Hilo «Revisar versión final de registro de jornada» · 26/12/2026 · Corte 1, versión final · Estado: **aprobado por el usuario** el 26/12/2026 (tarjeta, «Sí, fusionar; quedan definitivos»; PR 205). Documento: política de registro de jornada (COMP-RJ v1.3). No tiene formatos; la comunicación de exención (COMP-RX), cuyo texto está en la especificación, no cambia.
 
 **Encargo (26/12/2026):** el usuario eligió en tarjeta «Revisar todas y pedirme el visto bueno» para las ocho políticas que faltan. Puntos pedidos: negativa a firmar, documentos de referencia sin diagrama (DR-1) y encargos nuevos.
 
@@ -73,9 +73,9 @@ Negativa a firmar; registro de salida con un minuto de más; fila en el reloj ch
 
 El art. 18 del Reglamento dice que se paga el tiempo «efectivamente laborado y registrado». COMP-RJ 4.5 paga también el no registrado, una vez aclarado, como exige la ley. No se contradicen, porque rige lo más favorable; Axia RH puede ajustarlo en la siguiente versión del Reglamento, sin urgencia (RH-45, d).
 
-## VIII. Decisión del usuario
+## VIII. Decisión del usuario (26/12/2026)
 
-Pendiente: aprobar el texto y la fusión.
+Aprobado el texto con las 16 propuestas, incluido el margen del 5.4 mientras el Reglamento con la ventana no esté depositado. Queda definitivo. Pide una sola firma nueva del personal.
 
 ## Impacto en el sistema
 
