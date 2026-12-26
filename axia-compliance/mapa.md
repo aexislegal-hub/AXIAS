@@ -4,6 +4,8 @@ Versión 1.58 · 25/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/202
 
 **Cambios de la v1.58 (25/12/2026):** tres encargos de Axia RH atendidos (5); COMP-IN v1.4, definitiva, con dos frases aprobadas por el usuario el 25/12/2026 (PR 201), y especificaciones de ética v1.6, investigación v1.5 y trabajo híbrido v1.7 (2). Los números 1.56 y 1.57 los usan los hilos de COMP-EM y COMP-TI.
 
+**Cambios de la v1.56 (25/12/2026):** COMP-EM v1.2, COMP-ES v1.1 y COMP-EA v1.2, propuestos en la revisión final del usuario, por aprobar; especificación v1.5 y encargos RH-42, PL-47 y CYA-29 (2).
+
 **Cambios de la v1.55 (25/12/2026):** COMP-DI v1.2 y COMP-RG v1.1, definitivos por decisión del usuario; especificación v1.5 y encargo PL-46; PR 186 (2).
 
 **Cambios de la v1.54 (23/12/2026):** texto justificado en todos los documentos de la línea (TJ-1), con el encargo PL-45 (2).
@@ -157,6 +159,7 @@ Al 13/12/2026:
 - Revisión final de COMP-AE v1.2, COMP-II v1.1 y COMP-RA v1.1: **definitivos** por decisión del usuario del 23/12/2026 (PR 169). Especificación de investigación v1.4; encargos RH-40, PL-42 y CYA-26. Corte: `cortes/Corte - Revisión final de los formatos de la investigación.md`.
 - Revisión final de COMP-CE v1.2 y COMP-AN v1.3: **definitivos** por decisión del usuario del 23/12/2026 (PR 176). Especificación v1.4 y encargos RH-41, PL-44 y CYA-28. 
 - Revisión final de COMP-DI v1.2 y COMP-RG v1.1: **definitivos** por decisión del usuario del 25/12/2026 (PR 186). Especificación v1.5 y encargo PL-46. Corte: `cortes/Corte - Revisión final de los formatos de integridad.md`.
+- Revisión final de COMP-EM v1.2, COMP-ES v1.1 y COMP-EA v1.2: **propuestos** el 25/12/2026, por aprobar. Especificación v1.5 y encargos RH-42, PL-47 y CYA-29. Corte: `cortes/Corte - Revisión final de exámenes médicos y alcohol y drogas.md`.
 - Diagrama y documentos de referencia (DR-1): **hechos** el 23/12/2026 en COMP-CD v1.4 y COMP-PR v1.5, que quedan definitivos (PR 157); los demás documentos, en su revisión final (lista en el registro, sección 3). Especificación del canal v1.8 y encargo PL-37. Se pidió también a las demás líneas (RH-37, CYA-23, Axia NOMs y Axia REPSE). Corte: `cortes/Corte - Diagrama y documentos de referencia.md`.
 - Texto justificado (TJ-1): **decidido** por el usuario el 23/12/2026. Regla común en `modelos/Carátula de las políticas.md` v1.4, 3.20; encargo PL-45, por atender. Word vigentes ya corregidos.
 - Cambios del cliente a las políticas: **regla común v1.0** del 22/12/2026 (`especificaciones/Cambios del cliente a las políticas - Regla común.md`); decisiones MC-1 a MC-6 (registro, sección 3), todas aprobadas por el usuario; los cambios de texto se incluyen en el servicio (MC-6); encargos a Axia Plataforma (PL-22), Axia RH (RH-24), Axia CYA (CYA-10) y Axia NOMs (aviso); corte 2 en `cortes/` (PR 133). Toda especificación nueva lleva su tabla de marcas. Las de COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ y COMP-HJ se aprobaron el 22/12/2026 (PR 151), con los encargos PL-33 y CYA-21.
