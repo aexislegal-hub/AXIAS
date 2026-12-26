@@ -1,6 +1,6 @@
 # Código de vestimenta (COMP-VS)
 
-Hilo 9 de Axia Compliance (políticas organizacionales), con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 (26/12/2026) · Estado: v1.0, aprobada por el usuario el 22/12/2026; v1.1, **propuesta en la revisión final, por aprobar por el usuario**.
+Hilo 9 de Axia Compliance (políticas organizacionales), con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 (26/12/2026) · Estado: v1.0, aprobada por el usuario el 22/12/2026; v1.1, **definitiva** por decisión del usuario (26/12/2026; tarjeta, «Sí, fusionar; quedan definitivos»; PR 207).
 
 **Cambios de la v1.1 (26/12/2026, Nota de Cerebro; revisión final):** 2.1 y 2.4; 3.2, describe la vestimenta casual; 4.1 y 4.2; 5.3; 6.2, salario; 7.2, 7.5 y 7.6; 8.1 a 8.4, qué se pide y cuándo se niega un ajuste; 9.1 y 9.2; 10.3 a 10.6 y 10.8, orientación, protección, salario y protocolo; 12.1, negativa a firmar y qué cambios piden firma; 12.2; Anexo 1, documentos de referencia (DR-1). Ningún numeral se renumera. Pide firma nueva (apartados 3 a 7 y 9). Las decisiones W1 a W5 no cambian; W6 se precisa. Análisis: `axia-compliance/cortes/Corte - Revisión final del código de vestimenta.md`.
 

@@ -1,6 +1,6 @@
 # Corte: revisión final del código de vestimenta
 
-Hilo «Revisar versión final de vestimenta» · 26/12/2026 · Corte 1 · Estado: **por aprobar por el usuario**. Documentos: código de vestimenta (COMP-VS v1.1) y solicitud y respuesta de ajuste (COMP-VA v1.1).
+Hilo «Revisar versión final de vestimenta» · 26/12/2026 · Corte 1, versión final · Estado: **aprobado por el usuario** el 26/12/2026 (tarjeta, «Sí, fusionar; quedan definitivos»; PR 207). Documentos: código de vestimenta (COMP-VS v1.1) y solicitud y respuesta de ajuste (COMP-VA v1.1).
 
 **Encargo (26/12/2026):** el usuario eligió en una tarjeta «Revisar todas y pedirme el visto bueno». Nada se fusiona sin su aprobación.
 
@@ -74,9 +74,9 @@ Persona que no firma; cambio de razón social; empresa con viernes casual; cerve
 - **Mencionar en el texto los distintivos sindicales:** va en la guía para jefaturas (CYA-38).
 - **Diagrama:** no aplica (DR-1). Los formatos no llevan anexos.
 
-## VIII. Pendiente
+## VIII. Decisión del usuario (26/12/2026)
 
-Aprobación del usuario. Si aprueba: firma nueva de todo el personal en las empresas que ya tengan la v1.0. Las solicitudes COMP-VA ya presentadas siguen vigentes.
+Aprobados los dos documentos, con todas sus propuestas; quedan definitivos. Precisa W6. Queda por hacer: firma nueva de todo el personal en las empresas que ya tengan la v1.0. Las solicitudes COMP-VA ya presentadas siguen vigentes.
 
 ## Impacto en el sistema
 

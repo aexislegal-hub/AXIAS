@@ -1,6 +1,6 @@
 # Solicitud y respuesta de ajuste al código de vestimenta (COMP-VA)
 
-Hilo 9 de Axia Compliance (políticas organizacionales), con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 (26/12/2026) · Estado: v1.0, aprobada por el usuario el 22/12/2026; v1.1, **propuesta en la revisión final, por aprobar por el usuario**.
+Hilo 9 de Axia Compliance (políticas organizacionales), con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 (26/12/2026) · Estado: v1.0, aprobada por el usuario el 22/12/2026; v1.1, **definitiva** por decisión del usuario (26/12/2026; tarjeta, «Sí, fusionar; quedan definitivos»; PR 207).
 
 **Cambios de la v1.1 (26/12/2026, Nota de Cerebro; revisión final):** folio; consentimiento expreso para los datos sensibles; uso del ajuste mientras se responde; causas de la negativa y alternativas revisadas (COMP-VS 8.4); recibir no es estar de acuerdo, y dónde presentar una queja. Las solicitudes ya presentadas siguen vigentes. Análisis: `axia-compliance/cortes/Corte - Revisión final del código de vestimenta.md`.
 
