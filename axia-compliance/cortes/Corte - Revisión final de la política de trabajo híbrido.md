@@ -1,6 +1,6 @@
 # Corte: revisión final de la política de trabajo híbrido
 
-Hilo «Revisar versión final de trabajo híbrido» · 26/12/2026 · Corte 1 · Estado: **propuesto, por aprobar por el usuario**. Documentos: política de trabajo híbrido (COMP-HJ v1.3), solicitud y respuesta de días en casa (COMP-HS v1.3) y recordatorio de condiciones de la modalidad (COMP-HR v1.2).
+Hilo «Revisar versión final de trabajo híbrido» · 26/12/2026 · Corte 1, versión final · Estado: **aprobado por el usuario** el 26/12/2026 (tarjeta, «Sí, fusionar; quedan definitivos»; PR 211). Documentos: política de trabajo híbrido (COMP-HJ v1.3), solicitud y respuesta de días en casa (COMP-HS v1.3) y recordatorio de condiciones de la modalidad (COMP-HR v1.2).
 
 **Encargo (26/12/2026):** revisión final con el método de las anteriores, desde la especificación v1.7; comprobar la negativa a firmar y los encargos nuevos; diagrama y referencias (DR-1). La política de trabajo flexible la revisa otro hilo.
 
@@ -99,9 +99,9 @@ Negativa a firmar; jefatura denunciada; única persona de Recursos Humanos denun
 
 - **COMP-TF y COMP-TS:** comparten seis reglas (quién decide, motivos prohibidos, revisión, recordatorio sin efecto, acuse y firma). Las aplica su propio hilo con la misma redacción.
 
-## VIII. Decisión del usuario
+## VIII. Decisión del usuario (26/12/2026)
 
-Pendiente: aprobar los tres textos y la fusión. Punto de fondo: el 8.4.
+Aprobados los tres textos, con las 33 propuestas, incluida la del 8.4: un incidente grave confirmado puede terminar los días en casa sin recordatorio previo. Precisa H5. Quedan definitivos. La política pide una sola firma de las jefaturas y de quien tiene días en casa, y una lectura de las demás personas.
 
 ## Impacto en el sistema
 

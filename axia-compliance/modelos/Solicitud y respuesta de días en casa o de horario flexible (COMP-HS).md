@@ -1,6 +1,6 @@
 # Solicitud y respuesta de días en casa (COMP-HS)
 
-Hilo 6 de Axia Compliance (trabajo híbrido y jornada flexible), con autorización del Cerebro de Axia Compliance · 16/12/2026 · Versión 1.3 (26/12/2026) · Estado: **aprobado por el usuario en revisión final el 16/12/2026; v1.1, aprobada el 22/12/2026**; v1.2, aceptada por el usuario el 23/12/2026 (revisión cruzada); v1.3, **propuesta** en la revisión final del usuario (26/12/2026), por aprobar.
+Hilo 6 de Axia Compliance (trabajo híbrido y jornada flexible), con autorización del Cerebro de Axia Compliance · 16/12/2026 · Versión 1.3 (26/12/2026) · Estado: **aprobado por el usuario en revisión final el 16/12/2026; v1.1, aprobada el 22/12/2026**; v1.2, aceptada por el usuario el 23/12/2026 (revisión cruzada); v1.3, **definitiva** por decisión del usuario (26/12/2026; tarjeta, «Sí, fusionar; quedan definitivos»; PR 211).
 
 **Origen:** corte 3, versión final, del hilo 6, sección VII.2 (`axia-compliance/cortes/Corte - Política de trabajo híbrido y jornada flexible.md`, PR 24). El análisis, los escenarios, el impacto en el sistema y las decisiones H1 a H6 siguen en el corte.
 
