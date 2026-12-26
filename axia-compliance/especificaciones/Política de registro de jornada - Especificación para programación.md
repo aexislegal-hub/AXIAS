@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE REGISTRO DE JORNADA
 
-**Especificación para programación v1.6** · 23/12/2026 (v1.5 del mismo día; v1.4, v1.3 y v1.2, 22/12/2026; v1.1, 21/12/2026; v1.0, 19/12/2026) · Hilo 5 de Axia Compliance (registro de jornada)
+**Especificación para programación v1.7** · 26/12/2026 (v1.6 y v1.5, 23/12/2026; v1.4, v1.3 y v1.2, 22/12/2026; v1.1, 21/12/2026; v1.0, 19/12/2026) · Hilo 5 de Axia Compliance (registro de jornada)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 4, 18/12/2026; PR 21 y PR 36): `modelos/Política de registro de jornada (COMP-RJ).md` v1.0 (v1.1 desde el 21/12/2026, sin efecto en esta especificación). Esta especificación sale de ese modelo. El usuario la aprobó el 19/12/2026, con los puntos propios ER1 a ER6 (sección 13) y los textos de 11.2 y 11.3, todos con la recomendación. La redactó el hilo 5 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.7 (26/12/2026, Nota de Cerebro; revisión final del usuario, aprobada el 26/12/2026; PR 205).** Van marcados «(v1.7)». COMP-RJ v1.3: negativa a firmar (2.1, 5.1); pregunta por escrito si la Plataforma no lleva la jornada (1.1); registros que no cuentan mientras el Reglamento con la ventana no esté depositado (5.2, V10); texto que cambia con REGISTRO_BIOMETRICO y REPSE_EMPRESA, y ya no con la primera exención (2.1); presión para responder (2.2); hora real y siniestro (2.2); accesos (10); bloque de firma y documentos de referencia (11.1); casos 30 a 39; tabla de marcas (17). Los textos de 11.2 y 11.3 no cambian. Pide firma nueva por los apartados 3, 4 y 5. Sin variables nuevas. Análisis: `cortes/Corte - Revisión final de la política de registro de jornada.md`.
 
 **Cambios de la v1.6 (23/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-33 a RH-36).** Va marcado «(v1.6)»: Axia RH avisa cada cambio de REGISTRO_GEOLOC y el sistema prepara la versión nueva (2.1 y 9.1); caso 29. Ningún texto cambia.
 
@@ -50,7 +52,7 @@
   - Si chocan, el programador no elige: reporta a AEXIS. Los choques conocidos están en la sección 15.
 
 **Fuente normativa** (verificada en el corte; [PV] = por verificar).
-- LFT: arts. 58, 66 a 68, 132, fr. XXXIV (DOF 01/05/2026), y transitorio quinto del decreto.
+- LFT: arts. 33, 58, 65 a 68, 132, fr. XXXIV (DOF 01/05/2026), 784, 804, fr. III, 994, fr. IV Bis, y transitorio quinto del decreto (cotejo literal el 26/12/2026; última reforma, DOF 14/05/2026).
 - Disposiciones de carácter general que determinan el ámbito de aplicación y excepción del Registro Electrónico de la Jornada Laboral (STPS, DOF 16/12/2026): Cuarta, Quinta (fr. XV), Sexta, Séptima, Octava, Novena, Décima Primera y transitorio segundo. Si los «15 días» de la Sexta son naturales o hábiles: [PV]; (v1.1) se programan **hábiles** (PLAZO_ACLARACION_STPS_DIAS, Axia RH), que es la lectura que da más plazo: si la STPS los leyera en hábiles, un plazo en naturales quedaría corto y el «Conforme» sería impugnable.
 - RIT de Axia RH: arts. 4, 9, 10, 13, 17, 18, 43, 52, 74 y Anexo C (conductas 3, 5, 21 y 45).
 - Módulo 9 de Axia RH v1.2.
@@ -78,7 +80,7 @@
 | Condición | Qué se genera |
 |---|---|
 | LINEA_ESTADO de Axia Compliance = Activa y PRENOMINA_MODO = Conectado | COMP-RJ; confirmaciones y recordatorios (2.2); comunicación de exención (2.3); tablero (8) |
-| LINEA_ESTADO = Activa y PRENOMINA_MODO = Solo archivo o vacío | COMP-RJ y su acuse; exención (2.3); tablero. **Sin** confirmaciones ni conteo para la conducta 21, porque el modo Solo archivo no tiene efectos en otros módulos (módulo 9, 10) |
+| LINEA_ESTADO = Activa y PRENOMINA_MODO = Solo archivo o vacío | COMP-RJ y su acuse; exención (2.3); tablero. **Sin** confirmaciones ni conteo automáticos para la conducta 21, porque el modo Solo archivo no tiene efectos en otros módulos (módulo 9, 10). (v1.7) Recursos Humanos pregunta por escrito con TXT-RJ-PREGUNTA y la fecha límite, y carga la respuesta firmada como soporte de la corrección. Si abre un expediente, lo hace a mano, con las respuestas y las reglas de 5.2 |
 | LINEA_ESTADO ≠ Activa | Nada de este bloque. El módulo 9 sigue igual que hoy (PN-09 sin confirmación) |
 
 ### 1.2 Bloques
@@ -113,13 +115,16 @@
 | 2 | Generación de COMP-RJ en Borrador | Sistema | Documento en Borrador |
 | 3 | Captura de la fecha de vigencia (COMPLIANCE_RJ_FECHA), con el resumen del cambio desde la versión 2; revisión («Revisada») y firma de la Empresa (representante legal) (carátula) | Administrador de la Empresa; firma REP_NOMBRE | COMPLIANCE_POL_REVISO_NOMBRE, _PUESTO y _FECHA; estado Firmada por la Empresa |
 | 4 | Publicación en el portal de todas las Personas Trabajadoras activas | Sistema | Estado Publicada |
-| 5 | Acuse con firma de todas las personas activas (J4), incluidas las exentas y las jefaturas | Cada persona en su portal | COMPLIANCE_RJ_ACUSE por persona y versión |
+| 5 | Acuse con firma de todas las personas activas (J4), incluidas las exentas y las jefaturas | Cada persona en su portal | COMPLIANCE_RJ_ACUSE por persona y versión: firma o constancia de negativa (v1.7) |
 | 6 | Capacitación (CYA-4): curso para todas; módulo adicional para jefaturas | Axia CYA | Constancia por persona |
 
 - **Altas nuevas:** COMP-RJ llega como pendiente de firma con el paquete de bienvenida.
-- **Versión nueva:** un cambio de configuración que cambie el texto impreso genera un Borrador de versión nueva (COMPLIANCE_RJ_VERSION + 1). El sistema guarda qué apartados cambiaron (COMPLIANCE_RJ_APARTADOS_CAMBIADOS) para 5.1. **Cambio de RIT_VENTANA_REGISTRO de No a Sí** (al depositarse el RIT reformado): genera el Borrador en automático y avisa a Consultoría AEXIS y al Administrador.
+- **Negativa a firmar (v1.7; COMP-RJ 9.1).** Recursos Humanos la registra con fecha y dos testigos, con el bloque común de negativa de Axia RH (RIT, 4.6); el documento queda a disposición de la persona en su portal. El acuse de esa versión se guarda con forma «Constancia de negativa» y vale desde su fecha, nunca hacia atrás (5.1). No genera falta por sí sola. Si la persona firma después, se conservan las dos constancias y rige la primera fecha.
+- **Versión nueva:** un cambio de configuración que cambie el texto impreso genera un Borrador de versión nueva (COMPLIANCE_RJ_VERSION + 1). El sistema guarda qué apartados cambiaron (COMPLIANCE_RJ_APARTADOS_CAMBIADOS) para 5.1. **Cambio de RIT_VENTANA_REGISTRO** (de No a Sí, al depositarse el RIT reformado; o de Sí a No, v1.7): genera el Borrador en automático y avisa a Consultoría AEXIS y al Administrador.
 - **Cambio de CHECADOR_REGISTRA_COMIDA o de SISTEMA_REGISTRO_NOMBRE:** versión nueva (cambian 2.1 o 2.2).
 - **Cambio de REGISTRO_GEOLOC (v1.6):** con el evento de Axia RH, y si COMP-RJ está publicada, se genera el Borrador en automático (cambia el apartado 8) y se avisa a Consultoría AEXIS y al Administrador, junto con el de COMP-TI. No pide firma nueva (ER1). Si pasa a Sí, el aviso dice: «Publica esta versión antes de empezar a registrar la ubicación.»
+- **Cambio de REGISTRO_BIOMETRICO o de REPSE_EMPRESA (v1.7):** mismo trato, porque cambian 6.2, 8.1 y el Anexo 1, o 2.3. No pide firma nueva: el Reglamento ya impone esas reglas. Si REGISTRO_BIOMETRICO pasa a Sí, el aviso dice: «Publica esta versión antes de empezar a usar datos biométricos.» REPSE_EMPRESA se calcula por fecha: si pasa a No por una renovación en trámite, no se genera versión hasta que venza ese estado.
+- **Exenciones (v1.7):** marcar o revocar REGISTRO_JORNADA_EXENTO ya no cambia el texto (COMP-RJ 1.2 se imprime siempre) ni genera versión.
 
 ### 2.2 Registro fuera del horario (COMP-RJ 5)
 
@@ -135,6 +140,8 @@ Solo con PRENOMINA_MODO = Conectado y el subtipo de RH-13 d programado.
 | 4 | Si el periodo llega a «Validado» con preguntas pendientes, se exporta con el tiempo como laborado. Una respuesta «No» posterior no se descuenta en automático: sigue la vía de pago en exceso del art. 28 del RIT (módulo 9, 7.3) | Módulo 9 | Ajuste en el periodo siguiente |
 | 5 | **Conducta 21:** si la persona acumula COMPLIANCE_RJ_REGISTROS_EXPEDIENTE respuestas «No» en 30 días naturales (5.2) y tiene acuse vigente, el sistema genera un expediente sugerido por la conducta 21 en lugar del recordatorio | Sistema; RH decide si lo abre | Expediente sugerido con los registros y respuestas como soporte |
 
+- **Presión para responder (v1.7; COMP-RJ 4.2 y 4.5).** La pantalla de la pregunta muestra el enlace a CANAL_DENUNCIAS. Nadie responde a nombre de la persona. Si una aclaración posterior acredita que sí laboró, la respuesta «No» deja de contar para 5.2 y el expediente sugerido que la use se marca para revisión de Recursos Humanos.
+- **Siniestro (v1.7; COMP-RJ 3.4).** El tiempo cubierto por una TE_ORDEN de tipo «Siniestro», aunque se capture después, no genera pregunta o anula la que exista (4.1).
 - La respuesta nunca se puede cambiar después de enviada; la persona conserva su aclaración del art. 13 del RIT (TXT-RJ-PREGUNTA lo dice).
 - La pregunta no se crea si existe TE_ORDEN que cubra el tiempo, si el día tiene PN-05 (trabajo en vacaciones, incapacidad, suspensión o licencia) o PN-07 (falla del checador), ni para personas con REGISTRO_JORNADA_EXENTO = Sí.
 - La jefatura no ve las respuestas «No» ni su conteo; solo ve las «Sí» que debe explicar (ER4).
@@ -182,7 +189,7 @@ Bandeja de respuestas «No» por corregir; registros sin respuesta; explicacione
 | Respondida «Sí» | Respuesta de la persona | Tarea de explicación de la jefatura |
 | Explicada | La jefatura escribe la explicación | Cierre |
 | Sin respuesta | Vence la fecha límite | Ninguna; se paga |
-| Anulada | RH carga después una TE_ORDEN previa válida, o se reclasifica el día como PN-05 o PN-07 | Ninguna |
+| Anulada | RH carga después una TE_ORDEN previa válida o de tipo «Siniestro» (v1.7), o se reclasifica el día como PN-05 o PN-07 | Ninguna |
 
 ### 4.2 Documentos
 
@@ -196,18 +203,19 @@ Bandeja de respuestas «No» por corregir; registros sin respuesta; explicacione
 ## 5. Reglas de cálculo
 
 ### 5.1 Acuse vigente
-COMPLIANCE_RJ_ACUSE_VIGENTE(persona) = Sí si la persona firmó la versión Publicada vigente, **o** una anterior y la vigente no cambió los apartados 3, 4 o 5 (ER1).
+COMPLIANCE_RJ_ACUSE_VIGENTE(persona) = Sí si la persona tiene acuse de la versión Publicada vigente, **o** de una anterior y la vigente no cambió los apartados 3, 4 o 5 (ER1) ni agregó una obligación (v1.7; COMP-RJ 9.1). (v1.7) La «Constancia de negativa» con fecha, dos testigos y archivo cuenta como acuse desde esa fecha. **La v1.3 de COMP-RJ pide firma nueva** a quien haya firmado una anterior.
 
 ### 5.2 Conteo para la conducta 21
 - Ventana móvil de 30 días naturales que termina en la fecha del registro que se evalúa.
 - Cuentan solo las respuestas «No» de registros posteriores a la fecha del acuse vigente.
+- (v1.7) Con RIT_VENTANA_REGISTRO = No en la fecha del registro y COMPLIANCE_RJ_VENTANA_MIN > 0, no cuentan los registros hechos hasta ese número de minutos antes de la hora de entrada o después de la de salida (COMP-RJ 5.4). La pregunta y el pago no cambian. El recordatorio de esos registros se envía una vez por periodo.
 - Si el conteo ≥ COMPLIANCE_RJ_REGISTROS_EXPEDIENTE y COMPLIANCE_RJ_ACUSE_VIGENTE = Sí: expediente sugerido por la conducta 21, con EXP_FECHA_CONOCIMIENTO_JEFATURA = fecha en que se registró la respuesta que alcanzó el umbral.
 - Después de un expediente sugerido, el conteo vuelve a cero para esa persona (ER5).
 - Sin acuse vigente, nunca expediente: solo recordatorio.
 - Las respuestas «Sí» y las «Sin respuesta» nunca cuentan para la persona.
 
 ### 5.3 Fecha límite de la respuesta
-*(v1.1)* La del plazo de aclaración del art. 13.5 del RIT para ese registro, que calcula el módulo 9 (7.2): la mayor entre la fecha del registro + PLAZO_ACLARACION_STPS_DIAS **días hábiles** (15) y el cierre del periodo de pago + DIAS_ACLARACION_REGISTRO días hábiles. COMP-RJ 5.2 («nunca es menor de 15 días») no cambia: el plazo programado siempre es igual o mayor.
+*(v1.1)* La del plazo de aclaración del art. 13.5 del RIT para ese registro, que calcula el módulo 9 (7.2): la mayor entre la fecha del registro + PLAZO_ACLARACION_STPS_DIAS **días hábiles** (15) y el cierre del periodo de pago + DIAS_ACLARACION_REGISTRO días hábiles. (v1.7) COMP-RJ 5.2 no fija la cifra: remite al Reglamento y a las disposiciones, y la pregunta muestra esta fecha.
 
 ### 5.4 Umbral de alerta por equipo (COMP-RJ 7.3)
 Por jefatura y periodo de pago: registros fuera del horario de su equipo ÷ días laborados por su equipo ≥ 10 % (COMPLIANCE_RJ_UMBRAL_EQUIPO_PCT, por omisión 10) → alerta a DIRECTOR_AREA y a RH con TXT-RJ-EQUIPO.
@@ -235,6 +243,7 @@ Por jefatura y periodo de pago: registros fuera del horario de su equipo ÷ día
 | V7 | La pregunta no se crea en los casos de 2.2 (orden, PN-05, PN-07, persona exenta) | — |
 | V8 | El expediente sugerido de 5.2 no se genera sin COMPLIANCE_RJ_ACUSE_VIGENTE = Sí | — |
 | V9 (v1.1) | COMPLIANCE_RJ_VENTANA_MIN no se edita con RIT_VENTANA_REGISTRO = Sí. El valor nuevo se captura en el borrador de una versión nueva del RIT y rige para COMP-RJ y el módulo 9 desde su depósito, para que la política nunca imprima una cifra distinta de la depositada | Bloqueo, con TXT-RJ-VENTANA |
+| V10 (v1.7) | COMPLIANCE_RJ_VENTANA_MIN = 0: advertencia al guardar, solo para Consultoría AEXIS: «Con 0 minutos, un registro hecho un minuto después de la salida cuenta para abrir un expediente. Se recomiendan 15» | Advertencia |
 
 ---
 
@@ -266,7 +275,7 @@ Los correos nunca llevan fechas, horas, respuestas ni explicaciones (notificacio
 | ID | Obligación | Fuente | Cumple con | Regularizable (plan anual) | Referencia del plan |
 |---|---|---|---|---|---|
 | CMP-RJ-01 | Política publicada | RIT, art. 4 y transitorio quinto [OBL para la conducta 21] | COMP-RJ Publicada | Sí | 1 mes |
-| CMP-RJ-02 | Acuses | RIT, art. 4 [OBL]; J4 | 100 % de personas activas con COMPLIANCE_RJ_ACUSE_VIGENTE; ámbar desde 90 % | Sí | 1 mes |
+| CMP-RJ-02 | Acuses | RIT, art. 4 [OBL]; J4 | 100 % de personas activas con COMPLIANCE_RJ_ACUSE_VIGENTE, incluidas las constancias de negativa (v1.7), que se cuentan aparte; ámbar desde 90 % | Sí | 1 mes |
 | CMP-RJ-03 | Capacitación en el uso del sistema | Disposición Décima Primera, fr. III [OBL desde la fecha de obligatoriedad del transitorio segundo que corresponde al centro de la persona (v1.2)] | 100 % de personas que registran con constancia de CYA-4; ámbar desde 90 % | Sí | 2 meses |
 | CMP-RJ-04 | RIT con ventana depositado | J1 [EST] | RIT_VENTANA_REGISTRO = Sí | Sí | Próximo depósito del RIT |
 | CMP-RJ-05 | Registros fuera del horario | COMP-RJ 7.3 [REC] | Ningún equipo sobre el umbral de 5.4 en el último periodo validado | No (operativa) | — |
@@ -287,7 +296,7 @@ Los correos nunca llevan fechas, horas, respuestas ni explicaciones (notificacio
 - **Registro de políticas (RH-13 j):** COMP-RJ con versión, fecha y acuses por persona; cuenta para el transitorio quinto.
 - **Expediente disciplinario:** expediente sugerido de 5.2 con la conducta 21 precargada; RH decide si abre FD-1 o FD-4. La conducta 5 a la jefatura la sigue proponiendo PN-09.
 - **Alta y organigrama:** REGISTRO_JORNADA_EXENTO y PUESTO_MANDO (V4; v1.1); CLASIFICACION.
-- **Lee:** PERSONA_JEFATURA, DIRECTOR_AREA, AREA, PUESTO, CHECADOR_REGISTRA_COMIDA, SISTEMA_REGISTRO_NOMBRE, PRENOMINA_MODO, DIAS_ACLARACION_REGISTRO, PLAZO_ACLARACION_STPS_DIAS (v1.1), CENTRO_PLANTILLA_NUM y REGISTRO_ELECTRONICO_RECOMENDADO_FECHA (v1.2; CMP-RJ-07), BAJA_FECHA. (v1.6) REGISTRO_GEOLOC, con un evento en cada cambio (módulo 9 v1.8, 10).
+- **Lee:** PERSONA_JEFATURA, DIRECTOR_AREA, AREA, PUESTO, CHECADOR_REGISTRA_COMIDA, SISTEMA_REGISTRO_NOMBRE, PRENOMINA_MODO, DIAS_ACLARACION_REGISTRO, PLAZO_ACLARACION_STPS_DIAS (v1.1), CENTRO_PLANTILLA_NUM y REGISTRO_ELECTRONICO_RECOMENDADO_FECHA (v1.2; CMP-RJ-07), BAJA_FECHA. (v1.6) REGISTRO_GEOLOC, con un evento en cada cambio (módulo 9 v1.8, 10). (v1.7) REGISTRO_BIOMETRICO y REPSE_EMPRESA, con el mismo evento (RH-45).
 
 ### 9.2 Axia CYA
 - CYA-4: curso para todas las personas que registran (al ingreso y con cada versión nueva que cambie los apartados 2, 3, 5 o 6, o con cambio de SISTEMA_REGISTRO_NOMBRE) y módulo de jefaturas (al asumir la jefatura). Entrega por persona la fecha de la última constancia para CMP-RJ-03.
@@ -313,6 +322,9 @@ Los correos nunca llevan fechas, horas, respuestas ni explicaciones (notificacio
 | RH | Todo lo de este bloque | — |
 | Administrador de la Empresa | Configuración, documento y tablero | Respuestas individuales |
 | Consultoría AEXIS | Configuración, documento y tablero | Respuestas individuales, salvo soporte con bitácora |
+| Quien calcula la nómina (v1.7) | La prenómina exportada | Respuestas y explicaciones |
+| Quien investiga o resuelve un caso (v1.7) | Los registros y respuestas de ese caso, que Recursos Humanos agrega al expediente | Lo demás |
+| Autoridad (v1.7) | La exportación del módulo 9 (11), cuando la requiere | Las respuestas, salvo que las pida |
 
 ---
 
@@ -324,6 +336,8 @@ Los correos nunca llevan fechas, horas, respuestas ni explicaciones (notificacio
 |---|---|---|---|---|---|---|
 | COMP-RJ | Política de registro de jornada | `modelos/Política de registro de jornada (COMP-RJ).md` | Sistema, por empresa y versión | Representante legal; firma de todas las personas activas | No; versión | 5.5 |
 | COMP-RX | Comunicación de exención del registro de jornada (y su revocación) | Texto de 11.3 (ER2) | Sistema, por persona | Firma de la persona; con negativa, dos testigos | COMP-RX | 5.5 |
+
+**(v1.7)** COMP-RJ imprime, después del apartado 9, el bloque de firma de la Empresa y, en página nueva, el **Anexo 1, documentos de referencia** (`modelos/Carátula de las políticas.md`, secciones 2 y 4). No lleva diagrama (DR-1). El renglón de la ley de datos personales menciona los biométricos solo con REGISTRO_BIOMETRICO = Sí.
 
 ### 11.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 19/12/2026; los marcados v1.1, el 21/12/2026)
 
@@ -358,7 +372,7 @@ Los correos nunca llevan fechas, horas, respuestas ni explicaciones (notificacio
 ## 12. Variables
 
 ### 12.1 Reutilizadas (sin cambios)
-PATRON_RAZON_SOCIAL, REP_NOMBRE, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_TRAB, LUGAR_FIRMA, FECHA_FIRMA, DOC_FOLIO, DOC_FOLIO_TIPO, TRAB_NOMBRE, PUESTO, AREA, PERSONA_JEFATURA, DIRECTOR_AREA, BAJA_FECHA, CANAL_DENUNCIAS, SISTEMA_REGISTRO_NOMBRE, CHECADOR_REGISTRA_COMIDA, PRENOMINA_MODO, REGISTRO_GEOLOC (v1.5), DIAS_ACLARACION_REGISTRO, REGISTRO_CONSERVACION_ANIOS, ANIOS_CONSERVACION_DISCIPLINARIOS, TE_ORDEN, EXP_FECHA_CONOCIMIENTO_JEFATURA, CLASIFICACION (Base · Confianza). (v1.1) PUESTO_MANDO y PLAZO_ACLARACION_STPS_DIAS (Axia RH). (v1.2) CENTRO_PLANTILLA_NUM y REGISTRO_ELECTRONICO_RECOMENDADO_FECHA (calculadas; Axia RH).
+PATRON_RAZON_SOCIAL, REP_NOMBRE, FIRMA_SELLO_EMPRESA, FIRMA_SELLO_TRAB, LUGAR_FIRMA, FECHA_FIRMA, DOC_FOLIO, DOC_FOLIO_TIPO, TRAB_NOMBRE, PUESTO, AREA, PERSONA_JEFATURA, DIRECTOR_AREA, BAJA_FECHA, CANAL_DENUNCIAS, SISTEMA_REGISTRO_NOMBRE, CHECADOR_REGISTRA_COMIDA, PRENOMINA_MODO, REGISTRO_GEOLOC (v1.5), REGISTRO_BIOMETRICO y REPSE_EMPRESA (v1.7), DIAS_ACLARACION_REGISTRO, REGISTRO_CONSERVACION_ANIOS, ANIOS_CONSERVACION_DISCIPLINARIOS, TE_ORDEN, EXP_FECHA_CONOCIMIENTO_JEFATURA, CLASIFICACION (Base · Confianza). (v1.1) PUESTO_MANDO y PLAZO_ACLARACION_STPS_DIAS (Axia RH). (v1.2) CENTRO_PLANTILLA_NUM y REGISTRO_ELECTRONICO_RECOMENDADO_FECHA (calculadas; Axia RH).
 
 ### 12.2 Del corte (VIII), ya pedidas en PL-11 y RH-13
 COMPLIANCE_RJ_VERSION, COMPLIANCE_RJ_FECHA, COMPLIANCE_RJ_VENTANA_MIN, COMPLIANCE_RJ_REGISTROS_EXPEDIENTE, RIT_VENTANA_REGISTRO, REGISTRO_JORNADA_EXENTO.
@@ -367,7 +381,7 @@ COMPLIANCE_RJ_VERSION, COMPLIANCE_RJ_FECHA, COMPLIANCE_RJ_VENTANA_MIN, COMPLIANC
 
 | Variable | Nivel | Tipo | Validación |
 |---|---|---|---|
-| COMPLIANCE_RJ_ACUSE | Evento, por persona y versión | Fecha y hora; versión | Una por persona y versión |
+| COMPLIANCE_RJ_ACUSE | Evento, por persona y versión | Fecha y hora; versión; tipo: Firma · Constancia de negativa (v1.7) | Una por persona y versión; la constancia pide dos testigos, archivo y fecha ≤ hoy |
 | COMPLIANCE_RJ_ACUSE_VIGENTE | Calculada, por persona | Sí/No | 5.1 |
 | COMPLIANCE_RJ_APARTADOS_CAMBIADOS | Evento, por versión | Lista de apartados | La llena el sistema |
 | COMPLIANCE_RJ_CONFIRMACION | Evento, por registro | Estado (4.1); respuesta; fecha y hora; fecha límite; explicación de la jefatura | 2.2 |
@@ -440,13 +454,23 @@ Calendario: el 01/01/2027 es viernes. Días hábiles de lunes a viernes. Turno d
 | 20 | Versión nueva que solo cambia el apartado 9 | Acuses vigentes (ER1); CMP-RJ-02 no baja |
 | 21 | RIT con ventana depositado | Borrador de versión nueva automático; al publicarse cambia el apartado 3 y se piden firmas nuevas |
 | 22 (v1.2) | Empresa de 120 personas en tres centros de 40 | CMP-RJ-07: los tres, «Obligatorio desde el 1/01/2030»; aviso de recomendación desde el 1/01/2029 |
-| 23 | Empresa con PRENOMINA_MODO Solo archivo | COMP-RJ y acuse; sin preguntas ni conteo |
+| 23 | Empresa con PRENOMINA_MODO Solo archivo | COMP-RJ y acuse; sin preguntas ni conteo automáticos (v1.7: ver el caso 34) |
 | 24 | COMP-RJ publicada con CHECADOR_REGISTRA_COMIDA = No | Imprime la segunda versión del 2.2; sin marca AEXIS ni Axia; Arial |
 | 25 (v1.1) | RIT depositado con ventana de 15; Consultoría AEXIS intenta poner 20 | Bloqueo V9 con TXT-RJ-VENTANA; COMP-RJ sigue imprimiendo 15 |
 | 26 (v1.2) | Empresa de 300 personas: centro A con 260, B con 32 y C con 8 | A: 1/05/2027. B: 1/01/2030. C: «Exceptuado». Aviso de recomendación desde el 1/05/2027 |
 | 27 (v1.2) | Empresa de 120 personas en un solo centro | 1/01/2029, sin aviso: la fecha del centro es la misma que la de la Empresa |
 | 28 (v1.2) | Empresa de 9 personas en dos centros | Los dos, «Exceptuado»; sin aviso, porque REGISTRO_ELECTRONICO_RECOMENDADO_FECHA está vacía |
 | 29 (v1.6) | REGISTRO_GEOLOC pasa de No a Sí con COMP-RJ y COMP-TI publicadas | Dos borradores automáticos y un aviso. COMP-RJ no pide firma nueva; COMP-TI sí, porque cambia su apartado 9 |
+| 30 (v1.7) | Persona que se negó a firmar COMP-RJ el 11/01/2027, con dos testigos | Acuse vigente desde ese día; cuentan solo los registros posteriores; sin falta por negarse |
+| 31 (v1.7) | Persona que firmó COMP-RJ v1.2; se publica el texto de la v1.3 | Sin acuse vigente hasta que firme o conste su negativa; mientras tanto, solo recordatorios |
+| 32 (v1.7) | RIT_VENTANA_REGISTRO = No y ventana de 15; salidas a las 17:32, 17:40 y 17:44, con respuesta «No» | Tres preguntas, un recordatorio por periodo y conteo 0: sin expediente |
+| 33 (v1.7) | Misma configuración; salidas a las 17:50, 17:55 y 18:00 en 30 días, con «No» | Conteo 3: expediente sugerido |
+| 34 (v1.7) | PRENOMINA_MODO = Solo archivo; entrada 08:20 | RH pregunta por escrito y carga la respuesta; sin conteo automático |
+| 35 (v1.7) | La persona responde «No» y después aclara, con correos, que sí laboró | Se paga; ese «No» deja de contar; aviso a RH para revisar si hubo presión |
+| 36 (v1.7) | Sismo a las 17:20; la persona sale a las 19:00 y RH captura al día siguiente la orden «Siniestro» | Sin pregunta, o se anula la creada; se paga conforme a 4.2 del módulo 9 |
+| 37 (v1.7) | Entrada 09:25, después de la tolerancia | Se registra 09:25; retardo (conducta 1); nunca conducta 21 |
+| 38 (v1.7) | REGISTRO_BIOMETRICO = No, REGISTRO_GEOLOC = No y REPSE_EMPRESA = No | COMP-RJ 2.3, 6.2, 8.1 y Anexo 1 no mencionan servicios especializados, biométricos ni ubicación |
+| 39 (v1.7) | RH exime a la primera persona de la Empresa con COMP-RJ publicada | COMP-RX a firma; sin versión nueva de COMP-RJ |
 
 ---
 
@@ -460,32 +484,34 @@ Casi todo es fijo porque el registro lo exige la Ley y la nómina se calcula con
 |---|---|---|---|
 | RJ-1.1 | Para qué sirve | Fijo | explica cómo se relaciona esta política con el Reglamento |
 | RJ-1.2-a | A quién aplica | Fijo | la Ley pide registrar la jornada de las personas trabajadoras |
-| RJ-1.2-b | Personas exentas | Con opciones | REGISTRO_JORNADA_EXENTO, por persona (2.3). Solo puestos que las disposiciones permiten (V4) |
+| RJ-1.2-b | Personas exentas | Con opciones | REGISTRO_JORNADA_EXENTO, por persona (2.3). (v1.7) La frase se imprime siempre; sin exentos, no tiene efectos. Solo puestos que las disposiciones permiten (V4) |
 | RJ-1.3 | El registro refleja el tiempo real | Fijo | es la prueba de la jornada para la persona y la Empresa |
 | RJ-2.1-a | Registro personal de entrada y salida | Fijo | así lo pide el Reglamento |
 | RJ-2.1-b | Sistema de registro | Con opciones | SISTEMA_REGISTRO_NOMBRE, en Axia RH |
 | RJ-2.2 | Registro de comida y de salidas autorizadas | Con opciones | CHECADOR_REGISTRA_COMIDA, en Axia RH |
 | RJ-2.3 | Jornada fuera del centro de trabajo | Fijo | aplica el Reglamento y el contrato |
+| RJ-2.3-b (v1.7) | Servicios especializados | Con opciones | REPSE_EMPRESA, en Axia RH; con No, se omite |
 | RJ-2.4 | Capacitación | Fijo | las disposiciones sobre el registro electrónico la exigen |
 | RJ-3.1 | Minutos antes y después | Con opciones | COMPLIANCE_RJ_VENTANA_MIN (0 a 30). Si el Reglamento depositado ya trae los minutos, se cambian con una versión nueva del Reglamento (V9) |
 | RJ-3.2 | Qué pasa en esos minutos | Fijo | es la regla del Reglamento. Pedir trabajo en ese tiempo obliga a pagarlo |
 | RJ-3.3-a | Dónde se espera al llegar antes | **Modificable** | Se puede señalar otro lugar. Parámetro (abajo). No procede dejarlo sin lugar: la persona debe poder registrar a tiempo |
 | RJ-3.3-b | Permanencia fuera de ese tiempo | Fijo | el Reglamento pide autorización |
 | RJ-3.4 | Orden de tiempo extraordinario | Fijo | el Reglamento la exige antes del tiempo extra |
+| RJ-3.5, RJ-3.6 (v1.7) | Horario del día y hora real | Fijo | el registro solo sirve de prueba si dice la hora real |
 | RJ-4.1 a RJ-4.5 | Lo que nadie puede hacer | Fijo | protege el pago del tiempo trabajado |
-| RJ-5.1 a RJ-5.3 | Registros fuera del horario | Fijo | la plataforma hace la pregunta y calcula el plazo así |
+| RJ-5.1 a RJ-5.3 | Registros fuera del horario | Fijo | así se pregunta y se calcula el plazo que fija la autoridad |
 | RJ-5.4-a | Primero solo hay un recordatorio | Fijo | así lo aplica la plataforma antes de llegar a una falta |
-| RJ-5.4-b | Registros que abren un expediente | Con opciones | COMPLIANCE_RJ_REGISTROS_EXPEDIENTE (2 o más) |
-| RJ-6.1-a | Avisar un olvido el mismo día | **Modificable** | Se puede dar más tiempo o precisar el medio. No procede quitar el derecho a aclarar después |
+| RJ-5.4-b | Registros que abren un expediente | Con opciones | COMPLIANCE_RJ_REGISTROS_EXPEDIENTE (2 o más). (v1.7) Los minutos que no cuentan son los de RJ-3.1 |
+| RJ-6.1-a | Avisar un olvido el mismo día | **Modificable** | Se puede dar más tiempo o precisar el medio. No procede quitar el derecho a aclarar después: esa frase (v1.7) es fija |
 | RJ-6.1-b | Recursos Humanos corrige con soporte | Fijo | así lo pide el Reglamento |
-| RJ-6.2, RJ-6.3 | Fallas y registro manual | Fijo | aplica el Reglamento y conserva la hora real |
+| RJ-6.2, RJ-6.3 | Fallas y registro manual | Fijo | aplica el Reglamento y conserva la hora real. (v1.7) La frase sobre biométricos depende de REGISTRO_BIOMETRICO, en Axia RH |
 | RJ-7.1 | Responsabilidades de las personas | **Modificable** | Repite obligaciones de los apartados 3 a 5, que no cambian |
 | RJ-7.2 | Responsabilidades de las jefaturas | Fijo | otro punto de la política las aplica a las personas exentas |
 | RJ-7.3 | Recursos Humanos corrige y revisa por área | Fijo | la plataforma prepara esa revisión en cada periodo. El porcentaje de alerta se ajusta con COMPLIANCE_RJ_UMBRAL_EQUIPO_PCT, sin cambiar el texto |
-| RJ-8-a | Datos personales | Fijo | los plazos y accesos los fijan la ley y el Reglamento |
-| RJ-8-b (v1.5) | Ubicación de cada registro | Con opciones | REGISTRO_GEOLOC, en Axia RH; con No, se omite |
-| RJ-9-a | Cuándo se revisa | **Modificable** | Se pueden agregar fechas o causas. No procede quitar la revisión por cambios de la Ley o del Reglamento |
-| RJ-9-b | Acuse de cada versión | Fijo | sin acuse la política no se puede exigir |
+| RJ-8.1-a, RJ-8.2 y RJ-8.3 (antes, RJ-8-a) | Datos personales, accesos y conservación | Fijo | los plazos y accesos los fijan la ley y el Reglamento |
+| RJ-8.1-b (antes, RJ-8-b) | Ubicación de cada registro y datos biométricos (v1.7) | Con opciones | REGISTRO_GEOLOC y REGISTRO_BIOMETRICO, en Axia RH; con No, se omiten |
+| RJ-9.2 (antes, RJ-9-a) | Cuándo se revisa | **Modificable** | Se pueden agregar fechas o causas. No procede quitar la revisión por cambios de la Ley o del Reglamento |
+| RJ-9.1 (antes, RJ-9-b) | Acuse, negativa a firmar y cambios que piden firma | Fijo | sin acuse la política no se puede exigir |
 
 **El texto y el sistema deben decir lo mismo.** Un solo numeral tiene parámetro:
 
@@ -494,7 +520,7 @@ Casi todo es fijo porque el registro lo exige la Ley y la nómina se calcula con
 | RJ-3.3-a | COMPLIANCE_RJ_AJUSTES | Lugar de espera | las áreas comunes | Texto de hasta 60 caracteres, con artículo | TXT-RJ-RECORDATORIO, en lugar de «las áreas comunes» |
 
 **Notas para el generador.**
-- Remisiones internas: 1.2 → 4 y 7.2; 5.1 → 3.1; 7.2 → 5.2. Ninguna apunta a un numeral modificable.
+- Remisiones internas: 1.2 → 3.4, 4.2 a 4.5, 7.2, 8 y 9; 4.3 → 3.4; 5.1 → 3.1; 7.1 → 5; 7.2 → 5.2; 9.1 → 3, 4 y 5; y las del Anexo 1 (v1.7). Ninguna apunta a un numeral modificable.
 - Las variables de Axia RH (sistema, comida y exención) no se capturan aquí: la pantalla lleva a su lugar.
 - **Firma nueva** (5.1): si cambian los apartados 3, 4 o 5, y siempre que la regla nueva imponga una obligación.
 - El apartado final «Reglas propias de la Empresa» va después del 9 y antes de la firma.
@@ -516,9 +542,11 @@ Casi todo es fijo porque el registro lo exige la Ley y la nómina se calcula con
 
 | Variable | Nivel | Tipo | Validación | Qué texto activa |
 |---|---|---|---|---|
-| COMPLIANCE_RJ_ACUSE, COMPLIANCE_RJ_ACUSE_VIGENTE | Evento / calculada (persona) | Fecha y versión / Sí-No | 5.1 (ER1) | Ninguno impreso; V8 y CMP-RJ-02 |
+| COMPLIANCE_RJ_ACUSE, COMPLIANCE_RJ_ACUSE_VIGENTE | Evento / calculada (persona) | Fecha, versión y tipo (Firma · Constancia de negativa, v1.7) / Sí-No | 5.1 (ER1) | Ninguno impreso; V8 y CMP-RJ-02 |
 | COMPLIANCE_RJ_APARTADOS_CAMBIADOS | Evento (versión) | Lista | Calculada | Ninguno; 5.1 y Axia CYA |
 | COMPLIANCE_RJ_CONFIRMACION | Evento (registro) | Estado y respuesta | 4.1 | TXT-RJ-PREGUNTA, TXT-RJ-RECORDATORIO, TXT-RJ-JEFATURA |
 | COMPLIANCE_RJ_UMBRAL_EQUIPO_PCT | Configuración propia (empresa) | Porcentaje | 1 a 100; 10 | TXT-RJ-EQUIPO |
 | COMPLIANCE_RJ_EXENCION_RIESGO | Evento (persona) | Aceptación | 2.3 | TXT-RJ-EXENCION-RIESGO; habilita COMP-RX |
 | COMPLIANCE_RJ_AJUSTES (v1.4) | Configuración propia (empresa), solo Consultoría | Tabla: clave del numeral y valor | Lista cerrada de 17; cambia solo con un cambio aceptado | COMP-RJ 3.3 y TXT-RJ-RECORDATORIO |
+| REGISTRO_BIOMETRICO, REPSE_EMPRESA (existentes; v1.7) | Empresa (Axia RH) | Sí/No | Las de Axia RH | COMP-RJ 6.2, 8.1 y Anexo 1; COMP-RJ 2.3 |
+| COMPLIANCE_RJ_VENTANA_MIN (existente; v1.7) | Configuración propia (empresa) | Entero | V1, V9 y V10 | También COMP-RJ 5.4, con RIT_VENTANA_REGISTRO = No |
