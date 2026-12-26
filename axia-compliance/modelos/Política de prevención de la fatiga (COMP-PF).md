@@ -1,6 +1,6 @@
 # Política de prevención de la fatiga (COMP-PF)
 
-Hilo 10 de Axia Compliance (políticas organizacionales), con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 (26/12/2026) · Estado: **propuesta** en la revisión final del usuario (26/12/2026), por aprobar. Aprobada antes: v1.0, el 22/12/2026.
+Hilo 10 de Axia Compliance (políticas organizacionales), con autorización del Cerebro de Axia Compliance · 22/12/2026 · Versión 1.1 (26/12/2026) · Estado: **definitiva** por decisión del usuario (26/12/2026; tarjeta, «Sí, fusionar; queda definitiva»; PR 206). Aprobada antes: v1.0, el 22/12/2026.
 
 **Cambios de la v1.1 (26/12/2026, Nota de Cerebro; revisión final):** negativa a firmar el acuse y qué cambios piden firma nueva (10.2); siniestro, con los dos requisitos de la Ley (2.4); pago del día con entrada recorrida (3.2) y del retiro por fatiga (5.4); qué hacer si la jefatura no contesta (5.1); urgencia médica, relevo y hospedaje de quien conduce (5.2); aviso que no aparece (5.3); a quién protege el aviso (5.5); quien conduce y descansa mientras avisa (6.1); entrega de registros en un juicio (9.3, nuevo); documentos de referencia (Anexo 1, DR-1). También 1.2, 1.3, 2.2, 3.3, 3.4, 4.1 a 4.3, 4.5, 5.6, 6.2, 7.1, 9.1, 9.2, 10.1, 10.3 y el bloque de firma. Los numerales que ya existían conservan su número. F1 a F4, EF1 y EF2 no cambian. Pide firma nueva, porque cambian los apartados 2 a 6. Análisis: `cortes/Corte - Revisión final de la política de prevención de la fatiga.md`.
 

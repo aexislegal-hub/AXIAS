@@ -4,7 +4,7 @@
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro el 22/12/2026: `modelos/Política de prevención de la fatiga (COMP-PF).md` v1.0 (corte 3, PR 128). Esta especificación sale de ese modelo. El usuario la aprobó ese mismo día, con EF1 y EF2 (sección 14), la tabla de la sección 11 y los textos de 12.2. La redactó el hilo 10 y la integró en `especificaciones/` con autorización del Cerebro (PR 141).
 
-**Cambios de la v1.3 (26/12/2026, Nota de Cerebro; revisión final del usuario, por aprobar).** Van marcados «(v1.3)». COMP-PF v1.1: negativa a firmar y qué cambios piden firma nueva (2.1, 5.5, 8, 16.2); máximos legales en la orden (2.2); excepción bloqueada tras un aviso (V13); urgencia médica, retiro con pago, relevo y hospedaje de quien conduce (2.5); descanso en ruta (2.8); entrega de registros (10); documentos de referencia (12.1); textos TXT-PF-ORDEN-FATIGA, TXT-PF-SINACUSE y TXT-PF-URGENCIA; casos 39 a 50; tabla de marcas (11). F1 a F4, EF1 y EF2 no cambian. Encargos RH-48, PL-53 y CYA-34. Análisis: `cortes/Corte - Revisión final de la política de prevención de la fatiga.md`.
+**Cambios de la v1.3 (26/12/2026, Nota de Cerebro; revisión final del usuario, aprobada el 26/12/2026; PR 206).** Van marcados «(v1.3)». COMP-PF v1.1: negativa a firmar y qué cambios piden firma nueva (2.1, 5.5, 8, 16.2); máximos legales en la orden (2.2); excepción bloqueada tras un aviso (V13); urgencia médica, retiro con pago, relevo y hospedaje de quien conduce (2.5); descanso en ruta (2.8); entrega de registros (10); documentos de referencia (12.1); textos TXT-PF-ORDEN-FATIGA, TXT-PF-SINACUSE y TXT-PF-URGENCIA; casos 39 a 50; tabla de marcas (11). F1 a F4, EF1 y EF2 no cambian. Encargos RH-48, PL-53 y CYA-34. Análisis: `cortes/Corte - Revisión final de la política de prevención de la fatiga.md`.
 
 **Cambios de la v1.2 (23/12/2026, Nota de Cerebro; encargo de Axia NOMs del mismo día).** Van marcados «(v1.2)». COMPLIANCE_PF_DIAGNOSTICO se calcula con las pausas que registra cada centro en la NOM-030 y se puede corregir (8, 9.3 y 13.3); datos que se exponen a la NOM-030 y a la NOM-035 (9.3); casos 35 a 38. Ningún texto cambia.
 
@@ -513,7 +513,7 @@ Rige `Cambios del cliente a las políticas - Regla común.md`. **Fijo** solo adm
 
 Los registros no se imprimen como formatos. RH los puede exportar conforme a la sección 10.
 
-### 12.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 22/12/2026; los marcados v1.3, por aprobar)
+### 12.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 22/12/2026; los marcados v1.3, el 26/12/2026)
 
 | Clave | Texto |
 |---|---|

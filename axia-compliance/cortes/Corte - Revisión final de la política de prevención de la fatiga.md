@@ -1,6 +1,6 @@
 # Corte: revisión final de la política de prevención de la fatiga
 
-Hilo «Revisar versión final de prevención de fatiga» · 26/12/2026 · Corte 1 · Estado: **por aprobar por el usuario**. Documento: COMP-PF v1.1. Sin formatos impresos.
+Hilo «Revisar versión final de prevención de fatiga» · 26/12/2026 · Corte 1, versión final · Estado: **aprobado por el usuario** el 26/12/2026 (tarjeta, «Sí, fusionar; queda definitiva»; PR 206). Documento: COMP-PF v1.1. Sin formatos impresos.
 
 **Encargo (26/12/2026):** revisión final de la política, con el método de las anteriores; solo documentos de referencia, sin diagrama (DR-1). Punto por revisar: si el acuse prevé la negativa a firmar.
 
@@ -61,11 +61,11 @@ Persona que no firma; jefatura que no contesta; compañera que avisa por otra pe
 - NOM-030-STPS-2009: la página del DOF no respondió. Su fecha (22/12/2009) se tomó de COMP-EM, donde ya se había verificado.
 - El Reglamento Interior de Trabajo y el aviso de privacidad no necesitan cambios. No se cita ningún criterio judicial.
 
-## VII. Decisión del usuario
+## VII. Decisión del usuario (26/12/2026)
 
-Aprobar COMP-PF v1.1. La elección de fondo es la propuesta 3: pagar el día a quien la Empresa retira por fatiga.
+Aprobada COMP-PF v1.1, con sus 24 propuestas, incluidos el día pagado a quien la Empresa retira por fatiga (5.4) y el relevo u hospedaje de quien conduce (5.2). Queda definitiva.
 
-Al aprobarse, la política pide una firma nueva de todo el personal, porque cambian los apartados 2 a 6. Mientras tanto, a cada persona le obliga el texto que ya firmó.
+La política pide una firma nueva de todo el personal, porque cambian los apartados 2 a 6. Mientras tanto, a cada persona le obliga el texto que ya firmó.
 
 ## Impacto en el sistema
 
