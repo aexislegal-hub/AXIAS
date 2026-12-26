@@ -1,6 +1,6 @@
 # Política de exámenes médicos y de prevención del consumo de alcohol y drogas (COMP-EM)
 
-Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.2 (25/12/2026) · Estado: **propuesta** en la revisión final del usuario (25/12/2026), por aprobar. Aprobadas antes: v1.0, el 15/12/2026; v1.1, el 21/12/2026.
+Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.2 (25/12/2026) · Estado: **definitiva** por decisión del usuario (26/12/2026; tarjeta, «Sí, fusionar; quedan definitivos»; PR 203). Aprobadas antes: v1.0, el 15/12/2026; v1.1, el 21/12/2026.
 
 **Cambios de la v1.2 (25/12/2026, Nota de Cerebro; revisión final):** negativa a firmar, tanto el acuse (14.2) como la autorización de un examen o una prueba (3.5, 8.2 d, 10.4); urgencia médica (7.5); constancia de negativa para todos los casos (10.2); salario de quien no es apto y no tiene incapacidad (5.2 b); oposición al médico sin exigir causa (3.4); pruebas en el juicio (12.4); textos que quedaban en blanco (1.4) y servicio médico distinto por centro (1.5); diagrama y documentos de referencia (DR-1). Los numerales que ya existían conservan su número. Análisis: `cortes/Corte - Revisión final de exámenes médicos y alcohol y drogas.md`.
 

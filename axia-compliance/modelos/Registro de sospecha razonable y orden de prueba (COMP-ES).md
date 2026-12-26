@@ -1,6 +1,6 @@
 # Registro de sospecha razonable y orden de prueba (COMP-ES)
 
-Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.1 (25/12/2026) · Estado: **propuesto** en la revisión final del usuario (25/12/2026), por aprobar. Aprobadas antes: v1.0, el 15/12/2026; la 1.0.1, aceptada por el usuario el 23/12/2026 (revisión cruzada), solo cambia la regla de generación.
+Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas), con autorización del Cerebro de Axia Compliance · 15/12/2026 · Versión 1.1 (25/12/2026) · Estado: **definitivo** por decisión del usuario (26/12/2026; tarjeta, «Sí, fusionar; quedan definitivos»; PR 203). Aprobadas antes: v1.0, el 15/12/2026; la 1.0.1, aceptada por el usuario el 23/12/2026 (revisión cruzada), solo cambia la regla de generación.
 
 **Cambios de la v1.1 (25/12/2026, Nota de Cerebro; revisión final):** segunda hoja nueva, constancia de negativa, que sirve para todo examen o prueba y sustituye al punto 5 anterior; salud primero (punto 2); consumo o introducción (punto 3); firma opcional de la persona (5); recepción de Recursos Humanos (7). Análisis: `cortes/Corte - Revisión final de exámenes médicos y alcohol y drogas.md`.
 

@@ -1,6 +1,6 @@
 # Corte: revisión final de exámenes médicos y alcohol y drogas
 
-Hilo «Revisar versión final de exámenes médicos» · 25/12/2026 · Corte 1 · Estado: **por aprobar por el usuario**. Documentos: política (COMP-EM v1.2), registro de sospecha razonable y constancia de negativa (COMP-ES v1.1) y constancia de aptitud y de resultado (COMP-EA v1.2).
+Hilo «Revisar versión final de exámenes médicos» · 25/12/2026 · Corte 1, versión final · Estado: **aprobado por el usuario** el 26/12/2026 (tarjeta, «Sí, fusionar; quedan definitivos»; PR 203). Documentos: política (COMP-EM v1.2), registro de sospecha razonable y constancia de negativa (COMP-ES v1.1) y constancia de aptitud y de resultado (COMP-EA v1.2).
 
 **Encargo (25/12/2026):** seguir la revisión final con esta política y sus formatos. Punto detectado: no preveían qué pasa si alguien se niega a firmar.
 
@@ -89,11 +89,11 @@ Acuse sin firma; prueba aceptada sin firma; chofer que se niega; persona de ofic
 - Queda cerrado el cotejo pendiente de los arts. 47, 134 y 135 (corte de origen, XI.1).
 - El Reglamento Interior de Trabajo y el aviso de privacidad no necesitan cambios.
 
-## VII. Decisión del usuario
+## VII. Decisión del usuario (26/12/2026)
 
-Aprobar los tres documentos. La única elección de fondo es la propuesta 3: quien no firma la autorización no presenta la prueba, y se registra como negativa.
+Aprobados los tres documentos, con sus 38 propuestas; quedan definitivos. En la propuesta 3 eligió que quien no firma la autorización no presente la prueba, y que se registre como negativa.
 
-Al aprobarse, la política pide firma nueva, porque cambian los apartados 6 a 10. Las constancias y los registros ya firmados siguen vigentes.
+La política pide firma nueva, porque cambian los apartados 6 a 10. Las constancias y los registros ya firmados siguen vigentes.
 
 ## Impacto en el sistema
 

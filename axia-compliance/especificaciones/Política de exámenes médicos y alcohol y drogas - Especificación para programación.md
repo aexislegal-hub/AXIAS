@@ -4,7 +4,7 @@
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 15/12/2026; PR 18 y PR 19). Esta especificación sale de ese modelo. El usuario la aprobó el 16/12/2026: S1 a S5 (S1, S2 y S3 con sus ajustes), S6 (prueba diaria de alcohol, encargo RH-14) y los textos de 11.2. La redactó el hilo 4 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
 
-**Cambios de la v1.5 (25/12/2026, Nota de Cerebro; revisión final del usuario, por aprobar).** Van marcados «(v1.5)». COMP-EM v1.2, COMP-ES v1.1 y COMP-EA v1.2. Análisis: `cortes/Corte - Revisión final de exámenes médicos y alcohol y drogas.md`.
+**Cambios de la v1.5 (25/12/2026, Nota de Cerebro; revisión final del usuario, aprobada el 26/12/2026; PR 203).** Van marcados «(v1.5)». COMP-EM v1.2, COMP-ES v1.1 y COMP-EA v1.2. Análisis: `cortes/Corte - Revisión final de exámenes médicos y alcohol y drogas.md`.
 
 | Sección | Cambio |
 |---|---|
@@ -462,7 +462,7 @@ Los correos nunca llevan aptitud, restricciones, tipo de examen, motivo, signos 
 | COMP-EA | Constancia de aptitud y de resultado | `modelos/Constancia de aptitud y de resultado (COMP-EA).md` | Sistema, por examen o prueba | Servicio médico | COMP-EA | 5.5 |
 | COMP-CC | Carta compromiso, carácter «Servicio médico» (S2; no se pide si el servicio médico es una institución pública) | `modelos/Carta compromiso (COMP-CC).md` | Sistema, por persona y versión | La de COMP-CC | COMP-CC | La de COMP-CC |
 
-### 11.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 16/12/2026; los marcados v1.1, el 21/12/2026; los marcados v1.5, por aprobar)
+### 11.2 Textos del sistema (plantillas cerradas; aprobados por el usuario el 16/12/2026; los marcados v1.1, el 21/12/2026; los marcados v1.5, el 26/12/2026)
 
 | Clave | Texto |
 |---|---|
