@@ -108,7 +108,7 @@ Negativa a firmar la política, la entrega y la devolución; versión que solo c
 ## VII. Detectado en otros documentos (sin modificar)
 
 - **COMP-VT 4.2** solo se imprime con VEHICULOS_ASIGNADOS = Sí. Una empresa sin vehículos que renta uno para un viaje se queda sin regla. Conviene verlo en la revisión final de viáticos.
-- **COMP-PF 16.2 y COMP-VT** también piden firmar de nuevo cada versión. Se corrigen en su propia revisión final.
+- **COMP-VT** también pide firmar de nuevo cada versión; se corrige en su propia revisión final. COMP-PF ya se corrigió (v1.1, 26/12/2026).
 
 ## VIII. Decisión del usuario
 

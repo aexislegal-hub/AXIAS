@@ -272,6 +272,7 @@ Verificadas para la revisión final de ética y anticorrupción el 23/12/2026 (C
 Verificadas para la revisión final de tecnologías de la información el 25/12/2026 (Cámara de Diputados y DOF): LFPDPPP, arts. 2, 5, 8 a 13, 15, 18 a 20 y 33; LFT, arts. 47, 132, 134, 330-E, 330-F, 330-I y 516 a 518; Constitución, art. 16; NOM-037-STPS-2023, 5.9, 6.6 y 8.1 c). Por publicación oficial de la SCJN, sin el texto literal: 2a./J. 17/2025 (11a.), registro 2030393. Sin publicar: reglamento de la LFPDPPP de 2025 y reforma de desconexión digital.
 
 Verificadas para la revisión final de vehículos el 26/12/2026 (Cámara de Diputados): LFT, arts. 42, 43, 110, 134, 135, 176, 474, 504 y 517; LGMSV, art. 49; Ley de Caminos, Puentes y Autotransporte Federal, arts. 36 y 63 Bis; LFPDPPP, arts. 8, 9 y 36; CPF, art. 341; LISR, art. 27, fr. III; Constitución, art. 20, B, fr. II. Por vigilar: la norma que sustituiría a la NOM-087-SCT-2-2017 (proyecto, DOF 17/10/2024; sin versión definitiva localizada).
+
 Verificadas para la revisión final de registro de jornada el 26/12/2026 (Cámara de Diputados y DOF): LFT, arts. 33, 58, 65 a 68, 132, fr. XXXIV, 784, 804, 805 y 994, fr. IV Bis; LFPDPPP, art. 8; disposiciones de la STPS sobre el registro electrónico (DOF 16/12/2026), sin modificación ni criterio localizados.
 
 Verificadas para la revisión final de puertas abiertas el 26/12/2026 (Cámara de Diputados y DOF): LFT, arts. 51, 58, 133, 357 y 516 a 518; LFPDPPP, arts. 10, 12 y 36; LFPED, arts. 1, 9 y 15 Quáter (última reforma, DOF 14/11/2025); NOM-035-STPS-2018, 8.1 y 8.2.
