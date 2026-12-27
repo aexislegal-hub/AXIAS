@@ -51,18 +51,18 @@ Guía: `axia-plataforma/especificaciones/corrida-7-funciones-de-plataforma.md`. 
 | Archivo | Versión |
 |---|---|
 | `base-comun/arquitectura-y-convenciones.md` | vigente |
-| `base-comun/diccionario-variables.md` | 1.39 |
-| `axia-plataforma/especificaciones/usuarios-y-perfiles.md` | 1.23 |
-| `axia-plataforma/especificaciones/reglas-de-pantallas-y-documentos.md` | 1.16 |
-| `axia-plataforma/especificaciones/notificaciones.md` | 1.12 |
+| `base-comun/diccionario-variables.md` | 1.40 |
+| `axia-plataforma/especificaciones/usuarios-y-perfiles.md` | 1.24 |
+| `axia-plataforma/especificaciones/reglas-de-pantallas-y-documentos.md` | 1.17 |
+| `axia-plataforma/especificaciones/notificaciones.md` | 1.13 |
 | `axia-plataforma/especificaciones/calendario-comun.md` | 1.2 |
 | `axia-plataforma/especificaciones/plan-anual-de-cumplimiento.md` | 1.9 |
-| `axia-plataforma/especificaciones/bitacora-y-conservacion.md` | 1.13 |
+| `axia-plataforma/especificaciones/bitacora-y-conservacion.md` | 1.14 |
 | `axia-plataforma/especificaciones/componentes-de-campo.md` | 1.3 |
 | `axia-plataforma/especificaciones/entrevista-inicial.md` | 1.6 |
 | `axia-plataforma/especificaciones/firma-electronica.md` | 1.5 con notas |
 
-De la sección 2 de la corrida 7 van aquí los puntos 1 a 6, 9, 10, 11, 15, 20, 30 y 33. Los demás van en el paquete de su línea. Al terminar los días hábiles (punto 1), vuelve a correr los casos de plazos de todas las líneas ya programadas.
+De la sección 2 de la corrida 7 van aquí los puntos 1 a 6, 9, 10, 11, 15, 20, 30, 33 y 39. Los demás van en el paquete de su línea. Al terminar los días hábiles (punto 1), vuelve a correr los casos de plazos de todas las líneas ya programadas.
 
 ## Paquete 2. Axia RH
 
@@ -71,17 +71,17 @@ De la sección 2 de la corrida 7 van aquí los puntos 1 a 6, 9, 10, 11, 15, 20, 
 | Archivo | Versión |
 |---|---|
 | `axia-rh/especificaciones/paquete-de-contratacion-variables.md` y `axia-rh/especificaciones/paquete-de-contratacion-version-final.txt` | cambios 1 a 46 |
-| `axia-rh/especificaciones/rit.md` | 2.8 |
+| `axia-rh/especificaciones/rit.md` | 3.2 |
 | `axia-rh/especificaciones/kit-de-ptu.md` | 1.6 |
 | `axia-rh/especificaciones/modulo-4-terminacion.md` | 1.8 |
-| `axia-rh/especificaciones/modulo-5-modificaciones.md` | 1.8 |
+| `axia-rh/especificaciones/modulo-5-modificaciones.md` | 1.9 |
 | `axia-rh/especificaciones/modulos-6-y-8-pagos-fonacot.md` | 1.2 |
-| `axia-rh/especificaciones/modulo-9-jornada-prenomina.md` | 1.8 |
-| `axia-rh/especificaciones/permisos-y-licencias.md` | 2.3 |
+| `axia-rh/especificaciones/modulo-9-jornada-prenomina.md` | 1.10 |
+| `axia-rh/especificaciones/permisos-y-licencias.md` | 2.4 |
 | `axia-rh/especificaciones/vacaciones-y-aguinaldo.md` y `axia-rh/especificaciones/vacaciones-y-aguinaldo-textos.md` | 1.5 |
 | `axia-rh/especificaciones/cuadro-general-de-antiguedades.md` | 1.2 |
 | `axia-rh/especificaciones/aviso-privacidad-reportes-qr.md` | 1.1 |
-| `axia-rh/especificaciones/parametros/conservacion-axia-rh.md` | 1.1 |
+| `axia-rh/especificaciones/parametros/conservacion-axia-rh.md` | 1.2 |
 | `axia-rh/especificaciones/parametros/plan-anual-axia-rh.md` | 1.2 |
 
 De la corrida 7 van aquí los puntos 12, 14, 16, 19, 24 y 32. La parte de Axia Compliance de los puntos 19 y 32 se cierra en el paquete 6.
@@ -94,8 +94,8 @@ De la corrida 7 van aquí los puntos 12, 14, 16, 19, 24 y 32. La parte de Axia C
 |---|---|
 | `axia-noms/especificaciones/NOM-030 - Especificación para programación.md` | 1.3 |
 | `axia-noms/especificaciones/NOM-019 - Especificación para programación.md` | 1.2 |
-| `axia-noms/especificaciones/NOM-017 - Especificación para programación.md` | 1.4 |
-| `axia-noms/especificaciones/NOM-035 - Especificación para programación.md` | 1.4 |
+| `axia-noms/especificaciones/NOM-017 - Especificación para programación.md` | 1.5 |
+| `axia-noms/especificaciones/NOM-035 - Especificación para programación.md` | 1.5 |
 | `axia-noms/especificaciones/NOM-037 - Especificación para programación.md` | 1.2 |
 | `axia-noms/especificaciones/interfaz-con-axia-cya.md` | 1.4 |
 
@@ -103,13 +103,13 @@ De la corrida 7 van aquí los puntos 12, 14, 16, 19, 24 y 32. La parte de Axia C
 
 | Archivo | Versión |
 |---|---|
-| `axia-cya/especificaciones/Comisión mixta de capacitación - Especificación para programación.md` | 1.1 |
-| `axia-cya/especificaciones/DNC - Especificación para programación.md` | 1.0 con notas |
-| `axia-cya/especificaciones/Planes y programas - Especificación para programación.md` | 1.3 |
+| `axia-cya/especificaciones/Comisión mixta de capacitación - Especificación para programación.md` | 1.2 |
+| `axia-cya/especificaciones/DNC - Especificación para programación.md` | 1.1 con notas |
+| `axia-cya/especificaciones/Planes y programas - Especificación para programación.md` | 1.4 |
 | `axia-cya/especificaciones/Gestión de cursos - Especificación para programación.md` | 1.1 |
 | `axia-cya/especificaciones/Constancias y SIRCE - Especificación para programación.md` | 1.0 con notas |
 | `axia-cya/especificaciones/Expediente único para inspección - Especificación para programación.md` | 1.0 con notas |
-| `axia-cya/especificaciones/Capacitaciones que piden otras líneas - Axia CYA.md` | 1.5 |
+| `axia-cya/especificaciones/Capacitaciones que piden otras líneas - Axia CYA.md` | 1.7 |
 | `axia-cya/especificaciones/Plan anual y conservación - Axia CYA.md` | 1.0 |
 
 Las preguntas de los cursos PF-1, PF-2, VH-1, PA-1, TF-1, IN-1 e IN-2 están en `axia-compliance/cortes/Corte - Encargo de Axia CYA del 23-12-2026 (preguntas y eventos).md`; se cargan tal como están.
@@ -146,7 +146,7 @@ La carátula y los anexos comunes ya quedaron en el paquete 1. **Lee primero** `
 | 12 | `axia-compliance/especificaciones/Política de prevención de riesgos psicosociales - Especificación para programación.md` | 1.0 |
 | 13 | `axia-compliance/especificaciones/Cláusula de seguridad para contratistas - Especificación para programación.md` | 1.0 |
 
-De la corrida 7 van aquí los puntos 21, 22, 23, 26, 27, 35, 36 y 37, y se cierran el 19 y el 32. Las tablas de marcas («Qué puede cambiar cada cliente») no se programan todavía; ver «Lo que no entra».
+De la corrida 7 van aquí los puntos 21, 22, 23, 26, 27, 35, 36, 37 y 38, y se cierran el 19 y el 32. Las tablas de marcas («Qué puede cambiar cada cliente») no se programan todavía; ver «Lo que no entra».
 
 ## Paquete 7. Axia REPSE
 
@@ -154,9 +154,9 @@ Orden de lectura y notas: `axia-repse/especificaciones/README.md`. La corrida 7,
 
 | Orden | Archivo | Versión |
 |---|---|---|
-| 1 | `axia-repse/especificaciones/00-base-comun-axia-repse.md` | 1.6 |
+| 1 | `axia-repse/especificaciones/00-base-comun-axia-repse.md` | 1.7 |
 | 2 | `axia-repse/especificaciones/F1-registro.md` | 1.3 |
-| 3 | `axia-repse/especificaciones/F2-contratos.md`, junto con el catálogo de proveedores de `axia-repse/especificaciones/F3-contratante.md`, sección 2 | 1.7 |
+| 3 | `axia-repse/especificaciones/F2-contratos.md`, junto con el catálogo de proveedores de `axia-repse/especificaciones/F3-contratante.md`, sección 2 | 1.8 |
 | 4 | `axia-repse/especificaciones/F4-obligaciones-periodicas.md` | 1.7 |
 | 5 | `axia-repse/especificaciones/F5-materialidad.md` | 1.4 |
 | 6 | `axia-repse/especificaciones/F6-inspecciones.md` | 1.4 |
