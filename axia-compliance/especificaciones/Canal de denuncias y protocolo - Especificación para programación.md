@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — CANAL DE DENUNCIAS Y PROTOCOLO
 
-**Especificación para programación v1.11** · 27/12/2026 (v1.10.2, 27/12/2026; v1.10.1, v1.10, v1.9, v1.8, v1.7 y v1.6, 23/12/2026; v1.5, v1.4 y v1.3, 22/12/2026; v1.2, 21/12/2026; v1.1, 15/12/2026) · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
+**Especificación para programación v1.12** · 27/12/2026 (v1.11 y v1.10.2, 27/12/2026; v1.10.1, v1.10, v1.9, v1.8, v1.7 y v1.6, 23/12/2026; v1.5, v1.4 y v1.3, 22/12/2026; v1.2, 21/12/2026; v1.1, 15/12/2026) · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 8, 15/12/2026). Esta especificación sale de ese modelo. El usuario aprobó la v1.1 y su publicación en main el 15/12/2026. La redactó el hilo 1 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.12 (27/12/2026, Nota de Cerebro; catálogo de políticas, aprobado por el usuario el 27/12/2026 (tarjeta, «Sí, aprobar y fusionar»; PR 218)).** Van marcados «(v1.12)»: negativa a firmar COMP-PR (2.1, V26, CMP-CP-02 y casos 56 y 57); COMP-CD no se publica antes que COMP-IN y se revisa cada año con el protocolo (2.1); el acuse, el folio y la conservación de COMP-PO-035 los dice su propia especificación (11.1). Ningún texto impreso cambia y no se pide acuerdo nuevo. Encargos PL-63 y RH-57.
 
 **Cambios de la v1.11 (27/12/2026, Nota de Cerebro; COMP-CD v1.5, COMP-PR v1.6 y variante v1.6, definitivos por decisión del usuario; PR 217).** Van marcados «(v1.11)»: denuncia que señala a quien la recibe (2.2 y V24), desacuerdo entre dos firmantes en el texto acordado (5.4 y V25), versión nueva de los dos documentos (2.1), cursos que se repiten (9.3) y casos 49 a 55. Sin variables nuevas: COMPLIANCE_QUEJA_REGISTRA_SENALADO se pidió en PL-56. Encargos PL-62, RH-56, CYA-40 y a Axia NOMs.
 
@@ -140,6 +142,10 @@ La variante se decide **al generar cada documento** y queda fija en su versión.
 | 6 | **Difusión con acuse:** COMP-CD con registro de lectura (reglas de pantallas y documentos, 4.8); COMP-PR con **firma** de cada Persona Trabajadora (decisión del usuario del 13/12/2026) | Sistema; Personas Trabajadoras | Acuses por persona y versión |
 | 7 | **Publicación** de COMP-CD, COMP-PR (sin las listas internas; los dos, sin los nombres de la carátula) y del aviso integral en la página pública del canal | Sistema | Fecha de publicación |
 | 8 | **Capacitación:** todo el personal al ingreso y cada año; personas consejeras, padrón, persona de enlace e investigadora designada antes de actuar (sección 9.3) | Axia CYA o la Empresa | Constancias |
+
+- **Negativa a firmar COMP-PR (v1.12).** Recursos Humanos la registra con fecha y dos testigos, con el bloque común de negativa de Axia RH (RIT, 4.6), y el protocolo queda a disposición de la persona en su portal. Se guarda con el tipo «Constancia de negativa» y cuenta como acuse de esa versión desde su fecha, nunca hacia atrás. En pantallas, tablero y exportaciones no aparece como firma. Si la persona firma después, se conservan las dos y rige la firma. Negarse no es una falta ni abre un expediente, y la persona conserva todos los derechos y la protección del protocolo. Es la misma regla de las demás políticas con firma.
+- **Orden con COMP-IN (v1.12).** El numeral 7.3 de COMP-CD cambia cuando existe COMP-IN. Se publican el mismo día, o COMP-IN antes. Si el Comité no puede integrarse a tiempo, COMP-CD y COMP-PR se publican sin esperar y, al publicarse COMP-IN, el sistema prepara la versión nueva de COMP-CD, con registro de lectura (`Catálogo de políticas por cliente.md`, 4).
+- **Revisión de COMP-CD (v1.12).** Su texto no fija plazo. Se revisa cada año, en la misma tarea que el protocolo (CMP-CP-06).
 
 **Altas posteriores.** Cada alta nueva recibe COMP-CD (registro de lectura) y COMP-PR (firma) en su portal como pendientes, dentro del paquete de bienvenida. Es un encargo a Axia RH (sección 14, encargo 6).
 
@@ -438,6 +444,7 @@ Personas mínimas recomendadas en el padrón = tamaño del subcomité + 4 por ca
 | V23 (v1.9) | Entregar a la Empresa o a la persona señalada un documento con la identidad de quien denunció sin consentimiento vigente | Bloqueo, salvo orden de autoridad registrada |
 | V24 (v1.11) | COMPLIANCE_QUEJA_REGISTRA_SENALADO = Sí: mostrar, imprimir o enviar la clave de seguimiento a quien captura (misma regla que V14 de la especificación de COMP-PA) | Bloqueo |
 | V25 (v1.11) | Desacuerdo entre dos firmantes sobre una medida de protección, con COMPLIANCE_ACTA_MEDIDAS_FIN vacía o anterior al seguimiento de los 30 días | Bloqueo |
+| V26 (v1.12) | Constancia de negativa a firmar COMP-PR: fecha no futura, dos testigos distintos entre sí y de la persona, y archivo | No se guarda |
 
 ---
 
@@ -471,7 +478,7 @@ Todos los avisos siguen notificaciones v1.3: sin contenido del folio, solo «Tie
 | ID | Obligación | Fuente | Cumple con | Regularizable (plan anual) | Referencia del plan |
 |---|---|---|---|---|---|
 | CMP-CP-01 | Protocolo acordado con las personas trabajadoras | LFT, art. 132, fr. XXXI [OBL] | COMP-PR en estado Acordado o Publicado | Sí | 1 mes |
-| CMP-CP-02 | Protocolo difundido con firma | LFT, art. 132, fr. XXXI; RIT, art. 4 [OBL]; firma por decisión del usuario | 100 % de firmas de las Personas Trabajadoras activas; ámbar desde 90 % | Sí | 1 mes |
+| CMP-CP-02 | Protocolo difundido con firma | LFT, art. 132, fr. XXXI; RIT, art. 4 [OBL]; firma por decisión del usuario | 100 % de firmas de las Personas Trabajadoras activas; (v1.12) las constancias de negativa cuentan y se muestran aparte; ámbar desde 90 % | Sí | 1 mes |
 | CMP-CP-03 | Procedimiento del canal difundido | RIT, arts. 4 y 74; NOM-035, 8.1 b) [OBL] | 100 % de registros de lectura; ámbar desde 90 % | Sí | 1 mes |
 | CMP-CP-04 | Personas consejeras habilitadas | COMP-PR 6 bis.1 (modelo STPS 3.6) | Al menos 2 con carta vigente y capacitación | Sí | 1 mes |
 | CMP-CP-05 | Padrón del subcomité | COMP-PR 6 ter.1 (decisión del usuario) | Paridad de origen y cartas y capacitación vigentes; solo con PLANTILLA_NUM ≥ 15; si no, «No aplica» | Sí | 1 mes |
@@ -585,7 +592,7 @@ Rige 7.2 sin excepción. Además:
 | COMP-CC | Carta compromiso | `modelos/Carta compromiso (COMP-CC).md` | Sistema, por persona y versión del texto | Firma de la plataforma con código, autógrafa, o e.firma si la persona la tiene | COMP-CC | Mientras la persona tenga la función y COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS años más |
 | COMP-AC | Acta de cierre del subcomité | `modelos/Acta de cierre del subcomité (COMP-AC).md` | Unidad de Atención, por folio | Quienes integran el subcomité, o COMPLIANCE_ACTA_FIRMANTES | COMP-AC | La del expediente del folio (7.2 (7)) |
 | COMP-IA | Informe anual agregado a la Dirección | Sin modelo de texto: estructura de 3.4 | Unidad de Atención, por empresa y año | Ninguna | COMP-IA | COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS años |
-| COMP-PO-035 | Política de prevención de riesgos psicosociales, versión Compliance | `modelos/Política de prevención …` | Axia Compliance, con texto propio completo (v1.10.2) | La de NOM035-PO | La de NOM035-PO | La de NOM035-PO |
+| COMP-PO-035 | Política de prevención de riesgos psicosociales, versión Compliance | `modelos/Política de prevención …` | Axia Compliance, con texto propio completo (v1.10.2) | (v1.12) Los de su especificación (`Política de prevención de riesgos psicosociales - Especificación para programación.md`, 2.3, 8 y 10) | Ídem | Ídem |
 
 ### 11.2 Textos del sistema (plantillas cerradas)
 
@@ -746,6 +753,8 @@ COMPLIANCE_PLANTILLA_TOTAL: se retira. Los modelos ya usan PLANTILLA_NUM (diccio
 | 53 (v1.11) | Empresa con 40 personas, padrón insuficiente; no coinciden en la medida y la tercera no vota a tiempo | Hechos y conducta, como los acordaron; medida, la más favorable a la persona señalada |
 | 54 (v1.11) | Las dos firmantes no coinciden en levantar la restricción de contacto | Continúa después del cierre; se revisa a los 30 días (V25) |
 | 55 (v1.11) | Empresa que acordó COMP-PR v1.3 y no ha tomado el acuerdo de la v1.4 | Un solo acuerdo y una sola firma, sobre la v1.6; hasta entonces rige la v1.3 |
+| 56 (v1.12) | Una persona se niega a firmar COMP-PR el 11/01/2027; RH registra la constancia con dos testigos | CMP-CP-02 la cuenta desde el 11/01, en renglón aparte de las firmas; no se abre expediente |
+| 57 (v1.12) | COMP-CD y COMP-PR publicados sin COMP-IN porque faltaba integrar el Comité; 20 días después se publica COMP-IN | Se prepara la versión nueva de COMP-CD con el 7.3 que remite a COMP-IN; registro de lectura; COMP-PR no cambia |
 
 ---
 

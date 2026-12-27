@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.71 · 27/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.72 · 27/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.72 (27/12/2026):** catálogo de políticas por cliente v1.0, aprobado por el usuario y en `especificaciones/` (2 y 8); con esto termina el orden de D5, salvo ergonomía. Especificaciones del canal v1.12 y de investigación v1.5.1; encargos PL-63, RH-57 y a Axia NOMs; PR 218.
 
 **Cambios de la v1.71 (27/12/2026):** COMP-CD v1.5, COMP-PR v1.6 y variante v1.6, definitivos por decisión del usuario; especificación del canal v1.11; encargos PL-62, RH-56, CYA-40 y a Axia NOMs; PR 217 (2).
 
@@ -197,6 +199,7 @@ Al 13/12/2026:
 - Revisión final de COMP-VT v1.1 y COMP-VC v1.1: **definitivos** por decisión del usuario del 26/12/2026 (PR 210). Especificación v1.3 y encargos RH-50 y PL-55. Corte: `cortes/Corte - Revisión final de viáticos y traslados.md`.
 - Revisión final de COMP-TF v1.2 y COMP-TS v1.1: **definitivos** por decisión del usuario del 26/12/2026 (PR 209). Especificación v1.4 y encargos PL-52, RH-47, CYA-33 y aviso a Axia NOMs. Corte: `cortes/Corte - Revisión final de la política de trabajo flexible.md`.
 - Revisión final de COMP-HJ v1.3, COMP-HS v1.3 y COMP-HR v1.2: **definitivos** por decisión del usuario del 26/12/2026 (PR 211). Especificación v1.8 y encargos PL-51, RH-46 y CYA-32. Corte: `cortes/Corte - Revisión final de la política de trabajo híbrido.md`.
+- Catálogo de políticas por cliente: **v1.0, aprobado** el 27/12/2026 (PR 218), en `especificaciones/Catálogo de políticas por cliente.md`. Decisiones CP1 a CP4 (registro, sección 3): Axia Compliance siempre va con Axia RH. Encargos PL-63, RH-57 y a Axia NOMs. Corte: `cortes/Corte - Catálogo de políticas.md`.
 - Dos huecos del canal y del protocolo: **corregidos** el 27/12/2026 (PR 217). COMP-CD v1.5 (3) y COMP-PR v1.6 (6 ter.7), definitivos; variante v1.6 y especificación del canal v1.11; encargos PL-62, RH-56, CYA-40 y a Axia NOMs. COMP-PR v1.6 pide acuerdo y firma nuevos donde ya se acordó. Corte: `cortes/Corte - Dos huecos del canal y del protocolo.md`.
 - Diagrama y documentos de referencia (DR-1): **hechos** el 23/12/2026 en COMP-CD v1.4 y COMP-PR v1.5, que quedan definitivos (PR 157); los demás documentos, en su revisión final (lista en el registro, sección 3). Especificación del canal v1.8 y encargo PL-37. Se pidió también a las demás líneas (RH-37, CYA-23, Axia NOMs y Axia REPSE). Corte: `cortes/Corte - Diagrama y documentos de referencia.md`.
 - Texto justificado (TJ-1): **decidido** por el usuario el 23/12/2026. Regla común en `modelos/Carátula de las políticas.md` v1.4, 3.20; encargo PL-45, por atender. Word vigentes ya corregidos.
@@ -337,6 +340,6 @@ Sin hilo propio (hechas por el Cerebro el 13/12/2026): adopción de la política
    - viáticos y traslados: **cerrada** el 22/12/2026 (hilo 12), con su especificación para programación;
    - puertas abiertas, agregada por el usuario: **cerrada** el 22/12/2026 (hilo 13), con su especificación (PR 149).
    Todas las políticas cerradas tienen su **especificación para programación**. Las que cada cliente puede modificar tienen también su **tabla de marcas** (22/12/2026).
-7. **Catálogo de políticas** para el registro de acuses de Axia RH, el catálogo de capacitaciones de Axia CYA, las obligaciones del plan anual y los plazos de conservación. *En espera: el usuario indicó el 21/12/2026 que aún no se inicia.*
+7. **Catálogo de políticas** para el registro de acuses de Axia RH, el catálogo de capacitaciones de Axia CYA, las obligaciones del plan anual y los plazos de conservación. **Cerrado** el 27/12/2026 (v1.0, PR 218). Se actualiza en el cierre de cada política; falta la fila de ergonomía.
 
 **Por qué importa el orden comercialmente:** con el transitorio quinto del RIT, un cliente que deposita su RIT tiene DIAS_EMISION_POLITICAS días (60 por omisión) para emitir y comunicar sus políticas. Tenerlas listas es lo que permite cumplir ese plazo.
