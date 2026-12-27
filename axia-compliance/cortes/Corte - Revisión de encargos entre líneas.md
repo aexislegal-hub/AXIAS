@@ -1,10 +1,10 @@
 # Corte — Revisión de encargos entre líneas
 
-Hilo «Revisar encargos pendientes entre líneas» · Corte 2 · 27/12/2026 · Sustituye al corte 1 del mismo día (PR 219; commit d57658e). Ningún texto impreso cambia.
+Hilo «Revisar encargos pendientes entre líneas» · Corte 3 · 27/12/2026 · Sustituye al corte 2 del mismo día (PR 227; commit 1034b29) y agrega la respuesta a RH-58 y PL-65 (VI). Ningún texto impreso cambia.
 
-**Encargos del usuario (27/12/2026):** «Cuando termines de armar el catalogo revisa los encargos, tanto los que nosotros tenemos pendientes como los que otras líneas tienen pendientes de nosotros» y, más tarde, «revisa tus encargos».
+**Encargos del usuario (27/12/2026):** «Cuando termines de armar el catalogo revisa los encargos, tanto los que nosotros tenemos pendientes como los que otras líneas tienen pendientes de nosotros»; más tarde, «revisa tus encargos», y al final, «Encargos atendidos».
 
-**Qué se revisó:** los archivos de encargos de las cinco líneas en `main` al 27/12/2026 (commit 2ebb1e1), la columna Estado de cada respuesta y las especificaciones que cita.
+**Qué se revisó:** los archivos de encargos de las cinco líneas en `main` al 27/12/2026 (commit 2ebb1e1; para RH-58 y PL-65, commit 3695d2b), la columna Estado de cada respuesta y las especificaciones que cita.
 
 ---
 
@@ -13,7 +13,7 @@ Hilo «Revisar encargos pendientes entre líneas» · Corte 2 · 27/12/2026 · S
 | | Corte 1 | Corte 2 |
 |---|---|---|
 | Recibidos sin atender | 0 de 50 | 0 de 54: llegaron cuatro y se atendieron (V) |
-| Enviados sin respuesta | 49, más PL-64 | 0 de esos 50. Nuevos: RH-58 y PL-65 |
+| Enviados sin respuesta | 49, más PL-64 | 0 de esos 50. RH-58 y PL-65, enviados en el corte 2, también atendidos (VI) |
 | Asuntos detenidos | 6 | 0 (III) |
 
 ## II. Lo que nosotros pedimos: atendido
@@ -67,16 +67,23 @@ Hilo «Revisar encargos pendientes entre líneas» · Corte 2 · 27/12/2026 · S
 
 **Axia Plataforma, conservación de COMP-VT y COMP-VC** (llegó el mismo día, PR 226): un solo cálculo, el cierre fiscal de Axia RH. Especificación de viáticos v1.3.1, 5.9. En el mismo cambio, Axia Plataforma registró PORTAL_MENSAJE_RH para los mensajes a Recursos Humanos de la política de teletrabajo; ya lo cita el catálogo, 6.1.
 
-## VI. Pendientes de esta línea
+## VI. Respuesta a RH-58 y PL-65
 
-- RH-58 y PL-65. No detienen nada.
+| Encargo | Dónde quedó | Revisión |
+|---|---|---|
+| RH-58, cuadro del RIT, 5.1 | RIT v3.3, cambio 36 (4.2, 5.1 y 8.2) | Coincide con las especificaciones de fatiga (5.5) y de puertas abiertas (5.3). Al elegir COMP-PF o COMP-PA en la conducta 21, RH indica el apartado incumplido. Ningún texto cambió |
+| PL-65, cinco variables de exámenes médicos | Diccionario v1.41, 13.4; usuarios v1.25, 7; caso 92 de la corrida 7 | Con los nombres propuestos. Señaló una contradicción nuestra: V10 decía que el servicio médico ve el motivo del examen, y S1 y la sección 10, que no tiene acceso. **Corregida** en la especificación v1.5.1: RH se lo entrega fuera de la plataforma |
+
+## VII. Pendientes de esta línea
+
 - La política de ergonomía sigue en espera de la NOM-036-1 de Axia NOMs. No hay encargo que atender.
 
-## VII. Impacto en el sistema
+## VIII. Impacto en el sistema
 
-Sin variables ni condiciones nuevas, y sin cambio en textos impresos. PL-65 registra cinco que ya usa la especificación de exámenes médicos.
+Sin variables ni condiciones nuevas, y sin cambio en textos impresos. PL-65 registró cinco que ya usa la especificación de exámenes médicos.
 
 | Dato | Nivel | Tipo | Validación | Qué activa |
 |---|---|---|---|---|
 | «18 años cumplidos» (lo entrega Axia RH) | Alta | Sí/No, derivado | Sin fecha de nacimiento | V23 de vehículos |
+| COMPLIANCE_EM_EXAMEN_MOTIVO | Evento, por examen | Texto | Obligatorio, mínimo 30 caracteres (V10, sin cambio) | Solo lo ve RH autorizado, con bitácora |
 | Cierre fiscal (regla de Axia RH) | Empresa, por ejercicio | Fecha calculada | La más tardía entre el 30 de abril, o el siguiente día hábil, y la presentación | Inicio de la conservación de COMP-VT y COMP-VC |
