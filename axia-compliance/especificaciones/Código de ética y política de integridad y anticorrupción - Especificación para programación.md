@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — CÓDIGO DE ÉTICA Y POLÍTICA DE INTEGRIDAD Y ANTICORRUPCIÓN
 
-**Especificación para programación v1.6** · 25/12/2026 (v1.5, 25/12/2026; v1.4 y v1.3, 23/12/2026; v1.2 y v1.1, 22/12/2026; v1.0, 18/12/2026) · Hilo 8 de Axia Compliance (código de ética y anticorrupción)
+**Especificación para programación v1.7** · 27/12/2026 (v1.6 y v1.5, 25/12/2026; v1.4 y v1.3, 23/12/2026; v1.2 y v1.1, 22/12/2026; v1.0, 18/12/2026) · Hilo 8 de Axia Compliance (código de ética y anticorrupción)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 18/12/2026; PR 33, fusionado). Esta especificación sale de ese modelo. El usuario la aprobó el 18/12/2026, con los puntos propios EI1 a EI4 (sección 13) y los textos de 11.2, todos con la recomendación. La redactó el hilo 8 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.7 (27/12/2026, Nota de Cerebro; revisión final del cuestionario, aprobada por el usuario el mismo día; PR 216).** Van marcados «(v1.7)». Cuestionario v1.1: CE-8 pide puesto o área, no el nombre, y no puede quedar en blanco; lista de actividades vulnerables; plazo de la tarea «Contestar CE-8»; confirmación de respuestas en cada revisión; formatos de CE-10 solo si están listos (2.1, 2.2, 6, 7, 11.2, 12.2 y casos 56 a 63). Ningún texto impreso de COMP-CE ni de COMP-AN cambia. Sin variables nuevas. Análisis: `cortes/Corte - Revisión final del cuestionario del código de ética.md`.
 
 **Cambios de la v1.6 (25/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-41).** Van marcados «(v1.6)». El acuse distingue la firma de la constancia de negativa (2.2, 5.1, 8 y 12.3), y la constancia también abre el plazo de la declaración inicial (2.3). Conducta 40: RH indica el inciso. Conducta 41: qué datos de COMP-RG lee el expediente y cuándo consta que el regalo se devolvió o se entregó (5.2 y 9.1). Casos 52 a 55. Ningún texto impreso cambia. Sin variables nuevas. Análisis: `cortes/Corte - Encargos de Axia RH del 25-12-2026.md`.
 
@@ -99,13 +101,16 @@
 
 | Paso | Qué pasa | Quién | Evidencia |
 |---|---|---|---|
-| 1 | Cuestionario CE-1 a CE-10 (`modelos/Cuestionario de personalización del código de ética.md`) | Consultoría AEXIS con el Administrador de la Empresa | Variables COMPLIANCE_CE_* y EMPRESA_*, con fecha y usuario |
+| 1 | Cuestionario CE-1 a CE-10 (`modelos/Cuestionario de personalización del código de ética.md`; preguntas y ayudas, parte A; reglas, parte B). Vista previa de la frase en CE-3, CE-8, CE-9 y CE-10 (v1.7) | Administrador de la Empresa, acompañado por Consultoría AEXIS; CE-1 a CE-3 las define la Dirección (v1.7) | Variables COMPLIANCE_CE_* y EMPRESA_*, con fecha y usuario |
 | 2 | Configuración de COMP-AN: COMPLIANCE_REGALOS_UMBRAL_UMA (3 por omisión), COMPLIANCE_DI_MES_ANUAL (enero), COMPLIANCE_AUTORIDAD_ATIENDE, COMPLIANCE_INTERMEDIARIO_AUTORIZA_PUESTO, COMPLIANCE_ORGANO_CONTACTO (o «Único socio») y COMPLIANCE_ANIOS_CONSERVACION_INTEGRIDAD (7) | Ídem | Variables con fecha y usuario |
 | 3 | Marca de puestos expuestos en el organigrama (o lista temporal de 1.3) | Administrador de la Empresa en Axia RH | PUESTO_EXPUESTO_INTEGRIDAD |
 | 4 | Validaciones V1 a V6 | Sistema | — |
 
-- **CE-8 «No sé»:** el código se genera sin 3.11 y queda la tarea «Contestar CE-8» para Consultoría AEXIS; no bloquea.
-- **CE-3:** al capturar el mensaje se muestra TXT-CE-MENSAJE; si tiene más de 200 palabras, aviso (no bloqueo).
+- **CE-8 «No sé»:** el código se genera sin 3.11 y queda la tarea «Contestar CE-8» para Consultoría AEXIS, con 30 días naturales y recordatorio cada 30 si vence (v1.7); no bloquea. La respuesta en blanco sí bloquea (V1, v1.7).
+- **CE-8, a quién se reporta (v1.7):** COMPLIANCE_CE_LAVADO_RESPONSABLE guarda un puesto o área. La LFPIORPI (arts. 20 y 38) pide resguardar la identidad de la persona encargada del cumplimiento ante la autoridad, y el código lo recibe todo el personal.
+- **CE-10 (v1.7):** COMPLIANCE_CE_FORMATOS guarda, por versión del código, cada formato con su fecha; solo se imprimen los que estén listos en COMPLIANCE_CE_FECHA. Cada versión nueva pide confirmarlos otra vez.
+- **CE-3:** al capturar el mensaje se muestra TXT-CE-MENSAJE; si tiene menos de 80 o más de 200 palabras, aviso (no bloqueo). Sin quien lo firme, no se genera (V22, v1.7).
+- **CE-1 y CE-2 (v1.7):** si Axia CYA ya los capturó, se muestran para confirmarlos. Al capturar los valores se muestra TXT-CE-VALORES.
 
 ### 2.2 Generación, firma, publicación y acuse (COMP-CE y COMP-AN)
 
@@ -121,7 +126,7 @@
 - **Altas nuevas:** COMP-CE y COMP-AN llegan como pendientes de firma con el paquete de bienvenida, junto con COMP-DI de ingreso (2.3; EI1).
 - **Versión nueva:** cualquier cambio del cuestionario o de la configuración que cambie el texto impreso genera Borrador de versión nueva. El sistema guarda los apartados cambiados (COMPLIANCE_CE_APARTADOS_CAMBIADOS, COMPLIANCE_AN_APARTADOS_CAMBIADOS) para 5.1.
 - **Cambio de UMA:** no genera versión nueva (el texto remite a la UMA); solo recalcula COMPLIANCE_REGALOS_UMBRAL_PESOS.
-- **Revisión periódica:** el Comité revisa COMP-CE al menos cada 2 años y COMP-AN cada año (COMP-CE 6.2; COMP-AN 13.3). Si concluye sin cambios, registra COMPLIANCE_CE_REVISION_FECHA o COMPLIANCE_AN_REVISION_FECHA.
+- **Revisión periódica:** el Comité revisa COMP-CE al menos cada 2 años y COMP-AN cada año (COMP-CE 6.2; COMP-AN 13.3). Si concluye sin cambios, registra COMPLIANCE_CE_REVISION_FECHA o COMPLIANCE_AN_REVISION_FECHA. La revisión de COMP-CE muestra las respuestas vigentes de CE-4 a CE-10 para confirmarlas; si alguna cambió, la corrige el Administrador de la Empresa (v1.7).
 
 ### 2.3 Declaración de intereses (COMP-DI; COMP-AN 6)
 
@@ -311,7 +316,7 @@ Una retención por litigio, inspección o requerimiento (CONS_RETENCION) suspend
 
 | # | Regla | Efecto |
 |---|---|---|
-| V1 | COMPLIANCE_CE_GOBIERNO, _EXTRANJERO, _CONSUMIDORES y _GRUPO sin respuesta | Bloquea generar COMP-CE |
+| V1 | COMPLIANCE_CE_GOBIERNO, _EXTRANJERO, _CONSUMIDORES, _GRUPO o _LAVADO (v1.7) sin respuesta; «No sé» cuenta como respuesta en _LAVADO | Bloquea generar COMP-CE |
 | V2 | COMPLIANCE_CE_LAVADO = Sí sin COMPLIANCE_CE_LAVADO_RESPONSABLE | Bloquea generar COMP-CE |
 | V3 | Sin tabla de UMA vigente o COMPLIANCE_REGALOS_UMBRAL_UMA ≤ 0 | Bloquea publicar COMP-AN |
 | V4 | COMPLIANCE_INTERMEDIARIO_AUTORIZA_PUESTO vacío | Bloquea publicar COMP-AN |
@@ -332,6 +337,8 @@ Una retención por litigio, inspección o requerimiento (CONS_RETENCION) suspend
 | V19 (v1.5) | Solicitud para dar o de viaje que resulta Prohibida | No se envía; muestra la regla de COMP-AN 5.2 |
 | V20 (v1.5) | «Se toma nota» con un objeto, o «Devolver» o «Donar» con una atención que ya ocurrió | Opciones no disponibles |
 | V21 (v1.5) | COMP-DI, pregunta 1, con un detalle que dice qué relación es («novio», «esposa», «pareja») | Aviso: «Basta el nombre. No necesitas decir qué relación es.»; no bloquea |
+| V22 (v1.7) | COMPLIANCE_CE_MENSAJE con texto y COMPLIANCE_CE_MENSAJE_FIRMA vacía | Bloquea generar COMP-CE |
+| V23 (v1.7) | COMPLIANCE_CE_LAVADO_RESPONSABLE coincide con el nombre de una persona con alta vigente | No se guarda: «Escriba el puesto o el área, no el nombre de la persona.» |
 
 ---
 
@@ -351,7 +358,8 @@ Una retención por litigio, inspección o requerimiento (CONS_RETENCION) suspend
 | Verificación de intermediario a 30 días de vencer | Renovación | Autorizador |
 | Asunto del Comité vencido | Recordatorio diario | Integrantes asignados y RH |
 | Aniversario de COMP-AN | Borrador del informe anual | Comité |
-| Revisión bienal de COMP-CE | Tarea | Comité |
+| Revisión bienal de COMP-CE | Tarea, con las respuestas de CE-4 a CE-10 por confirmar (v1.7) | Comité |
+| «Contestar CE-8» sin respuesta a los 30 días naturales (v1.7) | Recordatorio cada 30 días naturales | Consultoría AEXIS |
 
 Ningún aviso lleva el contenido de una declaración, un regalo o un asunto (notificaciones de Axia Plataforma): solo el tipo y el enlace.
 
@@ -439,11 +447,12 @@ Ningún aviso lleva el contenido de una declaración, un regalo o un asunto (not
 | COMP-RG | Registro de regalos y atenciones | `modelos/Registro de regalos y atenciones (COMP-RG).md` | Sistema, por registro | Sin firma; decisión firmada por RH o el Comité | COMP-RG | 5.6 |
 | — | Informe anual de integridad | Sin modelo de texto: estructura de 2.9 | Sistema, por empresa y año | Integrantes del Comité que lo emiten | No | 5.6 |
 
-### 11.2 Textos del sistema (plantillas cerradas; aprobados el 18/12/2026; TXT-AN-SP, TXT-AN-EFECTIVO, TXT-AN-CURSO y TXT-AN-DAR, de la v1.4, aprobados el 23/12/2026; TXT-AN-DI-ANUAL ajustado en la v1.5, aprobado el 25/12/2026)
+### 11.2 Textos del sistema (plantillas cerradas; aprobados el 18/12/2026; TXT-AN-SP, TXT-AN-EFECTIVO, TXT-AN-CURSO y TXT-AN-DAR, de la v1.4, aprobados el 23/12/2026; TXT-AN-DI-ANUAL ajustado en la v1.5, aprobado el 25/12/2026; TXT-CE-VALORES, de la v1.7, aprobado el 27/12/2026)
 
 | Clave | Texto |
 |---|---|
 | TXT-CE-MENSAJE | «El mensaje de la Dirección no debe prometer beneficios, anunciar sanciones ni contradecir el código. No crea derechos ni obligaciones.» |
+| TXT-CE-VALORES (v1.7) | «La misión, la visión y los valores orientan. No sirven para sancionar ni deben prometer beneficios. Si quiere exigir una conducta, pídala como regla propia del código.» |
 | TXT-AN-DI-ANUAL | «Es momento de tu declaración anual de intereses. Son preguntas de sí o no. Declarar nunca es una falta.» |
 | TXT-AN-DI-SI | «Mientras Recursos Humanos resuelve, no intervengas en la decisión relacionada. A tu jefatura solo dile que tienes un impedimento, sin dar detalles.» |
 | TXT-AN-DI-PRIV | «No escribas montos, saldos ni patrimonio. Sobre otras personas, escribe solo lo necesario para entender la situación.» |
@@ -464,7 +473,7 @@ Ningún aviso lleva el contenido de una declaración, un regalo o un asunto (not
 PATRON_RAZON_SOCIAL, REP_NOMBRE, DOC_FOLIO, DOC_FOLIO_TIPO, TRAB_NOMBRE, PUESTO, AREA, PERSONA_JEFATURA, DIRECTOR_AREA, PUESTO_DIRECCION_TECNICO, FECHA_INICIO, BAJA_FECHA, CANAL_DENUNCIAS, DIAS_ACUSE_DENUNCIA, COMITE_INTEGRANTES, ANIOS_CONSERVACION_DISCIPLINARIOS, TABLA_CONSERVACION, CONS_RETENCION, LINEA_ESTADO, EMPRESA_MISION, EMPRESA_VISION, EMPRESA_VALORES y la tabla de UMA.
 
 ### 12.2 Del corte (VIII) y del cuestionario, ya pedidas en PL-15, PL-16 y RH-18
-COMPLIANCE_CE_VERSION, _FECHA, COMPLIANCE_AN_VERSION, _FECHA, COMPLIANCE_REGALOS_UMBRAL_UMA, COMPLIANCE_REGALOS_UMBRAL_PESOS, COMPLIANCE_DI_MES_ANUAL, COMPLIANCE_AUTORIDAD_ATIENDE, COMPLIANCE_INTERMEDIARIO_AUTORIZA_PUESTO, COMPLIANCE_ORGANO_CONTACTO, COMPLIANCE_ANIOS_CONSERVACION_INTEGRIDAD, COMPLIANCE_CE_MENSAJE, _MENSAJE_FIRMA, _GOBIERNO, _EXTRANJERO, _CONSUMIDORES, _GRUPO, _LAVADO, _LAVADO_RESPONSABLE, _CONSULTAS, _FORMATOS, EMPRESA_VALORES_DESCRIPCION, PUESTO_EXPUESTO_INTEGRIDAD, PUESTOS_EXPUESTOS_INTEGRIDAD.
+COMPLIANCE_CE_VERSION, _FECHA, COMPLIANCE_AN_VERSION, _FECHA, COMPLIANCE_REGALOS_UMBRAL_UMA, COMPLIANCE_REGALOS_UMBRAL_PESOS, COMPLIANCE_DI_MES_ANUAL, COMPLIANCE_AUTORIDAD_ATIENDE, COMPLIANCE_INTERMEDIARIO_AUTORIZA_PUESTO, COMPLIANCE_ORGANO_CONTACTO, COMPLIANCE_ANIOS_CONSERVACION_INTEGRIDAD, COMPLIANCE_CE_MENSAJE, _MENSAJE_FIRMA, _GOBIERNO, _EXTRANJERO, _CONSUMIDORES, _GRUPO, _LAVADO, _LAVADO_RESPONSABLE, _CONSULTAS, _FORMATOS, EMPRESA_VALORES_DESCRIPCION, PUESTO_EXPUESTO_INTEGRIDAD, PUESTOS_EXPUESTOS_INTEGRIDAD. (v1.7) COMPLIANCE_CE_LAVADO_RESPONSABLE pasa de «nombre y puesto» a puesto o área; COMPLIANCE_CE_FORMATOS agrega, por formato, la fecha en que está listo y la versión del código.
 
 ### 12.3 Nuevas de esta especificación (se piden a Axia Plataforma)
 
@@ -584,6 +593,14 @@ Calendario: el 01/01/2027 es viernes. Días hábiles de lunes a viernes. **UMA d
 | 53 (v1.6) | La misma persona firma el 11/01/2027 | Se guardan los dos acuses; vigente desde el 04/01/2027; el límite de la COMP-DI no cambia |
 | 54 (v1.6) | RH elige la conducta 40 porque la persona no dijo que un pariente es servidor público | No se guarda: el hecho no es del inciso a) ni del b) |
 | 55 (v1.6) | Vale recibido sin pedirlo, registrado en plazo y entregado a Recursos Humanos, que aún no lo dona | «Registrado de buena fe»; no se ofrece la conducta 41 |
+| 56 (v1.7) | CE-8 en blanco | Bloqueo V1 |
+| 57 (v1.7) | CE-8 = «No sé» el 04/01/2027, sin cambios | COMP-CE sin 3.11; recordatorio a Consultoría AEXIS el 03/02/2027 y el 05/03/2027 |
+| 58 (v1.7) | CE-8 = «Sí» con el nombre de una persona | No se guarda (V23) |
+| 59 (v1.7) | CE-8 pasa de «No sé» a «Sí» con COMP-CE publicado | Versión nueva con 3.11; firma nueva de todas las personas |
+| 60 (v1.7) | CE-8 pasa de «No sé» a «No» | El texto impreso no cambia: no hay versión nueva; se cierra la tarea |
+| 61 (v1.7) | Mensaje de la Dirección sin quien lo firme | Bloqueo V22 |
+| 62 (v1.7) | CE-9 = «la Gerencia Jurídica» | 4.1 imprime «con la jefatura, con la Gerencia Jurídica o por el canal…»; Recursos Humanos no se menciona |
+| 63 (v1.7) | Versión nueva del código; la Empresa no confirma que el audio esté actualizado | 6.1 no menciona el audio |
 
 ---
 
@@ -747,4 +764,8 @@ El código se adapta sobre todo con el cuestionario y con reglas propias en el a
 | COMPLIANCE_TA_REGISTRO | Evento (diligencia) | 2.5 | V16 | Ninguno impreso |
 | COMPLIANCE_INT_*, COMPLIANCE_DON_ESTADO | Evento | 4.3, 4.4 | V8 a V10 | Ninguno impreso |
 | COMPLIANCE_IN_ASUNTO, COMPLIANCE_IN_INFORME | Evento | 2.8, 2.9 | V15 | Informe anual |
+| COMPLIANCE_CE_LAVADO (v1.7) | Configuración propia | Sí · No · No sé | Obligatoria (V1) | COMP-CE 3.11 y Anexo 1 |
+| COMPLIANCE_CE_LAVADO_RESPONSABLE (v1.7) | Configuración propia | Puesto o área | V2 y V23 | COMP-CE 3.11 |
+| COMPLIANCE_CE_FORMATOS (v1.7) | Configuración propia | Lista: tipo, detalle, fecha y versión del código | Solo los listos en COMPLIANCE_CE_FECHA | COMP-CE 6.1 |
+| COMPLIANCE_CE_MENSAJE_FIRMA (v1.7) | Configuración propia | Sin cambio | V22 | Mensaje de la Dirección |
 | COMPLIANCE_CE_AJUSTES, COMPLIANCE_AN_AJUSTES (v1.2) | Configuración propia (empresa), solo Consultoría | Tabla: clave del numeral y valor | Lista cerrada de 17.3; cambian solo con un cambio aceptado | Los numerales modificados de 17.3 y sus reglas en 2.2, 2.4, 2.5, 2.7 y 5.4 |
