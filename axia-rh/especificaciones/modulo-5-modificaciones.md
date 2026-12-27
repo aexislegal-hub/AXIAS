@@ -1,6 +1,6 @@
 # AXIA RH — MÓDULO 5: MODIFICACIÓN DE CONDICIONES DE TRABAJO
 
-Especificación para programación · Versión 1.8 · 23/12/2026 (pregunta de consulta al cambiar la jornada de varias personas de un área; sin cambio de textos; en la 1.7, del 22/12/2026, el acuerdo de horario flexible pasa a COMP-TS; sin cambio de textos; sobre la 1.6 del 21/12/2026)
+Especificación para programación · Versión 1.9 · 27/12/2026 (incidente grave en los días en casa y tareas al terminarlos; sin cambio de textos; en la 1.8, del 23/12/2026, pregunta de consulta al cambiar la jornada de varias personas de un área; sin cambio de textos; en la 1.7, del 22/12/2026, el acuerdo de horario flexible pasa a COMP-TS; sin cambio de textos; sobre la 1.6 del 21/12/2026)
 Fuente: modelo maestro del módulo 5 (Claude Doc, rev. 89, 19/12/2026: secciones 10 a 12), «Corte - Módulo 5» (19/12/2026, decisiones 30 a 34) y registro de decisiones 4.12 (19/12/2026); sobre la v1.3, cuya fuente fue: «AXIARH - Módulo 5 - Textos y reglas (borrador)», tercera versión, «Corte - Módulo 5» (01/12/2026), encargos del mapa del PMV del 18/11/2026, registro de decisiones del 01/12/2026 (decisiones P1 a P10 del diccionario único, impresión del navegador, encargos de Axia NOMs y retroalimentación de la primera corrida) y especificación v1.2 del 30/11/2026. El usuario dio por terminado el modelo maestro el 15/11/2026; sus aprobaciones siguen siendo provisionales hasta la revisión final.
 
 **Aprobación final del usuario: 21/12/2026.** Comprende todo el documento, incluidas las notas y los cambios que dicen «aprobación provisional».
@@ -17,6 +17,17 @@ Fuente: modelo maestro del módulo 5 (Claude Doc, rev. 89, 19/12/2026: secciones
 > **Nota de Cerebro (07/12/2026, encargo de Axia NOMs, NOM-017).** Los eventos que quedan Vigentes con cambio de puesto, de área o de lugar de prestación (renglón nuevo de `PERSONA_CENTRO_HISTORIAL`) se publican también a Axia NOMs. Con NOM-017 activa, un cambio de puesto agrega a `MOD_DOCUMENTOS_LISTA` la hoja de riesgos (NOM017-CR) y el registro de entrega (NOM017-RE) del puesto nuevo, en el mismo paquete de firma; sin análisis de riesgos firmado del puesto nuevo, el bloque dice «Todavía no aplica», abre el pendiente en Axia NOMs y no detiene el evento.
 
 > **Nota de Cerebro (09/12/2026, encargos de Axia NOMs del 07 y 08/12/2026, NOM-037; aprobados por el usuario en Axia NOMs).** (1) **Cambio definitivo del lugar de teletrabajo:** se documenta con MOD-1, apartado nuevo «Lugar de teletrabajo», que nace del pendiente que abre Axia NOMs con un aviso AV-2 definitivo y el nuevo lugar validado: «A partir del {{MOD_FECHA_EFECTOS}}, el lugar de prestación de los servicios en los días de teletrabajo es {{TELE_DOMICILIO_NUEVO}}, validado conforme al Anexo T2. Las demás condiciones de la modalidad no cambian.» Al quedar vigente, actualiza `TELE_DOMICILIO`. Un cambio temporal no lleva MOD-1. (2) **Fechas de la modalidad:** el MOD-1 con módulo T captura `TELE_FECHA_INICIO` (precarga `MOD_FECHA_EFECTOS`); con Axia NOMs y NOM-037 activas no puede ser anterior a la fecha en que `NOM037_PUEDE_INICIAR` = Sí, sin bloquear la firma del convenio. El regreso a presencial (MOD-2 o MOD-1) y el regreso urgente de M-T.9 llenan `TELE_FECHA_REGRESO`. (3) **Teletrabajo de hecho:** el pendiente de Axia NOMs (`NOM037_TELETRABAJO_DE_HECHO`) ofrece a RH el MOD-1 con módulo T o el comunicado de regreso a los días pactados.
+
+## Cambios de la versión 1.9 respecto de la 1.8 (27/12/2026)
+
+Encargo RH-46 de Axia Compliance, aplicado sin consulta por instrucción del usuario; posterior a su aprobación final. Ningún documento cambia y no hay variables nuevas.
+
+| # | Sección | Cambio |
+| --- | --- | --- |
+| 1 | 2; 3.1; 6; 15 | Incidente grave confirmado: la reducción o la terminación llega con causa «Operación», su soporte y `MOD_CAUSA_URGENTE` = Sí, sin recordatorio ni plazo de aviso. Casos 38 y 39 |
+| 2 | 6 | Un recordatorio «Sin efecto» nunca sustenta la causa «Falta de condiciones» |
+| 3 | 3.1 | El regreso temporal puede pedirse sin causa urgente |
+| 4 | 9 | Al terminar los días en casa: se detiene el apoyo de gastos y se recoge el equipo entregado solo para ellos |
 
 ## Cambios de la versión 1.8 respecto de la 1.7 (23/12/2026)
 
@@ -151,7 +162,7 @@ La 1.1 se corrió en el software (primera corrida de los módulos 1 a 5). Aplica
 | De instalaciones de un cliente al domicilio de la Empresa | MOD-2, «Centro de trabajo» | Dentro del ámbito; concluye la asignación al cliente |
 | Paso de presencial a híbrido | MOD-1, módulo H | — |
 | Ajuste o revocación de días en casa del híbrido, sin rebasar el 40 % | MOD-2 | Con `TELE_AVISO_DIAS` y causa (`MOD_DIAS_CASA_CAUSA`); el regreso temporal a petición de la persona, sin plazo de aviso (1.6) |
-| Suspensión inmediata de los días en casa por incidente grave (COMP-HJ 8.4) | Ninguno de este módulo | La registra Axia Compliance (`COMPLIANCE_HIB_SUSPENSION`); la versión de condiciones no cambia (1.6) |
+| Suspensión inmediata de los días en casa por incidente grave (COMP-HJ 8.4) | Ninguno de este módulo | La registra Axia Compliance (`COMPLIANCE_HIB_SUSPENSION`); la versión de condiciones no cambia (1.6). (1.9) Si RH confirma el incidente y reduce o termina los días en casa, se emite MOD-2 (3.1) |
 | Horario flexible temporal, o horario temporal por emergencia familiar (COMP-TS, parte C; antes COMP-HS, parte C) | Ninguno de este módulo | Acuerdo escrito temporal; no cambia la versión de condiciones (1.6 y 1.7) |
 | Horario permanente distinto, semana comprimida o cambio de tipo de jornada | MOD-1, módulo de jornada | Aunque nazca de una solicitud COMP-TS o COMP-HS (1.6 y 1.7) |
 | Días en casa que rebasan el 40 %, o paso de presencial a teletrabajo | MOD-1, módulo T | Voluntario y por escrito |
@@ -185,7 +196,9 @@ Si un evento combina cambios de MOD-1 y de MOD-2 con la misma fecha de efectos, 
 7. **Vista previa, generar y enviar.** Vista previa de cada documento; borrador con marca de agua mientras haya validaciones pendientes; versión definitiva y envío a firma o entrega. «Descargar todos» entrega el ZIP con los documentos del evento.
 8. **Seguimiento.** Estado (4), firma, negativa, evidencia.
 
-**Días en casa, causa del cambio (1.6).** Al reducir o dejar sin efecto los días en casa, RH elige `MOD_DIAS_CASA_CAUSA`: Operación (texto obligatorio), Falta de condiciones (solo con Axia Compliance activa) o Petición de la Persona Trabajadora. Con Axia Compliance activa, la tarea llega de `COMPLIANCE_HIB_TERMINACION` con la causa, su soporte y la fecha de efectos precargados. Un aumento de días dentro del 40 % no lleva causa. En el regreso urgente, RH ve solo «Petición de la Persona Trabajadora»; la opción que la persona eligió no pasa a este módulo.
+**Días en casa, causa del cambio (1.6).** Al reducir o dejar sin efecto los días en casa, RH elige `MOD_DIAS_CASA_CAUSA`: Operación (texto obligatorio), Falta de condiciones (solo con Axia Compliance activa) o Petición de la Persona Trabajadora. Con Axia Compliance activa, la tarea llega de `COMPLIANCE_HIB_TERMINACION` con la causa, su soporte y la fecha de efectos precargados. Un aumento de días dentro del 40 % no lleva causa. En el regreso urgente, RH ve solo «Petición de la Persona Trabajadora»; la opción que la persona eligió no pasa a este módulo. (1.9, RH-46 e) El regreso temporal puede pedirse también sin causa urgente; sigue sin plazo de aviso.
+
+**Incidente grave confirmado (1.9; RH-46 d; COMP-HJ 8.4).** Cuando Axia Compliance confirma el incidente, la tarea de reducir o terminar los días en casa llega con `MOD_DIAS_CASA_CAUSA` = Operación, su soporte y `MOD_CAUSA_URGENTE` = Sí, con su texto. No pide COMP-HR ni plazo de aviso. Si el incidente no se confirma o vence el plazo para resolverlo, no hay tarea y los días en casa se reanudan.
 
 **Tarea de convenio desde una solicitud (1.6).** Cuando una COMP-HS de días en casa queda autorizada, el sistema abre aquí la tarea: MOD-1 con módulo H si la persona no lo tiene, o MOD-2 si solo cambian los días. Precarga `TELE_DIAS`, `TELE_DOMICILIO` y `HIBRIDO_ORIGEN` = Solicitud de la Persona Trabajadora. Si hay equipo asignado, exige la carta responsiva con inventario. Al firmarse o emitirse, devuelve la fecha; sin firma a los 30 días naturales de la autorización, la tarea se cancela y la solicitud queda Caducada.
 
@@ -294,7 +307,7 @@ La reasignación temporal no cambia el centro titular ni el centro del conteo de
 | `HIBRIDO_ORIGEN` = Decisión de la Empresa con `HIBRIDO_APOYO_MODO` = Sin apoyo | Bloqueo |
 | MOD-2 de días en casa sin módulo H vigente; MOD-2 de reversibilidad sin módulo T vigente | Bloqueo |
 | (1.6) MOD-2 que reduce o deja sin efecto los días en casa sin `MOD_DIAS_CASA_CAUSA` | Bloqueo |
-| (1.6) `MOD_DIAS_CASA_CAUSA` = Falta de condiciones sin un COMP-HR con `COMPLIANCE_HIB_RECORDATORIO_ESTADO` = Repetido, del mismo tipo de condición y con el plazo de explicación vencido | Bloqueo: «Primero registre el recordatorio y espere la explicación de la persona. Si vuelve a ocurrir, podrá emitir el comunicado.» |
+| (1.6) `MOD_DIAS_CASA_CAUSA` = Falta de condiciones sin un COMP-HR con `COMPLIANCE_HIB_RECORDATORIO_ESTADO` = Repetido, del mismo tipo de condición y con el plazo de explicación vencido | Bloqueo: «Primero registre el recordatorio y espere la explicación de la persona. Si vuelve a ocurrir, podrá emitir el comunicado.» (1.9) Un COMP-HR «Sin efecto», porque RH aceptó la explicación, nunca cumple esta condición |
 | (1.6) Fecha de efectos anterior a emisión + `TELE_AVISO_DIAS` con causa Operación o Falta de condiciones, sin `MOD_CAUSA_URGENTE` = Sí | Bloqueo |
 | Centro de adscripción fuera de `CT_AMBITO` por MOD-2 | Bloqueo: MOD-1 con módulo de centro |
 | REPSE: `REPSE_ESTADO` = Vencido o Cancelado; o cliente sin contrato vigente en el catálogo o sin confirmación del objeto social con soporte (con Axia REPSE activa, estas dos las sustituye el estado del contrato) | Bloqueo |
@@ -360,8 +373,8 @@ Destinatarios: **P** Persona Trabajadora · **RH** · **C** consultoría · **Ct
 
 | Módulo | Qué recibe de este módulo |
 | --- | --- |
-| Nómina | `SALARIO_PERSONA` vigente por fecha; diferencias de aumentos retroactivos; prestaciones de la versión de la persona; fin del apoyo de gastos de días en casa |
-| Paquete de contratación | La carátula de documentos posteriores imprime `SALARIO_PERSONA`; nuevos perfiles, convenio de confidencialidad, carta responsiva, asignación de correo y acta de devolución que dispara un cambio de puesto o de modalidad; (21/12/2026) al terminar los días en casa, el acta propone los bienes marcados «Para uso en casa» del inventario (paquete, cambio 32) |
+| Nómina | `SALARIO_PERSONA` vigente por fecha; diferencias de aumentos retroactivos; prestaciones de la versión de la persona; fin del apoyo de gastos de días en casa. (1.9, RH-46 f) El apoyo del módulo H se detiene en la fecha de efectos de la terminación, también si llega por incidente grave |
+| Paquete de contratación | La carátula de documentos posteriores imprime `SALARIO_PERSONA`; nuevos perfiles, convenio de confidencialidad, carta responsiva, asignación de correo y acta de devolución que dispara un cambio de puesto o de modalidad; (21/12/2026) al terminar los días en casa, el acta propone los bienes marcados «Para uso en casa» del inventario (paquete, cambio 32). (1.9, RH-46 f) RH recibe la tarea de recoger solo ese equipo; el que la persona usa también en el centro de trabajo no se devuelve |
 | RIT | Lote de «Ajuste legal de jornada» (MOD-2); el Anexo B resume turnos del catálogo; las personas con condiciones anteriores no cambian por depositar uno nuevo; el conteo por centro usa el centro de adscripción |
 | Módulo 4 | Salario, puesto y jornada de la versión de la persona en `BAJA_FECHA`; en ascenso temporal, el salario del puesto ocupado |
 | Vacaciones y aguinaldo | `SALARIO_PERSONA` vigente al iniciar cada bloque y a `AGUINALDO_FECHA_PAGO` |
@@ -789,3 +802,5 @@ Si cambian, afectan textos o alertas, no la estructura.
 | 35. Suspensión por incidente grave | Suspensión el 10/03/2027, reanudada el 17/03/2027 | Sin MOD-2; los días pactados de ese lapso se esperan presenciales en el módulo 9 |
 | 36. Consulta previa | MOD-1 de horario para una persona del área el 1/03/2027 y para otra el 20/03/2027; COMP-TF publicada | La primera no genera pregunta; con la segunda, «¿Ya se consultó?». Los dos convenios se generan con cualquier respuesta |
 | 37. Reforma de la jornada | Lote de «Ajuste legal de jornada» para 12 personas | Pregunta por área con «Es por una reforma» propuesta; el lote no se detiene |
+| 38. Incidente grave confirmado (1.9) | Suspensión el 10/03/2027; el 17/03/2027 RH resuelve que trabajar en casa no es seguro y termina la modalidad | MOD-2 con causa «Operación» y causa urgente, sin COMP-HR ni plazo de aviso; se detiene el apoyo de gastos y se recoge el equipo de casa |
+| 39. Recordatorio sin efecto (1.9) | COMP-HR «Sin efecto» y una nueva falla de la misma condición | Bloqueo de MOD-2 con causa «Falta de condiciones»: hace falta otro recordatorio |
