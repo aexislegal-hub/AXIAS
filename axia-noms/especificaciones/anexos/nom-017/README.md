@@ -22,3 +22,5 @@ Documentos de diseño a los que remite la especificación (no son textos que se 
 | `NOM-017 - Revisión de sencillez y flujo.md` | Por qué cambian la ruta, las preguntas y los textos de pantalla en la v1.1 | Subido (06/12/2026) |
 
 **Nota de Cerebro (23/12/2026, diagrama y documentos de referencia).** NOM017-PU lleva diagrama (`../diagramas/NOM017-PU.html`) y documentos de referencia. Los demás documentos del módulo, no. Regla común: `axia-compliance/modelos/Carátula de las políticas.md`, sección 4 (decisión DR-1 del usuario, 23/12/2026). Estado: aprobado por el usuario (23/12/2026).
+
+**Nota de Cerebro (27/12/2026).** Con la v1.5 cambian, sin tocar el texto impreso, las reglas de la CT («Modelos de contratistas, supervisión y expediente de inspección», 1) y la experiencia en la plataforma (10): enlace activo hasta CT_FIN para la lista de personal, estado de la cláusula por comunicación y registro de medidas desde la ronda. Estado: pendiente de aprobación del usuario.

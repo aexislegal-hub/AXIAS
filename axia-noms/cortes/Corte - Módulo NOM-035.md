@@ -1,4 +1,13 @@
-# Corte - Módulo NOM-035 (25/12/2026, act. 29)
+# Corte - Módulo NOM-035 (27/12/2026, act. 30)
+
+**Act. 30 (27/12/2026, Cerebro):** Especificación v1.5, pendiente de aprobación del usuario. Atiende cuatro encargos de Axia Compliance del 26 y 27/12/2026 y los avisos del canal y del protocolo.
+- **Decisiones nuevas:** (1) NOM035-PO con texto corregido: cada centro, lo que le toca por su número de personas (3.1, 3.2 y 8.2); exámenes con los límites del 5.6 (3.4 y 9.4.8); un solo protocolo (5.2); quejas sin frases que desalienten denunciar (2 y 6.3); acontecimientos traumáticos severos conforme al 4.1 y al 5.5 (7); acuse por persona solo con Axia RH (10.1). Detalle en el apartado I del modelo. (2) COMP-PO-035 se genera en lugar de NOM035-PO solo con Axia Compliance activa y CANAL_DENUNCIAS_PLATAFORMA = Sí. (3) NOM035_VALORACION agrega «No autorizó», con la constancia NOM035-NA, sin motivo, que solo ven el contacto de canalización y AEXIS; en inspección se informa el número. (4) Los datos que necesita COMP-PO-035 funcionan sin Axia NOMs y se toman al contratarla. (5) COMP-PA acredita también 8.2 h) 1 y 3 (D19 y D20).
+- **Decisiones que cambian el registro:** la condición para sustituir NOM035-PO (antes, «CANAL_DENUNCIAS no vacío») y el texto de NOM035-PO del 08/12/2026.
+- **Variables:** ninguna nueva. Cambian los valores de NOM035_VALORACION y el detalle de NOM035_POLITICA_DIFUSION. Lee COMPLIANCE_PO_ACUSE, COMPLIANCE_PO_ACUSE_VIGENTE, COMPLIANCE_PO_EVALUACION y COMPLIANCE_PROTOCOLO_ACUERDO_FECHA.
+- **Dependencias:** Axia Plataforma, registrar el valor nuevo y la clave NOM035-NA (encargo del 27/12/2026; no bloquea).
+- **Fuentes:** NOM-035-STPS-2018 (DOF 23/10/2018), 2, 4.1, 5.1 a 5.8, 6.1 a 6.7, 8.2 h) y evaluación de la conformidad del 5.6; Reglamento Federal de Seguridad y Salud en el Trabajo (DOF 13/11/2014), art. 43. Leídos el 27/12/2026. El numeral 2 de la norma no incluye el 5.6 ni el 5.8 para los centros de hasta 15 personas; ahí N035-06 y el registro c) se fundan en el art. 43, fracs. IV y VI, del Reglamento.
+- **Interpretación propia:** que la constancia de que la persona no autorizó el examen baste para el 5.6; la norma no lo dice.
+- **Pendientes y contradicciones:** ninguno propio. Lo demás, igual que en la act. 29.
 
 **Act. 29 (25/12/2026, Cerebro):** Aviso de Axia Compliance del 23/12/2026. La sección 14 dice qué fecha se muestra de cada fila CMP-TF, CMP-PF y CMP-PA, y que CMP-PF-07 «Sin datos» no se muestra como «Cumple» ni sirve de soporte de una acción (caso 67). Nuestros encargos del 23/12/2026 a Axia Compliance y a Axia Plataforma quedaron atendidos. Decisión del usuario (23/12/2026): no hace falta un procedimiento de evaluación con diagrama. Sin variables nuevas ni contradicciones; la especificación sigue en v1.4. Lo demás, igual.
 

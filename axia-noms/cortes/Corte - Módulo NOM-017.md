@@ -1,4 +1,11 @@
-# Corte - Módulo NOM-017 (25/12/2026, actualización 23)
+# Corte - Módulo NOM-017 (27/12/2026, actualización 24)
+
+**Actualización 24 (27/12/2026, Cerebro):** Especificación v1.5, pendiente de aprobación del usuario. Atiende el encargo de Axia Compliance del 27/12/2026 (COMP-CN).
+- **Decisiones nuevas:** (1) el enlace del contratista sigue activo hasta CT_FIN, solo para actualizar la lista de personal; también puede cargarla quien contrata o RH. (2) El estado de la cláusula se lee por comunicación (COMPLIANCE_CN_CUBRE): una hoja no cubre trabajos distintos. (3) «Ya está en el contrato» abre la confirmación de Axia Compliance. (4) La ronda muestra las medidas abiertas y «Registrar una medida»; nada condiciona detener un trabajo. (5) Los contratistas capturados en Axia Compliance se reutilizan.
+- **Decisiones que cambian el registro:** la vigencia del enlace (antes, hasta CT_INICIO).
+- **Variables:** ninguna nueva. Lee COMPLIANCE_CN_CUBRE, COMPLIANCE_CN_MEDIDAS y REPSE_CONTRATO_LUGARES.
+- **Dependencias:** Axia Plataforma ya registró el enlace hasta CT_FIN (usuarios v1.23, 11) y las variables (diccionario v1.39, 13.10).
+- **Pendientes y contradicciones:** ninguno. NOM017-CT no cambia. Lo demás, igual que en la actualización 23.
 
 **Actualización 23 (25/12/2026, Cerebro):** Cotejo literal de los avisos de privacidad con la LFPDPPP (PDF vigente de la Cámara de Diputados; última reforma, DOF 14/11/2025). **Aprobado por el usuario el 25/12/2026 (aprobación final).** Sin variables nuevas; la especificación sigue en v1.4.
 

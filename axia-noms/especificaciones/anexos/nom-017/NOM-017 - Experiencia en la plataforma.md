@@ -202,6 +202,8 @@ La persona responsable de entrega puede ser la misma que la supervisora; el sist
 - Con «Servicios u obras especializadas», enlace al autodiagnóstico REPSE con la ruta de contratante preseleccionada y, con Axia REPSE, el estado del registro del contratista a la vista, solo como información (v1.3).
 - Con Axia Compliance, tarjeta «Cláusula de seguridad» al dar de alta al contratista y su estado a la vista, sin bloquear (v1.4; especificación, 3.11).
 - En el enlace, antes de subir la lista, «Descargar el aviso» de privacidad para entregarlo a cada persona (v1.4).
+- El enlace sigue activo hasta el fin de los trabajos, solo para actualizar la lista de personal; también puede cargarla quien contrata (v1.5; especificación, 3.11).
+- El estado de la cláusula se muestra por comunicación. En la ronda, medidas abiertas del contratista y botón «Registrar una medida», sin condicionar que se detenga el trabajo (v1.5; especificación, 3.12).
 
 **Visitantes (opcional por centro, apagado por omisión).**
 - Pantalla en el acceso, sin usuario, con el equipo obligatorio del área a la que van, préstamo y devolución con firma en la tableta.

@@ -1,4 +1,10 @@
-# Corte - Módulo NOM-037 (25/12/2026, actualización 12)
+# Corte - Módulo NOM-037 (27/12/2026, actualización 13)
+
+**Actualización 13 (27/12/2026, Cerebro):** Encargos de Axia Compliance del 25 y 27/12/2026, pendiente de aprobación del usuario. La especificación sigue en v1.2, con Nota de Cerebro; el texto de NOM037-PT no cambia.
+- **Decisiones nuevas:** (1) con Axia Compliance activa y sin Axia NOMs funcionan la política y sus acuses, sin las demás filas (decisión del usuario del 27/12/2026, CP2; especificación, 3.5 bis). (2) El aviso previo a la firma se confirma con una oración más: «La Empresa debe cumplirlas por su cuenta». (3) En ese cliente, los avisos, el horario flexible, la lactancia y las sugerencias que la política ofrece desde el portal llegan como mensaje escrito a Recursos Humanos; la violencia familiar, solo al contacto designado. (4) N037-21 cuenta también la constancia de negativa ante dos testigos.
+- **Variables:** ninguna nueva.
+- **Dependencias:** Axia Compliance, mostrar el aviso con la oración agregada; Axia Plataforma, el mensaje a Recursos Humanos (encargos del 27/12/2026). Un cambio en el 4.4 de la política (cámara y micrófono) se avisa a Axia Compliance.
+- **Pendientes y contradicciones:** se cierra el pendiente sobre los acuses de la política (sección 16, punto 2). Lo demás, igual que en la actualización 12.
 
 **Actualización 12 (25/12/2026, Cerebro):** NOM037_TELETRABAJO_DE_HECHO se mide por horas y no por días, para seguir la decisión del usuario del 25/12/2026 sobre PORC_TIEMPO_DOMICILIO (Axia RH, cambio 47; LFT, 330-A). Los días que cuentan y los que no cuentan siguen igual. Dependencias: Axia RH, horas de cada día en la consulta mensual del módulo 9 (mientras, sigue por días); Axia Plataforma, definición en el diccionario. Sin variables nuevas ni cambios en los modelos; la especificación sigue en v1.2. Lo demás, igual.
 

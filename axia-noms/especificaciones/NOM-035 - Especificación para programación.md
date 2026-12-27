@@ -1,8 +1,24 @@
 # AXIA NOMs — MÓDULO NOM-035: FACTORES DE RIESGO PSICOSOCIAL
 
-**Especificación para programación v1.4** · 23/12/2026 · Cerebro de Axia NOMs
+**Especificación para programación v1.5** · 27/12/2026 · Cerebro de Axia NOMs
 
-**Estado.** v1.4 emitida el 23/12/2026 y **aprobada por el usuario ese día (aprobación final)**. Atiende los encargos de Axia RH y de Axia Compliance del 22 y 23/12/2026 y sustituye a la v1.3 (18/12/2026; aprobación final del usuario el 21/12/2026), que queda en el historial (commit 7d8b518).
+**Estado.** v1.5 emitida el 27/12/2026, pendiente de aprobación del usuario. Atiende los encargos de Axia Compliance del 26 y 27/12/2026 y sustituye a la v1.4 (23/12/2026; aprobación final del usuario ese día), que queda en el historial (commit 0825b07).
+
+**Cambios respecto de la v1.4** (27/12/2026):
+
+| Sección | Cambio | Origen |
+|---|---|---|
+| 3.12 y modelo NOM035-PO | **Texto corregido de la política**: alcance según el número de personas del centro, exámenes con los límites del 5.6, un solo protocolo, quejas, acontecimientos traumáticos severos y constancia de entrega. Detalle en el apartado I del modelo | Propuesta de Axia Compliance del 27/12/2026 |
+| 3.12, 10 y 15.2 | **Condición de generación:** COMP-PO-035 (texto completo) en lugar de NOM035-PO solo con Axia Compliance activa **y** CANAL_DENUNCIAS_PLATAFORMA = Sí. Antes decía «CANAL_DENUNCIAS no vacío», que daba la política equivocada con un canal ajeno a la plataforma | Encargo de Axia Compliance del 27/12/2026 |
+| 3.12 y 12 | **Advertencia al firmar** NOM035-PO si no consta el acuerdo del protocolo. No bloquea | Consecuencia del texto corregido (5.2) |
+| 3.12 y 14 | **Acuse por persona** con tres tipos (lectura, impreso y constancia ante dos testigos), aparte de la difusión por centro, que es la que pide la norma | Encargos de Axia Compliance del 27/12/2026 |
+| 3.8, 3.8 bis, 4.3, 11, 12, 13, 14 y 15.3 | **NOM035_VALORACION agrega «No autorizó»**, con constancia sin motivo (NOM035-NA), como evidencia de N035-06. En inspección se informa el número, sin nombres | Encargo de Axia Compliance del 27/12/2026 |
+| 14 | **Fundamento de N035-06 y N035-09 en centros de hasta 15 personas:** el art. 43, fracs. IV y VI, del Reglamento Federal de Seguridad y Salud en el Trabajo, porque el numeral 2 de la norma no los incluye. Ninguna fila cambia de alcance | Hallazgo de Cerebro al cotejar el encargo |
+| 3.13 (nueva) | **Uso con Axia Compliance y sin Axia NOMs** de siete datos de este módulo; al contratar Axia NOMs se toman sin volver a pedirlos | Encargo de Axia Compliance del 27/12/2026 |
+| 14 | COMP-PA acredita también 8.2 h) 1 y 3 (D19 y D20); CMP-TF-03 conserva el acuerdo anterior mientras rija la versión anterior; conteo aparte de las constancias de negativa; efecto de las versiones nuevas del canal y del protocolo en CMP-CP-01 a 03 | Avisos de Axia Compliance del 26 y 27/12/2026 |
+| 18 | Casos 68 a 80 | — |
+
+**Estado de la v1.4.** Emitida el 23/12/2026 y **aprobada por el usuario ese día (aprobación final)**. Atiende los encargos de Axia RH y de Axia Compliance del 22 y 23/12/2026 y sustituye a la v1.3 (18/12/2026; aprobación final del usuario el 21/12/2026), que queda en el historial (commit 7d8b518).
 
 **Cambios respecto de la v1.3** (23/12/2026):
 
@@ -147,7 +163,7 @@ Fuentes adicionales de la v1.3 (cotejo del 18/12/2026, solo lectura del reposito
 | Resultados del centro | Evento | Distribución y promedio por nivel; niveles 0 a 9 del reporte (sección 5.6) |
 | Aplicación individual de Guía I | Persona | Motivo, acceso, resultado; fuera de la ventana |
 | Canalización | Persona con Guía I positiva | NOM035_CANALIZADO, recordatorios |
-| Valoración | Persona | NOM035_VALORACION (dato sensible): origen, fecha, quién, exposición comprobada |
+| Valoración | Persona | NOM035_VALORACION (dato sensible): origen, fecha, quién, resultado (3.8 bis) y, si no la autorizó, la constancia (v1.5) |
 | Política de prevención | Empresa (difusión por centro) | Versiones firmadas, difusión con evidencia, revisiones (3.12) |
 | Documentos | Evento o persona | Catálogo de la sección 13, con NOM035_DOC_VERSION y NOM035_MEMBRETE_VERSION |
 | Programa | Evento | Alcance, acciones (tareas con estado), adopción, evaluación posterior |
@@ -302,7 +318,20 @@ Comportamiento:
 Vista con el historial de todos los eventos:
 - a) informes;
 - b) programas con su avance y evidencias;
-- c) personas con exposición comprobada (NOM035_VALORACION). Solo lo ven AEXIS y el contacto de canalización.
+- c) personas con exposición comprobada (NOM035_VALORACION). Solo lo ven AEXIS y el contacto de canalización. Las filas «No autorizó» no entran aquí: el 5.8 c) pide los nombres de quienes recibieron el examen y en quienes se comprobó la exposición.
+
+### 3.8 bis Exámenes y evaluaciones: resultado y constancia (v1.5; 5.5 y 5.6)
+
+- **Cuándo se registra una fila:** al canalizar a una persona con Guía I positiva (5.5) o al ofrecerle un examen o evaluación por violencia laboral o por factores de riesgo psicosocial (5.6: signos o síntomas y, además, el resultado de la identificación o una queja).
+- **Resultado:** Pendiente · Realizada con exposición comprobada · Realizada sin exposición comprobada · No acudió · **No autorizó**. «No acudió» es de quien aceptó y no se presentó; «No autorizó», de quien decidió no hacerse el examen.
+- **Al marcar «No autorizó»** el sistema genera la constancia NOM035-NA. No pide motivo ni ofrece un campo para escribirlo; tampoco lleva diagnóstico, señales, origen ni firma de la persona:
+
+  > El {{fecha}} se ofreció a {{TRAB_NOMBRE}} un examen o evaluación a cargo de la Empresa. La persona decidió no autorizarlo. Puede hacerlo después. Esta constancia no tiene efectos disciplinarios.
+
+- **Puede cambiar de opinión.** Si después lo autoriza, se agrega el nuevo resultado y se conserva la constancia. No hay recordatorios a la persona.
+- **Quién la ve:** el contacto de canalización y AEXIS, nadie más. RH, la Dirección, la jefatura y la comisión no ven ni el conteo por área. Cada acceso queda en NOM035_BITACORA_ACCESOS.
+- **En inspección** se informa el número, sin nombres, solo si la autoridad pregunta por el 5.6 (13.2).
+- **Alcance de esta evidencia.** La norma no dice qué pasa si la persona se niega. La constancia prueba que la Empresa ofreció el examen y lo puso a su cargo; que baste para el 5.6 es interpretación nuestra. Obligar a la persona no es alternativa: es un dato sensible y requiere su autorización.
 
 ### 3.9 Expediente de inspección (EXP-035)
 
@@ -352,12 +381,32 @@ Modelo y reglas completos en «NOM-035 – Modelo de política de prevención de
 - **Generación:** una por empresa, en el paso 2 de la ruta («Ten tu política de prevención»), precargada con las variables de empresa.
 - **Firma:** representante legal (REP_NOMBRE, FIRMA_SELLO_EMPRESA). Cada firma crea una versión (NOM035_POLITICA_VERSION, NOM035_POLITICA_FECHA). Sin firma, N035-01 no pasa a «Cumple».
 - **Carátula (v1.4):** la común de las políticas, con las reglas de la nota del apartado B del modelo: título, clave, versión, vigencia e historial en la página 1; DOC_MEMBRETE = Ninguno. Desde la versión 2 se confirma un resumen del cambio de hasta 160 caracteres (COMPLIANCE_POL_HISTORIAL).
+- **Advertencia al firmar (v1.5):** si CANAL_DENUNCIAS_PLATAFORMA = Sí y COMPLIANCE_PROTOCOLO_ACUERDO_FECHA está vacía, o si no hay canal de la plataforma, avisa que no consta el protocolo acordado que la política menciona. Texto en la regla F.2 del modelo. No bloquea; queda en la bitácora.
+- **Versión nueva (v1.5):** la política firmada sigue vigente hasta que se firma la siguiente; el texto corregido entra con ella y se difunde otra vez.
 - **Difusión por centro (NOM035_POLITICA_DIFUSION):** al menos un medio con evidencia: portal con acuse (con Axia RH; también al alta), cartel, folleto, boletín o correo, o la evaluación NOM-035.
+  - **Acuse por persona, aparte (v1.5).** Con «portal con acuse» se guarda, por persona y versión, uno de tres tipos: lectura en el portal, acuse impreso o constancia ante dos testigos (que no pueden ser su jefatura). Los tres cuentan como entregada desde su fecha, nunca hacia atrás; se muestran por separado y la constancia nunca aparece como lectura (reglas de Axia Plataforma, 4.8 bis). Con COMP-PO-035 se leen de COMPLIANCE_PO_ACUSE. **Difusión y acuse se miden por separado:** N035-08 a) depende de la difusión por centro, que es lo que pide la norma; el porcentaje de personas con acuse es informativo.
   - **Personal en instalaciones de clientes:** recibe la política con la difusión de su centro de adscripción (sección 0). Si el centro tiene personas en esa situación y todos sus medios registrados son físicos del centro (cartel o folleto), el sistema advierte, sin bloquear: «Hay personas de este centro que trabajan en instalaciones de un cliente; el cartel o folleto no les llega. Agrega el portal, el correo o una entrega impresa». Es recomendación, no requisito de la fila N035-08.
 - **Enlace en «Antes de comenzar»** (3.5): con política firmada, la pantalla agrega «Antes de empezar, puede leer la política de prevención de riesgos psicosociales de la Empresa: [Leer la política].» El enlace abre la versión vigente en otra ventana, sin salir del cuestionario. Al cierre de cada evento se registra en NOM035_POLITICA_DIFUSION el medio «Evaluación NOM-035», las fechas y el número de personas que pasaron por la pantalla; no se registra quién abrió el enlace.
 - **Quejas:** con CANAL_DENUNCIAS se imprime el canal; sin él, la política dice «por escrito ante Recursos Humanos» y la comisión de seguridad e higiene. Investiga el Comité de Integridad y Disciplina o, si la Empresa no lo tiene, quien designe la Dirección, sin relación con los hechos.
 - **Revisión (NOM035_POLITICA_REVISION):** pendiente para RH al cerrar cada evaluación y con cada reforma de la NOM-035. Confirmar sin cambios no crea versión.
-- **Axia Compliance:** la adoptó como dueña (13/12/2026). Con Axia Compliance activa y canal de la plataforma (CANAL_DENUNCIAS no vacío), la versión propia COMP-PO-035 sustituye 6.1, 6.2 y 9.2.3 de NOM035-PO, y N035-01 la toma como evidencia. Con la variante de Axia Compliance para clientes que solo tienen Axia NOMs, la política sigue siendo NOM035-PO, que imprime CANAL_DENUNCIAS y «quien designe la Dirección» como investigador. Si un cambio de la NOM-035 toca 6.1, 6.2 o 9.2 de NOM035-PO, se avisa a Axia Compliance (su aviso del 13/12/2026). Al 23/12/2026 sus textos vigentes son COMP-PO-035 v1.4 y la variante v1.2.1; el sistema toma siempre la versión publicada, así que la fila no cita un número de versión.
+- **Axia Compliance:** la adoptó como dueña (13/12/2026). **Desde la v1.5, la condición es doble:** con LINEA_ESTADO de Axia Compliance = Activa **y** CANAL_DENUNCIAS_PLATAFORMA = Sí se genera COMP-PO-035, que tiene su propio texto completo, en lugar de NOM035-PO, y N035-01 la toma como evidencia. En cualquier otro caso se genera NOM035-PO: sin Axia Compliance, con la variante para clientes que solo tienen Axia NOMs (imprime CANAL_DENUNCIAS y «quien designe la Dirección» como investigador) o con un canal ajeno a la plataforma, aunque CANAL_DENUNCIAS tenga valor. Las dos usan NOM035_POLITICA_VERSION y NOM035_POLITICA_FECHA; nunca hay dos vigentes. Si la condición cambia después de firmar, la política firmada sigue vigente y se crea el pendiente «Firma la nueva versión de la política». Todo cambio de NOM035-PO o de su Anexo 1 se avisa a Axia Compliance. El sistema toma siempre la versión publicada, así que ninguna fila cita un número de versión.
+
+### 3.13 Uso con Axia Compliance y sin Axia NOMs (v1.5)
+
+Un cliente con Axia Compliance activa y sin Axia NOMs necesita algunos datos de este módulo para COMP-PO-035. Siguen siendo de la NOM-035, con la misma definición, validación y permisos:
+
+| Dato | Para qué lo usa Axia Compliance |
+|---|---|
+| NOM035_RESPONSABLE | Persona responsable de la evaluación (9.2 y 9.5 de su política) |
+| NOM035_CONTACTO_CANALIZACION y NOM035_CANALIZACION_DESTINO | Seguimiento de los acontecimientos traumáticos severos y de los exámenes. El contacto externo acepta antes el compromiso de confidencialidad (sección 11) |
+| NOM035_VALORACION, con su constancia | Exámenes ofrecidos y su resultado (3.8 bis) |
+| NOM035_BITACORA_ACCESOS | Accesos a esos datos |
+| NOM035_POLITICA_VERSION, _FECHA, _DIFUSION y _REVISION | Firma, difusión por centro y revisión de la política |
+
+- **Solo eso.** Sin Axia NOMs no hay tarjeta, ruta, evaluación, filas N035 ni EXP-035.
+- **Al activarse Axia NOMs** se toman esos datos sin volver a pedirlos: el paso 1 de la ruta llega precargado para confirmar; el paso 2 aparece hecho si COMP-PO-035 está firmada; N035-01 y N035-08 a) usan sus fechas originales, y las valoraciones conservan su historial y sus accesos. Lo que falta sí se pide, por ejemplo NOM035_RESPONSABLE_CEDULA.
+- **COMPLIANCE_PO_EVALUACION no cuenta como evaluación.** Es una declaración de la Empresa. No fija la fecha de la última evaluación ni da «Cumple» a N035-02, N035-03 o N035-13; se muestra a AEXIS como dato para programar la primera.
+- **Al terminar Axia NOMs** con Axia Compliance activa, los datos de la tabla siguen en uso.
 
 ---
 
@@ -387,7 +436,7 @@ Borrador → Abierto → (Prórroga) → Cerrado → Calificado → Reporte emit
 
 ### 4.3 Canalización
 
-Aviso enviado → Canalizada (fecha, destino, evidencia opcional) → Valoración registrada (pendiente / con exposición comprobada / sin exposición comprobada / no acudió).
+Aviso enviado → Canalizada (fecha, destino, evidencia opcional) → Valoración registrada (pendiente / con exposición comprobada / sin exposición comprobada / no acudió / no autorizó, con su constancia; v1.5).
 
 ### 4.4 Programa y acciones
 
@@ -663,7 +712,7 @@ Lineamientos completos en «Informe de resultados y programa de intervención»,
 | NOM-030 | El resultado se integra al diagnóstico (7.6) con las variables de la sección 10.1. NOM035_PROGRAMA_VIGENTE y NOM035_PROGRAMA_FECHA alimentan su programa. La acción D01 remite el dominio «Condiciones en el ambiente de trabajo» a su diagnóstico y programa |
 | NOM-019 | La acción D02 pide a la comisión revisar en su recorrido las condiciones del ambiente de trabajo de las áreas señaladas (4.13, 9.5, 9.12); la comisión no evalúa factores psicosociales. **Recepción (P10):** una CSH_CANALIZACION de tipo «acontecimiento traumático severo» crea una tarea para NOM035_RESPONSABLE, que abre la Guía I individual si la persona está identificada. La comisión conserva solo folio y fecha |
 | NOM-037 | **Recepción de AV-1 (6.5).** Un NOM037_AVISO de tipo AV-1 con NOM037_AVISO_TIPO = «Acontecimiento traumático severo» funciona igual que una CSH_CANALIZACION de ese tipo: crea la tarea «Atiende el aviso de [persona]» para NOM035_RESPONSABLE, que abre la Guía I individual de esa persona con NOM035_GUIA1_MOTIVO = «Aviso de teletrabajo (AV-1)». La persona siempre está identificada, porque el aviso es suyo. Reglas: (1) la descripción (NOM037_AVISO_DESCRIPCION) la ve completa solo el responsable de la NOM-035 (y NOM037_RESPONSABLE, como dice el modelo de la NOM-037); la NOM-035 no la copia: la tarea la muestra desde el aviso; (2) el pendiente no dice el tipo de aviso ni el hecho, y la comisión solo ve que existe el aviso, con fecha y nombre (NOM-037, 2.2, regla 2); (3) la tarea no tiene fecha límite (NOM-037, 3.2); la Guía I individual sigue las reglas de siempre (NOM035_ACCESO_DIAS, T11 y, si resulta positiva, T9 y canalización); (4) si la persona ya contestó la Guía I por el mismo hecho, el responsable cierra la tarea con «Ya atendido» sin abrir otra; (5) no entra en EXP-035 ni en EXP-037, salvo el conteo de canalizaciones de 13.2, punto 9 |
-| Axia Compliance | Adopta como dueña la política NOM035-PO; COMP-PO-035 la sustituye en 6.1, 6.2 y 9.2.3 cuando la Empresa tiene Axia Compliance activa y canal de la plataforma (3.12). **Mecanismo de quejas** (8.1 b, 5.7 d): CANAL_DENUNCIAS es el nombre canónico (COMPLIANCE_MEDIO_QUEJAS es su equivalencia); el canal de la plataforma (CANAL_DENUNCIAS_PLATAFORMA = Sí) cubre tanto a quien tiene Axia Compliance como a quien solo tiene Axia NOMs, con la variante de Axia Compliance (formato de queja VII.4.3 y variante VII.4.4; investiga quien designe la Dirección). Protocolo de violencia laboral (8.2 g 2) y lineamiento contra la discriminación (8.2 a 2), también en la variante. **Evidencia común** (encargo del 15/12/2026): la matriz lee los estados de CMP-CP-01 a CMP-CP-03 (sección 14). **Ruta de entorno:** sus propuestas de acciones se cargan en el programa del centro sin datos del folio y con validación de AEXIS (3.7; decisión del usuario del 18/12/2026). **Políticas que apoyan el capítulo 8** (v1.4): COMP-TF, COMP-PF y COMP-PA se muestran como evidencia en N035-04 y en las acciones que atienden (sección 14). Las quejas de violencia que originen exámenes del 5.6 se registran en NOM035_VALORACION con origen «violencia laboral» |
+| Axia Compliance | Adopta como dueña la política NOM035-PO; COMP-PO-035, con texto completo, se genera en su lugar con Axia Compliance activa y CANAL_DENUNCIAS_PLATAFORMA = Sí (3.12; v1.5). Sin Axia NOMs, usa los datos de 3.13. **Mecanismo de quejas** (8.1 b, 5.7 d): CANAL_DENUNCIAS es el nombre canónico (COMPLIANCE_MEDIO_QUEJAS es su equivalencia); el canal de la plataforma (CANAL_DENUNCIAS_PLATAFORMA = Sí) cubre tanto a quien tiene Axia Compliance como a quien solo tiene Axia NOMs, con la variante de Axia Compliance (formato de queja VII.4.3 y variante VII.4.4; investiga quien designe la Dirección). Protocolo de violencia laboral (8.2 g 2) y lineamiento contra la discriminación (8.2 a 2), también en la variante. **Evidencia común** (encargo del 15/12/2026): la matriz lee los estados de CMP-CP-01 a CMP-CP-03 (sección 14). **Ruta de entorno:** sus propuestas de acciones se cargan en el programa del centro sin datos del folio y con validación de AEXIS (3.7; decisión del usuario del 18/12/2026). **Políticas que apoyan el capítulo 8** (v1.4): COMP-TF, COMP-PF y COMP-PA se muestran como evidencia en N035-04 y en las acciones que atienden (sección 14). Las quejas de violencia que originen exámenes del 5.6 se registran en NOM035_VALORACION con origen «violencia laboral» |
 | Axia CYA | Acciones de capacitación y sensibilización del programa (fila CAP-035-01, 10.2). Recibe de Axia CYA DNC_FECHA_CIERRE y la constancia de la consulta para la fila N035-16 (3.11). Entrega a Axia CYA, para su DNC, NOM035_RESULTADOS_DNC (10.2) |
 | Axia RH | PERSONA_CENTRO_HISTORIAL, CENTRO_PLANTILLA_NUM y CENTRO_ACTIVIDAD; organigrama y turnos para la segmentación. Acuse de la política en el portal y entrega al alta. Destino de acciones: perfiles de puesto, jornada, permisos, contratos. RIT: medidas por no participar, nunca por la negativa al aviso |
 | Axia Plataforma | Usuario maestro, AEXIS_MEMBRETE, perfiles, DATOS_SENSIBLES_ACCESO y bitácora inalterable, notificaciones y tareas programadas, correo de dominio neutro, SMS o mensajería, códigos de un solo uso, motor de gráficas imprimibles, motor de IA, plan anual de cumplimiento |
@@ -718,7 +767,7 @@ Matriz completa: «Matriz de permisos por perfil». La configuración general de
 - Respuestas, fichas individuales, el reporte con todos los grupos, la bitácora de envíos y el registro de accesos son solo de AEXIS. Salen a otra persona solo por la bitácora.
 - La Empresa ve estados de las personas, nunca respuestas.
 - Las jefaturas no ven quién falta por contestar. Ven el reporte solo de su área, y solo si cumple el mínimo.
-- Resultado de la Guía I, canalización y NOM035_VALORACION: solo AEXIS y el contacto de canalización.
+- Resultado de la Guía I, canalización y NOM035_VALORACION, incluidas la constancia de que no autorizó el examen y su conteo: solo AEXIS y el contacto de canalización. Nunca se usa para evaluar, sancionar ni decidir sobre el trabajo de la persona (v1.5).
 - **NOM035_BITACORA_ACCESOS:** quién abrió o descargó, con qué perfil, qué dato y cuándo. Cubre fichas, reporte completo, canalizaciones y valoraciones. Es inalterable.
 - Datos sensibles a DATOS_SENSIBLES_ACCESO: respuestas, ficha individual, resultado de la Guía I y NOM035_VALORACION.
 
@@ -761,6 +810,8 @@ Se programan **literalmente** desde los documentos aprobados, sin corregir la re
 | Aviso de la DNC al cliente sin Axia CYA | Esta especificación, 3.11 |
 | Política de prevención (NOM035-PO) y la línea de «Antes de comenzar» | «NOM-035 – Modelo de política de prevención de riesgos psicosociales», apartados B y F.3 bis |
 | Correo de NOM035_ENVIOS | Esta especificación, 3.6 |
+| Constancia de que la persona no autorizó un examen o evaluación (NOM035-NA) | Esta especificación, 3.8 bis (texto aprobado por el usuario para COMP-PO-035 el 27/12/2026) |
+| Advertencia al firmar la política sin protocolo acordado | Modelo NOM035-PO, regla F.2 |
 | Advertencia de difusión para personal en instalaciones de clientes | Esta especificación, 3.12 |
 
 Para el repositorio: el Cerebro exporta esos documentos y hojas como anexos de textos de esta especificación.
@@ -776,6 +827,7 @@ Para el repositorio: el Cerebro exporta esos documentos y hojas como anexos de t
 | NOM035-PO | Política de prevención de riesgos psicosociales | Paso 2 de la ruta; nueva versión con cada firma | No | La Empresa (firma el representante legal) |
 | NOM035-AV | Aviso de privacidad de la evaluación | Por versión (NOM035_AVISO_VERSION) | No | La Empresa (responsable); AEXIS como encargada, sin nombrarla |
 | NOM035-CA / NOM035-CN | Constancia de aceptación / de negativa | Por persona | No | Sistema |
+| NOM035-NA | Constancia de que no autorizó un examen o evaluación (v1.5) | Al marcar «No autorizó» en NOM035_VALORACION | No | Sistema |
 | NOM035-CP | Constancia de plantilla | Por centro y evento | No | La Empresa |
 | NOM035-AB | Aviso breve de actualización | Modalidad 2 sin aviso propio | No | La Empresa |
 | NOM035-ST | Constancia del sorteo | Muestra | No | Sistema |
@@ -804,7 +856,7 @@ Para el repositorio: el Cerebro exporta esos documentos y hojas como anexos de t
 8. Registro de difusión (NOM035_DIFUSION) y versión para el personal.
 9. Guía I: solo el número de canalizaciones registradas.
 
-**Nunca se incluyen:** respuestas, fichas, el reporte completo ni el registro del 5.8 c). Ese registro se muestra en consulta al inspector.
+**Nunca se incluyen:** respuestas, fichas, el reporte completo, el registro del 5.8 c) ni las constancias NOM035-NA. El registro del 5.8 c) se muestra en consulta al inspector. De las constancias, si la autoridad pregunta por el 5.6, el contacto de canalización o AEXIS informan solo el número (v1.5).
 
 ---
 
@@ -817,10 +869,10 @@ Para el repositorio: el Cerebro exporta esos documentos y hojas como anexos de t
 | N035-03 | 5.3, 7.1 b, 7.2, 7.3 | Identificación, análisis y evaluación del entorno | >50 | Evaluación cerrada con Guía III dentro de la periodicidad |
 | N035-04 | 5.4, 8.1, 8.2 | Medidas de prevención y control | Todos | Acciones del capítulo 8 registradas (incluidas las que vienen de la ruta de entorno, 3.7); con programa exigido, programa adoptado y al corriente. Con canal de la plataforma, CMP-CP-01 (protocolo acordado) se muestra como evidencia del 8.2 g) 2. Con Axia Compliance activa, también las políticas de trabajo flexible, fatiga y puertas abiertas (ver «Políticas de Axia Compliance que apoyan el capítulo 8»; v1.4) |
 | N035-05 | 5.5 | Identificación de acontecimientos traumáticos severos y canalización | Todos | Guía I aplicada en el último evento y canalizaciones registradas dentro de NOM035_DIAS_CANALIZACION |
-| N035-06 | 5.6 | Exámenes y evaluaciones cuando proceda | Todos (cuando ocurra) | NOM035_VALORACION registrada |
+| N035-06 | 5.6; en centros de hasta 15 personas, Reglamento Federal de Seguridad y Salud en el Trabajo, art. 43, frac. IV | Exámenes y evaluaciones cuando proceda | Todos (cuando ocurra) | NOM035_VALORACION registrada para cada caso: realizada, con quién la practicó, o «No autorizó», con su constancia (3.8 bis; v1.5). «Pendiente» deja la fila «En curso». Quien ve la fila sin ser AEXIS ni contacto de canalización solo ve su estado |
 | N035-07 | 5.7 e, f | Difusión de resultados y de posibles alteraciones a la salud | 16 o más | Versión para el personal con difusión y evidencia |
-| N035-08 | 5.7 a a d | Difusión de política, medidas y mecanismos | Todos | a) difusión de la política en el centro (NOM035_POLITICA_DIFUSION); b) y d), con canal de la plataforma: CMP-CP-02 (protocolo difundido con firma) y CMP-CP-03 (procedimiento del canal difundido) en «Cumple»; sin canal de la plataforma, evidencia cargada; c) difusión de las medidas del programa, cuando lo hay (NOM035_DIFUSION) |
-| N035-09 | 5.8 | Registros a), b) y c) | a y b: 16 o más; c: todos | Vista de registros del 5.8 completa |
+| N035-08 | 5.7 a a d | Difusión de política, medidas y mecanismos | Todos | a) difusión de la política en el centro (NOM035_POLITICA_DIFUSION); b) y d), con canal de la plataforma: CMP-CP-02 (protocolo difundido con firma) y CMP-CP-03 (procedimiento del canal difundido) en «Cumple»; sin canal de la plataforma, evidencia cargada; c) difusión de las medidas del programa, cuando lo hay (NOM035_DIFUSION). El porcentaje de personas con acuse de la política se muestra aparte y no cambia el estado (3.12; v1.5) |
+| N035-09 | 5.8; el c) en centros de hasta 15 personas, Reglamento, art. 43, frac. VI | Registros a), b) y c) | a y b: 16 o más; c: todos | Vista de registros del 5.8 completa |
 | N035-10 | 7.6 | Integración al diagnóstico de la NOM-030 | 16 o más | Resultado vinculado al diagnóstico vigente |
 | N035-11 | 7.7 | Informe | 16 o más | Informe emitido y firmado |
 | N035-12 | 7.8 | Resultado disponible para consulta | 16 o más | Informe emitido y NOM035_CONTACTO_CONSULTA configurado |
@@ -843,6 +895,8 @@ Reglas de lectura:
 - Las filas CMP-CP se calculan por empresa; la NOM-035 aplica el mismo estado a cada centro.
 - «Cumple» en CMP-CP cuenta como cumplido; ámbar de CMP-CP-02 o 03 deja la fila N035 «En curso»; rojo o pendiente la deja «Pendiente».
 - La evidencia se enlaza, no se copia: quien tenga acceso abre el registro en Axia Compliance.
+- **Versiones nuevas del canal y del protocolo (v1.5; avisos del 27/12/2026).** Si el protocolo cambia y pide un acuerdo nuevo, CMP-CP-01 y CMP-CP-02 conservan el estado de la versión vigente hasta que se acuerde la nueva. Si el procedimiento del canal cambia, CMP-CP-03 baja mientras el personal confirma la lectura, y N035-14 y N035-08 d) bajan con él («En curso» o «Pendiente», según su color). No es un incumplimiento: el mecanismo sigue funcionando, y la pantalla lo explica: «Falta que el personal confirme la versión nueva del procedimiento».
+- **Constancias de negativa (v1.5).** CMP-CP-02 cuenta también a quien se negó a firmar el protocolo ante dos testigos, en un conteo aparte. Se lee igual que antes; nunca se muestra como firma.
 - **N035-01 no lee CMP-CP-01.** El encargo pedía tomar la evidencia de N035-01 de CMP-CP-01 a 03, pero el 5.1 exige una política por escrito con los incisos a) a c), y el protocolo acordado es otro documento (LFT, art. 132, fr. XXXI; NOM-035, 8.2 g). Si N035-01 se diera por cumplida con el protocolo, la autoridad podría tener por incumplido el 5.1 al no ver la política. N035-01 sigue con NOM035-PO o COMP-PO-035, y el protocolo cuenta en N035-04.
 
 **Políticas de Axia Compliance que apoyan el capítulo 8** (v1.4; encargos del 22/12/2026). Aplica solo con LINEA_ESTADO de Axia Compliance = Activa. Todas se muestran en N035-04 y, si el programa del centro tiene la acción indicada, se ofrecen como soporte de esa acción:
@@ -850,15 +904,16 @@ Reglas de lectura:
 | Política | Filas que se leen | Qué acredita | Acciones que apoya | Límite |
 |---|---|---|---|---|
 | Trabajo flexible (COMP-TF) | CMP-TF-04, consulta anual de horarios | Participación del personal en la definición de los horarios (8.2 e) 1) | D12 | La consulta es aparte de los cuestionarios de la NOM-035: ni se mezclan ni se cruzan sus respuestas |
-| Trabajo flexible (COMP-TF) | CMP-TF-01, política publicada; CMP-TF-03, acuerdo sobre emergencias familiares; CMP-TF-06, emergencias y consultas atendidas | Apoyos para emergencias familiares, con los casos y los mecanismos definidos de común acuerdo (8.2 e) 3 y tabla del 10.2) | D13 | Sin CMP-TF-03 en «Cumple» falta el acuerdo, y la evidencia de D13 se muestra incompleta. Los casos de violencia familiar no se cuentan ni se muestran |
+| Trabajo flexible (COMP-TF) | CMP-TF-01, política publicada; CMP-TF-03, acuerdo sobre emergencias familiares; CMP-TF-06, emergencias y consultas atendidas | Apoyos para emergencias familiares, con los casos y los mecanismos definidos de común acuerdo (8.2 e) 3 y tabla del 10.2) | D13 | Sin CMP-TF-03 en «Cumple» falta el acuerdo, y la evidencia de D13 se muestra incompleta. Los casos de violencia familiar no se cuentan ni se muestran. Si COMP-TF cambia, CMP-TF-03 conserva el estado del acuerdo anterior mientras rija la versión anterior; la nueva no se publica sin su propio acuerdo (v1.5) |
 | Prevención de la fatiga (COMP-PF) | CMP-PF-01, política publicada; CMP-PF-07, descansos | Pausas y descansos (8.2 b) 2) y límites a las jornadas (8.2 e) 2) | D04 y D11 | Sus pausas cubren solo las tareas de riesgo (conducir, operar maquinaria, puestos críticos). En los demás puestos, D04 necesita su propia evidencia |
-| Puertas abiertas (COMP-PA) | CMP-PA-01, política publicada; CMP-PA-02, acuses; CMP-PA-05, conteo mensual | Participación y comunicación (8.1 c), manejo de conflictos, atención de problemas y mecanismos de comunicación (8.2 a) 1, 3 y 4, y c) 3) | D09, D17 y D22 | Se muestra solo si las tres filas están en «Cumple»; si no, no aparece ni se marca como faltante, porque la política es opcional. **Nunca acredita N035-14:** el mecanismo de quejas del 8.1 b) es el canal |
+| Puertas abiertas (COMP-PA) | CMP-PA-01, política publicada; CMP-PA-02, acuses; CMP-PA-05, conteo mensual | Participación y comunicación (8.1 c), manejo de conflictos, atención de problemas y mecanismos de comunicación (8.2 a) 1, 3 y 4, y c) 3), comunicación directa con las jefaturas y medio para que el personal opine (8.2 h) 1 y 3; v1.5) | D09, D17, D19, D20 y D22 | Se muestra solo si las tres filas están en «Cumple»; si no, no aparece ni se marca como faltante, porque la política es opcional. **Nunca acredita N035-14:** el mecanismo de quejas del 8.1 b) es el canal |
 
 Reglas de lectura:
 - **No cambian ningún estado.** N035-04 sigue dependiendo de las acciones del capítulo 8 y del programa. Una política publicada prueba que la medida existe, no que se aplica en ese centro; si por sí sola diera «Cumple», la autoridad podría encontrar un programa sin ejecutar.
 - Como soporte de una acción, se enlaza con su fecha. La acción se cierra con la validación de siempre (3.7).
 - **Fecha de cada fila (25/12/2026).** CMP-TF-01, CMP-PF-01 y CMP-PA-01: la de publicación de la política. CMP-TF-03: la del acuerdo. CMP-TF-04: la de la consulta. CMP-TF-06, CMP-PF-07, CMP-PA-02 y CMP-PA-05: la del último cálculo. La pantalla dice cuál es («Publicada el…», «Acuerdo del…», «Consulta del…», «Calculado al…»).
 - **CMP-PF-07 «Sin datos» (25/12/2026).** Llega así cuando el control de los descansos trabaja en modo Solo archivo. Se muestra «Sin datos», nunca «Cumple» ni como incumplimiento, y no se ofrece como soporte de D04 ni de D11; CMP-PF-01 sí se ofrece.
+- **Constancias de negativa (v1.5).** CMP-PA-02 (y CMP-TF-02, que aquí no se lee) cuentan la firma y, aparte, la constancia de negativa ante dos testigos. No cambia la lectura.
 - Los estados son por empresa y se aplican a cada centro propio. Solo se muestran conteos, sin nombres, y sin conteos por área.
 - La evidencia se enlaza, no se copia.
 - Sin Axia Compliance, las acciones se acreditan con evidencia cargada, como hasta ahora.
@@ -869,11 +924,11 @@ Reglas de lectura:
 
 ### 15.1 Reutilizadas (Axia RH y base común)
 
-PATRON_RAZON_SOCIAL, PATRON_NOMBRE_COMERCIAL, PATRON_DOMICILIO, PATRON_ACTIVIDAD, AVISO_CORREO_DATOS, AVISO_URL, CLIENTE_AVISO_PROPIO, CENTRO_NOMBRE, CENTRO_DOMICILIO, CENTRO_REGISTRO_PATRONAL, CENTRO_PLANTILLA_NUM, PERSONA_CENTRO_HISTORIAL, PUESTO, AREA, CLASIFICACION, PUESTO_TIPO_NOM035, JORNADA_TIPO, TRAB_NOMBRE, TRAB_CURP, TRAB_NSS, TRAB_SEXO, TRAB_EDAD, TRAB_EMAIL, TRAB_TELEFONO, TRAB_DOMICILIO, TRAB_ESTADO_CIVIL, TRAB_ESCOLARIDAD, TRAB_EXPERIENCIA_LABORAL, FECHA_INICIO, TIPO_RELACION, CT_DOMICILIO (solo adscripción), RESPONSABLES_NOMS, REP_NOMBRE, FIRMA_SELLO_EMPRESA, LUGAR_FIRMA, FECHA_FIRMA, CANAL_DENUNCIAS (nombre canónico desde el 13/12/2026; COMPLIANCE_MEDIO_QUEJAS es su equivalencia), CANAL_DENUNCIAS_PLATAFORMA, DENUNCIAS_ENLACE, LINEA_ESTADO, NOTIF_REMITENTE_NOMBRE, NOTIF_CORREO_REPORTES, NOTIF_DOMINIO, NOTIF_TIPO, LUGAR_TIPO, CLIENTE_INSTALACION_*. Por pedir a Axia RH (encargo del 08/12/2026): CENTRO_ACTIVIDAD (centro, texto, opcional).
+PATRON_RAZON_SOCIAL, PATRON_NOMBRE_COMERCIAL, PATRON_DOMICILIO, PATRON_ACTIVIDAD, AVISO_CORREO_DATOS, AVISO_URL, CLIENTE_AVISO_PROPIO, CENTRO_NOMBRE, CENTRO_DOMICILIO, CENTRO_REGISTRO_PATRONAL, CENTRO_PLANTILLA_NUM, PERSONA_CENTRO_HISTORIAL, PUESTO, AREA, CLASIFICACION, PUESTO_TIPO_NOM035, JORNADA_TIPO, TRAB_NOMBRE, TRAB_CURP, TRAB_NSS, TRAB_SEXO, TRAB_EDAD, TRAB_EMAIL, TRAB_TELEFONO, TRAB_DOMICILIO, TRAB_ESTADO_CIVIL, TRAB_ESCOLARIDAD, TRAB_EXPERIENCIA_LABORAL, FECHA_INICIO, TIPO_RELACION, CT_DOMICILIO (solo adscripción), RESPONSABLES_NOMS, REP_NOMBRE, FIRMA_SELLO_EMPRESA, LUGAR_FIRMA, FECHA_FIRMA, CANAL_DENUNCIAS (nombre canónico desde el 13/12/2026; COMPLIANCE_MEDIO_QUEJAS es su equivalencia), CANAL_DENUNCIAS_PLATAFORMA, DENUNCIAS_ENLACE, LINEA_ESTADO, COMPLIANCE_PROTOCOLO_ACUERDO_FECHA (solo para la advertencia de 3.12; v1.5), NOTIF_REMITENTE_NOMBRE, NOTIF_CORREO_REPORTES, NOTIF_DOMINIO, NOTIF_TIPO, LUGAR_TIPO, CLIENTE_INSTALACION_*. Por pedir a Axia RH (encargo del 08/12/2026): CENTRO_ACTIVIDAD (centro, texto, opcional).
 
 ### 15.2 De otras líneas
 
-COMP-PO-035 (Axia Compliance), estados de CMP-CP-01 a CMP-CP-03 (Axia Compliance, por empresa), estados y fechas de CMP-TF-01, 03, 04 y 06, CMP-PF-01 y 07, y CMP-PA-01, 02 y 05 (Axia Compliance, por empresa, sin nombres; v1.4), propuesta de acciones de la ruta de entorno (Axia Compliance, sin datos del folio), CSH_CANALIZACION (NOM-019), NOM037_AVISO con NOM037_AVISO_TIPO y NOM037_AVISO_DESCRIPCION (NOM-037, solo AV-1 de acontecimiento traumático severo), programa y diagnóstico de la NOM-030, NOM030_DESTINO_CANALIZACION (precarga de 3.1), MATRIZ_OBLIGACIONES, DATOS_SENSIBLES_ACCESO, AEXIS_MEMBRETE (plataforma), MATRIZ_CAPACITACION_NOM (plataforma), DNC_FECHA_CIERRE y constancia de la consulta (Axia CYA, por centro), perfiles y usuarios temporales (Axia Plataforma).
+COMP-PO-035, COMPLIANCE_PO_ACUSE, COMPLIANCE_PO_ACUSE_VIGENTE y COMPLIANCE_PO_EVALUACION (Axia Compliance; v1.5; 3.12 y 3.13), estados de CMP-CP-01 a CMP-CP-03 (Axia Compliance, por empresa), estados y fechas de CMP-TF-01, 03, 04 y 06, CMP-PF-01 y 07, y CMP-PA-01, 02 y 05 (Axia Compliance, por empresa, sin nombres; v1.4), propuesta de acciones de la ruta de entorno (Axia Compliance, sin datos del folio), CSH_CANALIZACION (NOM-019), NOM037_AVISO con NOM037_AVISO_TIPO y NOM037_AVISO_DESCRIPCION (NOM-037, solo AV-1 de acontecimiento traumático severo), programa y diagnóstico de la NOM-030, NOM030_DESTINO_CANALIZACION (precarga de 3.1), MATRIZ_OBLIGACIONES, DATOS_SENSIBLES_ACCESO, AEXIS_MEMBRETE (plataforma), MATRIZ_CAPACITACION_NOM (plataforma), DNC_FECHA_CIERRE y constancia de la consulta (Axia CYA, por centro), perfiles y usuarios temporales (Axia Plataforma).
 
 ### 15.3 Del módulo
 
@@ -882,11 +937,11 @@ Definición completa (nivel, tipo y validación) en el apartado «Impacto en el 
 | Grupo | Variables | Documento |
 |---|---|---|
 | Configuración NOMs (se captura en el paso 1 de la ruta, 3.1) | NOM035_RESPONSABLE, NOM035_RESPONSABLE_CEDULA, NOM035_CANALIZACION_DESTINO (opción y, si es externa, nombre), NOM035_CONTACTO_CANALIZACION (lista de una a tres personas, del personal o externas con nombre y correo), NOM035_CONTACTO_DUDAS, NOM035_CONTACTO_CONSULTA, NOM035_FIRMANTE_PROGRAMA; en «Opciones avanzadas»: NOM035_DIAS_CANALIZACION, NOM035_GRUPO_MIN, NOM035_PERIODO_MESES, NOM035_ALERTA_MESES, NOM035_DIAS_AJUSTE_TRAMO, NOM035_ACCESO_DIAS; de la carga: CARGA_MAPEO_NOMINA, CARGA_CLAVE_UBICACION | Esta especificación, 3.1 y 7.1; Matriz de permisos; Carga |
-| Política de prevención | NOM035_POLITICA_VERSION / NOM035_POLITICA_FECHA (evento, empresa), NOM035_POLITICA_DIFUSION (evento, centro: medio, fecha y evidencia; al menos uno por centro), NOM035_POLITICA_REVISION (evento, empresa: fecha, persona, resultado) | Modelo NOM035-PO, apartado G; 3.12 |
+| Política de prevención | NOM035_POLITICA_VERSION / NOM035_POLITICA_FECHA (evento, empresa), NOM035_POLITICA_DIFUSION (evento, centro: medio, fecha y evidencia; al menos uno por centro; con «portal con acuse», número de personas por tipo de acuse, v1.5), NOM035_POLITICA_REVISION (evento, empresa: fecha, persona, resultado). Se usan también sin Axia NOMs (3.13) | Modelo NOM035-PO, apartado G; 3.12 |
 | Carga y evento | NOM035_FECHA_CORTE, NOM035_VENTANA_INICIO, NOM035_VENTANA_FIN, NOM035_MODALIDAD, NOM035_ORIGEN_DATOS, NOM035_FUENTE_CARGA, NOM035_CARGA_CONTROL, NOM035_CEDULA_PERIODO, NOM035_PLANTILLA_CONFIRMADA, PLANTILLA_CONFIRMA_NOMBRE, PLANTILLA_CONFIRMA_CARGO, PLANTILLA_CONFIRMA_FECHA_HORA, NOM035_ACTUALIZACION_ACTIVA, ACTUALIZACION_AVISO_FECHA_HORA, NOM035_GUIAS, NOM035_CANALES, NOM035_INDICACIONES_APLICACION, NOM035_RECORDATORIOS, NOM035_FOLIO_EVENTO | Carga; Flujo |
 | Acceso y aplicación | NOM035_CODIGO_ACCESO, NOM035_ENLACE, NOM035_ENLACE_ACTUALIZACION, NOM035_ACCESO_VENCE, NOM035_URL_ACCESO, NOM035_REMITENTE, NOM035_AVISO_VERSION, NOM035_AVISO_ACEPTADO, NOM035_AVISO_FECHA_HORA, NOM035_INVITACION_FECHAS, NOM035_ESTADO, NOM035_ENVIO_FECHA_HORA, NOM035_FOLIO, NOM035_SELECCIONADO, NOM035_JUSTIFICACION, NOM035_ASISTIDA, NOM035_APLICACION_TIPO, NOM035_GUIA1_MOTIVO (v1.3: lista cerrada «Escrito de la persona (6.5)» / «Hecho en el centro» / «Canalización de la comisión» / «Aviso de teletrabajo (AV-1)»; obligatorio en la Guía I individual; se precarga cuando la abre una tarea). NOM035_REMITENTE es derivada: igual a NOTIF_REMITENTE_NOMBRE (v1.3; antes repetía su regla) | Aviso; Flujo |
 | Muestra y cierre | NOM035_MUESTRA_N, NOM035_MUESTRA_CUOTAS, NOM035_SORTEO, NOM035_SUSTITUCIONES, NOM035_PRORROGAS, NOM035_RESUMEN_AVANCE, NOM035_RESUMEN_CIERRE, NOM035_CIERRE_FECHA_HORA, NOM035_UNIVERSO_NUM, NOM035_CONCLUIDAS_NUM | Flujo; Salidas |
-| Calificación y Guía I | NOM035_TRAMO, NOM035_GUIA1_RESULTADO, NOM035_GUIA1_FECHA_AVISO, NOM035_CANALIZADO, NOM035_VALORACION, NOM035_CDOM, NOM035_CCAT, NOM035_CFINAL, NOM035_NIVEL_MAX_CENTRO, NOM035_DOMINIOS_ALERTA, NOM035_HONORARIOS_ALERTA | Calificación; Flujo; Alerta y registros |
+| Calificación y Guía I | NOM035_TRAMO, NOM035_GUIA1_RESULTADO, NOM035_GUIA1_FECHA_AVISO, NOM035_CANALIZADO, NOM035_VALORACION (v1.5: el resultado agrega «No autorizó», que genera NOM035-NA y no admite motivo; 3.8 bis; se usa también sin Axia NOMs), NOM035_CDOM, NOM035_CCAT, NOM035_CFINAL, NOM035_NIVEL_MAX_CENTRO, NOM035_DOMINIOS_ALERTA, NOM035_HONORARIOS_ALERTA | Calificación; Flujo; Alerta y registros |
 | Reporte y salidas | NOM035_HALLAZGOS, NOM035_DIMENSIONES_PCT, NOM035_PREGUNTAS_CRITICAS, NOM035_MAPA_GRUPOS, NOM035_FOCOS, NOM035_COMPARATIVO, NOM035_VISTA_EMPRESA (evento, Sí / No, la marca AEXIS al emitir el reporte), NOM035_TABLA_GENERAL, NOM035_TABLA_CATEGORIAS, NOM035_DOC_VERSION, NOM035_MEMBRETE_VERSION, NOM035_ENVIOS, NOM035_ENVIO_DESTINATARIOS, NOM035_DIFUSION, NOM035_DIFUSION_FECHA | Salidas |
 | Informe y programa | NOM035_INFORME_ACTIVIDADES, NOM035_INFORME_RESULTADOS, NOM035_INFORME_FECHA, NOM035_CONCLUSIONES, NOM035_RECOMENDACIONES, NOM035_PROGRAMA_TIPO, NOM035_PROGRAMA_ALCANCE (v1.3: evento; «Todo el centro» o lista de áreas del centro con al menos NOM035_GRUPO_MIN respuestas en el evento, más descripción opcional; valida 6.4, punto 4; define las personas de CAP-035-01), NOM035_PROGRAMA_ACCIONES, NOM035_ACCION_ORIGEN (v1.3: evento, por acción; «Programa» / «Canal de denuncias»; lo ven AEXIS, RH y la Dirección; no se imprime), NOM035_PROGRAMA_ADOPCION, NOM035_PROGRAMA_VALIDADOR, NOM035_PROGRAMA_RESUMEN, NOM035_PROGRAMA_VIGENTE, NOM035_PROGRAMA_FECHA, NOM035_EVALUACION_POSTERIOR_FECHA, NOM035_IA_BORRADOR | Informe y programa |
 | Entregadas a la NOM-030 (derivadas) | NOM035_EVALUACION_VIGENTE, NOM035_FECHA_EVALUACION, NOM035_NIVEL, NOM035_PROPORCION | Esta especificación, 10.1 |
@@ -914,7 +969,7 @@ Definición completa (nivel, tipo y validación) en el apartado «Impacto en el 
 | Destino | Encargo | Bloquea |
 |---|---|---|
 | Axia Plataforma | Conteo común por centro con la excepción de las instalaciones de clientes (sección 0), para no calcularlo en cada NOM (propuesta para Cerebro; mientras, lo calcula el módulo); registro en NOTIF_TIPO del aviso de valoración clínica a AEXIS por perfil; usuario maestro; AEXIS_MEMBRETE; perfiles asignados en «Usuarios»; usuario temporal para contactos de canalización externos; DATOS_SENSIBLES_ACCESO y bitácora inalterable; tareas programadas diarias y mensuales; correo de dominio neutro, SMS o mensajería; códigos de un solo uso; motor de gráficas imprimibles; motor de IA con lista cerrada; plan anual de cumplimiento; MATRIZ_CAPACITACION_NOM | Códigos, correo y perfiles: sí. Los demás no (sin membrete, las salidas de AEXIS van en hoja blanca con aviso; sin IA, AEXIS redacta a mano; sin usuario temporal no se admiten contactos externos, porque no podrían aceptar el compromiso de confidencialidad, y AEXIS atiende la canalización) |
-| Axia Compliance | **Atendido el 23/12/2026:** estado y fecha de las filas CMP-TF, CMP-PF y CMP-PA de la sección 14. Atendido el 21/12/2026 (canal v1.2, 2.3, 8 y 9.2): estado y fecha de CMP-CP-01 a CMP-CP-03 por empresa, y propuesta de acciones de la ruta de entorno sin datos del folio (COMPLIANCE_ENTORNO_PROPUESTA). Antes ya atendidos: adopción de NOM035-PO, CANAL_DENUNCIAS como nombre canónico, variante para clientes que solo tienen Axia NOMs | No (sin las filas CMP-TF, CMP-PF y CMP-PA, esa evidencia no se muestra y nada cambia de estado; sin los estados CMP-CP, N035-08 y N035-14 se acreditan con evidencia cargada; sin canal, la política usa los medios de respaldo y el bloque de quejas de la versión para el personal no se imprime) |
+| Axia Compliance | **v1.5:** COMPLIANCE_PO_ACUSE por persona y versión, y aviso si cambia COMP-PO-035. Ya expuesto (diccionario v1.39, 13.21). **Atendido el 23/12/2026:** estado y fecha de las filas CMP-TF, CMP-PF y CMP-PA de la sección 14. Atendido el 21/12/2026 (canal v1.2, 2.3, 8 y 9.2): estado y fecha de CMP-CP-01 a CMP-CP-03 por empresa, y propuesta de acciones de la ruta de entorno sin datos del folio (COMPLIANCE_ENTORNO_PROPUESTA). Antes ya atendidos: adopción de NOM035-PO, CANAL_DENUNCIAS como nombre canónico, variante para clientes que solo tienen Axia NOMs | No (sin las filas CMP-TF, CMP-PF y CMP-PA, esa evidencia no se muestra y nada cambia de estado; sin los estados CMP-CP, N035-08 y N035-14 se acreditan con evidencia cargada; sin canal, la política usa los medios de respaldo y el bloque de quejas de la versión para el personal no se imprime) |
 | NOM-019 | Envío de CSH_CANALIZACION de tipo «acontecimiento traumático severo» | No |
 | NOM-037 | Envío del AV-1 de tipo «acontecimiento traumático severo», con la persona y el acceso a la descripción para NOM035_RESPONSABLE | No (sin él, el responsable abre la Guía I individual a mano con el motivo «Escrito de la persona (6.5)») |
 | NOM-030 | Recepción de las variables de 10.1 (C22), de NOM035_PROGRAMA_VIGENTE y NOM035_PROGRAMA_FECHA; acción D01 | No |
@@ -1003,3 +1058,16 @@ Cerrados en la v1.3: nombre canónico del medio de quejas (CANAL_DENUNCIAS, Axia
 | 65 | Cliente sin Axia Compliance con D13 en su programa (v1.4) | La acción pide la constancia del acuerdo con el personal y el lineamiento difundido, con evidencia cargada |
 | 66 | Empresa con NOM035-PO firmada antes de la carátula, sin logotipo; después firma la versión 2 (v1.4) | La versión 1 queda como se firmó. La 2 sale con carátula, la razón social en lugar del logotipo y las dos versiones en el historial; el cambio de carátula no pide otra difusión |
 | 67 | COMP-PF publicada con el control de descansos en modo Solo archivo: CMP-PF-01 en «Cumple» y CMP-PF-07 «Sin datos» (25/12/2026) | N035-04 muestra la política con su fecha de publicación y los descansos como «Sin datos»; D11 ofrece solo la política como soporte; ningún estado cambia |
+| 68 | Axia Compliance activa, con un canal ajeno a la plataforma: CANAL_DENUNCIAS tiene valor y CANAL_DENUNCIAS_PLATAFORMA = No (v1.5) | Se genera NOM035-PO, que imprime ese canal; nunca COMP-PO-035 |
+| 69 | Axia Compliance activa y CANAL_DENUNCIAS_PLATAFORMA = Sí (v1.5) | Se genera COMP-PO-035 con su texto completo; N035-01 la toma como evidencia; NOM035-PO no se ofrece |
+| 70 | Empresa con NOM035-PO firmada que después activa Axia Compliance y el canal (v1.5) | NOM035-PO sigue vigente y N035-01 en «Cumple»; pendiente «Firma la nueva versión de la política»; al firmar COMP-PO-035 sigue la misma numeración |
+| 71 | Empresa sin canal de la plataforma firma NOM035-PO (v1.5) | Advertencia sobre el protocolo acordado; puede firmar; la bitácora guarda que se mostró |
+| 72 | Empresa con Axia RH: de 40 personas, 36 con lectura, 2 con acuse impreso y 2 con constancia ante dos testigos (v1.5) | 40 de 40 con entrega acreditada, con los tres conteos por separado; la constancia no se suma a las lecturas |
+| 73 | Empresa sin Axia RH firma NOM035-PO y pone el cartel en su centro (v1.5) | La política no promete confirmación por persona; N035-08 a) con el cartel y su fotografía |
+| 74 | Una persona con queja de violencia y señales de afectación decide no autorizar el examen (v1.5) | Resultado «No autorizó» y constancia NOM035-NA, sin motivo; el caso cuenta en N035-06; no aparece en el 5.8 c) ni en EXP-035; RH solo ve el estado de la fila |
+| 75 | La misma persona lo autoriza un mes después (v1.5) | Se agrega el nuevo resultado y se conserva la constancia |
+| 76 | Un inspector pregunta por los exámenes del 5.6 (v1.5) | Se le informa cuántos se practicaron y cuántas personas no los autorizaron, sin nombres; el 5.8 c) se muestra en consulta |
+| 77 | Centro de 12 personas con una queja de violencia y señales de afectación (v1.5) | N035-06 aplica y muestra como fundamento el art. 43, frac. IV, del Reglamento |
+| 78 | Cliente con Axia Compliance y sin Axia NOMs que después contrata Axia NOMs (v1.5) | Paso 1 precargado para confirmar; paso 2 hecho con COMP-PO-035 firmada y sus fechas originales; las valoraciones y su bitácora se conservan |
+| 79 | El mismo cliente declaró en Axia Compliance «Hecha y vigente» su evaluación (v1.5) | N035-02 o N035-03 siguen «Pendiente»; AEXIS ve la declaración como dato |
+| 80 | Se publica una versión nueva del procedimiento del canal y CMP-CP-03 baja a ámbar (v1.5) | N035-14 y N035-08 «En curso», con la explicación de que falta confirmar la lectura; ninguna alerta de incumplimiento |

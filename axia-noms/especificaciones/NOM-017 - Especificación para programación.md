@@ -1,8 +1,19 @@
 # AXIA NOMs — MÓDULO NOM-017: EQUIPO DE PROTECCIÓN PERSONAL
 
-**Especificación para programación v1.4** · 21/12/2026 · Cerebro de Axia NOMs · Sustituye a la v1.3 (21/12/2026, con aprobación final del usuario). Aplica el encargo de Axia Compliance del 21/12/2026 sobre contratistas; no cambia los documentos impresos, las filas de la matriz ni las decisiones del usuario. **Aprobada por el usuario el 21/12/2026 (aprobación final).** Las marcas «provisional» junto a una aprobación o decisión son históricas.
+**Especificación para programación v1.5** · 27/12/2026 · Cerebro de Axia NOMs · Sustituye a la v1.4 (21/12/2026, con aprobación final del usuario), que queda en el historial (commit 0825b07). Aplica el encargo de Axia Compliance del 27/12/2026 sobre la cláusula para contratistas (COMP-CN, especificación v1.0); no cambia los documentos impresos, las filas de la matriz ni las decisiones del usuario. Estado: pendiente de aprobación del usuario. Las marcas «provisional» junto a una aprobación o decisión son históricas.
 
-**Cambios de la v1.4** (encargo de Axia Compliance del 21/12/2026):
+**Cambios de la v1.5** (encargo de Axia Compliance del 27/12/2026):
+
+| Sección | Cambio | Origen |
+|---|---|---|
+| 3.11, 4.7, 5.6 y 10 | **El enlace del contratista sigue activo hasta CT_FIN** para actualizar la lista de su personal; antes vencía en CT_INICIO. También puede cargarla quien contrata o RH | COMP-CN, punto 3; Axia Plataforma, usuarios v1.23, 11 |
+| 3.11, 6.3 y 13.2 | **Estado de la cláusula por comunicación** (COMPLIANCE_CN_CUBRE): una hoja no cubre trabajos distintos | COMP-CN, especificación, 2.4 |
+| 3.11 | «Ya está en el contrato» abre la confirmación de Axia Compliance | COMP-CN, especificación, 2.2 |
+| 3.12, 8 y 10 | **La ronda muestra las medidas abiertas** del contratista y el botón «Registrar una medida» | COMP-CN, especificación, 3 |
+| 3.11 y 8 | Al activar Axia NOMs se reutilizan los contratistas ya capturados en Axia Compliance | COMP-CN, especificación, 1 y 8 |
+| 17 | Caso 42 ajustado; casos 69 a 78 | — |
+
+**Cambios de la v1.4** (historial; encargo de Axia Compliance del 21/12/2026):
 
 | Sección | Cambio | Origen |
 |---|---|---|
@@ -76,7 +87,8 @@ Incluye:
 - el encargo de la NOM-030 v1.1 sobre calzado y trabajo de pie;
 - (v1.2) los encargos del mapa del 07/12/2026 (autorización de descuento) y del 09/12/2026 (corrida 4), y el de Axia REPSE del 16/12/2026 (catálogo único de proveedores);
 - (v1.3) los de Axia REPSE del 20/12/2026 (nombres canónicos del catálogo y enlace a la ruta de contratante);
-- (v1.4) el de Axia Compliance del 21/12/2026 (cláusula COMP-CN y aviso de privacidad para el personal de contratistas).
+- (v1.4) el de Axia Compliance del 21/12/2026 (cláusula COMP-CN y aviso de privacidad para el personal de contratistas);
+- (v1.5) el de Axia Compliance del 27/12/2026 (especificación de COMP-CN).
 
 Fuente normativa (cotejada literalmente sobre los PDF del usuario):
 - NOM-017-STPS-2024 (DOF 28/03/2025; vigor 28/09/2025; sustituyó a la NOM-017-STPS-2008), completa;
@@ -352,11 +364,18 @@ Asistente de la experiencia, sección 7.
 ### 3.11 Contratistas (paso 7)
 - **Captura de la Empresa:** contratista, tipo, trabajos, áreas, fechas, medidas adicionales y documentos (por omisión: PU con fichas, RIT de seguridad si existe, plan de emergencias si existe y, desde la v1.4, el aviso de privacidad para el personal de contratistas).
 - **Cláusula de seguridad (COMP-CN de Axia Compliance; v1.4).** Con Axia Compliance activa, al guardar el alta del contratista y antes de emitir la comunicación, tarjeta «Cláusula de seguridad» con el texto: «Con esta cláusula firmada, puedes impedir la entrada o detener el trabajo de quien no cumpla las reglas, sin que cuente como incumplimiento tuyo».
-  - **Tres acciones:** «Generar la hoja para firma» (la genera Axia Compliance con los datos ya capturados), «Ya está en el contrato» (carga el contrato firmado y su fecha) y «Ahora no».
+  - **Tres acciones:** «Generar la hoja para firma» (la genera Axia Compliance con los datos ya capturados), «Ya está en el contrato» (carga el contrato firmado y su fecha; desde la v1.5 abre la confirmación de Axia Compliance, TXT-CN-CONFIRMA, sin la cual no queda como firmada) y «Ahora no». Las pantallas y sus textos son de Axia Compliance (COMP-CN, especificación, 2); este módulo solo las abre.
   - **Estado a la vista** en la ficha del contratista, en la lista del paso 7 y en la ronda: «Firmada en el contrato», «Firmada en hoja», con su fecha, o «Sin firmar». Se lee de COMPLIANCE_CN_FORMA y COMPLIANCE_CN_FECHA; este módulo no guarda copia ni crea variables.
+  - **Por comunicación, no por contratista (v1.5).** Se lee la firma cuyo COMPLIANCE_CN_CUBRE incluye el CT_FOLIO de esa comunicación. Al emitir otra CT al mismo contratista en el mismo centro:
+    - hoja firmada y mismos trabajos (renovación o prórroga): sigue firmada;
+    - hoja firmada y CT_TRABAJOS distinto: «Sin firmar» para los trabajos nuevos, y se ofrece otra hoja;
+    - firmada en el contrato: Axia Compliance pregunta si es el mismo contrato; con «No», «Sin firmar».
+
+    En la lista del paso 7, un contratista con varias CT muestra el estado de cada una.
   - **No bloquea** la CT, el acuse ni el ingreso: comunicar los riesgos es obligación de la Empresa (5.8; RFSST 7, fr. XX) aunque el contratista no firme. Con «Sin firmar» se avisa a quien contrata (6.3). Es una medida contractual recomendable, no un requisito de la NOM.
-  - **Con el contrato de Axia REPSE** (F3, cláusula 11.1.10 o A12), el estado llega ya como «Firmada en el contrato»; no se pide la hoja.
+  - **Con el contrato de Axia REPSE** (F3, cláusula 11.1.10 o A12), el estado llega ya como «Firmada en el contrato», solo para los centros que ese contrato incluye (REPSE_CONTRATO_LUGARES; v1.5); no se pide la hoja ni la confirmación.
   - **Sin Axia Compliance** no se ofrece. Si el contrato de Axia REPSE ya la trae, se muestra su estado.
+  - **Contratistas capturados antes en Axia Compliance (v1.5).** Al activar Axia NOMs aparecen en el paso 7 como «Por comunicar», con su razón social, centro, trabajos y representante; no se recapturan. Falta lo propio de este módulo: áreas, fechas, comunicación, acuse y aviso de privacidad para su personal. Al emitir la CT, la firma que ya cubría esos trabajos en ese centro agrega el CT_FOLIO a COMPLIANCE_CN_CUBRE.
 - **Aviso de privacidad para el personal de contratistas (v1.4; obligatorio).** La Empresa recibe del contratista el nombre y las constancias de personas que no son sus trabajadoras, así que debe informarles cómo los trata (LFPDPPP, arts. 14 y 15; el art. 17 pide además darles a conocer sus cambios). El aviso va entre los documentos que se entregan con la CT, que el contratista se obliga a dar a conocer a todo su personal en el acuse, y queda disponible en NOM017_AVISO_VIS_CONSULTA. La cláusula COMP-CN hace que el patrón también informe, pero no sustituye este aviso.
 - **Contratista de servicios u obras especializadas (CT_TIPO):** se elige del catálogo único de proveedores de Axia REPSE (REPSE_PROVEEDORES), del que se leen REPSE_PROVEEDOR_RAZON_SOCIAL y REPSE_PROVEEDOR_FOLIO; este módulo no lleva catálogo propio (v1.3).
   - **Si la Empresa no tiene Axia REPSE,** se capturan aquí, en esa misma tabla, REPSE_PROVEEDOR_RAZON_SOCIAL, REPSE_PROVEEDOR_RFC y REPSE_PROVEEDOR_FOLIO, sin verificación. Con un RFC que ya existe no se crea otro proveedor: se ofrece usar el que está. Al contratar Axia REPSE, el catálogo se completa sin recaptura.
@@ -367,7 +386,12 @@ Asistente de la experiencia, sección 7.
   - El «Otro contratista» se captura como hasta ahora (CT_CONTRATISTA_RAZON_SOCIAL) y no entra al catálogo.
 - **Enlace de un solo uso** al representante del contratista, en dos momentos (v1.1):
   1. **Acuse:** consulta la comunicación, marca los riesgos de sus trabajos y el equipo que da a su personal **en una lista de casillas** (los riesgos y tipos de TIPOS_EPP, con «Otro» para escribir) y acusa.
-  2. **Después del acuse,** en el mismo enlace, que sigue activo hasta CT_INICIO: sube la lista de su personal y sus constancias. Antes del botón de carga, la pantalla dice (v1.4): «Entrega a cada persona de la lista el aviso de privacidad de la Empresa», con el botón «Descargar el aviso». La bitácora guarda la versión del aviso que estaba vigente al subir la lista.
+  2. **Después del acuse,** en el mismo enlace: sube la lista de su personal y sus constancias. Antes del botón de carga, la pantalla dice (v1.4): «Entrega a cada persona de la lista el aviso de privacidad de la Empresa», con el botón «Descargar el aviso». La bitácora guarda la versión del aviso que estaba vigente al subir la lista.
+
+  **Vigencia del enlace (v1.5).** Hasta CT_INICIO sirve para los dos momentos. Desde CT_INICIO y hasta CT_FIN sigue activo **solo para actualizar la lista de personal** y sus constancias, porque la cláusula (COMP-CN, punto 3) pide actualizarla antes de que entre alguien nuevo; no permite cambiar los riesgos, el equipo ni el acuse. Después de CT_FIN deja de funcionar. Quien contrata puede cerrarlo antes si los trabajos terminan. Si el contratista no acusó antes de CT_INICIO, el enlace vence ese día, como hasta ahora.
+  - **La lista se actualiza, no se reemplaza:** quien sale queda con su fecha de baja y sigue en el historial, que es la evidencia de quién estuvo. Las personas agregadas después de CT_INICIO se marcan «Nueva desde el…» para el supervisor.
+  - **También puede cargarla quien contrata o RH,** si el contratista la manda por otro medio. Queda quién la cargó y la indicación «Entrega a cada persona de la lista el aviso de privacidad de la Empresa».
+  - **La lista no condiciona el ingreso en el sistema.** Impedir la entrada a quien no está en ella es decisión de la Empresa (COMP-CN, punto 4 b).
 
   Todo queda en la bitácora.
 - **Antes del inicio,** el supervisor ve el estado del acuse y la lista con constancias. Las constancias se registran, no se validan. Axia REPSE lee esa lista (NOM017_CONTRATISTA_PERSONAL) para su expediente del Proveedor por centro.
@@ -383,6 +407,11 @@ Asistente de la experiencia, sección 7.
   - con «Equipo en mal estado», se abre la reposición inmediata.
 
   En la pantalla de incumplimiento hay una advertencia fija (LFT 489).
+- **Medidas con contratistas (v1.5; solo con Axia Compliance activa).** En el bloque de cada contratista, la ronda muestra las medidas abiertas de esa área (qué se hizo, causa y desde cuándo) y el botón **«Registrar una medida»**, que abre el registro de Axia Compliance con el contratista, el área y la causa a), equipo de protección, ya puestos. La causa se puede cambiar.
+  - **Primero se actúa, después se registra:** ni la ronda ni el botón condicionan impedir la entrada o detener un trabajo.
+  - Marcar una excepción del contratista no crea la medida: el supervisor la registra si detuvo el trabajo o impidió la entrada. El NOM017-SV no copia la medida ni su causa.
+  - La medida es de Axia Compliance (COMPLIANCE_CN_MEDIDAS): aquí no se guarda. El supervisor ve y registra las de su área; no ve el contrato.
+  - No se ofrece en una instalación de cliente (12.5): ahí los contratistas son del cliente.
 - **Reportes:** desde «Mi equipo», QR del área, jefatura o la revisión antes del turno. Se atienden en NOM017_DIAS_REPORTE.
 - **Revalidación del análisis** (12.3) y **revisión anual** (BP).
 - **Refuerzos de capacitación:** por vencimiento (24 meses) o por cambio de modelo o de condiciones.
@@ -429,7 +458,7 @@ Pendiente de firma → Firmado / Firmado con negativa. Se puede anular con motiv
 NOM017_APTA_EXPUESTA: Sí / No (con la causa: CR, entrega o constancia). En pantalla, con No: «Todavía no puede hacer tareas que requieren equipo de protección», seguido de lo que le falta («su hoja», «su curso», «su equipo»). La jefatura ve solo la primera frase.
 
 ### 4.7 Contratista
-Por comunicar → Enviada → Acusada → Vencida (fin del periodo) / Por actualizar (cambio de áreas o trabajos).
+Por comunicar → Enviada → Acusada → Vencida (fin del periodo) / Por actualizar (cambio de áreas o trabajos). En «Acusada», la lista de personal se puede actualizar hasta CT_FIN (v1.5); actualizarla no cambia el estado.
 
 ### 4.8 Filas de la matriz
 Estados comunes de la línea: No aplica · Por determinar · Pendiente · En curso · Cumple · Declarada sin evidencia · Vencida · Incumplida. Solo «Cumple» con evidencia vigente. Colores del semáforo único de la corrida 1; estados propios en «Experiencia en la plataforma», sección 5.
@@ -484,6 +513,7 @@ Borrador → Pendiente de firma → Firmado → Entregado (acuses) → No vigent
 - El contratista marca al menos un riesgo de sus trabajos, o «sin riesgos que requieran equipo», para poder acusar. La lista de personal y las constancias no se exigen para el acuse (v1.1).
 - (v1.4) El aviso de privacidad para el personal de contratistas necesita versión vigente y AVISO_CORREO_DATOS capturado. Si falta el correo, la CT se emite y se acusa igual, pero la carga de la lista se abre hasta que RH lo capture (pendiente para RH: «Captura el correo para datos personales»). No depende de NOM017_VISITANTES_REGISTRO.
 - (v1.4) COMPLIANCE_CN_FORMA no valida ni bloquea nada en este módulo (3.11).
+- (v1.5) CT_FIN no anterior a CT_INICIO. Desde CT_INICIO, el enlace solo acepta altas, bajas y constancias de la lista.
 
 ### 5.7 Supervisión
 - Al menos una persona o contratista observado.
@@ -534,7 +564,7 @@ La misma de la NOM-030 (especificación, 6.2): aviso el día exacto del aniversa
 | Ronda semanal sin registro | Al cerrar la semana | Supervisor; RH |
 | Existencias bajo el mínimo | Inmediato | Responsable de entrega |
 | Contratista sin CT acusada | Antes del inicio; el día de inicio | Quien contrata; RH; supervisor |
-| Contratista con la cláusula de seguridad «Sin firmar» (informativo; solo con Axia Compliance; v1.4) | Al emitir la CT; una sola vez por CT | Quien contrata |
+| Contratista con la cláusula de seguridad «Sin firmar» (informativo; solo con Axia Compliance; v1.4) | Al emitir la CT; una sola vez por CT. También con una CT de trabajos distintos que la hoja firmada no cubre (v1.5) | Quien contrata |
 | Reposición por Daño o Pérdida | Inmediato | RH (decide en Axia RH si abre la investigación del RIT 46) |
 
 Los avisos a personas trabajadoras se envían dentro de su turno.
@@ -569,7 +599,7 @@ Rigen las reglas de la especificación de la NOM-030, sección 7.1.
 | NOM-026 (cuando exista) | Reglas de señalización | Áreas de uso obligatorio |
 | Axia RH | Puestos, áreas, actividades, PUESTO_BIPEDESTACION, personas y centros, FIRMA_MODALIDAD, idioma (encargo), eventos de alta, reingreso, cambio y baja; RIT | Bloque «Equipo de protección» en el alta y el cambio; BIEN_* de EPP_REGISTRO para FD-5; equipo con EPP_REQUIERE_DEVOLUCION para el acta de devolución de la baja |
 | Axia CYA | Constancias y fechas programadas | Asignación de cursos por tipo de equipo; refuerzo por vencimiento o cambio de modelo |
-| Axia Compliance | COMP-CN, cláusula de seguridad para contratistas (v1.0, 21/12/2026): COMPLIANCE_CN_FORMA y COMPLIANCE_CN_FECHA, solo lectura (v1.4) | Al generar la hoja: CT_TIPO, razón social del contratista, CT_TRABAJOS, CENTRO_NOMBRE y CT_REPRESENTANTE_NOMBRE |
+| Axia Compliance | COMP-CN, cláusula de seguridad para contratistas: COMPLIANCE_CN_FORMA y COMPLIANCE_CN_FECHA de la firma que cubre cada CT (COMPLIANCE_CN_CUBRE), y las medidas abiertas (COMPLIANCE_CN_MEDIDAS), solo lectura (v1.5). Contratistas capturados sin Axia NOMs (3.11) | Al generar la hoja: CT_TIPO, razón social del contratista, CT_TRABAJOS, CENTRO_NOMBRE y CT_REPRESENTANTE_NOMBRE. Al emitir cada CT: CT_FOLIO y CT_TRABAJOS. Al registrar una medida desde la ronda: contratista, área y causa a); la lista de personal, para elegir el nombre donde la cláusula lo permite |
 | Axia REPSE | REPSE_PROVEEDORES: REPSE_PROVEEDOR_RAZON_SOCIAL, REPSE_PROVEEDOR_FOLIO y REPSE_PROVEEDOR_ESTADO (informativo) del contratista de servicios u obras especializadas | NOM017_CONTRATISTA_PERSONAL (lista de personas por centro, para F3). Sin Axia REPSE, la NOM-017 captura en la misma tabla razón social, RFC y folio. Enlace al autodiagnóstico REPSE con la ruta de contratante |
 | Autodiagnóstico | Respuestas de P06 a P15 y P21 | Preguntas I-017-1 a I-017-4 alineadas |
 | Axia Plataforma | Bandeja, firmas, figuras, membrete, portal | Tipos de pendiente (3.2), figuras (10) |
@@ -617,11 +647,11 @@ En una instalación de cliente no hay intercambio con la NOM-030 ni con la NOM-0
 | Dirección | Tablero, documentos, obligaciones, plan anual | Firma como representante |
 | Quien realiza el análisis o la selección | Análisis, selección, catálogo, diagnóstico del área | Elabora y firma AR y SE |
 | Responsable de entrega de EPP | Equipo, tallas, entregas y ajustes de las personas del centro | Registra entregas y eventos del equipo; existencias |
-| Supervisor de EPP | Personas de su área con su silueta esperada; contratistas del área | Ronda semanal; supervisión de contratistas |
+| Supervisor de EPP | Personas de su área con su silueta esperada; contratistas del área | Ronda semanal; supervisión de contratistas; con Axia Compliance, registra las medidas de su área (v1.5) |
 | Responsable de la NOM-030 e integrantes de la comisión | La propuesta de selección | Responden la recomendación |
 | Jefatura | Si una persona de su equipo está «No apta para tareas expuestas», sin el detalle | — |
 | Persona Trabajadora | Lo suyo en «Mi equipo» | Firma, reporta, revisa |
-| Contratista (externo, sin usuario) | Su CT y los documentos adjuntos | Captura sus riesgos y su personal; acusa |
+| Contratista (externo, sin usuario) | Su CT y los documentos adjuntos | Captura sus riesgos y su personal; acusa. Desde CT_INICIO y hasta CT_FIN, solo actualiza su lista (v1.5) |
 
 **Personal de contratistas (v1.4).** Su aviso de privacidad acompaña a la CT (3.11). La lista y las constancias solo las ven RH, quien contrata y el supervisor del área; con «Servicios u obras especializadas» las lee también Axia REPSE (F3). Se conservan CONSERVACION_NOM017 contado desde CT_FIN y después se suprimen, salvo las que formen parte del expediente del Proveedor de Axia REPSE, que siguen su propio plazo. Las constancias pueden traer la CURP: no se muestra en listas ni en la ronda.
 
@@ -718,7 +748,7 @@ PATRON_RAZON_SOCIAL, CENTRO_NOMBRE, CENTRO_DOMICILIO, CENTRO_PLANTILLA_NUM, PERS
 - BANCO_AUTODIAGNOSTICO y AUTODIAG_RESPUESTAS (autodiagnóstico).
 - LUGAR_TIPO (plataforma), CLIENTE_RAZON_SOCIAL y CLIENTE_INSTALACION_CENTRO (catálogo de clientes REPSE de Axia RH), para la instalación de cliente (12.5).
 - REPSE_PROVEEDORES, REPSE_PROVEEDOR_RAZON_SOCIAL, REPSE_PROVEEDOR_RFC, REPSE_PROVEEDOR_FOLIO y REPSE_PROVEEDOR_ESTADO (catálogo único de proveedores de Axia REPSE, F3; diccionario v1.28, 14).
-- (v1.4) COMPLIANCE_CN_FORMA y COMPLIANCE_CN_FECHA (Axia Compliance, por contratista y centro; diccionario, 13.10); LINEA_ESTADO (plataforma), para ofrecer la cláusula.
+- (v1.4) COMPLIANCE_CN_FORMA y COMPLIANCE_CN_FECHA (Axia Compliance; diccionario, 13.10); desde la v1.5, de la firma que cubre cada CT (COMPLIANCE_CN_CUBRE), y COMPLIANCE_CN_MEDIDAS, solo lectura; REPSE_CONTRATO_LUGARES (Axia REPSE); LINEA_ESTADO (plataforma), para ofrecer la cláusula.
 
 ### 13.3 Del módulo
 
@@ -788,7 +818,7 @@ Definición completa (nivel, tipo, validación y qué activa) en el apartado «I
   - captura móvil sin conexión;
   - EXP-017 como PDF único o ZIP.
 - **Axia CYA:** curso por tipo de equipo con práctica presencial, constancia de habilidades laborales, y refuerzo a 24 meses y por cambio de modelo. Sin cápsulas (v1.2); si después se quieren, será un encargo nuevo.
-- **Axia Compliance:** cláusula del contrato con contratistas (equipo, CT, lista de personal, impedir el ingreso o suspender la actividad): atendido con COMP-CN v1.0 (`axia-compliance/modelos/Cláusula de seguridad para contratistas (COMP-CN).md`, 21/12/2026). El punto 5 de NOM017-CT no cambia: sus reglas coinciden.
+- **Axia Compliance:** cláusula del contrato con contratistas (equipo, CT, lista de personal, impedir el ingreso o suspender la actividad): atendido con COMP-CN v1.0 (`axia-compliance/modelos/Cláusula de seguridad para contratistas (COMP-CN).md`, 21/12/2026). El punto 5 de NOM017-CT no cambia: sus reglas coinciden. Su especificación v1.0 (27/12/2026) agrega la confirmación, las firmas por comunicación y el registro de medidas: atendida con la v1.5.
 - **Axia REPSE:** catálogo único de proveedores (D7) con sus nombres canónicos (F3, 20/12/2026): atendido. Aviso a la NOM-017 cuando un proveedor pasa a «Sin registro vigente» (F3, 3.2).
 - **NOM-030** (v1.2, confirmado): origen «Análisis de EPP», acción con uso T y ACC_EPP_REF, NOM030_DX_DISPONIBLE, lectura de NOM017_CALZADO_PUESTO, evidencia compartida de contratistas (N030-25).
 - **NOM-019** (v1.2, confirmado): tarea «Opinión sobre selección de EPP»; filas PV-017; CSH_MED_EPP.
@@ -830,7 +860,11 @@ Las tablas de depuración, las notas de redacción y los escenarios de esos docu
 
 Para el repositorio: el Cerebro copia esos documentos junto con esta especificación, como anexos de textos.
 
-**Anexos que cambian con la v1.4:**
+**Anexos que cambian con la v1.5** (sin cambio en el texto impreso):
+- «NOM-017 - Modelos de contratistas, supervisión y expediente de inspección»: vigencia del enlace y registro de medidas en las reglas de la CT;
+- «NOM-017 - Experiencia en la plataforma» (documento de diseño): enlace, estado por comunicación y botón de la ronda.
+
+**Anexos que cambiaron con la v1.4:**
 - «NOM-017 - Aviso de privacidad de visitantes»: apartado 3 bis, aviso para el personal de contratistas;
 - «NOM-017 - Modelos de contratistas, supervisión y expediente de inspección»: el aviso entra en la lista de documentos por omisión y se menciona la cláusula COMP-CN; el texto impreso no cambia;
 - «NOM-017 - Experiencia en la plataforma» (documento de diseño): tarjeta de la cláusula y aviso en el enlace.
@@ -893,7 +927,7 @@ Para el repositorio: el Cerebro copia esos documentos junto con esta especificac
 | 39 | (v1.1) Alta de un guante desechable en el catálogo | Solo cuatro campos obligatorios |
 | 40 | (v1.1) Reposición del mismo modelo y talla, sin ajuste | No se preguntan las verificaciones; el RE imprime «Confirmada en la entrega del …» |
 | 41 | (v1.1) Reposición con cambio de talla | Se preguntan las verificaciones |
-| 42 | (v1.1) Contratista sin su lista de personal a la mano | Puede acusar; la lista queda pendiente en el mismo enlace hasta el inicio |
+| 42 | (v1.1) Contratista sin su lista de personal a la mano | Puede acusar; la lista queda pendiente en el mismo enlace, que desde la v1.5 la recibe hasta CT_FIN |
 | 43 | (v1.1) Ronda en un área de veinte personas, todas con su equipo | Un toque: «Todos con su equipo completo» |
 | 44 | (v1.1) Persona sin curso vista por su jefatura | «Todavía no puede hacer tareas que requieren equipo de protección», sin detalle |
 | 45 | (v1.2) Entrega de un arnés con valor de reposición; la persona firma la autorización | RE con el bloque y su firma propia, aparte de la de recibido; RE_AUTORIZA_DESCUENTO = Sí; FD-3 de Axia RH puede ofrecer el descuento si luego se establece dolo o negligencia |
@@ -920,3 +954,13 @@ Para el repositorio: el Cerebro copia esos documentos junto con esta especificac
 | 66 | (v1.4) Cliente sin Axia Compliance ni Axia REPSE | No aparece la tarjeta de la cláusula; el aviso de privacidad para el personal de contratistas sí acompaña a la CT |
 | 67 | (v1.4) El contratista acusa y abre la carga de su lista | Ve la indicación y «Descargar el aviso»; la bitácora guarda la versión |
 | 68 | (v1.4) Empresa sin AVISO_CORREO_DATOS | La CT se emite y se acusa; la carga de la lista espera a que RH capture el correo |
+| 69 | (v1.5) A mitad de los trabajos, el contratista agrega a dos personas desde su enlace | Entran a la lista como «Nueva desde el…», con el aviso de privacidad a la mano; no puede cambiar riesgos, equipo ni acuse |
+| 70 | (v1.5) El contratista abre el enlace al día siguiente de CT_FIN | El enlace ya no funciona |
+| 71 | (v1.5) El contratista manda por correo su lista a quien contrata | Quien contrata la carga; queda quién lo hizo |
+| 72 | (v1.5) Una persona sale de la lista | Queda con fecha de baja y en el historial |
+| 73 | (v1.5) Contratista con hoja firmada; se emite otra CT por la renovación, con los mismos trabajos | La nueva CT se muestra «Firmada en hoja»; no se pide otra |
+| 74 | (v1.5) El mismo contratista, con una CT para trabajos distintos | «Sin firmar» en la CT nueva y un aviso a quien contrata; la anterior sigue firmada |
+| 75 | (v1.5) Contrato de Axia REPSE con la cláusula que cubre los centros A y B; el contratista va a trabajar al centro C | A y B, «Firmada en el contrato»; C, «Sin firmar», y se ofrece la hoja |
+| 76 | (v1.5) En la ronda, el supervisor detiene a una persona del contratista que trabaja sin su equipo | Marca la excepción y abre «Registrar una medida» con contratista, área y causa a) puestos; el sistema no pide el registro para detener el trabajo |
+| 77 | (v1.5) Cliente sin Axia Compliance | La ronda no muestra medidas ni el botón; todo lo demás igual |
+| 78 | (v1.5) Cliente con Axia Compliance que activa Axia NOMs y ya tenía dos contratistas con hoja firmada | Aparecen en el paso 7 como «Por comunicar», sin recaptura; al emitir la CT con los mismos trabajos, se muestra «Firmada en hoja» |

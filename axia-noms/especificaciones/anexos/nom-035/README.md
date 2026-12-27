@@ -1,4 +1,4 @@
-# Anexos de textos — NOM-035 (especificación v1.4, sección 12)
+# Anexos de textos — NOM-035 (especificación v1.5, sección 12)
 
 **Aprobación final (21/12/2026).** El usuario dio la aprobación final a la especificación y a estos anexos. Las marcas «provisional» o «borrador» que acompañen a una aprobación, a una decisión o al propio documento son históricas.
 
@@ -27,3 +27,5 @@ Exportados de sus documentos y hojas de Claude y subidos por el usuario el 02/12
 Si se corrige una pieza, se sube de nuevo con la versión en el nombre y se anota aquí.
 
 **Nota de Cerebro (23/12/2026, diagrama y documentos de referencia).** NOM035-PO y el programa NOM035-PR llevan documentos de referencia, sin diagrama. Los demás, no. Regla común: `axia-compliance/modelos/Carátula de las políticas.md`, sección 4 (decisión DR-1 del usuario, 23/12/2026). Estado: aprobado por el usuario (23/12/2026).
+
+**Nota de Cerebro (27/12/2026).** Con la v1.5 cambian el modelo de la política NOM035-PO (texto corregido; detalle en su apartado I) y, en una línea cada uno, el «Flujo de la evaluación» y la «Alerta de nueva evaluación y registros» (resultado «No autorizó»). El texto de la constancia NOM035-NA está en la especificación, 3.8 bis. Estado: pendiente de aprobación del usuario.
