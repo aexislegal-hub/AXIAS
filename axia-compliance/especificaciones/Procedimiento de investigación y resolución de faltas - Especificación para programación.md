@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — PROCEDIMIENTO DE INVESTIGACIÓN Y RESOLUCIÓN DE FALTAS
 
-**Especificación para programación v1.5** · 25/12/2026 (v1.2 a v1.4.1, 23/12/2026; v1.1 y v1.0, 22/12/2026) · Hilo «Unificar procedimiento de investigación» de Axia Compliance
+**Especificación para programación v1.5.1** · 27/12/2026 (v1.5, 25/12/2026; v1.2 a v1.4.1, 23/12/2026; v1.1 y v1.0, 22/12/2026) · Hilo «Unificar procedimiento de investigación» de Axia Compliance
 
 **Estado.** El modelo maestro está aprobado en revisión final (COMP-IN, COMP-AE, COMP-II y COMP-RA v1.0, 22/12/2026; PR 137). El usuario aprobó esta especificación el 22/12/2026 («Apruebo y fusiona»), con los puntos propios EN1 a EN5 (sección 13), los textos del sistema (11.2) y la tabla de marcas (11.3), todos con la recomendación. Lo demás aplica decisiones ya tomadas (IN-1 a IN-4, carátula, regla común de cambios del cliente). La redactó el hilo y se integró en `especificaciones/` con autorización del Cerebro (PR 146).
+
+**Cambio de la v1.5.1 (27/12/2026, Nota de Cerebro; catálogo de políticas, aprobado por el usuario el 27/12/2026 (tarjeta, «Sí, aprobar y fusionar»; PR 218)).** Las obligaciones del plan anual CMP-IN-01 a CMP-IN-05 pasan a CMP-IV-01 a CMP-IV-05 (8), porque las primeras ya nombran las del código de ética y la política anticorrupción. Su contenido no cambia. Encargo PL-63.
 
 **Cambios de la v1.5 (25/12/2026, Nota de Cerebro; encargo de Axia RH del 25/12/2026, RIT v3.0, arts. 79 y 80).** Van marcados «(v1.5)». Una falta leve con hechos claros que por reincidencia amerita suspensión sigue desde el aviso de hechos: sin reporte interno, sin avisos, sin investigación y sin informe (2.2, 4, V16, 9.1 y casos 64 a 66). Antes, la pregunta 5 de 2.2 la mandaba a la ruta completa. COMP-IN v1.4, 5.1, lo dice (aprobado por el usuario el 25/12/2026). Sin variables nuevas. Análisis: `cortes/Corte - Encargos de Axia RH del 25-12-2026.md`.
 
@@ -450,11 +452,11 @@ Los avisos por correo o mensaje solo dicen que hay un pendiente en la plataforma
 
 | ID | Obligación | Fuente | Cumple con | Regularizable (plan anual) | Referencia |
 |---|---|---|---|---|---|
-| CMP-IN-01 | Procedimiento publicado junto con COMP-CI | RIT, art. 79 | COMP-IN Publicada | Sí | 1 mes |
-| CMP-IN-02 | Procedimiento dado a conocer | COMP-IN 15.2 | 100 % de registros de lectura de la versión vigente; ámbar desde 90 % | Sí | 1 mes |
-| CMP-IN-03 | Quién puede investigar | COMP-IN 6.2 [REC] | Al menos una persona con capacitación vigente. Sin ninguna, ámbar: «Investiga la Unidad de Atención a petición de RH» | Sí | 2 meses |
-| CMP-IN-04 | Informe anual entregado y contestado | COMP-IN 14.3 [REC] | COMP-RA Contestado en plazo | No (operativa) | — |
-| CMP-IN-05 | Revisión anual | COMP-IN 15.2 [REC] | COMPLIANCE_IN_REVISION_FECHA en los últimos 12 meses | Sí | 1 mes |
+| CMP-IV-01 | Procedimiento publicado junto con COMP-CI | RIT, art. 79 | COMP-IN Publicada | Sí | 1 mes |
+| CMP-IV-02 | Procedimiento dado a conocer | COMP-IN 15.2 | 100 % de registros de lectura de la versión vigente; ámbar desde 90 % | Sí | 1 mes |
+| CMP-IV-03 | Quién puede investigar | COMP-IN 6.2 [REC] | Al menos una persona con capacitación vigente. Sin ninguna, ámbar: «Investiga la Unidad de Atención a petición de RH» | Sí | 2 meses |
+| CMP-IV-04 | Informe anual entregado y contestado | COMP-IN 14.3 [REC] | COMP-RA Contestado en plazo | No (operativa) | — |
+| CMP-IV-05 | Revisión anual | COMP-IN 15.2 [REC] | COMPLIANCE_IN_REVISION_FECHA en los últimos 12 meses | Sí | 1 mes |
 
 **Los casos no entran** al tablero ni al plan anual, ni como conteo: en un centro pequeño, un número basta para identificar a alguien. Los pendientes de cada caso se ven solo en la bandeja de quien lo lleva.
 
