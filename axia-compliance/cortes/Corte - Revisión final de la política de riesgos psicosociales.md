@@ -1,6 +1,6 @@
 # Corte: revisión final de la política de prevención de riesgos psicosociales
 
-Hilo «Revisar versión final de riesgos psicosociales» · 27/12/2026 · Corte 1 · Estado: **propuesta, por aprobar por el usuario**. Documento: COMP-PO-035 v2.0. Sin formatos impresos.
+Hilo «Revisar versión final de riesgos psicosociales» · 27/12/2026 · Corte 1, versión final · Estado: **aprobado por el usuario** el 27/12/2026 (tarjeta, «Sí, fusionar; queda definitiva»; PR 214). Documento: COMP-PO-035 v2.0. Sin formatos impresos.
 
 **Encargo (27/12/2026):** confirmar si la política ya tiene especificación para programación, hacer su revisión final con el método de las anteriores y, si no la tiene, prepararla cuando el texto quede aprobado. Solo documentos de referencia, sin diagrama (DR-1).
 
@@ -61,16 +61,18 @@ Queja anónima; queja contra una jefatura o contra Recursos Humanos; queja no ac
 - Cotejados: RIT, arts. 4, 59 a 61, 70 a 74, 81.1, 82 y 85 y conductas 21, 42, 43 y 52 a 55; COMP-CD v1.4; COMP-PR v1.5; COMP-EM v1.2; NOM035-PO y la especificación de la NOM-035.
 - No se cita ningún criterio judicial.
 
-## VII. Decisión del usuario
+## VII. Decisión del usuario (27/12/2026)
 
-Pendiente.
+Aprobada COMP-PO-035 v2.0, con sus 19 propuestas, incluidos el registro de lectura sin firma (10.1), no sancionar a la persona afectada que no autoriza los exámenes de 3.4 y el 6.2 sin el detalle del subcomité. Queda definitiva. Cada persona recibe la versión nueva con registro de lectura.
 
-## Encargos que se prepararán al aprobarse
+## Encargos registrados el 27/12/2026
 
 - **Axia NOMs (aviso):** correcciones que también convienen a NOM035-PO (2, 3.1, 3.2, 5.2, 6.3, 7.1 a 7.3, 8.1, 9.1.4, 9.4 numerales 5 y 8, 10.1).
 - **Axia RH (RH-53):** agregar COMP-PO-035 al registro de políticas, con registro de lectura; hoy no aparece.
 - **Axia Plataforma (PL-58):** condición de generación única, acuse y registro de la negativa a los exámenes de 3.4.
-- **Especificación del canal, 1.1 y 9.2:** misma condición de generación.
+- **Especificación del canal, v1.10.2, 9.2 y 11.1:** misma condición de generación que su 1.1.
+- **Axia CYA:** sin encargo. Los cursos del canal y del protocolo ya enseñan a registrar las quejas; los de la NOM-035 son de Axia NOMs.
+- **Pendiente:** especificación propia de la política, para aprobación del usuario.
 
 ## Impacto en el sistema
 

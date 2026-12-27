@@ -1,6 +1,6 @@
 # Política de prevención de riesgos psicosociales — versión propia de Axia Compliance (COMP-PO-035)
 
-Cerebro de Axia Compliance · 13/12/2026 · Versión 2.0 (27/12/2026) · Estado: **propuesta de la revisión final, por aprobar por el usuario**. Aprobadas antes: v1.0 y v1.1 (13/12/2026), v1.4 (23/12/2026, revisión cruzada) y v1.5 (23/12/2026, «Si, me agrada», PR 175). Mientras no se apruebe la v2.0, la vigente es la v1.5, que se conserva en el historial del repositorio.
+Cerebro de Axia Compliance · 13/12/2026 · Versión 2.0 (27/12/2026) · Estado: **definitiva** por decisión del usuario (27/12/2026; tarjeta, «Sí, fusionar; queda definitiva»; PR 214). Aprobadas antes: v1.0 y v1.1 (13/12/2026), v1.4 (23/12/2026, revisión cruzada) y v1.5 (23/12/2026, «Si, me agrada», PR 175). La v1.5 se conserva en el historial del repositorio.
 
 Decisión que atiende: adopción de la política NOM035-PO de Axia NOMs con versión propia, conforme a su regla F.8 (13/12/2026), y revisión final pedida por el usuario el 27/12/2026.
 
@@ -253,7 +253,7 @@ Se consultan en su texto vigente. Actualizar esta lista no modifica esta políti
 
 ## E. Reglas del sistema
 
-1. **Generación.** Con la condición de generación, el paso 2 de la ruta de la NOM-035 genera esta versión en lugar de NOM035-PO. Firma, difusión, revisión y expediente de inspección: reglas F.2 a F.7 de NOM035-PO, con el acuse de 10.1. Al aprobarse esta versión, su especificación propia precisa la generación cuando la Empresa tiene Axia Compliance y no Axia NOMs, y el orden con el protocolo.
+1. **Generación.** Con la condición de generación, el paso 2 de la ruta de la NOM-035 genera esta versión en lugar de NOM035-PO. Firma, difusión, revisión y expediente de inspección: reglas F.2 a F.7 de NOM035-PO, con el acuse de 10.1. Su especificación propia, en preparación, precisa la generación cuando la Empresa tiene Axia Compliance y no Axia NOMs, y el orden con el protocolo.
 2. **Evidencia.** N035-01 y EXP-035 toman esta versión como evidencia (regla F.8 de Axia NOMs).
 3. **Catálogo.** La política queda en el catálogo de políticas de Axia Compliance con sus acuses (registro de acuses de Axia RH).
 4. **Cambio de contratación.** Si la Empresa deja de tener Axia Compliance o el canal, se genera NOM035-PO como versión nueva, que se firma y difunde conforme a F.2 y F.3.
