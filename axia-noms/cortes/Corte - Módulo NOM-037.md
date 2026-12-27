@@ -1,4 +1,6 @@
-# Corte - Módulo NOM-037 (27/12/2026, actualización 13)
+# Corte - Módulo NOM-037 (27/12/2026, actualización 14)
+
+**Actualización 14 (27/12/2026, Cerebro):** Encargo de Axia RH del 25/12/2026, a petición del usuario el 27/12/2026. La consulta mensual del módulo 9 (v1.9, 3.1) ya entrega las horas de cada día: NOM037_TELETRABAJO_DE_HECHO se calcula solo por horas y se quita la salvedad del cálculo por días. Un registro remoto en descanso, vacaciones, permiso o incapacidad no lleva horas y no cuenta. Casos 61 y 62. Sin variables nuevas, pendientes ni contradicciones; la especificación sigue en v1.2. Lo demás, igual.
 
 **Actualización 13 (27/12/2026, Cerebro):** Encargos de Axia Compliance del 25 y 27/12/2026, con aprobación final del usuario el 27/12/2026 (PR 221). La especificación sigue en v1.2, con Nota de Cerebro; el texto de NOM037-PT no cambia.
 - **Decisiones nuevas:** (1) con Axia Compliance activa y sin Axia NOMs funcionan la política y sus acuses, sin las demás filas (decisión del usuario del 27/12/2026, CP2; especificación, 3.5 bis). (2) El aviso previo a la firma se confirma con una oración más: «La Empresa debe cumplirlas por su cuenta». (3) En ese cliente, los avisos, el horario flexible, la lactancia y las sugerencias que la política ofrece desde el portal llegan como mensaje escrito a Recursos Humanos; la violencia familiar, solo al contacto designado. (4) N037-21 cuenta también la constancia de negativa ante dos testigos.
