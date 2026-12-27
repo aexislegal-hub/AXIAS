@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.74 · 27/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.75 · 27/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.75 (27/12/2026):** RH-58 y PL-65, atendidos (5). Encargo PL-66. Especificación de exámenes médicos v1.5.1.
 
 **Cambios de la v1.74 (27/12/2026):** segunda revisión de encargos: los 50 enviados, atendidos; los cuatro recibidos de Axia RH, Axia NOMs y Axia Plataforma, atendidos (5). Catálogo v1.1 (2). Encargos RH-58 y PL-65.
 
@@ -193,7 +195,7 @@ Al 13/12/2026:
 - Revisión final de COMP-CE v1.2 y COMP-AN v1.3: **definitivos** por decisión del usuario del 23/12/2026 (PR 176). Especificación v1.4 y encargos RH-41, PL-44 y CYA-28. 
 - Revisión final de COMP-DI v1.2 y COMP-RG v1.1: **definitivos** por decisión del usuario del 25/12/2026 (PR 186). Especificación v1.5 y encargo PL-46. Corte: `cortes/Corte - Revisión final de los formatos de integridad.md`.
 - Revisión final de COMP-PF v1.1: **definitiva** por decisión del usuario del 26/12/2026 (PR 206). Especificación v1.3 y encargos RH-48, PL-53 y CYA-34. Corte: `cortes/Corte - Revisión final de la política de prevención de la fatiga.md`.
-- Revisión final de COMP-EM v1.2, COMP-ES v1.1 y COMP-EA v1.2: **definitivos** por decisión del usuario del 26/12/2026 (PR 203). Especificación v1.5 y encargos RH-42, PL-47 y CYA-29. Corte: `cortes/Corte - Revisión final de exámenes médicos y alcohol y drogas.md`.
+- Revisión final de COMP-EM v1.2, COMP-ES v1.1 y COMP-EA v1.2: **definitivos** por decisión del usuario del 26/12/2026 (PR 203). Especificación v1.5 (v1.5.1 desde el 27/12/2026) y encargos RH-42, PL-47 y CYA-29. Corte: `cortes/Corte - Revisión final de exámenes médicos y alcohol y drogas.md`.
 - Revisión final de COMP-TI v1.2, COMP-TR v1.1 y COMP-TD v1.1: **definitivos** por decisión del usuario del 26/12/2026 (PR 202). Especificación v1.6 y encargos PL-48, RH-43, CYA-30 y aviso a Axia NOMs. Corte: `cortes/Corte - Revisión final de la política de tecnologías de la información.md`.
 - Revisión final de COMP-VH, COMP-VR y COMP-VL v1.2 y COMP-VG v1.1: **definitivos** por decisión del usuario del 26/12/2026 (PR 212). Especificación v1.4 y encargos PL-54, RH-49 y CYA-35. Corte: `cortes/Corte - Revisión final de la política de vehículos.md`.
 - Revisión final de COMP-RJ v1.3: **definitiva** por decisión del usuario del 26/12/2026 (PR 205). Especificación v1.7 y encargos PL-50, RH-45 y CYA-31. Corte: `cortes/Corte - Revisión final de la política de registro de jornada.md`.
@@ -240,7 +242,7 @@ En el software existe ya una pestaña de Compliance con la gráfica «Cumplimien
 
 ## 5. Encargos recibidos
 
-Al 27/12/2026 no queda ninguno sin atender (54 recibidos). De los que envió esta línea, solo esperan respuesta RH-58 y PL-65, que no detienen nada: `cortes/Corte - Revisión de encargos entre líneas.md`.
+Al 27/12/2026 no queda ninguno sin atender (54 recibidos). De los que envió esta línea, solo espera respuesta PL-66, que no detiene nada: `cortes/Corte - Revisión de encargos entre líneas.md`.
 
 | Línea · fecha | Encargo | Dónde está |
 |---|---|---|

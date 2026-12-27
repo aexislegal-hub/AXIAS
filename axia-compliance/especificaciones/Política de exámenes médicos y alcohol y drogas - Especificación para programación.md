@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE EXÁMENES MÉDICOS Y DE PREVENCIÓN DEL CONSUMO DE ALCOHOL Y DROGAS
 
-**Especificación para programación v1.5** · 25/12/2026 (v1.4, 23/12/2026; v1.3 y v1.2, 22/12/2026; v1.1, 21/12/2026; v1.0, 16/12/2026) · Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas)
+**Especificación para programación v1.5.1** · 27/12/2026 (v1.5, 25/12/2026; v1.4, 23/12/2026; v1.3 y v1.2, 22/12/2026; v1.1, 21/12/2026; v1.0, 16/12/2026) · Hilo 4 de Axia Compliance (exámenes médicos y alcohol y drogas)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 15/12/2026; PR 18 y PR 19). Esta especificación sale de ese modelo. El usuario la aprobó el 16/12/2026: S1 a S5 (S1, S2 y S3 con sus ajustes), S6 (prueba diaria de alcohol, encargo RH-14) y los textos de 11.2. La redactó el hilo 4 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.5.1 (27/12/2026, Nota de Cerebro; respuesta de Axia Plataforma a PL-65).** V10 y sección 10: el motivo de un examen específico lo ve en la plataforma solo RH autorizado, que se lo entrega al servicio médico fuera de ella, porque el servicio médico no tiene acceso (S1). Ningún texto impreso cambia.
 
 **Cambios de la v1.5 (25/12/2026, Nota de Cerebro; revisión final del usuario, aprobada el 26/12/2026; PR 203).** Van marcados «(v1.5)». COMP-EM v1.2, COMP-ES v1.1 y COMP-EA v1.2. Análisis: `cortes/Corte - Revisión final de exámenes médicos y alcohol y drogas.md`.
 
@@ -321,7 +323,7 @@ Día hábil número COMPLIANCE_AD_DIAS_CONTRAANALISIS siguiente a la publicació
 | V7 | COMPLIANCE_EA_RESTRICCIONES: obligatorio con «Apto con restricciones»; máximo 300 caracteres; el sistema rechaza palabras de un diccionario de términos clínicos y de sustancias (lista que mantiene AEXIS) con TXT-EM-RESTRICCION |
 | V8 | «No apto temporal» exige fecha de revaloración ≥ fecha de la constancia, o «Al recibir el resultado» si la constancia es de una prueba en proceso (v1.5) |
 | V9 | COMP-EA solo se guarda con el escaneo firmado por el médico, su nombre y su cédula profesional capturados (COMPLIANCE_EA_MEDICO y COMPLIANCE_EA_CEDULA) |
-| V10 | Examen específico por dudas de aptitud: COMPLIANCE_EM_EXAMEN_MOTIVO obligatorio, mínimo 30 caracteres; visible solo para RH autorizado y el servicio médico |
+| V10 | Examen específico por dudas de aptitud: COMPLIANCE_EM_EXAMEN_MOTIVO obligatorio, mínimo 30 caracteres; en la plataforma lo ve solo RH autorizado, con registro en la bitácora de cada consulta. (v1.5.1) RH autorizado se lo entrega al servicio médico fuera de la plataforma |
 | V11 | No existen como tipos de examen ni de análisis: embarazo, VIH, genético, psicométrico (COMP-EM 4). No hay manera de agregarlos |
 | V19 (v1.1) | COMPLIANCE_EM_PERIODICIDAD mayor que NOM030_EM_PERIODICIDAD_PUESTO, o «Sin examen periódico» cuando la NOM fija periodicidad: advertencia TXT-EM-PERIODICIDAD, sin bloqueo; quien captura confirma y queda en la bitácora |
 
@@ -437,7 +439,7 @@ Los correos nunca llevan aptitud, restricciones, tipo de examen, motivo, signos 
 
 | Quién | Ve | No ve |
 |---|---|---|
-| Servicio médico | **Sin acceso a la plataforma** (S1). Recibe de RH el formato COMP-EA en blanco y, para las pruebas por sospecha, copia del COMP-ES | Todo lo que está en la plataforma |
+| Servicio médico | **Sin acceso a la plataforma** (S1). Recibe de RH, fuera de la plataforma, el formato COMP-EA en blanco; para las pruebas por sospecha, copia del COMP-ES, y (v1.5.1) para un examen específico por dudas de aptitud, el motivo | Todo lo que está en la plataforma |
 | RH autorizado (DATOS_SENSIBLES_ACCESO) | COMP-EA completas; COMP-ES; pruebas con estado y resultado en categoría; motivos de exámenes específicos | Preliminares, diagnósticos, medicamentos, valores (no existen en la plataforma) |
 | RH sin DATOS_SENSIBLES_ACCESO | Estado de la tarea (programado, practicado) para logística | Aptitud, restricciones, resultado, COMP-ES |
 | Jefatura | Aptitud vigente y restricciones de su personal; el COMP-ES que ella firmó | Tipo de examen, motivo, resultado, COMP-ES de otras personas |
