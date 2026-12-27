@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Entrevista inicial del cliente — Especificación funcional para programación
 
-Versión 1.5 · 22/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.6 · 27/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.6 (27/12/2026, encargos PL-63 y PL-64 de Axia Compliance): las ocho preguntas de Axia Compliance (3.14).
 
 Cambios de la v1.5 (22/12/2026, respuesta de Axia RH): efecto definitivo de los vencimientos (2.2); salario sindicalizado más alto y apertura de la sección de PTU (3.15); el candado de PTU ya no detiene la integración de la Comisión (4).
 
@@ -264,7 +266,21 @@ El resto del expediente de cada persona (domicilio, contacto de emergencia, bene
 ### 3.14 Otras líneas
 
 - **Axia NOMs:** su sección es el cuestionario de aplicabilidad y los «Primeros pasos» de su tablero (corrida 1 de Axia NOMs, 3.6). Lo ya contestado aquí (centros, plantilla, puestos de pie, sindicato) llega precargado.
-- **Axia CYA y Axia Compliance:** agregan sus preguntas cuando especifiquen sus módulos, con esta misma forma.
+- **Axia Compliance** (27/12/2026; `axia-compliance/especificaciones/Catálogo de políticas por cliente.md`, 2.2). Ocho preguntas que deciden qué políticas le tocan a la Empresa. **Las que otra sección o línea ya contestó no se repiten:** se muestran contestadas, con «Cambiar», que lleva a la pantalla de origen.
+
+  | Pregunta | Variable | ¿Ya la capturó otra sección o línea? |
+  |---|---|---|
+  | ¿Alguien trabaja días en casa? | DIAS_EN_CASA_EMPRESA | Sí (3.5) |
+  | ¿Alguien está en teletrabajo? | TELETRABAJO_ACTIVO, por persona; NOM037_REQUIERE, por centro | Sí, del alta; se calcula |
+  | ¿Asignas vehículos de la empresa? | VEHICULOS_ASIGNADOS | Sí (3.10) |
+  | ¿Autorizas usar el vehículo propio para el trabajo? | COMPLIANCE_VH_PROPIO | No |
+  | ¿Prestas servicios especializados? | REPSE_EMPRESA | Sí, de Axia RH |
+  | ¿Tu personal viaja o le reembolsas gastos? | COMPLIANCE_VT_ACTIVA | No |
+  | ¿Entran contratistas a tus centros? | CENTRO_RECIBE_CONTRATISTAS | Solo con Axia NOMs |
+  | ¿Quieres una política de puertas abiertas? | COMPLIANCE_PA_ACTIVA | No; empieza en No |
+
+  Al terminar se abre la pantalla del paquete (COMPLIANCE_PAQUETE): qué documentos le tocan, por qué, en qué etapa y su estado. El cuestionario del código de ética sigue en su propia pantalla.
+- **Axia CYA:** agrega sus preguntas con esta misma forma.
 
 ### 3.15 «Antes de calcular tu PTU» (sección diferida, E13)
 
@@ -342,5 +358,5 @@ Cambian de momento, no de nombre, nivel ni validación: PTU_EXCLUIDO, TRABAJO_HO
 
 ## 8. Pendientes
 
-- Preguntas de Axia CYA y Axia Compliance cuando especifiquen sus módulos.
+- Preguntas de Axia CYA. Las de Axia Compliance ya están (3.14, 27/12/2026).
 - Formato propio de plantilla (columnas) común con Axia NOMs: lo fija el mecanismo de carga que ya existe en Axia NOMs.

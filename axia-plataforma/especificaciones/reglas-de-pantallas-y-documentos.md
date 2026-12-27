@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Reglas generales de pantallas y documentos — Especificación funcional para programación
 
-Versión 1.15 · 25/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.16 · 27/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.16 (27/12/2026, encargos PL-47 a PL-64 de Axia Compliance): constancia de negativa a firmar, una sola regla (4.8 bis, nueva); diez documentos más con anexos comunes (1.17); lo que agregan al generador las revisiones finales (1.13).
 
 Cambios de la v1.15 (25/12/2026, encargos de Axia CYA y Axia Compliance): apéndices de las Bases, del PPC-1 y de la DNC-1 (1.17); la regla del texto justificado queda igual en las cinco líneas (1.2).
 
@@ -134,6 +136,7 @@ Ningún documento que genera el sistema, exhibible o interno, lleva «AXIA», «
 ### 1.13 Generador de documentos: repeticiones e inserción de PDF [Decidida, 21/12/2026, encargo de Axia REPSE, C-4]
 - **Renglones repetidos:** `[POR CADA lista] … [FIN POR CADA lista]` repite un renglón de tabla o un bloque por cada elemento de una lista (por ejemplo, REPSE_CONTRATO_ACTIVIDADES), como en los modelos de Axia NOMs. Las marcas nunca se imprimen.
 - **Numeración corrida** (23/12/2026, PL-42 y PL-44): si un punto o apartado condicional no se imprime, los siguientes se numeran corridos y las remisiones se ajustan.
+- **Desde el 27/12/2026 (PL-47 a PL-59).** Manda la especificación de cada documento; lo que cambia del generador es: (a) si se omite un numeral o un apartado, se ajustan también las remisiones que lo citan en el texto y en los anexos (COMP-VS y COMP-VH); (b) un formato puede cerrarse por partes: lo que se agrega después de una firma va en otra parte y no altera lo firmado (COMP-VC, partes B y C; COMP-HS y COMP-TS, con la firma de la persona al final de la parte A); (c) un formato imprime solo los renglones de su tipo y caso (COMP-TR); (d) COMP-PO-035 se genera de su propio modelo y ya no con NOM035-PO y sustituciones; (e) COMP-CN ofrece «Copiar el texto para tu contrato».
 - **Inserción de un PDF cargado:** un anexo puede incluir, en su lugar, las páginas de un PDF ya cargado (aviso de registro, acuse, cotización, reglas del cliente), con el folio del documento al pie de cada página insertada. Si el archivo no existe o no se puede leer, el documento no se genera y se dice cuál falta.
 - **Emisión desde el teléfono:** un expediente se emite también desde el teléfono; el índice aparece en segundos y los archivos se juntan después, como en 1.12.
 
@@ -177,7 +180,7 @@ Las reglas de contenido están en `axia-compliance/modelos/Carátula de las pol�
 - **Diagramas:** son archivos HTML de la línea y se insertan tal como están. Si traen una marca `[SI …]`, se resuelve antes de insertarlos; las marcas nunca se imprimen.
 - **Cambio solo en la lista de referencias:** versión nueva sin acuse, lectura, firma ni acuerdo nuevos.
 - **Cambio de la Empresa a un numeral que cita el diagrama:** avisa a Consultoría AEXIS antes de publicar.
-- **Quién los lleva hoy:** COMP-CD, COMP-PR, COMP-CI (Anexo 2) y COMP-IN (Anexo 3; su Anexo 1 hace las veces de diagrama, no hay HTML); en Axia NOMs, referencias en NOM035-PO, NOM035-PR, NOM030-PR, NOM030-RI, NOM017-PU y NOM037-PT, y diagrama en NOM030-RI, NOM017-PU y NOM037-PT, también para clientes que solo tienen Axia NOMs. También COMP-PO-035, COMP-CE y COMP-AN, solo referencias. Los demás los reciben en su revisión final.
+- **Quién los lleva hoy:** COMP-CD, COMP-PR, COMP-CI (Anexo 2) y COMP-IN (Anexo 3; su Anexo 1 hace las veces de diagrama, no hay HTML); en Axia NOMs, referencias en NOM035-PO, NOM035-PR, NOM030-PR, NOM030-RI, NOM017-PU y NOM037-PT, y diagrama en NOM030-RI, NOM017-PU y NOM037-PT, también para clientes que solo tienen Axia NOMs. También COMP-PO-035, COMP-CE y COMP-AN, solo referencias. **Desde el 27/12/2026:** diagrama y referencias en COMP-TI, COMP-EM, COMP-HJ, COMP-TF, COMP-VT (después de su anexo de límites) y COMP-PA; solo referencias en COMP-RJ, COMP-PF, COMP-VH (sus dos versiones) y COMP-VS. COMP-TF tiene dos diagramas: `COMP-TF.html` y, con COMPLIANCE_HIB_FLEX = No, `COMP-TF sin horario flexible.html`. Los renglones con condición los define cada especificación.
 - **Axia CYA (25/12/2026)**, con la misma pieza y el nombre «Apéndice»:
   - **Bases de la comisión mixta:** Apéndice 1, el diagrama, en una sola página y con su texto alternativo; Apéndice 2, las referencias. Van después del transitorio de las Bases, dentro del acta que se firma, y no al final de ella.
   - **PPC-1 y DNC-1:** solo las referencias, al final, en página nueva y vertical.
@@ -314,6 +317,17 @@ Para todo aviso que una línea necesite acreditar (cuestionarios de la DNC, noti
 - los recordatorios y su frecuencia los fija la línea;
 - cada línea guarda el estado con sus propias variables (por ejemplo, PPC_NOTIFICACION_ESTADO o GC_AVISO_LECTURA); la plataforma entrega los registros;
 - el registro de lectura no es firma: no sustituye la firma cuando la línea la exige.
+
+### 4.8 bis Constancia de negativa [Decidida, 27/12/2026, encargos PL-47 a PL-63 de Axia Compliance; completa PL-49]
+Cuando una persona no quiere firmar una política o, si la línea lo admite, confirmar su lectura:
+- RH registra la negativa con fecha no futura, dos testigos distintos entre sí y de la persona, y el archivo. Sin los tres datos no se guarda. Quién más no puede ser testigo lo dice cada especificación (por ejemplo, la jefatura, en puertas abiertas, fatiga y riesgos psicosociales).
+- El acuse se guarda por persona, versión y **tipo**: Firma · Lectura (si la política la usa) · Constancia de negativa. El documento queda a disposición de la persona en su portal.
+- **Cuenta como acuse de esa versión desde su fecha, nunca hacia atrás.** Si la persona firma después, se conservan los dos y rige la primera fecha.
+- **Nunca se muestra como firma ni como lectura** en pantallas, tableros, reportes o exportaciones; en los porcentajes va en un conteo aparte.
+- Negarse no es una falta ni abre un expediente. No contestar los recordatorios no es una negativa.
+- **Lo que es voluntario sí necesita firma:** un convenio, una solicitud, la entrega de un vehículo o la primera autorización para usar el vehículo propio.
+- La usan COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ, COMP-HJ, COMP-TF, COMP-PF, COMP-VH, COMP-VT, COMP-PA, COMP-VS y COMP-PR. COMP-PO-035 tiene sus propios tipos (Registro de lectura · Acuse impreso · Constancia ante dos testigos), con la misma regla.
+- Si una versión nueva pide firma, lectura o solo aviso lo decide cada especificación, según los apartados que cambian. Al publicar, Consultoría marca si agrega una obligación.
 
 ### 4.9 Formularios dentro del sistema [Decidida, encargo de Axia CYA del 06/12/2026]
 Para cuestionarios y evaluaciones que se responden en la plataforma (por ejemplo, la DNC-2 y la DNC-3):
