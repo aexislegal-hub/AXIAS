@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — PROCEDIMIENTO DE INVESTIGACIÓN Y RESOLUCIÓN DE FALTAS
 
-**Especificación para programación v1.5.1** · 27/12/2026 (v1.5, 25/12/2026; v1.2 a v1.4.1, 23/12/2026; v1.1 y v1.0, 22/12/2026) · Hilo «Unificar procedimiento de investigación» de Axia Compliance
+**Especificación para programación v1.5.2** · 27/12/2026 (v1.5.1, mismo día; v1.5, 25/12/2026; v1.2 a v1.4.1, 23/12/2026; v1.1 y v1.0, 22/12/2026) · Hilo «Unificar procedimiento de investigación» de Axia Compliance
 
 **Estado.** El modelo maestro está aprobado en revisión final (COMP-IN, COMP-AE, COMP-II y COMP-RA v1.0, 22/12/2026; PR 137). El usuario aprobó esta especificación el 22/12/2026 («Apruebo y fusiona»), con los puntos propios EN1 a EN5 (sección 13), los textos del sistema (11.2) y la tabla de marcas (11.3), todos con la recomendación. Lo demás aplica decisiones ya tomadas (IN-1 a IN-4, carátula, regla común de cambios del cliente). La redactó el hilo y se integró en `especificaciones/` con autorización del Cerebro (PR 146).
+
+**Cambio de la v1.5.2 (27/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-44).** Solo se precisa 9.1: el FD-1 y el FD-3 ya no citan el reporte al Comité en una falta leve con reincidencia. COMP-IN y sus formatos se revisaron y tampoco lo citan. Ningún texto cambia.
 
 **Cambio de la v1.5.1 (27/12/2026, Nota de Cerebro; catálogo de políticas, aprobado por el usuario el 27/12/2026 (tarjeta, «Sí, aprobar y fusionar»; PR 218)).** Las obligaciones del plan anual CMP-IN-01 a CMP-IN-05 pasan a CMP-IV-01 a CMP-IV-05 (8), porque las primeras ya nombran las del código de ética y la política anticorrupción. Su contenido no cambia. Encargo PL-63.
 
@@ -480,7 +482,7 @@ Los avisos por correo o mensaje solo dicen que hay un pendiente en la plataforma
 - Axia RH devuelve el estado, la fecha del FD-3 y la baja de la persona.
 - **Evidencia (v1.1):** el RIT v2.5 (art. 81.1) la entrega solo a Recursos Humanos; el Comité la recibe con el expediente. (v1.2) COMP-IN no se publica con un RIT anterior.
 - **Lo que le contaron a una jefatura (C17):** el RIT v2.3 (22/12/2026) ya dice que reportarlo por el canal cumple. Si además lo reporta aquí, opera 2.5. COMP-PA v1.1 ya no pide el doble reporte (22/12/2026).
-- **Falta leve con reincidencia (v1.5):** Axia RH detiene el FD-4 y RH confirma (RIT 4.4). Esos expedientes no llevan `EXP_FECHA_AVISO_COMITE` ni COMP-II (RH-44).
+- **Falta leve con reincidencia (v1.5):** Axia RH detiene el FD-4 y RH confirma (RIT 4.4). Esos expedientes no llevan `EXP_FECHA_AVISO_COMITE` ni COMP-II (RH-44). (v1.5.2) Desde el RIT v3.2 (RIT_MODELO_VERSION 2.7), el FD-1 y el FD-3 tampoco citan ese reporte.
 - **Registro de políticas:** COMP-IN con registro de lectura. No cuenta para la alerta del transitorio quinto (RH-27 f).
 
 ### 9.2 Comité y canal

@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — CLÁUSULA DE SEGURIDAD PARA CONTRATISTAS
 
-**Especificación para programación v1.0** · 27/12/2026 · Hilo «Especificar cláusula para contratistas para programación», con autorización del Cerebro de Axia Compliance
+**Especificación para programación v1.0.1** · 27/12/2026 · Hilo «Especificar cláusula para contratistas para programación», con autorización del Cerebro de Axia Compliance
 
 **Estado.** La aprobó el usuario el 27/12/2026 (tarjeta, «Sí, aprobar y fusionar»; PR 213). El texto de la cláusula (COMP-CN v1.0) lo aprobó el usuario en revisión final el 21/12/2026 y **no cambia**. Con ella quedaron aprobados los puntos CN1 a CN4 (sección 9), con la recomendación, y los textos de pantalla (sección 7).
+
+**Cambio de la v1.0.1 (27/12/2026, Nota de Cerebro).** Axia Plataforma y Axia NOMs atendieron los encargos de la sección 8: el enlace del contratista sigue activo hasta CT_FIN y X1 queda resuelta. Nada más cambia.
 
 **Qué cubre:** cómo se ofrece, se firma y se acredita COMP-CN, y el registro de las veces que la Empresa impide la entrada o detiene el trabajo.
 
@@ -176,7 +178,7 @@ La cláusula, punto 4, obliga a la Empresa a avisar de inmediato y a registrar f
 
 | # | Choque | Propuesta |
 |---|---|---|
-| X1 | El punto 3 obliga al contratista a actualizar su lista antes de que ingrese alguien nuevo, pero su enlace vence al iniciar los trabajos (NOM-017, 3.11; usuarios y perfiles, 11). No tendría por dónde hacerlo | Encargo a Axia NOMs y Axia Plataforma: enlace activo hasta CT_FIN para actualizar la lista. Mientras tanto, el contratista la envía a quien contrata, que la carga |
+| X1 | El punto 3 obliga al contratista a actualizar su lista antes de que ingrese alguien nuevo, pero su enlace vence al iniciar los trabajos (NOM-017, 3.11; usuarios y perfiles, 11). No tendría por dónde hacerlo | Encargo a Axia NOMs y Axia Plataforma: enlace activo hasta CT_FIN para actualizar la lista. Mientras tanto, el contratista la envía a quien contrata, que la carga. **Resuelta** (27/12/2026): NOM-017 v1.5, 3.11, y usuarios v1.23, 11. Desde CT_INICIO el enlace solo sirve para actualizar la lista; quien contrata o RH también puede cargarla |
 | X2 | COMPLIANCE_CN_FORMA se registró «por contratista y centro», pero la hoja solo vale para los trabajos que nombra | Mismo nombre y nivel; se agrega COMPLIANCE_CN_CUBRE y la NOM-017 lee la firma que cubre la comunicación que muestra |
 | X3 | La fila de conservación de COMP-CN en Axia Plataforma dice «la del contrato del contratista y su evidencia de seguridad», sin plazo | Se precisa con la sección 5 |
 

@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE VIÁTICOS Y TRASLADOS
 
-**Especificación para programación v1.3** · 26/12/2026 (v1.2, 23/12/2026; v1.1 y v1.0, 22/12/2026) · Hilo 12 de Axia Compliance (viáticos y traslados)
+**Especificación para programación v1.3.1** · 27/12/2026 (v1.3, 26/12/2026; v1.2, 23/12/2026; v1.1 y v1.0, 22/12/2026) · Hilo 12 de Axia Compliance (viáticos y traslados)
 
 **Estado.** El usuario aprobó en revisión final los modelos maestros (corte 4, 22/12/2026; PR 131): `modelos/Política de viáticos y traslados (COMP-VT).md` v1.0 y `modelos/Autorización y comprobación de gastos de viaje (COMP-VC).md` v1.0 (v1.0.1 con esta especificación). Esta especificación sale de esos modelos. El usuario la aprobó el 22/12/2026 («Aprobado»), con los puntos propios EV1 a EV3 (sección 13), los textos de 11.2 y la tabla de marcas de 11.3 (PR 142). La redactó el hilo 12 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro. Las decisiones VT1 a VT5 solo se aplican aquí.
+
+**Cambio de la v1.3.1 (27/12/2026, Nota de Cerebro; respuesta de Axia Plataforma y de Axia RH a PL-55 c).** El inicio del plazo de conservación usa el cálculo común de Axia RH (5.9). Ningún texto cambia.
 
 **Cambios de la v1.3 (26/12/2026, Nota de Cerebro; revisión final de COMP-VT v1.1 y COMP-VC v1.1, aprobada por el usuario el 26/12/2026; PR 210).** Van marcados «(v1.3)». Los numerales que se citan son los de COMP-VT v1.1; los que ya existían no cambiaron. Decisiones VT1 a VT5 y EV1 a EV3, sin cambio.
 
@@ -371,7 +373,7 @@ Son informativos, no bloquean ni reducen lo que se paga a la persona, y solo los
 | Registro de tarjetas | Igual que COMP-VC | Declaración anual del ejercicio de la devolución |
 | Respuestas sobre habitación compartida | Las aceptadas, igual que COMP-VC. Las no aceptadas se eliminan al autorizar el viaje | — |
 
-**Inicio (v1.3; COMP-VT 11.2; CFF, art. 30):** la fecha en que la Empresa presentó la declaración anual de ese ejercicio o, si no se captura, la fecha límite legal para presentarla. Nunca el 31 de diciembre.
+**Inicio (v1.3; COMP-VT 11.2; CFF, art. 30):** la fecha en que la Empresa presentó la declaración anual de ese ejercicio o, si no se captura, la fecha límite legal para presentarla. Nunca el 31 de diciembre. **(v1.3.1) Se usa el «cierre fiscal» de Axia RH** (`axia-rh/especificaciones/parametros/conservacion-axia-rh.md`, sección 2, regla 1): la fecha más tardía entre el 30 de abril del año siguiente al ejercicio, o el siguiente día hábil, y la presentación de la declaración anual, si consta; con complementarias, la última. No se pide un dato nuevo. Si la declaración se presentó antes del 30 de abril, el sistema conserva unas semanas más que el mínimo del 11.2; nunca menos.
 
 Lo ligado a un procedimiento o reclamación se retiene hasta que concluya (CONS_RETENCION).
 
