@@ -253,7 +253,7 @@ Se consultan en su texto vigente. Actualizar esta lista no modifica esta políti
 
 ## E. Reglas del sistema
 
-1. **Generación.** Con la condición de generación, el paso 2 de la ruta de la NOM-035 genera esta versión en lugar de NOM035-PO. Firma, difusión, revisión y expediente de inspección: reglas F.2 a F.7 de NOM035-PO, con el acuse de 10.1. Su especificación propia, en preparación, precisa la generación cuando la Empresa tiene Axia Compliance y no Axia NOMs, y el orden con el protocolo.
+1. **Generación.** Con la condición de generación, el paso 2 de la ruta de la NOM-035 genera esta versión en lugar de NOM035-PO. Firma, difusión, revisión y expediente de inspección: reglas F.2 a F.7 de NOM035-PO, con el acuse de 10.1. Su especificación propia (`especificaciones/Política de prevención de riesgos psicosociales - Especificación para programación.md`, v1.0, aprobada el 27/12/2026; PR 215) precisa la generación cuando la Empresa tiene Axia Compliance y no Axia NOMs, y el orden con el protocolo.
 2. **Evidencia.** N035-01 y EXP-035 toman esta versión como evidencia (regla F.8 de Axia NOMs).
 3. **Catálogo.** La política queda en el catálogo de políticas de Axia Compliance con sus acuses (registro de acuses de Axia RH).
 4. **Cambio de contratación.** Si la Empresa deja de tener Axia Compliance o el canal, se genera NOM035-PO como versión nueva, que se firma y difunde conforme a F.2 y F.3.

@@ -1,6 +1,6 @@
 # Corte — Especificación de la política de prevención de riesgos psicosociales (COMP-PO-035)
 
-Hilo «Revisar versión final de riesgos psicosociales» · Corte 1 · 27/12/2026 · Estado: **propuesta, por aprobar por el usuario**.
+Hilo «Revisar versión final de riesgos psicosociales» · Corte 1, versión final · 27/12/2026 · Estado: **aprobado por el usuario** (tarjeta, «Sí, aprobar y fusionar»; PR 215).
 
 **Encargo:** preparar la especificación propia de la política, porque no existía, una vez aprobado el texto (COMP-PO-035 v2.0, 27/12/2026; PR 214). El texto no cambia.
 
@@ -16,10 +16,10 @@ Hilo «Revisar versión final de riesgos psicosociales» · Corte 1 · 27/12/202
 | 6 | Los exámenes de 3.4 podían pasar por Recursos Humanos o tratarse como la negativa de COMP-EM | Ruta propia y reservada, con bloqueo de expedientes (2.6, V12; EPO3) |
 | 7 | Sin tabla de marcas, validaciones ni casos de prueba | Secciones 5, 9 y 14 |
 
-## Decisión del usuario
+## Decisión del usuario (27/12/2026)
 
-Pendiente: EPO1 a EPO3, tabla de marcas (9) y textos (10.2).
+Aprobada la especificación v1.0, con la opción (a) en EPO1, EPO2 y EPO3, la tabla de marcas (9) y los textos de pantalla (10.2).
 
-## Al aprobarse
+## Cierre
 
-Encargos PL-60, RH-54 y a Axia NOMs; registro v1.70 y mapa v1.69.
+Encargos PL-60, RH-54 y a Axia NOMs; registro v1.70 y mapa v1.69. Axia CYA, sin encargo.

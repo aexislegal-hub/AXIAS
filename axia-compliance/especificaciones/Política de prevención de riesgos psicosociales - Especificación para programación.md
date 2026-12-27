@@ -2,7 +2,7 @@
 
 **Especificación para programación v1.0** · 27/12/2026 · Hilo «Revisar versión final de riesgos psicosociales», con autorización del Cerebro de Axia Compliance
 
-**Estado.** **Propuesta, por aprobar por el usuario.** El texto de la política (COMP-PO-035 v2.0) es definitivo desde el 27/12/2026 (PR 214) y **no cambia**. Falta que el usuario decida EPO1 a EPO3 (sección 12) y apruebe la tabla de marcas (sección 9) y los textos de pantalla (10.2).
+**Estado.** **Aprobada por el usuario** el 27/12/2026 (tarjeta, «Sí, aprobar y fusionar»; PR 215), con EPO1 a EPO3 (sección 12), la tabla de marcas (sección 9) y los textos de pantalla (10.2). El texto de la política (COMP-PO-035 v2.0) es definitivo desde el 27/12/2026 (PR 214) y **no cambia**.
 
 **Qué cubre:**
 - cuándo se genera COMP-PO-035, cómo se firma, se publica y se revisa;
@@ -299,7 +299,7 @@ Sin diagrama (DR-1). El Anexo 1 va en página nueva, después de la firma. El te
 | TXT-PO-CONSTANCIA | «El {{fecha}} se ofreció a {{TRAB_NOMBRE}} un examen o evaluación a cargo de la Empresa. La persona decidió no autorizarlo. Puede hacerlo después. Esta constancia no tiene efectos disciplinarios.» |
 | TXT-PO-NO-SANCION | «Esto no es una falta. No se puede abrir un expediente por no confirmar la lectura, no autorizar un examen, no contestar la evaluación o no denunciar un acto de violencia sufrido.» |
 
-## 11. Integraciones y encargos (se escriben al aprobarse)
+## 11. Integraciones y encargos (registrados el 27/12/2026)
 
 - **Axia Plataforma (PL-60; completa PL-58):** variables nuevas; pantallas 3.1 a 3.4; tres tipos de acuse; V1 a V12; avisos sin nombre; conservación; tabla de marcas; el perfil «Contacto de canalización» disponible también sin Axia NOMs.
 - **Axia NOMs:** condición de la sección 1 en su 3.12, que hoy dice «CANAL_DENUNCIAS no vacío»; agregar «No autorizó» a NOM035_VALORACION y su constancia como evidencia de N035-06; permitir que NOM035_RESPONSABLE, NOM035_CONTACTO_CANALIZACION, NOM035_CANALIZACION_DESTINO, NOM035_VALORACION y NOM035_POLITICA_* se usen sin Axia NOMs.
@@ -307,9 +307,11 @@ Sin diagrama (DR-1). El Anexo 1 va en página nueva, después de la firma. El te
 - **Axia CYA:** ninguno. El curso para directivos, gerentes y supervisores (9.3, numeral 4) es el de la NOM-035.
 - **Canal y protocolo, exámenes médicos:** sin cambio de texto. La Unidad de Atención agrega el paso 2 de 2.6 a su lista de tareas.
 
-## 12. Puntos por decidir
+## 12. Puntos decididos por el usuario (27/12/2026)
 
-| # | Punto | Opciones | Recomendación |
+Se aprobó la opción (a) en los tres.
+
+| # | Punto | Opciones | Decisión y motivo |
 |---|---|---|---|
 | **EPO1** | **Firmar la política antes de que el protocolo esté acordado** | (a) Avisar y dejar firmar, con la confirmación del representante legal; (b) no dejar firmar hasta que haya acuerdo | **(a).** No tener la política es un incumplimiento seguro de la NOM-035, 5.1, y el acuerdo puede tardar. El riesgo de firmar antes es que la política diga algo que aún no es cierto; el aviso lo explica y el tablero lo recuerda hasta que haya acuerdo |
 | **EPO2** | **Empresa con Axia Compliance y sin Axia NOMs** | (a) Generar la política después de que la Empresa diga quién hace la evaluación y cómo va; (b) no generarla y dejar esa obligación fuera | **(a).** El Reglamento anuncia esta política y la norma obliga a toda empresa. Sin la confirmación, prometería evaluaciones que nadie hace |

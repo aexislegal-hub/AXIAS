@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.68 · 27/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.69 · 27/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.69 (27/12/2026):** especificación para programación v1.0 de la política de riesgos psicosociales (COMP-PO-035), aprobada por el usuario y en `especificaciones/`; encargos PL-60 y RH-54, y a Axia NOMs; PR 215 (2 y 7).
 
 **Cambios de la v1.68 (27/12/2026):** especificación para programación v1.0 de la cláusula para contratistas (COMP-CN), aprobada por el usuario; encargos PL-59 y a Axia NOMs, y aviso a Axia REPSE; PR 213 (2, 7 y 8). El número 1.67 lo usa la revisión final de riesgos psicosociales, que se hace al mismo tiempo.
 
@@ -156,7 +158,7 @@ Versión 1.68 · 27/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/202
 ## 2. Avance
 
 Al 13/12/2026:
-- Adoptadas: política de teletrabajo NOM037-PT (sin cambios; desde el 23/12/2026, con carátula, diagrama y documentos de referencia) y política de prevención de riesgos psicosociales NOM035-PO con versión propia (`modelos/Política de prevención de riesgos psicosociales - versión Compliance.md`; v1.5 del 23/12/2026, con documentos de referencia, aprobados por el usuario; PR 175; **v2.0, con texto propio completo, definitiva** el 27/12/2026; PR 214).
+- Adoptadas: política de teletrabajo NOM037-PT (sin cambios; desde el 23/12/2026, con carátula, diagrama y documentos de referencia) y política de prevención de riesgos psicosociales NOM035-PO con versión propia (`modelos/Política de prevención de riesgos psicosociales - versión Compliance.md`; v1.5 del 23/12/2026, con documentos de referencia, aprobados por el usuario; PR 175; **v2.0, con texto propio completo, definitiva** el 27/12/2026; PR 214; especificación para programación v1.0, aprobada el mismo día; PR 215).
 - Los demás documentos del registro, sección 1, están **por diseñar**. No hay especificaciones ni cortes.
 - Hilo 1 (canal de denuncias y protocolo): corte 1 del 13/12/2026 en el PR 2, corte 7 del 13/12/2026 en el PR 2 (sin fusionar), con las piezas complementarias del protocolo. Decididas Q1 a Q6, Q8, Q9, Q10, persona consejera (P18) y subcomité de atención y seguimiento por caso (P19) (registro, sección 3). Encargos 13 a 27 escritos el 13/12/2026. Siguiente: respuestas de Axia RH, Axia Plataforma y Axia CYA, y revisión final del usuario; al fusionar el PR 2 se marca atendido el encargo de Axia NOMs del 08/12/2026 (mecanismo para clientes solo de Axia NOMs).
 - Hilo 2 (Comité de Integridad y Disciplina): **cerrado** el 15/12/2026. Lineamientos COMP-CI v1.0 en `modelos/`; decisiones K1 a K8 (registro, sección 3); encargos a Axia RH, Axia Plataforma y Axia CYA del 15/12/2026. Especificación para programación v1.0 aprobada el 15/12/2026 (`especificaciones/`), con sus encargos; sin variante para clientes sin Axia Compliance.
@@ -185,7 +187,7 @@ Al 13/12/2026:
 - Revisión final de COMP-TI v1.2, COMP-TR v1.1 y COMP-TD v1.1: **definitivos** por decisión del usuario del 26/12/2026 (PR 202). Especificación v1.6 y encargos PL-48, RH-43, CYA-30 y aviso a Axia NOMs. Corte: `cortes/Corte - Revisión final de la política de tecnologías de la información.md`.
 - Revisión final de COMP-VH, COMP-VR y COMP-VL v1.2 y COMP-VG v1.1: **definitivos** por decisión del usuario del 26/12/2026 (PR 212). Especificación v1.4 y encargos PL-54, RH-49 y CYA-35. Corte: `cortes/Corte - Revisión final de la política de vehículos.md`.
 - Revisión final de COMP-RJ v1.3: **definitiva** por decisión del usuario del 26/12/2026 (PR 205). Especificación v1.7 y encargos PL-50, RH-45 y CYA-31. Corte: `cortes/Corte - Revisión final de la política de registro de jornada.md`.
-- Revisión final de COMP-PO-035 v2.0: **definitiva** por decisión del usuario del 27/12/2026 (PR 214). Encargos PL-58, RH-53 y a Axia NOMs. Especificación propia en preparación. Corte: `cortes/Corte - Revisión final de la política de riesgos psicosociales.md`.
+- Revisión final de COMP-PO-035 v2.0: **definitiva** por decisión del usuario del 27/12/2026 (PR 214). Encargos PL-58, RH-53 y a Axia NOMs. Especificación propia v1.0, aprobada el 27/12/2026 (PR 215), con encargos PL-60, RH-54 y a Axia NOMs. Cortes: `cortes/Corte - Revisión final de la política de riesgos psicosociales.md` y `cortes/Corte - Especificación de la política de riesgos psicosociales.md`.
 - Revisión final de COMP-PA v1.3: **definitiva** por decisión del usuario del 26/12/2026 (PR 208). Especificación v1.1 y encargos PL-56, RH-51, CYA-37 y aviso a Axia NOMs. Corte: `cortes/Corte - Revisión final de la política de puertas abiertas.md`.
 - Revisión final de COMP-VS v1.1 y COMP-VA v1.1: **definitivos** por decisión del usuario del 26/12/2026 (PR 207). Especificación v1.3 y encargos RH-52, PL-57 y CYA-38. Corte: `cortes/Corte - Revisión final del código de vestimenta.md`.
 - Revisión final de COMP-VT v1.1 y COMP-VC v1.1: **definitivos** por decisión del usuario del 26/12/2026 (PR 210). Especificación v1.3 y encargos RH-50 y PL-55. Corte: `cortes/Corte - Revisión final de viáticos y traslados.md`.
