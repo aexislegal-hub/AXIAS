@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — CANAL DE DENUNCIAS Y PROTOCOLO
 
-**Especificación para programación v1.10.2** · 27/12/2026 (v1.10.1, v1.10, v1.9, v1.8, v1.7 y v1.6, 23/12/2026; v1.5, v1.4 y v1.3, 22/12/2026; v1.2, 21/12/2026; v1.1, 15/12/2026) · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
+**Especificación para programación v1.11** · 27/12/2026 (v1.10.2, 27/12/2026; v1.10.1, v1.10, v1.9, v1.8, v1.7 y v1.6, 23/12/2026; v1.5, v1.4 y v1.3, 22/12/2026; v1.2, 21/12/2026; v1.1, 15/12/2026) · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 8, 15/12/2026). Esta especificación sale de ese modelo. El usuario aprobó la v1.1 y su publicación en main el 15/12/2026. La redactó el hilo 1 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambios de la v1.11 (27/12/2026, Nota de Cerebro; COMP-CD v1.5, COMP-PR v1.6 y variante v1.6, pendientes de la aprobación del usuario).** Van marcados «(v1.11)»: denuncia que señala a quien la recibe (2.2 y V24), desacuerdo entre dos firmantes en el texto acordado (5.4 y V25), versión nueva de los dos documentos (2.1), cursos que se repiten (9.3) y casos 49 a 55. Sin variables nuevas: COMPLIANCE_QUEJA_REGISTRA_SENALADO se pidió en PL-56.
 
 **Cambio de la v1.10.2 (27/12/2026, Nota de Cerebro; COMP-PO-035 v2.0, definitiva, PR 214).** 9.2 y 11.1: la política de riesgos psicosociales tiene texto propio completo y se genera con la condición de 1.1. Ningún texto del canal ni del protocolo cambia.
 
@@ -145,6 +147,8 @@ La variante se decide **al generar cada documento** y queda fija en su versión.
 - **Si se modifica el texto de COMP-PR:** se repiten los pasos 2 a 7.
 - **Si no se modifica:** se registra la revisión sin cambios (COMPLIANCE_PROTOCOLO_REVISION_FECHA) y no se pide nuevo acuse.
 - **Si se modifica solo COMP-CD:** se repiten los pasos 5 a 7, sin acuerdo.
+- (v1.11) **COMP-CD v1.5 y COMP-PR v1.6.** COMP-CD v1.5 se publica sin acuerdo y pide registro de lectura. COMP-PR v1.6 pide acuerdo y firma; mientras no se acuerde, sigue vigente la versión anterior. La empresa que tenga pendiente el acuerdo de la v1.4 o la v1.5 toma uno solo, sobre la v1.6; la que aún no acuerda ninguna adopta directamente la v1.6. Un documento no espera al otro.
+- (v1.11) **Folios abiertos al publicarse la versión nueva:** siguen con el texto con que se recibieron. El desacuerdo entre dos firmantes se resuelve igual en todos (5.4), porque las versiones anteriores no decían nada y la regla ya se aplicaba desde COMP-AC v1.4.
 
 **Cambio de personas consejeras o del padrón.** Se modifica con el mismo acuerdo del paso 3 (COMP-PR 6 bis.1 y 6 ter.1), sin cambiar la versión del texto del protocolo. Las listas impresas en COMP-PR se actualizan en una reimpresión de la misma versión, con la fecha del acuerdo de modificación.
 
@@ -167,6 +171,9 @@ La variante se decide **al generar cada documento** y queda fija en su versión.
 
 **Secuencia común** (todas las rutas):
 1. **Recepción.** Folio y fecha en el momento (7.2 (3) y (4); COMP-CD 6.1). La recepción por otra puerta (RH, comisión, jefatura, persona consejera) se registra en el canal el mismo día, con la fecha de ese registro como FR (COMP-CD 3).
+   - (v1.11) **Denuncia que señala a quien la recibe** (COMP-CD 3, segundo párrafo). Antes de registrar una denuncia de otra persona, el sistema pregunta «¿Los hechos te señalan a ti?» (COMPLIANCE_QUEJA_REGISTRA_SENALADO, obligatoria). Con Sí, muestra TXT-PA-SENALADO, tenga o no la Empresa la política de puertas abiertas, y ofrece primero que escriba la persona o que la reciba alguien más. Si aun así registra quien la recibió, ve solo el folio (V24). Pantalla y texto: especificación de COMP-PA, 2.6 y 11.2.
+   - La misma pregunta va en el botón «Canalizar» de la comisión de seguridad e higiene, que nunca muestra la clave.
+   - La Unidad de Atención recibe el dato «La registró la persona señalada» y lo considera al valorar el riesgo: esa persona ya conoce la denuncia y a quien la presentó. El dato no aparece en ninguna pantalla ni bitácora de la Empresa.
 2. **Clasificación y valoración de riesgo** a más tardar el día hábil siguiente a FR (COMP-CD 6.3; COMP-PR 7.1). Registra COMPLIANCE_FECHA_CLASIFICACION y la ruta. Si hay riesgo, la Unidad de Atención pide medidas de protección ese mismo día (2.4).
 3. **Acuse de admisión** a quien denunció, con la categoría y el siguiente paso, dentro de DIAS_ACUSE_DENUNCIA días hábiles desde FR (COMP-CD 6.2). Va por el portal o por folio y clave, nunca por correo con contenido. Registra COMPLIANCE_FECHA_ACUSE.
 4. **Ruta** (2.3).
@@ -381,7 +388,12 @@ PLANTILLA_NUM a la fecha de clasificación: < 15, sin subcomité; 15 a 100, tres
   1. la Unidad de Atención pide a la persona de enlace ampliar el padrón el mismo día hábil en que lo advierte, con una fecha límite que no puede ser posterior a COMPLIANCE_FECHA_LIMITE_INFORME;
   2. si a esa fecha no hay integración posible, firman dos personas de la Unidad de Atención distintas de la persona investigadora y **de distinto sexo** (obligatorio, a diferencia del caso anterior);
   3. el sistema bloquea la selección de dos personas del mismo sexo; la causa queda en el acta y en la bitácora.
-- **Sin acuerdo entre las dos personas** (v1.9; misma regla que COMP-IN 10.3): la Unidad de Atención llama ese mismo día a una tercera persona suya sin conflicto (en la variante, la designa la Dirección). Si no es posible antes de COMPLIANCE_FECHA_LIMITE_ACTA, prevalece la opción más favorable a la persona señalada y la diferencia se asienta como voto disidente. Las medidas de protección no dependen de ese desacuerdo.
+- **Sin acuerdo entre las dos personas** (v1.9; desde la v1.11, COMP-PR 6 ter.7):
+  1. la Unidad de Atención llama ese mismo día a una tercera persona suya, distinta de la investigadora y sin conflicto; en la variante, la designa quien designó a la investigadora (7.3). Recibe el mismo acceso que las otras dos y se agrega a COMPLIANCE_ACTA_FIRMANTES. No necesita ser de un sexo determinado;
+  2. se resuelve por mayoría, punto por punto: hechos, conducta y medida disciplinaria propuesta;
+  3. si no vota a más tardar en COMPLIANCE_FECHA_LIMITE_ACTA, o no hay mayoría en un punto, en ese punto prevalece la opción más favorable a la persona señalada. La causa queda en la bitácora;
+  4. el voto en contra va en COMPLIANCE_ACTA_VOTO_DISIDENTE. LN y las demás fechas no se mueven;
+  5. las medidas de protección siguen vigentes. Si el desacuerdo es sobre una de ellas, continúa y se revisa en el seguimiento de los 30 días (V25).
 - **Variante solo Axia NOMs:** la persona designada por la Dirección y una segunda persona que designe la Dirección, sin relación con el caso. Con padrón insuficiente, además, de distinto sexo (variante v1.1).
 
 ### 5.5 Preparación del padrón (alerta de 3.1)
@@ -424,6 +436,8 @@ Personas mínimas recomendadas en el padrón = tamaño del subcomité + 4 por ca
 | V21 (v1.9) | COMP-AC sin COMPLIANCE_ACTA_AUDIENCIA; «No asistió» sin EXP_PROTOCOLO_AVISO_FECHA o con causa justificada registrada; «No se celebró» sin causa. (v1.10.1) En un acta firmada antes de COMP-AC v1.4 y sin FD-3, la Unidad de Atención completa el dato con lo que consta en el expediente antes de enviar el caso al Comité; el acta firmada no se modifica | Bloqueo |
 | V22 (v1.9) | Conducta y medida disciplinaria en COMP-AC si COMPLIANCE_SENALADA_EXTERNA = Sí o la persona señalada tiene BAJA_FECHA; resultado distinto de «No acreditado» con «No se celebró» y persona señalada en activo | Bloqueo |
 | V23 (v1.9) | Entregar a la Empresa o a la persona señalada un documento con la identidad de quien denunció sin consentimiento vigente | Bloqueo, salvo orden de autoridad registrada |
+| V24 (v1.11) | COMPLIANCE_QUEJA_REGISTRA_SENALADO = Sí: mostrar, imprimir o enviar la clave de seguimiento a quien captura (misma regla que V14 de la especificación de COMP-PA) | Bloqueo |
+| V25 (v1.11) | Desacuerdo entre dos firmantes sobre una medida de protección, con COMPLIANCE_ACTA_MEDIDAS_FIN vacía o anterior al seguimiento de los 30 días | Bloqueo |
 
 ---
 
@@ -518,6 +532,7 @@ Las preguntas de comprobación están en el corte 8, VII.4.5. Axia CYA devuelve 
 - **Versión nueva de los cursos (CA1).** En cada versión de COMP-CD y de COMP-PR el sistema guarda qué apartados cambiaron: COMPLIANCE_CD_APARTADOS_CAMBIADOS y COMPLIANCE_PR_APARTADOS_CAMBIADOS (en COMP-PR, con el subnumeral; un cambio en 7.2 cuenta también como cambio en 7). El curso se repite en versión nueva solo si cambian: CP-1 y CP-2, COMP-PR 3, 4, 5, 6 o 9, o COMP-CD 2, 3, 5, 8 o 10; CP-3, COMP-PR 4, 6 bis, 6 ter, 7 u 8, o COMP-CD 4, 6, 7, 8, 9 u 11 bis; CP-4, COMP-PR 4, 5, 6, 7.1 o 7.2, o COMP-CD 3, 8 o 10.
 - **Sensibilización también al ingreso (CA4).** La sensibilización sobre violencia laboral se imparte con la difusión y, además, a cada alta nueva.
 - **Eventos hacia Axia CYA (CA2).** «Designación en una función de Compliance» (COMPLIANCE_EVENTO_FUNCION_INICIO; v1.2) y «Fin de una función de Compliance» (COMPLIANCE_EVENTO_FUNCION_FIN) (persona, fecha y función) al agregar o quitar a una persona de COMPLIANCE_PERSONAS_CONSEJERAS, COMPLIANCE_PADRON_SUBCOMITE, DENUNCIAS_ENLACE o DENUNCIAS_ENLACE_SUPLENTE. **Nunca** por COMPLIANCE_INVESTIGADOR_DESIGNADO, que es por folio (decisión Y1 del usuario, 19/12/2026): publicarlo revelaría a RH la existencia del caso.
+- **Versiones del 27/12/2026 (v1.11).** COMP-CD v1.5 cambia el numeral 3 solo para quien recibe denuncias: se repite CP-4 y no CP-1 ni CP-2, que no enseñan esa parte. COMP-PR v1.6 cambia 6 ter: se repite CP-3.
 - **Persona investigadora designada (Y1).** Al registrarla, el sistema exige el curso de aplicación del protocolo (CP-3) vigente: validación V18. La Empresa que quiera investigadores propios los capacita antes, como necesidad que RH captura en Axia CYA sin ligarla a ningún folio.
 - Lectura de constancias (CA6): Axia CYA entrega por persona y POLCAP_ID POLCAP_ULTIMA_CONSTANCIA, POLCAP_VIGENCIA_ESTADO y la versión del curso (POLCAP v1.0, 1.6). Donde esta especificación usa «la fecha de la última constancia» para habilitar, advertir o calcular un indicador, se lee POLCAP_VIGENCIA_ESTADO: Vigente o Por vencer = con capacitación; Vencida o sin registro = sin capacitación. Sin Axia CYA, vale la fecha que capture la Empresa con evidencia cargada.
 
@@ -724,6 +739,13 @@ COMPLIANCE_PLANTILLA_TOTAL: se retira. Los modelos ya usan PLANTILLA_NUM (diccio
 | 46 (v1.9) | Se publica COMP-CC v1.8 | Solo las personas consejeras y el servicio médico reciben la carta para firmar |
 | 47 (v1.10) | Empresa con Axia NOMs, sin Axia Compliance ni Axia RH | COMP-PR y su diagrama no mencionan al Comité; 7.7 dice que decide la Dirección, y 7.5, que el plazo es el de la ley o, si es menor, el del Reglamento. Con Axia RH activa, conservan al Comité y el plazo del Reglamento |
 | 48 (v1.10.1) | Acta de cierre firmada con COMP-AC v1.3 y FD-3 sin generar | Tarea a la Unidad de Atención: COMPLIANCE_ACTA_AUDIENCIA. Sin ese dato no se genera el FD-3; el acta no cambia |
+| 49 (v1.11) | Una persona entrega a su jefatura una denuncia contra esa misma jefatura y no quiere acudir con nadie más; la Empresa no tiene puertas abiertas | Aparece TXT-PA-SENALADO; la jefatura registra; ve el folio y no la clave (V24); la Unidad de Atención ve «La registró la persona señalada» |
+| 50 (v1.11) | Quien denunció en el caso 49 quiere agregar datos y no tiene clave | Presenta otra denuncia citando el folio; recibe su propia clave y la Unidad de Atención vincula los dos folios |
+| 51 (v1.11) | Integrante de la comisión de seguridad e higiene recibe una queja que lo señala | «Canalizar» hace la misma pregunta; no muestra la clave; la Unidad de Atención recibe el dato |
+| 52 (v1.11) | Empresa con 12 personas; las dos firmantes no coinciden en si un hecho se acredita y la tercera vota a tiempo | Resuelve la mayoría; firman las tres; voto en contra asentado; LN no cambia |
+| 53 (v1.11) | Empresa con 40 personas, padrón insuficiente; no coinciden en la medida y la tercera no vota a tiempo | Hechos y conducta, como los acordaron; medida, la más favorable a la persona señalada |
+| 54 (v1.11) | Las dos firmantes no coinciden en levantar la restricción de contacto | Continúa después del cierre; se revisa a los 30 días (V25) |
+| 55 (v1.11) | Empresa que acordó COMP-PR v1.3 y no ha tomado el acuerdo de la v1.4 | Un solo acuerdo y una sola firma, sobre la v1.6; hasta entonces rige la v1.3 |
 
 ---
 
