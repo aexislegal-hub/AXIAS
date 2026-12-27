@@ -144,7 +144,7 @@ NOMs de producto y NOMs por sector.
 - NOM-019 v1.2 ↔ NOM-037 v1.2: la adopción de la lista va en el acta de sesión CSH-11 (cumple N037-05); CSH-12 es el acta de hechos que cita la NOM-037; N037-16 se lee de CSH_PUB_DISTANCIA_* de CSH-1 B.
 - NOM-037 → NOM-019 (C27): la comisión adopta la lista de verificación en sesión (4.17) y valida cada lugar (tarea «Validar lugar de teletrabajo»); recibe la información de riesgos, los avisos 6.3 y 6.9 y acceso a lo del 5.12. Sin puntos de verificación para recorridos.
 - NOM-037 → NOM-030: fila única «Teletrabajo» en los requisitos del diagnóstico (6.1), con el peor estado de las N037, cuando NOM037_REQUIERE = Sí; los exámenes del programa incluyen a las personas en teletrabajo (5.11).
-- Axia RH → NOM-037 v1.2: RIT_TELETRABAJO_DEPOSITADO (N037-19) y tipo de día de la consulta mensual del módulo 9, con las horas de cada día (encargo del 25/12/2026) (NOM037_TELETRABAJO_DE_HECHO).
+- Axia RH → NOM-037 v1.2: RIT_TELETRABAJO_DEPOSITADO (N037-19) y tipo de día de la consulta mensual del módulo 9, con las horas de cada día (módulo 9 v1.9) (NOM037_TELETRABAJO_DE_HECHO).
 - NOM-037 → Axia CYA: CAP-037-01 y CAP-037-02 en MATRIZ_CAPACITACION_NOM (con su especificación).
 - Autodiagnóstico → motor de aplicabilidad y matriz (PERFIL_SST_CENTRO); enlace con el autodiagnóstico REPSE (contratistas), en su ruta de contratante.
 - Carga de plantilla (NOM-035) → todas las NOMs en modalidad 2.
@@ -238,6 +238,7 @@ NOMs de producto y NOMs por sector.
 | Las cinco NOMs vigentes | (23/12/2026, de Axia Compliance) Diagrama y documentos de referencia en los documentos generales **Atendido** (anexos en seis documentos; Notas de Cerebro del 23/12/2026, sin versión nueva; aprobado por el usuario (23/12/2026)). |
 | NOM-035 y NOM-030 | (23/12/2026, de Axia Compliance) Fecha de cada fila CMP-TF, CMP-PF y CMP-PA; «Sin datos» no es «Cumple»; regla de COMPLIANCE_PF_DIAGNOSTICO **Atendido** (Notas de Cerebro del 25/12/2026, sin versión nueva). |
 | NOM-037 | (25/12/2026, por la decisión del usuario en Axia RH, cambio 47) NOM037_TELETRABAJO_DE_HECHO se mide por horas, igual que PORC_TIEMPO_DOMICILIO **Aplicado** (Nota de Cerebro del 25/12/2026, sin versión nueva). |
+| NOM-037 | (25/12/2026, de Axia RH) Las horas de cada día ya están en la consulta mensual del módulo 9: quitar la salvedad del cálculo por días **Atendido** (especificación v1.2, sección 1, 27/12/2026; a petición del usuario el 27/12/2026). |
 | NOM-035 | (26 y 27/12/2026, de Axia Compliance; cuatro encargos y el aviso del canal) Correcciones a NOM035-PO, condición de COMP-PO-035, «No autorizó», uso sin Axia NOMs, constancias, COMP-PA y COMP-TF **Atendido** (especificación v1.5, 27/12/2026; con aprobación final del usuario el 27/12/2026 (PR 221)). |
 | NOM-017 | (27/12/2026, de Axia Compliance) Enlace del contratista hasta CT_FIN, firma por comunicación, confirmación y medidas en la ronda **Atendido** (especificación v1.5, 27/12/2026; con aprobación final del usuario el 27/12/2026 (PR 221)). |
 | NOM-019 y NOM-037 | (25 y 27/12/2026, de Axia Compliance) Pregunta previa en «Canalizar»; política de teletrabajo sin Axia NOMs; constancia de negativa en N037-21 **Atendido** (Notas de Cerebro del 27/12/2026, sin versión nueva; con aprobación final del usuario el 27/12/2026 (PR 221)). |
