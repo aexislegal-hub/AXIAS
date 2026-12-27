@@ -1,6 +1,6 @@
 # Prompt maestro para el programador — toda la familia Axia
 
-Preparado por el Cerebro de Axia Plataforma el 23/12/2026. Sustituye a los prompts de las corridas 4, 5 y 6 y hace las veces del de la corrida 7. Se pega tal cual, desde la línea siguiente, y el mismo texto sirve para empezar y para continuar.
+Preparado por el Cerebro de Axia Plataforma el 23/12/2026 y actualizado el 27/12/2026. Sustituye a los prompts de las corridas 4, 5 y 6 y hace las veces del de la corrida 7. Se pega tal cual, desde la línea siguiente, y el mismo texto sirve para empezar y para continuar.
 
 ---
 
@@ -51,18 +51,18 @@ Guía: `axia-plataforma/especificaciones/corrida-7-funciones-de-plataforma.md`. 
 | Archivo | Versión |
 |---|---|
 | `base-comun/arquitectura-y-convenciones.md` | vigente |
-| `base-comun/diccionario-variables.md` | 1.35 |
-| `axia-plataforma/especificaciones/usuarios-y-perfiles.md` | 1.21 |
-| `axia-plataforma/especificaciones/reglas-de-pantallas-y-documentos.md` | 1.13 |
-| `axia-plataforma/especificaciones/notificaciones.md` | 1.9 |
+| `base-comun/diccionario-variables.md` | 1.39 |
+| `axia-plataforma/especificaciones/usuarios-y-perfiles.md` | 1.23 |
+| `axia-plataforma/especificaciones/reglas-de-pantallas-y-documentos.md` | 1.16 |
+| `axia-plataforma/especificaciones/notificaciones.md` | 1.12 |
 | `axia-plataforma/especificaciones/calendario-comun.md` | 1.2 |
-| `axia-plataforma/especificaciones/plan-anual-de-cumplimiento.md` | 1.8 |
-| `axia-plataforma/especificaciones/bitacora-y-conservacion.md` | 1.11 |
+| `axia-plataforma/especificaciones/plan-anual-de-cumplimiento.md` | 1.9 |
+| `axia-plataforma/especificaciones/bitacora-y-conservacion.md` | 1.13 |
 | `axia-plataforma/especificaciones/componentes-de-campo.md` | 1.3 |
-| `axia-plataforma/especificaciones/entrevista-inicial.md` | 1.5 |
+| `axia-plataforma/especificaciones/entrevista-inicial.md` | 1.6 |
 | `axia-plataforma/especificaciones/firma-electronica.md` | 1.5 con notas |
 
-De la sección 2 de la corrida 7 van aquí los puntos 1 a 6, 9, 10, 11, 15, 20 y 30. Los demás van en el paquete de su línea. Al terminar los días hábiles (punto 1), vuelve a correr los casos de plazos de todas las líneas ya programadas.
+De la sección 2 de la corrida 7 van aquí los puntos 1 a 6, 9, 10, 11, 15, 20, 30 y 33. Los demás van en el paquete de su línea. Al terminar los días hábiles (punto 1), vuelve a correr los casos de plazos de todas las líneas ya programadas.
 
 ## Paquete 2. Axia RH
 
@@ -120,31 +120,33 @@ El canal sigue el orden de la sección 2.1 de la corrida 6. Los textos ya están
 
 | Orden | Archivo | Versión |
 |---|---|---|
-| 1 | `axia-compliance/especificaciones/Canal de denuncias y protocolo - Especificación para programación.md` | 1.10 |
+| 1 | `axia-compliance/especificaciones/Canal de denuncias y protocolo - Especificación para programación.md` | 1.12 |
 | 2 | `axia-compliance/especificaciones/Comité de Integridad y Disciplina - Especificación para programación.md` | 1.4.1 |
-| 3 | `axia-compliance/especificaciones/Procedimiento de investigación y resolución de faltas - Especificación para programación.md` | 1.4 |
+| 3 | `axia-compliance/especificaciones/Procedimiento de investigación y resolución de faltas - Especificación para programación.md` | 1.5.1 |
 
-De la corrida 7 van aquí los puntos 7, 8, 13, 28 y 29, y del 26 la opción «La recibí de otra persona». Son los datos más delicados del sistema: ningún caso de acceso puede quedar sin pasar.
+De la corrida 7 van aquí los puntos 7, 8, 13, 28, 29 y 34, y del 26 la opción «La recibí de otra persona». **Empieza por el 34:** corrige que la persona señalada pueda ver la clave de una denuncia en su contra. Son los datos más delicados del sistema: ningún caso de acceso puede quedar sin pasar.
 
 ## Paquete 6. Axia Compliance: políticas
 
-La carátula y los anexos comunes ya quedaron en el paquete 1.
+La carátula y los anexos comunes ya quedaron en el paquete 1. **Lee primero** `axia-compliance/especificaciones/Catálogo de políticas por cliente.md` (1.0): decide qué documentos se generan para cada empresa, y su pantalla del paquete se programa aquí.
 
 | Orden | Archivo | Versión |
 |---|---|---|
-| 1 | `axia-compliance/especificaciones/Código de ética y política de integridad y anticorrupción - Especificación para programación.md` | 1.3 |
-| 2 | `axia-compliance/especificaciones/Política de tecnologías de la información - Especificación para programación.md` | 1.4 |
-| 3 | `axia-compliance/especificaciones/Política de registro de jornada - Especificación para programación.md` | 1.5 |
-| 4 | `axia-compliance/especificaciones/Política de trabajo híbrido y jornada flexible - Especificación para programación.md` | 1.6 |
-| 5 | `axia-compliance/especificaciones/Política de trabajo flexible - Especificación para programación.md` | 1.2 |
-| 6 | `axia-compliance/especificaciones/Política de exámenes médicos y alcohol y drogas - Especificación para programación.md` | 1.4 |
-| 7 | `axia-compliance/especificaciones/Código de vestimenta - Especificación para programación.md` | 1.1 |
-| 8 | `axia-compliance/especificaciones/Política de prevención de la fatiga - Especificación para programación.md` | 1.1 |
-| 9 | `axia-compliance/especificaciones/Política de vehículos - Especificación para programación.md` | 1.2 |
-| 10 | `axia-compliance/especificaciones/Política de viáticos y traslados - Especificación para programación.md` | 1.1 |
-| 11 | `axia-compliance/especificaciones/Política de puertas abiertas - Especificación para programación.md` | 1.0.2 |
+| 1 | `axia-compliance/especificaciones/Código de ética y política de integridad y anticorrupción - Especificación para programación.md` | 1.7 |
+| 2 | `axia-compliance/especificaciones/Política de tecnologías de la información - Especificación para programación.md` | 1.6 |
+| 3 | `axia-compliance/especificaciones/Política de registro de jornada - Especificación para programación.md` | 1.7 |
+| 4 | `axia-compliance/especificaciones/Política de trabajo híbrido y jornada flexible - Especificación para programación.md` | 1.8 |
+| 5 | `axia-compliance/especificaciones/Política de trabajo flexible - Especificación para programación.md` | 1.4 |
+| 6 | `axia-compliance/especificaciones/Política de exámenes médicos y alcohol y drogas - Especificación para programación.md` | 1.5 |
+| 7 | `axia-compliance/especificaciones/Código de vestimenta - Especificación para programación.md` | 1.3 |
+| 8 | `axia-compliance/especificaciones/Política de prevención de la fatiga - Especificación para programación.md` | 1.3 |
+| 9 | `axia-compliance/especificaciones/Política de vehículos - Especificación para programación.md` | 1.4 |
+| 10 | `axia-compliance/especificaciones/Política de viáticos y traslados - Especificación para programación.md` | 1.3 |
+| 11 | `axia-compliance/especificaciones/Política de puertas abiertas - Especificación para programación.md` | 1.1 |
+| 12 | `axia-compliance/especificaciones/Política de prevención de riesgos psicosociales - Especificación para programación.md` | 1.0 |
+| 13 | `axia-compliance/especificaciones/Cláusula de seguridad para contratistas - Especificación para programación.md` | 1.0 |
 
-De la corrida 7 van aquí los puntos 21, 22, 23, 26 y 27, y se cierran el 19 y el 32. Las tablas de marcas («Qué puede cambiar cada cliente») no se programan todavía; ver «Lo que no entra».
+De la corrida 7 van aquí los puntos 21, 22, 23, 26, 27, 35, 36 y 37, y se cierran el 19 y el 32. Las tablas de marcas («Qué puede cambiar cada cliente») no se programan todavía; ver «Lo que no entra».
 
 ## Paquete 7. Axia REPSE
 
