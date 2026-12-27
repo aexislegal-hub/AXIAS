@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Usuarios, perfiles y accesos — Especificación funcional para programación
 
-Versión 1.23 · 27/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.24 · 27/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.24 (27/12/2026, encargos de Axia NOMs y Axia RH): constancia de quien no autorizó un examen (7), mensaje escrito a Recursos Humanos y «Apoyo confidencial» sin Axia NOMs (12), y edad para conducir (7.3).
 
 Cambios de la v1.23 (27/12/2026, encargos PL-47, PL-48 y PL-51 a PL-64 de Axia Compliance): **denuncia que registra la persona señalada, sin mostrarle la clave** (7.2, 9); tercera persona cuando quienes firman el acta no coinciden (7.2, 12, 14 y 15); marca de conflicto con cualquiera que decide, da el visto bueno o revisa (7.2, 17); sospecha sobre RH, la Dirección, el Comité o la persona de enlace, solo en el canal (7.2, 22); contacto de canalización sin Axia NOMs y exámenes reservados (4, 7 y 11); guardia de avisos de emergencia (4 y 12 bis); tercero que ordena una revisión de TI (4 y 11); reserva del nombre en puertas abiertas (7.3 bis); enlace de contratistas hasta el fin de los trabajos (11); Axia Compliance exige Axia RH, y teletrabajo sin Axia NOMs (13).
 
@@ -277,7 +279,7 @@ Mensaje al bloquear: «No puedes realizar esta acción sobre tu propio expedient
 **Excepciones:**
 - **Expedientes de denuncia** (37): solo AEXIS. Ni el Administrador de la Empresa ni RH los ven. Si la persona denunciada o denunciante es de AEXIS (por ejemplo, el consultor asignado), el sistema permite a Administración AEXIS reasignar el expediente a otra persona de AEXIS y retira el acceso del involucrado. Lo que la Empresa recibe de cada denuncia lo define Axia Compliance.
 - **Datos individuales de la NOM-035** (50; definitiva, precisada con la especificación de la NOM-035 v1.1, sección 11): las respuestas y la ficha individual solo las ve AEXIS (Administración y Consultoría); el resultado de la Guía I y NOM035_VALORACION, AEXIS y el contacto de canalización, para canalizar. El Administrador de la Empresa, RH, la jefatura y los demás perfiles ven solo resultados agregados. No se rigen por DATOS_SENSIBLES_ACCESO. Si la Empresa designa al Administrador como contacto de canalización, los ve por esa función, con bitácora.
-- **Exámenes y evaluaciones de la política de riesgos psicosociales** (27/12/2026, PL-58 y PL-60; COMP-PO-035 3.4): la misma regla, tenga o no el cliente Axia NOMs. Los ven solo el contacto de canalización y AEXIS. RH, la jefatura y la Dirección no intervienen, no reciben avisos con el nombre y no ven ni siquiera un conteo en el tablero, porque en un centro pequeño un «1» identifica a la persona. Quien no autoriza un examen queda en una constancia sin diagnóstico ni motivo de salud, que no genera ninguna conducta.
+- **Exámenes y evaluaciones de la política de riesgos psicosociales** (27/12/2026, PL-58 y PL-60; COMP-PO-035 3.4): la misma regla, tenga o no el cliente Axia NOMs. Los ven solo el contacto de canalización y AEXIS. RH, la jefatura y la Dirección no intervienen, no reciben avisos con el nombre y no ven ni siquiera un conteo en el tablero, porque en un centro pequeño un «1» identifica a la persona. Quien no autoriza un examen queda en una constancia (NOM035-NA) sin diagnóstico, motivo ni campo para escribirlo, que no genera ninguna conducta. La ven también solo el contacto de canalización y AEXIS, con o sin Axia NOMs; no entra al expediente de inspección ni a los paquetes, y ante la autoridad se informa solo el número (Axia NOMs, 27/12/2026).
 - **Jefatura en la NOM-035** (48): ve los resultados de su área solo si se alcanza el mínimo de respuestas que fija Axia NOMs, y no tiene lista de quién no ha contestado (tampoco en la bandeja).
 - **Expediente de inspección de la NOM-035** (49): sin respuestas ni fichas individuales. La misma regla aplica a la exportación por cancelación (13) y al paquete pericial (14), salvo que el juicio verse sobre esos datos y la Empresa decida ofrecerlos.
 
@@ -436,7 +438,7 @@ La decisión 37 sigue en pie: las denuncias llegan a AEXIS, y ni el Administrado
 Una línea lee datos de otra solo en la forma mínima que necesita:
 - **Agregados, sin datos personales:** estado y fecha de una obligación (por ejemplo, CMP-CP-01 a CMP-CP-03 y CMP-TI-01 de Axia Compliance para Axia NOMs) y avances por centro y puesto. En los avances, **los puestos con menos de 3 personas se agrupan** para que nadie quede identificado (por ejemplo, el avance de exámenes periódicos).
 - **De Axia Compliance a Axia NOMs, por empresa y sin nombres** (23/12/2026, PL-43): la NOM-035 lee estado y fecha de CMP-TF-01, 03, 04 y 06, CMP-PF-01 y 07, y CMP-PA-01, 02 y 05; la NOM-030 lee COMPLIANCE_PF_PUESTOS, los valores de COMP-PF y los puestos que conducen. «Sin datos» nunca se muestra como «Cumple».
-- **Por persona, solo lo indispensable y declarado:** hoy, COMPLIANCE_TIC_ACUSE_VIGENTE de quien tiene TELETRABAJO_ACTIVO = Sí. Cualquier otra lectura por persona se pide por encargo a la plataforma.
+- **Por persona, solo lo indispensable y declarado:** hoy, COMPLIANCE_TIC_ACUSE_VIGENTE de quien tiene TELETRABAJO_ACTIVO = Sí y, desde el 27/12/2026, si la persona tiene 18 años cumplidos (Sí/No, nunca la fecha de nacimiento), que Axia RH entrega a Axia Compliance para el rol «Conduce». Cualquier otra lectura por persona se pide por encargo a la plataforma.
 - **Precargas:** una línea puede precargar un dato de otra (por ejemplo, NOM030_EM_PERIODICIDAD_PUESTO y CENTRO_MEDICINA_* de Axia NOMs en Axia Compliance). Si el dato de origen cambia, la línea que lo precargó recibe un aviso; no se sobrescribe lo que su usuario ya confirmó.
 - Ninguna lectura entre líneas toca el canal de denuncias (7.2) ni los datos sensibles sin estar en DATOS_SENSIBLES_ACCESO.
 
@@ -583,6 +585,13 @@ El responsable externo de una NOM y cualquier otro externo con una función (por
 - **Rastro:** no queda nada en el historial del portal ni en la bandeja de nadie más.
 - **Bitácora:** los registros existen, porque la bitácora no se interrumpe (bitácora y conservación, 2.3), pero solo los ven el contacto y su suplente; la cadena de huellas se verifica sin mostrarlos.
 - **Canalización:** usa la tabla NOM037_CANALIZACION_BASE.
+- **También sin Axia NOMs** (27/12/2026): con NOM037-PT generada por Axia Compliance (13), la entrada funciona igual, con los mismos contactos.
+
+**Mensaje escrito a Recursos Humanos** (27/12/2026, encargo de Axia NOMs; NOM-037 v1.2, 3.5 bis; PORTAL_MENSAJE_RH). Para la Empresa con Axia Compliance y sin Axia NOMs que publica NOM037-PT: la política ofrece estas vías y deben existir.
+- **Qué es:** asunto de una lista cerrada (Aviso sobre mi lugar de trabajo · Salud · Horario flexible · Lactancia · Sugerencia) y texto. Al enviarlo, la persona recibe una constancia con asunto, fecha y hora. No usa los formatos de la NOM-037 ni su flujo.
+- **A quién llega:** a la bandeja de RH, nunca a la jefatura. «Lactancia» y «Salud», solo a RH con DATOS_SENSIBLES_ACCESO, con bitácora de cada consulta. RH contesta ahí mismo. Si quien escribe es de RH, lo atiende otra persona (0.2).
+- **Qué no es:** la pantalla dice que una denuncia va por el canal y que la violencia familiar va por «Apoyo confidencial», con el enlace a cada uno.
+- **Si después contrata Axia NOMs,** los mensajes se conservan y no se convierten en avisos de la NOM-037.
 
 **Formularios de teletrabajo (NOM-037; encargo de Axia NOMs del 07/12/2026).** A la Persona Trabajadora en teletrabajo, su portal le muestra los formularios que defina Axia NOMs, con lo que el sistema sabe ya prellenado (reglas 4.9): lista de verificación del lugar de trabajo (NOM037-LV) y avisos de alteración, fuerza mayor o acontecimiento traumático severo, cambio de domicilio del lugar y riesgo de trabajo. Se envían a la vez a la Empresa y a la comisión de su centro. Además (NOM-037 v1.0, 08/12/2026): horario flexible, horario de lactancia (solo lo ve RH), sugerencias sobre la política y autorización de visita. Fotografías del lugar: componentes de campo, 2.1. Comprobación a distancia: componentes de campo, 8 bis.
 

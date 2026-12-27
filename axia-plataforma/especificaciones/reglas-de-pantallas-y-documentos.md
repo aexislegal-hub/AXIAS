@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Reglas generales de pantallas y documentos — Especificación funcional para programación
 
-Versión 1.16 · 27/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.17 · 27/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.17 (27/12/2026, encargos de Axia RH y Axia NOMs): tipos de acuse en el registro de políticas (4.8 bis) y constancia NOM035-NA sin folio (1.11).
 
 Cambios de la v1.16 (27/12/2026, encargos PL-47 a PL-64 de Axia Compliance): constancia de negativa a firmar, una sola regla (4.8 bis, nueva); diez documentos más con anexos comunes (1.17); lo que agregan al generador las revisiones finales (1.13).
 
@@ -120,6 +122,7 @@ Ningún documento que genera el sistema, exhibible o interno, lleva «AXIA», «
 - **Tipos de Axia RH** (21/12/2026): CGA con 1 a 3 (cuadro general de antigüedades). El folio de la objeción, CGA_OBJ_FOLIO, identifica el evento.
 - **Tipos de Axia Compliance** (19/12/2026): COMP-IA, COMP-CI, COMP-TR, COMP-TD, COMP-DI, COMP-RG, COMP-RX, COMP-CC y COMP-AC (diccionario, 13.8). Desde el 22/12/2026, también COMP-VA, COMP-VR, COMP-VL, COMP-VC y COMP-TS. Desde el 23/12/2026, COMP-AE, COMP-II (el informe complementario agrega «-A») y COMP-RA. COMP-AE y COMP-II siguen el formato común de cinco dígitos; COMP-RA, por ser uno al año, es `COMP-RA-{AAAA}`, y el ejemplar del órgano de administración agrega «-A». El consecutivo de COMP-AE y COMP-II solo lo ve quien ve el caso, y un informe vinculado a una denuncia nunca imprime el folio del canal.
 - **Excepción: COMP-CN, cláusula de seguridad para contratistas** (21/12/2026; decisión del usuario en Axia Compliance). No imprime folio, porque se integra al contrato o a la documentación del contratista. Se identifica por contratista, centro, versión (COMPLIANCE_CN_VERSION), fecha y huella, y queda en la bitácora como cualquier documento.
+- **Excepción: NOM035-NA,** constancia de que la persona no autorizó un examen o evaluación (27/12/2026, Axia NOMs). Sale a nombre de la Empresa y sin folio, porque un consecutivo revelaría cuántas hay. Se identifica por persona, fecha y huella.
 - **Tipos de Axia REPSE** (21/12/2026): CS-1, CS-3 a CS-6, CC-1, CC-2, EV-1 a EV-3 y REPSE-EM con subtipos CON, INS, LUG, REV y CLI (diccionario, 14).
 - **Fecha de generación** (19/12/2026, encargo de Axia REPSE, F5): todo documento guarda la fecha y hora en que el sistema lo generó, que nadie puede editar; la fecha que el usuario captura (la del hecho) se guarda aparte. En los modelos de evidencia de Axia REPSE (orden de servicio, reporte del periodo, acta de entrega-recepción) se imprimen las dos.
 
@@ -327,6 +330,7 @@ Cuando una persona no quiere firmar una política o, si la línea lo admite, con
 - Negarse no es una falta ni abre un expediente. No contestar los recordatorios no es una negativa.
 - **Lo que es voluntario sí necesita firma:** un convenio, una solicitud, la entrega de un vehículo o la primera autorización para usar el vehículo propio.
 - La usan COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ, COMP-HJ, COMP-TF, COMP-PF, COMP-VH, COMP-VT, COMP-PA, COMP-VS y COMP-PR. COMP-PO-035 tiene sus propios tipos (Registro de lectura · Acuse impreso · Constancia ante dos testigos), con la misma regla.
+- **En el registro de políticas de Axia RH** (27/12/2026; RIT, 5.1) los tipos son Firma · Lectura · Constancia de negativa · Constancia de entrega. La última es solo de COMP-PO-035: es su «Constancia ante dos testigos». Su «Acuse impreso» se muestra con ese nombre y no como lectura. Axia RH decide con COMPLIANCE_PO_ACUSE_VIGENTE, así que los tres cuentan igual.
 - Si una versión nueva pide firma, lectura o solo aviso lo decide cada especificación, según los apartados que cambian. Al publicar, Consultoría marca si agrega una obligación.
 
 ### 4.9 Formularios dentro del sistema [Decidida, encargo de Axia CYA del 06/12/2026]
