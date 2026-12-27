@@ -72,7 +72,7 @@ Aprobada COMP-PO-035 v2.0, con sus 19 propuestas, incluidos el registro de lectu
 - **Axia Plataforma (PL-58):** condición de generación única, acuse y registro de la negativa a los exámenes de 3.4.
 - **Especificación del canal, v1.10.2, 9.2 y 11.1:** misma condición de generación que su 1.1.
 - **Axia CYA:** sin encargo. Los cursos del canal y del protocolo ya enseñan a registrar las quejas; los de la NOM-035 son de Axia NOMs.
-- **Pendiente:** especificación propia de la política, para aprobación del usuario.
+- **Especificación propia:** v1.0, aprobada por el usuario el 27/12/2026 (PR 215). Corte: `cortes/Corte - Especificación de la política de riesgos psicosociales.md`.
 
 ## Impacto en el sistema
 
