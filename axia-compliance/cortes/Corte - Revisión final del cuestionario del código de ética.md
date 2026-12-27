@@ -1,6 +1,6 @@
 # Corte: revisión final del cuestionario de personalización del código de ética
 
-Hilo «Revisar versión final del cuestionario de ética» · 27/12/2026 · Corte 1 · Estado: **propuesto**, pendiente de la aprobación del usuario. Documento: cuestionario v1.1, cotejado con COMP-CE v1.2 (definitivo) y su especificación v1.6.
+Hilo «Revisar versión final del cuestionario de ética» · 27/12/2026 · Corte 1, versión final · Estado: **aprobado por el usuario** el 27/12/2026 (tarjeta, «Sí, fusionar; queda definitivo»; PR 216). Documento: cuestionario v1.1, cotejado con COMP-CE v1.2 (definitivo) y su especificación v1.6.
 
 **Encargo (27/12/2026):** hacer la revisión final del cuestionario y aclarar en el registro que la cláusula para contratistas (COMP-CN) y el aviso de privacidad para entrevistas a personas externas ya estaban aprobados («Si, ya están aprobadas»).
 
@@ -52,6 +52,10 @@ LFPIORPI, arts. 3, 14, 15, 17, 18, 20, 32 y 38 (última reforma, DOF 16/07/2025)
 ## VII. Pendientes de validación
 
 - Cotejar en las reglas de carácter general de la LFPIORPI si exceptúan los préstamos al personal y entre empresas del mismo grupo. No bloquea.
+
+## VIII. Decisión del usuario (27/12/2026)
+
+Aprobado el cuestionario v1.1, con las 14 propuestas; queda definitivo. COMP-CE no cambia y no se pide firma nueva.
 
 ## Impacto en el sistema
 

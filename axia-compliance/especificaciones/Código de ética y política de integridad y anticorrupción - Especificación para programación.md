@@ -4,7 +4,7 @@
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 3, 18/12/2026; PR 33, fusionado). Esta especificación sale de ese modelo. El usuario la aprobó el 18/12/2026, con los puntos propios EI1 a EI4 (sección 13) y los textos de 11.2, todos con la recomendación. La redactó el hilo 8 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
 
-**Cambios de la v1.7 (27/12/2026, Nota de Cerebro; revisión final del cuestionario, propuesta, pendiente de la aprobación del usuario).** Van marcados «(v1.7)». Cuestionario v1.1: CE-8 pide puesto o área, no el nombre, y no puede quedar en blanco; lista de actividades vulnerables; plazo de la tarea «Contestar CE-8»; confirmación de respuestas en cada revisión; formatos de CE-10 solo si están listos (2.1, 2.2, 6, 7, 11.2, 12.2 y casos 56 a 63). Ningún texto impreso de COMP-CE ni de COMP-AN cambia. Sin variables nuevas. Análisis: `cortes/Corte - Revisión final del cuestionario del código de ética.md`.
+**Cambios de la v1.7 (27/12/2026, Nota de Cerebro; revisión final del cuestionario, aprobada por el usuario el mismo día; PR 216).** Van marcados «(v1.7)». Cuestionario v1.1: CE-8 pide puesto o área, no el nombre, y no puede quedar en blanco; lista de actividades vulnerables; plazo de la tarea «Contestar CE-8»; confirmación de respuestas en cada revisión; formatos de CE-10 solo si están listos (2.1, 2.2, 6, 7, 11.2, 12.2 y casos 56 a 63). Ningún texto impreso de COMP-CE ni de COMP-AN cambia. Sin variables nuevas. Análisis: `cortes/Corte - Revisión final del cuestionario del código de ética.md`.
 
 **Cambios de la v1.6 (25/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-41).** Van marcados «(v1.6)». El acuse distingue la firma de la constancia de negativa (2.2, 5.1, 8 y 12.3), y la constancia también abre el plazo de la declaración inicial (2.3). Conducta 40: RH indica el inciso. Conducta 41: qué datos de COMP-RG lee el expediente y cuándo consta que el regalo se devolvió o se entregó (5.2 y 9.1). Casos 52 a 55. Ningún texto impreso cambia. Sin variables nuevas. Análisis: `cortes/Corte - Encargos de Axia RH del 25-12-2026.md`.
 
@@ -447,7 +447,7 @@ Ningún aviso lleva el contenido de una declaración, un regalo o un asunto (not
 | COMP-RG | Registro de regalos y atenciones | `modelos/Registro de regalos y atenciones (COMP-RG).md` | Sistema, por registro | Sin firma; decisión firmada por RH o el Comité | COMP-RG | 5.6 |
 | — | Informe anual de integridad | Sin modelo de texto: estructura de 2.9 | Sistema, por empresa y año | Integrantes del Comité que lo emiten | No | 5.6 |
 
-### 11.2 Textos del sistema (plantillas cerradas; aprobados el 18/12/2026; TXT-AN-SP, TXT-AN-EFECTIVO, TXT-AN-CURSO y TXT-AN-DAR, de la v1.4, aprobados el 23/12/2026; TXT-AN-DI-ANUAL ajustado en la v1.5, aprobado el 25/12/2026; TXT-CE-VALORES, de la v1.7, propuesto)
+### 11.2 Textos del sistema (plantillas cerradas; aprobados el 18/12/2026; TXT-AN-SP, TXT-AN-EFECTIVO, TXT-AN-CURSO y TXT-AN-DAR, de la v1.4, aprobados el 23/12/2026; TXT-AN-DI-ANUAL ajustado en la v1.5, aprobado el 25/12/2026; TXT-CE-VALORES, de la v1.7, aprobado el 27/12/2026)
 
 | Clave | Texto |
 |---|---|

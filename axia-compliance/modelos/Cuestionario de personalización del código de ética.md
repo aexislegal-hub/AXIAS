@@ -1,6 +1,6 @@
 # Cuestionario de personalización del código de ética
 
-Hilo 8 de Axia Compliance (código de ética y anticorrupción), con autorización del Cerebro de Axia Compliance · 18/12/2026 · Versión 1.1 (27/12/2026) · Estado: v1.0, **aprobada por el usuario en revisión final el 18/12/2026**; v1.1, **propuesta**, pendiente de la aprobación del usuario.
+Hilo 8 de Axia Compliance (código de ética y anticorrupción), con autorización del Cerebro de Axia Compliance · 18/12/2026 · Versión 1.1 (27/12/2026) · Estado: v1.0, **aprobada por el usuario en revisión final el 18/12/2026**; v1.1, **definitiva** por decisión del usuario del 27/12/2026 (tarjeta, «Sí, fusionar; queda definitivo»; PR 216).
 
 **Cambios de la v1.1 (27/12/2026, Nota de Cerebro; revisión final):** se separa lo que ve la Empresa (parte A) de las reglas del sistema (parte B); CE-8 pide el puesto y no el nombre de quien recibe los reportes, y se redacta la lista de actividades vulnerables que la v1.0 mencionaba sin incluirla (parte A, ayuda de CE-8); CE-8 no puede quedar en blanco; CE-9 aclara que la respuesta sustituye a Recursos Humanos; CE-10 solo ofrece las versiones que estarán listas; CE-3 exige quién firma; CE-4 a CE-7, con preguntas que coinciden con el texto que activan; se confirman las respuestas en cada revisión del código. Ningún texto de COMP-CE cambia. Análisis: `axia-compliance/cortes/Corte - Revisión final del cuestionario del código de ética.md`.
 
