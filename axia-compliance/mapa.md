@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.72 · 27/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.73 · 27/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.73 (27/12/2026):** revisión de encargos en los dos sentidos: ninguno recibido sin atender; 49 enviados sin respuesta; encargo PL-64 (2 y 5).
 
 **Cambios de la v1.72 (27/12/2026):** catálogo de políticas por cliente v1.0, aprobado por el usuario y en `especificaciones/` (2 y 8); con esto termina el orden de D5, salvo ergonomía. Especificaciones del canal v1.12 y de investigación v1.5.1; encargos PL-63, RH-57 y a Axia NOMs; PR 218.
 
@@ -202,7 +204,7 @@ Al 13/12/2026:
 - Catálogo de políticas por cliente: **v1.0, aprobado** el 27/12/2026 (PR 218), en `especificaciones/Catálogo de políticas por cliente.md`. Decisiones CP1 a CP4 (registro, sección 3): Axia Compliance siempre va con Axia RH. Encargos PL-63, RH-57 y a Axia NOMs. Corte: `cortes/Corte - Catálogo de políticas.md`.
 - Dos huecos del canal y del protocolo: **corregidos** el 27/12/2026 (PR 217). COMP-CD v1.5 (3) y COMP-PR v1.6 (6 ter.7), definitivos; variante v1.6 y especificación del canal v1.11; encargos PL-62, RH-56, CYA-40 y a Axia NOMs. COMP-PR v1.6 pide acuerdo y firma nuevos donde ya se acordó. Corte: `cortes/Corte - Dos huecos del canal y del protocolo.md`.
 - Diagrama y documentos de referencia (DR-1): **hechos** el 23/12/2026 en COMP-CD v1.4 y COMP-PR v1.5, que quedan definitivos (PR 157); los demás documentos, en su revisión final (lista en el registro, sección 3). Especificación del canal v1.8 y encargo PL-37. Se pidió también a las demás líneas (RH-37, CYA-23, Axia NOMs y Axia REPSE). Corte: `cortes/Corte - Diagrama y documentos de referencia.md`.
-- Texto justificado (TJ-1): **decidido** por el usuario el 23/12/2026. Regla común en `modelos/Carátula de las políticas.md` v1.4, 3.20; encargo PL-45, por atender. Word vigentes ya corregidos.
+- Texto justificado (TJ-1): **decidido** por el usuario el 23/12/2026. Regla común en `modelos/Carátula de las políticas.md` v1.4, 3.20; encargo PL-45, atendido el 25/12/2026. Word vigentes ya corregidos.
 - Cambios del cliente a las políticas: **regla común v1.0** del 22/12/2026 (`especificaciones/Cambios del cliente a las políticas - Regla común.md`); decisiones MC-1 a MC-6 (registro, sección 3), todas aprobadas por el usuario; los cambios de texto se incluyen en el servicio (MC-6); encargos a Axia Plataforma (PL-22), Axia RH (RH-24), Axia CYA (CYA-10) y Axia NOMs (aviso); corte 2 en `cortes/` (PR 133). Toda especificación nueva lleva su tabla de marcas. Las de COMP-CE, COMP-AN, COMP-TI, COMP-EM, COMP-RJ y COMP-HJ se aprobaron el 22/12/2026 (PR 151), con los encargos PL-33 y CYA-21.
 
 En el software existe ya una pestaña de Compliance con la gráfica «Cumplimiento por categoría» (Axia NOMs, corrida 1, punto 11). Su contenido se revisa cuando esta línea defina su tablero.
@@ -235,6 +237,8 @@ En el software existe ya una pestaña de Compliance con la gráfica «Cumplimien
 ---
 
 ## 5. Encargos recibidos
+
+Al 27/12/2026 no queda ninguno sin atender (50 revisados). Los que esta línea envió y siguen sin respuesta: `cortes/Corte - Revisión de encargos entre líneas.md`, II y III.
 
 | Línea · fecha | Encargo | Dónde está |
 |---|---|---|
