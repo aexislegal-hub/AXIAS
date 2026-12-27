@@ -1,6 +1,6 @@
 # Cláusula de seguridad para contratistas (COMP-CN)
 
-Cerebro de Axia Compliance · 21/12/2026 · Versión 1.0 · Estado: **aprobada por el usuario en revisión final el 21/12/2026**.
+Cerebro de Axia Compliance · 21/12/2026 · Versión 1.0 · Estado: **aprobada por el usuario en revisión final el 21/12/2026**, lo que confirmó el 27/12/2026. No tiene revisión pendiente.
 
 **Nota de Cerebro (27/12/2026), con la especificación para programación.** El texto que se imprime no cambia. En la firma de la hoja, el nombre sale de COMPLIANCE_CN_FIRMANTE_NOMBRE, que propone CT_REPRESENTANTE_NOMBRE: quien recibe la comunicación de riesgos no siempre puede celebrar contratos por el contratista. Cómo se firma, qué trabajos cubre y cómo se registran las medidas: `especificaciones/Cláusula de seguridad para contratistas - Especificación para programación.md`.
 
