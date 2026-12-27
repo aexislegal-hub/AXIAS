@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Registro de decisiones
 
-Versión 1.73 · 27/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.74 · 27/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.74 (27/12/2026, hecho por el hilo «Revisar encargos pendientes entre líneas», a petición del usuario):** revisión de encargos en los dos sentidos. Los 50 recibidos están atendidos. De los nuestros, 49 siguen sin respuesta, todos del 25 al 27/12/2026 y vigentes; seis asuntos detienen algo. Encargo PL-64: el prompt maestro de Axia Plataforma no nombra tres especificaciones aprobadas (riesgos psicosociales, contratistas y catálogo). Se cierran cinco pendientes ya cumplidos (sección 5). Ningún texto impreso cambia. Detalle: `cortes/Corte - Revisión de encargos entre líneas.md`.
 
 **Cambios de la v1.73 (27/12/2026, hecho por el hilo «Armar catálogo de políticas por cliente» con autorización del Cerebro):** catálogo de políticas por cliente v1.0, aprobado por el usuario el 27/12/2026 (tarjeta, «Sí, aprobar y fusionar»; PR 218): `especificaciones/Catálogo de políticas por cliente.md`. 19 documentos, 13 comunes y 6 según la operación; tabla maestra, orden de entrega en etapas y datos para la plataforma. Decisiones CP1 a CP4 (sección 3): **Axia Compliance siempre va con Axia RH** y, sin Axia NOMs, emite la política de teletrabajo. Contradicciones C20 a C23 resueltas o encargadas (sección 4). Especificaciones del canal v1.12 y de investigación v1.5.1 (CMP-IN-01 a 05 pasan a CMP-IV-01 a 05). Ningún texto impreso cambia. Encargos PL-63, RH-57 y a Axia NOMs. Detalle: `cortes/Corte - Catálogo de políticas.md`.
 
@@ -642,7 +644,7 @@ No son decisiones nuevas de esta línea: aplican lo que las otras líneas ya ten
 ## 5. Pendientes
 
 - [x] Decisiones de arranque del mapa, sección 4 (13/12/2026; sección 3).
-- [ ] Encargos recibidos del mapa, sección 5: ver su columna de estado.
+- [x] Encargos recibidos del mapa, sección 5: los 50 atendidos, revisados el 27/12/2026.
 - [x] Abrir el hilo 1 (canal de denuncias y protocolo). Corte 1 del 13/12/2026.
 - [x] Q5: conservación de 5 años y capacitación al ingreso y anual (13/12/2026).
 - [x] Ajuste de COMP-PO-035, 6.2 (Q10, 13/12/2026), aplicado en `modelos/` v1.1.
@@ -679,7 +681,7 @@ No son decisiones nuevas de esta línea: aplican lo que las otras líneas ya ten
 - [x] Procedimiento de investigación: revisión del usuario, aprobada el 23/12/2026, de COMP-IN v1.1 (5.1 y 5.3), COMP-AE v1.1 (aviso y puntos 6 y 7) y `modelos/Aviso de privacidad para entrevistas a personas externas.md`. Cotejo literal de la LFPDPPP hecho el 22/12/2026 (Cámara de Diputados; última reforma, DOF 14/11/2025).
 - [x] Aviso de privacidad integral del canal de denuncias v1.2, apartado 8: aprobado por el usuario el 23/12/2026 (PR 153).
 - [ ] Contrato de servicios de AEXIS con el cliente: regular el canal de denuncias operado por AEXIS (pendiente de Axia Plataforma, corte de usuarios, sección 4, punto 12, inciso h).
-- [ ] Revisión cruzada: el usuario pega en el campo «Instrucciones del proyecto» la frase corregida de la sección 5 (`instrucciones-del-proyecto.md`).
+- [x] (Hecho; revisado el 27/12/2026) Revisión cruzada: el usuario pega en el campo «Instrucciones del proyecto» la frase corregida de la sección 5 (`instrucciones-del-proyecto.md`).
 - [ ] Protocolo: acuerdo nuevo y firma del personal sobre COMP-PR v1.6, que ya incluye los cambios de la v1.4 y la v1.5, en cada cliente que ya lo acordó. Un solo acuerdo.
 - [ ] Canal: registro de lectura de COMP-CD v1.5 en cada cliente que ya lo publicó.
 - [x] Revisión final del usuario, documento por documento: terminados COMP-CD v1.4 (v1.5 desde el 27/12/2026), COMP-PR v1.5 (v1.6 desde el 27/12/2026), aviso del canal v1.4, COMP-CC v1.8, COMP-AC v1.4, COMP-CI v1.4, COMP-IN v1.3, COMP-AE v1.2, COMP-II v1.1, COMP-RA v1.1, COMP-CE v1.2 y COMP-AN v1.3 (23/12/2026), COMP-DI v1.2 y COMP-RG v1.1 (25/12/2026), COMP-EM v1.2, COMP-ES v1.1 y COMP-EA v1.2 (26/12/2026), COMP-TI v1.2, COMP-TR v1.1, COMP-TD v1.1 y COMP-RJ v1.3 (26/12/2026), y COMP-PA v1.3 (26/12/2026), COMP-VS v1.1 y COMP-VA v1.1 (26/12/2026), COMP-PF v1.1 (26/12/2026), COMP-VT v1.1 y COMP-VC v1.1 (26/12/2026), COMP-TF v1.2 y COMP-TS v1.1 (26/12/2026), COMP-VH, COMP-VR y COMP-VL v1.2 y COMP-VG v1.1 (26/12/2026), COMP-HJ v1.3, COMP-HS v1.3 y COMP-HR v1.2 (26/12/2026), COMP-PO-035 v2.0 (27/12/2026), COMP-CN v1.0 (21/12/2026) y aviso de privacidad para entrevistas a personas externas v1.0 (23/12/2026), los dos confirmados por el usuario el 27/12/2026, y cuestionario del código de ética v1.1 (27/12/2026; PR 216). La política de ergonomía aún no se redacta.
@@ -708,9 +710,9 @@ No son decisiones nuevas de esta línea: aplican lo que las otras líneas ya ten
 - [x] Formatos COMP-AE v1.2, COMP-II v1.1 y COMP-RA v1.1: **definitivos** por decisión del usuario del 23/12/2026 (PR 169). COMP-AE, 1, ya lleva la excepción a la reserva de COMP-IN 4.2.
 - [x] Protocolo: regla para cuando las dos personas que emiten el acta no coinciden. Resuelto el 27/12/2026 con COMP-PR v1.6, 6 ter.7 (HU2; PR 217).
 - [ ] Dos huecos: respuesta de las demás líneas a PL-62, RH-56, CYA-40 y al encargo a Axia NOMs.
-- [ ] Diagrama y referencias (DR-1): agregarlos a los demás documentos, cada uno en su revisión final.
-- [ ] Texto justificado (TJ-1): que Axia Plataforma lo aplique en el generador (PL-45). No bloquea.
-- [ ] Diagrama y referencias en las demás líneas: respuesta a RH-37, CYA-23, PL-37 y a los encargos a Axia NOMs y Axia REPSE. Axia RH y Axia NOMs ya respondieron (23/12/2026); COMP-PO-035 v1.5 usa la misma lista que NOM035-PO.
+- [x] Diagrama y referencias (DR-1): agregados a los demás documentos, cada uno en su revisión final (terminada el 27/12/2026). La política de ergonomía los llevará cuando se redacte.
+- [x] Texto justificado (TJ-1): Axia Plataforma ya lo puso en sus reglas del generador (PL-45, atendido el 25/12/2026).
+- [x] Diagrama y referencias en las demás líneas: respondidos RH-37, CYA-23, PL-37 y los encargos a Axia NOMs y Axia REPSE (23/12/2026); COMP-PO-035 v1.5 usa la misma lista que NOM035-PO.
 - [x] Capacitaciones: cotejar las preguntas de CI-1 con COMP-CI v1.4 y COMP-IN v1.3 (23/12/2026; corte del encargo de Axia CYA del 23/12/2026, CB6).
 - [x] COMP-IN v1.4, 5.1: dos frases sobre la falta leve con reincidencia, aprobadas por el usuario el 25/12/2026 (PR 201).
 - [x] COMP-RJ v1.3: prevista la negativa a firmar; **definitiva** por decisión del usuario del 26/12/2026 (PR 205).
@@ -718,3 +720,4 @@ No son decisiones nuevas de esta línea: aplican lo que las otras líneas ya ten
 - [x] Catálogo de políticas por cliente v1.0: aprobado el 27/12/2026 (PR 218).
 - [ ] Catálogo: agregar la fila de ergonomía y pausas activas cuando se apruebe esa política.
 - [ ] Cuestionario del código de ética: cotejar en las reglas de carácter general de la LFPIORPI si exceptúan los préstamos al personal y entre empresas del mismo grupo (corte, VII). No bloquea.
+- [ ] Encargos sin respuesta al 27/12/2026: Axia Plataforma (PL-47, PL-48 y PL-50 a PL-64), Axia RH (RH-42 a RH-54, RH-56 y RH-57), Axia NOMs (ocho) y Axia CYA (CYA-29 a CYA-35, CYA-37, CYA-38 y CYA-40). Cuáles detienen algo: `cortes/Corte - Revisión de encargos entre líneas.md`, III.
