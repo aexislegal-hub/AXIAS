@@ -1,6 +1,6 @@
 # AXIA COMPLIANCE — CORTE: CATÁLOGO DE POLÍTICAS
 
-**Corte 1 (27/12/2026).** Propuesta, pendiente de la aprobación del usuario. Punto 7 del mapa, sección 8 (D5), autorizado por el usuario el 27/12/2026 («Si, ya hay que hacerla»). Reúne las reglas de las especificaciones vigentes al registro v1.72; no cambia ninguna. Lo que aquí es propuesta nueva está marcado: el orden por etapas (sección 4) y las soluciones de la sección 5.
+**Corte 2 (27/12/2026).** Reemplaza al corte 1: el usuario decidió ese día que Axia Compliance siempre va con Axia RH (sección 5, A). Propuesta, pendiente de la aprobación del usuario. Punto 7 del mapa, sección 8 (D5), autorizado por el usuario el 27/12/2026 («Si, ya hay que hacerla»). Reúne las reglas de las especificaciones vigentes al registro v1.72; no cambia ninguna. Lo que aquí es propuesta nueva está marcado: el orden por etapas (sección 4), las soluciones de la sección 5 y el trato si Axia RH se suspende (6.1).
 
 **Precedencia.** Si este catálogo y la especificación de un documento difieren, manda la especificación y se corrige el catálogo.
 
@@ -8,11 +8,11 @@
 
 ## 1. Resumen
 
-- Son **19 documentos generales**: 13 que recibe todo cliente de Axia Compliance con el Reglamento Interior de Trabajo de Axia RH y 6 que dependen de su operación. Los formatos van con su documento.
+- Son **19 documentos generales**: 13 que recibe todo cliente de Axia Compliance, que siempre tiene también Axia RH, y 6 que dependen de su operación. Los formatos van con su documento.
 - De los 13 comunes, cada persona **firma 8 y solo lee 5**. Las jefaturas firman además el de trabajo flexible.
 - Solo tres documentos son **obligatorios por ley como documento**: el protocolo, la política de riesgos psicosociales y, si hay teletrabajo, la política de teletrabajo. No esperan los 60 días del Reglamento.
 - La política de **ergonomía y pausas activas** no existe todavía. Tiene su lugar reservado y se agrega cuando se apruebe.
-- Hay **dos temas que te toca decidir** (sección 5, A y B) y un orden de entrega que te propongo (sección 4). Lo demás de la sección 5 son correcciones de coordinación.
+- Hay **un tema que te toca decidir** (sección 5, B) y un orden de entrega que te propongo (sección 4). Lo demás de la sección 5 son correcciones de coordinación.
 
 ---
 
@@ -20,7 +20,7 @@
 
 ### 2.1 Paquete común: 13 documentos
 
-Lo recibe todo cliente con Axia Compliance, su canal de denuncias activo y el Reglamento Interior de Trabajo de Axia RH vigente.
+Lo recibe todo cliente de Axia Compliance. Axia Compliance incluye el canal de denuncias y siempre va con Axia RH (decisión tuya del 27/12/2026), así que todos parten del mismo Reglamento Interior de Trabajo.
 
 | Canal, protocolo e investigación | Integridad | Trabajo diario | Seguridad y salud |
 |---|---|---|---|
@@ -113,11 +113,11 @@ El Reglamento da a la Empresa 60 días naturales desde su vigencia para emitir y
 
 ## 5. Contradicciones y huecos encontrados
 
-No resolví ninguno por mi cuenta. A y B necesitan tu decisión; los demás son ajustes de coordinación que se harían al aprobar el catálogo.
+A ya lo resolviste. B necesita tu decisión; los demás son ajustes de coordinación que se harían al aprobar el catálogo.
 
 |   | Qué encontré | Por qué importa | Propuesta |
 |---|---|---|---|
-| **A** | **Cliente con Axia Compliance y sin Axia RH.** Vestimenta e investigación no se pueden generar sin el RIT de Axia RH. Las demás no dicen qué pasa, y sin ese Reglamento no hay plazo de 60 días ni catálogo de conductas | Se entregarían políticas que remiten a un Reglamento que quizá no existe o dice otra cosa, y que no servirían para sancionar | **Recomendada:** el paquete completo exige Axia RH con su Reglamento vigente. Sin él, solo se entregan los obligatorios por ley, el canal y la cláusula de contratistas, después de que Consultoría revise el Reglamento del cliente. Alternativa: preparar una variante de cada política, como la que ya existe para clientes con solo Axia NOMs |
+| **A** | **Cliente con Axia Compliance y sin Axia RH.** Vestimenta e investigación se bloqueaban sin el Reglamento de Axia RH; las demás no decían qué pasa | Se entregarían políticas que remiten a un Reglamento distinto o inexistente | **Resuelto** (27/12/2026): «Axia Compliance siempre tendrá Axia RH». No hay variantes. La plataforma no activa Axia Compliance sin Axia RH activa (6.1) |
 | **B** | **Teletrabajo con Axia Compliance y sin Axia NOMs.** La política la genera el módulo de la NOM-037, que ese cliente no tiene. No está escrito quién la emite | Es obligatoria por ley y quedaría sin entregar | **Recomendada:** que se genere con el mismo texto desde Axia Compliance, solo la política y sus acuses, con aviso de que lo demás de la norma no está cubierto. Es el criterio que ya aprobaste para la política de riesgos psicosociales |
 | **C** | **El protocolo no dice qué hacer si alguien se niega a firmar.** Las demás políticas con firma sí | La meta es 100 % de firmas; una sola negativa la deja incompleta para siempre | Agregar la constancia con dos testigos en la especificación y en el registro de Axia RH, sin tocar el texto del protocolo, para no pedir otro acuerdo con el personal |
 | **D** | **Cinco claves repetidas en el plan anual.** CMP-IN-01 a CMP-IN-05 nombran obligaciones distintas en ética y en investigación | El plan exige claves únicas: una obligación podría darse por cumplida con la evidencia de la otra | Cambiar las de investigación a CMP-IV-01 a CMP-IV-05. Las de ética se quedan, porque Axia CYA ya lee una |
@@ -132,6 +132,7 @@ No resolví ninguno por mi cuenta. A y B necesitan tu decisión; los demás son 
 ### 6.1 Reglas
 
 - El catálogo es una sola tabla que mantiene Consultoría AEXIS, con vigencia por fila. El cliente la consulta, no la edita.
+- **Axia Compliance exige Axia RH.** No se puede activar Axia Compliance si Axia RH no está activa. Si después Axia RH se suspende o se cancela, la plataforma avisa a Consultoría y no genera documentos nuevos; los publicados siguen vigentes (propuesta, para no dejar a las personas sin reglas ni canal).
 - El sistema calcula el paquete de cada empresa con las condiciones de la tabla 6.2 y muestra por qué le toca cada documento.
 - Si cambia un dato, por ejemplo se asigna el primer vehículo, el documento nuevo entra al paquete y Consultoría recibe la tarea de generarlo. Si deja de aplicar, no se borra: se siguen las reglas de su especificación y se conservan sus acuses.
 - Quién firma y si el acuse vale lo decide la regla de cada documento, por persona y al día. El catálogo solo la señala.
@@ -165,11 +166,12 @@ No resolví ninguno por mi cuenta. A y B necesitan tu decisión; los demás son 
 
 ### 6.3 Impacto en el sistema
 
-Ninguna variable cambia de nombre ni de regla y ningún texto de los documentos cambia. Los nombres nuevos son provisionales: los registra Axia Plataforma.
+Solo cambia la validación de LINEA_ESTADO. Ningún texto de los documentos cambia. Los nombres nuevos son provisionales: los registra Axia Plataforma.
 
 | Variable | Nivel | Tipo | Validación | Qué activa |
 |---|---|---|---|---|
 | COMPLIANCE_CATALOGO (tabla): COMPLIANCE_CAT_ID, _NOMBRE, _LINEA, _CONDICION, _OBLIGACION, _FIRMA_EMPRESA, _QUIEN_FIRMA, _QUIEN_LEE, _FORMATOS, _POLCAP, _CMP, _ETAPA, _DEPENDE_DE, _PLAZO_RIT, _REVISION, _CONSERVACION, _VIGENTE_DESDE | Configuración propia de la plataforma, igual para todas las empresas | Tabla con vigencia por fila | Clave única. _OBLIGACION: Ley · Reglamento · Recomendable · Estratégica, con su fuente. No se activa una fila incompleta | Ningún texto impreso. Alimenta el paquete, el registro de políticas, POLCAP y el plan anual |
+| LINEA_ESTADO de Axia Compliance (existente) | Plataforma, por cliente y línea | Sin cambio | Solo admite Activa si la de Axia RH es Activa | Ningún texto. Aviso a Consultoría si Axia RH deja de estar activa |
 | COMPLIANCE_PAQUETE | Empresa | Calculada: documento, motivo, etapa y estado (Por generar · En proceso · Publicado · Ya no aplica) | Se recalcula al cambiar un dato de la condición | Pantalla del paquete y tareas de Consultoría |
 | COMPLIANCE_PAQUETE_ACUSE | Alta (por persona y documento) | Calculada: Firma · Lectura · Ninguno | Lee la regla de cada documento; no la repite | Pendientes del portal y paquete de bienvenida |
 | COMPLIANCE_ETAPA_FECHA | Empresa, por etapa | Fecha, editable por Consultoría | Se propone desde la vigencia del RIT. Avisa si pasa de DIAS_EMISION_POLITICAS | Calendario de entrega |
@@ -178,7 +180,7 @@ Ninguna variable cambia de nombre ni de regla y ningún texto de los documentos 
 
 ## 7. Encargos que saldrían al aprobarse
 
-- **Axia Plataforma:** la tabla, sus variables calculadas y la pantalla del paquete; las ocho preguntas en la entrevista inicial; corregir la fila de COMP-TI del plan anual y las claves CMP-IV.
+- **Axia Plataforma:** la regla de que Axia Compliance exige Axia RH; la tabla, sus variables calculadas y la pantalla del paquete; las ocho preguntas en la entrevista inicial; corregir la fila de COMP-TI del plan anual y las claves CMP-IV.
 - **Axia RH:** agregar COMP-CI y NOM037-PT al registro de políticas; COMP-RJ, COMP-CI y COMP-PO-035 al paquete de bienvenida; y la negativa a firmar del protocolo.
 - **Axia NOMs:** la política de teletrabajo para clientes sin esa línea, si eliges la opción recomendada en B.
 - **Axia CYA:** ninguno. Sus capacitaciones ya coinciden con este catálogo.
