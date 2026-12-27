@@ -1,6 +1,6 @@
 # AXIA RH — Plazos de conservación de documentos (filas de Axia RH para TABLA_CONSERVACION)
 
-Versión 1.1 · 21/12/2026 (fila 24, cuadro general de antigüedades) · Versión 1.0 · 07/12/2026 · Cerebro de Axia RH, encargo de Axia Plataforma del 07/12/2026 (bitácora y conservación v1.0, secciones 4 y 5).
+Versión 1.2 · 27/12/2026 (cierre fiscal, encargo de Axia Plataforma) · Versión 1.1 · 21/12/2026 (fila 24, cuadro general de antigüedades) · Versión 1.0 · 07/12/2026 · Cerebro de Axia RH, encargo de Axia Plataforma del 07/12/2026 (bitácora y conservación v1.0, secciones 4 y 5).
 
 Axia Plataforma carga estas filas en `TABLA_CONSERVACION` sin cambiarlas (bitácora y conservación, 4.2, regla 1). Sustituye la lista «Por agregar» del registro de Axia RH, 5.6. Las variables de conservación de Axia RH no cambian de nombre ni de valor por omisión.
 
@@ -16,6 +16,7 @@ Axia Plataforma carga estas filas en `TABLA_CONSERVACION` sin cambiarlas (bitác
 | LFT, art. 805 | Si no se conservan, se presumen ciertos los hechos de la demanda sobre esos documentos | Ídem |
 | LFT, arts. 516 a 519 | Prescripción: un año en general; un mes para disciplinar y descontar; dos meses para el despido; dos años para indemnizaciones por riesgo de trabajo (desde que se determina el grado de incapacidad) y para los beneficiarios en caso de muerte por riesgo de trabajo | Ídem |
 | LFT, art. 784 | La Empresa prueba, entre otros, ingreso, antigüedad, faltas, causa de rescisión, jornada, pagos y vacaciones | Ídem |
+| CFF, art. 12 | Si el último día del plazo es inhábil, o es viernes y hay que pagar en un banco, se recorre al siguiente día hábil | Texto de la Cámara de Diputados, última reforma DOF 09-04-2026 (27/12/2026) |
 | CFF, art. 30 | La contabilidad y la documentación relacionada se conservan cinco años desde que se presentaron o debieron presentarse las declaraciones con ellas relacionadas; si los efectos se prolongan, desde la declaración del último ejercicio en que se produjeron | Cotejado en el texto de la Cámara de Diputados, última reforma DOF 09-04-2026 (25/12/2026) |
 | LSS, art. 15, fr. II | Nóminas y listas de raya con días trabajados y salarios: cinco años siguientes al de su fecha | Cotejado en el texto de la Cámara de Diputados, última reforma DOF 15-01-2026 (25/12/2026) |
 | RACERF, arts. 32 y 34 | Revisión anual de la siniestralidad (febrero) y registro pormenorizado de los riesgos de trabajo hasta su terminación | Fuentes secundarias, por cotejar; el reglamento no fija un plazo propio de conservación |
@@ -27,7 +28,10 @@ Axia Plataforma carga estas filas en `TABLA_CONSERVACION` sin cambiarlas (bitác
 
 1. **Tres regímenes.** Cada fila usa uno:
    - **RL (laboral):** durante la relación y el número de años indicado después de `BAJA_FECHA`.
-   - **RF (nómina y fiscal):** cinco años contados desde el **cierre fiscal** del ejercicio que corresponda. Cierre fiscal = 30 de abril del año siguiente al ejercicio (vencimiento más tardío de la declaración anual: 31 de marzo para personas morales y 30 de abril para personas físicas; se usa el más tardío para no calcular por tipo de persona). Nunca termina antes de un año después de `BAJA_FECHA` (LFT 804).
+   - **RF (nómina y fiscal):** cinco años contados desde el **cierre fiscal** del ejercicio que corresponda. **Cierre fiscal (1.2, 27/12/2026)** = la fecha más tardía de estas dos:
+     - **Fecha límite:** el 30 de abril del año siguiente al ejercicio. Si es viernes o día inhábil, el siguiente día hábil (CFF 12). Vale para todas las empresas: las personas morales declaran en marzo, pero las personas físicas y algunas personas morales, en abril (LISR 9, 72, 74 y 150).
+     - **Fecha de presentación** de la declaración anual de ese ejercicio, si consta en el kit de PTU (`FECHA_PRESENTACION`); con complementarias, la última. No se pregunta en otra pantalla.
+     - Si la declaración o una complementaria se carga después, el sistema vuelve a calcular el plazo. Un plazo nunca se acorta. Nunca termina antes de un año después de `BAJA_FECHA` (LFT 804).
    - **RP (probatorio):** el plazo de una variable de Axia RH ya decidida.
 2. **Documentos cuyos efectos duran toda la relación** (contrato, modificaciones, designaciones): su ejercicio es el de `BAJA_FECHA`, porque fijan el salario y las prestaciones hasta el último pago (CFF 30, efectos que se prolongan).
 3. **Las evidencias siguen al documento** (bitácora y conservación, 4.2, regla 2): hoja de evidencias, bitácora de firma, video y resultado de la verificación de identidad, constancia NOM-151, puesta a disposición, negativa a firmar con testigos y consultas.
@@ -78,13 +82,14 @@ Axia Plataforma carga estas filas en `TABLA_CONSERVACION` sin cambiarlas (bitác
 |---|---|
 | Módulos 6 y 8, sección 8 | El plazo de `PAGO_CONSERVACION_ANIOS` cuenta desde el cierre fiscal del ejercicio del pago, no desde la fecha del pago (Nota de Cerebro del 07/12/2026). Con «desde el pago», un comprobante de enero quedaba hasta 16 meses por debajo del plazo de CFF 30 |
 | Módulo 9 | La prenómina validada sigue el régimen RF de la fila 13; las marcas siguen con `REGISTRO_CONSERVACION_ANIOS` (Nota de Cerebro del 07/12/2026) |
+| Módulos 6 y 8, sección 8 (27/12/2026) | El cierre fiscal es la fecha más tardía entre el 30 de abril del año siguiente, o el día hábil que siga, y la presentación de la declaración anual |
 | RIT, 4.7, y artículo 43 | Sin cambio de texto |
 
 ---
 
 ## 5. Pendientes de validación
 
-1. ~~Cotejar CFF 30 y LSS 15, fr. II, con la publicación oficial vigente.~~ Hecho (25/12/2026): los plazos no cambian.
+1. ~~Cotejar CFF 30 y LSS 15, fr. II, con la publicación oficial vigente.~~ Hecho (25/12/2026): los plazos no cambian. El evento de inicio se precisó el 27/12/2026 (sección 2, regla 1).
 2. ~~Confirmar la numeración vigente de la LFPDPPP para citar el principio de calidad y el bloqueo.~~ Hecho (25/12/2026): arts. 5 y 10, y 2, fr. III.
 3. **Bloqueo después de la baja.** El aviso de privacidad (apartado 7) dice que, terminada la relación, los datos «quedan bloqueados y solo se usan» para fines legales. La plataforma solo pasa a «Bloqueado» al cumplirse el plazo. Hoy se cumple en lo esencial porque la persona dada de baja pierde el portal y su expediente solo se usa para obligaciones y defensa, pero no hay restricción de acceso propia. **Resuelto (07/12/2026, decisión del usuario):** al cerrarse la baja en el módulo 4 (cierre con la evidencia de pago o «Cerrar seguimiento»), el expediente de Axia RH de la persona pasa a acceso restringido: solo lo ven RH, Consultoría, el Administrador de la Empresa y Administración AEXIS, y cada consulta queda en la bitácora; las jefaturas y los demás perfiles dejan de verlo. Las estadísticas sin nombres no cambian. En un reingreso, el expediente de la relación anterior sigue restringido (encargo a Axia Plataforma).
 
@@ -96,4 +101,4 @@ Axia Plataforma carga estas filas en `TABLA_CONSERVACION` sin cambiarlas (bitác
 |---|---|---|---|---|
 | PAGO_CONSERVACION_ANIOS (cambia el evento de inicio) | Empresa | Entero | 5 por omisión; nunca menos que LFT 804 | Filas 8, 9 y 13; cuenta desde el cierre fiscal del ejercicio |
 | REGISTRO_CONSERVACION_ANIOS, ANIOS_CONSERVACION_DISCIPLINARIOS, CMRIT_ANIOS_CONSERVACION, CAND_PLAZO_CONSERVACION, CAND_PLAZO_BOLSA | Sin cambio | — | — | Filas 12, 14, 15, 21 y 22 |
-| Cierre fiscal | Regla de cálculo de la tabla, no variable | Fecha | 30 de abril del año siguiente al ejercicio | Filas con régimen RF |
+| Cierre fiscal | Regla de cálculo de la tabla, no variable | Fecha | La más tardía: 30 de abril del año siguiente al ejercicio (o el siguiente día hábil) o `FECHA_PRESENTACION` de la declaración anual, si consta | Filas con régimen RF |
