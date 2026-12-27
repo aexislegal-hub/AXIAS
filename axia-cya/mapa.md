@@ -98,6 +98,8 @@ Prioridad: **A** = sin esto el módulo no funciona o queda expuesto en una inspe
 
 **Encargos recibidos de otras líneas** (25/12/2026) — ✔ Atendido por el Cerebro: CYA-28 de Axia Compliance (AN-1 y AN-2 con COMP-CE v1.2 y COMP-AN v1.3), en el catálogo POLCAP v1.6.
 
+**Encargos recibidos de otras líneas** (27/12/2026) — ✔ Atendidos por el Cerebro: CYA-29 a CYA-35, CYA-37, CYA-38 y CYA-40 de Axia Compliance (revisiones finales de sus políticas), en el catálogo POLCAP v1.7.
+
 **Comisión mixta** (conversación traída del proyecto de Axia RH el 02/12/2026) — ✔ Cumplidos el 06/12/2026; modelo cerrado. Las decisiones 8 a 10 de la sección 4 las aplica el Cerebro en la especificación con Nota de Cerebro.
 1. Aplicar el criterio común del 02/11/2026 (registro, sección 3): designación por omisión, sin votación secreta, CONFORMIDAD_FIRMAS opcional, elección solo con D-01 y D-02 del kit de PTU; quitar convocatoria, constancia y acta de elección propias.
 2. Normalizar «la Empresa» y «las personas trabajadoras», `{{VARIABLES}}` y `[SI …] … [FIN SI]`.
