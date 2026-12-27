@@ -51,7 +51,7 @@ Guía: `axia-plataforma/especificaciones/corrida-7-funciones-de-plataforma.md`. 
 | Archivo | Versión |
 |---|---|
 | `base-comun/arquitectura-y-convenciones.md` | vigente |
-| `base-comun/diccionario-variables.md` | 1.41 |
+| `base-comun/diccionario-variables.md` | 1.42 |
 | `axia-plataforma/especificaciones/usuarios-y-perfiles.md` | 1.25 |
 | `axia-plataforma/especificaciones/reglas-de-pantallas-y-documentos.md` | 1.17 |
 | `axia-plataforma/especificaciones/notificaciones.md` | 1.13 |
@@ -71,7 +71,7 @@ De la sección 2 de la corrida 7 van aquí los puntos 1 a 6, 9, 10, 11, 15, 20, 
 | Archivo | Versión |
 |---|---|
 | `axia-rh/especificaciones/paquete-de-contratacion-variables.md` y `axia-rh/especificaciones/paquete-de-contratacion-version-final.txt` | cambios 1 a 46 |
-| `axia-rh/especificaciones/rit.md` | 3.2 |
+| `axia-rh/especificaciones/rit.md` | 3.3 |
 | `axia-rh/especificaciones/kit-de-ptu.md` | 1.6 |
 | `axia-rh/especificaciones/modulo-4-terminacion.md` | 1.8 |
 | `axia-rh/especificaciones/modulo-5-modificaciones.md` | 1.9 |
@@ -122,7 +122,7 @@ El canal sigue el orden de la sección 2.1 de la corrida 6. Los textos ya están
 |---|---|---|
 | 1 | `axia-compliance/especificaciones/Canal de denuncias y protocolo - Especificación para programación.md` | 1.12 |
 | 2 | `axia-compliance/especificaciones/Comité de Integridad y Disciplina - Especificación para programación.md` | 1.4.1 |
-| 3 | `axia-compliance/especificaciones/Procedimiento de investigación y resolución de faltas - Especificación para programación.md` | 1.5.1 |
+| 3 | `axia-compliance/especificaciones/Procedimiento de investigación y resolución de faltas - Especificación para programación.md` | 1.5.2 |
 
 De la corrida 7 van aquí los puntos 7, 8, 13, 28, 29 y 34, y del 26 la opción «La recibí de otra persona». **Empieza por el 34:** corrige que la persona señalada pueda ver la clave de una denuncia en su contra. Son los datos más delicados del sistema: ningún caso de acceso puede quedar sin pasar.
 
@@ -137,14 +137,14 @@ La carátula y los anexos comunes ya quedaron en el paquete 1. **Lee primero** `
 | 3 | `axia-compliance/especificaciones/Política de registro de jornada - Especificación para programación.md` | 1.7 |
 | 4 | `axia-compliance/especificaciones/Política de trabajo híbrido y jornada flexible - Especificación para programación.md` | 1.8 |
 | 5 | `axia-compliance/especificaciones/Política de trabajo flexible - Especificación para programación.md` | 1.4 |
-| 6 | `axia-compliance/especificaciones/Política de exámenes médicos y alcohol y drogas - Especificación para programación.md` | 1.5 |
+| 6 | `axia-compliance/especificaciones/Política de exámenes médicos y alcohol y drogas - Especificación para programación.md` | 1.5.1 |
 | 7 | `axia-compliance/especificaciones/Código de vestimenta - Especificación para programación.md` | 1.3 |
 | 8 | `axia-compliance/especificaciones/Política de prevención de la fatiga - Especificación para programación.md` | 1.3 |
-| 9 | `axia-compliance/especificaciones/Política de vehículos - Especificación para programación.md` | 1.4 |
-| 10 | `axia-compliance/especificaciones/Política de viáticos y traslados - Especificación para programación.md` | 1.3 |
+| 9 | `axia-compliance/especificaciones/Política de vehículos - Especificación para programación.md` | 1.4.1 |
+| 10 | `axia-compliance/especificaciones/Política de viáticos y traslados - Especificación para programación.md` | 1.3.1 |
 | 11 | `axia-compliance/especificaciones/Política de puertas abiertas - Especificación para programación.md` | 1.1 |
 | 12 | `axia-compliance/especificaciones/Política de prevención de riesgos psicosociales - Especificación para programación.md` | 1.0 |
-| 13 | `axia-compliance/especificaciones/Cláusula de seguridad para contratistas - Especificación para programación.md` | 1.0 |
+| 13 | `axia-compliance/especificaciones/Cláusula de seguridad para contratistas - Especificación para programación.md` | 1.0.1 |
 
 De la corrida 7 van aquí los puntos 21, 22, 23, 26, 27, 35, 36, 37 y 38, y se cierran el 19 y el 32. Las tablas de marcas («Qué puede cambiar cada cliente») no se programan todavía; ver «Lo que no entra».
 
