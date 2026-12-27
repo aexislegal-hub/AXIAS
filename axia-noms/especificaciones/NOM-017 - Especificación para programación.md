@@ -1,6 +1,6 @@
 # AXIA NOMs — MÓDULO NOM-017: EQUIPO DE PROTECCIÓN PERSONAL
 
-**Especificación para programación v1.5** · 27/12/2026 · Cerebro de Axia NOMs · Sustituye a la v1.4 (21/12/2026, con aprobación final del usuario), que queda en el historial (commit 0825b07). Aplica el encargo de Axia Compliance del 27/12/2026 sobre la cláusula para contratistas (COMP-CN, especificación v1.0); no cambia los documentos impresos, las filas de la matriz ni las decisiones del usuario. Estado: pendiente de aprobación del usuario. Las marcas «provisional» junto a una aprobación o decisión son históricas.
+**Especificación para programación v1.5** · 27/12/2026 · Cerebro de Axia NOMs · Sustituye a la v1.4 (21/12/2026, con aprobación final del usuario), que queda en el historial (commit 0825b07). Aplica el encargo de Axia Compliance del 27/12/2026 sobre la cláusula para contratistas (COMP-CN, especificación v1.0); no cambia los documentos impresos, las filas de la matriz ni las decisiones del usuario. Estado: aprobación final del usuario el 27/12/2026 (PR 221). Las marcas «provisional» junto a una aprobación o decisión son históricas.
 
 **Cambios de la v1.5** (encargo de Axia Compliance del 27/12/2026):
 

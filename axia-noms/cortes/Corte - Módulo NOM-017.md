@@ -1,6 +1,6 @@
 # Corte - Módulo NOM-017 (27/12/2026, actualización 24)
 
-**Actualización 24 (27/12/2026, Cerebro):** Especificación v1.5, pendiente de aprobación del usuario. Atiende el encargo de Axia Compliance del 27/12/2026 (COMP-CN).
+**Actualización 24 (27/12/2026, Cerebro):** Especificación v1.5, con aprobación final del usuario el 27/12/2026 (PR 221). Atiende el encargo de Axia Compliance del 27/12/2026 (COMP-CN).
 - **Decisiones nuevas:** (1) el enlace del contratista sigue activo hasta CT_FIN, solo para actualizar la lista de personal; también puede cargarla quien contrata o RH. (2) El estado de la cláusula se lee por comunicación (COMPLIANCE_CN_CUBRE): una hoja no cubre trabajos distintos. (3) «Ya está en el contrato» abre la confirmación de Axia Compliance. (4) La ronda muestra las medidas abiertas y «Registrar una medida»; nada condiciona detener un trabajo. (5) Los contratistas capturados en Axia Compliance se reutilizan.
 - **Decisiones que cambian el registro:** la vigencia del enlace (antes, hasta CT_INICIO).
 - **Variables:** ninguna nueva. Lee COMPLIANCE_CN_CUBRE, COMPLIANCE_CN_MEDIDAS y REPSE_CONTRATO_LUGARES.

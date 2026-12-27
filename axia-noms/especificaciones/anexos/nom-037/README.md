@@ -14,4 +14,4 @@ Los documentos de diseño («NOM-037 - Diagnóstico y diseño» y «NOM-037 - Re
 
 **Nota de Cerebro (23/12/2026, diagrama y documentos de referencia).** NOM037-PT lleva diagrama (`../diagramas/NOM037-PT.html`) y documentos de referencia. Los demás, no. Regla común: `axia-compliance/modelos/Carátula de las políticas.md`, sección 4 (decisión DR-1 del usuario, 23/12/2026). Estado: aprobado por el usuario (23/12/2026).
 
-**Nota de Cerebro (27/12/2026).** El texto de NOM037-PT no cambia. Su regla E.7 dice cómo se genera para un cliente con Axia Compliance y sin Axia NOMs (especificación, 3.5 bis). Estado: pendiente de aprobación del usuario.
+**Nota de Cerebro (27/12/2026).** El texto de NOM037-PT no cambia. Su regla E.7 dice cómo se genera para un cliente con Axia Compliance y sin Axia NOMs (especificación, 3.5 bis). Estado: aprobación final del usuario el 27/12/2026 (PR 221).

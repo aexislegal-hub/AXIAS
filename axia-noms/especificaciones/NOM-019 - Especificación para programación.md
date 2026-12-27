@@ -44,7 +44,7 @@ Si la v1.1 ya está cargada, basta aplicar esta tabla. Lo que la corrida 2 (secc
 
 > **Nota de Cerebro (23/12/2026; diagrama y documentos de referencia; aprobado por el usuario ese día).** Ningún documento de este módulo los lleva: todos son actas, nombramientos, constancias, calendarios, avisos o respuestas. Regla común: `axia-compliance/modelos/Carátula de las políticas.md`, sección 4 (decisión DR-1 del usuario, 23/12/2026).
 
-> **Nota de Cerebro (27/12/2026; encargo de Axia Compliance del mismo día; pendiente de aprobación del usuario).** (1) El botón «Canalizar» pregunta antes de enviar «¿Los hechos te señalan a ti?», para que un integrante de la comisión no tramite sin aviso una queja en su contra (sección 12; casos 45 y 46). La respuesta la ve solo la Unidad de Atención y no se guarda en la comisión. (2) Donde se citaba COMPLIANCE_MEDIO_QUEJAS se lee ya su nombre canónico, CANAL_DENUNCIAS. Sin variables propias nuevas ni cambios en los modelos. La especificación sigue en v1.2.
+> **Nota de Cerebro (27/12/2026; encargo de Axia Compliance del mismo día; con aprobación final del usuario el 27/12/2026 (PR 221)).** (1) El botón «Canalizar» pregunta antes de enviar «¿Los hechos te señalan a ti?», para que un integrante de la comisión no tramite sin aviso una queja en su contra (sección 12; casos 45 y 46). La respuesta la ve solo la Unidad de Atención y no se guarda en la comisión. (2) Donde se citaba COMPLIANCE_MEDIO_QUEJAS se lee ya su nombre canónico, CANAL_DENUNCIAS. Sin variables propias nuevas ni cambios en los modelos. La especificación sigue en v1.2.
 
 ## 0. Convenciones
 

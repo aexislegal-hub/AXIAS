@@ -1,6 +1,6 @@
 # NOM-035 — Modelo de política de prevención de riesgos psicosociales (NOM035-PO)
 
-Conversación NOM-035 · 08/12/2026 · Texto corregido el 27/12/2026 (pendiente de aprobación del usuario) · Estado del texto anterior: **aprobación final del usuario el 21/12/2026** (las marcas «provisional» junto a una aprobación o decisión son históricas). Antes: **sin observaciones del usuario (08/12/2026, provisional)**, con las decisiones del apartado H.
+Conversación NOM-035 · 08/12/2026 · Texto corregido el 27/12/2026 (con aprobación final del usuario el 27/12/2026 (PR 221)) · Estado del texto anterior: **aprobación final del usuario el 21/12/2026** (las marcas «provisional» junto a una aprobación o decisión son históricas). Antes: **sin observaciones del usuario (08/12/2026, provisional)**, con las decisiones del apartado H.
 
 Decisión que atiende: el usuario aprobó el 08/12/2026 que esta conversación redacte la política, igual que la NOM-037 redactó la de teletrabajo. Axia NOMs la genera para todo cliente, tenga o no Axia Compliance. Axia Compliance la adopta como dueña y la administra junto con sus demás políticas. El mecanismo de quejas, el protocolo de violencia laboral y el lineamiento contra la discriminación los redacta Axia Compliance; esta política remite a ellos.
 
