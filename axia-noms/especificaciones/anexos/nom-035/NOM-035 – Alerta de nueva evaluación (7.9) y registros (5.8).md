@@ -48,7 +48,7 @@ El 5.8 pide llevar tres registros. El sistema ya genera su contenido en las piez
 | b) | Medidas de control adoptadas cuando el resultado lo señala | Programa adoptado, avance de cada acción y evidencias | AEXIS, Recursos Humanos, Dirección | Va en el expediente de inspección |
 | c) | Nombres de quienes recibieron exámenes o evaluaciones clínicas y en quienes se comprobó la exposición a factores de riesgo, violencia laboral o acontecimientos traumáticos severos | NOM035\_VALORACION con exposición comprobada | AEXIS y contacto de canalización | Se muestra al inspector en consulta; no va en el expediente |
 
-**Inciso c): se amplía NOM035\_VALORACION.** Hasta ahora solo nacía de una Guía I positiva. El 5.8 c) también incluye exposición a violencia laboral y a factores de riesgo, que vienen de los exámenes del 5.6. Por eso el registro admite tres orígenes: Guía I, violencia laboral (queja o signos) y factores de riesgo (resultado de la evaluación con signos o síntomas). Cada fila lleva persona, origen, fecha, quién practicó el examen o evaluación y si se comprobó la exposición. El registro del 5.8 c) muestra solo a quienes la tienen comprobada.
+**Inciso c): se amplía NOM035\_VALORACION.** Hasta ahora solo nacía de una Guía I positiva. El 5.8 c) también incluye exposición a violencia laboral y a factores de riesgo, que vienen de los exámenes del 5.6. Por eso el registro admite tres orígenes: Guía I, violencia laboral (queja o signos) y factores de riesgo (resultado de la evaluación con signos o síntomas). Cada fila lleva persona, origen, fecha, quién practicó el examen o evaluación y si se comprobó la exposición. El registro del 5.8 c) muestra solo a quienes la tienen comprobada. Desde el 27/12/2026, una fila puede tener el resultado «No autorizó», con su constancia; no aparece en el registro del 5.8 c) (especificación v1.5, 3.8 bis).
 
 **Por qué el inciso c) no va en el expediente.** Son nombres ligados a datos de salud. El expediente puede circular dentro de la Empresa y salir hacia la autoridad. Basta con que el inspector vea que el registro existe y lo consulte en el sistema o en una impresión que AEXIS o el contacto de canalización le muestren. Así se cumple sin entregar copias de datos sensibles.
 
@@ -72,7 +72,7 @@ El 5.8 pide llevar tres registros. El sistema ya genera su contenido en las piez
 | NOM035\_PROXIMA\_EVALUACION\_MES | Sistema, por centro | Ancla + NOM035\_PERIODO\_MESES | Avisos |
 | NOM035\_ESTADO\_PERIODICIDAD | Sistema, por centro | Al corriente / Por vencer / Vence este mes / Vence hoy / Vencida / Sin evaluación / Requiere evaluación por cambio de tramo / No aplica (15 o menos) | Avisos y tablero de AEXIS |
 | NOM035\_ALERTA\_MESES | Configuración NOMs | Lista de meses de anticipación; por omisión 3 y 1 | Calendario de avisos |
-| NOM035\_VALORACION (ampliada) | Evento, por persona | Origen (Guía I / violencia laboral / factores de riesgo), fecha, quién la practicó, exposición comprobada Sí/No; dato sensible | Registro del 5.8 c) |
+| NOM035\_VALORACION (ampliada) | Evento, por persona | Origen (Guía I / violencia laboral / factores de riesgo), fecha, quién la practicó, exposición comprobada Sí/No, o «No autorizó» con su constancia (27/12/2026); dato sensible | Registro del 5.8 c) |
 | NOM035\_REGISTROS\_58 | Sistema, por centro | Vista de los tres registros con historial | Inspección |
 
 Se usan sin cambios: NOM035\_PERIODO\_MESES, CENTRO\_PLANTILLA\_NUM, PERSONA\_CENTRO\_HISTORIAL, NOM035\_EVALUACION\_POSTERIOR\_FECHA y NOM035\_EXPEDIENTE\_INSPECCION.

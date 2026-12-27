@@ -44,6 +44,8 @@ Si la v1.1 ya está cargada, basta aplicar esta tabla. Lo que la corrida 2 (secc
 
 > **Nota de Cerebro (23/12/2026; diagrama y documentos de referencia; aprobado por el usuario ese día).** Ningún documento de este módulo los lleva: todos son actas, nombramientos, constancias, calendarios, avisos o respuestas. Regla común: `axia-compliance/modelos/Carátula de las políticas.md`, sección 4 (decisión DR-1 del usuario, 23/12/2026).
 
+> **Nota de Cerebro (27/12/2026; encargo de Axia Compliance del mismo día; con aprobación final del usuario el 27/12/2026 (PR 221)).** (1) El botón «Canalizar» pregunta antes de enviar «¿Los hechos te señalan a ti?», para que un integrante de la comisión no tramite sin aviso una queja en su contra (sección 12; casos 45 y 46). La respuesta la ve solo la Unidad de Atención y no se guarda en la comisión. (2) Donde se citaba COMPLIANCE_MEDIO_QUEJAS se lee ya su nombre canónico, CANAL_DENUNCIAS. Sin variables propias nuevas ni cambios en los modelos. La especificación sigue en v1.2.
+
 ## 0. Convenciones
 
 - Nombres de variables canónicos del diccionario único. Los textos usan `{{VARIABLE}}` y `[SI …] … [FIN SI]`; las marcas nunca se imprimen.
@@ -688,7 +690,13 @@ Con «Sin representación posible» (4.1), N019-01 sigue en el plan con su adver
 ## 12. Reportes y canalización (NOM-035, 6.4 y 6.5)
 
 - Un integrante que reciba un reporte de violencia laboral, de prácticas contrarias al entorno favorable o de un acontecimiento traumático severo usa «Canalizar».
-- El contenido va directo a COMPLIANCE_MEDIO_QUEJAS (6.4) o al responsable de la NOM-035 (6.5). En la comisión solo quedan CSH_CANALIZACION (folio, tipo y fechas).
+- El contenido va directo al canal de denuncias, CANAL_DENUNCIAS (6.4), o al responsable de la NOM-035 (6.5). En la comisión solo quedan CSH_CANALIZACION (folio, tipo y fechas).
+- **Pregunta previa (27/12/2026).** En los reportes del 6.4 que van al canal de la plataforma (CANAL_DENUNCIAS_PLATAFORMA = Sí), antes de capturar los hechos el sistema pregunta «¿Los hechos te señalan a ti?» (COMPLIANCE_QUEJA_REGISTRA_SENALADO). Es obligatoria y no trae respuesta marcada.
+  - **Con No,** sigue como siempre.
+  - **Con Sí,** muestra el texto de Axia Compliance TXT-PA-SENALADO y ofrece primero que la persona lo escriba ahora en el canal o que lo reciba alguien más. Si elige una de esas dos, aquí no se registra nada: ni CSH_CANALIZACION ni la respuesta, porque dejarían ver a la comisión que hubo una queja contra uno de sus integrantes.
+  - **Si aun así lo registra el integrante señalado,** se envía igual, porque la queja no puede perderse. CSH_CANALIZACION queda como cualquier otra, con folio, tipo y fechas.
+  - **La respuesta la ve solo la Unidad de Atención.** No se guarda en CSH_CANALIZACION, no aparece en la bitácora que consulta la Empresa ni en ningún reporte de la comisión.
+- **La clave de seguimiento nunca se muestra a la comisión,** se conteste lo que se conteste; ve solo el folio.
 - Si pasa CSH_HORAS_CANALIZACION sin registro, se envía el aviso de la sección 6.3.
 - Los reportes por QR de ese tipo siguen el mismo camino sin pasar por la comisión.
 
@@ -798,7 +806,7 @@ Ninguna variable de este módulo usa AUTORIDAD_INSPECCION ni NUM_REPRESENTANTES_
 
 ### 16.2 De otras líneas de Axia NOMs
 
-NOM030_DIAG_FECHA, NOM030_RESPONSABLE, RESPONSABLES_NOMS, NOM030_RI_PUESTOS_AVISO, programa de la NOM-030 (filas ACC_*), COMPLIANCE_MEDIO_QUEJAS (Axia Compliance, provisional; nombre canónico CANAL_DENUNCIAS desde el 13/12/2026), responsable de la NOM-035, UMBRALES_NOM, MATRIZ_OBLIGACIONES, MATRIZ_CAPACITACION_NOM, motor de aplicabilidad (NOMs activas del centro).
+NOM030_DIAG_FECHA, NOM030_RESPONSABLE, RESPONSABLES_NOMS, NOM030_RI_PUESTOS_AVISO, programa de la NOM-030 (filas ACC_*), CANAL_DENUNCIAS y CANAL_DENUNCIAS_PLATAFORMA (antes COMPLIANCE_MEDIO_QUEJAS), COMPLIANCE_QUEJA_REGISTRA_SENALADO (Axia Compliance; se captura en «Canalizar» y no se lee aquí; 27/12/2026), responsable de la NOM-035, UMBRALES_NOM, MATRIZ_OBLIGACIONES, MATRIZ_CAPACITACION_NOM, motor de aplicabilidad (NOMs activas del centro).
 
 De la NOM-037 (v1.2): NOM037_REQUIERE, NOM037_LV_ADOPCION, NOM037_LV_VERSION, NOM037_IR_ACUSE_CSH_FECHA, NOM037_VL (y sus campos), NOM037_AVISO, fila N037-16. De la NOM-017 (v1.2): NOM017_REQUIERE, NOM017_AREA_USO_OBLIGATORIO, NOM017_SE_RECOMENDACION, NOM017_DIAS_RECOMENDACION, fila N017-04.
 
@@ -842,7 +850,7 @@ Definición completa (nivel, tipo y validación) en el apartado «Impacto en el 
 | NOM-037 | Pantallas de 3.6 y 3.7; deposita el acuerdo de adopción en CSH_ACUERDOS_PENDIENTES y recibe NOM037_LV_ADOPCION al firmarse CSH-11; lee CSH_PUB_DISTANCIA_* para N037-16; adopta en su siguiente versión el nombre «acta de sesión (CSH-11)» y «acta de hechos (CSH-12)» donde hoy cita «acta de sesión» y «acta de hechos de la NOM-019» | No (hasta que exista CSH-11, la adopción se programa como en la NOM-037 v1.0) |
 | NOM-017 | Pantalla de 3.6 (opinión); lee CSH_INTEGRANTES y el estado de la comisión; recibe el evento de revalidación de las medidas con CSH_MED_EPP = Sí | No |
 | NOM-035 | Recepción de canalizaciones del 6.5; redacción de D02 | No |
-| Axia Compliance | Recepción de canalizaciones del 6.4 en COMPLIANCE_MEDIO_QUEJAS | No (sin él, la canalización va a RH con aviso) |
+| Axia Compliance | Recepción de canalizaciones del 6.4 en CANAL_DENUNCIAS, con la pregunta previa y el texto TXT-PA-SENALADO (ya en su especificación del canal, 2.2) | No (sin él, la canalización va a RH con aviso) |
 | Axia CYA | Cursos de inducción y anual; cápsulas | No (sin ellos, CSH-7 se imparte presencial y se cargan constancias) |
 | Ficha de trabajo de pie (Axia NOMs) | Lee CSH_BIP_FALLAS_ABIERTAS, CSH_BIP_ULTIMA_VERIFICACION y CSH_BIP_HALLAZGOS para su punto 5 | No |
 | Catálogo CSH_PUNTOS_VERIFICACION | Carga inicial con las NOMs del grupo A del mapa; crece con cada NOM | No (sin él, la lista solo trae pendientes, diagnóstico y puntos libres) |
@@ -891,7 +899,7 @@ Para el repositorio: el Cerebro copia esos tres documentos junto con esta especi
 | 13 | Medida con fundamento en una NOM | La Empresa no ve «No procedente»; «Alternativa» exige motivo |
 | 14 | Medida aceptada | Aparece en el programa de la NOM-030 con origen «Comisión»; el siguiente CSH-5 la muestra en el inciso k) |
 | 15 | Integrante que pasa a confianza | Estado «Integración incompleta»; CSH-10 de esa persona pasa a «No vigente»; se abre CSH_SOLICITUD por vacante |
-| 16 | Reporte por QR de violencia laboral | Va a COMPLIANCE_MEDIO_QUEJAS; la comisión solo ve folio y fecha |
+| 16 | Reporte por QR de violencia laboral | Va a CANAL_DENUNCIAS; la comisión solo ve folio y fecha |
 | 17 | Recorrido programado fuera del turno de un convocado | Aviso y confirmación; la invitación llega dentro del turno de la persona |
 | 18 | Empresa sin EMPRESA_MEMBRETE cargado | CSH-10 sale en hoja blanca y RH recibe aviso |
 | 19 | Centro de 9 personas: aviso CSH-8 b | Aviso de redactar en términos generales; el PDF no lleva nombre, puesto ni turno, y la fecha sale solo por mes |
@@ -920,3 +928,5 @@ Para el repositorio: el Cerebro copia esos tres documentos junto con esta especi
 | 42 | La Empresa acepta una medida con CSH_MED_EPP = Sí | Acción en el programa de la NOM-030 y evento de revalidación en la NOM-017 |
 | 43 | Centro con 10 personas propias y 8 adscritas que trabajan en instalaciones de clientes | CSH_PLANTILLA_CENTRO = 18; TRAMO019 = ≥15; las 8 votan o firman y no pueden ser candidatas; la instalación no tiene tarjeta, filas N019 ni recorridos |
 | 44 | Centro cuyo personal está todo en teletrabajo total | Solo se ofrece CSH-12 con el motivo «Nadie trabaja en el centro»; estado «Sin representación posible»; N019-01 no pasa a «Cumple»; cuando entra una persona elegible, aviso «Ya hay personas que pueden representar» |
+| 45 | (27/12/2026) Una persona cuenta a un integrante de la comisión que él mismo la hostiga; el integrante contesta «Sí» a la pregunta previa y la persona acepta escribirlo en el canal | TXT-PA-SENALADO; la persona escribe su queja; en la comisión no queda CSH_CANALIZACION ni la respuesta |
+| 46 | (27/12/2026) En el mismo caso, la persona no quiere escribir ni acudir con nadie más | El integrante lo registra; ve el folio y no la clave; CSH_CANALIZACION no dice que lo señalan; la Unidad de Atención sí lo sabe |

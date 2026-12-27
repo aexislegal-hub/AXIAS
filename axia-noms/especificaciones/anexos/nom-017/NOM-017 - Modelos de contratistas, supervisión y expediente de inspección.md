@@ -30,11 +30,11 @@ Base: NOM-017-STPS-2024, 5.8, 5.10, 9.3 (tabla de evaluación), 9.4 (Tabla 1) y 
    - la Empresa puede agregar otros.
 
    Se listan en el documento y se adjuntan en el enlace.
-6. **Constancias del personal del contratista.** El contratista sube por el enlace la lista de personas que entrarán y sus constancias de capacitación en el uso del equipo. Se **registran**; la Empresa no las valida ni certifica.
+6. **Constancias del personal del contratista.** El contratista sube por el enlace la lista de personas que entrarán y sus constancias de capacitación en el uso del equipo. Se **registran**; la Empresa no las valida ni certifica. Desde la v1.5 puede actualizar la lista hasta CT_FIN en el mismo enlace, o mandarla para que la cargue quien contrata (especificación, 3.11).
 7. **Autorizaciones especiales.** Solo donde otra NOM las exige para la actividad (por ejemplo, trabajos en altura o mantenimiento eléctrico). Se remiten a ese módulo cuando exista; aquí no se crean.
 8. **Incumplimiento del contratista.**
    - La Empresa puede impedir el ingreso, o suspender los trabajos, de quien no porte el equipo obligatorio.
-   - Conviene que conste en el contrato de servicios: es la cláusula COMP-CN de Axia Compliance (21/12/2026), que se ofrece al dar de alta al contratista, sin bloquear (especificación, 3.11). Sin ella, el tiempo detenido queda en discusión.
+   - Conviene que conste en el contrato de servicios: es la cláusula COMP-CN de Axia Compliance (21/12/2026), que se ofrece al dar de alta al contratista, sin bloquear (especificación, 3.11). Sin ella, el tiempo detenido queda en discusión. Con Axia Compliance, cada vez que se impide el ingreso o se detiene un trabajo se registra ahí la medida (especificación v1.5, 3.12).
    - El documento la anuncia como regla del centro.
 9. **Firma.**
    - Por la Empresa: quien contrata o RH, sin necesidad del representante. Es una comunicación formal interna, que es la evidencia que acepta la tabla.

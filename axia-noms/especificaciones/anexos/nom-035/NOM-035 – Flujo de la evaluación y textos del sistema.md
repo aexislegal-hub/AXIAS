@@ -179,7 +179,7 @@ Se registra el motivo (NOM035\_GUIA1\_MOTIVO), se envía el texto T11 y el acces
 2. En ese momento, sin esperar el cierre, se envía el texto T9 a NOM035\_CONTACTO\_CANALIZACION, con copia a AEXIS\_CORREO\_ALERTAS. Lleva nombre, centro y la indicación; nunca las respuestas (decisión previa).
 3. La Empresa registra la canalización (NOM035\_CANALIZADO): fecha, destino según NOM035\_CANALIZACION\_DESTINO (institución de seguridad social o privada, o médico del centro, num. 5.5) y evidencia opcional.
 4. Mientras no la registre, recibe el texto T10 cada NOM035\_DIAS\_CANALIZACION días. AEXIS ve la lista de canalizaciones vencidas.
-5. Después se registra el desenlace en NOM035\_VALORACION: pendiente, realizada con exposición comprobada, realizada sin exposición comprobada, o no acudió. Con esto el sistema arma el registro del numeral 5.8 c), que pide los nombres de las personas evaluadas en las que se comprobó la exposición. Es un dato sensible y solo lo ven AEXIS y el contacto de canalización.
+5. Después se registra el desenlace en NOM035\_VALORACION: pendiente, realizada con exposición comprobada, realizada sin exposición comprobada, no acudió o no autorizó (este último, desde el 27/12/2026, con constancia y sin motivo; especificación v1.5, 3.8 bis). Con esto el sistema arma el registro del numeral 5.8 c), que pide los nombres de las personas evaluadas en las que se comprobó la exposición. Es un dato sensible y solo lo ven AEXIS y el contacto de canalización.
 
 **Lo que ve la persona.** Todas ven la misma pantalla final. Esa pantalla dice que, si sus respuestas indican que conviene una valoración, la persona designada la contactará de manera confidencial. Así nadie se entera del resultado por la pantalla, ni siquiera quien está junto a ella. Aprobado 30/11.
 
@@ -350,7 +350,7 @@ Todas las variables nuevas son del módulo (evento, sistema o plataforma). No se
 | NOM035\_APLICACION\_TIPO, NOM035\_GUIA1\_MOTIVO | Evento | Evaluación / Guía I individual; motivo obligatorio en la individual | Recorrido de solo Guía I |
 | NOM035\_ACCESO\_VENCE | Sistema, persona | Invitación + NOM035\_ACCESO\_DIAS | T11 |
 | NOM035\_GUIA1\_FECHA\_AVISO | Sistema, persona | Fecha del T9 | T10 y vencimientos |
-| NOM035\_VALORACION | Evento, persona | Pendiente / con exposición comprobada / sin exposición comprobada / no acudió; dato sensible | Registro del 5.8 c) |
+| NOM035\_VALORACION | Evento, persona | Pendiente / con exposición comprobada / sin exposición comprobada / no acudió / no autorizó (con constancia NOM035-NA; 27/12/2026); dato sensible | Registro del 5.8 c) |
 | NOM035\_ENLACE\_ACTUALIZACION | Sistema, persona | Enlace único, vence en NOM035\_VENTANA\_INICIO | T12 |
 
 Además, en tabla del sistema con vigencia: **NOM035\_UMBRAL\_COBERTURA** · plataforma · porcentaje entre 1 y 100; valor vigente 80 % (aprobado 30/11) · activa la alerta a AEXIS antes de calificar en centros de 16 a 50 cuando las Concluidas quedan por debajo.

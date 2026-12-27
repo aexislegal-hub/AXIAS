@@ -1,4 +1,6 @@
-# Corte - Módulo NOM-019 (23/12/2026, actualización 16)
+# Corte - Módulo NOM-019 (27/12/2026, actualización 17)
+
+**Actualización 17 (27/12/2026, Cerebro):** Encargo de Axia Compliance del 27/12/2026, con aprobación final del usuario el 27/12/2026 (PR 221). El botón «Canalizar» pregunta antes de enviar «¿Los hechos te señalan a ti?». Con Sí, ofrece primero que la persona lo escriba en el canal o que lo reciba alguien más; si aun así lo registra el integrante señalado, se envía igual y ve solo el folio. La respuesta la ve solo la Unidad de Atención y no se guarda en CSH_CANALIZACION. Variables: ninguna propia; captura COMPLIANCE_QUEJA_REGISTRA_SENALADO, de Axia Compliance. CANAL_DENUNCIAS sustituye la mención provisional COMPLIANCE_MEDIO_QUEJAS. La especificación sigue en v1.2, con Nota de Cerebro (sección 12; casos 45 y 46). Sin pendientes ni contradicciones. Lo demás, igual.
 
 **Nota (23/12/2026, Cerebro):** Decisión del usuario: el cuerpo de los documentos se imprime justificado; los títulos y subtítulos conservan su formato. Quedó en el apartado 0 de la especificación, sin versión nueva y sin cambiar ningún texto. Dependencia: Axia Plataforma, que lo aplica en el generador de documentos.
 

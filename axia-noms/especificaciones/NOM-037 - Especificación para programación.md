@@ -63,6 +63,8 @@ En el repositorio, los modelos y los dos documentos de diseño están en `anexos
 
 > **Nota de Cerebro (25/12/2026; el 40 % se mide por horas).** El usuario decidió ese día que PORC_TIEMPO_DOMICILIO se calcule por horas, porque el art. 330-A de la LFT habla de más del 40 % del **tiempo**, no de los días (Axia RH, paquete de contratación, cambio 47). NOM037_TELETRABAJO_DE_HECHO mide lo mismo y sigue la misma regla: compara horas, no días (sección 1; 3.4; casos 48, 51, 53 y 54). Los días que cuentan y los que no cuentan son los mismos de antes. Mientras la consulta mensual del módulo 9 no entregue las horas de cada día, el cálculo sigue por días; con jornadas iguales el resultado es idéntico. Sin variables nuevas ni cambios en los modelos. La especificación sigue en v1.2.
 
+> **Nota de Cerebro (27/12/2026; encargos de Axia Compliance del 25 y 27/12/2026; con aprobación final del usuario el 27/12/2026 (PR 221)).** (1) **La política funciona con Axia Compliance activa aunque Axia NOMs no lo esté** (decisión del usuario del 27/12/2026, CP2): solo la política, con sus acuses, y sin las demás filas de la matriz. Reglas en 3.5 bis; casos 55 a 59. El texto de NOM037-PT no cambia. (2) **N037-21:** COMPLIANCE_TIC_ACUSE_VIGENTE vale «Sí» también cuando la persona se negó a firmar COMP-TI y consta ante dos testigos, desde esa fecha. La fila se lee igual (11.1; caso 60). (3) COMP-TI 8.2 remite al 4.4 de NOM037-PT para los únicos casos en que se usan la cámara y el micrófono: un cambio en ese numeral se avisa a Axia Compliance. Sin variables nuevas. La especificación sigue en v1.2.
+
 ## 0. Convenciones
 
 - **Variables:** nombres canónicos del diccionario único. Los textos usan `{{VARIABLE}}` y `[SI …] … [FIN SI]`; las marcas nunca se imprimen.
@@ -123,7 +125,7 @@ En el repositorio, los modelos y los dos documentos de diseño están en `anexos
 | Solicitudes | Persona | NOM037_FLEX_SOLICITUD; NOM037_LACTANCIA (acceso restringido) |
 
 **Cálculos de sistema:**
-- **NOM037_REQUIERE** (centro): Sí si hay al menos una persona con relación vigente, TELETRABAJO_ACTIVO = Sí y CT_DOMICILIO en el centro; si no, No. No existe «Por determinar». Con No, la NOM no aparece en el tablero del centro. En un lugar con LUGAR_TIPO = «Instalación de cliente» siempre es No (sección 0).
+- **NOM037_REQUIERE** (centro): Sí si hay al menos una persona con relación vigente, TELETRABAJO_ACTIVO = Sí y CT_DOMICILIO en el centro; si no, No. No existe «Por determinar». Con No, la NOM no aparece en el tablero del centro. Se calcula también con Axia Compliance activa y sin Axia NOMs, solo para la política (3.5 bis; 27/12/2026). En un lugar con LUGAR_TIPO = «Instalación de cliente» siempre es No (sección 0).
 - **NOM037_ESTADO_LUGAR** (persona y lugar), con las reglas de 4.3: Sin validar · En revisión · Apto · Apto con medidas · Medidas vencidas · No apto · No procede por negativa de fotografías · Comprobación vencida.
 - **NOM037_PUEDE_INICIAR** (persona): Sí si su lugar principal está en Apto o Apto con medidas. Es la única condición que bloquea TELE_FECHA_INICIO (P5).
 - **NOM037_PREPARACION** (persona): cinco marcas de «Prepara a cada persona»: lugar, hoja de riesgos, política, silla y equipo, cursos. Ver 3.7.
@@ -244,6 +246,21 @@ Al terminar: «Listo. Siguiente: confirma quién teletrabaja».
 - Firma del representante; con la firma se crea la versión.
 - **Al publicar:** pendiente «Lee y confirma la política de teletrabajo» para cada persona de los centros con NOM037_REQUIERE = Sí, también el personal presencial. Las altas posteriores lo reciben con su alta.
 - Avance: «N de M personas la confirmaron», con la lista de quienes faltan (solo RH).
+
+### 3.5 bis La política sin Axia NOMs (27/12/2026)
+
+Con LINEA_ESTADO de Axia Compliance = Activa y sin Axia NOMs, un centro con NOM037_REQUIERE = Sí genera, firma y difunde NOM037-PT desde el catálogo de políticas de Axia Compliance. Es la misma política, con el mismo texto y las mismas variables.
+
+- **Qué funciona:** NOM037_REQUIERE, NOM037_POLITICA con su versión y fecha, y el acuse de cada persona del centro, también la presencial. Para generarla se piden solo los datos que su texto imprime: NOM037_CONTACTO_VF, NOM037_CONTACTO_VF_SUPLENTE y NOM037_CANALIZACION_VF (3.3, preguntas 3 y 4). Los plazos y las periodicidades llevan sus valores por omisión, que ajusta AEXIS.
+- **Qué no funciona:** tarjeta y ruta de la NOM-037, listado, información de riesgos, lista de verificación, validación, avisos con sus formatos, mantenimiento, capacitación, filas N037, plan anual y EXP-037.
+- **Aviso antes de firmar.** El representante legal lo acepta con una casilla sin marcar; queda en la bitácora con la versión de la política:
+
+  > Esta política cumple solo una parte de la norma de teletrabajo. La lista de verificación de seguridad y salud, la capacitación y las demás obligaciones no están incluidas. La Empresa debe cumplirlas por su cuenta.
+
+  Las dos primeras oraciones son las de Axia Compliance. La última la agrega este módulo: la política firmada compromete a la Empresa a validar el lugar, capacitar y dar mantenimiento, y sin esa oración podría entenderse que esas obligaciones no existen para ese cliente.
+- **Lo que la política ofrece desde el portal sí debe servir.** El texto dice que la persona puede enviar avisos (9.2 y 10.1), pedir horario flexible (6.4), elegir la opción de lactancia (8.2) y mandar sugerencias (16.2). Sin Axia NOMs, esas cinco acciones se reciben como **un mensaje escrito a Recursos Humanos**, con asunto, fecha y constancia de envío para la persona, sin los formatos del módulo ni su flujo de atención. Lactancia y avisos de salud los ve solo RH, nunca la jefatura. La comunicación de violencia familiar (13) va solo a NOM037_CONTACTO_VF o a su suplente, igual que siempre. Sin esto, la Empresa firmaría un medio que no existe.
+- **Al contratar Axia NOMs** se toman la versión firmada, su fecha, los acuses y los contactos, sin volver a pedirlos. N037-03 pasa a «Cumple» si los acuses están completos; las demás filas empiezan en su estado normal. Los mensajes ya recibidos se conservan y no se convierten en avisos AV-1 a AV-3.
+- **Al terminar Axia NOMs** con Axia Compliance activa, la política sigue vigente y se muestra el aviso de arriba en la siguiente firma.
 
 ### 3.6 La comisión revisa la lista y la hoja de riesgos (paso 4)
 
@@ -495,7 +512,7 @@ La NOM-037 no tiene tramos: no hay ajuste por cambio de tramo.
 | NOM-030 | NOM030_RESPONSABLE (precarga); programa (exámenes) | Fila «Teletrabajo» en el diagnóstico (6.1) cuando NOM037_REQUIERE = Sí |
 | NOM-035 | Responsable de la NOM-035; proceso «Guía I individual» | AV-1 de hecho grave, como CSH_CANALIZACION de ese tipo |
 | Axia CYA | Constancias | Filas CAP-037-01 y CAP-037-02 (sección 13); asignación por persona |
-| Axia Compliance | CMP-TI-01 y COMPLIANCE_TIC_ACUSE_VIGENTE de las personas en teletrabajo (evidencia de N037-21); de COMP-HJ, nada que cambie el módulo: los días del módulo 9 llegan por su tipo desde Axia RH | La política NOM037-PT, adoptada en su catálogo el 07/12/2026, con versión, vigencia y acuses. Lecturas de COMP-HJ: NOM037_DIAS_RESPUESTA_FLEX (propone el plazo de DIAS_RESPUESTA_DIAS_EN_CASA) y NOM037_CANALIZACION_BASE (TXT-HJ-APOYO); quien tiene TELETRABAJO_ACTIVO = Sí y pide horario flexible va a NOM037_FLEX_SOLICITUD (6.4 de NOM037-PT). Un cambio en esas variables o en el 6.4 se avisa a Axia Compliance por conducto de Cerebro |
+| Axia Compliance | CMP-TI-01 y COMPLIANCE_TIC_ACUSE_VIGENTE de las personas en teletrabajo (evidencia de N037-21; «Sí» incluye la constancia de negativa ante dos testigos, 27/12/2026); de COMP-HJ, nada que cambie el módulo: los días del módulo 9 llegan por su tipo desde Axia RH | La política NOM037-PT, adoptada en su catálogo el 07/12/2026, con versión, vigencia y acuses. Lecturas de COMP-HJ: NOM037_DIAS_RESPUESTA_FLEX (propone el plazo de DIAS_RESPUESTA_DIAS_EN_CASA) y NOM037_CANALIZACION_BASE (TXT-HJ-APOYO); quien tiene TELETRABAJO_ACTIVO = Sí y pide horario flexible va a NOM037_FLEX_SOLICITUD (6.4 de NOM037-PT). Con Axia Compliance y sin Axia NOMs, la política y sus acuses (3.5 bis). Un cambio en esas variables, en el 6.4 o en el 4.4 (cámara y micrófono; COMP-TI 8.2) se avisa a Axia Compliance por conducto de Cerebro |
 | Autodiagnóstico | P04 | I-037-1 a I-037-4 |
 | Axia Plataforma | Bandeja, firmas, portal, perfiles | Tipos de pendiente (3.2); formularios del portal; carga de fotografías sin metadatos; videollamada sin grabación; acceso restringido |
 
@@ -581,7 +598,7 @@ La NOM-037 no tiene tramos: no hay ajuste por cambio de tramo.
 | N037-16, comisión de seguridad e higiene | Sin sindicato (CSH-1 B): «Cumple» si la última convocatoria del centro tiene CSH_PUB_DISTANCIA_MEDIO y CSH_PUB_DISTANCIA_FECHA dentro del periodo de candidaturas (NOM-019, 3.14) | Con sindicato (CSH-1 A), la convocatoria es del sindicato: captura manual de la convocatoria con la constancia de que llegó al personal en teletrabajo. También es manual para las convocatorias anteriores a la NOM-019 v1.2 |
 | N037-16, comisión mixta de capacitación | Axia CYA todavía no registra ese dato | Si el centro tiene comisión mixta, captura manual de su convocatoria o integración con la misma constancia. La fila está en «Cumple» solo con las dos partes |
 | N037-19 | Cliente con el RIT en Axia RH: «Cumple» con RIT_TELETRABAJO_DEPOSITADO = Sí; con No, «Pendiente», con enlace al RIT en Axia RH. RIT_DEPOSITADO no basta, porque no dice si la versión depositada trae el artículo | Sin el RIT en Axia RH, captura manual del RIT depositado con el artículo de teletrabajo. Con SINDICATO = Sí, «No aplica» en los dos casos |
-| N037-21 | Con Axia Compliance: lectura de CMP-TI-01 y de COMPLIANCE_TIC_ACUSE_VIGENTE por persona. Se leen los acuses de las personas en teletrabajo y no el porcentaje de CMP-TI-02, que mide a todo el personal | Sin cambio |
+| N037-21 | Con Axia Compliance: lectura de CMP-TI-01 y de COMPLIANCE_TIC_ACUSE_VIGENTE por persona. Se leen los acuses de las personas en teletrabajo y no el porcentaje de CMP-TI-02, que mide a todo el personal. Quien se negó a firmar, con constancia ante dos testigos, cuenta desde la fecha de la constancia; la pantalla la muestra como constancia, nunca como firma (27/12/2026) | Sin cambio |
 | N037-21 sin Axia Compliance | NOM037-PT vigente (cap. 14) con acuses de las personas en teletrabajo; no se genera un documento adicional. Si el cliente tiene una política propia de TIC o de protección de datos, puede cargarla como evidencia adicional | Sin cambio |
 
 La carga manual sigue la regla general de la matriz: «Cumple» solo con archivo cargado y vigente; sin archivo, «Declarada sin evidencia».
@@ -706,6 +723,7 @@ NOM037_DIAS_VALIDACION, NOM037_DIAS_MEDIDAS, NOM037_DIAS_ATENCION_AVISO, NOM037_
 - COMP-HJ es congruente con el 6.4 (avisos del 16 y 17/12/2026): acuse, sin cambios en el texto de la política.
 - Respuesta a su encargo del 15/12/2026: la fila N037-21 toma su evidencia de CMP-TI-01 y de COMPLIANCE_TIC_ACUSE_VIGENTE de las personas en teletrabajo (11.1). Atendido el 21/12/2026: la variable está expuesta por persona.
 - Aviso: COMP-HJ lee NOM037_DIAS_RESPUESTA_FLEX y NOM037_CANALIZACION_BASE; esta línea avisará cualquier cambio en ellas.
+- (27/12/2026) Mostrar en su pantalla de firma el aviso de 3.5 bis, con la última oración, y recibir los mensajes de las personas cuando el cliente no tiene Axia NOMs. No detiene la política.
 
 **Base común:** filas LFT_LACTANCIA_* en la tabla de cifras.
 
@@ -725,7 +743,7 @@ NOM037_DIAS_VALIDACION, NOM037_DIAS_MEDIDAS, NOM037_DIAS_ATENCION_AVISO, NOM037_
 ## 16. Pendientes que no bloquean
 
 1. Cerrado (08/12/2026): la STPS no ha publicado criterios ni guías de aplicación de la NOM-037 posteriores a 2023 (confirmado por el usuario).
-2. Axia Compliance adoptó la política (07/12/2026); falta que exponga versión, vigencia y acuses.
+2. Cerrado (21/12/2026): Axia Compliance lee de este módulo la versión, la vigencia y los acuses de la política; no crea otro registro (15).
 4. N037-16: el dato equivalente de la comisión mixta de capacitación (Axia CYA); mientras tanto, captura manual (11.1).
 5. Copias del repositorio de Axia RH: **resuelto el 21/12/2026** (PR 78). `axia-rh/especificaciones/rit.md` trae RIT_TELETRABAJO_DEPOSITADO (cambio 19 y 8.2) y `modulo-9-jornada-prenomina.md` trae el tipo de cada día (nota del 21/12/2026, 3.1, puntos 9 a 12, y PN-16-R). Cerebro las cotejó con la sección 1 y con el 11.1 de esta especificación y coinciden: las dos lecturas se programan con esos textos.
 3. Resuelto (08/12/2026, usuario): no hay catálogo por estado. NOM037_CANALIZACION_VF se precarga con NOM037_CANALIZACION_BASE (contactos nacionales) y la Empresa puede agregar instituciones locales.
@@ -804,3 +822,9 @@ Los criterios, mapas de cumplimiento, notas y decisiones de esos documentos no s
 | 52 | (v1.2) Centro sin sindicato, con personas en teletrabajo y sin comisión mixta de capacitación; última CSH-1 B enviada por portal dentro del periodo de candidaturas | N037-16 «Cumple» sin captura |
 | 53 | (25/12/2026) Persona sin teletrabajo que trabaja 9 horas de lunes a jueves y 4 el viernes; mes de cuatro semanas (20 días, 160 horas), con 4 lunes pactados y 4 martes ocasionales en casa | 72/160 = 45 %: alerta, aunque por días sería 8/20 = 40 % |
 | 54 | (25/12/2026) La misma persona, con 4 lunes pactados, 4 viernes ocasionales y 1 viernes con registro remoto sin autorización, en un mes de cinco viernes (21 días, 164 horas) | 56/164 = 34.1 %: sin alerta, aunque por días sería 9/21 = 42.9 % |
+| 55 | (27/12/2026) Cliente con Axia Compliance y sin Axia NOMs; un centro con dos personas en teletrabajo | NOM037-PT aparece en el catálogo de Axia Compliance; pide contacto, suplente e instituciones; no hay tarjeta de la NOM-037 ni filas N037 |
+| 56 | (27/12/2026) El representante firma sin marcar el aviso | No se firma; con la casilla marcada, la bitácora guarda la fecha y la versión |
+| 57 | (27/12/2026) En ese cliente, una persona en teletrabajo avisa que cambiará de domicilio | Mensaje a RH con fecha y constancia de envío; no se crea un AV-2 ni un pendiente para la comisión |
+| 58 | (27/12/2026) En ese cliente, una persona comunica violencia familiar | Lo recibe solo NOM037_CONTACTO_VF o su suplente; no hay rastro para RH ni para la jefatura |
+| 59 | (27/12/2026) El mismo cliente contrata Axia NOMs con todos los acuses completos | N037-03 «Cumple» con sus fechas originales, sin firmar ni confirmar de nuevo; las demás filas, en su estado normal |
+| 60 | (27/12/2026) Una persona en teletrabajo se niega a firmar COMP-TI y consta ante dos testigos | N037-21 la cuenta desde la fecha de la constancia y la muestra como constancia, no como firma |

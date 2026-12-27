@@ -386,7 +386,7 @@ Se consultan en su texto vigente. Actualizar esta lista no modifica esta políti
    - sugerencias (16.2);
    - comunicación de violencia familiar (13), que solo ve NOM037_CONTACTO_VF.
 6. **Revisión.** Pendiente para el responsable de la NOM-037 a los NOM037_POLITICA_REVISION_MESES meses de la fecha de vigencia, y al publicarse una reforma de la LFT, capítulo XII Bis, o de la NOM-037 (vigilancia normativa).
-7. **Axia Compliance.** Cuando exista su registro de políticas, la política pasa a su catálogo con el mismo contenido. NOM037_POLITICA se sustituye por la variable que Compliance exponga, sin cambiar el texto. Su política de trabajo híbrido (COMP-HJ, días en casa) y su política de trabajo flexible (COMP-TF, horarios) son congruentes con 6.4 (23/12/2026).
+7. **Axia Compliance.** Cuando exista su registro de políticas, la política pasa a su catálogo con el mismo contenido. NOM037_POLITICA se sustituye por la variable que Compliance exponga, sin cambiar el texto. Su política de trabajo híbrido (COMP-HJ, días en casa) y su política de trabajo flexible (COMP-TF, horarios) son congruentes con 6.4 (23/12/2026). Desde el 27/12/2026, un cliente con Axia Compliance y sin Axia NOMs también genera esta política, con el mismo texto y con el aviso previo de la especificación, 3.5 bis; los formularios del punto 5 llegan como mensaje escrito a Recursos Humanos, salvo el de violencia familiar, que no cambia. El 4.4 (cámara y micrófono) lo cita COMP-TI 8.2: un cambio se avisa a Axia Compliance.
 
 ---
 
