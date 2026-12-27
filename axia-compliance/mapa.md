@@ -2,7 +2,7 @@
 
 Versión 1.75 · 27/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
 
-**Cambios de la v1.75 (27/12/2026):** RH-58 y PL-65, atendidos; no queda ningún encargo pendiente (5). Especificación de exámenes médicos v1.5.1.
+**Cambios de la v1.75 (27/12/2026):** RH-58 y PL-65, atendidos (5). Encargo PL-66. Especificación de exámenes médicos v1.5.1.
 
 **Cambios de la v1.74 (27/12/2026):** segunda revisión de encargos: los 50 enviados, atendidos; los cuatro recibidos de Axia RH, Axia NOMs y Axia Plataforma, atendidos (5). Catálogo v1.1 (2). Encargos RH-58 y PL-65.
 
@@ -242,7 +242,7 @@ En el software existe ya una pestaña de Compliance con la gráfica «Cumplimien
 
 ## 5. Encargos recibidos
 
-Al 27/12/2026 no queda ninguno sin atender (54 recibidos). Tampoco queda sin respuesta ninguno de los que envió esta línea: `cortes/Corte - Revisión de encargos entre líneas.md`.
+Al 27/12/2026 no queda ninguno sin atender (54 recibidos). De los que envió esta línea, solo espera respuesta PL-66, que no detiene nada: `cortes/Corte - Revisión de encargos entre líneas.md`.
 
 | Línea · fecha | Encargo | Dónde está |
 |---|---|---|
