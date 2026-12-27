@@ -2,7 +2,7 @@
 
 Versión 1.75 · 27/12/2026 · Cerebro de Axia Compliance. La versión 1.0 (08/12/2026) la preparó el Cerebro de Axia Plataforma para arrancar la línea. Solo el Cerebro de Axia Compliance escribe en este archivo.
 
-**Cambios de la v1.75 (27/12/2026, hecho por el hilo «Revisar encargos pendientes entre líneas», a petición del usuario):** segunda revisión de encargos. Las otras líneas ya atendieron los 50 enviados (los 49 y PL-64); no queda detenido nada de lo que dependía de ellas. Atendidos los tres recibidos el 27/12/2026 (dos de Axia RH y uno de Axia NOMs): catálogo v1.1 (teletrabajo sin Axia NOMs) y especificaciones de vehículos v1.4.1, viáticos v1.3.1, contratistas v1.0.1 e investigación v1.5.2. C22 y C23, resueltas. Encargos RH-58 y PL-65, que no detienen. Ningún texto impreso cambia. Detalle: `cortes/Corte - Revisión de encargos entre líneas.md`.
+**Cambios de la v1.75 (27/12/2026, hecho por el hilo «Revisar encargos pendientes entre líneas», a petición del usuario):** segunda revisión de encargos. Las otras líneas ya atendieron los 50 enviados (los 49 y PL-64); no queda detenido nada de lo que dependía de ellas. Atendidos los cuatro recibidos el 27/12/2026 (dos de Axia RH, uno de Axia NOMs y uno de Axia Plataforma): catálogo v1.1 (teletrabajo sin Axia NOMs) y especificaciones de vehículos v1.4.1, viáticos v1.3.1, contratistas v1.0.1 e investigación v1.5.2. C22 y C23, resueltas. Encargos RH-58 y PL-65, que no detienen. Ningún texto impreso cambia. Detalle: `cortes/Corte - Revisión de encargos entre líneas.md`.
 
 **Cambios de la v1.74 (27/12/2026, hecho por el hilo «Revisar encargos pendientes entre líneas», a petición del usuario):** revisión de encargos en los dos sentidos. Los 50 recibidos están atendidos. De los nuestros, 49 siguen sin respuesta, todos del 25 al 27/12/2026 y vigentes; seis asuntos detienen algo. Encargo PL-64: el prompt maestro de Axia Plataforma no nombra tres especificaciones aprobadas (riesgos psicosociales, contratistas y catálogo). Se cierran cinco pendientes ya cumplidos (sección 5). Ningún texto impreso cambia. Detalle: `cortes/Corte - Revisión de encargos entre líneas.md`.
 
@@ -646,7 +646,7 @@ No son decisiones nuevas de esta línea: aplican lo que las otras líneas ya ten
 ## 5. Pendientes
 
 - [x] Decisiones de arranque del mapa, sección 4 (13/12/2026; sección 3).
-- [x] Encargos recibidos del mapa, sección 5: los 53 atendidos, revisados el 27/12/2026.
+- [x] Encargos recibidos del mapa, sección 5: los 54 atendidos, revisados el 27/12/2026.
 - [x] Abrir el hilo 1 (canal de denuncias y protocolo). Corte 1 del 13/12/2026.
 - [x] Q5: conservación de 5 años y capacitación al ingreso y anual (13/12/2026).
 - [x] Ajuste de COMP-PO-035, 6.2 (Q10, 13/12/2026), aplicado en `modelos/` v1.1.

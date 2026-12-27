@@ -2,7 +2,7 @@
 
 Versión 1.74 · 27/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
 
-**Cambios de la v1.74 (27/12/2026):** segunda revisión de encargos: los 50 enviados, atendidos; los tres recibidos de Axia RH y Axia NOMs, atendidos (5). Catálogo v1.1 (2). Encargos RH-58 y PL-65.
+**Cambios de la v1.74 (27/12/2026):** segunda revisión de encargos: los 50 enviados, atendidos; los cuatro recibidos de Axia RH, Axia NOMs y Axia Plataforma, atendidos (5). Catálogo v1.1 (2). Encargos RH-58 y PL-65.
 
 **Cambios de la v1.73 (27/12/2026):** revisión de encargos en los dos sentidos: ninguno recibido sin atender; 49 enviados sin respuesta; encargo PL-64 (2 y 5).
 
@@ -240,7 +240,7 @@ En el software existe ya una pestaña de Compliance con la gráfica «Cumplimien
 
 ## 5. Encargos recibidos
 
-Al 27/12/2026 no queda ninguno sin atender (53 recibidos). De los que envió esta línea, solo esperan respuesta RH-58 y PL-65, que no detienen nada: `cortes/Corte - Revisión de encargos entre líneas.md`.
+Al 27/12/2026 no queda ninguno sin atender (54 recibidos). De los que envió esta línea, solo esperan respuesta RH-58 y PL-65, que no detienen nada: `cortes/Corte - Revisión de encargos entre líneas.md`.
 
 | Línea · fecha | Encargo | Dónde está |
 |---|---|---|
@@ -266,6 +266,7 @@ Al 27/12/2026 no queda ninguno sin atender (53 recibidos). De los que envió est
 | Axia RH · 25/12/2026 | Respuesta a RH-41 (firma y negativa, conductas 40 y 41); arts. 79 y 80 del RIT, faltas leves con reincidencia; 40 % de los días en casa por horas | **Atendido** 25/12/2026: `cortes/Corte - Encargos de Axia RH del 25-12-2026.md`, ED1 a ED3; encargos RH-44 y PL-49 |
 | Axia RH · 27/12/2026 | Respuesta a RH-42 a RH-57 (cuadro único de firmas, falta leve con reincidencia, edad para conducir, persona detenida) y textos aprobados del art. 18, el FD-1 y el FD-3 | **Atendido** 27/12/2026: `cortes/Corte - Revisión de encargos entre líneas.md`, V; especificaciones de vehículos v1.4.1 y de investigación v1.5.2; encargo RH-58 |
 | Axia NOMs · 27/12/2026 | Respuesta a nuestros encargos del 25 al 27/12: cambio de NOM035-PO y política de teletrabajo sin Axia NOMs | **Atendido** 27/12/2026: el mismo corte, V; catálogo v1.1, 3.2 y 6.1 |
+| Axia Plataforma · 27/12/2026 | Conservación de COMP-VT y COMP-VC: un solo cálculo, el cierre fiscal de Axia RH | **Atendido** 27/12/2026: especificación de viáticos v1.3.1, 5.9 |
 | Axia RH · 15 y 20/11/2026 | Documento del Comité; políticas a las que remite el RIT; política de registro de jornada | `axia-rh/registro-de-decisiones.md` y `axia-rh/mapa-del-pmv.md` |
 
 ---

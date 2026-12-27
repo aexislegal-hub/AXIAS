@@ -4,7 +4,7 @@ Hilo «Revisar encargos pendientes entre líneas» · Corte 2 · 27/12/2026 · S
 
 **Encargos del usuario (27/12/2026):** «Cuando termines de armar el catalogo revisa los encargos, tanto los que nosotros tenemos pendientes como los que otras líneas tienen pendientes de nosotros» y, más tarde, «revisa tus encargos».
 
-**Qué se revisó:** los archivos de encargos de las cinco líneas en `main` al 27/12/2026 (commit ac3bfeb), la columna Estado de cada respuesta y las especificaciones que cita.
+**Qué se revisó:** los archivos de encargos de las cinco líneas en `main` al 27/12/2026 (commit 2ebb1e1), la columna Estado de cada respuesta y las especificaciones que cita.
 
 ---
 
@@ -12,7 +12,7 @@ Hilo «Revisar encargos pendientes entre líneas» · Corte 2 · 27/12/2026 · S
 
 | | Corte 1 | Corte 2 |
 |---|---|---|
-| Recibidos sin atender | 0 de 50 | 0 de 53: llegaron tres y se atendieron (V) |
+| Recibidos sin atender | 0 de 50 | 0 de 54: llegaron cuatro y se atendieron (V) |
 | Enviados sin respuesta | 49, más PL-64 | 0 de esos 50. Nuevos: RH-58 y PL-65 |
 | Asuntos detenidos | 6 | 0 (III) |
 
@@ -45,9 +45,9 @@ Hilo «Revisar encargos pendientes entre líneas» · Corte 2 · 27/12/2026 · S
 | NOMs y Plataforma, PL-59: el enlace del contratista sigue activo hasta CT_FIN | Especificación de COMP-CN v1.0.1, X1 resuelta |
 | CYA-40: CP-1 y CP-2 no se repiten por COMP-CD v1.5 | Nada: es lo que se pidió |
 
-**Cotejo de variables.** Las 739 variables COMPLIANCE_ de nuestros documentos y especificaciones se buscaron en el diccionario v1.39, por nombre, por sufijo o por familia de formato. Faltan cinco, todas de exámenes médicos: PL-65. No detiene.
+**Cotejo de variables.** Las 739 variables COMPLIANCE_ de nuestros documentos y especificaciones se buscaron en el diccionario v1.39 y v1.40, por nombre, por sufijo o por familia de formato. Faltan cinco, todas de exámenes médicos: PL-65. No detiene.
 
-## V. Los tres encargos recibidos
+## V. Los cuatro encargos recibidos
 
 **Axia RH, respuesta a RH-42 a RH-57:**
 
@@ -64,6 +64,8 @@ Hilo «Revisar encargos pendientes entre líneas» · Corte 2 · 27/12/2026 · S
 2. **Aviso antes de firmar la política de teletrabajo.** Se usa completo, con «La Empresa debe cumplirlas por su cuenta.» (catálogo v1.1, 6.1). Es un texto de pantalla.
 3. **Medios que ofrece la política.** Catálogo v1.1, 3.2 y 6.1: mensaje escrito a Recursos Humanos; la violencia familiar, solo al contacto designado. También qué datos se piden para generarla.
 4. NOM037-PT, 4.4: sin cambio.
+
+**Axia Plataforma, conservación de COMP-VT y COMP-VC** (llegó el mismo día, PR 226): un solo cálculo, el cierre fiscal de Axia RH. Especificación de viáticos v1.3.1, 5.9. En el mismo cambio, Axia Plataforma registró PORTAL_MENSAJE_RH para los mensajes a Recursos Humanos de la política de teletrabajo; ya lo cita el catálogo, 6.1.
 
 ## VI. Pendientes de esta línea
 
