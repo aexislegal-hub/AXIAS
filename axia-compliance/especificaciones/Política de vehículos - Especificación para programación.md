@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — POLÍTICA DE VEHÍCULOS
 
-**Especificación para programación v1.4** · 26/12/2026 (v1.3 y v1.2, 23/12/2026; v1.1 y v1.0, 22/12/2026) · Hilo 11 de Axia Compliance (políticas organizacionales)
+**Especificación para programación v1.4.1** · 27/12/2026 (v1.4, 26/12/2026; v1.3 y v1.2, 23/12/2026; v1.1 y v1.0, 22/12/2026) · Hilo 11 de Axia Compliance (políticas organizacionales)
 
 **Estado.** Aprobada por el usuario el 22/12/2026, con los puntos EV1 a EV4 (sección 13) y los textos de la sección 11, todos con la recomendación. Sale de los cuatro documentos aprobados en revisión final (COMP-VH, COMP-VR, COMP-VL y COMP-VG v1.0; PR 129) y del corte 6. Los ajustes de EV1 y EV2 ya están en `modelos/`: COMP-VH, COMP-VR y COMP-VL v1.1; COMP-VG sigue en v1.0. La redactó el hilo 11 y la integró ese mismo día con autorización del Cerebro (PR 143).
+
+**Cambios de la v1.4.1 (27/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-49).** Van marcados «(v1.4.1)». La mayoría de edad llega como Sí/No, sin la fecha de nacimiento (2.3, 5.2, 9.1 y V23); desde cuándo surte efectos la suspensión de una persona detenida (2.8); casos 60 y 61. Ningún texto cambia.
 
 **Cambios de la v1.4 (26/12/2026, Nota de Cerebro; revisión final del usuario, aprobada el 26/12/2026; PR 212).** Van marcados «(v1.4)». COMP-VH, COMP-VR y COMP-VL v1.2 y COMP-VG v1.1:
 - Firma: la constancia de negativa vale como acuse, y solo piden firma nueva los cambios de ciertos apartados (2.1, 5.1, V12 y EV3).
@@ -128,7 +130,7 @@ Análisis: `cortes/Corte - Revisión final de la política de vehículos.md`.
 ### 2.3 Personas que conducen
 
 1. RH o el responsable marca COMPLIANCE_VH_ROL: «Conduce», «Asigna o programa» o ambos. Se puede marcar a todas las personas de un puesto y después ajustar.
-2. (v1.4) Solo se marca «Conduce» a personas mayores de edad; con menos de 18 años, bloqueo (V23). Al marcar «Conduce», el sistema pide la licencia (tipo, número, vencimiento e imagen) y envía la política a firma y el curso a Axia CYA. Al marcar «Asigna o programa», la política y la guía para jefaturas.
+2. (v1.4) Solo se marca «Conduce» a personas mayores de edad; con menos de 18 años, bloqueo (V23). (v1.4.1) Axia RH entrega solo «18 años cumplidos», Sí/No; esta línea no recibe ni muestra la fecha de nacimiento. Al marcar «Conduce», el sistema pide la licencia (tipo, número, vencimiento e imagen) y envía la política a firma y el curso a Axia CYA. Al marcar «Asigna o programa», la política y la guía para jefaturas.
 3. **Persona habilitada para conducir** (COMPLIANCE_VH_HABILITADA, calculada; 5.2): licencia, firma y capacitación en orden.
 4. **Licencia vencida, extraviada, suspendida o cancelada:** la reporta la persona o la detecta el sistema. La persona deja de estar habilitada; el responsable recoge el vehículo o lo reasigna. RH recibe la tarea «Propón otras tareas o abre la suspensión por falta de documentos», con enlace a D4 y con SUSP_CONOCIMIENTO_FECHA propuesta igual a la fecha en que la Empresa lo supo. En vencimientos, el primer día sin licencia vigente. D4 sigue sus propias reglas (visto bueno de Consultoría y reubicación antes de suspender). **El sistema nunca propone una sanción por el aviso.**
 5. **(v1.4) Licencia sin vencimiento.** Si la licencia no tiene fecha de vencimiento, se marca COMPLIANCE_VH_LICENCIA_PERMANENTE = Sí y no se pide fecha. No hay avisos de 60 y 30 días. En su lugar, cada 12 meses desde la última revisión, el responsable confirma que sigue vigente (consulta a la autoridad o comprobante). Sin confirmar en 30 días naturales, alerta; no bloquea. Los formatos imprimen «sin vencimiento».
@@ -201,7 +203,7 @@ Análisis: `cortes/Corte - Revisión final de la política de vehículos.md`.
 1. Reporte desde el portal o por la jefatura: tipo (Accidente · Robo total · Robo de partes u objetos · Otro), fecha, hora, lugar, si conducía por trabajo, si hubo personas lesionadas (Sí/No y si alguna trabaja en la Empresa), número de reporte de la aseguradora, autoridad que intervino, si la persona fue detenida y fotografías. Límite: el día hábil siguiente. (v1.4) En un robo sin violencia, el plazo corre desde que se notó. El tipo «Robo» pide decir si hubo violencia o amenaza.
 2. **Sin datos de salud:** no hay campo para lesiones, atención médica ni alcohol. Ayuda: «No escribas lesiones ni diagnósticos».
 3. **Con una persona trabajadora lesionada:** tarea inmediata a RH para abrir INC-1 con lugar y hora ya capturados. El plazo legal es el del módulo de permisos (72 horas desde el accidente) y no espera al registro de este evento. (v1.4) La jefatura tiene el botón «Hay una persona trabajadora lesionada», que avisa a RH el mismo día sin llenar lo demás (COMP-VH 7.4).
-4. **Persona detenida:** aviso inmediato al responsable y a RH con la lista del 7.2: aseguradora, documentos del vehículo y contacto de emergencia. (v1.4) RH recibe la tarea «Registra la ausencia por detención» con las reglas de Axia RH (LFT, arts. 42, frs. III y IV, y 43, fr. II); mientras se resuelve, no se marca como falta injustificada.
+4. **Persona detenida:** aviso inmediato al responsable y a RH con la lista del 7.2: aseguradora, documentos del vehículo y contacto de emergencia. (v1.4) RH recibe la tarea «Registra la ausencia por detención» con las reglas de Axia RH (LFT, arts. 42, frs. III y IV, y 43, fr. II); mientras se resuelve, no se marca como falta injustificada. (v1.4.1) Axia RH propone el evento con el aviso, pero la suspensión surte efectos desde que la persona acredita que está detenida (LFT, art. 43, fr. II). Mientras tanto, los días quedan «por confirmar», y antes de confirmar una falta RH pide la constancia a la persona o a su familia. El responsable de vehículos no ve ese trámite.
 5. El vehículo queda Bloqueado hasta el alta del responsable; con robo total, hasta que se recupere o se dé de baja.
 6. **Revisión de causas:** estado del vehículo, tiempos de la ruta, descansos y medidas. Sobre los descansos, el responsable no ve si hubo avisos de fatiga: RH los revisa con la especificación de COMP-PF (2.9) y aquí solo se registran su conclusión y las correcciones. Sin la revisión no se cierra el evento.
 7. Si puede haber negligencia, RH decide si abre FD-5. Con robo con violencia, el sistema no ofrece FD-5. (v1.4) En un robo sin violencia tampoco lo propone: RH lo abre solo con hechos concretos, por ejemplo, llaves puestas.
@@ -326,7 +328,7 @@ El bloqueo no borra quién tiene el vehículo: se muestra «Asignado a {{persona
 
 ### 5.2 Persona habilitada para conducir
 COMPLIANCE_VH_HABILITADA(persona, fecha) = Sí si se cumple todo:
-1. rol «Conduce», relación vigente y (v1.4) 18 años cumplidos;
+1. rol «Conduce», relación vigente y (v1.4) 18 años cumplidos (v1.4.1: dato Sí/No de Axia RH);
 2. licencia vigente ese día (vale el día de su vencimiento; v1.4, la licencia sin vencimiento está vigente mientras no se reporte lo contrario) y sin reporte de extravío, suspensión o cancelación;
 3. firma vigente (5.1);
 4. capacitación: POLCAP_VIGENCIA_ESTADO Vigente o Por vencer. Cuando una versión nueva cambia los apartados 2 a 7 (en la versión corta, 2 a 4; v1.2), el curso nuevo sigue la misma regla de la firma nueva.
@@ -427,7 +429,7 @@ Alertas a RH a los 10 y 20 días naturales de la fecha base. Al abrirse un exped
 | V20 | Consulta de localización fuera de la jornada sin motivo de la lista y explicación: no se registra ni se marca como autorizada |
 | V21 | Si Axia RH cambia VEHICULOS_ASIGNADOS a No con vehículos activos: alerta a Consultoría; los registros siguen abiertos hasta la devolución |
 | V22 | Si VEHICULOS_ASIGNADOS pasa a Sí y el RIT depositado no incluye el artículo de vehículos: alerta a Consultoría. La política se emite; el RIT se ajusta en su siguiente versión |
-| V23 (v1.4) | Persona menor de 18 años: no admite el rol «Conduce». Mensaje: «La ley no permite que una persona menor de edad maneje vehículos de motor» |
+| V23 (v1.4) | Persona menor de 18 años (v1.4.1: «18 años cumplidos» = No): no admite el rol «Conduce». Mensaje: «La ley no permite que una persona menor de edad maneje vehículos de motor» |
 | V24 (v1.4) | COMPLIANCE_VH_LICENCIA_VENCE es obligatoria con COMPLIANCE_VH_LICENCIA_PERMANENTE = No y se oculta con Sí |
 | V25 (v1.4) | Constancia de devolución sin firma: dos testigos distintos entre sí, de quien recibe por la Empresa y de quien conducía; al menos una fotografía |
 | V26 (v1.4) | Un vehículo «Por revisar» (2.5, 5 bis) no se entrega hasta capturar la revisión |
@@ -496,7 +498,7 @@ Alertas a RH a los 10 y 20 días naturales de la fecha base. Al abrirse un exped
 - **D4** (RH-22 f): 2.3, punto 4. **INC-1:** 2.8, punto 3; manda RT_FECHA_HORA y propone RT_LUGAR_TIPO = Otro lugar. No recibe lesión, diagnóstico ni incapacidad.
 - **Baja:** BAJA_FECHA y último día laborado; entrega el vehículo pendiente a DEV_BIENES.
 - **Expediente disciplinario:** la conducta la elige RH. Ayuda en pantalla: uso ajeno al trabajo, 35; no reportar una falla, 19; daño por negligencia, 20; incumplir la política firmada, 21.
-- **Lee:** VEHICULOS_ASIGNADOS, PERSONA_JEFATURA, PUESTO, AREA, horario, ausencia Sí/No (permisos, 10.2) y la fecha en que la persona recibió el aviso ajustado (AVISO_GPS_FECHA).
+- **Lee:** (v1.4.1) «18 años cumplidos», Sí/No, sin la fecha de nacimiento; VEHICULOS_ASIGNADOS, PERSONA_JEFATURA, PUESTO, AREA, horario, ausencia Sí/No (permisos, 10.2) y la fecha en que la persona recibió el aviso ajustado (AVISO_GPS_FECHA).
 
 ### 9.2 Otras políticas de Axia Compliance
 - **COMP-PF:** lee COMPLIANCE_PF_AUTOTRANSPORTE, COMPLIANCE_PF_RETIRO_VIGENTE (Sí/No, sin motivo) y la conclusión de la revisión de RH tras un accidente (2.8, 6). Le entrega quién conduce en un momento dado: COMP-VL abierto o, si no hay, COMP-VR vigente (5.3).
@@ -779,6 +781,8 @@ Calendario: días hábiles de lunes a viernes; 01/02/2027 y 15/03/2027 son desca
 | 57 (v1.4) | Accidente un viernes a las 21:00 con una persona trabajadora lesionada | La jefatura avisa a RH el mismo viernes; el registro completo puede esperar al lunes |
 | 58 (v1.4) | El responsable de vehículos quiere usar B y guardarlo en su casa | Entrega y autoriza su jefatura o la persona que esta designe |
 | 59 (v1.4) | Un juez pide la ubicación de A de un domingo | Consulta permitida con el número del asunto; se entrega solo el periodo pedido |
+| 60 (v1.4.1) | RH marca «Conduce» a una persona de 17 años | Axia RH responde «18 años cumplidos» = No; bloqueo V23. La pantalla no muestra la edad ni la fecha de nacimiento |
+| 61 (v1.4.1) | Una persona es detenida el lunes tras un accidente; su familia avisa ese día y entrega la constancia de la detención el miércoles | Evento propuesto a RH desde el lunes. Lunes y martes, «por confirmar»; la suspensión surte efectos desde el miércoles. Ningún día se marca como falta injustificada de forma automática |
 
 ---
 

@@ -301,6 +301,8 @@ Sin diagrama (DR-1). El Anexo 1 va en página nueva, después de la firma. El te
 
 ## 11. Integraciones y encargos (registrados el 27/12/2026)
 
+**Atendidos el 27/12/2026** (Nota de Cerebro): diccionario v1.39, 13.21, y usuarios v1.23, 7 y 11 (PL-60); NOM-035 v1.5, 3.8 bis, 3.12 y 3.13; RIT v3.1, 5.1, y paquete, cambio 48 (RH-54). La condición de la NOM-035, 3.12, ya es la de la sección 1.
+
 - **Axia Plataforma (PL-60; completa PL-58):** variables nuevas; pantallas 3.1 a 3.4; tres tipos de acuse; V1 a V12; avisos sin nombre; conservación; tabla de marcas; el perfil «Contacto de canalización» disponible también sin Axia NOMs.
 - **Axia NOMs:** condición de la sección 1 en su 3.12, que hoy dice «CANAL_DENUNCIAS no vacío»; agregar «No autorizó» a NOM035_VALORACION y su constancia como evidencia de N035-06; permitir que NOM035_RESPONSABLE, NOM035_CONTACTO_CANALIZACION, NOM035_CANALIZACION_DESTINO, NOM035_VALORACION y NOM035_POLITICA_* se usen sin Axia NOMs.
 - **Axia RH (RH-54; completa RH-53):** COMPLIANCE_PO_ACUSE_VIGENTE como regla de «acuse vigente»; V12 al elegir una conducta; renglón del Anexo 3 del paquete de contratación con la política Publicada, tenga o no Axia NOMs.

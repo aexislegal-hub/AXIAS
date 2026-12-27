@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.73 · 27/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.74 · 27/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.74 (27/12/2026):** segunda revisión de encargos: los 50 enviados, atendidos; los tres recibidos de Axia RH y Axia NOMs, atendidos (5). Catálogo v1.1 (2). Encargos RH-58 y PL-65.
 
 **Cambios de la v1.73 (27/12/2026):** revisión de encargos en los dos sentidos: ninguno recibido sin atender; 49 enviados sin respuesta; encargo PL-64 (2 y 5).
 
@@ -201,7 +203,7 @@ Al 13/12/2026:
 - Revisión final de COMP-VT v1.1 y COMP-VC v1.1: **definitivos** por decisión del usuario del 26/12/2026 (PR 210). Especificación v1.3 y encargos RH-50 y PL-55. Corte: `cortes/Corte - Revisión final de viáticos y traslados.md`.
 - Revisión final de COMP-TF v1.2 y COMP-TS v1.1: **definitivos** por decisión del usuario del 26/12/2026 (PR 209). Especificación v1.4 y encargos PL-52, RH-47, CYA-33 y aviso a Axia NOMs. Corte: `cortes/Corte - Revisión final de la política de trabajo flexible.md`.
 - Revisión final de COMP-HJ v1.3, COMP-HS v1.3 y COMP-HR v1.2: **definitivos** por decisión del usuario del 26/12/2026 (PR 211). Especificación v1.8 y encargos PL-51, RH-46 y CYA-32. Corte: `cortes/Corte - Revisión final de la política de trabajo híbrido.md`.
-- Catálogo de políticas por cliente: **v1.0, aprobado** el 27/12/2026 (PR 218), en `especificaciones/Catálogo de políticas por cliente.md`. Decisiones CP1 a CP4 (registro, sección 3): Axia Compliance siempre va con Axia RH. Encargos PL-63, RH-57 y a Axia NOMs. Corte: `cortes/Corte - Catálogo de políticas.md`.
+- Catálogo de políticas por cliente: **v1.0, aprobado** el 27/12/2026 (PR 218), en `especificaciones/Catálogo de políticas por cliente.md`. Decisiones CP1 a CP4 (registro, sección 3): Axia Compliance siempre va con Axia RH. Encargos PL-63, RH-57 y a Axia NOMs, atendidos el 27/12/2026; v1.1 del mismo día con sus respuestas. Corte: `cortes/Corte - Catálogo de políticas.md`.
 - Dos huecos del canal y del protocolo: **corregidos** el 27/12/2026 (PR 217). COMP-CD v1.5 (3) y COMP-PR v1.6 (6 ter.7), definitivos; variante v1.6 y especificación del canal v1.11; encargos PL-62, RH-56, CYA-40 y a Axia NOMs. COMP-PR v1.6 pide acuerdo y firma nuevos donde ya se acordó. Corte: `cortes/Corte - Dos huecos del canal y del protocolo.md`.
 - Diagrama y documentos de referencia (DR-1): **hechos** el 23/12/2026 en COMP-CD v1.4 y COMP-PR v1.5, que quedan definitivos (PR 157); los demás documentos, en su revisión final (lista en el registro, sección 3). Especificación del canal v1.8 y encargo PL-37. Se pidió también a las demás líneas (RH-37, CYA-23, Axia NOMs y Axia REPSE). Corte: `cortes/Corte - Diagrama y documentos de referencia.md`.
 - Texto justificado (TJ-1): **decidido** por el usuario el 23/12/2026. Regla común en `modelos/Carátula de las políticas.md` v1.4, 3.20; encargo PL-45, atendido el 25/12/2026. Word vigentes ya corregidos.
@@ -238,7 +240,7 @@ En el software existe ya una pestaña de Compliance con la gráfica «Cumplimien
 
 ## 5. Encargos recibidos
 
-Al 27/12/2026 no queda ninguno sin atender (50 revisados). Los que esta línea envió y siguen sin respuesta: `cortes/Corte - Revisión de encargos entre líneas.md`, II y III.
+Al 27/12/2026 no queda ninguno sin atender (53 recibidos). De los que envió esta línea, solo esperan respuesta RH-58 y PL-65, que no detienen nada: `cortes/Corte - Revisión de encargos entre líneas.md`.
 
 | Línea · fecha | Encargo | Dónde está |
 |---|---|---|
@@ -262,6 +264,8 @@ Al 27/12/2026 no queda ninguno sin atender (50 revisados). Los que esta línea e
 | Axia NOMs · 23/12/2026 | Evidencia para la NOM-035, pausas del diagnóstico de la NOM-030 y carátula; anexos de NOM035-PO y NOM037-PT | **Atendido** 23/12/2026: el mismo corte, EC6 y EC7 |
 | Axia Plataforma · 23/12/2026 | Respuestas a PL-22 y PL-25 a PL-41, en nuestro archivo de encargos. Solo pedían confirmar la conservación de las peticiones no incorporadas y ajustar los folios | **Atendido** 23/12/2026: el mismo corte, EC8; encargo PL-43 |
 | Axia RH · 25/12/2026 | Respuesta a RH-41 (firma y negativa, conductas 40 y 41); arts. 79 y 80 del RIT, faltas leves con reincidencia; 40 % de los días en casa por horas | **Atendido** 25/12/2026: `cortes/Corte - Encargos de Axia RH del 25-12-2026.md`, ED1 a ED3; encargos RH-44 y PL-49 |
+| Axia RH · 27/12/2026 | Respuesta a RH-42 a RH-57 (cuadro único de firmas, falta leve con reincidencia, edad para conducir, persona detenida) y textos aprobados del art. 18, el FD-1 y el FD-3 | **Atendido** 27/12/2026: `cortes/Corte - Revisión de encargos entre líneas.md`, V; especificaciones de vehículos v1.4.1 y de investigación v1.5.2; encargo RH-58 |
+| Axia NOMs · 27/12/2026 | Respuesta a nuestros encargos del 25 al 27/12: cambio de NOM035-PO y política de teletrabajo sin Axia NOMs | **Atendido** 27/12/2026: el mismo corte, V; catálogo v1.1, 3.2 y 6.1 |
 | Axia RH · 15 y 20/11/2026 | Documento del Comité; políticas a las que remite el RIT; política de registro de jornada | `axia-rh/registro-de-decisiones.md` y `axia-rh/mapa-del-pmv.md` |
 
 ---
