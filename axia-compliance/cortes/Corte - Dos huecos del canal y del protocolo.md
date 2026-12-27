@@ -1,6 +1,6 @@
 # Corte: dos huecos del canal y del protocolo
 
-Hilo «Corregir huecos del canal y el protocolo» · 27/12/2026 · Corte 1 · Estado: **propuesta, pendiente de la aprobación del usuario.** Documentos: COMP-CD v1.5, COMP-PR v1.6 y variante para clientes que solo tienen Axia NOMs v1.6.
+Hilo «Corregir huecos del canal y el protocolo» · 27/12/2026 · Corte 1, versión final · Estado: **aprobado por el usuario** el 27/12/2026 (tarjeta, «Sí, fusionar; quedan definitivos»; PR 217). Definitivos: COMP-CD v1.5, COMP-PR v1.6 y variante para clientes que solo tienen Axia NOMs v1.6.
 
 **Encargo del usuario (27/12/2026):** corregir los dos huecos que detectaron las revisiones finales de COMP-PA (PR 208) y de COMP-AC (PR 161), antes de que más empresas acuerden el protocolo.
 

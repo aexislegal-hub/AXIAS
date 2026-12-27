@@ -4,7 +4,7 @@
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 8, 15/12/2026). Esta especificación sale de ese modelo. El usuario aprobó la v1.1 y su publicación en main el 15/12/2026. La redactó el hilo 1 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
 
-**Cambios de la v1.11 (27/12/2026, Nota de Cerebro; COMP-CD v1.5, COMP-PR v1.6 y variante v1.6, pendientes de la aprobación del usuario).** Van marcados «(v1.11)»: denuncia que señala a quien la recibe (2.2 y V24), desacuerdo entre dos firmantes en el texto acordado (5.4 y V25), versión nueva de los dos documentos (2.1), cursos que se repiten (9.3) y casos 49 a 55. Sin variables nuevas: COMPLIANCE_QUEJA_REGISTRA_SENALADO se pidió en PL-56.
+**Cambios de la v1.11 (27/12/2026, Nota de Cerebro; COMP-CD v1.5, COMP-PR v1.6 y variante v1.6, definitivos por decisión del usuario; PR 217).** Van marcados «(v1.11)»: denuncia que señala a quien la recibe (2.2 y V24), desacuerdo entre dos firmantes en el texto acordado (5.4 y V25), versión nueva de los dos documentos (2.1), cursos que se repiten (9.3) y casos 49 a 55. Sin variables nuevas: COMPLIANCE_QUEJA_REGISTRA_SENALADO se pidió en PL-56. Encargos PL-62, RH-56, CYA-40 y a Axia NOMs.
 
 **Cambio de la v1.10.2 (27/12/2026, Nota de Cerebro; COMP-PO-035 v2.0, definitiva, PR 214).** 9.2 y 11.1: la política de riesgos psicosociales tiene texto propio completo y se genera con la condición de 1.1. Ningún texto del canal ni del protocolo cambia.
 
