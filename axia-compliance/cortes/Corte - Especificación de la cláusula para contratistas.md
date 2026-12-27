@@ -1,6 +1,6 @@
 # Corte — Especificación de la cláusula de seguridad para contratistas (COMP-CN)
 
-Hilo «Especificar cláusula para contratistas para programación» · Corte 1 · 27/12/2026 · Estado: en espera de la aprobación del usuario.
+Hilo «Especificar cláusula para contratistas para programación» · Corte 1 · 27/12/2026 · Estado: **aprobada** por el usuario el 27/12/2026 (tarjeta, «Sí, aprobar y fusionar»; PR 213) e integrada.
 
 **Encargo:** el usuario pidió el 27/12/2026 la especificación de la cláusula («Si y la cláusula también»). El texto de COMP-CN v1.0, aprobado el 21/12/2026, no cambia. El anexo largo sigue descartado.
 
@@ -21,5 +21,4 @@ Hilo «Especificar cláusula para contratistas para programación» · Corte 1 �
 
 ## Pendiente
 
-- Aprobación del usuario de CN1 a CN4 y de los textos de pantalla.
-- Al aprobarse: registro, mapa y encargos a Axia Plataforma (PL-59), Axia NOMs y Axia REPSE.
+- Respuesta a los encargos a Axia Plataforma (PL-59) y Axia NOMs; Axia REPSE solo recibe un aviso. Registro v1.69 y mapa v1.68.

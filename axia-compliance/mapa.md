@@ -1,6 +1,8 @@
 # AXIA COMPLIANCE — Mapa
 
-Versión 1.66 · 26/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+Versión 1.68 · 27/12/2026 · Cerebro de Axia Compliance (la v1.0 del 08/12/2026 la preparó el Cerebro de Axia Plataforma). Solo el Cerebro de Axia Compliance escribe en este archivo.
+
+**Cambios de la v1.68 (27/12/2026):** especificación para programación v1.0 de la cláusula para contratistas (COMP-CN), aprobada por el usuario; encargos PL-59 y a Axia NOMs, y aviso a Axia REPSE; PR 213 (2, 7 y 8). El número 1.67 lo usa la revisión final de riesgos psicosociales, que se hace al mismo tiempo.
 
 **Cambios de la v1.66 (26/12/2026):** COMP-VS v1.1 y COMP-VA v1.1, definitivos por decisión del usuario del 26/12/2026; especificación v1.3 y encargos RH-52, PL-57 y CYA-38; PR 207 (2 y 7). Los números 1.59 a 1.65 los usan los hilos de las otras siete políticas.
 
@@ -160,7 +162,7 @@ Al 13/12/2026:
 - Hilo 4 (exámenes médicos y alcohol y drogas): **cerrado** el 15/12/2026. Política COMP-EM y formatos COMP-ES y COMP-EA v1.0 en `modelos/`; decisiones M1 a M6 (registro, sección 3); encargos a Axia RH (RH-10 a RH-12), Axia Plataforma (PL-7 a PL-10), Axia CYA (CYA-3) y Axia NOMs del 15/12/2026; corte 3 en `cortes/` (PR 18). Especificación para programación v1.0 aprobada el 16/12/2026 (PR 20); carácter «Servicio médico» de COMP-CC v1.4 aprobado por el usuario el 16/12/2026; COMP-EM v1.1 (prueba diaria de alcohol) aprobada el 21/12/2026. COMP-EM v1.1.1 y especificación v1.3 del 22/12/2026, con tabla de marcas.
 - Hilo 8 (código de ética y anticorrupción): **cerrado** el 18/12/2026. COMP-CE, COMP-AN y formatos COMP-DI y COMP-RG v1.0, y cuestionario de personalización del código, en `modelos/`; decisiones B1 a B7 (registro, sección 3); C12 y C13; encargos a Axia RH (RH-18), Axia Plataforma (PL-15 y PL-16) y Axia CYA (CYA-6) del 18/12/2026; Nota de Cerebro en COMP-CI v1.2. Especificación para programación v1.0 aprobada el 18/12/2026 (PR 41). Especificación v1.2 del 22/12/2026, con tablas de marcas.
 - Hilo 5 (registro de jornada): **cerrado** el 18/12/2026. Política COMP-RJ v1.0 en `modelos/`; decisiones J1 a J5 (registro, sección 3); C9 y C11; encargos a Axia RH (RH-13), Axia Plataforma (PL-11) y Axia CYA (CYA-4) del 18/12/2026. Especificación para programación v1.0 aprobada el 19/12/2026 (PR 44), con encargos complementarios del mismo día. Especificación v1.1 del 21/12/2026; COMP-RJ v1.1 del mismo día, sin el 2.3 (J6). Especificación v1.2 del 22/12/2026 (J7). Especificación v1.4 del mismo día, con tabla de marcas.
-- Hilo 7 (condiciones para contratistas): el anexo largo se **descartó** el 17/12/2026 (PR 30, sin fusionar). El 21/12/2026 el usuario pidió una cláusula breve: COMP-CN v1.0 en `modelos/`, **aprobada** ese mismo día.
+- Hilo 7 (condiciones para contratistas): el anexo largo se **descartó** el 17/12/2026 (PR 30, sin fusionar). El 21/12/2026 el usuario pidió una cláusula breve: COMP-CN v1.0 en `modelos/`, **aprobada** ese mismo día. Especificación para programación v1.0 aprobada el 27/12/2026 (PR 213), con CN1 a CN4 y encargos PL-59 y a Axia NOMs.
 - Hilo 9 (código de vestimenta): **cerrado** el 22/12/2026. Código COMP-VS y formato COMP-VA v1.0 en `modelos/`; decisiones O1 y W1 a W6 (registro, sección 3); C14; encargos a Axia RH (RH-19), Axia Plataforma (PL-17), Axia CYA (CYA-7) y Axia NOMs (aviso) del 22/12/2026; corte 3 en `cortes/` (PR 124). Especificación para programación v1.0 aprobada el 22/12/2026 (PR 140), con EV1 a EV3, C18 y encargos RH-28, PL-26 y CYA-14.
 - Hilo 10 (prevención de la fatiga): **cerrado** el 22/12/2026. Política COMP-PF v1.0 en `modelos/`, sin formatos; decisiones F1 a F4 (registro, sección 3); encargos a Axia RH (RH-20), Axia Plataforma (PL-18), Axia CYA (CYA-8) y Axia NOMs (aviso) del 22/12/2026; corte 3 en `cortes/` (PR 128). **Especificación v1.0** aprobada el 22/12/2026 y en `especificaciones/` (PR 141), con EF1, EF2 y tabla de marcas; encargos RH-31, PL-29, CYA-17 y aviso a Axia NOMs.
 - Carátula de las políticas: **aprobada** el 22/12/2026 y aplicada a 12 documentos (`modelos/Carátula de las políticas.md` v1.0); decisiones CAR-1 a CAR-3 (registro, sección 3); encargos a Axia RH (RH-21), Axia Plataforma (PL-19) y Axia NOMs (aviso); corte 3 en `cortes/` (PR 130). Toda política nueva empieza su texto con los datos de la carátula. COMP-VH, COMP-VT y COMP-PA también la llevan.
@@ -293,6 +295,8 @@ Verificadas para la revisión final de trabajo flexible el 26/12/2026 (Cámara d
 
 Verificadas para la revisión final de trabajo híbrido el 26/12/2026 (Cámara de Diputados): LFT, arts. 3o., 39-A, 42, 57, 58, 132, 133, 330-A, 330-E, 330-G a 330-I, 427, 429, 473 y 474; LFPED, arts. 1 y 9; LFPDPPP. Sin publicar: reforma de desconexión digital.
 
+Verificadas para la especificación de la cláusula para contratistas el 27/12/2026 (Cámara de Diputados): Código de Comercio, arts. 49 y 1047; Código Civil Federal, art. 1159; LFPDPPP, arts. 2, fr. VI, 8 y 9.
+
 Por verificar: criterio de colegiados sobre investigación y prescripción; art. 994 LFT; Convenio 190; LFPDPPP 2025 y su reglamento.
 
 ---
@@ -309,7 +313,7 @@ Un hilo por documento (D5, 13/12/2026):
    - registro de jornada: **cerrado** el 18/12/2026 (hilo 5);
    - trabajo híbrido y jornada flexible (congruente con el 6.4 de NOM037-PT): **cerrado** el 16/12/2026 (hilo 6);
    - trabajo flexible (NOM-035, 8.2 e), independiente desde el 22/12/2026: **cerrada** ese mismo día, con su especificación (PR 150);
-   - cláusula con contratistas de la NOM-017 (D4): **cerrada** el 21/12/2026 (COMP-CN v1.0), con la causa de signos de alcohol o drogas (corte del hilo 4, E13).
+   - cláusula con contratistas de la NOM-017 (D4): **cerrada** el 21/12/2026 (COMP-CN v1.0; especificación, 27/12/2026), con la causa de signos de alcohol o drogas (corte del hilo 4, E13).
 
    Cada documento del punto 4 lleva su propio hilo (15/12/2026).
 

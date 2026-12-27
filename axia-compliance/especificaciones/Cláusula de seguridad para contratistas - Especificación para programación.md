@@ -2,7 +2,7 @@
 
 **Especificación para programación v1.0** · 27/12/2026 · Hilo «Especificar cláusula para contratistas para programación», con autorización del Cerebro de Axia Compliance
 
-**Estado.** Propuesta, en espera de la aprobación del usuario. El texto de la cláusula (COMP-CN v1.0) lo aprobó el usuario en revisión final el 21/12/2026 y **no cambia**. Se aprueban aquí los puntos CN1 a CN4 (sección 9) y los textos de pantalla (sección 7).
+**Estado.** La aprobó el usuario el 27/12/2026 (tarjeta, «Sí, aprobar y fusionar»; PR 213). El texto de la cláusula (COMP-CN v1.0) lo aprobó el usuario en revisión final el 21/12/2026 y **no cambia**. Con ella quedaron aprobados los puntos CN1 a CN4 (sección 9), con la recomendación, y los textos de pantalla (sección 7).
 
 **Qué cubre:** cómo se ofrece, se firma y se acredita COMP-CN, y el registro de las veces que la Empresa impide la entrada o detiene el trabajo.
 
@@ -148,7 +148,7 @@ La cláusula, punto 4, obliga a la Empresa a avisar de inmediato y a registrar f
 | CN-EFE | 5 | Fijo | Evita que la Empresa parezca patrón del personal ajeno |
 | CN-HOJ | Encabezado y firmas | Con opciones | — (se imprime solo con «Hoja») |
 
-## 7. Textos de pantalla (por aprobar)
+## 7. Textos de pantalla (aprobados por el usuario el 27/12/2026)
 
 | Clave | Texto |
 |---|---|
@@ -180,16 +180,16 @@ La cláusula, punto 4, obliga a la Empresa a avisar de inmediato y a registrar f
 | X2 | COMPLIANCE_CN_FORMA se registró «por contratista y centro», pero la hoja solo vale para los trabajos que nombra | Mismo nombre y nivel; se agrega COMPLIANCE_CN_CUBRE y la NOM-017 lee la firma que cubre la comunicación que muestra |
 | X3 | La fila de conservación de COMP-CN en Axia Plataforma dice «la del contrato del contratista y su evidencia de seguridad», sin plazo | Se precisa con la sección 5 |
 
-## 9. Puntos propios (por aprobar)
+## 9. Puntos propios (aprobados por el usuario el 27/12/2026, con la recomendación)
 
-| # | Punto | Opciones | Recomendación |
+| # | Punto | Opciones | Recomendación (aprobada) |
 |---|---|---|---|
 | **CN1** | ¿Dónde se registra cada vez que se impide la entrada o se detiene un trabajo? | (a) Registro breve en esta línea; (b) en las observaciones de la ronda semanal de la NOM-017; (c) fuera del sistema | **(a).** La cláusula obliga a registrar y avisar. Sin esa prueba es difícil defender que el tiempo detenido no se paga, aunque el contratista haya firmado |
 | **CN2** | ¿Se ofrece a clientes que no tienen Axia NOMs? | (a) Sí, con una captura breve; (b) no | **(a).** La cláusula es de Axia Compliance y sirve igual. Se les recuerda que la comunicación de riesgos y el aviso de privacidad van aparte |
 | **CN3** | ¿Cuánto se conservan la cláusula firmada y el registro de medidas? | (a) 10 años, con los nombres borrados a los 12 meses; (b) 12 meses, como la NOM-017 | **(a).** El Código de Comercio obliga a los comerciantes a conservar diez años sus convenios, y en ese plazo el contratista puede reclamar |
 | **CN4** | Si dicen que la cláusula ya está en su contrato, ¿basta con subirlo? | (a) Además, quien lo sube confirma que dice las dos cosas que importan; (b) basta subirlo | **(a).** Un contrato que solo pide usar casco aparecería como «Firmada» sin proteger a la Empresa |
 
-## 10. Encargos que derivan (se escriben al aprobarse)
+## 10. Encargos que derivan (escritos el 27/12/2026)
 
 - **Axia Plataforma (PL-59):** variables nuevas; COMP-CN en FIRMA_EMPRESA_DOC (representante legal y firmante externo; en papel con escaneo); conservación de la sección 5; enlace del contratista hasta CT_FIN (X1); permisos de la sección 4; tabla de marcas; acción «Copiar el texto».
 - **Axia NOMs:** lectura por comunicación (X2); enlace hasta CT_FIN (X1); medidas abiertas y botón «Registrar una medida» en la ronda, con contratista, área y causa a) precargados; «Ya está en el contrato» abre la confirmación de 2.2; reutilizar los contratistas capturados sin Axia NOMs.
@@ -224,7 +224,7 @@ La cláusula, punto 4, obliga a la Empresa a avisar de inmediato y a registrar f
 
 **Registradas (diccionario, 13.10):** COMPLIANCE_CN_VERSION, COMPLIANCE_CN_FORMA (Contrato · Hoja · Sin firmar) y COMPLIANCE_CN_FECHA. No cambian de nombre ni de nivel.
 
-**Nuevas (se piden en PL-59):**
+**Nuevas (pedidas en PL-59; mientras no se registren, se programan con estos nombres):**
 
 | Variable | Nivel | Tipo y validación | Qué activa |
 |---|---|---|---|
