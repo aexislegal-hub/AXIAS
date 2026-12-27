@@ -1,8 +1,10 @@
 # AXIA COMPLIANCE — CANAL DE DENUNCIAS Y PROTOCOLO
 
-**Especificación para programación v1.10.1** · 23/12/2026 (v1.10, v1.9, v1.8, v1.7 y v1.6, mismo día; v1.5, v1.4 y v1.3, 22/12/2026; v1.2, 21/12/2026; v1.1, 15/12/2026) · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
+**Especificación para programación v1.10.2** · 27/12/2026 (v1.10.1, v1.10, v1.9, v1.8, v1.7 y v1.6, 23/12/2026; v1.5, v1.4 y v1.3, 22/12/2026; v1.2, 21/12/2026; v1.1, 15/12/2026) · Hilo 1 de Axia Compliance (canal de denuncias y protocolo)
 
 **Estado.** El usuario aprobó en revisión final el modelo maestro (corte 8, 15/12/2026). Esta especificación sale de ese modelo. El usuario aprobó la v1.1 y su publicación en main el 15/12/2026. La redactó el hilo 1 y se integró en `axia-compliance/especificaciones/` ese mismo día, con autorización del Cerebro.
+
+**Cambio de la v1.10.2 (27/12/2026, Nota de Cerebro; COMP-PO-035 v2.0, definitiva, PR 214).** 9.2 y 11.1: la política de riesgos psicosociales tiene texto propio completo y se genera con la condición de 1.1. Ningún texto del canal ni del protocolo cambia.
 
 **Cambio de la v1.10.1 (23/12/2026, Nota de Cerebro; respuesta de Axia RH a RH-38 a RH-40).** Va marcado «(v1.10.1)»: dato de la audiencia en las actas de cierre anteriores a COMP-AC v1.4 (V21 y caso 48), porque el FD-3 lo lee. Ningún texto cambia.
 
@@ -495,7 +497,7 @@ Todos los avisos siguen notificaciones v1.3: sin contenido del folio, solo «Tie
 
 ### 9.2 Axia NOMs
 
-- **COMP-PO-035** sustituye 6.1, 6.2 y 9.2 de NOM035-PO cuando CANAL_DENUNCIAS no está vacío (modelo COMP-PO-035, A.3).
+- **COMP-PO-035** *(v1.10.2)* se genera, con texto propio completo, en lugar de NOM035-PO, con la condición de 1.1: LINEA_ESTADO de Axia Compliance = Activa y CANAL_DENUNCIAS_PLATAFORMA = Sí. No basta que CANAL_DENUNCIAS tenga un valor, porque puede ser un canal ajeno a la plataforma.
 - **Matriz N035** *(v1.2)*: N035-04, N035-08 y N035-14 leen el estado y la fecha de CMP-CP-01 a CMP-CP-03 (sección 8).
 - **Canalizaciones de la comisión de seguridad e higiene** (NOM-035, 6.4; NOM-019, sección 12 y P10) *(v1.2)*: el botón «Canalizar» registra el contenido directo en el canal, que asigna folio y FR en ese momento. La comisión solo conserva CSH_CANALIZACION (folio, tipo y fechas); no revisa el contenido, no guarda copia ni recibe la clave de seguimiento (COMP-CD 3). COMPLIANCE_MEDIO_QUEJAS, que cita la NOM-019, es equivalencia de CANAL_DENUNCIAS. Los acontecimientos traumáticos severos (6.5) no llegan aquí: van al responsable de la NOM-035.
 - **Clientes que solo tienen Axia NOMs** *(v1.2)*: el mecanismo de quejas (COMP-CD), el protocolo (COMP-PR, 8.2 g) y el lineamiento contra la discriminación (COMP-PR 5, 8.2 a 2) se generan con la variante (1.1); investiga quien designe la Dirección, sin relación con los hechos ni con las personas involucradas.
@@ -568,7 +570,7 @@ Rige 7.2 sin excepción. Además:
 | COMP-CC | Carta compromiso | `modelos/Carta compromiso (COMP-CC).md` | Sistema, por persona y versión del texto | Firma de la plataforma con código, autógrafa, o e.firma si la persona la tiene | COMP-CC | Mientras la persona tenga la función y COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS años más |
 | COMP-AC | Acta de cierre del subcomité | `modelos/Acta de cierre del subcomité (COMP-AC).md` | Unidad de Atención, por folio | Quienes integran el subcomité, o COMPLIANCE_ACTA_FIRMANTES | COMP-AC | La del expediente del folio (7.2 (7)) |
 | COMP-IA | Informe anual agregado a la Dirección | Sin modelo de texto: estructura de 3.4 | Unidad de Atención, por empresa y año | Ninguna | COMP-IA | COMPLIANCE_ANIOS_CONSERVACION_DENUNCIAS años |
-| COMP-PO-035 | Política de prevención de riesgos psicosociales, versión Compliance | `modelos/Política de prevención …` | Axia NOMs, con las sustituciones de Compliance | La de NOM035-PO | La de NOM035-PO | La de NOM035-PO |
+| COMP-PO-035 | Política de prevención de riesgos psicosociales, versión Compliance | `modelos/Política de prevención …` | Axia Compliance, con texto propio completo (v1.10.2) | La de NOM035-PO | La de NOM035-PO | La de NOM035-PO |
 
 ### 11.2 Textos del sistema (plantillas cerradas)
 
