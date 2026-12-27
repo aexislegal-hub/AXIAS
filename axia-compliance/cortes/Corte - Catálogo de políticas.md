@@ -1,6 +1,6 @@
 # AXIA COMPLIANCE — CORTE: CATÁLOGO DE POLÍTICAS
 
-**Corte 2 (27/12/2026).** Reemplaza al corte 1: el usuario decidió ese día que Axia Compliance siempre va con Axia RH (sección 5, A). Propuesta, pendiente de la aprobación del usuario. Punto 7 del mapa, sección 8 (D5), autorizado por el usuario el 27/12/2026 («Si, ya hay que hacerla»). Reúne las reglas de las especificaciones vigentes al registro v1.72; no cambia ninguna. Lo que aquí es propuesta nueva está marcado: el orden por etapas (sección 4), las soluciones de la sección 5 y el trato si Axia RH se suspende (6.1).
+**Corte 3 (27/12/2026).** Reemplaza a los anteriores. Decisiones del usuario de ese día: Axia Compliance siempre va con Axia RH (sección 5, A) y, sin Axia NOMs, la política de teletrabajo la emite Axia Compliance con el mismo texto (sección 5, B). Propuesta, pendiente de la aprobación del usuario. Punto 7 del mapa, sección 8 (D5), autorizado por el usuario el 27/12/2026 («Si, ya hay que hacerla»). Reúne las reglas de las especificaciones vigentes al registro v1.72; no cambia ninguna. Lo que aquí es propuesta nueva está marcado: el orden por etapas (sección 4), las soluciones de la sección 5 y el trato si Axia RH se suspende (6.1).
 
 **Precedencia.** Si este catálogo y la especificación de un documento difieren, manda la especificación y se corrige el catálogo.
 
@@ -12,7 +12,7 @@
 - De los 13 comunes, cada persona **firma 8 y solo lee 5**. Las jefaturas firman además el de trabajo flexible.
 - Solo tres documentos son **obligatorios por ley como documento**: el protocolo, la política de riesgos psicosociales y, si hay teletrabajo, la política de teletrabajo. No esperan los 60 días del Reglamento.
 - La política de **ergonomía y pausas activas** no existe todavía. Tiene su lugar reservado y se agrega cuando se apruebe.
-- Hay **un tema que te toca decidir** (sección 5, B) y un orden de entrega que te propongo (sección 4). Lo demás de la sección 5 son correcciones de coordinación.
+- Falta tu visto bueno al **orden de entrega** que te propongo (sección 4) y a las correcciones de la sección 5, C a G. Los temas A y B ya los decidiste.
 
 ---
 
@@ -79,7 +79,7 @@ Otros datos cambian el contenido, no el paquete: si hay horario flexible, puesto
 | Documento | A quién le toca | Obligación | Firma | Solo lee | Formatos | Capacitación | Cuándo |
 |---|---|---|---|---|---|---|---|
 | **Trabajo híbrido** (COMP-HJ v1.3) | Con días en casa | **Reglamento** (art. 22.1): sin ella no se autorizan días en casa | Representante legal, jefaturas y quien tenga días en casa | Las demás | Solicitud (COMP-HS). Recordatorio (COMP-HR) | HJ-1, jefaturas, cada año. HJ-2C, quien inicia | Etapa 3, después de COMP-TI |
-| **Teletrabajo** (NOM037-PT, de Axia NOMs) | Centros con personas en teletrabajo | **Ley** (NOM-037, 5.2) | Representante legal | Acuse de lectura de todas las de esos centros, también las presenciales | Los de la NOM-037 de Axia NOMs | CAP-037-02, de Axia NOMs | Etapa 1 |
+| **Teletrabajo** (NOM037-PT, de Axia NOMs) | Centros con personas en teletrabajo | **Ley** (NOM-037, 5.2) | Representante legal | Acuse de lectura de todas las de esos centros, también las presenciales | Los de la NOM-037, solo con Axia NOMs | CAP-037-02, solo con Axia NOMs | Etapa 1 |
 | **Vehículos** (COMP-VH v1.2) | Con vehículos asignados, completa. Solo con vehículo propio autorizado, versión corta | **Reglamento** (art. 50). Capacitar a quien conduce es **Ley** (mismo art. 23) | Representante legal, quien conduce y quien asigna vehículos o programa viajes | Nadie más | Entrega (COMP-VR), revisión (COMP-VL) y guía de accidentes (COMP-VG). La versión corta no lleva | VH-1, antes de conducir. VH-2, guía para quien asigna | Etapa 4; siempre antes de entregar el vehículo |
 | **Viáticos y traslados** (COMP-VT v1.1) | REPSE, vehículo propio autorizado o si la Empresa la activa | **Reglamento** con REPSE (art. 9). En los demás, **Recomendable** | Representante legal, quien viaja y quien autoriza o revisa | Nadie más. Los cambios de límites se avisan con lectura | Autorización y comprobación (COMP-VC). Anexo de límites | Ninguna | Etapa 4; siempre antes del primer viaje |
 | **Cláusula para contratistas** (COMP-CN v1.0) | Centros propios que reciben contratistas. No en instalaciones de un cliente | **Ley** en cuanto al contenido (NOM-017, 5.8 y 5.10 b); la cláusula es la forma de cumplirlo | Representante legal y contratista | Nadie | Hoja aparte o texto en el contrato | Ninguna | Por contratista, antes de iniciar los trabajos |
@@ -113,12 +113,12 @@ El Reglamento da a la Empresa 60 días naturales desde su vigencia para emitir y
 
 ## 5. Contradicciones y huecos encontrados
 
-A ya lo resolviste. B necesita tu decisión; los demás son ajustes de coordinación que se harían al aprobar el catálogo.
+A y B ya los decidiste el 27/12/2026; los demás son ajustes de coordinación que se harían al aprobar el catálogo.
 
 |   | Qué encontré | Por qué importa | Propuesta |
 |---|---|---|---|
 | **A** | **Cliente con Axia Compliance y sin Axia RH.** Vestimenta e investigación se bloqueaban sin el Reglamento de Axia RH; las demás no decían qué pasa | Se entregarían políticas que remiten a un Reglamento distinto o inexistente | **Resuelto** (27/12/2026): «Axia Compliance siempre tendrá Axia RH». No hay variantes. La plataforma no activa Axia Compliance sin Axia RH activa (6.1) |
-| **B** | **Teletrabajo con Axia Compliance y sin Axia NOMs.** La política la genera el módulo de la NOM-037, que ese cliente no tiene. No está escrito quién la emite | Es obligatoria por ley y quedaría sin entregar | **Recomendada:** que se genere con el mismo texto desde Axia Compliance, solo la política y sus acuses, con aviso de que lo demás de la norma no está cubierto. Es el criterio que ya aprobaste para la política de riesgos psicosociales |
+| **B** | **Teletrabajo con Axia Compliance y sin Axia NOMs.** La política la genera el módulo de la NOM-037, que ese cliente no tiene. No está escrito quién la emite | Es obligatoria por ley y quedaría sin entregar | **Resuelto** (27/12/2026): la emite Axia Compliance con el mismo texto. Solo cubre la política y sus acuses, y la pantalla avisa que lo demás de la norma no está cubierto |
 | **C** | **El protocolo no dice qué hacer si alguien se niega a firmar.** Las demás políticas con firma sí | La meta es 100 % de firmas; una sola negativa la deja incompleta para siempre | Agregar la constancia con dos testigos en la especificación y en el registro de Axia RH, sin tocar el texto del protocolo, para no pedir otro acuerdo con el personal |
 | **D** | **Cinco claves repetidas en el plan anual.** CMP-IN-01 a CMP-IN-05 nombran obligaciones distintas en ética y en investigación | El plan exige claves únicas: una obligación podría darse por cumplida con la evidencia de la otra | Cambiar las de investigación a CMP-IV-01 a CMP-IV-05. Las de ética se quedan, porque Axia CYA ya lee una |
 | **E** | **Documentos que faltan en listas de Axia RH.** En el registro de políticas: COMP-CI y NOM037-PT (COMP-PO-035 ya se pidió). En el paquete de bienvenida: COMP-RJ, COMP-CI y COMP-PO-035 | Quien ingresa podría no recibirlos | Agregarlos. COMP-CI con lectura y sin contar para los 60 días, igual que COMP-IN. NOM037-PT, leyendo los acuses de la NOM-037 para no pedirlos dos veces, y contando solo a las personas de esos centros |
@@ -133,6 +133,7 @@ A ya lo resolviste. B necesita tu decisión; los demás son ajustes de coordinac
 
 - El catálogo es una sola tabla que mantiene Consultoría AEXIS, con vigencia por fila. El cliente la consulta, no la edita.
 - **Axia Compliance exige Axia RH.** No se puede activar Axia Compliance si Axia RH no está activa. Si después Axia RH se suspende o se cancela, la plataforma avisa a Consultoría y no genera documentos nuevos; los publicados siguen vigentes (propuesta, para no dejar a las personas sin reglas ni canal).
+- **Teletrabajo sin Axia NOMs.** Axia Compliance genera NOM037-PT con el mismo texto y las mismas reglas de firma, versión y revisión de la NOM-037. Antes de firmar, la Empresa confirma que leyó el aviso: las listas de verificación, la capacitación y las demás obligaciones de la norma no están incluidas.
 - El sistema calcula el paquete de cada empresa con las condiciones de la tabla 6.2 y muestra por qué le toca cada documento.
 - Si cambia un dato, por ejemplo se asigna el primer vehículo, el documento nuevo entra al paquete y Consultoría recibe la tarea de generarlo. Si deja de aplicar, no se borra: se siguen las reglas de su especificación y se conservan sus acuses.
 - Quién firma y si el acuse vale lo decide la regla de cada documento, por persona y al día. El catálogo solo la señala.
@@ -158,7 +159,7 @@ A ya lo resolviste. B necesita tu decisión; los demás son ajustes de coordinac
 | COMP-VS | LC y RIT_ESTADO ≠ vacío | Firma: todas; COMPLIANCE_VS_ACUSE_VIGENTE | CMP-VS-01 a 05 | Sí | Con el RIT o las áreas; informe semestral | DISC | Sí |
 | COMP-PF | LC; cálculo de descansos, con PRENOMINA_MODO = Conectado | Firma: todas; COMPLIANCE_PF_ACUSE_VIGENTE | CMP-PF-01 a 08 | Sí | Con la ley o tras un accidente | DISC | Sí |
 | COMP-HJ | LC y DIAS_EN_CASA_EMPRESA = Sí | Firma: jefaturas y DIAS_EN_CASA_ACTIVO = Sí; lectura: las demás; COMPLIANCE_HIB_ACUSE_VIGENTE | CMP-HJ-01 a 06 | Sí | Informe semestral | DISC | Sí |
-| NOM037-PT | NOM037_REQUIERE = Sí, por centro | Acuse: todas las del centro (NOM037_POLITICA) | Filas de la NOM-037 | Sin definir (5, E) | NOM037_POLITICA_REVISION_MESES (12) | CONSERVACION_NOM037, todas sus versiones | No |
+| NOM037-PT | (LC o LN) y NOM037_REQUIERE = Sí, por centro. Sin LN, solo la política y sus acuses, con aviso | Acuse: todas las del centro (NOM037_POLITICA) | Filas de la NOM-037 | Sin definir (5, E) | NOM037_POLITICA_REVISION_MESES (12) | CONSERVACION_NOM037, todas sus versiones | No |
 | COMP-VH | LC y (VEHICULOS_ASIGNADOS = Sí, completa; o No y COMPLIANCE_VH_PROPIO = Con autorización, corta) | Firma: COMPLIANCE_VH_ROL; COMPLIANCE_VH_ACUSE_VIGENTE | CMP-VH-01 a 09 | Sí, solo quienes firman | Con la ley o tras un accidente grave | DISC | Sí |
 | COMP-VT | LC y COMPLIANCE_VT_ACTIVA = Sí; forzada con REPSE_EMPRESA = Sí o COMPLIANCE_VH_PROPIO = Con autorización | Firma: COMPLIANCE_VT_ALCANCE; COMPLIANCE_VT_ACUSE_VIGENTE | CMP-VT-01 a 06 | Sí, solo quienes firman | Límites, 12 meses | PAGO_CONSERVACION_ANIOS, nunca menos que DISC | Sí |
 | COMP-PA | LC, CANAL y COMPLIANCE_PA_ACTIVA = Sí | Firma: COMPLIANCE_PA_RECIBE; lectura: las demás; COMPLIANCE_PA_ACUSE_VIGENTE | CMP-PA-01 a 06 | No | Mensual, del registro | DISC | Sí |
@@ -166,12 +167,13 @@ A ya lo resolviste. B necesita tu decisión; los demás son ajustes de coordinac
 
 ### 6.3 Impacto en el sistema
 
-Solo cambia la validación de LINEA_ESTADO. Ningún texto de los documentos cambia. Los nombres nuevos son provisionales: los registra Axia Plataforma.
+Cambian la validación de LINEA_ESTADO y la condición de NOM037-PT. Ningún texto de los documentos cambia. Los nombres nuevos son provisionales: los registra Axia Plataforma.
 
 | Variable | Nivel | Tipo | Validación | Qué activa |
 |---|---|---|---|---|
 | COMPLIANCE_CATALOGO (tabla): COMPLIANCE_CAT_ID, _NOMBRE, _LINEA, _CONDICION, _OBLIGACION, _FIRMA_EMPRESA, _QUIEN_FIRMA, _QUIEN_LEE, _FORMATOS, _POLCAP, _CMP, _ETAPA, _DEPENDE_DE, _PLAZO_RIT, _REVISION, _CONSERVACION, _VIGENTE_DESDE | Configuración propia de la plataforma, igual para todas las empresas | Tabla con vigencia por fila | Clave única. _OBLIGACION: Ley · Reglamento · Recomendable · Estratégica, con su fuente. No se activa una fila incompleta | Ningún texto impreso. Alimenta el paquete, el registro de políticas, POLCAP y el plan anual |
 | LINEA_ESTADO de Axia Compliance (existente) | Plataforma, por cliente y línea | Sin cambio | Solo admite Activa si la de Axia RH es Activa | Ningún texto. Aviso a Consultoría si Axia RH deja de estar activa |
+| NOM037_REQUIERE y NOM037_POLITICA (existentes, de Axia NOMs) | Centro y Empresa | Sin cambio | Se calculan y se guardan también con Axia Compliance activa y sin Axia NOMs | NOM037-PT, sin cambios en su texto |
 | COMPLIANCE_PAQUETE | Empresa | Calculada: documento, motivo, etapa y estado (Por generar · En proceso · Publicado · Ya no aplica) | Se recalcula al cambiar un dato de la condición | Pantalla del paquete y tareas de Consultoría |
 | COMPLIANCE_PAQUETE_ACUSE | Alta (por persona y documento) | Calculada: Firma · Lectura · Ninguno | Lee la regla de cada documento; no la repite | Pendientes del portal y paquete de bienvenida |
 | COMPLIANCE_ETAPA_FECHA | Empresa, por etapa | Fecha, editable por Consultoría | Se propone desde la vigencia del RIT. Avisa si pasa de DIAS_EMISION_POLITICAS | Calendario de entrega |
@@ -182,7 +184,7 @@ Solo cambia la validación de LINEA_ESTADO. Ningún texto de los documentos camb
 
 - **Axia Plataforma:** la regla de que Axia Compliance exige Axia RH; la tabla, sus variables calculadas y la pantalla del paquete; las ocho preguntas en la entrevista inicial; corregir la fila de COMP-TI del plan anual y las claves CMP-IV.
 - **Axia RH:** agregar COMP-CI y NOM037-PT al registro de políticas; COMP-RJ, COMP-CI y COMP-PO-035 al paquete de bienvenida; y la negativa a firmar del protocolo.
-- **Axia NOMs:** la política de teletrabajo para clientes sin esa línea, si eliges la opción recomendada en B.
+- **Axia NOMs:** permitir que NOM037-PT, su cálculo por centro y sus acuses funcionen con Axia Compliance activa aunque el cliente no tenga Axia NOMs.
 - **Axia CYA:** ninguno. Sus capacitaciones ya coinciden con este catálogo.
 
 ---
