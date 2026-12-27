@@ -2,6 +2,8 @@
 
 Cerebro de Axia Compliance · 21/12/2026 · Versión 1.0 · Estado: **aprobada por el usuario en revisión final el 21/12/2026**.
 
+**Nota de Cerebro (27/12/2026), con la especificación para programación.** El texto que se imprime no cambia. En la firma de la hoja, el nombre sale de COMPLIANCE_CN_FIRMANTE_NOMBRE, que propone CT_REPRESENTANTE_NOMBRE: quien recibe la comunicación de riesgos no siempre puede celebrar contratos por el contratista. Cómo se firma, qué trabajos cubre y cómo se registran las medidas: `especificaciones/Cláusula de seguridad para contratistas - Especificación para programación.md`.
+
 **Origen:** decisión del usuario del 21/12/2026: una cláusula breve, de una página. Sustituye al anexo largo que dejó fuera el 17/12/2026 (PR 30, sin fusionar). Atiende los encargos de Axia NOMs (07/12/2026) y Axia REPSE (20/12/2026).
 
 **Para qué sirve:** la Empresa ya debe informar los riesgos a sus contratistas y supervisar que su personal use el equipo (NOM-017-STPS-2024, 5.8 y 5.10 b; RFSST, art. 7, fr. XX). Sin un pacto, impedirles la entrada o detenerles el trabajo puede reclamarse como incumplimiento de la Empresa. Esta cláusula le da ese derecho.
@@ -36,7 +38,7 @@ La medida dura hasta que se corrija la causa. La Empresa la avisa de inmediato a
 
 | Por la Empresa | Por el Contratista |
 |---|---|
-| {{REP_NOMBRE}} | {{CT_REPRESENTANTE_NOMBRE}} |
+| {{REP_NOMBRE}} | {{COMPLIANCE_CN_FIRMANTE_NOMBRE}} |
 | {{REP_CARACTER}} | [SI CT_TIPO = Servicios u obras especializadas]{{REPSE_PROVEEDOR_RAZON_SOCIAL}}[FIN SI][SI CT_TIPO = Otro contratista]{{CT_CONTRATISTA_RAZON_SOCIAL}}[FIN SI] |
 [FIN SI]
 
@@ -70,4 +72,4 @@ La medida dura hasta que se corrija la causa. La Empresa la avisa de inmediato a
 | COMPLIANCE_CN_FORMA | Evento, por contratista y centro (el de NOM017-CT) | Contrato · Hoja · Sin firmar | Sin firmar por omisión; con Sin firmar, aviso a quien contrata, sin bloqueo | Encabezado y firmas |
 | COMPLIANCE_CN_FECHA | Evento, por contratista y centro | Fecha | Obligatoria con Contrato u Hoja; documento firmado cargado | Ninguno impreso |
 
-**Reutiliza:** PATRON_RAZON_SOCIAL, REP_NOMBRE, REP_CARACTER, CENTRO_NOMBRE, LUGAR_FIRMA, FECHA_FIRMA; de la NOM-017, CT_TIPO, CT_CONTRATISTA_RAZON_SOCIAL, CT_TRABAJOS y CT_REPRESENTANTE_NOMBRE; de Axia REPSE, REPSE_PROVEEDOR_RAZON_SOCIAL. Aplica solo con CENTRO_RECIBE_CONTRATISTAS = Sí. Sin marca AEXIS ni AXIA.
+**Reutiliza:** PATRON_RAZON_SOCIAL, REP_NOMBRE, REP_CARACTER, CENTRO_NOMBRE, LUGAR_FIRMA, FECHA_FIRMA; de la NOM-017, CT_TIPO, CT_CONTRATISTA_RAZON_SOCIAL, CT_TRABAJOS y CT_REPRESENTANTE_NOMBRE (propone COMPLIANCE_CN_FIRMANTE_NOMBRE); de Axia REPSE, REPSE_PROVEEDOR_RAZON_SOCIAL. Aplica solo con CENTRO_RECIBE_CONTRATISTAS = Sí. Sin marca AEXIS ni AXIA.
