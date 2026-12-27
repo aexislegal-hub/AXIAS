@@ -51,8 +51,8 @@ Guía: `axia-plataforma/especificaciones/corrida-7-funciones-de-plataforma.md`. 
 | Archivo | Versión |
 |---|---|
 | `base-comun/arquitectura-y-convenciones.md` | vigente |
-| `base-comun/diccionario-variables.md` | 1.40 |
-| `axia-plataforma/especificaciones/usuarios-y-perfiles.md` | 1.24 |
+| `base-comun/diccionario-variables.md` | 1.41 |
+| `axia-plataforma/especificaciones/usuarios-y-perfiles.md` | 1.25 |
 | `axia-plataforma/especificaciones/reglas-de-pantallas-y-documentos.md` | 1.17 |
 | `axia-plataforma/especificaciones/notificaciones.md` | 1.13 |
 | `axia-plataforma/especificaciones/calendario-comun.md` | 1.2 |
