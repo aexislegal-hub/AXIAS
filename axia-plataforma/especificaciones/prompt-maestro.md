@@ -1,10 +1,10 @@
 # Prompt maestro para el programador — toda la familia Axia
 
-Preparado por el Cerebro de Axia Plataforma el 23/12/2026 y actualizado el 27/12/2026. Sustituye a los prompts de las corridas 4, 5 y 6 y hace las veces del de la corrida 7. Se pega tal cual, desde la línea siguiente, y el mismo texto sirve para empezar y para continuar.
+Preparado por el Cerebro de Axia Plataforma el 23/12/2026 y actualizado el 29/12/2026. Sustituye a los prompts de las corridas 4, 5 y 6 y hace las veces del de la corrida 7. Se pega tal cual, desde la línea siguiente, y el mismo texto sirve para empezar y para continuar.
 
 ---
 
-Vas a poner el software de Axia al día con todo lo que está decidido en el repositorio AXIAS (`aexislegal-hub/AXIAS`, rama `main`). Es mucho para una sola sesión: está dividido en nueve paquetes, del 0 al 8. Trabaja **un paquete a la vez**, en orden.
+Vas a poner el software de Axia al día con todo lo que está decidido en el repositorio AXIAS (`aexislegal-hub/AXIAS`, rama `main`). Es mucho para una sola sesión: está dividido en diez paquetes, del 0 al 9. Trabaja **un paquete a la vez**, en orden.
 
 ## Antes de empezar
 
@@ -19,9 +19,10 @@ Vas a poner el software de Axia al día con todo lo que está decidido en el rep
 - **Qué texto manda.** La especificación vigente en `main` manda sobre los archivos de corrida, los registros, los mapas y los cortes. Si un archivo cita una versión anterior a la que está en `main`, usa la de `main`.
 - **Notas de Cerebro.** Donde una Nota de Cerebro y el texto de la especificación difieran, manda la nota; entre dos notas, la más reciente.
 - **Textos que se imprimen.** En Axia CYA y Axia Compliance están en `modelos/`; en Axia NOMs, en `especificaciones/anexos/`; en Axia RH y Axia REPSE, en sus especificaciones. Se programan literalmente. No corrijas la redacción jurídica. Las marcas `{{…}}` y `[SI …]` nunca se imprimen.
+- **Respuestas a tus reportes.** Donde una respuesta de AEXIS dice «se corrige» o «cambia», manda sobre el texto de la especificación y sobre este prompt.
 - **Lo ya programado** se verifica contra la especificación y se ajusta; no se rehace. Si la especificación trae tabla de cambios y sabes qué versión está cargada, aplica las filas posteriores. Si no lo sabes, compara con el texto completo.
 - **Contradicciones.** Si dos especificaciones chocan, no elijas: deja ese punto sin programar, repórtalo con las secciones exactas y sigue con lo demás.
-- **Variables.** Usa los nombres de `base-comun/diccionario-variables.md` (v1.36 o posterior). Si una especificación usa una variable que no está en el diccionario, usa el nombre que le da esa especificación y anótala en tu reporte.
+- **Variables.** Usa los nombres de `base-comun/diccionario-variables.md` (v1.42 o posterior). Si una especificación usa una variable que no está en el diccionario, usa el nombre que le da esa especificación y anótala en tu reporte.
 - **Pantallas.** Las reglas generales de la plataforma aplican aunque la especificación de la línea no las mencione.
 - **PDF.** Se usa la impresión del navegador, salvo los informes de los autodiagnósticos, que se generan en el servidor (reglas generales, 1.1).
 - **Cifras legales.** Viven en tablas con vigencia y aprobación humana, nunca en el código ni en los textos.
@@ -53,12 +54,12 @@ Guía: `axia-plataforma/especificaciones/corrida-7-funciones-de-plataforma.md`. 
 | `base-comun/arquitectura-y-convenciones.md` | vigente |
 | `base-comun/diccionario-variables.md` | 1.42 |
 | `axia-plataforma/especificaciones/usuarios-y-perfiles.md` | 1.25 |
-| `axia-plataforma/especificaciones/reglas-de-pantallas-y-documentos.md` | 1.17 |
+| `axia-plataforma/especificaciones/reglas-de-pantallas-y-documentos.md` | 1.18 |
 | `axia-plataforma/especificaciones/notificaciones.md` | 1.13 |
 | `axia-plataforma/especificaciones/calendario-comun.md` | 1.2 |
 | `axia-plataforma/especificaciones/plan-anual-de-cumplimiento.md` | 1.9 |
 | `axia-plataforma/especificaciones/bitacora-y-conservacion.md` | 1.14 |
-| `axia-plataforma/especificaciones/componentes-de-campo.md` | 1.3 |
+| `axia-plataforma/especificaciones/componentes-de-campo.md` | 1.4 |
 | `axia-plataforma/especificaciones/entrevista-inicial.md` | 1.6 |
 | `axia-plataforma/especificaciones/firma-electronica.md` | 1.5 con notas |
 
@@ -70,7 +71,7 @@ De la sección 2 de la corrida 7 van aquí los puntos 1 a 6, 9, 10, 11, 15, 20, 
 
 | Archivo | Versión |
 |---|---|
-| `axia-rh/especificaciones/paquete-de-contratacion-variables.md` y `axia-rh/especificaciones/paquete-de-contratacion-version-final.txt` | cambios 1 a 46 |
+| `axia-rh/especificaciones/paquete-de-contratacion-variables.md` y `axia-rh/especificaciones/paquete-de-contratacion-version-final.txt` | cambios 1 a 48 |
 | `axia-rh/especificaciones/rit.md` | 3.3 |
 | `axia-rh/especificaciones/kit-de-ptu.md` | 1.6 |
 | `axia-rh/especificaciones/modulo-4-terminacion.md` | 1.8 |
@@ -128,7 +129,7 @@ De la corrida 7 van aquí los puntos 7, 8, 13, 28, 29 y 34, y del 26 la opción 
 
 ## Paquete 6. Axia Compliance: políticas
 
-La carátula y los anexos comunes ya quedaron en el paquete 1. **Lee primero** `axia-compliance/especificaciones/Catálogo de políticas por cliente.md` (1.0): decide qué documentos se generan para cada empresa, y su pantalla del paquete se programa aquí.
+La carátula y los anexos comunes ya quedaron en el paquete 1. **Lee primero** `axia-compliance/especificaciones/Catálogo de políticas por cliente.md` (1.1): decide qué documentos se generan para cada empresa, y su pantalla del paquete se programa aquí.
 
 | Orden | Archivo | Versión |
 |---|---|---|
@@ -174,6 +175,10 @@ Los tres usan el mismo motor. Programa primero el de Axia NOMs y reutilízalo.
 | 3 | `axia-repse/especificaciones/F7-autodiagnostico.md` | 1.3 |
 
 De la corrida 7 va aquí el punto 17. Son páginas públicas que reciben datos de prospectos: déjalas en prueba hasta que AEXIS autorice publicarlas.
+
+## Paquete 9. Respuestas al reporte de los paquetes 1 a 8
+
+Guía: `axia-plataforma/revision-paquetes-1-a-8.md`. Trabaja en su orden: bloque A (correcciones antes de publicar), bloque B (conexiones entre paquetes), bloque C (lo que falta) y las respuestas a las lecturas. Entrega un reporte al cerrar cada bloque y contesta en el primero las preguntas F-1 a F-4, F-6 y F-7. Lo que diga «Espera a…» queda como indica «Mientras tanto»; antes de cerrar el paquete, trae `main` y revisa si la línea ya lo publicó.
 
 ## Lo que no entra
 

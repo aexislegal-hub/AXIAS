@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Componentes de campo
 
-Especificación para programación · versión 1.3 · 19/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+Especificación para programación · versión 1.4 · 29/12/2026 · Cerebro de Axia Plataforma. Aprobaciones provisionales hasta la revisión final del usuario.
+
+**Cambios de la v1.4 (29/12/2026, reporte de los paquetes 1 a 8):** redondeo del número de personas sorteadas (8 ter, 3).
 
 **Cambios de la v1.3 (19/12/2026, encargos de Axia Compliance PL-8 y del 16/12/2026):** sorteo verificable (8 ter).
 
@@ -194,7 +196,7 @@ Para elegir al azar a quién se aplica algo (primer caso: pruebas aleatorias de 
 
 1. **Universo:** lo define la línea. En el primer caso, las personas con relación vigente y PUESTO_CRITICO_SEGURIDAD = Sí a la fecha del sorteo. Se congela al sortear y se guarda su huella.
 2. **Semilla:** la genera el sistema con un generador criptográfico en el momento del sorteo; nadie la captura ni la elige. Se guarda con la fecha y la hora, y la huella del registro entra en la huella diaria de la bitácora.
-3. **Método fijo y publicado:** cada persona recibe un valor calculado con la semilla y su identificador; se ordenan y se toman las primeras N. N lo da la regla de la línea (COMPLIANCE_AD_ALEATORIAS_PORCENTAJE y su periodicidad).
+3. **Método fijo y publicado:** cada persona recibe un valor calculado con la semilla y su identificador; se ordenan y se toman las primeras N. N lo da la regla de la línea (COMPLIANCE_AD_ALEATORIAS_PORCENTAJE y su periodicidad). (29/12/2026) Si N sale de un porcentaje, se redondea al entero siguiente, con un mínimo de uno: 10 % de 41 personas son 5.
 4. **Nadie elige:** no se puede agregar, quitar ni sustituir a mano. El sorteo de un periodo se hace una sola vez; si falla por una causa técnica, se repite y quedan los dos intentos en el registro.
 5. **Selección oculta:** RH autorizado recibe COMPLIANCE_AD_DIAS_AVISO_SORTEO días antes el aviso del día, sin nombres. La selección se revela ese día y a cada persona se le notifica el mismo día.
 6. **Persona no disponible** ese día (vacaciones, incapacidad): lo resuelve la regla de la línea; la plataforma registra el motivo y nunca la sustituye a mano.
