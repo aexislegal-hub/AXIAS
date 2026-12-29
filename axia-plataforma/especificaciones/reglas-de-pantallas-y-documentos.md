@@ -1,6 +1,8 @@
 # AXIA PLATAFORMA — Reglas generales de pantallas y documentos — Especificación funcional para programación
 
-Versión 1.17 · 27/12/2026 · Responsable: Cerebro de Axia Plataforma
+Versión 1.18 · 29/12/2026 · Responsable: Cerebro de Axia Plataforma
+
+Cambios de la v1.18 (29/12/2026, reporte de los paquetes 1 a 8; `axia-plataforma/revision-paquetes-1-a-8.md`): el informe del autodiagnóstico puede variar en su acomodo (1.1); marcas con una variable sola y mayúscula inicial (1.13); el total de páginas no entra en la huella (1.15); el título del diagrama es el del modelo (1.17).
 
 Cambios de la v1.17 (27/12/2026, encargos de Axia RH y Axia NOMs): tipos de acuse en el registro de políticas (4.8 bis) y constancia NOM035-NA sin folio (1.11).
 
@@ -64,7 +66,7 @@ Este documento dice **qué** debe hacer el sistema. **Cómo** lo decide el progr
 - El PDF se genera con la impresión del navegador, en todos los módulos. Lo que digan las especificaciones de las líneas sobre generarlo en el servidor queda sustituido.
 - El resultado sale **sin encabezado ni pie del navegador** (fecha, título, URL, número de página del navegador).
 - Si un documento lleva membrete (1.9), el membrete va como imagen de fondo en cada página, con este mismo mecanismo.
-- **Excepción (21/12/2026, encargos de Axia NOMs y Axia REPSE):** el informe de cada autodiagnóstico (AUTODIAG-IN de Axia NOMs, el de Axia REPSE y, desde el 22/12/2026, el laboral y de capacitación de Axia RH y Axia CYA) se genera en el servidor, con la misma plantilla y el mismo resultado que la impresión, porque va adjunto a un correo para un prospecto que no tiene sesión. No contiene datos de personas trabajadoras, así que la regla de no adjuntar (notificaciones 8.5, regla 1) no le aplica. Ningún otro documento se genera en el servidor.
+- **Excepción (21/12/2026, encargos de Axia NOMs y Axia REPSE):** el informe de cada autodiagnóstico (AUTODIAG-IN de Axia NOMs, el de Axia REPSE y, desde el 22/12/2026, el laboral y de capacitación de Axia RH y Axia CYA) se genera en el servidor, con el mismo texto, orden, colores del semáforo, tipo de letra y membrete que la vista en pantalla; el acomodo puede variar (29/12/2026). Se genera ahí porque va adjunto a un correo para un prospecto que no tiene sesión. No contiene datos de personas trabajadoras, así que la regla de no adjuntar (notificaciones 8.5, regla 1) no le aplica. Ningún otro documento se genera en el servidor.
 
 ### 1.2 Formato [Decidida, 13/11/2026]
 - Arial en todos los documentos: 12 puntos en el cuerpo; títulos en negrita del mismo tamaño o uno mayor; papel carta.
@@ -138,6 +140,8 @@ Ningún documento que genera el sistema, exhibible o interno, lleva «AXIA», «
 
 ### 1.13 Generador de documentos: repeticiones e inserción de PDF [Decidida, 21/12/2026, encargo de Axia REPSE, C-4]
 - **Renglones repetidos:** `[POR CADA lista] … [FIN POR CADA lista]` repite un renglón de tabla o un bloque por cada elemento de una lista (por ejemplo, REPSE_CONTRATO_ACTIVIDADES), como en los modelos de Axia NOMs. Las marcas nunca se imprimen.
+- **Marca con una variable sola** (29/12/2026): `[SI VARIABLE]` se cumple si la variable vale «Sí»; no se cumple con «No» ni sin dato. Vale también dentro de los diagramas.
+- **Mayúscula inicial** (29/12/2026): si una condición quita el inicio de una celda, un renglón o una oración, la primera letra que queda se imprime en mayúscula. Es lo único que el generador ajusta del texto aprobado, además de la numeración.
 - **Numeración corrida** (23/12/2026, PL-42 y PL-44): si un punto o apartado condicional no se imprime, los siguientes se numeran corridos y las remisiones se ajustan.
 - **Desde el 27/12/2026 (PL-47 a PL-59).** Manda la especificación de cada documento; lo que cambia del generador es: (a) si se omite un numeral o un apartado, se ajustan también las remisiones que lo citan en el texto y en los anexos (COMP-VS y COMP-VH); (b) un formato puede cerrarse por partes: lo que se agrega después de una firma va en otra parte y no altera lo firmado (COMP-VC, partes B y C; COMP-HS y COMP-TS, con la firma de la persona al final de la parte A); (c) un formato imprime solo los renglones de su tipo y caso (COMP-TR); (d) COMP-PO-035 se genera de su propio modelo y ya no con NOM035-PO y sustituciones; (e) COMP-CN ofrece «Copiar el texto para tu contrato».
 - **Inserción de un PDF cargado:** un anexo puede incluir, en su lugar, las páginas de un PDF ya cargado (aviso de registro, acuse, cotización, reglas del cliente), con el folio del documento al pie de cada página insertada. Si el archivo no existe o no se puede leer, el documento no se genera y se dice cuál falta.
@@ -157,7 +161,7 @@ Para los archivos que el cliente sube a un portal (hoy, ICSOE del IMSS y SISUB d
 
 ### 1.15 Carátula de las políticas [Decidida, 22/12/2026, encargo PL-19 de Axia Compliance; diseño aprobado por el usuario]
 El diseño y las reglas están en `axia-compliance/modelos/Carátula de las políticas.md`, que manda. La plataforma aporta:
-- **Una sola plantilla** de carátula, encabezado, pie e historial de cambios, que leen todos los documentos que la llevan. El total de páginas lo calcula el sistema.
+- **Una sola plantilla** de carátula, encabezado, pie e historial de cambios, que leen todos los documentos que la llevan. El total de páginas lo calcula el sistema al imprimir y **no entra en la huella** (29/12/2026): es un dato de la impresión, no del contenido. La huella cubre la carátula y el texto completo; el escaneo firmado guarda su propia huella.
 - **Logo:** EMPRESA_LOGO si está cargado; sin logo, no queda un hueco. En estos documentos DOC_MEMBRETE = Ninguno, para no repetir el logo. Es una excepción a 1.9 solo para Axia Compliance; no cambia los documentos de Axia RH.
 - **Estados:** Borrador, **Revisada**, En firma y Firmada por la Empresa. «Revisada» la marca un usuario de la Empresa; el sistema toma su nombre, puesto y fecha. Un cambio posterior al documento la regresa a Borrador. En los documentos que nadie firma, «Revisada» es el último paso antes de publicar.
 - **Fecha de vigencia:** se captura antes de «Listo para firma» y queda dentro de la huella. Si la firma llega después de esa fecha, el sistema pide otra, regenera el documento y pide revisarlo de nuevo.
@@ -180,6 +184,7 @@ Hoy solo aplica a las políticas de Axia Compliance. Rige su regla común; la pl
 Las reglas de contenido están en `axia-compliance/modelos/Carátula de las políticas.md`, sección 4. La plataforma aporta **una sola pieza del generador** para todas las líneas:
 - **Qué indica cada documento:** su diagrama, con su condición si tiene más de uno (COMP-PR usa uno u otro según PLANTILLA_NUM, de 15 en adelante o menos), y su tabla de referencias. Un documento puede llevar solo la tabla.
 - **Dónde van:** al final, después de sus propios anexos y del bloque de firma; primero el diagrama, cada uno en página nueva, con la numeración que siga (en NOM030-RI, Anexos 2 y 3).
+- **Título** (29/12/2026): se imprime el que trae el modelo de cada documento (por ejemplo, «Anexo 1. Diagrama del cambio de modalidad»). Nunca se arma con el nombre o el tipo del documento.
 - **Diagramas:** son archivos HTML de la línea y se insertan tal como están. Si traen una marca `[SI …]`, se resuelve antes de insertarlos; las marcas nunca se imprimen.
 - **Cambio solo en la lista de referencias:** versión nueva sin acuse, lectura, firma ni acuerdo nuevos.
 - **Cambio de la Empresa a un numeral que cita el diagrama:** avisa a Consultoría AEXIS antes de publicar.

@@ -6,9 +6,9 @@ Preparado por el Cerebro de Axia Plataforma el 19/12/2026. Reúne los encargos q
 
 ---
 
-## 0. Respuestas al reporte de la corrida 6
+## 0. Respuestas al reporte
 
-Pendiente.
+El reporte de los paquetes 1 a 8 (29/12/2026) cubre lo que faltaba reportar de la corrida 6. Las respuestas están en `axia-plataforma/revision-paquetes-1-a-8.md` y mandan sobre este archivo. Sigue sin respuesta la sección 3 (F-1 a F-4, F-6 y F-7).
 
 ---
 
@@ -21,9 +21,9 @@ Pendiente.
 | 3 | `axia-plataforma/especificaciones/notificaciones.md` | 1.13 | Avisos de las revisiones finales de Axia Compliance (10); Tope del 40 % por horas y faltas leves con reincidencia (10); Avisos inmediatos y de Axia Compliance del 23/12/2026 (3 y 10); Avisos de Axia Compliance del 22/12/2026 (3 y 10); Avisos de la entrevista inicial (5.2); Días inhábiles por autoridad y recorrido (7.2); correos a personas sin usuario (8.5); integración (10) |
 | 4 | `axia-plataforma/especificaciones/calendario-comun.md` | 1.2 | Capas de días inhábiles por autoridad; tipos de evento de Axia REPSE (2) |
 | 5 | `axia-plataforma/especificaciones/plan-anual-de-cumplimiento.md` | 1.9 | Filas CMP-IV y CMP-PO (2.2); Filas de Axia RH (con RH-CGA), Axia Compliance y Axia REPSE (2.2) |
-| 6 | `axia-plataforma/especificaciones/reglas-de-pantallas-y-documentos.md` | 1.17 | Constancia de negativa (4.8 bis), diez documentos más con anexos (1.17) y generador (1.13); Apéndices de Axia CYA (1.17); Cuerpo justificado en todos los documentos (1.2); numeración corrida (1.13); Diagrama y documentos de referencia (1.17), ajustes (1.16), viáticos (4.13 y 4.18); Documentos con textos propios de la Empresa (1.16); Carátula de las políticas (1.15); formatos en el celular o impresos (4.18); Archivos para portales de autoridad (1.14); Folios CGA (1.11); estados de la entrevista en el semáforo (3); Informes de los autodiagnósticos generados en el servidor (1.1); COMP-CN sin folio impreso (1.11); generador con repeticiones e inserción de PDF (1.13); Alertas de una línea en el panel general (4.3 bis); fecha de generación no editable y tipos de folio de Compliance (1.11) |
+| 6 | `axia-plataforma/especificaciones/reglas-de-pantallas-y-documentos.md` | 1.18 | Marca con una variable sola y mayúscula inicial (1.13), total de páginas fuera de la huella (1.15) y título del diagrama (1.17); Constancia de negativa (4.8 bis), diez documentos más con anexos (1.17) y generador (1.13); Apéndices de Axia CYA (1.17); Cuerpo justificado en todos los documentos (1.2); numeración corrida (1.13); Diagrama y documentos de referencia (1.17), ajustes (1.16), viáticos (4.13 y 4.18); Documentos con textos propios de la Empresa (1.16); Carátula de las políticas (1.15); formatos en el celular o impresos (4.18); Archivos para portales de autoridad (1.14); Folios CGA (1.11); estados de la entrevista en el semáforo (3); Informes de los autodiagnósticos generados en el servidor (1.1); COMP-CN sin folio impreso (1.11); generador con repeticiones e inserción de PDF (1.13); Alertas de una línea en el panel general (4.3 bis); fecha de generación no editable y tipos de folio de Compliance (1.11) |
 | 7 | `axia-plataforma/especificaciones/bitacora-y-conservacion.md` | 1.14 | Cierre fiscal (4.1 y 4.3); COMP-CN, COMP-PO-035, copias preservadas y viáticos (4.3); Filas de las especificaciones de Axia Compliance (4.3); Filas de trabajo flexible, cambios a las políticas, puertas abiertas, vestimenta, fatiga, vehículos y viáticos (4.3); Fila 24 de Axia RH (4.3); Retención propuesta por una línea (5.4); filas C1 a C11 de Axia REPSE; Filas de Compliance, Axia REPSE y autodiagnósticos (4.3) |
-| 8 | `axia-plataforma/especificaciones/componentes-de-campo.md` | 1.3 | Sorteo verificable (8 ter) |
+| 8 | `axia-plataforma/especificaciones/componentes-de-campo.md` | 1.4 | Redondeo del sorteo; Sorteo verificable (8 ter) |
 | 9 | `axia-plataforma/especificaciones/firma-electronica.md` | 1.5 con notas | Notas de Cerebro del 19, 21, 23 y 27/12/2026: tipos de NOM-019, Compliance, Axia REPSE y Anexo A de Axia RH |
 | 10 | `axia-plataforma/especificaciones/entrevista-inicial.md` | 1.6 | Ocho preguntas de Axia Compliance (3.14); Vencimientos definitivos (2.2), salario sindicalizado (3.15) y candado de PTU (4); Administrador único en los datos del acta (3.12). Todo el texto: decisiones E1 a E14 (1, 2.1, 2.2, 3.3, 3.6, 3.7, 3.15, 4, 6 y 7); documentos y preguntas con Axia REPSE contratada (2 y 3.12) |
 
@@ -110,7 +110,7 @@ Mientras no haya respuesta, toda validación es manual y la bitácora registra q
 |---|---|---|
 | 1 | Informe cuatrimestral con vencimiento el día 17 que cae en domingo | Vence el lunes 18 si ese día no es inhábil del IMSS; si lo es, el siguiente día hábil |
 | 2 | Plazo de 5 días hábiles ante la STPS que cruza un día inhábil de la STPS que no es de descanso obligatorio | Lo descuenta. El mismo plazo ante el SAT no lo descuenta si ese día no es inhábil del SAT |
-| 3 | Se envía al contador una versión del cálculo y después cambia un monto | El correo no lleva cifras. Después del cambio, el enlace anterior ya no permite aprobar y sale un correo nuevo. La bitácora guarda las dos versiones |
+| 3 | Se envía al contador una versión del cálculo y después cambia un monto | El correo no lleva cifras. Después del cambio, el enlace anterior ya no permite aprobar y el correo nuevo queda listo: sale cuando RH lo confirma (precisado el 29/12/2026; notificaciones 8.5). La bitácora guarda las dos versiones |
 | 4 | El contador no responde | Recordatorio a los CONTADOR_RECORDATORIO_DIAS días hábiles y aviso a RH |
 | 5 | Envío en lote de 6 paquetes a clientes, con un correo que rebota | Nada sale sin la confirmación del responsable. Lo que rebota queda como pendiente y su enlace se anula. Las descargas quedan en NOTIF_ENVIO_EXTERNO |
 | 6 | Contrato de servicios REPSE con «Sí, mismo servicio» | Alerta roja en el panel general y en el tablero de Axia REPSE; el contrato no se bloquea |
